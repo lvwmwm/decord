@@ -1,14 +1,14 @@
-// Module ID: 14653
-// Function ID: 14654
+// Module ID: 14720
+// Function ID: 14721
 // Name: getSocialLayerStorefrontSkuEmbedDetails
-// Dependencies: [17, 1112, 7654, 10341, 2]
+// Dependencies: [17, 1113, 7719, 10407, 2]
 // Exports: getSocialLayerStorefrontSkuEmbedDetails
 
-// Module 14653 (getSocialLayerStorefrontSkuEmbedDetails)
+// Module 14720 (getSocialLayerStorefrontSkuEmbedDetails)
 import react_native from "react-native" /* 17 */;
-import intl3 from "intl" /* 1112 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7654 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10341 */;
+import intl3 from "intl" /* 1113 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7719 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10407 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -46,7 +46,7 @@ export function getSocialLayerStorefrontSkuEmbedDetails(value, application) {
   }
   formatted = undefined;
   if (value.exclusive) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const str4 = intl2.string(intl3.t.RiDMFz);
     formatted = str4.toUpperCase();
   }

@@ -1,16 +1,16 @@
-// Module ID: 13345
-// Function ID: 13346
+// Module ID: 13411
+// Function ID: 13412
 // Name: useIsOwnedConjureApplication
-// Dependencies: [19, 5025, 5338, 559, 504, 7638, 7718, 2]
+// Dependencies: [19, 5089, 5402, 559, 504, 7703, 7783, 2]
 // Exports: default
 
-// Module 13345 (useIsOwnedConjureApplication)
+// Module 13411 (useIsOwnedConjureApplication)
 import BackoffDefault from "Backoff" /* 559 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5338 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5402 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

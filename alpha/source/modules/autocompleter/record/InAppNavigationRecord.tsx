@@ -1,14 +1,14 @@
-// Module ID: 6013
-// Function ID: 6014
+// Module ID: 6077
+// Function ID: 6078
 // Name: InAppNavigationRecord
-// Dependencies: [1408, 1071, 6014, 1081, 6024, 2]
+// Dependencies: [1409, 1071, 6078, 1081, 6088, 2]
 
-// Module 6013 (InAppNavigationRecord)
+// Module 6077 (InAppNavigationRecord)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import QuestConstants from "QuestConstants" /* 6014 */;
-import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6024 */;
-import Record from "Record" /* 1408 */;
+import QuestConstants from "QuestConstants" /* 6078 */;
+import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6088 */;
+import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

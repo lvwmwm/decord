@@ -1,16 +1,16 @@
-// Module ID: 20077
-// Function ID: 20078
+// Module ID: 20146
+// Function ID: 20147
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5154, 575, 11427, 7569, 14052, 12770, 6768, 20078, 20079, 6614, 2]
+// Dependencies: [5, 19, 17, 21, 5218, 575, 11494, 7634, 14117, 12837, 6833, 20147, 20148, 6678, 2]
 
-// Module 20077 (ActivityItemMissingCard)
+// Module 20146 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6614 */;
+import NativeViewDefault from "NativeView" /* 6678 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1;

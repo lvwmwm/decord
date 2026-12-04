@@ -1,11 +1,11 @@
-// Module ID: 20391
-// Function ID: 20392
+// Module ID: 20460
+// Function ID: 20461
 // Name: InterestGuildsResource
-// Dependencies: [5, 18270, 2]
+// Dependencies: [5, 18335, 2]
 // Exports: interestGuildsKey
 
-// Module 20391 (InterestGuildsResource)
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18270 */;
+// Module 20460 (InterestGuildsResource)
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18335 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

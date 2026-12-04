@@ -1,9 +1,9 @@
-// Module ID: 6790
-// Function ID: 6791
+// Module ID: 6855
+// Function ID: 6856
 // Name: DesignTogglesStore
 // Dependencies: [504, 572, 2]
 
-// Module 6790 (DesignTogglesStore)
+// Module 6855 (DesignTogglesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

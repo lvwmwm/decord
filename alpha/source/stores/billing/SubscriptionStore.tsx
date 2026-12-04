@@ -1,15 +1,15 @@
-// Module ID: 2182
-// Function ID: 2183
+// Module ID: 2183
+// Function ID: 2184
 // Name: SubscriptionStore
-// Dependencies: [1389, 2174, 2183, 502, 1071, 504, 572, 2]
+// Dependencies: [1390, 2175, 2184, 502, 1071, 504, 572, 2]
 // Exports: getSubscriptionOfType
 
-// Module 2182 (SubscriptionStore)
+// Module 2183 (SubscriptionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2174 */;
-import SubscriptionRecord2 from "SubscriptionRecord" /* 2183 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2175 */;
+import SubscriptionRecord2 from "SubscriptionRecord" /* 2184 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -271,7 +271,7 @@ obj = {
     });
   },
   BILLING_SUBSCRIPTION_UPDATE_SUCCESS: function handleSubscriptionUpdate(subscription) {
-    const f85782 = (id) => id.id === result.id;
+    const f85980 = (id) => id.id === result.id;
     subscription = subscription.subscription;
     if (subscription.user_id === AuthenticationStore.getId()) {
       const fromServer = SubscriptionRecord.createFromServer(subscription);
@@ -293,7 +293,7 @@ obj = {
       const tmp12 = null != items3 && result.type === hasOwnProperty.GUILD;
       if (tmp12) {
         let tmp20;
-        const findIndexResult = items3.findIndex(f85782);
+        const findIndexResult = items3.findIndex(f85980);
         if (-1 === findIndexResult) {
           const items = [result];
           HermesBuiltin.arraySpread(items, items3, 1);
@@ -315,7 +315,7 @@ obj = {
       const tmp25 = null != _null && result.type === hasOwnProperty.APPLICATION;
       if (tmp25) {
         let tmp33;
-        const findIndexResult1 = _null.findIndex(f85782);
+        const findIndexResult1 = _null.findIndex(f85980);
         if (-1 === findIndexResult1) {
           const items2 = [result];
           HermesBuiltin.arraySpread(items2, _null, 1);

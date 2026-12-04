@@ -1,20 +1,20 @@
-// Module ID: 14440
-// Function ID: 14441
+// Module ID: 14508
+// Function ID: 14509
 // Name: ConversationCoachmark
-// Dependencies: [32, 19, 17, 5000, 21, 4987, 5154, 575, 5672, 1112, 9608, 11303, 2]
+// Dependencies: [32, 19, 17, 5064, 21, 5051, 5218, 575, 5736, 1113, 9671, 11370, 2]
 // Exports: ConversationCoachmark
 
-// Module 14440 (ConversationCoachmark)
+// Module 14508 (ConversationCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import Text_Text from "Text/Text" /* 5672 */;
+import intl3 from "intl" /* 1113 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import Text_Text from "Text/Text" /* 5736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -49,7 +49,7 @@ export function ConversationCoachmark(arg0) {
   ({ children, isLast } = arg0);
   const tmp = closure_9();
   const ref = react.useRef(null);
-  let obj = first(9608);
+  let obj = first(9671);
   const tmp3 = _slicedToArray(obj.useSelectedDismissibleContent(items), 2);
   first = tmp3[0];
   dependencyMap = tmp5;
@@ -73,7 +73,7 @@ export function ConversationCoachmark(arg0) {
     intl2 = intl3.intl;
     return obj;
   }, items);
-  const obj2 = first(11303);
+  const obj2 = first(11370);
   const coachmark = obj2.useCoachmark(ref, memo);
   const items1 = [tmp3[1]];
   let coachmarkWrapper;

@@ -1,27 +1,27 @@
-// Module ID: 9951
-// Function ID: 9952
+// Module ID: 10014
+// Function ID: 10015
 // Name: WhatYouLoseHdVideoImage
-// Dependencies: [19, 21, 9952, 9953, 5866, 6859, 2]
+// Dependencies: [19, 21, 10015, 10016, 5930, 6924, 2]
 // Exports: WhatYouLoseHdVideoImage
 
-// Module 9951 (WhatYouLoseHdVideoImage)
+// Module 10014 (WhatYouLoseHdVideoImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import react_native from "react-native" /* 6859 */;
-import _modDef9952 from "module_9952" /* 9952 */;
-import _modDef9953 from "module_9953" /* 9953 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import react_native from "react-native" /* 6924 */;
+import _modDef10015 from "module_10015" /* 10015 */;
+import _modDef10016 from "module_10016" /* 10016 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9952 };
+let obj2 = { uri: _modDef10015 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef9952 };
-({ uri: _modDef9952 });
-obj[3] = { uri: _modDef9953 };
+obj[2] = { uri: _modDef10015 };
+({ uri: _modDef10015 });
+obj[3] = { uri: _modDef10016 };
 let closure_5 = { width: 180, height: 108.5 };
-({ uri: _modDef9953 });
+({ uri: _modDef10016 });
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseHdVideoImage.tsx");
 
 export function WhatYouLoseHdVideoImage(style) {

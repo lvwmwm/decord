@@ -1,17 +1,17 @@
-// Module ID: 16954
-// Function ID: 16955
+// Module ID: 17018
+// Function ID: 17019
 // Name: QuestBottomSheetHooks
-// Dependencies: [5, 19, 6014, 16922, 16950, 5581, 9765, 16955, 9629, 9730, 6021, 9641, 6017, 2]
+// Dependencies: [5, 19, 6078, 16988, 17014, 5645, 9828, 17019, 9692, 9793, 6085, 9704, 6081, 2]
 // Exports: useMobileActivityPressHandler, useWatchTaskPressHandler
 
-// Module 16954 (QuestBottomSheetHooks)
-import QuestConstants from "QuestConstants" /* 6014 */;
-import QuestTypes from "QuestTypes" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9629 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9730 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 16955 */;
+// Module 17018 (QuestBottomSheetHooks)
+import QuestConstants from "QuestConstants" /* 6078 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9692 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17019 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

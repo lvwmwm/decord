@@ -1,13 +1,13 @@
-// Module ID: 19636
-// Function ID: 19637
+// Module ID: 19705
+// Function ID: 19706
 // Name: trackGuildViewedClickstream
-// Dependencies: [1071, 5205, 8195, 2]
+// Dependencies: [1071, 5269, 8260, 2]
 // Exports: default
 
-// Module 19636 (trackGuildViewedClickstream)
+// Module 19705 (trackGuildViewedClickstream)
 import Constants from "Constants" /* 1071 */;
-import RouteUtils from "RouteUtils" /* 5205 */;
-import Clickstream from "Clickstream" /* 8195 */;
+import RouteUtils from "RouteUtils" /* 5269 */;
+import Clickstream from "Clickstream" /* 8260 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

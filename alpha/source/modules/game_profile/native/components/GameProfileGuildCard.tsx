@@ -1,23 +1,23 @@
-// Module ID: 9404
-// Function ID: 9405
+// Module ID: 9467
+// Function ID: 9468
 // Name: GameProfileGuildCard
-// Dependencies: [19, 17, 21, 575, 5154, 7228, 9399, 6611, 5672, 9281, 1187, 1112, 5686, 2]
+// Dependencies: [19, 17, 21, 575, 5218, 7293, 9462, 6675, 5736, 9344, 1188, 1113, 5750, 2]
 // Exports: GameProfileGuildCardSkeleton, default
 
-// Module 9404 (GameProfileGuildCard)
+// Module 9467 (GameProfileGuildCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7228 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9281 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9344 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9462 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -125,8 +125,8 @@ export default function GameProfileGuildCard(arg0) {
     const obj15 = { style: tmp.onlineEllipse };
     items4 = [React3(View, obj15), ];
     const obj16 = { variant: "body-xs/normal", color: "text-default", children: intl.formatToPlainString(intl3.t["LC+S+m"], obj17) };
-    const Text = tmp7(5672).Text;
-    intl = tmp7(1112).intl;
+    const Text = tmp7(5736).Text;
+    intl = tmp7(1113).intl;
     obj17 = { membersOnline: presenceCount };
     items4[1] = React3(Text, obj16);
     tmp4Result = tmp4(tmp3, obj14);
@@ -138,8 +138,8 @@ export default function GameProfileGuildCard(arg0) {
     const obj19 = { style: tmp.membersEllipse };
     items6 = [React3(View, obj19), ];
     const obj20 = { variant: "body-xs/normal", color: "text-default", children: intl2.formatToPlainString(intl3.t.zRl6XR, obj39) };
-    const Text2 = tmp7(5672).Text;
-    intl2 = tmp7(1112).intl;
+    const Text2 = tmp7(5736).Text;
+    intl2 = tmp7(1113).intl;
     obj39 = { count: memberCount };
     items6[1] = React3(Text2, obj20);
     tmp4Result2 = tmp4(tmp3, obj18);

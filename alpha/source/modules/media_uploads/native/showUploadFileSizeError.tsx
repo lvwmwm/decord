@@ -1,29 +1,29 @@
-// Module ID: 9880
-// Function ID: 9881
+// Module ID: 9943
+// Function ID: 9944
 // Name: showUploadFileSizeError
-// Dependencies: [1194, 1388, 1071, 5159, 1390, 2112, 9881, 5535, 9882, 9883, 6479, 6487, 9884, 1091, 7596, 1112, 5831, 6478, 5579, 2]
+// Dependencies: [1195, 1389, 1071, 5223, 1391, 2113, 9944, 5599, 9945, 9946, 6543, 6551, 9947, 1091, 7661, 1113, 5895, 6542, 5643, 2]
 // Exports: default
 
-// Module 9880 (showUploadFileSizeError)
+// Module 9943 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl5 from "intl" /* 1112 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import MessageConstants from "MessageConstants" /* 5159 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import FileSizeUtils from "FileSizeUtils" /* 5831 */;
-import UploadUtils from "UploadUtils" /* 6478 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6479 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6487 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9881 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9882 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9883 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl5 from "intl" /* 1113 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import MessageConstants from "MessageConstants" /* 5223 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import FileSizeUtils from "FileSizeUtils" /* 5895 */;
+import UploadUtils from "UploadUtils" /* 6542 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6543 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6551 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9944 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9945 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9946 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -131,16 +131,16 @@ export default function showUploadFileSizeError(arg0) {
     let stringResult;
     let stringResult1;
     if (errorReason === FileUploadErrorTypes.ERROR_SOURCE_UNKNOWN) {
-      const intl = tmp3(1112).intl;
-      stringResult = intl.string(tmp3(1112).t.B3vFdU);
-      const intl2 = tmp3(1112).intl;
-      stringResult1 = intl2.string(tmp3(1112).t.zMEjJg);
+      const intl = tmp3(1113).intl;
+      stringResult = intl.string(tmp3(1113).t.B3vFdU);
+      const intl2 = tmp3(1113).intl;
+      stringResult1 = intl2.string(tmp3(1113).t.zMEjJg);
     } else {
-      const intl3 = tmp3(1112).intl;
+      const intl3 = tmp3(1113).intl;
       const stringResult2 = intl3.string(intl5.t["/tGlcj"]);
-      const intl4 = tmp3(1112).intl;
+      const intl4 = tmp3(1113).intl;
       const formatToPlainString = intl4.formatToPlainString;
-      const t = tmp3(1112).t;
+      const t = tmp3(1113).t;
       if (errorReason === FileUploadErrorTypes.POSTCOMPRESSION_SUM_TOO_LARGE || errorReason === FileUploadErrorTypes.PRECOMPRESSION_SUM_TOO_LARGE) {
         const tUOJdH = t.tUOJdH;
         const obj4 = { maxSize: formatSize(UploadUtils.MAX_TOTAL_ATTACHMENT_SIZE / FileSizeUtils.BYTE_IN_KB, { useKibibytes: true }) };

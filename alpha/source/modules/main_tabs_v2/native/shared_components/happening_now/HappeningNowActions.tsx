@@ -1,32 +1,32 @@
-// Module ID: 18057
-// Function ID: 18058
+// Module ID: 18120
+// Function ID: 18121
 // Name: HappeningNowActions
-// Dependencies: [19, 17, 5084, 5025, 5057, 17147, 1071, 21, 5154, 575, 1257, 9095, 18058, 1112, 9138, 18059, 10499, 18060, 13011, 13576, 17148, 5866, 5672, 2]
+// Dependencies: [19, 17, 5148, 5089, 5121, 17210, 1071, 21, 5218, 575, 1258, 9158, 18121, 1113, 9201, 18122, 10565, 18123, 13078, 13642, 17211, 5930, 5736, 2]
 // Exports: HappeningNowCardCreateChannel, HappeningNowCardCustomizeGuild, HappeningNowCardInvite, HappeningNowStudentHubAddServer
 
-// Module 18057 (HappeningNowActions)
+// Module 18120 (HappeningNowActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9095 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13011 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13576 */;
-import HappeningNowCardDefault from "HappeningNowCard" /* 17148 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18058 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18059 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18060 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9158 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13078 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13642 */;
+import HappeningNowCardDefault from "HappeningNowCard" /* 17211 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18121 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18122 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18123 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17147 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17210 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let HAPPENING_NOW_CARD_HEIGHT;
@@ -76,7 +76,7 @@ export function HappeningNowCardCreateChannel(guildId) {
     flag = false;
   }
   const items = [guildId];
-  let obj = { imageSource: AssetRegistryDefault2, onPress: callback, text: intl.string(guildId(1112).t["fUYU+j"]), panelVariant: flag };
+  let obj = { imageSource: AssetRegistryDefault2, onPress: callback, text: intl.string(guildId(1113).t["fUYU+j"]), panelVariant: flag };
   callback = react.useCallback(() => {
     const GUILD_ACTION_CREATE_CHANNEL_CARD = metroImportAll.GUILD_ACTION_CREATE_CHANNEL_CARD;
     const obj = AnalyticsUtilsDefault;
@@ -85,7 +85,7 @@ export function HappeningNowCardCreateChannel(guildId) {
     const obj3 = CreateChannelModalActionCreatorsDefault;
     obj3.open(null, guildId, null, null);
   }, items);
-  intl = guildId(1112).intl;
+  intl = guildId(1113).intl;
   return closure_11(closure_14, obj);
 }
 export function HappeningNowCardCustomizeGuild(guildId) {
@@ -116,7 +116,7 @@ export function HappeningNowCardInvite(guildId) {
     flag = false;
   }
   const items = [guildId];
-  let obj = { imageSource: AssetRegistryDefault4, onPress: callback, text: intl.string(guildId(1112).t.VINpSK), panelVariant: flag };
+  let obj = { imageSource: AssetRegistryDefault4, onPress: callback, text: intl.string(guildId(1113).t.VINpSK), panelVariant: flag };
   callback = react.useCallback(() => {
     const guild = GuildStore.getGuild(guildId);
     const channels = GuildChannelStore.getChannels(guildId);
@@ -131,7 +131,7 @@ export function HappeningNowCardInvite(guildId) {
       const result = obj3.handleOpenInviteActionsheet(guild, channelId, channels, constants2.SERVER_PROFILE);
     }
   }, items);
-  intl = guildId(1112).intl;
+  intl = guildId(1113).intl;
   return closure_11(closure_14, obj);
 }
 export function HappeningNowStudentHubAddServer(guildId) {
@@ -143,7 +143,7 @@ export function HappeningNowStudentHubAddServer(guildId) {
     flag = false;
   }
   const items = [guildId];
-  let obj = { imageSource: AssetRegistryDefault, onPress: callback, text: intl.string(guildId(1112).t.emRpdS), panelVariant: flag };
+  let obj = { imageSource: AssetRegistryDefault, onPress: callback, text: intl.string(guildId(1113).t.emRpdS), panelVariant: flag };
   callback = react.useCallback(() => {
     const guild = GuildStore.getGuild(guildId);
     const defaultChannel = GuildChannelStore.getDefaultChannel(guildId);
@@ -160,6 +160,6 @@ export function HappeningNowStudentHubAddServer(guildId) {
       obj3.open(obj6);
     }
   }, items);
-  intl = guildId(1112).intl;
+  intl = guildId(1113).intl;
   return closure_11(closure_14, obj);
 }

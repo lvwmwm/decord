@@ -1,15 +1,15 @@
-// Module ID: 12727
-// Function ID: 12728
+// Module ID: 12794
+// Function ID: 12795
 // Name: CustomTypingIndicatorGlyph
-// Dependencies: [19, 17, 21, 5154, 1410, 1187, 575, 12728, 2]
+// Dependencies: [19, 17, 21, 5218, 1411, 1188, 575, 12795, 2]
 // Exports: default
 
-// Module 12727 (CustomTypingIndicatorGlyph)
+// Module 12794 (CustomTypingIndicatorGlyph)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 12728 */;
+import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 12795 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -27,12 +27,12 @@ export default function CustomTypingIndicatorGlyph(config) {
   size = config.size;
   let emojisKey;
   const tmp = closure_5();
-  const obj = config(1410);
+  const obj = config(1411);
   dependencyMap = obj.getEffectiveCustomTypingIndicatorAnimation(config);
-  const obj2 = config(1410);
+  const obj2 = config(1411);
   if (obj2.hasCustomTypingIndicatorEmojis(config.emojis)) {
     let PX_4;
-    const tmp2Result = config(1410);
+    const tmp2Result = config(1411);
     emojisKey = tmp2Result.getCustomTypingIndicatorEmojisKey(config.emojis);
     const items = [tmp.emojiRow, ];
     const tmp5 = jsx;
@@ -48,6 +48,6 @@ export default function CustomTypingIndicatorGlyph(config) {
     emojis = config.emojis;
     return tmp5(tmp6, obj3);
   } else {
-    return jsx(config(1187).Ellipsis, {});
+    return jsx(config(1188).Ellipsis, {});
   }
 };

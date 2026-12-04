@@ -1,27 +1,27 @@
-// Module ID: 10854
-// Function ID: 10855
+// Module ID: 10920
+// Function ID: 10921
 // Name: PortalKeyboardFooterIOS
-// Dependencies: [19, 21, 5154, 575, 1632, 7555, 1498, 1646, 5739, 1657, 1630, 1091, 5744, 2]
+// Dependencies: [19, 21, 5218, 575, 1633, 7620, 1499, 1647, 5803, 1658, 1631, 1091, 5808, 2]
 // Exports: default
 
-// Module 10854 (PortalKeyboardFooterIOS)
+// Module 10920 (PortalKeyboardFooterIOS)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1646 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import useKeyboardType from "useKeyboardType" /* 5739 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import useKeyboardType from "useKeyboardType" /* 5803 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let rect;
 let tmp2;
-const _modDef1657 = tmp2(1657);
+const _modDef1658 = tmp2(1658);
 const jsx = Fragment.jsx;
 let obj = { keyboardStickyFooter: rect };
 rect = { position: "absolute", bottom: 0, left: 0, right: 0, zIndex: 1, flex: 1, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
@@ -70,8 +70,8 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
   let obj3 = useKeyboardType;
   const keyboardTypeSharedValue = obj3.useKeyboardTypeSharedValue();
   let items = [closure_6, , , , , , , , , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  items[1] = _mod1657.interpolate;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  items[1] = _mod1658.interpolate;
   items[2] = progress;
   items[3] = bottom;
   items[4] = flag;
@@ -125,6 +125,6 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
     const items = [keyboardStickyFooter.keyboardStickyFooter, animatedStyle, flag2 && bottomSheetContainerStyle];
     return items;
   }, items2);
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   return <View style={memo}>{null}</View>;
 };

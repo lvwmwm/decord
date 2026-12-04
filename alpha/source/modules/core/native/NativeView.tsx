@@ -1,9 +1,9 @@
-// Module ID: 6614
-// Function ID: 6615
+// Module ID: 6678
+// Function ID: 6679
 // Name: NativeView
 // Dependencies: [2, 112]
 
-// Module 6614 (NativeView)
+// Module 6678 (NativeView)
 import CommandsDefault from "Commands" /* 112 */;
 import size from "module_2" /* 2 */;
 

@@ -1,23 +1,23 @@
-// Module ID: 14875
-// Function ID: 14876
+// Module ID: 14945
+// Function ID: 14946
 // Name: WebhookGuildChannelSelector
-// Dependencies: [5, 32, 19, 17, 5007, 5096, 1388, 21, 5154, 575, 5581, 9065, 2123, 1112, 5768, 7807, 5672, 1187, 8147, 2]
+// Dependencies: [5, 32, 19, 17, 5071, 5160, 1389, 21, 5218, 575, 5645, 9128, 2124, 1113, 5832, 7872, 5736, 1188, 8212, 2]
 // Exports: default
 
-// Module 14875 (WebhookGuildChannelSelector)
+// Module 14945 (WebhookGuildChannelSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import intl4 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, v3;
@@ -85,7 +85,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
         hasIcons: false
       };
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(9065, dependencyMap.paths);
+      const tmp8 = asyncRequire(9128, dependencyMap.paths);
       intl = intl4.intl;
       channels = tmp.channels;
       openLazy(tmp8, WebhookGuildChannelSelector_str, obj);

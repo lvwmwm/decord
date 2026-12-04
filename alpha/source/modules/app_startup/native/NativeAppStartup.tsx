@@ -1,35 +1,35 @@
-// Module ID: 20183
-// Function ID: 20184
+// Module ID: 20252
+// Function ID: 20253
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 20184, 20186, 17, 20212, 2193, 5057, 2122, 5979, 20213, 1071, 9, 3, 21001, 1380, 9665, 21002, 10, 21004, 21005, 12067, 504, 1264, 1245, 21006, 2126, 21007, 16188, 572, 21008, 9648, 1243, 21009, 21010, 13134, 510, 1257, 15838, 5049, 8940, 9863, 2194, 1152, 21011, 2123, 8871, 21013, 16035, 9723, 21031, 21032, 21033, 8938, 9661, 9649, 5332, 1192, 5155, 16051, 19906, 19907, 1097, 15835, 5978, 16058, 16072, 8979, 21034, 6926, 5980, 9649, 2]
+// Dependencies: [32, 5, 20253, 20255, 17, 20281, 2194, 5121, 2123, 6043, 20282, 1071, 9, 3, 21073, 1381, 9728, 21074, 10, 21076, 21077, 12134, 504, 1265, 1246, 21078, 2127, 21079, 16256, 572, 21080, 9711, 1244, 21081, 21082, 13201, 510, 1258, 15906, 5113, 9003, 9926, 2195, 1153, 21083, 2124, 8934, 21085, 16103, 9786, 21103, 21104, 21105, 9001, 9724, 9712, 5396, 1193, 5219, 16119, 19975, 19976, 1098, 15903, 6042, 16126, 16140, 9042, 21106, 6991, 6044, 9712, 2]
 // Exports: init, initHeadlessTask
 
-// Module 20183 (NativeAppStartup)
+// Module 20252 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import Storage4 from "Storage" /* 510 */;
-import TokenManagerAll from "TokenManager" /* 1097 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2193 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5049 */;
-import timeRequireDefault from "timeRequire" /* 9665 */;
-import Future from "Future" /* 9863 */;
-import react_nativeDefault from "react-native" /* 15838 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21004 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21005 */;
+import TokenManagerAll from "TokenManager" /* 1098 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2194 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5113 */;
+import timeRequireDefault from "timeRequire" /* 9728 */;
+import Future from "Future" /* 9926 */;
+import react_nativeDefault from "react-native" /* 15906 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21076 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21077 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_20184 from "module_20184" /* 20184 */;
-import superagentPatch from "superagentPatch" /* 20186 */;
+import module_20253 from "module_20253" /* 20253 */;
+import superagentPatch from "superagentPatch" /* 20255 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20212 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import AppStateStore from "AppStateStore" /* 2122 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 5979 */;
-import ManagerRegistry from "ManagerRegistry" /* 20213 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20281 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6043 */;
+import ManagerRegistry from "ManagerRegistry" /* 20282 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -156,39 +156,30 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f138098 = () => _true(handleNotification[33]);
-  function handleNotification(arg0) {
-    const tmp = c0;
-    if (tmp) {
-      timeRequireDefault("receiveNotification", f138098).default(arg0, false);
-      TTITrackerDefault.extraProperties.tapped_notification = true;
-    } else {
-      closure_1.push(arg0);
-    }
-  }
+  const f138503 = () => closure_1_0(closure_1_3[33]);
   function handleLocalNotification(getData) {
     const tmp = c0;
     if (tmp) {
-      const result = timeRequireDefault("LocalPushNotificationActionCreators", () => _true(handleNotification[34])).receiveLocalNotification(getData);
+      const result = timeRequireDefault("LocalPushNotificationActionCreators", () => _true(handleLocalNotification[34])).receiveLocalNotification(getData);
     } else {
       closure_2.push(getData);
     }
   }
   let tmp = importDefault;
-  let tmp2 = handleNotification;
+  let tmp2 = handleLocalNotification;
   obj = require("BundleUpdater");
   let result = obj.setupOTAAssetFallback();
   const Emitter = require("get initialized").Emitter;
-  let tmp4 = _require;
   const result1 = Emitter.injectBatchEmitChanges(require("react-native").batchUpdates);
   const TelemetryRingLifecycle = require("TelemetryRingLifecycle").TelemetryRingLifecycle;
   TelemetryRingLifecycle.initialize();
   let obj2 = require("websocketTelemetryHook");
   const result2 = obj2.installWebsocketTelemetryHook((arg0) => {
-    obj = closure_1(handleNotification[26]);
+    obj = closure_1(handleLocalNotification[26]);
     obj.append(constants.WEBSOCKET_MESSAGE_RECEIVED, arg0);
   });
   let obj3 = require("PlatformUtils");
+  const tmp4 = _require;
   if (obj3.isAndroid()) {
     const self = this;
     const self2 = this;
@@ -209,7 +200,7 @@ function sharedInit() {
     if (tmp) {
       const _HermesInternal = HermesInternal;
       closure_1_20.verbose("Get initial downloaded bundle " + versionRequired.versionRequired);
-      obj = closure_1(handleNotification[27]);
+      obj = closure_1(handleLocalNotification[27]);
       obj.prepareUpdate(versionRequired.versionRequired);
     }
   });
@@ -217,7 +208,7 @@ function sharedInit() {
   const listener1 = tmpResult6.addEventListener("downloaded", (event) => {
     const versionRequired = event.versionRequired;
     closure_1_20.verbose("Bundle Event: bundle downloaded for " + versionRequired);
-    obj = closure_1(handleNotification[27]);
+    obj = closure_1(handleLocalNotification[27]);
     obj.prepareUpdate(versionRequired);
   });
   const tmpResult7 = tmp(tmp2[21]);
@@ -226,7 +217,7 @@ function sharedInit() {
     metrics = metrics.metrics;
     closure_1_20.verbose("Initial OTA update check metrics", metrics);
     for (const item10010 of metrics) {
-      obj = closure_1(handleNotification[21]);
+      obj = closure_1(handleLocalNotification[21]);
       let emitOtaMetricResult = obj.emitOtaMetric(item10010);
       continue;
     }
@@ -236,18 +227,18 @@ function sharedInit() {
     const metrics = event.metrics;
     closure_1_20.verbose("OTA update check metrics", metrics);
     for (const item10010 of metrics) {
-      obj = closure_1(handleNotification[21]);
+      obj = closure_1(handleLocalNotification[21]);
       let emitOtaMetricResult = obj.emitOtaMetric(item10010);
       continue;
     }
   });
   const obj9 = new closure_7(tmp(tmp2[28]));
   obj9.addListener("appWillEnterForeground", () => {
-    obj = closure_1(handleNotification[29]);
+    obj = closure_1(handleLocalNotification[29]);
     obj.dispatch({ type: "APP_STATE_UPDATE_WILL_BECOME_ACTIVE" });
   });
   if (AppStateStore.getState() !== currentState.currentState) {
-    tmp(tmp2[16])("handleAppStateChange", () => _true(handleNotification[30])).default(obj10.currentState);
+    tmp(tmp2[16])("handleAppStateChange", () => _true(handleLocalNotification[30])).default(obj10.currentState);
   } else {
     const tmp4Result = tmp4(tmp2[15]);
     if (!tmp4Result.isAndroid()) {
@@ -255,21 +246,21 @@ function sharedInit() {
       if (!tmp20) {
         if (currentState.currentState === constants.ACTIVE) {
           c21 = true;
-          tmp(tmp2[16])("trackAppOpened", () => _true(handleNotification[31])).trackAppOpened("launcher");
+          tmp(tmp2[16])("trackAppOpened", () => _true(handleLocalNotification[31])).trackAppOpened("launcher");
         }
       }
     }
   }
   const listener3 = obj10.addEventListener("change", (event) => {
-    const appStateChangeStart = closure_1(handleNotification[12]).imports.appStateChangeStart;
+    const appStateChangeStart = closure_1(handleLocalNotification[12]).imports.appStateChangeStart;
     appStateChangeStart.record();
-    obj = closure_1(handleNotification[18]);
+    obj = closure_1(handleLocalNotification[18]);
     obj.resumeTracing();
-    const obj2 = closure_1(handleNotification[32]);
+    const obj2 = closure_1(handleLocalNotification[32]);
     const obj3 = { message: "App state changed to " + event, category: "appState" };
     obj2.addBreadcrumb(obj3);
-    closure_1(handleNotification[16])("handleAppStateChange", () => _true(handleNotification[30])).default(event);
-    const appStateChangeEnd = closure_1(handleNotification[12]).imports.appStateChangeEnd;
+    closure_1(handleLocalNotification[16])("handleAppStateChange", () => _true(handleLocalNotification[30])).default(event);
+    const appStateChangeEnd = closure_1(handleLocalNotification[12]).imports.appStateChangeEnd;
     appStateChangeEnd.record();
   });
   if (null != closure_10.Hosts) {
@@ -291,14 +282,15 @@ function sharedInit() {
   const result3 = tmpResult9.addNotificationEventListener("notification", (arg0) => {
     const state = AppStateStore.getState();
     closure_20.log("Push notification received, the app state is " + state);
-    if (state !== constants.ACTIVE) {
-      const tmp4 = c0;
-      if (tmp4) {
-        timeRequireDefault("receiveNotification", f138098).default(arg0, false);
-        TTITrackerDefault.extraProperties.tapped_notification = true;
-      } else {
-        closure_1.push(arg0);
+    const tmp3 = c0;
+    if (tmp3) {
+      timeRequireDefault("receiveNotification", f138503).default(arg0, false, state === constants.ACTIVE);
+      const tmp7 = importDefault;
+      if (state !== constants.ACTIVE) {
+        tmp7(9).extraProperties.tapped_notification = true;
       }
+    } else {
+      closure_1.push(arg0);
     }
   });
   const tmpResult10 = tmp(tmp2[35]);
@@ -306,7 +298,15 @@ function sharedInit() {
   return {
     onStorageInitialize() {
       let c0 = true;
-      const item = closure_1.forEach(handleNotification);
+      const item = closure_1.forEach((item) => {
+        const tmp = _true;
+        if (tmp) {
+          closure_1(handleLocalNotification[16])("receiveNotification", f138503).default(item, false, false);
+          closure_1(handleLocalNotification[12]).extraProperties.tapped_notification = true;
+        } else {
+          closure_1_1.push(item);
+        }
+      });
       const item1 = closure_2.forEach(handleLocalNotification);
       closure_1.length = 0;
       closure_2.length = 0;

@@ -1,18 +1,18 @@
-// Module ID: 5025
-// Function ID: 5026
+// Module ID: 5089
+// Function ID: 5090
 // Name: GuildStore
-// Dependencies: [5018, 5026, 5021, 502, 5016, 5020, 5028, 11, 5017, 5029, 2]
+// Dependencies: [5082, 5090, 5085, 502, 5080, 5084, 5092, 11, 5081, 5093, 2]
 
-// Module 5025 (GuildStore)
+// Module 5089 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FavoritesConstants from "FavoritesConstants" /* 5016 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5017 */;
-import SetUtils from "SetUtils" /* 5020 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5026 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5029 */;
-import PlainRecord from "PlainRecord" /* 5018 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
+import FavoritesConstants from "FavoritesConstants" /* 5080 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5081 */;
+import SetUtils from "SetUtils" /* 5084 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5090 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5093 */;
+import PlainRecord from "PlainRecord" /* 5082 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

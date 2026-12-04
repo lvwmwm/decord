@@ -1,14 +1,14 @@
-// Module ID: 16335
-// Function ID: 16336
+// Module ID: 16403
+// Function ID: 16404
 // Name: UserProfileEditingAccessibilityUtils
-// Dependencies: [1112, 16336, 10243, 3384, 7262, 2]
+// Dependencies: [1113, 16404, 10310, 3398, 7327, 2]
 // Exports: getAvatarAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue
 
-// Module 16335 (UserProfileEditingAccessibilityUtils)
-import intl5 from "intl" /* 1112 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7262 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10243 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16336 */;
+// Module 16403 (UserProfileEditingAccessibilityUtils)
+import intl5 from "intl" /* 1113 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7327 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10310 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16404 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");
@@ -25,7 +25,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     const tmp7 = importDefault;
     if (OpWJ3f == null) {
-      OpWJ3f = tmp7(3384).OpWJ3f;
+      OpWJ3f = tmp7(3398).OpWJ3f;
     }
     const colors = displayNameStyles.colors;
     const stringResult1 = string(OpWJ3f);
@@ -35,7 +35,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     });
     let str = ", ";
     const joined = mapped.join(", ");
-    const intl = tmp5(1112).intl;
+    const intl = tmp5(1113).intl;
     const obj = { fontName: stringResult, effectName: stringResult1, colors: joined };
     return intl.formatToPlainString(intl5.t.Igwax6, obj);
   }
@@ -72,8 +72,8 @@ export function getAvatarAccessibleValue(avatarChange, avatar) {
         description = avatarChange.description;
       }
       if (description == null) {
-        const intl = tmp2(1112).intl;
-        description = intl.string(tmp2(1112).t.cqdtrR);
+        const intl = tmp2(1113).intl;
+        description = intl.string(tmp2(1113).t.cqdtrR);
       }
     }
   }

@@ -1,11 +1,11 @@
-// Module ID: 9718
-// Function ID: 9719
+// Module ID: 9781
+// Function ID: 9782
 // Name: AuthenticationUtils
-// Dependencies: [1097, 2]
+// Dependencies: [1098, 2]
 // Exports: getToken, isAuthenticated
 
-// Module 9718 (AuthenticationUtils)
-import TokenManagerAll from "TokenManager" /* 1097 */;
+// Module 9781 (AuthenticationUtils)
+import TokenManagerAll from "TokenManager" /* 1098 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/AuthenticationUtils.tsx");

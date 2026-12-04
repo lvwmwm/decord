@@ -1,15 +1,15 @@
-// Module ID: 14639
-// Function ID: 14640
+// Module ID: 14706
+// Function ID: 14707
 // Name: getChannelIcon
-// Dependencies: [32, 1388, 1071, 1256, 1415, 2]
+// Dependencies: [32, 1389, 1071, 1257, 1416, 2]
 // Exports: getChannelIconSource, getChannelIconURL
 
-// Module 14639 (getChannelIcon)
+// Module 14706 (getChannelIcon)
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

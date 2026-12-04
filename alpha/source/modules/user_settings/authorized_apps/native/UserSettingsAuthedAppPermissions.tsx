@@ -1,17 +1,17 @@
-// Module ID: 16697
-// Function ID: 16698
+// Module ID: 16764
+// Function ID: 16765
 // Name: UserSettingsAuthedAppPermissions
-// Dependencies: [19, 17, 21, 5154, 5787, 5788, 1112, 5672, 7585, 575, 7802, 16691, 2]
+// Dependencies: [19, 17, 21, 5218, 5851, 5852, 1113, 5736, 7650, 575, 7867, 16758, 2]
 // Exports: default
 
-// Module 16697 (UserSettingsAuthedAppPermissions)
-import Text_Text from "Text/Text" /* 5672 */;
-import disclosures from "disclosures" /* 7802 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16691 */;
+// Module 16764 (UserSettingsAuthedAppPermissions)
+import Text_Text from "Text/Text" /* 5736 */;
+import disclosures from "disclosures" /* 7867 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16758 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;

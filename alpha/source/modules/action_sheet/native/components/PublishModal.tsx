@@ -1,19 +1,19 @@
-// Module ID: 11826
-// Function ID: 11827
+// Module ID: 11893
+// Function ID: 11894
 // Name: PublishModal
-// Dependencies: [32, 19, 17, 21, 5154, 6011, 11827, 1187, 1112, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 6075, 11894, 1188, 1113, 2]
 // Exports: default
 
-// Module 11826 (PublishModal)
+// Module 11893 (PublishModal)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import LegacyTokens from "LegacyTokens" /* 6011 */;
-import useChannelFollowerStatsDefault from "useChannelFollowerStats" /* 11827 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import LegacyTokens from "LegacyTokens" /* 6075 */;
+import useChannelFollowerStatsDefault from "useChannelFollowerStats" /* 11894 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,7 +52,7 @@ export default function PublishModal(channelId) {
     if (tmp7) {
       const format = intl.format;
       let num2;
-      const GCGrNP = tmp11(1112).t.GCGrNP;
+      const GCGrNP = tmp11(1113).t.GCGrNP;
       if (first != null) {
         num2 = first.guildsFollowing;
       }

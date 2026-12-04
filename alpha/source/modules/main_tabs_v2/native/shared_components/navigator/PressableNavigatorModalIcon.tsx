@@ -1,13 +1,13 @@
-// Module ID: 8990
-// Function ID: 8991
+// Module ID: 9053
+// Function ID: 9054
 // Name: PressableNavigatorModalIcon
-// Dependencies: [21, 8986, 8976, 8987, 8991, 1112, 2]
+// Dependencies: [21, 9049, 9039, 9050, 9054, 1113, 2]
 // Exports: default
 
-// Module 8990 (PressableNavigatorModalIcon)
+// Module 9053 (PressableNavigatorModalIcon)
 import Fragment from "Fragment" /* 21 */;
-import HeaderShared from "HeaderShared" /* 8976 */;
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 8986 */;
+import HeaderShared from "HeaderShared" /* 9039 */;
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9049 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -25,13 +25,13 @@ export default function PressableNavigatorModalIcon(onPress) {
   }
   PressableNavigatorButtonWrapperDefault;
   const HeaderIconButton = HeaderShared.HeaderIconButton;
-  const intl = tmp5(1112).intl;
+  const intl = tmp5(1113).intl;
   const string = intl.string;
-  const t = tmp5(1112).t;
+  const t = tmp5(1113).t;
   if ("back" === str) {
     stringResult = string(t["13/7kX"]);
   } else {
     stringResult = string(t.cpT0Cq);
   }
-  return <tmp4 isModal><HeaderIconButton source={importDefault("back" === str ? 8987 : 8991)} onPress={goBack} accessibilityLabel={stringResult} /></tmp4>;
+  return <tmp4 isModal><HeaderIconButton source={importDefault("back" === str ? 9050 : 9054)} onPress={goBack} accessibilityLabel={stringResult} /></tmp4>;
 };

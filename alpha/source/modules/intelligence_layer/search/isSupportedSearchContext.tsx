@@ -1,12 +1,12 @@
-// Module ID: 13049
-// Function ID: 13050
+// Module ID: 13116
+// Function ID: 13117
 // Name: isSupportedSearchContext
-// Dependencies: [1071, 5028, 2]
+// Dependencies: [1071, 5092, 2]
 // Exports: isSupportedSearchContext
 
-// Module 13049 (isSupportedSearchContext)
+// Module 13116 (isSupportedSearchContext)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;

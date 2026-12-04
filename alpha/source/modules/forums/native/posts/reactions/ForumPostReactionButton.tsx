@@ -1,28 +1,28 @@
-// Module ID: 10806
-// Function ID: 10807
+// Module ID: 10872
+// Function ID: 10873
 // Name: ForumPostReactionButton
-// Dependencies: [19, 17, 21, 5154, 575, 10807, 6768, 1112, 5672, 8351, 11285, 11347, 4979, 11309, 1089, 1415, 5098, 7535, 11349, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 10873, 6833, 1113, 5736, 8416, 11352, 11414, 5043, 11376, 1089, 1416, 5162, 7600, 11416, 2]
 // Exports: AddReactionButton, AdditionalReactionCount, ForumPostReactionButton
 
-// Module 10806 (ForumPostReactionButton)
+// Module 10872 (ForumPostReactionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import intl2 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import ReactionUtils from "ReactionUtils" /* 5098 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import Pressables from "Pressables" /* 6768 */;
-import EmojiDefault from "Emoji" /* 7535 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8351 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10807 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11285 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11309 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 11347 */;
+import intl2 from "intl" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import ReactionUtils from "ReactionUtils" /* 5162 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import Pressables from "Pressables" /* 6833 */;
+import EmojiDefault from "Emoji" /* 7600 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10873 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11352 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 11376 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 11414 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -30,7 +30,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp10;
-const AnimatedCounterDefault = tmp10(11349);
+const AnimatedCounterDefault = tmp10(11416);
 class BurstReactionButton {
   constructor(arg0) {
     let accentColor;

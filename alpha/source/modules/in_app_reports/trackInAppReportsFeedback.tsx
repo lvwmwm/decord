@@ -1,12 +1,12 @@
-// Module ID: 20301
-// Function ID: 20302
+// Module ID: 20370
+// Function ID: 20371
 // Name: trackInAppReportsFeedback
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: default
 
-// Module 20301 (trackInAppReportsFeedback)
+// Module 20370 (trackInAppReportsFeedback)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

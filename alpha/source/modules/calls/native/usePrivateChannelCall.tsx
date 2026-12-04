@@ -1,15 +1,15 @@
-// Module ID: 15660
-// Function ID: 15661
+// Module ID: 15729
+// Function ID: 15730
 // Name: usePrivateChannelCall
-// Dependencies: [5, 19, 5003, 504, 1112, 10396, 7917, 2]
+// Dependencies: [5, 19, 5067, 504, 1113, 10462, 7982, 2]
 // Exports: default
 
-// Module 15660 (usePrivateChannelCall)
-import intl3 from "intl" /* 1112 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10396 */;
+// Module 15729 (usePrivateChannelCall)
+import intl3 from "intl" /* 1113 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10462 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,9 +51,9 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
       tmp10 = tmp6;
     }
     const obj3 = { text: stringResult, accessibilityHint: string2Result, inCall: false };
-    const intl2 = tmp10(1112).intl;
+    const intl2 = tmp10(1113).intl;
     const string2 = intl2.string;
-    const t2 = tmp10(1112).t;
+    const t2 = tmp10(1113).t;
     if (closure_1) {
       string2Result = string2(t2.oCqlGG);
     } else {

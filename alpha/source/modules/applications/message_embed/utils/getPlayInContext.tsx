@@ -1,13 +1,13 @@
-// Module ID: 12687
-// Function ID: 12688
+// Module ID: 12754
+// Function ID: 12755
 // Name: getPlayInContext
-// Dependencies: [5002, 5057, 504, 12688, 2]
+// Dependencies: [5066, 5121, 504, 12755, 2]
 // Exports: getPlayInContext, usePlayInContext
 
-// Module 12687 (getPlayInContext)
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12688 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+// Module 12754 (getPlayInContext)
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12755 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -88,7 +88,7 @@ export function getPlayInContext(id, channel_id) {
       tmp3 = require;
       NO_CHANNEL = getEmbeddedActivityLaunchability.EmbeddedActivityLaunchability.NO_CHANNEL;
     }
-    const CAN_LAUNCH = tmp3(12688).EmbeddedActivityLaunchability.CAN_LAUNCH;
+    const CAN_LAUNCH = tmp3(12755).EmbeddedActivityLaunchability.CAN_LAUNCH;
     const embeddedActivitiesForChannel = EmbeddedActivitiesStore.getEmbeddedActivitiesForChannel(channelId);
     const found = embeddedActivitiesForChannel.filter((applicationId) => applicationId.applicationId === closure_0);
     let first;

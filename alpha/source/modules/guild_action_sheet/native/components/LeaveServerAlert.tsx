@@ -1,12 +1,12 @@
-// Module ID: 15147
-// Function ID: 15148
+// Module ID: 15217
+// Function ID: 15218
 // Name: LeaveServerAlert
-// Dependencies: [1071, 21, 5598, 1112, 5598, 9138, 2]
+// Dependencies: [1071, 21, 5662, 1113, 5662, 9201, 2]
 // Exports: default
 
-// Module 15147 (LeaveServerAlert)
+// Module 15217 (LeaveServerAlert)
 import Constants from "Constants" /* 1071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -27,35 +27,35 @@ export default function LeaveServerAlert(guild) {
   let stringResult;
   guild = guild.guild;
   const features = guild.features;
-  const AlertModal = guild(5598).AlertModal;
+  const AlertModal = guild(5662).AlertModal;
   const hasItem = features.has(GuildFeatures.HUB);
-  const intl = guild(1112).intl;
+  const intl = guild(1113).intl;
   const string = intl.string;
-  const t = guild(1112).t;
+  const t = guild(1113).t;
   if (hasItem) {
     stringResult = string(t.Dv8gFT);
   } else {
     stringResult = string(t.J2TBi3);
   }
-  let obj = { title: stringResult, content: intl2.formatToPlainString(guild(1112).t.TB1og8, obj2), actions: closure_5(AlertActions, obj3) };
-  intl2 = tmp2(1112).intl;
+  let obj = { title: stringResult, content: intl2.formatToPlainString(guild(1113).t.TB1og8, obj2), actions: closure_5(AlertActions, obj3) };
+  intl2 = tmp2(1113).intl;
   obj2 = { name: guild.name };
   obj3 = { children: items };
-  AlertActions = tmp2(5598).AlertActions;
+  AlertActions = tmp2(5662).AlertActions;
   const obj4 = {
     variant: "destructive",
     onPress() {
       const obj = GuildSettingsActionCreatorsDefault;
       return obj.leaveGuild(guild.id);
     },
-    text: intl3.string(guild(1112).t.p89ACt)
+    text: intl3.string(guild(1113).t.p89ACt)
   };
-  const AlertActionButton = tmp2(5598).AlertActionButton;
-  intl3 = tmp2(1112).intl;
+  const AlertActionButton = tmp2(5662).AlertActionButton;
+  intl3 = tmp2(1113).intl;
   items = [closure_4(AlertActionButton, obj4, "confirm"), ];
-  const obj5 = { variant: "secondary", text: intl4.string(guild(1112).t.gm1Vej) };
-  const AlertActionButton2 = tmp2(5598).AlertActionButton;
-  intl4 = tmp2(1112).intl;
+  const obj5 = { variant: "secondary", text: intl4.string(guild(1113).t.gm1Vej) };
+  const AlertActionButton2 = tmp2(5662).AlertActionButton;
+  intl4 = tmp2(1113).intl;
   items[1] = closure_4(AlertActionButton2, obj5, "cancel");
   return closure_4(AlertModal, obj);
 };

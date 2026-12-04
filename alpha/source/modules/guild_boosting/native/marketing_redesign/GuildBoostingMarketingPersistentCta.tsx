@@ -1,27 +1,27 @@
-// Module ID: 14925
-// Function ID: 14926
+// Module ID: 14995
+// Function ID: 14996
 // Name: GuildBoostingMarketingPersistentCta
-// Dependencies: [19, 17, 5155, 1071, 21, 5154, 575, 563, 1657, 5683, 5699, 6611, 5672, 13335, 2]
+// Dependencies: [19, 17, 5219, 1071, 21, 5218, 575, 563, 1658, 5747, 5763, 6675, 5736, 13401, 2]
 // Exports: default
 
-// Module 14925 (GuildBoostingMarketingPersistentCta)
+// Module 14995 (GuildBoostingMarketingPersistentCta)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13335 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13401 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 const GuildIconDefault = GuildIcon;
 
 let metroImportDefault;
@@ -71,7 +71,7 @@ export default function GuildBoostingMarketingPersistentCta(guild) {
   let obj = useStateFromStores;
   let items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let tmp5 = _mod1657;
+  let tmp5 = _mod1658;
   const items1 = [closure_10, stateFromStores, 120, , , ];
   const useAnimatedStyle = tmp5.useAnimatedStyle;
   items1[3] = spring_spring.withSpring;
@@ -112,7 +112,7 @@ export default function GuildBoostingMarketingPersistentCta(guild) {
   const animatedStyle = useAnimatedStyle(GuildBoostingMarketingPersistentCtaTsx1);
   const obj2 = { style: items3, children: metroRequire(tmp13, obj3) };
   items3 = [tmp.wrapper, animatedStyle];
-  View = _modDef1657.View;
+  View = _modDef1658.View;
   obj3 = { angle: 45, angleCenter: { x: 0.5, y: 0.5 }, colors: items4, locations: [0, 1], style: tmp.border, useAngle: true, children: metroImportDefault(View, obj4) };
   items4 = [, ];
   tmp13 = LinearGradientDefault;

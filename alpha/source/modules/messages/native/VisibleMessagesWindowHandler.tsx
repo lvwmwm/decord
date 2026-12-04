@@ -1,11 +1,11 @@
-// Module ID: 11439
-// Function ID: 11440
+// Module ID: 11506
+// Function ID: 11507
 // Name: VisibleMessagesWindowHandler
-// Dependencies: [8309, 2]
+// Dependencies: [8374, 2]
 // Exports: default
 
-// Module 11439 (VisibleMessagesWindowHandler)
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8309 */;
+// Module 11506 (VisibleMessagesWindowHandler)
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8374 */;
 import size from "module_2" /* 2 */;
 
 const RowType = RowGeneratorConstants.RowType;

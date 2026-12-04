@@ -1,21 +1,21 @@
-// Module ID: 19823
-// Function ID: 19824
+// Module ID: 19892
+// Function ID: 19893
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 5155, 6014, 21, 5673, 575, 5154, 504, 1657, 5683, 5698, 19822, 16797, 5672, 1112, 4804, 8003, 6843, 2]
+// Dependencies: [19, 17, 5219, 6078, 21, 5737, 575, 5218, 504, 1658, 5747, 5762, 19891, 16864, 5736, 1113, 4818, 8068, 6908, 2]
 // Exports: default
 
-// Module 19823 (PlayableGameHeader)
+// Module 19892 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import TextVariants from "TextVariants" /* 5673 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import QuestConstants from "QuestConstants" /* 6014 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import TextVariants from "TextVariants" /* 5737 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import QuestConstants from "QuestConstants" /* 6078 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3;
@@ -136,12 +136,12 @@ export default function PlayableGameHeader(playable) {
         const obj2 = timing_timing;
         set2(obj2.withTiming(1, { duration: 180 }));
         set3 = sharedValue3.set;
-        const withDelay = _mod1657.withDelay;
-        _mod1657;
-        const obj3 = { duration: 280, easing: Easing.out(_mod1657.Easing.cubic) };
+        const withDelay = _mod1658.withDelay;
+        _mod1658;
+        const obj3 = { duration: 280, easing: Easing.out(_mod1658.Easing.cubic) };
         const withTiming = timing_timing.withTiming;
         timing_timing;
-        Easing = _mod1657.Easing;
+        Easing = _mod1658.Easing;
         set3(withDelay(100, withTiming(1, obj3)));
       }
     }

@@ -1,20 +1,20 @@
-// Module ID: 9586
-// Function ID: 9587
+// Module ID: 9649
+// Function ID: 9650
 // Name: PromotionsActionCreators
-// Dependencies: [5, 2192, 1388, 9523, 1390, 1071, 572, 9577, 1286, 8295, 4984, 1227, 9585, 2]
+// Dependencies: [5, 2193, 1389, 9586, 1391, 1071, 572, 9640, 1287, 8360, 5048, 1228, 9648, 2]
 // Exports: addClaimedOutboundPromotionCode, clearActivePromotions, dismissOutboundPromotionNotice, fetchClaimedOutboundPromotionCodes, maybeFetchActivePromotions
 
-// Module 9586 (PromotionsActionCreators)
+// Module 9649 (PromotionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import wrappers from "wrappers" /* 1227 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9577 */;
+import wrappers from "wrappers" /* 1228 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9640 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserStore from "UserStore" /* 1388 */;
-import PromotionsStore from "PromotionsStore" /* 9523 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserStore from "UserStore" /* 1389 */;
+import PromotionsStore from "PromotionsStore" /* 9586 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, c6;
@@ -146,12 +146,12 @@ function dismissOutboundPromotionNotice() {
   obj.dispatch({ type: "OUTBOUND_PROMOTION_NOTICE_DISMISS" });
   const lastDismissedOutboundPromotionStartDate = PromotionsStore.lastDismissedOutboundPromotionStartDate;
   if (null != lastDismissedOutboundPromotionStartDate) {
-    const PreloadedUserSettingsActionCreators = lastDismissedOutboundPromotionStartDate(4984).PreloadedUserSettingsActionCreators;
+    const PreloadedUserSettingsActionCreators = lastDismissedOutboundPromotionStartDate(5048).PreloadedUserSettingsActionCreators;
     PreloadedUserSettingsActionCreators.updateAsync("userContent", async (arg0) => {
       const StringValue = wrappers.StringValue;
       obj = { value: lastDismissedOutboundPromotionStartDate };
       arg0.lastDismissedOutboundPromotionStartDate = StringValue.create(obj);
-    }, lastDismissedOutboundPromotionStartDate(4984).UserSettingsDelay.INFREQUENT_USER_ACTION);
+    }, lastDismissedOutboundPromotionStartDate(5048).UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function fetchClaimedOutboundPromotionCodes() {

@@ -1,15 +1,15 @@
-// Module ID: 11394
-// Function ID: 11395
+// Module ID: 11461
+// Function ID: 11462
 // Name: VoicePanelUtils
-// Dependencies: [5003, 5364, 7905, 563, 11395, 2]
+// Dependencies: [5067, 5428, 7970, 563, 11462, 2]
 // Exports: useIsAnyVoicePanelOpen, useIsVoicePanelFullscreen, useIsVoicePanelMounted, useIsVoicePanelOpen, useIsVoicePanelShowing
 
-// Module 11394 (VoicePanelUtils)
+// Module 11461 (VoicePanelUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11395 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import VoicePanelStore from "VoicePanelStore" /* 7905 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11462 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import VoicePanelStore from "VoicePanelStore" /* 7970 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/VoicePanelUtils.native.tsx");

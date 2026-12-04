@@ -1,18 +1,18 @@
-// Module ID: 5182
-// Function ID: 5183
+// Module ID: 5246
+// Function ID: 5247
 // Name: HexagonCampaignUtils
-// Dependencies: [5179, 1088, 2112, 5180, 1399, 1398, 1394, 1401, 5183, 2]
+// Dependencies: [5243, 1088, 2113, 5244, 1400, 1399, 1395, 1402, 5247, 2]
 // Exports: getHexagonCampaignPerkAvailability, getHexagonCampaignPerkCutoffMs, getHexagonCampaignRestoredDisplayNameStyles, hasHexagonCampaignDisplayNameFont, isEnrolledInHexagonCampaign, isHexagonCampaignAppIcon, isHexagonCampaignClientThemePreset, isHexagonCampaignDisplayNameStyle, isHexagonCampaignHero, isHexagonCampaignOver, isHexagonCampaignPerkExpired, isHexagonCampaignPerkPremiumOnly, isHexagonCampaignTakeoverOver, isWithinHexagonCampaignExpiringSoonWindow
 
-// Module 5182 (HexagonCampaignUtils)
+// Module 5246 (HexagonCampaignUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import PerksStateUtils from "PerksStateUtils" /* 1394 */;
-import DisplayNameFont from "DisplayNameFont" /* 1398 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import AppIconTypes from "AppIconTypes" /* 5180 */;
-import QuestHomeHeroFeatures from "QuestHomeHeroFeatures" /* 5183 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5179 */;
+import PerksStateUtils from "PerksStateUtils" /* 1395 */;
+import DisplayNameFont from "DisplayNameFont" /* 1399 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import AppIconTypes from "AppIconTypes" /* 5244 */;
+import QuestHomeHeroFeatures from "QuestHomeHeroFeatures" /* 5247 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const user = tmp(1401);
+const user = tmp(1402);
 ({ HEXAGON_CAMPAIGN_CLIENT_THEME_PRESET_IDS: c2, HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: c3, HEXAGON_CAMPAIGN_END_AT_MS: closure_4, HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: hasOwnProperty, HEXAGON_CAMPAIGN_PERK_MINIMUM_PREMIUM_TYPE: metroRequire, HEXAGON_CAMPAIGN_PERK_TO_PERK: metroImportDefault, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: metroImportAll, HEXAGON_CAMPAIGN_QUEST_HOME_HERO_ID: c9, HexagonCampaignPerkAvailability: c10 } = HexagonCampaignConstants);
 let closure_11 = 3 * DurationsDefault.Millis.DAY;
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignUtils.tsx");
@@ -137,7 +137,7 @@ export function getHexagonCampaignRestoredDisplayNameStyles(canUsePremiumProfile
       const tmp5 = require;
       if (obj.fontId === DisplayNameFont.DisplayNameFont.DEFAULT) {
         let tmp7;
-        if (obj.effectId === tmp5(1399).DisplayNameEffect.SOLID) {
+        if (obj.effectId === tmp5(1400).DisplayNameEffect.SOLID) {
           tmp7 = null;
         }
         return tmp7;

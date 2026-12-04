@@ -1,19 +1,19 @@
-// Module ID: 1194
-// Function ID: 1195
+// Module ID: 1195
+// Function ID: 1196
 // Name: UnsyncedUserSettingsStore
-// Dependencies: [109, 1195, 1081, 1071, 1228, 1229, 1230, 1231, 504, 510, 12, 572, 2]
+// Dependencies: [109, 1196, 1081, 1071, 1229, 1230, 1231, 1232, 504, 510, 12, 572, 2]
 
-// Module 1194 (UnsyncedUserSettingsStore)
+// Module 1195 (UnsyncedUserSettingsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
-import expression_picker_refresh_ExpressionPickerConstants from "expression_picker_refresh/ExpressionPickerConstants" /* 1229 */;
-import StageAudienceSidebarConstants from "StageAudienceSidebarConstants" /* 1230 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1231 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
+import expression_picker_refresh_ExpressionPickerConstants from "expression_picker_refresh/ExpressionPickerConstants" /* 1230 */;
+import StageAudienceSidebarConstants from "StageAudienceSidebarConstants" /* 1231 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -127,6 +127,16 @@ Object.defineProperty(prototype, "expressionPickerWidth", {
 Object.defineProperty(prototype, "expressionPickerHeight", {
   get: function expressionPickerHeight() {
     return closure_16.expressionPickerHeight;
+  },
+  set: undefined
+});
+Object.defineProperty(prototype, "expressionSearchCollapsedSections", {
+  get: function expressionSearchCollapsedSections() {
+    let expressionSearchCollapsedSections = closure_16.expressionSearchCollapsedSections;
+    if (!Array.isArray(expressionSearchCollapsedSections)) {
+      expressionSearchCollapsedSections = closure_17;
+    }
+    return expressionSearchCollapsedSections;
   },
   set: undefined
 });

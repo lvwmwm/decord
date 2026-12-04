@@ -1,15 +1,15 @@
-// Module ID: 18299
-// Function ID: 18300
+// Module ID: 18363
+// Function ID: 18364
 // Name: InterestTrendingGames
-// Dependencies: [19, 17, 21, 5154, 575, 18300, 14704, 5672, 1112, 2711, 6758, 9268, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 18364, 14771, 5736, 1113, 2712, 6823, 9331, 2]
 // Exports: default
 
-// Module 18299 (InterestTrendingGames)
+// Module 18363 (InterestTrendingGames)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,7 +61,7 @@ export default function InterestTrendingGames(arg0) {
   items[1] = tmp8Result;
   let tmp8Result3 = null != error;
   if (tmp8Result3) {
-    const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl3.string(require("module_2711")["+np3yH"]) };
+    const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl3.string(require("module_2712")["+np3yH"]) };
     const Text2 = tmp5(tmp3[7]).Text;
     intl3 = tmp5(tmp3[8]).intl;
     tmp8Result3 = tmp8(Text2, obj4);
@@ -69,7 +69,7 @@ export default function InterestTrendingGames(arg0) {
   items[2] = tmp8Result3;
   let tmp8Result4 = !loading && null == error && 0 === found.length;
   if (tmp8Result4) {
-    const obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(require("module_2711").V7UsE0) };
+    const obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(require("module_2712").V7UsE0) };
     const Text3 = tmp5(tmp3[7]).Text;
     intl4 = tmp5(tmp3[8]).intl;
     tmp8Result4 = tmp8(Text3, obj5);

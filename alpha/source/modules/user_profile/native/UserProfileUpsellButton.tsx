@@ -1,17 +1,17 @@
-// Module ID: 16245
-// Function ID: 16246
+// Module ID: 16313
+// Function ID: 16314
 // Name: UserProfileUpsellButton
-// Dependencies: [19, 1071, 1390, 21, 5154, 7569, 5961, 1257, 5686, 9884, 1112, 8651, 2]
+// Dependencies: [19, 1071, 1391, 21, 5218, 7634, 6025, 1258, 5750, 9947, 1113, 8715, 2]
 // Exports: default
 
-// Module 16245 (UserProfileUpsellButton)
+// Module 16313 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,8 +29,8 @@ export default function UserProfileUpsellButton(analyticsObject) {
   let analyticsLocations;
   const label = analyticsObject.label;
   const tmp = closure_10();
-  analyticsLocations = analyticsLocations(7569)().analyticsLocations;
-  let obj = analyticsObject(5961);
+  analyticsLocations = analyticsLocations(7634)().analyticsLocations;
+  let obj = analyticsObject(6025);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   const items = [analyticsLocations, analyticsObject];
   const effect = react.useEffect(() => {
@@ -40,13 +40,13 @@ export default function UserProfileUpsellButton(analyticsObject) {
     const obj = AnalyticsUtilsDefault;
     obj.track(metroImportDefault.PREMIUM_UPSELL_VIEWED, obj2);
   }, items);
-  const Button = analyticsObject(5686).Button;
+  const Button = analyticsObject(5750).Button;
   if (nitroTrialCtaOverride == null) {
     nitroTrialCtaOverride = label;
   }
   if (nitroTrialCtaOverride == null) {
-    const intl = tmp3(1112).intl;
-    nitroTrialCtaOverride = intl.string(tmp3(1112).t.pj0XBN);
+    const intl = tmp3(1113).intl;
+    nitroTrialCtaOverride = intl.string(tmp3(1113).t.pj0XBN);
   }
   let obj3 = { color: "white", size: "sm", style: tmp.nitroWheel };
   return <Button onPress={function onPress() {

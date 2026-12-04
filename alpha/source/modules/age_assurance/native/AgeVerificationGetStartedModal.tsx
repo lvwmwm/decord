@@ -1,16 +1,16 @@
-// Module ID: 12295
-// Function ID: 12296
+// Module ID: 12362
+// Function ID: 12363
 // Name: AgeVerificationGetStartedModal
-// Dependencies: [19, 21, 5154, 575, 5719, 6787, 12296, 12298, 12299, 8119, 1270, 5808, 7271, 1112, 2]
+// Dependencies: [19, 21, 5218, 575, 5783, 6852, 12363, 12365, 12366, 8184, 1271, 5872, 7336, 1113, 2]
 // Exports: default
 
-// Module 12295 (AgeVerificationGetStartedModal)
+// Module 12362 (AgeVerificationGetStartedModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

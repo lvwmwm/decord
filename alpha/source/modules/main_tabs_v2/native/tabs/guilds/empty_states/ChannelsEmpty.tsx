@@ -1,22 +1,22 @@
-// Module ID: 18218
-// Function ID: 18219
+// Module ID: 18281
+// Function ID: 18282
 // Name: ChannelsEmpty
-// Dependencies: [19, 17, 5086, 1071, 21, 5154, 5672, 575, 563, 9138, 9095, 16924, 8149, 1187, 18219, 1112, 5866, 18220, 5687, 2]
+// Dependencies: [19, 17, 5150, 1071, 21, 5218, 5736, 575, 563, 9201, 9158, 16990, 8214, 1188, 18282, 1113, 5930, 18283, 5751, 2]
 
-// Module 18218 (ChannelsEmpty)
+// Module 18281 (ChannelsEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9095 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18219 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18220 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9158 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18282 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18283 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -72,16 +72,16 @@ const memoResult = react.memo(function ChannelsEmpty(guild) {
   }, items3);
   const obj3 = { style: items4, children: items5 };
   items4 = [tmp.wrapper, ];
-  const obj2 = guild(16924);
+  const obj2 = guild(16990);
   items4[1] = { paddingBottom: obj2.useYouBarTotalHeight(16) };
   ({ paddingBottom: obj2.useYouBarTotalHeight(16) });
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: closure_7(RowButton, obj6) };
-    obj6 = { icon: closure_7(Icon, obj7), label: intl.string(guild(1112).t["Yhi9/N"]), onPress: callback };
-    RowButton = tmp2(8149).RowButton;
+    obj6 = { icon: closure_7(Icon, obj7), label: intl.string(guild(1113).t["Yhi9/N"]), onPress: callback };
+    RowButton = tmp2(8214).RowButton;
     obj7 = { source: AssetRegistryDefault, disableColor: true };
-    Icon = tmp2(1187).Icon;
-    intl = tmp2(1112).intl;
+    Icon = tmp2(1188).Icon;
+    intl = tmp2(1113).intl;
     canCustomizeGuild = closure_7(tmp8, obj5);
   }
   items5 = [canCustomizeGuild, ];
@@ -89,21 +89,21 @@ const memoResult = react.memo(function ChannelsEmpty(guild) {
   const obj9 = { source: AssetRegistryDefault2 };
   const tmp12 = FastImageDefault;
   items6 = [closure_7(tmp12, obj9), , , ];
-  const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: items7, children: intl2.string(guild(1112).t.o4s29v) };
+  const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: items7, children: intl2.string(guild(1113).t.o4s29v) };
   items7 = [, ];
   ({ text: arr8[0], headerText: arr8[1] } = tmp);
-  const Text = tmp2(5672).Text;
-  intl2 = tmp2(1112).intl;
+  const Text = tmp2(5736).Text;
+  intl2 = tmp2(1113).intl;
   items6[1] = closure_7(Text, obj10);
-  const obj11 = { color: "text-default", variant: "body-md/medium", style: tmp.text, children: intl3.string(guild(1112).t.iypvFu) };
-  const Text2 = tmp2(5672).Text;
-  intl3 = tmp2(1112).intl;
+  const obj11 = { color: "text-default", variant: "body-md/medium", style: tmp.text, children: intl3.string(guild(1113).t.iypvFu) };
+  const Text2 = tmp2(5736).Text;
+  intl3 = tmp2(1113).intl;
   items6[2] = closure_7(Text2, obj11);
   if (canCreateChannel) {
     const obj12 = { style: tmp.buttonWrapper, children: closure_7(BaseTextButton, obj13) };
-    obj13 = { shrink: true, size: "md", pillStyle: tmp.buttonPill, text: intl4.string(guild(1112).t["63PyJQ"]), onPress: callback1 };
-    BaseTextButton = tmp2(5687).BaseTextButton;
-    intl4 = tmp2(1112).intl;
+    obj13 = { shrink: true, size: "md", pillStyle: tmp.buttonPill, text: intl4.string(guild(1113).t["63PyJQ"]), onPress: callback1 };
+    BaseTextButton = tmp2(5751).BaseTextButton;
+    intl4 = tmp2(1113).intl;
     canCreateChannel = tmp11(tmp8, obj12);
   }
   items6[3] = canCreateChannel;

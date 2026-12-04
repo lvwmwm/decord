@@ -1,15 +1,15 @@
-// Module ID: 6471
-// Function ID: 6472
+// Module ID: 6535
+// Function ID: 6536
 // Name: findComponentMedia
-// Dependencies: [2121, 6087, 2]
+// Dependencies: [2122, 6151, 2]
 
-// Module 6471 (findComponentMedia)
-import Server from "Server" /* 2121 */;
+// Module 6535 (findComponentMedia)
+import Server from "Server" /* 2122 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/findComponentMedia.tsx");
 function findComponentMedia(arg0) {
-  const f91654 = (type) => {
+  const f91918 = (type) => {
     type = type.type;
     if (Server.ComponentType.MEDIA_GALLERY === type) {
       const items = type.items;
@@ -31,8 +31,8 @@ function findComponentMedia(arg0) {
           const items2 = [accessory];
           obj = items2;
         }
-        const flatMapResult = obj.flatMap(f91654);
-        mapped = flatMapResult.map(f91655);
+        const flatMapResult = obj.flatMap(f91918);
+        mapped = flatMapResult.map(f91919);
       } else {
         mapped = [];
       }
@@ -48,7 +48,7 @@ function findComponentMedia(arg0) {
       return components.flatMap(findComponentMedia);
     }
   };
-  const f91655 = (item) => {
+  const f91919 = (item) => {
     let toUnfurledMediaItemResult = item;
     if ("proxy_url" in item) {
       const obj = closure_1_0(closure_1_1[1]);
@@ -61,8 +61,8 @@ function findComponentMedia(arg0) {
     let items = [arg0];
     obj = items;
   }
-  let flatMapResult = obj.flatMap(f91654);
-  return flatMapResult.map(f91655);
+  let flatMapResult = obj.flatMap(f91918);
+  return flatMapResult.map(f91919);
 }
 
 export default findComponentMedia;

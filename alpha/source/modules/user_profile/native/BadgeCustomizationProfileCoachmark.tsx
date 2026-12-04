@@ -1,15 +1,15 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19763
+// Function ID: 19764
 // Name: BadgeCustomizationProfileCoachmark
-// Dependencies: [19, 1388, 5000, 504, 2177, 5168, 19695, 1112, 5222, 11303, 2]
+// Dependencies: [19, 1389, 5064, 504, 2178, 5232, 19764, 1113, 5286, 11370, 2]
 // Exports: default
 
-// Module 19694 (BadgeCustomizationProfileCoachmark)
-import intl4 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5222 */;
+// Module 19763 (BadgeCustomizationProfileCoachmark)
+import intl4 from "intl" /* 1113 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5286 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -50,7 +50,7 @@ export default function BadgeCustomizationProfileCoachmark(markAsDismissed) {
       onDismiss() {
         return markAsDismissed(constants.USER_DISMISS);
       },
-      buttonLabel: intl3.string(tmp(1112).t["4P5I8V"]),
+      buttonLabel: intl3.string(tmp(1113).t["4P5I8V"]),
       buttonVariant: "primary",
       onButtonPress() {
         markAsDismissed(constants.TAKE_ACTION);
@@ -64,7 +64,7 @@ export default function BadgeCustomizationProfileCoachmark(markAsDismissed) {
     obj2 = { type: "rive", rive: BadgesCoachmarkRive.BadgesCoachmarkRive, aspectRatio: "16/9", riveProps: obj3 };
     obj3 = { dataBinding: obj4 };
     obj4 = { on: visible, reducedMotion: reducedMotion.enabled };
-    intl3 = tmp(1112).intl;
+    intl3 = tmp(1113).intl;
     return obj;
   }, items1);
   let obj2 = visible(onTryItOut[9]);

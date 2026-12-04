@@ -1,9 +1,9 @@
-// Module ID: 5169
-// Function ID: 5170
+// Module ID: 5233
+// Function ID: 5234
 // Name: AccessibilityPreferencesContext/AccessibilityConstants
 // Dependencies: [2]
 
-// Module 5169 (AccessibilityPreferencesContext/AccessibilityConstants)
+// Module 5233 (AccessibilityPreferencesContext/AccessibilityConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityConstants.tsx");

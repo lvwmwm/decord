@@ -1,21 +1,21 @@
-// Module ID: 12645
-// Function ID: 12646
+// Module ID: 12712
+// Function ID: 12713
 // Name: CheckpointGameCard
-// Dependencies: [19, 17, 2144, 6081, 21, 5154, 575, 504, 1415, 5866, 8117, 5672, 12597, 2]
+// Dependencies: [19, 17, 2145, 6145, 21, 5218, 575, 504, 1416, 5930, 8182, 5736, 12664, 2]
 // Exports: CheckpointGameCard, CheckpointGameCardDescription
 
-// Module 12645 (CheckpointGameCard)
+// Module 12712 (CheckpointGameCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import CheckpointTextDefault from "CheckpointText" /* 12597 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import CheckpointTextDefault from "CheckpointText" /* 12664 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2144 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import GameStore from "GameStore" /* 2145 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let CHECKPOINT_DARK_CYAN;
@@ -76,7 +76,7 @@ export function CheckpointGameCard(game) {
     obj6 = AvatarUtilsDefault;
     tmp10 = closure_5(tmp13, obj4);
   } else {
-    const obj5 = { style: items2, children: closure_5(tmp2(8117).UnknownGameIcon, { size: "lg" }) };
+    const obj5 = { style: items2, children: closure_5(tmp2(8182).UnknownGameIcon, { size: "lg" }) };
     items2 = [, ];
     ({ coverImage: arr3[0], unknownCover: arr3[1] } = tmp);
     tmp10 = closure_5(tmp8, obj5);

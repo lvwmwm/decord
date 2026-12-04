@@ -1,11 +1,11 @@
-// Module ID: 15652
-// Function ID: 15653
+// Module ID: 15721
+// Function ID: 15722
 // Name: useFriendRequestActions
-// Dependencies: [19, 10397, 2]
+// Dependencies: [19, 10463, 2]
 // Exports: useFriendRequestActions
 
-// Module 15652 (useFriendRequestActions)
-import PeopleUtilsDefault from "PeopleUtils" /* 10397 */;
+// Module 15721 (useFriendRequestActions)
+import PeopleUtilsDefault from "PeopleUtils" /* 10463 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -19,13 +19,14 @@ export function useFriendRequestActions(userId) {
   const isGameRelationship = userId.isGameRelationship;
   const _location = userId.location;
   const onConfirm = userId.onConfirm;
+  const onSuccess = userId.onSuccess;
   const onCancel = userId.onCancel;
   const onFinally = userId.onFinally;
   const items = [applicationId, isGameRelationship, _location, userId];
   let obj = {
     acceptFriendRequest: isGameRelationship.useCallback(() => {
       let tmp2;
-      const obj = { userId, applicationId: tmp2, location: _location, onConfirm, onCancel, onFinally };
+      const obj = { userId, applicationId: tmp2, location: _location, onConfirm, onSuccess, onCancel, onFinally };
       tmp2 = null;
       const maybeConfirmFriendRequestAccept = PeopleUtilsDefault.maybeConfirmFriendRequestAccept;
       PeopleUtilsDefault;
@@ -36,7 +37,7 @@ export function useFriendRequestActions(userId) {
     }, items1),
     cancelFriendRequest: callback
   };
-  items1 = [applicationId, isGameRelationship, _location, onCancel, onConfirm, onFinally, userId];
+  items1 = [applicationId, isGameRelationship, _location, onCancel, onConfirm, onFinally, onSuccess, userId];
   callback = isGameRelationship.useCallback(() => {
     let tmp2;
     const obj = { userId, applicationId: tmp2, location: _location };

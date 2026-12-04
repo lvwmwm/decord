@@ -1,20 +1,20 @@
-// Module ID: 11502
-// Function ID: 11503
+// Module ID: 11569
+// Function ID: 11570
 // Name: StrangerDangerMoreTipsModalActionItems
-// Dependencies: [32, 19, 5096, 1388, 10455, 21, 504, 5210, 11480, 7920, 1112, 6888, 6886, 11503, 6850, 11504, 2]
+// Dependencies: [32, 19, 5160, 1389, 10521, 21, 504, 5274, 11547, 7985, 1113, 6953, 6951, 11570, 6915, 11571, 2]
 // Exports: default
 
-// Module 11502 (StrangerDangerMoreTipsModalActionItems)
+// Module 11569 (StrangerDangerMoreTipsModalActionItems)
 import Fragment2 from "Fragment" /* 21 */;
-import intl5 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7920 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10455 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11480 */;
+import intl5 from "intl" /* 1113 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10521 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11547 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;
@@ -92,9 +92,9 @@ export default function StrangerDangerMoreTipsModalActionItems(channelId) {
       stringResult = intl2.string(intl5.t.naWE6W);
     }
     if (first) {
-      let EyeSlashIcon = tmp11(6888).EyeIcon;
+      let EyeSlashIcon = tmp11(6953).EyeIcon;
     } else {
-      EyeSlashIcon = tmp11(6886).EyeSlashIcon;
+      EyeSlashIcon = tmp11(6951).EyeSlashIcon;
     }
     const items = [obj3, ];
     const intl3 = intl5.intl;

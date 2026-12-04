@@ -1,24 +1,24 @@
-// Module ID: 6102
-// Function ID: 6103
+// Module ID: 6166
+// Function ID: 6167
 // Name: checkpoint/CheckpointMessageComponentUtils
-// Dependencies: [109, 6081, 5370, 11, 6103, 6104, 6105, 2026, 6125, 6447, 1112, 3576, 6090, 5100, 6451, 6452, 3544, 2121, 2]
+// Dependencies: [109, 6145, 5434, 11, 6167, 6168, 6169, 2027, 6189, 6511, 1113, 3590, 6154, 5164, 6515, 6516, 3558, 2122, 2]
 // Exports: formatCheckpoint2026PowerLevel, getCharacterLayerUrls, getCheckpoint2026PowerBarUnits, getCheckpointDataFromMessage, getCheckpointLabel, getFullSizeCharacterLayerUrls, toCheckpointMessageComponentData, transformCheckpoint2026CardComponent, transformCheckpoint2026CardToRowGeneratedComponent
 
-// Module 6102 (checkpoint/CheckpointMessageComponentUtils)
+// Module 6166 (checkpoint/CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl18 from "intl" /* 1112 */;
-import Server from "Server" /* 2121 */;
-import _modDef3544 from "module_3544" /* 3544 */;
-import _modDef3576 from "module_3576" /* 3576 */;
-import TimeUtils from "TimeUtils" /* 5370 */;
-import CheckpointUtils from "CheckpointUtils" /* 6090 */;
-import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6103 */;
-import CheckpointCardTypes from "CheckpointCardTypes" /* 6104 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6105 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6125 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6451 */;
+import intl18 from "intl" /* 1113 */;
+import Server from "Server" /* 2122 */;
+import _modDef3558 from "module_3558" /* 3558 */;
+import _modDef3590 from "module_3590" /* 3590 */;
+import TimeUtils from "TimeUtils" /* 5434 */;
+import CheckpointUtils from "CheckpointUtils" /* 6154 */;
+import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6167 */;
+import CheckpointCardTypes from "CheckpointCardTypes" /* 6168 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6169 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,104 +83,104 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
     }
     const roundResult = round(num);
     if (unit === TimeUtils.TimeUnits.HOURS) {
-      const intl3 = tmp(1112).intl;
+      const intl3 = tmp(1113).intl;
       const obj2 = { hours: roundResult };
-      formatToPlainStringResult = intl3.formatToPlainString(_modDef3576.CQfBsB, obj2);
+      formatToPlainStringResult = intl3.formatToPlainString(_modDef3590.CQfBsB, obj2);
       tmp10 = importDefault;
     } else {
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       tmp10 = importDefault;
       const obj3 = { minutes: roundResult };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef3576.yRfTht, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef3590.yRfTht, obj3);
     }
     tmp4 = tmp10;
     formatToPlainStringResult1 = formatToPlainStringResult;
   } else {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     tmp4 = importDefault;
     const obj4 = { minutes: rounded };
-    formatToPlainStringResult1 = intl.formatToPlainString(_modDef3576.x7PkHm, obj4);
+    formatToPlainStringResult1 = intl.formatToPlainString(_modDef3590.x7PkHm, obj4);
   }
   obj5 = { text: formatToPlainStringResult1, accessibilityLabel: formatToPlainString(lw35aH, obj6) };
-  const intl4 = tmp(1112).intl;
+  const intl4 = tmp(1113).intl;
   formatToPlainString = intl4.formatToPlainString;
   obj6 = { duration: tmpResult3.getAccessibleVoiceDurationString(rounded) };
-  lw35aH = tmp4(3576).lw35aH;
+  lw35aH = tmp4(3590).lw35aH;
   tmpResult3 = CheckpointUtils;
   if (stats.numMessagesSent > 0) {
     const numMessagesSent = stats.numMessagesSent;
-    toLocaleStringResult = numMessagesSent.toLocaleString(tmp(1112).intl.currentLocale);
+    toLocaleStringResult = numMessagesSent.toLocaleString(tmp(1113).intl.currentLocale);
   } else {
-    const intl5 = tmp(1112).intl;
+    const intl5 = tmp(1113).intl;
     const obj7 = { count: stats.numMessagesSent };
-    toLocaleStringResult = intl5.formatToPlainString(tmp4(3576).foKBCN, obj7);
+    toLocaleStringResult = intl5.formatToPlainString(tmp4(3590).foKBCN, obj7);
   }
-  obj8 = { text: toLocaleStringResult, accessibilityLabel: intl6.formatToPlainString(tmp4(3576).IdRUAC, obj9) };
-  intl6 = tmp(1112).intl;
+  obj8 = { text: toLocaleStringResult, accessibilityLabel: intl6.formatToPlainString(tmp4(3590).IdRUAC, obj9) };
+  intl6 = tmp(1113).intl;
   obj9 = { count: stats.numMessagesSent };
   if (null == stats.topGuild) {
-    const intl7 = tmp(1112).intl;
-    const stringResult = intl7.string(tmp4(3576).GultYJ);
+    const intl7 = tmp(1113).intl;
+    const stringResult = intl7.string(tmp4(3590).GultYJ);
     obj11 = { text: stringResult, accessibilityLabel: stringResult };
     const obj10 = { text: stringResult, accessibilityLabel: stringResult };
   } else {
-    obj11 = { text: intl16.formatToPlainString(tmp4(3576).cQXIkj, obj12), accessibilityLabel: intl17.formatToPlainString(tmp4(3576).MpSH8v, obj13) };
-    intl16 = tmp(1112).intl;
+    obj11 = { text: intl16.formatToPlainString(tmp4(3590).cQXIkj, obj12), accessibilityLabel: intl17.formatToPlainString(tmp4(3590).MpSH8v, obj13) };
+    intl16 = tmp(1113).intl;
     obj12 = { days: stats.topGuildNumDaysInteracted };
-    intl17 = tmp(1112).intl;
+    intl17 = tmp(1113).intl;
     obj13 = { days: stats.topGuildNumDaysInteracted };
   }
   tmp15 = undefined;
   if (null != stats.topGuild) {
-    const obj14 = { text: stats.topGuild.guildName, accessibilityLabel: intl8.formatToPlainString(tmp4(3576)["9UTJ+t"], obj15) };
-    intl8 = tmp(1112).intl;
+    const obj14 = { text: stats.topGuild.guildName, accessibilityLabel: intl8.formatToPlainString(tmp4(3590)["9UTJ+t"], obj15) };
+    intl8 = tmp(1113).intl;
     tmp15 = obj14;
     obj15 = { guildName: stats.topGuild.guildName };
   }
   if (stats.numEmojisSent > 0) {
     const numEmojisSent = stats.numEmojisSent;
-    toLocaleStringResult1 = numEmojisSent.toLocaleString(tmp(1112).intl.currentLocale);
+    toLocaleStringResult1 = numEmojisSent.toLocaleString(tmp(1113).intl.currentLocale);
   } else {
-    const intl9 = tmp(1112).intl;
+    const intl9 = tmp(1113).intl;
     const obj16 = { count: stats.numEmojisSent };
-    toLocaleStringResult1 = intl9.formatToPlainString(tmp4(3576).RHYx1k, obj16);
+    toLocaleStringResult1 = intl9.formatToPlainString(tmp4(3590).RHYx1k, obj16);
   }
-  obj17 = { text: toLocaleStringResult1, accessibilityLabel: intl10.formatToPlainString(tmp4(3576)["36qpUG"], obj18) };
-  intl10 = tmp(1112).intl;
+  obj17 = { text: toLocaleStringResult1, accessibilityLabel: intl10.formatToPlainString(tmp4(3590)["36qpUG"], obj18) };
+  intl10 = tmp(1113).intl;
   tmp17 = undefined;
   obj18 = { count: stats.numEmojisSent };
   if (stats.numEmojisSent > 0) {
     if (null != stats.topEmoji) {
       let result;
       if (null == stats.topEmoji.emojiId) {
-        const tmp4Result = tmp4(5100);
+        const tmp4Result = tmp4(5164);
         result = tmp4Result.convertSurrogateToName(stats.topEmoji.emojiName);
       } else {
         const _HermesInternal = HermesInternal;
         result = ":" + stats.topEmoji.emojiName + ":";
       }
-      const obj19 = { text: result, accessibilityLabel: intl11.formatToPlainString(tmp4(3576).CcBo8C, obj20) };
-      intl11 = tmp(1112).intl;
+      const obj19 = { text: result, accessibilityLabel: intl11.formatToPlainString(tmp4(3590).CcBo8C, obj20) };
+      intl11 = tmp(1113).intl;
       tmp17 = obj19;
       obj20 = { emojiName: stats.topEmoji.emojiName };
     }
   }
   if (stats.totalDaysPlayed > 0) {
-    const intl13 = tmp(1112).intl;
+    const intl13 = tmp(1113).intl;
     const obj21 = { days: stats.totalDaysPlayed };
-    formatToPlainStringResult2 = intl13.formatToPlainString(tmp4(3576).cQXIkj, obj21);
+    formatToPlainStringResult2 = intl13.formatToPlainString(tmp4(3590).cQXIkj, obj21);
   } else {
-    const intl12 = tmp(1112).intl;
-    formatToPlainStringResult2 = intl12.string(tmp4(3576).mg1NPe);
+    const intl12 = tmp(1113).intl;
+    formatToPlainStringResult2 = intl12.string(tmp4(3590).mg1NPe);
   }
-  obj22 = { text: formatToPlainStringResult2, accessibilityLabel: intl14.formatToPlainString(tmp4(3576).LYcKX7, obj23) };
-  intl14 = tmp(1112).intl;
+  obj22 = { text: formatToPlainStringResult2, accessibilityLabel: intl14.formatToPlainString(tmp4(3590).LYcKX7, obj23) };
+  intl14 = tmp(1113).intl;
   tmp20 = undefined;
   obj23 = { days: stats.totalDaysPlayed };
   if (stats.totalDaysPlayed > 0) {
     if (null != stats.topGame) {
-      const obj24 = { text: stats.topGame.applicationName, accessibilityLabel: intl15.formatToPlainString(tmp4(3576).kLqpNC, obj25) };
-      intl15 = tmp(1112).intl;
+      const obj24 = { text: stats.topGame.applicationName, accessibilityLabel: intl15.formatToPlainString(tmp4(3590).kLqpNC, obj25) };
+      intl15 = tmp(1113).intl;
       tmp20 = obj24;
       obj25 = { gameName: stats.topGame.applicationName };
     }
@@ -508,10 +508,10 @@ export function getCheckpointLabel(checkpointDataFromMessage) {
   const version = checkpointDataFromMessage.version;
   if (React4.V2025 === version) {
     const intl2 = intl18.intl;
-    return intl2.string(_modDef3544.goiR2u);
+    return intl2.string(_modDef3558.goiR2u);
   } else if (tmp.V2026 === version) {
     const intl = intl18.intl;
-    return intl.string(_modDef3576.M4C8At);
+    return intl.string(_modDef3590.M4C8At);
   } else {
     return null;
   }

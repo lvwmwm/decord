@@ -1,15 +1,15 @@
-// Module ID: 15582
-// Function ID: 15583
+// Module ID: 15651
+// Function ID: 15652
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 14699, 15571, 15583, 7754, 14704, 14707, 1112, 4356, 14706, 1243, 14812, 5788, 7796, 1381, 2]
-// Exports: getConjureServerWidgetConsentRequest
+// Dependencies: [5, 14766, 15640, 15652, 7819, 14771, 14774, 1113, 4370, 14773, 1244, 14882, 5852, 7861, 1382, 2]
+// Exports: getConjureServerWidgetConsentRequest, isTurningOnConjureServerWidget
 
-// Module 15582 (conjureServerWidgetConsent)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14707 */;
+// Module 15651 (conjureServerWidgetConsent)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14774 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14699 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15571 */;
+import WidgetStore from "WidgetStore" /* 14766 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15640 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,10 @@ let obj = function _exchangeConsentCode() {
   });
   return obj(...arguments);
 };
-obj = function _addWidget() {
+function addConjureWidgetToProfile() {
+  return obj(...arguments);
+}
+obj = function _addConjureWidgetToProfile() {
   obj = _asyncToGenerator(async (applicationId) => {
     let c3 = 0;
     let c2 = 0;
@@ -190,9 +193,6 @@ obj = function _exchangeAndAdd() {
     function exchangeConsentCode() {
       return closure_1_6(...arguments);
     }
-    function addWidget() {
-      return closure_1_8(...arguments);
-    }
     let closure_0 = arg0;
     let closure_1 = value;
     let closure_2 = arg2;
@@ -268,7 +268,7 @@ obj = function _exchangeAndAdd() {
           } else {
             c8 = 4;
             c9 = 1;
-            const obj11 = { value: addWidget(closure_1), done: false };
+            const obj11 = { value: closure_133_8(closure_1), done: false };
             return obj11;
           }
         } else {
@@ -284,8 +284,8 @@ obj = function _exchangeAndAdd() {
             } else {
               closure_5 = value;
               c7 = 0;
-              const tmp53 = closure_5;
-              if (tmp53) {
+              const tmp55 = closure_5;
+              if (tmp55) {
                 c7 = 2;
                 if (c3 != null) {
                   c3();
@@ -320,12 +320,12 @@ obj = function _exchangeAndAdd() {
           obj5 = closure_133_0(closure_133_2[11]);
           return obj15;
         }
-      } catch (tmp45) {
-        closure_6 = tmp45;
+      } catch (tmp47) {
+        closure_6 = tmp47;
         if (0 === c7) {
           c9 = 3;
-          throw tmp45;
-        } else if (1 === tmp47) {
+          throw tmp47;
+        } else if (1 === tmp49) {
           c8 = 2;
         } else {
           c8 = 5;
@@ -338,7 +338,7 @@ obj = function _exchangeAndAdd() {
 obj = function _finishTurnOn() {
   obj = _asyncToGenerator(async (arg0, value, arg2, arg3) => {
     function exchangeAndAdd() {
-      return closure_1_9(...arguments);
+      return closure_1_10(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -416,17 +416,27 @@ obj = function _finishTurnOn() {
 const set = new Set();
 const result = size.fileFinishedImporting("modules/conjure/server_widgets/conjureServerWidgetConsent.tsx");
 
+export function isTurningOnConjureServerWidget(arg0) {
+  return set.has(arg0);
+}
+export { addConjureWidgetToProfile };
 export function getConjureServerWidgetConsentRequest(clientId, arg1) {
+  let id;
   let items;
   _require = clientId;
   let closure_1 = arg1;
-  const project = ConjureServerWidgetStore.getProject(clientId);
-  let id;
-  if (project != null) {
-    id = project.id;
+  let tmp = arg2;
+  if (arg2 === undefined) {
+    const project = ConjureServerWidgetStore.getProject(clientId);
+    id = undefined;
+    if (project != null) {
+      id = project.id;
+    }
+    tmp = id;
   }
-  let tmp3 = null;
-  if (null != id) {
+  id = tmp;
+  let tmp6 = null;
+  if (null != tmp) {
     obj = {
       clientId,
       scopes: items,
@@ -435,7 +445,7 @@ export function getConjureServerWidgetConsentRequest(clientId, arg1) {
       integrationType: require("ApplicationIntegrationType").ApplicationIntegrationType.GUILD_INSTALL,
       callback(location) {
           function finishTurnOn() {
-            return closure_1_10(...arguments);
+            return closure_1_11(...arguments);
           }
           let str = location.location;
           const toURLSafe = URLUtilsDefault.toURLSafe;
@@ -456,7 +466,7 @@ export function getConjureServerWidgetConsentRequest(clientId, arg1) {
         }
     };
     items = [require("OAuth2Scopes").OAuth2Scopes.IDENTIFY, require("OAuth2Scopes").OAuth2Scopes.APPLICATION_IDENTITIES_WRITE];
-    tmp3 = obj;
+    tmp6 = obj;
   }
-  return tmp3;
+  return tmp6;
 }

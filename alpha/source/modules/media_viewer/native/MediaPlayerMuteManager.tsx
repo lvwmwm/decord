@@ -1,9 +1,9 @@
-// Module ID: 8806
-// Function ID: 8807
+// Module ID: 8869
+// Function ID: 8870
 // Name: MediaPlayerMuteManager
-// Dependencies: [17, 560, 1264, 2]
+// Dependencies: [17, 560, 1265, 2]
 
-// Module 8806 (MediaPlayerMuteManager)
+// Module 8869 (MediaPlayerMuteManager)
 import react_native from "react-native" /* 17 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ const useMediaPlayerMutedStore = module_560.create(() => ({ isMuted: false }));
 const nativeEventEmitter = new NativeEventEmitter(NativeModules.MediaPlayerManager);
 class MediaPlayerMuteManager {
   constructor() {
-    return Object.assign({ muteSubscription: "raw" });
+    return Object.assign({ muteSubscription: "isArray" });
   }
   initialize() {
     let state;
@@ -41,5 +41,5 @@ const prototype = MediaPlayerMuteManager.prototype;
 const prototype2 = MediaPlayerMuteManager.prototype;
 const result = size.fileFinishedImporting("modules/media_viewer/native/MediaPlayerMuteManager.tsx");
 
-export default Object.assign({ muteSubscription: "raw" });
+export default Object.assign({ muteSubscription: "isArray" });
 export { useMediaPlayerMutedStore };

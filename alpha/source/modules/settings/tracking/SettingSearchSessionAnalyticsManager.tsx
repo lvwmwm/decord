@@ -1,12 +1,12 @@
-// Module ID: 7268
-// Function ID: 7269
+// Module ID: 7333
+// Function ID: 7334
 // Name: SettingSearchSessionAnalyticsManager
-// Dependencies: [1071, 1270, 1257, 2]
+// Dependencies: [1071, 1271, 1258, 2]
 
-// Module 7268 (SettingSearchSessionAnalyticsManager)
+// Module 7333 (SettingSearchSessionAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,14 +1,14 @@
-// Module ID: 7343
-// Function ID: 7344
+// Module ID: 7408
+// Function ID: 7409
 // Name: PortalToNativeView
-// Dependencies: [19, 17, 21, 5154, 2]
+// Dependencies: [19, 17, 21, 5218, 2]
 // Exports: default
 
-// Module 7343 (PortalToNativeView)
+// Module 7408 (PortalToNativeView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const requireNativeComponent = react_native.requireNativeComponent;

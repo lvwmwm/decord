@@ -1,9 +1,9 @@
-// Module ID: 12368
-// Function ID: 12369
+// Module ID: 12435
+// Function ID: 12436
 // Name: CheckpointModalConstants
 // Dependencies: [2]
 
-// Module 12368 (CheckpointModalConstants)
+// Module 12435 (CheckpointModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointModalConstants.tsx");

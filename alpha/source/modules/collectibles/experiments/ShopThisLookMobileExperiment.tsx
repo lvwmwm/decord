@@ -1,11 +1,11 @@
-// Module ID: 15430
-// Function ID: 15431
+// Module ID: 15500
+// Function ID: 15501
 // Name: ShopThisLookMobileExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: useIsShopThisLookMobileEnabled
 
-// Module 15430 (ShopThisLookMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15500 (ShopThisLookMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-07-shop-this-look-mobile", kind: "user", defaultConfig: { shopThisLookMobileEnabled: false }, variations: { 0: { shopThisLookMobileEnabled: false }, 1: { shopThisLookMobileEnabled: true } } };

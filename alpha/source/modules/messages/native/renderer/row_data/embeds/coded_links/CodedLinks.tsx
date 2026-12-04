@@ -1,36 +1,36 @@
-// Module ID: 14626
-// Function ID: 14627
+// Module ID: 14693
+// Function ID: 14694
 // Name: CodedLinks
-// Dependencies: [32, 5087, 5025, 1388, 14627, 12683, 5773, 14628, 14633, 14647, 14649, 14641, 14651, 14644, 11632, 12127, 5793, 14652, 14655, 14656, 14658, 14659, 5794, 11338, 14660, 1256, 2]
+// Dependencies: [32, 5151, 5089, 1389, 14694, 12750, 5837, 14695, 14700, 14714, 14716, 14708, 14718, 14711, 11699, 12194, 5857, 14719, 14722, 14723, 14725, 14726, 5858, 11405, 14727, 1257, 2]
 // Exports: createCodedLinkEmbeds
 
-// Module 14626 (CodedLinks)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import CodedLink from "CodedLink" /* 5773 */;
-import storefrontCodedLink from "storefrontCodedLink" /* 5793 */;
-import conjureProjectLink from "conjureProjectLink" /* 5794 */;
-import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 11338 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11632 */;
-import ExperimentEmbed from "ExperimentEmbed" /* 12127 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 12683 */;
-import ApplicationCodedLink from "ApplicationCodedLink" /* 14627 */;
-import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14628 */;
-import InviteEmbed from "InviteEmbed" /* 14633 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14641 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14644 */;
-import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14647 */;
-import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14649 */;
-import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14651 */;
-import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 14652 */;
-import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 14655 */;
-import QuestEmbed from "QuestEmbed" /* 14656 */;
-import UserProfileEmbed from "UserProfileEmbed" /* 14658 */;
-import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14659 */;
-import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14660 */;
+// Module 14693 (CodedLinks)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import CodedLink from "CodedLink" /* 5837 */;
+import storefrontCodedLink from "storefrontCodedLink" /* 5857 */;
+import conjureProjectLink from "conjureProjectLink" /* 5858 */;
+import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 11405 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11699 */;
+import ExperimentEmbed from "ExperimentEmbed" /* 12194 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12750 */;
+import ApplicationCodedLink from "ApplicationCodedLink" /* 14694 */;
+import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14695 */;
+import InviteEmbed from "InviteEmbed" /* 14700 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14708 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14711 */;
+import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14714 */;
+import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14716 */;
+import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14718 */;
+import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 14719 */;
+import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 14722 */;
+import QuestEmbed from "QuestEmbed" /* 14723 */;
+import UserProfileEmbed from "UserProfileEmbed" /* 14725 */;
+import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14726 */;
+import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14727 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinks.tsx");

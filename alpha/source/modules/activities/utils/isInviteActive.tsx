@@ -1,14 +1,14 @@
-// Module ID: 11980
-// Function ID: 11981
+// Module ID: 12047
+// Function ID: 12048
 // Name: isInviteActive
-// Dependencies: [5003, 1088, 11, 11981, 2]
+// Dependencies: [5067, 1088, 11, 12048, 2]
 // Exports: default
 
-// Module 11980 (isInviteActive)
+// Module 12047 (isInviteActive)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 11981 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12048 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const result = 2 * DurationsDefault.Millis.HOUR;
@@ -27,7 +27,7 @@ export default function isInviteActive(party, id, arg2) {
       if (basicChannel != null) {
         str = basicChannel.guild_id;
       }
-      const getConfig = tmp(11981).getConfig;
+      const getConfig = tmp(12048).getConfig;
       RequestToStreamNonGamesExperimentDefault;
       if (str == null) {
         str = "";

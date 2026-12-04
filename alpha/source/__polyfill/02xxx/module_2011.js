@@ -1,14 +1,14 @@
 // Module ID: 2011
 // Function ID: 2012
-// Dependencies: [19, 21, 2003, 2004, 2009, 1976, 2002]
+// Dependencies: [19, 21, 2004, 2005, 2010, 1977, 2003]
 // Exports: default
 
 // Module 2011
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import KeyboardController2 from "KeyboardController" /* 1976 */;
-import _modDef2003 from "module_2003" /* 2003 */;
+import KeyboardController2 from "KeyboardController" /* 1977 */;
 import _modDef2004 from "module_2004" /* 2004 */;
+import _modDef2005 from "module_2005" /* 2005 */;
 
 const useCallback = react2.useCallback;
 const jsx = Fragment.jsx;
@@ -25,18 +25,18 @@ export default function _default(icon) {
   ({ rippleRadius, style } = icon);
   if (button === undefined) {
     const tmp = importDefault;
-    button = _modDef2003;
+    button = _modDef2004;
   }
   icon = icon.icon;
   if (icon === undefined) {
-    icon = _modDef2004;
+    icon = _modDef2005;
   }
-  const obj = onPress(2009);
+  const obj = onPress(2010);
   const toolbarContext = obj.useToolbarContext();
   const theme = toolbarContext.theme;
   const tmp5 = onPress;
   if (disabled == null) {
-    disabled = toolbarContext.isPrevDisabled;
+    disabled = toolbarContext.isNextDisabled;
   }
   const items = [onPress];
   const tmp8 = useCallback((isDefaultPrevented) => {
@@ -45,12 +45,12 @@ export default function _default(icon) {
     }
     if (!isDefaultPrevented.isDefaultPrevented()) {
       const KeyboardController = KeyboardController2.KeyboardController;
-      KeyboardController.setFocusTo("prev");
+      KeyboardController.setFocusTo("next");
     }
   }, items);
   if (children == null) {
-    const obj3 = { disabled, theme, type: "prev" };
+    const obj3 = { disabled, theme, type: "next" };
     children = tmp9(icon, obj3);
   }
-  return <button accessibilityHint="Moves focus to the previous field" accessibilityLabel="Previous" disabled={disabled} rippleRadius={rippleRadius} style={style} testID={tmp5(2002).TEST_ID_KEYBOARD_TOOLBAR_PREVIOUS} theme={theme} onPress={tmp8}>{children}</button>;
+  return <button accessibilityHint="Moves focus to the next field" accessibilityLabel="Next" disabled={disabled} rippleRadius={rippleRadius} style={style} testID={tmp5(2003).TEST_ID_KEYBOARD_TOOLBAR_NEXT} theme={theme} onPress={tmp8}>{children}</button>;
 };

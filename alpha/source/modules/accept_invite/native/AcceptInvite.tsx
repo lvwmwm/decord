@@ -1,30 +1,30 @@
-// Module ID: 13513
-// Function ID: 13514
+// Module ID: 13579
+// Function ID: 13580
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 1657, 6761, 1256, 5663, 13514, 13515, 13518, 1415, 1450, 1498, 5866, 13523, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1658, 6826, 1257, 5727, 13580, 13581, 13584, 1416, 1451, 1499, 5930, 13589, 2]
 // Exports: default
 
-// Module 13513 (AcceptInvite)
+// Module 13579 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import useToken from "useToken" /* 5663 */;
-import Card_Card from "Card/Card" /* 6761 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13514 */;
-import InviteDetailsDefault from "InviteDetails" /* 13515 */;
-import InviteErrorDefault from "InviteError" /* 13518 */;
-import InviteBackgroundImage from "InviteBackgroundImage" /* 13523 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import useToken from "useToken" /* 5727 */;
+import Card_Card from "Card/Card" /* 6826 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13580 */;
+import InviteDetailsDefault from "InviteDetails" /* 13581 */;
+import InviteErrorDefault from "InviteError" /* 13584 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 13589 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 
 let StyleSheet;
 let c3;
@@ -101,7 +101,7 @@ function AcceptInviteCardComponent(invite) {
           tmp14Result = tmp14(tmp2Result, obj2);
         }
         const obj3 = { style: tmp.cardState, entering, exiting, children: tmp14Result };
-        return metroRequire(module_1657.View, obj3, LOADING);
+        return metroRequire(module_1658.View, obj3, LOADING);
       }
       const tmp18 = null != invite && LOADING === constants.ERROR;
       if (tmp18) {
@@ -125,7 +125,7 @@ obj3 = { marginVertical: 0, resizeMode: "cover" };
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj4 = { position: "absolute", flex: 1, width: "90%", alignItems: "center", justifyContent: "center", padding: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 let closure_8 = createStyles(obj);
-let closure_9 = module_1657.createAnimatedComponent(Card_Card.Card);
+let closure_9 = module_1658.createAnimatedComponent(Card_Card.Card);
 const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR" };
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInvite.tsx");
 
@@ -170,11 +170,11 @@ export default function AcceptInvite(invite) {
   const obj5 = { style: items1, children: items2 };
   items1 = [tmp2.parentContainer, { height, width }];
   const obj6 = { style: { height, width }, children: tmp13Result };
-  const layout = tmp3(13514)().layout;
+  const layout = tmp3(13580)().layout;
   const tmp11 = metroImportDefault;
   if (null != tmp7) {
     const obj7 = { source: tmp7, style: items };
-    tmp13Result = tmp13(tmp3(5866), obj7);
+    tmp13Result = tmp13(tmp3(5930), obj7);
   } else {
     const obj8 = { style: items };
     tmp13Result = tmp13(InviteBackgroundImage.InviteBackgroundImage, obj8);
@@ -184,7 +184,7 @@ export default function AcceptInvite(invite) {
   obj10 = { style: tmp2.cardContainer, layout, children: metroRequire(React3, obj11) };
   obj11 = { style: tmp2.cardContent, children: metroRequire(AcceptInviteCardComponent, obj20) };
   obj20 = { invite };
-  const LayoutAnimationConfig = _mod1657.LayoutAnimationConfig;
+  const LayoutAnimationConfig = _mod1658.LayoutAnimationConfig;
   const merged1 = Object.assign(merged);
   items2[1] = metroRequire(LayoutAnimationConfig, obj9);
   return tmp11(React3, obj5);

@@ -1,17 +1,17 @@
-// Module ID: 14823
-// Function ID: 14824
+// Module ID: 14893
+// Function ID: 14894
 // Name: InAppReportsGuildScheduledEventPreview
-// Dependencies: [19, 17, 5025, 21, 5154, 575, 504, 5151, 5672, 1112, 6611, 2]
+// Dependencies: [19, 17, 5089, 21, 5218, 575, 504, 5215, 5736, 1113, 6675, 2]
 // Exports: default
 
-// Module 14823 (InAppReportsGuildScheduledEventPreview)
+// Module 14893 (InAppReportsGuildScheduledEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,25 +43,25 @@ export default function GuildScheduledEventPreview(event) {
     return null;
   } else {
     const obj2 = { style: tmp.container, children: items1 };
-    const tmp2Result = event(5151);
-    const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: intl.string(event(1112).t.SDTOL7) };
+    const tmp2Result = event(5215);
+    const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: intl.string(event(1113).t.SDTOL7) };
     const hexWithOpacityResult = tmp2Result.hexWithOpacity(tmp.borderColor.color, 0.08);
-    const Text = tmp2(5672).Text;
-    intl = tmp2(1112).intl;
+    const Text = tmp2(5736).Text;
+    intl = tmp2(1113).intl;
     items1 = [closure_5(Text, obj3), ];
     const obj4 = { style: items2, children: items4 };
     items2 = [tmp.itemContainer, ];
     const obj5 = { borderColor: hexWithOpacityResult };
     items2[1] = obj5;
     const obj6 = { style: tmp.guildInfo, children: items3 };
-    const obj7 = { guild: stateFromStores, size: event(6611).GuildIconSizes.XXSMALL, selected: false };
+    const obj7 = { guild: stateFromStores, size: event(6675).GuildIconSizes.XXSMALL, selected: false };
     const tmp10 = GuildIconDefault;
     items3 = [closure_5(tmp10, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
-    items3[1] = closure_5(event(5672).Text, obj8);
+    items3[1] = closure_5(event(5736).Text, obj8);
     items4 = [closure_6(View, obj6), ];
     const obj9 = { style: tmp.eventName, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: event.name };
-    items4[1] = closure_5(event(5672).Text, obj9);
+    items4[1] = closure_5(event(5736).Text, obj9);
     items1[1] = closure_6(View, obj4);
     return closure_6(View, obj2);
   }

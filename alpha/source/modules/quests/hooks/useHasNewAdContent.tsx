@@ -1,15 +1,15 @@
-// Module ID: 9588
-// Function ID: 9589
+// Module ID: 9651
+// Function ID: 9652
 // Name: useHasNewAdContent
-// Dependencies: [32, 9589, 9590, 1088, 504, 9597, 6021, 9608, 4987, 2]
+// Dependencies: [32, 9652, 9653, 1088, 504, 9660, 6085, 9671, 5051, 2]
 // Exports: default
 
-// Module 9588 (useHasNewAdContent)
+// Module 9651 (useHasNewAdContent)
 import DurationsDefault from "Durations" /* 1088 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9589 */;
-import QuestStore from "QuestStore" /* 9590 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9652 */;
+import QuestStore from "QuestStore" /* 9653 */;
 import size from "module_2" /* 2 */;
 
 let quests;
@@ -48,10 +48,10 @@ export default function useHasNewAdContent() {
     return false;
   }, items2);
   let prop = null;
-  const useSelectedTimeRecurringDismissibleContent = stateFromStoresArray(9608).useSelectedTimeRecurringDismissibleContent;
-  stateFromStoresArray(9608);
+  const useSelectedTimeRecurringDismissibleContent = stateFromStoresArray(9671).useSelectedTimeRecurringDismissibleContent;
+  stateFromStoresArray(9671);
   if (stateFromStores) {
-    prop = tmp(4987).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
+    prop = tmp(5051).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
   }
   const obj3 = { cooldownDurationMs: DAY };
   const tmp7 = _slicedToArray(useSelectedTimeRecurringDismissibleContent(prop, obj3, undefined, true), 2);

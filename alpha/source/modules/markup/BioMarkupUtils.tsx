@@ -1,17 +1,17 @@
-// Module ID: 12866
-// Function ID: 12867
+// Module ID: 12933
+// Function ID: 12934
 // Name: BioMarkupUtils
-// Dependencies: [6631, 6632, 5707, 1457, 6754, 6627, 2072, 12, 2]
+// Dependencies: [6695, 6696, 5771, 1458, 6818, 6691, 2073, 12, 2]
 // Exports: getOrParseBioAST, parseBioReact, parseBioReactWithCachedAST
 
-// Module 12866 (BioMarkupUtils)
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import _modDef2072 from "module_2072" /* 2072 */;
-import MarkupReactRulesDefault from "MarkupReactRules" /* 5707 */;
-import MarkupRulesDefault from "MarkupRules" /* 6632 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6631 */;
-import MarkupParser from "markup/MarkupParser" /* 6754 */;
-import MarkupUtils_mod from "MarkupUtils" /* 6627 */;
+// Module 12933 (BioMarkupUtils)
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5771 */;
+import MarkupRulesDefault from "MarkupRules" /* 6696 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6695 */;
+import MarkupParser from "markup/MarkupParser" /* 6818 */;
+import MarkupUtils_mod from "MarkupUtils" /* 6691 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -83,9 +83,9 @@ export function parseBioReactWithCachedAST(description, guildId) {
       const result = obj.set(combined, tmp5);
       value = tmp5;
     }
-    const reactFor = _modDef2072.reactFor;
-    _modDef2072;
-    const obj3 = _modDef2072;
+    const reactFor = _modDef2073.reactFor;
+    _modDef2073;
+    const obj3 = _modDef2073;
     return reactFor(obj3.ruleOutput(c2, "react"))(value);
   }
 }

@@ -1,11 +1,10 @@
 // Module ID: 1707
 // Function ID: 1708
 // Name: react-native
-// Dependencies: [17]
+// Dependencies: [1708]
 
 // Module 1707 (react-native)
-import react_native from "react-native" /* 17 */;
+import react_nativeDefault from "react-native" /* 1708 */;
 
-const TurboModuleRegistry = react_native.TurboModuleRegistry;
 
-export default TurboModuleRegistry.get("ReanimatedModule");
+export const ReanimatedTurboModule = react_nativeDefault;

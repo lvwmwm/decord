@@ -1,13 +1,13 @@
-// Module ID: 8894
-// Function ID: 8895
+// Module ID: 8951
+// Function ID: 8952
 // Name: parseWaterwheelsCard
-// Dependencies: [109, 3, 12, 8895, 2]
-// Exports: parseWaterwheelsCard
+// Dependencies: [109, 3, 12, 8952, 2]
+// Exports: isSupportedDiscoverCard, parseWaterwheelsCard
 
-// Module 8894 (parseWaterwheelsCard)
+// Module 8951 (parseWaterwheelsCard)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod12 from "module_12" /* 12 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -128,47 +128,59 @@ function mapLayout(layout) {
   let image_url;
   let items;
   let members;
-  let obj11;
+  let obj14;
   let online;
   let partnered;
-  let tmp11;
-  let tmp16;
-  let tmp17;
+  let tmp14;
+  let tmp19;
+  let tmp20;
+  let tmp9;
   const type = layout.type;
   if ("server_row" === type) {
     ({ banner_url, description } = layout);
     ({ guild_id, icon_url, online, members, partnered } = layout);
-    const obj4 = { guildId: guild_id, iconUrl: icon_url, bannerUrl: tmp16, description: tmp17, partnered: true === partnered, online: Number(online), members: Number(members) };
+    const obj5 = { guildId: guild_id, iconUrl: icon_url, bannerUrl: tmp19, description: tmp20, partnered: true === partnered, online: Number(online), members: Number(members) };
     const merged = Object.assign(Object.assign(layout, Object.assign({ guild_id: 0, icon_url: 0, banner_url: 0, online: 0, members: 0, description: 0, partnered: 0 })));
-    tmp16 = null;
+    tmp19 = null;
     if (typeof banner_url === "string") {
-      tmp16 = banner_url;
+      tmp19 = banner_url;
     }
-    tmp17 = null;
+    tmp20 = null;
     if (typeof description === "string") {
-      tmp17 = description;
+      tmp20 = description;
     }
     const _Number = Number;
     const _Number2 = Number;
-    return obj4;
+    return obj5;
   } else if ("post" === type) {
     const game_id = layout.game_id;
-    const obj5 = { imageUrl: image_url, actionLabel: action_label, gameId: tmp11 };
+    const obj6 = { imageUrl: image_url, actionLabel: action_label, gameId: tmp14 };
     ({ image_url, action_label } = layout);
     const merged1 = Object.assign(_objectWithoutProperties(layout, closure_2));
-    tmp11 = null;
+    tmp14 = null;
     if (typeof game_id === "string") {
-      tmp11 = game_id;
+      tmp14 = game_id;
     }
-    return obj5;
-  } else if ("game_card" === type) {
-    const obj6 = { type: "game_card", card: mapGameCard(layout.card), reason: layout.reason };
     return obj6;
+  } else if ("game_card" === type) {
+    const attribution = layout.attribution;
+    const obj7 = { type: "game_card", card: mapGameCard(layout.card), reason: layout.reason, attribution: tmp9 };
+    tmp9 = undefined;
+    const obj4 = _mod12;
+    if (obj4.isPlainObject(attribution)) {
+      if ("similar" === attribution.kind) {
+        if (typeof attribution.game_id === "string") {
+          tmp9 = { kind: "similar", gameId: attribution.game_id };
+          const obj8 = { kind: "similar", gameId: attribution.game_id };
+        }
+      }
+    }
+    return obj7;
   } else if ("carousel" === type) {
     ({ header, items } = layout);
-    const obj = { header: obj11, items: items.map(mapGameCard) };
+    const obj = { header: obj14, items: items.map(mapGameCard) };
     const merged2 = Object.assign(_objectWithoutProperties(layout, closure_3));
-    obj11 = { title: null, subtitle: null, iconUrl: null };
+    obj14 = { title: null, subtitle: null, iconUrl: null };
     ({ title: obj2.title, subtitle: obj2.subtitle, icon_url: obj2.iconUrl } = header);
     return obj;
   }
@@ -185,6 +197,19 @@ let tmp2 = new LoggerDefault("WaterwheelsCardParser");
 const logger = tmp2;
 const result = size.fileFinishedImporting("modules/waterwheels/cards/parseWaterwheelsCard.tsx");
 
+export const DISCOVER_SUPPORTED_ITEM_TYPES = ["server", "game", "connection"];
+export function isSupportedDiscoverCard(card) {
+  let tmp = "server" === card.type && "server_row" === card.layout.type;
+  if (!tmp) {
+    tmp = "game" === card.type && "game_card" === card.layout.type;
+    const tmp2 = "game" === card.type && "game_card" === card.layout.type;
+  }
+  if (!tmp) {
+    tmp = "connection" === card.type && "post" === card.layout.type;
+    const tmp3 = "connection" === card.type && "post" === card.layout.type;
+  }
+  return tmp;
+}
 export { isTypedWaterwheelsId };
 export function parseWaterwheelsCard(id) {
   let client_eligibility;

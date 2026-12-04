@@ -1,20 +1,20 @@
-// Module ID: 20497
-// Function ID: 20498
+// Module ID: 20569
+// Function ID: 20570
 // Name: GuildSettingsAutoModeration
-// Dependencies: [32, 19, 20498, 20500, 1071, 21, 5154, 575, 20502, 1112, 1504, 20507, 20515, 8147, 5671, 5672, 2191, 6605, 6850, 7312, 2]
+// Dependencies: [32, 19, 20570, 20572, 1071, 21, 5218, 575, 20574, 1113, 1505, 20579, 20587, 8212, 5735, 5736, 2192, 6669, 6915, 7377, 2]
 // Exports: default
 
-// Module 20497 (GuildSettingsAutoModeration)
+// Module 20569 (GuildSettingsAutoModeration)
 import nativeDefault from "native" /* 575 */;
-import TableRowGroup2 from "TableRowGroup" /* 6850 */;
-import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20500 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20502 */;
+import TableRowGroup2 from "TableRowGroup" /* 6915 */;
+import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20572 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20574 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AutomodStore from "AutomodStore" /* 20498 */;
+import AutomodStore from "AutomodStore" /* 20570 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -182,11 +182,11 @@ export default function GuildSettingsAutoModeration(guildId) {
         const TableRowGroup = TableRowGroup2.TableRowGroup;
         const tmp5 = React4;
         if (AutomodTriggerConfigs.AutomodTriggerCategory.MEMBERS === tmp) {
-          const intl2 = tmp6(1112).intl;
-          stringResult = intl2.string(tmp6(1112).t.sx4E5v);
+          const intl2 = tmp6(1113).intl;
+          stringResult = intl2.string(tmp6(1113).t.sx4E5v);
         } else if (AutomodTriggerConfigs.AutomodTriggerCategory.CONTENT === tmp) {
-          const intl = tmp6(1112).intl;
-          stringResult = intl.string(tmp6(1112).t.fphZb0);
+          const intl = tmp6(1113).intl;
+          stringResult = intl.string(tmp6(1113).t.fphZb0);
         }
         const obj = { title: stringResult, hasIcons: true, children: arr.map(renderTriggerType) };
         tmp5Result = tmp5(TableRowGroup, obj, tmp);

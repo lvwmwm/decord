@@ -1,18 +1,18 @@
-// Module ID: 13020
-// Function ID: 13021
+// Module ID: 13087
+// Function ID: 13088
 // Name: GuildDirectoryEditDescriptionTemplate
-// Dependencies: [5, 32, 19, 17, 13015, 13008, 21, 5154, 504, 5826, 7357, 1112, 6848, 6851, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 13082, 13075, 21, 5218, 504, 5890, 7422, 1113, 6913, 6916, 5750, 2]
 // Exports: default
 
-// Module 13020 (GuildDirectoryEditDescriptionTemplate)
+// Module 13087 (GuildDirectoryEditDescriptionTemplate)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13015 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13008 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13082 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13075 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

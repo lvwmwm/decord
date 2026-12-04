@@ -1,23 +1,23 @@
-// Module ID: 19761
-// Function ID: 19762
+// Module ID: 19830
+// Function ID: 19831
 // Name: ChannelSettingsEditForumTag
-// Dependencies: [32, 19, 17, 6026, 5003, 1391, 21, 5154, 575, 1504, 504, 5672, 1112, 9010, 7819, 5671, 6850, 6759, 6768, 11297, 7535, 1415, 9415, 1187, 6882, 7613, 5580, 2]
+// Dependencies: [32, 19, 17, 6090, 5067, 1392, 21, 5218, 575, 1505, 504, 5736, 1113, 9073, 7884, 5735, 6915, 6824, 6833, 11364, 7600, 1416, 9478, 1188, 6947, 7678, 5644, 2]
 // Exports: default
 
-// Module 19761 (ChannelSettingsEditForumTag)
+// Module 19830 (ChannelSettingsEditForumTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9010 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11297 */;
+import intl5 from "intl" /* 1113 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9073 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11364 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -98,7 +98,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
   dependencyMap = tmp;
   let tmp2 = null == tag;
   _slicedToArray = tmp2;
-  let obj = channelId(1504);
+  let obj = channelId(1505);
   navigation = obj.useNavigation();
   let obj2 = navigation;
   let tmp6 = null;
@@ -269,14 +269,14 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "raw" });
+      setOptions({ headerRight: "isArray" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };
   const obj6 = { spacing: 24, style: tmp.sections, children: null };
-  const Stack = tmp3(5671).Stack;
-  const TableRowGroup = tmp3(6850).TableRowGroup;
-  const TableRow = tmp3(6759).TableRow;
+  const Stack = tmp3(5735).Stack;
+  const TableRowGroup = tmp3(6915).TableRowGroup;
+  const TableRow = tmp3(6824).TableRow;
   const obj7 = {
     style: tmp.emojiIconWrapper,
     accessibilityRole: "button",
@@ -301,10 +301,10 @@ export default function ChannelSettingsEditForumTag(channelId) {
         onChangeText: function handleSetName(arg0) {
               closure_8(arg0);
             },
-        placeholder: intl.string(channelId(1112).t.aMSq0a)
+        placeholder: intl.string(channelId(1113).t.aMSq0a)
       };
-      TextInput = tmp3(1187).TextInput;
-      intl = tmp3(1112).intl;
+      TextInput = tmp3(1188).TextInput;
+      intl = tmp3(1113).intl;
       if (null != emoji) {
         const obj12 = {
           accessibilityRole: "button",
@@ -312,9 +312,9 @@ export default function ChannelSettingsEditForumTag(channelId) {
                   closure_6(null);
                   closure_8("");
                 },
-          children: closure_10(channelId(6882).CircleXIcon, { size: "xs" })
+          children: closure_10(channelId(6947).CircleXIcon, { size: "xs" })
         };
-        const PressableOpacity = tmp3(6768).PressableOpacity;
+        const PressableOpacity = tmp3(6833).PressableOpacity;
         tmp27Result = tmp27(PressableOpacity, obj12);
       } else {
         tmp27Result = null;
@@ -323,14 +323,14 @@ export default function ChannelSettingsEditForumTag(channelId) {
       const obj14 = { hasIcons: true, children: closure_10(TableRow, obj8) };
       items6 = [closure_10(TableRowGroup, obj14), ];
       const obj15 = { style: tmp.hint, children: closure_10(Text, obj16) };
-      obj16 = { variant: "body-sm/medium", color: "text-muted", children: intl2.string(channelId(1112).t["3v8kZH"]) };
-      Text = tmp3(5672).Text;
-      intl2 = tmp3(1112).intl;
+      obj16 = { variant: "body-sm/medium", color: "text-muted", children: intl2.string(channelId(1113).t["3v8kZH"]) };
+      Text = tmp3(5736).Text;
+      intl2 = tmp3(1113).intl;
       items6[1] = closure_10(emoji, obj15);
       const items7 = [channel(emoji, obj13), , ];
-      const TableRowGroup2 = tmp3(6850).TableRowGroup;
+      const TableRowGroup2 = tmp3(6915).TableRowGroup;
       const obj17 = {
-        label: intl3.string(channelId(1112).t["rMH+rt"]),
+        label: intl3.string(channelId(1113).t["rMH+rt"]),
         value: flag,
         onValueChange: function handleToggleModerated() {
               let tmp2 = !flag;
@@ -345,8 +345,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
               tmp(tmp2);
             }
       };
-      const TableSwitchRow = tmp3(7613).TableSwitchRow;
-      intl3 = tmp3(1112).intl;
+      const TableSwitchRow = tmp3(7678).TableSwitchRow;
+      intl3 = tmp3(1113).intl;
       if (flag == null) {
         flag = false;
       }
@@ -355,10 +355,10 @@ export default function ChannelSettingsEditForumTag(channelId) {
       let tmp27Result3 = null;
       if (!tmp2) {
         const obj19 = { hasIcons: false, children: closure_10(TableRow2, obj20) };
-        const TableRowGroup3 = tmp3(6850).TableRowGroup;
+        const TableRowGroup3 = tmp3(6915).TableRowGroup;
         obj20 = {
           variant: "danger",
-          label: intl4.string(channelId(1112).t.huYSMr),
+          label: intl4.string(channelId(1113).t.huYSMr),
           onPress: function handleDeleteTag() {
                   let id;
                   let intl;
@@ -388,8 +388,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
                   show(obj);
                 }
         };
-        TableRow2 = tmp3(6759).TableRow;
-        intl4 = tmp3(1112).intl;
+        TableRow2 = tmp3(6824).TableRow;
+        intl4 = tmp3(1113).intl;
         tmp27Result3 = tmp27(TableRowGroup3, obj19);
       }
       items7[2] = tmp27Result3;
@@ -401,11 +401,11 @@ export default function ChannelSettingsEditForumTag(channelId) {
     ({ textEmoji: obj9.textEmojiStyle, imageEmoji: obj9.fastImageStyle } = tmp);
     emojiURL = undefined;
     const tmp31 = tag;
-    const tmp32 = tag(7535);
+    const tmp32 = tag(7600);
     if (null != stateFromStores) {
       const obj22 = { id: null, animated: null, size };
       ({ id: obj11.id, animated: obj11.animated } = stateFromStores);
-      const tmp31Result = tmp31(1415);
+      const tmp31Result = tmp31(1416);
       emojiURL = tmp31Result.getEmojiURL(obj22);
     }
     str2 = undefined;
@@ -417,5 +417,5 @@ export default function ChannelSettingsEditForumTag(channelId) {
     }
     tmp27Result4 = tmp27(tmp32, obj21);
   }
-  tmp27Result4 = tmp27(tmp3(9415).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9478).ReactionIcon, {});
 };

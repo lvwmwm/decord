@@ -1,25 +1,25 @@
-// Module ID: 19547
-// Function ID: 19548
+// Module ID: 19616
+// Function ID: 19617
 // Name: SearchMediaImage
-// Dependencies: [32, 19, 17, 5003, 8204, 1071, 21, 5154, 5958, 5161, 8557, 11273, 6709, 5658, 504, 8814, 1497, 12197, 1380, 5866, 1112, 9412, 10754, 1406, 5841, 8808, 9342, 10786, 2]
+// Dependencies: [32, 19, 17, 5067, 8269, 1071, 21, 5218, 6022, 5225, 8622, 11340, 6773, 5722, 504, 8877, 1498, 12264, 1381, 5930, 1113, 9475, 10820, 1407, 5905, 8871, 9405, 10852, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19547 (SearchMediaImage)
+// Module 19616 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6709 */;
-import ObscureMediaModels from "ObscureMediaModels" /* 8557 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9342 */;
-import AttachmentPreview from "AttachmentPreview" /* 10786 */;
-import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11273 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12197 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6773 */;
+import ObscureMediaModels from "ObscureMediaModels" /* 8622 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8871 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9405 */;
+import AttachmentPreview from "AttachmentPreview" /* 10852 */;
+import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11340 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12264 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SearchMessageStore from "SearchMessageStore" /* 8204 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SearchMessageStore from "SearchMessageStore" /* 8269 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -194,17 +194,17 @@ export function SearchAttachmentMediaImage(attachment) {
   const authorId = attachment.authorId;
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
-  let obj = attachment(10754);
+  let obj = attachment(10820);
   const enabledHarmTypesBitmaskForChannelAndAuthorId = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   let num = attachment.flags;
-  const hasFlag = attachment(1406).hasFlag;
-  attachment(1406);
+  const hasFlag = attachment(1407).hasFlag;
+  attachment(1407);
   if (num == null) {
     num = 0;
   }
   let hasFlagResult = hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
   if (!hasFlagResult) {
-    const tmp2Result = attachment(5841);
+    const tmp2Result = attachment(5905);
     hasFlagResult = tmp2Result.isChannelSpoilerGated(ChannelStore.getChannel(channelId));
   }
   dependencyMap = hasFlagResult;
@@ -214,7 +214,7 @@ export function SearchAttachmentMediaImage(attachment) {
     return obj.getObscureReasonForAttachment(attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, c2);
   }, items);
   const obj2 = { channelId, obscureReason: memo, mediaUrl: attachmentUrl };
-  const tmp2Result2 = attachment(8808);
+  const tmp2Result2 = attachment(8871);
   attachmentUrl = tmp2Result2.getAttachmentUrl(attachment);
   const merged1 = Object.assign(merged);
   ({ height: obj4.mediaHeight, width: obj4.mediaWidth } = attachment);
@@ -227,9 +227,9 @@ export function SearchEmbedMediaImage(embed) {
   const authorId = embed.authorId;
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
   let tmp2 = embed;
-  let obj = embed(10754);
+  let obj = embed(10820);
   let closure_3 = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
-  const obj2 = embed(5841);
+  const obj2 = embed(5905);
   let closure_4 = obj2.useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
   const items = [SearchMessageStore];
   let video = embed.thumbnail;
@@ -249,8 +249,8 @@ export function SearchEmbedMediaImage(embed) {
       if (flag2 == null) {
         flag2 = false;
       }
-      const getObscureReasonForEmbed = tmp2(12197).getObscureReasonForEmbed;
-      const tmp2Result = tmp2(12197);
+      const getObscureReasonForEmbed = tmp2(12264).getObscureReasonForEmbed;
+      const tmp2Result = tmp2(12264);
       if (!flag2) {
         flag2 = closure_4;
       }
@@ -265,7 +265,7 @@ export function SearchEmbedMediaImage(embed) {
   }
   let embedUrl = null;
   if (null != video) {
-    let tmp2Result = tmp2(8808);
+    let tmp2Result = tmp2(8871);
     const obj4 = { proxyURL: null, url: null };
     ({ proxyURL: obj5.proxyURL, url: obj5.url } = video);
     embedUrl = tmp2Result.getEmbedUrl(obj4);

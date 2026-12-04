@@ -1,14 +1,14 @@
-// Module ID: 13897
-// Function ID: 13898
+// Module ID: 13962
+// Function ID: 13963
 // Name: Tier048Px
-// Dependencies: [19, 21, 9131, 13898, 13899, 13900, 5161, 5866, 2]
+// Dependencies: [19, 21, 9194, 13963, 13964, 13965, 5225, 5930, 2]
 // Exports: Tier048Px, getTier048PxSource, useTier048PxSource
 
-// Module 13897 (Tier048Px)
+// Module 13962 (Tier048Px)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5161 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import _mod9131 from "module_9131" /* 9131 */;
+import shared from "shared" /* 5225 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import _mod9194 from "module_9194" /* 9194 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/Tier048Px.tsx");
 
 export function getTier048PxSource(theme) {
-  const obj = _mod9131;
+  const obj = _mod9194;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useTier048PxSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9131;
+  const obj2 = _mod9194;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function Tier048Px(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9131;
+  const obj2 = _mod9194;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

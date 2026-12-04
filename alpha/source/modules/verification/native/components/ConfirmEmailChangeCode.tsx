@@ -1,13 +1,13 @@
-// Module ID: 6869
-// Function ID: 6870
+// Module ID: 6934
+// Function ID: 6935
 // Name: ConfirmEmailChangeCode
-// Dependencies: [5, 19, 6786, 21, 1504, 1091, 6870, 6867, 1112, 2]
+// Dependencies: [5, 19, 6851, 21, 1505, 1091, 6935, 6932, 1113, 2]
 // Exports: default
 
-// Module 6869 (ConfirmEmailChangeCode)
+// Module 6934 (ConfirmEmailChangeCode)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6786 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/verification/native/component
 
 export default function ConfirmEmailChangeCode(isChangeEmail) {
   isChangeEmail = isChangeEmail.isChangeEmail;
-  let obj = isChangeEmail(1504);
+  let obj = isChangeEmail(1505);
   navigation = obj.useNavigation();
   const items = [isChangeEmail, navigation];
   const callback = react.useCallback((arg0) => {
@@ -38,7 +38,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
       push(VerificationModalScenes.ENTER_EMAIL);
     }
   }, items);
-  navigation(6870);
+  navigation(6935);
   isChangeEmail = _asyncToGenerator(async (arg0) => {
     let c1;
     closure_0 = arg0;
@@ -46,8 +46,8 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
     await obj3.confirmEmailChange(closure_0);
     return arg1;
   });
-  const intl = isChangeEmail(1112).intl;
-  const intl2 = isChangeEmail(1112).intl;
+  const intl = isChangeEmail(1113).intl;
+  const intl2 = isChangeEmail(1113).intl;
   return <tmp3 onFormSubmit={function() {
     return closure_0(...arguments);
   }} onSuccess={callback} onResend={_asyncToGenerator(async (arg0, value) => {
@@ -98,5 +98,5 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
         throw tmp6;
       }
     }
-  })} headerText={intl.string(isChangeEmail(1112).t["2x/2Uo"])} confirmButtonText={intl2.string(isChangeEmail(1112).t.PDTjLN)} />;
+  })} headerText={intl.string(isChangeEmail(1113).t["2x/2Uo"])} confirmButtonText={intl2.string(isChangeEmail(1113).t.PDTjLN)} />;
 };

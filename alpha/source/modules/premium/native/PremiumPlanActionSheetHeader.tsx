@@ -1,20 +1,20 @@
-// Module ID: 5950
-// Function ID: 5951
+// Module ID: 6014
+// Function ID: 6015
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1390, 5951, 21, 5154, 5952, 5953, 2177, 5699, 1091, 5866, 5954, 5955, 5956, 5957, 10023, 10077, 10028, 2]
+// Dependencies: [19, 17, 1391, 6015, 21, 5218, 6016, 6017, 2178, 5763, 1091, 5930, 6018, 6019, 6020, 6021, 10088, 10142, 10093, 2]
 // Exports: default
 
-// Module 5950 (PremiumPlanActionSheetHeader)
+// Module 6014 (PremiumPlanActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ColorConstants from "ColorConstants" /* 5951 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ColorConstants from "ColorConstants" /* 6015 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -71,12 +71,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   tmp6Result = PremiumUtils;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp17Result = tmp13(5952);
+    tmp17Result = tmp13(6016);
   } else {
     tmp17Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp17Result = tmp13(5953);
+        tmp17Result = tmp13(6017);
       }
     }
   }
@@ -85,12 +85,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     const tmp13Result7 = FastImageDefault;
     const tmp17 = metroImportDefault;
     if (TIER_0.TIER_0 === premiumType) {
-      tmp13Result8 = tmp13(5952);
+      tmp13Result8 = tmp13(6016);
     } else {
       tmp13Result8 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result8 = tmp13(5953);
+          tmp13Result8 = tmp13(6017);
         }
       }
     }
@@ -102,33 +102,33 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp13Result9 = FastImageDefault;
   const tmp20 = View;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result10 = tmp13(5954);
+    tmp13Result10 = tmp13(6018);
   } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result10 = tmp13(5955);
+    tmp13Result10 = tmp13(6019);
   } else if (TIER_0.TIER_2 === premiumType) {
-    tmp13Result10 = tmp13(5956);
+    tmp13Result10 = tmp13(6020);
   }
   items1 = [metroImportDefault(tmp13Result9, { source: tmp13Result10, resizeMode: "contain" }), , ];
   let tmp21Result = null;
   if (tmp2) {
     const obj5 = { style: tmp.discountPill, trialOffer, premiumType, useWhiteBackground: true, hideTrialCountdown: true };
-    tmp21Result = tmp21(tmp6(5957).PremiumPill, obj5);
+    tmp21Result = tmp21(tmp6(6021).PremiumPill, obj5);
   }
   items1[1] = tmp21Result;
   let tmp21Result2 = null;
   if (tmp10) {
     const obj6 = { style: tmp.discountPill, discountOffer, premiumType, shouldShowDiscountUpsell: true, useWhiteBackground: true };
-    tmp21Result2 = tmp21(tmp6(5957).PremiumPill, obj6);
+    tmp21Result2 = tmp21(tmp6(6021).PremiumPill, obj6);
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);
   const tmp13Result11 = FastImageDefault;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result12 = tmp13(10023);
+    tmp13Result12 = tmp13(10088);
   } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result12 = tmp13(10077);
+    tmp13Result12 = tmp13(10142);
   } else if (TIER_0.TIER_2 === premiumType) {
-    tmp13Result12 = tmp13(10028);
+    tmp13Result12 = tmp13(10093);
   }
   const obj7 = { source: tmp13Result12, style: null, resizeMode: "contain" };
   const items2 = [tmp.imgWumpus, ];

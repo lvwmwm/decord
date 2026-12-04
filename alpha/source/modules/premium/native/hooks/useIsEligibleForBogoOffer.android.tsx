@@ -1,14 +1,14 @@
-// Module ID: 10258
-// Function ID: 10259
+// Module ID: 10325
+// Function ID: 10326
 // Name: useIsEligibleForBogoOffer
-// Dependencies: [19, 2182, 9523, 1390, 504, 5962, 10105, 10036, 10259, 2]
+// Dependencies: [19, 2183, 9586, 1391, 504, 6026, 10171, 10101, 10326, 2]
 // Exports: useIsEligibleForBogoOffer
 
-// Module 10258 (useIsEligibleForBogoOffer)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+// Module 10325 (useIsEligibleForBogoOffer)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import react from "react" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import PromotionsStore from "PromotionsStore" /* 9523 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import PromotionsStore from "PromotionsStore" /* 9586 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -26,13 +26,13 @@ export function useIsEligibleForBogoOffer() {
   const items1 = [SubscriptionStore];
   const obj2 = forceUpdate(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => premiumTypeSubscription.getPremiumTypeSubscription());
-  const obj4 = forceUpdate(5962);
+  const obj4 = forceUpdate(6026);
   const premiumTrialOffer = obj4.usePremiumTrialOffer();
-  const obj5 = forceUpdate(10105);
+  const obj5 = forceUpdate(10171);
   const premiumDiscountOffer = obj5.usePremiumDiscountOffer();
-  const obj6 = forceUpdate(10036);
+  const obj6 = forceUpdate(10101);
   const isPaymentsBlocked = obj6.useIsPaymentsBlocked();
-  const obj7 = forceUpdate(10259);
+  const obj7 = forceUpdate(10326);
   forceUpdate = obj7.useForceUpdate();
   let valueOfResult = null;
   if (null != stateFromStores) {

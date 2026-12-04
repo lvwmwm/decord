@@ -1,24 +1,24 @@
-// Module ID: 8609
-// Function ID: 8610
+// Module ID: 8674
+// Function ID: 8675
 // Name: UserProfileActionCreators
-// Dependencies: [5, 1388, 1071, 1390, 1107, 5161, 1112, 1257, 8610, 8536, 572, 7259, 1286, 6520, 5825, 2]
+// Dependencies: [5, 1389, 1071, 1391, 1108, 5225, 1113, 1258, 8675, 8601, 572, 7324, 1287, 6584, 5889, 2]
 // Exports: notifyUnsavedUserProfileChangesInModal, pinUserProfileBadgesOnClient, resetAllPendingChanges, resetAllTryItOutChanges, resetPendingProfileChanges, saveProfileChanges, setTryItOutAvatar, setTryItOutAvatarDecoration, setTryItOutBanner, setTryItOutCustomTypingIndicatorStyle, setTryItOutDisplayNameStyles, setTryItOutPreset, setTryItOutProfileEffect, setTryItOutThemeColors
 
-// Module 8609 (UserProfileActionCreators)
+// Module 8674 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import intl3 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import shared from "shared" /* 5161 */;
-import InlineUploaderDefault from "InlineUploader" /* 6520 */;
-import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7259 */;
-import MessageParserDefault from "MessageParser" /* 8536 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8610 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import intl3 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import shared from "shared" /* 5225 */;
+import InlineUploaderDefault from "InlineUploader" /* 6584 */;
+import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7324 */;
+import MessageParserDefault from "MessageParser" /* 8601 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8675 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_6, errors, guildId, value2;

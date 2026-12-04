@@ -1,21 +1,21 @@
-// Module ID: 6535
-// Function ID: 6536
+// Module ID: 6599
+// Function ID: 6600
 // Name: SKUStore
-// Dependencies: [2170, 2192, 504, 572, 2]
+// Dependencies: [2171, 2193, 504, 572, 2]
 
-// Module 6535 (SKUStore)
+// Module 6599 (SKUStore)
 import get_initializedAll from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SKURecord from "SKURecord" /* 2170 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+import SKURecord from "SKURecord" /* 2171 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 import size from "module_2" /* 2 */;
 
 let locale;
 
-const f91774 = (item) => {
+const f92038 = (item) => {
   addSku(item);
 };
-const f91775 = (item) => {
+const f92039 = (item) => {
   addSku(item);
 };
 function addSku(sku) {
@@ -42,6 +42,10 @@ function addSku(sku) {
     const tmp7 = 0 === fromServer.eligibleOffers.length && value.eligibleOffers.length > 0;
     if (tmp7) {
       fromServer.eligibleOffers = value.eligibleOffers;
+    }
+    const tmp8 = null == fromServer.googleSkuIds && null != value.googleSkuIds;
+    if (tmp8) {
+      fromServer.googleSkuIds = value.googleSkuIds;
     }
   }
   let result = map1.set(sku.id, fromServer);
@@ -71,11 +75,11 @@ function handleStoreListing(sku) {
   addSku(sku.sku);
   if (null != sku.child_skus) {
     const child_skus = sku.child_skus;
-    const item = child_skus.forEach(f91774);
+    const item = child_skus.forEach(f92038);
   }
   if (null != sku.alternative_skus) {
     const alternative_skus = sku.alternative_skus;
-    const item1 = alternative_skus.forEach(f91775);
+    const item1 = alternative_skus.forEach(f92039);
   }
 }
 function handleEntitlementsFetch(arg0) {
@@ -210,11 +214,11 @@ const obj = {
     addSku(storeListing.sku);
     if (null != storeListing.child_skus) {
       const child_skus = storeListing.child_skus;
-      const item = child_skus.forEach(f91774);
+      const item = child_skus.forEach(f92038);
     }
     if (null != storeListing.alternative_skus) {
       const alternative_skus = storeListing.alternative_skus;
-      const item1 = alternative_skus.forEach(f91775);
+      const item1 = alternative_skus.forEach(f92039);
     }
     if (true === withGoogleSkuIds) {
       set1.delete(storeListing.sku.id);

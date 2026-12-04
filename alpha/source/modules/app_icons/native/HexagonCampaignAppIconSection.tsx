@@ -1,20 +1,20 @@
-// Module ID: 17391
-// Function ID: 17392
+// Module ID: 17454
+// Function ID: 17455
 // Name: HexagonCampaignAppIconSection
-// Dependencies: [19, 17, 5179, 21, 5154, 575, 5184, 16272, 6017, 5180, 5216, 1112, 4740, 5663, 5672, 16368, 5215, 16361, 16362, 16849, 6605, 6852, 16364, 2]
+// Dependencies: [19, 17, 5243, 21, 5218, 575, 5248, 16340, 6081, 5244, 5280, 1113, 4754, 5727, 5736, 16436, 5279, 16429, 16430, 16915, 6669, 6917, 16432, 2]
 // Exports: default
 
-// Module 17391 (HexagonCampaignAppIconSection)
+// Module 17454 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
-import _modDef4740 from "module_4740" /* 4740 */;
-import AppIconTypes from "AppIconTypes" /* 5180 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16362 */;
-import AppIconDefault from "AppIcon" /* 16849 */;
+import _modDef4754 from "module_4754" /* 4754 */;
+import AppIconTypes from "AppIconTypes" /* 5244 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16430 */;
+import AppIconDefault from "AppIcon" /* 16915 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5179 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -64,34 +64,34 @@ export default function HexagonCampaignAppIconSection(isPending) {
   }
   const onSelect = isPending.onSelect;
   const tmp = closure_11();
-  let obj = onSelect(5184);
+  let obj = onSelect(5248);
   const hexagonCampaignPerkAvailability = obj.useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
-  const useTrackHexagonCampaignContentViewed = onSelect(16272).useTrackHexagonCampaignContentViewed;
-  onSelect(16272);
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(onSelect(6017).QuestContent.APP_ICON_SETTINGS, onSelect(16272).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
-  const tmp8 = currentAppIcon === onSelect(5180).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(5216);
+  const useTrackHexagonCampaignContentViewed = onSelect(16340).useTrackHexagonCampaignContentViewed;
+  onSelect(16340);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(onSelect(6081).QuestContent.APP_ICON_SETTINGS, onSelect(16340).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
+  const tmp8 = currentAppIcon === onSelect(5244).LimitedTimeAppIconIds.HEXAGON;
+  const obj2 = onSelect(5280);
   const radioA11yNative = obj2.useRadioA11yNative({ selected: tmp8, busy: flag });
-  const intl = onSelect(1112).intl;
-  const stringResult = intl.string(_modDef4740.JC4Pii);
+  const intl = onSelect(1113).intl;
+  const stringResult = intl.string(_modDef4754.JC4Pii);
   const obj4 = { style: tmp.section, children: items1 };
   const obj5 = { style: tmp.header, children: items };
-  const obj3 = onSelect(5663);
+  const obj3 = onSelect(5727);
   const token = obj3.useToken(nativeDefault.colors.WHITE);
-  const obj6 = { variant: "body-sm/semibold", color: "text-subtle", children: intl2.string(_modDef4740["2UCcmW"]) };
-  let Text = onSelect(5672).Text;
-  intl2 = onSelect(1112).intl;
+  const obj6 = { variant: "body-sm/semibold", color: "text-subtle", children: intl2.string(_modDef4754["2UCcmW"]) };
+  let Text = onSelect(5736).Text;
+  intl2 = onSelect(1113).intl;
   items = [closure_9(Text, obj6), ];
   let tmp15Result = hexagonCampaignPerkAvailability !== constants2.LOCKED;
   const tmp4 = constants;
   if (tmp15Result) {
     const obj7 = { perk: tmp4.APP_ICON };
-    tmp15Result = tmp15(tmp10(16368), obj7);
+    tmp15Result = tmp15(tmp10(16436), obj7);
   }
   items[1] = tmp15Result;
   items1 = [closure_10(closure_4, obj5), ];
-  const obj8 = { theme: onSelect(16361).ThemeTypes.DARK, children: closure_10(tmp17, obj9) };
-  const ThemeContextProvider = tmp2(5215).ThemeContextProvider;
+  const obj8 = { theme: onSelect(16429).ThemeTypes.DARK, children: closure_10(tmp17, obj9) };
+  const ThemeContextProvider = tmp2(5279).ThemeContextProvider;
   obj9 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -102,26 +102,26 @@ export default function HexagonCampaignAppIconSection(isPending) {
   };
   const merged = Object.assign(radioA11yNative);
   items2 = [closure_9(HexagonCampaignPromoGradientDefault, { angle: 164 }), , , ];
-  const obj10 = { id: onSelect(5180).LimitedTimeAppIconIds.HEXAGON, size: 48, style: tmp.icon };
+  const obj10 = { id: onSelect(5244).LimitedTimeAppIconIds.HEXAGON, size: 48, style: tmp.icon };
   const tmp10Result = AppIconDefault;
   items2[1] = closure_9(tmp10Result, obj10);
   const obj11 = { variant: "body-md/semibold", color: "text-strong", style: tmp.label, children: stringResult };
-  items2[2] = closure_9(onSelect(5672).Text, obj11);
+  items2[2] = closure_9(onSelect(5736).Text, obj11);
   tmp17 = closure_3;
   if (flag) {
     const obj12 = { size: "small", color: token };
-    tmp15Result2 = tmp15(tmp2(6605).ActivityIndicator, obj12);
+    tmp15Result2 = tmp15(tmp2(6669).ActivityIndicator, obj12);
   } else {
     const obj13 = { selected: tmp8 };
-    tmp15Result2 = tmp15(tmp2(6852).FormRadio, obj13);
+    tmp15Result2 = tmp15(tmp2(6917).FormRadio, obj13);
   }
   const obj14 = { children: items3 };
   items2[3] = tmp15Result2;
   items3 = [closure_9(ThemeContextProvider, obj8), ];
   const obj15 = { style: tmp.legal, children: closure_9(Text2, obj16) };
-  obj16 = { variant: "body-xs/medium", color: "text-muted", children: intl3.format(_modDef4740.y2YmJv, obj17) };
-  Text2 = tmp2(5672).Text;
-  intl3 = tmp2(1112).intl;
+  obj16 = { variant: "body-xs/medium", color: "text-muted", children: intl3.format(_modDef4754.y2YmJv, obj17) };
+  Text2 = tmp2(5736).Text;
+  intl3 = tmp2(1113).intl;
   obj17 = {
     nonPremiumEndDate,
     premiumEndDate,

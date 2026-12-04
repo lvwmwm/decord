@@ -1,14 +1,14 @@
-// Module ID: 8543
-// Function ID: 8544
+// Module ID: 8608
+// Function ID: 8609
 // Name: EphemeralIndication
-// Dependencies: [8314, 1071, 8544, 1112, 2191, 2]
+// Dependencies: [8379, 1071, 8609, 1113, 2192, 2]
 // Exports: createEphemeralIndication
 
-// Module 8543 (EphemeralIndication)
-import intl6 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8544 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8314 */;
+// Module 8608 (EphemeralIndication)
+import intl6 from "intl" /* 1113 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8609 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8379 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,11 +44,11 @@ export function createEphemeralIndication(message) {
       }
       const obj = { content: intl2.formatToParts(intl6.t.xgCMRQ, obj2), helpArticleLink: obj5.getArticleURL(constants.USING_APPS_FAQ), helpButtonAccessibilityLabel: intl3.string(intl6.t.OIWSJe) };
       const ephemeralReasonMessage = getEphemeralReasonMessage(ephemerality_reason1);
-      intl2 = tmp3(1112).intl;
+      intl2 = tmp3(1113).intl;
       obj2 = { handleDelete: obj3, reason: ephemeralReasonMessage };
       obj3 = { action: "bindDismissMessage", message };
       obj5 = HelpdeskUtilsDefault;
-      intl3 = tmp3(1112).intl;
+      intl3 = tmp3(1113).intl;
       return obj;
     } else {
       const obj4 = { content: intl4.formatToParts(intl6.t.uX3ecL, obj6), helpArticleLink: obj9.getAppsSupportURL(constants.EPHEMERAL_MESSAGES), helpButtonAccessibilityLabel: intl5.string(intl6.t.htHOrp) };
@@ -60,9 +60,9 @@ export function createEphemeralIndication(message) {
       const tmp12 = importDefault;
       const tmp13 = constants;
       if (null != GuildAutomodMessageStore.getMessage(message.id)) {
-        const tmp12Result = tmp12(2191);
+        const tmp12Result = tmp12(2192);
         obj4.helpArticleLink = tmp12Result.getArticleURL(tmp13.GUILD_AUTOMOD_BLOCKED_MESSAGE);
-        const intl = tmp10(1112).intl;
+        const intl = tmp10(1113).intl;
         obj4.helpButtonAccessibilityLabel = intl.string(intl6.t.OiCBhP);
       }
       return obj4;

@@ -1,27 +1,27 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20436
+// Function ID: 20437
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 20368, 20369, 20370, 20371, 20372, 20373, 20374, 20375, 1112, 5154, 575, 5672, 6768, 5866, 2]
+// Dependencies: [19, 17, 21, 20437, 20438, 20439, 20440, 20441, 20442, 20443, 20444, 1113, 5218, 575, 5736, 6833, 5930, 2]
 // Exports: default
 
-// Module 20367 (PresetAvatarSelect)
+// Module 20436 (PresetAvatarSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import Pressables from "Pressables" /* 6768 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 20368 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 20369 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 20370 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 20371 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 20372 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 20373 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 20374 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 20375 */;
+import intl2 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import Pressables from "Pressables" /* 6833 */;
+import defaultAvatar1Default from "defaultAvatar1" /* 20437 */;
+import defaultAvatar2Default from "defaultAvatar2" /* 20438 */;
+import defaultAvatar3Default from "defaultAvatar3" /* 20439 */;
+import defaultAvatar4Default from "defaultAvatar4" /* 20440 */;
+import defaultAvatar5Default from "defaultAvatar5" /* 20441 */;
+import defaultAvatar6Default from "defaultAvatar6" /* 20442 */;
+import defaultAvatar7Default from "defaultAvatar7" /* 20443 */;
+import defaultAvatar8Default from "defaultAvatar8" /* 20444 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -60,7 +60,7 @@ function DefaultAvatarButton(selected) {
   }
   items[1] = prop;
   const obj = { style: items, accessibilityRole: "button", accessibilityLabel, accessibilityState: { selected }, accessibilityHint: intl.string(intl2.t.vw2RsD), onPress: onSelect, children: React3(FastImageDefault, obj2) };
-  intl = tmp3(1112).intl;
+  intl = tmp3(1113).intl;
   obj2 = { style: tmp.defaultAvatarButton, source: { uri: source } };
   return React3(PressableOpacity, obj);
 }

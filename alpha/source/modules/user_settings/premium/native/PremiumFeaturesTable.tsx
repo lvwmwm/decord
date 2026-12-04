@@ -1,27 +1,27 @@
-// Module ID: 13865
-// Function ID: 13866
+// Module ID: 13930
+// Function ID: 13931
 // Name: PremiumFeaturesTable
-// Dependencies: [32, 19, 17, 1071, 1390, 21, 5154, 575, 6011, 5958, 5161, 1187, 13866, 13867, 5672, 1112, 5699, 10002, 2177, 13868, 13869, 5866, 13870, 13871, 13872, 13873, 13874, 2]
+// Dependencies: [32, 19, 17, 1071, 1391, 21, 5218, 575, 6075, 6022, 5225, 1188, 13931, 13932, 5736, 1113, 5763, 10066, 2178, 13933, 13934, 5930, 13935, 13936, 13937, 13938, 13939, 2]
 // Exports: default
 
-// Module 13865 (PremiumFeaturesTable)
+// Module 13930 (PremiumFeaturesTable)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl32 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import shared from "shared" /* 5161 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import LegacyTokens from "LegacyTokens" /* 6011 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13866 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13867 */;
+import intl32 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import shared from "shared" /* 5225 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import LegacyTokens from "LegacyTokens" /* 6075 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13931 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13932 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -42,7 +42,7 @@ function CheckIcon() {
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   const obj2 = { source: AssetRegistryDefault, color: tmp6, size: native.IconSizes.SMALL };
   tmp6 = isThemeDarkResult ? unsafe_rawColors.WHITE : unsafe_rawColors.PRIMARY_860;
-  const Icon = tmp4(1187).Icon;
+  const Icon = tmp4(1188).Icon;
   return unpackModuleId(Icon, obj2);
 }
 function CloseIcon() {

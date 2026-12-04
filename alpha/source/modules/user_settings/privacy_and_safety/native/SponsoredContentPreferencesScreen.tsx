@@ -1,16 +1,16 @@
-// Module ID: 17801
-// Function ID: 17802
+// Module ID: 17864
+// Function ID: 17865
 // Name: SponsoredContentPreferencesScreen
-// Dependencies: [19, 8379, 1071, 21, 1112, 2191, 11619, 16417, 2]
+// Dependencies: [19, 8444, 1071, 21, 1113, 2192, 11686, 16484, 2]
 // Exports: default
 
-// Module 17801 (SponsoredContentPreferencesScreen)
+// Module 17864 (SponsoredContentPreferencesScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
-import SettingLayoutDefault from "SettingLayout" /* 16417 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingLayoutDefault from "SettingLayout" /* 16484 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,18 +34,18 @@ export default function SponsoredContentPreferencesScreen() {
   let prop;
   let obj = { settings: items, subLabel: format(cf9mvV, obj2) };
   items = [MobileUserSettings.USE_DATA_FOR_QUESTS_SPONSORED_CONTENT];
-  const intl = items1(1112).intl;
+  const intl = items1(1113).intl;
   format = intl.format;
   obj2 = { helpdeskArticle: obj3.getArticleURL(HelpdeskArticles.QUESTS_PRIVACY_CONTROLS) };
-  cf9mvV = items1(1112).t.cf9mvV;
+  cf9mvV = items1(1113).t.cf9mvV;
   items1 = [obj, , ];
   obj3 = HelpdeskUtilsDefault;
   const obj4 = { settings: items2, subLabel: format2(prop, obj5) };
   items2 = [MobileUserSettings.USE_DATA_FOR_QUESTS_3P_SPONSORED_CONTENT];
-  const intl2 = items1(1112).intl;
+  const intl2 = items1(1113).intl;
   format2 = intl2.format;
   obj5 = { helpdeskArticle: obj6.getArticleURL(HelpdeskArticles.QUESTS_PRIVACY_CONTROLS) };
-  prop = items1(1112).t["2QFDU/"];
+  prop = items1(1113).t["2QFDU/"];
   items1[1] = obj4;
   const obj7 = { settings: items3 };
   items3 = [MobileUserSettings.MANAGE_SPONSORED_CONTENT];

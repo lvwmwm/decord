@@ -1,10 +1,10 @@
-// Module ID: 17352
-// Function ID: 17353
+// Module ID: 17415
+// Function ID: 17416
 // Name: EmailSettingsConstants
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 
-// Module 17352 (EmailSettingsConstants)
-import intl2 from "intl" /* 1112 */;
+// Module 17415 (EmailSettingsConstants)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const obj = { COMMUNICATION: "communication", SOCIAL: "social", TIPS: "tips", RECOMMENDATIONS_AND_EVENTS: "recommendations_and_events", UPDATES_AND_ANNOUNCEMENTS: "updates_and_announcements", FAMILY_CENTER_DIGEST: "family_center_digest" };

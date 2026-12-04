@@ -1,20 +1,20 @@
-// Module ID: 13316
-// Function ID: 13317
+// Module ID: 13382
+// Function ID: 13383
 // Name: GuildPowerupsPerksSection
-// Dependencies: [17, 21, 5154, 575, 13299, 1112, 2935, 13317, 13319, 13321, 2]
+// Dependencies: [17, 21, 5218, 575, 13365, 1113, 2936, 13383, 13385, 13387, 2]
 // Exports: default
 
-// Module 13316 (GuildPowerupsPerksSection)
+// Module 13382 (GuildPowerupsPerksSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import _modDef2935 from "module_2935" /* 2935 */;
-import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13299 */;
-import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13317 */;
-import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13319 */;
-import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13321 */;
+import intl3 from "intl" /* 1113 */;
+import _modDef2936 from "module_2936" /* 2936 */;
+import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13365 */;
+import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13383 */;
+import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13385 */;
+import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13387 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -39,7 +39,7 @@ export default function GuildPowerupPerksSection(arg0) {
   ({ guildId: require, listings } = arg0);
   let obj = { children: items };
   const tmp = closure_7();
-  let obj2 = { title: intl.string(_modDef2935.TV3Vm8), description: intl2.string(_modDef2935.STx9hp) };
+  let obj2 = { title: intl.string(_modDef2936.TV3Vm8), description: intl2.string(_modDef2936.STx9hp) };
   const tmp2 = GuildPowerupsSectionHeaderDefault;
   intl = intl3.intl;
   intl2 = intl3.intl;

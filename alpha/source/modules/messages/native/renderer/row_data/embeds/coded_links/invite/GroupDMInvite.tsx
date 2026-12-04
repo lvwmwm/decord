@@ -1,17 +1,17 @@
-// Module ID: 14638
-// Function ID: 14639
+// Module ID: 14705
+// Function ID: 14706
 // Name: GroupDMInvite
-// Dependencies: [5003, 5096, 1388, 5783, 8339, 14636, 1112, 14639, 1418, 5768, 2]
+// Dependencies: [5067, 5160, 1389, 5847, 8404, 14703, 1113, 14706, 1419, 5832, 2]
 // Exports: createGroupDMInvite
 
-// Module 14638 (GroupDMInvite)
-import intl7 from "intl" /* 1112 */;
-import Constants from "Constants" /* 5783 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14636 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 14705 (GroupDMInvite)
+import intl7 from "intl" /* 1113 */;
+import Constants from "Constants" /* 5847 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8404 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14703 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const InviteTypes = Constants.InviteTypes;
@@ -56,9 +56,9 @@ export function createGroupDMInvite(invite, arg1, theme) {
     str = string(t["3p3/BK"]);
     tmp8 = tmp7;
   }
-  const intl2 = tmp8(1112).intl;
+  const intl2 = tmp8(1113).intl;
   const string2 = intl2.string;
-  const t2 = tmp8(1112).t;
+  const t2 = tmp8(1113).t;
   if (flag) {
     string2(t2.cEnaWx);
   } else {
@@ -66,25 +66,25 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let formatToPlainStringResult;
   if (recipients_.length > 0) {
-    const intl3 = tmp8(1112).intl;
+    const intl3 = tmp8(1113).intl;
     const obj = { count: recipients_.length };
-    formatToPlainStringResult = intl3.formatToPlainString(tmp8(1112).t.zRl6XR, obj);
+    formatToPlainStringResult = intl3.formatToPlainString(tmp8(1113).t.zRl6XR, obj);
   }
   let channelIconSource = null;
   if (null != channel) {
-    const tmp8Result = tmp8(14639);
+    const tmp8Result = tmp8(14706);
     channelIconSource = tmp8Result.getChannelIconSource(channel);
   }
   let uri = null;
   if (null != channelIconSource) {
-    const tmp8Result4 = tmp8(1418);
+    const tmp8Result4 = tmp8(1419);
     uri = tmp8Result4.ensureAvatarSource(channelIconSource).uri;
   }
   let channelName = null;
   if (flag) {
     channelName = null;
     if (null != channel) {
-      const tmp8Result5 = tmp8(5768);
+      const tmp8Result5 = tmp8(5832);
       channelName = tmp8Result5.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }
@@ -101,17 +101,17 @@ export function createGroupDMInvite(invite, arg1, theme) {
     channelName = mapped.join(", ");
   }
   if (!channelName) {
-    const intl4 = tmp8(1112).intl;
-    channelName = intl4.string(tmp8(1112).t.LJpTRF);
+    const intl4 = tmp8(1113).intl;
+    channelName = intl4.string(tmp8(1113).t.LJpTRF);
   }
   if (flag) {
     ({ acceptLabelDisabledColor: acceptLabelGreenColor, acceptLabelDisabledBackgroundColor: acceptLabelGreenBackgroundColor } = colors);
-    const intl6 = tmp8(1112).intl;
-    stringResult = intl6.string(tmp8(1112).t.cEnaWx);
+    const intl6 = tmp8(1113).intl;
+    stringResult = intl6.string(tmp8(1113).t.cEnaWx);
   } else {
     ({ acceptLabelGreenColor, acceptLabelGreenBackgroundColor } = colors);
-    const intl5 = tmp8(1112).intl;
-    stringResult = intl5.string(tmp8(1112).t.XpeFYr);
+    const intl5 = tmp8(1113).intl;
+    stringResult = intl5.string(tmp8(1113).t.XpeFYr);
   }
   const obj2 = { headerText: formatted, headerColor: colors.headerColor, acceptLabelText: stringResult, onlineText: undefined, memberText: formatToPlainStringResult, channelIcon: undefined, titleText: channelName, titleColor: colors.titleColor, thumbnailUrl: tmp21, thumbnailText: undefined, subtitle: "", subtitleColor: undefined, acceptLabelBackgroundColor: acceptLabelGreenBackgroundColor, acceptLabelBorderColor: undefined, acceptLabelColor: acceptLabelGreenColor, embedCanBeTapped: true, canBeAccepted: !flag, channelName: channelName1, type: GROUP_DM };
   const merged = Object.assign(baseColors);
@@ -127,7 +127,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      const tmp8Result6 = tmp8(5768);
+      const tmp8Result6 = tmp8(5832);
       channelName1 = tmp8Result6.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }

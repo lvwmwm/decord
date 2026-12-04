@@ -1,11 +1,11 @@
-// Module ID: 13364
-// Function ID: 13365
+// Module ID: 13430
+// Function ID: 13431
 // Name: getMutualFriendsLabel
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: default
 
-// Module 13364 (getMutualFriendsLabel)
-import intl4 from "intl" /* 1112 */;
+// Module 13430 (getMutualFriendsLabel)
+import intl4 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/getMutualFriendsLabel.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18694
+// Function ID: 18695
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5726, 5057, 5006, 504, 10573, 2]
+// Dependencies: [5, 19, 5790, 5121, 5070, 504, 10639, 2]
 // Exports: default
 
-// Module 18628 (useFavoritesPruneInactiveThreads)
+// Module 18694 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import FavoriteStore from "FavoriteStore" /* 5006 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import FavoriteStore from "FavoriteStore" /* 5070 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;

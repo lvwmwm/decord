@@ -1,12 +1,12 @@
-// Module ID: 13344
-// Function ID: 13345
+// Module ID: 13410
+// Function ID: 13411
 // Name: getApplicationFromBotUserId
-// Dependencies: [7750, 1071, 504, 2]
+// Dependencies: [7815, 1071, 504, 2]
 // Exports: default
 
-// Module 13344 (getApplicationFromBotUserId)
+// Module 13410 (getApplicationFromBotUserId)
 import Constants from "Constants" /* 1071 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

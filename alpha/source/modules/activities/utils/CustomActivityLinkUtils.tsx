@@ -1,14 +1,14 @@
-// Module ID: 14629
-// Function ID: 14630
+// Module ID: 14696
+// Function ID: 14697
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 14630, 1071, 14632, 1286, 572, 2]
+// Dependencies: [5, 14697, 1071, 14699, 1287, 572, 2]
 // Exports: getCustomActivityLinkParams, getOrFetchCustomActivityLink
 
-// Module 14629 (CustomActivityLinkUtils)
+// Module 14696 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
-import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14632 */;
+import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14699 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14630 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14697 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_4, customId;
@@ -169,7 +169,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "raw" }, done: true };
+            return { value: { customId: "isArray" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -180,7 +180,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "raw" };
+              obj = { customId: "isArray" };
             } else {
               obj = { customId: custom_id.custom_id };
             }

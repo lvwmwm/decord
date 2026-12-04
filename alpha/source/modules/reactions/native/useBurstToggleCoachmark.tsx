@@ -1,21 +1,21 @@
-// Module ID: 11302
-// Function ID: 11303
+// Module ID: 11369
+// Function ID: 11370
 // Name: useBurstToggleCoachmark
-// Dependencies: [32, 19, 17, 1388, 5000, 21, 4987, 5154, 575, 10010, 504, 2177, 9608, 1112, 11303, 2]
+// Dependencies: [32, 19, 17, 1389, 5064, 21, 5051, 5218, 575, 10074, 504, 2178, 9671, 1113, 11370, 2]
 // Exports: default
 
-// Module 11302 (useBurstToggleCoachmark)
+// Module 11369 (useBurstToggleCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import SuperReactionIcon2 from "SuperReactionIcon" /* 10010 */;
+import intl3 from "intl" /* 1113 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import SuperReactionIcon2 from "SuperReactionIcon" /* 10074 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5154 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -41,14 +41,14 @@ export default function useBurstToggleCoachmark(targetRef) {
   let obj = first(504);
   const items = [UserStore];
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = first(2177);
+  const obj2 = first(2178);
   if (obj2.isPremium(stateFromStores)) {
     const items1 = [closure_9];
     items2 = items1;
   } else {
     items2 = [];
   }
-  const tmpResult = first(9608);
+  const tmpResult = first(9671);
   const tmp5 = _slicedToArray(tmpResult.useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   let closure_1 = tmp7;
@@ -72,7 +72,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     intl2 = intl3.intl;
     return obj;
   }, items3);
-  const tmpResult2 = first(11303);
+  const tmpResult2 = first(11370);
   const coachmark = tmpResult2.useCoachmark(targetRef, memo);
   return tmp5[1];
 };

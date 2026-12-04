@@ -1,24 +1,24 @@
-// Module ID: 10928
-// Function ID: 10929
+// Module ID: 10994
+// Function ID: 10995
 // Name: EmojiPickerCategoriesItem
-// Dependencies: [32, 19, 17, 6029, 1071, 21, 5154, 575, 1657, 5698, 6599, 1710, 6768, 6611, 10929, 6723, 2]
+// Dependencies: [32, 19, 17, 6093, 1071, 21, 5218, 575, 1658, 5762, 6663, 1711, 6833, 6675, 10995, 6787, 2]
 
-// Module 10928 (EmojiPickerCategoriesItem)
+// Module 10994 (EmojiPickerCategoriesItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6029 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6093 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 let CATEGORY_ICON_SIZE;
 let NODE_SIZE;
@@ -31,10 +31,10 @@ let size;
 let size1;
 let size2;
 let tmp2;
-const _mod1710 = tmp2(1710);
-const GuildIcon = tmp2(6611);
-const LockIcon = tmp2(6723);
-const Pressables = tmp2(6768);
+const _mod1711 = tmp2(1711);
+const GuildIcon = tmp2(6675);
+const LockIcon = tmp2(6787);
+const Pressables = tmp2(6833);
 let View = react_native.View;
 const EmojiCategoryTypes = EmojiPickerConstants.EmojiCategoryTypes;
 ({ CATEGORY_ICON_RIPPLE_CONFIG: metroImportDefault, CATEGORY_ICON_SIZE, NODE_SIZE } = Constants);
@@ -76,7 +76,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   let tmp7;
   let tmp8;
   let tmp9;
-  const f100382 = () => categoryIndexActive.get() === index;
+  const f100654 = () => categoryIndexActive.get() === index;
   category = category.category;
   const categoryIndexActive = category.categoryIndexActive;
   const handlePressCategory = category.handlePressCategory;
@@ -88,8 +88,8 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   const backgroundColor = tmp.activeItem.backgroundColor;
   const backgroundColor2 = tmp.fadedItem.backgroundColor;
   const items = [closure_11, , , , , , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  _mod1657;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items[1] = timing_timing.withTiming;
   items[2] = categoryIndexActive;
   items[3] = index;
@@ -122,13 +122,13 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx1.__initData = tmp5;
   let obj = react;
   const animatedStyle = useAnimatedStyle(EmojiPickerCategoriesItemTsx1);
-  [tmp14, tmp15] = react.useState(f100382);
-  _slicedToArray(react.useState(f100382), 2);
+  [tmp14, tmp15] = react.useState(f100654);
+  _slicedToArray(react.useState(f100654), 2);
   const items2 = [closure_12, categoryIndexActive, index];
   c0 = undefined;
   c1 = undefined;
   [tmp17, tmp18, tmp19] = items2;
-  const tmp2Result = _mod1657;
+  const tmp2Result = _mod1658;
   class EmojiPickerCategoriesItemTsx2 {
     constructor() {
       return _undefined.get() === c1;
@@ -140,7 +140,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx2.__initData = tmp17;
   const items4 = [closure_13, , ];
   const useAnimatedReaction = tmp2Result.useAnimatedReaction;
-  items4[1] = _mod1710.scheduleOnRN;
+  items4[1] = _mod1711.scheduleOnRN;
   items4[2] = tmp15;
   c0 = undefined;
   c1 = undefined;
@@ -169,7 +169,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   }
   obj3 = { style: items7, children: items8 };
   items7 = [tmp.itemInner, animatedStyle];
-  View = _modDef1657.View;
+  View = _modDef1658.View;
   tmp27 = React4;
   if (category.type === tmp26.GUILD) {
     const obj4 = { guild: category.guild, loadingStyle, size: GuildIcon.GuildIconSizes.XSMALL, style: tmp.guildItem };
@@ -177,7 +177,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
     tmp25Result = tmp25(tmp28Result, obj4);
   } else {
     const obj5 = { id: category.id };
-    tmp25Result = tmp25(tmp28(10929), obj5);
+    tmp25Result = tmp25(tmp28(10995), obj5);
   }
   items8 = [tmp25Result, ];
   if (locked) {

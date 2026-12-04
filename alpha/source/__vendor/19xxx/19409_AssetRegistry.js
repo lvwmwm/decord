@@ -1,10 +1,10 @@
 // Module ID: 19409
 // Function ID: 19410
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 19409 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "07694532fe5b5d77fc59f6774ff08cb4", name: "WidgetsIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/preview/images", width: 1920, height: 1018, scales: [1], hash: "7411b537f8491be980e9ec41477a904b", name: "overlay-frame-bg", type: "webp" });

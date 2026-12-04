@@ -1,11 +1,11 @@
-// Module ID: 14636
-// Function ID: 14637
+// Module ID: 14703
+// Function ID: 14704
 // Name: getChannelAndRecipientsFromInvite
-// Dependencies: [5007, 2]
+// Dependencies: [5071, 2]
 // Exports: default
 
-// Module 14636 (getChannelAndRecipientsFromInvite)
-import ChannelRecord from "ChannelRecord" /* 5007 */;
+// Module 14703 (getChannelAndRecipientsFromInvite)
+import ChannelRecord from "ChannelRecord" /* 5071 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ChannelRecord.createChannelRecordFromInvite;

@@ -1,9 +1,9 @@
-// Module ID: 5851
-// Function ID: 5852
+// Module ID: 5915
+// Function ID: 5916
 // Name: RobloxSubgamePlatformUtils
-// Dependencies: [5, 5852, 5850, 2]
+// Dependencies: [5, 5916, 5914, 2]
 
-// Module 5851 (RobloxSubgamePlatformUtils)
+// Module 5915 (RobloxSubgamePlatformUtils)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 15127
-// Function ID: 15128
+// Module ID: 15197
+// Function ID: 15198
 // Name: GuildBadgeBlossom
-// Dependencies: [19, 21, 15094, 8005, 2]
+// Dependencies: [19, 21, 15164, 8070, 2]
 // Exports: GuildBadgeBlossom
 
-// Module 15127 (GuildBadgeBlossom)
-import inlineStyles from "inlineStyles" /* 8005 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15094 */;
+// Module 15197 (GuildBadgeBlossom)
+import inlineStyles from "inlineStyles" /* 8070 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15164 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

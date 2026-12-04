@@ -1,8 +1,8 @@
-// Module ID: 6339
-// Function ID: 6340
+// Module ID: 6403
+// Function ID: 6404
 // Dependencies: [2]
 
-// Module 6339
+// Module 6403
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/smitten.png.js");

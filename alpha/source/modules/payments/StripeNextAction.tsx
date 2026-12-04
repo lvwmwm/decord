@@ -1,32 +1,15 @@
-// Module ID: 9453
-// Function ID: 9454
+// Module ID: 9516
+// Function ID: 9517
 // Name: StripeNextAction
-// Dependencies: [5, 9452, 5903, 2]
+// Dependencies: [5, 9515, 5967, 2]
 // Exports: reopenStripeNextAction
 
-// Module 9453 (StripeNextAction)
+// Module 9516 (StripeNextAction)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c6, c7, closure_4;
+let closure_2, closure_3, closure_4;
 
-function openNextActionInstructions(arg0) {
-  if (null == arg0) {
-    const self = this;
-    if (typeof NextActionInstructionsMissingError === "function") {
-      const self2 = this;
-      const self3 = this;
-      const tmp5 = new arg0("Stripe next action context has no client secret or instructions url", tmp3, arg0);
-      tmp5.name = "NextActionInstructionsMissing";
-      throw tmp5;
-    } else {
-      throw new TypeError("Trying to call a non-function");
-    }
-  } else {
-    const _window = window;
-    window.open(arg0);
-  }
-}
 function handleStripeNextAction() {
   return obj(...arguments);
 }
@@ -39,7 +22,24 @@ let obj = function _handleStripeNextAction() {
       let c0;
       let c1;
       let obj5;
-      if (1 === c4) {
+      function openNextActionInstructions(c1) {
+        if (null == c1) {
+          const self = this;
+          if (typeof closure_1_3 === "function") {
+            const self2 = this;
+            const self3 = this;
+            const tmp5 = new c1("Stripe next action context has no client secret or instructions url", tmp3, c1);
+            tmp5.name = "NextActionInstructionsMissing";
+            throw tmp5;
+          } else {
+            throw new TypeError("Trying to call a non-function");
+          }
+        } else {
+          const _window = window;
+          window.open(c1);
+        }
+      }
+      if (1 === tmp4) {
         if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -53,9 +53,9 @@ let obj = function _handleStripeNextAction() {
           obj5 = closure_131_0(closure_131_1[1]);
           return obj6;
         } else {
-          closure_131_5(c1);
+          openNextActionInstructions(c1);
         }
-      } else if (2 === c4) {
+      } else if (2 === tmp4) {
         if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -77,14 +77,14 @@ let obj = function _handleStripeNextAction() {
         c5 = 3;
         return { value, done: true };
       } else {
+        let tmp5 = closure_2;
         const error = value.error;
         if (null != error) {
-          const self = this;
-          throw new closure_131_4(error.message);
+          let self = this;
+          throw new closure_131_5(error.message);
         }
       }
       await "JSON";
-      closure_3 = tmp4;
       ({ client_secret: c0, instructions_url: c1 } = closure_0);
       closure_2 = closure_1;
       return "formatToPlainString";
@@ -95,76 +95,78 @@ let obj = function _handleStripeNextAction() {
   return obj(...arguments);
 };
 obj = function _reopenStripeNextAction() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_0 = arg0;
-    let closure_1 = value;
-    if (c7 === 2) {
-      c7 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      let c5;
-      try {
-        c7 = 2;
-        if (0 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_3 = tmp;
-            let closure_2 = tmp4;
-            c5 = 1;
-            c6 = 2;
-            c7 = 1;
-            const obj4 = { value: handleStripeNextAction(closure_0, closure_1), done: false };
-            return obj4;
-          }
+  obj = _asyncToGenerator(async (arg0, arg1) => {
+    let client_secret = arg0;
+    let closure_1 = arg1;
+    let c6 = 0;
+    let c7 = 0;
+    let c5 = 0;
+    return (async function(arg0, value) {
+      if (c7 === 2) {
+        c7 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
         } else {
-          if (1 === c6) {
-            c5 = 0;
-            closure_1 = closure_4;
-            const ClientBillingError = closure_131_0(closure_131_1[2]).ClientBillingError;
-            ClientBillingError.report({ site: "order_signing_reopen_next_action" }, closure_1);
-            const tmp14 = null != closure_0.client_secret && null != closure_0.instructions_url;
-            if (tmp14) {
-              closure_131_5(closure_0.instructions_url);
-            }
-          } else if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 0;
-            c7 = 3;
-            obj = { value, done: true };
-            return obj;
-          } else {
-            c5 = 0;
-          }
-          c7 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp25) {
-        closure_4 = tmp25;
-        if (0 === c5) {
-          c7 = 3;
-          throw tmp25;
-        } else {
-          c6 = 1;
+      } else {
+        try {
+          c7 = 2;
+          if (0 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp;
+              closure_2 = tmp4;
+              c5 = 1;
+              if (null == client_secret.client_secret) {
+                const self = this;
+                throw new NextActionClientSecretMissingError();
+              } else {
+                c6 = 2;
+                c7 = 1;
+                const obj4 = { value: handleStripeNextAction(tmp13, tmp14), done: false };
+                return obj4;
+              }
+            }
+          } else {
+            if (1 === c6) {
+              c5 = 0;
+              client_secret = closure_4;
+              const ClientBillingError = closure_131_0(closure_131_1[2]).ClientBillingError;
+              ClientBillingError.report({ site: "order_signing_reopen_next_action" }, client_secret);
+            } else if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              c5 = 0;
+            }
+            c7 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp17) {
+          closure_4 = tmp17;
+          if (0 === c5) {
+            c7 = 3;
+            throw tmp17;
+          } else {
+            c6 = 1;
+          }
         }
       }
-    }
+    })();
   });
   return obj(...arguments);
 };
@@ -172,6 +174,13 @@ class NextActionInstructionsMissingError extends Error {
   constructor() {
     const tmp2 = new tmp("Stripe next action context has no client secret or instructions url", new.target);
     tmp2.name = "NextActionInstructionsMissing";
+    return tmp2;
+  }
+}
+class NextActionClientSecretMissingError extends Error {
+  constructor() {
+    const tmp2 = new tmp("Stripe next action context has no client secret", new.target);
+    tmp2.name = "NextActionClientSecretMissing";
     return tmp2;
   }
 }

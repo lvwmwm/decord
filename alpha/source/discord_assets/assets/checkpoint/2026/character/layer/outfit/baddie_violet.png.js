@@ -1,8 +1,8 @@
-// Module ID: 6219
-// Function ID: 6220
+// Module ID: 6283
+// Function ID: 6284
 // Dependencies: [2]
 
-// Module 6219
+// Module 6283
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/baddie_violet.png.js");

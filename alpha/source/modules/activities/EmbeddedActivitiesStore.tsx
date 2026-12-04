@@ -1,26 +1,26 @@
-// Module ID: 5002
-// Function ID: 5003
+// Module ID: 5066
+// Function ID: 5067
 // Name: EmbeddedActivitiesStore
-// Dependencies: [32, 502, 5003, 5057, 1388, 2148, 5352, 1071, 9826, 9827, 5075, 5353, 15685, 1107, 12007, 572, 11574, 11993, 1380, 2121, 8210, 504, 2]
+// Dependencies: [32, 502, 5067, 5121, 1389, 2149, 5416, 1071, 9889, 9890, 5139, 5417, 15753, 1108, 12074, 572, 11641, 12060, 1381, 2122, 8275, 504, 2]
 
-// Module 5002 (EmbeddedActivitiesStore)
+// Module 5066 (EmbeddedActivitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2121 */;
-import Constants2 from "Constants" /* 2148 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5353 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9826 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 9827 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11574 */;
-import getPlatformDefault from "getPlatform" /* 11993 */;
+import Server from "Server" /* 2122 */;
+import Constants2 from "Constants" /* 2149 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9889 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 9890 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11641 */;
+import getPlatformDefault from "getPlatform" /* 12060 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5352 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let embeddedActivitiesForLocationIncludingHidden, importDefault, set3;
 let c10;
 let set1;
 let unpackModuleId;
-const f89176 = (item) => {
+const f89440 = (item) => {
   closure_1_34(item);
 };
 function participantFromServer(userId) {
@@ -57,7 +57,7 @@ function updateEmbeddedActivities(content_classification) {
     let arr2;
     let sessionId;
     let launchParams;
-    const obj19 = application_id(5075);
+    const obj19 = application_id(5139);
     const embeddedActivityLocationChannelId = obj19.getEmbeddedActivityLocationChannelId(_location);
     if (null != embeddedActivityLocationChannelId) {
       const value = map2.get(embeddedActivityLocationChannelId);
@@ -168,7 +168,7 @@ function updateEmbeddedActivities(content_classification) {
               }
             }
             value11.upsert(application_id, _location.id, tmp58);
-            const tmp70Result = application_id(5075);
+            const tmp70Result = application_id(5139);
             const embeddedActivityLocationChannelId1 = tmp70Result.getEmbeddedActivityLocationChannelId(_location);
             if (null != embeddedActivityLocationChannelId1) {
               let value12 = map2.get(embeddedActivityLocationChannelId1);
@@ -185,7 +185,7 @@ function updateEmbeddedActivities(content_classification) {
                 }
               }
               value12.upsert(application_id, _location.id, tmp58);
-              const tmp70Result4 = application_id(5075);
+              const tmp70Result4 = application_id(5139);
               let str5 = tmp70Result4.getEmbeddedActivityLocationGuildId(_location);
               if (str5 == null) {
                 str5 = "0";
@@ -210,7 +210,7 @@ function updateEmbeddedActivities(content_classification) {
             Array.from(value9.userIds);
           }
           map.delete(value9.applicationId);
-          const ComponentDispatch = tmp70(1107).ComponentDispatch;
+          const ComponentDispatch = tmp70(1108).ComponentDispatch;
           ComponentDispatch.dispatch(constants.RELEASE_ACTIVITY_WEB_VIEW);
         }
       }
@@ -238,7 +238,7 @@ function updateEmbeddedActivities(content_classification) {
             }
             if (id1 !== _location.id) {
               let guildId;
-              const tmp70Result5 = application_id(5075);
+              const tmp70Result5 = application_id(5139);
               const embeddedActivityLocationChannelId2 = tmp70Result5.getEmbeddedActivityLocationChannelId(_location);
               const channel = ChannelStore.getChannel(embeddedActivityLocationChannelId2);
               if (channel != null) {
@@ -254,10 +254,10 @@ function updateEmbeddedActivities(content_classification) {
                   const _Date = Date;
                   set3 = new Set(mapped.map((userId) => userId.userId));
                   const result4 = obj5.set(application_id, obj7);
-                  const ComponentDispatch2 = tmp70(1107).ComponentDispatch;
+                  const ComponentDispatch2 = tmp70(1108).ComponentDispatch;
                   const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: tmp39, isStart: tmp72, participants: mapped, embeddedActivity: obj7, inviterUserId };
                   ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                  application_id(12007);
+                  application_id(12074);
                   if (true === renderInFramePool) {
                     let PIP = ActivityPanelModes.DISCONNECTED;
                   } else if (tmp46) {
@@ -750,7 +750,7 @@ const obj2 = {
     let item = guilds.forEach((activity_instances) => {
       activity_instances = activity_instances.activity_instances;
       if (activity_instances != null) {
-        const item = activity_instances.forEach(f89176);
+        const item = activity_instances.forEach(f89440);
       }
     });
     id = AuthenticationStore.getId();
@@ -780,7 +780,7 @@ const obj2 = {
   GUILD_CREATE: function handleGuildCreate(guild) {
     const activity_instances = guild.guild.activity_instances;
     if (activity_instances != null) {
-      const item = activity_instances.forEach(f89176);
+      const item = activity_instances.forEach(f89440);
     }
   },
   CHANNEL_DELETE: function handleChannelDelete(channel) {
@@ -950,7 +950,7 @@ const obj2 = {
     const result = map5.set(guildId, activities);
     const timestamp = Date.now();
     let tmp3 = getPlatformDefault;
-    obj = timestamp(1380);
+    obj = timestamp(1381);
     importDefault = tmp3(obj.getOS());
     obj.dateRangesForSurfaces = activities.reduce(function(acc, item) {
       let closure_0 = acc;

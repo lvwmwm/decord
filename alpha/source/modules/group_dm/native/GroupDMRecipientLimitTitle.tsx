@@ -1,22 +1,22 @@
-// Module ID: 19650
-// Function ID: 19651
+// Module ID: 19719
+// Function ID: 19720
 // Name: GroupDMRecipientLimitTitle
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 1380, 11903, 5663, 1112, 5672, 8651, 12909, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1381, 11970, 5727, 1113, 5736, 8715, 12976, 2]
 // Exports: default
 
-// Module 19650 (GroupDMRecipientLimitTitle)
+// Module 19719 (GroupDMRecipientLimitTitle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import useToken from "useToken" /* 5663 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 11903 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 12909 */;
+import intl2 from "intl" /* 1113 */;
+import useToken from "useToken" /* 5727 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 11970 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 12976 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -71,7 +71,7 @@ export default function GroupDMRecipientLimitTitle(arg0) {
       str2 = "text-feedback-critical";
     }
   }
-  const intl = tmp2(1112).intl;
+  const intl = tmp2(1113).intl;
   const formatToPlainStringResult = intl.formatToPlainString(intl2.t["9EQix0"], { numMembers: memberCount, maxMemberLimit: recipientLimit });
   const items = [, ];
   const obj5 = { lineClamp: 1, variant: token, color: "mobile-text-heading-primary", style: tmp.title, maxFontSizeMultiplier: 2, children: title };
@@ -80,7 +80,7 @@ export default function GroupDMRecipientLimitTitle(arg0) {
   const obj6 = { style: tmp.subtitleRow, children: items1 };
   const tmp14 = metroImportAll;
   if ("entitled" === groupDMNitroAudience && recipientLimit > MAX_GROUP_DM_PARTICIPANTS) {
-    const NitroWheelIcon = tmp2(8651).NitroWheelIcon;
+    const NitroWheelIcon = tmp2(8715).NitroWheelIcon;
     if (memberCount > MAX_GROUP_DM_PARTICIPANTS) {
       token2 = token1;
     }

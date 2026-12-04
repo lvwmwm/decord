@@ -1,17 +1,17 @@
-// Module ID: 7575
-// Function ID: 7576
+// Module ID: 7640
+// Function ID: 7641
 // Name: useGetOrFetchApplications
-// Dependencies: [19, 2168, 1071, 558, 7570, 12, 1256, 504, 2]
+// Dependencies: [19, 2169, 1071, 558, 7635, 12, 1257, 504, 2]
 // Exports: default, useGetOrFetchApplication
 
-// Module 7575 (useGetOrFetchApplications)
+// Module 7640 (useGetOrFetchApplications)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

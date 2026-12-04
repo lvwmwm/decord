@@ -1,10 +1,10 @@
-// Module ID: 14392
-// Function ID: 14393
+// Module ID: 14460
+// Function ID: 14461
 // Name: useStartEvent
-// Dependencies: [5, 32, 19, 14393, 14394, 5825, 2]
+// Dependencies: [5, 32, 19, 14461, 14462, 5889, 2]
 // Exports: default
 
-// Module 14392 (useStartEvent)
+// Module 14460 (useStartEvent)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

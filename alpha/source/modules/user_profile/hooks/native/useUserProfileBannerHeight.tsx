@@ -1,12 +1,12 @@
-// Module ID: 15431
-// Function ID: 15432
+// Module ID: 15501
+// Function ID: 15502
 // Name: useUserProfileBannerHeight
-// Dependencies: [7620, 1498, 2]
+// Dependencies: [7685, 1499, 2]
 // Exports: default
 
-// Module 15431 (useUserProfileBannerHeight)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import Constants from "Constants" /* 7620 */;
+// Module 15501 (useUserProfileBannerHeight)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import Constants from "Constants" /* 7685 */;
 import size from "module_2" /* 2 */;
 
 const BANNER_ASPECT_RATIO = Constants.BANNER_ASPECT_RATIO;

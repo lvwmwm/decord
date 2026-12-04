@@ -1,11 +1,11 @@
-// Module ID: 1628
-// Function ID: 1629
+// Module ID: 1629
+// Function ID: 1630
 // Name: MediaKeyboardConstants
-// Dependencies: [1629, 575, 2]
+// Dependencies: [1630, 575, 2]
 
-// Module 1628 (MediaKeyboardConstants)
+// Module 1629 (MediaKeyboardConstants)
 import nativeDefault from "native" /* 575 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

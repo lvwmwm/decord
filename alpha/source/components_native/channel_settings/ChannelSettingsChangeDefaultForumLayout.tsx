@@ -1,19 +1,19 @@
-// Module ID: 19762
-// Function ID: 19763
+// Module ID: 19831
+// Function ID: 19832
 // Name: ChannelSettingsChangeDefaultForumLayout
-// Dependencies: [32, 19, 17, 5003, 21, 5154, 575, 8171, 6848, 1112, 5013, 6851, 19723, 7365, 5672, 6850, 5866, 19763, 19764, 504, 2]
+// Dependencies: [32, 19, 17, 5067, 21, 5218, 575, 8236, 6913, 1113, 5077, 6916, 19792, 7430, 5736, 6915, 5930, 19832, 19833, 504, 2]
 // Exports: default
 
-// Module 19762 (ChannelSettingsChangeDefaultForumLayout)
+// Module 19831 (ChannelSettingsChangeDefaultForumLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8171 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -52,38 +52,38 @@ class ChannelSettingsChangeDefaultForumLayout {
       const obj4 = { defaultForumLayout };
       obj3.saveChannel(channel.id, obj4);
     }, items);
-    let obj2 = { title: intl.string(channel(1112).t.mFMDSq), defaultValue: LIST, onChange: callback, hasIcons: true, children: items1 };
-    const TableRadioGroup = channel(6848).TableRadioGroup;
-    intl = channel(1112).intl;
+    let obj2 = { title: intl.string(channel(1113).t.mFMDSq), defaultValue: LIST, onChange: callback, hasIcons: true, children: items1 };
+    const TableRadioGroup = channel(6913).TableRadioGroup;
+    intl = channel(1113).intl;
     LIST = tmp3;
     const tmp6 = View;
     if (tmp3 == null) {
-      LIST = tmp7(5013).ForumLayout.LIST;
+      LIST = tmp7(5077).ForumLayout.LIST;
     }
-    let obj3 = { icon: closure_7(channel(19723).GridSquareIcon, {}), label: intl2.string(channel(1112).t["U+rQfW"]), value: channel(5013).ForumLayout.GRID };
-    const TableRadioRow = tmp7(6851).TableRadioRow;
-    intl2 = tmp7(1112).intl;
+    let obj3 = { icon: closure_7(channel(19792).GridSquareIcon, {}), label: intl2.string(channel(1113).t["U+rQfW"]), value: channel(5077).ForumLayout.GRID };
+    const TableRadioRow = tmp7(6916).TableRadioRow;
+    intl2 = tmp7(1113).intl;
     items1 = [closure_7(TableRadioRow, obj3), ];
-    let obj4 = { icon: closure_7(channel(7365).ListViewIcon, {}), label: intl3.string(channel(1112).t.tuHPRX), value: channel(5013).ForumLayout.LIST };
-    const TableRadioRow2 = tmp7(6851).TableRadioRow;
-    intl3 = tmp7(1112).intl;
+    let obj4 = { icon: closure_7(channel(7430).ListViewIcon, {}), label: intl3.string(channel(1113).t.tuHPRX), value: channel(5077).ForumLayout.LIST };
+    const TableRadioRow2 = tmp7(6916).TableRadioRow;
+    intl3 = tmp7(1113).intl;
     items1[1] = closure_7(TableRadioRow2, obj4);
     items2 = [closure_8(TableRadioGroup, obj2), , , ];
-    const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-muted", children: intl4.string(channel(1112).t.MbX5Hu) };
-    const Text = tmp7(5672).Text;
-    intl4 = tmp7(1112).intl;
+    const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-muted", children: intl4.string(channel(1113).t.MbX5Hu) };
+    const Text = tmp7(5736).Text;
+    intl4 = tmp7(1113).intl;
     items2[1] = closure_7(Text, obj5);
-    const obj6 = { title: intl5.string(channel(1112).t.e4oMl4) };
-    const TableRowGroupTitle = tmp7(6850).TableRowGroupTitle;
-    intl5 = tmp7(1112).intl;
+    const obj6 = { title: intl5.string(channel(1113).t.e4oMl4) };
+    const TableRowGroupTitle = tmp7(6915).TableRowGroupTitle;
+    intl5 = tmp7(1113).intl;
     items2[2] = closure_7(TableRowGroupTitle, obj6);
     const obj7 = { style: tmp.thumbnailImagePortrait, source: tmp10Result };
     const tmp11 = FastImageDefault;
     const tmp9 = closure_7;
-    if (tmp3 === channel(5013).ForumLayout.GRID) {
-      tmp10Result = tmp10(19763);
+    if (tmp3 === channel(5077).ForumLayout.GRID) {
+      tmp10Result = tmp10(19832);
     } else {
-      tmp10Result = tmp10(19764);
+      tmp10Result = tmp10(19833);
     }
     items2[3] = tmp9(tmp11, obj7);
     return closure_8(tmp6, obj);

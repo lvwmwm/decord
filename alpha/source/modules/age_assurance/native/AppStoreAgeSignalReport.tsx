@@ -1,17 +1,17 @@
-// Module ID: 8121
-// Function ID: 8122
+// Module ID: 8186
+// Function ID: 8187
 // Name: AppStoreAgeSignalReport
-// Dependencies: [32, 5, 1388, 2122, 1071, 8122, 7978, 1243, 1380, 8126, 8127, 8133, 8134, 8137, 5811, 5370, 2]
+// Dependencies: [32, 5, 1389, 2123, 1071, 8187, 8043, 1244, 1381, 8191, 8192, 8198, 8199, 8202, 5875, 5434, 2]
 // Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, settleAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
 
-// Module 8121 (AppStoreAgeSignalReport)
+// Module 8186 (AppStoreAgeSignalReport)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 7978 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8043 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1388 */;
-import AppStateStore from "AppStateStore" /* 2122 */;
+import UserStore from "UserStore" /* 1389 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -355,7 +355,7 @@ function startAgeSignalReport(isColdLaunch, connection) {
     let result = obj.isAppStoreAgeSignalSupported();
     const tmp2 = _require;
     if (result) {
-      const tmp2Result = tmp2(5811);
+      const tmp2Result = tmp2(5875);
       result = tmp2Result.shouldCollectAppStoreSignal();
     }
     tmp = result;
@@ -733,7 +733,7 @@ export function resumeAppStoreAgeSignalReport() {
       obj = AppStoreAgeSignalSupport;
       let result = obj.isAppStoreAgeSignalSupported();
       if (result) {
-        const tmp3Result = tmp3(5811);
+        const tmp3Result = tmp3(5875);
         result = tmp3Result.shouldCollectAppStoreSignal();
       }
       tmp6 = result;

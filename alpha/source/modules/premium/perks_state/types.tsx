@@ -1,9 +1,9 @@
-// Module ID: 1395
-// Function ID: 1396
+// Module ID: 1396
+// Function ID: 1397
 // Name: types
 // Dependencies: [2]
 
-// Module 1395 (types)
+// Module 1396 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/perks_state/types.tsx");

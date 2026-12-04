@@ -1,14 +1,14 @@
-// Module ID: 13795
-// Function ID: 13796
+// Module ID: 13860
+// Function ID: 13861
 // Name: useTenureBadgeRequirementString
-// Dependencies: [1390, 13728, 7756, 1112, 2]
+// Dependencies: [1391, 13793, 7821, 1113, 2]
 // Exports: getTenureBadgeRequirementString, useTenureBadgeRequirementString
 
-// Module 13795 (useTenureBadgeRequirementString)
-import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7756 */;
-import useTenureBadging from "useTenureBadging" /* 13728 */;
+// Module 13860 (useTenureBadgeRequirementString)
+import intl3 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7821 */;
+import useTenureBadging from "useTenureBadging" /* 13793 */;
 import size from "module_2" /* 2 */;
 
 const TieredTenureBadge = PremiumConstants.TieredTenureBadge;
@@ -38,16 +38,16 @@ export function useTenureBadgeRequirementString() {
               }
             }
           }
-          const intl = tmp(1112).intl;
+          const intl = tmp(1113).intl;
           const obj2 = { years: tenureReqNumMonths / 12 };
-          formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t.qOdyDe, obj2);
+          formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t.qOdyDe, obj2);
         }
         return formatToPlainStringResult;
       }
     }
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const obj3 = { months: tenureReqNumMonths };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp(1112).t.erUSmA, obj3);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp(1113).t.erUSmA, obj3);
   }
 }
 export function getTenureBadgeRequirementString(id, tenureReqNumMonths) {

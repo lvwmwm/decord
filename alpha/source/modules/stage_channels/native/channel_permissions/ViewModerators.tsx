@@ -1,21 +1,21 @@
-// Module ID: 19731
-// Function ID: 19732
+// Module ID: 19800
+// Function ID: 19801
 // Name: ViewModerators
-// Dependencies: [5, 19, 5066, 5060, 5025, 1071, 7912, 21, 1257, 5581, 19732, 2123, 1504, 504, 5986, 9092, 5011, 2121, 5580, 1112, 7917, 9093, 5860, 1187, 9121, 5671, 6850, 6759, 12849, 2]
+// Dependencies: [5, 19, 5130, 5124, 5089, 1071, 7977, 21, 1258, 5645, 19801, 2124, 1505, 504, 6050, 9155, 5075, 2122, 5644, 1113, 7982, 9156, 5924, 1188, 9184, 5735, 6915, 6824, 12916, 2]
 // Exports: default, openAddModeratorsActionSheet
 
-// Module 19731 (ViewModerators)
+// Module 19800 (ViewModerators)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7912 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9121 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9184 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -210,7 +210,7 @@ export default function ViewModerators(channel) {
                     const _HermesInternal = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj2 = { channel, canSkip: false };
-                    const tmp8 = asyncRequire(19732, dependencyMap.paths);
+                    const tmp8 = asyncRequire(19801, dependencyMap.paths);
                     openLazy(tmp8, "channel-add-moderators-" + channel.id, obj2);
                   }
                 },
@@ -259,6 +259,6 @@ export function openAddModeratorsActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channel, canSkip: flag };
-  const tmp3 = asyncRequire(19732, dependencyMap.paths);
+  const tmp3 = asyncRequire(19801, dependencyMap.paths);
   openLazy(tmp3, "channel-add-moderators-" + channel.id, obj2);
 }

@@ -1,10 +1,10 @@
-// Module ID: 19127
-// Function ID: 19128
+// Module ID: 19195
+// Function ID: 19196
 // Name: conjureExternalConnections
 // Dependencies: [2]
 // Exports: beginExternalAuthorization, endExternalAuthorization, externalAuthErrorCode, externalAuthErrorCopy, externalAuthErrorFor, externalConnectionOffers
 
-// Module 19127 (conjureExternalConnections)
+// Module 19195 (conjureExternalConnections)
 import size from "module_2" /* 2 */;
 
 function externalConnectionOffer(nextResult) {

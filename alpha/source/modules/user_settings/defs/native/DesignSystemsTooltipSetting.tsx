@@ -1,12 +1,12 @@
-// Module ID: 17678
-// Function ID: 17679
+// Module ID: 17741
+// Function ID: 17742
 // Name: DesignSystemsTooltipSetting
-// Dependencies: [8379, 1071, 11619, 17679, 2]
+// Dependencies: [8444, 1071, 11686, 17742, 2]
 
-// Module 17678 (DesignSystemsTooltipSetting)
+// Module 17741 (DesignSystemsTooltipSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

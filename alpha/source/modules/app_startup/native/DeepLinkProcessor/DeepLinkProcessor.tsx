@@ -1,10 +1,10 @@
-// Module ID: 21005
-// Function ID: 21006
+// Module ID: 21077
+// Function ID: 21078
 // Name: DeepLinkProcessor
-// Dependencies: [1380, 2]
+// Dependencies: [1381, 2]
 
-// Module 21005 (DeepLinkProcessor)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+// Module 21077 (DeepLinkProcessor)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/native/DeepLinkProcessor/DeepLinkProcessor.tsx");

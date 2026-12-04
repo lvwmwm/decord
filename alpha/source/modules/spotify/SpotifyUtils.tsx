@@ -1,20 +1,20 @@
-// Module ID: 11977
-// Function ID: 11978
+// Module ID: 12044
+// Function ID: 12045
 // Name: SpotifyUtils
-// Dependencies: [5, 2143, 7684, 7681, 7682, 1071, 1088, 7380, 7683, 11978, 2]
+// Dependencies: [5, 2144, 7749, 7746, 7747, 1071, 1088, 7445, 7748, 12045, 2]
 // Exports: ensureSpotifyPlayable, ensureSpotifyPremium, getSpotifyMetadataFromActivity, isSpotifyPlayable, isSpotifyPremium
 
-// Module 11977 (SpotifyUtils)
+// Module 12044 (SpotifyUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformsDefault from "Platforms" /* 7380 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7683 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11978 */;
+import PlatformsDefault from "Platforms" /* 7445 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7748 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2143 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7684 */;
-import SpotifyStore from "SpotifyStore" /* 7681 */;
-import SpotifyConstants from "SpotifyConstants" /* 7682 */;
+import RunningGameStore from "RunningGameStore" /* 2144 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7749 */;
+import SpotifyStore from "SpotifyStore" /* 7746 */;
+import SpotifyConstants from "SpotifyConstants" /* 7747 */;
 import size from "module_2" /* 2 */;
 
 let TRACK, closure_3, closure_4;
@@ -157,7 +157,7 @@ export function ensureSpotifyPlayable() {
     if (isObservedAppRunning(obj2.get(PlatformTypes.SPOTIFY).name)) {
       if (playableComputerDevices.length > 0) {
         ({ socket, device } = playableComputerDevices[0]);
-        const obj3 = playableComputerDevices(7683);
+        const obj3 = playableComputerDevices(7748);
         obj3.setActiveDevice(socket.accountId, device.id);
         const obj4 = { socket, device };
         return Promise.resolve(obj4);

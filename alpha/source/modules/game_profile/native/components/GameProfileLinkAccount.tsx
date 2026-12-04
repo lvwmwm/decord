@@ -1,21 +1,21 @@
-// Module ID: 9397
-// Function ID: 9398
+// Module ID: 9460
+// Function ID: 9461
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2168, 1388, 21, 5154, 575, 7228, 9398, 9399, 7572, 504, 9300, 1112, 5866, 1187, 5672, 5686, 9401, 2]
+// Dependencies: [19, 17, 2169, 1389, 21, 5218, 575, 7293, 9461, 9462, 7637, 504, 9363, 1113, 5930, 1188, 5736, 5750, 9464, 2]
 // Exports: default
 
-// Module 9397 (GameProfileLinkAccount)
+// Module 9460 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7228 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
-import GameProfileSection from "GameProfileSection" /* 9398 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import GameProfileSection from "GameProfileSection" /* 9461 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9462 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import UserStore from "UserStore" /* 1388 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(9399), obj13);
+    tmp5Result = tmp5(tmp2(9462), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };

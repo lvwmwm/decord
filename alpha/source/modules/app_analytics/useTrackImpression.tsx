@@ -1,21 +1,21 @@
-// Module ID: 5679
-// Function ID: 5680
+// Module ID: 5743
+// Function ID: 5744
 // Name: useTrackImpression
-// Dependencies: [19, 5003, 5057, 5187, 1258, 1265, 1257, 572, 5535, 1345, 5680, 5681, 2]
+// Dependencies: [19, 5067, 5121, 5251, 1259, 1266, 1258, 572, 5599, 1346, 5744, 5745, 2]
 // Exports: default
 
-// Module 5679 (useTrackImpression)
+// Module 5743 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtils2 from "AnalyticsUtils" /* 1257 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import uniqueIdDefault from "uniqueId" /* 5680 */;
+import AnalyticsUtils2 from "AnalyticsUtils" /* 1258 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import uniqueIdDefault from "uniqueId" /* 5744 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import ImpressionStore from "ImpressionStore" /* 1258 */;
-import AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import ImpressionStore from "ImpressionStore" /* 1259 */;
+import AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -104,13 +104,13 @@ export default function useTrackImpression(current) {
     tmp.current = undefined;
   }
   function trackImpressionEffect() {
-    const tmp5 = _modDef1345(ref.current, current);
+    const tmp5 = _modDef1346(ref.current, current);
     const tmp3 = ref;
     const tmp6 = !tmp5;
     if (tmp6) {
       tmp3.current = current;
     }
-    const tmp10 = !_modDef1345(ref2.current, closure_2);
+    const tmp10 = !_modDef1346(ref2.current, closure_2);
     const tmp7 = ref2;
     const tmp8 = closure_2;
     if (tmp10) {
@@ -135,7 +135,7 @@ export default function useTrackImpression(current) {
   react = react.useRef(undefined);
   const ref2 = react.useRef(undefined);
   const ref3 = react.useRef(undefined);
-  let tmp = obj(5681)(() => {
+  let tmp = obj(5745)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

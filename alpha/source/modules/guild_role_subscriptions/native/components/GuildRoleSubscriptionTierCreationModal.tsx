@@ -1,18 +1,18 @@
-// Module ID: 20847
-// Function ID: 20848
+// Module ID: 20919
+// Function ID: 20920
 // Name: GuildRoleSubscriptionTierCreationModal
-// Dependencies: [5, 32, 19, 20837, 17056, 21, 17076, 5860, 1112, 20848, 20833, 20849, 2]
+// Dependencies: [5, 32, 19, 20909, 17119, 21, 17139, 5924, 1113, 20920, 20905, 20921, 2]
 // Exports: default
 
-// Module 20847 (GuildRoleSubscriptionTierCreationModal)
+// Module 20919 (GuildRoleSubscriptionTierCreationModal)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17076 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17139 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20837 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17056 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20909 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17119 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -114,8 +114,8 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
       ToastUtils;
       let anyErrorMessage = obj.getAnyErrorMessage();
       if (anyErrorMessage == null) {
-        const intl = tmp(1112).intl;
-        anyErrorMessage = intl.string(tmp(1112).t.R0RpRX);
+        const intl = tmp(1113).intl;
+        anyErrorMessage = intl.string(tmp(1113).t.R0RpRX);
       }
       presentError(anyErrorMessage);
     }
@@ -125,9 +125,9 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
     ({ DETAILS: arr[0], CHANNEL_BENEFITS: arr[1], INTANGIBLE_BENEFITS: arr[2], DESIGN: arr[3], CONFIRMATION: arr[4] } = obj);
     return items;
   }, []);
-  const EditStateContextProvider = guildId(20848).EditStateContextProvider;
+  const EditStateContextProvider = guildId(20920).EditStateContextProvider;
   let obj3 = { guildId, children: null };
-  const RoleSubscriptionSettingsDisabledContextProvider = guildId(20833).RoleSubscriptionSettingsDisabledContextProvider;
+  const RoleSubscriptionSettingsDisabledContextProvider = guildId(20905).RoleSubscriptionSettingsDisabledContextProvider;
   let obj4 = {
     guildId,
     modalKey,

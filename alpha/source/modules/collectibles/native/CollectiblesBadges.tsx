@@ -1,44 +1,37 @@
-// Module ID: 8649
-// Function ID: 8650
+// Module ID: 8714
+// Function ID: 8715
 // Name: CollectiblesBadges
-// Dependencies: [19, 17, 1390, 21, 5154, 575, 5672, 1112, 8650, 6723, 8651, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 6787, 8715, 2]
 // Exports: IconBadgePill, IconTextBadge, LimitedTimeBadge, LockBadge, NewBadge, PremiumBadge
 
-// Module 8649 (CollectiblesBadges)
+// Module 8714 (CollectiblesBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LockIcon3 from "LockIcon" /* 6723 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 8650 */;
-import NitroWheelIcon3 from "NitroWheelIcon" /* 8651 */;
+import intl2 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LockIcon2 from "LockIcon" /* 6787 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8715 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
+let closure_4;
 let hasOwnProperty;
-let metroRequire;
 let obj2;
-let obj3;
-let obj4;
-let obj5;
 const View = react_native.View;
-const PremiumTypes = PremiumConstants.PremiumTypes;
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { badgeTextUppercase: { textTransform: "uppercase" }, badgeSurfaceDarkMode: obj2, badgeSurfaceLightMode: obj3, newIconBadge: obj4, limitedTimeBadge: obj5, lockIconBadge: { backgroundColor: nativeDefault.colors.ICON_OVERLAY_DARK, padding: 5, borderRadius: nativeDefault.radii.round }, newLockIconBadge: { backgroundColor: nativeDefault.unsafe_rawColors.PREMIUM_TIER_2_PINK_FOR_GRADIENTS_2, flexDirection: "row", paddingHorizontal: 5, paddingVertical: 3, borderRadius: nativeDefault.radii.round, alignItems: "center", gap: 2 }, badgePill: { paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: 1.5, borderRadius: nativeDefault.radii.round, flexShrink: 1 }, iconTextBadge: { flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: 2, borderRadius: nativeDefault.radii.round } };
+let obj = { badgeTextUppercase: { textTransform: "uppercase" }, badgeSurfaceDarkMode: obj2, badgeSurfaceLightMode: { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND }, newIconBadge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, paddingHorizontal: 6, paddingVertical: 2 }, limitedTimeBadge: { backgroundColor: nativeDefault.colors.WHITE, borderRadius: nativeDefault.radii.md, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 }, lockIconBadge: { backgroundColor: nativeDefault.colors.ICON_OVERLAY_DARK, padding: 5, borderRadius: nativeDefault.radii.round }, badgePill: { paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: 1.5, borderRadius: nativeDefault.radii.round, flexShrink: 1 }, iconTextBadge: { flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: 2, borderRadius: nativeDefault.radii.round } };
 obj2 = { backgroundColor: nativeDefault.colors.WHITE };
 createStyles = createStyles.createStyles;
-obj3 = { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND };
-obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, paddingHorizontal: 6, paddingVertical: 2 };
-obj5 = { backgroundColor: nativeDefault.colors.WHITE, borderRadius: nativeDefault.radii.md, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 };
+({ backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND });
+({ backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, paddingHorizontal: 6, paddingVertical: 2 });
+({ backgroundColor: nativeDefault.colors.WHITE, borderRadius: nativeDefault.radii.md, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 });
 ({ backgroundColor: nativeDefault.colors.ICON_OVERLAY_DARK, padding: 5, borderRadius: nativeDefault.radii.round });
-({ backgroundColor: nativeDefault.unsafe_rawColors.PREMIUM_TIER_2_PINK_FOR_GRADIENTS_2, flexDirection: "row", paddingHorizontal: 5, paddingVertical: 3, borderRadius: nativeDefault.radii.round, alignItems: "center", gap: 2 });
 ({ paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: 1.5, borderRadius: nativeDefault.radii.round, flexShrink: 1 });
 ({ flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: 2, borderRadius: nativeDefault.radii.round });
-let closure_7 = createStyles(obj);
+let closure_6 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesBadges.tsx");
 
 export function NewBadge(style) {
@@ -47,83 +40,35 @@ export function NewBadge(style) {
   let items;
   let obj2;
   style = style.style;
-  const tmp = closure_7();
-  const obj = { style: items, children: hasOwnProperty(Text, obj2) };
+  const tmp = closure_6();
+  const obj = { style: items, children: React3(Text, obj2) };
   items = [tmp.newIconBadge, style];
   obj2 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.badgeTextUppercase, children: intl.string(intl2.t.y2b7CA) };
   Text = Text_Text.Text;
   intl = intl2.intl;
-  return hasOwnProperty(View, obj);
+  return React3(View, obj);
 }
-export function LockBadge(isNew) {
+export function LockBadge(style) {
   let LockIcon;
-  let intl;
   let items;
-  let items1;
-  let items2;
-  let obj5;
-  let tmp7;
-  let flag = isNew.isNew;
-  if (flag === undefined) {
-    flag = false;
-  }
-  const style = isNew.style;
-  const tmp = closure_7();
-  if (flag) {
-    const obj2 = { premiumType: PremiumTypes.TIER_2, style: items, children: items1 };
-    items = [tmp.newLockIconBadge, style];
-    const obj3 = { size: "xxs", color: nativeDefault.colors.WHITE };
-    const tmp11 = PremiumFeaturesBackgroundDefault;
-    const LockIcon2 = LockIcon3.LockIcon;
-    items1 = [hasOwnProperty(LockIcon2, obj3), ];
-    const obj4 = { variant: "body-xs/semibold", color: "text-overlay-light", style: tmp.badgeTextUppercase, children: intl.string(intl2.t.y2b7CA) };
-    const Text = Text_Text.Text;
-    intl = intl2.intl;
-    items1[1] = hasOwnProperty(Text, obj4);
-    tmp7 = metroRequire(tmp11, obj2);
-  } else {
-    const obj = { style: items2, children: hasOwnProperty(LockIcon, obj5) };
-    items2 = [tmp.lockIconBadge, style];
-    obj5 = { size: "sm", color: nativeDefault.colors.WHITE };
-    LockIcon = LockIcon3.LockIcon;
-    tmp7 = hasOwnProperty(View, obj);
-  }
-  return tmp7;
+  let obj2;
+  style = style.style;
+  const obj = { style: items, children: React3(LockIcon, obj2) };
+  items = [closure_6().lockIconBadge, style];
+  obj2 = { size: "sm", color: nativeDefault.colors.WHITE };
+  LockIcon = LockIcon2.LockIcon;
+  return React3(View, obj);
 }
-export function PremiumBadge(isNew) {
+export function PremiumBadge(style) {
   let NitroWheelIcon;
-  let intl;
   let items;
-  let items1;
-  let items2;
-  let obj5;
-  let tmp7;
-  let flag = isNew.isNew;
-  if (flag === undefined) {
-    flag = false;
-  }
-  const style = isNew.style;
-  const tmp = closure_7();
-  if (flag) {
-    const obj2 = { premiumType: PremiumTypes.TIER_2, style: items, children: items1 };
-    items = [tmp.newLockIconBadge, style];
-    const obj3 = { size: "xxs", color: nativeDefault.colors.WHITE };
-    const tmp11 = PremiumFeaturesBackgroundDefault;
-    const NitroWheelIcon2 = NitroWheelIcon3.NitroWheelIcon;
-    items1 = [hasOwnProperty(NitroWheelIcon2, obj3), ];
-    const obj4 = { variant: "body-xs/semibold", color: "text-overlay-light", style: tmp.badgeTextUppercase, children: intl.string(intl2.t.y2b7CA) };
-    const Text = Text_Text.Text;
-    intl = intl2.intl;
-    items1[1] = hasOwnProperty(Text, obj4);
-    tmp7 = metroRequire(tmp11, obj2);
-  } else {
-    const obj = { style: items2, children: hasOwnProperty(NitroWheelIcon, obj5) };
-    items2 = [tmp.lockIconBadge, style];
-    obj5 = { size: "sm", color: nativeDefault.colors.WHITE };
-    NitroWheelIcon = NitroWheelIcon3.NitroWheelIcon;
-    tmp7 = hasOwnProperty(View, obj);
-  }
-  return tmp7;
+  let obj2;
+  style = style.style;
+  const obj = { style: items, children: React3(NitroWheelIcon, obj2) };
+  items = [closure_6().lockIconBadge, style];
+  obj2 = { size: "sm", color: nativeDefault.colors.WHITE };
+  NitroWheelIcon = NitroWheelIcon2.NitroWheelIcon;
+  return React3(View, obj);
 }
 export function LimitedTimeBadge(style) {
   let Text;
@@ -131,13 +76,13 @@ export function LimitedTimeBadge(style) {
   let items;
   let obj2;
   style = style.style;
-  const tmp = closure_7();
-  const obj = { style: items, children: hasOwnProperty(Text, obj2) };
+  const tmp = closure_6();
+  const obj = { style: items, children: React3(Text, obj2) };
   items = [tmp.limitedTimeBadge, style];
   obj2 = { variant: "body-xs/semibold", color: "text-overlay-dark", style: tmp.badgeTextUppercase, children: intl.string(intl2.t["h/uBCR"]) };
   Text = Text_Text.Text;
   intl = intl2.intl;
-  return hasOwnProperty(View, obj);
+  return React3(View, obj);
 }
 export function IconBadgePill(isDark) {
   let accessibilityLabel;
@@ -145,16 +90,16 @@ export function IconBadgePill(isDark) {
   let str;
   isDark = isDark.isDark;
   ({ icon, accessibilityLabel } = isDark);
-  const tmp = closure_7();
+  const tmp = closure_6();
   const items = [tmp.badgePill, ];
   items[1] = isDark ? tmp.badgeSurfaceDarkMode : tmp.badgeSurfaceLightMode;
-  const obj = { style: items, accessibilityLabel, children: hasOwnProperty(icon, { size: "xs", color: str }) };
+  const obj = { style: items, accessibilityLabel, children: React3(icon, { size: "xs", color: str }) };
   str = "white";
   const tmp3 = View;
   if (isDark) {
     str = "black";
   }
-  return hasOwnProperty(tmp3, obj);
+  return React3(tmp3, obj);
 }
 export function IconTextBadge(isDark) {
   let icon;
@@ -162,23 +107,23 @@ export function IconTextBadge(isDark) {
   let label;
   isDark = isDark.isDark;
   ({ icon, label } = isDark);
-  const tmp = closure_7();
+  const tmp = closure_6();
   const items = [tmp.iconTextBadge, ];
   const obj = { style: items, children: items1 };
   items[1] = isDark ? tmp.badgeSurfaceDarkMode : tmp.badgeSurfaceLightMode;
   let str = "white";
-  const tmp2 = metroRequire;
+  const tmp2 = hasOwnProperty;
   const tmp3 = View;
   if (isDark) {
     str = "black";
   }
-  items1 = [hasOwnProperty(icon, { size: "xs", color: str }), ];
+  items1 = [React3(icon, { size: "xs", color: str }), ];
   let str2 = "text-overlay-light";
   const Text = Text_Text.Text;
   if (isDark) {
     str2 = "text-overlay-dark";
   }
   const obj2 = { variant: "body-xs/semibold", color: str2, style: tmp.badgeTextUppercase, children: label };
-  items1[1] = hasOwnProperty(Text, obj2);
+  items1[1] = React3(Text, obj2);
   return tmp2(tmp3, obj);
 }

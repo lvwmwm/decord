@@ -1,16 +1,16 @@
-// Module ID: 5961
-// Function ID: 5962
+// Module ID: 6025
+// Function ID: 6026
 // Name: MobileTrialUtils
-// Dependencies: [1390, 5962, 5186, 4987, 2177, 1112, 2]
+// Dependencies: [1391, 6026, 5250, 5051, 2178, 1113, 2]
 // Exports: useNitroTrialCtaOverride, usePremiumTrialOfferPremiumType, useShouldShowPremiumTrialUserSettingsAvatarBadge
 
-// Module 5961 (MobileTrialUtils)
-import intl2 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5186 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5962 */;
+// Module 6025 (MobileTrialUtils)
+import intl2 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = PremiumConstants.PremiumSubscriptionSKUToPremiumType;
@@ -60,7 +60,7 @@ export function useNitroTrialCtaOverride() {
     ({ interval: obj3.intervalType, intervalCount: obj3.intervalCount } = subscriptionTrial);
     const tmpResult = PremiumUtils;
     const result = tmpResult.formatIntervalDuration(obj2);
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const obj4 = { duration: result };
     return intl.formatToPlainString(intl2.t["6xpY54"], obj4);
   }

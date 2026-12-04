@@ -1,15 +1,15 @@
-// Module ID: 8741
-// Function ID: 8742
+// Module ID: 8805
+// Function ID: 8806
 // Name: FramePreviewOverrideStore
-// Dependencies: [5, 17, 8742, 3, 8743, 1148, 8744, 8748, 560, 2]
+// Dependencies: [5, 17, 8806, 3, 8807, 1149, 8808, 8812, 560, 2]
 
-// Module 8741 (FramePreviewOverrideStore)
+// Module 8805 (FramePreviewOverrideStore)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 1148 */;
-import FileManagerUtils from "FileManagerUtils" /* 8743 */;
+import react_nativeDefault from "react-native" /* 1149 */;
+import FileManagerUtils from "FileManagerUtils" /* 8807 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FrameOverrideConstants from "FrameOverrideConstants" /* 8742 */;
+import FrameOverrideConstants from "FrameOverrideConstants" /* 8806 */;
 import module_560 from "module_560" /* 560 */;
 import size_mod from "module_2" /* 2 */;
 

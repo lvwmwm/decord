@@ -1,13 +1,13 @@
-// Module ID: 12072
-// Function ID: 12073
+// Module ID: 12139
+// Function ID: 12140
 // Name: gameOrganizationAccountLinkStatus
-// Dependencies: [2168, 7511, 7574, 504, 2]
+// Dependencies: [2169, 7576, 7639, 504, 2]
 // Exports: useGameOrganizationAccountLinkStatus
 
-// Module 12072 (gameOrganizationAccountLinkStatus)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7511 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7574 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+// Module 12139 (gameOrganizationAccountLinkStatus)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7576 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7639 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

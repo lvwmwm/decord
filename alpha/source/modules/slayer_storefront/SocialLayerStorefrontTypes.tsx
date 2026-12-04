@@ -1,9 +1,9 @@
-// Module ID: 7658
-// Function ID: 7659
+// Module ID: 7723
+// Function ID: 7724
 // Name: SocialLayerStorefrontTypes
 // Dependencies: [2]
 
-// Module 7658 (SocialLayerStorefrontTypes)
+// Module 7723 (SocialLayerStorefrontTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/slayer_storefront/SocialLayerStorefrontTypes.tsx");

@@ -1,11 +1,11 @@
-// Module ID: 6537
-// Function ID: 6538
+// Module ID: 6601
+// Function ID: 6602
 // Name: utils/AutocompleteUtils
-// Dependencies: [1071, 1112, 2]
+// Dependencies: [1071, 1113, 2]
 
-// Module 6537 (utils/AutocompleteUtils)
+// Module 6601 (utils/AutocompleteUtils)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const AutoCompleteResultTypes = Constants.AutoCompleteResultTypes;

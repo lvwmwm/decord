@@ -1,17 +1,17 @@
-// Module ID: 20837
-// Function ID: 20838
+// Module ID: 20909
+// Function ID: 20910
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1264, 1259, 7648, 5069, 5681, 17063, 2]
+// Dependencies: [32, 5, 1265, 1260, 7713, 5133, 5745, 17126, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20837 (RoleTierEditStore)
-import react_native from "react-native" /* 1264 */;
-import _slicedToArray2 from "_slicedToArray" /* 5069 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7648 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17063 */;
+// Module 20909 (RoleTierEditStore)
+import react_native from "react-native" /* 1265 */;
+import _slicedToArray2 from "_slicedToArray" /* 5133 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7713 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17126 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_1259 from "module_1259" /* 1259 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5681)(() => {
+  tiers(5745)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -53,7 +53,7 @@ function usePriceTiers(guildId) {
 }
 const LoadingState = { IDLE: 0, [0]: "IDLE", LOADING: 1, [1]: "LOADING", ERROR: 2, [2]: "ERROR" };
 let closure_7 = Object.freeze({ currentScene: null, groupCover: null, groupDescription: "", groupIsFullGate: false });
-const withEqualityFn = module_1259.createWithEqualityFn((arg0) => {
+const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
   let obj;
   function nestedUpdate(arg0) {
     closure_0 = arg0;

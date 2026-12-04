@@ -1,24 +1,24 @@
-// Module ID: 11840
-// Function ID: 11841
+// Module ID: 11907
+// Function ID: 11908
 // Name: PollsActionCreators
-// Dependencies: [5, 5087, 8331, 502, 5003, 8176, 5984, 6076, 8183, 11581, 1071, 38, 5579, 1112, 6541, 6545, 11841, 11843, 5535, 12, 504, 572, 8351, 11852, 5161, 11846, 5971, 9879, 5825, 2]
+// Dependencies: [5, 5151, 8396, 502, 5067, 8241, 6048, 6140, 8248, 11648, 1071, 38, 5643, 1113, 6605, 6609, 11908, 11910, 5599, 12, 504, 572, 8416, 11919, 5225, 11913, 6035, 9942, 5889, 2]
 
-// Module 11840 (PollsActionCreators)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6545 */;
-import DraftStore from "DraftStore" /* 8176 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 11841 */;
+// Module 11907 (PollsActionCreators)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6609 */;
+import DraftStore from "DraftStore" /* 8241 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 11908 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8331 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8396 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11581 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11648 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -74,8 +74,8 @@ function showLurkingAlert(guildId) {
   obj = {
     title,
     body,
-    confirmText: intl.string(guildId(1112).t["9VLmlZ"]),
-    cancelText: intl2.string(guildId(1112).t["2m+Sqk"]),
+    confirmText: intl.string(guildId(1113).t["9VLmlZ"]),
+    cancelText: intl2.string(guildId(1113).t["2m+Sqk"]),
     onConfirm() {
       obj = GuildActionCreatorsDefault;
       const obj2 = { source: constants.POLL_ALERT };
@@ -85,8 +85,8 @@ function showLurkingAlert(guildId) {
   };
   const show = AlertActionCreatorsDefault.show;
   AlertActionCreatorsDefault;
-  intl = guildId(1112).intl;
-  intl2 = guildId(1112).intl;
+  intl = guildId(1113).intl;
+  intl2 = guildId(1113).intl;
   show(obj);
 }
 function handleShowVotesForAnswer(messageId) {
@@ -100,15 +100,15 @@ function handleShowVotesForAnswer(messageId) {
   if (null != channel) {
     if (LurkingStore.isLurking(channel.guild_id)) {
       const guild_id = channel.guild_id;
-      const intl = guild_id(1112).intl;
-      const stringResult = intl.string(guild_id(1112).t["7LpysO"]);
-      const intl2 = guild_id(1112).intl;
-      const stringResult1 = intl2.string(guild_id(1112).t["5sHHoy"]);
+      const intl = guild_id(1113).intl;
+      const stringResult = intl.string(guild_id(1113).t["7LpysO"]);
+      const intl2 = guild_id(1113).intl;
+      const stringResult1 = intl2.string(guild_id(1113).t["5sHHoy"]);
       let obj2 = {
         title: stringResult,
         body: stringResult1,
-        confirmText: intl3.string(guild_id(1112).t["9VLmlZ"]),
-        cancelText: intl4.string(guild_id(1112).t["2m+Sqk"]),
+        confirmText: intl3.string(guild_id(1113).t["9VLmlZ"]),
+        cancelText: intl4.string(guild_id(1113).t["2m+Sqk"]),
         onConfirm() {
               obj = GuildActionCreatorsDefault;
               const obj2 = { source: constants.POLL_ALERT };
@@ -118,8 +118,8 @@ function handleShowVotesForAnswer(messageId) {
       };
       const show = AlertActionCreatorsDefault.show;
       AlertActionCreatorsDefault;
-      intl3 = guild_id(1112).intl;
-      intl4 = guild_id(1112).intl;
+      intl3 = guild_id(1113).intl;
+      intl4 = guild_id(1113).intl;
       show(obj2);
     } else {
       const message = MessageStore.getMessage(channelId, messageId);

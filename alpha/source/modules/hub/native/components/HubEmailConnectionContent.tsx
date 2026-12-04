@@ -1,23 +1,23 @@
-// Module ID: 13530
-// Function ID: 13531
+// Module ID: 13596
+// Function ID: 13597
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5003, 13516, 1071, 21, 5154, 575, 5168, 1504, 7255, 5581, 13531, 2123, 13532, 5825, 1112, 5672, 13526, 13533, 6871, 1187, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 13582, 1071, 21, 5218, 575, 5232, 1505, 7320, 5645, 13597, 2124, 13598, 5889, 1113, 5736, 13592, 13599, 6936, 1188, 5750, 2]
 // Exports: default
 
-// Module 13530 (HubEmailConnectionContent)
+// Module 13596 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl8 from "intl" /* 1112 */;
-import useNavigation from "useNavigation" /* 1504 */;
-import react2 from "react" /* 5168 */;
+import intl9 from "intl" /* 1113 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import react2 from "react" /* 5232 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import HubConstants from "HubConstants" /* 13516 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import HubConstants from "HubConstants" /* 13582 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,11 +30,11 @@ let map1;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const native = tmp(1187);
-const Text_Text = tmp(5672);
-const components_Button_Button = tmp(5686);
-const HubEmailConnectionModal = tmp(13526);
-const InkQuillSpotIllustration = tmp(13533);
+const native = tmp(1188);
+const Text_Text = tmp(5736);
+const components_Button_Button = tmp(5750);
+const HubEmailConnectionModal = tmp(13592);
+const InkQuillSpotIllustration = tmp(13599);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -59,22 +59,22 @@ const result = size.fileFinishedImporting("modules/hub/native/components/HubEmai
 export default function HubEmailConnectionContent(arg0) {
   let Button;
   let _undefined;
-  let anyErrorMessage;
   let c6;
   let closure_2;
   let closure_5;
-  let intl4;
   let intl5;
   let intl6;
   let intl7;
+  let intl8;
   let invite;
   let items1;
   let items2;
   let items3;
   let mapped;
-  let obj14;
+  let obj15;
   let obj18;
   let obj2;
+  let stringResult1;
   ({ onClose: require, invite } = arg0);
   let value;
   react = undefined;
@@ -255,10 +255,10 @@ export default function HubEmailConnectionContent(arg0) {
   const first1 = tmp7[0];
   [obj2, c6] = value(react.useState(null), 2);
   const tmp9 = value(react.useState(null), 2);
-  const insets = invite(7255)().insets;
+  const insets = invite(7320)().insets;
   const ref = react.useRef(null);
-  let intl = intl8.intl;
-  const stringResult = intl.string(intl8.t.H1jCHH);
+  let intl = intl9.intl;
+  const stringResult = intl.string(intl9.t.H1jCHH);
   let guild;
   if (invite != null) {
     guild = invite.guild;
@@ -274,30 +274,43 @@ export default function HubEmailConnectionContent(arg0) {
       formatToPlainStringResult = stringResult;
       if (null != prop) {
         const name = invite.guild.name;
-        const intl2 = intl8.intl;
+        const intl2 = intl9.intl;
         let obj3 = { guildName: name, count: invite.approximate_member_count };
-        formatToPlainStringResult = intl2.formatToPlainString(intl8.t["4T4+p1"], obj3);
+        formatToPlainStringResult = intl2.formatToPlainString(intl9.t["4T4+p1"], obj3);
       }
     }
   }
   obj4 = { usesLearnMoreHook: false };
-  const intl3 = intl8.intl;
+  const intl3 = intl9.intl;
   let obj5 = {
     learnMoreHook(children, arg1) {
       let intl;
       obj4.usesLearnMoreHook = true;
-      obj = { variant: "body-sm/medium", color: "text-link", style: closure_2.learnMore, accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(intl8.t.vRWrrr), onPress: handleLearnMore, children };
+      obj = { variant: "body-sm/medium", color: "text-link", style: closure_2.learnMore, accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(intl9.t.vRWrrr), onPress: handleLearnMore, children };
       const Text = Text_Text.Text;
-      intl = intl8.intl;
+      intl = intl9.intl;
       return authStore2(Text, obj, arg1);
     },
     onClick: handleLearnMore
   };
-  const formatResult = intl3.format(intl8.t["6kzaqs"], obj5);
+  const formatResult = intl3.format(intl9.t["6kzaqs"], obj5);
   let arr = formatResult;
   if (!Array.isArray(formatResult)) {
     const items = [formatResult];
     arr = items;
+  }
+  let someResult;
+  if (obj2 != null) {
+    const fieldErrors = obj2.getFieldErrors("email");
+    if (fieldErrors != null) {
+      someResult = fieldErrors.some((code) => "EMAIL_TYPE_INVALID_EMAIL" === code.code);
+    }
+  }
+  if (someResult) {
+    const intl4 = intl9.intl;
+    stringResult1 = intl4.string(intl9.t["0jZObP"]);
+  } else if (obj2 != null) {
+    stringResult1 = obj2.getAnyErrorMessage();
   }
   let obj6 = { ref, contentContainerStyle: items1, children: items3 };
   items1 = [tmp3.scrollViewContainer, ];
@@ -310,7 +323,7 @@ export default function HubEmailConnectionContent(arg0) {
   let obj10 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp3.title, accessibilityRole: "header", children: formatToPlainStringResult };
   items2[1] = closure_12(Text_Text.Text, obj10);
   let obj11 = { style: tmp3.description, children: mapped };
-  const tmp19 = ref;
+  const tmp21 = ref;
   if (obj4.usesLearnMoreHook) {
     mapped = arr.map((item, index) => {
       let tmp = item;
@@ -323,23 +336,24 @@ export default function HubEmailConnectionContent(arg0) {
     });
   } else {
     let obj12 = { style: tmp3.descriptionText, variant: "body-sm/medium", color: "text-default", children: formatResult };
-    mapped = tmp17(Text_Text.Text, obj12);
+    mapped = tmp19(Text_Text.Text, obj12);
   }
+  const obj13 = { children: closure_13(tmp21, obj6) };
   items2[2] = closure_12(c6, obj11);
-  const obj13 = {
-    label: intl4.string(intl8.t["K/7rLI"]),
-    placeholder: intl5.string(intl8.t.ImAOh5),
+  const obj14 = {
+    label: intl5.string(intl9.t["K/7rLI"]),
+    placeholder: intl6.string(intl9.t.ImAOh5),
     placeholderTextColor: tmp3.placeholder.color,
     value,
     textContentType: "emailAddress",
     autoCapitalize: "none",
     keyboardType: "email-address",
-    hint: intl6.format(intl8.t.RPT0vj, obj14),
+    hint: intl7.format(intl9.t.RPT0vj, obj15),
     textStyle: tmp3.textInput,
     onChangeText: tmp6,
     style: tmp3.input,
     clearButtonVisibility: native.ClearButtonVisibility.WITH_CONTENT,
-    error: anyErrorMessage,
+    error: stringResult1,
     onFocus() {
       const timerId = setTimeout(() => {
         const current = ref.current;
@@ -357,31 +371,26 @@ export default function HubEmailConnectionContent(arg0) {
       }, 100);
     }
   };
-  const tmp10Result = invite(6871);
-  intl4 = intl8.intl;
-  intl5 = intl8.intl;
-  intl6 = intl8.intl;
-  anyErrorMessage = undefined;
-  obj14 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
-  if (obj2 != null) {
-    anyErrorMessage = obj2.getAnyErrorMessage();
-  }
-  const obj15 = { children: closure_13(tmp19, obj6) };
-  items2[3] = closure_12(tmp10Result, obj13);
-  items3 = [tmp18(tmp20, obj8), , ];
+  const tmp10Result = invite(6936);
+  intl5 = intl9.intl;
+  intl6 = intl9.intl;
+  intl7 = intl9.intl;
+  obj15 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
+  items2[3] = closure_12(tmp10Result, obj14);
+  items3 = [tmp20(tmp22, obj8), , ];
   const obj16 = { style: tmp3.growSpacing };
   items3[1] = closure_12(c6, obj16);
   const obj17 = { style: tmp3.buttonContainer, children: closure_12(Button, obj18) };
   obj18 = {
     size: "lg",
-    text: intl7.string(intl8.t["8vmKO0"]),
+    text: intl8.string(intl9.t["8vmKO0"]),
     onPress: function signup() {
       return obj(...arguments);
     },
     loading: first1
   };
   Button = components_Button_Button.Button;
-  intl7 = intl8.intl;
+  intl8 = intl9.intl;
   items3[2] = closure_12(c6, obj17);
-  return closure_12(HubEmailConnectionScreen, obj15);
+  return closure_12(HubEmailConnectionScreen, obj13);
 };

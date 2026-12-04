@@ -1,21 +1,21 @@
-// Module ID: 9171
-// Function ID: 9172
+// Module ID: 9234
+// Function ID: 9235
 // Name: GuildScheduledEventDetailsActionSheet
-// Dependencies: [32, 19, 17, 5025, 5782, 5009, 21, 5154, 575, 1112, 7569, 7596, 504, 9160, 9172, 9043, 9161, 1632, 9173, 9151, 9174, 7555, 6898, 9176, 9182, 2]
+// Dependencies: [32, 19, 17, 5089, 5846, 5073, 21, 5218, 575, 1113, 7634, 7661, 504, 9223, 9235, 9106, 9224, 1633, 9236, 9214, 9237, 7620, 6963, 9239, 9245, 2]
 // Exports: default
 
-// Module 9171 (GuildScheduledEventDetailsActionSheet)
+// Module 9234 (GuildScheduledEventDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9161 */;
+import intl4 from "intl" /* 1113 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9224 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -55,7 +55,7 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
   let tmp23;
   let tmp36Result2;
   let tmp8;
-  const f96944 = () => {
+  const f97201 = () => {
     let id;
     const getGuildEventUsers = GuildScheduledEventManagerDefault.getGuildEventUsers;
     GuildScheduledEventManagerDefault;
@@ -140,9 +140,9 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
     }
     return tmp5;
   }, items3);
-  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f96944), 2);
+  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f97201), 2);
   ({ loading, error } = tmp19);
-  tmp5(tmp2(tmp3[15])(f96944), 2);
+  tmp5(tmp2(tmp3[15])(f97201), 2);
   [tmp21, c6] = tmp5(obj.useState(0), 2);
   tmp5(obj.useState(0), 2);
   [tmp23, c7] = tmp5(obj.useState(0), 2);

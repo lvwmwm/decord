@@ -1,20 +1,20 @@
-// Module ID: 16402
-// Function ID: 16403
+// Module ID: 16469
+// Function ID: 16470
 // Name: GuildProfileEmptyState
-// Dependencies: [5, 19, 17, 21, 5154, 16403, 5672, 1112, 5686, 13465, 2123, 2]
+// Dependencies: [5, 19, 17, 21, 5218, 16470, 5736, 1113, 5750, 13531, 2124, 2]
 // Exports: default
 
-// Module 16402 (GuildProfileEmptyState)
-import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 16403 */;
+// Module 16469 (GuildProfileEmptyState)
+import intl5 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 16470 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;

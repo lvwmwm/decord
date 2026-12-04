@@ -1,9 +1,9 @@
-// Module ID: 8431
-// Function ID: 8432
+// Module ID: 8496
+// Function ID: 8497
 // Name: AutomodRaidAlertTypes
 // Dependencies: [2]
 
-// Module 8431 (AutomodRaidAlertTypes)
+// Module 8496 (AutomodRaidAlertTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodRaidAlertTypes.tsx");

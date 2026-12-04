@@ -1,23 +1,23 @@
-// Module ID: 6005
-// Function ID: 6006
+// Module ID: 6069
+// Function ID: 6070
 // Name: SortedGuildStore
-// Dependencies: [5188, 5087, 1232, 6006, 6007, 5066, 5025, 1070, 6008, 1388, 6010, 1345, 38, 1256, 2164, 2]
+// Dependencies: [5252, 5151, 1233, 6070, 6071, 5130, 5089, 1070, 6072, 1389, 6074, 1346, 38, 1257, 2165, 2]
 
-// Module 6005 (SortedGuildStore)
+// Module 6069 (SortedGuildStore)
 import _modDef38 from "module_38" /* 38 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import GuildsTree from "GuildsTree" /* 6010 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6006 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6007 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import GuildsTree from "GuildsTree" /* 6074 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6070 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
-import FunctionUtils_mod from "FunctionUtils" /* 2164 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
+import FunctionUtils_mod from "FunctionUtils" /* 2165 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,7 +137,7 @@ function rebuildTree(arg0, arg1) {
       return addNode(obj.createGuildNode(item10030), guildsTree.root, false);
     });
     guildsTree.version = guildsTree.version;
-    const tmp69 = _modDef1345(guildsTree, guildsTree);
+    const tmp69 = _modDef1346(guildsTree, guildsTree);
     if (tmp69) {
       guildsTree = tmp;
     } else {
@@ -193,7 +193,7 @@ function handleSettingsUpdate() {
   let tmp6Result = null == guildFolders1;
   const tmp = UserSettingsProtoStore;
   if (!tmp6Result) {
-    tmp6Result = !_modDef1345(guildFolders1, guildFolders1);
+    tmp6Result = !_modDef1346(guildFolders1, guildFolders1);
   }
   if (tmp6Result) {
     const tmp6 = rebuildTree;
@@ -244,7 +244,7 @@ function handleMoveById(targetId) {
       const tmp13 = require;
       if (combine) {
         let convertToFolderResult = node1;
-        if (node1.type !== tmp13(6010).GuildsNodeType.FOLDER) {
+        if (node1.type !== tmp13(6074).GuildsNodeType.FOLDER) {
           convertToFolderResult = guildsTree.convertToFolder(node1);
         }
         guildsTree.moveInto(node, convertToFolderResult, moveToBelow);
@@ -347,12 +347,12 @@ function handleGuildFolderDeleteLocal(targetId) {
   const element = guildsTree.getNode(targetId.targetId);
   let tmp = null != element;
   if (tmp) {
-    const tmp4 = element.type === element(6010).GuildsNodeType.FOLDER;
+    const tmp4 = element.type === element(6074).GuildsNodeType.FOLDER;
     const tmp2 = element;
     if (tmp4) {
       const children = element.children;
       const mapped = children.map((id) => id.id);
-      const found = mapped.filter(tmp2(1256).isNotNullish);
+      const found = mapped.filter(tmp2(1257).isNotNullish);
       const item = found.forEach((item) => {
         const node = guildsTree.getNode(item);
         if (null != node) {

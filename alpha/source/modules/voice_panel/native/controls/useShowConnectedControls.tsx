@@ -1,15 +1,15 @@
-// Module ID: 20155
-// Function ID: 20156
+// Module ID: 20224
+// Function ID: 20225
 // Name: useShowConnectedControls
-// Dependencies: [19, 5003, 18813, 11427, 8810, 504, 2]
+// Dependencies: [19, 5067, 18881, 11494, 8873, 504, 2]
 // Exports: default
 
-// Module 20155 (useShowConnectedControls)
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8810 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18813 */;
+// Module 20224 (useShowConnectedControls)
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8873 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18881 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

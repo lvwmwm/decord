@@ -1,24 +1,24 @@
-// Module ID: 19727
-// Function ID: 19728
+// Module ID: 19796
+// Function ID: 19797
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8172, 5003, 1071, 21, 5154, 575, 1632, 504, 8171, 10482, 1187, 10568, 10569, 1112, 7311, 19728, 7328, 2]
+// Dependencies: [32, 19, 17, 8237, 5067, 1071, 21, 5218, 575, 1633, 504, 8236, 10548, 1188, 10634, 10635, 1113, 7376, 19797, 7393, 2]
 // Exports: default
 
-// Module 19727 (ChannelSettingsInstantInvites)
+// Module 19796 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import FastestListDefault from "FastestList" /* 7328 */;
-import InstantInvite from "InstantInvite" /* 10482 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10568 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10569 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import FastestListDefault from "FastestList" /* 7393 */;
+import InstantInvite from "InstantInvite" /* 10548 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10634 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10635 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8172 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8237 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -129,9 +129,9 @@ export default function ConnectedChannelSettingsInstantInvites() {
   if (!loading) {
     if (0 === memo1.length) {
       const obj4 = { lightSource: AssetRegistryDefault, darkSource: AssetRegistryDefault2, title: intl.string(require("intl").t["+nLJkZ"]), body: intl2.string(require("intl").t.F53CAc) };
-      const EmptyState = tmp7(1187).EmptyState;
-      intl = tmp7(1112).intl;
-      intl2 = tmp7(1112).intl;
+      const EmptyState = tmp7(1188).EmptyState;
+      intl = tmp7(1113).intl;
+      intl2 = tmp7(1113).intl;
       tmp21 = closure_9(EmptyState, obj4);
     }
     return tmp21;
@@ -146,14 +146,14 @@ export default function ConnectedChannelSettingsInstantInvites() {
     tmp21 = tmp17Result;
   }
   const obj7 = { style: tmp.content, children: items8 };
-  items8 = [closure_9(tmp7(7311).SceneLoadingIndicator, {}), ];
+  items8 = [closure_9(tmp7(7376).SceneLoadingIndicator, {}), ];
   let tmp19Result = null;
   const tmp17 = closure_10;
   const tmp18 = stateFromStoresArray;
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(19728), obj8);
+    tmp19Result = tmp19(tmp2(19797), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

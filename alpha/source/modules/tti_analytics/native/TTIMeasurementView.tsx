@@ -1,11 +1,11 @@
-// Module ID: 11956
-// Function ID: 11957
+// Module ID: 12023
+// Function ID: 12024
 // Name: TTIMeasurementView
-// Dependencies: [5661, 11957, 2]
+// Dependencies: [5725, 12024, 2]
 
-// Module 11956 (TTIMeasurementView)
-import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 11957 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5661 */;
+// Module 12023 (TTIMeasurementView)
+import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 12024 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5725 */;
 import size from "module_2" /* 2 */;
 
 const obj = { componentName: "DCDTTIMeasurementView", componentFoundInstance: TTIMeasurementNativeComponentDefault };

@@ -1,20 +1,20 @@
-// Module ID: 20040
-// Function ID: 20041
+// Module ID: 20109
+// Function ID: 20110
 // Name: VoicePanelHeaderUserState
-// Dependencies: [19, 5348, 21, 1657, 9055, 5154, 575, 20041, 20039, 9204, 6614, 11427, 504, 5698, 2]
+// Dependencies: [19, 5412, 21, 1658, 9118, 5218, 575, 20110, 20108, 9267, 6678, 11494, 504, 5762, 2]
 
-// Module 20040 (VoicePanelHeaderUserState)
+// Module 20109 (VoicePanelHeaderUserState)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6614 */;
-import native from "native" /* 9055 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
-import useStableParticipant from "useStableParticipant" /* 20039 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20041 */;
+import NativeViewDefault from "NativeView" /* 6678 */;
+import native from "native" /* 9118 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import useStableParticipant from "useStableParticipant" /* 20108 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20110 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import module_1657 from "module_1657" /* 1657 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import module_1658 from "module_1658" /* 1658 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const useStableParticipantDefault = useStableParticipant;
@@ -45,21 +45,21 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
     let tmp11 = require;
     if (nextResult.type === useVoicePanelCardUserStateIcons.VoicePanelCardUserStateIconType.USER_VIDEO_ICON) {
       let push = items.push;
-      let BackgroundBlurView = tmp11(9055).BackgroundBlurView;
+      let BackgroundBlurView = tmp11(9118).BackgroundBlurView;
       let obj3 = { style: tmp.floatingIcon, state: tmp9.videoIconState };
       let arr = push(<BackgroundBlurView key="video" blurTheme="dark" style={tmp.floatingIconWrapper}>{null}</BackgroundBlurView>);
     }
-    if (tmp9.type === tmp11(20041).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
+    if (tmp9.type === tmp11(20110).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
       let tmp35 = jsx;
       let push2 = items.push;
       let tmp36 = jsx;
       let items1 = [tmp.floatingIconWrapper, ];
       let leftMargin;
-      let BackgroundBlurView2 = tmp11(9055).BackgroundBlurView;
+      let BackgroundBlurView2 = tmp11(9118).BackgroundBlurView;
       if (tmp9.withLeftMargin) {
         leftMargin = tmp.leftMargin;
       }
-      let obj4 = { blurTheme: "dark", style: items1, children: tmp36(tmp11(9204).MuteDeafenIcon, obj5) };
+      let obj4 = { blurTheme: "dark", style: items1, children: tmp36(tmp11(9267).MuteDeafenIcon, obj5) };
       items1[1] = leftMargin;
       obj5 = { style: tmp.floatingIcon, state: tmp9.muteDeafenIconState };
       let push2Result = push2(tmp35(BackgroundBlurView2, obj4, "mute-deafen"));
@@ -72,7 +72,7 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
   }
 }
 const jsx = Fragment.jsx;
-let closure_6 = module_1657.createAnimatedComponent(native.BackgroundBlurView);
+let closure_6 = module_1658.createAnimatedComponent(native.BackgroundBlurView);
 let closure_7 = { duration: 100 };
 let createStyles = createStyles_mod;
 let obj = { container: rect, iconContainer: { flexDirection: "row" }, floatingIconWrapper: size, floatingIcon: size1, leftMargin: { marginLeft: 4 } };
@@ -103,8 +103,8 @@ const memoResult = react.memo(function VoicePanelHeaderUserState(isHeaderHidden)
     return id;
   });
   const tmp4 = useVoicePanelHeaderUserStateIcons(useStableParticipantDefault(stateFromStores, channelId, guildId), guildId);
-  channelId(1657);
-  const items1 = [closure_10, channelId(5698).withTiming, isHeaderHidden, closure_7];
+  channelId(1658);
+  const items1 = [closure_10, channelId(5762).withTiming, isHeaderHidden, closure_7];
   let c0;
   let c1;
   let c2;

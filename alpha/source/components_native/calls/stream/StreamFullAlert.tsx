@@ -1,14 +1,14 @@
-// Module ID: 20959
-// Function ID: 20960
+// Module ID: 21031
+// Function ID: 21032
 // Name: StreamFullAlert
-// Dependencies: [19, 21, 5558, 1112, 5704, 5672, 2]
+// Dependencies: [19, 21, 5622, 1113, 5768, 5736, 2]
 // Exports: default
 
-// Module 20959 (StreamFullAlert)
-import intl4 from "intl" /* 1112 */;
-import AVError from "AVError" /* 5558 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AlertDefault from "Alert" /* 5704 */;
+// Module 21031 (StreamFullAlert)
+import intl4 from "intl" /* 1113 */;
+import AVError from "AVError" /* 5622 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AlertDefault from "Alert" /* 5768 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -29,15 +29,15 @@ export default function StreamFullAlert(arg0) {
   if (errorInfo != null) {
     errorCode = errorInfo.errorCode;
   }
-  const intl = tmp(1112).intl;
+  const intl = tmp(1113).intl;
   const obj2 = { title: intl2.string(intl4.t.GzjdO5), children: items };
   const formatToPlainStringResult = intl.formatToPlainString(intl4.t.ejOT95, { errorCode });
   const tmp6 = AlertDefault;
   const merged = Object.assign(arg0);
-  intl2 = tmp(1112).intl;
+  intl2 = tmp(1113).intl;
   const obj3 = { variant: "body-md/normal", style: closure_5.body, children: intl3.string(intl4.t.VVZDBL) };
-  const Text = tmp(5672).Text;
-  intl3 = tmp(1112).intl;
+  const Text = tmp(5736).Text;
+  intl3 = tmp(1113).intl;
   items = [_false(Text, obj3), ];
   const obj4 = { variant: "body-md/normal", selectable: true, color: "text-muted", style: closure_5.body, children: formatToPlainStringResult };
   items[1] = _false(Text_Text.Text, obj4);

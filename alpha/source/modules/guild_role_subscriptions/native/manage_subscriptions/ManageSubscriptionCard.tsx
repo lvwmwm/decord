@@ -1,29 +1,29 @@
-// Module ID: 17067
-// Function ID: 17068
+// Module ID: 17130
+// Function ID: 17131
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 5010, 21, 5154, 575, 1112, 5672, 6768, 6611, 12678, 17068, 5580, 17069, 2123, 10003, 7569, 5901, 6876, 1187, 17071, 5883, 5860, 6850, 6759, 5858, 2177, 1098, 10876, 17072, 1504, 6761, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 5074, 21, 5218, 575, 1113, 5736, 6833, 6675, 12745, 17131, 5644, 17132, 2124, 10067, 7634, 5965, 6941, 1188, 17134, 5947, 5924, 6915, 6824, 5922, 2178, 1099, 10942, 17135, 1505, 6826, 2]
 // Exports: default
 
-// Module 17067 (ManageSubscriptionCard)
+// Module 17130 (ManageSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import router_utils from "router_utils" /* 1098 */;
-import intl9 from "intl" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
-import Pressables from "Pressables" /* 6768 */;
-import FormSeparatorDefault from "FormSeparator" /* 17068 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17072 */;
+import router_utils from "router_utils" /* 1099 */;
+import intl9 from "intl" /* 1113 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
+import Pressables from "Pressables" /* 6833 */;
+import FormSeparatorDefault from "FormSeparator" /* 17131 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17135 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, importDefault;
@@ -117,13 +117,13 @@ function Header(guild) {
     name = guild.name;
   }
   if (name == null) {
-    const intl = tmp3(1112).intl;
-    name = intl.string(tmp3(1112).t["He+cmd"]);
+    const intl = tmp3(1113).intl;
+    name = intl.string(tmp3(1113).t["He+cmd"]);
   }
   items2[1] = unpackModuleId(Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name });
   items1[1] = authStore2(View, obj3);
   let expandIconExpanded;
-  const ChevronSmallDownIcon = tmp3(12678).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = tmp3(12745).ChevronSmallDownIcon;
   if (expanded) {
     expandIconExpanded = tmp.expandIconExpanded;
   }
@@ -457,7 +457,7 @@ export default function ManageSubscriptionCard(subscription) {
   const tmp = closure_14();
   ({ listing, guild, expanded, subscriptionInfo, groupListing, handleToggleExpanded } = useManageSubscriptionCardDataDefault(subscription));
   useManageSubscriptionCardDataDefault(subscription);
-  let obj = subscription(1504);
+  let obj = subscription(1505);
   importDefault = obj.useNavigation();
   let tmp6Result = null;
   const tmp4 = subscription;
@@ -469,7 +469,7 @@ export default function ManageSubscriptionCard(subscription) {
         const obj2 = { variant: "primary", style: tmp.container, children: items };
         const obj4 = { expanded, guild, isCancelled: null, isTrial: null, isPastDue: null, listing, onToggleExpanded: handleToggleExpanded };
         ({ isCancelled: obj3.isCancelled, isTrial: obj3.isTrial, isPastDue: obj3.isPastDue } = subscriptionInfo);
-        const Card = tmp4(6761).Card;
+        const Card = tmp4(6826).Card;
         items = [closure_11(Header, obj4), ];
         if (expanded) {
           const items1 = [closure_11(Separator, {}), ];

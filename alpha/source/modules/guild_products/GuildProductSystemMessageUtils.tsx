@@ -1,12 +1,12 @@
-// Module ID: 8396
-// Function ID: 8397
+// Module ID: 8461
+// Function ID: 8462
 // Name: GuildProductSystemMessageUtils
-// Dependencies: [1071, 1112, 2]
+// Dependencies: [1071, 1113, 2]
 // Exports: getGuildProductPurchaseSystemMessageContentMobile
 
-// Module 8396 (GuildProductSystemMessageUtils)
+// Module 8461 (GuildProductSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const NOOP = Constants.NOOP;

@@ -1,22 +1,22 @@
-// Module ID: 11732
-// Function ID: 11733
+// Module ID: 11799
+// Function ID: 11800
 // Name: ConversationListItem
-// Dependencies: [19, 17, 8332, 5717, 1071, 21, 5154, 575, 1504, 504, 11716, 11724, 11719, 6761, 5672, 1112, 6827, 5699, 11733, 11734, 11735, 2]
+// Dependencies: [19, 17, 8397, 5781, 1071, 21, 5218, 575, 1505, 504, 11783, 11791, 11786, 6826, 5736, 1113, 6892, 5763, 11800, 11801, 11802, 2]
 
-// Module 11732 (ConversationListItem)
+// Module 11799 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ConversationConstants from "ConversationConstants" /* 5717 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11716 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11719 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11724 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11734 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11735 */;
+import ConversationConstants from "ConversationConstants" /* 5781 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11783 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11786 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11791 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11801 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11802 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8332 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

@@ -1,28 +1,28 @@
-// Module ID: 20700
-// Function ID: 20701
+// Module ID: 20772
+// Function ID: 20773
 // Name: GuildSettingsModalVanityURL
-// Dependencies: [19, 17, 20701, 5025, 9139, 1071, 21, 5154, 575, 6787, 7819, 1112, 20702, 10498, 5672, 20479, 6872, 5866, 20703, 1504, 504, 7312, 2]
+// Dependencies: [19, 17, 20773, 5089, 9202, 1071, 21, 5218, 575, 6852, 7884, 1113, 20774, 10564, 5736, 20551, 6937, 5930, 20775, 1505, 504, 7377, 2]
 // Exports: default
 
-// Module 20700 (GuildSettingsModalVanityURL)
+// Module 20772 (GuildSettingsModalVanityURL)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl7 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6872 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7819 */;
-import getInviteURLDefault from "getInviteURL" /* 10498 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20479 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20702 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20703 */;
+import intl7 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6937 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7884 */;
+import getInviteURLDefault from "getInviteURL" /* 10564 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20551 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20774 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20775 */;
 import react from "react" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20701 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20773 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation, props;
@@ -107,7 +107,7 @@ class GuildSettingsModalVanityURL extends PureComponent {
       if (submitting) {
         fn = () => null;
       } else if (isEditing) {
-        let obj = self(6787);
+        let obj = self(6852);
         fn = obj.getHeaderConditionalBackButton(this.handleCancel);
       }
       const obj2 = { headerLeft: fn, headerRight: fn2 };
@@ -219,8 +219,8 @@ class GuildSettingsModalVanityURL extends PureComponent {
     items2[2] = metroImportAll(Text3, obj10);
     if (tmp17Result) {
       const obj11 = { variant: "body-sm/medium", color: "text-muted", children: intl5.string(intl7.t.o3kmm3) };
-      const Text4 = tmp18(5672).Text;
-      intl5 = tmp18(1112).intl;
+      const Text4 = tmp18(5736).Text;
+      intl5 = tmp18(1113).intl;
       tmp17Result = tmp17(Text4, obj11);
     }
     items2[3] = tmp17Result;
@@ -243,7 +243,7 @@ export default function ConnectedGuildSettingsModalVanityURL(guildId) {
   guildId = guildId.guildId;
   const contentContainerStyle = guildId.contentContainerStyle;
   const tmp = closure_11();
-  const obj = guildId(1504);
+  const obj = guildId(1505);
   navigation = obj.useNavigation();
   const items = [GuildStore];
   const obj2 = guildId(504);
@@ -262,7 +262,7 @@ export default function ConnectedGuildSettingsModalVanityURL(guildId) {
   if (null != stateFromStores) {
     const obj5 = { children: items3 };
     const obj6 = { guild: stateFromStores, vanityURLCode: stateFromStores1, submitting: tmp8, errorDetails: tmp9, navigation, styles: tmp, contentContainerStyle };
-    items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(7312).NavScrim, {})];
+    items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(7377).NavScrim, {})];
     tmp10 = closure_9(closure_10, obj5);
   }
   return tmp10;

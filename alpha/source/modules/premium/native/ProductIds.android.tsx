@@ -1,12 +1,12 @@
-// Module ID: 8507
-// Function ID: 8508
+// Module ID: 8572
+// Function ID: 8573
 // Name: ProductIds
-// Dependencies: [1390, 1629, 2]
+// Dependencies: [1391, 1630, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
-// Module 8507 (ProductIds)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+// Module 8572 (ProductIds)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 
 let PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID;

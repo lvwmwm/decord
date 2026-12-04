@@ -1,10 +1,10 @@
-// Module ID: 8809
-// Function ID: 8810
+// Module ID: 8872
+// Function ID: 8873
 // Name: getDisplayFilename
 // Dependencies: [2]
 // Exports: default
 
-// Module 8809 (getDisplayFilename)
+// Module 8872 (getDisplayFilename)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getDisplayFilename.tsx");

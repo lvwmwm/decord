@@ -1,22 +1,22 @@
-// Module ID: 17957
-// Function ID: 17958
+// Module ID: 18020
+// Function ID: 18021
 // Name: MainTabs
-// Dependencies: [19, 17, 17958, 21, 5154, 575, 5326, 8994, 11723, 5663, 5215, 10392, 17959, 19633, 2]
+// Dependencies: [19, 17, 18021, 21, 5218, 575, 5390, 9057, 11790, 5727, 5279, 10458, 18022, 19702, 2]
 
-// Module 17957 (MainTabs)
+// Module 18020 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5215 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5326 */;
-import useToken from "useToken" /* 5663 */;
-import useActiveTheme from "useActiveTheme" /* 8994 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10392 */;
-import useAppFrameDefault from "useAppFrame" /* 11723 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 17958 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 17959 */;
+import native from "native" /* 5279 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
+import useToken from "useToken" /* 5727 */;
+import useActiveTheme from "useActiveTheme" /* 9057 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
+import useAppFrameDefault from "useAppFrame" /* 11790 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18021 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18022 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -65,7 +65,7 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = metroRequire(tmp(10392), { absolute: true, mix: true });
+      tmp10 = metroRequire(tmp(10458), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
@@ -103,7 +103,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroImportDefault(ThemeContextProvider, obj4), ];
   let tmp13Result4 = null;
   if (null != styles.container) {
-    tmp13Result4 = tmp13(tmp(19633), {});
+    tmp13Result4 = tmp13(tmp(19702), {});
   }
   items6[1] = tmp13Result4;
   return metroImportDefault(React3, obj3);

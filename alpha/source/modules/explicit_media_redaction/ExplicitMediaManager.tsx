@@ -1,36 +1,36 @@
-// Module ID: 20280
-// Function ID: 20281
+// Module ID: 20349
+// Function ID: 20350
 // Name: ExplicitMediaManager
-// Dependencies: [8331, 502, 8203, 5003, 6076, 5057, 5187, 15356, 6470, 1071, 1081, 8559, 8553, 8556, 8558, 572, 11837, 5906, 5911, 20281, 20282, 11, 6078, 5442, 7522, 2]
+// Dependencies: [8396, 502, 8268, 5067, 6140, 5121, 5251, 15426, 6534, 1071, 1081, 8624, 8618, 8621, 8623, 572, 11904, 5970, 5975, 20350, 20351, 11, 6142, 5506, 7587, 2]
 
-// Module 20280 (ExplicitMediaManager)
+// Module 20349 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import flattenDefault from "flatten" /* 5442 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6470 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8331 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
-import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8556 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8558 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8559 */;
-import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 11837 */;
-import uniqWithDefault from "uniqWith" /* 20282 */;
+import flattenDefault from "flatten" /* 5506 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6534 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8396 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8618 */;
+import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8621 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8623 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8624 */;
+import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 11904 */;
+import uniqWithDefault from "uniqWith" /* 20351 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15356 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8268 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15426 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;
 let messageByReference, set;
 
-const f121634 = (channel_id) => {
+const f121982 = (channel_id) => {
   const tmp = obj;
   if (null == obj[channel_id.channel_id]) {
     tmp[channel_id.channel_id] = { numOfAttachments: 0, numOfAttachmentsPendingScan: 0, numOfEmbeds: 0, numOfEmbedsPendingScan: 0 };
@@ -216,7 +216,7 @@ function withoutScheduledTimeout(arg0) {
 }
 function handleUnscannedMessages(found2, isMessageUpdate) {
   let found1;
-  const f121628 = (id) => id.id;
+  const f121976 = (id) => id.id;
   let obj = isMessageUpdate;
   if (isMessageUpdate == null) {
     obj = {};
@@ -305,16 +305,16 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         if (tmp) {
           const result = obj.sendMultiChannelMessagesForScanning(found);
         } else {
-          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f121628));
+          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f121976));
         }
       }
     }, 800 * Math.random());
   } else if (0 !== found1.length) {
-    let obj2 = found1(11837);
+    let obj2 = found1(11904);
     if (tmp) {
       let result = obj2.sendMultiChannelMessagesForScanning(found1);
     } else {
-      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f121628));
+      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f121976));
     }
   }
 }
@@ -355,14 +355,14 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
     tmp3 = items;
   }
-  const arr4 = obj2(20282)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+  const arr4 = obj2(20351)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
   const found2 = arr4.filter((item) => {
     obj = obj(dependencyMap[12]);
     return obj.hasUnscannedMedia(item);
   });
   let obj = {};
   obj2 = {};
-  const item = arr4.forEach(f121634);
+  const item = arr4.forEach(f121982);
   const obj3 = obj2(11);
   const entries = obj3.entries(obj);
   const item1 = entries.forEach((item) => {
@@ -639,14 +639,14 @@ function maybeScanMessagesForChannelId(channelId) {
       HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
       tmp4 = items;
     }
-    const arr5 = obj2(20282)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+    const arr5 = obj2(20351)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
     const found2 = arr5.filter((item) => {
       obj = obj(dependencyMap[12]);
       return obj.hasUnscannedMedia(item);
     });
     let obj = {};
     obj2 = {};
-    const item = arr5.forEach(f121634);
+    const item = arr5.forEach(f121982);
     const obj3 = obj2(11);
     const entries = obj3.entries(obj);
     const item1 = entries.forEach((item) => {

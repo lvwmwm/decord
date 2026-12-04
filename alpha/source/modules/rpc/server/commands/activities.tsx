@@ -1,14 +1,14 @@
-// Module ID: 16144
-// Function ID: 16145
+// Module ID: 16212
+// Function ID: 16213
 // Name: activities
-// Dependencies: [5, 1071, 16083, 16082, 14074, 2154, 7694, 7688, 5357, 5356, 7745, 2]
+// Dependencies: [5, 1071, 16151, 16150, 14139, 2155, 7759, 7753, 5421, 5420, 7810, 2]
 
-// Module 16144 (activities)
-import RPCHelpers from "RPCHelpers" /* 14074 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16082 */;
+// Module 16212 (activities)
+import RPCHelpers from "RPCHelpers" /* 14139 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16083 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16151 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, constants;

@@ -1,14 +1,14 @@
-// Module ID: 6709
-// Function ID: 6710
+// Module ID: 6773
+// Function ID: 6774
 // Name: ImageWarningIcon
-// Dependencies: [19, 21, 575, 5865, 6683, 2]
+// Dependencies: [19, 21, 575, 5929, 6747, 2]
 // Exports: ImageWarningIcon
 
-// Module 6709 (ImageWarningIcon)
+// Module 6773 (ImageWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 6683 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 6747 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 20307
-// Function ID: 20308
+// Module ID: 20376
+// Function ID: 20377
 // Name: NewMemberActionsCompletedModal
-// Dependencies: [19, 17, 21, 5154, 575, 1657, 5698, 5719, 7669, 5672, 1112, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1658, 5762, 5783, 7734, 5736, 1113, 2]
 // Exports: default
 
-// Module 20307 (NewMemberActionsCompletedModal)
+// Module 20376 (NewMemberActionsCompletedModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1657 from "module_1657" /* 1657 */;
+import _modDef1658 from "module_1658" /* 1658 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,17 +43,17 @@ export default function NewMemberActionsCompleted(arg0) {
   let sharedValue;
   ({ initialPercent, numActions } = arg0);
   const tmp = closure_7();
-  let obj = sharedValue(1657);
+  let obj = sharedValue(1658);
   sharedValue = obj.useSharedValue(initialPercent);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     const result = sharedValue.set(1);
   }, items);
   const items1 = [closure_8, , , ];
-  const useAnimatedStyle = sharedValue(1657).useAnimatedStyle;
-  sharedValue(1657);
-  items1[1] = sharedValue(1657).withDelay;
-  items1[2] = sharedValue(5698).withTiming;
+  const useAnimatedStyle = sharedValue(1658).useAnimatedStyle;
+  sharedValue(1658);
+  items1[1] = sharedValue(1658).withDelay;
+  items1[2] = sharedValue(5762).withTiming;
   items1[3] = sharedValue;
   let c0;
   let c1;
@@ -78,11 +78,11 @@ export default function NewMemberActionsCompleted(arg0) {
     }, 2500);
   }, []);
   const obj3 = { style: tmp.screen, children: items3 };
-  const obj4 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: intl.format(sharedValue(1112).t.pGj5u2, { count: numActions }) };
-  const Text = tmp2(5672).Text;
-  intl = tmp2(1112).intl;
+  const obj4 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: intl.format(sharedValue(1113).t.pGj5u2, { count: numActions }) };
+  const Text = tmp2(5736).Text;
+  intl = tmp2(1113).intl;
   items3 = [closure_5(Text, obj4), ];
-  const obj5 = { style: tmp.progressBackground, children: closure_5(_modDef1657.View, obj6) };
+  const obj5 = { style: tmp.progressBackground, children: closure_5(_modDef1658.View, obj6) };
   obj6 = { style: items4 };
   items4 = [tmp.progressForeground, animatedStyle];
   items3[1] = closure_5(View, obj5);

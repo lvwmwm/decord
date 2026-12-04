@@ -1,22 +1,22 @@
-// Module ID: 8531
-// Function ID: 8532
+// Module ID: 8596
+// Function ID: 8597
 // Name: GiftIntentEmbed
-// Dependencies: [8532, 1388, 1390, 5154, 575, 1112, 8535, 5210, 8341, 5868, 8541, 8542, 2]
+// Dependencies: [8597, 1389, 1391, 5218, 575, 1113, 8600, 5274, 8406, 5932, 8606, 8607, 2]
 // Exports: createGiftIntentEmbed
 
-// Module 8531 (GiftIntentEmbed)
+// Module 8596 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5868 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8535 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8541 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8542 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8532 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5154 */;
+import intl5 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5932 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8600 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8606 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8607 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8597 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const GiftIntentType = PremiumConstants.GiftIntentType;

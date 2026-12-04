@@ -1,37 +1,37 @@
-// Module ID: 19634
-// Function ID: 19635
+// Module ID: 19703
+// Function ID: 19704
 // Name: AutoAnalytics
-// Dependencies: [19, 5348, 5726, 5782, 5008, 5003, 5066, 5025, 2135, 5501, 5364, 5057, 5187, 7705, 6008, 1388, 1071, 5010, 21, 8190, 8194, 5535, 19635, 19636, 5028, 19637, 1257, 1256, 19638, 504, 5538, 19639, 19640, 2]
+// Dependencies: [19, 5412, 5790, 5846, 5072, 5067, 5130, 5089, 2136, 5565, 5428, 5121, 5251, 7770, 6072, 1389, 1071, 5074, 21, 8255, 8259, 5599, 19704, 19705, 5092, 19706, 1258, 1257, 19707, 504, 5602, 19708, 19709, 2]
 // Exports: default
 
-// Module 19634 (AutoAnalytics)
+// Module 19703 (AutoAnalytics)
 import Fragment from "Fragment" /* 21 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8190 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8194 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19635 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19636 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19638 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8255 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8259 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19704 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19705 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19707 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import NetworkStore from "NetworkStore" /* 5501 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import NetworkStore from "NetworkStore" /* 5565 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ class AutoAnalytics extends PureComponent {
       const tmp18 = require;
       if (tmp) {
         const obj3 = { channel_is_nsfw: tmp2 };
-        const tmp18Result = tmp18(5535);
+        const tmp18Result = tmp18(5599);
         tmp18Result.trackWithMetadata(tmp17.TEXT_IN_VOICE_OPENED, obj3);
       }
     }
@@ -89,7 +89,7 @@ class AutoAnalytics extends PureComponent {
       const obj8 = FavoritesUtils;
       const tmp14 = importDefault;
       if (obj8.isFavoritesGuildId(selectedGuildId)) {
-        tmp14(19637)();
+        tmp14(19706)();
       }
     }
   }
@@ -215,7 +215,7 @@ class AutoAnalytics extends PureComponent {
         const VIDEO_INPUT_TOGGLED = constants.VIDEO_INPUT_TOGGLED;
         AnalyticsUtilsDefault;
         const merged5 = Object.assign(self.getGameMetadata());
-        const tmp32Result = tmp32(5535);
+        const tmp32Result = tmp32(5599);
         const merged6 = Object.assign(tmp32Result.collectVoiceAnalyticsMetadata(voiceChannelId));
         track2(VIDEO_INPUT_TOGGLED, obj5);
       }
@@ -239,7 +239,7 @@ class AutoAnalytics extends PureComponent {
       const tmp46 = require;
       if (isTextInVoice) {
         const obj10 = { channel_is_nsfw: isNSFWChannel };
-        const tmp46Result = tmp46(5535);
+        const tmp46Result = tmp46(5599);
         tmp46Result.trackWithMetadata(tmp45.TEXT_IN_VOICE_OPENED, obj10);
       }
     }
@@ -272,7 +272,7 @@ class AutoAnalytics extends PureComponent {
         const obj19 = FavoritesUtils;
         const tmp70 = importDefault;
         if (obj19.isFavoritesGuildId(selectedGuildId)) {
-          tmp70(19637)();
+          tmp70(19706)();
         }
       }
     }
@@ -297,7 +297,7 @@ class AutoAnalytics extends PureComponent {
         const obj3 = {};
         const merged = Object.assign(obj);
         const merged1 = Object.assign(self.collectDefaultAnalyticsMetadata(tmp, tmp2));
-        const tmp3Result = tmp3(1257);
+        const tmp3Result = tmp3(1258);
         tmp3Result.track(CHANNEL_OPENED, obj3);
       }
     }

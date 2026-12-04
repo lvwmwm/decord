@@ -1,26 +1,26 @@
-// Module ID: 15018
-// Function ID: 15019
+// Module ID: 15088
+// Function ID: 15089
 // Name: AddFriendModal
-// Dependencies: [32, 19, 17, 1388, 1071, 13434, 21, 5154, 5756, 575, 13436, 5681, 1257, 1380, 1507, 5719, 5210, 1112, 8901, 7819, 15019, 6787, 5672, 15020, 15021, 1632, 7271, 2]
+// Dependencies: [32, 19, 17, 1389, 1071, 13500, 21, 5218, 5820, 575, 13502, 5745, 1258, 1381, 1508, 5783, 5274, 1113, 8964, 7884, 15089, 6852, 5736, 15090, 15091, 1633, 7336, 2]
 // Exports: default
 
-// Module 15018 (AddFriendModal)
+// Module 15088 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13434 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13436 */;
+import intl4 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13500 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13502 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import TextStyles from "TextStyles" /* 5756 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import TextStyles from "TextStyles" /* 5820 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

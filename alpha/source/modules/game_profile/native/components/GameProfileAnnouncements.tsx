@@ -1,29 +1,29 @@
-// Module ID: 9407
-// Function ID: 9408
+// Module ID: 9470
+// Function ID: 9471
 // Name: GameProfileAnnouncements
-// Dependencies: [19, 17, 9330, 21, 1112, 5154, 575, 9399, 7228, 9398, 9408, 9409, 5672, 5866, 9412, 9414, 4976, 9415, 7569, 9417, 9300, 9295, 9420, 9346, 2]
+// Dependencies: [19, 17, 9393, 21, 1113, 5218, 575, 9462, 7293, 9461, 9471, 9472, 5930, 5736, 9475, 9477, 5040, 9478, 7634, 9480, 9363, 9358, 9483, 9409, 2]
 // Exports: default
 
-// Module 9407 (GameProfileAnnouncements)
+// Module 9470 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7228 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9295 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
-import GameProfileConstants from "GameProfileConstants" /* 9330 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9408 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9409 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9412 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9414 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9420 */;
+import intl3 from "intl" /* 1113 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import GameProfileConstants from "GameProfileConstants" /* 9393 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9462 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9471 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9472 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9475 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9477 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9483 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ let obj11;
 let obj12;
 let obj13;
 let obj14;
-let obj16;
+let obj15;
 let obj2;
 let obj3;
 let obj4;
@@ -51,9 +51,12 @@ let obj9;
 let size;
 let size1;
 let size2;
+let size3;
 function EmbedAnnouncementCard(message) {
   let channelId;
   let closure_129_1;
+  let date;
+  let dateFormat;
   let format;
   let guildId;
   let items;
@@ -62,14 +65,14 @@ function EmbedAnnouncementCard(message) {
   let items3;
   let items4;
   let items5;
-  let items6;
   let numberFormat;
   let obj12;
-  let obj14;
-  let obj16;
-  let obj19;
-  let obj4;
+  let obj15;
+  let obj17;
+  let obj3;
+  let obj6;
   let obj9;
+  let reactionCount;
   message = message.message;
   ({ onPress: closure_129_1, guildId, channelId } = message);
   const tmp = closure_10();
@@ -95,125 +98,118 @@ function EmbedAnnouncementCard(message) {
     posterUrl = proxyUrl;
   }
   const embedSource = message.embedSource;
-  if (null == embedSource) {
-    return null;
-  } else {
-    let tmp7;
-    if (null != embedSource.color) {
-      tmp7 = { borderLeftColor: embedSource.color };
-      const obj2 = { borderLeftColor: embedSource.color };
-    }
-    const obj3 = {
+  let tmp8Result12 = null;
+  if (null != embedSource) {
+    const obj2 = {
       style: tmp.card,
       onPress() {
           return closure_1_1(message.id);
         },
       accessibilityRole: "button",
       accessibilityLabel: message.title,
-      children: metroImportAll(React3, obj4)
+      children: metroImportAll(React3, obj3)
     };
-    let tmp8Result = null != embedSource.url;
-    obj4 = { style: tmp.cardBody, children: items };
-    const tmp9 = hasOwnProperty;
-    if (tmp8Result) {
-      const obj5 = { variant: "body-xs/medium", color: "text-link", lineClamp: 1, children: embedSource.url };
-      tmp8Result = tmp8(Text_Text.Text, obj5);
-    }
-    items = [tmp8Result, ];
-    const obj6 = { style: items1, children: items3 };
-    items1 = [tmp.embedContentArea, tmp7];
     let tmp10Result = null != embedSource.authorName;
+    obj3 = { style: tmp.cardBody, children: items1 };
+    const tmp9 = hasOwnProperty;
     if (tmp10Result) {
-      let tmp8Result6 = null != embedSource.authorIconUrl;
-      const obj7 = { style: tmp.embedAuthorRow, children: items2 };
-      if (tmp8Result6) {
-        const obj8 = { source: obj9, style: tmp.embedAuthorIcon };
-        obj9 = { uri: embedSource.authorIconUrl };
-        tmp8Result6 = tmp8(FastImageDefault, obj8);
+      let tmp8Result = null != embedSource.authorIconUrl;
+      const obj4 = { style: tmp.embedAuthorRow, children: items };
+      if (tmp8Result) {
+        const obj5 = { source: obj6, style: tmp.embedAuthorIcon };
+        obj6 = { uri: embedSource.authorIconUrl };
+        tmp8Result = tmp8(FastImageDefault, obj5);
       }
-      items2 = [tmp8Result6, ];
-      const obj10 = { variant: "body-xs/semibold", color: "text-strong", lineClamp: 1, children: embedSource.authorName };
-      items2[1] = metroImportDefault(Text_Text.Text, obj10);
-      tmp10Result = tmp10(tmp11, obj7);
+      items = [tmp8Result, ];
+      const obj7 = { variant: "body-xs/semibold", color: "text-strong", lineClamp: 1, children: embedSource.authorName };
+      items[1] = metroImportDefault(Text_Text.Text, obj7);
+      tmp10Result = tmp10(tmp11, obj4);
     }
-    items3 = [tmp10Result, , , , ];
+    items1 = [tmp10Result, , , , , ];
     let tmp8Result7 = null != message.media && null != posterUrl;
     if (tmp8Result7) {
-      const obj11 = { style: tmp.embedMedia, children: metroImportDefault(ImageWithPlaceholder.ImageWithPlaceholder, obj12) };
-      obj12 = { uri: posterUrl, placeholder: message.media.placeholder, placeholderVersion: message.media.placeholderVersion, style: tmp.mediaImage };
-      tmp8Result7 = tmp8(tmp11, obj11);
+      const obj8 = { style: tmp.embedMedia, children: metroImportDefault(ImageWithPlaceholder.ImageWithPlaceholder, obj9) };
+      obj9 = { uri: posterUrl, placeholder: message.media.placeholder, placeholderVersion: message.media.placeholderVersion, style: tmp.mediaImage };
+      tmp8Result7 = tmp8(tmp11, obj8);
     }
-    items3[1] = tmp8Result7;
-    let tmp8Result8 = null != message.title;
-    if (tmp8Result8) {
-      const obj13 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 2, children: metroImportDefault(AnnouncementMarkupDefault, obj14) };
-      const Text = Text_Text.Text;
-      obj14 = { content: message.title, guildId, channelId };
-      tmp8Result8 = tmp8(Text, obj13);
+    items1[1] = tmp8Result7;
+    let tmp10Result3 = null != embedSource.providerIconUrl || null != embedSource.providerName;
+    if (tmp10Result3) {
+      let tmp8Result8 = null != embedSource.providerIconUrl;
+      const obj10 = { style: tmp.embedProviderRow, children: items2 };
+      if (tmp8Result8) {
+        const obj11 = { source: obj12, style: tmp.embedProviderIcon };
+        obj12 = { uri: embedSource.providerIconUrl };
+        tmp8Result8 = tmp8(FastImageDefault, obj11);
+      }
+      items2 = [tmp8Result8, ];
+      let tmp8Result9 = null != embedSource.providerName;
+      if (tmp8Result9) {
+        const obj13 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, style: tmp.metadataText, children: embedSource.providerName };
+        tmp8Result9 = tmp8(Text_Text.Text, obj13);
+      }
+      items2[1] = tmp8Result9;
+      tmp10Result3 = tmp10(tmp11, obj10);
     }
-    items3[2] = tmp8Result8;
-    let tmp8Result9 = message.body.length > 0;
-    if (tmp8Result9) {
-      obj15 = { variant: "body-sm/medium", color: "text-default", lineClamp: 3, children: metroImportDefault(AnnouncementMarkupDefault, obj16) };
-      const Text2 = Text_Text.Text;
-      obj16 = { content: message.body, guildId, channelId };
-      tmp8Result9 = tmp8(Text2, obj15);
-    }
-    items3[3] = tmp8Result9;
-    let tmp8Result10 = null != embedSource.providerIconUrl;
-    const obj17 = { style: tmp.metadataRow, children: items4 };
+    items1[2] = tmp10Result3;
+    let tmp8Result10 = null != message.title;
     if (tmp8Result10) {
-      const obj18 = { source: obj19, style: tmp.embedProviderIcon };
-      obj19 = { uri: embedSource.providerIconUrl };
-      tmp8Result10 = tmp8(FastImageDefault, obj18);
+      const obj14 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 2, children: metroImportDefault(AnnouncementMarkupDefault, obj15) };
+      const Text = Text_Text.Text;
+      obj15 = { content: message.title, guildId, channelId };
+      tmp8Result10 = tmp8(Text, obj14);
     }
-    items4 = [tmp8Result10, , ];
-    let str2 = "";
+    items1[3] = tmp8Result10;
+    let tmp8Result11 = message.body.length > 0;
+    if (tmp8Result11) {
+      obj16 = { variant: "body-sm/medium", color: "text-default", lineClamp: 3, children: metroImportDefault(AnnouncementMarkupDefault, obj17) };
+      const Text2 = Text_Text.Text;
+      obj17 = { content: message.body, guildId, channelId };
+      tmp8Result11 = tmp8(Text2, obj16);
+    }
+    items1[4] = tmp8Result11;
+    const obj18 = { style: items3, children: items4 };
+    items3 = [, ];
+    ({ metadataRow: arr4[0], footerRow: arr4[1] } = tmp);
+    const obj19 = { variant: "body-xs/medium", color: "text-muted", children: dateFormat(date, "L") };
     const Text3 = Text_Text.Text;
-    if (null != embedSource.providerName) {
-      const _HermesInternal = HermesInternal;
-      str2 = "" + embedSource.providerName + " \u00B7 ";
-    }
-    const obj20 = { variant: "body-xs/medium", color: "text-muted", children: items5 };
-    items5 = [str2, ];
     const _Date = Date;
     const self = this;
     const self2 = this;
-    const dateFormat = DateUtils.dateFormat;
+    dateFormat = DateUtils.dateFormat;
     DateUtils;
-    const date = new Date(message.timestamp);
-    items5[1] = dateFormat(date, "LL");
-    items4[1] = metroImportAll(Text3, obj20);
-    let tmp10Result2 = message.reactionCount > 0;
-    if (tmp10Result2) {
-      const obj21 = { style: tmp.reactionInfo, children: items6 };
-      const obj22 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-      const ReactionIcon = tmp35(9415).ReactionIcon;
-      items6 = [metroImportDefault(ReactionIcon, obj22), ];
-      let tmp45 = null != obj15;
-      const Text4 = tmp35(5672).Text;
-      const reactionCount = message.reactionCount;
+    date = new Date(message.timestamp);
+    items4 = [metroImportDefault(Text3, obj19), ];
+    let tmp10Result4 = message.reactionCount > 0;
+    if (tmp10Result4) {
+      const obj20 = { style: tmp.reactionInfo, children: items5 };
+      const obj21 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
+      const ReactionIcon = tmp36(9478).ReactionIcon;
+      items5 = [metroImportDefault(ReactionIcon, obj21), ];
+      let tmp45 = null != obj16;
+      const obj22 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: format.format(reactionCount) };
+      const Text4 = tmp36(5736).Text;
+      reactionCount = message.reactionCount;
       if (tmp45) {
-        tmp45 = obj15.locale === tmp35(1112).intl.currentLocale;
+        tmp45 = obj16.locale === tmp36(1113).intl.currentLocale;
       }
       if (!tmp45) {
         const _Intl = Intl;
         const self3 = this;
         const self4 = this;
         const obj23 = { locale: intl3.intl.currentLocale, format: numberFormat };
-        numberFormat = new Intl.NumberFormat(tmp35(1112).intl.currentLocale);
-        obj15 = obj23;
+        numberFormat = new Intl.NumberFormat(tmp36(1113).intl.currentLocale);
+        obj16 = obj23;
       }
-      const obj24 = { variant: "body-xs/medium", color: "text-muted", children: format.format(reactionCount) };
-      format = obj15.format;
-      items6[1] = metroImportDefault(Text4, obj24);
-      tmp10Result2 = tmp10(tmp11, obj21);
+      format = obj16.format;
+      items5[1] = metroImportDefault(Text4, obj22);
+      tmp10Result4 = tmp10(tmp11, obj20);
     }
-    items4[2] = tmp10Result2;
-    items3[4] = metroImportAll(React3, obj17);
-    items[1] = metroImportAll(React3, obj6);
-    return metroImportDefault(tmp9, obj3);
+    items4[1] = tmp10Result4;
+    items1[5] = metroImportAll(React3, obj18);
+    tmp8Result12 = tmp8(tmp9, obj2);
   }
+  return tmp8Result12;
 }
 function MessageAnnouncementCard(message) {
   let attachmentFilenames;
@@ -227,10 +223,12 @@ function MessageAnnouncementCard(message) {
   let items1;
   let items2;
   let items3;
+  let items4;
   let numberFormat;
   let obj4;
   let obj7;
   let obj9;
+  let reactionCount;
   message = message.message;
   ({ onPress: closure_129_1, guildId, channelId } = message);
   const tmp = closure_10();
@@ -300,38 +298,40 @@ function MessageAnnouncementCard(message) {
     tmp25 = metroImportDefault(Text3, obj10);
   }
   items1[2] = tmp25;
-  const obj11 = { style: tmp.metadataRow, children: items2 };
-  const obj12 = { variant: "body-xs/medium", color: "text-muted", children: dateFormat(date, "LL") };
+  const obj11 = { style: items2, children: items3 };
+  items2 = [, ];
+  ({ metadataRow: arr3[0], footerRow: arr3[1] } = tmp);
+  const obj12 = { variant: "body-xs/medium", color: "text-muted", children: dateFormat(date, "L") };
   const Text4 = Text_Text.Text;
   dateFormat = DateUtils.dateFormat;
   DateUtils;
   date = new Date(message.timestamp);
-  items2 = [metroImportDefault(Text4, obj12), ];
+  items3 = [metroImportDefault(Text4, obj12), ];
   let tmp7Result = message.reactionCount > 0;
   if (tmp7Result) {
-    const obj13 = { style: tmp.reactionInfo, children: items3 };
+    const obj13 = { style: tmp.reactionInfo, children: items4 };
     const obj14 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-    const ReactionIcon = tmp30(9415).ReactionIcon;
-    items3 = [metroImportDefault(ReactionIcon, obj14), ];
-    let tmp37 = null != obj15;
-    const Text5 = tmp30(5672).Text;
-    const reactionCount = message.reactionCount;
+    const ReactionIcon = tmp30(9478).ReactionIcon;
+    items4 = [metroImportDefault(ReactionIcon, obj14), ];
+    let tmp37 = null != obj16;
+    const obj15 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: format.format(reactionCount) };
+    const Text5 = tmp30(5736).Text;
+    reactionCount = message.reactionCount;
     if (tmp37) {
-      tmp37 = obj15.locale === tmp30(1112).intl.currentLocale;
+      tmp37 = obj16.locale === tmp30(1113).intl.currentLocale;
     }
     if (!tmp37) {
-      obj15 = { locale: intl3.intl.currentLocale, format: numberFormat };
+      obj16 = { locale: intl3.intl.currentLocale, format: numberFormat };
       const _Intl = Intl;
       const self = this;
       const self2 = this;
-      numberFormat = new Intl.NumberFormat(tmp30(1112).intl.currentLocale);
+      numberFormat = new Intl.NumberFormat(tmp30(1113).intl.currentLocale);
     }
-    const obj16 = { variant: "body-xs/medium", color: "text-muted", children: format.format(reactionCount) };
-    format = obj15.format;
-    items3[1] = metroImportDefault(Text5, obj16);
+    format = obj16.format;
+    items4[1] = metroImportDefault(Text5, obj15);
     tmp7Result = tmp7(tmp14, obj13);
   }
-  items2[1] = tmp7Result;
+  items3[1] = tmp7Result;
   items1[3] = metroImportAll(React3, obj11);
   items[1] = metroImportAll(React3, obj5);
   return metroImportAll(tmp8, obj2);
@@ -372,7 +372,7 @@ function PollAnnouncementCard(message) {
     };
     obj3 = { style: tmp.cardBody, children: items };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5672).Text, obj4), , ];
+    items = [closure_7(message(5736).Text, obj4), , ];
     const obj5 = { style: tmp.pollAnswers, children: items1 };
     items1 = [
       substr.map((poll_media) => {
@@ -392,9 +392,9 @@ function PollAnnouncementCard(message) {
     let tmp7Result = diff > 0;
     const tmp8 = closure_5;
     if (tmp7Result) {
-      let obj = { variant: "body-xs/medium", color: "text-muted", style: tmp.pollMoreOptions, children: intl.format(message(1112).t["mv/nIa"], obj6) };
-      let Text = tmp11(5672).Text;
-      intl = tmp11(1112).intl;
+      let obj = { variant: "body-xs/medium", color: "text-muted", style: tmp.pollMoreOptions, children: intl.format(message(1113).t["mv/nIa"], obj6) };
+      let Text = tmp11(5736).Text;
+      intl = tmp11(1113).intl;
       obj6 = { count: diff };
       tmp7Result = tmp7(Text, obj);
     }
@@ -402,16 +402,16 @@ function PollAnnouncementCard(message) {
     items[1] = closure_8(closure_4, obj5);
     const obj7 = { style: tmp.metadataRow, children: closure_7(Text2, obj8) };
     obj8 = { variant: "body-xs/medium", color: "text-muted", children: format(t0FTsH, obj9) };
-    Text2 = tmp11(5672).Text;
-    const intl2 = tmp11(1112).intl;
+    Text2 = tmp11(5736).Text;
+    const intl2 = tmp11(1113).intl;
     format = intl2.format;
     const _Date = Date;
     const self = this;
     const self2 = this;
     obj9 = { createdAt: date, expiryLabel: tmp11Result.getPollExpiryLabel(poll) };
-    t0FTsH = tmp11(1112).t.t0FTsH;
+    t0FTsH = tmp11(1113).t.t0FTsH;
     date = new Date(message.timestamp);
-    tmp11Result = message(9409);
+    tmp11Result = message(9472);
     items[2] = closure_7(closure_4, obj7);
     return closure_7(tmp8, obj2);
   }
@@ -419,9 +419,9 @@ function PollAnnouncementCard(message) {
 ({ View: closure_4, Pressable: hasOwnProperty } = react_native);
 const MAX_VISIBLE_ANNOUNCEMENTS = GameProfileConstants.MAX_VISIBLE_ANNOUNCEMENTS;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let obj15 = null;
+let obj16 = null;
 let createStyles = createStyles_mod;
-let obj = { smallCardsScroller: obj2, skeletonCardsScroller: obj3, smallCardsContainer: obj4, skeletonCardsContainer: obj5, card: obj6, cardBody: obj7, smallCardMedia: { height: 120, overflow: "hidden", flexShrink: 0 }, mediaImage: { width: "100%", height: "100%", resizeMode: "cover" }, metadataRow: obj8, reactionInfo: obj9, embedContentArea: obj10, embedAuthorRow: obj11, embedAuthorIcon: size, embedProviderIcon: { width: 16, height: 16 }, embedMedia: obj12, pollAnswers: obj13, pollAnswerOption: obj14, pollMoreOptions: obj15, skeletonCard: { height: 282 }, skeletonCardLarge: { height: 264 }, skeletonAnimationRoot: { flex: 1 }, skeletonCardImage: { width: "100%" }, skeletonCardBody: obj16, skeletonCardContent: size1, skeletonCardMetadata: size2 };
+let obj = { smallCardsScroller: obj2, skeletonCardsScroller: obj3, smallCardsContainer: obj4, skeletonCardsContainer: obj5, card: obj6, cardBody: obj7, smallCardMedia: { height: 120, overflow: "hidden", flexShrink: 0 }, mediaImage: { width: "100%", height: "100%", resizeMode: "cover" }, metadataRow: obj8, footerRow: { flexWrap: "wrap" }, reactionInfo: obj9, metadataText: { flexShrink: 1 }, embedAuthorRow: obj10, embedAuthorIcon: size, embedProviderRow: obj11, embedProviderIcon: size1, embedMedia: obj12, pollAnswers: obj13, pollAnswerOption: obj14, pollMoreOptions: obj15, skeletonCard: { height: 282 }, skeletonCardLarge: { height: 264 }, skeletonAnimationRoot: { flex: 1 }, skeletonCardImage: { width: "100%" }, skeletonCardBody: obj16, skeletonCardContent: size2, skeletonCardMetadata: size3 };
 obj2 = { marginHorizontal: -nativeDefault.space.PX_16, overflow: "visible" };
 createStyles = createStyles.createStyles;
 obj3 = { marginHorizontal: -nativeDefault.space.PX_16 };
@@ -430,17 +430,18 @@ obj5 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj6 = { flexDirection: "column", borderRadius: nativeDefault.radii.lg, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, width: 160 };
 obj7 = { flex: 1, flexDirection: "column", gap: nativeDefault.space.PX_4, overflow: "hidden", padding: nativeDefault.space.PX_12 };
 obj8 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginTop: "auto" };
-obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
-obj10 = { flex: 1, gap: nativeDefault.space.PX_4, borderLeftWidth: 4, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, borderTopLeftRadius: nativeDefault.radii.xs, borderBottomLeftRadius: nativeDefault.radii.xs, paddingLeft: nativeDefault.space.PX_8 };
-obj11 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, marginStart: "auto" };
+obj10 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 size = { width: 20, height: 20, borderRadius: nativeDefault.radii.round };
+obj11 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_4 };
+size1 = { width: 16, height: 16, borderRadius: nativeDefault.radii.xs };
 obj12 = { overflow: "hidden", borderRadius: nativeDefault.radii.sm, aspectRatio: 1.7777777777777777 };
 obj13 = { flexDirection: "column", gap: nativeDefault.space.PX_4, flex: 1 };
 obj14 = { paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj15 = { paddingHorizontal: nativeDefault.space.PX_12 };
 obj16 = { gap: nativeDefault.space.PX_8 };
-size1 = { height: nativeDefault.space.PX_48, borderRadius: nativeDefault.radii.xs, width: "88%" };
-size2 = { width: "60%", height: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.xs, marginTop: "auto" };
+size2 = { height: nativeDefault.space.PX_48, borderRadius: nativeDefault.radii.xs, width: "88%" };
+size3 = { width: "60%", height: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.xs, marginTop: "auto" };
 let closure_10 = createStyles(obj);
 let closure_11 = react.memo(function GameProfileAnnouncementCardSkeleton(arg0) {
   let GameProfileSkeletonContainer;

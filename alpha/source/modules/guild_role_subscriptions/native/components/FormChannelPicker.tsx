@@ -1,16 +1,16 @@
-// Module ID: 20860
-// Function ID: 20861
+// Module ID: 20932
+// Function ID: 20933
 // Name: FormChannelPicker
-// Dependencies: [19, 5003, 21, 504, 5768, 17093, 6708, 6759, 5672, 1112, 5581, 20861, 2123, 2]
+// Dependencies: [19, 5067, 21, 504, 5832, 17156, 6772, 6824, 5736, 1113, 5645, 20933, 2124, 2]
 // Exports: default
 
-// Module 20860 (FormChannelPicker)
+// Module 20932 (FormChannelPicker)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import useChannelNameDefault from "useChannelName" /* 5768 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import useChannelNameDefault from "useChannelName" /* 5832 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -31,16 +31,16 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    const tmpResult = tmp(17093);
+    const tmpResult = tmp(17156);
     let TextIcon = tmpResult.getChannelIconComponentOrDefault(stateFromStores);
   } else {
-    TextIcon = tmp(6708).TextIcon;
+    TextIcon = tmp(6772).TextIcon;
   }
-  const TableRow = tmp(6759).TableRow;
+  const TableRow = tmp(6824).TableRow;
   if (tmp5Result == null) {
-    const obj3 = { variant: "body-md/medium", color: "text-muted", children: intl.string(tmp(1112).t.r2ptsz) };
-    const Text = tmp(5672).Text;
-    intl = tmp(1112).intl;
+    const obj3 = { variant: "body-md/medium", color: "text-muted", children: intl.string(tmp(1113).t.r2ptsz) };
+    const Text = tmp(5736).Text;
+    intl = tmp(1113).intl;
     tmp5Result = tmp5(Text, obj3);
   }
   return <TableRow icon={null} label={tmp5Result} arrow onPress={function handleSelectChannel() {
@@ -49,7 +49,7 @@ export default function FormChannelPicker(channelId) {
     const obj = { guildId: importDefault, selectedChannelId: id, onChannelSelected: dependencyMap };
     id = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(20861, dependencyMap.paths);
+    const tmp2 = asyncRequire(20933, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }

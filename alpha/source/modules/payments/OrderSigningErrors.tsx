@@ -1,13 +1,13 @@
-// Module ID: 5946
-// Function ID: 5947
+// Module ID: 6010
+// Function ID: 6011
 // Name: OrderSigningErrors
-// Dependencies: [5941, 5896, 5827, 2]
+// Dependencies: [6005, 5960, 5891, 2]
 // Exports: getOrderSigningError
 
-// Module 5946 (OrderSigningErrors)
-import BillingErrorDefault from "BillingError" /* 5827 */;
-import PaymentConstants from "PaymentConstants" /* 5896 */;
-import OrderConstants from "OrderConstants" /* 5941 */;
+// Module 6010 (OrderSigningErrors)
+import BillingErrorDefault from "BillingError" /* 5891 */;
+import PaymentConstants from "PaymentConstants" /* 5960 */;
+import OrderConstants from "OrderConstants" /* 6005 */;
 import size from "module_2" /* 2 */;
 
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;

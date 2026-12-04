@@ -1,9 +1,9 @@
-// Module ID: 12171
-// Function ID: 12172
+// Module ID: 12238
+// Function ID: 12239
 // Name: TextDisplayComponentViewNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 12171 (TextDisplayComponentViewNativeComponent)
+// Module 12238 (TextDisplayComponentViewNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

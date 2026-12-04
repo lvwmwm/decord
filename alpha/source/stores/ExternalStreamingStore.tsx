@@ -1,19 +1,19 @@
-// Module ID: 14910
-// Function ID: 14911
+// Module ID: 14980
+// Function ID: 14981
 // Name: ExternalStreamingStore
-// Dependencies: [5, 7378, 5211, 1071, 1088, 1286, 7592, 572, 7702, 7380, 1345, 504, 2]
+// Dependencies: [5, 7443, 5275, 1071, 1088, 1287, 7657, 572, 7767, 7445, 1346, 504, 2]
 
-// Module 14910 (ExternalStreamingStore)
+// Module 14980 (ExternalStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7592 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7657 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
-import StreamerModeStore from "StreamerModeStore" /* 5211 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import StreamerModeStore from "StreamerModeStore" /* 5275 */;
 import size from "module_2" /* 2 */;
 
 let _null, c7, c8, closure_11, constants;
@@ -528,7 +528,7 @@ const prototype2 = ExternalStreamingStore.prototype;
 ExternalStreamingStore.displayName = "ExternalStreamingStore";
 obj = {
   STREAMING_UPDATE: function streamUpdate(stream) {
-    if (_modDef1345(stream.stream, stream)) {
+    if (_modDef1346(stream.stream, stream)) {
       return false;
     } else {
       stream = stream.stream;

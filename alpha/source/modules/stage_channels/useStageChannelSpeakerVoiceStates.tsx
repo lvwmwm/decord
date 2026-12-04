@@ -1,24 +1,24 @@
-// Module ID: 18202
-// Function ID: 18203
+// Module ID: 18265
+// Function ID: 18266
 // Name: useStageChannelSpeakerVoiceStates
-// Dependencies: [32, 5006, 5003, 5365, 5988, 504, 5028, 11, 1256, 5992, 5999, 2]
+// Dependencies: [32, 5070, 5067, 5429, 6052, 504, 5092, 11, 1257, 6056, 6063, 2]
 // Exports: default
 
-// Module 18202 (useStageChannelSpeakerVoiceStates)
+// Module 18265 (useStageChannelSpeakerVoiceStates)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import FavoriteStore from "FavoriteStore" /* 5006 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5988 */;
+import FavoriteStore from "FavoriteStore" /* 5070 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let tmp;
-const GlobalUtils = tmp(1256);
+const GlobalUtils = tmp(1257);
 function transformParticipantToSortedVoiceState(user) {
   let userNick;
   let voiceState;

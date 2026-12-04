@@ -1,22 +1,13 @@
 // Module ID: 1849
 // Function ID: 1850
-// Dependencies: [1836]
-// Exports: createReducedMotionManager
+// Dependencies: [1850]
+// Exports: isReducedMotionEnabledInSystem
 
 // Module 1849
-import mutablesNative from "mutablesNative" /* 1836 */;
+import mutablesNative from "module_1850" /* 1850 */;
 
 
-export function createReducedMotionManager(_REANIMATED_IS_REDUCED_MOTION) {
-  let obj2;
-  const obj = {
-    jsValue: _REANIMATED_IS_REDUCED_MOTION,
-    uiValue: obj2.makeMutable(_REANIMATED_IS_REDUCED_MOTION),
-    setEnabled(jsValue) {
-      obj.jsValue = jsValue;
-      obj.uiValue.value = jsValue;
-    }
-  };
-  obj2 = mutablesNative;
-  return obj;
+export function isReducedMotionEnabledInSystem() {
+  return global._REANIMATED_IS_REDUCED_MOTION;
 }
+export const ReducedMotionManager = mutablesNative.createReducedMotionManager(global._REANIMATED_IS_REDUCED_MOTION);

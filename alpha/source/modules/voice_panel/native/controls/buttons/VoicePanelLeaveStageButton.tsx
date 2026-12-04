@@ -1,14 +1,14 @@
-// Module ID: 20154
-// Function ID: 20155
+// Module ID: 20223
+// Function ID: 20224
 // Name: VoicePanelLeaveStageButton
-// Dependencies: [19, 5003, 21, 11427, 504, 20133, 20134, 7909, 1112, 14142, 2]
+// Dependencies: [19, 5067, 21, 11494, 504, 20202, 20203, 7974, 1113, 14207, 2]
 // Exports: default
 
-// Module 20154 (VoicePanelLeaveStageButton)
+// Module 20223 (VoicePanelLeaveStageButton)
 import Fragment from "Fragment" /* 21 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7909 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -19,22 +19,22 @@ export default function LeaveStageButton(arg0) {
   let wrapperSpecs;
   let stateFromStores;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = react.useContext(stateFromStores(11427)).channelId;
+  const channelId = react.useContext(stateFromStores(11494)).channelId;
   let obj = channelId(504);
   const items = [ChannelStore];
   const items1 = [channelId];
   const tmp = stateFromStores;
   stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const obj2 = channelId(20133);
+  const obj2 = channelId(20202);
   const voicePanelButtonStyles = obj2.useVoicePanelButtonStyles(wrapperSpecs);
   let tmp6 = null;
   if (null != stateFromStores) {
-    tmp(20134);
-    const intl = tmp3(1112).intl;
+    tmp(20203);
+    const intl = tmp3(1113).intl;
     tmp6 = <tmpResult onPress={function onPress() {
       const obj = StageChannelActionCreators;
       return obj.audienceAckRequestToSpeak(stateFromStores, true);
-    }} props={props} accessibilityLabel={intl.string(channelId(1112).t.ezLpY6)} style={voicePanelButtonStyles.iconBg}>{null}</tmpResult>;
+    }} props={props} accessibilityLabel={intl.string(channelId(1113).t.ezLpY6)} style={voicePanelButtonStyles.iconBg}>{null}</tmpResult>;
   }
   return tmp6;
 };

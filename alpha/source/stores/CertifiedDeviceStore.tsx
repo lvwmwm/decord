@@ -1,23 +1,23 @@
-// Module ID: 5520
-// Function ID: 5521
+// Module ID: 5584
+// Function ID: 5585
 // Name: CertifiedDeviceStore
-// Dependencies: [1247, 5366, 5521, 510, 12, 504, 572, 2]
+// Dependencies: [1248, 5430, 5585, 510, 12, 504, 572, 2]
 
-// Module 5520 (CertifiedDeviceStore)
+// Module 5584 (CertifiedDeviceStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5366 */;
-import CertifiedDeviceStoreRemovalExperiment from "CertifiedDeviceStoreRemovalExperiment" /* 5521 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import Constants from "Constants" /* 5430 */;
+import CertifiedDeviceStoreRemovalExperiment from "CertifiedDeviceStoreRemovalExperiment" /* 5585 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import size from "module_2" /* 2 */;
 
-const f90224 = (item) => {
+const f90488 = (item) => {
   delete closure_1_7[item.id];
   return tmp;
 };
-const f90225 = (id) => {
+const f90489 = (id) => {
   closure_1_7[id.id] = id;
   return id;
 };
@@ -53,10 +53,10 @@ class CertifiedDeviceStore extends Store {
         });
         const tmp2 = closure_1_6;
         if (null != closure_1_6[arg1]) {
-          const item1 = arr.forEach(f90224);
+          const item1 = arr.forEach(f90488);
         }
         tmp2[arg1] = arr;
-        const item2 = arr.forEach(f90225);
+        const item2 = arr.forEach(f90489);
       });
     }
   }
@@ -200,10 +200,10 @@ let obj = {
     let devices;
     ({ applicationId, devices } = arg0);
     if (null != closure_6[applicationId]) {
-      const item = arr.forEach(f90224);
+      const item = arr.forEach(f90488);
     }
     closure_6[applicationId] = devices;
-    const item1 = devices.forEach(f90225);
+    const item1 = devices.forEach(f90489);
     const Storage = Storage2.Storage;
     const result = Storage.set(CertifiedDeviceStore_str, tmp);
   },

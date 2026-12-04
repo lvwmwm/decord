@@ -1,28 +1,28 @@
-// Module ID: 5516
-// Function ID: 5517
+// Module ID: 5580
+// Function ID: 5581
 // Name: AudioActionCreators
-// Dependencies: [5, 5517, 5520, 5003, 2135, 5364, 5057, 1388, 1071, 5522, 5366, 3, 1257, 5523, 551, 572, 5524, 5479, 5528, 5551, 2]
+// Dependencies: [5, 5581, 5584, 5067, 2136, 5428, 5121, 1389, 1071, 5586, 5430, 3, 1258, 5587, 551, 572, 5588, 5543, 5592, 5615, 2]
 
-// Module 5516 (AudioActionCreators)
+// Module 5580 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Constants2 from "Constants" /* 5366 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5479 */;
-import Constants3 from "Constants" /* 5522 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5523 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5524 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5528 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5551 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Constants2 from "Constants" /* 5430 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5543 */;
+import Constants3 from "Constants" /* 5586 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5587 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5588 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5592 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5517 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5520 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5581 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5584 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -435,7 +435,7 @@ let obj2 = {
       }
       const obj4 = { volume, location_stack: tmp, voice_channel_type: type };
       type = undefined;
-      const track = tmp3(1257).track;
+      const track = tmp3(1258).track;
       const MEDIA_INPUT_VOLUME_CHANGED = constants2.MEDIA_INPUT_VOLUME_CHANGED;
       AnalyticsUtilsDefault;
       if (channel != null) {
@@ -459,7 +459,7 @@ let obj2 = {
       }
       const obj4 = { volume, location_stack: tmp, voice_channel_type: type };
       type = undefined;
-      const track = tmp3(1257).track;
+      const track = tmp3(1258).track;
       const MEDIA_OUTPUT_VOLUME_CHANGED = constants2.MEDIA_OUTPUT_VOLUME_CHANGED;
       AnalyticsUtilsDefault;
       if (channel != null) {

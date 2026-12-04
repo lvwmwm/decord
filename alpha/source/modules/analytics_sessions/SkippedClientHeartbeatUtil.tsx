@@ -1,12 +1,12 @@
-// Module ID: 14989
-// Function ID: 14990
+// Module ID: 15059
+// Function ID: 15060
 // Name: SkippedClientHeartbeatUtil
-// Dependencies: [1388, 14990, 2]
+// Dependencies: [1389, 15060, 2]
 // Exports: shouldLogClientHeartbeatSkipped
 
-// Module 14989 (SkippedClientHeartbeatUtil)
-import sampleWithUserId from "sampleWithUserId" /* 14990 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 15059 (SkippedClientHeartbeatUtil)
+import sampleWithUserId from "sampleWithUserId" /* 15060 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/analytics_sessions/SkippedClientHeartbeatUtil.tsx");

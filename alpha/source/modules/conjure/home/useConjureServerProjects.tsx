@@ -1,12 +1,12 @@
-// Module ID: 19429
-// Function ID: 19430
+// Module ID: 19498
+// Function ID: 19499
 // Name: useConjureServerProjects
-// Dependencies: [5338, 14338, 5340, 504, 2]
+// Dependencies: [5402, 14406, 5404, 504, 2]
 // Exports: default
 
-// Module 19429 (useConjureServerProjects)
-import conjureServerProject from "conjureServerProject" /* 5340 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+// Module 19498 (useConjureServerProjects)
+import conjureServerProject from "conjureServerProject" /* 5404 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// Module ID: 5295
-// Function ID: 5296
+// Module ID: 5359
+// Function ID: 5360
 // Name: CheckpointKnickKnacksRive
-// Dependencies: [109, 19, 21, 5223, 5296, 5276, 2]
+// Dependencies: [109, 19, 21, 5287, 5360, 5340, 2]
 // Exports: CheckpointKnickKnacksRive
 
-// Module 5295 (CheckpointKnickKnacksRive)
+// Module 5359 (CheckpointKnickKnacksRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5223 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5276 */;
+import BaseRive2 from "BaseRive" /* 5287 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5340 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

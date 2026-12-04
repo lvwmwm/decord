@@ -1,17 +1,17 @@
-// Module ID: 6579
-// Function ID: 6580
+// Module ID: 6643
+// Function ID: 6644
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 6466, 1380, 510, 6580, 6581, 4, 6582, 6583, 1381, 1286, 5367, 2]
+// Dependencies: [32, 5, 1071, 38, 6530, 1381, 510, 6644, 6645, 4, 6646, 6647, 1382, 1287, 5431, 2]
 
-// Module 6579 (DesktopNativeUtils)
+// Module 6643 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5367 */;
-import flow_Client from "flow/Client" /* 6466 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6580 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6581 */;
-import IPCEvents from "IPCEvents" /* 6582 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5431 */;
+import flow_Client from "flow/Client" /* 6530 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6644 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6645 */;
+import IPCEvents from "IPCEvents" /* 6646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, c10, c9, closeResult, importDefault;
 
 let tmp2;
-const FileExtensionUtils = tmp2(6583);
+const FileExtensionUtils = tmp2(6647);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -1036,7 +1036,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(6583);
+        const tmpResult = tmp(6647);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;
@@ -1839,6 +1839,147 @@ let obj2 = {
   setChromiumSwitches(arg0) {
     const gpuSettings = DiscordNative.gpuSettings;
     gpuSettings.setChromiumSwitches(arg0);
+  },
+  updatePhoenix() {
+    let updatePhoenixResult;
+    if (DiscordNative != null) {
+      const app = DiscordNative.app;
+      const updatePhoenix = app.updatePhoenix;
+      if (updatePhoenix != null) {
+        updatePhoenixResult = updatePhoenix();
+      }
+    }
+    if (updatePhoenixResult == null) {
+      updatePhoenixResult = Promise.resolve(undefined);
+    }
+    return updatePhoenixResult;
+  },
+  canSwitchDistribution() {
+    let prop;
+    if (DiscordNative != null) {
+      prop = DiscordNative.app.beginDistributionSwitch;
+    }
+    return typeof prop === "function";
+  },
+  beginDistributionSwitch(arg0) {
+    let result;
+    if (DiscordNative != null) {
+      const app = DiscordNative.app;
+      const beginDistributionSwitch = app.beginDistributionSwitch;
+      if (beginDistributionSwitch != null) {
+        result = beginDistributionSwitch(arg0);
+      }
+    }
+    if (result == null) {
+      result = Promise.resolve(undefined);
+    }
+    return result;
+  },
+  finishDistributionSwitch(arg0) {
+    let result;
+    if (DiscordNative != null) {
+      const app = DiscordNative.app;
+      const finishDistributionSwitch = app.finishDistributionSwitch;
+      if (finishDistributionSwitch != null) {
+        result = finishDistributionSwitch(arg0);
+      }
+    }
+    if (result == null) {
+      result = Promise.resolve();
+    }
+    return result;
+  },
+  isPhoenixInstalled() {
+    let isPhoenixInstalledResult;
+    if (DiscordNative != null) {
+      const app = DiscordNative.app;
+      const isPhoenixInstalled = app.isPhoenixInstalled;
+      if (isPhoenixInstalled != null) {
+        isPhoenixInstalledResult = isPhoenixInstalled();
+      }
+    }
+    if (isPhoenixInstalledResult == null) {
+      isPhoenixInstalledResult = Promise.resolve(undefined);
+    }
+    return isPhoenixInstalledResult;
+  },
+  selectLauncherDistribution(arg0) {
+    let launcherDistribution;
+    if (DiscordNative != null) {
+      const app = DiscordNative.app;
+      const selectLauncherDistribution = app.selectLauncherDistribution;
+      if (selectLauncherDistribution != null) {
+        launcherDistribution = selectLauncherDistribution(arg0);
+      }
+    }
+    if (launcherDistribution == null) {
+      launcherDistribution = Promise.resolve(undefined);
+    }
+    return launcherDistribution;
+  },
+  canInstallPhoenix() {
+    return (async (arg0, value) => {
+      if (c0 === 2) {
+        c0 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let tmp4;
+          c0 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              c0 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c0 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              app = undefined;
+              if (app != null) {
+                app = app.app;
+              }
+              let updatePhoenix;
+              if (app != null) {
+                updatePhoenix = app.updatePhoenix;
+              }
+              const tmp7 = null != updatePhoenix && null != app.canInstallPhoenix;
+              tmp4 = tmp7;
+              if (tmp4) {
+                c1 = 1;
+                c0 = 1;
+                const obj4 = { value: app.canInstallPhoenix(), done: false };
+                return obj4;
+              }
+            }
+          } else if (arg0 === 1) {
+            c0 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c0 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            tmp4 = true === value;
+          }
+          c0 = 3;
+          const obj5 = { value: tmp4, done: true };
+          return obj5;
+        } catch (tmp8) {
+          c0 = 3;
+          throw tmp8;
+        }
+      }
+    })();
   },
   getOpenOnStart() {
     return (async (arg0, value) => {

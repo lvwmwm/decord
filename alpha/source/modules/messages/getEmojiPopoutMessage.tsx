@@ -1,15 +1,15 @@
-// Module ID: 10920
-// Function ID: 10921
+// Module ID: 10986
+// Function ID: 10987
 // Name: getEmojiPopoutMessage
-// Dependencies: [6612, 1071, 1112, 4612, 2191, 2]
+// Dependencies: [6676, 1071, 1113, 4626, 2192, 2]
 // Exports: getEmojiPopoutData
 
-// Module 10920 (getEmojiPopoutMessage)
+// Module 10986 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
-import intl12 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import _modDef4612 from "module_4612" /* 4612 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6612 */;
+import intl12 from "intl" /* 1113 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import _modDef4626 from "module_4626" /* 4626 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6676 */;
 import size from "module_2" /* 2 */;
 
 const EmojiSourceDataTypes = ExpressionSourceRecord.EmojiSourceDataTypes;
@@ -49,7 +49,7 @@ export function getEmojiPopoutData(sourceType) {
     const intl11 = intl12.intl;
     format = intl11.format;
     obj3 = { helpdeskArticle: obj9.getArticleURL(HelpdeskArticles.NITRO_EMOJI_PACKS) };
-    prop = _modDef4612["/jdd/7"];
+    prop = _modDef4626["/jdd/7"];
     obj9 = HelpdeskUtilsDefault;
     return obj2;
   } else {
@@ -81,8 +81,8 @@ export function getEmojiPopoutData(sourceType) {
           }
           if (isPremium2) {
             if (isDiscoverable2) {
-              const obj5 = { type: obj.JOIN_GUILD, text: intl10.string(tmp7(1112).t.riu2R5), description: null };
-              intl10 = tmp7(1112).intl;
+              const obj5 = { type: obj.JOIN_GUILD, text: intl10.string(tmp7(1113).t.riu2R5), description: null };
+              intl10 = tmp7(1113).intl;
               obj7 = obj5;
             }
             const obj6 = { emojiDescription: formatToPlainStringResult, analyticsType: CROSS_SERVER };
@@ -90,8 +90,8 @@ export function getEmojiPopoutData(sourceType) {
             return obj6;
           }
           if (!isPremium2) {
-            obj7 = { type: obj.GET_PREMIUM, text: intl9.string(tmp7(1112).t["gl/XHJ"]), description: null };
-            intl9 = tmp7(1112).intl;
+            obj7 = { type: obj.GET_PREMIUM, text: intl9.string(tmp7(1113).t["gl/XHJ"]), description: null };
+            intl9 = tmp7(1113).intl;
           }
           obj7 = { type: obj.UNAVAILABLE, text: null, description: null };
           const obj8 = { type: obj.UNAVAILABLE, text: null, description: null };
@@ -216,11 +216,11 @@ export function getEmojiPopoutData(sourceType) {
     } else {
       const intl = intl12.intl;
       if (isDiscoverable3) {
-        formatToPlainStringResult = intl.string(tmp3(1112).t.FJ6Z01);
+        formatToPlainStringResult = intl.string(tmp3(1113).t.FJ6Z01);
         tmp7 = tmp3;
       } else {
         obj = { openPremiumSettings: onOpenPremiumSettings };
-        formatToPlainStringResult = intl.format(tmp3(1112).t.U6vLcA, obj);
+        formatToPlainStringResult = intl.format(tmp3(1113).t.U6vLcA, obj);
         tmp7 = tmp3;
       }
     }

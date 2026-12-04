@@ -1,11 +1,11 @@
-// Module ID: 10217
-// Function ID: 10218
+// Module ID: 10284
+// Function ID: 10285
 // Name: UserProfileWYSIWYGEditingExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getIsEligibleForUserProfileWYSIWYGEditing, useIsEligibleForUserProfileWYSIWYGEditing
 
-// Module 10217 (UserProfileWYSIWYGEditingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 10284 (UserProfileWYSIWYGEditingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,25 +1,25 @@
-// Module ID: 19810
-// Function ID: 19811
+// Module ID: 19879
+// Function ID: 19880
 // Name: SettingsNavigator
-// Dependencies: [19, 17, 2192, 16419, 1071, 21, 10465, 5154, 575, 19811, 1187, 5672, 1505, 13824, 19812, 7267, 563, 7569, 7596, 16421, 9648, 16422, 7271, 15243, 5663, 16280, 19813, 16234, 1112, 19814, 38, 2]
+// Dependencies: [19, 17, 2193, 16486, 1071, 21, 10531, 5218, 575, 19880, 1188, 5736, 1506, 13889, 19881, 7332, 563, 7634, 7661, 16488, 9711, 16489, 7336, 15313, 5727, 16348, 19882, 16302, 1113, 19883, 38, 2]
 
-// Module 19810 (SettingsNavigator)
+// Module 19879 (SettingsNavigator)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7267 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16421 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 19811 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16488 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 19880 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16419 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16486 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10465 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import NativeStackView from "NativeStackView" /* 10531 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, component, state;
@@ -34,7 +34,7 @@ let obj4;
 function SettingHeaderBadge(badge) {
   if (badge.badge.badgeType === SettingRendererTypes.SettingsBadgeType.BETA) {
     const obj = { size: native.BetaSizes.SMALL };
-    const BetaTag = tmp(1187).BetaTag;
+    const BetaTag = tmp(1188).BetaTag;
     return React4(BetaTag, obj);
   }
 }

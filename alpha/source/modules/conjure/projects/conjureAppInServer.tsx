@@ -1,27 +1,27 @@
-// Module ID: 7749
-// Function ID: 7750
+// Module ID: 7814
+// Function ID: 7815
 // Name: conjureAppInServer
-// Dependencies: [5, 2168, 7750, 5084, 5060, 5025, 5086, 1071, 7760, 1083, 7761, 7638, 5339, 2]
+// Dependencies: [5, 2169, 7815, 5148, 5124, 5089, 5150, 1071, 7825, 1083, 7826, 7703, 5403, 2]
 // Exports: canRemoveConjureBot, conjureAllowableBotPermissions, conjureChangeableBotPermissions, fetchConjureAppInGuild, findConjureAppChannels, readConjureAppServerPresence, readConjureBotInGuild
 
-// Module 7749 (conjureAppInServer)
+// Module 7814 (conjureAppInServer)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5084 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5148 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelStore = GuildChannelStore2;
 let c3, c5;
 
-const f93823 = (channel) => channel.channel;
+const f94088 = (channel) => channel.channel;
 function conjureProductionBotUserId(project) {
   const application = ApplicationStore.getApplication(project.application_id);
   let id;
@@ -109,7 +109,7 @@ let obj = function _fetchConjureAppInGuild() {
                   c3 = 1;
                   c4 = 2;
                   c5 = 1;
-                  const obj5 = { value: obj3.fetchProfile(tmp21, { withMutualGuilds: true }), done: false };
+                  const obj5 = { value: obj3.fetchProfile(tmp13, { withMutualGuilds: true }), done: false };
                   obj3 = closure_0(closure_2_2[8]);
                   return obj5;
                 }
@@ -137,10 +137,10 @@ let obj = function _fetchConjureAppInGuild() {
               obj = { value: someResult, done: true };
               return obj;
             }
-          } catch (tmp15) {
+          } catch (tmp16) {
             if (0 === c3) {
               c5 = 3;
-              throw tmp15;
+              throw tmp16;
             } else {
               c4 = 1;
             }
@@ -168,7 +168,7 @@ let obj = function _fetchConjureAppInGuild() {
   return obj(...arguments);
 };
 function canEditConjureProjectRole(project, guild) {
-  const f140855 = (tags) => {
+  const f141264 = (tags) => {
     tags = tags.tags;
     let bot_id;
     if (tags != null) {
@@ -194,7 +194,7 @@ function canEditConjureProjectRole(project, guild) {
       }
       let found;
       if (null != id) {
-        found = sortedRoles.find(f140855);
+        found = sortedRoles.find(f141264);
       }
       if (found == null) {
         const preview_application_id = project.preview_application_id;
@@ -216,7 +216,7 @@ function canEditConjureProjectRole(project, guild) {
         id1 = tmp8;
         let found1;
         if (null != tmp8) {
-          found1 = sortedRoles.find(f140855);
+          found1 = sortedRoles.find(f141264);
         }
         found = found1;
       }
@@ -301,7 +301,7 @@ export function conjureAllowableBotPermissions(project, guild, integrationStatus
 export function findConjureAppChannels(id, application_id) {
   let closure_0 = application_id;
   const arr = GuildChannelStore.getChannels(id)[closure_7];
-  const mapped = arr.map(f93823);
+  const mapped = arr.map(f94088);
   return mapped.filter((item) => {
     obj = ConjureUtils;
     return obj.conjureChannelAppId(item) === application_id;
@@ -339,7 +339,7 @@ export function readConjureAppServerPresence(install_scope) {
         if (true !== tmp6) {
           const application_id = install_scope.application_id;
           const arr2 = GuildChannelStore.getChannels(install_scope.guild_id)[closure_7];
-          const mapped = arr2.map(f93823);
+          const mapped = arr2.map(f94088);
           str2 = "in_server";
           if (mapped.filter((item) => {
             obj = ConjureUtils;
@@ -355,7 +355,7 @@ export function readConjureAppServerPresence(install_scope) {
             }
             let tmp7 = null;
             if (num > 0) {
-              const obj2 = application_id(5339);
+              const obj2 = application_id(5403);
               if (obj2.projectUsesAppChannels(install_scope)) {
                 tmp7 = "not_in_server";
               } else {

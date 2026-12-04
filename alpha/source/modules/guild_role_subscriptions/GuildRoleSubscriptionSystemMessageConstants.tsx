@@ -1,12 +1,12 @@
-// Module ID: 8395
-// Function ID: 8396
+// Module ID: 8460
+// Function ID: 8461
 // Name: GuildRoleSubscriptionSystemMessageConstants
-// Dependencies: [1112, 6069, 2]
+// Dependencies: [1113, 6133, 2]
 // Exports: getJoinButtonLabels, getRenewButtonLabels
 
-// Module 8395 (GuildRoleSubscriptionSystemMessageConstants)
-import intl3 from "intl" /* 1112 */;
-import StickersTypes from "StickersTypes" /* 6069 */;
+// Module 8460 (GuildRoleSubscriptionSystemMessageConstants)
+import intl3 from "intl" /* 1113 */;
+import StickersTypes from "StickersTypes" /* 6133 */;
 import size from "module_2" /* 2 */;
 
 let items = [{ id: "781323471249604648", format_type: StickersTypes.StickerFormat.APNG, description: "Cheerful Choco jumps out of gift box", name: "Surprise" }, , , , ];

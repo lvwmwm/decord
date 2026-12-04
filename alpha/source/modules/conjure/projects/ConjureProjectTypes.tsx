@@ -1,10 +1,10 @@
-// Module ID: 5339
-// Function ID: 5340
+// Module ID: 5403
+// Function ID: 5404
 // Name: ConjureProjectTypes
 // Dependencies: [2]
 // Exports: conjureProjectServerIds, isProjectGuildCollaborationEnabled, isProjectPublic, projectSupportsCollaboratorRoles, projectSupportsVisibility, projectUsesAppChannels, usesPreviewApp
 
-// Module 5339 (ConjureProjectTypes)
+// Module 5403 (ConjureProjectTypes)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ APP_CHANNEL: 1, VOICE_CHANNEL: 2, PROFILE_WIDGET: 3, AUTOMOD: 4, BOT: 5, APPLICATION_COMMANDS: 6, OVERLAY: 7, ACTIVITY: 8 });

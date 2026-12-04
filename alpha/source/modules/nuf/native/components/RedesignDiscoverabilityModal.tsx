@@ -1,22 +1,22 @@
-// Module ID: 20394
-// Function ID: 20395
+// Module ID: 20463
+// Function ID: 20464
 // Name: RedesignDiscoverabilityModal
-// Dependencies: [19, 17, 13433, 1388, 1071, 21, 5154, 575, 6845, 1504, 504, 13440, 1091, 20395, 13461, 13454, 1265, 13453, 7271, 1112, 2]
+// Dependencies: [19, 17, 13499, 1389, 1071, 21, 5218, 575, 6910, 1505, 504, 13506, 1091, 20464, 13527, 13520, 1266, 13519, 7336, 1113, 2]
 
-// Module 20394 (RedesignDiscoverabilityModal)
+// Module 20463 (RedesignDiscoverabilityModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13433 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13440 */;
-import NUFActionCreators from "NUFActionCreators" /* 13461 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13499 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13506 */;
+import NUFActionCreators from "NUFActionCreators" /* 13527 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -87,7 +87,7 @@ function DiscoverabilityNameScene(onComplete) {
     const result = obj.startContactSyncForDiscoverability(arg0);
     onComplete();
   }, items1);
-  allowPhone(13454);
+  allowPhone(13520);
   if (name == null) {
     name = "";
   }
@@ -98,8 +98,8 @@ class RedesignDiscoverabilityModal {
     const onComplete = route.route.params.onComplete;
     let tmp = closure_8();
     const items = [onComplete];
-    const Navigator = onComplete(7271).Navigator;
-    const intl = onComplete(1112).intl;
+    const Navigator = onComplete(7336).Navigator;
+    const intl = onComplete(1113).intl;
     return <Navigator headerStyle={tmp.header} screens={react.useMemo(() => {
       if (null == onComplete) {
         const fn = () => {
@@ -150,7 +150,7 @@ class RedesignDiscoverabilityModal {
       const NAME = ConstantsIOS.DiscoverabilityScenes.NAME;
       obj[NAME] = obj3;
       return obj;
-    }, items)} initialRouteName={onComplete(1091).DiscoverabilityScenes.LANDING} headerBackTitle={intl.string(onComplete(1112).t["13/7kX"])} />;
+    }, items)} initialRouteName={onComplete(1091).DiscoverabilityScenes.LANDING} headerBackTitle={intl.string(onComplete(1113).t["13/7kX"])} />;
   }
 }
 const View = react_native.View;

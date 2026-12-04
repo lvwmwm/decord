@@ -1,12 +1,12 @@
-// Module ID: 7721
-// Function ID: 7722
+// Module ID: 7786
+// Function ID: 7787
 // Name: conjureProjectMute
-// Dependencies: [1232, 504, 4984, 1196, 2]
+// Dependencies: [1233, 504, 5048, 1197, 2]
 // Exports: isConjureProjectMuted, setConjureProjectMuted, useIsConjureProjectMuted
 
-// Module 7721 (conjureProjectMute)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+// Module 7786 (conjureProjectMute)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,37 +1,37 @@
-// Module ID: 8938
-// Function ID: 8939
+// Module ID: 9001
+// Function ID: 9002
 // Name: MessageManager
-// Dependencies: [32, 5348, 5726, 5007, 8203, 5003, 5025, 5347, 5057, 5187, 1071, 5010, 1088, 3, 8939, 6464, 8969, 6466, 7884, 5971, 8970, 510, 5192, 1098, 8205, 5579, 1112, 572, 7522, 2]
+// Dependencies: [32, 5412, 5790, 5071, 8268, 5067, 5089, 5411, 5121, 5251, 1071, 5074, 1088, 3, 9002, 6528, 9032, 6530, 7949, 6035, 9033, 510, 5256, 1099, 8270, 5643, 1113, 572, 7587, 2]
 
-// Module 8938 (MessageManager)
+// Module 9001 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import router_utils from "router_utils" /* 1098 */;
-import intl3 from "intl" /* 1112 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import matchPathCompat from "matchPathCompat" /* 5192 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6464 */;
-import flow_Client from "flow/Client" /* 6466 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8205 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8939 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8969 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 8970 */;
+import router_utils from "router_utils" /* 1099 */;
+import intl3 from "intl" /* 1113 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import matchPathCompat from "matchPathCompat" /* 5256 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6528 */;
+import flow_Client from "flow/Client" /* 6530 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8270 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9002 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9032 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9033 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8268 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 let map, obj4;
@@ -109,7 +109,7 @@ function fetchMessages(arg0) {
             if (!GatewayConnectionStore.isConnected()) {
               flag = true;
             }
-            const hasUnreadResult = tmp11(7884)(channelId) && ReadStateStore.hasUnread(channelId);
+            const hasUnreadResult = tmp11(7949)(channelId) && ReadStateStore.hasUnread(channelId);
             if (hasUnreadResult) {
               flag = true;
             }

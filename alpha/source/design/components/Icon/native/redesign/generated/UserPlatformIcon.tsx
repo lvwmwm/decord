@@ -1,14 +1,14 @@
-// Module ID: 5871
-// Function ID: 5872
+// Module ID: 5935
+// Function ID: 5936
 // Name: UserPlatformIcon
-// Dependencies: [19, 21, 575, 5865, 5872, 2]
+// Dependencies: [19, 21, 575, 5929, 5936, 2]
 // Exports: UserPlatformIcon
 
-// Module 5871 (UserPlatformIcon)
+// Module 5935 (UserPlatformIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 5872 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 5936 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

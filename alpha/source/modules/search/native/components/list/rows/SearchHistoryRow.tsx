@@ -1,23 +1,23 @@
-// Module ID: 19531
-// Function ID: 19532
+// Module ID: 19600
+// Function ID: 19601
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5003, 5347, 1388, 8998, 21, 5154, 575, 13071, 6768, 6843, 19520, 13064, 19514, 5672, 7324, 563, 19530, 7760, 7917, 19529, 19532, 19545, 1112, 2]
+// Dependencies: [5, 19, 17, 5067, 5411, 1389, 9061, 21, 5218, 575, 13138, 6833, 6908, 19589, 13131, 19583, 5736, 7389, 563, 19599, 7825, 7982, 19598, 19601, 19614, 1113, 2]
 
-// Module 19531 (SearchHistoryRow)
+// Module 19600 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import UserActionCreators from "UserActionCreators" /* 7760 */;
-import SearchConstants from "SearchConstants" /* 8998 */;
-import TrackingDefault from "Tracking" /* 13064 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13071 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import UserActionCreators from "UserActionCreators" /* 7825 */;
+import SearchConstants from "SearchConstants" /* 9061 */;
+import TrackingDefault from "Tracking" /* 13131 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13138 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let channelId, dependencyMap;
@@ -34,8 +34,8 @@ function SearchHistoryRemoveIcon(searchContext) {
     const obj = SearchPlatformActionCreatorsDefault;
     const result = obj.removeSearchHistoryItem(searchContext, searchHistoryItem);
   }, items);
-  let obj = { onPress: callback, accessibilityRole: "button", unstable_pressDelay: 130, style: { marginLeft: 16 }, hitSlop: { bottom: 16, left: 16, right: 16, top: 16 }, children: closure_10(searchContext(6843).XSmallIcon, { size: "sm", color: "interactive-text-default" }) };
-  const PressableHighlight = searchContext(6768).PressableHighlight;
+  let obj = { onPress: callback, accessibilityRole: "button", unstable_pressDelay: 130, style: { marginLeft: 16 }, hitSlop: { bottom: 16, left: 16, right: 16, top: 16 }, children: closure_10(searchContext(6908).XSmallIcon, { size: "sm", color: "interactive-text-default" }) };
+  const PressableHighlight = searchContext(6833).PressableHighlight;
   return closure_10(PressableHighlight, obj);
 }
 function SearchHistoryTextRow(searchContext) {
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(19520);
+  let obj = searchContext(19589);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(19514).SearchListRow;
+  const SearchListRow = searchContext(19583).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {
@@ -72,8 +72,8 @@ function SearchHistoryTextRow(searchContext) {
   items1 = [mapped, ];
   const obj3 = { label: tmp7(View, obj2), onPress: callback, trailing: closure_10(SearchHistoryRemoveIcon, { searchContext, searchHistoryItem }), iconContainerStyle: tmp.textIconContainer, icon: closure_10(View, obj5) };
   const obj4 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: searchHistoryItem.text };
-  items1[1] = closure_10(searchContext(5672).Text, obj4);
-  obj5 = { style: tmp.iconContainer, children: closure_10(searchContext(7324).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }) };
+  items1[1] = closure_10(searchContext(5736).Text, obj4);
+  obj5 = { style: tmp.iconContainer, children: closure_10(searchContext(7389).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }) };
   return closure_10(SearchListRow, obj3);
 }
 function SearchHistoryGroupDMRow(searchContext) {

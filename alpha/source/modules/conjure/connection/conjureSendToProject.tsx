@@ -1,11 +1,11 @@
-// Module ID: 10603
-// Function ID: 10604
+// Module ID: 10670
+// Function ID: 10671
 // Name: conjureSendToProject
-// Dependencies: [5, 7725, 10604, 2]
+// Dependencies: [5, 7790, 10671, 2]
 // Exports: sendConjureMessageToProject
 
-// Module 10603 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7725 */;
+// Module 10670 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7790 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

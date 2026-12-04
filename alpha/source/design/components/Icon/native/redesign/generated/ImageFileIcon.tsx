@@ -1,14 +1,14 @@
-// Module ID: 11266
-// Function ID: 11267
+// Module ID: 11333
+// Function ID: 11334
 // Name: ImageFileIcon
-// Dependencies: [19, 21, 575, 5865, 11267, 2]
+// Dependencies: [19, 21, 575, 5929, 11334, 2]
 // Exports: ImageFileIcon
 
-// Module 11266 (ImageFileIcon)
+// Module 11333 (ImageFileIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 11267 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 11334 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,25 @@
-// Module ID: 15619
-// Function ID: 15620
+// Module ID: 15688
+// Function ID: 15689
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 1388, 8677, 5951, 5000, 21, 5154, 575, 15620, 8792, 504, 2177, 11227, 4987, 1187, 5672, 1112, 6768, 6843, 5686, 8651, 12856, 2]
+// Dependencies: [19, 17, 1389, 8741, 6015, 5064, 21, 5218, 575, 15689, 8855, 504, 2178, 11294, 5051, 1188, 5736, 1113, 6833, 6908, 5750, 8715, 12923, 2]
 // Exports: default
 
-// Module 15619 (UserProfileDismissibleUpsells)
+// Module 15688 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import ColorConstants from "ColorConstants" /* 5951 */;
-import XSmallIcon from "XSmallIcon" /* 6843 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8651 */;
-import Constants from "Constants" /* 8677 */;
-import ShopIcon from "ShopIcon" /* 12856 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import ColorConstants from "ColorConstants" /* 6015 */;
+import XSmallIcon from "XSmallIcon" /* 6908 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
+import Constants from "Constants" /* 8741 */;
+import ShopIcon from "ShopIcon" /* 12923 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -102,7 +102,7 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
           if (markAsDismissed.visibleContent === dismissible_content.DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS) {
             let stringResult;
             const obj2 = { borderWidth: 2, direction: native.GradientBorder.Direction.VERTICAL, colors, borderRadius: nativeDefault.radii.lg, children: React4(View, obj) };
-            const GradientBorder = tmp(1187).GradientBorder;
+            const GradientBorder = tmp(1188).GradientBorder;
             const obj3 = {};
             const merged = Object.assign(upsellContainer.upsellContainer);
             obj = { style: obj3, children: items1 };
@@ -110,8 +110,8 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
             const merged1 = Object.assign(tmp4);
             const obj4 = { style: upsellContainer.header, children: items };
             const obj5 = { accessibilityRole: "header", variant: "body-sm/semibold", children: intl.string(intl5.t.EIYbj6) };
-            const Text = tmp(5672).Text;
-            intl = tmp(1112).intl;
+            const Text = tmp(5736).Text;
+            intl = tmp(1113).intl;
             items = [metroImportAll(Text, obj5), ];
             const obj6 = {
               accessibilityRole: "button",
@@ -121,16 +121,16 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
                 },
               children: metroImportAll(XSmallIcon.XSmallIcon, { size: "sm" })
             };
-            const PressableOpacity = tmp(6768).PressableOpacity;
-            intl2 = tmp(1112).intl;
+            const PressableOpacity = tmp(6833).PressableOpacity;
+            intl2 = tmp(1113).intl;
             items[1] = metroImportAll(PressableOpacity, obj6);
             items1 = [React4(View, obj4), ];
             const obj7 = { style: upsellContainer.upsellButtonsContainer, children: items2 };
             const obj8 = { style: upsellContainer.upsellButton, children: metroImportAll(Button, obj9) };
-            Button = tmp(5686).Button;
-            const intl3 = tmp(1112).intl;
+            Button = tmp(5750).Button;
+            const intl3 = tmp(1113).intl;
             const string = intl3.string;
-            const t = tmp(1112).t;
+            const t = tmp(1113).t;
             if (currentUser) {
               stringResult = string(t["0Q61kF"]);
             } else {
@@ -140,8 +140,8 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
             items2 = [metroImportAll(View, obj8), ];
             const obj10 = { style: upsellContainer.upsellButton, children: metroImportAll(Button2, obj11) };
             obj11 = { text: intl4.string(intl5.t.pWG4ze), onPress, icon: metroImportAll(ShopIcon.ShopIcon, { size: "sm" }), iconPosition: "start", variant: "secondary" };
-            Button2 = tmp(5686).Button;
-            intl4 = tmp(1112).intl;
+            Button2 = tmp(5750).Button;
+            intl4 = tmp(1113).intl;
             items2[1] = metroImportAll(View, obj10);
             items1[1] = React4(View, obj7);
             tmp11Result = tmp11(GradientBorder, obj2);

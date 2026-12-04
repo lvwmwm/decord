@@ -1,24 +1,24 @@
-// Module ID: 14082
-// Function ID: 14083
+// Module ID: 14147
+// Function ID: 14148
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5355, 1071, 21, 5154, 3, 14083, 14084, 7955, 14085, 13620, 1379, 14070, 14086, 14087, 1381, 14088, 14089, 1257, 563, 5579, 1112, 14095, 14061, 5812, 2]
+// Dependencies: [32, 5, 19, 5419, 1071, 21, 5218, 3, 14148, 14149, 8020, 14150, 13686, 1380, 14135, 14151, 14152, 1382, 14153, 14154, 1258, 563, 5643, 1113, 14160, 14126, 5876, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14082 (BaseEmbeddedAppWebView)
+// Module 14147 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import WebView2 from "WebView" /* 7955 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14083 */;
+import intl4 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import WebView2 from "WebView" /* 8020 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14148 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5355 */;
-import createStyles from "createStyles" /* 5154 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5419 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c8, c9, closure_6, constants;

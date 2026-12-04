@@ -1,12 +1,12 @@
-// Module ID: 2108
-// Function ID: 2109
+// Module ID: 2109
+// Function ID: 2110
 // Name: AvatarDecorationUtils
-// Dependencies: [2109, 12, 2]
+// Dependencies: [2110, 12, 2]
 // Exports: hasGlobalDefaultAvatarDecoration, isAvatarDecorationExpired, isEqualAvatarDecoration, parseAvatarDecorationData
 
-// Module 2108 (AvatarDecorationUtils)
+// Module 2109 (AvatarDecorationUtils)
 import _mod12 from "module_12" /* 12 */;
-import mappers from "mappers" /* 2109 */;
+import mappers from "mappers" /* 2110 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/avatar_decorations/AvatarDecorationUtils.tsx");

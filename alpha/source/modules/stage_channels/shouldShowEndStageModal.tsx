@@ -1,14 +1,14 @@
-// Module ID: 14140
-// Function ID: 14141
+// Module ID: 14205
+// Function ID: 14206
 // Name: shouldShowEndStageModal
-// Dependencies: [502, 5988, 5990, 5008, 5992, 2]
+// Dependencies: [502, 6052, 6054, 5072, 6056, 2]
 // Exports: default
 
-// Module 14140 (shouldShowEndStageModal)
+// Module 14205 (shouldShowEndStageModal)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5988 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 5990 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6054 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

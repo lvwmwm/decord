@@ -1,17 +1,17 @@
-// Module ID: 16462
-// Function ID: 16463
+// Module ID: 16529
+// Function ID: 16530
 // Name: AgeGroupResetSetting
-// Dependencies: [8379, 21, 11619, 1112, 3580, 16463, 5594, 16459, 2]
+// Dependencies: [8444, 21, 11686, 1113, 3594, 16530, 5658, 16526, 2]
 
-// Module 16462 (AgeGroupResetSetting)
+// Module 16529 (AgeGroupResetSetting)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef3580 from "module_3580" /* 3580 */;
-import useAlertStore from "useAlertStore" /* 5594 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16459 */;
-import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 16463 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef3594 from "module_3594" /* 3594 */;
+import useAlertStore from "useAlertStore" /* 5658 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16526 */;
+import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 16530 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -19,12 +19,12 @@ const jsx = Fragment.jsx;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3580["bD//cU"]);
+    return intl.string(_modDef3594["bD//cU"]);
   },
   parent: MobileUserSettings.ACCOUNT_AGE_GROUP_ASSIGNED_ADULT,
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3580.Gn0SAj);
+    return intl.string(_modDef3594.Gn0SAj);
   },
   onPress() {
     SettingsAgeGroupResetAlert.default;

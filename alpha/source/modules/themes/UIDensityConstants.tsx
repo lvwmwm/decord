@@ -1,11 +1,11 @@
-// Module ID: 14056
-// Function ID: 14057
+// Module ID: 14121
+// Function ID: 14122
 // Name: UIDensityConstants
-// Dependencies: [1196, 2]
+// Dependencies: [1197, 2]
 // Exports: resolveUIDensity
 
-// Module 14056 (UIDensityConstants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+// Module 14121 (UIDensityConstants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/UIDensityConstants.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 5192
-// Function ID: 5193
+// Module ID: 5256
+// Function ID: 5257
 // Name: matchPathCompat
-// Dependencies: [2, 5193]
+// Dependencies: [2, 5257]
 
-// Module 5192 (matchPathCompat)
-import BrowserRouter from "BrowserRouter" /* 5193 */;
+// Module 5256 (matchPathCompat)
+import BrowserRouter from "BrowserRouter" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/routing/matchPathCompat.tsx");

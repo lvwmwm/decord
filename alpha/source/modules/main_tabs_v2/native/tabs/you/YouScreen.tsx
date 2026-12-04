@@ -1,38 +1,38 @@
-// Module ID: 19674
-// Function ID: 19675
+// Module ID: 19743
+// Function ID: 19744
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 7750, 2192, 16419, 8979, 1388, 18727, 1071, 1073, 5000, 7620, 21, 1657, 10547, 5154, 1360, 575, 671, 5331, 563, 1112, 6768, 16281, 15449, 15441, 8765, 15431, 5679, 1265, 8696, 1632, 8771, 5958, 15437, 5333, 1498, 4979, 1505, 19675, 1415, 8780, 7228, 9521, 8792, 9855, 8775, 15429, 7596, 8739, 5111, 4987, 9608, 5866, 19676, 12713, 7563, 19684, 19685, 5215, 19686, 8740, 8745, 15434, 1089, 11253, 8718, 19688, 11955, 8693, 8683, 8168, 8243, 14529, 9648, 2]
+// Dependencies: [32, 19, 17, 7815, 2193, 16486, 9042, 1389, 18793, 1071, 1073, 5064, 7685, 21, 1658, 10613, 5218, 1361, 575, 671, 5395, 563, 1113, 6833, 16349, 15519, 15511, 8828, 15501, 5743, 1266, 8760, 1633, 8834, 6022, 15507, 5397, 1499, 5043, 1506, 19744, 1416, 8843, 7293, 9584, 8855, 9918, 8838, 15499, 7661, 8803, 5175, 5051, 9671, 5930, 19745, 12780, 7628, 19753, 19754, 5279, 19755, 8804, 8809, 15504, 1089, 11320, 8782, 19757, 12022, 8757, 8747, 8233, 8308, 14597, 9711, 2]
 // Exports: default
 
-// Module 19674 (YouScreen)
+// Module 19743 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants2 from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import intl4 from "intl" /* 1112 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9521 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10547 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15441 */;
-import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 15449 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16281 */;
+import intl4 from "intl" /* 1113 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9584 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10613 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15511 */;
+import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 15519 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16349 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16419 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 8979 */;
-import UserStore from "UserStore" /* 1388 */;
-import YouConstants from "YouConstants" /* 18727 */;
-import Constants from "Constants" /* 7620 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16486 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import UserStore from "UserStore" /* 1389 */;
+import YouConstants from "YouConstants" /* 18793 */;
+import Constants from "Constants" /* 7685 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1657_mod from "module_1657" /* 1657 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import module_1658_mod from "module_1658" /* 1658 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -70,16 +70,16 @@ function BackButton(paddingTop) {
   const obj = useStateFromStores;
   const stateFromStores = obj.useStateFromStores(items, () => totalMentionCount.getTotalMentionCount());
   if (stateFromStores > 0) {
-    const intl2 = tmp2(1112).intl;
+    const intl2 = tmp2(1113).intl;
     const obj2 = { mentionCount: stateFromStores };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(1112).t.vxFYaM, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.vxFYaM, obj2);
   } else {
-    const intl = tmp2(1112).intl;
-    formatToPlainStringResult = intl.string(tmp2(1112).t["13/7kX"]);
+    const intl = tmp2(1113).intl;
+    formatToPlainStringResult = intl.string(tmp2(1113).t["13/7kX"]);
   }
   const obj3 = { style: items1, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, onPress: handleBackButtonPress, children: closure_21(BackIconWithBadge.CloseIconWithBadgeOnSide, { count: stateFromStores }) };
   items1 = [tmp.backButton, { top: paddingTop }];
-  const PressableOpacity = tmp2(6768).PressableOpacity;
+  const PressableOpacity = tmp2(6833).PressableOpacity;
   return closure_21(PressableOpacity, obj3);
 }
 function OverflowMenuButton(user) {
@@ -618,8 +618,8 @@ let closure_17 = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = Fragment);
-let module_1657 = module_1657_mod;
-const VisualEffectViewThemed = module_1657.createAnimatedComponent(VisualEffectViewThemedDefault);
+let module_1658 = module_1658_mod;
+const VisualEffectViewThemed = module_1658.createAnimatedComponent(VisualEffectViewThemedDefault);
 let createStyles = createStyles_mod;
 let closure_25 = createStyles.createStyles(() => {
   let alphaResult;
@@ -671,8 +671,8 @@ let closure_27 = createStyles.createStyles(() => {
   ({ position: "absolute", marginTop: nativeDefault.space.PX_4, right: nativeDefault.space.PX_16, zIndex: 99 });
   return obj;
 });
-module_1657 = module_1657_mod;
-let closure_28 = module_1657.createAnimatedComponent(ScrollView);
+module_1658 = module_1658_mod;
+let closure_28 = module_1658.createAnimatedComponent(ScrollView);
 let closure_32 = { code: "(function YouScreenTsx1(e){let[scrollPosition]=this.__closure;scrollPosition.set(e.contentOffset.y);})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/YouScreen.tsx");

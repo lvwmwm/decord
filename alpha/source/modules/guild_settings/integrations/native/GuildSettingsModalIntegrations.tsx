@@ -1,24 +1,24 @@
-// Module ID: 20555
-// Function ID: 20556
+// Module ID: 20627
+// Function ID: 20628
 // Name: GuildSettingsModalIntegrations
-// Dependencies: [32, 19, 9860, 20556, 5086, 9139, 1071, 20557, 21, 5154, 575, 1504, 504, 5958, 20558, 20559, 1257, 20560, 19749, 16126, 20483, 8147, 5671, 6850, 6759, 1112, 19621, 19745, 13649, 7380, 5866, 1415, 5161, 7323, 6761, 20561, 5672, 20565, 20566, 20568, 7312, 2]
+// Dependencies: [32, 19, 9923, 20628, 5150, 9202, 1071, 20629, 21, 5218, 575, 1505, 504, 6022, 20630, 20631, 1258, 20632, 19818, 16194, 20555, 8212, 5735, 6915, 6824, 1113, 19690, 19814, 13715, 7445, 5930, 1416, 5225, 7388, 6826, 20633, 5736, 20637, 20638, 20640, 7377, 2]
 // Exports: default
 
-// Module 20555 (GuildSettingsModalIntegrations)
+// Module 20627 (GuildSettingsModalIntegrations)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9860 */;
-import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16126 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19749 */;
-import ApplicationSubscriptionsStore2 from "ApplicationSubscriptionsStore" /* 20556 */;
-import IntegrationSettingsConstants from "IntegrationSettingsConstants" /* 20557 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9923 */;
+import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16194 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19818 */;
+import ApplicationSubscriptionsStore2 from "ApplicationSubscriptionsStore" /* 20628 */;
+import IntegrationSettingsConstants from "IntegrationSettingsConstants" /* 20629 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

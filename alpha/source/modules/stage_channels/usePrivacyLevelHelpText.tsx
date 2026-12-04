@@ -1,17 +1,17 @@
-// Module ID: 14397
-// Function ID: 14398
+// Module ID: 14465
+// Function ID: 14466
 // Name: usePrivacyLevelHelpText
-// Dependencies: [5086, 1071, 5009, 1082, 504, 5091, 1083, 1112, 2191, 2]
+// Dependencies: [5150, 1071, 5073, 1082, 504, 5155, 1083, 1113, 2192, 2]
 // Exports: default
 
-// Module 14397 (usePrivacyLevelHelpText)
+// Module 14465 (usePrivacyLevelHelpText)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,29 +40,29 @@ export default function useStagePrivacyLevelSettings(channel, privacy_level, arg
     privacy_level = privacy_level.privacy_level;
   }
   if (privacy_level === constants.PUBLIC) {
-    const intl4 = tmp(1112).intl;
-    stringResult = intl4.string(tmp(1112).t.GFq5Rg);
+    const intl4 = tmp(1113).intl;
+    stringResult = intl4.string(tmp(1113).t.GFq5Rg);
   } else if (stateFromStores) {
     let stringResult1;
     if (canEveryoneRoleResult) {
       let formatResult = null;
       if (arg2 === constants.PUBLIC) {
-        const intl3 = tmp(1112).intl;
+        const intl3 = tmp(1113).intl;
         const format = intl3.format;
         const obj3 = { articleURL: obj4.getArticleURL(HelpdeskArticles.STAGE_CHANNEL_GUIDELINES) };
-        const prop = tmp(1112).t["ew/Jq4"];
+        const prop = tmp(1113).t["ew/Jq4"];
         obj4 = HelpdeskUtilsDefault;
         formatResult = format(prop, obj3);
       }
       stringResult1 = formatResult;
     } else {
-      const intl2 = tmp(1112).intl;
-      stringResult1 = intl2.string(tmp(1112).t.E5T7a3);
+      const intl2 = tmp(1113).intl;
+      stringResult1 = intl2.string(tmp(1113).t.E5T7a3);
     }
     stringResult = stringResult1;
   } else {
-    const intl = tmp(1112).intl;
-    stringResult = intl.string(tmp(1112).t.BOjr7t);
+    const intl = tmp(1113).intl;
+    stringResult = intl.string(tmp(1113).t.BOjr7t);
   }
   const obj5 = { helpText: stringResult, guildOnlyDisabled: privacy_level1 === constants.PUBLIC, publicDisabled: tmp16 };
   privacy_level1 = undefined;

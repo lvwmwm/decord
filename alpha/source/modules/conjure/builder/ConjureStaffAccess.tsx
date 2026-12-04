@@ -1,16 +1,16 @@
-// Module ID: 19442
-// Function ID: 19443
+// Module ID: 19511
+// Function ID: 19512
 // Name: ConjureStaffAccess
-// Dependencies: [5084, 5025, 5096, 1388, 1071, 504, 5768, 2]
+// Dependencies: [5148, 5089, 5160, 1389, 1071, 504, 5832, 2]
 // Exports: useConjureStaffAccessTarget
 
-// Module 19442 (ConjureStaffAccess)
+// Module 19511 (ConjureStaffAccess)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let channel, currentUser, guildsArray, selectableChannels;

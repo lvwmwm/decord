@@ -1,40 +1,40 @@
-// Module ID: 16189
-// Function ID: 16190
+// Module ID: 16257
+// Function ID: 16258
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2168, 5348, 5007, 502, 5003, 5364, 5057, 1388, 16094, 5002, 1071, 16093, 1286, 5075, 12009, 5565, 1257, 9802, 12860, 12027, 13987, 5715, 1270, 2156, 9865, 2125, 1107, 572, 11574, 5353, 9807, 9812, 7570, 9850, 1112, 14050, 9852, 14052, 12000, 6085, 7596, 2]
+// Dependencies: [5, 2169, 5412, 5071, 502, 5067, 5428, 5121, 1389, 16162, 5066, 1071, 16161, 1287, 5139, 12076, 5629, 1258, 9865, 12927, 12094, 14052, 5779, 1271, 2157, 9928, 2126, 1108, 572, 11641, 5417, 9870, 9875, 7635, 9913, 1113, 14115, 9915, 14117, 12067, 6149, 7661, 2]
 
-// Module 16189 (EmbeddedActivitiesManager)
+// Module 16257 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
-import getURLForApplication from "getURLForApplication" /* 5353 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5565 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5715 */;
-import InteractionTypes from "InteractionTypes" /* 6085 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9802 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9865 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12009 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12027 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12860 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 13987 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16093 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
+import getURLForApplication from "getURLForApplication" /* 5417 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5629 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
+import InteractionTypes from "InteractionTypes" /* 6149 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9865 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9928 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12076 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12094 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12927 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14052 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16161 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16094 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16162 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import Constants from "Constants" /* 1071 */;
-import LifecycleManager from "LifecycleManager" /* 2125 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size_mod from "module_2" /* 2 */;
 
 let commandOrigin, has, userIds, voiceChannelId;

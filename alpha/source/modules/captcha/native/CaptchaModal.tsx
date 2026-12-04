@@ -1,25 +1,25 @@
-// Module ID: 20196
-// Function ID: 20197
+// Module ID: 20265
+// Function ID: 20266
 // Name: CaptchaModal
-// Dependencies: [19, 17, 17895, 17896, 21, 5154, 7227, 1505, 20197, 7555, 5671, 20198, 5672, 1112, 5686, 5904, 20202, 17902, 2]
+// Dependencies: [19, 17, 17958, 17959, 21, 5218, 7292, 1506, 20266, 7620, 5735, 20267, 5736, 1113, 5750, 5968, 20271, 17965, 2]
 // Exports: default
 
-// Module 20196 (CaptchaModal)
-import intl4 from "intl" /* 1112 */;
-import Link from "Link" /* 1505 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5904 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17895 */;
-import RegistrationUtils from "RegistrationUtils" /* 17902 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20198 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20202 */;
+// Module 20265 (CaptchaModal)
+import intl4 from "intl" /* 1113 */;
+import Link from "Link" /* 1506 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
+import RegistrationUtils from "RegistrationUtils" /* 17965 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20267 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20271 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RegistrationConstants from "RegistrationConstants" /* 17896 */;
+import RegistrationConstants from "RegistrationConstants" /* 17959 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -56,7 +56,7 @@ export default function CaptchaModal(arg0) {
   ({ onCaptchaVerify: require, onReject } = arg0);
   ({ close: dependencyMap, sitekey: react, captchaService: closure_4, headerText, bodyText, rqdata: closure_5, rqtoken: closure_6, userflow: closure_7 } = arg0);
   let tmp = dependencyMap;
-  const tmp2 = closure_11(onReject(7227)());
+  const tmp2 = closure_11(onReject(7292)());
   let obj = Link;
   navigation = obj.useNavigation();
   const items = [navigation];
@@ -78,7 +78,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  let closure_9 = onReject(20197)({ onReject, analyticsType: memo });
+  let closure_9 = onReject(20266)({ onReject, analyticsType: memo });
   const effect = react.useEffect(() => {
     closure_4.dismiss();
   }, []);
@@ -89,15 +89,15 @@ export default function CaptchaModal(arg0) {
   const Text = Text_Text.Text;
   const tmp9 = closure_5;
   if (headerText == null) {
-    const intl = tmp3(1112).intl;
-    headerText = intl.string(tmp3(1112).t.FpoiHe);
+    const intl = tmp3(1113).intl;
+    headerText = intl.string(tmp3(1113).t.FpoiHe);
   }
   const items2 = [tmp7(Text, { variant: "heading-xl/semibold", accessibilityRole: "header", children: headerText }), ];
   let obj3 = { variant: "body-md/medium", color: "text-subtle", style: tmp2.description, children: bodyText };
-  const Text2 = tmp3(5672).Text;
+  const Text2 = tmp3(5736).Text;
   if (bodyText == null) {
-    const intl2 = tmp3(1112).intl;
-    bodyText = intl2.string(tmp3(1112).t["/CidxO"]);
+    const intl2 = tmp3(1113).intl;
+    bodyText = intl2.string(tmp3(1113).t["/CidxO"]);
   }
   let obj4 = { startHeight: 900, startExpanded: true, children: tmp8(Stack, obj2) };
   let obj5 = { children: items2 };
@@ -152,8 +152,8 @@ export default function CaptchaModal(arg0) {
     },
     text: intl3.string(intl4.t["cY+Oob"])
   };
-  const Button = tmp3(5686).Button;
-  intl3 = tmp3(1112).intl;
+  const Button = tmp3(5750).Button;
+  intl3 = tmp3(1113).intl;
   items1[2] = closure_9(Button, obj6);
   return closure_9(BottomSheet, obj4);
 };

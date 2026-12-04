@@ -1,12 +1,12 @@
-// Module ID: 18270
-// Function ID: 18271
+// Module ID: 18335
+// Function ID: 18336
 // Name: InterestGamePickerConstants
-// Dependencies: [17, 575, 1657, 2]
+// Dependencies: [17, 575, 1658, 2]
 
-// Module 18270 (InterestGamePickerConstants)
+// Module 18335 (InterestGamePickerConstants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
+import _mod1658 from "module_1658" /* 1658 */;
 import size from "module_2" /* 2 */;
 
 let Easing;
@@ -15,34 +15,30 @@ let Easing3;
 const PixelRatio = react_native.PixelRatio;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
-const rect = { top: nativeDefault.space.PX_8, bottom: nativeDefault.space.PX_8, left: 0, right: 0 };
-const tmp2 = -nativeDefault.space.PX_8;
-const obj = { duration: 320, easing: Easing.bezier(0.22, 1, 0.36, 1) };
 const roundToNearestPixelResult = PixelRatio.roundToNearestPixel(nativeDefault.space.PX_6 / 2);
+const obj = { duration: 320, easing: Easing.bezier(0.22, 1, 0.36, 1) };
 const roundToNearestPixelResult1 = PixelRatio.roundToNearestPixel(nativeDefault.space.PX_6 / 2);
-Easing = _mod1657.Easing;
+const sum = 86 + nativeDefault.space.PX_24;
+Easing = _mod1658.Easing;
 const obj2 = { duration: 220, easing: Easing2.bezier(0.4, 0, 1, 1) };
-Easing2 = _mod1657.Easing;
+Easing2 = _mod1658.Easing;
 const duration = obj.duration;
-const obj3 = { duration: 180, easing: Easing3.out(_mod1657.Easing.cubic) };
-Easing3 = _mod1657.Easing;
+const obj3 = { duration: 180, easing: Easing3.out(_mod1658.Easing.cubic) };
+Easing3 = _mod1658.Easing;
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGamePickerConstants.tsx");
 
 export const GRID_COLUMNS = 3;
 export const GRID_GAP = PX_12;
 export const SCREEN_HORIZONTAL_PADDING = PX_16;
 export const TILE_ASPECT_RATIO = 0.75;
-export const THUMBNAIL_WIDTH = 37;
-export const THUMBNAIL_ASPECT_RATIO = 0.7708333333333334;
-export const FOOTER_THUMBNAIL_GAP = tmp2;
-export const THUMBNAIL_HIT_SLOP = rect;
 export const FOOTER_BORDER_WIDTH = 1;
-export const SELECTED_BORDER_WIDTH = 2;
 export const GRID_SELECTED_BORDER_WIDTH = roundToNearestPixelResult;
 export const GRID_SELECTED_GAP_WIDTH = roundToNearestPixelResult1;
 export const MAX_SELECTIONS = 10;
 export const GRID_COVER_HAIRLINE_WIDTH = 1;
 export const MIN_SELECTIONS = 1;
+export const INTEREST_GAME_TRAY_CARD_HEIGHT = 86;
+export const INTEREST_GAME_TRAY_HEIGHT = sum;
 export const TRAY_ENTER_MS = 300;
 export const TRAY_EXIT_MS = 300;
 export const FIRST_RUN_TRAY_ENTER = obj;

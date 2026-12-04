@@ -1,24 +1,24 @@
-// Module ID: 11410
-// Function ID: 11411
+// Module ID: 11477
+// Function ID: 11478
 // Name: ChannelFollowSuccessAlert
-// Dependencies: [19, 21, 11411, 11412, 11413, 11414, 11415, 11416, 1112, 5154, 5958, 5161, 10259, 12, 5704, 5866, 5672, 2]
+// Dependencies: [19, 21, 11478, 11479, 11480, 11481, 11482, 11483, 1113, 5218, 6022, 5225, 10326, 12, 5768, 5930, 5736, 2]
 // Exports: default
 
-// Module 11410 (ChannelFollowSuccessAlert)
+// Module 11477 (ChannelFollowSuccessAlert)
 import _modDef12 from "module_12" /* 12 */;
-import intl3 from "intl" /* 1112 */;
-import AlertDefault from "Alert" /* 5704 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import AssetRegistry from "AssetRegistry" /* 11411 */;
-import AssetRegistry2 from "AssetRegistry" /* 11412 */;
-import AssetRegistry3 from "AssetRegistry" /* 11413 */;
-import AssetRegistry4 from "AssetRegistry" /* 11414 */;
-import AssetRegistry5 from "AssetRegistry" /* 11415 */;
-import AssetRegistry6 from "AssetRegistry" /* 11416 */;
+import intl3 from "intl" /* 1113 */;
+import AlertDefault from "Alert" /* 5768 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 11478 */;
+import AssetRegistry2 from "AssetRegistry" /* 11479 */;
+import AssetRegistry3 from "AssetRegistry" /* 11480 */;
+import AssetRegistry4 from "AssetRegistry" /* 11481 */;
+import AssetRegistry5 from "AssetRegistry" /* 11482 */;
+import AssetRegistry6 from "AssetRegistry" /* 11483 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,12 +84,12 @@ export default function ChannelFollowSuccessAlert(arg0) {
   const tmp6 = obj.isThemeDark(tmp4) ? items1 : items;
   _require = tmp6;
   items = [tmp6];
-  const tmp5Result = require("module_10259");
+  const tmp5Result = require("module_10326");
   const stableMemo = tmp5Result.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(closure_0);
   }, items);
-  const tmp5Result2 = require("module_10259");
+  const tmp5Result2 = require("module_10326");
   const stableMemo1 = tmp5Result2.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(items2);
@@ -97,16 +97,16 @@ export default function ChannelFollowSuccessAlert(arg0) {
   const obj2 = { confirmText: intl.string(require("intl").t["+IrDzN"]), children: items1 };
   const tmp2Result = AlertDefault;
   const merged = Object.assign(arg0);
-  intl = tmp5(1112).intl;
+  intl = tmp5(1113).intl;
   items1 = [, , ];
   const obj3 = { source: stableMemo, style: tmp.image };
   items1[0] = closure_3(FastImageDefault, obj3);
   const obj4 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stableMemo1() };
-  const Text = tmp5(5672).Text;
+  const Text = tmp5(5736).Text;
   items1[1] = closure_3(Text, obj4);
   const obj5 = { style: tmp.text, variant: "body-md/medium", color: "text-muted", children: intl2.string(require("intl").t["2QbSea"]) };
-  const Text2 = tmp5(5672).Text;
-  intl2 = tmp5(1112).intl;
+  const Text2 = tmp5(5736).Text;
+  intl2 = tmp5(1113).intl;
   items1[2] = closure_3(Text2, obj5);
   return closure_4(tmp2Result, obj2);
 };

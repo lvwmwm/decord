@@ -1,14 +1,14 @@
-// Module ID: 5875
-// Function ID: 5876
+// Module ID: 5939
+// Function ID: 5940
 // Name: LinkIcon
-// Dependencies: [19, 21, 575, 5865, 5876, 2]
+// Dependencies: [19, 21, 575, 5929, 5940, 2]
 // Exports: LinkIcon
 
-// Module 5875 (LinkIcon)
+// Module 5939 (LinkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 5876 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 5940 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

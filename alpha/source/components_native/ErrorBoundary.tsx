@@ -1,23 +1,23 @@
-// Module ID: 16227
-// Function ID: 16228
+// Module ID: 16295
+// Function ID: 16296
 // Name: components_native/ErrorBoundary
-// Dependencies: [5, 32, 19, 17, 11577, 21, 5154, 504, 12065, 5686, 1112, 5215, 1243, 572, 1187, 10515, 5672, 2]
+// Dependencies: [5, 32, 19, 17, 11644, 21, 5218, 504, 12132, 5750, 1113, 5279, 1244, 572, 1188, 10581, 5736, 2]
 
-// Module 16227 (components_native/ErrorBoundary)
+// Module 16295 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import native2 from "native" /* 5215 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AppCrash from "AppCrash" /* 10515 */;
+import intl4 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import native2 from "native" /* 5279 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AppCrash from "AppCrash" /* 10581 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11577 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11644 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -120,13 +120,13 @@ function MaybeClearBuildOverride() {
     let obj2 = {
       variant: "secondary",
       loading: first,
-      text: intl.string(tmp3(1112).t["/Nz9rY"]),
+      text: intl.string(tmp3(1113).t["/Nz9rY"]),
       onPress: function clearOverride() {
           return obj(...arguments);
         }
     };
-    const Button = tmp3(5686).Button;
-    intl = tmp3(1112).intl;
+    const Button = tmp3(5750).Button;
+    intl = tmp3(1113).intl;
     return closure_9(Button, obj2);
   }
 }
@@ -214,8 +214,8 @@ class ErrorBoundary extends PureComponent {
       const obj3 = { style: tmp.buttons, children: items1 };
       items1 = [React4(MaybeClearBuildOverride, {}), ];
       const obj4 = { text: intl3.string(intl4.t["4n8OJn"]), onPress: self.handleReload };
-      const Button = tmp3(5686).Button;
-      intl3 = tmp3(1112).intl;
+      const Button = tmp3(5750).Button;
+      intl3 = tmp3(1113).intl;
       items1[1] = React4(Button, obj4);
       items[1] = authStore(metroImportDefault, obj3);
       items[2] = null;

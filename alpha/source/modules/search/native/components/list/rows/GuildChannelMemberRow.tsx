@@ -1,12 +1,12 @@
-// Module ID: 19559
-// Function ID: 19560
+// Module ID: 19628
+// Function ID: 19629
 // Name: GuildChannelMemberRow
-// Dependencies: [19, 21, 10395, 2]
+// Dependencies: [19, 21, 10461, 2]
 // Exports: default
 
-// Module 19559 (GuildChannelMemberRow)
+// Module 19628 (GuildChannelMemberRow)
 import Fragment from "Fragment" /* 21 */;
-import UserRowDefault from "UserRow" /* 10395 */;
+import UserRowDefault from "UserRow" /* 10461 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

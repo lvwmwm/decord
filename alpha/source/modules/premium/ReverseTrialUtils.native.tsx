@@ -1,12 +1,12 @@
-// Module ID: 8518
-// Function ID: 8519
+// Module ID: 8583
+// Function ID: 8584
 // Name: ReverseTrialUtils
-// Dependencies: [1388, 504, 2]
+// Dependencies: [1389, 504, 2]
 // Exports: maybeShowReverseTrialFollowupUpsellModal, maybeShowReverseTrialInitialUpsellModal, useIsInReverseTrial, useReverseTrialDaysRemaining
 
-// Module 8518 (ReverseTrialUtils)
+// Module 8583 (ReverseTrialUtils)
 import get_initialized from "get initialized" /* 504 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

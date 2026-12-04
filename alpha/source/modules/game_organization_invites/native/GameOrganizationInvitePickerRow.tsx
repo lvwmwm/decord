@@ -1,16 +1,16 @@
-// Module ID: 11930
-// Function ID: 11931
+// Module ID: 11997
+// Function ID: 11998
 // Name: GameOrganizationInvitePickerRow
-// Dependencies: [19, 10562, 5783, 21, 11931, 5663, 575, 6759, 11932, 5671, 6717, 5672, 1112, 2707, 10564, 2]
+// Dependencies: [19, 10628, 5847, 21, 11998, 5727, 575, 6824, 11999, 5735, 6781, 5736, 1113, 2708, 10630, 2]
 
-// Module 11930 (GameOrganizationInvitePickerRow)
+// Module 11997 (GameOrganizationInvitePickerRow)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5663 */;
-import Constants from "Constants" /* 5783 */;
-import TableRow2 from "TableRow" /* 6759 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10562 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11931 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11932 */;
+import useToken from "useToken" /* 5727 */;
+import Constants from "Constants" /* 5847 */;
+import TableRow2 from "TableRow" /* 6824 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10628 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11998 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11999 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -20,8 +20,8 @@ const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSe
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const _modDef2707 = tmp(2707);
-const InviteButtonDefault = tmp(10564);
+const _modDef2708 = tmp(2708);
+const InviteButtonDefault = tmp(10630);
 let closure_4 = InstantInviteSendStateStore.useInstantInviteSendStates;
 const InviteSendStates = Constants.InviteSendStates;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -66,13 +66,13 @@ const memoResult = react.memo(function GameOrganizationInvitePickerRow(organizat
   if (null != memberCount) {
     if (null != maxMembers) {
       const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items1 };
-      const Stack = tmp4(5671).Stack;
+      const Stack = tmp4(5735).Stack;
       const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-      const GroupIcon = tmp4(6717).GroupIcon;
+      const GroupIcon = tmp4(6781).GroupIcon;
       items1 = [metroRequire(GroupIcon, obj6), ];
-      const obj7 = { variant: "body-xs/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2707.VuENGl, obj8) };
-      const Text = tmp4(5672).Text;
-      intl = tmp4(1112).intl;
+      const obj7 = { variant: "body-xs/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2708.VuENGl, obj8) };
+      const Text = tmp4(5736).Text;
+      intl = tmp4(1113).intl;
       obj8 = { count: memberCount, max: maxMembers };
       items1[1] = metroRequire(Text, obj7);
       tmp10 = metroImportDefault(Stack, obj5);

@@ -1,14 +1,14 @@
-// Module ID: 5873
-// Function ID: 5874
+// Module ID: 5937
+// Function ID: 5938
 // Name: UserMinusIcon
-// Dependencies: [19, 21, 575, 5865, 5874, 2]
+// Dependencies: [19, 21, 575, 5929, 5938, 2]
 // Exports: UserMinusIcon
 
-// Module 5873 (UserMinusIcon)
+// Module 5937 (UserMinusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 5874 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 5938 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

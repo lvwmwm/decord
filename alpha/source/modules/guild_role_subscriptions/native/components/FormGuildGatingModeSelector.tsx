@@ -1,18 +1,18 @@
-// Module ID: 20832
-// Function ID: 20833
+// Module ID: 20904
+// Function ID: 20905
 // Name: FormGuildGatingModeSelector
-// Dependencies: [19, 17, 21, 5154, 575, 20833, 5580, 1112, 5672, 20835, 6708, 7241, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 20905, 5644, 1113, 5736, 20907, 6772, 7306, 2]
 // Exports: default
 
-// Module 20832 (FormGuildGatingModeSelector)
+// Module 20904 (FormGuildGatingModeSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import Text_Text from "Text/Text" /* 5672 */;
+import intl5 from "intl" /* 1113 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import Text_Text from "Text/Text" /* 5736 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -43,7 +43,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   const onChange = isFullServerGating.onChange;
   let tmp = closure_8();
   dependencyMap = tmp;
-  let obj = isFullServerGating(20833);
+  let obj = isFullServerGating(20905);
   const roleSubscriptionSettingsDisabled = obj.useRoleSubscriptionSettingsDisabled();
   let items = [onChange];
   const items1 = [onChange, isFullServerGating, tmp];
@@ -76,15 +76,15 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
     }
     onChange(true);
   }, items1);
-  let obj3 = { icon: isFullServerGating(6708).TextIcon, title: intl.string(isFullServerGating(1112).t.rXqxhF), description: intl2.string(isFullServerGating(1112).t.yQiJne), selected: !isFullServerGating, onPress: callback, disabled: roleSubscriptionSettingsDisabled };
-  const tmp5 = onChange(20835);
-  intl = isFullServerGating(1112).intl;
-  intl2 = isFullServerGating(1112).intl;
+  let obj3 = { icon: isFullServerGating(6772).TextIcon, title: intl.string(isFullServerGating(1113).t.rXqxhF), description: intl2.string(isFullServerGating(1113).t.yQiJne), selected: !isFullServerGating, onPress: callback, disabled: roleSubscriptionSettingsDisabled };
+  const tmp5 = onChange(20907);
+  intl = isFullServerGating(1113).intl;
+  intl2 = isFullServerGating(1113).intl;
   items2 = [closure_5(tmp5, obj3), ];
-  let obj4 = { icon: isFullServerGating(7241).KeyIcon, title: intl3.string(isFullServerGating(1112).t.WzC9s6), description: intl4.string(isFullServerGating(1112).t.WmagiB), selected: isFullServerGating, onPress: callback1, disabled: roleSubscriptionSettingsDisabled };
-  const tmp6 = onChange(20835);
-  intl3 = isFullServerGating(1112).intl;
-  intl4 = isFullServerGating(1112).intl;
+  let obj4 = { icon: isFullServerGating(7306).KeyIcon, title: intl3.string(isFullServerGating(1113).t.WzC9s6), description: intl4.string(isFullServerGating(1113).t.WmagiB), selected: isFullServerGating, onPress: callback1, disabled: roleSubscriptionSettingsDisabled };
+  const tmp6 = onChange(20907);
+  intl3 = isFullServerGating(1113).intl;
+  intl4 = isFullServerGating(1113).intl;
   items2[1] = closure_5(tmp6, obj4);
   return closure_7(View, obj2);
 };

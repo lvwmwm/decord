@@ -1,12 +1,12 @@
-// Module ID: 19478
-// Function ID: 19479
+// Module ID: 19547
+// Function ID: 19548
 // Name: threads/FormError
-// Dependencies: [1112, 8315, 2]
+// Dependencies: [1113, 8380, 2]
 // Exports: makeApiNameRequiredError, makeAutomodViolationError, makeEmptyMessageError, makeEmptyTitleError, renderError
 
-// Module 19478 (threads/FormError)
-import intl2 from "intl" /* 1112 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8315 */;
+// Module 19547 (threads/FormError)
+import intl2 from "intl" /* 1113 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8380 */;
 import size from "module_2" /* 2 */;
 
 const FormSubmitErrorType = { EmptyContent: 0, [0]: "EmptyContent", AutomodViolation: 1, [1]: "AutomodViolation", ApiValidation: 2, [2]: "ApiValidation" };

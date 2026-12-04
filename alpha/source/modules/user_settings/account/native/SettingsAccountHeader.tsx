@@ -1,25 +1,25 @@
-// Module ID: 16414
-// Function ID: 16415
+// Module ID: 16481
+// Function ID: 16482
 // Name: SettingsAccountHeader
-// Dependencies: [19, 17, 5096, 1388, 1071, 7910, 21, 5154, 575, 16415, 1112, 8168, 504, 7269, 6784, 6759, 5686, 2]
+// Dependencies: [19, 17, 5160, 1389, 1071, 7975, 21, 5218, 575, 16482, 1113, 8233, 504, 7334, 6849, 6824, 5750, 2]
 
-// Module 16414 (SettingsAccountHeader)
+// Module 16481 (SettingsAccountHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl from "intl" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6784 */;
-import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7269 */;
-import Constants2 from "Constants" /* 7910 */;
-import openUserSettings from "openUserSettings" /* 8168 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16415 */;
+import intl from "intl" /* 1113 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
+import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7334 */;
+import Constants2 from "Constants" /* 7975 */;
+import openUserSettings from "openUserSettings" /* 8233 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16482 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -77,7 +77,7 @@ const memoResult = react.memo(function SettingsAccountHeader() {
     if (null != bannerText) {
       ({ title: obj5.label, title: obj5.accessibilityLabel } = bannerText);
       const obj9 = { onPress: callback, variant: "danger", label: null, accessibilityLabel: null, trailing: React4(components_Button_Button.Button, obj10), start: true, end: true };
-      const TableRow = tmp2(6759).TableRow;
+      const TableRow = tmp2(6824).TableRow;
       obj10 = { text: null, accessibilityLabel: null, onPress: callback };
       ({ button: obj6.text, button: obj6.accessibilityLabel } = bannerText);
       tmp14 = React4(TableRow, obj9);

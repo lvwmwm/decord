@@ -1,21 +1,21 @@
-// Module ID: 17069
-// Function ID: 17070
+// Module ID: 17132
+// Function ID: 17133
 // Name: ResubscribedAlert
-// Dependencies: [19, 17, 21, 5154, 575, 5704, 1112, 5866, 17070, 1187, 5672, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5768, 1113, 5930, 17133, 1188, 5736, 2]
 // Exports: default
 
-// Module 17069 (ResubscribedAlert)
+// Module 17132 (ResubscribedAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AlertDefault from "Alert" /* 5704 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17070 */;
+import intl4 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AlertDefault from "Alert" /* 5768 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17133 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

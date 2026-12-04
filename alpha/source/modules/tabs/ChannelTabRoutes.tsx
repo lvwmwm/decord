@@ -1,17 +1,17 @@
-// Module ID: 13603
-// Function ID: 13604
+// Module ID: 13669
+// Function ID: 13670
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 5010, 5205, 5192, 1112, 4356, 1099, 2]
+// Dependencies: [1071, 5074, 5269, 5256, 1113, 4370, 1100, 2]
 // Exports: getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13603 (ChannelTabRoutes)
-import _mod1099 from "module_1099" /* 1099 */;
-import intl6 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import matchPathCompat from "matchPathCompat" /* 5192 */;
-import RouteUtils from "RouteUtils" /* 5205 */;
+// Module 13669 (ChannelTabRoutes)
+import _mod1100 from "module_1100" /* 1100 */;
+import intl6 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import matchPathCompat from "matchPathCompat" /* 5256 */;
+import RouteUtils from "RouteUtils" /* 5269 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
@@ -58,8 +58,8 @@ function getRouteTabForLocation(location) {
     const tmp2 = require;
     if (null != obj.matchPath(pathname, obj6)) {
       const _HermesInternal = HermesInternal;
-      const obj7 = { kind: "route", routePath: "" + pathname + search + str, routeLabel: intl.string(_modDef4356.uk6jhJ) };
-      intl = tmp2(1112).intl;
+      const obj7 = { kind: "route", routePath: "" + pathname + search + str, routeLabel: intl.string(_modDef4370.uk6jhJ) };
+      intl = tmp2(1113).intl;
       tmp5 = obj7;
     }
   }
@@ -106,7 +106,7 @@ export function getFriendsTabLocation() {
 export { getRouteTabForLocation };
 export function getTabLocationForPath(path) {
   let tmp9;
-  const obj = _mod1099;
+  const obj = _mod1100;
   const parsePathResult = obj.parsePath(path);
   const pathname = parsePathResult.pathname;
   const obj2 = { pathname, search: parsePathResult.search, hash: parsePathResult.hash };

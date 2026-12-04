@@ -1,11 +1,11 @@
-// Module ID: 4966
-// Function ID: 4967
+// Module ID: 5029
+// Function ID: 5030
 // Name: getLocalizedLink
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: default
 
-// Module 4966 (getLocalizedLink)
-import intl from "intl" /* 1112 */;
+// Module 5029 (getLocalizedLink)
+import intl from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/links/getLocalizedLink.tsx");

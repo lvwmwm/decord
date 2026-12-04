@@ -1,16 +1,16 @@
-// Module ID: 7830
-// Function ID: 7831
+// Module ID: 7895
+// Function ID: 7896
 // Name: XboxLinkPreConnect
-// Dependencies: [19, 7818, 1071, 21, 5154, 1504, 7831, 7832, 1112, 2]
+// Dependencies: [19, 7883, 1071, 21, 5218, 1505, 7896, 7897, 1113, 2]
 // Exports: default
 
-// Module 7830 (XboxLinkPreConnect)
+// Module 7895 (XboxLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7818 */;
-import _modDef7831 from "module_7831" /* 7831 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7883 */;
+import _modDef7896 from "module_7896" /* 7896 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -25,7 +25,7 @@ export default function XboxLinkPreConnect(autoStart) {
   navigation = undefined;
   autoStart = autoStart.autoStart;
   const tmp = closure_7();
-  let obj = navigation(1504);
+  let obj = navigation(1505);
   navigation = obj.useNavigation();
   const items = [navigation];
   const items1 = [navigation];
@@ -36,11 +36,11 @@ export default function XboxLinkPreConnect(autoStart) {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef7831 };
+    const obj = { uri: _modDef7896 };
     return obj;
   }, []);
-  const TwoWayLinkPreConnect = navigation(7832).TwoWayLinkPreConnect;
-  const intl = navigation(1112).intl;
-  const intl2 = navigation(1112).intl;
-  return <TwoWayLinkPreConnect platformType={PlatformTypes.XBOX} onError={callback1} onNext={callback} img={memo} imgStyle={tmp.image} title={intl.string(navigation(1112).t["e/z3na"])} body={intl2.string(navigation(1112).t["7tXu0i"])} autoStart={autoStart} />;
+  const TwoWayLinkPreConnect = navigation(7897).TwoWayLinkPreConnect;
+  const intl = navigation(1113).intl;
+  const intl2 = navigation(1113).intl;
+  return <TwoWayLinkPreConnect platformType={PlatformTypes.XBOX} onError={callback1} onNext={callback} img={memo} imgStyle={tmp.image} title={intl.string(navigation(1113).t["e/z3na"])} body={intl2.string(navigation(1113).t["7tXu0i"])} autoStart={autoStart} />;
 };

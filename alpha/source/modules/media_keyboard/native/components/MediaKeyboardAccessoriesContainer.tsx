@@ -1,16 +1,16 @@
-// Module ID: 19185
-// Function ID: 19186
+// Module ID: 19253
+// Function ID: 19254
 // Name: MediaKeyboardAccessoriesContainer
-// Dependencies: [19, 17, 10708, 21, 1380, 5154, 1657, 504, 2]
+// Dependencies: [19, 17, 10775, 21, 1381, 5218, 1658, 504, 2]
 // Exports: default
 
-// Module 19185 (MediaKeyboardAccessoriesContainer)
+// Module 19253 (MediaKeyboardAccessoriesContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10708 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import NativeMenuStore from "NativeMenuStore" /* 10775 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,7 +59,7 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
     return obj;
   }, items);
   importDefault = react.useRef(false);
-  let obj = require("module_1657");
+  let obj = require("module_1658");
   sharedValue = obj.useSharedValue(false);
   const items1 = [sharedValue];
   const callback = react.useCallback(() => {
@@ -68,10 +68,10 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
       const result = sharedValue.set(true);
     }
   }, items1);
-  let tmp7 = require("module_1657");
+  let tmp7 = require("module_1658");
   const items2 = [closure_8, animateOnMount, sharedValue, animatedIndex, initialPosition, animatedPosition, , ];
   const useAnimatedStyle = tmp7.useAnimatedStyle;
-  items2[6] = require("module_1657").interpolate;
+  items2[6] = require("module_1658").interpolate;
   items2[7] = closure_6;
   let c0;
   let c1;
@@ -118,7 +118,7 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
   const tmp3Result = tmp3(sharedValue[7]);
   const stateFromStores = tmp3Result.useStateFromStores(items4, () => open.isOpen());
   let str;
-  const View = require("module_1657").View;
+  const View = require("module_1658").View;
   const tmp18 = jsx;
   if (stateFromStores) {
     str = "no-hide-descendants";

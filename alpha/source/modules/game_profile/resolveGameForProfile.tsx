@@ -1,14 +1,14 @@
-// Module ID: 16104
-// Function ID: 16105
+// Module ID: 16172
+// Function ID: 16173
 // Name: resolveGameForProfile
-// Dependencies: [5, 2168, 2144, 1071, 7570, 9266, 2]
+// Dependencies: [5, 2169, 2145, 1071, 7635, 9329, 2]
 // Exports: default
 
-// Module 16104 (resolveGameForProfile)
+// Module 16172 (resolveGameForProfile)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import GameStore from "GameStore" /* 2144 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;

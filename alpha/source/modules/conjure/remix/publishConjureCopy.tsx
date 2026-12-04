@@ -1,17 +1,17 @@
-// Module ID: 10610
-// Function ID: 10611
+// Module ID: 10677
+// Function ID: 10678
 // Name: publishConjureCopy
-// Dependencies: [5, 5338, 1071, 10611, 7718, 7761, 10613, 10615, 10630, 1112, 4356, 572, 10625, 1098, 8899, 2]
+// Dependencies: [5, 5402, 1071, 10678, 7783, 7826, 10666, 10680, 10682, 10697, 1113, 4370, 572, 10692, 1099, 8962, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 10610 (publishConjureCopy)
+// Module 10677 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1098 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
-import transitionToGuild from "transitionToGuild" /* 8899 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10611 */;
+import router_utils from "router_utils" /* 1099 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
+import transitionToGuild from "transitionToGuild" /* 8962 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10678 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_5, closure_7, message2;
@@ -74,7 +74,7 @@ let obj = function _allowConjureRemixPermissions() {
       let c4;
       try {
         let closure_2;
-        let prop;
+        let closure_3;
         c6 = 2;
         if (0 === c5) {
           if (arg0 === 1) {
@@ -85,9 +85,8 @@ let obj = function _allowConjureRemixPermissions() {
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            let closure_3 = tmp;
             closure_2 = undefined;
-            prop = undefined;
+            closure_3 = undefined;
             c4 = 1;
             c5 = 2;
             c6 = 1;
@@ -112,17 +111,13 @@ let obj = function _allowConjureRemixPermissions() {
             } else {
               const obj10 = closure_131_0(closure_131_2[5]);
               closure_2 = obj10.conjurePendingBotPermissions(closure_131_4.getIntegrationStatus(closure_0));
-              const integrationStatus = closure_131_4.getIntegrationStatus(closure_1);
-              prop = undefined;
-              if (integrationStatus != null) {
-                prop = integrationStatus.approvable_bot_permissions;
-              }
+              closure_3 = closure_131_1(closure_131_2[6])(closure_1);
               let result = null;
               if (null != closure_2) {
                 result = null;
-                if (null != prop) {
+                if (null != closure_3) {
                   const obj2 = closure_131_0(closure_131_2[5]);
-                  result = obj2.conjureBotPermissionsWithin(closure_2, prop);
+                  result = obj2.conjureBotPermissionsWithin(closure_2, closure_3);
                 }
               }
               c4 = result;
@@ -147,10 +142,10 @@ let obj = function _allowConjureRemixPermissions() {
           c6 = 3;
           return { value: true, done: true };
         }
-      } catch (tmp29) {
+      } catch (tmp26) {
         if (0 === c4) {
           c6 = 3;
-          throw tmp29;
+          throw tmp26;
         } else {
           c5 = 1;
         }
@@ -234,7 +229,7 @@ obj = function _publishConjureCopy() {
                       c8 = 4;
                       c9 = 1;
                       const obj7 = { value: obj13.requestConjureInstallConsent(projectId, closure_1), done: false };
-                      obj13 = closure_133_0(closure_133_2[6]);
+                      obj13 = closure_133_0(closure_133_2[7]);
                       return obj7;
                     }
                   }
@@ -255,8 +250,8 @@ obj = function _publishConjureCopy() {
                 if (message2 instanceof Error) {
                   message = message2.message;
                 } else {
-                  const intl = closure_133_0(closure_133_2[9]).intl;
-                  message = intl.string(closure_133_1(closure_133_2[10]).gMWZeG);
+                  const intl = closure_133_0(closure_133_2[10]).intl;
+                  message = intl.string(closure_133_1(closure_133_2[11]).gMWZeG);
                 }
               } else if (4 === c8) {
                 if (arg0 === 1) {
@@ -288,7 +283,7 @@ obj = function _publishConjureCopy() {
                 } else {
                   let tmp15 = null;
                   if (true !== value.ok) {
-                    tmp15 = closure_133_1(closure_133_2[8])(value);
+                    tmp15 = closure_133_1(closure_133_2[9])(value);
                   }
                   message = tmp15;
                   c6 = 0;
@@ -322,12 +317,12 @@ obj = function _publishConjureCopy() {
                 c8 = 7;
                 c9 = 1;
                 const obj17 = { value: obj4.waitForAppChannel(projectId, closure_1), done: false };
-                obj4 = closure_133_0(closure_133_2[6]);
+                obj4 = closure_133_0(closure_133_2[7]);
                 return obj17;
               }
               if (null != message) {
                 const obj18 = { type: "CONJURE_PROJECT_PUBLISH_FAILED", projectId, message };
-                const obj10 = closure_133_1(closure_133_2[11]);
+                const obj10 = closure_133_1(closure_133_2[12]);
                 obj10.dispatch(obj18);
                 c9 = 3;
                 return { value: null, done: true };
@@ -336,7 +331,7 @@ obj = function _publishConjureCopy() {
                 c8 = 8;
                 c9 = 1;
                 const obj19 = { value: obj8.refreshPublishedProject(projectId, { isPreview: false }), done: false };
-                obj8 = closure_133_0(closure_133_2[12]);
+                obj8 = closure_133_0(closure_133_2[13]);
                 return obj19;
               }
             }
@@ -344,7 +339,7 @@ obj = function _publishConjureCopy() {
             c8 = 5;
             c9 = 1;
             const obj20 = { value: obj15.publishProject(projectId), done: false };
-            obj15 = closure_133_0(closure_133_2[7]);
+            obj15 = closure_133_0(closure_133_2[8]);
             return obj20;
           }
         } catch (tmp75) {

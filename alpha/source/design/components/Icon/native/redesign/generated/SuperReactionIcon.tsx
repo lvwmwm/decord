@@ -1,14 +1,14 @@
-// Module ID: 10010
-// Function ID: 10011
+// Module ID: 10074
+// Function ID: 10075
 // Name: SuperReactionIcon
-// Dependencies: [19, 21, 575, 5865, 10011, 2]
+// Dependencies: [19, 21, 575, 5929, 10075, 2]
 // Exports: SuperReactionIcon
 
-// Module 10010 (SuperReactionIcon)
+// Module 10074 (SuperReactionIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 10011 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 10075 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

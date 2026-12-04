@@ -1,21 +1,21 @@
-// Module ID: 12081
-// Function ID: 12082
+// Module ID: 12148
+// Function ID: 12149
 // Name: GameOrganizationJoinModal
-// Dependencies: [19, 11333, 12082, 21, 7271, 6787, 12083, 12088, 11887, 12115, 1112, 12079, 2]
+// Dependencies: [19, 11400, 12149, 21, 7336, 6852, 12150, 12155, 11954, 12182, 1113, 12146, 2]
 // Exports: default
 
-// Module 12081 (GameOrganizationJoinModal)
+// Module 12148 (GameOrganizationJoinModal)
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11333 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12079 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12146 */;
 import react from "react" /* 19 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12082 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12149 */;
 import size from "module_2" /* 2 */;
 
 function SingleCharacterJoinModal(code) {
   code = code.code;
-  let obj = code(7271);
+  let obj = code(7336);
   items = [code];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj3;
@@ -34,11 +34,11 @@ function SingleCharacterJoinModal(code) {
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(code(11887).Modal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.ACCEPT, gradientColor: "purple" });
+  return jsx(code(11954).Modal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.ACCEPT, gradientColor: "purple" });
 }
 function MultiCharacterJoinModal(code) {
   code = code.code;
-  let obj = code(7271);
+  let obj = code(7336);
   items = [code];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj3;
@@ -71,9 +71,9 @@ function MultiCharacterJoinModal(code) {
     obj5 = NavigatorHeader;
     return obj;
   }, items);
-  const StepModal = code(12115).StepModal;
-  const intl = code(1112).intl;
-  return <StepModal screens={navigatorScreens} initialRouteName={GameOrganizationJoinScenes.VIEW} steps={items} headerBackTitle={intl.string(code(1112).t["13/7kX"])} gradientColor="purple" />;
+  const StepModal = code(12182).StepModal;
+  const intl = code(1113).intl;
+  return <StepModal screens={navigatorScreens} initialRouteName={GameOrganizationJoinScenes.VIEW} steps={items} headerBackTitle={intl.string(code(1113).t["13/7kX"])} gradientColor="purple" />;
 }
 const constants = GameOrganizationInviteConstants.GameOrganizationCharacterMode;
 const GameOrganizationJoinScenes = GameOrganizationJoinModalConstants.GameOrganizationJoinScenes;

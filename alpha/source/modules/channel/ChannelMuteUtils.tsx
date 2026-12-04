@@ -1,11 +1,11 @@
-// Module ID: 10745
-// Function ID: 10746
+// Module ID: 10811
+// Function ID: 10812
 // Name: ChannelMuteUtils
-// Dependencies: [2172, 2]
+// Dependencies: [2173, 2]
 // Exports: getMuteSettings
 
-// Module 10745 (ChannelMuteUtils)
-import _modDef2172 from "module_2172" /* 2172 */;
+// Module 10811 (ChannelMuteUtils)
+import _modDef2173 from "module_2173" /* 2173 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/ChannelMuteUtils.tsx");
@@ -15,7 +15,7 @@ export function getMuteSettings(selected_time_window) {
   const mute_config = { selected_time_window, end_time: toISOStringResult };
   toISOStringResult = null;
   if (selected_time_window > 0) {
-    const obj2 = _modDef2172();
+    const obj2 = _modDef2173();
     const addResult = obj2.add(selected_time_window, "second");
     toISOStringResult = addResult.toISOString();
   }

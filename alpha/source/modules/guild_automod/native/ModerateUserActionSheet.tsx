@@ -1,24 +1,24 @@
-// Module ID: 12234
-// Function ID: 12235
+// Module ID: 12301
+// Function ID: 12302
 // Name: ModerateUserActionSheet
-// Dependencies: [19, 5066, 5025, 5086, 1388, 1071, 21, 5154, 504, 12235, 12236, 5767, 5581, 7612, 1112, 10521, 5719, 12237, 2123, 12233, 5073, 12260, 12241, 5873, 12262, 12264, 12266, 7555, 7554, 12268, 6850, 2]
+// Dependencies: [19, 5130, 5089, 5150, 1389, 1071, 21, 5218, 504, 12302, 12303, 5831, 5645, 7677, 1113, 10587, 5783, 12304, 2124, 12300, 5137, 12327, 12308, 5937, 12329, 12331, 12333, 7620, 7619, 12335, 6915, 2]
 
-// Module 12234 (ModerateUserActionSheet)
+// Module 12301 (ModerateUserActionSheet)
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12235 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12236 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12241 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 12262 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 12266 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 12302 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12303 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12308 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 12329 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 12333 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -129,7 +129,7 @@ const memoResult = react.memo(function ModerateUserActionSheet(user) {
                       arr.pop();
                     }
                   };
-                  obj.pushLazy(asyncRequire(12237, dependencyMap.paths), obj2);
+                  obj.pushLazy(asyncRequire(12304, dependencyMap.paths), obj2);
                 }
         };
         const ActionSheetRow = tmp2(tmp3[13]).ActionSheetRow;

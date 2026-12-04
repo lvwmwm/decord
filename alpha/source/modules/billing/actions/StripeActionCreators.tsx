@@ -1,10 +1,10 @@
-// Module ID: 5915
-// Function ID: 5916
+// Module ID: 5979
+// Function ID: 5980
 // Name: StripeActionCreators
-// Dependencies: [5, 1071, 1286, 2]
+// Dependencies: [5, 1071, 1287, 2]
 // Exports: createSetupIntentForPaymentElements, createStripeSetupIntent
 
-// Module 5915 (StripeActionCreators)
+// Module 5979 (StripeActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

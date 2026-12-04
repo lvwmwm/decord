@@ -1,20 +1,20 @@
-// Module ID: 5541
-// Function ID: 5542
+// Module ID: 5605
+// Function ID: 5606
 // Name: UserSettingsActionCreators
-// Dependencies: [5, 5178, 1193, 1192, 1071, 1195, 4984, 1196, 1227, 572, 5214, 4979, 2]
+// Dependencies: [5, 5242, 1194, 1193, 1071, 1196, 5048, 1197, 1228, 572, 5278, 5043, 2]
 // Exports: saveClientTheme, saveGuildFolders
 
-// Module 5541 (UserSettingsActionCreators)
+// Module 5605 (UserSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import wrappers from "wrappers" /* 1227 */;
-import UserSettings from "UserSettings" /* 4979 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import wrappers from "wrappers" /* 1228 */;
+import UserSettings from "UserSettings" /* 5043 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -357,7 +357,7 @@ export function saveClientTheme(backgroundGradientPresetId, INFREQUENT_USER_ACTI
       arg0.theme = DARK;
       let obj2;
       if (null != backgroundGradientPresetId) {
-        const UInt32Value = tmp3(1227).UInt32Value;
+        const UInt32Value = tmp3(1228).UInt32Value;
         const obj = { value: tmp13 };
         obj2 = UInt32Value.create(obj);
       }

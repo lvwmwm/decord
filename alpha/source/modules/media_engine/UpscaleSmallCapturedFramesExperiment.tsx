@@ -1,10 +1,10 @@
-// Module ID: 15709
-// Function ID: 15710
+// Module ID: 15777
+// Function ID: 15778
 // Name: UpscaleSmallCapturedFramesExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 15709 (UpscaleSmallCapturedFramesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15777 (UpscaleSmallCapturedFramesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

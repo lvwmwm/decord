@@ -1,20 +1,20 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19098
+// Function ID: 19099
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5025, 5338, 7728, 10613, 7749, 19031, 19032, 19034, 2]
+// Dependencies: [5, 19, 5089, 5402, 7793, 10680, 7814, 19099, 19100, 19102, 2]
 // Exports: default
 
-// Module 19030 (useConjureStartPublish)
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10613 */;
-import conjurePublishReview from "conjurePublishReview" /* 19031 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19032 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 19034 */;
+// Module 19098 (useConjureStartPublish)
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10680 */;
+import conjurePublishReview from "conjurePublishReview" /* 19099 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19100 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 19102 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

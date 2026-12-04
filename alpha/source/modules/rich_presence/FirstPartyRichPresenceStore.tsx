@@ -1,14 +1,14 @@
-// Module ID: 7708
-// Function ID: 7709
+// Module ID: 7773
+// Function ID: 7774
 // Name: FirstPartyRichPresenceStore
-// Dependencies: [7709, 14909, 1345, 504, 572, 2]
+// Dependencies: [7774, 14979, 1346, 504, 572, 2]
 
-// Module 7708 (FirstPartyRichPresenceStore)
+// Module 7773 (FirstPartyRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import StageChannelSelfRichPresenceStoreDefault from "StageChannelSelfRichPresenceStore" /* 14909 */;
-import ConjureRichPresenceStore from "ConjureRichPresenceStore" /* 7709 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import StageChannelSelfRichPresenceStoreDefault from "StageChannelSelfRichPresenceStore" /* 14979 */;
+import ConjureRichPresenceStore from "ConjureRichPresenceStore" /* 7774 */;
 import size from "module_2" /* 2 */;
 
 function updateActivities() {
@@ -22,8 +22,8 @@ function updateActivities() {
     }
     continue;
   }
-  let flag = !_modDef1345(items, items);
-  _modDef1345(items, items);
+  let flag = !_modDef1346(items, items);
+  _modDef1346(items, items);
   if (flag) {
     flag = true;
   }

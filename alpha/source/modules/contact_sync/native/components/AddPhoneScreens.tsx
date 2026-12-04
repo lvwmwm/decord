@@ -1,24 +1,24 @@
-// Module ID: 13460
-// Function ID: 13461
+// Module ID: 13526
+// Function ID: 13527
 // Name: AddPhoneScreens
-// Dependencies: [5, 32, 19, 17, 1388, 13433, 21, 5154, 6845, 575, 1504, 5672, 1112, 7317, 7318, 13432, 563, 7310, 38, 7350, 7265, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 13499, 21, 5218, 6910, 575, 1505, 5736, 1113, 7382, 7383, 13498, 563, 7375, 38, 7415, 7330, 2]
 // Exports: AddPhoneScreen, VerifyPasswordScreen, VerifyPhoneScreen
 
-// Module 13460 (AddPhoneScreens)
+// Module 13526 (AddPhoneScreens)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7310 */;
-import AddPhoneDefault from "AddPhone" /* 7317 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7318 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13432 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13433 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7375 */;
+import AddPhoneDefault from "AddPhone" /* 7382 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7383 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13498 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13499 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const PhoneActionCreatorsDefault = PhoneActionCreators;

@@ -1,18 +1,18 @@
-// Module ID: 11976
-// Function ID: 11977
+// Module ID: 12043
+// Function ID: 12044
 // Name: UserActivitySpotify
-// Dependencies: [19, 17, 7682, 21, 1379, 1286, 5858, 11977, 5686, 8595, 1112, 1187, 2]
+// Dependencies: [19, 17, 7747, 21, 1380, 1287, 5922, 12044, 5750, 8660, 1113, 1188, 2]
 // Exports: SpotifyPlayButton, attributeInstall, canOpenSpotifyUrl, openAlbum, openArtist, openTrack, openUrl
 
-// Module 11976 (UserActivitySpotify)
-import native from "native" /* 1187 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import react_nativeAll from "react-native" /* 1379 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8595 */;
+// Module 12043 (UserActivitySpotify)
+import native from "native" /* 1188 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import react_nativeAll from "react-native" /* 1380 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8660 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SpotifyConstants from "SpotifyConstants" /* 7682 */;
+import SpotifyConstants from "SpotifyConstants" /* 7747 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -23,16 +23,16 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f103221 = () => {
+const f103510 = () => {
 
 };
-const f103223 = () => {
+const f103512 = () => {
 
 };
-const f103225 = () => {
+const f103514 = () => {
 
 };
-const f103226 = (result) => {
+const f103515 = (result) => {
   let closure_0 = result;
   let obj = closure_2_0(closure_2_3[7]);
   const spotifyMetadataFromActivity = obj.getSpotifyMetadataFromActivity(closure_1_0, closure_1_1);
@@ -42,7 +42,7 @@ const f103226 = (result) => {
     const ALBUM = constants.ALBUM;
     if (closure_0) {
       const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(ALBUM, album_id, true, "mobile"));
-      catchPromise = openURLResult.catch(f103221);
+      catchPromise = openURLResult.catch(f103510);
     } else {
       const obj = closure_2_1(closure_2_3[6]);
       catchPromise = obj.openURL(closure_2_7.WEB_OPEN(ALBUM, album_id, "mobile"));
@@ -50,7 +50,7 @@ const f103226 = (result) => {
     return catchPromise;
   });
 };
-const f103227 = () => {
+const f103516 = () => {
 
 };
 ({ Linking: closure_4, View: hasOwnProperty } = react_native);
@@ -70,14 +70,14 @@ class SpotifyTrack extends PureComponent {
         const tmp2 = result;
         if (tmp2) {
           const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(TRACK, sync_id, true, "mobile"));
-          catchPromise = openURLResult.catch(f103221);
+          catchPromise = openURLResult.catch(f103510);
         } else {
           const obj = closure_2_1(closure_2_3[6]);
           catchPromise = obj.openURL(closure_2_7.WEB_OPEN(TRACK, tmp, "mobile"));
         }
         return catchPromise;
       });
-      let catchPromise = nextPromise.catch(f103223);
+      let catchPromise = nextPromise.catch(f103512);
     };
     return applyArgumentsResult;
   }
@@ -119,7 +119,7 @@ class SpotifyArtists extends PureComponent2 {
           const ARTIST = constants.ARTIST;
           if (closure_0) {
             const openURLResult = closure_3_4.openURL(closure_3_7.PLAYER_OPEN(ARTIST, result.artist_ids[closure_2], true, "mobile"));
-            catchPromise = openURLResult.catch(f103221);
+            catchPromise = openURLResult.catch(f103510);
           } else {
             const obj = closure_3_1(closure_3_3[6]);
             catchPromise = obj.openURL(closure_3_7.WEB_OPEN(ARTIST, tmp, "mobile"));
@@ -127,7 +127,7 @@ class SpotifyArtists extends PureComponent2 {
           return catchPromise;
         });
       });
-      let catchPromise = nextPromise.catch(f103225);
+      let catchPromise = nextPromise.catch(f103514);
     };
     return applyArgumentsResult;
   }
@@ -178,8 +178,8 @@ class SpotifyAlbum extends PureComponent3 {
       let closure_129_1;
       ({ activity: closure_129_0, userId: closure_129_1 } = require.props);
       const canOpenURLResult = React3.canOpenURL("" + metroRequire + ":");
-      const nextPromise = canOpenURLResult.then(f103226);
-      let catchPromise = nextPromise.catch(f103227);
+      const nextPromise = canOpenURLResult.then(f103515);
+      let catchPromise = nextPromise.catch(f103516);
     };
     return applyArgumentsResult;
   }
@@ -206,7 +206,7 @@ export function openUrl(arg0, ALBUM, album_id) {
   const tmp = arg0;
   if (tmp) {
     const openURLResult = React3.openURL(metroImportDefault.PLAYER_OPEN(ALBUM, album_id, true, "mobile"));
-    catchPromise = openURLResult.catch(f103221);
+    catchPromise = openURLResult.catch(f103510);
   } else {
     const obj = LinkingDefault;
     catchPromise = obj.openURL(metroImportDefault.WEB_OPEN(ALBUM, album_id, "mobile"));
@@ -222,14 +222,14 @@ export function openTrack(findActivityResult) {
     const tmp2 = result;
     if (tmp2) {
       const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(TRACK, sync_id, true, "mobile"));
-      catchPromise = openURLResult.catch(f103221);
+      catchPromise = openURLResult.catch(f103510);
     } else {
       const obj = closure_2_1(closure_2_3[6]);
       catchPromise = obj.openURL(closure_2_7.WEB_OPEN(TRACK, tmp, "mobile"));
     }
     return catchPromise;
   });
-  nextPromise.catch(f103223);
+  nextPromise.catch(f103512);
 }
 export function openArtist(arg0, arg1, arg2) {
   let closure_0 = arg0;
@@ -245,7 +245,7 @@ export function openArtist(arg0, arg1, arg2) {
       const ARTIST = constants.ARTIST;
       if (closure_0) {
         const openURLResult = closure_3_4.openURL(closure_3_7.PLAYER_OPEN(ARTIST, result.artist_ids[closure_2], true, "mobile"));
-        catchPromise = openURLResult.catch(f103221);
+        catchPromise = openURLResult.catch(f103510);
       } else {
         const obj = closure_3_1(closure_3_3[6]);
         catchPromise = obj.openURL(closure_3_7.WEB_OPEN(ARTIST, tmp, "mobile"));
@@ -253,14 +253,14 @@ export function openArtist(arg0, arg1, arg2) {
       return catchPromise;
     });
   });
-  nextPromise.catch(f103225);
+  nextPromise.catch(f103514);
 }
 export function openAlbum(activity, id) {
   let closure_0 = activity;
   let closure_1 = id;
   const canOpenURLResult = closure_4.canOpenURL("" + closure_6 + ":");
-  const nextPromise = canOpenURLResult.then(f103226);
-  nextPromise.catch(f103227);
+  const nextPromise = canOpenURLResult.then(f103515);
+  nextPromise.catch(f103516);
 }
 export function SpotifyPlayButton(activity) {
   let Button;
@@ -273,7 +273,7 @@ export function SpotifyPlayButton(activity) {
   let obj = { style: activity.style, children: closure_9(Button, obj2) };
   obj2 = {
     icon: closure_9(Icon, obj3),
-    text: intl.formatToPlainString(activity(1112).t.LEgD7t, obj4),
+    text: intl.formatToPlainString(activity(1113).t.LEgD7t, obj4),
     size: "sm",
     onPress: function handlePress() {
       const sync_id = activity.sync_id;
@@ -304,10 +304,10 @@ export function SpotifyPlayButton(activity) {
     },
     grow: true
   };
-  Button = activity(5686).Button;
+  Button = activity(5750).Button;
   obj3 = { source: AssetRegistryDefault };
-  Icon = activity(5686).Button.Icon;
-  intl = activity(1112).intl;
+  Icon = activity(5750).Button.Icon;
+  intl = activity(1113).intl;
   obj4 = { platform: activity.name };
   return closure_9(closure_5, obj);
 }

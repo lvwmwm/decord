@@ -1,25 +1,25 @@
-// Module ID: 16676
-// Function ID: 16677
+// Module ID: 16743
+// Function ID: 16744
 // Name: ScheduleDowntimeScreen
-// Dependencies: [5, 32, 19, 17, 1388, 1071, 21, 5581, 9072, 2123, 5154, 575, 8000, 1112, 2903, 1504, 7266, 10677, 563, 16677, 16678, 5860, 5886, 5672, 6850, 7613, 6759, 7527, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5645, 9135, 2124, 5218, 575, 8065, 1113, 2904, 1505, 7331, 10744, 563, 16744, 16745, 5924, 5950, 5736, 6915, 7678, 6824, 7592, 5750, 2]
 // Exports: default
 
-// Module 16676 (ScheduleDowntimeScreen)
+// Module 16743 (ScheduleDowntimeScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl11 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import _modDef2903 from "module_2903" /* 2903 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import InlineNotice2 from "InlineNotice" /* 8000 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10677 */;
+import intl11 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import _modDef2904 from "module_2904" /* 2904 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import InlineNotice2 from "InlineNotice" /* 8065 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10744 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ function OverlappingSchedulesWarning(conflictingEntries) {
   conflictingEntries = conflictingEntries.conflictingEntries;
   let tmp = null;
   if (0 !== conflictingEntries.length) {
-    const obj = { type: "warning", message: intl.string(_modDef2903["26A0Df"]), messageList: conflictingEntries.map((dayLabel) => "" + dayLabel.dayLabel + "  " + dayLabel.timeRange), role: "status" };
+    const obj = { type: "warning", message: intl.string(_modDef2904["26A0Df"]), messageList: conflictingEntries.map((dayLabel) => "" + dayLabel.dayLabel + "  " + dayLabel.timeRange), role: "status" };
     const InlineNotice = InlineNotice2.InlineNotice;
     intl = intl11.intl;
     tmp = unpackModuleId(InlineNotice, obj);
@@ -546,14 +546,14 @@ export default function ScheduleDowntimeScreen() {
       arrow: true,
       onPress: function handleStartTimePress() {
           const intl = intl11.intl;
-          const f134588 = (first1) => {
+          const f134957 = (first1) => {
             closure_1_12(first1);
             obj = closure_2_0(rule[17]);
             const result = (obj.timeToMinutes(first1) + 540) % 1440;
             const time = { hours: Math.floor(result / 60), minutes: result % 60 };
             closure_1_14(time);
           };
-          const stringResult = intl.string(_modDef2903["8bLRt0"]);
+          const stringResult = intl.string(_modDef2904["8bLRt0"]);
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           obj = {
             title: stringResult,
@@ -565,7 +565,7 @@ export default function ScheduleDowntimeScreen() {
             }
           };
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(9072, dependencyMap.paths);
+          const tmp3 = asyncRequire(9135, dependencyMap.paths);
           new Date(2025, 0, 1, first1.hours, first1.minutes, 0, 0);
           openLazy(tmp3, "ScheduleDowntimeStartTimePicker", obj);
         }
@@ -583,7 +583,7 @@ export default function ScheduleDowntimeScreen() {
       onPress: function handleEndTimePress() {
           const intl = intl11.intl;
           closure_0 = closure_14;
-          const stringResult = intl.string(_modDef2903["+JkWJV"]);
+          const stringResult = intl.string(_modDef2904["+JkWJV"]);
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           obj = {
             title: stringResult,
@@ -595,7 +595,7 @@ export default function ScheduleDowntimeScreen() {
             }
           };
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(9072, dependencyMap.paths);
+          const tmp3 = asyncRequire(9135, dependencyMap.paths);
           new Date(2025, 0, 1, first2.hours, first2.minutes, 0, 0);
           openLazy(tmp3, "ScheduleDowntimeEndTimePicker", obj);
         }

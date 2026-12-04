@@ -1,17 +1,17 @@
-// Module ID: 13979
-// Function ID: 13980
+// Module ID: 14044
+// Function ID: 14045
 // Name: GiftPurchaseButton
-// Dependencies: [5, 19, 17, 2182, 5948, 1390, 21, 5692, 5672, 504, 8507, 10040, 10002, 7569, 10266, 5580, 1112, 2177, 10248, 5687, 13980, 2]
+// Dependencies: [5, 19, 17, 2183, 6012, 1391, 21, 5756, 5736, 504, 8572, 10105, 10066, 7634, 10333, 5644, 1113, 2178, 10315, 5751, 14045, 2]
 // Exports: default
 
-// Module 13979 (GiftPurchaseButton)
+// Module 14044 (GiftPurchaseButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import IAPStore from "IAPStore" /* 6012 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

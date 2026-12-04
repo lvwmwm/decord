@@ -1,21 +1,21 @@
-// Module ID: 8332
-// Function ID: 8333
+// Module ID: 8397
+// Function ID: 8398
 // Name: ChannelConversationsStore
-// Dependencies: [502, 5003, 5096, 5057, 1388, 5717, 1457, 11, 8333, 8334, 1256, 6078, 504, 572, 2]
+// Dependencies: [502, 5067, 5160, 5121, 1389, 5781, 1458, 11, 8398, 8399, 1257, 6142, 504, 572, 2]
 
-// Module 8332 (ChannelConversationsStore)
+// Module 8397 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8333 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8398 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConversationConstants from "ConversationConstants" /* 5717 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConversationConstants from "ConversationConstants" /* 5781 */;
 import size from "module_2" /* 2 */;
 
 let length, set;
@@ -102,7 +102,7 @@ function handleReaction(messageId) {
       if (flag2) {
         value.message = applyReactionResult;
         let tmp8 = null;
-        const replaceHydratedMessage = tmp4(8333).replaceHydratedMessage;
+        const replaceHydratedMessage = tmp4(8398).replaceHydratedMessage;
         ConversationMessageCacheUtils;
         if (null != value.conversationId) {
           const conversationMetadataById = peekResult.conversationMetadataById;
@@ -132,7 +132,7 @@ function handleRelationshipUpdate() {
           c0 = true;
           message.message = result;
           let tmp2 = null;
-          const replaceHydratedMessage = tmp6(8333).replaceHydratedMessage;
+          const replaceHydratedMessage = tmp6(8398).replaceHydratedMessage;
           ConversationMessageCacheUtils;
           if (null != message.conversationId) {
             const conversationMetadataById = messageMetadataByMessageId.conversationMetadataById;
@@ -674,8 +674,8 @@ let obj2 = {
     set = undefined;
     if (removePendingListFetch(channelId, requestKey.requestKey)) {
       let conversations;
-      const mapped = rawConversations.map(set(8334).mapConversation);
-      const found = mapped.filter(set(1256).isNotNullish);
+      const mapped = rawConversations.map(set(8399).mapConversation);
+      const found = mapped.filter(set(1257).isNotNullish);
       let obj2 = navigation;
       const peekResult = navigation.peek(channelId);
       if (isJump) {
@@ -932,7 +932,7 @@ let obj2 = {
           if (flag2) {
             value.message = updateMessageRecordResult;
             let tmp10 = null;
-            const replaceHydratedMessage = tmp6(8333).replaceHydratedMessage;
+            const replaceHydratedMessage = tmp6(8398).replaceHydratedMessage;
             ConversationMessageCacheUtils;
             if (null != value.conversationId) {
               const conversationMetadataById = peekResult.conversationMetadataById;

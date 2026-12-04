@@ -1,17 +1,17 @@
-// Module ID: 15938
-// Function ID: 15939
+// Module ID: 16006
+// Function ID: 16007
 // Name: polyfillsNative
-// Dependencies: [3, 15939, 16009, 16027, 16030, 16033, 1268, 1249, 2]
+// Dependencies: [3, 16007, 16077, 16095, 16098, 16101, 1269, 1250, 2]
 
-// Module 15938 (polyfillsNative)
-import _mod1249 from "module_1249" /* 1249 */;
-import Buffer from "Buffer" /* 1268 */;
-import _mod16033 from "module_16033" /* 16033 */;
+// Module 16006 (polyfillsNative)
+import _mod1250 from "module_1250" /* 1250 */;
+import Buffer from "Buffer" /* 1269 */;
+import _mod16101 from "module_16101" /* 16101 */;
 import Logger from "Logger" /* 3 */;
-import module_15939 from "module_15939" /* 15939 */;
-import react_native from "react-native" /* 16009 */;
-import getPluralRules from "getPluralRules" /* 16027 */;
-import module_16030 from "module_16030" /* 16030 */;
+import module_16007 from "module_16007" /* 16007 */;
+import react_native from "react-native" /* 16077 */;
+import getPluralRules from "getPluralRules" /* 16095 */;
+import module_16098 from "module_16098" /* 16098 */;
 import size from "module_2" /* 2 */;
 
 if (typeof process === "undefined") {
@@ -26,7 +26,7 @@ if (!global.self) {
   global.self = global;
 }
 if (null == window.crypto) {
-  const _module5 = _mod16033;
+  const _module5 = _mod16101;
   const _window = window;
   window.crypto = global.crypto;
 }
@@ -49,6 +49,6 @@ if (tmp7) {
   tmp7 = null != window.TextDecoder;
 }
 if (!tmp7) {
-  const _module6 = _mod1249;
+  const _module6 = _mod1250;
 }
 const result = size.fileFinishedImporting("polyfillsNative.tsx");

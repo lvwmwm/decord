@@ -1,10 +1,10 @@
-// Module ID: 10212
-// Function ID: 10213
+// Module ID: 10279
+// Function ID: 10280
 // Name: hooks/useHandleUseNow
-// Dependencies: [5, 32, 19, 1073, 2116, 1112, 8613, 10213, 8609, 7258, 2]
+// Dependencies: [5, 32, 19, 1073, 2117, 1113, 8678, 10280, 8674, 7323, 2]
 // Exports: useHandleUseNow
 
-// Module 10212 (hooks/useHandleUseNow)
+// Module 10279 (hooks/useHandleUseNow)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

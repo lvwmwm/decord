@@ -1,25 +1,25 @@
-// Module ID: 7917
-// Function ID: 7918
+// Module ID: 7982
+// Function ID: 7983
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 7918, 5007, 5003, 5347, 1071, 7919, 1286, 7925, 7932, 6543, 5331, 5712, 5982, 572, 7884, 1257, 1098, 5161, 1112, 7935, 5714, 5900, 2]
+// Dependencies: [32, 5, 7983, 5071, 5067, 5411, 1071, 7984, 1287, 7990, 7997, 6607, 5395, 5776, 6046, 572, 7949, 1258, 1099, 5225, 1113, 8000, 5778, 5964, 2]
 
-// Module 7917 (ChannelActionCreators)
+// Module 7982 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import shared from "shared" /* 5161 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import preloadChannelDefault from "preloadChannel" /* 5714 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7884 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7925 */;
+import intl2 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import shared from "shared" /* 5225 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import preloadChannelDefault from "preloadChannel" /* 5778 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7949 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7918 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
+import ChangelogStore from "ChangelogStore" /* 7983 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let map1;
 let tmp;
 let tmp5;
 let unpackModuleId;
-const transitionToChannel = tmp5(5712);
-const SurveyActionTypes = tmp(7932);
+const transitionToChannel = tmp5(5776);
+const SurveyActionTypes = tmp(7997);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -316,7 +316,7 @@ let obj = {
         const tmp6 = require;
         if (null != obj2.getRootNavigationRef()) {
           const obj4 = { navigationReplace: flag2 };
-          const tmp6Result = tmp6(5712);
+          const tmp6Result = tmp6(5776);
           tmp6Result.transitionToChannel(channel.id, obj4);
           tmp3 = channel;
         } else {
@@ -492,17 +492,17 @@ let obj = {
     if (flag3 == null) {
       flag3 = false;
     }
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "code" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     tmpResult2.dispatch(obj2);
     if (flag) {
-      const obj5 = flag3(1098);
+      const obj5 = flag3(1099);
       obj5.transitionTo(constants2.FRIENDS);
     }
-    const HTTP = flag3(1286).HTTP;
+    const HTTP = flag3(1287).HTTP;
     const request = { url: closure_11.CHANNEL(id), query: { silent: flag2 }, oldFormErrors: true, rejectWithError: obj7.rejectWithMigratedError() };
     const del = HTTP.del;
-    obj7 = flag3(1286);
+    obj7 = flag3(1287);
     const delResult = del(request);
     const nextPromise = delResult.then(() => {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;

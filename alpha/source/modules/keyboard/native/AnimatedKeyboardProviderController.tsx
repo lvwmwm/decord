@@ -1,13 +1,13 @@
-// Module ID: 16229
-// Function ID: 16230
+// Module ID: 16297
+// Function ID: 16298
 // Name: AnimatedKeyboardProviderController
-// Dependencies: [19, 21, 1657, 1646, 2]
+// Dependencies: [19, 21, 1658, 1647, 2]
 
-// Module 16229 (AnimatedKeyboardProviderController)
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1646 */;
+// Module 16297 (AnimatedKeyboardProviderController)
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1657_mod from "module_1657" /* 1657 */;
+import module_1658_mod from "module_1658" /* 1658 */;
 import size from "module_2" /* 2 */;
 
 let OPEN, result1, set, tmp, tmp2, tmp3;
@@ -15,10 +15,10 @@ let OPEN, result1, set, tmp, tmp2, tmp3;
 let c2;
 let c3;
 ({ jsx: c2, jsxs: c3 } = Fragment);
-let module_1657 = module_1657_mod;
-const mutable = module_1657.makeMutable(0);
-module_1657 = module_1657_mod;
-const mutable1 = module_1657.makeMutable(module_1657.KeyboardState.UNKNOWN);
+let module_1658 = module_1658_mod;
+const mutable = module_1658.makeMutable(0);
+module_1658 = module_1658_mod;
+const mutable1 = module_1658.makeMutable(module_1658.KeyboardState.UNKNOWN);
 let closure_6 = { code: "(function AnimatedKeyboardProviderControllerTsx1(e){let[animatedKeyboardState,KeyboardState]=this.__closure;animatedKeyboardState.set(e.height===0?KeyboardState.CLOSED:KeyboardState.OPEN);})" };
 let closure_7 = { code: "(function AnimatedKeyboardProviderControllerTsx2(e){let[animatedKeyboardHeight]=this.__closure;animatedKeyboardHeight.set(e.height);})" };
 let closure_8 = { code: "(function AnimatedKeyboardProviderControllerTsx3(e){let[animatedKeyboardState,KeyboardState,animatedKeyboardHeight]=this.__closure;animatedKeyboardState.set(e.height===0?KeyboardState.CLOSED:KeyboardState.OPEN);animatedKeyboardHeight.set(e.height);})" };
@@ -34,7 +34,7 @@ let closure_9 = react.memo(function ComponentInner() {
   let tmp9;
   const items = [closure_6, mutable1, ];
   const useKeyboardHandler = KeyboardChatScrollView.useKeyboardHandler;
-  items[2] = module_1657.KeyboardState;
+  items[2] = module_1658.KeyboardState;
   let c0;
   let c1;
   [tmp5, tmp6, tmp7] = items;
@@ -72,7 +72,7 @@ let closure_9 = react.memo(function ComponentInner() {
   AnimatedKeyboardProviderControllerTsx2.__closure = items3;
   AnimatedKeyboardProviderControllerTsx2.__workletHash = 2792046606466;
   AnimatedKeyboardProviderControllerTsx2.__initData = tmp9;
-  const items4 = [closure_8, tmp4, module_1657.KeyboardState, mutable];
+  const items4 = [closure_8, tmp4, module_1658.KeyboardState, mutable];
   c0 = undefined;
   c1 = undefined;
   let c2;

@@ -1,14 +1,14 @@
-// Module ID: 8446
-// Function ID: 8447
+// Module ID: 8511
+// Function ID: 8512
 // Name: StageSpeakerSystemMessage
-// Dependencies: [8365, 1112, 8367, 8369, 2]
+// Dependencies: [8430, 1113, 8432, 8434, 2]
 // Exports: createStageSpeakerSystemMessage
 
-// Module 8446 (StageSpeakerSystemMessage)
-import intl2 from "intl" /* 1112 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
+// Module 8511 (StageSpeakerSystemMessage)
+import intl2 from "intl" /* 1113 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/StageSpeakerSystemMessage.tsx");

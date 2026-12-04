@@ -1,14 +1,14 @@
-// Module ID: 16258
-// Function ID: 16259
+// Module ID: 16326
+// Function ID: 16327
 // Name: EditButton
-// Dependencies: [19, 17, 21, 8003, 8371, 2]
+// Dependencies: [19, 17, 21, 8068, 8436, 2]
 // Exports: default
 
-// Module 16258 (EditButton)
+// Module 16326 (EditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import IconButton2 from "IconButton" /* 8003 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8371 */;
+import IconButton2 from "IconButton" /* 8068 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8436 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

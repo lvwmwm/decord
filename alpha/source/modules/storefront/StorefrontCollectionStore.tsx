@@ -1,9 +1,9 @@
-// Module ID: 8666
-// Function ID: 8667
+// Module ID: 8730
+// Function ID: 8731
 // Name: StorefrontCollectionStore
 // Dependencies: [504, 572, 2]
 
-// Module 8666 (StorefrontCollectionStore)
+// Module 8730 (StorefrontCollectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -386,10 +386,10 @@ let obj = {
     tmp[requestKey] = { state: "loading", collectionIds };
   },
   STOREFRONT_COLLECTIONS_AFTER_FETCH_SUCCESS: function handleCollectionsAfterFetchSuccess(collections) {
-    const f95549 = (id) => id.id;
+    const f95813 = (id) => id.id;
     collections = collections.collections;
-    closure_4[collections.requestKey] = { state: "success", collectionIds: collections.map(f95549), fetchedAt: Date.now() };
-    ({ state: "success", collectionIds: collections.map(f95549), fetchedAt: Date.now() });
+    closure_4[collections.requestKey] = { state: "success", collectionIds: collections.map(f95813), fetchedAt: Date.now() };
+    ({ state: "success", collectionIds: collections.map(f95813), fetchedAt: Date.now() });
     const item = collections.forEach((id) => {
       closure_1_5[id.id] = id;
     });

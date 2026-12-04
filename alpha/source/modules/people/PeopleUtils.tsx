@@ -1,22 +1,142 @@
-// Module ID: 10397
-// Function ID: 10398
+// Module ID: 10463
+// Function ID: 10464
 // Name: PeopleUtils
-// Dependencies: [5096, 1071, 10398, 7920, 10399, 572, 5210, 2]
+// Dependencies: [5, 5160, 1071, 10464, 7985, 10465, 572, 5274, 2]
 
-// Module 10397 (PeopleUtils)
+// Module 10463 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7920 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10398 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10399 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10464 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10465 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
 import size from "module_2" /* 2 */;
 
-let onCancel;
+let c2, c5, closure_3, onCancel;
 
+function acceptFriendRequest(location) {
+  let applicationId;
+  let confirmStrangerRequest;
+  let obj5;
+  let result;
+  let userId;
+  ({ userId, applicationId, confirmStrangerRequest } = location);
+  const _location = location.location;
+  if (confirmStrangerRequest === undefined) {
+    confirmStrangerRequest = false;
+  }
+  if (null != applicationId) {
+    const obj2 = { userId, applicationId };
+    const obj4 = GameRelationshipActionCreatorsDefault;
+    result = obj4.acceptGameFriendRequest(obj2);
+  } else {
+    const obj3 = { userId, confirmStrangerRequest, context: obj5 };
+    obj5 = { location: _location };
+    obj = RelationshipActionCreatorsDefault;
+    result = obj.acceptFriendRequest(obj3);
+  }
+  return result;
+}
+function acceptConfirmedFriendRequest() {
+  return obj(...arguments);
+}
+let obj = function _acceptConfirmedFriendRequest() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let closure_0 = arg0;
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c4;
+      try {
+        c5 = 2;
+        if (0 === c2) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_1 = tmp3;
+            c4 = 2;
+            const obj4 = { confirmStrangerRequest: true };
+            const merged = Object.assign(closure_0);
+            c2 = 3;
+            c5 = 1;
+            const obj5 = { value: acceptFriendRequest(obj4), done: false };
+            return obj5;
+          }
+        } else if (1 === c2) {
+          c4 = 0;
+          const onConfirm4 = closure_0.onConfirm;
+          const tmp13 = closure_3;
+          if (onConfirm4 != null) {
+            onConfirm4();
+          }
+          throw tmp13;
+        } else if (2 === c2) {
+          c4 = 0;
+          const onConfirm3 = closure_0.onConfirm;
+          if (onConfirm3 != null) {
+            onConfirm3();
+          }
+          c5 = 3;
+          return { value: "JSON", done: null };
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          const onConfirm2 = closure_0.onConfirm;
+          if (onConfirm2 != null) {
+            onConfirm2();
+          }
+          c5 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          c4 = 0;
+          const onConfirm = closure_0.onConfirm;
+          if (onConfirm != null) {
+            onConfirm();
+          }
+          const onSuccess = closure_0.onSuccess;
+          if (onSuccess != null) {
+            onSuccess();
+          }
+          c5 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp21) {
+        closure_3 = tmp21;
+        if (0 === c4) {
+          c5 = 3;
+          throw tmp21;
+        } else if (1 === tmp23) {
+          c2 = 1;
+        } else {
+          c2 = 2;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
 const AbortCodes = Constants.AbortCodes;
-let obj = {
+obj = {
   removeFriend(arg0) {
     let applicationId;
     let userId;
@@ -27,7 +147,7 @@ let obj = {
       obj3.removeGameFriend(obj2);
     } else {
       const obj4 = { location: tmp };
-      const obj = RelationshipActionCreatorsDefault;
+      obj = RelationshipActionCreatorsDefault;
       obj.removeFriend(userId, obj4);
     }
   },
@@ -42,93 +162,34 @@ let obj = {
       result = obj3.cancelGameFriendRequest(obj2);
     } else {
       const obj4 = { location: tmp };
-      const obj = RelationshipActionCreatorsDefault;
+      obj = RelationshipActionCreatorsDefault;
       result = obj.cancelFriendRequest(userId, obj4);
     }
     return result;
   },
-  acceptFriendRequest(location) {
-    let applicationId;
-    let confirmStrangerRequest;
-    let obj5;
-    let result;
-    let userId;
-    ({ userId, applicationId, confirmStrangerRequest } = location);
-    const _location = location.location;
-    if (confirmStrangerRequest === undefined) {
-      confirmStrangerRequest = false;
-    }
-    if (null != applicationId) {
-      const obj2 = { userId, applicationId };
-      const obj4 = GameRelationshipActionCreatorsDefault;
-      result = obj4.acceptGameFriendRequest(obj2);
-    } else {
-      const obj3 = { userId, confirmStrangerRequest, context: obj5 };
-      obj5 = { location: _location };
-      const obj = RelationshipActionCreatorsDefault;
-      result = obj.acceptFriendRequest(obj3);
-    }
-    return result;
-  },
+  acceptFriendRequest,
   maybeConfirmFriendRequestAccept(userId) {
     let applicationId2;
-    let closure_5;
     let confirmStrangerRequest;
-    let obj13;
     let obj8;
-    let result2;
+    let onFinally;
     let userId2;
-    const onConfirm2 = function onConfirm() {
-      let confirmStrangerRequest;
-      let obj6;
-      obj = { confirmStrangerRequest: true };
-      const merged = Object.assign(obj);
-      ({ userId, applicationId, confirmStrangerRequest } = obj);
-      _location = obj.location;
-      const tmp = obj;
-      if (confirmStrangerRequest === undefined) {
-        confirmStrangerRequest = false;
-      }
-      if (null != applicationId) {
-        const obj3 = { userId, applicationId };
-        const obj5 = closure_2_1(closure_2_2[2]);
-        const result = obj5.acceptGameFriendRequest(obj3);
-      } else {
-        const obj4 = { userId, confirmStrangerRequest, context: obj6 };
-        obj6 = { location: _location };
-        const obj2 = closure_2_1(closure_2_2[3]);
-        obj2.acceptFriendRequest(obj4);
-      }
-      onConfirm = tmp.onConfirm;
-      if (onConfirm != null) {
-        onConfirm();
-      }
-    };
     userId = userId.userId;
     const applicationId = userId.applicationId;
-    let _location = userId.location;
-    ({ onConfirm: RelationshipStore, onCancel: AbortCodes, onFinally: closure_5 } = userId);
-    const isStrangerResult = RelationshipStore.isStranger(userId);
+    const _location = userId.location;
+    const onConfirm = userId.onConfirm;
+    const onSuccess = userId.onSuccess;
+    ({ onCancel: AbortCodes, onFinally } = userId);
+    const isStrangerResult = onSuccess.isStranger(userId);
     if (null == applicationId) {
+      let flag = false;
       if (false !== isStrangerResult) {
         if (isStrangerResult) {
-          let obj7 = userId(_location[4]);
+          let obj7 = userId(_location[5]);
           let obj3 = {
             onConfirm() {
-                    let obj5;
-                    if (null != applicationId) {
-                      const obj2 = { userId, applicationId: tmp2 };
-                      const obj4 = GameRelationshipActionCreatorsDefault;
-                      const result = obj4.acceptGameFriendRequest(obj2);
-                    } else {
-                      const obj3 = { userId, confirmStrangerRequest: true, context: obj5 };
-                      obj5 = { location: tmp3 };
-                      const obj = RelationshipActionCreatorsDefault;
-                      obj.acceptFriendRequest(obj3);
-                    }
-                    if (RelationshipStore != null) {
-                      tmp10();
-                    }
+                    obj = { userId, applicationId, location: _location, onConfirm, onSuccess };
+                    return acceptConfirmedFriendRequest(obj);
                   },
             onCancel() {
                     if (AbortCodes != null) {
@@ -136,7 +197,7 @@ let obj = {
                     }
                   },
             onFinally() {
-                    if (closure_5 != null) {
+                    if (onFinally != null) {
                       tmp();
                     }
                   }
@@ -144,27 +205,25 @@ let obj = {
           let result = obj7.openAcceptFriendRequestConfirmModal(obj3);
         } else {
           let result1;
-          let obj = { userId, applicationId, location: _location };
+          obj = { userId, applicationId, location: _location };
           ({ userId: userId2, applicationId: applicationId2, confirmStrangerRequest } = obj);
           const _location2 = obj.location;
           if (confirmStrangerRequest === undefined) {
             confirmStrangerRequest = false;
           }
           if (null != applicationId2) {
-            let obj5 = applicationId(_location[2]);
+            let obj5 = applicationId(_location[3]);
             let obj4 = { userId: userId2, applicationId: applicationId2 };
             result1 = obj5.acceptGameFriendRequest(obj4);
           } else {
-            const tmp2 = applicationId;
-            const tmp3 = _location;
-            let obj2 = applicationId(_location[3]);
+            let obj2 = applicationId(_location[4]);
             let obj6 = { userId: userId2, confirmStrangerRequest, context: obj8 };
             obj8 = { location: _location2 };
             result1 = obj2.acceptFriendRequest(obj6);
           }
           const nextPromise = result1.then((body) => {
             let flag;
-            const obj = { userId, applicationId, location: _location, onConfirm: RelationshipStore, onCancel: AbortCodes };
+            obj = { userId, applicationId, location: _location, onConfirm, onSuccess, onCancel: AbortCodes };
             let code;
             if (body != null) {
               body = body.body;
@@ -177,7 +236,9 @@ let obj = {
               const obj4 = DispatcherDefault;
               obj4.dispatch(obj3);
               const obj5 = {
-                onConfirm: onConfirm2,
+                onConfirm() {
+                    return closure_2_7(obj);
+                  },
                 onCancel() {
                     onCancel = obj.onCancel;
                     if (onCancel != null) {
@@ -202,13 +263,17 @@ let obj = {
               }
             }
             if (!flag) {
-              if (RelationshipStore != null) {
-                RelationshipStore();
+              if (onConfirm != null) {
+                onConfirm();
+              }
+              if (onSuccess != null) {
+                onSuccess();
               }
             }
           });
           const catchPromise = nextPromise.catch((error) => {
-            let obj = { userId, applicationId, location: _location, onConfirm: RelationshipStore, onCancel: AbortCodes };
+            let flag;
+            obj = { userId, applicationId, location: _location, onConfirm, onSuccess, onCancel: AbortCodes };
             let code;
             if (error != null) {
               const body = error.body;
@@ -217,12 +282,13 @@ let obj = {
               }
             }
             if (code === AbortCodes.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
-              let obj4 = DispatcherDefault;
-              let obj3 = { type: "UPDATE_STRANGER_STATUS", userId: obj.userId, isStranger: true };
+              const obj3 = { type: "UPDATE_STRANGER_STATUS", userId: obj.userId, isStranger: true };
+              const obj4 = DispatcherDefault;
               obj4.dispatch(obj3);
-              let obj6 = AcceptFriendRequestModalActionCreators;
-              let obj5 = {
-                onConfirm: onConfirm2,
+              const obj5 = {
+                onConfirm() {
+                    return closure_2_7(obj);
+                  },
                 onCancel() {
                     onCancel = obj.onCancel;
                     if (onCancel != null) {
@@ -230,52 +296,43 @@ let obj = {
                     }
                   }
               };
-              let result = obj6.openAcceptFriendRequestConfirmModal(obj5);
+              const obj6 = AcceptFriendRequestModalActionCreators;
+              const result = obj6.openAcceptFriendRequestConfirmModal(obj5);
+              flag = true;
             } else {
               let ok;
               if (error != null) {
                 ok = error.ok;
               }
+              flag = false;
               if (ok) {
-                let obj2 = DispatcherDefault;
                 const obj7 = { type: "UPDATE_STRANGER_STATUS", userId: obj.userId, isStranger: false };
+                const obj2 = DispatcherDefault;
                 obj2.dispatch(obj7);
+                flag = false;
+              }
+            }
+            if (!flag) {
+              if (onConfirm != null) {
+                onConfirm();
               }
             }
           });
           catchPromise.finally(() => {
-            if (closure_5 != null) {
+            if (onFinally != null) {
               tmp();
             }
           });
         }
       }
     }
-    if (null != applicationId) {
-      const obj10 = { userId, applicationId };
-      const obj12 = applicationId(_location[2]);
-      result2 = obj12.acceptGameFriendRequest(obj10);
-    } else {
-      const tmp10 = applicationId;
-      let flag = true;
-      const obj11 = { userId, confirmStrangerRequest: true, context: obj13 };
-      obj13 = { location: _location };
-      const obj9 = applicationId(_location[3]);
-      result2 = obj9.acceptFriendRequest(obj11);
-    }
-    return result2.then(() => {
-      if (RelationshipStore != null) {
-        tmp();
-      }
-      if (closure_5 != null) {
-        tmp3();
-      }
-    });
+    const promise4 = acceptConfirmedFriendRequest({ userId, applicationId, location: _location, onConfirm, onSuccess });
+    return promise4.finally(onFinally);
   },
   getDisplayName(id) {
     let nickname = RelationshipStore.getNickname(id.id);
     if (nickname == null) {
-      const obj = UserUtilsDefault;
+      obj = UserUtilsDefault;
       nickname = obj.getName(id);
     }
     return nickname;

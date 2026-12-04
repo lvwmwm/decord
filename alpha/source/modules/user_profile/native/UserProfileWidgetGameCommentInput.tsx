@@ -1,14 +1,14 @@
-// Module ID: 14723
-// Function ID: 14724
+// Module ID: 14790
+// Function ID: 14791
 // Name: UserProfileWidgetGameCommentInput
-// Dependencies: [32, 19, 502, 8677, 21, 8793, 14724, 7357, 14704, 1112, 6738, 2]
+// Dependencies: [32, 19, 502, 8741, 21, 8856, 14791, 7422, 14771, 1113, 6802, 2]
 // Exports: default
 
-// Module 14723 (UserProfileWidgetGameCommentInput)
+// Module 14790 (UserProfileWidgetGameCommentInput)
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 8677 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
-import WidgetUtils from "WidgetUtils" /* 14704 */;
+import Constants from "Constants" /* 8741 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
+import WidgetUtils from "WidgetUtils" /* 14771 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,9 +1,9 @@
-// Module ID: 8626
-// Function ID: 8627
+// Module ID: 8691
+// Function ID: 8692
 // Name: StorefrontPromotionStore
 // Dependencies: [504, 572, 2]
 
-// Module 8626 (StorefrontPromotionStore)
+// Module 8691 (StorefrontPromotionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

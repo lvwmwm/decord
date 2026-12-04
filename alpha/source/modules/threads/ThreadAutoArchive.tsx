@@ -1,15 +1,15 @@
-// Module ID: 9876
-// Function ID: 9877
+// Module ID: 9939
+// Function ID: 9940
 // Name: ThreadAutoArchive
-// Dependencies: [1111, 1088, 1112, 594, 2172, 2]
+// Dependencies: [1112, 1088, 1113, 594, 2173, 2]
 // Exports: getAutoArchiveDuration, getAutoArchiveDurationText
 
-// Module 9876 (ThreadAutoArchive)
+// Module 9939 (ThreadAutoArchive)
 import memoizeDefault from "memoize" /* 594 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ThreadConstants from "ThreadConstants" /* 1111 */;
-import intl5 from "intl" /* 1112 */;
-import _modDef2172 from "module_2172" /* 2172 */;
+import ThreadConstants from "ThreadConstants" /* 1112 */;
+import intl5 from "intl" /* 1113 */;
+import _modDef2173 from "module_2173" /* 2173 */;
 import size from "module_2" /* 2 */;
 
 function getAutoArchiveOptions() {
@@ -51,7 +51,7 @@ export function getAutoArchiveDurationText(arg0) {
     label = found.label;
   }
   if (label == null) {
-    const obj = _modDef2172;
+    const obj = _modDef2173;
     const durationResult = obj.duration(arg0, "minutes");
     label = durationResult.humanize();
   }

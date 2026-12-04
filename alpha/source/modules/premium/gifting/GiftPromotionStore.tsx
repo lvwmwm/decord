@@ -1,9 +1,9 @@
-// Module ID: 10039
-// Function ID: 10040
+// Module ID: 10104
+// Function ID: 10105
 // Name: GiftPromotionStore
 // Dependencies: [504, 572, 2]
 
-// Module 10039 (GiftPromotionStore)
+// Module 10104 (GiftPromotionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

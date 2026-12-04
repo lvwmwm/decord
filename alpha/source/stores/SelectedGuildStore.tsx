@@ -1,18 +1,18 @@
-// Module ID: 5187
-// Function ID: 5188
+// Module ID: 5251
+// Function ID: 5252
 // Name: SelectedGuildStore
-// Dependencies: [5188, 502, 5191, 5025, 1071, 1098, 504, 5192, 5205, 572, 2]
+// Dependencies: [5252, 502, 5255, 5089, 1071, 1099, 504, 5256, 5269, 572, 2]
 
-// Module 5187 (SelectedGuildStore)
+// Module 5251 (SelectedGuildStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import router_utils from "router_utils" /* 1098 */;
-import matchPathCompat from "matchPathCompat" /* 5192 */;
-import RouteUtils from "RouteUtils" /* 5205 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
+import router_utils from "router_utils" /* 1099 */;
+import matchPathCompat from "matchPathCompat" /* 5256 */;
+import RouteUtils from "RouteUtils" /* 5269 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5191 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5255 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

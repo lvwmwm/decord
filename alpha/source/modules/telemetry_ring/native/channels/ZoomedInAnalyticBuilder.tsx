@@ -1,14 +1,14 @@
-// Module ID: 2132
-// Function ID: 2133
+// Module ID: 2133
+// Function ID: 2134
 // Name: ZoomedInAnalyticBuilder
-// Dependencies: [1071, 1374, 2133, 2134, 2]
+// Dependencies: [1071, 1375, 2134, 2135, 2]
 // Exports: buildZoomedInAnalyticsEvent
 
-// Module 2132 (ZoomedInAnalyticBuilder)
+// Module 2133 (ZoomedInAnalyticBuilder)
 import Constants from "Constants" /* 1071 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1374 */;
-import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2133 */;
-import RTCControlSocket from "RTCControlSocket" /* 2134 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
+import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2134 */;
+import RTCControlSocket from "RTCControlSocket" /* 2135 */;
 import size from "module_2" /* 2 */;
 
 let gesture;
@@ -533,7 +533,7 @@ let closure_5 = {
     let obj;
     data = data.data;
     if (null == data) {
-      obj = { message_identity: "unknown", socket_kind: "assign" };
+      obj = { message_identity: "unknown", socket_kind: "applicationId" };
     } else {
       const url = data.url;
       let tmp58 = null;

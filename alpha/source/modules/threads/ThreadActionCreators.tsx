@@ -1,25 +1,25 @@
-// Module ID: 8173
-// Function ID: 8174
+// Module ID: 8238
+// Function ID: 8239
 // Name: ThreadActionCreators
-// Dependencies: [5, 5007, 502, 5003, 5086, 8174, 5088, 8198, 1071, 5010, 1286, 572, 5579, 1112, 5535, 8199, 8200, 8211, 8213, 8214, 1256, 5014, 2]
+// Dependencies: [5, 5071, 502, 5067, 5150, 8239, 5152, 8263, 1071, 5074, 1287, 572, 5643, 1113, 5599, 8264, 8265, 8276, 8278, 8279, 1257, 5078, 2]
 
-// Module 8173 (ThreadActionCreators)
+// Module 8238 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl11 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8174 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8199 */;
+import intl11 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8239 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8264 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8198 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8263 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const ApplicationCommandActionCreators = tmp(8200);
-const f94733 = (body) => {
+const ApplicationCommandActionCreators = tmp(8265);
+const f94998 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f94733);
+  return patchResult.then(f94998);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f94733);
+    return patchResult.then(f94998);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f94733);
+    return patchResult.then(f94998);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;
@@ -992,7 +992,7 @@ let obj = {
           flag = true;
         }
         obj2 = { ephemeral: flag };
-        tmp5Result = tmp5(1286);
+        tmp5Result = tmp5(1287);
         const postResult = post(request);
         const nextPromise = postResult.then(() => {
           const obj = DispatcherDefault;

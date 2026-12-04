@@ -1,19 +1,19 @@
-// Module ID: 19212
-// Function ID: 19213
+// Module ID: 19280
+// Function ID: 19281
 // Name: ConjureAppBuildRequest
-// Dependencies: [32, 19, 5338, 1112, 4356, 19213, 19208, 10597, 10603, 2]
+// Dependencies: [32, 19, 5402, 1113, 4370, 19281, 19276, 10663, 10670, 2]
 // Exports: appBuildRequestSentToast, useConjureAppBuildRequestForm
 
-// Module 19212 (ConjureAppBuildRequest)
-import intl2 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import createNonce from "createNonce" /* 10597 */;
-import conjureSendToProject from "conjureSendToProject" /* 10603 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19208 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19213 */;
+// Module 19280 (ConjureAppBuildRequest)
+import intl2 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import createNonce from "createNonce" /* 10663 */;
+import conjureSendToProject from "conjureSendToProject" /* 10670 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19276 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19281 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
 
 let content, dependencyMap, importDefault, set;
@@ -29,7 +29,7 @@ export function appBuildRequestSentToast(arr) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { names: mapped.join(", ") };
-  const RZO35O = _modDef4356.RZO35O;
+  const RZO35O = _modDef4370.RZO35O;
   mapped = arr.map((name) => name.name);
   return formatToPlainString(RZO35O, obj);
 }

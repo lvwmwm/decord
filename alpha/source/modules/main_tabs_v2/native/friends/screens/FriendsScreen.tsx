@@ -1,26 +1,26 @@
-// Module ID: 19642
-// Function ID: 19643
+// Module ID: 19711
+// Function ID: 19712
 // Name: FriendsScreen
-// Dependencies: [19, 17, 9710, 5096, 21, 5154, 575, 1504, 7569, 7596, 1632, 504, 19643, 2022, 5723, 19644, 19647, 18856, 5877, 1112, 6759, 13077, 16940, 5686, 10382, 11955, 2]
+// Dependencies: [19, 17, 9773, 5160, 21, 5218, 575, 1505, 7634, 7661, 1633, 504, 19712, 2023, 5787, 19713, 19716, 18924, 5941, 1113, 6824, 13144, 17006, 5750, 10448, 12022, 2]
 // Exports: default
 
-// Module 19642 (FriendsScreen)
+// Module 19711 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1112 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2022 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import SendMessageIcon from "SendMessageIcon" /* 5877 */;
-import TableRow2 from "TableRow" /* 6759 */;
-import NoResultsDefault from "NoResults" /* 13077 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 16940 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18856 */;
+import intl6 from "intl" /* 1113 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import SendMessageIcon from "SendMessageIcon" /* 5941 */;
+import TableRow2 from "TableRow" /* 6824 */;
+import NoResultsDefault from "NoResults" /* 13144 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17006 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18924 */;
 import react from "react" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9710 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9773 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -158,13 +158,13 @@ export default function FriendsScreen() {
       Icon = TableRow2.TableRow.Icon;
       intl5 = intl6.intl;
       if (incoming + outgoing > 0) {
-        const intl2 = tmp11(1112).intl;
+        const intl2 = tmp11(1113).intl;
         const obj5 = { incoming, outgoing };
-        formatToPlainStringResult = intl2.formatToPlainString(tmp11(1112).t["1IEawz"], obj5);
+        formatToPlainStringResult = intl2.formatToPlainString(tmp11(1113).t["1IEawz"], obj5);
       } else {
-        const intl = tmp11(1112).intl;
+        const intl = tmp11(1113).intl;
         const obj6 = { spam: tmp6 };
-        formatToPlainStringResult = intl.formatToPlainString(tmp11(1112).t.e6BtLq, obj6);
+        formatToPlainStringResult = intl.formatToPlainString(tmp11(1113).t.e6BtLq, obj6);
       }
       tmp10Result = tmp10(tmp2, obj2);
     }

@@ -1,15 +1,15 @@
-// Module ID: 19568
-// Function ID: 19569
+// Module ID: 19637
+// Function ID: 19638
 // Name: SmartSearchTip
-// Dependencies: [19, 17, 21, 5154, 575, 5672, 1112, 4580, 15247, 1187, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4594, 15317, 1188, 2]
 
-// Module 19568 (SmartSearchTip)
+// Module 19637 (SmartSearchTip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
+import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -62,19 +62,19 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
   let obj = { style: tmp.container, children: items3 };
   const obj2 = { style: tmp.header, children: items2 };
   const obj3 = { style: tmp.titleContainer, children: items1 };
-  const obj4 = { variant: "body-sm/semibold", color: "text-subtle", lineClamp: 1, style: tmp.title, accessibilityRole: "header", children: intl.string(guildId(4580).ydAwWi) };
-  const Text = citations(5672).Text;
-  intl = citations(1112).intl;
+  const obj4 = { variant: "body-sm/semibold", color: "text-subtle", lineClamp: 1, style: tmp.title, accessibilityRole: "header", children: intl.string(guildId(4594).ydAwWi) };
+  const Text = citations(5736).Text;
+  intl = citations(1113).intl;
   items1 = [closure_5(Text, obj4), ];
-  const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(guildId(4580).QIdSmb) };
-  const Text2 = citations(5672).Text;
-  intl2 = citations(1112).intl;
+  const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(guildId(4594).QIdSmb) };
+  const Text2 = citations(5736).Text;
+  intl2 = citations(1113).intl;
   items1[1] = closure_5(Text2, obj5);
   items2 = [closure_6(View, obj3), ];
   let tmp4Result = memo.length > 0;
   if (tmp4Result) {
     const obj6 = {
-      size: citations(1187).AvatarSizes.XSMALL_20,
+      size: citations(1188).AvatarSizes.XSMALL_20,
       totalCount: memo.length,
       names: memo.map((username) => username.username),
       children: substr.map((user) => {
@@ -83,12 +83,12 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
           return hasOwnProperty(Avatar, obj, user.id);
         })
     };
-    const AvatarPile = tmp5(15247).AvatarPile;
+    const AvatarPile = tmp5(15317).AvatarPile;
     substr = memo.slice(0, 3);
     tmp4Result = tmp4(AvatarPile, obj6);
   }
   items2[1] = tmp4Result;
-  items3 = [tmp2(View, obj2), closure_5(citations(5672).Text, { variant: "body-md/normal", color: "text-default", children: answerText })];
+  items3 = [tmp2(View, obj2), closure_5(citations(5736).Text, { variant: "body-md/normal", color: "text-default", children: answerText })];
   return tmp2(View, obj);
 });
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/native/components/SmartSearchTip.tsx");

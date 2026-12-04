@@ -1,23 +1,23 @@
-// Module ID: 20638
-// Function ID: 20639
+// Module ID: 20710
+// Function ID: 20711
 // Name: useCommandPermissionSections
-// Dependencies: [32, 19, 5066, 5025, 5086, 20628, 1071, 6633, 504, 8208, 8210, 12, 20639, 20631, 1112, 1083, 2]
+// Dependencies: [32, 19, 5130, 5089, 5150, 20700, 1071, 6697, 504, 8273, 8275, 12, 20711, 20703, 1113, 1083, 2]
 // Exports: default
 
-// Module 20638 (useCommandPermissionSections)
+// Module 20710 (useCommandPermissionSections)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6633 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20631 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 20639 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6697 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20703 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 20711 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20628 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20700 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

@@ -1,15 +1,15 @@
-// Module ID: 7966
-// Function ID: 7967
+// Module ID: 8031
+// Function ID: 8032
 // Name: AgeVerificationQuestUnsupportedAlertModal
-// Dependencies: [19, 21, 5598, 1112, 3580, 5598, 1265, 2]
+// Dependencies: [19, 21, 5662, 1113, 3594, 5662, 1266, 2]
 // Exports: default
 
-// Module 7966 (AgeVerificationQuestUnsupportedAlertModal)
+// Module 8031 (AgeVerificationQuestUnsupportedAlertModal)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import _modDef3580 from "module_3580" /* 3580 */;
-import AlertModal2 from "AlertModal" /* 5598 */;
+import intl4 from "intl" /* 1113 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import _modDef3594 from "module_3594" /* 3594 */;
+import AlertModal2 from "AlertModal" /* 5662 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,5 +27,5 @@ export default function AgeVerificationQuestUnsupportedAlertModal() {
   intl3 = intl4.intl;
   const obj4 = { impression: { impressionName: discord_common_AnalyticsUtils.ImpressionNames.USER_AGE_VERIFICATION_QUEST_UNSUPPORTED } };
   ({ impressionName: discord_common_AnalyticsUtils.ImpressionNames.USER_AGE_VERIFICATION_QUEST_UNSUPPORTED });
-  return <AlertModal title={intl.string(_modDef3580.gUqXQN)} content={intl2.string(_modDef3580.yBHwMy)} actions={null} trackingProps={obj4} />;
+  return <AlertModal title={intl.string(_modDef3594.gUqXQN)} content={intl2.string(_modDef3594.yBHwMy)} actions={null} trackingProps={obj4} />;
 };

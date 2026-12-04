@@ -1,17 +1,17 @@
-// Module ID: 10668
-// Function ID: 10669
+// Module ID: 10735
+// Function ID: 10736
 // Name: ChannelVoiceChatModal
-// Dependencies: [19, 21, 5326, 5215, 10669, 5768, 5715, 10464, 6725, 13584, 2]
+// Dependencies: [19, 21, 5390, 5279, 10736, 5832, 5779, 10530, 6789, 13650, 2]
 // Exports: default
 
-// Module 10668 (ChannelVoiceChatModal)
+// Module 10735 (ChannelVoiceChatModal)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5215 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5326 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5715 */;
-import useChannelNameDefault from "useChannelName" /* 5768 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10464 */;
-import reactDefault from "react" /* 13584 */;
+import native from "native" /* 5279 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
+import useChannelNameDefault from "useChannelName" /* 5832 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10530 */;
+import reactDefault from "react" /* 13650 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export default function ChannelVoiceChatModal(channel) {
   if (tmp2 == null) {
     str = "";
   }
-  return <tmp5 screenKey="StageVoiceChat" title={str} titleIcon={tmp4(channel(6725).StageIcon, { size: "sm" })} render={function render() {
+  return <tmp5 screenKey="StageVoiceChat" title={str} titleIcon={tmp4(channel(6789).StageIcon, { size: "sm" })} render={function render() {
     let guild_id = channel.guild_id;
     const Provider = reactDefault.Provider;
     const tmp2 = channel;

@@ -1,21 +1,21 @@
-// Module ID: 17818
-// Function ID: 17819
+// Module ID: 17881
+// Function ID: 17882
 // Name: SafetyGuildSettingDirectMessages
-// Dependencies: [5025, 17810, 8379, 11620, 16551, 17813, 4979, 5579, 1112, 5704, 7267, 17819, 11619, 2]
+// Dependencies: [5089, 17873, 8444, 11687, 16618, 17876, 5043, 5643, 1113, 5768, 7332, 17882, 11686, 2]
 
-// Module 17818 (SafetyGuildSettingDirectMessages)
-import intl5 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import AlertDefault from "Alert" /* 5704 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11620 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16551 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17813 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17819 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17810 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+// Module 17881 (SafetyGuildSettingDirectMessages)
+import intl5 from "intl" /* 1113 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import AlertDefault from "Alert" /* 5768 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11687 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16618 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17876 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17882 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17873 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,9 +48,9 @@ let obj = {
     const allowFriendsFromMutualGuildsOnly = obj.useAllowFriendsFromMutualGuildsOnly();
     if (selectedGuildId === closure_6) {
       let string2Result;
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       const string2 = intl2.string;
-      const t2 = tmp(1112).t;
+      const t2 = tmp(1113).t;
       if (allowFriendsFromMutualGuildsOnly) {
         string2Result = string2(t2.XXGmuB);
       } else {
@@ -58,9 +58,9 @@ let obj = {
       }
       stringResult = string2Result;
     } else {
-      const intl = tmp(1112).intl;
+      const intl = tmp(1113).intl;
       const string = intl.string;
-      const t = tmp(1112).t;
+      const t = tmp(1113).t;
       if (allowFriendsFromMutualGuildsOnly) {
         stringResult = string(t.F9WY3f);
       } else {
@@ -132,7 +132,7 @@ let obj = {
       } else {
         sanitizedRestrictedGuilds.add(tmp);
       }
-      let RestrictedGuildIds = tmp2(4979).RestrictedGuildIds;
+      let RestrictedGuildIds = tmp2(5043).RestrictedGuildIds;
       const _Array = Array;
       RestrictedGuildIds.updateSetting(Array.from(sanitizedRestrictedGuilds));
     }

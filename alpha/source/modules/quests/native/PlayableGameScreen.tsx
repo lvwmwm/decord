@@ -1,27 +1,27 @@
-// Module ID: 19817
-// Function ID: 19818
+// Module ID: 19886
+// Function ID: 19887
 // Name: PlayableGameScreen
-// Dependencies: [32, 19, 17, 5349, 16913, 1071, 19818, 5350, 21, 5154, 575, 1632, 1505, 19819, 504, 5594, 7748, 5598, 1112, 9829, 13407, 19175, 16167, 19820, 19823, 19824, 19825, 19826, 5215, 2]
+// Dependencies: [32, 19, 17, 5413, 16979, 1071, 19887, 5414, 21, 5218, 575, 1633, 1506, 19888, 504, 5658, 7813, 5662, 1113, 9892, 13473, 19243, 16235, 19889, 19892, 19893, 19894, 19895, 5279, 2]
 // Exports: default
 
-// Module 19817 (PlayableGameScreen)
+// Module 19886 (PlayableGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1112 */;
-import Link from "Link" /* 1505 */;
-import native from "native" /* 5215 */;
-import useAlertStore from "useAlertStore" /* 5594 */;
-import AlertModal from "AlertModal" /* 5598 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19818 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19819 */;
+import intl5 from "intl" /* 1113 */;
+import Link from "Link" /* 1506 */;
+import native from "native" /* 5279 */;
+import useAlertStore from "useAlertStore" /* 5658 */;
+import AlertModal from "AlertModal" /* 5662 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19887 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5349 */;
-import PlayableStore from "PlayableStore" /* 16913 */;
-import FramesConstants from "FramesConstants" /* 5350 */;
+import FramesStore from "FramesStore" /* 5413 */;
+import PlayableStore from "PlayableStore" /* 16979 */;
+import FramesConstants from "FramesConstants" /* 5414 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let FrameLayoutModes;
@@ -90,7 +90,7 @@ function PlayableGameScreenBody(navigation) {
       const tmp2 = require;
       const tmp7 = frameId;
       if (null != FramesStore.getFrame(frameId)) {
-        const tmp2Result = tmp2(7748);
+        const tmp2Result = tmp2(7813);
         tmp2Result.leaveFrame(tmp7);
       }
     }

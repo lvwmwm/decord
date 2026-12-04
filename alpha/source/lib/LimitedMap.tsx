@@ -1,9 +1,9 @@
-// Module ID: 8572
-// Function ID: 8573
+// Module ID: 8637
+// Function ID: 8638
 // Name: LimitedMap
 // Dependencies: [2]
 
-// Module 8572 (LimitedMap)
+// Module 8637 (LimitedMap)
 import size from "module_2" /* 2 */;
 
 class LimitedMap extends Map {

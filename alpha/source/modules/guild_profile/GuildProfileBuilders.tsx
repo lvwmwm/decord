@@ -1,15 +1,15 @@
-// Module ID: 6567
-// Function ID: 6568
+// Module ID: 6631
+// Function ID: 6632
 // Name: GuildProfileBuilders
-// Dependencies: [6026, 5100, 6568, 1256, 6569, 2]
+// Dependencies: [6090, 5164, 6632, 1257, 6633, 2]
 // Exports: buildGuildProfileFromInvite, buildGuildProfileUpdateForServer, buildTopGamesFromServer
 
-// Module 6567 (GuildProfileBuilders)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import GuildProfileLimits from "GuildProfileLimits" /* 6568 */;
-import GuildProfileTypes from "GuildProfileTypes" /* 6569 */;
+// Module 6631 (GuildProfileBuilders)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import GuildProfileLimits from "GuildProfileLimits" /* 6632 */;
+import GuildProfileTypes from "GuildProfileTypes" /* 6633 */;
 import size from "module_2" /* 2 */;
 
 let label;

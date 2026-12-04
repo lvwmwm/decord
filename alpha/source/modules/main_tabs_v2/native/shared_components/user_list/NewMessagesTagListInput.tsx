@@ -1,20 +1,20 @@
-// Module ID: 13078
-// Function ID: 13079
+// Module ID: 13145
+// Function ID: 13146
 // Name: NewMessagesTagListInput
-// Dependencies: [19, 17, 1388, 21, 5154, 575, 1380, 1256, 10386, 9125, 6768, 1112, 13079, 12849, 5672, 5163, 2]
+// Dependencies: [19, 17, 1389, 21, 5218, 575, 1381, 1257, 10452, 9188, 6833, 1113, 13146, 12916, 5736, 5227, 2]
 
-// Module 13078 (NewMessagesTagListInput)
+// Module 13145 (NewMessagesTagListInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10386 */;
+import intl4 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10452 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

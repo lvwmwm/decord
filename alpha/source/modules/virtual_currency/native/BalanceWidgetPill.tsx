@@ -1,20 +1,20 @@
-// Module ID: 10220
-// Function ID: 10221
+// Module ID: 10287
+// Function ID: 10288
 // Name: virtual_currency/BalanceWidgetPill
-// Dependencies: [19, 17, 21, 5154, 5691, 575, 1380, 10221, 1112, 10222, 10228, 10229, 2]
+// Dependencies: [19, 17, 21, 5218, 5755, 575, 1381, 10288, 1113, 10289, 10295, 10296, 2]
 
-// Module 10220 (virtual_currency/BalanceWidgetPill)
+// Module 10287 (virtual_currency/BalanceWidgetPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import ButtonConstants from "ButtonConstants" /* 5691 */;
-import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10221 */;
-import OrbLottieAnimation from "OrbLottieAnimation" /* 10222 */;
-import AnimationUtils from "AnimationUtils" /* 10229 */;
+import intl2 from "intl" /* 1113 */;
+import ButtonConstants from "ButtonConstants" /* 5755 */;
+import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10288 */;
+import OrbLottieAnimation from "OrbLottieAnimation" /* 10289 */;
+import AnimationUtils from "AnimationUtils" /* 10296 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -64,16 +64,16 @@ class BalanceWidgetPill {
     const intl = intl2.intl;
     const tmp7 = React3;
     if (tmp2) {
-      stringResult = intl.string(tmp3(1112).t.y0WGqP);
+      stringResult = intl.string(tmp3(1113).t.y0WGqP);
     } else {
       const obj3 = { balance };
-      stringResult = intl.formatToPlainString(tmp3(1112).t.zPaLL9, obj3);
+      stringResult = intl.formatToPlainString(tmp3(1113).t.zPaLL9, obj3);
     }
     items1 = [, ];
     const obj4 = { style: tmp6.orbsLottieContainer, children: _false(OrbLottieAnimation.OrbLottieAnimation, { ref: lottieRef, animationType: currentAnimationType }) };
     items1[0] = _false(View, obj4);
     const obj5 = { style: tmp6.balanceCounterContainer, children: _false(BalanceCounter, obj6) };
-    BalanceCounter = tmp3(10228).BalanceCounter;
+    BalanceCounter = tmp3(10295).BalanceCounter;
     if (showInitialRenderedBalance) {
       balance = prop;
     }

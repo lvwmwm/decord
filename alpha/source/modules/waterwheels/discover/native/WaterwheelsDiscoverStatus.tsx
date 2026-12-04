@@ -1,20 +1,20 @@
-// Module ID: 18274
-// Function ID: 18275
+// Module ID: 18685
+// Function ID: 18686
 // Name: WaterwheelsDiscoverStatus
-// Dependencies: [19, 17, 21, 5154, 575, 18275, 5672, 1112, 2711, 5686, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 18686, 5736, 1113, 2712, 5750, 2]
 // Exports: WaterwheelsDiscoverRefreshError, default
 
-// Module 18274 (WaterwheelsDiscoverStatus)
+// Module 18685 (WaterwheelsDiscoverStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import _modDef2711 from "module_2711" /* 2711 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton" /* 18275 */;
+import intl4 from "intl" /* 1113 */;
+import _modDef2712 from "module_2712" /* 2712 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton" /* 18686 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -26,9 +26,9 @@ const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, copy: obj3, centered: { textAlign: "center" }, banner: obj4, bannerText: { flex: 1 } };
-obj2 = { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24 };
+obj2 = { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24, paddingVertical: nativeDefault.space.PX_48 };
 createStyles = createStyles.createStyles;
-obj3 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
+obj3 = { alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 };
 let closure_7 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverStatus.tsx");
@@ -36,13 +36,12 @@ const result = size.fileFinishedImporting("modules/waterwheels/discover/native/W
 export default function WaterwheelsDiscoverStatus(onRetry) {
   let intl;
   let intl2;
+  let intl3;
   let items1;
   let items2;
   let retryAfterAt;
   let status;
-  let string;
-  let tmp10Result;
-  let vtx6nV;
+  let tmp17Result;
   ({ status, retryAfterAt } = onRetry);
   onRetry = onRetry.onRetry;
   const tmp = closure_7();
@@ -57,40 +56,30 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
     return tmp2;
   }, items);
   if ("loading" === status) {
-    tmp10Result = hasOwnProperty(DiscoverFeedSkeletonDefault, {});
+    tmp17Result = hasOwnProperty(DiscoverFeedSkeletonDefault, {});
   } else {
-    let tmp4;
+    let tmp8 = null;
     const obj2 = { style: tmp.container, accessibilityLiveRegion: "polite", children: items2 };
     const obj3 = { style: tmp.copy, children: items1 };
-    const obj4 = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: string(vtx6nV) };
-    const Heading = Text_Text.Heading;
-    const intl3 = intl4.intl;
-    string = intl3.string;
-    const tmp17 = _modDef2711;
-    if ("empty" === status) {
-      vtx6nV = tmp17.gv4HTM;
-      tmp4 = tmp16;
-    } else {
-      vtx6nV = tmp17.vtx6nV;
-      tmp4 = tmp16;
+    if ("error" === status) {
+      const obj = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: intl.string(_modDef2712.vtx6nV) };
+      const Heading = Text_Text.Heading;
+      intl = intl4.intl;
+      tmp8 = hasOwnProperty(Heading, obj);
     }
-    items1 = [hasOwnProperty(Heading, obj4), ];
-    let tmp12Result = null;
-    if ("empty" === status) {
-      const obj = { variant: "body-sm/normal", color: "text-subtle", style: tmp.centered, children: intl.string(tmp4(2711)["9KIqrW"]) };
-      const Text = tmp13(5672).Text;
-      intl = tmp13(1112).intl;
-      tmp12Result = tmp12(Text, obj);
-    }
-    items1[1] = tmp12Result;
+    items1 = [tmp8, ];
+    const obj4 = { variant: "body-sm/normal", color: "text-default", style: tmp.centered, children: intl2.string(_modDef2712["9KIqrW"]) };
+    const Text = Text_Text.Text;
+    intl2 = intl4.intl;
+    items1[1] = hasOwnProperty(Text, obj4);
     items2 = [metroRequire(View, obj3), ];
-    const obj5 = { size: "sm", variant: "secondary", text: intl2.string(tmp4(2711).DClDU4), onPress: onRetry, disabled: tmp3 };
-    const Button = tmp13(5686).Button;
-    intl2 = tmp13(1112).intl;
+    const obj5 = { size: "sm", variant: "primary", text: intl3.string(intl4.t["7NqTJn"]), onPress: onRetry, disabled: tmp3 };
+    const Button = components_Button_Button.Button;
+    intl3 = intl4.intl;
     items2[1] = hasOwnProperty(Button, obj5);
-    tmp10Result = tmp10(tmp11, obj2);
+    tmp17Result = tmp17(tmp18, obj2);
   }
-  return tmp10Result;
+  return tmp17Result;
 };
 export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
   let intl;
@@ -141,11 +130,11 @@ export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
     }
     return () => clearTimeout(closure_1);
   }, items1), callback);
-  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(_modDef2711["4O8kV0"]) };
+  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(_modDef2712["4O8kV0"]) };
   const Text = Text_Text.Text;
   intl = intl4.intl;
   items2 = [hasOwnProperty(Text, obj2), ];
-  const obj3 = { size: "sm", variant: "secondary", text: intl2.string(_modDef2711.DClDU4), onPress: onRetry, disabled: syncExternalStore };
+  const obj3 = { size: "sm", variant: "secondary", text: intl2.string(intl4.t["7NqTJn"]), onPress: onRetry, disabled: syncExternalStore };
   const Button = components_Button_Button.Button;
   intl2 = intl4.intl;
   items2[1] = hasOwnProperty(Button, obj3);

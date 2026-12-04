@@ -1,12 +1,12 @@
-// Module ID: 10017
-// Function ID: 10018
+// Module ID: 10081
+// Function ID: 10082
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 10018, 8507, 5938, 2]
+// Dependencies: [19, 1082, 10082, 8572, 6002, 2]
 // Exports: useDiscountedPremiumProductInfo
 
-// Module 10017 (useDiscountedPremiumProductInfo)
+// Module 10081 (useDiscountedPremiumProductInfo)
 import Constants from "Constants" /* 1082 */;
-import ProductIds from "ProductIds" /* 8507 */;
+import ProductIds from "ProductIds" /* 8572 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
                 if (null != found.pricingPhases) {
                   if (found.pricingPhases.length > 0) {
                     const result = found.pricingPhases[0].price / 100;
-                    const tmp6Result = tmp6(5938);
+                    const tmp6Result = tmp6(6002);
                     return tmp6Result.formatPrice(result, USD, { convertToMajorUnits: false });
                   }
                 }

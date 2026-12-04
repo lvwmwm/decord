@@ -1,27 +1,27 @@
-// Module ID: 9241
-// Function ID: 9242
+// Module ID: 9304
+// Function ID: 9305
 // Name: SecureFramesUserVerificationModal
-// Dependencies: [19, 17, 5003, 1388, 9237, 1071, 1191, 21, 5154, 575, 504, 5767, 9242, 9244, 9217, 9245, 9236, 5719, 5861, 1112, 5927, 9239, 8901, 7569, 5723, 9246, 7527, 6768, 6791, 5672, 5671, 9247, 9249, 6775, 5686, 2]
+// Dependencies: [19, 17, 5067, 1389, 9300, 1071, 1192, 21, 5218, 575, 504, 5831, 9305, 9307, 9280, 9308, 9299, 5783, 5925, 1113, 5991, 9302, 8964, 7634, 5787, 9309, 7592, 6833, 6856, 5736, 5735, 9310, 9312, 6840, 5750, 2]
 // Exports: default
 
-// Module 9241 (SecureFramesUserVerificationModal)
+// Module 9304 (SecureFramesUserVerificationModal)
 import nativeDefault from "native" /* 575 */;
-import intl8 from "intl" /* 1112 */;
-import FormConstants from "FormConstants" /* 1191 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import showShareActionSheet from "showShareActionSheet" /* 8901 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9236 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9239 */;
+import intl8 from "intl" /* 1113 */;
+import FormConstants from "FormConstants" /* 1192 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import showShareActionSheet from "showShareActionSheet" /* 8964 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9299 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9302 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserStore from "UserStore" /* 1388 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9237 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserStore from "UserStore" /* 1389 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9300 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;

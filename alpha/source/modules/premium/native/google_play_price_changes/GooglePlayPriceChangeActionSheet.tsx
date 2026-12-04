@@ -1,20 +1,20 @@
-// Module ID: 19855
-// Function ID: 19856
+// Module ID: 19924
+// Function ID: 19925
 // Name: GooglePlayPriceChangeActionSheet
-// Dependencies: [19, 17, 2182, 19856, 1071, 5000, 21, 5154, 575, 504, 2177, 5938, 7555, 5672, 1112, 2191, 5686, 2]
+// Dependencies: [19, 17, 2183, 19925, 1071, 5064, 21, 5218, 575, 504, 2178, 6002, 7620, 5736, 1113, 2192, 5750, 2]
 // Exports: default
 
-// Module 19855 (GooglePlayPriceChangeActionSheet)
+// Module 19924 (GooglePlayPriceChangeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import react from "react" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19856 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19925 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -62,43 +62,43 @@ export default function GooglePlayPriceChangeActionSheet(markAsDismissed) {
   if (str == null) {
     str = "";
   }
-  const tmp2Result = markAsDismissed(2177);
+  const tmp2Result = markAsDismissed(2178);
   const tierDisplayNameByPlanId = tmp2Result.getTierDisplayNameByPlanId(str);
-  const tmp2Result5 = markAsDismissed(2177);
+  const tmp2Result5 = markAsDismissed(2178);
   const intervalType = tmp2Result5.getInterval(str).intervalType;
-  const tmp2Result6 = markAsDismissed(2177);
+  const tmp2Result6 = markAsDismissed(2178);
   const intervalStringAsNoun = tmp2Result6.getIntervalStringAsNoun(intervalType);
-  const tmp2Result7 = markAsDismissed(5938);
+  const tmp2Result7 = markAsDismissed(6002);
   const formatPriceResult = tmp2Result7.formatPrice(stateFromStores.oldPrice, stateFromStores.oldCurrency);
-  const tmp2Result8 = markAsDismissed(5938);
+  const tmp2Result8 = markAsDismissed(6002);
   const obj3 = { children: closure_9(View, obj4) };
   obj4 = { style: tmp.container, children: items3 };
   const obj5 = { style: tmp.textContainer, children: items2 };
   const formatPriceResult1 = tmp2Result8.formatPrice(stateFromStores.newPrice, stateFromStores.newCurrency);
-  const BottomSheet = tmp2(7555).BottomSheet;
-  const obj6 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.format(markAsDismissed(1112).t.x0bFvn, { subscriptionName: tierDisplayNameByPlanId }) };
-  const Text = tmp2(5672).Text;
-  intl = tmp2(1112).intl;
+  const BottomSheet = tmp2(7620).BottomSheet;
+  const obj6 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.format(markAsDismissed(1113).t.x0bFvn, { subscriptionName: tierDisplayNameByPlanId }) };
+  const Text = tmp2(5736).Text;
+  intl = tmp2(1113).intl;
   items2 = [closure_8(Text, obj6), ];
   const obj7 = { variant: "body-md/medium", style: tmp.body, children: format(prop, obj8) };
-  const Text2 = tmp2(5672).Text;
-  const intl2 = tmp2(1112).intl;
+  const Text2 = tmp2(5736).Text;
+  const intl2 = tmp2(1113).intl;
   format = intl2.format;
   obj8 = { subscriptionName: tierDisplayNameByPlanId, changeDate: new Date(stateFromStores.expectedChargeTime), interval: intervalStringAsNoun, newPrice: formatPriceResult1, oldPrice: formatPriceResult, hc_article_url: obj14.getArticleURL(HelpdeskArticles.SUBSCRIPTION_CANCEL) };
-  prop = tmp2(1112).t["n+Hrjb"];
+  prop = tmp2(1113).t["n+Hrjb"];
   new Date(stateFromStores.expectedChargeTime);
   obj14 = HelpdeskUtilsDefault;
   items2[1] = closure_8(Text2, obj7);
   items3 = [closure_9(View, obj5), ];
   const obj9 = {
     variant: "primary",
-    text: intl3.string(markAsDismissed(1112).t.BddRzS),
+    text: intl3.string(markAsDismissed(1113).t.BddRzS),
     onPress() {
       markAsDismissed(ContentDismissActionType.USER_DISMISS);
     }
   };
-  const Button = tmp2(5686).Button;
-  intl3 = tmp2(1112).intl;
+  const Button = tmp2(5750).Button;
+  intl3 = tmp2(1113).intl;
   items3[1] = closure_8(Button, obj9);
   return closure_8(BottomSheet, obj3);
 };

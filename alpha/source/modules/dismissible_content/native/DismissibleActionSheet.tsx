@@ -1,12 +1,12 @@
-// Module ID: 11228
-// Function ID: 11229
+// Module ID: 11295
+// Function ID: 11296
 // Name: DismissibleActionSheet
-// Dependencies: [19, 5681, 5581, 2]
+// Dependencies: [19, 5745, 5645, 2]
 // Exports: DismissibleActionSheet
 
-// Module 11228 (DismissibleActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import useMountEffectDefault from "useMountEffect" /* 5681 */;
+// Module 11295 (DismissibleActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

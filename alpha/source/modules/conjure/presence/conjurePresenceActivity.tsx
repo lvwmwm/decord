@@ -1,11 +1,11 @@
-// Module ID: 7717
-// Function ID: 7718
+// Module ID: 7782
+// Function ID: 7783
 // Name: conjurePresenceActivity
-// Dependencies: [5538, 2]
+// Dependencies: [5602, 2]
 // Exports: isConjurePresenceActivity
 
-// Module 7717 (conjurePresenceActivity)
-import ActivityTypes from "ActivityTypes" /* 5538 */;
+// Module 7782 (conjurePresenceActivity)
+import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;
 
 const Conjuring = "Conjuring";

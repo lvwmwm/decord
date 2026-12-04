@@ -1,26 +1,26 @@
-// Module ID: 20990
-// Function ID: 20991
+// Module ID: 21062
+// Function ID: 21063
 // Name: AppStoreParentalRevocationScreen
-// Dependencies: [19, 17, 21, 5154, 575, 5858, 7947, 7949, 5671, 5672, 1112, 3256, 12087, 20974, 13610, 12225, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5922, 8012, 8014, 5735, 5736, 1113, 3270, 12154, 21046, 13676, 12292, 2]
 // Exports: default
 
-// Module 20990 (AppStoreParentalRevocationScreen)
+// Module 21062 (AppStoreParentalRevocationScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import _modDef3256 from "module_3256" /* 3256 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import ModalScreen2 from "ModalScreen" /* 7947 */;
-import ModalContent2 from "ModalContent" /* 7949 */;
-import ModalFooter2 from "ModalFooter" /* 12087 */;
-import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12225 */;
-import ModalActionButton2 from "ModalActionButton" /* 13610 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 20974 */;
+import intl5 from "intl" /* 1113 */;
+import _modDef3270 from "module_3270" /* 3270 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import ModalScreen2 from "ModalScreen" /* 8012 */;
+import ModalContent2 from "ModalContent" /* 8014 */;
+import ModalFooter2 from "ModalFooter" /* 12154 */;
+import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12292 */;
+import ModalActionButton2 from "ModalActionButton" /* 13676 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21046 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -61,17 +61,17 @@ export default function AppStoreParentalRevocationScreen() {
   const ModalContent = ModalContent2.ModalContent;
   obj5 = { align: "center", spacing: nativeDefault.space.PX_16, children: items };
   Stack = Stack_Stack.Stack;
-  const obj6 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: intl.string(_modDef3256.Z87TFb) };
+  const obj6 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: intl.string(_modDef3270.Z87TFb) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
   items = [hasOwnProperty(Text, obj6), ];
   const obj7 = { align: "center", spacing: nativeDefault.space.PX_16, style: tmp.body, children: items1 };
   const Stack2 = Stack_Stack.Stack;
-  const obj8 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl2.string(_modDef3256.VS98dM) };
+  const obj8 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl2.string(_modDef3270.VS98dM) };
   const Text2 = Text_Text.Text;
   intl2 = intl5.intl;
   items1 = [hasOwnProperty(Text2, obj8), ];
-  const obj9 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl3.string(_modDef3256.BaI6L4) };
+  const obj9 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl3.string(_modDef3270.BaI6L4) };
   const Text3 = Text_Text.Text;
   intl3 = intl5.intl;
   items1[1] = hasOwnProperty(Text3, obj9);
@@ -83,7 +83,7 @@ export default function AppStoreParentalRevocationScreen() {
   const obj11 = { children: items4 };
   const ModalFooter = ModalFooter2.ModalFooter;
   items4 = [hasOwnProperty(LogOutDisclaimerDefault, {}), ];
-  const obj12 = { variant: "primary", text: intl4.string(_modDef3256["6FXIU6"]), icon: hasOwnProperty(LinkExternalSmallIcon, obj13), iconPosition: "end", onPress: callback };
+  const obj12 = { variant: "primary", text: intl4.string(_modDef3270["6FXIU6"]), icon: hasOwnProperty(LinkExternalSmallIcon, obj13), iconPosition: "end", onPress: callback };
   const ModalActionButton = ModalActionButton2.ModalActionButton;
   intl4 = intl5.intl;
   obj13 = { color: nativeDefault.colors.WHITE };

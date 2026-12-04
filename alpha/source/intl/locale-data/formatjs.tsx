@@ -1,89 +1,89 @@
-// Module ID: 4904
-// Function ID: 4905
+// Module ID: 4967
+// Function ID: 4968
 // Name: formatjs
-// Dependencies: [4905, 2123, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913, 4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922, 4923, 4924, 4925, 4926, 4927, 4928, 4929, 4930, 4931, 4932, 4933, 4934, 2]
+// Dependencies: [4968, 2124, 4969, 4970, 4971, 4972, 4973, 4974, 4975, 4976, 4977, 4978, 4979, 4980, 4981, 4982, 4983, 4984, 4985, 4986, 4987, 4988, 4989, 4990, 4991, 4992, 4993, 4994, 4995, 4996, 4997, 2]
 
-// Module 4904 (formatjs)
-import asyncRequire from "asyncRequire" /* 2123 */;
+// Module 4967 (formatjs)
+import asyncRequire from "asyncRequire" /* 2124 */;
 import size from "module_2" /* 2 */;
 
 const obj = {
   bg() {
-    return asyncRequire(4905, dependencyMap.paths);
+    return asyncRequire(4968, dependencyMap.paths);
   },
   cs() {
-    return asyncRequire(4906, dependencyMap.paths);
+    return asyncRequire(4969, dependencyMap.paths);
   },
   da() {
-    return asyncRequire(4907, dependencyMap.paths);
+    return asyncRequire(4970, dependencyMap.paths);
   },
   de() {
-    return asyncRequire(4908, dependencyMap.paths);
+    return asyncRequire(4971, dependencyMap.paths);
   },
   el() {
-    return asyncRequire(4909, dependencyMap.paths);
+    return asyncRequire(4972, dependencyMap.paths);
   },
-  "en-GB": () => asyncRequire(4910, dependencyMap.paths),
-  "en-US": () => asyncRequire(4911, dependencyMap.paths),
-  "es-ES": () => asyncRequire(4912, dependencyMap.paths),
-  "es-419": () => asyncRequire(4912, dependencyMap.paths),
+  "en-GB": () => asyncRequire(4973, dependencyMap.paths),
+  "en-US": () => asyncRequire(4974, dependencyMap.paths),
+  "es-ES": () => asyncRequire(4975, dependencyMap.paths),
+  "es-419": () => asyncRequire(4975, dependencyMap.paths),
   fi() {
-    return asyncRequire(4913, dependencyMap.paths);
+    return asyncRequire(4976, dependencyMap.paths);
   },
   fr() {
-    return asyncRequire(4914, dependencyMap.paths);
+    return asyncRequire(4977, dependencyMap.paths);
   },
   hr() {
-    return asyncRequire(4915, dependencyMap.paths);
+    return asyncRequire(4978, dependencyMap.paths);
   },
   hu() {
-    return asyncRequire(4916, dependencyMap.paths);
+    return asyncRequire(4979, dependencyMap.paths);
   },
   it() {
-    return asyncRequire(4917, dependencyMap.paths);
+    return asyncRequire(4980, dependencyMap.paths);
   },
   ja() {
-    return asyncRequire(4918, dependencyMap.paths);
+    return asyncRequire(4981, dependencyMap.paths);
   },
   ko() {
-    return asyncRequire(4919, dependencyMap.paths);
+    return asyncRequire(4982, dependencyMap.paths);
   },
   lt() {
-    return asyncRequire(4920, dependencyMap.paths);
+    return asyncRequire(4983, dependencyMap.paths);
   },
   nl() {
-    return asyncRequire(4921, dependencyMap.paths);
+    return asyncRequire(4984, dependencyMap.paths);
   },
   no() {
-    return asyncRequire(4922, dependencyMap.paths);
+    return asyncRequire(4985, dependencyMap.paths);
   },
   pl() {
-    return asyncRequire(4923, dependencyMap.paths);
+    return asyncRequire(4986, dependencyMap.paths);
   },
-  "pt-BR": () => asyncRequire(4924, dependencyMap.paths),
+  "pt-BR": () => asyncRequire(4987, dependencyMap.paths),
   ro() {
-    return asyncRequire(4925, dependencyMap.paths);
+    return asyncRequire(4988, dependencyMap.paths);
   },
   ru() {
-    return asyncRequire(4926, dependencyMap.paths);
+    return asyncRequire(4989, dependencyMap.paths);
   },
-  "sv-SE": () => asyncRequire(4927, dependencyMap.paths),
+  "sv-SE": () => asyncRequire(4990, dependencyMap.paths),
   th() {
-    return asyncRequire(4928, dependencyMap.paths);
+    return asyncRequire(4991, dependencyMap.paths);
   },
   tr() {
-    return asyncRequire(4929, dependencyMap.paths);
+    return asyncRequire(4992, dependencyMap.paths);
   },
   uk() {
-    return asyncRequire(4930, dependencyMap.paths);
+    return asyncRequire(4993, dependencyMap.paths);
   },
   vi() {
-    return asyncRequire(4931, dependencyMap.paths);
+    return asyncRequire(4994, dependencyMap.paths);
   },
-  "zh-CN": () => asyncRequire(4932, dependencyMap.paths),
-  "zh-TW": () => asyncRequire(4933, dependencyMap.paths),
+  "zh-CN": () => asyncRequire(4995, dependencyMap.paths),
+  "zh-TW": () => asyncRequire(4996, dependencyMap.paths),
   hi() {
-    return asyncRequire(4934, dependencyMap.paths);
+    return asyncRequire(4997, dependencyMap.paths);
   }
 };
 const result = size.fileFinishedImporting("intl/locale-data/formatjs.tsx");

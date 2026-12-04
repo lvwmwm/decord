@@ -1,12 +1,12 @@
-// Module ID: 8437
-// Function ID: 8438
+// Module ID: 8502
+// Function ID: 8503
 // Name: getRoleIcon
-// Dependencies: [7600, 1112, 2]
+// Dependencies: [7665, 1113, 2]
 // Exports: getRoleIcon
 
-// Module 8437 (getRoleIcon)
-import intl2 from "intl" /* 1112 */;
-import useRoleIconProps from "useRoleIconProps" /* 7600 */;
+// Module 8502 (getRoleIcon)
+import intl2 from "intl" /* 1113 */;
+import useRoleIconProps from "useRoleIconProps" /* 7665 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;
@@ -31,7 +31,7 @@ export function getRoleIcon(size) {
     if (unicodeEmoji != null) {
       surrogates = unicodeEmoji.surrogates;
     }
-    intl = tmp(1112).intl;
+    intl = tmp(1113).intl;
     return obj3;
   }
 }

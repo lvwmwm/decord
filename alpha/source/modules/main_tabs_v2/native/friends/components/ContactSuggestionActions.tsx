@@ -1,17 +1,17 @@
-// Module ID: 18855
-// Function ID: 18856
+// Module ID: 18923
+// Function ID: 18924
 // Name: ContactSuggestionActions
-// Dependencies: [19, 17, 21, 1657, 5154, 575, 18008, 1710, 5698, 5683, 1187, 18856, 5686, 1112, 2]
+// Dependencies: [19, 17, 21, 1658, 5218, 575, 18071, 1711, 5762, 5747, 1188, 18924, 5750, 1113, 2]
 // Exports: ContactSuggestionActions
 
-// Module 18855 (ContactSuggestionActions)
+// Module 18923 (ContactSuggestionActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18008 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18071 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let _undefined2, _undefined4, _undefined5, _undefined6, _undefined7, _undefined8, _undefined9, closure_0, closure_1, num, num2, num3, num4, num5, tmp13, tmp7, tmp8;
@@ -25,14 +25,14 @@ let metroRequire;
 let obj6;
 let View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let obj = { duration: 200, easing: Easing.in(_mod1657.Easing.quad) };
-Easing = _mod1657.Easing;
-let obj2 = { duration: 250, easing: Easing2.in(_mod1657.Easing.quad) };
-Easing2 = _mod1657.Easing;
-let obj3 = { duration: 250, easing: Easing3.in(_mod1657.Easing.quad) };
-Easing3 = _mod1657.Easing;
-let obj4 = { duration: 250, easing: Easing4.out(_mod1657.Easing.quad) };
-Easing4 = _mod1657.Easing;
+let obj = { duration: 200, easing: Easing.in(_mod1658.Easing.quad) };
+Easing = _mod1658.Easing;
+let obj2 = { duration: 250, easing: Easing2.in(_mod1658.Easing.quad) };
+Easing2 = _mod1658.Easing;
+let obj3 = { duration: 250, easing: Easing3.in(_mod1658.Easing.quad) };
+Easing3 = _mod1658.Easing;
+let obj4 = { duration: 250, easing: Easing4.out(_mod1658.Easing.quad) };
+Easing4 = _mod1658.Easing;
 let closure_11 = { mass: 1, stiffness: 172, damping: 17.3 };
 let obj5 = { icon: obj6 };
 obj6 = { position: "absolute", top: 4, zIndex: 2, color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, opacity: 0 };

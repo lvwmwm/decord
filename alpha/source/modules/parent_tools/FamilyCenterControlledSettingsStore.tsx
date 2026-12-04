@@ -1,13 +1,13 @@
-// Module ID: 8242
-// Function ID: 8243
+// Module ID: 8307
+// Function ID: 8308
 // Name: FamilyCenterControlledSettingsStore
-// Dependencies: [1234, 1196, 504, 572, 2]
+// Dependencies: [1235, 1197, 504, 572, 2]
 
-// Module 8242 (FamilyCenterControlledSettingsStore)
+// Module 8307 (FamilyCenterControlledSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4;

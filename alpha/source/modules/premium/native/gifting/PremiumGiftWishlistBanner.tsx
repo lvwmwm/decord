@@ -1,24 +1,24 @@
-// Module ID: 10319
-// Function ID: 10320
+// Module ID: 10386
+// Function ID: 10387
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7655, 1390, 1071, 1073, 8677, 21, 575, 5154, 9422, 8683, 10320, 10324, 7569, 7596, 1257, 5723, 10272, 10325, 5331, 5861, 1112, 8243, 13664, 5210, 5672, 13690, 13695, 2]
+// Dependencies: [5, 19, 17, 7720, 1391, 1071, 1073, 8741, 21, 575, 5218, 9485, 8747, 10387, 10391, 7634, 7661, 1258, 5787, 10339, 10392, 5395, 5925, 1113, 8308, 13730, 5274, 5736, 13756, 13761, 2]
 // Exports: PremiumGiftWishlistBanner
 
-// Module 10319 (PremiumGiftWishlistBanner)
+// Module 10386 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7655 */;
-import Constants2 from "Constants" /* 8677 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10324 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7720 */;
+import Constants2 from "Constants" /* 8741 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, sku;

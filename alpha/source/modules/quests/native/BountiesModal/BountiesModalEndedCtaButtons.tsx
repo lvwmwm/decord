@@ -1,18 +1,18 @@
-// Module ID: 16801
-// Function ID: 16802
+// Module ID: 16868
+// Function ID: 16869
 // Name: BountiesModalEndedCtaButtons
-// Dependencies: [21, 5154, 575, 9765, 1657, 5698, 6599, 16795, 5686, 9767, 6021, 6019, 9641, 1112, 2]
+// Dependencies: [21, 5218, 575, 9828, 1658, 5762, 6663, 16862, 5750, 9830, 6085, 6083, 9704, 1113, 2]
 // Exports: default
 
-// Module 16801 (BountiesModalEndedCtaButtons)
+// Module 16868 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import QuestContent from "QuestContent" /* 6019 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9767 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import QuestContent from "QuestContent" /* 6083 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -51,14 +51,14 @@ export default function BountiesModalEndedCtaButtons(bounty) {
     flag = false;
   }
   let tmp = closure_5();
-  let obj = bounty(9765);
+  let obj = bounty(9828);
   dependencyMap = obj.useGetQuestImpressionId();
   const items = [closure_6, , , ];
-  const useAnimatedStyle = bounty(1657).useAnimatedStyle;
-  bounty(1657);
-  items[1] = bounty(5698).withTiming;
+  const useAnimatedStyle = bounty(1658).useAnimatedStyle;
+  bounty(1658);
+  items[1] = bounty(5762).withTiming;
   items[2] = visible;
-  items[3] = bounty(6599).timingStandard;
+  items[3] = bounty(6663).timingStandard;
   let c0;
   let c1;
   let c2;
@@ -79,11 +79,11 @@ export default function BountiesModalEndedCtaButtons(bounty) {
   BountiesModalEndedCtaButtonsTsx1.__workletHash = 17030874897727;
   BountiesModalEndedCtaButtonsTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(BountiesModalEndedCtaButtonsTsx1);
-  bounty(16795);
+  bounty(16862);
   if (visible) {
     let obj2 = { style: items2, children: items3 };
     items2 = [tmp.container, animatedStyle];
-    const View = _modDef1657.View;
+    const View = _modDef1658.View;
     const obj3 = {
       variant: "primary-overlay",
       text: tmp11.buttonLabel,
@@ -96,14 +96,14 @@ export default function BountiesModalEndedCtaButtons(bounty) {
           const result = openAdGameLinkDirectly(obj, obj2);
         }
     };
-    items3 = [closure_3(bounty(5686).Button, obj3), ];
+    items3 = [closure_3(bounty(5750).Button, obj3), ];
     let tmp14Result = null;
     const tmp12 = closure_4;
     const tmp14 = closure_3;
     if (showCloseButton) {
-      const obj4 = { variant: "secondary-overlay", text: intl.string(bounty(1112).t.cpT0Cq), size: "lg", disabled: flag, onPress: onClose };
-      const Button = tmp2(5686).Button;
-      intl = tmp2(1112).intl;
+      const obj4 = { variant: "secondary-overlay", text: intl.string(bounty(1113).t.cpT0Cq), size: "lg", disabled: flag, onPress: onClose };
+      const Button = tmp2(5750).Button;
+      intl = tmp2(1113).intl;
       tmp14Result = tmp14(Button, obj4);
     }
     items3[1] = tmp14Result;

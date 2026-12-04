@@ -1,12 +1,12 @@
-// Module ID: 12033
-// Function ID: 12034
+// Module ID: 12100
+// Function ID: 12101
 // Name: trackApplicationOpen
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: default
 
-// Module 12033 (trackApplicationOpen)
+// Module 12100 (trackApplicationOpen)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

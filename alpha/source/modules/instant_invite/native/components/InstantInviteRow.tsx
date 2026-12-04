@@ -1,23 +1,23 @@
-// Module ID: 10561
-// Function ID: 10562
+// Module ID: 10627
+// Function ID: 10628
 // Name: InstantInviteRow
-// Dependencies: [19, 17, 5003, 10500, 5025, 10512, 1388, 10562, 5783, 21, 5154, 575, 504, 5768, 10501, 10563, 6768, 1187, 9187, 5210, 1112, 1415, 2156, 5672, 6759, 10564, 2]
+// Dependencies: [19, 17, 5067, 10566, 5089, 10578, 1389, 10628, 5847, 21, 5218, 575, 504, 5832, 10567, 10629, 6833, 1188, 9250, 5274, 1113, 1416, 2157, 5736, 6824, 10630, 2]
 
-// Module 10561 (InstantInviteRow)
+// Module 10627 (InstantInviteRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 5783 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10501 */;
-import InviteQueue from "InviteQueue" /* 10563 */;
+import Constants from "Constants" /* 5847 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10567 */;
+import InviteQueue from "InviteQueue" /* 10629 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10500 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10512 */;
-import UserStore from "UserStore" /* 1388 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10562 */;
-import createStyles from "createStyles" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10578 */;
+import UserStore from "UserStore" /* 1389 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10628 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const InviteQueueDefault = InviteQueue;

@@ -1,26 +1,26 @@
-// Module ID: 6610
-// Function ID: 6611
+// Module ID: 6674
+// Function ID: 6675
 // Name: MemberVerificationGuildHeader
-// Dependencies: [19, 17, 6593, 21, 5154, 575, 1632, 1657, 5866, 1415, 5699, 6611, 6615, 5672, 1112, 2]
+// Dependencies: [19, 17, 6657, 21, 5218, 575, 1633, 1658, 5930, 1416, 5763, 6675, 6679, 5736, 1113, 2]
 // Exports: MemberVerificationGuildBanner, default
 
-// Module 6610 (MemberVerificationGuildHeader)
+// Module 6674 (MemberVerificationGuildHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import GuildBadgeDefault from "GuildBadge" /* 6615 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import GuildBadgeDefault from "GuildBadge" /* 6679 */;
 import react from "react" /* 19 */;
-import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6593 */;
+import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6657 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 const GuildIconDefault = GuildIcon;
 let obj1;
 
@@ -73,7 +73,7 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   scrollTop = scrollTop.scrollTop;
   const tmp = closure_8();
   const tmp2 = hasOwnProperty();
-  let obj = _mod1657;
+  let obj = _mod1658;
   let items = [closure_11, scrollTop];
   let c0;
   [tmp5, tmp6] = items;
@@ -88,9 +88,9 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   MemberVerificationGuildHeaderTsx3.__initData = tmp5;
   const derivedValue = obj.useDerivedValue(MemberVerificationGuildHeaderTsx3);
   let items2 = [closure_12, , , , , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  _mod1657;
-  items2[1] = _mod1657.interpolate;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
+  items2[1] = _mod1658.interpolate;
   items2[2] = derivedValue;
   items2[3] = tmp2;
   items2[4] = 1.20225424859375;
@@ -132,7 +132,7 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   const animatedStyle = useAnimatedStyle(MemberVerificationGuildHeaderTsx4);
   const obj4 = { style: items4, children: items5 };
   items4 = [tmp.avatarContainer, animatedStyle];
-  View = _modDef1657.View;
+  View = _modDef1658.View;
   const obj5 = { style: tmp.avatar, guild, size: GuildIcon.GuildIconSizes.XLARGE, animate: true };
   const tmp19 = GuildIconDefault;
   items5 = [metroRequire(tmp19, obj5), ];
@@ -140,10 +140,10 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   items5[1] = metroRequire(GuildBadgeDefault, obj6);
   items6 = [metroImportDefault(View, obj4), , ];
   const obj7 = { style: tmp.headerTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: formatResult };
-  const Heading = tmp3(5672).Heading;
-  const intl = tmp3(1112).intl;
+  const Heading = tmp3(5736).Heading;
+  const intl = tmp3(1113).intl;
   const format = intl.format;
-  const t = tmp3(1112).t;
+  const t = tmp3(1113).t;
   tmp18 = metroImportDefault;
   if (hasManualFormFields) {
     const obj8 = { guildName: guild.name };
@@ -154,10 +154,10 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   }
   items6[1] = metroRequire(Heading, obj7);
   const obj10 = { style: tmp.headerDescription, variant: "body-sm/medium", color: "text-default", children: stringResult };
-  const Text = tmp3(5672).Text;
-  const intl2 = tmp3(1112).intl;
+  const Text = tmp3(5736).Text;
+  const intl2 = tmp3(1113).intl;
   const string = intl2.string;
-  const t2 = tmp3(1112).t;
+  const t2 = tmp3(1113).t;
   if (hasManualFormFields) {
     stringResult = string(t2["3smSPP"]);
   } else {
@@ -184,7 +184,7 @@ export function MemberVerificationGuildBanner(arg0) {
   const tmp = closure_8();
   const tmp2 = hasOwnProperty();
   const top = useSafeAreaInsetsDefault().top;
-  let obj = _mod1657;
+  let obj = _mod1658;
   let items = [closure_9, scrollTop];
   let c0;
   [tmp6, tmp7] = items;
@@ -198,8 +198,8 @@ export function MemberVerificationGuildBanner(arg0) {
   MemberVerificationGuildHeaderTsx1.__workletHash = 246931836658;
   MemberVerificationGuildHeaderTsx1.__initData = tmp6;
   const derivedValue = obj.useDerivedValue(MemberVerificationGuildHeaderTsx1);
-  _mod1657;
-  let items2 = [closure_10, tmp2, _mod1657.interpolate, scrollTop, top, derivedValue];
+  _mod1658;
+  let items2 = [closure_10, tmp2, _mod1658.interpolate, scrollTop, top, derivedValue];
   c0 = undefined;
   let c1;
   let c2;
@@ -239,7 +239,7 @@ export function MemberVerificationGuildBanner(arg0) {
     tmp19 = metroRequire(View, obj2);
   } else {
     const obj4 = { style: tmp16, children: null };
-    View = tmp3(1657).View;
+    View = tmp3(1658).View;
     const obj5 = { style: size, resizeMode: "cover", source: tmp3Result2.getGuildBannerSource(guild) };
     size = { width: "100%", height: tmp2 };
     const tmp3Result = FastImageDefault;

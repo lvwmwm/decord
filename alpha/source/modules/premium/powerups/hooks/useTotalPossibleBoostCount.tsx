@@ -1,12 +1,12 @@
-// Module ID: 18183
-// Function ID: 18184
+// Module ID: 18246
+// Function ID: 18247
 // Name: useTotalPossibleBoostCount
-// Dependencies: [19, 8419, 1071, 2]
+// Dependencies: [19, 8484, 1071, 2]
 // Exports: default
 
-// Module 18183 (useTotalPossibleBoostCount)
+// Module 18246 (useTotalPossibleBoostCount)
 import react from "react" /* 19 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8419 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8484 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 17620
-// Function ID: 17621
+// Module ID: 17683
+// Function ID: 17684
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1259, 17621, 17622, 1264, 2]
+// Dependencies: [5, 19, 3, 1260, 17684, 17685, 1265, 2]
 // Exports: resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
 
-// Module 17620 (PhoenixLaunchState)
+// Module 17683 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 17621 */;
-import LaunchClient2 from "LaunchClient" /* 17622 */;
+import react_nativeDefault from "react-native" /* 17684 */;
+import LaunchClient2 from "LaunchClient" /* 17685 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import module_1259 from "module_1259" /* 1259 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, c8, closure_7;
@@ -601,7 +601,7 @@ obj = function _setShouldLaunchPhoenix() {
 };
 const tmp2 = new LoggerDefault("PhoenixLaunchState");
 let closure_5 = tmp2;
-let closure_6 = module_1259.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false, isRolloutForced: false }));
+let closure_6 = module_1260.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false, isRolloutForced: false }));
 let c7 = null;
 let closure_8 = { launch: 0, rollout: 0 };
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixLaunchState.tsx");

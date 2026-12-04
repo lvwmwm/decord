@@ -1,16 +1,16 @@
-// Module ID: 6460
-// Function ID: 6461
+// Module ID: 6524
+// Function ID: 6525
 // Name: EmbedUtils
-// Dependencies: [1071, 6461, 11, 1406, 12, 2172, 6080, 2]
+// Dependencies: [1071, 6525, 11, 1407, 12, 2173, 6144, 2]
 // Exports: canEmbedLinks, getMaxEmbedMediaSize, isCollectiblesShopArticleEmbed, isEmbedInline, isGameProfileArticleEmbed, isServerShopArticleEmbed, isSocialLayerStorefrontArticleEmbed, isUserProfileArticleEmbed, mergeEmbedsOnURL, sanitizeEmbed, shouldStripEmbeds
 
-// Module 6460 (EmbedUtils)
+// Module 6524 (EmbedUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6080 */;
-import EmbedConstants from "EmbedConstants" /* 6461 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6144 */;
+import EmbedConstants from "EmbedConstants" /* 6525 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -102,7 +102,7 @@ export function sanitizeEmbed(channel_id, id, footer) {
     const _Date = Date;
     const self = this;
     const self2 = this;
-    const tmpResult = _modDef2172;
+    const tmpResult = _modDef2173;
     const date = new Date(footer.timestamp);
     obj.timestamp = tmpResult(date);
   }

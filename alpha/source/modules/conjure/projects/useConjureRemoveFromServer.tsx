@@ -1,14 +1,14 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12323
+// Function ID: 12324
 // Name: useConjureRemoveFromServer
-// Dependencies: [5, 32, 19, 5339, 1112, 10625, 4356, 12257, 2]
+// Dependencies: [5, 32, 19, 5403, 1113, 10692, 4370, 12324, 2]
 // Exports: conjureRemoveTargetFromProject, conjureRemoveTargetFromServerApp, default
 
-// Module 12256 (useConjureRemoveFromServer)
-import intl3 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12257 */;
+// Module 12323 (useConjureRemoveFromServer)
+import intl3 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12324 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -131,7 +131,7 @@ export default function useConjureRemoveFromServer(arg0) {
     }
     return formatToPlainStringResult;
   }), items1);
-  let obj2 = { optionalItems: memo, body: intl.formatToPlainString(checked(4356)["8OKM1N"], { server: guildName }), notes: memo1, pending: first1, error: tmp8, submit: callback };
+  let obj2 = { optionalItems: memo, body: intl.formatToPlainString(checked(4370)["8OKM1N"], { server: guildName }), notes: memo1, pending: first1, error: tmp8, submit: callback };
   memo1 = obj.useMemo(() => {
     let items1;
     let items4;
@@ -141,9 +141,9 @@ export default function useConjureRemoveFromServer(arg0) {
     const result = obj.conjureRemoveAppKeptChannels(obj2);
     const tmp5 = endsCollaboration;
     if (tmp5) {
-      const intl = tmp2(1112).intl;
+      const intl = tmp2(1113).intl;
       const obj3 = { server: guildName };
-      const items = [intl.formatToPlainString(_modDef4356["9b3KdT"], obj3)];
+      const items = [intl.formatToPlainString(_modDef4370["9b3KdT"], obj3)];
       items1 = items;
     } else {
       items1 = [];
@@ -151,9 +151,9 @@ export default function useConjureRemoveFromServer(arg0) {
     const items2 = [...items1];
     const tmp9 = botStays;
     if (tmp9) {
-      const intl2 = tmp2(1112).intl;
+      const intl2 = tmp2(1113).intl;
       const formatToPlainString = intl2.formatToPlainString;
-      const tmp12 = _modDef4356;
+      const tmp12 = _modDef4370;
       const obj4 = { server: guildName };
       const items3 = [formatToPlainString(inOtherServers ? tmp12.oQ3WRg : tmp12["0a7JdI"], obj4)];
       items4 = items3;

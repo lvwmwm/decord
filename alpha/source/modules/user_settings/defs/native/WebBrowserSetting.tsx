@@ -1,14 +1,14 @@
-// Module ID: 17330
-// Function ID: 17331
+// Module ID: 17393
+// Function ID: 17394
 // Name: WebBrowserSetting
-// Dependencies: [1071, 11619, 1112, 17331, 9112, 17332, 2]
+// Dependencies: [1071, 11686, 1113, 17394, 9175, 17395, 2]
 
-// Module 17330 (WebBrowserSetting)
+// Module 17393 (WebBrowserSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9112 */;
-import SelectWebBrowserSetting from "SelectWebBrowserSetting" /* 17331 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import intl2 from "intl" /* 1113 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9175 */;
+import SelectWebBrowserSetting from "SelectWebBrowserSetting" /* 17394 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

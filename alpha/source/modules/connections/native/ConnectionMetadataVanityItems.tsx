@@ -1,24 +1,24 @@
-// Module ID: 11706
-// Function ID: 11707
+// Module ID: 11773
+// Function ID: 11774
 // Name: ConnectionMetadataVanityItems
-// Dependencies: [19, 17, 7594, 21, 5154, 575, 1112, 11707, 11708, 12, 2029, 5672, 1187, 7593, 2]
+// Dependencies: [19, 17, 7659, 21, 5218, 575, 1113, 11774, 11775, 12, 2030, 5736, 1188, 7658, 2]
 // Exports: generateBlueskyMetadataItems, generateEbayMetadataItems, generateLetterboxdMetadataItems, generatePaypalMetadataItems, generateRedditMetadataItems, generateRoleConnectionMetadataItems, generateSteamMetadataItems, generateTikTokMetadataItems, generateTwitterMetadataItems
 
-// Module 11706 (ConnectionMetadataVanityItems)
+// Module 11773 (ConnectionMetadataVanityItems)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import NumberUtils from "NumberUtils" /* 2029 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7593 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11707 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11708 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import NumberUtils from "NumberUtils" /* 2030 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7658 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11774 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11775 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7594 */;
+import Constants from "Constants" /* 7659 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let application_metadata;
@@ -58,11 +58,11 @@ function VanityMetric(arg0) {
   }
   const sum = result + str;
   if (typeof label === "string") {
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     const obj2 = { name: label, value: sum };
-    formatResult = intl.format(tmp2(1112).t.HLoinF, obj2);
+    formatResult = intl.format(tmp2(1113).t.HLoinF, obj2);
   } else {
-    const intl2 = tmp2(1112).intl;
+    const intl2 = tmp2(1113).intl;
     const obj3 = { count, value: sum };
     formatResult = intl2.format(label, obj3);
   }

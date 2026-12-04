@@ -1,17 +1,17 @@
-// Module ID: 7635
-// Function ID: 7636
+// Module ID: 7700
+// Function ID: 7701
 // Name: safeTransitionTo
-// Dependencies: [5, 5025, 1071, 5716, 7636, 1098, 7637, 5580, 1112, 10819, 3094, 13512, 5929, 2]
+// Dependencies: [5, 5089, 1071, 5780, 7701, 1099, 7702, 5644, 1113, 10885, 3106, 13578, 5993, 2]
 // Exports: default
 
-// Module 7635 (safeTransitionTo)
+// Module 7700 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1098 */;
-import LinkUtils from "LinkUtils" /* 5716 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7636 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7637 */;
+import router_utils from "router_utils" /* 1099 */;
+import LinkUtils from "LinkUtils" /* 5780 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7701 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7702 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -166,7 +166,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "raw" };
+          closure_2 = { guildId: "isArray" };
         }
         c5 = 2;
         c6 = 1;

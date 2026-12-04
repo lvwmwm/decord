@@ -1,37 +1,37 @@
-// Module ID: 14530
-// Function ID: 14531
+// Module ID: 14598
+// Function ID: 14599
 // Name: EditCustomStatusWithPreview
-// Dependencies: [32, 19, 17, 1388, 14531, 1071, 1391, 21, 5154, 575, 6768, 1112, 1187, 7223, 14532, 1257, 8774, 504, 14533, 14534, 5161, 14536, 5665, 11297, 7255, 11271, 14537, 14538, 7819, 6787, 5672, 10422, 8155, 6850, 6759, 5737, 5581, 14549, 2123, 14551, 5886, 1360, 1646, 8976, 5719, 7271, 2]
+// Dependencies: [32, 19, 17, 1389, 14599, 1071, 1392, 21, 5218, 575, 6833, 1113, 1188, 7288, 14600, 1258, 8837, 504, 14601, 14602, 5225, 14604, 5729, 11364, 7320, 11338, 14605, 14606, 7884, 6852, 5736, 10488, 8220, 6915, 6824, 5801, 5645, 14616, 2124, 14618, 5950, 1361, 1647, 9039, 5783, 7336, 2]
 // Exports: default
 
-// Module 14530 (EditCustomStatusWithPreview)
+// Module 14598 (EditCustomStatusWithPreview)
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import shared from "shared" /* 5161 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import react_native from "react-native" /* 5665 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import ChatInputUtils from "ChatInputUtils" /* 5737 */;
-import Pressables from "Pressables" /* 6768 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7223 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11297 */;
-import Constants2 from "Constants" /* 14531 */;
-import setCustomStatusDefault from "setCustomStatus" /* 14534 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 14536 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14537 */;
-import CustomStatusPreviewDefault from "CustomStatusPreview" /* 14538 */;
+import intl7 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import shared from "shared" /* 5225 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import react_native from "react-native" /* 5729 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import ChatInputUtils from "ChatInputUtils" /* 5801 */;
+import Pressables from "Pressables" /* 6833 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7288 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11364 */;
+import Constants2 from "Constants" /* 14599 */;
+import setCustomStatusDefault from "setCustomStatus" /* 14602 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 14604 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14605 */;
+import CustomStatusPreviewDefault from "CustomStatusPreview" /* 14606 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let maxLength;
@@ -329,7 +329,7 @@ function EditCustomStatusWithPreview(navigation) {
           obj.dismissKeyboard();
           const obj2 = ActionSheetActionCreatorsDefault;
           const obj3 = { initialValue: first2, onChange };
-          obj2.openLazy(asyncRequire(14549, dependencyMap.paths), "ClearAfterOptionsActionSheet", obj3);
+          obj2.openLazy(asyncRequire(14616, dependencyMap.paths), "ClearAfterOptionsActionSheet", obj3);
         },
       trailing: callback1(Text, obj19)
     };
@@ -412,11 +412,11 @@ export default function EditCustomStatusWithPreviewModal(analyticsLocations) {
     return obj;
   }, items);
   let obj = { initialRouteName: "root", screens: memo, headerStatusBarHeight: 12, headerStyle: obj3 };
-  const Navigator = analyticsLocations(7271).Navigator;
-  let obj2 = analyticsLocations(1360);
+  const Navigator = analyticsLocations(7336).Navigator;
+  let obj2 = analyticsLocations(1361);
   obj3 = undefined;
   const tmp2 = closure_13;
-  const tmp3Result = analyticsLocations(1360);
+  const tmp3Result = analyticsLocations(1361);
   if (!tmp3Result.isAndroid()) {
     obj3 = { height: 56 };
   }

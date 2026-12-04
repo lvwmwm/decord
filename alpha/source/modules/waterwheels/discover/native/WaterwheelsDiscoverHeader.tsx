@@ -1,22 +1,21 @@
-// Module ID: 18278
-// Function ID: 18279
+// Module ID: 18341
+// Function ID: 18342
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8887, 21, 575, 5154, 5583, 18279, 504, 14702, 18249, 5686, 1112, 2711, 7824, 5866, 5672, 2]
+// Dependencies: [19, 17, 8950, 21, 575, 5218, 5647, 18342, 5388, 504, 14769, 8068, 1113, 2712, 7889, 5930, 5736, 2]
 // Exports: default
 
-// Module 18278 (WaterwheelsDiscoverHeader)
+// Module 18341 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7824 */;
-import useGameRecordsDefault from "useGameRecords" /* 14702 */;
-import useWaterwheelsDiscoverFeedDefault from "useWaterwheelsDiscoverFeed" /* 18249 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18279 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7889 */;
+import useGameRecordsDefault from "useGameRecords" /* 14769 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18342 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8887 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8950 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,36 +23,55 @@ let _require, icon, importDefault;
 
 let c3;
 let closure_4;
+let hasOwnProperty;
+let metroImportAll;
 let metroImportDefault;
-let metroRequire;
-let obj2;
-let obj3;
-let size;
-let size1;
 let tmp5;
-const _modDef2711 = tmp5(2711);
+const _modDef2712 = tmp5(2712);
 function openPicker() {
   const obj = HapticUtils;
   const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_LIGHT);
   openWaterwheelsInterestPickerDefault(true);
 }
-({ Pressable: c3, View: closure_4 } = react_native);
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+({ Pressable: c3, StyleSheet: closure_4, View: hasOwnProperty } = react_native);
+({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-let createStyles = createStyles_mod;
-let obj = { header: obj2, title: { flexShrink: 1 }, picks: obj3, icon: size, overlap: { marginLeft: -PX_12 }, image: { width: PX_32, height: PX_32 }, placeholder: size1 };
-obj2 = { height: nativeDefault.space.PX_64, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
-createStyles = createStyles.createStyles;
-obj3 = { minWidth: nativeDefault.space.PX_48, minHeight: nativeDefault.space.PX_48, flexDirection: "row", alignItems: "center", justifyContent: "flex-end" };
-size = { width: PX_32, height: PX_32, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center", overflow: "hidden" };
-size1 = { width: PX_32, height: PX_32, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
-let closure_8 = createStyles(obj);
-size = size_mod;
+let closure_11 = createStyles.createStyles((arg0) => {
+  let obj2;
+  let obj5;
+  let obj6;
+  let obj7;
+  let obj8;
+  let rect;
+  let size1;
+  let size2;
+  let BACKGROUND_BASE_LOWER = arg0;
+  const obj = { header: obj2, title: { flexShrink: 1 }, picks: { minWidth: nativeDefault.space.PX_48, minHeight: nativeDefault.space.PX_48, flexDirection: "row", alignItems: "center", justifyContent: "flex-end" }, icon: size, ring: rect, overflowChip: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED }, overflowBacking: obj5, overflowBase: obj6, overflowFill: obj7, overlap: obj8, image: size1, placeholder: size2 };
+  obj2 = { height: nativeDefault.space.PX_64, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, zIndex: 1 };
+  const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
+  ({ minWidth: nativeDefault.space.PX_48, minHeight: nativeDefault.space.PX_48, flexDirection: "row", alignItems: "center", justifyContent: "flex-end" });
+  size = { width: PX_32, height: PX_32, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" };
+  rect = { position: "absolute", top: -3, bottom: -3, left: -3, right: -3, borderWidth: 3, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderRadius: nativeDefault.radii.sm + 3 };
+  obj5 = { borderRadius: nativeDefault.radii.sm, backgroundColor: BACKGROUND_BASE_LOWER };
+  ({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED });
+  const merged1 = Object.assign(absoluteFillObject.absoluteFillObject);
+  if (arg0 == null) {
+    BACKGROUND_BASE_LOWER = tmp(575).colors.BACKGROUND_BASE_LOWER;
+  }
+  obj6 = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
+  const merged2 = Object.assign(tmp5.absoluteFillObject);
+  obj7 = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+  const merged3 = Object.assign(tmp5.absoluteFillObject);
+  obj8 = { marginLeft: -PX_12 };
+  size1 = { width: tmp4, height: tmp4, borderRadius: tmp(575).radii.sm };
+  size2 = { width: tmp4, height: tmp4, borderRadius: tmp(575).radii.sm, backgroundColor: tmp(575).colors.BACKGROUND_MOD_SUBTLE };
+  return obj;
+});
+let size = size_mod;
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverHeader.tsx");
 
-export default function WaterwheelsDiscoverHeader() {
-  let Text;
+export default function WaterwheelsDiscoverHeader(status) {
   let closure_1;
   let intl;
   let intl2;
@@ -63,24 +81,28 @@ export default function WaterwheelsDiscoverHeader() {
   let items2;
   let items3;
   let items4;
-  let obj10;
-  let obj5;
-  let obj7;
-  let obj9;
+  let items5;
+  let items6;
+  let items7;
+  let obj16;
+  let obj6;
+  let obj8;
   let picks;
-  let tmp14Result2;
-  let tmp19;
+  let tmp14Result;
   let tmp9;
-  let tmp2 = closure_8();
-  _require = tmp2;
-  const tmp4 = dependencyMap;
-  let obj = require("get initialized");
+  _require = undefined;
+  importDefault = undefined;
+  let tmp2 = _require;
+  status = status.status;
+  let obj = require("client_themes/ClientThemesUtils");
+  let tmp4 = closure_11(obj.useGradientValue());
+  _require = tmp4;
+  let obj2 = require("get initialized");
   let items = [InterestPickerSessionStore];
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, () => picks.getPicks());
-  let tmp5 = importDefault;
+  const stateFromStoresArray = obj2.useStateFromStoresArray(items, () => picks.getPicks());
+  const tmp5 = importDefault;
   importDefault = useGameRecordsDefault(stateFromStoresArray);
   let num = 4;
-  const status = useWaterwheelsDiscoverFeedDefault(true).status;
   const slice = stateFromStoresArray.slice;
   if (stateFromStoresArray.length > 4) {
     num = 3;
@@ -88,23 +110,23 @@ export default function WaterwheelsDiscoverHeader() {
   const substr = slice(0, num);
   const diff = stateFromStoresArray.length - substr.length;
   if ("loading" === status) {
-    let tmp13 = closure_4;
-    let obj2 = { style: tmp2.placeholder, accessible: false };
-    tmp14Result2 = closure_6(closure_4, obj2);
-    tmp9 = closure_6;
+    let obj3 = { style: tmp4.placeholder, accessible: false };
+    tmp14Result = closure_7(closure_5, obj3);
+    tmp9 = closure_7;
   } else if (0 === stateFromStoresArray.length) {
-    let obj3 = { variant: "secondary", size: "sm", text: intl2.string(_modDef2711.SCFT8N), icon: closure_6(require("GameControllerIcon").GameControllerIcon, { size: "sm" }), onPress: openPicker };
-    const Button = tmp3(5686).Button;
-    intl2 = tmp3(1112).intl;
-    tmp14Result2 = closure_6(Button, obj3);
-    tmp9 = closure_6;
+    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2712.SCFT8N), icon: closure_7(tmp2(7889).GameControllerIcon, { size: "sm" }), onPress: openPicker };
+    const IconButton = tmp2(8068).IconButton;
+    intl2 = tmp2(1113).intl;
+    tmp14Result = closure_7(IconButton, obj4);
+    tmp9 = closure_7;
   } else {
-    let obj4 = { style: tmp2.picks, accessibilityRole: "button", accessibilityLabel: intl4.string(_modDef2711["788GGP"]), accessibilityValue: obj5, onPress: openPicker, children: tmp19(closure_4, obj7) };
-    intl4 = tmp3(1112).intl;
-    obj5 = { text: items1.join(", ") };
-    const intl5 = tmp3(1112).intl;
-    const obj6 = { count: stateFromStoresArray.length };
-    items1 = [intl5.formatToPlainString(_modDef2711.tQPcpe, obj6)];
+    let tmp14 = closure_7;
+    let obj5 = { style: tmp4.picks, accessibilityRole: "button", accessibilityLabel: intl4.string(_modDef2712["788GGP"]), accessibilityValue: obj6, onPress: openPicker, children: closure_8(closure_5, obj8) };
+    intl4 = tmp2(1113).intl;
+    obj6 = { text: items1.join(", ") };
+    const intl5 = tmp2(1113).intl;
+    const obj7 = { count: stateFromStoresArray.length };
+    items1 = [intl5.formatToPlainString(_modDef2712.tQPcpe, obj7)];
     HermesBuiltin.arraySpread(items1, substr.flatMap((item) => {
       let closure_0 = item;
       const found = closure_1.find((id) => id.id === closure_0);
@@ -118,12 +140,13 @@ export default function WaterwheelsDiscoverHeader() {
       return name;
     }), 1);
     let str = ", ";
-    obj7 = { style: tmp2.picks, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", pointerEvents: "none", children: items2 };
+    obj8 = { style: tmp4.picks, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", pointerEvents: "none", children: items2 };
     items2 = [
       substr.map((item, index) => {
-          let obj3;
+          let items1;
+          let obj4;
           let str;
-          let tmp4Result;
+          let tmp14Result;
           icon = item;
           const found = closure_1.find((id) => id.id === closure_0);
           let iconURL;
@@ -140,51 +163,71 @@ export default function WaterwheelsDiscoverHeader() {
           }
           const items = [icon.icon, ];
           let overlap = index > 0;
-          const tmp5 = React3;
+          const tmp4 = metroImportAll;
           if (overlap) {
             overlap = tmp6.overlap;
           }
-          const obj = { style: items, children: tmp4Result };
+          const obj = { style: items, children: items1 };
           items[1] = overlap;
+          let tmp7 = null;
+          if (index > 0) {
+            const obj2 = { style: icon.ring };
+            tmp7 = metroImportDefault(tmp5, obj2);
+          }
+          items1 = [tmp7, ];
           if (null != tmp2) {
-            const obj2 = { source: obj3, resizeMode: str, style: icon.image, accessible: false };
+            const obj3 = { source: obj4, resizeMode: str, style: icon.image, accessible: false };
             str = "cover";
-            obj3 = { uri: tmp2 };
-            const tmp13 = FastImageDefault;
+            obj4 = { uri: tmp2 };
+            const tmp14 = metroImportDefault;
+            const tmp17 = FastImageDefault;
             if (null != iconURL) {
               str = "contain";
             }
-            tmp4Result = tmp4(tmp13, obj2);
+            tmp14Result = tmp14(tmp17, obj3);
           } else {
-            const obj4 = { size: "sm", color: nativeDefault.colors.ICON_SUBTLE };
+            const obj5 = { size: "sm", color: nativeDefault.colors.ICON_SUBTLE };
             const GameControllerIcon = GameControllerIcon2.GameControllerIcon;
-            tmp4Result = tmp4(GameControllerIcon, obj4);
+            tmp14Result = metroImportDefault(GameControllerIcon, obj5);
           }
-          return metroRequire(tmp5, obj, item);
+          items1[1] = tmp14Result;
+          return tmp4(hasOwnProperty, obj, item);
         }),
 
     ];
-    let tmp14Result = diff > 0;
+    let tmp19Result = diff > 0;
     const tmp15 = closure_3;
-    tmp19 = closure_7;
-    if (tmp14Result) {
-      const obj8 = { style: items3, children: closure_6(Text, obj9) };
+    if (tmp19Result) {
+      const obj9 = { style: items3, children: items4 };
       items3 = [, ];
-      ({ icon: arr4[0], overlap: arr4[1] } = tmp2);
-      obj9 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.formatToPlainString(_modDef2711["OxfP+s"], obj10) };
-      Text = tmp3(5672).Text;
-      intl = tmp3(1112).intl;
-      obj10 = { count: diff };
-      tmp14Result = tmp14(tmp20, obj8);
+      ({ icon: arr4[0], overlap: arr4[1] } = tmp4);
+      const obj10 = { style: tmp4.ring };
+      items4 = [tmp14(closure_5, obj10), ];
+      const obj11 = { style: items5, children: items6 };
+      items5 = [, ];
+      ({ icon: arr6[0], overflowChip: arr6[1] } = tmp4);
+      const obj12 = { style: tmp4.overflowBacking };
+      items6 = [tmp14(closure_5, obj12), , , ];
+      const obj13 = { style: tmp4.overflowBase };
+      items6[1] = tmp14(closure_5, obj13);
+      const obj14 = { style: tmp4.overflowFill };
+      items6[2] = tmp14(closure_5, obj14);
+      const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.formatToPlainString(_modDef2712["OxfP+s"], obj16) };
+      const Text = tmp2(5736).Text;
+      intl = tmp2(1113).intl;
+      obj16 = { count: diff };
+      items6[3] = tmp14(Text, obj15);
+      items4[1] = closure_8(closure_5, obj11);
+      tmp19Result = tmp19(tmp20, obj9);
     }
-    items2[1] = tmp14Result;
-    tmp14Result2 = tmp14(tmp15, obj4);
+    items2[1] = tmp19Result;
+    tmp14Result = tmp14(tmp15, obj5);
     tmp9 = tmp14;
   }
-  const obj11 = { style: tmp2.header, children: items4 };
-  const obj12 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp2.title, lineClamp: 1, children: intl3.string(_modDef2711.v010oN) };
-  const Heading = tmp3(5672).Heading;
-  intl3 = tmp3(1112).intl;
-  items4 = [tmp9(Heading, obj12), tmp14Result2];
-  return closure_7(closure_4, obj11);
+  const obj17 = { style: tmp4.header, children: items7 };
+  const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp4.title, lineClamp: 1, children: intl3.string(_modDef2712.v010oN) };
+  const Heading = tmp2(5736).Heading;
+  intl3 = tmp2(1113).intl;
+  items7 = [tmp9(Heading, obj18), tmp14Result];
+  return closure_8(closure_5, obj17);
 };

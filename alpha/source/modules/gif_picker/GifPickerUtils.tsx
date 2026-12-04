@@ -1,14 +1,15 @@
-// Module ID: 10956
-// Function ID: 10957
+// Module ID: 11020
+// Function ID: 11021
 // Name: GifPickerUtils
 // Dependencies: [2]
 // Exports: filterFavoriteGIFsByQuery
 
-// Module 10956 (GifPickerUtils)
+// Module 11020 (GifPickerUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gif_picker/GifPickerUtils.tsx");
 
+export const FAVORITE_GIFS_TILE_FALLBACK_SRC = "https://media.giphy.com/media/1TOSaJsWtnhe0/giphy.gif";
 export function filterFavoriteGIFsByQuery(favorites, first2) {
   if ("" === first2) {
     return favorites;

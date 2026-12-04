@@ -1,12 +1,12 @@
-// Module ID: 20667
-// Function ID: 20668
+// Module ID: 20739
+// Function ID: 20740
 // Name: GuildRoleConnectionsConfigurationStore
-// Dependencies: [5025, 504, 572, 2]
+// Dependencies: [5089, 504, 572, 2]
 
-// Module 20667 (GuildRoleConnectionsConfigurationStore)
+// Module 20739 (GuildRoleConnectionsConfigurationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

@@ -1,14 +1,14 @@
-// Module ID: 17802
-// Function ID: 17803
+// Module ID: 17865
+// Function ID: 17866
 // Name: ManageSponsoredContentSetting
-// Dependencies: [8379, 1071, 11619, 1112, 2314, 17803, 2]
+// Dependencies: [8444, 1071, 11686, 1113, 2315, 17866, 2]
 
-// Module 17802 (ManageSponsoredContentSetting)
+// Module 17865 (ManageSponsoredContentSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef2314 from "module_2314" /* 2314 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef2315 from "module_2315" /* 2315 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const UserSettingsSections = Constants.UserSettingsSections;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2314.yyhs9L);
+    return intl.string(_modDef2315.yyhs9L);
   },
   parent: MobileUserSettings.SPONSORED_CONTENT_PREFERENCES,
   screen: {

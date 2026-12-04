@@ -1,14 +1,14 @@
-// Module ID: 8001
-// Function ID: 8002
+// Module ID: 8066
+// Function ID: 8067
 // Name: WarningIcon
-// Dependencies: [19, 21, 575, 5865, 8002, 2]
+// Dependencies: [19, 21, 575, 5929, 8067, 2]
 // Exports: WarningIcon
 
-// Module 8001 (WarningIcon)
+// Module 8066 (WarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 8002 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 8067 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

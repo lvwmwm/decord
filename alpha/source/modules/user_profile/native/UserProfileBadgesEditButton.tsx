@@ -1,22 +1,22 @@
-// Module ID: 16370
-// Function ID: 16371
+// Module ID: 16438
+// Function ID: 16439
 // Name: UserProfileBadgesEditButton
-// Dependencies: [32, 19, 17, 10216, 5000, 21, 5154, 575, 13727, 7569, 9608, 4987, 16371, 13777, 13778, 16375, 16296, 1112, 5672, 13762, 5866, 13781, 2]
+// Dependencies: [32, 19, 17, 10283, 5064, 21, 5218, 575, 7634, 9671, 5051, 16439, 13842, 13843, 16443, 16364, 1113, 5736, 13827, 5930, 13846, 2]
 // Exports: default
 
-// Module 16370 (UserProfileBadgesEditButton)
+// Module 16438 (UserProfileBadgesEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import BadgeUtils from "BadgeUtils" /* 13762 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13781 */;
-import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16371 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import BadgeUtils from "BadgeUtils" /* 13827 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13846 */;
+import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16439 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,6 +25,7 @@ let importDefault;
 let c9;
 let metroImportAll;
 let obj2;
+let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -40,142 +41,133 @@ export default function UserProfileBadgesEditButton(arg0) {
   let badges;
   let catalogBadges;
   let closure_1;
+  let closure_3;
   let closure_4;
+  let closure_9;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
-  let items;
-  let items5;
-  let obj10;
+  let items4;
   let obj3;
   let obj4;
   let obj5;
   let obj6;
+  let obj8;
   let obj9;
   let ownsAnyBadge;
-  let tmp23;
-  let tmp24;
+  let tmp26;
   let tmp27;
-  let tmp28;
+  let tmp30;
+  let tmp31;
   ({ badges, catalogBadges, ownsAnyBadge, autoOpen } = arg0);
   if (autoOpen === undefined) {
     autoOpen = false;
   }
-  let isBadgeManagementEnabled;
+  let analyticsLocations;
+  _slicedToArray = undefined;
   react = undefined;
-  let closure_5;
   let onPress;
   let field;
-  let closure_8;
+  let closure_7;
   let ref;
   let legacyIconUrlByBadgeId;
-  let tmp = legacyIconUrlByBadgeId();
+  let tmp = closure_10();
   importDefault = tmp;
-  let tmp2 = autoOpen;
-  const tmp3 = isBadgeManagementEnabled;
-  let obj = autoOpen(isBadgeManagementEnabled[8]);
-  isBadgeManagementEnabled = obj.useIsBadgeManagementEnabled({ location: "UserProfileBadgesEditButton" });
-  const analyticsLocations = require("useAnalyticsLocations")().analyticsLocations;
+  let tmp2 = importDefault;
+  analyticsLocations = require("useAnalyticsLocations")().analyticsLocations;
   let length;
-  const tmp5 = importDefault;
   if (catalogBadges != null) {
     length = catalogBadges.length;
   }
   if (length == null) {
     length = badges.length;
   }
-  const useSelectedDismissibleContent = tmp2(tmp3[10]).useSelectedDismissibleContent;
-  tmp2(tmp3[10]);
-  if (!isBadgeManagementEnabled) {
-    items = [];
-  } else {
-    const items1 = [tmp2(tmp3[11]).DismissibleContent.BADGES_USER_PROFILE_NEW_BADGE];
-    items = items1;
-  }
-  const tmp8 = analyticsLocations(useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
-  react = tmp9;
-  const tmp10 = tmp8[0] === tmp2(tmp3[11]).DismissibleContent.BADGES_USER_PROFILE_NEW_BADGE;
-  closure_5 = tmp10;
-  const items2 = [analyticsLocations, tmp10, tmp9];
-  onPress = react.useCallback(() => {
-    const obj = openCustomizeBadgesSheet;
-    const obj2 = { analyticsLocations };
-    const result = obj.openCustomizeBadgesSheet(obj2);
-    const tmp2 = closure_5;
-    if (tmp2) {
-      closure_4(ContentDismissActionType.TAKE_ACTION);
+  let tmp6 = autoOpen(tmp3[9]);
+  if (length <= 0) {
+    let items;
+    if (!ownsAnyBadge) {
+      items = [];
     }
-  }, items2);
-  const callback1 = react.useCallback(() => {
-    const obj = autoOpen(isBadgeManagementEnabled[13]);
-    const result = obj.trackOwnBadgeDirectoryOpened("profile_settings");
-    const obj2 = autoOpen(isBadgeManagementEnabled[14]);
-    const result1 = obj2.openBadgeDirectoryScreen();
-  }, []);
-  field = onPress.useField("pendingCustomizeBadgesSheet");
-  const tmp14 = tmp5(tmp3[15])();
-  closure_8 = tmp14;
-  const items3 = [field, tmp14, isBadgeManagementEnabled, onPress];
-  const effect = react.useEffect(() => {
-    let closure_0;
-    const tmp = field;
-    if (tmp) {
-      let tmp2 = closure_8;
+    const tmp9 = _slicedToArray(tmp7(items, { bypassAutoDismiss: true }), 2);
+    _slicedToArray = tmp10;
+    const tmp11 = tmp9[0] === autoOpen(analyticsLocations[10]).DismissibleContent.BADGES_USER_PROFILE_NEW_BADGE;
+    react = tmp11;
+    const items1 = [analyticsLocations, tmp11, tmp10];
+    onPress = react.useCallback(() => {
+      const obj = openCustomizeBadgesSheet;
+      const obj2 = { analyticsLocations };
+      const result = obj.openCustomizeBadgesSheet(obj2);
+      const tmp2 = closure_4;
       if (tmp2) {
-        const _setTimeout = setTimeout;
-        const timeout = setTimeout(() => {
-          callback.setState({ pendingCustomizeBadgesSheet: false });
-          const tmp2 = isBadgeManagementEnabled;
-          if (tmp2) {
-            onPress();
-          }
-        }, 300);
-        return () => clearTimeout(closure_0);
+        closure_3(ContentDismissActionType.TAKE_ACTION);
       }
-    }
-  }, items3);
-  ref = react.useRef(false);
-  const items4 = [autoOpen, isBadgeManagementEnabled, onPress];
-  const effect1 = react.useEffect(() => {
-    const tmp = autoOpen && isBadgeManagementEnabled && !ref.current;
-    if (tmp) {
-      ref.current = true;
-      callback();
-    }
-  }, items4);
-  if (isBadgeManagementEnabled) {
+    }, items1);
+    const callback1 = react.useCallback(() => {
+      const obj = autoOpen(analyticsLocations[12]);
+      const result = obj.trackOwnBadgeDirectoryOpened("profile_settings");
+      const obj2 = autoOpen(analyticsLocations[13]);
+      const result1 = obj2.openBadgeDirectoryScreen();
+    }, []);
+    field = field.useField("pendingCustomizeBadgesSheet");
+    const tmp17 = tmp2(analyticsLocations[14])();
+    closure_7 = tmp17;
+    const items2 = [field, tmp17, onPress];
+    const effect = react.useEffect(() => {
+      let closure_0;
+      const tmp = field;
+      if (tmp) {
+        const tmp2 = closure_7;
+        if (tmp2) {
+          const _setTimeout = setTimeout;
+          const timeout = setTimeout(() => {
+            field.setState({ pendingCustomizeBadgesSheet: false });
+            onPress();
+          }, 300);
+          return () => clearTimeout(closure_0);
+        }
+      }
+    }, items2);
+    ref = react.useRef(false);
+    const items3 = [autoOpen, onPress];
+    const effect1 = react.useEffect(() => {
+      const tmp = autoOpen && !ref.current;
+      if (tmp) {
+        ref.current = true;
+        callback();
+      }
+    }, items3);
     if (0 === length) {
-      let obj2 = { label: intl3.string(tmp2(tmp3[17]).t.l6w3Vj), labelTrailing: closure_8(tmp2(tmp3[16]).UserProfileEditFormLabelBadges, obj3), content: closure_8(closure_5, obj4), accessibilityValue: obj6, disabled: !ownsAnyBadge && !tmp28, onPress };
-      tmp28 = !ownsAnyBadge;
-      const UserProfileEditFormButton2 = tmp2(tmp3[16]).UserProfileEditFormButton;
-      intl3 = tmp2(tmp3[17]).intl;
-      obj3 = { showNewBadge: tmp10 };
-      obj4 = { style: tmp.content, "aria-hidden": true, children: closure_8(Text2, obj5) };
-      obj5 = { variant: "body-sm/medium", color: "text-muted", children: intl4.string(tmp2(tmp3[17]).t.xfuQvv) };
-      Text2 = tmp2(tmp3[18]).Text;
-      intl4 = tmp2(tmp3[17]).intl;
-      obj6 = { text: intl5.string(tmp2(tmp3[17]).t.xfuQvv) };
-      intl5 = tmp2(tmp3[17]).intl;
-      const tmp29 = closure_8;
+      let obj2 = { label: intl3.string(tmp5(tmp3[16]).t.l6w3Vj), labelTrailing: ref(tmp5(tmp3[15]).UserProfileEditFormLabelBadges, obj3), content: ref(onPress, obj4), accessibilityValue: obj6, disabled: !ownsAnyBadge && !tmp31, onPress };
+      tmp31 = !ownsAnyBadge;
+      const UserProfileEditFormButton2 = tmp5(tmp3[15]).UserProfileEditFormButton;
+      intl3 = tmp5(tmp3[16]).intl;
+      obj3 = { showNewBadge: tmp11 };
+      obj4 = { style: tmp.content, "aria-hidden": true, children: ref(Text2, obj5) };
+      obj5 = { variant: "body-sm/medium", color: "text-muted", children: intl4.string(autoOpen(analyticsLocations[16]).t.xfuQvv) };
+      Text2 = tmp5(tmp3[17]).Text;
+      intl4 = tmp5(tmp3[16]).intl;
+      obj6 = { text: intl5.string(autoOpen(analyticsLocations[16]).t.xfuQvv) };
+      intl5 = tmp5(tmp3[16]).intl;
+      const tmp32 = ref;
       if (!ownsAnyBadge) {
         onPress = callback1;
       }
-      return tmp29(UserProfileEditFormButton2, obj2);
+      return tmp32(UserProfileEditFormButton2, obj2);
     } else {
       let mapped1;
-      const tmp2Result2 = tmp2(tmp3[19]);
-      legacyIconUrlByBadgeId = tmp2Result2.getLegacyIconUrlByBadgeId(badges);
-      const substr = badges.slice(0, tmp2(tmp3[19]).MAX_DISPLAYED_PROFILE_BADGES);
+      const tmp5Result = autoOpen(analyticsLocations[18]);
+      legacyIconUrlByBadgeId = tmp5Result.getLegacyIconUrlByBadgeId(badges);
+      const substr = badges.slice(0, tmp5(tmp3[18]).MAX_DISPLAYED_PROFILE_BADGES);
       let substr1;
       if (catalogBadges != null) {
-        substr1 = catalogBadges.slice(0, tmp2(tmp3[19]).MAX_DISPLAYED_PROFILE_BADGES);
+        substr1 = catalogBadges.slice(0, tmp5(tmp3[18]).MAX_DISPLAYED_PROFILE_BADGES);
       }
       if (substr1 == null) {
         substr1 = null;
       }
       const _Math = Math;
-      const diff = length - Math.min(length, tmp2(tmp3[19]).MAX_DISPLAYED_PROFILE_BADGES);
+      const diff = length - Math.min(length, tmp5(tmp3[18]).MAX_DISPLAYED_PROFILE_BADGES);
       let mapped;
       if (substr1 != null) {
         mapped = substr1.map((name) => name.name);
@@ -183,23 +175,23 @@ export default function UserProfileBadgesEditButton(arg0) {
       if (mapped == null) {
         mapped = substr.map((description) => description.description);
       }
-      const intl = tmp2(tmp3[17]).intl;
+      const intl = tmp5(tmp3[16]).intl;
       const formatToPlainString = intl.formatToPlainString;
-      const obj7 = { badge_names: mapped.join(", "), overflow_count: diff };
-      const AdyOTw = tmp2(tmp3[17]).t.AdyOTw;
-      const obj8 = { label: intl2.string(tmp2(tmp3[17]).t.l6w3Vj), labelTrailing: closure_8(tmp2(tmp3[16]).UserProfileEditFormLabelBadges, obj9), content: tmp23(tmp24, obj10), accessibilityValue: tmp27, onPress };
-      const formatToPlainStringResult = formatToPlainString(AdyOTw, obj7);
-      const UserProfileEditFormButton = tmp2(tmp3[16]).UserProfileEditFormButton;
-      intl2 = tmp2(tmp3[17]).intl;
-      obj10 = { style: tmp.content, "aria-hidden": true, children: items5 };
-      obj9 = { showNewBadge: tmp10 };
-      tmp23 = ref;
-      tmp24 = closure_5;
+      let obj = { badge_names: mapped.join(", "), overflow_count: diff };
+      const AdyOTw = tmp5(tmp3[16]).t.AdyOTw;
+      const obj7 = { label: intl2.string(autoOpen(analyticsLocations[16]).t.l6w3Vj), labelTrailing: ref(autoOpen(analyticsLocations[15]).UserProfileEditFormLabelBadges, obj8), content: tmp26(tmp27, obj9), accessibilityValue: tmp30, onPress };
+      const formatToPlainStringResult = formatToPlainString(AdyOTw, obj);
+      const UserProfileEditFormButton = tmp5(tmp3[15]).UserProfileEditFormButton;
+      intl2 = tmp5(tmp3[16]).intl;
+      obj8 = { showNewBadge: tmp11 };
+      obj9 = { style: tmp.content, "aria-hidden": true, children: items4 };
+      tmp26 = legacyIconUrlByBadgeId;
+      tmp27 = onPress;
       if (null != substr1) {
         mapped1 = substr1.map((badge_id) => {
           let obj3;
           let tmp6;
-          const value = closure_10.get(badge_id.badge_id);
+          const value = closure_9.get(badge_id.badge_id);
           if (null != value) {
             const obj2 = { style: closure_1.badge, source: obj3 };
             obj3 = { uri: value };
@@ -221,23 +213,23 @@ export default function UserProfileBadgesEditButton(arg0) {
           return metroImportAll(tmp, obj, id.id);
         });
       }
-      items5 = [mapped1, ];
-      let tmp22Result = diff > 0;
-      if (tmp22Result) {
+      items4 = [mapped1, ];
+      let tmp25Result = diff > 0;
+      if (tmp25Result) {
         const _HermesInternal = HermesInternal;
-        const obj11 = { variant: "body-md/normal", color: "mobile-text-heading-primary", style: tmp.overflowCount, children: "+" + diff };
-        const Text = tmp2(tmp3[18]).Text;
-        tmp22Result = tmp22(Text, obj11);
+        const obj10 = { variant: "body-md/normal", color: "mobile-text-heading-primary", style: tmp.overflowCount, children: "+" + diff };
+        const Text = tmp5(tmp3[17]).Text;
+        tmp25Result = tmp25(Text, obj10);
       }
-      items5[1] = tmp22Result;
-      tmp27 = undefined;
+      items4[1] = tmp25Result;
+      tmp30 = undefined;
       if (mapped.length > 0) {
-        tmp27 = { text: formatToPlainStringResult };
-        const obj12 = { text: formatToPlainStringResult };
+        tmp30 = { text: formatToPlainStringResult };
+        const obj11 = { text: formatToPlainStringResult };
       }
-      return closure_8(UserProfileEditFormButton, obj8);
+      return ref(UserProfileEditFormButton, obj7);
     }
-  } else {
-    return null;
   }
+  const items5 = [tmp5(tmp3[10]).DismissibleContent.BADGES_USER_PROFILE_NEW_BADGE];
+  items = items5;
 };

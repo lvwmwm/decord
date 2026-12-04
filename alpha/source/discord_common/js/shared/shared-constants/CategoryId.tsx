@@ -1,9 +1,9 @@
-// Module ID: 18305
-// Function ID: 18306
+// Module ID: 18369
+// Function ID: 18370
 // Name: CategoryId
 // Dependencies: [2]
 
-// Module 18305 (CategoryId)
+// Module 18369 (CategoryId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CategoryId.tsx");

@@ -1,78 +1,80 @@
-// Module ID: 13704
-// Function ID: 13705
+// Module ID: 13770
+// Function ID: 13771
 // Name: useGiftingPostPurchaseState
-// Dependencies: [19, 13705, 10269, 2]
+// Dependencies: [19, 10336, 13771, 2]
 // Exports: useGiftingPostPurchaseState
 
-// Module 13704 (useGiftingPostPurchaseState)
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10269 */;
+// Module 13770 (useGiftingPostPurchaseState)
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10336 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
+let tmp;
+const GiftingPostPurchaseModalExperiment2 = tmp(13771);
 let closure_3 = [];
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useGiftingPostPurchaseState.tsx");
 
-export function useGiftingPostPurchaseState(isRecurringGift) {
-  let _location;
+export function useGiftingPostPurchaseState(trackExposure) {
   let hasOrbsReward;
   let isDMGift;
-  let trackExposure;
-  ({ location: _location, trackExposure } = isRecurringGift);
-  if (trackExposure === undefined) {
-    trackExposure = true;
+  let prePurchaseGiftingBadgeProgress;
+  let selectedRewardSkuIds;
+  let flag = trackExposure.trackExposure;
+  const _location = trackExposure.location;
+  if (flag === undefined) {
+    flag = true;
   }
-  ({ isDMGift, hasOrbsReward } = isRecurringGift);
+  ({ isDMGift, hasOrbsReward } = trackExposure);
   if (hasOrbsReward === undefined) {
     hasOrbsReward = false;
   }
-  let flag = isRecurringGift.isRecurringGift;
-  if (flag === undefined) {
-    flag = false;
+  let flag2 = trackExposure.isRecurringGift;
+  if (flag2 === undefined) {
+    flag2 = false;
   }
-  const planId = isRecurringGift.planId;
-  const selectedRewardSkuIds = isRecurringGift.selectedRewardSkuIds;
-  const prePurchaseGiftingBadgeProgress = isRecurringGift.prePurchaseGiftingBadgeProgress;
-  const quantity = isRecurringGift.quantity;
+  ({ selectedRewardSkuIds, prePurchaseGiftingBadgeProgress } = trackExposure);
+  const quantity = trackExposure.quantity;
+  selectedRewardSkuIds = undefined;
   isDMGift = undefined;
   let enabled;
+  const planId = trackExposure.planId;
+  let tmp = require;
+  let obj = GiftingPromotionPlanEligibility;
+  if (!obj.isPlanEligibleForGiftingPromotion(planId)) {
+    selectedRewardSkuIds = closure_3;
+  }
   if (isDMGift) {
     isDMGift = !hasOrbsReward;
   }
   if (isDMGift) {
-    isDMGift = !flag;
+    isDMGift = !flag2;
   }
-  const GiftingPostPurchaseModalExperiment = planId(selectedRewardSkuIds[1]).GiftingPostPurchaseModalExperiment;
-  let combined = _location;
+  if (isDMGift) {
+    const tmp3 = null;
+    let tmp4 = null != prePurchaseGiftingBadgeProgress || selectedRewardSkuIds.length > 0;
+    isDMGift = tmp4;
+  }
+  const GiftingPostPurchaseModalExperiment = GiftingPostPurchaseModalExperiment2.GiftingPostPurchaseModalExperiment;
   const useConfig = GiftingPostPurchaseModalExperiment.useConfig;
-  if (!isDMGift) {
-    let tmp2 = globalThis;
-    const _HermesInternal = HermesInternal;
-    combined = "" + _location + "-DISABLED";
+  if (flag) {
+    flag = isDMGift;
   }
-  enabled = useConfig({ location: combined }, { autoTrackExposure: trackExposure }).enabled;
-  const items = [enabled, isDMGift, planId, selectedRewardSkuIds, prePurchaseGiftingBadgeProgress, quantity];
-  return prePurchaseGiftingBadgeProgress.useMemo(() => {
-    const tmp = enabled;
-    if (tmp) {
-      const tmp2 = isDMGift;
-      if (tmp2) {
-        let tmp8;
-        const obj = GiftingPromotionPlanEligibility;
-        const arr = obj.isPlanEligibleForGiftingPromotion(planId) ? selectedRewardSkuIds : closure_3;
+  enabled = useConfig({ location: _location }, { autoTrackExposure: flag }).enabled;
+  const items = [enabled, isDMGift, selectedRewardSkuIds, prePurchaseGiftingBadgeProgress, quantity];
+  return react.useMemo(() => {
+    let tmp = null;
+    if (enabled) {
+      tmp = null;
+      if (isDMGift) {
+        let tmp4 = null;
         if (null != prePurchaseGiftingBadgeProgress) {
-          let tmp9 = null;
-          if (null != prePurchaseGiftingBadgeProgress) {
-            tmp9 = { prePurchaseProgress: prePurchaseGiftingBadgeProgress, quantity };
-            const obj2 = { prePurchaseProgress: prePurchaseGiftingBadgeProgress, quantity };
-          }
-          tmp8 = { badgeProgress: tmp9, claimedRewardSkuIds: arr };
-          const obj3 = { badgeProgress: tmp9, claimedRewardSkuIds: arr };
-        } else {
-          tmp8 = null;
+          tmp4 = { prePurchaseProgress: tmp3, quantity };
+          const obj = { prePurchaseProgress: tmp3, quantity };
         }
-        return tmp8;
+        tmp = { badgeProgress: tmp4, claimedRewardSkuIds: selectedRewardSkuIds };
+        const obj2 = { badgeProgress: tmp4, claimedRewardSkuIds: selectedRewardSkuIds };
       }
     }
-    return null;
+    return tmp;
   }, items);
 }

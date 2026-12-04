@@ -1,14 +1,14 @@
-// Module ID: 15062
-// Function ID: 15063
+// Module ID: 15132
+// Function ID: 15133
 // Name: GuildPicker
-// Dependencies: [19, 21, 15063, 15064, 6611, 5581, 9065, 2123, 1112, 2]
+// Dependencies: [19, 21, 15133, 15134, 6675, 5645, 9128, 2124, 1113, 2]
 // Exports: default
 
-// Module 15062 (GuildPicker)
+// Module 15132 (GuildPicker)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,20 +27,20 @@ export default function GuildPicker(isGuildIncluded) {
   dependencyMap = undefined;
   let tmp2 = dependencyMap;
   let tmp = onChange;
-  ({ options: c2, selectedGuild } = onChange(15063)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId }));
+  ({ options: c2, selectedGuild } = onChange(15133)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId }));
   let tmp4Result;
-  onChange(15063)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId });
-  onChange(15064);
+  onChange(15133)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId });
+  onChange(15134);
   if (null != selectedGuild) {
-    let obj = { guild: selectedGuild, size: guildId(6611).GuildIconSizes.XSMALL };
-    const tmpResult = tmp(6611);
+    let obj = { guild: selectedGuild, size: guildId(6675).GuildIconSizes.XSMALL };
+    const tmpResult = tmp(6675);
     tmp4Result = tmp4(tmpResult, obj);
   }
   let name;
   if (selectedGuild != null) {
     name = selectedGuild.name;
   }
-  let intl = guildId(1112).intl;
+  let intl = guildId(1113).intl;
   return <tmp5 leading={tmp4Result} label={name} onPress={function handleSelectGuild() {
     let intl;
     const tmp = ActionSheetActionCreatorsDefault;
@@ -62,8 +62,8 @@ export default function GuildPicker(isGuildIncluded) {
       selectedItem: guildId,
       hasIcons: false
     };
-    const tmp2 = asyncRequire(9065, dependencyMap.paths);
+    const tmp2 = asyncRequire(9128, dependencyMap.paths);
     intl = intl2.intl;
     openLazy(tmp2, GuildPicker_str, obj);
-  }} placeholder={intl.string(guildId(1112).t.etZ9tX)} />;
+  }} placeholder={intl.string(guildId(1113).t.etZ9tX)} />;
 };

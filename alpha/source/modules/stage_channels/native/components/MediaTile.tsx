@@ -1,16 +1,16 @@
-// Module ID: 14280
-// Function ID: 14281
+// Module ID: 14345
+// Function ID: 14346
 // Name: MediaTile
-// Dependencies: [19, 17, 5348, 5362, 21, 5154, 575, 14271, 1498, 9855, 504, 14281, 1187, 2]
+// Dependencies: [19, 17, 5412, 5426, 21, 5218, 575, 14336, 1499, 9918, 504, 14346, 1188, 2]
 
-// Module 14280 (MediaTile)
+// Module 14345 (MediaTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CallConstants from "CallConstants" /* 5362 */;
+import CallConstants from "CallConstants" /* 5426 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import createStyles from "createStyles" /* 5154 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -25,10 +25,10 @@ const memoResult = react.memo(function MediaTile(channel) {
   const participant = channel.participant;
   size = channel.size;
   const tmp = closure_7();
-  const obj = channel(14271);
+  const obj = channel(14336);
   const speakerTileStyles = obj.useSpeakerTileStyles();
-  const width = participant(1498)().width;
-  const obj2 = channel(9855);
+  const width = participant(1499)().width;
+  const obj2 = channel(9918);
   const isScreenLandscape = obj2.useIsScreenLandscape();
   const items = [ChannelRTCStore];
   const items1 = [channel.id, participant.id];
@@ -40,12 +40,12 @@ const memoResult = react.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const items2 = [tmp.container, , ];
-      const tmp2Result = channel(14271);
+      const tmp2Result = channel(14336);
       items2[1] = tmp2Result.getSizeStyle(size, speakerTileStyles);
-      const tmp2Result2 = channel(14271);
+      const tmp2Result2 = channel(14336);
       items2[2] = tmp2Result2.getTileWidthStyle(size, width, isScreenLandscape);
-      ({ hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: channel(1187).AvatarSizes.XLARGE, channel, shrinkStreamEmptyState: false, contentStyle: tmp.media });
-      tmp5(14281);
+      ({ hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: channel(1188).AvatarSizes.XLARGE, channel, shrinkStreamEmptyState: false, contentStyle: tmp.media });
+      tmp5(14346);
       tmp8 = <View style={items2}>{null}</View>;
     }
   }

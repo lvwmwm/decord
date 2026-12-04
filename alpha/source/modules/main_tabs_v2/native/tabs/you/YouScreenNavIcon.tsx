@@ -1,19 +1,19 @@
-// Module ID: 14341
-// Function ID: 14342
+// Module ID: 14409
+// Function ID: 14410
 // Name: YouScreenNavIcon
-// Dependencies: [19, 17, 21, 14342, 575, 8729, 5154, 14343, 1112, 9055, 5321, 5672, 2]
+// Dependencies: [19, 17, 21, 14410, 575, 8793, 5218, 14411, 1113, 9118, 5385, 5736, 2]
 
-// Module 14341 (YouScreenNavIcon)
+// Module 14409 (YouScreenNavIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import mergeProps from "mergeProps" /* 5321 */;
-import ClipView from "ClipView" /* 8729 */;
-import getIconSize from "getIconSize" /* 14342 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14343 */;
+import intl2 from "intl" /* 1113 */;
+import mergeProps from "mergeProps" /* 5385 */;
+import ClipView from "ClipView" /* 8793 */;
+import getIconSize from "getIconSize" /* 14410 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14411 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -80,15 +80,15 @@ const memoResult = react.memo(function YouScreenNavIcon(arg0) {
   let tmp13;
   if (showRedDot) {
     const obj6 = { text: intl.string(intl2.t.y2b7CA) };
-    intl = tmp(1112).intl;
+    intl = tmp(1113).intl;
     tmp13 = obj6;
   }
   const obj7 = { ref: tmpResult.mergeRefs(ref, containerRef), style: tmp4.container, accessibilityRole: "button", accessibilityLabel, accessibilityValue: tmp13, onPress, hitSlop: nativeDefault.space.PX_8, testID, children: items2 };
-  const PressableScale = tmp(9055).PressableScale;
+  const PressableScale = tmp(9118).PressableScale;
   items2 = [tmp7, ];
   const obj8 = { style: tmp4.label, variant: "body-xs/semibold", color: "text-default", maxFontSizeMultiplier: 2, lineClamp: 1, children: label };
   tmpResult = mergeProps;
-  const Text = tmp(5672).Text;
+  const Text = tmp(5736).Text;
   const tmp14 = hasOwnProperty;
   const tmp15 = React3;
   if (label == null) {

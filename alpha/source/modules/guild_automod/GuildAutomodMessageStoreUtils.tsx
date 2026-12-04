@@ -1,10 +1,10 @@
-// Module ID: 6531
-// Function ID: 6532
+// Module ID: 6595
+// Function ID: 6596
 // Name: GuildAutomodMessageStoreUtils
 // Dependencies: [1093, 2]
 // Exports: isNotAutomodEmbed
 
-// Module 6531 (GuildAutomodMessageStoreUtils)
+// Module 6595 (GuildAutomodMessageStoreUtils)
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 6647
-// Function ID: 6648
+// Module ID: 6711
+// Function ID: 6712
 // Name: isSoundValid
-// Dependencies: [5003, 5086, 1388, 6648, 1082, 2177, 2]
+// Dependencies: [5067, 5150, 1389, 6712, 1082, 2178, 2]
 // Exports: default
 
-// Module 6647 (isSoundValid)
+// Module 6711 (isSoundValid)
 import Constants from "Constants" /* 1082 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
-import SoundboardConstants from "SoundboardConstants" /* 6648 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import SoundboardConstants from "SoundboardConstants" /* 6712 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_SOUND_GUILD_ID = SoundboardConstants.DEFAULT_SOUND_GUILD_ID;

@@ -1,18 +1,18 @@
-// Module ID: 9327
-// Function ID: 9328
+// Module ID: 9390
+// Function ID: 9391
 // Name: ObscuredSurface
-// Dependencies: [19, 17, 21, 5154, 575, 9328, 6709, 5672, 1112, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 9391, 6773, 5736, 1113, 2]
 // Exports: default
 
-// Module 9327 (ObscuredSurface)
+// Module 9390 (ObscuredSurface)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ImageWarningIcon2 from "ImageWarningIcon" /* 6709 */;
-import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9328 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ImageWarningIcon2 from "ImageWarningIcon" /* 6773 */;
+import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9391 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -54,15 +54,15 @@ export default function ObscuredSurface(obscured) {
     items1 = [React3(ImageWarningIcon, obj6), , ];
     const Text = Text_Text.Text;
     if (heading == null) {
-      const intl = tmp4(1112).intl;
-      heading = intl.string(tmp4(1112).t.xC8Saf);
+      const intl = tmp4(1113).intl;
+      heading = intl.string(tmp4(1113).t.xC8Saf);
     }
     const obj7 = { variant: "heading-sm/semibold", color: "text-strong", children: heading };
     items1[1] = React3(Text, obj7);
-    const Text2 = tmp4(5672).Text;
+    const Text2 = tmp4(5736).Text;
     if (description == null) {
-      const intl2 = tmp4(1112).intl;
-      description = intl2.string(tmp4(1112).t["0fc/DG"]);
+      const intl2 = tmp4(1113).intl;
+      description = intl2.string(tmp4(1113).t["0fc/DG"]);
     }
     const obj8 = { variant: "body-sm/normal", color: "text-muted", children: description };
     items1[2] = React3(Text2, obj8);

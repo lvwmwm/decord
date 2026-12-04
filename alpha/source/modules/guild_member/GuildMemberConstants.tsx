@@ -1,9 +1,9 @@
-// Module ID: 5072
-// Function ID: 5073
+// Module ID: 5136
+// Function ID: 5137
 // Name: GuildMemberConstants
 // Dependencies: [2]
 
-// Module 5072 (GuildMemberConstants)
+// Module 5136 (GuildMemberConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member/GuildMemberConstants.tsx");

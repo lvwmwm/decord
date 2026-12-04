@@ -1,10 +1,10 @@
-// Module ID: 18292
-// Function ID: 18293
+// Module ID: 18349
+// Function ID: 18350
 // Name: InterestPickerPerformance
 // Dependencies: [2]
 // Exports: recordLoadedCover, wasCoverPreviouslyLoaded
 
-// Module 18292 (InterestPickerPerformance)
+// Module 18349 (InterestPickerPerformance)
 import size from "module_2" /* 2 */;
 
 const set = new Set();
@@ -109,12 +109,12 @@ class InterestPickerPerformance {
       self.checkReady();
     }
   }
-  setViewport(height) {
-    this.viewportHeight = height;
+  setViewport(current) {
+    this.viewportHeight = current;
     this.checkReady();
   }
-  setContentTop(contentTop) {
-    this.contentTop = contentTop;
+  setContentTop(current) {
+    this.contentTop = current;
     this.checkReady();
   }
   setRow(arg0, layout) {
@@ -187,6 +187,7 @@ class InterestPickerPerformance {
 }
 const prototype = InterestPickerPerformance.prototype;
 
+export const DISCOVER_PICKER_ARM = "discover";
 export const COVER_LOAD_SAMPLE_RATE = 0.1;
 export const PICKER_READY_TIMEOUT_MS = 15000;
 export function wasCoverPreviouslyLoaded(arg0) {

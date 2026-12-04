@@ -1,26 +1,26 @@
-// Module ID: 13670
-// Function ID: 13671
+// Module ID: 13736
+// Function ID: 13737
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 8794, 5934, 1071, 1390, 21, 5154, 575, 7255, 504, 8678, 7569, 13662, 1257, 13671, 572, 5719, 5580, 13672, 2123, 1380, 10284, 10275, 5672, 1112, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 8857, 5998, 1071, 1391, 21, 5218, 575, 7320, 504, 8742, 7634, 13728, 1258, 13737, 572, 5783, 5644, 13738, 2124, 1381, 10351, 10342, 5736, 1113, 5750, 2]
 // Exports: default
 
-// Module 13670 (CollectiblesShopGiftPurchaseSection)
+// Module 13736 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5934 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5998 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;

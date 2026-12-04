@@ -1,22 +1,22 @@
-// Module ID: 11492
-// Function ID: 11493
+// Module ID: 11559
+// Function ID: 11560
 // Name: WasThisHelpfulSection
-// Dependencies: [19, 17, 10455, 11467, 21, 5154, 575, 563, 11481, 5861, 1112, 10643, 11480, 5672, 1187, 11493, 11494, 2]
+// Dependencies: [19, 17, 10521, 11534, 21, 5218, 575, 563, 11548, 5925, 1113, 10710, 11547, 5736, 1188, 11560, 11561, 2]
 // Exports: default
 
-// Module 11492 (WasThisHelpfulSection)
+// Module 11559 (WasThisHelpfulSection)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 10455 */;
-import ShieldIcon from "ShieldIcon" /* 10643 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11480 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11481 */;
+import intl4 from "intl" /* 1113 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 10521 */;
+import ShieldIcon from "ShieldIcon" /* 10710 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11547 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11548 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 11467 */;
+import Constants from "Constants" /* 11534 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const ChannelSafetyWarningsStore = ChannelSafetyWarningsStore2;
@@ -96,7 +96,7 @@ export default function WasThisHelpfulSection(channelId) {
     const obj2 = { text: intl.string(intl4.t["gd/Yqs"]), icon: ShieldIcon.ShieldIcon, iconColor: nativeDefault.colors.ICON_BRAND };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
-    intl = tmp(1112).intl;
+    intl = tmp(1113).intl;
     open(tmp6, obj2);
     const obj3 = { channelId, warningId, senderId, warningType: type, cta };
     type = undefined;

@@ -1,11 +1,11 @@
-// Module ID: 13620
-// Function ID: 13621
+// Module ID: 13686
+// Function ID: 13687
 // Name: EmbeddedAppShimExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getEmbeddedAppShimVersion, useEmbeddedAppShimVersion
 
-// Module 13620 (EmbeddedAppShimExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 13686 (EmbeddedAppShimExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

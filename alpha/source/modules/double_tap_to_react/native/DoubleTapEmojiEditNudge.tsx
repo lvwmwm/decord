@@ -1,22 +1,22 @@
-// Module ID: 11858
-// Function ID: 11859
+// Module ID: 11925
+// Function ID: 11926
 // Name: DoubleTapEmojiEditNudge
-// Dependencies: [5, 19, 17, 5155, 1499, 1071, 1391, 21, 5154, 575, 4979, 8373, 1501, 504, 1415, 11297, 1257, 11300, 5672, 1112, 7535, 6768, 2]
+// Dependencies: [5, 19, 17, 5219, 1500, 1071, 1392, 21, 5218, 575, 5043, 8438, 1502, 504, 1416, 11364, 1258, 11367, 5736, 1113, 7600, 6833, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 11858 (DoubleTapEmojiEditNudge)
+// Module 11925 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8373 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8438 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import DimensionsStore from "DimensionsStore" /* 1499 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import DimensionsStore from "DimensionsStore" /* 1500 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3, c4, closure_2, dependencyMap;
@@ -36,7 +36,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
   const _location = location.location;
   const emoji = location.emoji;
   let tmp = _location;
-  let obj = _location(1501);
+  let obj = _location(1502);
   dependencyMap = obj.useAppEntryKey();
   const tmp3 = DimensionsStore((arg0) => arg0.byAppEntry[closure_2].fontScale);
   let obj2 = _location(504);
@@ -134,13 +134,13 @@ function DoubleTapEmojiEditNudgeInner(location) {
     });
     let result = openEmojiPickerActionSheet(obj, "stack");
   }, items2);
-  let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: intl.string(_location(1112).t["1EUr/W"]) };
-  const Text = _location(5672).Text;
-  intl = _location(1112).intl;
+  let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: intl.string(_location(1113).t["1EUr/W"]) };
+  const Text = _location(5736).Text;
+  intl = _location(1113).intl;
   items3 = [closure_11(Text, obj4), , ];
   let obj5 = { style: tmp5.doubleTapEmojiContainer, fastImageStyle: tmp5.doubleTapCustomEmoji, textEmojiStyle: tmp5.doubleTapTextEmoji, src: memo, name: str };
   str = "";
-  const tmp11 = emoji(7535);
+  const tmp11 = emoji(7600);
   const tmp8 = closure_12;
   const tmp9 = View;
   if (null == emoji.id) {
@@ -148,10 +148,10 @@ function DoubleTapEmojiEditNudgeInner(location) {
   }
   items3[1] = closure_11(tmp11, obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: closure_11(Text2, obj7) };
-  const PressableOpacity = tmp(6768).PressableOpacity;
-  obj7 = { color: "text-brand", variant: "body-sm/normal", children: intl2.string(tmp(1112).t.bt75uw) };
-  Text2 = tmp(5672).Text;
-  intl2 = tmp(1112).intl;
+  const PressableOpacity = tmp(6833).PressableOpacity;
+  obj7 = { color: "text-brand", variant: "body-sm/normal", children: intl2.string(tmp(1113).t.bt75uw) };
+  Text2 = tmp(5736).Text;
+  intl2 = tmp(1113).intl;
   items3[2] = closure_11(PressableOpacity, obj6);
   return tmp8(tmp9, obj3);
 }
@@ -175,7 +175,7 @@ let result = size.fileFinishedImporting("modules/double_tap_to_react/native/Doub
 export function DoubleTapEmojiEditNudge(location) {
   const _location = location.location;
   let setting;
-  const DoubleTapReactionEmoji = setting(4979).DoubleTapReactionEmoji;
+  const DoubleTapReactionEmoji = setting(5043).DoubleTapReactionEmoji;
   setting = DoubleTapReactionEmoji.useSetting();
   const items = [setting];
   const memo = react.useMemo(() => {

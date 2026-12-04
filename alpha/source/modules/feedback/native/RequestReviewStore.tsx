@@ -1,25 +1,25 @@
-// Module ID: 15357
-// Function ID: 15358
+// Module ID: 15427
+// Function ID: 15428
 // Name: RequestReviewStore
-// Dependencies: [5570, 1247, 5057, 1071, 1629, 15358, 5370, 15359, 5331, 5330, 6896, 15361, 1091, 510, 1257, 504, 572, 2]
+// Dependencies: [5634, 1248, 5121, 1071, 1630, 15428, 5434, 15429, 5395, 5394, 6961, 15431, 1091, 510, 1258, 504, 572, 2]
 
-// Module 15357 (RequestReviewStore)
+// Module 15427 (RequestReviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import TimeUtils from "TimeUtils" /* 5370 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6896 */;
-import requestReviewModalDefault from "requestReviewModal" /* 15359 */;
-import InstallTime from "InstallTime" /* 15361 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import TimeUtils from "TimeUtils" /* 5434 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6961 */;
+import requestReviewModalDefault from "requestReviewModal" /* 15429 */;
+import InstallTime from "InstallTime" /* 15431 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 function delayShowReviewRequestModal() {
@@ -31,7 +31,7 @@ function delayShowReviewRequestModal() {
   }
   obj = MetaQuestUtils;
   if (!obj.isMetaQuest()) {
-    const RequestReviewNoTTIExperiment = tmp4(15358).RequestReviewNoTTIExperiment;
+    const RequestReviewNoTTIExperiment = tmp4(15428).RequestReviewNoTTIExperiment;
     let skipTTICheck = RequestReviewNoTTIExperiment.getConfig({ location: "RequestReviewStore" }).skipTTICheck;
     let tmp6 = closure_10;
     if (tmp6) {
@@ -43,7 +43,7 @@ function delayShowReviewRequestModal() {
     }
     if (tmp6) {
       const _setTimeout = setTimeout;
-      timeout = setTimeout(showReviewRequestModal, tmp4(5370).MS_PER_MINUTE);
+      timeout = setTimeout(showReviewRequestModal, tmp4(5434).MS_PER_MINUTE);
     }
   }
 }

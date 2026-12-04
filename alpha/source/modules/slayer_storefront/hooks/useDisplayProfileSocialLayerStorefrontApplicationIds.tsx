@@ -1,14 +1,14 @@
-// Module ID: 8695
-// Function ID: 8696
+// Module ID: 8759
+// Function ID: 8760
 // Name: useDisplayProfileSocialLayerStorefrontApplicationIds
-// Dependencies: [19, 7656, 8696, 8698, 504, 7752, 7754, 12, 2]
+// Dependencies: [19, 7721, 8760, 8762, 504, 7817, 7819, 12, 2]
 // Exports: default
 
-// Module 8695 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 8759 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import _mod12 from "module_12" /* 12 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7752 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
 import react from "react" /* 19 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7656 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7721 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ export default function useDisplayProfileSocialLayerStorefrontApplicationIds(use
               set.add(applicationIdFromDetectableId);
             }
           });
-        } else if (tmp5 instanceof tmp6(7754).ApplicationWidget) {
+        } else if (tmp5 instanceof tmp6(7819).ApplicationWidget) {
           let applicationIdFromDetectableId = SocialLayerStorefrontStore.getApplicationIdFromDetectableId(tmp5.applicationId);
           if (null != applicationIdFromDetectableId) {
             let addResult = set.add(tmp12);

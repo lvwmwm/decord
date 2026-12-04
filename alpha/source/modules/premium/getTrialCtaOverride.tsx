@@ -1,11 +1,11 @@
-// Module ID: 9960
-// Function ID: 9961
+// Module ID: 10023
+// Function ID: 10024
 // Name: getTrialCtaOverride
-// Dependencies: [2177, 2]
+// Dependencies: [2178, 2]
 // Exports: getTrialCtaOverride
 
-// Module 9960 (getTrialCtaOverride)
-import PremiumUtils from "PremiumUtils" /* 2177 */;
+// Module 10023 (getTrialCtaOverride)
+import PremiumUtils from "PremiumUtils" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/getTrialCtaOverride.tsx");

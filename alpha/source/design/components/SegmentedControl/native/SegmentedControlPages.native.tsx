@@ -1,17 +1,17 @@
-// Module ID: 13372
-// Function ID: 13373
+// Module ID: 13438
+// Function ID: 13439
 // Name: SegmentedControlPages
-// Dependencies: [32, 19, 17, 21, 1657, 1710, 13373, 1380, 6926, 5665, 5623, 2]
+// Dependencies: [32, 19, 17, 21, 1658, 1711, 13439, 1381, 6991, 5729, 5687, 2]
 // Exports: SegmentedControlPages
 
-// Module 13372 (SegmentedControlPages)
+// Module 13438 (SegmentedControlPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import react_native2 from "react-native" /* 5665 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import react_native2 from "react-native" /* 5729 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import module_1657 from "module_1657" /* 1657 */;
+import module_1658 from "module_1658" /* 1658 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -49,7 +49,7 @@ function SegmentedControlPage(reportedPageIndex) {
   let tmp6;
   let tmp7;
   let tmp9;
-  const f105916 = () => {
+  const f106204 = () => {
     let tmp2 = index >= activePageRangeStart.get();
     const tmp = index;
     if (tmp2) {
@@ -184,8 +184,8 @@ function SegmentedControlPage(reportedPageIndex) {
   SegmentedControlPagesNativeTsx17.__workletHash = 15945321321692;
   SegmentedControlPagesNativeTsx17.__initData = tmp27;
   const animatedStyle = tmp2Result5.useAnimatedStyle(SegmentedControlPagesNativeTsx17);
-  [tmp31, tmp32] = activePageRangeEnd(obj3.useState(f105916), 2);
-  activePageRangeEnd(obj3.useState(f105916), 2);
+  [tmp31, tmp32] = activePageRangeEnd(obj3.useState(f106204), 2);
+  activePageRangeEnd(obj3.useState(f106204), 2);
   const items11 = [closure_24, activePageRangeStart, activePageRangeEnd];
   c0 = undefined;
   c1 = undefined;
@@ -243,7 +243,7 @@ function SegmentedControlPage(reportedPageIndex) {
 }
 const ScrollView = react_native.ScrollView;
 const jsx = Fragment.jsx;
-let closure_6 = module_1657.createAnimatedComponent(ScrollView);
+let closure_6 = module_1658.createAnimatedComponent(ScrollView);
 let closure_7 = { code: "(function SegmentedControlPagesNativeTsx1(){let[activeIndex]=this.__closure;return activeIndex.get();})" };
 let closure_8 = { code: "(function SegmentedControlPagesNativeTsx2(value){let[scheduleOnRN,updateCurrentActiveIndex]=this.__closure;scheduleOnRN(updateCurrentActiveIndex,value);})" };
 let closure_9 = { code: "(function SegmentedControlPagesNativeTsx3(){let[pageIndex]=this.__closure;return pageIndex.get();})" };

@@ -1,12 +1,12 @@
-// Module ID: 8460
-// Function ID: 8461
+// Module ID: 8525
+// Function ID: 8526
 // Name: PollTextUtils
-// Dependencies: [6627, 6754, 2]
+// Dependencies: [6691, 6818, 2]
 // Exports: getPollPlainText
 
-// Module 8460 (PollTextUtils)
-import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6754 */;
+// Module 8525 (PollTextUtils)
+import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6818 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/PollTextUtils.tsx");

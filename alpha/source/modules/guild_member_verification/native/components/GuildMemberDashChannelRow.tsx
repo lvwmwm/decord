@@ -1,20 +1,20 @@
-// Module ID: 18173
-// Function ID: 18174
+// Module ID: 18236
+// Function ID: 18237
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 5010, 5709, 21, 5154, 575, 18174, 6561, 5190, 1098, 13097, 1112, 6717, 1187, 2]
+// Dependencies: [19, 1071, 5074, 5773, 21, 5218, 575, 18237, 6625, 5254, 1099, 13164, 1113, 6781, 1188, 2]
 // Exports: default
 
-// Module 18173 (GuildMemberDashChannelRow)
+// Module 18236 (GuildMemberDashChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import router_utils from "router_utils" /* 1098 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5709 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6561 */;
+import router_utils from "router_utils" /* 1099 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5773 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6625 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -43,7 +43,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   let tmp = closure_8();
   const id = guild.id;
-  let obj = id(18174);
+  let obj = id(18237);
   let num = obj.useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
@@ -65,20 +65,20 @@ export default function GuildMemberDashChannelRow(arg0) {
     const obj = router_utils;
     obj.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13097).ChannelModes;
+  const ChannelModes = tmp2(13164).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
-  hasItem(13097);
-  const intl = tmp2(1112).intl;
-  ({ name: intl2.string(id(1112).t["9Oq93m"]), mode: tmp7 });
-  const BaseChannelName = tmp2(13097).BaseChannelName;
-  intl2 = tmp2(1112).intl;
-  ({ mode: tmp7, IconComponent: id(6717).GroupIcon });
-  const BaseChannelIcon = tmp2(13097).BaseChannelIcon;
+  hasItem(13164);
+  const intl = tmp2(1113).intl;
+  ({ name: intl2.string(id(1113).t["9Oq93m"]), mode: tmp7 });
+  const BaseChannelName = tmp2(13164).BaseChannelName;
+  intl2 = tmp2(1113).intl;
+  ({ mode: tmp7, IconComponent: id(6781).GroupIcon });
+  const BaseChannelIcon = tmp2(13164).BaseChannelIcon;
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: num };
     ({ badge: obj5.style, badgeText: obj5.textStyle } = tmp);
-    tmp8Result = tmp8(tmp2(1187).Badge, obj9);
+    tmp8Result = tmp8(tmp2(1188).Badge, obj9);
   }
-  return <tmp9 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(id(1112).t["9Oq93m"])} accessibilityState={{ selected }} mode={tmp7} name={null} icon={null} channelInfo={tmp8Result} />;
+  return <tmp9 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(id(1113).t["9Oq93m"])} accessibilityState={{ selected }} mode={tmp7} name={null} icon={null} channelInfo={tmp8Result} />;
 };

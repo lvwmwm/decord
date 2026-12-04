@@ -1,23 +1,23 @@
-// Module ID: 9269
-// Function ID: 9270
+// Module ID: 9332
+// Function ID: 9333
 // Name: GuildTag
-// Dependencies: [19, 17, 1388, 8337, 21, 5154, 575, 1380, 5866, 1112, 5672, 6768, 504, 8607, 5581, 9270, 2123, 2]
+// Dependencies: [19, 17, 1389, 8402, 21, 5218, 575, 1381, 5930, 1113, 5736, 6833, 504, 8672, 5645, 9333, 2124, 2]
 
-// Module 9269 (GuildTag)
+// Module 9332 (GuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GuildTagConstants from "GuildTagConstants" /* 8337 */;
-import GuildTagUtils from "GuildTagUtils" /* 8607 */;
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GuildTagConstants from "GuildTagConstants" /* 8402 */;
+import GuildTagUtils from "GuildTagUtils" /* 8672 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

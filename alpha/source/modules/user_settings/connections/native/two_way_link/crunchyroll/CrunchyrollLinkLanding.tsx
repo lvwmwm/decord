@@ -1,17 +1,17 @@
-// Module ID: 7865
-// Function ID: 7866
+// Module ID: 7930
+// Function ID: 7931
 // Name: CrunchyrollLinkLanding
-// Dependencies: [19, 7864, 1071, 21, 5154, 1112, 7866, 1504, 7827, 7868, 2191, 2]
+// Dependencies: [19, 7929, 1071, 21, 5218, 1113, 7931, 1505, 7892, 7933, 2192, 2]
 // Exports: default
 
-// Module 7865 (CrunchyrollLinkLanding)
+// Module 7930 (CrunchyrollLinkLanding)
 import Fragment from "Fragment" /* 21 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7864 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7868 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7929 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7933 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default function CrunchyrollLinkLanding() {
   const tmp = closure_8();
-  let obj = navigation(1504);
+  let obj = navigation(1505);
   navigation = obj.useNavigation();
   let items = [navigation];
   const memo = react.useMemo(() => {
@@ -39,9 +39,9 @@ export default function CrunchyrollLinkLanding() {
   const callback = react.useCallback(() => {
     navigation.push(constants.PRE_CONNECT);
   }, items);
-  const TwoWayLinkLanding = navigation(7827).TwoWayLinkLanding;
-  let intl = navigation(1112).intl;
-  const intl2 = navigation(1112).intl;
+  const TwoWayLinkLanding = navigation(7892).TwoWayLinkLanding;
+  let intl = navigation(1113).intl;
+  const intl2 = navigation(1113).intl;
   const obj3 = HelpdeskUtilsDefault;
-  return <TwoWayLinkLanding platformType={constants2.CRUNCHYROLL} img={AssetRegistryDefault} imgStyle={tmp.image} headerConnect={intl.string(navigation(1112).t["Da+3NJ"])} body={intl2.string(navigation(1112).t.MaPpPL)} learnMoreLink={obj3.getArticleURL(constants.CRUNCHYROLL_CONNECTION)} onNext={callback} valueProps={memo} />;
+  return <TwoWayLinkLanding platformType={constants2.CRUNCHYROLL} img={AssetRegistryDefault} imgStyle={tmp.image} headerConnect={intl.string(navigation(1113).t["Da+3NJ"])} body={intl2.string(navigation(1113).t.MaPpPL)} learnMoreLink={obj3.getArticleURL(constants.CRUNCHYROLL_CONNECTION)} onNext={callback} valueProps={memo} />;
 };

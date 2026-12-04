@@ -1,18 +1,18 @@
-// Module ID: 10722
-// Function ID: 10723
+// Module ID: 10789
+// Function ID: 10790
 // Name: MessagePreviewMarkup
-// Dependencies: [5706, 6631, 6632, 10723, 2072, 6627, 8999, 1457, 2]
+// Dependencies: [5770, 6695, 6696, 10790, 2073, 6691, 9062, 1458, 2]
 // Exports: getMessagePreviewASTParser, renderASTToReact, renderMeasuredMessagePreviewMarkup, renderMessagePreviewMarkup
 
-// Module 10722 (MessagePreviewMarkup)
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import _modDef2072 from "module_2072" /* 2072 */;
-import MarkupTypes from "MarkupTypes" /* 5706 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6631 */;
-import MarkupRulesDefault from "MarkupRules" /* 6632 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 8999 */;
-import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10723 */;
+// Module 10789 (MessagePreviewMarkup)
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import MarkupTypes from "MarkupTypes" /* 5770 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6695 */;
+import MarkupRulesDefault from "MarkupRules" /* 6696 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
+import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10790 */;
 import size from "module_2" /* 2 */;
 
 function parseMessagePreviewMarkup(fontScale) {
@@ -100,9 +100,9 @@ export function renderASTToReact(layout) {
   items[0] = MarkupRulesDefault.RULES;
   items[1] = MarkupMessagePreviewReactRulesDefault(layout, color, fontScale, maxFontSizeMultiplier);
   const tmpResult = tmp(items);
-  const reactFor = _modDef2072.reactFor;
-  _modDef2072;
-  const obj = _modDef2072;
+  const reactFor = _modDef2073.reactFor;
+  _modDef2073;
+  const obj = _modDef2073;
   return reactFor(obj.ruleOutput(tmpResult, "react"))(tree, initialParserState);
 }
 export function getMessagePreviewASTParser(layout) {
@@ -139,9 +139,9 @@ export function renderMessagePreviewMarkup(content) {
     items[0] = MarkupRulesDefault.RULES;
     items[1] = MarkupMessagePreviewReactRulesDefault(layout, color, fontScale, maxFontSizeMultiplier);
     const tmp8Result = tmp8(items);
-    const reactFor = _modDef2072.reactFor;
-    _modDef2072;
-    const obj2 = _modDef2072;
+    const reactFor = _modDef2073.reactFor;
+    _modDef2073;
+    const obj2 = _modDef2073;
     return reactFor(obj2.ruleOutput(tmp8Result, "react"))(tree, initialParserState);
   }
 }
@@ -193,11 +193,11 @@ export function renderMeasuredMessagePreviewMarkup(content) {
         items[0] = MarkupRulesDefault.RULES;
         items[1] = MarkupMessagePreviewReactRulesDefault(layout, color, fontScale, maxFontSizeMultiplier);
         tmp9Result = tmp9(items);
-        reactFor = _modDef2072.reactFor;
-        _modDef2072;
+        reactFor = _modDef2073.reactFor;
+        _modDef2073;
         const items1 = [obj];
         items2 = items1;
-        obj3 = _modDef2072;
+        obj3 = _modDef2073;
       } else {
         items2 = [];
       }

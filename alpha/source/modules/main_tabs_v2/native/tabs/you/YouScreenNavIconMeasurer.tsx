@@ -1,14 +1,14 @@
-// Module ID: 14343
-// Function ID: 14344
+// Module ID: 14411
+// Function ID: 14412
 // Name: YouScreenNavIconMeasurer
-// Dependencies: [32, 19, 17, 21, 575, 5943, 2]
+// Dependencies: [32, 19, 17, 21, 575, 6007, 2]
 // Exports: YouScreenNavIconMeasurer, useYouScreenNavIconMeasurement
 
-// Module 14343 (YouScreenNavIconMeasurer)
+// Module 14411 (YouScreenNavIconMeasurer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ContextUtilsDefault from "ContextUtils" /* 5943 */;
+import ContextUtilsDefault from "ContextUtils" /* 6007 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

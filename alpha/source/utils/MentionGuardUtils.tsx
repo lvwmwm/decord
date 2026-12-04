@@ -1,14 +1,14 @@
-// Module ID: 10837
-// Function ID: 10838
+// Module ID: 10903
+// Function ID: 10904
 // Name: MentionGuardUtils
-// Dependencies: [32, 7704, 5086, 1071, 38, 8536, 2]
+// Dependencies: [32, 7769, 5150, 1071, 38, 8601, 2]
 
-// Module 10837 (MentionGuardUtils)
+// Module 10903 (MentionGuardUtils)
 import _modDef38 from "module_38" /* 38 */;
-import MessageParserDefault from "MessageParser" /* 8536 */;
+import MessageParserDefault from "MessageParser" /* 8601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7704 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7769 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

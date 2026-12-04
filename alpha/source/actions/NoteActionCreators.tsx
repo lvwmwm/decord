@@ -1,11 +1,11 @@
-// Module ID: 15541
-// Function ID: 15542
+// Module ID: 15611
+// Function ID: 15612
 // Name: NoteActionCreators
-// Dependencies: [1071, 1286, 2]
+// Dependencies: [1071, 1287, 2]
 
-// Module 15541 (NoteActionCreators)
+// Module 15611 (NoteActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

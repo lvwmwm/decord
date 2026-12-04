@@ -1,10 +1,10 @@
-// Module ID: 18294
-// Function ID: 18295
+// Module ID: 18359
+// Function ID: 18360
 // Name: useInterestRowVisibility
-// Dependencies: [32, 19, 7247, 2]
+// Dependencies: [32, 19, 7312, 2]
 // Exports: default
 
-// Module 18294 (useInterestRowVisibility)
+// Module 18359 (useInterestRowVisibility)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -98,9 +98,6 @@ export default function useInterestRowVisibility(arg0) {
       ref2.current = obj;
       callback();
     }, items2),
-    onScrollTo: react.useCallback((offset) => {
-      ref2.current.offset = offset;
-    }, []),
     onViewportLayout: react.useCallback((nativeEvent) => {
       ref2.current.height = nativeEvent.nativeEvent.layout.height;
       callback();

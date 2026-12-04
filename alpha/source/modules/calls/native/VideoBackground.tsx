@@ -1,20 +1,20 @@
-// Module ID: 8781
-// Function ID: 8782
+// Module ID: 8844
+// Function ID: 8845
 // Name: VideoBackground
-// Dependencies: [32, 19, 17, 1071, 21, 5154, 12, 8782, 8783, 5151, 575, 2027, 8784, 1187, 5699, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 12, 8845, 8846, 5215, 575, 2028, 8847, 1188, 5763, 2]
 // Exports: useDominantColorFromImage
 
-// Module 8781 (VideoBackground)
+// Module 8844 (VideoBackground)
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1187 */;
-import react_nativeDefault from "react-native" /* 2027 */;
-import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8783 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 8784 */;
+import native from "native" /* 1188 */;
+import react_nativeDefault from "react-native" /* 2028 */;
+import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8846 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 8847 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp6;
-const LinearGradientDefault = tmp6(5699);
+const LinearGradientDefault = tmp6(5763);
 function useDominantRGBFromImage(arg0, arg1) {
   let closure_0;
   let closure_2;
@@ -40,13 +40,13 @@ function useDominantRGBFromImage(arg0, arg1) {
     tmp = first;
   }
   let tmp3 = first;
-  const tmp5 = first(8782)();
+  const tmp5 = first(8845)();
   dependencyMap = tmp5;
   let obj = react;
   let hexToRgbResult;
   const useState = react.useState;
   if (null != arg0) {
-    hexToRgbResult = tmp3(8783).cachedDominantColors[arg0];
+    hexToRgbResult = tmp3(8846).cachedDominantColors[arg0];
   }
   if (hexToRgbResult == null) {
     const obj2 = require("ColorUtils");

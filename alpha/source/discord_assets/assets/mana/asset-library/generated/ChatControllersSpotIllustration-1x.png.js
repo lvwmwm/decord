@@ -1,8 +1,8 @@
-// Module ID: 18235
-// Function ID: 18236
+// Module ID: 18298
+// Function ID: 18299
 // Dependencies: [2]
 
-// Module 18235
+// Module 18298
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ChatControllersSpotIllustration-1x.png.js");

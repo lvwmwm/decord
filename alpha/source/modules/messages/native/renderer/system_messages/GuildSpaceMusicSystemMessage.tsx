@@ -1,23 +1,23 @@
-// Module ID: 8549
-// Function ID: 8550
+// Module ID: 8614
+// Function ID: 8615
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [5003, 5993, 1388, 5154, 575, 8355, 8356, 5767, 8365, 1112, 8367, 8341, 8550, 8369, 2]
+// Dependencies: [5067, 6057, 1389, 5218, 575, 8420, 8421, 5831, 8430, 1113, 8432, 8406, 8615, 8434, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
-// Module 8549 (GuildSpaceMusicSystemMessage)
+// Module 8614 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8355 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8356 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8550 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 5993 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5154 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8420 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8421 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8615 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6057 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };
@@ -67,7 +67,7 @@ export function createGuildSpaceMusicSystemMessage(message) {
             userAuthorWithProcessedColor = tmpResult3.getUserAuthorWithProcessedColor(user, channel);
           }
           const tmp17 = closure_6(theme);
-          const intl = tmp(1112).intl;
+          const intl = tmp(1113).intl;
           const obj = {};
           const formatToParts = intl.formatToParts;
           const message2 = mobileMusicSystemMessage.message;

@@ -1,10 +1,10 @@
-// Module ID: 17147
-// Function ID: 17148
+// Module ID: 17210
+// Function ID: 17211
 // Name: HappeningNowConstants
-// Dependencies: [1187, 2]
+// Dependencies: [1188, 2]
 
-// Module 17147 (HappeningNowConstants)
-import native from "native" /* 1187 */;
+// Module 17210 (HappeningNowConstants)
+import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
 const obj = { padding: native.STATUS_PADDING - 1 };

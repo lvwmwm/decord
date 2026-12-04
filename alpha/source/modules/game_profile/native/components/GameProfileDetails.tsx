@@ -1,29 +1,29 @@
-// Module ID: 9478
-// Function ID: 9479
+// Module ID: 9541
+// Function ID: 9542
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8882, 21, 8702, 9479, 7243, 9322, 9481, 9483, 9312, 5154, 575, 5858, 9485, 9486, 9333, 1112, 2121, 4976, 9487, 5672, 2]
+// Dependencies: [19, 17, 8945, 21, 8766, 9542, 7308, 9385, 9544, 9546, 9375, 5218, 575, 5922, 9548, 9549, 9396, 1113, 2122, 5040, 9550, 5736, 2]
 // Exports: default
 
-// Module 9478 (GameProfileDetails)
+// Module 9541 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
-import intl13 from "intl" /* 1112 */;
-import Server from "Server" /* 2121 */;
-import DateUtilsAll from "DateUtils" /* 4976 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7243 */;
-import PlatformType from "PlatformType" /* 8702 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8882 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9312 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9322 */;
-import SKUUtils from "SKUUtils" /* 9333 */;
-import ScreenIcon from "ScreenIcon" /* 9479 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9481 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9483 */;
+import intl13 from "intl" /* 1113 */;
+import Server from "Server" /* 2122 */;
+import DateUtilsAll from "DateUtils" /* 5040 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7308 */;
+import PlatformType from "PlatformType" /* 8766 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8945 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9375 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9385 */;
+import SKUUtils from "SKUUtils" /* 9396 */;
+import ScreenIcon from "ScreenIcon" /* 9542 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9544 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9546 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9485);
+  obj = game(9548);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9486)(game);
+  const tmp5 = trackAction(9549)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);
@@ -257,9 +257,9 @@ export default function GameProfileDetails(game) {
   if (0 !== memo.length) {
     let tmp7 = closure_9;
     let obj2 = { style: tmp.container, children: items1 };
-    let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: intl.string(tmp2(1112).t["7OjmmH"]) };
-    const Heading = tmp2(5672).Heading;
-    intl = tmp2(1112).intl;
+    let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: intl.string(tmp2(1113).t["7OjmmH"]) };
+    const Heading = tmp2(5736).Heading;
+    intl = tmp2(1113).intl;
     items1 = [closure_8(Heading, obj3), ];
     let obj4 = {
       style: tmp.detailsContainer,

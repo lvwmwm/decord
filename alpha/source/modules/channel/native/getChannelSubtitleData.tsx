@@ -1,11 +1,11 @@
-// Module ID: 18190
-// Function ID: 18191
+// Module ID: 18253
+// Function ID: 18254
 // Name: getChannelSubtitleData
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getChannelSubtitleData
 
-// Module 18190 (getChannelSubtitleData)
-import intl2 from "intl" /* 1112 */;
+// Module 18253 (getChannelSubtitleData)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/getChannelSubtitleData.tsx");

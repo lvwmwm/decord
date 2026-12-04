@@ -1,12 +1,12 @@
-// Module ID: 17680
-// Function ID: 17681
+// Module ID: 17743
+// Function ID: 17744
 // Name: DesignSystemsCoachmarkSetting
-// Dependencies: [8379, 1071, 11619, 17681, 2]
+// Dependencies: [8444, 1071, 11686, 17744, 2]
 
-// Module 17680 (DesignSystemsCoachmarkSetting)
+// Module 17743 (DesignSystemsCoachmarkSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

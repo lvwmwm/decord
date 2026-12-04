@@ -1,9 +1,9 @@
-// Module ID: 9637
-// Function ID: 9638
+// Module ID: 9700
+// Function ID: 9701
 // Name: QuestUtmStore
 // Dependencies: [560, 2]
 
-// Module 9637 (QuestUtmStore)
+// Module 9700 (QuestUtmStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -11,9 +11,9 @@ let obj = module_560.create((arg0) => {
   const state = arg0;
   obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "backgroundColor",
-    utmCampaignCurrent: "PX_16",
-    utmContentCurrent: "useCallback",
+    utmMediumCurrent: "applicationId",
+    utmCampaignCurrent: "View",
+    utmContentCurrent: "code",
     setUtmCurrentContext(utmSourceCurrent) {
       obj = { utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent };
       return state(obj);

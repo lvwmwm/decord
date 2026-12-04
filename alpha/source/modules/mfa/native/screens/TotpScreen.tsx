@@ -1,12 +1,12 @@
-// Module ID: 17542
-// Function ID: 17543
+// Module ID: 17605
+// Function ID: 17606
 // Name: TotpScreen
-// Dependencies: [5, 32, 19, 21, 17543, 17538, 1112, 17544, 17541, 2]
+// Dependencies: [5, 32, 19, 21, 17606, 17601, 1113, 17607, 17604, 2]
 // Exports: default
 
-// Module 17542 (TotpScreen)
+// Module 17605 (TotpScreen)
 import Fragment from "Fragment" /* 21 */;
-import MFA from "MFA" /* 17543 */;
+import MFA from "MFA" /* 17606 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

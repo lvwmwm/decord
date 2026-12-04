@@ -1,15 +1,15 @@
-// Module ID: 13243
-// Function ID: 13244
+// Module ID: 13308
+// Function ID: 13309
 // Name: useGuildPowerupRollbackNotificationConfig
-// Dependencies: [8418, 13244, 4987, 1112, 2935, 504, 8338, 13245, 2]
+// Dependencies: [8483, 13309, 5051, 1113, 2936, 504, 8403, 13310, 2]
 // Exports: default, getGuildThemeRollbackNotificationConfig
 
-// Module 13243 (useGuildPowerupRollbackNotificationConfig)
-import intl3 from "intl" /* 1112 */;
-import _modDef2935 from "module_2935" /* 2935 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13244 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+// Module 13308 (useGuildPowerupRollbackNotificationConfig)
+import intl3 from "intl" /* 1113 */;
+import _modDef2936 from "module_2936" /* 2936 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13309 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -17,22 +17,23 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupRollbackNotificationConfig.tsx");
 
-export default function useGuildPowerupRollbackNotificationConfig(guildId, useMarketablePowerupPerks) {
+export default function useGuildPowerupRollbackNotificationConfig(arg0, arg1) {
+  let closure_0;
   let intl;
   let intl2;
   let obj3;
   let obj4;
   let tmp4;
-  _require = guildId;
+  _require = arg0;
   const items = [GuildPowerupsStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => GuildPowerupsStore.getStateForGuild(guildId));
+  const stateFromStores = obj.useStateFromStores(items, () => GuildPowerupsStore.getStateForGuild(closure_0));
   if (stateFromStores != null) {
     tmp4 = stateFromStores.allPowerups[require("Powerups").GUILD_POWERUP_GUILD_THEME_SKU_ID];
   }
   let tmp5 = null;
   const tmpResult = require("guildTheme");
-  if (tmpResult.useShouldShowGuildThemeRollback(guildId, useMarketablePowerupPerks)) {
+  if (tmpResult.useShouldShowGuildThemeRollback(arg0, arg1)) {
     let storeRemovalDate;
     if (tmp4 != null) {
       storeRemovalDate = tmp4.storeRemovalDate;
@@ -42,10 +43,10 @@ export default function useGuildPowerupRollbackNotificationConfig(guildId, useMa
       tmp6 = null;
       if (null != storeRemovalDate) {
         const tmp8 = getGuildPowerupFormattedDateStringDefault(storeRemovalDate);
-        const obj2 = { dismissibleContent: require("dismissible_content").DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2935["6e2ry1"], obj3), description: intl2.formatToPlainString(_modDef2935.jd8fki, obj4) };
-        intl = tmp(1112).intl;
+        const obj2 = { dismissibleContent: require("dismissible_content").DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2936["6e2ry1"], obj3), description: intl2.formatToPlainString(_modDef2936.jd8fki, obj4) };
+        intl = tmp(1113).intl;
         obj3 = { dateString: tmp8 };
-        intl2 = tmp(1112).intl;
+        intl2 = tmp(1113).intl;
         obj4 = { startDate: tmp8, endDate: tmp8, perkName: null, boostCount: null };
         ({ title: obj5.perkName, cost: obj5.boostCount } = tmp4);
         tmp6 = obj2;
@@ -66,7 +67,7 @@ export function getGuildThemeRollbackNotificationConfig(storeRemovalDate) {
   if (null != storeRemovalDate) {
     if (null != storeRemovalDate) {
       const tmp3 = getGuildPowerupFormattedDateStringDefault(storeRemovalDate);
-      const obj = { dismissibleContent: dismissible_content.DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2935["6e2ry1"], obj2), description: intl2.formatToPlainString(_modDef2935.jd8fki, obj5) };
+      const obj = { dismissibleContent: dismissible_content.DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2936["6e2ry1"], obj2), description: intl2.formatToPlainString(_modDef2936.jd8fki, obj5) };
       intl = intl3.intl;
       obj2 = { dateString: tmp3 };
       intl2 = intl3.intl;

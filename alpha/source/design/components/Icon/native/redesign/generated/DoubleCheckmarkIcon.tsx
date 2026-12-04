@@ -1,14 +1,14 @@
-// Module ID: 17482
-// Function ID: 17483
+// Module ID: 17545
+// Function ID: 17546
 // Name: DoubleCheckmarkIcon
-// Dependencies: [19, 21, 575, 5865, 17483, 2]
+// Dependencies: [19, 21, 575, 5929, 17546, 2]
 // Exports: DoubleCheckmarkIcon
 
-// Module 17482 (DoubleCheckmarkIcon)
+// Module 17545 (DoubleCheckmarkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 17483 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 17546 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

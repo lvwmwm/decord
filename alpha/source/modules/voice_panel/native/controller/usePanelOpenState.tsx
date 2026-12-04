@@ -1,15 +1,15 @@
-// Module ID: 20026
-// Function ID: 20027
+// Module ID: 20095
+// Function ID: 20096
 // Name: usePanelOpenState
-// Dependencies: [32, 19, 7905, 11428, 1071, 1657, 1710, 1107, 14307, 5192, 5205, 14300, 9803, 2]
+// Dependencies: [32, 19, 7970, 11495, 1071, 1658, 1711, 1108, 14372, 5256, 5269, 14365, 9866, 2]
 // Exports: default
 
-// Module 20026 (usePanelOpenState)
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
+// Module 20095 (usePanelOpenState)
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 7905 */;
+import VoicePanelStore from "VoicePanelStore" /* 7970 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -54,9 +54,9 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx1.__workletHash = 11139062009940;
   usePanelOpenStateTsx1.__initData = tmp4;
   const items2 = [closure_10, , ];
-  const useAnimatedReaction = require("module_1657").useAnimatedReaction;
-  const tmp3 = require("module_1657");
-  items2[1] = tmp(1710).scheduleOnRN;
+  const useAnimatedReaction = require("module_1658").useAnimatedReaction;
+  const tmp3 = require("module_1658");
+  items2[1] = tmp(1711).scheduleOnRN;
   items2[2] = function doCloseChannel() {
     const state = VoicePanelStore.getState();
     return state.closeChannel(closure_0);

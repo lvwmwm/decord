@@ -1,23 +1,23 @@
-// Module ID: 16844
-// Function ID: 16845
+// Module ID: 16910
+// Function ID: 16911
 // Name: UserSettingsAppearanceThemeUtils
-// Dependencies: [1239, 1192, 1195, 1071, 1390, 1242, 1196, 16845, 12693, 5541, 1240, 5214, 16846, 1257, 2]
+// Dependencies: [1240, 1193, 1196, 1071, 1391, 1243, 1197, 16911, 12760, 5605, 1241, 5278, 16912, 1258, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme, getSyncedModeThemeIndex, getUserThemeIndex, handleSaveSyncedModeTheme, handleSaveTheme, trackClientThemeUpdated
 
-// Module 16844 (UserSettingsAppearanceThemeUtils)
+// Module 16910 (UserSettingsAppearanceThemeUtils)
 import Constants from "Constants" /* 1071 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1242 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5214 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5541 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12693 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16845 */;
-import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 16846 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5278 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5605 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12760 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16911 */;
+import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 16912 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 import size from "module_2" /* 2 */;
 
 const SystemThemeState = ThemeConstants.SystemThemeState;
@@ -30,7 +30,7 @@ export function handleSaveTheme(found, analyticsLocations, isSynced) {
   if (found.type !== ClientThemesTypes.ClientThemeType.CUSTOM_BACKGROUND_GRADIENT) {
     let combined;
     if (found.type === ClientThemesTypes.ClientThemeType.BACKGROUND_GRADIENT_PRESET) {
-      combined = tmp(1196).BackgroundGradientPresetId[found.id];
+      combined = tmp(1197).BackgroundGradientPresetId[found.id];
     } else {
       const _HermesInternal = HermesInternal;
       combined = "default " + found.theme;
@@ -88,7 +88,7 @@ export function handleSaveSyncedModeTheme(hexagonCampaignClientThemeItem2, item1
     if (hexagonCampaignClientThemeItem2.type !== ClientThemesTypes.ClientThemeType.CUSTOM_BACKGROUND_GRADIENT) {
       let combined;
       if (hexagonCampaignClientThemeItem2.type === ClientThemesTypes.ClientThemeType.BACKGROUND_GRADIENT_PRESET) {
-        combined = tmp13(1196).BackgroundGradientPresetId[hexagonCampaignClientThemeItem2.id];
+        combined = tmp13(1197).BackgroundGradientPresetId[hexagonCampaignClientThemeItem2.id];
       } else {
         const _HermesInternal = HermesInternal;
         combined = "default " + hexagonCampaignClientThemeItem2.theme;

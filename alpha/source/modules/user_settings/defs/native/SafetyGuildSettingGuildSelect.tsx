@@ -1,19 +1,19 @@
-// Module ID: 17809
-// Function ID: 17810
+// Module ID: 17872
+// Function ID: 17873
 // Name: SafetyGuildSettingGuildSelect
-// Dependencies: [19, 6005, 16419, 17810, 8379, 5581, 17811, 2123, 17812, 1112, 11619, 2]
+// Dependencies: [19, 6069, 16486, 17873, 8444, 5645, 17874, 2124, 17875, 1113, 11686, 2]
 
-// Module 17809 (SafetyGuildSettingGuildSelect)
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 17812 */;
+// Module 17872 (SafetyGuildSettingGuildSelect)
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 17875 */;
 import react from "react" /* 19 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16419 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17810 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16486 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17873 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -44,7 +44,7 @@ let obj = {
     const dMPermissionsOverrideCount = obj.useDMPermissionsOverrideCount();
     if (selectedGuildId === metroImportDefault) {
       if (0 !== dMPermissionsOverrideCount) {
-        const intl = tmp(1112).intl;
+        const intl = tmp(1113).intl;
         const obj2 = { count: dMPermissionsOverrideCount };
         return intl.format(intl2.t.eugFxh, obj2);
       }
@@ -53,7 +53,7 @@ let obj = {
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   onPress: function onGuildSelectPress() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(17811, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
+    obj.openLazy(asyncRequire(17874, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
   }
 };
 const guildSelector = SettingBuilders.createGuildSelector(obj);

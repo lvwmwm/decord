@@ -1,24 +1,24 @@
-// Module ID: 5987
-// Function ID: 5988
+// Module ID: 6051
+// Function ID: 6052
 // Name: StageMediaHooks
-// Dependencies: [5025, 5360, 5988, 504, 5992, 2]
+// Dependencies: [5089, 5424, 6052, 504, 6056, 2]
 // Exports: getStageHasMedia, getStageHasStream, isStageVideoEnabled, useIsStageVideoEnabled, useStageHasMedia, useStageHasStream
 
-// Module 5987 (StageMediaHooks)
-import StageChannelParticipants from "StageChannelParticipants" /* 5992 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5988 */;
+// Module 6051 (StageMediaHooks)
+import StageChannelParticipants from "StageChannelParticipants" /* 6056 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f91308 = () => {
+const f91572 = () => {
   mutableParticipants = mutableParticipants.getMutableParticipants(closure_0, closure_0(dependencyMap[4]).StageChannelParticipantNamedIndex.SPEAKER);
   return null != mutableParticipants.find((type) => type.type === closure_1_0(closure_1_1[4]).StageChannelParticipantTypes.STREAM);
 };
-const f91309 = (type) => type.type === require("StageChannelParticipants").StageChannelParticipantTypes.STREAM;
+const f91573 = (type) => type.type === require("StageChannelParticipants").StageChannelParticipantTypes.STREAM;
 const result = size.fileFinishedImporting("modules/stage_channels/StageMediaHooks.tsx");
 
 export function useStageHasMedia(id) {
@@ -26,7 +26,7 @@ export function useStageHasMedia(id) {
   const items = [StageChannelParticipantStore];
   const items1 = [id];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f91308, items1);
+  const stateFromStores = obj.useStateFromStores(items, f91572, items1);
   const items2 = [VoiceStateStore];
   const items3 = [id];
   const obj2 = require("get initialized");
@@ -38,16 +38,16 @@ export function useStageHasStream(id) {
   const items = [StageChannelParticipantStore];
   const items1 = [id];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f91308, items1);
+  return obj.useStateFromStores(items, f91572, items1);
 }
 export function getStageHasMedia(id) {
   const mutableParticipants = StageChannelParticipantStore.getMutableParticipants(id, StageChannelParticipants.StageChannelParticipantNamedIndex.SPEAKER);
-  const hasVideoResult = null != mutableParticipants.find(f91309) || VoiceStateStore.hasVideo(id);
+  const hasVideoResult = null != mutableParticipants.find(f91573) || VoiceStateStore.hasVideo(id);
   return hasVideoResult;
 }
 export function getStageHasStream(id) {
   const mutableParticipants = StageChannelParticipantStore.getMutableParticipants(id, StageChannelParticipants.StageChannelParticipantNamedIndex.SPEAKER);
-  return null != mutableParticipants.find(f91309);
+  return null != mutableParticipants.find(f91573);
 }
 export function useIsStageVideoEnabled(guild_id) {
   _require = guild_id;

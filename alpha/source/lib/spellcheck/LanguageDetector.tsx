@@ -1,9 +1,9 @@
-// Module ID: 6578
-// Function ID: 6579
+// Module ID: 6642
+// Function ID: 6643
 // Name: LanguageDetector
-// Dependencies: [6579, 2]
+// Dependencies: [6643, 2]
 
-// Module 6578 (LanguageDetector)
+// Module 6642 (LanguageDetector)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/spellcheck/LanguageDetector.tsx");

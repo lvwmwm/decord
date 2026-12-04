@@ -1,18 +1,18 @@
-// Module ID: 13906
-// Function ID: 13907
+// Module ID: 13971
+// Function ID: 13972
 // Name: BoostingCountDownPill
-// Dependencies: [17, 21, 5154, 575, 5581, 13907, 2123, 1112, 5672, 2]
+// Dependencies: [17, 21, 5218, 575, 5645, 13972, 2124, 1113, 5736, 2]
 // Exports: default
 
-// Module 13906 (BoostingCountDownPill)
+// Module 13971 (BoostingCountDownPill)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -26,7 +26,7 @@ function handlePress() {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = { aboutText: intl.string(intl2.t["07lzz7"]) };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(13907, dependencyMap.paths);
+  const tmp2 = asyncRequire(13972, dependencyMap.paths);
   intl = intl2.intl;
   openLazy(tmp2, "NitroCreditEducationActionSheet", obj);
 }
@@ -79,7 +79,7 @@ export default function BoostingCountDownPill(style) {
     prop = tmp.fpUnavailableTextNoCountdown;
   }
   obj6 = { variant: "body-md/normal", color: "interactive-text-active", style: prop, children: intl.string(intl2.t["5nrJDO"]) };
-  intl = tmp10(1112).intl;
+  intl = tmp10(1113).intl;
   items1[1] = hasOwnProperty(React3, obj5);
   return hasOwnProperty(tmp3, obj);
 };

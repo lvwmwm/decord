@@ -1,20 +1,20 @@
-// Module ID: 9804
-// Function ID: 9805
+// Module ID: 9867
+// Function ID: 9868
 // Name: launchFrame
-// Dependencies: [32, 5, 5349, 5350, 5352, 7744, 7742, 9805, 572, 5357, 7745, 7733, 9807, 9812, 7748, 2]
+// Dependencies: [32, 5, 5413, 5414, 5416, 7809, 7807, 9868, 572, 5421, 7810, 7798, 9870, 9875, 7813, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 9804 (launchFrame)
+// Module 9867 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5352 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5357 */;
-import createProxyTicket2 from "createProxyTicket" /* 7745 */;
-import leaveFrame from "leaveFrame" /* 7748 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9805 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5421 */;
+import createProxyTicket2 from "createProxyTicket" /* 7810 */;
+import leaveFrame from "leaveFrame" /* 7813 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9868 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FramesStore from "FramesStore" /* 5349 */;
-import FramesConstants from "FramesConstants" /* 5350 */;
+import FramesStore from "FramesStore" /* 5413 */;
+import FramesConstants from "FramesConstants" /* 5414 */;
 import size from "module_2" /* 2 */;
 
 let analyticsContext, error, finish, hostWindowKey, intent, launch, launchRequestId, message, proxyTicket, span;
@@ -291,7 +291,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(7748);
+        const tmp4Result = tmp4(7813);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);

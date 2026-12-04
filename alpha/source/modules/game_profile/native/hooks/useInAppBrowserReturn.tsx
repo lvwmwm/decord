@@ -1,14 +1,14 @@
-// Module ID: 9301
-// Function ID: 9302
+// Module ID: 9364
+// Function ID: 9365
 // Name: useInAppBrowserReturn
-// Dependencies: [19, 9297, 1360, 5890, 9295, 9300, 2]
+// Dependencies: [19, 9360, 1361, 5954, 9358, 9363, 2]
 // Exports: default
 
-// Module 9301 (useInAppBrowserReturn)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9295 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
+// Module 9364 (useInAppBrowserReturn)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
 import react from "react" /* 19 */;
-import GameProfileStore from "GameProfileStore" /* 9297 */;
+import GameProfileStore from "GameProfileStore" /* 9360 */;
 import size from "module_2" /* 2 */;
 
 let c0;

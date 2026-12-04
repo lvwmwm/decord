@@ -1,12 +1,12 @@
-// Module ID: 17453
-// Function ID: 17454
+// Module ID: 17516
+// Function ID: 17517
 // Name: GeneratedTestUsersStore
-// Dependencies: [1407, 504, 572, 2]
+// Dependencies: [1408, 504, 572, 2]
 
-// Module 17453 (GeneratedTestUsersStore)
+// Module 17516 (GeneratedTestUsersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let map1, set;

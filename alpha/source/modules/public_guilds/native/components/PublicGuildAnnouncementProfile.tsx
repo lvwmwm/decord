@@ -1,22 +1,22 @@
-// Module ID: 11967
-// Function ID: 11968
+// Module ID: 12034
+// Function ID: 12035
 // Name: PublicGuildAnnouncementProfile
-// Dependencies: [19, 17, 21, 5154, 575, 7555, 5866, 8452, 1187, 11968, 5672, 1112, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 7620, 5930, 8517, 1188, 12035, 5736, 1113, 2]
 // Exports: default
 
-// Module 11967 (PublicGuildAnnouncementProfile)
+// Module 12034 (PublicGuildAnnouncementProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8452 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11968 */;
+import intl4 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8517 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12035 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,22 +1,22 @@
-// Module ID: 13038
-// Function ID: 13039
+// Module ID: 13105
+// Function ID: 13106
 // Name: GuildDirectoryRow
-// Dependencies: [5, 32, 19, 17, 5003, 5025, 1071, 21, 5154, 575, 504, 7529, 8899, 6541, 10509, 1196, 6545, 1415, 1112, 6761, 6611, 5017, 5672, 13016, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 5089, 1071, 21, 5218, 575, 504, 7594, 8962, 6605, 10575, 1197, 6609, 1416, 1113, 6826, 6675, 5081, 5736, 13083, 5750, 2]
 
-// Module 13038 (GuildDirectoryRow)
+// Module 13105 (GuildDirectoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13016 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13083 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, importDefault, ref;
@@ -192,7 +192,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   const tmp4 = null != obj.useStateFromStores(items, () => GuildStore.getGuild(entry.guildId));
   importDefault = tmp4;
   dependencyMap = react.useRef(0);
-  let obj2 = entry(7529);
+  let obj2 = entry(7594);
   const items1 = [entry.guildId];
   const tmp5 = obj(obj2.useRecyclingState(false, items1, () => {
     ref.current = ref.current + 1;
@@ -202,36 +202,36 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   let obj3 = AvatarUtilsDefault;
   let obj4 = { id: entry.guildId, icon: entry.icon, size: 40 };
   const guildIconURL = obj3.getGuildIconURL(obj4);
-  const intl = tmp2(1112).intl;
-  let stringResult = intl.string(tmp2(1112).t.VJlc0S);
+  const intl = tmp2(1113).intl;
+  let stringResult = intl.string(tmp2(1113).t.VJlc0S);
   if (tmp4) {
-    const intl2 = tmp2(1112).intl;
-    stringResult = intl2.string(tmp2(1112).t.cqWE2Z);
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t.cqWE2Z);
   }
   let obj5 = { style: tmp.container, children: tmp11(tmp12, obj6) };
   obj6 = { style: tmp.guildWrapper, children: items8 };
   let obj7 = { style: tmp.headerContainer, children: items7 };
   let obj8 = { style: tmp.titleContainer, children: items2 };
-  const Card = tmp2(6761).Card;
+  const Card = tmp2(6826).Card;
   let obj9 = { style: tmp.guildIcon, icon: guildIconURL, guild: result, selected: false };
   result = undefined;
   const tmp7Result = GuildIconDefault;
   if (null == guildIconURL) {
-    const tmp2Result = entry(5017);
+    const tmp2Result = entry(5081);
     result = tmp2Result.fromGuildDirectoryEntry(entry);
   }
   items2 = [closure_10(tmp7Result, obj9), ];
   let obj10 = { style: tmp.guildInfoContainer, children: items3 };
-  items3 = [closure_10(tmp2(5672).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: name }), ];
+  items3 = [closure_10(tmp2(5736).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: name }), ];
   let tmp11Result = null;
   const obj11 = { style: tmp.memberInfo, children: items5 };
   if (null != approximatePresenceCount) {
     const obj12 = { children: items4 };
     const obj13 = { style: tmp.dotOnline };
     items4 = [closure_10(tmp12, obj13), ];
-    const obj14 = { variant: "body-xs/medium", color: "text-default", children: intl3.format(entry(1112).t["LC+S+m"], obj15) };
-    const Text = tmp2(5672).Text;
-    intl3 = tmp2(1112).intl;
+    const obj14 = { variant: "body-xs/medium", color: "text-default", children: intl3.format(entry(1113).t["LC+S+m"], obj15) };
+    const Text = tmp2(5736).Text;
+    intl3 = tmp2(1113).intl;
     obj15 = { membersOnline: approximatePresenceCount };
     items4[1] = closure_10(Text, obj14);
     tmp11Result = tmp11(closure_11, obj12);
@@ -242,9 +242,9 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
     const obj16 = { children: items6 };
     const obj17 = { style: tmp.dotOffline };
     items6 = [closure_10(tmp12, obj17), ];
-    const obj18 = { variant: "body-xs/medium", color: "text-default", children: intl4.format(entry(1112).t.zRl6XR, obj19) };
-    const Text2 = tmp2(5672).Text;
-    intl4 = tmp2(1112).intl;
+    const obj18 = { variant: "body-xs/medium", color: "text-default", children: intl4.format(entry(1113).t.zRl6XR, obj19) };
+    const Text2 = tmp2(5736).Text;
+    intl4 = tmp2(1113).intl;
     obj19 = { count: approximateMemberCount };
     items6[1] = closure_10(Text2, obj18);
     tmp11Result2 = tmp11(closure_11, obj16);
@@ -262,7 +262,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   }
   if (tmp10Result) {
     const obj21 = { lineClamp: 3, style: tmp.guildDescription, variant: "body-sm/medium", color: "text-default", children: description };
-    tmp10Result = tmp10(tmp2(5672).Text, obj21);
+    tmp10Result = tmp10(tmp2(5736).Text, obj21);
   }
   items8[1] = tmp10Result;
   const obj22 = { style: tmp.flex };
@@ -276,7 +276,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
     text: stringResult
   };
   str2 = "active";
-  const Button = tmp2(5686).Button;
+  const Button = tmp2(5750).Button;
   if (tmp4) {
     str2 = "secondary";
   }

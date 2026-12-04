@@ -1,14 +1,14 @@
-// Module ID: 17336
-// Function ID: 17337
+// Module ID: 17399
+// Function ID: 17400
 // Name: AndroidNotificationSettingsStore
-// Dependencies: [5, 1259, 1380, 13134, 1264, 5069, 2]
+// Dependencies: [5, 1260, 1381, 13201, 1265, 5133, 2]
 // Exports: initializeAndroidNotificationSettingsStore, setAndroidMessageNotificationsEnabled, setAndroidNotificationLightsEnabled, setAndroidNotificationSoundsEnabled, setAndroidNotificationVibrationsEnabled, useAndroidMessageNotificationsEnabled, useAndroidNotificationLightsEnabled, useAndroidNotificationSoundsEnabled, useAndroidNotificationVibrationsEnabled
 
-// Module 17336 (AndroidNotificationSettingsStore)
-import _slicedToArray from "_slicedToArray" /* 5069 */;
-import PushNotificationDefault from "PushNotification" /* 13134 */;
+// Module 17399 (AndroidNotificationSettingsStore)
+import _slicedToArray from "_slicedToArray" /* 5133 */;
+import PushNotificationDefault from "PushNotification" /* 13201 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_1259 from "module_1259" /* 1259 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -145,7 +145,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
   });
   return obj(...arguments);
 };
-let closure_4 = module_1259.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "Symbol", isSoundsEnabled: "constructor", isNotifyEveryTime: "mode" }));
+let closure_4 = module_1260.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "Symbol", isSoundsEnabled: "clearTimeout", isNotifyEveryTime: "_desired" }));
 let result = size.fileFinishedImporting("modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx");
 
 export function initializeAndroidNotificationSettingsStore() {

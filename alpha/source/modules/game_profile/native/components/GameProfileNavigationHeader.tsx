@@ -1,17 +1,17 @@
-// Module ID: 9519
-// Function ID: 9520
+// Module ID: 9582
+// Function ID: 9583
 // Name: GameProfileNavigationHeader
-// Dependencies: [19, 17, 21, 5154, 575, 5663, 1657, 5698, 1415, 9055, 5866, 5672, 9337, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5727, 1658, 5762, 1416, 9118, 5930, 5736, 9400, 2]
 // Exports: default
 
-// Module 9519 (GameProfileNavigationHeader)
+// Module 9582 (GameProfileNavigationHeader)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtils from "AvatarUtils" /* 1415 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -62,12 +62,12 @@ export default function GameProfileNavigationHeader(game) {
   let sharedValue;
   let tmp = closure_8();
   const tmp2 = game;
-  let obj = game(5663);
+  let obj = game(5727);
   dependencyMap = tmp6;
   const token = obj.useToken(application(575).colors.LEGACY_BLUR_FALLBACK_ULTRA_THIN);
   let num = 0;
-  const useSharedValue = game(1657).useSharedValue;
-  const tmp7 = game(1657);
+  const useSharedValue = game(1658).useSharedValue;
+  const tmp7 = game(1658);
   if (null != headerRight) {
     num = 1;
   }
@@ -87,7 +87,7 @@ export default function GameProfileNavigationHeader(game) {
   let c0;
   [tmp10, tmp11] = items1;
   const obj2 = sharedValue;
-  const tmp2Result = tmp2(1657);
+  const tmp2Result = tmp2(1658);
   class GameProfileNavigationHeaderTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -102,7 +102,7 @@ export default function GameProfileNavigationHeader(game) {
   const items3 = [closure_10, sharedValue];
   c0 = undefined;
   [tmp13, tmp14] = items3;
-  const tmp2Result2 = tmp2(1657);
+  const tmp2Result2 = tmp2(1658);
   class GameProfileNavigationHeaderTsx2 {
     constructor() {
       const obj = { opacity: 1 - _undefined.get() };
@@ -159,18 +159,18 @@ export default function GameProfileNavigationHeader(game) {
   if (null != name) {
     const obj3 = { style: tmp.headerContainer, children: items6 };
     const obj4 = { android_fallbackColor: token };
-    items6 = [closure_6(tmp2(9055).BackgroundBlurFill, obj4), ];
+    items6 = [closure_6(tmp2(9118).BackgroundBlurFill, obj4), ];
     let tmp22Result = null != memo;
     const obj5 = { style: tmp.headerRow, children: items7 };
     if (tmp22Result) {
       const obj6 = { source: obj7, style: tmp.icon };
       obj7 = { uri: memo };
-      tmp22Result = tmp22(tmp4(5866), obj6);
+      tmp22Result = tmp22(tmp4(5930), obj6);
     }
     items7 = [tmp22Result, , ];
     const obj8 = { style: tmp.titleContainer, children: items8 };
     const obj9 = { variant: "heading-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: name };
-    items8 = [closure_6(tmp2(5672).Heading, obj9), ];
+    items8 = [closure_6(tmp2(5736).Heading, obj9), ];
     let l30Rank;
     if (game != null) {
       l30Rank = game.l30Rank;
@@ -179,17 +179,17 @@ export default function GameProfileNavigationHeader(game) {
     if (tmp20Result) {
       const obj10 = { style: tmp.rankPillContainer, children: items9 };
       let str = "no-hide-descendants";
-      const obj11 = { style: tmp.rankPillContainer, accessibilityElementsHidden: null == headerRight, importantForAccessibility: str2, children: closure_6(application(9337), obj12) };
+      const obj11 = { style: tmp.rankPillContainer, accessibilityElementsHidden: null == headerRight, importantForAccessibility: str2, children: closure_6(application(9400), obj12) };
       str2 = "no-hide-descendants";
       if (null != headerRight) {
         str2 = "auto";
       }
       obj12 = { rank: game.l30Rank, compact: true };
       items9 = [closure_6(closure_4, obj11), ];
-      const obj13 = { style: items10, accessibilityElementsHidden: null != headerRight, importantForAccessibility: str3, children: closure_6(application(9337), obj14) };
+      const obj13 = { style: items10, accessibilityElementsHidden: null != headerRight, importantForAccessibility: str3, children: closure_6(application(9400), obj14) };
       items10 = [StyleSheet.absoluteFill, animatedStyle1];
       str3 = "auto";
-      const View = tmp4(1657).View;
+      const View = tmp4(1658).View;
       if (null != headerRight) {
         str3 = "no-hide-descendants";
       }
@@ -203,7 +203,7 @@ export default function GameProfileNavigationHeader(game) {
     if (tmp22Result2) {
       const obj15 = { style: items11, children: headerRight() };
       items11 = [tmp.headerRight, animatedStyle];
-      const View2 = tmp4(1657).View;
+      const View2 = tmp4(1658).View;
       tmp22Result2 = tmp22(View2, obj15);
     }
     items7[2] = tmp22Result2;

@@ -1,8 +1,8 @@
-// Module ID: 12565
-// Function ID: 12566
+// Module ID: 12632
+// Function ID: 12633
 // Dependencies: [2]
 
-// Module 12565
+// Module 12632
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_shoes_14_cyberStompers.webp.js");

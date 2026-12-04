@@ -1,17 +1,17 @@
-// Module ID: 8405
-// Function ID: 8406
+// Module ID: 8470
+// Function ID: 8471
 // Name: UserPremiumGuildSubscriptionSystemMessage
-// Dependencies: [8406, 8365, 8367, 1112, 8369, 2]
+// Dependencies: [8471, 8430, 8432, 1113, 8434, 2]
 // Exports: createUserPremiumGuildSubscriptionSystemMessage
 
-// Module 8405 (UserPremiumGuildSubscriptionSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8406 */;
+// Module 8470 (UserPremiumGuildSubscriptionSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8471 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const createCommonMessageDefault = tmp(8369);
+const createCommonMessageDefault = tmp(8434);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/UserPremiumGuildSubscriptionSystemMessage.tsx");
 
 export function createUserPremiumGuildSubscriptionSystemMessage(message) {
@@ -23,13 +23,13 @@ export function createUserPremiumGuildSubscriptionSystemMessage(message) {
   const messageAuthorWithProcessedColor = obj.getMessageAuthorWithProcessedColor(message);
   const tmp6 = formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle });
   if (tmp3 > 1) {
-    const intl2 = tmp4(1112).intl;
+    const intl2 = tmp4(1113).intl;
     const obj2 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: tmp6, numSubscriptions: tmp3 };
-    formatToPartsResult = intl2.formatToParts(tmp4(1112).t.rbj006, obj2);
+    formatToPartsResult = intl2.formatToParts(tmp4(1113).t.rbj006, obj2);
   } else {
-    const intl = tmp4(1112).intl;
+    const intl = tmp4(1113).intl;
     const obj3 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: tmp6 };
-    formatToPartsResult = intl.formatToParts(tmp4(1112).t.ihxM9x, obj3);
+    formatToPartsResult = intl.formatToParts(tmp4(1113).t.ihxM9x, obj3);
   }
   const obj4 = { content: formatToPartsResult };
   const merged = Object.assign(createCommonMessageDefault(message));

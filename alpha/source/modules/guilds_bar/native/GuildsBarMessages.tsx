@@ -1,20 +1,20 @@
-// Module ID: 18662
-// Function ID: 18663
+// Module ID: 18728
+// Function ID: 18729
 // Name: GuildsBarMessages
-// Dependencies: [19, 8874, 5187, 1071, 21, 18277, 18648, 504, 18651, 575, 1112, 18663, 6699, 2]
+// Dependencies: [19, 8937, 5251, 1071, 21, 18348, 18714, 504, 18717, 575, 1113, 18729, 6763, 2]
 
-// Module 18662 (GuildsBarMessages)
+// Module 18728 (GuildsBarMessages)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18277 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18648 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18651 */;
+import intl2 from "intl" /* 1113 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18348 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18714 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18717 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8874 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import ICYMIStore from "ICYMIStore" /* 8937 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
@@ -45,8 +45,8 @@ const memoResult = react.memo(function GuildsBarMessages() {
   useGuildsBarBottomRightBadgeDefault({ mentionCount: 0 });
   const colors = nativeDefault.colors;
   GuildsBarAnimatedItemWrapperDefault;
-  const intl = tmp(1112).intl;
-  return <tmp5Result selected={stateFromStores} circle={false} unread={false} styles={guildsBarAnimatedWrapperStyles} cutouts={cutouts} config={config} overState="y" label={intl.string(intl2.t.YUU0RF)} externalChildren={badge} expandedChildren={24}>{"white"}</tmp5Result>;
+  const intl = tmp(1113).intl;
+  return <tmp5Result selected={stateFromStores} circle={false} unread={false} styles={guildsBarAnimatedWrapperStyles} cutouts={cutouts} config={config} overState="y" label={intl.string(intl2.t.YUU0RF)} externalChildren={badge} expandedChildren={null}>{false}</tmp5Result>;
 });
 const result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarMessages.tsx");
 

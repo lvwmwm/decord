@@ -1,15 +1,15 @@
-// Module ID: 17984
-// Function ID: 17985
+// Module ID: 18047
+// Function ID: 18048
 // Name: useChannelListWidth
-// Dependencies: [11642, 5333, 5663, 575, 1091, 2]
+// Dependencies: [11709, 5397, 5727, 575, 1091, 2]
 // Exports: default
 
-// Module 17984 (useChannelListWidth)
+// Module 18047 (useChannelListWidth)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import useChatLayoutDefault from "useChatLayout" /* 5333 */;
-import useToken from "useToken" /* 5663 */;
-import useDrawerWidth from "useDrawerWidth" /* 11642 */;
+import useChatLayoutDefault from "useChatLayout" /* 5397 */;
+import useToken from "useToken" /* 5727 */;
+import useDrawerWidth from "useDrawerWidth" /* 11709 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/useChannelListWidth.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 8349
-// Function ID: 8350
+// Module ID: 8414
+// Function ID: 8415
 // Name: MessageReactionsStore
-// Dependencies: [5087, 1407, 5003, 1388, 504, 8350, 572, 2]
+// Dependencies: [5151, 1408, 5067, 1389, 504, 8415, 572, 2]
 
-// Module 8349 (MessageReactionsStore)
+// Module 8414 (MessageReactionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8350 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserStore from "UserStore" /* 1388 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8415 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, map, set;

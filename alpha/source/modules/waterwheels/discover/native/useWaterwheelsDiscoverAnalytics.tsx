@@ -1,26 +1,27 @@
-// Module ID: 18256
-// Function ID: 18257
+// Module ID: 18321
+// Function ID: 18322
 // Name: useWaterwheelsDiscoverAnalytics
-// Dependencies: [32, 19, 17, 502, 5187, 1071, 18255, 1505, 18257, 18258, 8895, 18247, 572, 2]
+// Dependencies: [32, 19, 17, 502, 5251, 1071, 18319, 1506, 18322, 18323, 8952, 18310, 572, 2]
 // Exports: default
 
-// Module 18256 (useWaterwheelsDiscoverAnalytics)
+// Module 18321 (useWaterwheelsDiscoverAnalytics)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18247 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18255 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18258 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18319 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18323 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, closure_4, navigation;
 
+let tmp;
+const WaterwheelsDiscoverJoinAttribution = tmp(18310);
 function toAnalyticsItems(arg0) {
   const items = [];
   const iter = arg0[Symbol.iterator]();
@@ -45,6 +46,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   let first;
   let items3;
   let items4;
+  let items5;
   _require = arg0;
   let closure_1 = arg1;
   let obj = require("Link");
@@ -117,7 +119,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       };
       items[0] = obj;
       items[1] = {
-        viewabilityConfig: { waitForInteraction: false, viewAreaCoveragePercentThreshold: 50, minimumViewTime: 50 },
+        viewabilityConfig: { waitForInteraction: false, itemVisiblePercentThreshold: 50, minimumViewTime: 50 },
         onViewableItemsChanged(viewableItems) {
           return first.updateDwellItems(toAnalyticsItems(viewableItems.viewableItems));
         }
@@ -130,15 +132,16 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       const result = obj.toDiscoverAnalyticsItem(itemId);
       const obj2 = WaterwheelsDiscoverAnalytics;
       const discoverActionParameters = obj2.getDiscoverActionParameters(type, arg2);
-      const tmp6 = type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD || type.type === tmp2(8895).WaterwheelsActionType.OPEN_GAME;
-      const trackActionResult = trackAction(result, discoverActionParameters, tmp6);
+      const trackActionResult = trackAction(result, discoverActionParameters, type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD);
       if (null != trackActionResult) {
-        const tmp2Result = WaterwheelsDiscoverJoinAttribution;
-        return tmp2Result.captureDiscoverJoinAttribution(AuthenticationStore, trackActionResult, DispatcherDefault);
+        const tmpResult = WaterwheelsDiscoverJoinAttribution;
+        return tmpResult.captureDiscoverJoinAttribution(AuthenticationStore, trackActionResult, DispatcherDefault);
       }
-    }, items4)
+    }, items4),
+    trackScroll: react.useCallback(() => first.recordActivity(), items5)
   };
   items3 = [first];
   items4 = [first];
+  items5 = [first];
   return obj2;
 };

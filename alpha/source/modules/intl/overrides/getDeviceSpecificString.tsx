@@ -1,15 +1,15 @@
-// Module ID: 15682
-// Function ID: 15683
+// Module ID: 15750
+// Function ID: 15751
 // Name: getDeviceSpecificString
-// Dependencies: [1112, 1629, 2]
+// Dependencies: [1113, 1630, 2]
 // Exports: getDeviceSpecificString
 
-// Module 15682 (getDeviceSpecificString)
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+// Module 15750 (getDeviceSpecificString)
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const intl2 = tmp(1112);
+const intl2 = tmp(1113);
 const result = size.fileFinishedImporting("modules/intl/overrides/getDeviceSpecificString.tsx");
 
 export function getDeviceSpecificString(arg0, _2Yp7dF) {

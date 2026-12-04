@@ -1,12 +1,12 @@
-// Module ID: 14811
-// Function ID: 14812
+// Module ID: 14881
+// Function ID: 14882
 // Name: useApplicationWidgetRefresh
-// Dependencies: [32, 19, 14812, 14813, 2]
+// Dependencies: [32, 19, 14882, 14883, 2]
 // Exports: default
 
-// Module 14811 (useApplicationWidgetRefresh)
-import refreshApplicationWidget from "refreshApplicationWidget" /* 14812 */;
-import presentApplicationWidgetRefreshOutcomeDefault from "presentApplicationWidgetRefreshOutcome" /* 14813 */;
+// Module 14881 (useApplicationWidgetRefresh)
+import refreshApplicationWidget from "refreshApplicationWidget" /* 14882 */;
+import presentApplicationWidgetRefreshOutcomeDefault from "presentApplicationWidgetRefreshOutcome" /* 14883 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

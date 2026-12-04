@@ -1,35 +1,35 @@
-// Module ID: 18913
-// Function ID: 18914
+// Module ID: 18981
+// Function ID: 18982
 // Name: ICYMIMediaMosaic
-// Dependencies: [32, 19, 17, 5155, 5003, 5096, 1388, 8874, 1071, 21, 5154, 575, 5764, 1091, 504, 8841, 1657, 5698, 18914, 5866, 5672, 1112, 7866, 6487, 6768, 8886, 12660, 6729, 18869, 8808, 8879, 1256, 12, 7514, 8802, 5768, 2]
+// Dependencies: [32, 19, 17, 5219, 5067, 5160, 1389, 8937, 1071, 21, 5218, 575, 5828, 1091, 504, 8904, 1658, 5762, 18982, 5930, 5736, 1113, 7931, 6551, 6833, 8949, 12727, 6793, 18937, 8871, 8942, 1257, 12, 7579, 8865, 5832, 2]
 // Exports: default
 
-// Module 18913 (ICYMIMediaMosaic)
+// Module 18981 (ICYMIMediaMosaic)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7514 */;
-import openMediaModal2 from "openMediaModal" /* 8802 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
-import common_VideoDefault from "common/Video" /* 8841 */;
-import ICYMITypes from "ICYMITypes" /* 8879 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8886 */;
-import ICYMIContext from "ICYMIContext" /* 18869 */;
-import ThumbhashUtils from "ThumbhashUtils" /* 18914 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
+import openMediaModal2 from "openMediaModal" /* 8865 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8871 */;
+import common_VideoDefault from "common/Video" /* 8904 */;
+import ICYMITypes from "ICYMITypes" /* 8942 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8949 */;
+import ICYMIContext from "ICYMIContext" /* 18937 */;
+import ThumbhashUtils from "ThumbhashUtils" /* 18982 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
-import ICYMIStore from "ICYMIStore" /* 8874 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
+import ICYMIStore from "ICYMIStore" /* 8937 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp4;
-const useChannelName = tmp4(5768);
+const useChannelName = tmp4(5832);
 function MediaMosaicVideo(source) {
   let autoplay;
   let height;
@@ -94,9 +94,9 @@ function MediaMosaicImage(source) {
   let obj = react;
   [first, importDefault] = react.useState(false);
   const items = [closure_20, , ];
-  const useAnimatedStyle = source(1657).useAnimatedStyle;
-  source(1657);
-  items[1] = source(5698).withTiming;
+  const useAnimatedStyle = source(1658).useAnimatedStyle;
+  source(1658);
+  items[1] = source(5762).withTiming;
   items[2] = first;
   let c0;
   let c1;
@@ -128,7 +128,7 @@ function MediaMosaicImage(source) {
   }, items2);
   let obj2 = { style: items3, children: closure_15(FastImageDefault, obj3) };
   items3 = [animatedStyle, tmp.thumbhashMedia];
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   obj3 = { source: memo, style: items4 };
   items4 = [style, tmp.media, dimensions];
   const items5 = [closure_15(View, obj2), ];

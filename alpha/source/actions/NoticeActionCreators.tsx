@@ -1,9 +1,9 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19772
+// Function ID: 19773
 // Name: NoticeActionCreators
 // Dependencies: [572, 2]
 
-// Module 19703 (NoticeActionCreators)
+// Module 19772 (NoticeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

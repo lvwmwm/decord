@@ -1,17 +1,17 @@
-// Module ID: 16069
-// Function ID: 16070
+// Module ID: 16137
+// Function ID: 16138
 // Name: UserSettingsProtoManager
-// Dependencies: [1232, 1081, 1236, 16070, 16071, 572, 12, 4984, 2]
+// Dependencies: [1233, 1081, 1237, 16138, 16139, 572, 12, 5048, 2]
 
-// Module 16069 (UserSettingsProtoManager)
+// Module 16137 (UserSettingsProtoManager)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1236 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
-import PreloadedUserSettingsMigrationsDefault from "PreloadedUserSettingsMigrations" /* 16070 */;
-import FrecencySettingsMigrationsDefault from "FrecencySettingsMigrations" /* 16071 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1237 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
+import PreloadedUserSettingsMigrationsDefault from "PreloadedUserSettingsMigrations" /* 16138 */;
+import FrecencySettingsMigrationsDefault from "FrecencySettingsMigrations" /* 16139 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionOpen() {

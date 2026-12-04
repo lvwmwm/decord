@@ -1,19 +1,19 @@
-// Module ID: 13036
-// Function ID: 13037
+// Module ID: 13103
+// Function ID: 13104
 // Name: CreateGuildContainer
-// Dependencies: [5, 32, 19, 5084, 1388, 1071, 21, 5154, 6845, 6540, 6487, 13023, 6541, 5017, 10514, 7527, 13037, 2]
+// Dependencies: [5, 32, 19, 5148, 1389, 1071, 21, 5218, 6910, 6604, 6551, 13090, 6605, 5081, 10580, 7592, 13104, 2]
 // Exports: default
 
-// Module 13036 (CreateGuildContainer)
+// Module 13103 (CreateGuildContainer)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5154 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, currentUser, set;

@@ -1,19 +1,19 @@
-// Module ID: 1232
-// Function ID: 1233
+// Module ID: 1233
+// Function ID: 1234
 // Name: UserSettingsProtoStore
-// Dependencies: [1081, 1196, 1233, 38, 1234, 1236, 12, 504, 1226, 1237, 572, 2]
+// Dependencies: [1081, 1197, 1234, 38, 1235, 1237, 12, 504, 1227, 1238, 572, 2]
 
-// Module 1232 (UserSettingsProtoStore)
+// Module 1233 (UserSettingsProtoStore)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import timestamp from "timestamp" /* 1226 */;
-import frecency_user_settings from "frecency_user_settings" /* 1233 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1236 */;
-import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1237 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import timestamp from "timestamp" /* 1227 */;
+import frecency_user_settings from "frecency_user_settings" /* 1234 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
+import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1237 */;
+import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1238 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let ProtoClass;
 
 let FrecencyUserSettings;
 let PreloadedUserSettings;
-const f83196 = (editInfo) => {
+const f83393 = (editInfo) => {
   if (null != editInfo.editInfo.timeout) {
     const _clearTimeout = clearTimeout;
     clearTimeout(editInfo.editInfo.timeout);
@@ -43,7 +43,7 @@ const f83196 = (editInfo) => {
 };
 function handleConnectionClosedOrResumed() {
   const values = Object.values(closure_7);
-  const item = values.forEach(f83196);
+  const item = values.forEach(f83393);
 }
 function handleUserSettingsProtoUpdate(settings) {
   settings = settings.settings;
@@ -107,7 +107,7 @@ class UserSettingsProtoStore extends PersistedStore {
             }
             if (null != protoToSave) {
               if (null != tmp.offlineEditDataVersion) {
-                const tmp3Result = tmp3(1234);
+                const tmp3Result = tmp3(1235);
                 const b64ToProtoResult1 = tmp3Result.b64ToProto(ProtoClass.ProtoClass, protoToSave);
                 if (null != b64ToProtoResult1) {
                   ProtoClass.editInfo.protoToSave = b64ToProtoResult1;
@@ -342,7 +342,7 @@ const obj3 = {
             }
             if (null != protoToSave) {
               if (null != tmp.offlineEditDataVersion) {
-                const tmp3Result = tmp3(1234);
+                const tmp3Result = tmp3(1235);
                 const b64ToProtoResult1 = tmp3Result.b64ToProto(ProtoClass.ProtoClass, protoToSave);
                 if (null != b64ToProtoResult1) {
                   ProtoClass.editInfo.protoToSave = b64ToProtoResult1;
@@ -401,7 +401,7 @@ const obj3 = {
       }
     });
     const values2 = Object.values(closure_7);
-    const item1 = values2.forEach(f83196);
+    const item1 = values2.forEach(f83393);
   },
   CONNECTION_CLOSED: handleConnectionClosedOrResumed,
   CONNECTION_RESUMED: handleConnectionClosedOrResumed,
@@ -413,7 +413,7 @@ const obj3 = {
   },
   LOGOUT: function handleLogout() {
     const values = Object.values(closure_7);
-    const item = values.forEach(f83196);
+    const item = values.forEach(f83393);
     const values2 = Object.values(closure_7);
     const item1 = values2.forEach((ProtoClass) => {
       ProtoClass = ProtoClass.ProtoClass;

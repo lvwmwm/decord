@@ -1,12 +1,12 @@
-// Module ID: 19972
-// Function ID: 19973
+// Module ID: 20041
+// Function ID: 20042
 // Name: applyActivityOrientationLock
-// Dependencies: [2149, 14327, 2]
+// Dependencies: [2150, 14395, 2]
 // Exports: default
 
-// Module 19972 (applyActivityOrientationLock)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2149 */;
-import applyOrientationLock from "applyOrientationLock" /* 14327 */;
+// Module 20041 (applyActivityOrientationLock)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
+import applyOrientationLock from "applyOrientationLock" /* 14395 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/activities/native/applyActivityOrientationLock.tsx");

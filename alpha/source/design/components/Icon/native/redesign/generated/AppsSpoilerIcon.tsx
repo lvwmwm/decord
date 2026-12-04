@@ -1,14 +1,14 @@
-// Module ID: 6732
-// Function ID: 6733
+// Module ID: 6796
+// Function ID: 6797
 // Name: AppsSpoilerIcon
-// Dependencies: [19, 21, 575, 5865, 6686, 2]
+// Dependencies: [19, 21, 575, 5929, 6750, 2]
 // Exports: AppsSpoilerIcon
 
-// Module 6732 (AppsSpoilerIcon)
+// Module 6796 (AppsSpoilerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 6686 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 6750 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

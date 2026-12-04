@@ -1,9 +1,9 @@
-// Module ID: 5183
-// Function ID: 5184
+// Module ID: 5247
+// Function ID: 5248
 // Name: QuestHomeHeroFeatures
 // Dependencies: [2]
 
-// Module 5183 (QuestHomeHeroFeatures)
+// Module 5247 (QuestHomeHeroFeatures)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestHomeHeroFeatures.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 13194
-// Function ID: 13195
+// Module ID: 13261
+// Function ID: 13262
 // Name: ChatWarningIcon
-// Dependencies: [19, 21, 575, 5865, 8435, 2]
+// Dependencies: [19, 21, 575, 5929, 8500, 2]
 // Exports: ChatWarningIcon
 
-// Module 13194 (ChatWarningIcon)
+// Module 13261 (ChatWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 8435 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 8500 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

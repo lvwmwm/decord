@@ -1,22 +1,22 @@
-// Module ID: 14278
-// Function ID: 14279
+// Module ID: 14343
+// Function ID: 14344
 // Name: StageSectionHeader
-// Dependencies: [19, 17, 21, 5154, 575, 1657, 5698, 5672, 1187, 7565, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1658, 5762, 5736, 1188, 7630, 2]
 // Exports: default
 
-// Module 14278 (StageSectionHeader)
+// Module 14343 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7565 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7630 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 let obj1, str;
 
 let c3;
@@ -57,8 +57,8 @@ export default function StageSectionHeader(children) {
   ({ label, count, collapsed, onToggleCollapse } = children);
   const tmp = closure_7();
   let items = [closure_8, , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  _mod1657;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items[1] = timing_timing.withTiming;
   items[2] = collapsed;
   let c0;
@@ -99,9 +99,9 @@ export default function StageSectionHeader(children) {
   items3[1] = tmp9Result;
   const obj5 = { style: tmp.collapseButton, children: metroRequire(View, obj6) };
   obj6 = { style: animatedStyle, children: metroRequire(Icon, obj7) };
-  View = _modDef1657.View;
+  View = _modDef1658.View;
   obj7 = { source: AssetRegistryDefault, style: tmp.collapseIcon };
-  Icon = tmp2(1187).Icon;
+  Icon = tmp2(1188).Icon;
   items3[2] = metroRequire(React3, obj5);
   return metroRequire(React3, obj);
 };

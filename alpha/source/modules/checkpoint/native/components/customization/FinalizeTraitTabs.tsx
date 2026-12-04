@@ -1,22 +1,22 @@
-// Module ID: 12676
-// Function ID: 12677
+// Module ID: 12743
+// Function ID: 12744
 // Name: FinalizeTraitTabs
-// Dependencies: [19, 17, 5155, 6081, 21, 575, 5581, 12677, 2123, 5154, 1380, 1112, 12610, 5672, 6448, 504, 5663, 12615, 3576, 12678, 2]
+// Dependencies: [19, 17, 5219, 6145, 21, 575, 5645, 12744, 2124, 5218, 1381, 1113, 12677, 5736, 6512, 504, 5727, 12682, 3590, 12745, 2]
 // Exports: FinalizeTraitTabs
 
-// Module 12676 (FinalizeTraitTabs)
+// Module 12743 (FinalizeTraitTabs)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import CheckpointPressable from "CheckpointPressable" /* 12610 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 12615 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import CheckpointPressable from "CheckpointPressable" /* 12677 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 12682 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointPressableDefault = CheckpointPressable;
@@ -58,9 +58,9 @@ function TraitTab(arg0) {
   let formatToPlainStringResult;
   const obj = PlatformUtils;
   if (obj.isAndroid()) {
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     const obj2 = { position, tabCount };
-    formatToPlainStringResult = intl.formatToPlainString(tmp2(1112).t["4EsQA1"], obj2);
+    formatToPlainStringResult = intl.formatToPlainString(tmp2(1113).t["4EsQA1"], obj2);
   }
   const items = [formatToPlainStringResult, accessibilityHint];
   const found = items.filter((item) => null != item);
@@ -82,7 +82,7 @@ function TraitTab(arg0) {
   obj5 = { selected: isActive, disabled: isBlocked || disabled };
   if (tmp6Result) {
     const obj6 = { variant: CheckpointPressable.CHECKPOINT_PRESSABLE_SIZES.sm.textVariant, style: items2, children: label };
-    const Text = tmp2(5672).Text;
+    const Text = tmp2(5736).Text;
     items2 = [tmp.tabLabel, , ];
     if (isActive) {
       isActive = tmp.tabLabelActive;
@@ -178,22 +178,22 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   let tmp = ref();
   let tmp2 = activeCustomizationOption;
   let tmp3 = dependencyMap;
-  let tmp4 = activeCustomizationOption(6448).CUSTOMIZATION_OPTION_TO_TRAIT[activeCustomizationOption];
+  let tmp4 = activeCustomizationOption(6512).CUSTOMIZATION_OPTION_TO_TRAIT[activeCustomizationOption];
   let closure_5 = tmp4;
   let nitroLockedMessage;
   if (isCurrentTraitBlocked) {
     if (!flag) {
-      const tmp2Result = tmp2(6448);
+      const tmp2Result = tmp2(6512);
       nitroLockedMessage = tmp2Result.getNitroLockedMessage(tmp4);
     }
   }
-  const sum = tmp2(6448).FINALIZE_TAB_OPTIONS.length + 1;
+  const sum = tmp2(6512).FINALIZE_TAB_OPTIONS.length + 1;
   c7 = sum;
-  const FINALIZE_MORE_OPTIONS = tmp2(6448).FINALIZE_MORE_OPTIONS;
+  const FINALIZE_MORE_OPTIONS = tmp2(6512).FINALIZE_MORE_OPTIONS;
   const hasItem = FINALIZE_MORE_OPTIONS.includes(activeCustomizationOption);
   let customizationOptionName;
   if (null != moreTabOption) {
-    const tmp2Result6 = tmp2(6448);
+    const tmp2Result6 = tmp2(6512);
     customizationOptionName = tmp2Result6.getCustomizationOptionName(moreTabOption);
   }
   closure_8 = tmp9;
@@ -238,7 +238,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   ref3 = isCurrentTraitBlocked.useRef(0);
   const items1 = [str, stateFromStores];
   const effect = isCurrentTraitBlocked.useEffect(scrollActiveTabIntoView, items1);
-  const tmp2Result8 = tmp2(5663);
+  const tmp2Result8 = tmp2(5727);
   let token = tmp2Result8.useToken("text-subtle");
   if (!isCurrentTraitBlocked) {
     let BLACK;
@@ -292,7 +292,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   };
   str2 = undefined;
   const tmp17 = flag;
-  const tmp2Result9 = tmp2(1380);
+  const tmp2Result9 = tmp2(1381);
   if (tmp2Result9.isIOS()) {
     str2 = "tabbar";
   }
@@ -301,11 +301,11 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   str3 = undefined;
   tmp18 = stateFromStores;
   tmp19 = closure_5;
-  const tmp2Result10 = tmp2(1380);
+  const tmp2Result10 = tmp2(1381);
   if (tmp2Result10.isAndroid()) {
     str3 = "tablist";
   }
-  const FINALIZE_TAB_OPTIONS = tmp2(6448).FINALIZE_TAB_OPTIONS;
+  const FINALIZE_TAB_OPTIONS = tmp2(6512).FINALIZE_TAB_OPTIONS;
   items2 = [
     FINALIZE_TAB_OPTIONS.map((item, index) => {
       let obj2;
@@ -358,7 +358,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           if (tmp3) {
             const obj = { selectedOption: activeCustomizationOption, onSelectOption: dependencyMap };
             const obj2 = ActionSheetActionCreatorsDefault;
-            obj2.openLazy(asyncRequire(12677, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
+            obj2.openLazy(asyncRequire(12744, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
           } else if (null != moreTabOption) {
             dependencyMap(tmp4);
           }
@@ -368,24 +368,24 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
     onLayout(nativeEvent) {
       handleTabLayout("more", nativeEvent);
     },
-    trailing: str(tmp2(12678).ChevronSmallDownIcon, { color: token, size: "xs" })
+    trailing: str(tmp2(12745).ChevronSmallDownIcon, { color: token, size: "xs" })
   };
   const tmp20 = ref2;
   if (null != customizationOptionName) {
-    const intl2 = tmp2(1112).intl;
+    const intl2 = tmp2(1113).intl;
     const obj4 = { category: customizationOptionName };
-    formatToPlainStringResult = intl2.formatToPlainString(moreTabOption(3576).QX1VPx, obj4);
+    formatToPlainStringResult = intl2.formatToPlainString(moreTabOption(3590).QX1VPx, obj4);
     tmp21 = moreTabOption;
   } else {
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     tmp21 = moreTabOption;
-    formatToPlainStringResult = intl.string(moreTabOption(3576).jepsQ6);
+    formatToPlainStringResult = intl.string(moreTabOption(3590).jepsQ6);
   }
   if (nitroLockedMessage == null) {
     let stringResult;
     if (null == moreTabOption || hasItem) {
-      const intl3 = tmp2(1112).intl;
-      stringResult = intl3.string(tmp21(3576)["8cGmXF"]);
+      const intl3 = tmp2(1113).intl;
+      stringResult = intl3.string(tmp21(3590)["8cGmXF"]);
     }
     nitroLockedMessage = stringResult;
   }

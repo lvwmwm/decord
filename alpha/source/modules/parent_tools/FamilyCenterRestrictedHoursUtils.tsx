@@ -1,13 +1,13 @@
-// Module ID: 10677
-// Function ID: 10678
+// Module ID: 10744
+// Function ID: 10745
 // Name: FamilyCenterRestrictedHoursUtils
-// Dependencies: [1401, 1112, 2903, 2]
+// Dependencies: [1402, 1113, 2904, 2]
 // Exports: computeOverlappingInfo, formatDuration, formatRestrictedScheduleInAppSubtitle, formatTime, getDayLabels, sortRulesByStartTime, timeToMinutes, toTimeProto
 
-// Module 10677 (FamilyCenterRestrictedHoursUtils)
-import intl4 from "intl" /* 1112 */;
-import user from "user" /* 1401 */;
-import _modDef2903 from "module_2903" /* 2903 */;
+// Module 10744 (FamilyCenterRestrictedHoursUtils)
+import intl4 from "intl" /* 1113 */;
+import user from "user" /* 1402 */;
+import _modDef2904 from "module_2904" /* 2904 */;
 import size from "module_2" /* 2 */;
 
 function setsEqual(set, set2) {
@@ -31,13 +31,13 @@ function formatDays(days) {
   set = new Set(days);
   if (setsEqual(set, set2)) {
     const intl3 = intl4.intl;
-    return intl3.string(_modDef2903.bPjqd1);
+    return intl3.string(_modDef2904.bPjqd1);
   } else if (setsEqual(set, set)) {
     const intl2 = intl4.intl;
-    return intl2.string(_modDef2903["4dr9L9"]);
+    return intl2.string(_modDef2904["4dr9L9"]);
   } else if (setsEqual(set, set1)) {
     const intl = intl4.intl;
-    return intl.string(_modDef2903["6lTTJ+"]);
+    return intl.string(_modDef2904["6lTTJ+"]);
   } else {
     const _Intl = Intl;
     let self = this;
@@ -124,7 +124,7 @@ export function formatDuration(arg0) {
   const isIntegerResult = Number.isInteger(result);
   const intl = intl4.intl;
   const formatToPlainString = intl.formatToPlainString;
-  const tmp3 = _modDef2903;
+  const tmp3 = _modDef2904;
   if (isIntegerResult) {
     const obj2 = { hours: result };
     formatToPlainStringResult = formatToPlainString(tmp3.hFDcmZ, obj2);
@@ -168,11 +168,11 @@ export function formatRestrictedScheduleInAppSubtitle(startTime) {
       const format2Result = format2(date1);
       const tmp7 = require;
       if (60 * startTime2.hours + startTime2.minutes > 60 * endTime2.hours + endTime2.minutes) {
-        OxveI8 = _modDef2903.OxveI8;
+        OxveI8 = _modDef2904.OxveI8;
       } else {
-        OxveI8 = _modDef2903["ERTn+E"];
+        OxveI8 = _modDef2904["ERTn+E"];
       }
-      const intl = tmp7(1112).intl;
+      const intl = tmp7(1113).intl;
       const obj = { days: tmp5, startTime: formatResult, endTime: format2Result };
       return intl.formatToPlainString(OxveI8, obj);
     }

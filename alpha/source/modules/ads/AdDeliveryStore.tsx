@@ -1,21 +1,23 @@
-// Module ID: 9624
-// Function ID: 9625
+// Module ID: 9687
+// Function ID: 9688
 // Name: AdDeliveryStore
-// Dependencies: [717, 1088, 9607, 559, 6021, 6020, 9599, 504, 572, 2]
+// Dependencies: [717, 1088, 9670, 559, 6085, 6084, 9662, 504, 572, 2]
 
-// Module 9624 (AdDeliveryStore)
+// Module 9687 (AdDeliveryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6020 */;
-import QuestServerUtils from "QuestServerUtils" /* 9599 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9607 */;
+import AdPlacement from "AdPlacement" /* 6084 */;
+import QuestServerUtils from "QuestServerUtils" /* 9662 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9670 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 
+let set2;
+
 let tmp;
-const AdCreativeType = tmp(6021);
+const AdCreativeType = tmp(6085);
 function updateQuestSeriesRewardUserStatus(fn, fn2) {
   let obj3;
   let obj4;
@@ -189,6 +191,7 @@ let obj = {
   QUESTS_FETCH_QUEST_TO_DELIVER_SUCCESS: function handleFetchQuestToDeliverSuccess(arg0) {
     let adContext;
     let adDecisionData;
+    let adDecisions;
     let creative;
     let fetchedAt;
     let isNoFill;
@@ -201,7 +204,7 @@ let obj = {
     let quest;
     let responseTtlSeconds;
     let trafficMetadataSealed;
-    ({ creative, noFillAdContentId, placement, adDecisionData, responseTtlSeconds, metadataSealed, trafficMetadataSealed, fetchedAt } = arg0);
+    ({ adDecisions, creative, noFillAdContentId, placement, adDecisionData, responseTtlSeconds, metadataSealed, trafficMetadataSealed, fetchedAt } = arg0);
     ({ quest, isNoFill, adContext, provenanceMetadataSealed } = arg0);
     closure_4 = Date.now();
     map = new Map(map);
@@ -235,8 +238,12 @@ let obj = {
         obj6 = AdDecisionUtils;
         const map2 = new Map(map1);
         map1 = map2;
-        const items = [obj2];
-        const result2 = map2.set(placement, items);
+        set2 = map2.set;
+        if (adDecisions == null) {
+          const items = [obj2];
+          adDecisions = items;
+        }
+        set2(placement, adDecisions);
       }
     }
     map.delete(placement);

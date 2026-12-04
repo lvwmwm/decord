@@ -1,10 +1,10 @@
-// Module ID: 2161
-// Function ID: 2162
+// Module ID: 2162
+// Function ID: 2163
 // Name: UrlHostUtils
 // Dependencies: [2]
 // Exports: getHostWithoutPort, isLocalhost
 
-// Module 2161 (UrlHostUtils)
+// Module 2162 (UrlHostUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/core/UrlHostUtils.tsx");

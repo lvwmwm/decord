@@ -1,33 +1,33 @@
-// Module ID: 18040
-// Function ID: 18041
+// Module ID: 18103
+// Function ID: 18104
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 5008, 1388, 17147, 1071, 1082, 21, 18041, 18042, 5154, 575, 7569, 504, 7575, 5538, 1257, 12024, 2123, 5723, 18036, 5767, 18043, 17148, 18037, 1187, 18046, 10418, 18047, 10414, 15413, 9322, 6725, 7824, 1112, 5151, 1380, 14283, 5866, 18038, 18049, 14286, 7702, 18051, 8781, 2]
+// Dependencies: [19, 17, 5072, 1389, 17210, 1071, 1082, 21, 18104, 18105, 5218, 575, 7634, 504, 7640, 5602, 1258, 12091, 2124, 5787, 18099, 5831, 18106, 17211, 18100, 1188, 18109, 10484, 18110, 10480, 15483, 9385, 6789, 7889, 1113, 5215, 1381, 14348, 5930, 18101, 18112, 14351, 7767, 18114, 8844, 2]
 
-// Module 18040 (HappeningNowCardActivity)
+// Module 18103 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActivityTypes from "ActivityTypes" /* 5538 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10418 */;
-import StreamPreviewDefault from "StreamPreview" /* 14283 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14286 */;
-import isOnXboxDefault from "isOnXbox" /* 15413 */;
-import useLiveStageData from "useLiveStageData" /* 18038 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18041 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18042 */;
-import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18049 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActivityTypes from "ActivityTypes" /* 5602 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10484 */;
+import StreamPreviewDefault from "StreamPreview" /* 14348 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14351 */;
+import isOnXboxDefault from "isOnXbox" /* 15483 */;
+import useLiveStageData from "useLiveStageData" /* 18101 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18104 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18105 */;
+import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18112 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
-import UserStore from "UserStore" /* 1388 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17147 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
+import UserStore from "UserStore" /* 1389 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17210 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ let obj5;
 let size;
 let tmp;
 let unpackModuleId;
-const ColorUtils = tmp(5151);
+const ColorUtils = tmp(5215);
 function IconOrPreview(arg0) {
   let activity;
   let b;
@@ -157,7 +157,7 @@ function IconOrPreview(arg0) {
       const substr = userId.slice(-1);
       tmp2Result = items[substr.charCodeAt(substr, 0) % items.length];
     } else {
-      tmp2Result = tmp2(18051);
+      tmp2Result = tmp2(18114);
     }
     assetImage = tmp2Result;
   }
@@ -198,32 +198,32 @@ function IconOrPreview(arg0) {
     obj7 = { style: null, textStyle: null, allowFontScaling: false };
     ({ cardImageStreamLive: obj11.style, stageStreamLiveText: obj11.textStyle } = tmp);
     tmp2Result3 = StreamPreviewDefault;
-    intl5 = tmp29(1112).intl;
+    intl5 = tmp29(1113).intl;
     return closure_10(closure_4, obj);
   } else {
     let stringResult;
     if (isListeningOnSpotifyDefault(activity)) {
-      const intl4 = tmp29(1112).intl;
-      stringResult = intl4.string(tmp29(1112).t.rmnkz4);
+      const intl4 = tmp29(1113).intl;
+      stringResult = intl4.string(tmp29(1113).t.rmnkz4);
     } else {
       let type1;
       if (activity != null) {
         type1 = activity.type;
       }
       if (type1 === require("ActivityTypes").ActivityTypes.LISTENING) {
-        const intl3 = tmp29(1112).intl;
-        stringResult = intl3.string(tmp29(1112).t.kUEnxN);
+        const intl3 = tmp29(1113).intl;
+        stringResult = intl3.string(tmp29(1113).t.kUEnxN);
       } else if (isOnXboxDefault(activity)) {
-        const intl2 = tmp29(1112).intl;
-        stringResult = intl2.string(tmp29(1112).t.T0uYK9);
+        const intl2 = tmp29(1113).intl;
+        stringResult = intl2.string(tmp29(1113).t.T0uYK9);
       } else {
         let type2;
         if (activity != null) {
           type2 = activity.type;
         }
         if (type2 !== require("ActivityTypes").ActivityTypes.CUSTOM_STATUS) {
-          const intl = tmp29(1112).intl;
-          stringResult = intl.string(tmp29(1112).t["2TbM/G"]);
+          const intl = tmp29(1113).intl;
+          stringResult = intl.string(tmp29(1113).t["2TbM/G"]);
         }
       }
     }
@@ -367,10 +367,10 @@ const memoResult = react.memo(function ActivityCard(userId) {
     }
     track(ACTIVITY_CARD_CLICKED, obj);
     if (null != stream) {
-      const promise2 = asyncRequire(12024, dependencyMap.paths);
+      const promise2 = asyncRequire(12091, dependencyMap.paths);
       promise2.then((result) => result.default(channelId.channelId, true));
     } else {
-      const promise = asyncRequire(5723, dependencyMap.paths);
+      const promise = asyncRequire(5787, dependencyMap.paths);
       promise.then((result) => {
         const obj = { userId, localUser, sourceAnalyticsLocations };
         return result.default(obj);

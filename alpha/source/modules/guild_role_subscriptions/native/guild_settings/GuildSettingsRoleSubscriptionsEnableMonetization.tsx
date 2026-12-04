@@ -1,15 +1,15 @@
-// Module ID: 20827
-// Function ID: 20828
+// Module ID: 20899
+// Function ID: 20900
 // Name: GuildSettingsRoleSubscriptionsEnableMonetization
-// Dependencies: [19, 5025, 21, 504, 20763, 18958, 1112, 2]
+// Dependencies: [19, 5089, 21, 504, 20835, 19026, 1113, 2]
 // Exports: default
 
-// Module 20827 (GuildSettingsRoleSubscriptionsEnableMonetization)
+// Module 20899 (GuildSettingsRoleSubscriptionsEnableMonetization)
 import Fragment from "Fragment" /* 21 */;
-import UnavailableNoticeDefault from "UnavailableNotice" /* 18958 */;
-import PlaceholderDefault from "Placeholder" /* 20763 */;
+import UnavailableNoticeDefault from "UnavailableNotice" /* 19026 */;
+import PlaceholderDefault from "Placeholder" /* 20835 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -24,9 +24,9 @@ export default function GuildSubscriptionEnableMonetization(guildId) {
     tmp5 = jsx(PlaceholderDefault, {});
   } else {
     UnavailableNoticeDefault;
-    const intl = tmp(1112).intl;
-    const intl2 = tmp(1112).intl;
-    tmp5 = <tmp8 brightTitle title={intl.string(guildId(1112).t.KeeWp0)} description={intl2.string(guildId(1112).t["tJLG+L"])} />;
+    const intl = tmp(1113).intl;
+    const intl2 = tmp(1113).intl;
+    tmp5 = <tmp8 brightTitle title={intl.string(guildId(1113).t.KeeWp0)} description={intl2.string(guildId(1113).t["tJLG+L"])} />;
   }
   return tmp5;
 };

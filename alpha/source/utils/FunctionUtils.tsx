@@ -1,10 +1,10 @@
-// Module ID: 2164
-// Function ID: 2165
+// Module ID: 2165
+// Function ID: 2166
 // Name: FunctionUtils
 // Dependencies: [2]
 // Exports: areArraysShallowlyEqual, cachedFunction, clearObject, isPlainObjectEmpty
 
-// Module 2164 (FunctionUtils)
+// Module 2165 (FunctionUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/FunctionUtils.tsx");

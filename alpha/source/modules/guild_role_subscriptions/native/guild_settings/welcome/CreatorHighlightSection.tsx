@@ -1,22 +1,22 @@
-// Module ID: 20813
-// Function ID: 20814
+// Module ID: 20885
+// Function ID: 20886
 // Name: CreatorHighlightSection
-// Dependencies: [19, 17, 21, 5154, 575, 5672, 1187, 10877, 1112, 20814, 5858, 20763, 5866, 17090, 5686, 7529, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1188, 10943, 1113, 20886, 5922, 20835, 5930, 17153, 5750, 7594, 2]
 // Exports: default
 
-// Module 20813 (CreatorHighlightSection)
+// Module 20885 (CreatorHighlightSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7529 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10877 */;
-import EmojiIconDefault from "EmojiIcon" /* 17090 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7594 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10943 */;
+import EmojiIconDefault from "EmojiIcon" /* 17153 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,12 +82,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(20814)(guild_id, 3, 60);
+  const tmp4 = guild_id(20886)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   let items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(guild_id(20763), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(guild_id(20835), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;
@@ -97,7 +97,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
     ({ guildName, guildAvatarUrl } = details);
     const obj4 = { style: tmp.guildIcon, source: obj5 };
     obj5 = { uri: guildAvatarUrl };
-    items1 = [closure_5(tmp2(5866), obj4), ];
+    items1 = [closure_5(tmp2(5930), obj4), ];
     const obj6 = { style: tmp.cardHeaderContainer, children: items2 };
     const obj7 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", lineClamp: 1, lineBreakMode: "tail", children: guildName };
     items2 = [closure_5(require("Text/Text").Text, obj7), ];
@@ -112,22 +112,22 @@ function CreatorGuildCard(highlightedCreatorGuild) {
     const obj9 = { style: tmp.ownerQuote, variant: "body-md/normal", color: "text-default", children: quote };
     items3[1] = closure_5(require("Text/Text").Text, obj9);
     const obj10 = { style: tmp.ownerUsername, variant: "body-sm/normal", color: "text-default", lineClamp: 1, lineBreakMode: "tail", children: format(m0b6Kj, obj11) };
-    const Text = tmp10(5672).Text;
-    const intl = tmp10(1112).intl;
+    const Text = tmp10(5736).Text;
+    const intl = tmp10(1113).intl;
     format = intl.format;
     obj11 = { attributionName: quote_attribution, attributionTitle: quote_attribution_title };
-    m0b6Kj = tmp10(1112).t.m0b6Kj;
+    m0b6Kj = tmp10(1113).t.m0b6Kj;
     if (quote_attribution_title == null) {
-      const intl2 = tmp10(1112).intl;
-      quote_attribution_title = intl2.string(tmp10(1112).t.pclUFJ);
+      const intl2 = tmp10(1113).intl;
+      quote_attribution_title = intl2.string(tmp10(1113).t.pclUFJ);
     }
     items3[2] = closure_5(Text, obj10);
     let tmp7Result = null != emojisToShow && emojisToShow.length > 0;
     if (tmp7Result) {
       const obj12 = { style: tmp.emojiSectionContainer, children: items4 };
       const obj13 = { style: tmp.premiumEmojisTitle, variant: "body-sm/medium", color: "text-default", children: intl3.string(require("intl").t.wg53L8) };
-      const Text2 = tmp10(5672).Text;
-      intl3 = tmp10(1112).intl;
+      const Text2 = tmp10(5736).Text;
+      intl3 = tmp10(1113).intl;
       items4 = [closure_5(Text2, obj13), ];
       const obj14 = { style: items5, children: items6 };
       items5 = [, ];
@@ -146,7 +146,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
       if (tmp9Result2) {
         const _HermesInternal = HermesInternal;
         const obj15 = { style: tmp.emojiListItem, variant: "body-sm/semibold", color: "text-default", children: "+" + notShownEmojiCount };
-        const Text3 = tmp10(5672).Text;
+        const Text3 = tmp10(5736).Text;
         tmp9Result2 = tmp9(Text3, obj15);
       }
       items6[1] = tmp9Result2;
@@ -157,8 +157,8 @@ function CreatorGuildCard(highlightedCreatorGuild) {
     const obj16 = { style: tmp.viewServerButtonContainer, children: closure_5(View, obj17) };
     obj17 = { style: tmp.viewServerButton, children: closure_5(Button, obj18) };
     obj18 = { variant: "secondary", text: intl4.string(require("intl").t.mQ2IGa), onPress: tmp5, grow: true };
-    Button = tmp10(5686).Button;
-    intl4 = tmp10(1112).intl;
+    Button = tmp10(5750).Button;
+    intl4 = tmp10(1113).intl;
     items3[4] = closure_5(View, obj16);
     return closure_6(View, obj);
   } else {

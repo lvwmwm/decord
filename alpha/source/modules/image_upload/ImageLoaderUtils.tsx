@@ -1,19 +1,19 @@
-// Module ID: 1450
-// Function ID: 1451
+// Module ID: 1451
+// Function ID: 1452
 // Name: ImageLoaderUtils
-// Dependencies: [32, 5, 1071, 1451, 1457, 559, 1481, 1491, 1381, 1494, 1495, 1452, 2026, 12, 2]
+// Dependencies: [32, 5, 1071, 1452, 1458, 559, 1482, 1492, 1382, 1495, 1496, 1453, 2027, 12, 2]
 // Exports: getBestMediaProxySize, getImageSrc, isImageLoaded, loadImage
 
-// Module 1450 (ImageLoaderUtils)
+// Module 1451 (ImageLoaderUtils)
 import _modDef12 from "module_12" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1451 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1452 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import _modDef1491 from "module_1491" /* 1491 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1494 */;
-import ImageUtils from "ImageUtils" /* 1495 */;
-import react_nativeDefault from "react-native" /* 2026 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import _modDef1492 from "module_1492" /* 1492 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1495 */;
+import ImageUtils from "ImageUtils" /* 1496 */;
+import react_nativeDefault from "react-native" /* 2027 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -81,7 +81,7 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       let tmp5 = _slicedToArray(src.split("?"), 2);
       [tmp6, tmp7] = tmp5;
-      const tmp2Result = _modDef1491;
+      const tmp2Result = _modDef1492;
       const parsed = tmp2Result.parse(tmp7);
       delete tmp8[""];
       const items = [tmp6, parsed];
@@ -131,7 +131,7 @@ function getSrcWithWidthAndHeight(quality) {
       let text = tmp10;
       const tmp2Result3 = _modDef12;
       if (!tmp2Result3.isEmpty(tmp11)) {
-        _modDef1491;
+        _modDef1492;
         text = `${tmp10}?${obj10.stringify(tmp11)}`;
       }
       return text;
@@ -153,7 +153,7 @@ export function isImageLoaded(arg0) {
 }
 export function loadImage(url, bind) {
   let image;
-  const f125142 = async (arg0, value) => {
+  const f125496 = async (arg0, value) => {
     let c2;
     let closure_1;
     let tmp;
@@ -226,7 +226,7 @@ export function loadImage(url, bind) {
                 let tmp12 = backoff;
                 let tmp13 = tmp;
                 let tmp14 = closure_129_2;
-                let failResult = closure_129_2.fail(f144345);
+                let failResult = closure_129_2.fail(f144779);
               } else {
                 let tmp7 = tmp;
                 let tmp8 = closure_1_9;
@@ -256,7 +256,7 @@ export function loadImage(url, bind) {
     let fn;
     if (value.loaded) {
       if (null != bind) {
-        const obj2 = image(1481);
+        const obj2 = image(1482);
         const awaitOnlineResult = obj2.awaitOnline();
         awaitOnlineResult.then(() => {
           let url;
@@ -294,7 +294,7 @@ export function loadImage(url, bind) {
       obj3.backoff = tmp4;
     }
     backoff = obj3.backoff;
-    image.onerror = _asyncToGenerator(f125142);
+    image.onerror = _asyncToGenerator(f125496);
     image.onload = () => {
       let callbacks;
       let url;

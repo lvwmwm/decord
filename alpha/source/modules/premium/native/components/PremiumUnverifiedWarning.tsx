@@ -1,17 +1,17 @@
-// Module ID: 13981
-// Function ID: 13982
+// Module ID: 14046
+// Function ID: 14047
 // Name: PremiumUnverifiedWarning
-// Dependencies: [19, 1388, 21, 5154, 575, 5215, 1187, 1112, 504, 2]
+// Dependencies: [19, 1389, 21, 5218, 575, 5279, 1188, 1113, 504, 2]
 
-// Module 13981 (PremiumUnverifiedWarning)
+// Module 14046 (PremiumUnverifiedWarning)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import native2 from "native" /* 5215 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import native2 from "native" /* 5279 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5154 */;
+import UserStore from "UserStore" /* 1389 */;
+import createStyles from "createStyles" /* 5218 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

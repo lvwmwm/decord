@@ -1,23 +1,23 @@
-// Module ID: 19954
-// Function ID: 19955
+// Module ID: 20023
+// Function ID: 20024
 // Name: ExternalPipViewVideo
-// Dependencies: [32, 19, 17, 5003, 1388, 21, 5154, 575, 5883, 5672, 1112, 504, 9828, 19955, 5699, 1187, 5488, 5472, 5663, 19956, 14011, 19957, 2]
+// Dependencies: [32, 19, 17, 5067, 1389, 21, 5218, 575, 5947, 5736, 1113, 504, 9891, 20024, 5763, 1188, 5552, 5536, 5727, 20025, 14076, 20026, 2]
 
-// Module 19954 (ExternalPipViewVideo)
+// Module 20023 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import ExternalPipDefault from "ExternalPip" /* 5472 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5883 */;
-import VideoActionCreators from "VideoActionCreators" /* 19956 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19957 */;
+import intl2 from "intl" /* 1113 */;
+import ExternalPipDefault from "ExternalPip" /* 5536 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
+import VideoActionCreators from "VideoActionCreators" /* 20025 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20026 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -73,11 +73,11 @@ function ExternalPipViewVideoUser(userId) {
     }
     return guild_id;
   });
-  const obj4 = userId(9828);
+  const obj4 = userId(9891);
   const avatarDecoration = obj4.useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: avatarURL, location: "ExternalPipViewVideo-native" };
   avatarURL = undefined;
-  const tmp7 = channelId(19955);
+  const tmp7 = channelId(20024);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
@@ -99,13 +99,13 @@ function ExternalPipViewVideoUser(userId) {
   const tmp11 = closure_7;
   if (null != gradientStops) {
     const obj6 = { colors: gradientStops, start, end, style: StyleSheet.absoluteFill, pointerEvents: "none" };
-    tmp12 = closure_11(tmp6(5699), obj6);
+    tmp12 = closure_11(tmp6(5763), obj6);
   }
   items3 = [tmp12, ];
   let tmp17 = null;
   if (null != stateFromStores) {
-    const obj7 = { user: stateFromStores, avatarDecoration, guildId: stateFromStores1, size: userId(1187).AvatarSizes.XXLARGE, speaking };
-    const Avatar = tmp2(1187).Avatar;
+    const obj7 = { user: stateFromStores, avatarDecoration, guildId: stateFromStores1, size: userId(1188).AvatarSizes.XXLARGE, speaking };
+    const Avatar = tmp2(1188).Avatar;
     tmp17 = closure_11(Avatar, obj7);
   }
   items3[1] = tmp17;
@@ -121,7 +121,7 @@ function ExternalPipViewVideoStream(streamId) {
   let video;
   streamId = streamId.streamId;
   const userId = streamId.userId;
-  let obj = streamId(5488);
+  let obj = streamId(5552);
   let c1 = 300;
   first = undefined;
   closure_3 = undefined;
@@ -165,7 +165,7 @@ function ExternalPipViewVideoStream(streamId) {
     items[1] = { opacity: num };
     return items;
   }, items3);
-  const obj2 = streamId(5663);
+  const obj2 = streamId(5727);
   const token = obj2.useToken(first(575).colors.TEXT_FEEDBACK_INFO);
   const value = closure_8.get();
   _slicedToArray = value;
@@ -180,7 +180,7 @@ function ExternalPipViewVideoStream(streamId) {
       obj.updateVideoSize(tmp, size, 1);
     }
   }, items4);
-  const children = [closure_11(first(14011), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
+  const children = [closure_11(first(14076), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
   let tmp16Result = null;
   const tmp14 = closure_12;
   const tmp15 = closure_13;

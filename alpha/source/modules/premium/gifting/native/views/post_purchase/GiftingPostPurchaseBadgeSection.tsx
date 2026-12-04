@@ -1,23 +1,23 @@
-// Module ID: 13714
-// Function ID: 13715
+// Module ID: 13780
+// Function ID: 13781
 // Name: GiftingPostPurchaseBadgeSection
-// Dependencies: [32, 19, 17, 8794, 21, 5154, 575, 13715, 1112, 2999, 10276, 5672, 3005, 13708, 5686, 8541, 2]
+// Dependencies: [32, 19, 17, 8857, 21, 5218, 575, 13781, 1113, 3000, 10343, 5736, 3006, 13774, 5750, 8606, 2]
 // Exports: default
 
-// Module 13714 (GiftingPostPurchaseBadgeSection)
+// Module 13780 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef2999 from "module_2999" /* 2999 */;
-import _modDef3005 from "module_3005" /* 3005 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8541 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13708 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13715 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef3000 from "module_3000" /* 3000 */;
+import _modDef3006 from "module_3006" /* 3006 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8606 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13774 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13781 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const GiftingPostPurchaseSectionDefault = GiftingPostPurchaseSection;
@@ -36,7 +36,7 @@ let obj7;
 let obj9;
 let size;
 let tmp4;
-const GiftingBadgeIconDefault = tmp4(10276);
+const GiftingBadgeIconDefault = tmp4(10343);
 function TierConnector(arg0) {
   let fill;
   let isHidden;
@@ -83,7 +83,7 @@ function GiftingBadgeTier(tier) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { count: closure_7(tier2) };
-  const QsbVMM = _modDef2999.QsbVMM;
+  const QsbVMM = _modDef3000.QsbVMM;
   const formatToPlainStringResult = formatToPlainString(QsbVMM, obj);
   const obj2 = { style: items, accessible: true, accessibilityLabel: "" + a11yLabel + ", " + formatToPlainStringResult, children: items3 };
   items = [tmp.tier, { width }];
@@ -109,14 +109,14 @@ function GiftingBadgeTier(tier) {
   items1[2] = metroImportAll(tmp9, { fill: outgoingFill, isHidden: isLast, isIncoming: false });
   items3 = [React4(metroRequire, obj3), , ];
   let str = "text-default";
-  const Text = tmp2(5672).Text;
+  const Text = tmp2(5736).Text;
   if (state === LOCKED) {
     str = "text-muted";
   }
   const obj6 = { variant: "body-xs/semibold", color: str, style: tmp.tierLabel, lineClamp: 1, children: tier2.name };
   items3[1] = metroImportAll(Text, obj6);
   let str2 = "text-subtle";
-  const Text2 = tmp2(5672).Text;
+  const Text2 = tmp2(5736).Text;
   if (state === LOCKED) {
     str2 = "text-muted";
   }
@@ -177,14 +177,14 @@ function GiftingBadgeTierTrack(tiers) {
     scrollEnabled: first > 0 && result > first,
     showsHorizontalScrollIndicator: false,
     contentContainerStyle: tmp.tiers,
-    accessibilityLabel: intl.string(first(3005)["6iMo+4"]),
+    accessibilityLabel: intl.string(first(3006)["6iMo+4"]),
     onLayout: callback,
     children: tiers.map((tier) => {
       const obj = { tier, width: num };
       return metroImportAll(GiftingBadgeTier, obj, tier.tier.key);
     })
   };
-  intl = ref(1112).intl;
+  intl = ref(1113).intl;
   return closure_8(num, obj2);
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -233,9 +233,9 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     const tmp6 = React4;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: metroImportAll(Button, obj9) };
-      obj9 = { variant: "primary", size: "sm", grow: true, icon: AssetRegistryDefault, text: intl.string(_modDef3005.pDCIPB), onPress: onSendGift };
-      Button = tmp2(5686).Button;
-      intl = tmp2(1112).intl;
+      obj9 = { variant: "primary", size: "sm", grow: true, icon: AssetRegistryDefault, text: intl.string(_modDef3006.pDCIPB), onPress: onSendGift };
+      Button = tmp2(5750).Button;
+      intl = tmp2(1113).intl;
       tmp9Result = tmp9(metroRequire, obj5);
     }
     items[1] = tmp9Result;

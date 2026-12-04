@@ -1,21 +1,21 @@
-// Module ID: 12217
-// Function ID: 12218
+// Module ID: 12284
+// Function ID: 12285
 // Name: ForumPostPlaceholder
-// Dependencies: [32, 19, 5155, 21, 5154, 575, 504, 1657, 5698, 6761, 2]
+// Dependencies: [32, 19, 5219, 21, 5218, 575, 504, 1658, 5762, 6826, 2]
 
-// Module 12217 (ForumPostPlaceholder)
+// Module 12284 (ForumPostPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import createStyles from "createStyles" /* 5154 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 let obj2;
 const jsx = Fragment.jsx;
@@ -42,16 +42,16 @@ const memoResult = react.memo(function ForumPostPlaceholder() {
     let Easing;
     let obj2;
     const obj = { timingConfig: obj2 };
-    obj2 = { duration: 1000 + 500 * Math.random(), easing: Easing.inOut(_mod1657.Easing.sin) };
-    Easing = _mod1657.Easing;
+    obj2 = { duration: 1000 + 500 * Math.random(), easing: Easing.inOut(_mod1658.Easing.sin) };
+    Easing = _mod1658.Easing;
     return obj;
   }), 1)[0].timingConfig;
   const items1 = [closure_8, stateFromStores, 0.55, , , , , , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  items1[3] = _mod1657.withDelay;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  items1[3] = _mod1658.withDelay;
   items1[4] = 1000;
-  items1[5] = _mod1657.withRepeat;
-  items1[6] = _mod1657.withSequence;
+  items1[5] = _mod1658.withRepeat;
+  items1[6] = _mod1658.withSequence;
   items1[7] = timing_timing.withTiming;
   items1[8] = timingConfig;
   let c0;
@@ -83,7 +83,7 @@ const memoResult = react.memo(function ForumPostPlaceholder() {
   ForumPostPlaceholderTsx1.__workletHash = 3389663500091;
   ForumPostPlaceholderTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(ForumPostPlaceholderTsx1);
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   return <View style={animatedStyle} pointerEvents="none">{null}</View>;
 });
 const result = size.fileFinishedImporting("modules/forums/native/ForumPostPlaceholder.tsx");

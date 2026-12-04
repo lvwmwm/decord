@@ -1,10 +1,10 @@
-// Module ID: 5046
-// Function ID: 5047
+// Module ID: 5110
+// Function ID: 5111
 // Name: Kv
-// Dependencies: [5041, 2]
+// Dependencies: [5105, 2]
 
-// Module 5046 (Kv)
-import Host2 from "Host" /* 5041 */;
+// Module 5110 (Kv)
+import Host2 from "Host" /* 5105 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/api/Kv.tsx");

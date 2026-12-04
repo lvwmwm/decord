@@ -1,20 +1,20 @@
-// Module ID: 19107
-// Function ID: 19108
+// Module ID: 19175
+// Function ID: 19176
 // Name: ConjureLinkedAppHeader
-// Dependencies: [19, 17, 21, 5154, 575, 13642, 6734, 5672, 19106, 19108, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 13708, 6798, 5736, 19174, 19176, 2]
 // Exports: default
 
-// Module 19107 (ConjureLinkedAppHeader)
+// Module 19175 (ConjureLinkedAppHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AppsIcon2 from "AppsIcon" /* 6734 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13642 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19106 */;
-import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 19108 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AppsIcon2 from "AppsIcon" /* 6798 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13708 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19174 */;
+import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 19176 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

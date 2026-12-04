@@ -1,11 +1,11 @@
-// Module ID: 12713
-// Function ID: 12714
+// Module ID: 12780
+// Function ID: 12781
 // Name: CustomTypingIndicatorExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getCustomTypingIndicatorConfig, useCustomTypingIndicatorConfig
 
-// Module 12713 (CustomTypingIndicatorExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 12780 (CustomTypingIndicatorExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-07-custom-typing-indicator", defaultConfig: { canSet: false, canView: false, entryPoint: null }, variations: { 0: { canSet: false, canView: false, entryPoint: null }, 1: { canSet: true, canView: true, entryPoint: "settings" }, 2: { canSet: true, canView: true, entryPoint: "profile" }, 3: { canSet: false, canView: true, entryPoint: null } } };

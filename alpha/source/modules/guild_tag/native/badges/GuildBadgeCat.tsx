@@ -1,12 +1,12 @@
-// Module ID: 15120
-// Function ID: 15121
+// Module ID: 15190
+// Function ID: 15191
 // Name: GuildBadgeCat
-// Dependencies: [19, 21, 15094, 8005, 2]
+// Dependencies: [19, 21, 15164, 8070, 2]
 // Exports: GuildBadgeCat
 
-// Module 15120 (GuildBadgeCat)
-import inlineStyles from "inlineStyles" /* 8005 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15094 */;
+// Module 15190 (GuildBadgeCat)
+import inlineStyles from "inlineStyles" /* 8070 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15164 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,18 +1,18 @@
-// Module ID: 11733
-// Function ID: 11734
+// Module ID: 11800
+// Function ID: 11801
 // Name: ConversationPreviewSkeleton
-// Dependencies: [19, 17, 5717, 21, 5154, 575, 1657, 5698, 2]
+// Dependencies: [19, 17, 5781, 21, 5218, 575, 1658, 5762, 2]
 // Exports: default
 
-// Module 11733 (ConversationPreviewSkeleton)
+// Module 11800 (ConversationPreviewSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import ConversationConstants from "ConversationConstants" /* 5717 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import ConversationConstants from "ConversationConstants" /* 5781 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,17 +49,17 @@ export default function ConversationPreviewSkeleton() {
   let tmp4;
   let tmp5;
   _require = closure_8();
-  let obj = require("module_1657");
+  let obj = require("module_1658");
   const sharedValue = obj.useSharedValue(0.4);
   let items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1657.withRepeat;
-    _mod1657;
+    const withRepeat = _mod1658.withRepeat;
+    _mod1658;
     const obj = timing_timing;
     const result = set(withRepeat(obj.withTiming(1, { duration: 700 }), -1, true));
   }, items);
-  let obj2 = require("module_1657");
+  let obj2 = require("module_1658");
   let items1 = [closure_9, sharedValue];
   let c0;
   [tmp4, tmp5] = items1;
@@ -98,6 +98,6 @@ export default function ConversationPreviewSkeleton() {
     })
   };
   obj4 = { length: closure_5 };
-  View = sharedValue(1657).View;
+  View = sharedValue(1658).View;
   return closure_6(View, obj3);
 };

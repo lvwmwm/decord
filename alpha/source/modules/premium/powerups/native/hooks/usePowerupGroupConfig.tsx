@@ -1,18 +1,18 @@
-// Module ID: 13296
-// Function ID: 13297
+// Module ID: 13362
+// Function ID: 13363
 // Name: usePowerupGroupConfig
-// Dependencies: [19, 5025, 504, 8607, 1112, 2935, 13297, 13298, 1256, 2]
+// Dependencies: [19, 5089, 504, 8672, 1113, 2936, 13363, 13364, 1257, 2]
 // Exports: default
 
-// Module 13296 (usePowerupGroupConfig)
-import intl4 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import _modDef2935 from "module_2935" /* 2935 */;
-import GuildTagUtils from "GuildTagUtils" /* 8607 */;
-import _modDef13297 from "module_13297" /* 13297 */;
-import _modDef13298 from "module_13298" /* 13298 */;
+// Module 13362 (usePowerupGroupConfig)
+import intl4 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import _modDef2936 from "module_2936" /* 2936 */;
+import GuildTagUtils from "GuildTagUtils" /* 8672 */;
+import _modDef13363 from "module_13363" /* 13363 */;
+import _modDef13364 from "module_13364" /* 13364 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,15 +43,15 @@ export default function usePowerupGroupConfig(arg0, arg1) {
     let obj3;
     let stringResult;
     if ("guildTagsBadgePacks" === group.group) {
-      const obj2 = { title: intl.string(_modDef2935.KC9HRW), description: intl2.string(_modDef2935.GJiSmP), image: obj3, disabledReason: stringResult, badge: "JSON", forceStaticImages: "JSON" };
+      const obj2 = { title: intl.string(_modDef2936.KC9HRW), description: intl2.string(_modDef2936.GJiSmP), image: obj3, disabledReason: stringResult, badge: "JSON", forceStaticImages: "JSON" };
       intl = intl4.intl;
       intl2 = intl4.intl;
       stringResult = undefined;
-      obj3 = { staticUrl: _modDef13297, animatedUrl: _modDef13298 };
+      obj3 = { staticUrl: _modDef13363, animatedUrl: _modDef13364 };
       const tmp7 = importDefault;
       if (!stateFromStores) {
         const intl3 = intl4.intl;
-        stringResult = intl3.string(tmp7(2935).lvk1Gc);
+        stringResult = intl3.string(tmp7(2936).lvk1Gc);
       }
       return obj2;
     } else {

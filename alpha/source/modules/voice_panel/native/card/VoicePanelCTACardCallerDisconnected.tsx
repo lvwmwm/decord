@@ -1,18 +1,18 @@
-// Module ID: 20070
-// Function ID: 20071
+// Module ID: 20139
+// Function ID: 20140
 // Name: VoicePanelCTACardCallerDisconnected
-// Dependencies: [32, 19, 502, 5003, 1388, 21, 5154, 575, 11427, 504, 5767, 6614, 5866, 5672, 1112, 2]
+// Dependencies: [32, 19, 502, 5067, 1389, 21, 5218, 575, 11494, 504, 5831, 6678, 5930, 5736, 1113, 2]
 
-// Module 20070 (VoicePanelCTACardCallerDisconnected)
+// Module 20139 (VoicePanelCTACardCallerDisconnected)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -43,7 +43,7 @@ const memoResult = react.memo(function VoicePanelCTACardCallerDisconnected() {
   let tmp9;
   let tmpResult11;
   let tmpResult9;
-  const f121125 = () => {
+  const f121474 = () => {
     const user = UserStore.getUser(id);
     const user1 = UserStore.getUser(first);
     let avatarURL;
@@ -75,9 +75,9 @@ const memoResult = react.memo(function VoicePanelCTACardCallerDisconnected() {
   let items = [UserStore];
   const items1 = [channelId, id, first];
   const obj = channelId(id[9]);
-  [tmp9, tmp10, tmp11] = obj.useStateFromStoresArray(items, f121125, items1);
+  [tmp9, tmp10, tmp11] = obj.useStateFromStoresArray(items, f121474, items1);
   const obj2 = { style: tmp3.container, children: items4 };
-  _slicedToArray(obj.useStateFromStoresArray(items, f121125, items1), 3);
+  _slicedToArray(obj.useStateFromStoresArray(items, f121474, items1), 3);
   let obj3 = { style: tmp3.avatarContainer, children: items2 };
   let tmp16Result = null != tmp9;
   const tmpResult = first(id[11]);

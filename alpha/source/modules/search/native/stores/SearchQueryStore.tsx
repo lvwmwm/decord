@@ -1,20 +1,20 @@
-// Module ID: 13057
-// Function ID: 13058
+// Module ID: 13124
+// Function ID: 13125
 // Name: SearchQueryStore
-// Dependencies: [5003, 5096, 1388, 8998, 8997, 1071, 5768, 1112, 13050, 13058, 2164, 504, 572, 2]
+// Dependencies: [5067, 5160, 1389, 9061, 9060, 1071, 5832, 1113, 13117, 13125, 2165, 504, 572, 2]
 
-// Module 13057 (SearchQueryStore)
+// Module 13124 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackingConstants from "TrackingConstants" /* 8997 */;
-import SearchUtils from "SearchUtils" /* 13050 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13058 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
-import SearchConstants from "SearchConstants" /* 8998 */;
+import TrackingConstants from "TrackingConstants" /* 9060 */;
+import SearchUtils from "SearchUtils" /* 13117 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13125 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
+import SearchConstants from "SearchConstants" /* 9061 */;
 import Constants from "Constants" /* 1071 */;
-import FunctionUtils from "FunctionUtils" /* 2164 */;
+import FunctionUtils from "FunctionUtils" /* 2165 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -193,19 +193,19 @@ class SearchQueryStateManager {
       let items1;
       let channelName;
       if (null != channel) {
-        const obj2 = obj(5768);
+        const obj2 = obj(5832);
         channelName = obj2.computeChannelName(channel, UserStore, RelationshipStore);
       }
       if (null == channelName) {
         items1 = [];
       } else {
         const obj3 = { type: constants.COMPLETE, searchTokenType: constants2.FILTER_IN, text: "" + stringResult + ": " + obj4.quoteChannelName(channelName), channelId: searchContext.channelId, location: SearchFilterAddLocations.CLIENT_AUTO_ADD };
-        const intl = obj(1112).intl;
+        const intl = obj(1113).intl;
         let _HermesInternal = HermesInternal;
         let str = ": ";
-        stringResult = intl.string(obj(1112).t.WNpFHa);
+        stringResult = intl.string(obj(1113).t.WNpFHa);
         items1 = [obj3];
-        obj4 = obj(13050);
+        obj4 = obj(13117);
       }
       items = items1;
     }

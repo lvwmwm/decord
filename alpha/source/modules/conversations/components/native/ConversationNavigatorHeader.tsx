@@ -1,28 +1,28 @@
-// Module ID: 11725
-// Function ID: 11726
+// Module ID: 11792
+// Function ID: 11793
 // Name: ConversationNavigatorHeader
-// Dependencies: [19, 17, 5003, 21, 5154, 575, 504, 5768, 8976, 5663, 1360, 1112, 11726, 2]
+// Dependencies: [19, 17, 5067, 21, 5218, 575, 504, 5832, 9039, 5727, 1361, 1113, 11793, 2]
 // Exports: conversationNavigatorFocusHeaderOptions, conversationNavigatorListHeaderOptions
 
-// Module 11725 (ConversationNavigatorHeader)
+// Module 11792 (ConversationNavigatorHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import useToken from "useToken" /* 5663 */;
-import useChannelNameDefault from "useChannelName" /* 5768 */;
-import HeaderShared from "HeaderShared" /* 8976 */;
-import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 11726 */;
+import intl2 from "intl" /* 1113 */;
+import useToken from "useToken" /* 5727 */;
+import useChannelNameDefault from "useChannelName" /* 5832 */;
+import HeaderShared from "HeaderShared" /* 9039 */;
+import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 11793 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import createStyles from "createStyles" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let tmp;
-const utils_PlatformUtils = tmp(1360);
+const utils_PlatformUtils = tmp(1361);
 function ConversationNavigatorHeader(channelId) {
   channelId = channelId.channelId;
   let flag = channelId.hasRightAction;
@@ -36,7 +36,7 @@ function ConversationNavigatorHeader(channelId) {
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   const tmp3 = useChannelNameDefault(stateFromStores, true);
-  const GenericHeaderTitle = channelId(8976).GenericHeaderTitle;
+  const GenericHeaderTitle = channelId(9039).GenericHeaderTitle;
   return <tmp5 style={tmp.container}>{null}</tmp5>;
 }
 function HeaderWithBorder(shouldHandleSafeArea) {

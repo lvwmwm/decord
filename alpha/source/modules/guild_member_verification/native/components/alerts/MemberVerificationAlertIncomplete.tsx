@@ -1,15 +1,15 @@
-// Module ID: 7364
-// Function ID: 7365
+// Module ID: 7429
+// Function ID: 7430
 // Name: MemberVerificationAlertIncomplete
-// Dependencies: [19, 5188, 21, 563, 6588, 6547, 1112, 6557, 7365, 5686, 2]
+// Dependencies: [19, 5252, 21, 563, 6652, 6611, 1113, 6621, 7430, 5750, 2]
 // Exports: default
 
-// Module 7364 (MemberVerificationAlertIncomplete)
-import intl5 from "intl" /* 1112 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6547 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6588 */;
+// Module 7429 (MemberVerificationAlertIncomplete)
+import intl5 from "intl" /* 1113 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6611 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -59,24 +59,24 @@ export default function MemberVerificationAlertIncomplete(guildId) {
     name = stateFromStores.name;
   }
   if (null != name) {
-    let intl2 = tmp2(1112).intl;
+    let intl2 = tmp2(1113).intl;
     const obj2 = { guildName: stateFromStores.name };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(1112).t.f5Jaw7, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.f5Jaw7, obj2);
   } else {
-    let intl = tmp2(1112).intl;
-    formatToPlainStringResult = intl.string(tmp2(1112).t["0sTyEb"]);
+    let intl = tmp2(1113).intl;
+    formatToPlainStringResult = intl.string(tmp2(1113).t["0sTyEb"]);
   }
-  const obj3 = { icon: guildId(7365).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
-  const tmp9 = onClose(6557);
+  const obj3 = { icon: guildId(7430).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
+  const tmp9 = onClose(6621);
   const merged1 = Object.assign(merged);
   obj4 = { children: items4 };
-  const obj5 = { variant: "secondary", text: intl3.string(guildId(1112).t.h3aGmv), onPress: callback };
-  const Button = tmp2(5686).Button;
-  intl3 = tmp2(1112).intl;
+  const obj5 = { variant: "secondary", text: intl3.string(guildId(1113).t.h3aGmv), onPress: callback };
+  const Button = tmp2(5750).Button;
+  intl3 = tmp2(1113).intl;
   items4 = [closure_5(Button, obj5), ];
-  const obj6 = { text: intl4.string(guildId(1112).t.OQFlFD), variant: "destructive", onPress: callback1 };
-  const Button2 = tmp2(5686).Button;
-  intl4 = tmp2(1112).intl;
+  const obj6 = { text: intl4.string(guildId(1113).t.OQFlFD), variant: "destructive", onPress: callback1 };
+  const Button2 = tmp2(5750).Button;
+  intl4 = tmp2(1113).intl;
   items4[1] = closure_5(Button2, obj6);
   return closure_5(tmp9, obj3);
 };

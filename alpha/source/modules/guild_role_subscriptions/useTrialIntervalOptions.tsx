@@ -1,12 +1,12 @@
-// Module ID: 17081
-// Function ID: 17082
+// Module ID: 17144
+// Function ID: 17145
 // Name: useTrialIntervalOptions
-// Dependencies: [19, 17056, 1390, 1112, 17080, 2]
+// Dependencies: [19, 17119, 1391, 1113, 17143, 2]
 // Exports: default
 
-// Module 17081 (useTrialIntervalOptions)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17056 */;
+// Module 17144 (useTrialIntervalOptions)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17119 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

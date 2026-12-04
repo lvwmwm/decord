@@ -1,23 +1,20 @@
-// Module ID: 15547
-// Function ID: 15548
+// Module ID: 15617
+// Function ID: 15618
 // Name: useBadgeDirectoryNuxCoachmarkVariant
-// Dependencies: [32, 19, 14547, 15548, 2]
+// Dependencies: [32, 19, 15618, 2]
 // Exports: useBadgeDirectoryNuxCoachmarkVariant
 
-// Module 15547 (useBadgeDirectoryNuxCoachmarkVariant)
-import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 14547 */;
+// Module 15617 (useBadgeDirectoryNuxCoachmarkVariant)
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15618 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let tmp;
-const useBadgeDirectoryNuxPopoverVariant = tmp(15548);
 let closure_4 = { variantProps: null, isPending: false };
 let closure_5 = { variantProps: null, isPending: true };
 const result = size.fileFinishedImporting("modules/badges/native/useBadgeDirectoryNuxCoachmarkVariant.tsx");
 
 export function useBadgeDirectoryNuxCoachmarkVariant(enabled) {
-  let _location;
   let fetchCatalog;
   let isPending;
   let tmp5;
@@ -25,13 +22,14 @@ export function useBadgeDirectoryNuxCoachmarkVariant(enabled) {
   let userId;
   let variantProps;
   enabled = enabled.enabled;
-  ({ userId, fetchCatalog, location: _location } = enabled);
-  const obj = useCanOpenBadgeDirectoryFromProfile;
+  ({ userId, fetchCatalog } = enabled);
+  let tmp2 = null;
+  const useBadgeDirectoryNuxPopoverState = useBadgeDirectoryNuxPopoverVariant.useBadgeDirectoryNuxPopoverState;
+  useBadgeDirectoryNuxPopoverVariant;
   if (enabled) {
-    enabled = obj.useCanOpenBadgeDirectoryFromProfile({ location: _location });
+    tmp2 = userId;
   }
-  const tmpResult = useBadgeDirectoryNuxPopoverVariant;
-  const badgeDirectoryNuxPopoverState = tmpResult.useBadgeDirectoryNuxPopoverState({ currentUserId: userId, enabled, fetchCatalog });
+  const badgeDirectoryNuxPopoverState = useBadgeDirectoryNuxPopoverState({ currentUserId: tmp2, fetchCatalog });
   ({ variantProps, isPending } = badgeDirectoryNuxPopoverState);
   [tmp5, tmp6] = react.useState(null);
   _slicedToArray(react.useState(null), 2);
@@ -41,9 +39,9 @@ export function useBadgeDirectoryNuxCoachmarkVariant(enabled) {
     } else if (isPending) {
       return closure_5;
     } else {
-      const obj2 = { variantProps, isPending: false };
-      tmp6(obj2);
-      return obj2;
+      const obj = { variantProps, isPending: false };
+      tmp6(obj);
+      return obj;
     }
   } else {
     if (null != tmp5) {

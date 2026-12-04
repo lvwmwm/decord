@@ -1,13 +1,13 @@
-// Module ID: 17189
-// Function ID: 17190
+// Module ID: 17252
+// Function ID: 17253
 // Name: useDisplayNameStylesNewItems
-// Dependencies: [19, 16356, 1397, 504, 16357, 2]
+// Dependencies: [19, 16424, 1398, 504, 16425, 2]
 // Exports: useDisplayNameStylesNewEffects, useDisplayNameStylesNewEffectsBadge, useDisplayNameStylesNewFonts, useDisplayNameStylesNewFontsBadge
 
-// Module 17189 (useDisplayNameStylesNewItems)
+// Module 17252 (useDisplayNameStylesNewItems)
 import react from "react" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16356 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16424 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

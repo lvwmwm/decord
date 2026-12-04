@@ -1,14 +1,14 @@
-// Module ID: 8445
-// Function ID: 8446
+// Module ID: 8510
+// Function ID: 8511
 // Name: StageTopicSystemMessage
-// Dependencies: [8365, 1112, 8367, 8369, 2]
+// Dependencies: [8430, 1113, 8432, 8434, 2]
 // Exports: createStageTopicSystemMessage
 
-// Module 8445 (StageTopicSystemMessage)
-import intl2 from "intl" /* 1112 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
+// Module 8510 (StageTopicSystemMessage)
+import intl2 from "intl" /* 1113 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/StageTopicSystemMessage.tsx");

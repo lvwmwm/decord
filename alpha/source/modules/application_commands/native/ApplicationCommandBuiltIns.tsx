@@ -1,16 +1,16 @@
-// Module ID: 9870
-// Function ID: 9871
+// Module ID: 9933
+// Function ID: 9934
 // Name: application_commands/ApplicationCommandBuiltIns
-// Dependencies: [5096, 1388, 6633, 2121, 8210, 1112, 5768, 9871, 7917, 5971, 2]
+// Dependencies: [5160, 1389, 6697, 2122, 8275, 1113, 5832, 9934, 7982, 6035, 2]
 
-// Module 9870 (application_commands/ApplicationCommandBuiltIns)
-import Server from "Server" /* 2121 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6633 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 9933 (application_commands/ApplicationCommandBuiltIns)
+import Server from "Server" /* 2122 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6697 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,29 +33,29 @@ let obj = {
     let intl4;
     channel = channel.channel;
     if (null != channel) {
-      const obj4 = channel(5768);
+      const obj4 = channel(5832);
       const channelName = obj4.computeChannelName(channel, UserStore, RelationshipStore);
-      const intl5 = channel(1112).intl;
+      const intl5 = channel(1113).intl;
       const obj2 = { name: channelName };
-      const formatToPlainStringResult = intl5.formatToPlainString(channel(1112).t.hJ5Ap4, obj2);
-      const intl6 = channel(1112).intl;
+      const formatToPlainStringResult = intl5.formatToPlainString(channel(1113).t.hJ5Ap4, obj2);
+      const intl6 = channel(1113).intl;
       const obj3 = { name: channelName };
-      let formatResult1 = intl6.format(channel(1112).t.SSIVOu, obj3);
+      let formatResult1 = intl6.format(channel(1113).t.SSIVOu, obj3);
       let formatToPlainStringResult1 = formatToPlainStringResult;
-      intl6.format(channel(1112).t.SSIVOu, obj3);
+      intl6.format(channel(1113).t.SSIVOu, obj3);
       if (channel.isManaged()) {
-        let intl = tmp5(1112).intl;
+        let intl = tmp5(1113).intl;
         let obj = { name: channelName };
-        formatToPlainStringResult1 = intl.formatToPlainString(tmp5(1112).t.hVGjEW, obj);
-        const intl2 = tmp5(1112).intl;
+        formatToPlainStringResult1 = intl.formatToPlainString(tmp5(1113).t.hVGjEW, obj);
+        const intl2 = tmp5(1113).intl;
         const obj5 = { name: channelName };
-        formatResult1 = intl2.format(tmp5(1112).t.IK1Qvs, obj5);
+        formatResult1 = intl2.format(tmp5(1113).t.IK1Qvs, obj5);
       }
       const obj6 = {
         title: formatToPlainStringResult1,
         body: formatResult1,
-        confirmText: intl3.string(channel(1112).t["26C4oi"]),
-        cancelText: intl4.string(channel(1112).t["ETE/oC"]),
+        confirmText: intl3.string(channel(1113).t["26C4oi"]),
+        cancelText: intl4.string(channel(1113).t["ETE/oC"]),
         onConfirm(arg0) {
             try {
               const obj = ChannelActionCreatorsDefault;
@@ -69,10 +69,10 @@ let obj = {
             }
           }
       };
-      const openLeaveGroupDMConfirmationAlert = channel(9871).openLeaveGroupDMConfirmationAlert;
-      channel(9871);
-      intl3 = tmp5(1112).intl;
-      intl4 = tmp5(1112).intl;
+      const openLeaveGroupDMConfirmationAlert = channel(9934).openLeaveGroupDMConfirmationAlert;
+      channel(9934);
+      intl3 = tmp5(1113).intl;
+      intl4 = tmp5(1113).intl;
       const result = openLeaveGroupDMConfirmationAlert(obj6);
     }
   }

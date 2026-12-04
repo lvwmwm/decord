@@ -1,18 +1,18 @@
-// Module ID: 18193
-// Function ID: 18194
+// Module ID: 18256
+// Function ID: 18257
 // Name: ChannelBadge
-// Dependencies: [19, 17, 2192, 21, 5154, 563, 18194, 12999, 5672, 2029, 2]
+// Dependencies: [19, 17, 2193, 21, 5218, 563, 18257, 13066, 5736, 2030, 2]
 // Exports: default
 
-// Module 18193 (ChannelBadge)
+// Module 18256 (ChannelBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import NumberUtils from "NumberUtils" /* 2029 */;
-import NewBadgeDefault from "NewBadge" /* 12999 */;
+import NumberUtils from "NumberUtils" /* 2030 */;
+import NewBadgeDefault from "NewBadge" /* 13066 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import createStyles from "createStyles" /* 5154 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -53,7 +53,7 @@ export default function ChannelBadge(arg0) {
           tmp5 = null;
           if (postsWithUnreadsCount > 0) {
             ({ variant: "body-xs/semibold", color: "text-muted", children: tmp2Result.humanizeValue(postsWithUnreadsCount, stateFromStores) });
-            const Text = tmp2(5672).Text;
+            const Text = tmp2(5736).Text;
             tmp5 = <View style={tmp.channelInfoContainer}>{null}</View>;
             tmp2Result = NumberUtils;
           }

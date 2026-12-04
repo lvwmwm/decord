@@ -1,15 +1,15 @@
-// Module ID: 18791
-// Function ID: 18792
+// Module ID: 18859
+// Function ID: 18860
 // Name: useSoundboardConfig
-// Dependencies: [19, 5003, 2135, 504, 18792, 14200, 1112, 2]
+// Dependencies: [19, 5067, 2136, 504, 18860, 14265, 1113, 2]
 // Exports: default
 
-// Module 18791 (useSoundboardConfig)
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14200 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18792 */;
+// Module 18859 (useSoundboardConfig)
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14265 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18860 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
   let closure_0;
   let deaf;
   let stringResult;
-  const f117131 = () => {
+  const f117460 = () => {
     const tmp = canChannelUseSoundboardDefault;
     return tmp(ChannelStore.getChannel(closure_0));
   };
@@ -59,12 +59,12 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
         const result = showSoundboardSoundPickerActionSheet(obj);
       }
     }, items1);
-    const obj2 = { visible: flag, handlePress: callback, disabled: stateFromStores || !react.useMemo(f117131, items2), disabledAccessibilityHint: stringResult };
+    const obj2 = { visible: flag, handlePress: callback, disabled: stateFromStores || !react.useMemo(f117460, items2), disabledAccessibilityHint: stringResult };
     stringResult = undefined;
-    stateFromStores || !react.useMemo(f117131, items2);
+    stateFromStores || !react.useMemo(f117460, items2);
     if (stateFromStores) {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.X1lQli);
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.X1lQli);
     }
     return obj2;
   }

@@ -1,13 +1,13 @@
-// Module ID: 12410
-// Function ID: 12411
+// Module ID: 12477
+// Function ID: 12478
 // Name: useCheckpointSound
-// Dependencies: [19, 12362, 504, 10700, 2]
+// Dependencies: [19, 12429, 504, 10767, 2]
 // Exports: default
 
-// Module 12410 (useCheckpointSound)
-import SoundUtils from "SoundUtils" /* 10700 */;
+// Module 12477 (useCheckpointSound)
+import SoundUtils from "SoundUtils" /* 10767 */;
 import react_mod from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12362 */;
+import CheckpointStore from "CheckpointStore" /* 12429 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

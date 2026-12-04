@@ -1,28 +1,28 @@
-// Module ID: 6081
-// Function ID: 6082
+// Module ID: 6145
+// Function ID: 6146
 // Name: CheckpointConstants
-// Dependencies: [3576, 6082, 2]
+// Dependencies: [3590, 6146, 2]
 
-// Module 6081 (CheckpointConstants)
-import _modDef3576 from "module_3576" /* 3576 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6082 */;
+// Module 6145 (CheckpointConstants)
+import _modDef3590 from "module_3590" /* 3590 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6146 */;
 import size from "module_2" /* 2 */;
 
-const items = [{ list: "gamesByPlayers", label: _modDef3576.b4s18j }, , , ];
-({ list: "gamesByPlayers", label: _modDef3576.b4s18j });
-items[1] = { list: "newGamesByPlayers", label: _modDef3576.DcxpNj };
-({ list: "newGamesByPlayers", label: _modDef3576.DcxpNj });
-items[2] = { list: "indieGamesByPlayers", label: _modDef3576.OAUTki };
-({ list: "indieGamesByPlayers", label: _modDef3576.OAUTki });
-items[3] = { list: "gamesByStreamWatchMinutes", label: _modDef3576.M1L00s };
+const items = [{ list: "gamesByPlayers", label: _modDef3590.b4s18j }, , , ];
+({ list: "gamesByPlayers", label: _modDef3590.b4s18j });
+items[1] = { list: "newGamesByPlayers", label: _modDef3590.DcxpNj };
+({ list: "newGamesByPlayers", label: _modDef3590.DcxpNj });
+items[2] = { list: "indieGamesByPlayers", label: _modDef3590.OAUTki };
+({ list: "indieGamesByPlayers", label: _modDef3590.OAUTki });
+items[3] = { list: "gamesByStreamWatchMinutes", label: _modDef3590.M1L00s };
 const obj5 = {};
-({ list: "gamesByStreamWatchMinutes", label: _modDef3576.M1L00s });
-obj5[CheckpointTraitRarity.CheckpointTraitRarity.DEFAULT] = _modDef3576.bP4GV1;
-obj5[CheckpointTraitRarity.CheckpointTraitRarity.COMMON] = _modDef3576.QwkKWr;
-obj5[CheckpointTraitRarity.CheckpointTraitRarity.RARE] = _modDef3576.KLmNgL;
-obj5[CheckpointTraitRarity.CheckpointTraitRarity.EPIC] = _modDef3576.hAmdLZ;
-obj5[CheckpointTraitRarity.CheckpointTraitRarity.ULTRA] = _modDef3576.Tv4xyf;
-obj5[CheckpointTraitRarity.CheckpointTraitRarity.NITRO] = _modDef3576["0ModIv"];
+({ list: "gamesByStreamWatchMinutes", label: _modDef3590.M1L00s });
+obj5[CheckpointTraitRarity.CheckpointTraitRarity.DEFAULT] = _modDef3590.bP4GV1;
+obj5[CheckpointTraitRarity.CheckpointTraitRarity.COMMON] = _modDef3590.QwkKWr;
+obj5[CheckpointTraitRarity.CheckpointTraitRarity.RARE] = _modDef3590.KLmNgL;
+obj5[CheckpointTraitRarity.CheckpointTraitRarity.EPIC] = _modDef3590.hAmdLZ;
+obj5[CheckpointTraitRarity.CheckpointTraitRarity.ULTRA] = _modDef3590.Tv4xyf;
+obj5[CheckpointTraitRarity.CheckpointTraitRarity.NITRO] = _modDef3590["0ModIv"];
 const items1 = [CheckpointTraitRarity.CheckpointTraitRarity.ULTRA, CheckpointTraitRarity.CheckpointTraitRarity.EPIC, CheckpointTraitRarity.CheckpointTraitRarity.RARE, CheckpointTraitRarity.CheckpointTraitRarity.COMMON, CheckpointTraitRarity.CheckpointTraitRarity.DEFAULT, CheckpointTraitRarity.CheckpointTraitRarity.NITRO];
 const items2 = [CheckpointTraitRarity.CheckpointTraitRarity.DEFAULT, CheckpointTraitRarity.CheckpointTraitRarity.COMMON, CheckpointTraitRarity.CheckpointTraitRarity.RARE, CheckpointTraitRarity.CheckpointTraitRarity.EPIC, CheckpointTraitRarity.CheckpointTraitRarity.ULTRA, CheckpointTraitRarity.CheckpointTraitRarity.NITRO];
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointConstants.tsx");

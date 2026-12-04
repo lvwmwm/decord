@@ -1,22 +1,22 @@
-// Module ID: 19943
-// Function ID: 19944
+// Module ID: 20012
+// Function ID: 20013
 // Name: FrameView
-// Dependencies: [32, 19, 5338, 7739, 5350, 21, 7570, 504, 19944, 572, 7748, 19945, 14053, 19946, 5580, 1112, 5356, 19947, 14070, 16165, 14098, 2]
+// Dependencies: [32, 19, 5402, 7804, 5414, 21, 7635, 504, 20013, 572, 7813, 20014, 14118, 20015, 5644, 1113, 5420, 20016, 14135, 16233, 14163, 2]
 // Exports: default
 
-// Module 19943 (FrameView)
+// Module 20012 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl3 from "intl" /* 1112 */;
-import FramesConstants from "FramesConstants" /* 5350 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import leaveFrame from "leaveFrame" /* 7748 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16165 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19945 */;
+import intl3 from "intl" /* 1113 */;
+import FramesConstants from "FramesConstants" /* 5414 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import leaveFrame from "leaveFrame" /* 7813 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16233 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20014 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7739 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7804 */;
 import size from "module_2" /* 2 */;
 
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;
@@ -102,6 +102,11 @@ export default function FrameView(frame) {
     activityUrl: frame.data.url,
     contextSource: obj4,
     queryParams: tmp15(frame, frame(tmp2[18]).ActivityPlatform.MOBILE, undefined, memoOne),
+    onPageLoaded() {
+      const obj = DispatcherDefault;
+      const obj2 = { type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId };
+      return obj.dispatch(obj2);
+    },
     onLoadError: callback,
     onLoadEnd() {
       const obj = FramePoolManagerDefault;

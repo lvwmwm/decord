@@ -1,27 +1,27 @@
-// Module ID: 15480
-// Function ID: 15481
+// Module ID: 15550
+// Function ID: 15551
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2168, 1071, 2148, 8701, 7702, 1112, 15481, 9266, 15482, 10419, 1415, 15413, 7380, 15486, 7717, 7575, 504, 1257, 8704, 2]
+// Dependencies: [19, 2169, 1071, 2149, 8765, 7767, 1113, 15551, 9329, 15552, 10485, 1416, 15483, 7445, 15556, 7782, 7640, 504, 1258, 8768, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 15480 (ContentInventoryActivityImageUtils)
+// Module 15550 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
-import intl5 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import Constants2 from "Constants" /* 2148 */;
-import PlatformsDefault from "Platforms" /* 7380 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7575 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7702 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7717 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8701 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8704 */;
-import useGame2 from "useGame" /* 9266 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10419 */;
-import isOnXboxDefault from "isOnXbox" /* 15413 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15481 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15486 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import intl5 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import Constants2 from "Constants" /* 2149 */;
+import PlatformsDefault from "Platforms" /* 7445 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7640 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7767 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7782 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8765 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8768 */;
+import useGame2 from "useGame" /* 9329 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10485 */;
+import isOnXboxDefault from "isOnXbox" /* 15483 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15551 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15556 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
       const obj5 = { largeImage: obj6, smallImage: "isArray" };
       obj6 = { src: tmp2Result3.get(metroRequire.XBOX).icon.customPNG, alt: intl4.string(intl5.t.Nfvo72) };
       tmp2Result3 = PlatformsDefault;
-      intl4 = tmp18(1112).intl;
+      intl4 = tmp18(1113).intl;
       obj14 = obj5;
     } else {
       if (null == smallImage) {
@@ -83,7 +83,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
           const obj7 = { largeImage: obj8, smallImage: "isArray" };
           obj8 = { src: tmp2Result4.get(metroRequire.PLAYSTATION).icon.lightPNG, alt: intl3.string(intl5.t.fFl4jo) };
           tmp2Result4 = PlatformsDefault;
-          intl3 = tmp18(1112).intl;
+          intl3 = tmp18(1113).intl;
           obj14 = obj7;
         }
       }
@@ -109,12 +109,12 @@ function useComputedImagesForActivity(activity, activityApplication) {
         if (null != iconURL) {
           const obj11 = { src: iconURL, alt: stringResult };
           if (null == name) {
-            const intl2 = tmp18(1112).intl;
-            stringResult = intl2.string(tmp18(1112).t["2B/phM"]);
+            const intl2 = tmp18(1113).intl;
+            stringResult = intl2.string(tmp18(1113).t["2B/phM"]);
           } else {
-            const intl = tmp18(1112).intl;
+            const intl = tmp18(1113).intl;
             const obj12 = { applicationName: name };
-            stringResult = intl.formatToPlainString(tmp18(1112).t.tiKyYg, obj12);
+            stringResult = intl.formatToPlainString(tmp18(1113).t.tiKyYg, obj12);
           }
           tmp7 = obj11;
         }
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "useEffect", smallImage: "color" };
+    return { largeImage: "fileBytes", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {
@@ -308,7 +308,7 @@ function useRichImageForActivity(activity, activityApplication) {
       if (null != data) {
         if (null != iconURL) {
           const obj3 = { src: iconURL, alt: intl.formatToPlainString(intl5.t.tiKyYg, obj4) };
-          intl = tmp(1112).intl;
+          intl = tmp(1113).intl;
           tmp20 = obj3;
           obj4 = { applicationName: data.name };
         }
@@ -328,12 +328,12 @@ function useRichImageForActivity(activity, activityApplication) {
       if (null != iconURL1) {
         const obj5 = { src: iconURL1, alt: stringResult };
         if (null == name) {
-          const intl3 = tmp(1112).intl;
-          stringResult = intl3.string(tmp(1112).t["2B/phM"]);
+          const intl3 = tmp(1113).intl;
+          stringResult = intl3.string(tmp(1113).t["2B/phM"]);
         } else {
-          const intl2 = tmp(1112).intl;
+          const intl2 = tmp(1113).intl;
           const obj6 = { applicationName: name };
-          stringResult = intl2.formatToPlainString(tmp(1112).t.tiKyYg, obj6);
+          stringResult = intl2.formatToPlainString(tmp(1113).t.tiKyYg, obj6);
         }
         tmp23 = obj5;
       }

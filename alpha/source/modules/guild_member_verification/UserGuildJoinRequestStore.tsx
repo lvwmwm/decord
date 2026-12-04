@@ -1,18 +1,18 @@
-// Module ID: 5188
-// Function ID: 5189
+// Module ID: 5252
+// Function ID: 5253
 // Name: UserGuildJoinRequestStore
-// Dependencies: [1388, 5189, 504, 5017, 572, 2]
+// Dependencies: [1389, 5253, 504, 5081, 572, 2]
 // Exports: joinRequestFromServer
 
-// Module 5188 (UserGuildJoinRequestStore)
+// Module 5252 (UserGuildJoinRequestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5189 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5253 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
-let closure_4, closure_6, guild_id;
+let closure_4, closure_7, guild_id;
 
 function handleGatewayJoinRequestUpdate(arg0) {
   let guildId;
@@ -30,6 +30,7 @@ function handleGatewayJoinRequestUpdate(arg0) {
     const obj = GuildJoinRequestUtils;
     if (obj.isApprovedAndAcked(obj3)) {
       delete closure_4[guildId];
+      set.delete(guildId);
       if (c3 === guildId) {
         c3 = null;
       }
@@ -40,8 +41,9 @@ function handleGatewayJoinRequestUpdate(arg0) {
 }
 let c3 = null;
 const React3 = {};
-let c5 = false;
-const metroRequire = {};
+const set = new Set();
+let c6 = false;
+const metroImportDefault = {};
 const Store = get_initializedDefault.Store;
 class UserGuildJoinRequestStore extends Store {
   initialize() {
@@ -49,6 +51,9 @@ class UserGuildJoinRequestStore extends Store {
   }
   getRequest(arg0) {
     return closure_4[arg0];
+  }
+  isDiscoverVerificationRequired(guildId) {
+    return set.has(guildId);
   }
   computeGuildIds() {
     const values = Object.values(closure_4);
@@ -63,9 +68,9 @@ class UserGuildJoinRequestStore extends Store {
   }
   getJoinRequestGuild(guildId) {
     let fromGuildBasicResult = null;
-    if (null != closure_6[guildId]) {
+    if (null != closure_7[guildId]) {
       const obj = GuildRecordUtils;
-      fromGuildBasicResult = obj.fromGuildBasic(closure_6[guildId]);
+      fromGuildBasicResult = obj.fromGuildBasic(closure_7[guildId]);
     }
     return fromGuildBasicResult;
   }
@@ -75,7 +80,7 @@ class UserGuildJoinRequestStore extends Store {
 }
 Object.defineProperty(UserGuildJoinRequestStore.prototype, "hasFetchedRequestToJoinGuilds", {
   get: function hasFetchedRequestToJoinGuilds() {
-    return c5;
+    return c6;
   },
   set: undefined
 });
@@ -83,8 +88,8 @@ UserGuildJoinRequestStore.displayName = "UserGuildJoinRequestStore";
 let obj = {
   CONNECTION_OPEN: function handleConnectionOpen(guildJoinRequests) {
     guildJoinRequests = guildJoinRequests.guildJoinRequests;
-    c5 = false;
-    closure_6 = {};
+    c6 = false;
+    closure_7 = {};
     closure_4 = {};
     const item = guildJoinRequests.forEach((guild_id) => {
       guild_id = guild_id.guild_id;
@@ -95,11 +100,29 @@ let obj = {
       }
     });
   },
+  LOGOUT: function handleLogout() {
+    const obj = set;
+    if (0 === set.size) {
+      return false;
+    } else {
+      obj.clear();
+    }
+  },
+  DISCOVER_GUILD_VERIFICATION_REQUIRED: function handleDiscoverVerificationRequired(guildId) {
+    guildId = guildId.guildId;
+    const obj = set;
+    if (set.has(guildId)) {
+      return false;
+    } else {
+      obj.add(guildId);
+    }
+  },
   GUILD_JOIN_REQUEST_UPDATE: handleGatewayJoinRequestUpdate,
   GUILD_JOIN_REQUEST_CREATE: handleGatewayJoinRequestUpdate,
   GUILD_JOIN_REQUEST_DELETE: function handleRemoveJoinRequest(guildId) {
     guildId = guildId.guildId;
     delete closure_4[guildId];
+    set.delete(guildId);
     if (c3 === guildId) {
       c3 = null;
     }
@@ -114,6 +137,7 @@ let obj = {
       const obj2 = GuildJoinRequestUtils;
       if (obj2.isApprovedAndAcked(obj)) {
         delete closure_4[guildId];
+        set.delete(guildId);
         if (c3 === guildId) {
           c3 = null;
         }
@@ -122,6 +146,7 @@ let obj = {
       }
     } else {
       delete closure_4[guildId];
+      set.delete(guildId);
       if (c3 === guildId) {
         c3 = null;
       }
@@ -130,16 +155,17 @@ let obj = {
   GUILD_DELETE: function handleGuildLeave(guild) {
     const id = guild.guild.id;
     delete closure_4[id];
+    set.delete(id);
     if (c3 === id) {
       c3 = null;
     }
   },
   USER_JOIN_REQUEST_GUILDS_FETCH: function handleJoinRequestGuildsFetch(guilds) {
     guilds = guilds.guilds;
-    c5 = true;
+    c6 = true;
     const item = guilds.forEach((id) => {
       id = id.id;
-      closure_1_6[id] = { id, name: id.name, features: id.features, icon: id.icon, splash: id.splash };
+      closure_1_7[id] = { id, name: id.name, features: id.features, icon: id.icon, splash: id.splash };
     });
   },
   MEMBER_VERIFICATION_FORM_UPDATE: function handleVerificationFormUpdate(form) {
@@ -155,7 +181,7 @@ let obj = {
       let features = guild.features;
       const obj = { id: null, name: null, icon: null, features, splash };
       ({ id: obj.id, name: obj.name, icon: obj.icon, splash } = guild);
-      const tmp2 = closure_6;
+      const tmp2 = closure_7;
       if (features == null) {
         features = [];
       }
@@ -177,7 +203,7 @@ let obj = {
         ({ id, features } = guild);
         const obj3 = { id, name: null, icon: null, features, splash };
         ({ name: obj2.name, icon: obj2.icon, splash } = guild);
-        const tmp2 = closure_6;
+        const tmp2 = closure_7;
         if (features == null) {
           features = [];
         }
@@ -188,6 +214,7 @@ let obj = {
   ACK_APPROVED_GUILD_JOIN_REQUEST: function handleAckApprovedGuildJoinRequest(guildId) {
     guildId = guildId.guildId;
     delete closure_4[guildId];
+    set.delete(guildId);
     if (c3 === guildId) {
       c3 = null;
     }

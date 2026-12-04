@@ -1,16 +1,16 @@
-// Module ID: 13943
-// Function ID: 13944
+// Module ID: 14008
+// Function ID: 14009
 // Name: usePremiumTier2DeltaPriceString
-// Dependencies: [19, 5934, 5948, 1390, 10016, 8507, 1380, 5938, 4967, 504, 2]
+// Dependencies: [19, 5998, 6012, 1391, 10080, 8572, 1381, 6002, 5030, 504, 2]
 // Exports: usePremiumTier2DeltaPriceString
 
-// Module 13943 (usePremiumTier2DeltaPriceString)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5934 */;
-import ProductIds from "ProductIds" /* 8507 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10016 */;
+// Module 14008 (usePremiumTier2DeltaPriceString)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5998 */;
+import ProductIds from "ProductIds" /* 8572 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10080 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import IAPStore from "IAPStore" /* 6012 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -88,7 +88,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
         const tmp2Result = tmp2(subscription);
         let tmp11 = null;
         if (null != tmp2Result) {
-          tmp11 = tmp4(8507).AppStorePremiumProductIdsToPremiumBundledItems[tmp2Result];
+          tmp11 = tmp4(8572).AppStorePremiumProductIdsToPremiumBundledItems[tmp2Result];
         }
         flag = null != tmp11 && tmp11.basePlanId === plan.basePlanId && tmp11.numPremiumGuild < plan.numPremiumGuild;
       }
@@ -112,7 +112,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
             if (addOnPrice.majorUnits > 0) {
               let tmp17 = null;
               if (null != tmp3) {
-                tmp17 = tmp4(8507).AppStorePremiumProductIdsToPremiumBundledItems[tmp3];
+                tmp17 = tmp4(8572).AppStorePremiumProductIdsToPremiumBundledItems[tmp3];
               }
               if (null != tmp3) {
                 if (null != tmp17) {

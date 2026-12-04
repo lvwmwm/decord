@@ -1,10 +1,10 @@
-// Module ID: 6519
-// Function ID: 6520
+// Module ID: 6583
+// Function ID: 6584
 // Name: utils/TimeUtils
 // Dependencies: [2]
 // Exports: getTimeFormat
 
-// Module 6519 (utils/TimeUtils)
+// Module 6583 (utils/TimeUtils)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/native/TimeUtils.tsx");

@@ -1,10 +1,10 @@
 // Module ID: 7537
 // Function ID: 7538
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 7537 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 30, height: 30, scales: [2, 3], hash: "b845947570ae5a0cc8ded11809e80b37", name: "ic_loading_emoji_light", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 255, height: 255, scales: [1], hash: "6cc805e0c42759b2e2dd9cbde8874a15", name: "img_account_sync_paypal_white", type: "svg" });

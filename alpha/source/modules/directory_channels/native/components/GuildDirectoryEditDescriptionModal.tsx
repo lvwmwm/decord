@@ -1,17 +1,17 @@
-// Module ID: 13018
-// Function ID: 13019
+// Module ID: 13085
+// Function ID: 13086
 // Name: GuildDirectoryEditDescriptionModal
-// Dependencies: [5, 19, 17, 21, 5154, 6845, 13019, 13017, 7527, 5672, 1112, 13020, 6787, 7271, 2]
+// Dependencies: [5, 19, 17, 21, 5218, 6910, 13086, 13084, 7592, 5736, 1113, 13087, 6852, 7336, 2]
 // Exports: default
 
-// Module 13018 (GuildDirectoryEditDescriptionModal)
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13017 */;
+// Module 13085 (GuildDirectoryEditDescriptionModal)
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13084 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,22 +91,22 @@ function GuildDirectoryEditDescription(entry) {
   obj = { top: true, style: tmp.safeArea, children: closure_8(closure_6, obj2) };
   obj2 = { style: tmp.container, keyboardShouldPersistTaps: "handled", children: items };
   let obj3 = { style: tmp.header, children: closure_7(Text, obj4) };
-  const SafeAreaPaddingView = entry(7527).SafeAreaPaddingView;
-  obj4 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.format(entry(1112).t.w9tsNk, obj5) };
-  Text = entry(5672).Text;
-  intl = entry(1112).intl;
+  const SafeAreaPaddingView = entry(7592).SafeAreaPaddingView;
+  obj4 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.format(entry(1113).t.w9tsNk, obj5) };
+  Text = entry(5736).Text;
+  intl = entry(1113).intl;
   obj5 = { guildName: entry.name };
   items = [closure_7(closure_5, obj3), ];
   let obj6 = {
     onSubmit(arg0, arg1) {
       return obj(...arguments);
     },
-    buttonLabel: intl2.string(entry(1112).t["R3BPH+"]),
+    buttonLabel: intl2.string(entry(1113).t["R3BPH+"]),
     entry,
     directoryChannelId: entry.channelId
   };
-  const tmp2 = obj(13020);
-  intl2 = entry(1112).intl;
+  const tmp2 = obj(13087);
+  intl2 = entry(1113).intl;
   items[1] = closure_7(tmp2, obj6);
   return closure_7(SafeAreaPaddingView, obj);
 }

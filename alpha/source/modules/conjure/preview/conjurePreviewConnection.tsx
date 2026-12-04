@@ -1,26 +1,26 @@
-// Module ID: 7791
-// Function ID: 7792
+// Module ID: 7856
+// Function ID: 7857
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1388, 5338, 7792, 7794, 14892, 14884, 572, 10625, 7727, 7780, 7718, 14808, 7724, 14889, 14893, 14894, 2]
+// Dependencies: [5, 1389, 5402, 7857, 7859, 14962, 14954, 572, 10692, 7792, 7845, 7783, 14878, 7789, 14959, 14963, 14964, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
-// Module 7791 (conjurePreviewConnection)
+// Module 7856 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
-import conjureChatConnection from "conjureChatConnection" /* 7780 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7792 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7794 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10625 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14808 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14884 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 14889 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 14892 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14893 */;
-import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14894 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
+import conjureChatConnection from "conjureChatConnection" /* 7845 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7857 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7859 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10692 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14878 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14954 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 14959 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 14962 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14963 */;
+import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
 
 let c0, closure_3, currentUser;
@@ -756,7 +756,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7727);
+        const tmp4Result = tmp4(7792);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }

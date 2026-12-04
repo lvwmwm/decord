@@ -1,20 +1,20 @@
-// Module ID: 20228
-// Function ID: 20229
+// Module ID: 20297
+// Function ID: 20298
 // Name: AppIconPremiumManager
-// Dependencies: [5, 16040, 1388, 9963, 1071, 5179, 3, 5180, 7522, 1380, 13822, 5182, 5184, 5186, 4987, 2177, 1257, 2]
+// Dependencies: [5, 16108, 1389, 10026, 1071, 5243, 3, 5244, 7587, 1381, 13887, 5246, 5248, 5250, 5051, 2178, 1258, 2]
 
-// Module 20228 (AppIconPremiumManager)
+// Module 20297 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5179 */;
-import AppIconTypes from "AppIconTypes" /* 5180 */;
-import AppIconConstants from "AppIconConstants" /* 9963 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
+import AppIconTypes from "AppIconTypes" /* 5244 */;
+import AppIconConstants from "AppIconConstants" /* 10026 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16040 */;
-import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16108 */;
+import UserStore from "UserStore" /* 1389 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

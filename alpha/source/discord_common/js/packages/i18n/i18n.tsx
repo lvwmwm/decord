@@ -1,14 +1,13 @@
-// Module ID: 2032
-// Function ID: 2033
+// Module ID: 2033
+// Function ID: 2034
 // Name: i18n
-// Dependencies: [2033, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069, 568, 2070, 1351, 2]
+// Dependencies: [2034, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069, 2070, 568, 2071, 1352, 2]
 
-// Module 2032 (i18n)
+// Module 2033 (i18n)
 import _mod568 from "module_568" /* 568 */;
-import react_native from "react-native" /* 1351 */;
-import _modDef2033 from "module_2033" /* 2033 */;
-import parse from "parse" /* 2070 */;
-import module_2042 from "module_2042" /* 2042 */;
+import react_native from "react-native" /* 1352 */;
+import _modDef2034 from "module_2034" /* 2034 */;
+import parse from "parse" /* 2071 */;
 import module_2043 from "module_2043" /* 2043 */;
 import module_2044 from "module_2044" /* 2044 */;
 import module_2045 from "module_2045" /* 2045 */;
@@ -36,11 +35,12 @@ import module_2066 from "module_2066" /* 2066 */;
 import module_2067 from "module_2067" /* 2067 */;
 import module_2068 from "module_2068" /* 2068 */;
 import module_2069 from "module_2069" /* 2069 */;
+import module_2070 from "module_2070" /* 2070 */;
 import size from "module_2" /* 2 */;
 
 let _instance_members_initializer_I18N_;
 
-global.IntlMessageFormat = _modDef2033;
+global.IntlMessageFormat = _modDef2034;
 delete global["IntlMessageFormat"];
 const React2 = "en-US";
 class Provider {
@@ -167,15 +167,15 @@ class I18N extends EventEmitter {
     let getLanguages;
     let initialLocale;
     let tmp8;
-    const f85097 = (resolveLanguageLoaded) => {
+    const f85295 = (resolveLanguageLoaded) => {
       obj.resolveLanguageLoaded = resolveLanguageLoaded;
     };
     ({ initialLocale, getLanguages } = getMessages);
     getMessages = getMessages.getMessages;
     const obj = new I18N(tmp4, tmp3, new.target, this, tmp2, tmp, getLanguages);
     _instance_members_initializer_I18N_();
-    obj.initialLanguageLoad = new Promise(f85097);
-    new Promise(f85097);
+    obj.initialLanguageLoad = new Promise(f85295);
+    new Promise(f85295);
     obj._languages = getLanguages();
     if (null != window.Proxy) {
       const self2 = this;

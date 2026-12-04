@@ -1,12 +1,12 @@
-// Module ID: 16092
-// Function ID: 16093
+// Module ID: 16160
+// Function ID: 16161
 // Name: getCurrentEmbeddedActivityChannel
-// Dependencies: [5002, 5003, 2]
+// Dependencies: [5066, 5067, 2]
 // Exports: default
 
-// Module 16092 (getCurrentEmbeddedActivityChannel)
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+// Module 16160 (getCurrentEmbeddedActivityChannel)
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/getCurrentEmbeddedActivityChannel.tsx");

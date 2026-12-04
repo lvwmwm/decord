@@ -1,18 +1,18 @@
-// Module ID: 17963
-// Function ID: 17964
+// Module ID: 18026
+// Function ID: 18027
 // Name: useMainTabsPanelsGesture
-// Dependencies: [19, 11615, 1380, 17964, 11616, 1632, 1498, 1657, 1710, 5698, 6599, 5683, 17965, 6926, 2]
+// Dependencies: [19, 11682, 1381, 18027, 11683, 1633, 1499, 1658, 1711, 5762, 6663, 5747, 18028, 6991, 2]
 // Exports: default
 
-// Module 17963 (useMainTabsPanelsGesture)
-import _mod1710 from "module_1710" /* 1710 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11615 */;
+// Module 18026 (useMainTabsPanelsGesture)
+import _mod1711 from "module_1711" /* 1711 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11682 */;
 import react from "react" /* 19 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
-import PanelsConfig from "PanelsConfig" /* 17964 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import PanelsConfig from "PanelsConfig" /* 18027 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -117,7 +117,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     let tmp9;
     ref.current = foldSeam;
     const current = ref.current;
-    const tmp = _mod1710;
+    const tmp = _mod1711;
     const items = [closure_7, sharedValue1, sharedValue, PlatformUtils, , , , ];
     const scheduleOnUI = tmp.scheduleOnUI;
     items[4] = timing_timing.withTiming;
@@ -401,7 +401,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     const items4 = [closure_14, sharedValue1, , , ];
     const onStart = onTouchesMove(useMainTabsPanelsGestureTsx7).onStart;
     onTouchesMove(useMainTabsPanelsGestureTsx7);
-    items4[2] = _mod1710.scheduleOnRN;
+    items4[2] = _mod1711.scheduleOnRN;
     items4[3] = callback;
     items4[4] = onDragStart;
     [tmp29, tmp30, tmp31, tmp32, tmp33] = items4;
@@ -446,7 +446,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     items8[5] = timing_timing.withTiming;
     items8[6] = timingPresets.timingStandard;
     items8[7] = tmp34;
-    items8[8] = _mod1710.scheduleOnRN;
+    items8[8] = _mod1711.scheduleOnRN;
     items8[9] = callback;
     items8[10] = closure_6;
     items8[11] = callback1;

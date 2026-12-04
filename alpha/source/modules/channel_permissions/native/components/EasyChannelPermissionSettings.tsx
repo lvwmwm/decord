@@ -1,33 +1,33 @@
-// Module ID: 19729
-// Function ID: 19730
+// Module ID: 19798
+// Function ID: 19799
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19730, 5003, 5066, 5060, 5025, 5086, 5096, 1388, 7912, 1071, 21, 5154, 575, 1504, 11924, 504, 9092, 9093, 9094, 1112, 5768, 5579, 9121, 5091, 5671, 6850, 7613, 8000, 6759, 12849, 11922, 6793, 5535, 9173, 9174, 19731, 19733, 2]
+// Dependencies: [32, 5, 19, 17, 19799, 5067, 5130, 5124, 5089, 5150, 5160, 1389, 7977, 1071, 21, 5218, 575, 1505, 11991, 504, 9155, 9156, 9157, 1113, 5832, 5643, 9184, 5155, 5735, 6915, 7678, 8065, 6824, 12916, 11989, 6858, 5599, 9236, 9237, 19800, 19802, 2]
 // Exports: default
 
-// Module 19729 (EasyChannelPermissionSettings)
+// Module 19798 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7912 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9092 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9093 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9121 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11922 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9155 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9156 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9184 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11989 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19730 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19799 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -287,7 +287,7 @@ function ChannelPermissionSettingsBasicView(channel) {
   const sortedGuildRoles = stateFromStoresObject.sortedGuildRoles;
   const items1 = [navigation];
   const layoutEffect = togglePrivateChannel.useLayoutEffect(() => {
-    navigation.setOptions({ headerRight: "raw" });
+    navigation.setOptions({ headerRight: "isArray" });
   }, items1);
   const items2 = [guild, sortedGuildRoles, channel];
   const memo = togglePrivateChannel.useMemo(() => {

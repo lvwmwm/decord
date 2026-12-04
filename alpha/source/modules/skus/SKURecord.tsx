@@ -1,14 +1,14 @@
-// Module ID: 2170
-// Function ID: 2171
+// Module ID: 2171
+// Function ID: 2172
 // Name: SKURecord
-// Dependencies: [1408, 2146, 2171, 1071, 2172, 2173, 2175, 1406, 2]
+// Dependencies: [1409, 2147, 2172, 1071, 2173, 2174, 2176, 1407, 2]
 
-// Module 2170 (SKURecord)
-import SKUConstants from "SKUConstants" /* 2171 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import getPricesFromServerDefault from "getPricesFromServer" /* 2173 */;
-import Record from "Record" /* 1408 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+// Module 2171 (SKURecord)
+import SKUConstants from "SKUConstants" /* 2172 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import getPricesFromServerDefault from "getPricesFromServer" /* 2174 */;
+import Record from "Record" /* 1409 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp15;
-const transformSKUTenantMetadataDefault = tmp15(2175);
+const transformSKUTenantMetadataDefault = tmp15(2176);
 const set = SKUConstants.THE_GAME_AWARD_WINNER_SKUS;
 ({ GIFTABLE_CURRENCIES: hasOwnProperty, OperatingSystems: metroRequire, SKUFlags: metroImportDefault, SKUTypes: metroImportAll } = Constants);
 class SKURecord extends Record {
@@ -68,11 +68,11 @@ class SKURecord extends Record {
     }
     tmp6 = null;
     if (null != id.release_date) {
-      tmp6 = _modDef2172(id.release_date);
+      tmp6 = _modDef2173(id.release_date);
     }
     tmp9 = null;
     if (null != id.preorder_release_at) {
-      tmp9 = _modDef2172(id.preorder_release_at);
+      tmp9 = _modDef2173(id.preorder_release_at);
     }
     ({ preorder_approximate_release_date: obj.preorderApproximateReleaseDate, summary: obj.summary } = id);
     new Set(id.features);
@@ -215,7 +215,7 @@ class SKURecord extends Record {
       const tmp = require;
       const tmp3 = metroImportDefault;
       if (!hasFlagResult) {
-        const tmpResult = tmp(1406);
+        const tmpResult = tmp(1407);
         hasFlagResult = tmpResult.hasFlag(self.flags, tmp3.PREMIUM_AND_DISTRIBUTION);
       }
       premium = hasFlagResult;

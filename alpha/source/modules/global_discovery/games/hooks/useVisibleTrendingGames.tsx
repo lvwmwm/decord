@@ -1,14 +1,14 @@
-// Module ID: 18303
-// Function ID: 18304
+// Module ID: 18367
+// Function ID: 18368
 // Name: useVisibleTrendingGames
-// Dependencies: [19, 2144, 1388, 9477, 18304, 504, 1256, 2]
+// Dependencies: [19, 2145, 1389, 9540, 18368, 504, 1257, 2]
 // Exports: default
 
-// Module 18303 (useVisibleTrendingGames)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
+// Module 18367 (useVisibleTrendingGames)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2144 */;
-import UserStore from "UserStore" /* 1388 */;
+import GameStore from "GameStore" /* 2145 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

@@ -1,17 +1,17 @@
-// Module ID: 13177
-// Function ID: 13178
+// Module ID: 13244
+// Function ID: 13245
 // Name: usePendingGameProfileReturn
-// Dependencies: [32, 19, 2144, 9297, 1071, 504, 9295, 9300, 2]
+// Dependencies: [32, 19, 2145, 9360, 1071, 504, 9358, 9363, 2]
 // Exports: default
 
-// Module 13177 (usePendingGameProfileReturn)
+// Module 13244 (usePendingGameProfileReturn)
 import Constants from "Constants" /* 1071 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9295 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2144 */;
-import GameProfileStore from "GameProfileStore" /* 9297 */;
+import GameStore from "GameStore" /* 2145 */;
+import GameProfileStore from "GameProfileStore" /* 9360 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

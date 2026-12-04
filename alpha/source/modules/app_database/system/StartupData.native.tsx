@@ -1,11 +1,11 @@
-// Module ID: 5050
-// Function ID: 5051
+// Module ID: 5114
+// Function ID: 5115
 // Name: react-native
-// Dependencies: [5051, 2]
+// Dependencies: [5115, 2]
 // Exports: getUserId, setUserId
 
-// Module 5050 (react-native)
-import react_nativeDefault from "react-native" /* 5051 */;
+// Module 5114 (react-native)
+import react_nativeDefault from "react-native" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_database/system/StartupData.native.tsx");

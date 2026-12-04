@@ -1,9 +1,9 @@
-// Module ID: 5175
-// Function ID: 5176
+// Module ID: 5239
+// Function ID: 5240
 // Name: StickerTypes
 // Dependencies: [2]
 
-// Module 5175 (StickerTypes)
+// Module 5239 (StickerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Stickers/StickerTypes.tsx");

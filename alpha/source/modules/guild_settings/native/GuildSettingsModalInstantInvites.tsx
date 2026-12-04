@@ -1,32 +1,32 @@
-// Module ID: 20704
-// Function ID: 20705
+// Module ID: 20776
+// Function ID: 20777
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10674, 7890, 5003, 5025, 9139, 1071, 21, 5154, 575, 1112, 2191, 6758, 5672, 6771, 14960, 13089, 504, 12, 8434, 8432, 5581, 12228, 2123, 5861, 10482, 7311, 1187, 20705, 7529, 7312, 2]
+// Dependencies: [32, 19, 17, 10741, 7955, 5067, 5089, 9202, 1071, 21, 5218, 575, 1113, 2192, 6823, 5736, 6836, 15030, 13156, 504, 12, 8499, 8497, 5645, 12295, 2124, 5925, 10548, 7376, 1188, 20777, 7594, 7377, 2]
 // Exports: default
 
-// Module 20704 (GuildSettingsModalInstantInvites)
+// Module 20776 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8432 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8434 */;
-import InstantInvite from "InstantInvite" /* 10482 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14960 */;
+import intl3 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8497 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8499 */;
+import InstantInvite from "InstantInvite" /* 10548 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15030 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10674 */;
-import InviteRecord from "InviteRecord" /* 7890 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10741 */;
+import InviteRecord from "InviteRecord" /* 7955 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let channel;
@@ -55,20 +55,20 @@ class InvitesDisabledRow {
     const stringResult = intl.string(intl3.t.Uwsjn6);
     const intl2 = intl3.intl;
     if (invitesDisabled) {
-      stringResult1 = intl2.string(tmp(1112).t["2LLbj9"]);
+      stringResult1 = intl2.string(tmp(1113).t["2LLbj9"]);
     } else {
       const format = intl2.format;
       const obj = { helpArticleUrl: obj2.getArticleURL(unpackModuleId.INVITE_DISABLED) };
-      const IFBHag = tmp(1112).t.IFBHag;
+      const IFBHag = tmp(1113).t.IFBHag;
       obj2 = HelpdeskUtilsDefault;
       stringResult1 = format(IFBHag, obj);
     }
     const obj3 = { label: stringResult, subLabel: authStore2(Text_Text.Text, { variant: "body-xs/medium", children: stringResult1 }), icon: tmp7Result, checked: invitesDisabled, onPress: onPauseInvites, start: true, end: true };
-    const TableCheckboxRow = tmp(6758).TableCheckboxRow;
+    const TableCheckboxRow = tmp(6823).TableCheckboxRow;
     tmp7Result = null;
     if (invitesDisabled) {
       const obj4 = { source: AssetRegistryDefault };
-      const TableRowIcon = tmp(6771).TableRowIcon;
+      const TableRowIcon = tmp(6836).TableRowIcon;
       tmp7Result = tmp7(TableRowIcon, obj4);
     }
     return authStore2(TableCheckboxRow, obj3);
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(12228, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(12295, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);
@@ -265,7 +265,7 @@ export default function ConnectedGuildSettingsModalInstantInvites(guildId) {
   if (null != stateFromStores) {
     const obj2 = { children: items1 };
     const obj3 = { guild: stateFromStores, invites: tmp5, contentContainerStyle, showChannel: true };
-    items1 = [closure_12(GuildSettingsModalInstantInvites, obj3), closure_12(tmp(7312).NavScrim, {})];
+    items1 = [closure_12(GuildSettingsModalInstantInvites, obj3), closure_12(tmp(7377).NavScrim, {})];
     tmp6 = closure_14(closure_13, obj2);
   }
   return tmp6;

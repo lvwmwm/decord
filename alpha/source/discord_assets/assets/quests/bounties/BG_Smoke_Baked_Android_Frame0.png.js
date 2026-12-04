@@ -1,8 +1,8 @@
-// Module ID: 17039
-// Function ID: 17040
+// Module ID: 17103
+// Function ID: 17104
 // Dependencies: [2]
 
-// Module 17039
+// Module 17103
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/BG_Smoke_Baked_Android_Frame0.png.js");

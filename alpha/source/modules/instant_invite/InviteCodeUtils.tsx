@@ -1,13 +1,13 @@
-// Module ID: 5771
-// Function ID: 5772
+// Module ID: 5835
+// Function ID: 5836
 // Name: InviteCodeUtils
-// Dependencies: [32, 11, 1491, 5772, 2]
+// Dependencies: [32, 11, 1492, 5836, 2]
 // Exports: generateInviteKeyFromUrlParams, getInviteInstanceId, getInviteKeySearchSuffix, parseExtraDataFromInviteKey, parseInviteCodeFromInviteKey
 
-// Module 5771 (InviteCodeUtils)
+// Module 5835 (InviteCodeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef1491 from "module_1491" /* 1491 */;
-import QueryStringUtils from "QueryStringUtils" /* 5772 */;
+import _modDef1492 from "module_1492" /* 1492 */;
+import QueryStringUtils from "QueryStringUtils" /* 5836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ function generateInviteKeyFromExtraData(arg0) {
       obj[message] = targetMessageId;
     }
   }
-  const obj2 = _modDef1491;
+  const obj2 = _modDef1492;
   const json = obj2.stringify(obj);
   let combined = baseCode;
   if ("" !== json) {
@@ -62,7 +62,7 @@ export function generateInviteKeyFromUrlParams(match2, search) {
       substr = search.substring(1);
     }
     try {
-      const obj = _modDef1491;
+      const obj = _modDef1492;
       const parsed = obj.parse(substr);
       const obj2 = QueryStringUtils;
       const firstQueryStringValue = obj2.getFirstQueryStringValue(parsed[event]);
@@ -74,7 +74,7 @@ export function generateInviteKeyFromUrlParams(match2, search) {
       const tmp5 = require;
       const tmp9 = readSnowflake;
       if (null != tmp11) {
-        const tmp5Result = tmp5(5772);
+        const tmp5Result = tmp5(5836);
         tmp9Result = tmp9(tmp5Result.getFirstQueryStringValue(parsed[message]));
       }
       return tmp12(obj4);
@@ -93,7 +93,7 @@ export function parseExtraDataFromInviteKey(inviteKey) {
   if (null == tmp3) {
     return { baseCode: tmp2 };
   } else {
-    const obj4 = _modDef1491;
+    const obj4 = _modDef1492;
     const parsed = obj4.parse(tmp3);
     const obj5 = QueryStringUtils;
     const firstQueryStringValue = obj5.getFirstQueryStringValue(parsed[event]);
@@ -110,7 +110,7 @@ export function parseExtraDataFromInviteKey(inviteKey) {
     const obj = { baseCode: tmp2, guildScheduledEventId: firstQueryStringValue, targetChannelId: tmp4, targetMessageId: tmp5 };
     tmp5 = undefined;
     if (null != tmp4) {
-      const tmp12Result = tmp12(5772);
+      const tmp12Result = tmp12(5836);
       const firstQueryStringValue2 = tmp12Result.getFirstQueryStringValue(parsed[message]);
       let tmp8;
       if (typeof firstQueryStringValue2 === "string") {

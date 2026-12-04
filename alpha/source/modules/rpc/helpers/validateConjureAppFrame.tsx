@@ -1,22 +1,22 @@
-// Module ID: 16075
-// Function ID: 16076
+// Module ID: 16143
+// Function ID: 16144
 // Name: validateConjureAppFrame
-// Dependencies: [2168, 5338, 5003, 1071, 7796, 5351, 16076, 11996, 7694, 2]
+// Dependencies: [2169, 5402, 5067, 1071, 7861, 5415, 16144, 12063, 7759, 2]
 // Exports: default, isUserScopedConjureApplication, isVoiceChannelInFrameGuild
 
-// Module 16075 (validateConjureAppFrame)
+// Module 16143 (validateConjureAppFrame)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7796 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 11996 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16076 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7861 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12063 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16144 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const RPCErrorDefault = tmp(7694);
+const RPCErrorDefault = tmp(7759);
 const RPCErrors = Constants.RPCErrors;
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateConjureAppFrame.tsx");
 

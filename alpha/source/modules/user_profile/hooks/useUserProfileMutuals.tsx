@@ -1,17 +1,17 @@
-// Module ID: 13356
-// Function ID: 13357
+// Module ID: 13422
+// Function ID: 13423
 // Name: useUserProfileMutuals
-// Dependencies: [32, 19, 8524, 6005, 7750, 504, 12, 9179, 2]
+// Dependencies: [32, 19, 8589, 6069, 7815, 504, 12, 9242, 2]
 // Exports: default
 
-// Module 13356 (useUserProfileMutuals)
+// Module 13422 (useUserProfileMutuals)
 import _mod12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 9179 */;
+import reactDefault from "react" /* 9242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8524 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,8 +1,8 @@
-// Module ID: 9899
-// Function ID: 9900
+// Module ID: 9962
+// Function ID: 9963
 // Dependencies: [2]
 
-// Module 9899
+// Module 9962
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ReactionsSpotIllustration-3x.png.js");

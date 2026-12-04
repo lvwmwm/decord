@@ -1,11 +1,11 @@
-// Module ID: 2028
-// Function ID: 2029
+// Module ID: 2029
+// Function ID: 2030
 // Name: ForceSdrEmojisStickersExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getForceSdrEmojisStickersConfig
 
-// Module 2028 (ForceSdrEmojisStickersExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 2029 (ForceSdrEmojisStickersExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2025-10-force-sdr-emojis-stickers", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

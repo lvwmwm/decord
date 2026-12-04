@@ -1,29 +1,29 @@
-// Module ID: 18931
-// Function ID: 18932
+// Module ID: 18999
+// Function ID: 19000
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5155, 5025, 8874, 1071, 21, 18868, 575, 504, 1415, 5017, 8729, 5866, 6611, 8886, 5861, 1112, 6541, 5672, 5686, 18907, 7328, 2]
+// Dependencies: [32, 5, 19, 17, 5219, 5089, 8937, 1071, 21, 18936, 575, 504, 1416, 5081, 8793, 5930, 6675, 8949, 5925, 1113, 6605, 5736, 5750, 18975, 7393, 2]
 // Exports: ICYMIServerRecommendationRow
 
-// Module 18931 (ICYMIServerRecommendationRow)
+// Module 18999 (ICYMIServerRecommendationRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
-import FastestListDefault from "FastestList" /* 7328 */;
-import ClipViewDefault from "ClipView" /* 8729 */;
-import ICYMIShared from "ICYMIShared" /* 18907 */;
+import intl3 from "intl" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
+import FastestListDefault from "FastestList" /* 7393 */;
+import ClipViewDefault from "ClipView" /* 8793 */;
+import ICYMIShared from "ICYMIShared" /* 18975 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ICYMIStore from "ICYMIStore" /* 8874 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ICYMIStore from "ICYMIStore" /* 8937 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18868 */;
+import createICYMIStyles from "createICYMIStyles" /* 18936 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, c3, closure_0;
@@ -67,13 +67,13 @@ function CutoutGuildBanner(guild) {
     return obj.fromClientDiscoverableGuild(guild);
   }, items1);
   const obj4 = { cutouts: items2, children: tmp12Result };
-  size = { shape: guild(8729).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(8793).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items2 = [size];
   const tmp10 = closure_15;
   const tmp14 = ClipViewDefault;
   if (null != guild.banner) {
     const obj5 = { style: tmp.bannerImage, source: animatableSourceWithFallback, resizeMode: "cover" };
-    tmp12Result = tmp12(tmp13(5866), obj5);
+    tmp12Result = tmp12(tmp13(5930), obj5);
   } else {
     const obj6 = { style: items3 };
     items3 = [, ];
@@ -81,7 +81,7 @@ function CutoutGuildBanner(guild) {
     tmp12Result = tmp12(tmp11, obj6);
   }
   items4 = [closure_14(tmp14, obj4), ];
-  const obj7 = { style: tmp.guildIcon, guild: memo, size: guild(6611).GuildIconSizes.LARGE, animate: !stateFromStores };
+  const obj7 = { style: tmp.guildIcon, guild: memo, size: guild(6675).GuildIconSizes.LARGE, animate: !stateFromStores };
   const tmp13Result = GuildIconDefault;
   items4[1] = closure_14(tmp13Result, obj7);
   return tmp10(View, obj3);
@@ -275,16 +275,16 @@ function FeaturedServer(guild) {
   items2 = [closure_14(CutoutGuildBanner, { guild }), , ];
   let obj3 = { style: tmp.featuredServerInnerContainer, children: items3 };
   let obj4 = { maxFontSizeMultiplier: 1, lineClamp: 1, style: tmp.featuredServerTitle, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guild.name };
-  items3 = [closure_14(guild(5672).Text, obj4), ];
+  items3 = [closure_14(guild(5736).Text, obj4), ];
   let obj5 = { maxFontSizeMultiplier: 1, lineClamp: 3, variant: "body-xs/normal", color: "text-default", children: guild.description };
-  items3[1] = closure_14(guild(5672).Text, obj5);
+  items3[1] = closure_14(guild(5736).Text, obj5);
   items2[1] = closure_15(View, obj3);
   let obj6 = { style: tmp.buttonContainer, children: tmp8(Button, obj7) };
   obj7 = { disabled: stateFromStores, loading: first, text: stringResult, size: "sm", onPress: callback, grow: true };
-  Button = guild(5686).Button;
-  let intl = guild(1112).intl;
+  Button = guild(5750).Button;
+  let intl = guild(1113).intl;
   const string = intl.string;
-  const t = guild(1112).t;
+  const t = guild(1113).t;
   if (stateFromStores) {
     stringResult = string(t.cEnaWx);
   } else {
@@ -340,12 +340,12 @@ export function ICYMIServerRecommendationRow() {
     const obj2 = { children: items2 };
     const obj3 = { style: tmp3.container, children: items1 };
     const obj4 = { style: tmp3.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.lv1tce) };
-    const Text = tmp(5672).Text;
-    intl = tmp(1112).intl;
+    const Text = tmp(5736).Text;
+    intl = tmp(1113).intl;
     items1 = [gesture(Text, obj4), , ];
     const obj5 = { style: tmp3.subtitle, variant: "heading-xs/medium", color: "text-muted", children: intl2.string(intl3.t.x4OezN) };
-    const Text2 = tmp(5672).Text;
-    intl2 = tmp(1112).intl;
+    const Text2 = tmp(5736).Text;
+    intl2 = tmp(1113).intl;
     items1[1] = gesture(Text2, obj5);
     const obj6 = { discoverableGuilds: stateFromStoresArray };
     items1[2] = gesture(RecommendedGuildsRow, obj6);

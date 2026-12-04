@@ -1,19 +1,19 @@
-// Module ID: 16685
-// Function ID: 16686
+// Module ID: 16752
+// Function ID: 16753
 // Name: OneWayToTwoWayLinkUpsell
-// Dependencies: [19, 17, 1071, 5000, 21, 5154, 575, 5756, 1187, 11227, 5672, 5686, 1112, 2]
+// Dependencies: [19, 17, 1071, 5064, 21, 5218, 575, 5820, 1188, 11294, 5736, 5750, 1113, 2]
 // Exports: OneWayToTwoWayLinkUpsell
 
-// Module 16685 (OneWayToTwoWayLinkUpsell)
+// Module 16752 (OneWayToTwoWayLinkUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11227 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11294 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import TextStyles_mod from "TextStyles" /* 5756 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import TextStyles_mod from "TextStyles" /* 5820 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -27,7 +27,7 @@ function OneWayToTwoWayNewTag(markAsDismissed) {
   const tmp = closure_8();
   const effect = react.useEffect(() => markAsDismissed(ContentDismissActionType.UNKNOWN), items);
   const obj = { containerStyle: tmp.newContainer, variant: "body-xs/semibold" };
-  return closure_6(markAsDismissed(1187).NewTag, obj);
+  return closure_6(markAsDismissed(1188).NewTag, obj);
 }
 const View = react_native.View;
 const Fonts = Constants.Fonts;
@@ -78,15 +78,15 @@ export function OneWayToTwoWayLinkUpsell(newIndicatorDismissibleContent) {
   const obj3 = { style: tmp.titleContainer, children: items1 };
   items1 = [closure_6(SelectedDismissibleContentDefault, obj4), ];
   const obj5 = { style: tmp.title, variant: "body-md/semibold", children: title };
-  items1[1] = closure_6(newIndicatorDismissibleContent(5672).Text, obj5);
+  items1[1] = closure_6(newIndicatorDismissibleContent(5736).Text, obj5);
   items2 = [closure_7(View, obj3), img];
   items3 = [closure_7(View, obj2), , ];
   const obj6 = { style: tmp.body, variant: "body-sm/medium", children: body };
-  items3[1] = closure_6(newIndicatorDismissibleContent(5672).Text, obj6);
+  items3[1] = closure_6(newIndicatorDismissibleContent(5736).Text, obj6);
   const obj7 = { style: tmp.reconnectButton, children: closure_6(Button, obj8) };
-  obj8 = { text: intl.string(newIndicatorDismissibleContent(1112).t.vD60Pv), onPress };
-  Button = newIndicatorDismissibleContent(5686).Button;
-  intl = newIndicatorDismissibleContent(1112).intl;
+  obj8 = { text: intl.string(newIndicatorDismissibleContent(1113).t.vD60Pv), onPress };
+  Button = newIndicatorDismissibleContent(5750).Button;
+  intl = newIndicatorDismissibleContent(1113).intl;
   items3[2] = closure_6(View, obj7);
   return closure_7(View, obj);
 }

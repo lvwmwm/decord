@@ -1,13 +1,13 @@
-// Module ID: 5283
-// Function ID: 5284
+// Module ID: 5347
+// Function ID: 5348
 // Name: BountiesScrollIndicatorRive
-// Dependencies: [109, 19, 21, 5223, 5284, 5276, 2]
+// Dependencies: [109, 19, 21, 5287, 5348, 5340, 2]
 // Exports: BountiesScrollIndicatorRive
 
-// Module 5283 (BountiesScrollIndicatorRive)
+// Module 5347 (BountiesScrollIndicatorRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5223 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5276 */;
+import BaseRive2 from "BaseRive" /* 5287 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5340 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

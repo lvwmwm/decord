@@ -1,14 +1,14 @@
-// Module ID: 16642
-// Function ID: 16643
+// Module ID: 16709
+// Function ID: 16710
 // Name: FamilyCenterActivityGiftRowUtils
-// Dependencies: [1112, 2172, 5938, 2903, 2]
+// Dependencies: [1113, 2173, 6002, 2904, 2]
 // Exports: formatGiftDate, getGiftRowDisplayInfo, getGiftSubtext
 
-// Module 16642 (FamilyCenterActivityGiftRowUtils)
-import intl3 from "intl" /* 1112 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import _modDef2903 from "module_2903" /* 2903 */;
-import PriceUtils from "PriceUtils" /* 5938 */;
+// Module 16709 (FamilyCenterActivityGiftRowUtils)
+import intl3 from "intl" /* 1113 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import _modDef2904 from "module_2904" /* 2904 */;
+import PriceUtils from "PriceUtils" /* 6002 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityGiftRowUtils.tsx");
@@ -19,7 +19,7 @@ export function getGiftRowDisplayInfo(giftInfo) {
 export function formatGiftDate(arg0) {
   const dateTimeFormat = new Intl.DateTimeFormat(intl3.intl.currentLocale, { month: "short", day: "numeric" });
   const format = dateTimeFormat.format;
-  const obj = _modDef2172(arg0);
+  const obj = _modDef2173(arg0);
   return format(obj.toDate());
 }
 export function getGiftSubtext(claimed) {
@@ -44,12 +44,12 @@ export function getGiftSubtext(claimed) {
     if (null != gifterName) {
       const intl = intl3.intl;
       const obj2 = { price: formatPriceResult, username: gifterName };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2903["o44n/1"], obj2);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2904["o44n/1"], obj2);
     }
     const items = [formatToPlainStringResult, ];
     const intl2 = intl3.intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const tmp11 = _modDef2903;
+    const tmp11 = _modDef2904;
     if (claimed) {
       const kDyllq = tmp11.kDyllq;
       if (claimedAt == null) {
@@ -59,9 +59,9 @@ export function getGiftSubtext(claimed) {
       const self3 = this;
       const self4 = this;
       const obj3 = { date: format2(obj6.toDate()) };
-      const dateTimeFormat = new Intl.DateTimeFormat(tmp8(1112).intl.currentLocale, { month: "short", day: "numeric" });
+      const dateTimeFormat = new Intl.DateTimeFormat(tmp8(1113).intl.currentLocale, { month: "short", day: "numeric" });
       format2 = dateTimeFormat.format;
-      obj6 = _modDef2172(claimedAt);
+      obj6 = _modDef2173(claimedAt);
       formatToPlainStringResult1 = formatToPlainString(kDyllq, obj3);
     } else {
       const _Intl = Intl;
@@ -69,9 +69,9 @@ export function getGiftSubtext(claimed) {
       const self = this;
       const self2 = this;
       const obj5 = { date: format(obj4.toDate()) };
-      const dateTimeFormat1 = new Intl.DateTimeFormat(tmp8(1112).intl.currentLocale, { month: "short", day: "numeric" });
+      const dateTimeFormat1 = new Intl.DateTimeFormat(tmp8(1113).intl.currentLocale, { month: "short", day: "numeric" });
       format = dateTimeFormat1.format;
-      obj4 = _modDef2172(offeredAt);
+      obj4 = _modDef2173(offeredAt);
       formatToPlainStringResult1 = formatToPlainString(gAG45y, obj5);
     }
     items[1] = formatToPlainStringResult1;

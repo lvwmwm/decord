@@ -1,23 +1,23 @@
-// Module ID: 10744
-// Function ID: 10745
+// Module ID: 10810
+// Function ID: 10811
 // Name: MuteSettingsUtils
-// Dependencies: [5088, 5003, 5025, 5096, 6008, 1388, 1071, 1081, 1112, 5768, 8173, 7523, 7518, 10745, 2]
+// Dependencies: [5152, 5067, 5089, 5160, 6072, 1389, 1071, 1081, 1113, 5832, 8238, 7588, 7583, 10811, 2]
 // Exports: getMessageNotificationsText, getMuteOptions, getMuteSettingLabel, getMuteSettingSublabel, getMuteSettings, handleMuteSettingPress, handleUnmutePress
 
-// Module 10744 (MuteSettingsUtils)
+// Module 10810 (MuteSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import intl7 from "intl" /* 1112 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7518 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7523 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8173 */;
-import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10745 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl7 from "intl" /* 1113 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
+import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10811 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

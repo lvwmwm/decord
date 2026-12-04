@@ -1,18 +1,18 @@
-// Module ID: 15376
-// Function ID: 15377
+// Module ID: 15446
+// Function ID: 15447
 // Name: LocalPushNotificationStore
-// Dependencies: [5025, 5984, 7795, 1071, 13134, 2172, 1112, 504, 572, 2]
+// Dependencies: [5089, 6048, 7860, 1071, 13201, 2173, 1113, 504, 572, 2]
 
-// Module 15376 (LocalPushNotificationStore)
+// Module 15446 (LocalPushNotificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import PushNotificationDefault from "PushNotification" /* 13134 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
-import Constants from "Constants" /* 7795 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import PushNotificationDefault from "PushNotification" /* 13201 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
+import Constants from "Constants" /* 7860 */;
 import size from "module_2" /* 2 */;
 
 let userInfo;
@@ -70,16 +70,16 @@ let obj = {
           let obj;
           const verificationLevel = guild.verificationLevel;
           if (VerificationLevels.MEDIUM === verificationLevel) {
-            obj = _modDef2172(check.accountDeadline);
+            obj = _modDef2173(check.accountDeadline);
           } else if (VerificationLevels.HIGH === verificationLevel) {
-            obj = _modDef2172(check.memberDeadline);
+            obj = _modDef2173(check.memberDeadline);
           }
           if (null != obj) {
-            if (!obj.isSameOrBefore(_modDef2172(), "minute")) {
+            if (!obj.isSameOrBefore(_modDef2173(), "minute")) {
               const obj2 = { type: hasOwnProperty.GUILD_VERIFICATION, guildId: guild.id };
               set.add(obj2);
               const obj3 = { userInfo: obj2, fireDate: obj.format(metroRequire), alertTitle: guild.name, alertBody: intl.string(intl2.t["hrDBa+"]), category: "local" };
-              const scheduleLocalNotification = tmp16(13134).scheduleLocalNotification;
+              const scheduleLocalNotification = tmp16(13201).scheduleLocalNotification;
               PushNotificationDefault;
               intl = intl2.intl;
               const result = scheduleLocalNotification(obj3);

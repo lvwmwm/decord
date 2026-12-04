@@ -1,18 +1,18 @@
-// Module ID: 9476
-// Function ID: 9477
+// Module ID: 9539
+// Function ID: 9540
 // Name: useSimilarGames
-// Dependencies: [2144, 1388, 9419, 9477, 9336, 9418, 9266, 504, 2]
+// Dependencies: [2145, 1389, 9482, 9540, 9399, 9481, 9329, 504, 2]
 // Exports: default, isShowableSimilarGame
 
-// Module 9476 (useSimilarGames)
-import SimilarGamesConstants from "SimilarGamesConstants" /* 9419 */;
-import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 9477 */;
-import GameStore from "GameStore" /* 2144 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 9539 (useSimilarGames)
+import SimilarGamesConstants from "SimilarGamesConstants" /* 9482 */;
+import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 9540 */;
+import GameStore from "GameStore" /* 2145 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useGameArtwork = tmp(9336);
+const useGameArtwork = tmp(9399);
 const set = SimilarGamesConstants.SIMILAR_GAMES_BLOCKED_GAME_IDS;
 let closure_5 = [];
 const similarGames = [];
@@ -30,7 +30,7 @@ export default function useSimilarGames(arg0) {
     let tmp2 = set;
     tmp = !set.has(arg0);
   }
-  let obj = data(9418);
+  let obj = data(9481);
   const similarGameIds = obj.useSimilarGameIds(arg0, tmp);
   ({ data, isLoading, error } = similarGameIds);
   if (!tmp) {
@@ -39,7 +39,7 @@ export default function useSimilarGames(arg0) {
     tmp6 = data;
   }
   data = tmp6;
-  const tmp3Result = data(9266);
+  const tmp3Result = data(9329);
   const games = tmp3Result.useGames(tmp6);
   const items = [GameStore];
   const items1 = [tmp6];

@@ -1,17 +1,17 @@
-// Module ID: 12003
-// Function ID: 12004
+// Module ID: 12070
+// Function ID: 12071
 // Name: fetchDetectableGames
-// Dependencies: [5, 2162, 12004, 572, 5824, 1265, 5015, 1286, 2]
+// Dependencies: [5, 2163, 12071, 572, 5888, 1266, 5079, 1287, 2]
 // Exports: default
 
-// Module 12003 (fetchDetectableGames)
+// Module 12070 (fetchDetectableGames)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
-import Constants from "Constants" /* 12004 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
+import Constants from "Constants" /* 12071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DetectableGameStore from "DetectableGameStore" /* 2162 */;
+import DetectableGameStore from "DetectableGameStore" /* 2163 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;

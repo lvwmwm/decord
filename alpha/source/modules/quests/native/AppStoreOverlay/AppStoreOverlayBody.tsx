@@ -1,23 +1,23 @@
-// Module ID: 9774
-// Function ID: 9775
+// Module ID: 9837
+// Function ID: 9838
 // Name: AppStoreOverlayBody
-// Dependencies: [19, 17, 1071, 7556, 21, 5154, 575, 9630, 5866, 5672, 9775, 1112, 9782, 9787, 1632, 5663, 671, 5699, 5686, 2]
+// Dependencies: [19, 17, 1071, 7621, 21, 5218, 575, 9693, 5930, 5736, 9838, 1113, 9845, 9850, 1633, 5727, 671, 5763, 5750, 2]
 // Exports: AppStoreOverlayBody, AppStoreOverlayFooter
 
-// Module 9774 (AppStoreOverlayBody)
+// Module 9837 (AppStoreOverlayBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
-import AnalyticsActions from "AnalyticsActions" /* 9630 */;
-import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9775 */;
-import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9782 */;
-import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9787 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
+import AnalyticsActions from "AnalyticsActions" /* 9693 */;
+import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9838 */;
+import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9845 */;
+import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9850 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -97,11 +97,11 @@ export function AppStoreOverlayBody(arg0) {
   const obj8 = { style: tmp.textBlock, children: items4 };
   items4 = [, ];
   const obj9 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: metadata.title };
-  items4[0] = closure_7(onOverlaySurfaceClick(5672).Text, obj9);
+  items4[0] = closure_7(onOverlaySurfaceClick(5736).Text, obj9);
   let tmp17Result = null != metadata.subtitle && "" !== metadata.subtitle;
   if (tmp17Result) {
     const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: metadata.subtitle };
-    tmp17Result = tmp17(tmp18(5672).Text, obj10);
+    tmp17Result = tmp17(tmp18(5736).Text, obj10);
   }
   items4[1] = tmp17Result;
   items3[1] = closure_8(View, obj8);
@@ -114,9 +114,9 @@ export function AppStoreOverlayBody(arg0) {
   let tmp4Result = null != metadata.media && metadata.media.length > 0;
   if (tmp4Result) {
     const obj12 = { style: tmp.mediaSection, children: items5 };
-    const obj13 = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(onOverlaySurfaceClick(1112).t["EV1W/L"]) };
-    const Text = tmp18(5672).Text;
-    intl = tmp18(1112).intl;
+    const obj13 = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(onOverlaySurfaceClick(1113).t["EV1W/L"]) };
+    const Text = tmp18(5736).Text;
+    intl = tmp18(1113).intl;
     items5 = [closure_7(Text, obj13), ];
     const obj14 = { media: metadata.media, onGetGamePress: onMediaGetGamePress, onCarouselScroll };
     items5[1] = closure_7(AppStoreOverlayMediaCarouselDefault, obj14);
@@ -143,8 +143,8 @@ export function AppStoreOverlayFooter(arg0) {
   let token;
   ({ onInstallPress, onLayout } = arg0);
   const tmp = closure_10();
-  const bottom = token(1632)().bottom;
-  let obj = bottom(5663);
+  const bottom = token(1633)().bottom;
+  let obj = bottom(5727);
   token = obj.useToken(token(575).colors.MOBILE_ACTIONSHEET_BACKGROUND);
   let items = [token];
   const items1 = [bottom];
@@ -163,11 +163,11 @@ export function AppStoreOverlayFooter(arg0) {
   }, items1);
   items2 = [, ];
   const obj3 = { pointerEvents: "none", style: tmp.footerGradient, colors: memo, start: VerticalGradient.START, end: VerticalGradient.END };
-  items2[0] = closure_7(token(5699), obj3);
+  items2[0] = closure_7(token(5763), obj3);
   const obj4 = { style: memo1, children: closure_7(Button, obj5) };
-  obj5 = { size: "lg", text: intl.string(bottom(1112).t.lwQdjB), onPress: onInstallPress };
-  Button = bottom(5686).Button;
-  intl = bottom(1112).intl;
+  obj5 = { size: "lg", text: intl.string(bottom(1113).t.lwQdjB), onPress: onInstallPress };
+  Button = bottom(5750).Button;
+  intl = bottom(1113).intl;
   items2[1] = closure_7(View, obj4);
   return closure_8(View, obj2);
 }

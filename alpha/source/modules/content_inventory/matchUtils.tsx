@@ -1,14 +1,14 @@
-// Module ID: 8700
-// Function ID: 8701
+// Module ID: 8764
+// Function ID: 8765
 // Name: matchUtils
-// Dependencies: [7870, 7682, 8701, 8703, 8704, 8592, 5538, 2]
+// Dependencies: [7935, 7747, 8765, 8767, 8768, 8657, 5602, 2]
 // Exports: findMatchingEntry, isCrunchyrollEntry, isMatchingApplicationActivity, isMatchingWatchActivity, isSpotifyEntry
 
-// Module 8700 (matchUtils)
-import SpotifyConstants from "SpotifyConstants" /* 7682 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7870 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8701 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8704 */;
+// Module 8764 (matchUtils)
+import SpotifyConstants from "SpotifyConstants" /* 7747 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7935 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8765 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8768 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,10 +26,10 @@ function isMatchingListeningActivity(extra, party) {
         provider = media.provider;
       }
     }
-    isTopArtistEntryResult = provider === tmp(8703).ContentInventoryListenedMediaProvider.SPOTIFY;
+    isTopArtistEntryResult = provider === tmp(8767).ContentInventoryListenedMediaProvider.SPOTIFY;
   } else {
     const tmpResult = ContentInventoryTypes;
-    isTopArtistEntryResult = tmpResult.isTopArtistEntry(extra) && extra.extra.media.provider === tmp(8703).ContentInventoryListenedMediaProvider.SPOTIFY;
+    isTopArtistEntryResult = tmpResult.isTopArtistEntry(extra) && extra.extra.media.provider === tmp(8767).ContentInventoryListenedMediaProvider.SPOTIFY;
   }
   let tmp9Result = isTopArtistEntryResult;
   if (tmp9Result) {
@@ -59,10 +59,10 @@ export function isSpotifyEntry(extra) {
         provider = media.provider;
       }
     }
-    isTopArtistEntryResult = provider === tmp(8703).ContentInventoryListenedMediaProvider.SPOTIFY;
+    isTopArtistEntryResult = provider === tmp(8767).ContentInventoryListenedMediaProvider.SPOTIFY;
   } else {
     const tmpResult = ContentInventoryTypes;
-    isTopArtistEntryResult = tmpResult.isTopArtistEntry(extra) && extra.extra.media.provider === tmp(8703).ContentInventoryListenedMediaProvider.SPOTIFY;
+    isTopArtistEntryResult = tmpResult.isTopArtistEntry(extra) && extra.extra.media.provider === tmp(8767).ContentInventoryListenedMediaProvider.SPOTIFY;
   }
   return isTopArtistEntryResult;
 }
@@ -107,7 +107,7 @@ export function findMatchingEntry(entries, activity) {
   let tmp2 = dependencyMap;
   const found = entries.filter(require("utils").isEntryActive);
   if (activity.type === require("ActivityTypes").ActivityTypes.PLAYING) {
-    const found1 = found.filter(tmp(8701).isGamingLikeEntry);
+    const found1 = found.filter(tmp(8765).isGamingLikeEntry);
     found2 = found1.find((extra) => {
       extra = extra.extra;
       let tmp2 = null != extra;
@@ -126,11 +126,11 @@ export function findMatchingEntry(entries, activity) {
       }
       return tmp2;
     });
-  } else if (activity.type === tmp(5538).ActivityTypes.LISTENING) {
-    const found3 = found.filter(tmp(8701).isListenedSessionEntry);
+  } else if (activity.type === tmp(5602).ActivityTypes.LISTENING) {
+    const found3 = found.filter(tmp(8765).isListenedSessionEntry);
     found2 = found3.find((item) => isMatchingListeningActivity(item, activity));
-  } else if (activity.type === tmp(5538).ActivityTypes.WATCHING) {
-    const found4 = entries.filter(tmp(8701).isWatchedMediaEntry);
+  } else if (activity.type === tmp(5602).ActivityTypes.WATCHING) {
+    const found4 = entries.filter(tmp(8765).isWatchedMediaEntry);
     found2 = found4.find((extra) => {
       const tmp3 = isCrunchyrollActivityDefault(activity);
       let tmp4 = !tmp3;

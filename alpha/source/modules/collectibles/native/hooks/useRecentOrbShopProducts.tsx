@@ -1,0 +1,228 @@
+// Module ID: 16889
+// Function ID: 16890
+// Name: useRecentOrbShopProducts
+// Dependencies: [5, 32, 19, 1073, 1088, 16890, 16891, 1076, 1077, 9530, 16892, 2]
+// Exports: useRecentOrbShopProducts
+
+// Module 16889 (useRecentOrbShopProducts)
+import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
+import DurationsDefault from "Durations" /* 1088 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import react_mod from "react" /* 19 */;
+import size from "module_2" /* 2 */;
+
+let c5, c6, closure_3;
+
+let react = react_mod;
+let constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
+let closure_6 = 10 * DurationsDefault.Millis.SECOND;
+let closure_7 = 10 * DurationsDefault.Millis.SECOND;
+const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useRecentOrbShopProducts.tsx");
+
+export const MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL = 3;
+export function useRecentOrbShopProducts(enabled) {
+  let closure_4;
+  let closure_5;
+  let tmp14;
+  enabled = enabled.enabled;
+  let first1;
+  react = undefined;
+  let tmp = first1(react.useState([]), 2);
+  const first = tmp[0];
+  let closure_2 = tmp[1];
+  let tmp2 = first1(react.useState(false), 2);
+  first1 = tmp2[0];
+  react = tmp2[1];
+  let tmp4 = first1(react.useState(false), 2);
+  constants = tmp4[1];
+  const items = [enabled];
+  const first2 = tmp4[0];
+  const effect = react.useEffect(() => {
+    let _true;
+    function fetchSearchResults() {
+      return obj(...arguments);
+    }
+    let obj = function _fetchSearchResults() {
+      let timeout;
+      obj = _asyncToGenerator(async (arg0, value) => {
+        let v0;
+        if (c6 === 2) {
+          c6 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj2 = { value, done: true };
+            return obj2;
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          let c4;
+          try {
+            let skus;
+            c6 = 2;
+            if (0 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                const obj3 = { value, done: true };
+                return obj3;
+              } else {
+                let closure_1 = tmp4;
+                skus = undefined;
+                c4 = 2;
+                const obj4 = { item_types: [], colors: [], themes: [], orbs_eligible: true, currency: _true(closure_2_1[6]).CollectibleSearchCurrencyFilter.ORBS, offset: 0, limit: 10, sort_type: _true(closure_2_1[7]).CollectibleSearchSortType.RECENCY, sort_direction: _true(closure_2_1[8]).CollectibleSearchSortDirection.DESC };
+                const search = _true(closure_2_1[5]).search;
+                const tmp39 = _true(closure_2_1[5]);
+                const obj5 = { timeout };
+                c5 = 3;
+                c6 = 1;
+                const obj6 = { value: search(obj4, obj5), done: false };
+                return obj6;
+              }
+            } else if (1 === c5) {
+              c4 = 0;
+              const tmp25 = closure_3;
+              if (!closure_130_0) {
+                c4(true);
+              }
+              throw tmp25;
+            } else {
+              if (2 === c5) {
+                c4 = 1;
+                const tmp17 = closure_130_0;
+                if (!tmp17) {
+                  tmp([]);
+                }
+              } else if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                const tmp13 = closure_130_0;
+                if (!tmp13) {
+                  c4(true);
+                }
+                c6 = 3;
+                obj = { value, done: true };
+                return obj;
+              } else {
+                skus = value;
+                const tmp7 = closure_130_0;
+                if (!tmp7) {
+                  skus = skus.skus;
+                  const tmp8 = tmp;
+                  if (skus == null) {
+                    skus = [];
+                  }
+                  tmp8(skus);
+                }
+                c4 = 1;
+              }
+              c4 = 0;
+              const tmp21 = closure_130_0;
+              if (!tmp21) {
+                c4(true);
+              }
+              c6 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp30) {
+            closure_3 = tmp30;
+            if (0 === c4) {
+              c6 = 3;
+              throw tmp30;
+            } else if (1 === tmp32) {
+              c5 = 1;
+            } else {
+              c5 = 2;
+            }
+          }
+        }
+      });
+      return obj(...arguments);
+    };
+    const tmp = c0;
+    if (tmp) {
+      c0 = false;
+      let tmp7 = closure_4(false);
+      let tmp8 = fetchSearchResults();
+      return () => {
+        let c0 = true;
+      };
+    } else {
+      const tmp3 = closure_2([]);
+      const tmp4 = closure_4;
+      closure_4(false);
+    }
+  }, items);
+  const items1 = [enabled, first1, first];
+  const effect1 = react.useEffect(() => {
+    let closure_0;
+    let timeout;
+    const tmp = timeout;
+    if (tmp) {
+      const tmp2 = first1;
+      if (tmp2) {
+        closure_5(false);
+        const _setTimeout = setTimeout;
+        timeout = setTimeout(() => closure_1_5(true), filteredAndSortedProducts);
+        return () => clearTimeout(closure_0);
+      }
+    }
+    closure_5(false);
+  }, items1);
+  let obj = enabled(first[9]);
+  const collectiblesShopProducts = obj.useCollectiblesShopProducts(first, { needsCategory: false, flattenVariants: true });
+  const items2 = [first, collectiblesShopProducts];
+  const memo = react.useMemo(() => {
+    const mapped = first.map((item) => {
+      let product;
+      if (collectiblesShopProducts[item] != null) {
+        product = tmp.product;
+      }
+      return product;
+    });
+    return mapped.filter((item) => null != item);
+  }, items2);
+  const someResult = first.some((item) => {
+    let state;
+    if (collectiblesShopProducts[item] != null) {
+      state = tmp.state;
+    }
+    return "loading" === state;
+  });
+  let obj2 = enabled(first[10]);
+  let obj3 = { products: memo, screen: constants.ORBS, bypassAndroidUnsyncedFilter: true };
+  const filteredAndSortedProducts = obj2.useFilteredAndSortedProducts(obj3);
+  const items3 = [filteredAndSortedProducts];
+  const memo1 = react.useMemo(() => filteredAndSortedProducts.slice(0, 10), items3);
+  let tmp12 = first1;
+  if (tmp12) {
+    tmp12 = first.length >= 3;
+  }
+  let obj4 = { products: memo1, isSearchingSkuIds: tmp14, isLoadingProducts: someResult, showPlaceholderCarousel: enabled };
+  tmp14 = enabled;
+  let tmp13 = memo1.length >= 3;
+  if (enabled) {
+    tmp14 = !first1;
+  }
+  if (enabled) {
+    enabled = tmp12;
+  }
+  if (enabled) {
+    enabled = !tmp13;
+  }
+  if (enabled) {
+    enabled = someResult;
+  }
+  if (enabled) {
+    enabled = !first2;
+  }
+  return obj4;
+}

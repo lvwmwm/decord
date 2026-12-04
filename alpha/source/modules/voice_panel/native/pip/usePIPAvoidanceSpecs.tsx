@@ -1,27 +1,27 @@
-// Module ID: 20020
-// Function ID: 20021
+// Module ID: 20089
+// Function ID: 20090
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [11428, 11426, 11429, 1657, 19012, 19962, 5663, 575, 9843, 19833, 19963, 11434, 11432, 2]
+// Dependencies: [11495, 11493, 11496, 1658, 19080, 20031, 5727, 575, 9906, 19902, 20032, 11501, 11499, 2]
 // Exports: default
 
-// Module 20020 (usePIPAvoidanceSpecs)
+// Module 20089 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import useToken from "useToken" /* 5663 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11426 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11429 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19012 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19962 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import useToken from "useToken" /* 5727 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11493 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11496 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19080 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20031 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 let tmp4;
-const cheapWorkletShallowEqual = tmp(9843);
-const updateSharedValueIfChangedDefault = tmp4(11432);
-const calculateVoicePanelHeaderSpecsDefault = tmp4(11434);
-const getPIPBottomOffsetForPIPModeDefault = tmp4(19833);
-const getAdjustedBottomOffsetsDefault = tmp4(19963);
+const cheapWorkletShallowEqual = tmp(9906);
+const updateSharedValueIfChangedDefault = tmp4(11499);
+const calculateVoicePanelHeaderSpecsDefault = tmp4(11501);
+const getPIPBottomOffsetForPIPModeDefault = tmp4(19902);
+const getAdjustedBottomOffsetsDefault = tmp4(20032);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const PIP_WINDOW_OFFSET = MorphablePanelConstants.PIP_WINDOW_OFFSET;
@@ -56,7 +56,7 @@ export default function usePIPAvoidanceSpecs(arg0) {
   let tmp2 = dependencyMap;
   ({ mode, controlsSpecs, safeArea, dockHeight } = arg0);
   let tmp = require;
-  let obj = _mod1657;
+  let obj = _mod1658;
   const sharedValue = obj.useSharedValue({ top: 0, bottom: 0 });
   const tmp4 = importDefault;
   const tmp5 = useAnimatedKeyboardHeightDefault();
@@ -74,7 +74,7 @@ export default function usePIPAvoidanceSpecs(arg0) {
   usePIPAvoidanceSpecsTsx1.__workletHash = 12057246335004;
   usePIPAvoidanceSpecsTsx1.__initData = tmp9;
   const items2 = [closure_7, , , , , , , , , , , ];
-  const useAnimatedReaction = _mod1657.useAnimatedReaction;
+  const useAnimatedReaction = _mod1658.useAnimatedReaction;
   items2[1] = cheapWorkletShallowEqual.cheapWorkletShallowEqual;
   items2[2] = VoicePanelModes;
   items2[3] = VoicePanelControlsModes;

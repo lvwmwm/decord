@@ -1,22 +1,22 @@
-// Module ID: 17208
-// Function ID: 17209
+// Module ID: 17271
+// Function ID: 17272
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 17209, 16453, 4987, 16452, 4984, 11619, 1112, 4358, 17210, 12713, 17212, 2]
+// Dependencies: [19, 1071, 21, 17272, 16520, 5051, 16519, 5048, 11686, 1113, 4372, 17273, 12780, 17275, 2]
 
-// Module 17208 (TypingIndicatorSetting)
+// Module 17271 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef4358 from "module_4358" /* 4358 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12713 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16452 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17209 */;
-import ChatDotsIcon from "ChatDotsIcon" /* 17210 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef4372 from "module_4372" /* 4372 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12780 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16519 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17272 */;
+import ChatDotsIcon from "ChatDotsIcon" /* 17273 */;
 import react from "react" /* 19 */;
-import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16453 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16520 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let closure_7 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef4358["pT+BVM"]);
+    return intl.string(_modDef4372["pT+BVM"]);
   },
   parent: null,
   IconComponent: ChatDotsIcon.ChatDotsIcon,
@@ -52,7 +52,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_2;
     let enabled;
-    let obj = enabled(17209);
+    let obj = enabled(17272);
     enabled = obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
     const tmp = closure_6();
     let closure_1 = tmp;

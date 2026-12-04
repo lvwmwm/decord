@@ -1,12 +1,12 @@
-// Module ID: 10436
-// Function ID: 10437
+// Module ID: 10502
+// Function ID: 10503
 // Name: GuildLeaderboardStatCopy
-// Dependencies: [5074, 1112, 2775, 2]
+// Dependencies: [5138, 1113, 2776, 2]
 // Exports: getStatName
 
-// Module 10436 (GuildLeaderboardStatCopy)
-import _modDef2775 from "module_2775" /* 2775 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5074 */;
+// Module 10502 (GuildLeaderboardStatCopy)
+import _modDef2776 from "module_2776" /* 2776 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5138 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/GuildLeaderboardStatCopy.tsx");
@@ -21,24 +21,24 @@ export function getStatName(currentLeaderStat) {
   let intl7;
   let intl8;
   if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED === currentLeaderStat) {
-    const obj2 = { name: intl7.string(_modDef2775["8aHNu0"]), question: intl8.string(_modDef2775["A+HRrQ"]) };
-    intl7 = tmp(1112).intl;
-    intl8 = tmp(1112).intl;
+    const obj2 = { name: intl7.string(_modDef2776["8aHNu0"]), question: intl8.string(_modDef2776["A+HRrQ"]) };
+    intl7 = tmp(1113).intl;
+    intl8 = tmp(1113).intl;
     return obj2;
   } else if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED === currentLeaderStat) {
-    const obj3 = { name: intl5.string(_modDef2775.ZwDYuP), question: intl6.string(_modDef2775["9FItmd"]) };
-    intl5 = tmp(1112).intl;
-    intl6 = tmp(1112).intl;
+    const obj3 = { name: intl5.string(_modDef2776.ZwDYuP), question: intl6.string(_modDef2776["9FItmd"]) };
+    intl5 = tmp(1113).intl;
+    intl6 = tmp(1113).intl;
     return obj3;
   } else if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED === currentLeaderStat) {
-    const obj4 = { name: intl3.string(_modDef2775.JeFo7p), question: intl4.string(_modDef2775.GXDPol) };
-    intl3 = tmp(1112).intl;
-    intl4 = tmp(1112).intl;
+    const obj4 = { name: intl3.string(_modDef2776.JeFo7p), question: intl4.string(_modDef2776.GXDPol) };
+    intl3 = tmp(1113).intl;
+    intl4 = tmp(1113).intl;
     return obj4;
   } else {
-    const obj = { name: intl.string(_modDef2775.btBTIw), question: intl2.string(_modDef2775.H8RhX0) };
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
+    const obj = { name: intl.string(_modDef2776.btBTIw), question: intl2.string(_modDef2776.H8RhX0) };
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
     return obj;
   }
 }

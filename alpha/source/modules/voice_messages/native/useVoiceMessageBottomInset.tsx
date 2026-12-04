@@ -1,12 +1,12 @@
-// Module ID: 12971
-// Function ID: 12972
+// Module ID: 13038
+// Function ID: 13039
 // Name: useVoiceMessageBottomInset
-// Dependencies: [19, 7255, 6608, 11451, 1657, 5683, 11460, 2]
+// Dependencies: [19, 7320, 6672, 11518, 1658, 5747, 11527, 2]
 // Exports: default
 
-// Module 12971 (useVoiceMessageBottomInset)
-import spring_spring from "spring/spring" /* 5683 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11460 */;
+// Module 13038 (useVoiceMessageBottomInset)
+import spring_spring from "spring/spring" /* 5747 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11527 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,11 +21,11 @@ export default function useVoiceMessageBottomInset() {
   let tmp5;
   let tmp6;
   let tmp7;
-  const insets = sharedValue(7255)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
-  const tmp = sharedValue(6608)(insets.bottom);
-  let obj = channelDockHeight(11451);
+  const insets = sharedValue(7320)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
+  const tmp = sharedValue(6672)(insets.bottom);
+  let obj = channelDockHeight(11518);
   channelDockHeight = obj.useChannelDockHeight();
-  const obj2 = channelDockHeight(1657);
+  const obj2 = channelDockHeight(1658);
   sharedValue = obj2.useSharedValue(channelDockHeight);
   const items = [sharedValue, channelDockHeight];
   const effect = react.useEffect(() => {
@@ -45,7 +45,7 @@ export default function useVoiceMessageBottomInset() {
   useVoiceMessageBottomInsetTsx1.__closure = items2;
   useVoiceMessageBottomInsetTsx1.__workletHash = 9835465598919;
   useVoiceMessageBottomInsetTsx1.__initData = tmp5;
-  const obj3 = channelDockHeight(1657);
+  const obj3 = channelDockHeight(1658);
   const obj4 = { bottomInset: obj3.useDerivedValue(useVoiceMessageBottomInsetTsx1), targetBottomInset: Math.max(insets.bottom, channelDockHeight) };
   return obj4;
 };

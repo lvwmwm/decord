@@ -1,12 +1,12 @@
-// Module ID: 10835
-// Function ID: 10836
+// Module ID: 10901
+// Function ID: 10902
 // Name: FormError
-// Dependencies: [1112, 8315, 2]
+// Dependencies: [1113, 8380, 2]
 // Exports: makeApiNameValidationError, makeAutomodViolationError, makeEmptyMessageError, makeEmptyTagsError, makeEmptyTitleError, renderError
 
-// Module 10835 (FormError)
-import intl2 from "intl" /* 1112 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8315 */;
+// Module 10901 (FormError)
+import intl2 from "intl" /* 1113 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8380 */;
 import size from "module_2" /* 2 */;
 
 const FormSubmitErrorType = { EmptyContent: 0, [0]: "EmptyContent", AutomodViolation: 1, [1]: "AutomodViolation", EmptyTags: 2, [2]: "EmptyTags", ApiValidation: 3, [3]: "ApiValidation" };

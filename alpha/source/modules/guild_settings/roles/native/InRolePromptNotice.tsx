@@ -1,20 +1,20 @@
-// Module ID: 20688
-// Function ID: 20689
+// Module ID: 20760
+// Function ID: 20761
 // Name: InRolePromptNotice
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 1406, 20689, 1187, 12230, 5672, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1407, 20761, 1188, 12297, 5736, 1113, 2]
 // Exports: default
 
-// Module 20688 (InRolePromptNotice)
+// Module 20760 (InRolePromptNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12230 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 20689 */;
+import intl3 from "intl" /* 1113 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12297 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 20761 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -44,13 +44,13 @@ export default function InRolePromptNotice(role) {
     const obj2 = { style: tmp.promptRow, children: null };
     const tmp2Result = GuildSettingsUtils;
     const isRolePowerfulResult = tmp2Result.isRolePowerful(role);
-    const Icon = tmp2(1187).Icon;
+    const Icon = tmp2(1188).Icon;
     if (isRolePowerfulResult) {
       const obj3 = { style: tmp.icon, source: AssetRegistryDefault, color: nativeDefault.unsafe_rawColors.YELLOW_300 };
       const items = [hasOwnProperty(Icon, obj3), ];
       const obj4 = { style: tmp.promptText, variant: "body-sm/medium", children: intl2.string(intl3.t.YRbgXz) };
-      const Text2 = tmp2(5672).Text;
-      intl2 = tmp2(1112).intl;
+      const Text2 = tmp2(5736).Text;
+      intl2 = tmp2(1113).intl;
       items[1] = hasOwnProperty(Text2, obj4);
       obj2.children = items;
       tmp6Result = tmp6(tmp7, obj2);
@@ -58,8 +58,8 @@ export default function InRolePromptNotice(role) {
       const obj5 = { style: tmp.icon, source: AssetRegistryDefault };
       const items1 = [hasOwnProperty(Icon, obj5), ];
       const obj6 = { style: tmp.promptText, variant: "body-sm/medium", children: intl.string(intl3.t.mqeO2v) };
-      const Text = tmp2(5672).Text;
-      intl = tmp2(1112).intl;
+      const Text = tmp2(5736).Text;
+      intl = tmp2(1113).intl;
       items1[1] = hasOwnProperty(Text, obj6);
       obj2.children = items1;
       tmp6Result = tmp6(tmp7, obj2);

@@ -1,14 +1,14 @@
-// Module ID: 20175
-// Function ID: 20176
+// Module ID: 20244
+// Function ID: 20245
 // Name: MediaPlaybackPanelStateContext
-// Dependencies: [19, 16194, 11429, 7346, 2]
+// Dependencies: [19, 16262, 11496, 7411, 2]
 
-// Module 20175 (MediaPlaybackPanelStateContext)
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11429 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16194 */;
+// Module 20244 (MediaPlaybackPanelStateContext)
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11496 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16262 */;
 import react from "react" /* 19 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7346 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7411 */;
 import size from "module_2" /* 2 */;
 
 let MorphablePanelModes;
@@ -25,7 +25,7 @@ const obj = {
   useReducedMotion: ReanimatedHelperTypes.createFakeSharedValue(false),
   pipState: ReanimatedHelperTypes.createFakeSharedValue({ x: -1, y: -1 }),
   pipAvoidanceSpecs: ReanimatedHelperTypes.createFakeSharedValue({ top: 0, bottom: 0 }),
-  dismissToPipGestureRef: { current: "raw" },
+  dismissToPipGestureRef: { current: "isArray" },
   dismissPanel() {
     const error = new Error("VoicePanelContextType.Provider.dismissDrawer: not called within a context provider");
     throw error;

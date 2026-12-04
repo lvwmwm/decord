@@ -1,26 +1,26 @@
-// Module ID: 20058
-// Function ID: 20059
+// Module ID: 20127
+// Function ID: 20128
 // Name: VoicePanelCardView
-// Dependencies: [32, 19, 17, 5348, 5364, 11428, 11426, 19959, 11431, 5362, 21, 20059, 1657, 9843, 1710, 11427, 504, 5663, 575, 11434, 12798, 5683, 11460, 11438, 11437, 6613, 5623, 20019, 12, 5163, 1112, 5215, 2]
+// Dependencies: [32, 19, 17, 5412, 5428, 11495, 11493, 20028, 11498, 5426, 21, 20128, 1658, 9906, 1711, 11494, 504, 5727, 575, 11501, 12865, 5747, 11527, 11505, 11504, 6677, 5687, 20088, 12, 5227, 1113, 5279, 2]
 
-// Module 20058 (VoicePanelCardView)
+// Module 20127 (VoicePanelCardView)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
-import CallConstants from "CallConstants" /* 5362 */;
-import react2 from "react" /* 5623 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11426 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11431 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19959 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20059 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
+import CallConstants from "CallConstants" /* 5426 */;
+import react2 from "react" /* 5687 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11493 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11498 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20028 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20128 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -331,7 +331,7 @@ function CardContentFreezer(children) {
   animatedStyle = useAnimatedStyle(VoicePanelCardViewTsx3);
   const items8 = [animatedStyle, tmp30, children];
   return obj2.useMemo(() => {
-    const View = _modDef1657.View;
+    const View = _modDef1658.View;
     const Freeze = react2.Freeze;
     return <View style={animatedStyle}>{null}</View>;
   }, items8);

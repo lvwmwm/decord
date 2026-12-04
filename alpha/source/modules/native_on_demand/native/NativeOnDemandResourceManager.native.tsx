@@ -1,16 +1,16 @@
-// Module ID: 20362
-// Function ID: 20363
+// Module ID: 20431
+// Function ID: 20432
 // Name: NativeOnDemandResourceManager
-// Dependencies: [5, 2135, 2122, 1071, 7522, 1149, 510, 5516, 2]
+// Dependencies: [5, 2136, 2123, 1071, 7587, 1150, 510, 5580, 2]
 
-// Module 20362 (NativeOnDemandResourceManager)
+// Module 20431 (NativeOnDemandResourceManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import AppStateStore from "AppStateStore" /* 2122 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;

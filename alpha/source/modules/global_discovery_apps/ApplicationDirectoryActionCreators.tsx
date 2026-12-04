@@ -1,26 +1,26 @@
-// Module ID: 12785
-// Function ID: 12786
+// Module ID: 12852
+// Function ID: 12853
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5675, 2192, 1362, 7571, 12786, 12787, 12782, 12788, 12789, 1071, 572, 559, 1286, 12783, 1380, 12790, 12791, 12792, 2]
+// Dependencies: [5, 5739, 2193, 1363, 7636, 12853, 12854, 12849, 12855, 12856, 1071, 572, 559, 1287, 12850, 1381, 12857, 12858, 12859, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
-// Module 12785 (ApplicationDirectoryActionCreators)
+// Module 12852 (ApplicationDirectoryActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7571 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 12782 */;
-import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 12787 */;
-import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 12788 */;
-import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 12789 */;
-import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 12791 */;
-import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 12792 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7636 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 12849 */;
+import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 12854 */;
+import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 12855 */;
+import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 12856 */;
+import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 12858 */;
+import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 12859 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5675 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12786 */;
+import DevSettingsStore from "DevSettingsStore" /* 5739 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12853 */;
 import size from "module_2" /* 2 */;
 
 const MyGuildApplicationsStore = MyGuildApplicationsStore2;

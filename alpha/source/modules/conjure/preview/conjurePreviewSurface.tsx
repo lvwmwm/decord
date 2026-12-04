@@ -1,14 +1,14 @@
-// Module ID: 7731
-// Function ID: 7732
+// Module ID: 7796
+// Function ID: 7797
 // Name: conjurePreviewSurface
-// Dependencies: [5349, 5350, 5351, 7732, 2]
+// Dependencies: [5413, 5414, 5415, 7797, 2]
 // Exports: getConjureBuilderPreviewFrame, getConjureBuilderPreviewFrames, getConjureBuilderPreviewOverlayFrame, getConjureBuilderPreviewShownFrameId, getConjurePreviewFrameCustomId, getConjurePreviewGuildId, getConjurePreviewSurface, isConjurePreviewOverlayFrame, isConjurePreviewSurface, setConjureBuilderPreviewShownFrame
 
-// Module 7731 (conjurePreviewSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7732 */;
-import FramesStore from "FramesStore" /* 5349 */;
-import FramesConstants from "FramesConstants" /* 5350 */;
+// Module 7796 (conjurePreviewSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7797 */;
+import FramesStore from "FramesStore" /* 5413 */;
+import FramesConstants from "FramesConstants" /* 5414 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -17,14 +17,14 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f93808 = (applicationId) => {
+const f94073 = (applicationId) => {
   let tmp = applicationId.applicationId === prop;
   if (tmp) {
     const surface = applicationId.surface;
     let tmp4 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
     const tmp2 = require;
     if (!tmp4) {
-      tmp4 = surface.type === tmp2(5351).EmbeddedSurfaceType.VOICE_CHANNEL;
+      tmp4 = surface.type === tmp2(5415).EmbeddedSurfaceType.VOICE_CHANNEL;
     }
     if (tmp4) {
       tmp4 = surface.channelId === c7;
@@ -110,7 +110,7 @@ export function getConjureBuilderPreviewFrames(prop) {
   if (arg1 === undefined) {
     allFrames = FramesStore.getAllFrames();
   }
-  return allFrames.filter(f93808);
+  return allFrames.filter(f94073);
 }
 export function setConjureBuilderPreviewShownFrame(arg0, frameSurface, id1) {
   let APP_CHANNEL = frameSurface;
@@ -142,7 +142,7 @@ export function getConjureBuilderPreviewShownFrameId(applicationId) {
 }
 export function getConjureBuilderPreviewFrame(prop) {
   const allFrames = FramesStore.getAllFrames();
-  const found = allFrames.filter(f93808);
+  const found = allFrames.filter(f94073);
   let closure_0 = map.get(prop);
   let found1 = found.find((id) => id.id === closure_0);
   if (found1 == null) {

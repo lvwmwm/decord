@@ -1,30 +1,30 @@
-// Module ID: 12638
-// Function ID: 12639
+// Module ID: 12705
+// Function ID: 12706
 // Name: CheckpointTopServerStatsScreen
-// Dependencies: [17, 12362, 6081, 21, 5154, 575, 12605, 504, 6451, 1112, 3576, 12595, 12635, 6611, 12637, 12634, 10570, 12597, 12627, 12626, 12628, 2]
+// Dependencies: [17, 12429, 6145, 21, 5218, 575, 12672, 504, 6515, 1113, 3590, 12662, 12702, 6675, 12704, 12701, 10636, 12664, 12694, 12693, 12695, 2]
 // Exports: default
 
-// Module 12638 (CheckpointTopServerStatsScreen)
+// Module 12705 (CheckpointTopServerStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3576 from "module_3576" /* 3576 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6451 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import ServerIcon from "ServerIcon" /* 10570 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12595 */;
-import CheckpointTextDefault from "CheckpointText" /* 12597 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12605 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12626 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12627 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12628 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12634 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 12635 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12637 */;
-import CheckpointStore from "CheckpointStore" /* 12362 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import _modDef3590 from "module_3590" /* 3590 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import ServerIcon from "ServerIcon" /* 10636 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12662 */;
+import CheckpointTextDefault from "CheckpointText" /* 12664 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12672 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12693 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12694 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12695 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12701 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 12702 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12704 */;
+import CheckpointStore from "CheckpointStore" /* 12429 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -107,13 +107,13 @@ export default function CheckpointTopServerStatsScreen() {
     prop = stateFromStores.numDaysInteractedPercentile;
   }
   const checkpointTopPercent = getCheckpointTopPercent(prop);
-  const intl = tmp5(1112).intl;
+  const intl = tmp5(1113).intl;
   let formatToPlainStringResult;
-  const stringResult = intl.string(_modDef3576["M+a+t1"]);
+  const stringResult = intl.string(_modDef3590["M+a+t1"]);
   if (null != checkpointTopPercent) {
-    const intl2 = tmp5(1112).intl;
+    const intl2 = tmp5(1113).intl;
     const obj2 = { numDays: roundResult, percent: checkpointTopPercent };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3576).BRQODX, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3590).BRQODX, obj2);
   }
   const obj3 = { centered: tmp4, children: metroImportDefault(View, obj4) };
   const obj5 = { style: tmp4 ? tmp.wideSpotlightContainer : tmp.spotlightContainer, children: tmp14Result };
@@ -161,7 +161,7 @@ export default function CheckpointTopServerStatsScreen() {
   const obj17 = { variant: "heading-lg/medium", accessibilityLabel: formatToPlainStringResult, children: formatResult };
   const tmp2Result8 = CheckpointTextDefault;
   if (null != checkpointTopPercent) {
-    const intl4 = tmp5(1112).intl;
+    const intl4 = tmp5(1113).intl;
     const obj18 = {
       numDays: roundResult,
       percent: checkpointTopPercent,
@@ -170,11 +170,11 @@ export default function CheckpointTopServerStatsScreen() {
           return closure_1_6(CheckpointEmphasisDefault, obj, arg1);
         }
     };
-    formatResult = intl4.format(tmp2(3576).sIDTV1, obj18);
+    formatResult = intl4.format(tmp2(3590).sIDTV1, obj18);
   } else {
-    const intl3 = tmp5(1112).intl;
+    const intl3 = tmp5(1113).intl;
     const obj19 = { numDays: roundResult };
-    formatResult = intl3.format(tmp2(3576).nLCUQ4, obj19);
+    formatResult = intl3.format(tmp2(3590).nLCUQ4, obj19);
   }
   items6[2] = metroRequire(tmp2Result8, obj17);
   items4[1] = metroImportDefault(View, obj12);

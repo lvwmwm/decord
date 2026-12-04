@@ -147,7 +147,7 @@ let items = [
     key: "setUser",
     value: function setUser(user) {
       const self = this;
-      const tmp = user || { email: "t", id: "Symbol", ip_address: "constructor", username: "mode" };
+      const tmp = user || { email: "t", id: "Symbol", ip_address: "clearTimeout", username: "_desired" };
       this._user = tmp;
       if (this._session) {
         const obj2 = { user };

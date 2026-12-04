@@ -1,20 +1,20 @@
-// Module ID: 12907
-// Function ID: 12908
+// Module ID: 12974
+// Function ID: 12975
 // Name: PrivateChannelUserList
-// Dependencies: [32, 19, 17, 5003, 5096, 1388, 1071, 21, 7569, 504, 12, 1256, 11892, 11904, 11903, 5663, 575, 12908, 1112, 8651, 12909, 5723, 10389, 2]
+// Dependencies: [32, 19, 17, 5067, 5160, 1389, 1071, 21, 7634, 504, 12, 1257, 11959, 11971, 11970, 5727, 575, 12975, 1113, 8715, 12976, 5787, 10455, 2]
 
-// Module 12907 (PrivateChannelUserList)
+// Module 12974 (PrivateChannelUserList)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
-import intl2 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 12909 */;
+import intl2 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 12976 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let c9;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const NitroWheelIcon2 = tmp(8651);
+const NitroWheelIcon2 = tmp(8715);
 const View = react_native.View;
 ({ RelationshipTypes: c9, MAX_GROUP_DM_PARTICIPANTS: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);

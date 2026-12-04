@@ -1,10 +1,10 @@
-// Module ID: 10498
-// Function ID: 10499
+// Module ID: 10564
+// Function ID: 10565
 // Name: getInviteURL
 // Dependencies: [2]
 // Exports: default
 
-// Module 10498 (getInviteURL)
+// Module 10564 (getInviteURL)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/instant_invite/getInviteURL.tsx");

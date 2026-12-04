@@ -1,12 +1,12 @@
-// Module ID: 9504
-// Function ID: 9505
+// Module ID: 9567
+// Function ID: 9568
 // Name: MobileWebHandoffUtils
-// Dependencies: [5, 1071, 1270, 1286, 2]
+// Dependencies: [5, 1071, 1271, 1287, 2]
 
-// Module 9504 (MobileWebHandoffUtils)
+// Module 9567 (MobileWebHandoffUtils)
 import Constants from "Constants" /* 1071 */;
-import v1 from "v1" /* 1270 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import v1 from "v1" /* 1271 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

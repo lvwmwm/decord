@@ -1,16 +1,16 @@
-// Module ID: 12618
-// Function ID: 12619
+// Module ID: 12685
+// Function ID: 12686
 // Name: CheckpointKnickKnacks
-// Dependencies: [19, 17, 5155, 6081, 21, 5154, 504, 1380, 5221, 2]
+// Dependencies: [19, 17, 5219, 6145, 21, 5218, 504, 1381, 5285, 2]
 // Exports: default
 
-// Module 12618 (CheckpointKnickKnacks)
+// Module 12685 (CheckpointKnickKnacks)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import createStyles from "createStyles" /* 5154 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -30,7 +30,7 @@ export default function CheckpointKnickKnacks(style) {
   const tmp4 = closure_7();
   const memo = react.useMemo(() => ({ iconColor: CHECKPOINT_PRIMARY, reducedMotion: stateFromStores }), items1);
   let tmp6 = null;
-  const obj2 = stateFromStores(1380);
+  const obj2 = stateFromStores(1381);
   if (!obj2.isAndroid()) {
     const items2 = [tmp4.rive, style];
     tmp6 = <View style={items2}>{null}</View>;

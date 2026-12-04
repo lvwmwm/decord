@@ -1,17 +1,17 @@
-// Module ID: 10699
-// Function ID: 10700
+// Module ID: 10766
+// Function ID: 10767
 // Name: InAppMessageSoundsStore
-// Dependencies: [510, 1259, 5069, 2]
+// Dependencies: [510, 1260, 5133, 2]
 // Exports: isInAppMessageSoundsEnabled, setInAppMessageSoundsEnabled, useInAppMessageSoundsEnabled
 
-// Module 10699 (InAppMessageSoundsStore)
+// Module 10766 (InAppMessageSoundsStore)
 import Storage2 from "Storage" /* 510 */;
-import _slicedToArray from "_slicedToArray" /* 5069 */;
-import module_1259 from "module_1259" /* 1259 */;
+import _slicedToArray from "_slicedToArray" /* 5133 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const InAppMessageSoundsEnabled = "InAppMessageSoundsEnabled";
-let closure_3 = module_1259.createWithEqualityFn(() => {
+let closure_3 = module_1260.createWithEqualityFn(() => {
   const Storage = Storage2.Storage;
   let isEnabled = Storage.get(InAppMessageSoundsEnabled);
   if (isEnabled == null) {

@@ -1,19 +1,19 @@
-// Module ID: 7911
-// Function ID: 7912
+// Module ID: 7976
+// Function ID: 7977
 // Name: StageChannelUtils
-// Dependencies: [5364, 5008, 5985, 1071, 7912, 12, 5767, 1112, 5091, 2]
+// Dependencies: [5428, 5072, 6049, 1071, 7977, 12, 5831, 1113, 5155, 2]
 // Exports: fillChunk, getParticipantNamesText, getRemoveModeratorTooltipHint, getStageChannelMetadata, summarizeUsernamesParticipating, summarizeUsernamesParticipatingWithSpeakerNickname
 
-// Module 7911 (StageChannelUtils)
+// Module 7976 (StageChannelUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1112 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 5985 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7912 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
+import intl5 from "intl" /* 1113 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6049 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
 import size from "module_2" /* 2 */;
 
 let set;

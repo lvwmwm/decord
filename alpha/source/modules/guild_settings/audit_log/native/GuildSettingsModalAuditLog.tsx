@@ -1,27 +1,27 @@
-// Module ID: 20535
-// Function ID: 20536
+// Module ID: 20607
+// Function ID: 20608
 // Name: GuildSettingsModalAuditLog
-// Dependencies: [32, 19, 17, 5003, 5025, 5057, 1388, 20536, 1071, 21, 5154, 575, 1504, 504, 20538, 5210, 1112, 7607, 20540, 20550, 7819, 20541, 6605, 6759, 5672, 6772, 1187, 20551, 7529, 7312, 2]
+// Dependencies: [32, 19, 17, 5067, 5089, 5121, 1389, 20608, 1071, 21, 5218, 575, 1505, 504, 20610, 5274, 1113, 7672, 20612, 20622, 7884, 20613, 6669, 6824, 5736, 6837, 1188, 20623, 7594, 7377, 2]
 // Exports: default
 
-// Module 20535 (GuildSettingsModalAuditLog)
+// Module 20607 (GuildSettingsModalAuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7607 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20538 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 20541 */;
-import AuditLogDefault from "AuditLog" /* 20550 */;
+import intl4 from "intl" /* 1113 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7672 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20610 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20613 */;
+import AuditLogDefault from "AuditLog" /* 20622 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20536 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20608 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

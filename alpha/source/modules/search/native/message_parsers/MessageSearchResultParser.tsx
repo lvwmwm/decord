@@ -1,13 +1,13 @@
-// Module ID: 19570
-// Function ID: 19571
+// Module ID: 19639
+// Function ID: 19640
 // Name: MessageSearchResultParser
-// Dependencies: [5097, 8998, 19571, 13050, 19572, 12, 2]
+// Dependencies: [5161, 9061, 19640, 13117, 19641, 12, 2]
 
-// Module 19570 (MessageSearchResultParser)
+// Module 19639 (MessageSearchResultParser)
 import _mod12 from "module_12" /* 12 */;
-import SearchConstants from "SearchConstants" /* 8998 */;
-import CachedSearchResultParser2 from "CachedSearchResultParser" /* 19571 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
+import SearchConstants from "SearchConstants" /* 9061 */;
+import CachedSearchResultParser2 from "CachedSearchResultParser" /* 19640 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

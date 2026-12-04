@@ -1,11 +1,11 @@
-// Module ID: 5107
-// Function ID: 5108
+// Module ID: 5171
+// Function ID: 5172
 // Name: emojiPacksFromServer
-// Dependencies: [5103, 2]
+// Dependencies: [5167, 2]
 // Exports: emojiPacksFromServer
 
-// Module 5107 (emojiPacksFromServer)
-import EmojiTypes from "EmojiTypes" /* 5103 */;
+// Module 5171 (emojiPacksFromServer)
+import EmojiTypes from "EmojiTypes" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 function indexEmojiPacks(arg0) {

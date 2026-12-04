@@ -1,16 +1,16 @@
-// Module ID: 12794
-// Function ID: 12795
+// Module ID: 12861
+// Function ID: 12862
 // Name: useCustomKeyboardBottomSheetConfig
-// Dependencies: [19, 5155, 1380, 2025, 5739, 1630, 1498, 11458, 6622, 11457, 2]
+// Dependencies: [19, 5219, 1381, 2026, 5803, 1631, 1499, 11525, 6686, 11524, 2]
 // Exports: default
 
-// Module 12794 (useCustomKeyboardBottomSheetConfig)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
-import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2025 */;
-import useKeyboardType from "useKeyboardType" /* 5739 */;
+// Module 12861 (useCustomKeyboardBottomSheetConfig)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2026 */;
+import useKeyboardType from "useKeyboardType" /* 5803 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ export default function useCustomKeyboardBottomSheetConfig(forceMaxHeight) {
   let obj2;
   let str;
   let styles;
-  const f104476 = () => {
+  const f104765 = () => {
     const obj = { initialPosition: styles.height - minimum, animateOnMount: false };
     let tmp3 = obj;
     const obj2 = PlatformUtils;
@@ -64,8 +64,8 @@ export default function useCustomKeyboardBottomSheetConfig(forceMaxHeight) {
   minimum = tmp3.minimum;
   const maximum = tmp3.maximum;
   let items = [flag, maximum, minimum];
-  ({ initialPosition, animateOnMount } = require("react")(f104476));
-  const tmp4 = require("react")(f104476);
+  ({ initialPosition, animateOnMount } = require("react")(f104765));
+  const tmp4 = require("react")(f104765);
   let obj = { animateOnMount, enablePanDownToClose: flag2, accessible: obj2.isAndroid() && undefined, contentHeight: maximum, containerHeight: tmp2.height, enableDynamicSizing: false, initialPosition, keyboardBehavior: "extend", android_keyboardInputMode: str, snapPoints: memo };
   memo = maximum.useMemo(() => {
     let items1;

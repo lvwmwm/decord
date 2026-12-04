@@ -1,14 +1,10 @@
 // Module ID: 16007
 // Function ID: 16008
-// Dependencies: [15986, 15985]
+// Dependencies: [16008, 16076]
 
 // Module 16007
-import _mod15985 from "module_15985" /* 15985 */;
-import _mod15986 from "module_15986" /* 15986 */;
+import _mod16076 from "module_16076" /* 16076 */;
+import module_16008 from "module_16008" /* 16008 */;
 
-let tmp = Object.keys || (function keys(arg0) {
-  const tmp = _mod15986;
-  return tmp(arg0, _mod15985);
-});
 
-export default tmp;
+export default _mod16076.Object.assign;

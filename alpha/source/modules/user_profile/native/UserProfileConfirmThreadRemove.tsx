@@ -1,13 +1,13 @@
-// Module ID: 13384
-// Function ID: 13385
+// Module ID: 13450
+// Function ID: 13451
 // Name: UserProfileConfirmThreadRemove
-// Dependencies: [19, 21, 5210, 5598, 1112, 5598, 2]
+// Dependencies: [19, 21, 5274, 5662, 1113, 5662, 2]
 // Exports: default
 
-// Module 13384 (UserProfileConfirmThreadRemove)
-import intl5 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import AlertModal2 from "AlertModal" /* 5598 */;
+// Module 13450 (UserProfileConfirmThreadRemove)
+import intl5 from "intl" /* 1113 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import AlertModal2 from "AlertModal" /* 5662 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -36,18 +36,18 @@ export default function UserProfileConfirmThreadRemove(isForumPost) {
   const string = intl.string;
   const t = intl5.t;
   const obj2 = { title: string(isForumPost ? t["8sKSjm"] : t.ZPm8jN), content: formatToPlainString(isForumPost ? t2["6UGfnx"] : t2["hL+Znb"], { user: name }), actions: React3(AlertActions, obj3) };
-  const intl2 = tmp4(1112).intl;
+  const intl2 = tmp4(1113).intl;
   formatToPlainString = intl2.formatToPlainString;
-  t2 = tmp4(1112).t;
+  t2 = tmp4(1113).t;
   obj3 = { children: items };
-  AlertActions = tmp4(5598).AlertActions;
+  AlertActions = tmp4(5662).AlertActions;
   const obj4 = { variant: "destructive", text: intl3.string(intl5.t.N86XcP), onPress: onConfirm };
-  const AlertActionButton = tmp4(5598).AlertActionButton;
-  intl3 = tmp4(1112).intl;
+  const AlertActionButton = tmp4(5662).AlertActionButton;
+  intl3 = tmp4(1113).intl;
   items = [_false(AlertActionButton, obj4, "remove-user-from-thread"), ];
   const obj5 = { variant: "secondary", text: intl4.string(intl5.t.yNbnce) };
-  const AlertActionButton2 = tmp4(5598).AlertActionButton;
-  intl4 = tmp4(1112).intl;
+  const AlertActionButton2 = tmp4(5662).AlertActionButton;
+  intl4 = tmp4(1113).intl;
   items[1] = _false(AlertActionButton2, obj5, "cancel-remove-user-from-thread");
   return _false(AlertModal, obj2);
 };

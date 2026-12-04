@@ -1,18 +1,18 @@
-// Module ID: 5537
-// Function ID: 5538
+// Module ID: 5601
+// Function ID: 5602
 // Name: PresenceStore
-// Dependencies: [502, 1388, 1071, 5538, 5539, 12, 1345, 11, 504, 572, 2]
+// Dependencies: [502, 1389, 1071, 5602, 5603, 12, 1346, 11, 504, 572, 2]
 
-// Module 5537 (PresenceStore)
+// Module 5601 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import ActivityTypes from "ActivityTypes" /* 5538 */;
-import hasRichActivityDefault from "hasRichActivity" /* 5539 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import ActivityTypes from "ActivityTypes" /* 5602 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5603 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f90253 = (party) => {
+const f90517 = (party) => {
   party = party.party;
   let id;
   const application_id = party.application_id;
@@ -69,7 +69,7 @@ function sortActivity(type, type2) {
       num3 = 1;
     }
     let num4 = 0;
-    if (tmp4(5539)(type)) {
+    if (tmp4(5603)(type)) {
       num4 = 1;
     }
     diff = num3 - num4;
@@ -174,7 +174,7 @@ function flattenPresence(id) {
           const self = this;
           const self2 = this;
           const items1 = [];
-          map = new Map(reversed.map(f90253));
+          map = new Map(reversed.map(f90517));
           HermesBuiltin.arraySpread(items1, map.values(), 0);
           tmp7 = items1;
         }
@@ -203,7 +203,7 @@ function flattenPresence(id) {
       const self3 = this;
       const self4 = this;
       const items3 = [];
-      map1 = new Map(reversed1.map(f90253));
+      map1 = new Map(reversed1.map(f90517));
       HermesBuiltin.arraySpread(items3, map1.values(), 0);
       tmp19 = items3;
     }
@@ -285,14 +285,14 @@ function updatePresence(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f90253));
+        map = new Map(reversed.map(f90517));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
       let activities2 = sorted;
       if (null != tmp6[guildId]) {
         activities2 = sorted;
-        if (_modDef1345(tmp6[guildId].activities, sorted)) {
+        if (_modDef1346(tmp6[guildId].activities, sorted)) {
           activities2 = tmp22.activities;
         }
       }
@@ -346,7 +346,7 @@ function updatePresenceInConnectionOpen(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f90253));
+        map = new Map(reversed.map(f90517));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }

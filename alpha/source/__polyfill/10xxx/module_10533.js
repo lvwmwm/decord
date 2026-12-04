@@ -1,629 +1,533 @@
 // Module ID: 10533
 // Function ID: 10534
-// Dependencies: [10534, 10536, 10538, 10539, 10540]
+// Dependencies: [32, 19, 17, 21, 1506, 1636, 6859, 10534, 5664, 10535, 10537, 10538, 10539, 10540]
+// Exports: NativeStackView
 
 // Module 10533
-import QR8bitByte from "QR8bitByte" /* 10534 */;
-import QRRSBlock from "QRRSBlock" /* 10536 */;
-import QRBitBuffer from "QRBitBuffer" /* 10538 */;
-import _mod10539 from "module_10539" /* 10539 */;
-import QRPolynomial from "QRPolynomial" /* 10540 */;
+import Link from "Link" /* 1506 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import react_mod from "react" /* 19 */;
+import react_native from "react-native" /* 17 */;
+import Fragment from "Fragment" /* 21 */;
 
-class QRCode {
-  constructor(arg0, arg1) {
+const require = globalThis.__r;
+let dependencyMap, set;
 
+let Platform;
+let StyleSheet;
+let c10;
+let c9;
+let hasOwnProperty;
+let metroImportAll;
+let metroRequire;
+let unpackModuleId;
+let _slicedToArray = _slicedToArray_mod;
+let react = react_mod;
+({ Animated: hasOwnProperty, Platform, StatusBar: metroRequire, StyleSheet } = react_native);
+({ useAnimatedValue: metroImportAll, View: c9 } = react_native);
+({ jsx: c10, jsxs: unpackModuleId } = Fragment);
+function SceneView(arg0) {
+  let Provider;
+  let Provider2;
+  let Provider4;
+  let ScreenStackItem;
+  let _undefined;
+  let animation;
+  let animationDuration;
+  let animationMatchesGesture;
+  let autoHideHomeIndicator;
+  let c3;
+  let closure_5;
+  let contentStyle;
+  let descriptor;
+  let focused;
+  let freezeOnBlur;
+  let fullScreenGestureEnabled;
+  let gestureDirection;
+  let gestureEnabled;
+  let gestureResponseDistance;
+  let header;
+  let headerBackButtonMenuEnabled;
+  let headerBackTitle;
+  let headerBackground;
+  let headerShown;
+  let headerTransparent;
+  let index;
+  let isPreloaded;
+  let items3;
+  let items5;
+  let keyboardHandlingEnabled;
+  let navigationBarColor;
+  let navigationBarHidden;
+  let navigationBarTranslucent;
+  let nextDescriptor;
+  let obj10;
+  let obj12;
+  let obj13;
+  let obj18;
+  let obj19;
+  let obj21;
+  let obj7;
+  let onAppear;
+  let onDisappear;
+  let onDismissed;
+  let onGestureCancel;
+  let onHeaderBackButtonClicked;
+  let onNativeDismissCancelled;
+  let onSheetDetentChanged;
+  let onWillAppear;
+  let onWillDisappear;
+  let options;
+  let orientation;
+  let previousDescriptor;
+  let rect;
+  let route;
+  let scrollEdgeEffects;
+  let sheetAllowedDetents;
+  let shouldFreeze;
+  let statusBarAnimation;
+  let statusBarBackgroundColor;
+  let statusBarHidden;
+  let statusBarStyle;
+  let statusBarTranslucent;
+  let str10;
+  let str8;
+  let str9;
+  let tmp;
+  let tmp17;
+  let tmp18;
+  let tmp39;
+  let unstable_headerInsets;
+  let unstable_sheetFooter;
+  let value;
+  ({ descriptor, previousDescriptor, nextDescriptor } = arg0);
+  let safeAreaInsets;
+  let num6;
+  dependencyMap = undefined;
+  _slicedToArray = undefined;
+  react = undefined;
+  set = undefined;
+  let title;
+  ({ route, navigation, options } = descriptor);
+  let str = options.presentation;
+  ({ index, focused, shouldFreeze, isPreloaded, onWillDisappear, onWillAppear, onAppear, onDisappear, onDismissed, onHeaderBackButtonClicked, onNativeDismissCancelled, onGestureCancel, onSheetDetentChanged } = arg0);
+  const render = descriptor.render;
+  ({ animation, animationMatchesGesture } = options);
+  if (undefined === str) {
+    let str2 = "card";
+    if (tmp) {
+      str2 = "modal";
+    }
+    str = str2;
   }
-  static createData(arg0, arg1, arg2) {
-    let length;
-    let length2;
-    let result1;
-    const obj = QRRSBlock;
-    const rSBlocks = obj.getRSBlocks(arg0, arg1);
-    const obj2 = new QRBitBuffer();
-    let num = 0;
-    if (0 < arg2.length) {
-      do {
-        let obj3 = arg2[num];
-        let putResult = obj2.put(obj3.mode, 4);
-        let put = obj2.put;
-        let length1 = obj3.getLength();
-        let obj4 = _mod10539;
-        let putResult1 = put(length1, obj4.getLengthInBits(obj3.mode, arg0));
-        let writeResult = obj3.write(obj2);
-        num = num + 1;
-        length = arg2.length;
-      } while (num < length);
-    }
-    let num2 = 0;
-    let num3 = 0;
-    let num4 = 0;
-    if (0 < rSBlocks.length) {
-      do {
-        num2 = num2 + rSBlocks[num3].dataCount;
-        num3 = num3 + 1;
-        num4 = num2;
-        length2 = rSBlocks.length;
-      } while (num3 < length2);
-    }
-    const result = 8 * num4;
-    if (obj2.getLengthInBits() > result) {
-      const _Error = Error;
-      const self = this;
-      const self2 = this;
-      const error = new Error("code length overflow. (" + obj2.getLengthInBits() + ">" + result + ")");
-      throw error;
-    } else {
-      if (obj2.getLengthInBits() + 4 <= result) {
-        obj2.put(0, 4);
-      }
-      if (obj2.getLengthInBits() % 8 !== 0) {
-        do {
-          let putBitResult = obj2.putBit(false);
-          result1 = obj2.getLengthInBits() % 8;
-        } while (result1 !== 0);
-      }
-      if (obj2.getLengthInBits() < result) {
-        obj2.put(QRCode.PAD0, 8);
-        if (obj2.getLengthInBits() < result) {
-          obj2.put(QRCode.PAD1, 8);
-          const tmp13 = QRCode;
-          while (obj2.getLengthInBits() < result) {
-            let putResult5 = obj2.put(tmp13.PAD0, 8);
-            if (obj2.getLengthInBits() >= result) {
-              break;
-            }
-          }
-        }
-      }
-      return QRCode.createBytes(obj2, rSBlocks);
-    }
+  const animationTypeForReplace = options.animationTypeForReplace;
+  let str3 = "push";
+  let str4 = "push";
+  ({ fullScreenGestureEnabled, animationDuration } = options);
+  if (undefined !== animationTypeForReplace) {
+    str4 = animationTypeForReplace;
   }
-  static createBytes(arg0, arg1) {
-    let length;
-    let length2;
-    const array = new Array(arg1.length);
-    const array5 = new Array(arg1.length);
-    let num = 0;
-    let num2 = 0;
-    let num3 = 0;
-    let num4 = 0;
-    let num5 = 0;
-    let num6 = 0;
-    if (0 < arg1.length) {
-      do {
-        let num8;
-        let dataCount = arg1[num].dataCount;
-        let diff = arg1[num].totalCount - dataCount;
-        let _Math = Math;
-        let bound = Math.max(num3, dataCount);
-        let _Math2 = Math;
-        let bound1 = Math.max(num2, diff);
-        let _Array = Array;
-        let self = this;
-        let self2 = this;
-        let array6 = new Array(dataCount);
-        array[num] = array6;
-        let num7 = 0;
-        if (0 < array[num].length) {
-          do {
-            array[num][num7] = 255 & arg0.buffer[num7 + num4];
-            num7 = num7 + 1;
-            length = array[num].length;
-          } while (num7 < length);
-        }
-        let sum = num4 + dataCount;
-        let obj = _mod10539;
-        let errorCorrectPolynomial = obj.getErrorCorrectPolynomial(diff);
-        let tmp14 = QRPolynomial;
-        let self3 = this;
-        let self4 = this;
-        let tmp142 = new tmp14(array[num], errorCorrectPolynomial.getLength() - 1);
-        let modResult = tmp142.mod(errorCorrectPolynomial);
-        let _Array2 = Array;
-        let self5 = this;
-        let self6 = this;
-        let array7 = new Array(errorCorrectPolynomial.getLength() - 1);
-        array5[num] = array7;
-        for (let num8 = 0; num8 < array5[num].length; num8 = num8 + 1) {
-          let diff1 = num8 + modResult.getLength() - array5[num].length;
-          let num9 = 0;
-          let tmp19 = array5[num];
-          if (0 <= diff1) {
-            num9 = modResult.get(diff1);
-          }
-          tmp19[num8] = num9;
-        }
-        num = num + 1;
-        num2 = bound1;
-        num3 = bound;
-        num4 = sum;
-        num5 = bound1;
-        num6 = bound;
-      } while (num < arg1.length);
+  const fullScreenGestureShadowEnabled = options.fullScreenGestureShadowEnabled;
+  const tmp2 = undefined === fullScreenGestureShadowEnabled || fullScreenGestureShadowEnabled;
+  ({ gestureEnabled, gestureDirection } = options);
+  if (undefined === gestureDirection) {
+    let str5 = "vertical";
+    if ("card" === str) {
+      str5 = "horizontal";
     }
-    let num10 = 0;
-    let num11 = 0;
-    let num12 = 0;
-    if (0 < arg1.length) {
-      do {
-        num10 = num10 + arg1[num11].totalCount;
-        num11 = num11 + 1;
-        num12 = num10;
-        length2 = arg1.length;
-      } while (num11 < length2);
-    }
-    const array8 = new Array(num12);
-    let num13 = 0;
-    let num14 = 0;
-    let num15 = 0;
-    if (0 < num6) {
-      do {
-        let tmp22 = num13;
-        let num16 = 0;
-        let tmp24 = num13;
-        if (0 < arg1.length) {
-          do {
-            let sum1 = tmp22;
-            if (num14 < array[num16].length) {
-              sum1 = tmp22 + 1;
-              array8[tmp22] = array[num16][num14];
-            }
-            num16 = num16 + 1;
-            tmp22 = sum1;
-            tmp24 = sum1;
-          } while (num16 < arg1.length);
-        }
-        num14 = num14 + 1;
-        num13 = tmp24;
-        num15 = tmp24;
-      } while (num14 < num6);
-    }
-    let num17 = 0;
-    if (0 < num5) {
-      do {
-        let tmp28 = num15;
-        let num18 = 0;
-        let tmp30 = num15;
-        if (0 < arg1.length) {
-          do {
-            let sum2 = tmp28;
-            if (num17 < array5[num18].length) {
-              sum2 = tmp28 + 1;
-              array8[tmp28] = array5[num18][num17];
-            }
-            num18 = num18 + 1;
-            tmp28 = sum2;
-            tmp30 = sum2;
-          } while (num18 < arg1.length);
-        }
-        num17 = num17 + 1;
-        num15 = tmp30;
-      } while (num17 < num5);
-    }
-    return array8;
+    gestureDirection = str5;
   }
-}
-const prototype = QRCode.prototype;
-prototype.addData = function(arg0) {
-  const dataList = this.dataList;
-  const tmp = new QR8bitByte(arg0);
-  dataList.push(tmp);
-  this.dataCache = null;
-};
-prototype.isDark = function(arg0, arg1) {
-  if (arg0 >= 0) {
-    const self = this;
-    if (this.moduleCount > arg0) {
-      if (arg1 >= 0) {
-        if (self.moduleCount > arg1) {
-          return self.modules[arg0][arg1];
-        }
-      }
-    }
+  ({ header, headerBackButtonMenuEnabled, headerShown, headerBackground, headerTransparent, sheetAllowedDetents, gestureResponseDistance, autoHideHomeIndicator, keyboardHandlingEnabled, navigationBarColor, navigationBarTranslucent, navigationBarHidden, orientation } = options);
+  if (undefined === sheetAllowedDetents) {
+    sheetAllowedDetents = [1];
   }
-  const error = new Error(arg0 + "," + arg1);
-  throw error;
-};
-prototype.getModuleCount = function() {
-  return this.moduleCount;
-};
-prototype.make = function() {
-  let length;
-  let length2;
-  let tmp11;
-  const self = this;
-  let num = 1;
-  if (this.typeNumber < 1) {
-    while (true) {
-      let obj = QRRSBlock;
-      let rSBlocks = obj.getRSBlocks(num, self.errorCorrectLevel);
-      let self2 = this;
-      let self3 = this;
-      let obj2 = new QRBitBuffer();
-      let num2 = 0;
-      let num3 = 0;
-      let num4 = 0;
-      if (0 < rSBlocks.length) {
-        do {
-          num3 = num3 + rSBlocks[num2].dataCount;
-          num2 = num2 + 1;
-          num4 = num3;
-          length = rSBlocks.length;
-        } while (num2 < length);
-      }
-      let num5 = 0;
-      if (0 < self.dataList.length) {
-        do {
-          let obj3 = self.dataList[num5];
-          let putResult = obj2.put(obj3.mode, 4);
-          let put = obj2.put;
-          let length1 = obj3.getLength();
-          let obj4 = _mod10539;
-          let putResult1 = put(length1, obj4.getLengthInBits(obj3.mode, num));
-          let writeResult = obj3.write(obj2);
-          num5 = num5 + 1;
-          length2 = self.dataList.length;
-        } while (num5 < length2);
-      }
-      tmp11 = num;
-      if (obj2.getLengthInBits() <= 8 * num4) {
-        break;
-      } else {
-        num = num + 1;
-        tmp11 = num;
-        if (num >= 40) {
-          break;
-        }
-      }
-    }
-    self.typeNumber = tmp11;
-  }
-  const impl = self.makeImpl(false, self.getBestMaskPattern());
-};
-prototype.makeImpl = function(arg0, arg1) {
-  let moduleCount;
-  const self = this;
-  this.moduleCount = 4 * this.typeNumber + 17;
-  const array = new Array(this.moduleCount);
-  this.modules = array;
-  let num = 0;
-  if (0 < this.moduleCount) {
-    do {
-      let _Array = Array;
-      let self2 = this;
-      let self3 = this;
-      let modules = self.modules;
-      let array2 = new Array(self.moduleCount);
-      modules[num] = array2;
-      let num2 = 0;
-      if (0 < self.moduleCount) {
-        do {
-          self.modules[num][num2] = null;
-          num2 = num2 + 1;
-          moduleCount = self.moduleCount;
-        } while (num2 < moduleCount);
-      }
-      num = num + 1;
-    } while (num < self.moduleCount);
-  }
-  const result = self.setupPositionProbePattern(0, 0);
-  const result1 = self.setupPositionProbePattern(self.moduleCount - 7, 0);
-  const result2 = self.setupPositionProbePattern(0, self.moduleCount - 7);
-  const result3 = self.setupPositionAdjustPattern();
-  self.setupTimingPattern();
-  self.setupTypeInfo(arg0, arg1);
-  if (self.typeNumber >= 7) {
-    self.setupTypeNumber(arg0);
-  }
-  if (null == self.dataCache) {
-    self.dataCache = QRCode.createData(self.typeNumber, self.errorCorrectLevel, self.dataList);
-  }
-  self.mapData(self.dataCache, arg1);
-};
-prototype.setupPositionProbePattern = function(arg0, arg1) {
-  const self = this;
+  const sheetLargestUndimmedDetentIndex = options.sheetLargestUndimmedDetentIndex;
   let num = -1;
-  do {
-    if (arg0 + num > -1) {
-      let num2 = -1;
-      if (self.moduleCount > arg0 + num) {
-        do {
-          let tmp2 = arg1 + num2 <= -1;
-          if (!tmp2) {
-            tmp2 = self.moduleCount <= arg1 + num2;
-          }
-          if (!tmp2) {
-            let tmp6 = tmp16;
-            let tmp4 = self.modules[arg0 + num];
-            let sum = arg1 + num2;
-            if (0 <= num) {
-              tmp6 = tmp15;
-            }
-            if (tmp6) {
-              let tmp7 = 0 === num2 || 6 === num2;
-              tmp6 = tmp7;
-            }
-            if (!tmp6) {
-              let tmp8 = 0 <= num2;
-              if (0 <= num2) {
-                tmp8 = num2 <= 6;
-              }
-              if (tmp8) {
-                let tmp9 = tmp14;
-                if (0 !== num) {
-                  tmp9 = tmp13;
+  let num2 = -1;
+  if (undefined !== sheetLargestUndimmedDetentIndex) {
+    num2 = sheetLargestUndimmedDetentIndex;
+  }
+  const sheetGrabberVisible = options.sheetGrabberVisible;
+  const sheetCornerRadius = options.sheetCornerRadius;
+  const tmp3 = undefined !== sheetGrabberVisible && sheetGrabberVisible;
+  if (undefined !== sheetCornerRadius) {
+    num = sheetCornerRadius;
+  }
+  const sheetElevation = options.sheetElevation;
+  let num3 = 24;
+  if (undefined !== sheetElevation) {
+    num3 = sheetElevation;
+  }
+  const sheetExpandsWhenScrolledToEdge = options.sheetExpandsWhenScrolledToEdge;
+  const sheetInitialDetentIndex = options.sheetInitialDetentIndex;
+  let num4 = 0;
+  const tmp4 = undefined === sheetExpandsWhenScrolledToEdge || sheetExpandsWhenScrolledToEdge;
+  if (undefined !== sheetInitialDetentIndex) {
+    num4 = sheetInitialDetentIndex;
+  }
+  const sheetShouldOverflowTopInset = options.sheetShouldOverflowTopInset;
+  const sheetResizeAnimationEnabled = options.sheetResizeAnimationEnabled;
+  const tmp5 = undefined !== sheetShouldOverflowTopInset && sheetShouldOverflowTopInset;
+  const tmp6 = undefined === sheetResizeAnimationEnabled || sheetResizeAnimationEnabled;
+  ({ statusBarTranslucent, scrollEdgeEffects, unstable_headerInsets } = options);
+  let gestureDirection1;
+  ({ statusBarAnimation, statusBarHidden, statusBarStyle, statusBarBackgroundColor, unstable_sheetFooter, freezeOnBlur, contentStyle } = options);
+  if (nextDescriptor != null) {
+    gestureDirection1 = nextDescriptor.options.gestureDirection;
+  }
+  if (null != gestureDirection1) {
+    gestureDirection = gestureDirection1;
+  }
+  if (0 === index) {
+    str = "card";
+  }
+  const obj = num6(1506);
+  const colors = obj.useTheme().colors;
+  const obj2 = num6(1636);
+  safeAreaInsets = obj2.useSafeAreaInsets();
+  const context = react.useContext(num6(6859).HeaderShownContext);
+  let num5 = react.useContext(num6(6859).HeaderHeightContext);
+  const context1 = react.useContext(num6(6859).HeaderBackContext);
+  const obj4 = num6(6859);
+  const frameSize = obj4.useFrameSize((width) => width.width > width.height);
+  num6 = 0;
+  if (!context) {
+    let top;
+    if (unstable_headerInsets != null) {
+      top = unstable_headerInsets.top;
+    }
+    num6 = 0;
+    if (false !== top) {
+      num6 = safeAreaInsets.top;
+    }
+  }
+  const tmp8Result = num6(6859);
+  const frameSize1 = tmp8Result.useFrameSize((arg0) => 56 + num6);
+  const tmp8Result5 = num6(1506);
+  const preventedRoutes = tmp8Result5.usePreventRemoveContext().preventedRoutes;
+  let num7 = 2;
+  [tmp17, tmp18] = react.useState(frameSize1);
+  dependencyMap = tmp18;
+  _slicedToArray(react.useState(frameSize1), 2);
+  const useCallback = react.useCallback;
+  const tmp8Result6 = num6(10534);
+  const callback = useCallback(tmp8Result6.debounce(tmp18, 100), []);
+  _slicedToArray = 0;
+  let num8 = 0;
+  const tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5664).compatibilityFlags && true === tmp8(5664).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
+  if (null == header) {
+    num8 = 0;
+    if (!tmp21) {
+      let num9 = title.currentHeight;
+      if (num9 == null) {
+        num9 = 0;
+      }
+      const sum = -num9 + num6;
+      _slicedToArray = sum;
+      num8 = sum;
+    }
+  }
+  const tmp24 = closure_8(frameSize1);
+  react = tmp24;
+  const items = [num8, tmp24];
+  let tmp26 = statusBarTranslucent;
+  const memo = obj3.useMemo(() => hasOwnProperty.add(react, c3), items);
+  if (typeof statusBarTranslucent !== "boolean") {
+    tmp26 = 0 !== num6;
+  }
+  set = tmp27;
+  if (previousDescriptor) {
+    const tmp8Result7 = num6(6859);
+    title = tmp8Result7.getHeaderTitle(previousDescriptor.options, previousDescriptor.route.name);
+  } else if (context1 != null) {
+    title = context1.title;
+  }
+  const items1 = [null != previousDescriptor || null != context1, title];
+  const memo1 = obj3.useMemo(() => {
+    const tmp = closure_5;
+    if (tmp) {
+      return { href: "t", title };
+    }
+  }, items1);
+  let preventRemove;
+  if (preventedRoutes[route.key] != null) {
+    preventRemove = tmp29.preventRemove;
+  }
+  const obj5 = { route, headerBackButtonMenuEnabled, headerBackTitle, headerHeight: tmp17, headerShown: undefined === header && headerShown, headerTopInsetEnabled: tmp26, headerTransparent, headerBack: memo1 };
+  const useHeaderConfigProps = num6(10535).useHeaderConfigProps;
+  num6(10535);
+  const merged = Object.assign(options);
+  if (undefined !== preventRemove) {
+    headerBackButtonMenuEnabled = !preventRemove;
+  }
+  headerBackTitle = undefined;
+  if (undefined !== options.headerBackTitle) {
+    headerBackTitle = options.headerBackTitle;
+  }
+  let eventResult;
+  const headerConfigProps = useHeaderConfigProps(obj5);
+  if (null == header) {
+    const obj6 = { nativeEvent: obj7 };
+    const items2 = [obj6];
+    obj7 = { headerHeight: tmp24 };
+    const obj8 = {
+      useNativeDriver: true,
+      listener(nativeEvent) {
+          if (nativeEvent.nativeEvent) {
+            if (typeof nativeEvent.nativeEvent === "object") {
+              if ("headerHeight" in nativeEvent.nativeEvent) {
+                if (typeof nativeEvent.nativeEvent.headerHeight === "number") {
+                  const headerHeight = nativeEvent.nativeEvent.headerHeight;
+                  if (0 !== headerHeight) {
+                    const _Math = Math;
+                    if (Math.round(headerHeight) <= 56) {
+                      _undefined(headerHeight + safeAreaInsets.top);
+                    }
+                  }
+                  _undefined(headerHeight);
                 }
-                tmp8 = tmp9;
               }
-              tmp6 = tmp8;
             }
-            if (!tmp6) {
-              let tmp10 = tmp12;
-              if (2 <= num) {
-                tmp10 = tmp11;
-              }
-              if (tmp10) {
-                tmp10 = 2 <= num2;
-              }
-              if (tmp10) {
-                tmp10 = num2 <= 4;
-              }
-              tmp6 = tmp10;
-            }
-            tmp4[sum] = tmp6;
-          }
-          num2 = num2 + 1;
-        } while (num2 <= 7);
-      }
-    }
-    num = num + 1;
-  } while (num <= 7);
-};
-prototype.getBestMaskPattern = function() {
-  let tmp7;
-  const self = this;
-  let num = 0;
-  let num2 = 0;
-  let num3 = 0;
-  do {
-    let impl = self.makeImpl(true, num);
-    let obj = _mod10539;
-    let lostPoint = obj.getLostPoint(self);
-    let tmp5 = 0 === num;
-    tmp7 = num2;
-    let tmp8 = num3;
-    if (0 !== num) {
-      tmp5 = tmp8 > lostPoint;
-    }
-    if (tmp5) {
-      tmp7 = num;
-      tmp8 = lostPoint;
-    }
-    num = num + 1;
-    num3 = tmp8;
-    num2 = tmp7;
-  } while (num < 8);
-  return tmp7;
-};
-prototype.createMovieClip = function(createEmptyMovieClip, arg1, arg2) {
-  const self = this;
-  const emptyMovieClip = createEmptyMovieClip.createEmptyMovieClip(arg1, arg2);
-  this.make();
-  let num = 0;
-  if (0 < this.modules.length) {
-    do {
-      let num2;
-      let tmp2 = num;
-      let sum = tmp2 + 1;
-      for (let num2 = 0; num2 < self.modules[num].length; num2 = num2 + 1) {
-        if (self.modules[num][num2]) {
-          let tmp6 = num2;
-          let beginFillResult = emptyMovieClip.beginFill(0, 100);
-          let moveToResult = emptyMovieClip.moveTo(tmp6, tmp2);
-          let sum1 = tmp6 + 1;
-          let lineToResult = emptyMovieClip.lineTo(sum1, tmp2);
-          let lineToResult1 = emptyMovieClip.lineTo(sum1, sum);
-          let lineToResult2 = emptyMovieClip.lineTo(tmp6, sum);
-          let endFillResult = emptyMovieClip.endFill();
-        }
-      }
-      num = num + 1;
-    } while (num < self.modules.length);
-  }
-  return emptyMovieClip;
-};
-prototype.setupTimingPattern = function() {
-  const self = this;
-  let num = 8;
-  if (8 < this.moduleCount - 8) {
-    do {
-      if (null == self.modules[num][6]) {
-        self.modules[num][6] = num % 2 === 0;
-      }
-      num = num + 1;
-    } while (num < self.moduleCount - 8);
-  }
-  let num2 = 8;
-  if (8 < self.moduleCount - 8) {
-    do {
-      if (null == self.modules[6][num2]) {
-        self.modules[6][num2] = num2 % 2 === 0;
-      }
-      num2 = num2 + 1;
-    } while (num2 < self.moduleCount - 8);
-  }
-};
-prototype.setupPositionAdjustPattern = function() {
-  let num;
-  const self = this;
-  const obj = _mod10539;
-  const patternPosition = obj.getPatternPosition(this.typeNumber);
-  for (let num = 0; num < patternPosition.length; num = num + 1) {
-    let num2;
-    for (let num2 = 0; num2 < patternPosition.length; num2 = num2 + 1) {
-      let tmp2 = patternPosition[num];
-      let tmp3 = patternPosition[num2];
-      let num3 = -2;
-      if (null == self.modules[tmp2][tmp3]) {
-        let num4 = -2;
-        do {
-          do {
-            let tmp12 = tmp7;
-            let tmp9 = self.modules[tmp2 + num3];
-            let sum = tmp3 + num4;
-            if (-2 !== num3) {
-              tmp12 = tmp6;
-            }
-            if (!tmp12) {
-              tmp12 = -2 === num4;
-            }
-            if (!tmp12) {
-              tmp12 = 2 === num4;
-            }
-            if (!tmp12) {
-              let tmp13 = tmp5;
-              if (0 === num3) {
-                tmp13 = 0 === num4;
-              }
-              tmp12 = tmp13;
-            }
-            tmp9[sum] = tmp12;
-            num4 = num4 + 1;
-          } while (num4 <= 2);
-          num3 = num3 + 1;
-        } while (num3 <= 2);
-      }
-    }
-  }
-};
-prototype.setupTypeNumber = function(arg0) {
-  let num2;
-  const self = this;
-  const obj = _mod10539;
-  const bCHTypeNumber = obj.getBCHTypeNumber(this.typeNumber);
-  let num = 0;
-  do {
-    let tmp2 = !arg0;
-    if (!arg0) {
-      tmp2 = 1 === (bCHTypeNumber >> num & 1);
-    }
-    let _Math = Math;
-    self.modules[Math.floor(Math, num / 3)][num % 3 + self.moduleCount - 8 - 3] = tmp2;
-    num = num + 1;
-    num2 = 0;
-  } while (num < 18);
-  do {
-    let tmp4 = !arg0;
-    if (!arg0) {
-      tmp4 = 1 === (bCHTypeNumber >> num2 & 1);
-    }
-    let _Math2 = Math;
-    self.modules[num2 % 3 + self.moduleCount - 8 - 3][Math.floor(num2 / 3)] = tmp4;
-    num2 = num2 + 1;
-  } while (num2 < 18);
-};
-prototype.setupTypeInfo = function(arg0, arg1) {
-  let num2;
-  const self = this;
-  const tmp = this.errorCorrectLevel << 3 | arg1;
-  const obj = _mod10539;
-  const bCHTypeInfo = obj.getBCHTypeInfo(tmp);
-  let num = 0;
-  do {
-    let tmp3 = !arg0;
-    if (!arg0) {
-      tmp3 = 1 === (bCHTypeInfo >> num & 1);
-    }
-    if (num < 6) {
-      self.modules[num][8] = tmp3;
-    } else if (num < 8) {
-      self.modules[num + 1][8] = tmp3;
-    } else {
-      self.modules[self.moduleCount - 15 + num][8] = tmp3;
-    }
-    num = num + 1;
-    num2 = 0;
-  } while (num < 15);
-  do {
-    let tmp5 = !arg0;
-    if (!arg0) {
-      tmp5 = 1 === (bCHTypeInfo >> num2 & 1);
-    }
-    if (num2 < 8) {
-      self.modules[8][self.moduleCount - num2 - 1] = tmp5;
-    } else if (num2 < 9) {
-      self.modules[8][15 - num2 - 1 + 1] = tmp5;
-    } else {
-      self.modules[8][15 - num2 - 1] = tmp5;
-    }
-    num2 = num2 + 1;
-  } while (num2 < 15);
-  self.modules[self.moduleCount - 8][8] = !arg0;
-};
-prototype.mapData = function(arg0, arg1) {
-  const self = this;
-  const diff = this.moduleCount - 1;
-  const diff1 = this.moduleCount - 1;
-  if (0 < diff1) {
-    while (true) {
-      let tmp8 = num;
-      let tmp9 = num2;
-      let tmp10 = diff;
-      let diff2 = diff1;
-      if (6 === diff1) {
-        diff2 = diff1 - 1;
-        tmp8 = num;
-        tmp9 = num2;
-        tmp10 = diff;
-      }
-      let tmp13 = tmp8;
-      let tmp14 = tmp9;
-      let num4 = 0;
-      while (true) {
-        let sum;
-        let num5;
-        do {
-          let diff3 = diff2 - num4;
-          sum = tmp13;
-          num5 = tmp14;
-          if (null == self.modules[tmp10][diff3]) {
-            let flag = false;
-            if (tmp13 < arg0.length) {
-              flag = 1 === (arg0[tmp13] >>> tmp14 & 1);
-            }
-            let obj = _mod10539;
-            let tmp23 = flag;
-            if (obj.getMask(arg1, tmp10, diff3)) {
-              tmp23 = !flag;
-            }
-            self.modules[tmp10][diff3] = tmp23;
-            num5 = tmp14 - 1;
-            sum = tmp13;
-            if (-1 === num5) {
-              sum = tmp13 + 1;
-              num5 = 7;
-            }
-          }
-          num4 = num4 + 1;
-          tmp13 = sum;
-          tmp14 = num5;
-        } while (num4 < 2);
-        let sum1 = tmp10 + num3;
-        if (sum1 < 0) {
-          break;
-        } else {
-          tmp8 = sum;
-          tmp9 = num5;
-          tmp10 = sum1;
-          if (self.moduleCount <= sum1) {
-            break;
           }
         }
+    };
+    eventResult = set.event(items2, obj8);
+  }
+  const obj9 = { route, navigation, children: closure_10(ScreenStackItem, obj10) };
+  const NavigationProvider = tmp8(1506).NavigationProvider;
+  obj10 = { screenId: route.key, activityState: num7, style: StyleSheet.absoluteFill, "aria-hidden": !focused, customAnimationOnSwipe: animationMatchesGesture, fullScreenSwipeEnabled: fullScreenGestureEnabled, fullScreenSwipeShadowEnabled: tmp2, freezeOnBlur, gestureEnabled: false, homeIndicatorHidden: autoHideHomeIndicator, hideKeyboardOnSwipe: keyboardHandlingEnabled, navigationBarColor, navigationBarTranslucent, navigationBarHidden, replaceAnimation: str4, stackPresentation: str3, stackAnimation: animation, screenOrientation: orientation, sheetAllowedDetents, sheetLargestUndimmedDetentIndex: num2, sheetGrabberVisible: tmp3, sheetInitialDetentIndex: num4, sheetCornerRadius: num, sheetElevation: num3, sheetExpandsWhenScrolledToEdge: tmp4, sheetShouldOverflowTopInset: tmp5, sheetDefaultResizeAnimationEnabled: tmp6, statusBarAnimation, statusBarHidden, statusBarStyle, statusBarColor: statusBarBackgroundColor, statusBarTranslucent, swipeDirection: gestureDirection, transitionDuration: animationDuration, onWillAppear, onWillDisappear, onAppear, onDisappear, onDismissed, onGestureCancel, onSheetDetentChanged, gestureResponseDistance, nativeBackButtonDismissalEnabled: false, onHeaderBackButtonClicked, preventNativeDismiss: preventRemove, scrollEdgeEffects: rect, onNativeDismissCancelled, onHeaderHeightChange: eventResult, contentStyle: items3, headerConfig: headerConfigProps, unstable_sheetFooter, shouldFreeze, children: closure_10(Provider, obj12) };
+  ScreenStackItem = tmp8(5664).ScreenStackItem;
+  if (isPreloaded) {
+    num7 = 0;
+  }
+  if ("card" !== str) {
+    str3 = str;
+  }
+  let str7;
+  if (scrollEdgeEffects != null) {
+    str7 = scrollEdgeEffects.bottom;
+  }
+  if (str7 == null) {
+    str7 = "automatic";
+  }
+  rect = { bottom: str7, top: str8, left: str9, right: str10 };
+  str8 = undefined;
+  if (scrollEdgeEffects != null) {
+    str8 = scrollEdgeEffects.top;
+  }
+  if (str8 == null) {
+    str8 = "automatic";
+  }
+  str9 = undefined;
+  if (scrollEdgeEffects != null) {
+    str9 = scrollEdgeEffects.left;
+  }
+  if (str9 == null) {
+    str9 = "automatic";
+  }
+  str10 = undefined;
+  if (scrollEdgeEffects != null) {
+    str10 = scrollEdgeEffects.right;
+  }
+  if (str10 == null) {
+    str10 = "automatic";
+  }
+  let tmp38 = "transparentModal" !== str && "containedTransparentModal" !== str;
+  if (tmp38) {
+    tmp38 = { backgroundColor: colors.background };
+    const obj11 = { backgroundColor: colors.background };
+  }
+  items3 = [tmp38, contentStyle];
+  obj12 = { value: memo, children: tmp39(Provider2, obj13) };
+  Provider = tmp8(10537).AnimatedHeaderHeightContext.Provider;
+  let tmp41 = tmp17;
+  Provider2 = tmp8(6859).HeaderHeightContext.Provider;
+  tmp39 = closure_11;
+  if (false === headerShown) {
+    if (num5 == null) {
+      num5 = 0;
+    }
+    tmp41 = num5;
+  }
+  let tmp37Result = null;
+  obj13 = { value: tmp41, children: items5 };
+  if (null != headerBackground) {
+    const items4 = [closure_13.background, , ];
+    let translucent = null;
+    const tmp43 = closure_9;
+    if (headerTransparent) {
+      translucent = closure_13.translucent;
+    }
+    items4[1] = translucent;
+    const obj15 = { height: tmp17 };
+    items4[2] = obj15;
+    const obj14 = { style: items4, children: headerBackground() };
+    tmp37Result = tmp37(tmp43, obj14);
+  }
+  items5 = [tmp37Result, , ];
+  let tmp37Result2 = null;
+  if (null != header) {
+    tmp37Result2 = null;
+    if (false !== headerShown) {
+      const items6 = [closure_13.header, ];
+      let tmp47 = null;
+      if (headerTransparent) {
+        const items7 = [closure_13.absolute, ];
+        const obj16 = { minHeight: tmp17 };
+        items7[1] = obj16;
+        tmp47 = items7;
       }
+      items6[1] = tmp47;
+      const obj17 = { style: items6, children: closure_10(closure_9, obj18) };
+      obj18 = {
+        onLayout(nativeEvent) {
+              const height = nativeEvent.nativeEvent.layout.height;
+              _undefined(height);
+              value.setValue(height);
+            },
+        style: { pointerEvents: "box-none" },
+        children: header(obj19)
+      };
+      obj19 = { back: memo1, options, route, navigation };
+      tmp37Result2 = tmp37(tmp46, obj17);
     }
   }
-};
-QRCode.PAD0 = 236;
-QRCode.PAD1 = 17;
+  items5[1] = tmp37Result2;
+  let tmp48 = context;
+  const Provider3 = tmp8(6859).HeaderShownContext.Provider;
+  if (!context) {
+    tmp48 = tmp40;
+  }
+  const obj20 = { value: tmp48, children: closure_10(Provider4, obj21) };
+  obj21 = { value: memo1, children: render() };
+  Provider4 = tmp8(6859).HeaderBackContext.Provider;
+  items5[2] = closure_10(Provider3, obj20);
+  return closure_10(NavigationProvider, obj9);
+}
+const styles = StyleSheet.create({ container: { flex: 1 }, header: { zIndex: 1 }, absolute: { position: "absolute", top: 0, start: 0, end: 0 }, translucent: { position: "absolute", top: 0, start: 0, end: 0, zIndex: 1, elevation: 1 }, background: { overflow: "hidden" } });
 
-export default QRCode;
+export function NativeStackView(state) {
+  let ScreenStack;
+  let closure_5;
+  let combined;
+  let descriptors;
+  let obj5;
+  state = state.state;
+  ({ navigation: require, descriptors } = state);
+  const describe = state.describe;
+  let obj = require("_slicedToArray");
+  const setNextDismissedKey = obj.useDismissedRouteError(state).setNextDismissedKey;
+  const obj2 = require("react");
+  const invalidPreventRemoveError = obj2.useInvalidPreventRemoveError(descriptors);
+  const obj3 = require("module_10540");
+  const modalRouteKeys = obj3.getModalRouteKeys(state.routes, descriptors);
+  const preloadedRoutes = state.preloadedRoutes;
+  let closure_6 = preloadedRoutes.reduce((acc, key) => {
+    let tmp = acc[key.key];
+    key = key.key;
+    if (!tmp) {
+      tmp = describe(key, true);
+    }
+    acc[key] = tmp;
+    return acc;
+  }, {});
+  const obj4 = { children: closure_10(ScreenStack, obj5) };
+  const SafeAreaProviderCompat = require("module_6859").SafeAreaProviderCompat;
+  const routes = state.routes;
+  obj5 = {
+    style: closure_13.container,
+    children: combined.map((key, index) => {
+      let tmp16;
+      state = key;
+      let tmp2 = descriptors[key.key];
+      if (tmp2 == null) {
+        tmp2 = closure_6[key.key];
+      }
+      key = undefined;
+      index = state.index;
+      const diff = state.index - 1;
+      const tmp4 = state;
+      if (state.routes[index - 1] != null) {
+        key = tmp6.key;
+      }
+      let key1;
+      if (tmp4.routes[index + 1] != null) {
+        key1 = tmp8.key;
+      }
+      let tmp10;
+      if (key) {
+        tmp10 = tmp[key];
+      }
+      let tmp11;
+      if (key1) {
+        tmp11 = tmp[key1];
+      }
+      const hasItem = closure_5.includes(key.key);
+      if ("nativeFabricUIManager" in state) {
+        tmp16 = !(undefined !== closure_6[key.key] && undefined === descriptors[key.key] || index === index || diff === index || hasItem && false);
+      } else {
+        tmp16 = !tmp14 && !tmp15 && !tmp13;
+      }
+      let obj = {
+        index,
+        focused: tmp15,
+        shouldFreeze: tmp16,
+        descriptor: tmp2,
+        previousDescriptor: tmp10,
+        nextDescriptor: tmp11,
+        isPresentationModal: hasItem,
+        isPreloaded: tmp14,
+        onWillDisappear() {
+          const obj = { type: "transitionStart", data: { closing: true }, target: key.key };
+          require.emit(obj);
+        },
+        onWillAppear() {
+          const obj = { type: "transitionStart", data: { closing: false }, target: key.key };
+          require.emit(obj);
+        },
+        onAppear() {
+          const obj = { type: "transitionEnd", data: { closing: false }, target: key.key };
+          require.emit(obj);
+        },
+        onDisappear() {
+          const obj = { type: "transitionEnd", data: { closing: true }, target: key.key };
+          require.emit(obj);
+        },
+        onDismissed(nativeEvent) {
+          const dispatch = require.dispatch;
+          const obj = { source: key.key, target: state.key };
+          const StackActions = Link.StackActions;
+          const merged = Object.assign(StackActions.pop(nativeEvent.nativeEvent.dismissCount));
+          dispatch(obj);
+          setNextDismissedKey(key.key);
+        },
+        onHeaderBackButtonClicked() {
+          const dispatch = require.dispatch;
+          const obj = { source: key.key, target: state.key };
+          const StackActions = Link.StackActions;
+          const merged = Object.assign(StackActions.pop());
+          dispatch(obj);
+        },
+        onNativeDismissCancelled(nativeEvent) {
+          const dispatch = require.dispatch;
+          const obj = { source: key.key, target: state.key };
+          const StackActions = Link.StackActions;
+          const merged = Object.assign(StackActions.pop(nativeEvent.nativeEvent.dismissCount));
+          dispatch(obj);
+        },
+        onGestureCancel() {
+          const obj = { type: "gestureCancel", target: key.key };
+          require.emit(obj);
+        },
+        onSheetDetentChanged(nativeEvent) {
+          const obj = { type: "sheetDetentChange", target: key.key, data: { index: nativeEvent.nativeEvent.index, stable: nativeEvent.nativeEvent.isStable } };
+          require.emit(obj);
+        }
+      };
+      return closure_1_10(SceneView, obj, key.key);
+    })
+  };
+  ScreenStack = require("enableScreens").ScreenStack;
+  combined = routes.concat(state.preloadedRoutes);
+  return closure_10(SafeAreaProviderCompat, obj4);
+}

@@ -1,13 +1,13 @@
-// Module ID: 10856
-// Function ID: 10857
+// Module ID: 10922
+// Function ID: 10923
 // Name: useExpressionPickerTabData
-// Dependencies: [19, 1228, 1112, 2]
+// Dependencies: [19, 1229, 1113, 2]
 // Exports: default
 
-// Module 10856 (useExpressionPickerTabData)
-import intl4 from "intl" /* 1112 */;
+// Module 10922 (useExpressionPickerTabData)
+import intl4 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import size from "module_2" /* 2 */;
 
 let c3;

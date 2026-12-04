@@ -1,15 +1,15 @@
-// Module ID: 5688
-// Function ID: 5689
+// Module ID: 5752
+// Function ID: 5753
 // Name: Icon
-// Dependencies: [19, 17, 21, 5154, 575, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 2]
 // Exports: getIconSize, getIconStyle
 
-// Module 5688 (Icon)
+// Module 5752 (Icon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj;

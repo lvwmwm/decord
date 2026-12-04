@@ -1,19 +1,19 @@
-// Module ID: 12881
-// Function ID: 12882
+// Module ID: 12948
+// Function ID: 12949
 // Name: CommandOptionView
-// Dependencies: [19, 17, 5155, 21, 2121, 5154, 575, 504, 1657, 12882, 12883, 5672, 12884, 6876, 2]
+// Dependencies: [19, 17, 5219, 21, 2122, 5218, 575, 504, 1658, 12949, 12950, 5736, 12951, 6941, 2]
 // Exports: default
 
-// Module 12881 (CommandOptionView)
+// Module 12948 (CommandOptionView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import Server from "Server" /* 2121 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 12884 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import Server from "Server" /* 2122 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 12951 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -56,9 +56,9 @@ export default function CommandOptionView(option) {
   const items = [AccessibilityStore];
   const obj = option(504);
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
-  const ReduceMotion = option(1657).ReduceMotion;
+  const ReduceMotion = option(1658).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
-  const tmp2Result = option(12882);
+  const tmp2Result = option(12949);
   const optionEnteringAnimation = tmp2Result.useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   const EnteringAnimation = optionEnteringAnimation.EnteringAnimation;
@@ -66,9 +66,9 @@ export default function CommandOptionView(option) {
     if (option.required || isPreSelectedOption) {
       fn = (fn) => fn();
     }
-    const FadeOut = tmp2(1657).FadeOut;
+    const FadeOut = tmp2(1658).FadeOut;
     const reduceMotionResult = FadeOut.reduceMotion(tmp5);
-    const FadeInUp = tmp2(1657).FadeInUp;
+    const FadeInUp = tmp2(1658).FadeInUp;
     const obj2 = { transform: items1 };
     items1 = [{ translateY: -10 }];
     const withInitialValuesResult = FadeInUp.withInitialValues(obj2);
@@ -83,25 +83,25 @@ export default function CommandOptionView(option) {
     }
     let hasItem1 = items1.includes(option.type) && null == option.choices;
     const obj3 = { skipEntering: option.required || isPreSelectedOption, children: closure_5(AwaitAnimationContext, obj4) };
-    const LayoutAnimationConfig = tmp2(1657).LayoutAnimationConfig;
+    const LayoutAnimationConfig = tmp2(1658).LayoutAnimationConfig;
     obj4 = { handleQueuedCallback: fn, children: closure_5(View, obj5) };
-    AwaitAnimationContext = tmp2(12883).AwaitAnimationContext;
+    AwaitAnimationContext = tmp2(12950).AwaitAnimationContext;
     obj5 = {
       collapsable: false,
       entering: EnteringAnimation,
-      exiting: option(12882).ExitingAnimation,
-      layout: option(12882).LayoutAnimation,
+      exiting: option(12949).ExitingAnimation,
+      layout: option(12949).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },
       children: closure_6(tmp21, obj6)
     };
-    View = _modDef1657.View;
+    View = _modDef1658.View;
     obj6 = { collapsable: false, style, children: items2 };
     tmp21 = View;
     if (hasItem1) {
       const obj7 = { style: tmp.labelText, variant: "body-sm/semibold", color: "text-subtle", children: option.displayName };
-      hasItem1 = tmp18(tmp2(5672).Text, obj7);
+      hasItem1 = tmp18(tmp2(5736).Text, obj7);
     }
     items2 = [hasItem1, , , ];
     const obj8 = {
@@ -127,13 +127,13 @@ export default function CommandOptionView(option) {
     };
     items2[1] = closure_5(AppLauncherCommandOptionDefault, obj8);
     const obj9 = { style: tmp.optionDescription, variant: "body-xs/medium", color: "text-muted", children: option.displayDescription };
-    items2[2] = closure_5(option(5672).Text, obj9);
+    items2[2] = closure_5(option(5736).Text, obj9);
     if (hasItem) {
       const obj10 = { collapsable: false, entering: reduceMotionResult1, exiting: reduceMotionResult, style: tmp.optionErrorContainer, children: items3 };
-      const View2 = tmp19(1657).View;
-      items3 = [closure_5(option(6876).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
+      const View2 = tmp19(1658).View;
+      items3 = [closure_5(option(6941).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
       const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", children: optionValidationResults[option.name].error };
-      items3[1] = closure_5(option(5672).Text, obj11);
+      items3[1] = closure_5(option(5736).Text, obj11);
       hasItem = tmp20(View2, obj10);
     }
     items2[3] = hasItem;

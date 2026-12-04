@@ -1,16 +1,16 @@
-// Module ID: 7745
-// Function ID: 7746
+// Module ID: 7810
+// Function ID: 7811
 // Name: createProxyTicket
-// Dependencies: [5, 7739, 502, 1071, 7740, 1286, 5353, 5274, 7738, 2]
+// Dependencies: [5, 7804, 502, 1071, 7805, 1287, 5417, 5338, 7803, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket, rememberProxyTicket
 
-// Module 7745 (createProxyTicket)
+// Module 7810 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5353 */;
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7740 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7805 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7739 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7804 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

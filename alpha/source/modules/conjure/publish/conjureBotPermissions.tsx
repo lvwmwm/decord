@@ -1,13 +1,13 @@
-// Module ID: 7761
-// Function ID: 7762
+// Module ID: 7826
+// Function ID: 7827
 // Name: conjureBotPermissions
-// Dependencies: [1071, 1083, 7762, 2]
+// Dependencies: [1071, 1083, 7827, 2]
 // Exports: approvesConjureProjectPermissions, conjureBotPermissionEntries, conjureBotPermissionNames, conjureBotPermissionsWithin, conjurePendingBotPermissions
 
-// Module 7761 (conjureBotPermissions)
+// Module 7826 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7762 */;
+import permissions from "permissions" /* 7827 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,13 +37,13 @@ export function conjurePendingBotPermissions(integrationStatus) {
   }
   return tmp2;
 }
-export function conjureBotPermissionsWithin(result, prop) {
+export function conjureBotPermissionsWithin(result, arg1) {
   const filter = BigFlagUtilsAll.filter;
   BigFlagUtilsAll;
   const deserializer = BigFlagUtilsAll;
   const deserializeResult = deserializer.deserialize(result);
   const deserializer2 = BigFlagUtilsAll;
-  const str = filter(deserializeResult, deserializer2.deserialize(prop));
+  const str = filter(deserializeResult, deserializer2.deserialize(arg1));
   let str1 = null;
   const obj = BigFlagUtilsAll;
   if (!obj.equals(str, BigFlagUtilsAll.EMPTY_FLAG)) {

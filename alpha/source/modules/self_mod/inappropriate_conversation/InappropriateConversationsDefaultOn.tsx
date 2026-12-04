@@ -1,11 +1,11 @@
-// Module ID: 11476
-// Function ID: 11477
+// Module ID: 11543
+// Function ID: 11544
 // Name: InappropriateConversationsDefaultOn
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: isEligibleForInappropriateConversationDefaultOn, useIsEligibleForInappropriateConversationDefaultOn
 
-// Module 11476 (InappropriateConversationsDefaultOn)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
+// Module 11543 (InappropriateConversationsDefaultOn)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-04-inappropriate-conversations-default-on", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

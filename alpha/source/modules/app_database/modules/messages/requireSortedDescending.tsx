@@ -1,10 +1,10 @@
-// Module ID: 6467
-// Function ID: 6468
+// Module ID: 6531
+// Function ID: 6532
 // Name: requireSortedDescending
 // Dependencies: [38, 11, 2]
 // Exports: requireSortedDescending
 
-// Module 6467 (requireSortedDescending)
+// Module 6531 (requireSortedDescending)
 import _modDef38 from "module_38" /* 38 */;
 import size from "module_2" /* 2 */;
 

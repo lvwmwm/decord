@@ -1,13 +1,13 @@
-// Module ID: 7669
-// Function ID: 7670
+// Module ID: 7734
+// Function ID: 7735
 // Name: GuildOnboardingHomeTypes
-// Dependencies: [5003, 1071, 1256, 5091, 2]
+// Dependencies: [5067, 1071, 1257, 5155, 2]
 // Exports: actionsFromServer, isChannelValidForNewMemberAction, isChannelValidForResourceChannel, isSettingsValid, isWelcomeMessageEmpty, settingsFromServer, settingsToServer
 
-// Module 7669 (GuildOnboardingHomeTypes)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+// Module 7734 (GuildOnboardingHomeTypes)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

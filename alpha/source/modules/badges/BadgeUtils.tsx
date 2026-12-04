@@ -1,14 +1,14 @@
-// Module ID: 13762
-// Function ID: 13763
+// Module ID: 13827
+// Function ID: 13828
 // Name: BadgeUtils
-// Dependencies: [8677, 8678, 1112, 8795, 2156, 2]
-// Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, getUnhideableBadgeIds, groupCustomizableBadges, isBetaBadgeId, isPersonalizationGatedBadge
+// Dependencies: [8741, 8742, 1113, 8858, 2157, 2]
+// Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, groupCustomizableBadges, isPersonalizationGatedBadge
 
-// Module 13762 (BadgeUtils)
-import intl2 from "intl" /* 1112 */;
-import Constants from "Constants" /* 8677 */;
-import BadgeId from "BadgeId" /* 8678 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8795 */;
+// Module 13827 (BadgeUtils)
+import intl2 from "intl" /* 1113 */;
+import Constants from "Constants" /* 8741 */;
+import BadgeId from "BadgeId" /* 8742 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8858 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -24,10 +24,15 @@ function getProfileBadgeIconUrl(iconSrc) {
   return iconSrc;
 }
 const getBadgeAssetFromCDN = Constants.getBadgeAssetFromCDN;
-let items = [BadgeId.BadgeId.GAME_VARIETY, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.STREAMING];
+const items = [BadgeId.BadgeId.GAME_VARIETY, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.STREAMING];
 const set = new Set(items);
-let items1 = [BadgeId.BadgeId.ACCOUNT_AGE, BadgeId.BadgeId.STREAMING, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.GAME_VARIETY];
+const items1 = [BadgeId.BadgeId.ACCOUNT_AGE, BadgeId.BadgeId.STREAMING, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.GAME_VARIETY];
+const items2 = [, ];
 const set1 = new Set(items1);
+const set2 = new Set();
+items2[0] = BadgeId.BadgeId.STAFF;
+items2[1] = BadgeId.BadgeId.PREMIUM_TENURE;
+const set3 = new Set(items2);
 let result = size.fileFinishedImporting("modules/badges/BadgeUtils.tsx");
 
 export const MAX_DISPLAYED_PROFILE_BADGES = 6;
@@ -36,9 +41,7 @@ export function isPersonalizationGatedBadge(badge_id) {
   return set.has(badge_id);
 }
 export const BETA_BADGE_IDS = set1;
-export function isBetaBadgeId(badgeId) {
-  return set1.has(badgeId);
-}
+export const NEW_INDICATOR_BADGE_IDS = set2;
 export function getDisplayTier(badge) {
   const tiers = badge.tiers;
   if (null != tiers) {
@@ -59,9 +62,9 @@ export function getDisplayTier(badge) {
 export function getAlwaysVisibleCopy(badge_id) {
   let nPQVxb;
   if (badge_id === BadgeId.BadgeId.STAFF) {
-    nPQVxb = tmp(1112).t.t3udZb;
+    nPQVxb = tmp(1113).t.t3udZb;
   } else {
-    nPQVxb = tmp(1112).t.nPQVxb;
+    nPQVxb = tmp(1113).t.nPQVxb;
   }
   return nPQVxb;
 }
@@ -81,24 +84,7 @@ export function getDirectoryBadges(stateFromStoresArray) {
   }
   return { earnable, owned };
 }
-export function getUnhideableBadgeIds(tenureBadgeHideable) {
-  let _Set1;
-  const _Set = Set;
-  tenureBadgeHideable = tenureBadgeHideable.tenureBadgeHideable;
-  const STAFF = BadgeId.BadgeId.STAFF;
-  if (tenureBadgeHideable) {
-    const items = [STAFF];
-    const self3 = this;
-    const self4 = this;
-    _Set1 = new _Set(items);
-  } else {
-    const items1 = [STAFF, BadgeId.BadgeId.PREMIUM_TENURE];
-    const self = this;
-    const self2 = this;
-    _Set1 = new _Set(items1);
-  }
-  return _Set1;
-}
+export const UNHIDEABLE_BADGE_IDS = set3;
 export function groupCustomizableBadges(memo) {
   const fixedBadges = [];
   const reorderableBadges = [];
@@ -129,7 +115,7 @@ export function getProfileBadgeLabel(description, info_label) {
     const obj = BadgeIdResolution;
     const tmp = require;
     if (!obj.isLegacyBadgeId(info_label.badge_id)) {
-      tmp(2156);
+      tmp(2157);
     }
     return info_label;
   }
@@ -206,9 +192,9 @@ export function getBadgeUnlockLabel(badge, previousTierKey) {
     found = tiers.find((key) => key.key === closure_0);
   }
   if (null != found) {
-    K3TdAp = tmp(1112).t.K3TdAp;
+    K3TdAp = tmp(1113).t.K3TdAp;
   } else {
-    K3TdAp = tmp(1112).t["4oIsxf"];
+    K3TdAp = tmp(1113).t["4oIsxf"];
   }
   return string(K3TdAp);
 }

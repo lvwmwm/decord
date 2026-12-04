@@ -1,28 +1,28 @@
-// Module ID: 13100
-// Function ID: 13101
+// Module ID: 13167
+// Function ID: 13168
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5155, 6026, 1071, 1391, 21, 5154, 1380, 575, 1657, 5698, 5681, 504, 5683, 4979, 5100, 8373, 1415, 7535, 1257, 7596, 11300, 1710, 5581, 7610, 5672, 1112, 12994, 13101, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 5219, 6090, 1071, 1392, 21, 5218, 1381, 575, 1658, 5762, 5745, 504, 5747, 5043, 5164, 8438, 1416, 7600, 1258, 7661, 11367, 1711, 5645, 7675, 5736, 1113, 13061, 13168, 5750, 2]
 // Exports: default
 
-// Module 13100 (DoubleTapToReactActionSheet)
+// Module 13167 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ let obj7;
 let obj8;
 let tmp;
 let unpackModuleId;
-const DoubleTapToReactUtils = tmp(8373);
+const DoubleTapToReactUtils = tmp(8438);
 function EmojiConfetti(arg0) {
   let bottom;
   let emojiComponent;
@@ -59,13 +59,13 @@ function EmojiConfetti(arg0) {
   let sharedValue1;
   ({ emojiComponent, top, left } = arg0);
   let tmp = sharedValue1;
-  let obj = require("module_1657");
+  let obj = require("module_1658");
   const sharedValue = obj.useSharedValue(0);
-  let obj2 = require("module_1657");
+  let obj2 = require("module_1658");
   sharedValue1 = obj2.useSharedValue(0);
-  let obj3 = require("module_1657");
+  let obj3 = require("module_1658");
   const sharedValue2 = obj3.useSharedValue(0.2);
-  let obj4 = require("module_1657");
+  let obj4 = require("module_1658");
   const sharedValue3 = obj4.useSharedValue(0);
   let obj5 = require("useMountEffect");
   const mountLayoutEffect = obj5.useMountLayoutEffect(() => {
@@ -80,29 +80,29 @@ function EmojiConfetti(arg0) {
       num = 50 + 150 * Math.random();
     }
     set = tmp.set;
-    const withSequence = _mod1657.withSequence;
-    _mod1657;
+    const withSequence = _mod1658.withSequence;
+    _mod1658;
     const obj = timing_timing;
     const withTimingResult = obj.withTiming(0, { duration: num });
     const withTiming = timing_timing.withTiming;
-    const obj2 = { duration: 600, easing: Easing.out(_mod1657.Easing.ease) };
+    const obj2 = { duration: 600, easing: Easing.out(_mod1658.Easing.ease) };
     timing_timing;
     const result = 10 * Math.random();
-    Easing = _mod1657.Easing;
+    Easing = _mod1658.Easing;
     const result1 = set(withSequence(withTimingResult, withTiming(result + 35, obj2)));
     set2 = tmp2.set;
-    const withSequence2 = _mod1657.withSequence;
-    _mod1657;
+    const withSequence2 = _mod1658.withSequence;
+    _mod1658;
     const obj3 = timing_timing;
     const withTimingResult1 = obj3.withTiming(0, { duration: num });
     const withTiming2 = timing_timing.withTiming;
-    const obj4 = { duration: 600, easing: _mod1657.Easing.ease };
+    const obj4 = { duration: 600, easing: _mod1658.Easing.ease };
     timing_timing;
     const result2 = 40 * Math.random();
     set2(withSequence2(withTimingResult1, withTiming2(result2 + 20, obj4)));
     set3 = tmp3.set;
-    const withSequence3 = _mod1657.withSequence;
-    _mod1657;
+    const withSequence3 = _mod1658.withSequence;
+    _mod1658;
     const obj5 = timing_timing;
     const withTimingResult2 = obj5.withTiming(0, { duration: num });
     const obj6 = timing_timing;
@@ -110,8 +110,8 @@ function EmojiConfetti(arg0) {
     const obj7 = timing_timing;
     set3(withSequence3(withTimingResult2, withTimingResult3, obj7.withTiming(0.5, { duration: 360 })));
     set4 = tmp4.set;
-    const withSequence4 = _mod1657.withSequence;
-    _mod1657;
+    const withSequence4 = _mod1658.withSequence;
+    _mod1658;
     const obj8 = timing_timing;
     const withTimingResult4 = obj8.withTiming(0, { duration: num });
     const obj9 = timing_timing;
@@ -119,7 +119,7 @@ function EmojiConfetti(arg0) {
     const obj10 = timing_timing;
     set4(withSequence4(withTimingResult4, withTimingResult5, obj10.withTiming(0, { duration: 240 })));
   });
-  let obj6 = require("module_1657");
+  let obj6 = require("module_1658");
   let items = [closure_14, sharedValue2, left, sharedValue1, top, sharedValue, sharedValue3];
   let c0;
   let c1;
@@ -253,12 +253,12 @@ export default function DoubleTapToReactActionSheet(emoji) {
   first2 = tmp9[0];
   let closure_6 = tmp9[1];
   ref = first2.useRef(null);
-  let obj3 = require("module_1657");
+  let obj3 = require("module_1658");
   const sharedValue = obj3.useSharedValue(0);
   let items1 = [closure_17, , ];
-  const useAnimatedStyle = require("module_1657").useAnimatedStyle;
-  const tmp12 = require("module_1657");
-  items1[1] = require("module_1657").interpolate;
+  const useAnimatedStyle = require("module_1658").useAnimatedStyle;
+  const tmp12 = require("module_1658");
+  items1[1] = require("module_1658").interpolate;
   items1[2] = sharedValue;
   let c0;
   let c1;
@@ -457,17 +457,17 @@ export default function DoubleTapToReactActionSheet(emoji) {
     if (stateFromStores) {
       const result = set(0);
     } else {
-      const withSequence = _mod1657.withSequence;
+      const withSequence = _mod1658.withSequence;
       let obj = timing_timing;
       const withTimingResult = obj.withTiming(0, { duration: 0 });
-      const obj2 = { duration: 100, easing: Easing.out(_mod1657.Easing.quad) };
+      const obj2 = { duration: 100, easing: Easing.out(_mod1658.Easing.quad) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1657.Easing;
+      Easing = _mod1658.Easing;
       const withTimingResult1 = withTiming(1, obj2);
       const items = [closure_19, , ];
       const withTiming2 = timing_timing.withTiming;
-      items[1] = _mod1710.scheduleOnRN;
+      items[1] = _mod1711.scheduleOnRN;
       items[2] = closure_0;
       let c0;
       let c1;
@@ -483,7 +483,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
       DoubleTapToReactActionSheetTsx4.__workletHash = 601184467601;
       DoubleTapToReactActionSheetTsx4.__initData = tmp14;
       const withTiming2Result = withTiming2(1, { duration: 100 }, undefined, DoubleTapToReactActionSheetTsx4);
-      const tmp4Result = tmp4(5683);
+      const tmp4Result = tmp4(5747);
       const result1 = set(withSequence(withTimingResult, withTimingResult1, withTiming2Result, tmp4Result.withSpring(0, { stiffness: 2000, damping: 70, mass: 3 })));
     }
     if (null != ref.current) {

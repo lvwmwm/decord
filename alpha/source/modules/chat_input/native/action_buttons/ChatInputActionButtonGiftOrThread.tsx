@@ -1,18 +1,18 @@
-// Module ID: 12953
-// Function ID: 12954
+// Module ID: 13020
+// Function ID: 13021
 // Name: ChatInputActionButtonGiftOrThread
-// Dependencies: [19, 17, 12709, 21, 5154, 12954, 12947, 1112, 12945, 12956, 5663, 575, 5215, 2]
+// Dependencies: [19, 17, 12776, 21, 5218, 13021, 13014, 1113, 13012, 13023, 5727, 575, 5279, 2]
 
-// Module 12953 (ChatInputActionButtonGiftOrThread)
+// Module 13020 (ChatInputActionButtonGiftOrThread)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5663 */;
-import ChatInputConstants from "ChatInputConstants" /* 12709 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 12947 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 12954 */;
+import useToken from "useToken" /* 5727 */;
+import ChatInputConstants from "ChatInputConstants" /* 12776 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13014 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13021 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, cleanup) {
@@ -31,20 +31,20 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
   if (shouldShowThread) {
     const obj2 = {
       accessible,
-      accessibilityLabel: intl.string(onPress(1112).t["4WNcpu"]),
+      accessibilityLabel: intl.string(onPress(1113).t["4WNcpu"]),
       disabled: !canStartThreads,
-      IconComponent: onPress(12945).ThreadPlusIcon,
+      IconComponent: onPress(13012).ThreadPlusIcon,
       onPress(arg0) {
           return onPress(arg0, ChatInputActionType.THREAD);
         },
       style: styleButton
     };
     const tmp2Result = ChatInputActionButtonDefault;
-    intl = onPress(1112).intl;
+    intl = onPress(1113).intl;
     tmpResult = tmp(tmp2Result, obj2);
   } else {
     const obj3 = { accessible, channel, onPress, style: styleButtonWrapper, styleButton };
-    tmpResult = tmp(tmp2(12956), obj3);
+    tmpResult = tmp(tmp2(13023), obj3);
   }
   return <tmp4 key={arg0} cleanup={arg3} state={arg2}>{tmpResult}</tmp4>;
 }

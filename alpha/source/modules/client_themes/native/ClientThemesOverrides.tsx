@@ -1,14 +1,14 @@
-// Module ID: 8992
-// Function ID: 8993
+// Module ID: 9055
+// Function ID: 9056
 // Name: ClientThemesOverrides
-// Dependencies: [19, 5154, 5324, 8993, 2]
+// Dependencies: [19, 5218, 5388, 9056, 2]
 // Exports: useClientThemesOverride, useGradientBottom, useGradientMidpoint, useGradientTop
 
-// Module 8992 (ClientThemesOverrides)
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5324 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 8993 */;
+// Module 9055 (ClientThemesOverrides)
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5388 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9056 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = createStyles.createStyles({ none: { backgroundColor: "transparent" } });

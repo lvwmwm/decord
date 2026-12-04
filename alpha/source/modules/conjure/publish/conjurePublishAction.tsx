@@ -1,15 +1,15 @@
-// Module ID: 10638
-// Function ID: 10639
+// Module ID: 10705
+// Function ID: 10706
 // Name: conjurePublishAction
-// Dependencies: [10629, 1112, 4356, 7761, 10611, 2]
+// Dependencies: [10696, 1113, 4370, 7826, 10678, 2]
 // Exports: conjurePublishButtonState
 
-// Module 10638 (conjurePublishAction)
-import intl4 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10611 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10629 */;
+// Module 10705 (conjurePublishAction)
+import intl4 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10678 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10696 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {
@@ -71,7 +71,7 @@ function resolveConjurePublishAction(input) {
     if (false === tmp12) {
       const intl = intl4.intl;
       const format = intl.format;
-      const N4NkyR = _modDef4356.N4NkyR;
+      const N4NkyR = _modDef4370.N4NkyR;
       if (str3 == null) {
         str3 = "";
       }
@@ -103,8 +103,8 @@ function resolveConjurePublishAction(input) {
     }
     result1 = requiresPermissionReview(obj7);
   }
-  const obj8 = { label: intl2.string(_modDef4356["120EFN"]), intent: str4, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp27, disabledReason: formatResult, confirmReason: tmp28, missingSurface: tmp32, pendingBotPermissions: prop3 };
-  intl2 = tmp17(1112).intl;
+  const obj8 = { label: intl2.string(_modDef4370["120EFN"]), intent: str4, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp27, disabledReason: formatResult, confirmReason: tmp28, missingSurface: tmp32, pendingBotPermissions: prop3 };
+  intl2 = tmp17(1113).intl;
   str4 = "publish";
   if (result1) {
     str4 = "consent_then_publish";
@@ -126,9 +126,9 @@ function resolveConjurePublishAction(input) {
       if (tmp30) {
         format2Result = null;
         if (false === tmp29) {
-          const intl3 = tmp17(1112).intl;
+          const intl3 = tmp17(1113).intl;
           const format2 = intl3.format;
-          const eHYXFg = _modDef4356.eHYXFg;
+          const eHYXFg = _modDef4370.eHYXFg;
           if (str6 == null) {
             str6 = "";
           }

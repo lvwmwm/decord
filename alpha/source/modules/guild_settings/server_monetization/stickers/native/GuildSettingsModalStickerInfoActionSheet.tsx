@@ -1,15 +1,15 @@
-// Module ID: 20593
-// Function ID: 20594
+// Module ID: 20665
+// Function ID: 20666
 // Name: GuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6067, 21, 504, 10973, 5861, 1112, 7555, 7554, 575, 6850, 6759, 9926, 20585, 5886, 2]
+// Dependencies: [5, 32, 19, 17, 6131, 21, 504, 11040, 5925, 1113, 7620, 7619, 575, 6915, 6824, 9989, 20657, 5950, 2]
 
-// Module 20593 (GuildSettingsModalStickerInfoActionSheet)
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20585 */;
+// Module 20665 (GuildSettingsModalStickerInfoActionSheet)
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20657 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StickersStore from "StickersStore" /* 6067 */;
+import StickersStore from "StickersStore" /* 6131 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

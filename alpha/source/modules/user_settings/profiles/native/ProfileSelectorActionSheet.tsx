@@ -1,24 +1,24 @@
-// Module ID: 16285
-// Function ID: 16286
+// Module ID: 16353
+// Function ID: 16354
 // Name: ProfileSelectorActionSheet
-// Dependencies: [32, 19, 17, 5025, 6005, 16284, 21, 5154, 575, 6851, 1112, 10340, 6611, 504, 6012, 7255, 5595, 5163, 5581, 7555, 7554, 7323, 5672, 7529, 2]
+// Dependencies: [32, 19, 17, 5089, 6069, 16352, 21, 5218, 575, 6916, 1113, 10406, 6675, 504, 6076, 7320, 5659, 5227, 5645, 7620, 7619, 7388, 5736, 7594, 2]
 // Exports: default
 
-// Module 16285 (ProfileSelectorActionSheet)
+// Module 16353 (ProfileSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import TableRadioRow2 from "TableRadioRow" /* 6851 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16284 */;
+import intl5 from "intl" /* 1113 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import TableRadioRow2 from "TableRadioRow" /* 6916 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16352 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -71,14 +71,14 @@ let closure_13 = react.memo(function ProfileOptionRow(option) {
     }
   };
   if ("main" === option.type) {
-    const intl = tmp2(1112).intl;
-    name = intl.string(tmp2(1112).t["2p07FR"]);
+    const intl = tmp2(1113).intl;
+    name = intl.string(tmp2(1113).t["2p07FR"]);
   } else {
     name = option.guild.name;
   }
   if ("main" === option.type) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp2(10340).ClydeIcon;
+    const ClydeIcon = tmp2(10406).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj2);
   } else {
     const obj3 = { guild: option.guild, size: GuildIcon.GuildIconSizes.XSMALL };

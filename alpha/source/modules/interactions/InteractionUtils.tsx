@@ -1,20 +1,20 @@
-// Module ID: 8573
-// Function ID: 8574
+// Module ID: 8638
+// Function ID: 8639
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8328, 1071, 11, 8173, 8574, 6085, 1286, 2121, 5971, 8575, 572, 6086, 2, 6083]
+// Dependencies: [5, 502, 8393, 1071, 11, 8238, 8639, 6149, 1287, 2122, 6035, 8640, 572, 6150, 2, 6147]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
-// Module 8573 (InteractionUtils)
+// Module 8638 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2121 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6083 */;
-import InteractionTypes from "InteractionTypes" /* 6085 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8574 */;
-import _slicedToArray from "_slicedToArray" /* 8575 */;
+import Server from "Server" /* 2122 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6147 */;
+import InteractionTypes from "InteractionTypes" /* 6149 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8639 */;
+import _slicedToArray from "_slicedToArray" /* 8640 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8328 */;
+import InteractionStore from "InteractionStore" /* 8393 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -203,7 +203,7 @@ function handleInteractionResponse(nonce, ok, applicationId, channelId, guildId)
                   dispatch2(obj2);
                 }
                 let message;
-                const setFailed2 = tmp26(8574).setFailed;
+                const setFailed2 = tmp26(8639).setFailed;
                 InteractionActionCreators;
                 if (firstSkemaError != null) {
                   message = firstSkemaError.message;
@@ -378,7 +378,7 @@ export function canRetryInteractionData(interactionData) {
           } else {
             tmp4 = options1;
             items = options1;
-            if (options1[0].type !== tmp7(2121).ApplicationCommandOptionType.SUB_COMMAND) {
+            if (options1[0].type !== tmp7(2122).ApplicationCommandOptionType.SUB_COMMAND) {
               break;
             }
           }

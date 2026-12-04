@@ -1,24 +1,24 @@
-// Module ID: 15186
-// Function ID: 15187
+// Module ID: 15256
+// Function ID: 15257
 // Name: AIShimmer
-// Dependencies: [32, 19, 17, 21, 5154, 15187, 5215, 5672, 15188, 1657, 15189, 15190, 1710, 15184, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 15257, 5279, 5736, 15258, 1658, 15259, 15260, 1711, 15254, 2]
 
-// Module 15186 (AIShimmer)
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AIGlyphText from "AIGlyphText" /* 15184 */;
-import AIShimmerTypes from "AIShimmerTypes" /* 15187 */;
-import waveTransition2 from "waveTransition" /* 15188 */;
-import createWaveTransition2 from "createWaveTransition" /* 15190 */;
+// Module 15256 (AIShimmer)
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AIGlyphText from "AIGlyphText" /* 15254 */;
+import AIShimmerTypes from "AIShimmerTypes" /* 15257 */;
+import waveTransition2 from "waveTransition" /* 15258 */;
+import createWaveTransition2 from "createWaveTransition" /* 15260 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 let bandStart, fontScale, incomingTextEnd, obj1, outgoingTextStart, rounded;
 
 let c9;
@@ -220,13 +220,13 @@ function ShimmerLayers(pass) {
   const clippingWindowWidth2 = obj4.clippingWindowWidth;
   ({ animationProgress: animationProgress2, crossFadeOpacity: crossFadeOpacity2, animationWidth: animationWidth2, overshoot: overshoot2 } = obj4);
   let items = [closure_24, animationProgress2, , , , , ];
-  const useDerivedValue = pass(1657).useDerivedValue;
-  pass(1657);
-  items[2] = pass(15188).bandEdgesAt;
+  const useDerivedValue = pass(1658).useDerivedValue;
+  pass(1658);
+  items[2] = pass(15258).bandEdgesAt;
   items[3] = animationWidth2;
   items[4] = overshoot2;
-  items[5] = pass(15188).glyphLayerOpacityAt;
-  items[6] = pass(15188).easeTail;
+  items[5] = pass(15258).glyphLayerOpacityAt;
+  items[6] = pass(15258).easeTail;
   let c0;
   let c1;
   let c2;
@@ -251,7 +251,7 @@ function ShimmerLayers(pass) {
   const items2 = [closure_25, crossFadeOpacity2];
   c0 = undefined;
   [tmp17, tmp18] = items2;
-  const tmp6Result = pass(1657);
+  const tmp6Result = pass(1658);
   class AIShimmerNativeTsx10 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -266,7 +266,7 @@ function ShimmerLayers(pass) {
   const items4 = [closure_26, derivedValue];
   c0 = undefined;
   [tmp20, tmp21] = items4;
-  const tmp6Result4 = pass(1657);
+  const tmp6Result4 = pass(1658);
   class AIShimmerNativeTsx11 {
     constructor() {
       let items;
@@ -287,7 +287,7 @@ function ShimmerLayers(pass) {
   c0 = undefined;
   c1 = undefined;
   [tmp23, tmp24, tmp25] = items6;
-  const tmp6Result5 = pass(1657);
+  const tmp6Result5 = pass(1658);
   class AIShimmerNativeTsx12 {
     constructor() {
       let items;
@@ -308,7 +308,7 @@ function ShimmerLayers(pass) {
   c0 = undefined;
   c1 = undefined;
   [tmp27, tmp28, tmp29] = items8;
-  const tmp6Result6 = pass(1657);
+  const tmp6Result6 = pass(1658);
   class AIShimmerNativeTsx13 {
     constructor() {
       let items;
@@ -336,20 +336,20 @@ function ShimmerLayers(pass) {
   const obj5 = { style: items12, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items13 };
   items12 = [styles.layer, { width: animationWidth }, animatedStyle];
   const obj6 = { text: pass.slotA, shiftedText: memo, variant, color, animationWidth, clippingWindowWidth, animatedStyles: tmp2, styles };
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   items13 = [closure_7(ShimmerTextSlot, obj6), , ];
   const obj7 = { text: pass.slotB, shiftedText: memo1, variant, color, animationWidth, clippingWindowWidth, animatedStyles: tmp4, styles };
   items13[1] = closure_7(ShimmerTextSlot, obj7);
   const obj8 = { style: items14, children: closure_7(View3, obj9) };
   items14 = [styles.window, { width: clippingWindowWidth }, animatedStyle1];
-  const View2 = _modDef1657.View;
+  const View2 = _modDef1658.View;
   obj9 = { style: items15, children: closure_7(View4, obj10) };
   items15 = [styles.window, { width: clippingWindowWidth }, animatedStyle2];
-  View3 = _modDef1657.View;
+  View3 = _modDef1658.View;
   obj10 = { style: items16, children: closure_7(closure_16, obj11) };
   items16 = [styles.layer, { width: glyphCount * glyphFontSize }, animatedStyle3];
   obj11 = { animationProgress, slotCount: glyphCount, overshootInSlots: overshoot / glyphFontSize, glyphChoices: pass.band, fontSize: glyphFontSize, color: glyphColor, style: styles.glyphLayer };
-  View4 = _modDef1657.View;
+  View4 = _modDef1658.View;
   items13[2] = closure_7(View2, obj8);
   return closure_8(View, obj5);
 }
@@ -379,20 +379,20 @@ function ShimmerTextSlot(arg0) {
   ({ text, shiftedText } = arg0);
   const obj2 = { style: items, children: metroImportDefault(View2, obj3) };
   items = [styles.window, { width: clippingWindowWidth }, animatedStyles.plainWindow];
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   obj3 = { style: items1, children: metroImportDefault(Text_Text.Text, { variant, color, lineClamp: 1, ellipsizeMode: "clip", children: text }) };
   items1 = [styles.layer, { width: animationWidth }, animatedStyles.plainText];
-  View2 = _modDef1657.View;
+  View2 = _modDef1658.View;
   items2 = [metroImportDefault(View, obj2), ];
   const obj4 = { style: items3, children: metroImportDefault(View4, obj5) };
   items3 = [styles.window, { width: clippingWindowWidth }, animatedStyles.shiftedOuterWindow];
-  const View3 = _modDef1657.View;
+  const View3 = _modDef1658.View;
   obj5 = { style: items4, children: metroImportDefault(View5, obj6) };
   items4 = [styles.window, { width: clippingWindowWidth }, animatedStyles.shiftedInnerWindow];
-  View4 = _modDef1657.View;
+  View4 = _modDef1658.View;
   obj6 = { style: items5, children: metroImportDefault(Text_Text.Text, { variant, color, lineClamp: 1, ellipsizeMode: "clip", children: shiftedText }) };
   items5 = [styles.layer, { width: animationWidth }, animatedStyles.shiftedText];
-  View5 = _modDef1657.View;
+  View5 = _modDef1658.View;
   items2[1] = metroImportDefault(View3, obj4);
   return metroImportAll(React4, obj);
 }
@@ -426,7 +426,7 @@ function useAnimatedSlotStyles(clippingWindowWidth) {
   clippingWindowWidth = clippingWindowWidth.clippingWindowWidth;
   let tmp2 = dependencyMap;
   ({ animationProgress, slot, animationWidth, overshoot } = clippingWindowWidth);
-  const tmp3 = _mod1657;
+  const tmp3 = _mod1658;
   let items = [closure_17, animationProgress, , , , , ];
   const useDerivedValue = tmp3.useDerivedValue;
   items[2] = waveTransition2.bandEdgesAt;
@@ -460,7 +460,7 @@ function useAnimatedSlotStyles(clippingWindowWidth) {
   c0 = undefined;
   c1 = undefined;
   [tmp12, tmp13, tmp14] = items2;
-  const tmpResult = _mod1657;
+  const tmpResult = _mod1658;
   class AIShimmerNativeTsx4 {
     constructor() {
       value = closure_0.get();
@@ -485,7 +485,7 @@ function useAnimatedSlotStyles(clippingWindowWidth) {
   c0 = undefined;
   c1 = undefined;
   [tmp16, tmp17, tmp18] = items4;
-  const tmpResult5 = _mod1657;
+  const tmpResult5 = _mod1658;
   class AIShimmerNativeTsx5 {
     constructor() {
       value = closure_0.get();
@@ -508,8 +508,8 @@ function useAnimatedSlotStyles(clippingWindowWidth) {
   AIShimmerNativeTsx5.__initData = tmp16;
   const animatedStyle1 = tmpResult5.useAnimatedStyle(AIShimmerNativeTsx5);
   const items6 = [closure_20, derivedValue, ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  _mod1657;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items6[2] = waveTransition2.SHIFTED_OPACITY;
   c0 = undefined;
   c1 = undefined;
@@ -537,7 +537,7 @@ function useAnimatedSlotStyles(clippingWindowWidth) {
   c0 = undefined;
   c1 = undefined;
   [tmp25, tmp26, tmp27] = items8;
-  const tmpResult7 = _mod1657;
+  const tmpResult7 = _mod1658;
   class AIShimmerNativeTsx7 {
     constructor() {
       value = closure_0.get();
@@ -558,7 +558,7 @@ function useAnimatedSlotStyles(clippingWindowWidth) {
   c0 = undefined;
   c1 = undefined;
   [tmp29, tmp30, tmp31] = items10;
-  const tmpResult8 = _mod1657;
+  const tmpResult8 = _mod1658;
   class AIShimmerNativeTsx8 {
     constructor() {
       value = closure_0.get();
@@ -639,8 +639,8 @@ let closure_16 = react.memo(function GlyphBand(glyphChoices) {
   [tmp2, tmp3] = _slicedToArray(react.useState(glyphChoices), 2);
   const items = [closure_14, animationProgress, 30, , , , ];
   const tmp = _slicedToArray(react.useState(glyphChoices), 2);
-  const useAnimatedReaction = _mod1657.useAnimatedReaction;
-  _mod1657;
+  const useAnimatedReaction = _mod1658.useAnimatedReaction;
+  _mod1658;
   items[3] = waveTransition2.bandGlyphsAt;
   items[4] = slotCount;
   items[5] = glyphChoices;
@@ -662,7 +662,7 @@ let closure_16 = react.memo(function GlyphBand(glyphChoices) {
   AIShimmerNativeTsx1.__closure = items1;
   AIShimmerNativeTsx1.__workletHash = 11538958195002;
   AIShimmerNativeTsx1.__initData = tmp7;
-  const items2 = [closure_15, _mod1710.scheduleOnRN, tmp3];
+  const items2 = [closure_15, _mod1711.scheduleOnRN, tmp3];
   c0 = undefined;
   c1 = undefined;
   [tmp14, tmp15, tmp16] = items2;

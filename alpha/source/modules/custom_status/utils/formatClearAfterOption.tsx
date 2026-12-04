@@ -1,16 +1,16 @@
-// Module ID: 14550
-// Function ID: 14551
+// Module ID: 14617
+// Function ID: 14618
 // Name: formatClearAfterOption
-// Dependencies: [14531, 4976, 1112, 14535, 1088, 1256, 2]
+// Dependencies: [14599, 5040, 1113, 14603, 1088, 1257, 2]
 // Exports: default
 
-// Module 14550 (formatClearAfterOption)
+// Module 14617 (formatClearAfterOption)
 import DurationsDefault from "Durations" /* 1088 */;
-import intl10 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import Constants from "Constants" /* 14531 */;
-import getClearAfterDurationDefault from "getClearAfterDuration" /* 14535 */;
+import intl10 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import Constants from "Constants" /* 14599 */;
+import getClearAfterDurationDefault from "getClearAfterDuration" /* 14603 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;
@@ -46,8 +46,8 @@ export default function formatClearAfterOption(arg0) {
     } else {
       const formatToPlainString4 = intl9.formatToPlainString;
       const obj2 = { time: data7.formatTime(sum, { format: "short" }) };
-      const DN91Jz4 = tmp57(1112).t.DN91Jz;
-      data7 = tmp57(1112).intl.data;
+      const DN91Jz4 = tmp57(1113).t.DN91Jz;
+      data7 = tmp57(1113).intl.data;
       formatTimeResult = formatToPlainString4(DN91Jz4, obj2);
     }
     const _HermesInternal4 = HermesInternal;
@@ -77,8 +77,8 @@ export default function formatClearAfterOption(arg0) {
     } else {
       const formatToPlainString3 = intl7.formatToPlainString;
       const obj3 = { time: data5.formatTime(sum1, { format: "short" }) };
-      const DN91Jz3 = tmp40(1112).t.DN91Jz;
-      data5 = tmp40(1112).intl.data;
+      const DN91Jz3 = tmp40(1113).t.DN91Jz;
+      data5 = tmp40(1113).intl.data;
       formatTimeResult1 = formatToPlainString3(DN91Jz3, obj3);
     }
     const _HermesInternal3 = HermesInternal;
@@ -107,8 +107,8 @@ export default function formatClearAfterOption(arg0) {
     } else {
       const formatToPlainString2 = intl5.formatToPlainString;
       const obj4 = { time: data3.formatTime(sum2, { format: "short" }) };
-      const DN91Jz2 = tmp24(1112).t.DN91Jz;
-      data3 = tmp24(1112).intl.data;
+      const DN91Jz2 = tmp24(1113).t.DN91Jz;
+      data3 = tmp24(1113).intl.data;
       formatTimeResult2 = formatToPlainString2(DN91Jz2, obj4);
     }
     const _HermesInternal2 = HermesInternal;
@@ -138,8 +138,8 @@ export default function formatClearAfterOption(arg0) {
     } else {
       const formatToPlainString = intl3.formatToPlainString;
       const obj5 = { time: data.formatTime(sum3, { format: "short" }) };
-      const DN91Jz = tmp7(1112).t.DN91Jz;
-      data = tmp7(1112).intl.data;
+      const DN91Jz = tmp7(1113).t.DN91Jz;
+      data = tmp7(1113).intl.data;
       formatTimeResult3 = formatToPlainString(DN91Jz, obj5);
     }
     const _HermesInternal = HermesInternal;

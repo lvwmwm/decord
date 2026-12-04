@@ -1,9 +1,9 @@
-// Module ID: 5725
-// Function ID: 5726
+// Module ID: 5789
+// Function ID: 5790
 // Name: NewUserStore
 // Dependencies: [504, 572, 2]
 
-// Module 5725 (NewUserStore)
+// Module 5789 (NewUserStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

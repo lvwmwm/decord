@@ -1,19 +1,19 @@
-// Module ID: 14208
-// Function ID: 14209
+// Module ID: 14273
+// Function ID: 14274
 // Name: KrispLogo
-// Dependencies: [19, 17, 1192, 1071, 21, 2191, 1257, 1112, 5858, 504, 5161, 14209, 14210, 5866, 5672, 2]
+// Dependencies: [19, 17, 1193, 1071, 21, 2192, 1258, 1113, 5922, 504, 5225, 14274, 14275, 5930, 5736, 2]
 // Exports: default
 
-// Module 14208 (KrispLogo)
+// Module 14273 (KrispLogo)
 import get_initialized from "get initialized" /* 504 */;
-import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import shared from "shared" /* 5161 */;
-import LinkingDefault from "Linking" /* 5858 */;
+import intl4 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import shared from "shared" /* 5225 */;
+import LinkingDefault from "Linking" /* 5922 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -62,22 +62,22 @@ export default function KrispLogo() {
   const stateFromStores = obj.useStateFromStores(items, () => theme.theme);
   const obj2 = shared;
   if (obj2.isThemeLight(stateFromStores)) {
-    tmp4Result = tmp4(14209);
+    tmp4Result = tmp4(14274);
     tmp6 = tmp4;
   } else {
-    tmp4Result = tmp4(14210);
+    tmp4Result = tmp4(14275);
     tmp6 = tmp4;
   }
   const obj3 = { style: closure_12.detailsView, children: items1 };
   const obj4 = { style: closure_12.logo, source: tmp4Result, accessibilityLabel: intl.string(intl4.t.vFiCSx) };
-  const tmp6Result = tmp6(5866);
-  intl = tmp(1112).intl;
+  const tmp6Result = tmp6(5930);
+  intl = tmp(1113).intl;
   items1 = [authStore(tmp6Result, obj4), ];
   const obj5 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl4.t.hvVgAZ), onPress: handleKrispLinkPressed, children: authStore(Text, obj6) };
-  intl2 = tmp(1112).intl;
+  intl2 = tmp(1113).intl;
   obj6 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl4.t.hvVgAZ) };
-  Text = tmp(5672).Text;
-  intl3 = tmp(1112).intl;
+  Text = tmp(5736).Text;
+  intl3 = tmp(1113).intl;
   items1[1] = authStore(React3, obj5);
   return unpackModuleId(_false, obj3);
 };

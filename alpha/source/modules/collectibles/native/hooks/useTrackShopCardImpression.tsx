@@ -1,14 +1,14 @@
-// Module ID: 9424
-// Function ID: 9425
+// Module ID: 9487
+// Function ID: 9488
 // Name: useTrackShopCardImpression
-// Dependencies: [19, 8636, 7569, 1498, 8620, 8256, 5679, 1265, 8255, 5960, 2]
+// Dependencies: [19, 8701, 7634, 1499, 8685, 8321, 5743, 1266, 8320, 6024, 2]
 // Exports: useTrackShopCardImpression
 
-// Module 9424 (useTrackShopCardImpression)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import useTrackImpression from "useTrackImpression" /* 5679 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
+// Module 9487 (useTrackShopCardImpression)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import useTrackImpression from "useTrackImpression" /* 5743 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

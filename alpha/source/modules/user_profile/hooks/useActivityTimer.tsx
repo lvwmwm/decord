@@ -1,12 +1,12 @@
-// Module ID: 8817
-// Function ID: 8818
+// Module ID: 8880
+// Function ID: 8881
 // Name: useActivityTimer
-// Dependencies: [32, 19, 1088, 8592, 4998, 2]
+// Dependencies: [32, 19, 1088, 8657, 5062, 2]
 // Exports: default, formatTime, formatTimeForA11yLabel
 
-// Module 8817 (useActivityTimer)
+// Module 8880 (useActivityTimer)
 import DurationsDefault from "Durations" /* 1088 */;
-import utils from "utils" /* 8592 */;
+import utils from "utils" /* 8657 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ export default function useActivityTimer(start) {
   let first;
   importDefault = undefined;
   const end = start.end;
-  const interval = new first(4998).Interval();
+  const interval = new first(5062).Interval();
   first = _slicedToArray(closure_5(interval), 1)[0];
   [first1, importDefault] = closure_5(() => Date.now());
   const items = [first];

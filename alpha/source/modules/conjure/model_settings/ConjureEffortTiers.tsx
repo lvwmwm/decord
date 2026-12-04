@@ -1,21 +1,21 @@
-// Module ID: 19115
-// Function ID: 19116
+// Module ID: 19183
+// Function ID: 19184
 // Name: ConjureEffortTiers
-// Dependencies: [109, 19116, 1112, 4356, 19117, 2]
+// Dependencies: [109, 19184, 1113, 4370, 19185, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
 
-// Module 19115 (ConjureEffortTiers)
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19116 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19117 */;
+// Module 19183 (ConjureEffortTiers)
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19184 */;
+import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19185 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const intl3 = tmp2(1112);
+const intl3 = tmp2(1113);
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
-let obj = { simple: _modDef4356.Mqb8mc, balanced: _modDef4356.zCZfA6, complex: _modDef4356["8l2atm"] };
+let obj = { simple: _modDef4370.Mqb8mc, balanced: _modDef4370.zCZfA6, complex: _modDef4370["8l2atm"] };
 const CONJURE_MODEL_TIERS = ConjureModelSettingsTypes.CONJURE_MODEL_TIERS;
 const flatMapResult = CONJURE_MODEL_TIERS.flatMap((item, index) => {
   let items;
@@ -136,14 +136,14 @@ export function conjureTierStopLabel(value) {
   const modelTierMessageResult = obj.modelTierMessage(value);
   let stringResult = value;
   if (null != modelTierMessageResult) {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     stringResult = intl.string(modelTierMessageResult);
   }
   let combined = stringResult;
   if ("complex" === value) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4356["17yEQw"]);
+    combined = "" + stringResult + ", " + intl2.string(_modDef4370["17yEQw"]);
   }
   return combined;
 }

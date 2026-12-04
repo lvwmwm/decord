@@ -1,12 +1,12 @@
-// Module ID: 19383
-// Function ID: 19384
+// Module ID: 19452
+// Function ID: 19453
 // Name: useConjurePublishScheduleProposal
-// Dependencies: [5, 32, 19, 5338, 504, 14896, 14897, 1112, 4356, 19103, 2]
+// Dependencies: [5, 32, 19, 5402, 504, 14966, 14967, 1113, 4370, 19171, 2]
 // Exports: default
 
-// Module 19383 (useConjurePublishScheduleProposal)
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5338 */;
+// Module 19452 (useConjurePublishScheduleProposal)
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5402 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -123,16 +123,16 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   }), items2);
   let formatToPlainStringResult = null;
   if (trigger.next_run_at > _slicedToArray(react.useState(() => Date.now()), 1)[0]) {
-    let intl = tmp(1112).intl;
+    let intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { time: tmpResult.formatPublishScheduleTime(trigger.next_run_at) };
-    const orZDqY = _modDef4356.orZDqY;
-    tmpResult = tmp(19103);
+    const orZDqY = _modDef4370.orZDqY;
+    tmpResult = tmp(19171);
     formatToPlainStringResult = formatToPlainString(orZDqY, obj2);
   }
   let obj3 = { summary: tmpResult2.publishScheduleSummary(trigger.trigger), firstPublish: formatToPlainStringResult, status: tmp5, error: first, onTurnOn: tmp11 };
   tmp11 = undefined;
-  tmpResult2 = tmp(19103);
+  tmpResult2 = tmp(19171);
   if (stateFromStores) {
     let tmp12 = arg2;
     if (tmp12) {

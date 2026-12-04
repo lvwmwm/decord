@@ -1,15 +1,15 @@
-// Module ID: 11309
-// Function ID: 11310
+// Module ID: 11376
+// Function ID: 11377
 // Name: useEmojiColorPalette
-// Dependencies: [5155, 1192, 504, 5161, 8362, 2]
+// Dependencies: [5219, 1193, 504, 5225, 8427, 2]
 // Exports: useEmojiColorPalette
 
-// Module 11309 (useEmojiColorPalette)
+// Module 11376 (useEmojiColorPalette)
 import get_initialized from "get initialized" /* 504 */;
-import shared from "shared" /* 5161 */;
-import EmojiColorUtils from "EmojiColorUtils" /* 8362 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import shared from "shared" /* 5225 */;
+import EmojiColorUtils from "EmojiColorUtils" /* 8427 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/hooks/useEmojiColorPalette.tsx");

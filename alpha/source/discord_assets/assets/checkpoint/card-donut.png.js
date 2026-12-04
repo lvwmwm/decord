@@ -1,8 +1,8 @@
-// Module ID: 6093
-// Function ID: 6094
+// Module ID: 6157
+// Function ID: 6158
 // Dependencies: [2]
 
-// Module 6093
+// Module 6157
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-donut.png.js");

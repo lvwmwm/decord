@@ -1,16 +1,16 @@
-// Module ID: 17786
-// Function ID: 17787
+// Module ID: 17849
+// Function ID: 17850
 // Name: EncryptionSetting
-// Dependencies: [5380, 8379, 1071, 504, 17787, 1112, 11619, 17788, 2]
+// Dependencies: [5444, 8444, 1071, 504, 17850, 1113, 11686, 17851, 2]
 
-// Module 17786 (EncryptionSetting)
+// Module 17849 (EncryptionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 17787 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5380 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import intl2 from "intl" /* 1113 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 17850 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

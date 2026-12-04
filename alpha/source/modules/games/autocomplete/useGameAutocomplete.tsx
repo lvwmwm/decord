@@ -1,17 +1,17 @@
-// Module ID: 8924
-// Function ID: 8925
+// Module ID: 8987
+// Function ID: 8988
 // Name: useGameAutocomplete
-// Dependencies: [32, 19, 6736, 1071, 504, 6737, 8925, 8926, 2]
+// Dependencies: [32, 19, 6800, 1071, 504, 6801, 8988, 8989, 2]
 // Exports: useDebouncedGameAutocomplete
 
-// Module 8924 (useGameAutocomplete)
+// Module 8987 (useGameAutocomplete)
 import Constants from "Constants" /* 1071 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6737 */;
-import GameAutocompleteActionCreators from "GameAutocompleteActionCreators" /* 8925 */;
-import GameSearchSession from "GameSearchSession" /* 8926 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6801 */;
+import GameAutocompleteActionCreators from "GameAutocompleteActionCreators" /* 8988 */;
+import GameSearchSession from "GameSearchSession" /* 8989 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6736 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6800 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -22,10 +22,10 @@ let obj2;
 let _slicedToArray = _slicedToArray_mod;
 const QueryIds = Constants.QueryIds;
 let obj = {
-  getQueryId(name, arg1) {
+  getQueryId(arr3, arg1) {
     const GAME_AUTOCOMPLETE = QueryIds.GAME_AUTOCOMPLETE;
     const obj = GameAutocompleteUtils;
-    return GAME_AUTOCOMPLETE(obj.normalizeGameAutocompleteQuery(name), arg1);
+    return GAME_AUTOCOMPLETE(obj.normalizeGameAutocompleteQuery(arr3), arg1);
   },
   get(arg0, arg1) {
     results = GameAutocompleteStore.getResults(arg0, arg1);
@@ -52,7 +52,7 @@ let result = size.fileFinishedImporting("modules/games/autocomplete/useGameAutoc
 export const GAME_AUTOCOMPLETE_DEBOUNCE_MS = 200;
 export const GAME_AUTOCOMPLETE_DEBOUNCE_MAX_WAIT_MS = 500;
 export const useGameAutocomplete = fetchStore;
-export function useDebouncedGameAutocomplete(name, arg1) {
+export function useDebouncedGameAutocomplete(arr3, arg1) {
   let c1;
   let c2;
   let data;
@@ -67,7 +67,7 @@ export function useDebouncedGameAutocomplete(name, arg1) {
   let results2;
   let first;
   const obj = require("GameAutocompleteUtils");
-  const result = obj.normalizeGameAutocompleteQuery(name);
+  const result = obj.normalizeGameAutocompleteQuery(arr3);
   _slicedToArray = result;
   c1 = undefined;
   let tmp2 = _slicedToArray;

@@ -1,16 +1,16 @@
-// Module ID: 16542
-// Function ID: 16543
+// Module ID: 16609
+// Function ID: 16610
 // Name: handleDisableAccount
-// Dependencies: [5025, 1388, 1112, 7258, 16502, 5579, 2]
+// Dependencies: [5089, 1389, 1113, 7323, 16569, 5643, 2]
 // Exports: default
 
-// Module 16542 (handleDisableAccount)
-import intl5 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7258 */;
-import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 16502 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 16609 (handleDisableAccount)
+import intl5 from "intl" /* 1113 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7323 */;
+import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 16569 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/account/native/handleDisableAccount.tsx");
@@ -31,7 +31,7 @@ export default function handleDisableAccount() {
   const t = intl5.t;
   if (someResult) {
     const stringResult = string(t.vJiTOL);
-    const intl4 = tmp4(1112).intl;
+    const intl4 = tmp4(1113).intl;
     let obj = { title: stringResult, body: intl4.string(intl5.t.UyVVan) };
     const stringResult1 = intl4.string(intl5.t.UyVVan);
     const obj3 = AlertActionCreatorsDefault;
@@ -46,7 +46,7 @@ export default function handleDisableAccount() {
         const obj = UserSettingsAccountActionCreators;
         return obj.disableAccount(password, true);
       };
-      const intl3 = tmp4(1112).intl;
+      const intl3 = tmp4(1113).intl;
       const str3 = intl3.string(intl5.t["8lQ2rR"]);
       obj2.title = str3.toUpperCase();
       obj2.placeholder = formatted;
@@ -56,7 +56,7 @@ export default function handleDisableAccount() {
         const obj = UserSettingsAccountActionCreators;
         return obj.disableAccount(password, false);
       };
-      const intl2 = tmp4(1112).intl;
+      const intl2 = tmp4(1113).intl;
       const str2 = intl2.string(intl5.t.jf5GGb);
       obj2.title = str2.toUpperCase();
       obj2.placeholder = formatted;

@@ -1,13 +1,13 @@
-// Module ID: 2168
-// Function ID: 2169
+// Module ID: 2169
+// Function ID: 2170
 // Name: ApplicationStore
-// Dependencies: [32, 2146, 504, 572, 2]
+// Dependencies: [32, 2147, 504, 572, 2]
 
-// Module 2168 (ApplicationStore)
+// Module 2169 (ApplicationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import size from "module_2" /* 2 */;
 
 let attachments;
@@ -228,8 +228,8 @@ class ApplicationStore extends PersistedStore {
   isFetchingApplication(application_id) {
     return true === map5.get(application_id);
   }
-  isHydrated(applicationId) {
-    return set.has(applicationId);
+  isHydrated(application_id) {
+    return set.has(application_id);
   }
   didFetchingApplicationFail(applicationId) {
     return false === map5.get(applicationId);

@@ -1,20 +1,20 @@
-// Module ID: 17791
-// Function ID: 17792
+// Module ID: 17854
+// Function ID: 17855
 // Name: updatePersistentCodesEnabled
-// Dependencies: [5, 502, 5003, 5360, 9237, 1071, 572, 9236, 5825, 5579, 1112, 9240, 5982, 2]
+// Dependencies: [5, 502, 5067, 5424, 9300, 1071, 572, 9299, 5889, 5643, 1113, 9303, 6046, 2]
 // Exports: updatePersistentCodesEnabled
 
-// Module 17791 (updatePersistentCodesEnabled)
+// Module 17854 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9236 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9237 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9240 */;
+import intl4 from "intl" /* 1113 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9299 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9300 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9303 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import size from "module_2" /* 2 */;
 
 let body, c0, c1, c2, closure_4, closure_5, dispatchResult, getChannel, id, persistentCodesEnabled, voiceStateForUser;

@@ -1,10 +1,10 @@
-// Module ID: 5655
-// Function ID: 5656
+// Module ID: 5719
+// Function ID: 5720
 // Name: useIsScreenReaderEnabled
-// Dependencies: [17, 510, 560, 1264, 2]
+// Dependencies: [17, 510, 560, 1265, 2]
 // Exports: addScreenReaderEnabledListener, getIsScreenReaderEnabled, useIsScreenReaderEnabled
 
-// Module 5655 (useIsScreenReaderEnabled)
+// Module 5719 (useIsScreenReaderEnabled)
 import react_native from "react-native" /* 17 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

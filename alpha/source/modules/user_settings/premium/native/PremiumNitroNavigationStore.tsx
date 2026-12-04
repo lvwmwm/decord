@@ -1,13 +1,13 @@
-// Module ID: 10166
-// Function ID: 10167
+// Module ID: 10232
+// Function ID: 10233
 // Name: PremiumNitroNavigationStore
-// Dependencies: [5741, 2]
+// Dependencies: [5805, 2]
 
-// Module 10166 (PremiumNitroNavigationStore)
-import ZustandStore from "ZustandStore" /* 5741 */;
+// Module 10232 (PremiumNitroNavigationStore)
+import ZustandStore from "ZustandStore" /* 5805 */;
 import size from "module_2" /* 2 */;
 
-const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "raw" }));
+const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "isArray" }));
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumNitroNavigationStore.tsx");
 
 export default zustandStore;

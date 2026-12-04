@@ -1,11 +1,11 @@
-// Module ID: 15624
-// Function ID: 15625
+// Module ID: 15693
+// Function ID: 15694
 // Name: useConnectionFilteredAppIdentities
-// Dependencies: [19, 2152, 14808, 2]
+// Dependencies: [19, 2153, 14878, 2]
 // Exports: default
 
-// Module 15624 (useConnectionFilteredAppIdentities)
-import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2152 */;
+// Module 15693 (useConnectionFilteredAppIdentities)
+import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2153 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

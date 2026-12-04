@@ -1,21 +1,21 @@
-// Module ID: 8182
-// Function ID: 8183
+// Module ID: 8247
+// Function ID: 8248
 // Name: ThreadMessageStore
-// Dependencies: [5007, 5097, 1407, 5003, 6076, 1111, 1071, 12, 11, 6078, 504, 572, 2]
+// Dependencies: [5071, 5161, 1408, 5067, 6140, 1112, 1071, 12, 11, 6142, 504, 572, 2]
 
-// Module 8182 (ThreadMessageStore)
+// Module 8247 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ThreadConstants from "ThreadConstants" /* 1111 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
+import ThreadConstants from "ThreadConstants" /* 1112 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
 import size from "module_2" /* 2 */;
 
 let closure_13, thread;

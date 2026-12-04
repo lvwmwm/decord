@@ -1,22 +1,22 @@
-// Module ID: 10973
-// Function ID: 10974
+// Module ID: 11040
+// Function ID: 11041
 // Name: StickersActionCreators
-// Dependencies: [5, 5726, 2192, 6007, 1388, 6067, 1071, 1081, 5900, 1286, 572, 6462, 6520, 4984, 12, 5579, 1112, 2]
+// Dependencies: [5, 5790, 2193, 6071, 1389, 6131, 1071, 1081, 5964, 1287, 572, 6526, 6584, 5048, 12, 5643, 1113, 2]
 // Exports: addStickerPreview, clearStickerPreview, createGuildSticker, deleteGuildSticker, favoriteSticker, fetchGuildStickersWithCreator, fetchSticker, fetchStickerPack, fetchStickerPacks, unfavoriteSticker, updateGuildSticker
 
-// Module 10973 (StickersActionCreators)
+// Module 11040 (StickersActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import InlineUploaderDefault from "InlineUploader" /* 6520 */;
+import intl3 from "intl" /* 1113 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import InlineUploaderDefault from "InlineUploader" /* 6584 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6007 */;
-import UserStore from "UserStore" /* 1388 */;
-import StickersStore from "StickersStore" /* 6067 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
+import UserStore from "UserStore" /* 1389 */;
+import StickersStore from "StickersStore" /* 6131 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let _require, c1, c2, locale, stickerIds;
 
 let c10;
 let unpackModuleId;
-const f100470 = (item) => null != stickerById.getStickerById(item);
+const f100758 = (item) => null != stickerById.getStickerById(item);
 let obj = function _fetchStickerPack() {
   obj = _asyncToGenerator(async (packId, ingestStickers) => {
     let closure_2;
@@ -437,7 +437,7 @@ export function favoriteSticker(id) {
     if (GuildAvailabilityStore.totalUnavailableGuilds <= 0) {
       let found = stickerIds1;
       if (GatewayConnectionStore.isConnected()) {
-        found = stickerIds1.filter(f100470);
+        found = stickerIds1.filter(f100758);
       }
       tmp = found;
     }
@@ -445,7 +445,7 @@ export function favoriteSticker(id) {
     obj = _modDef12;
     if (obj.size(stickerIds.stickerIds) >= authStore) {
       const obj2 = { title: intl.string(intl3.t["+XYXtZ"]), body: intl2.formatToPlainString(intl3.t.JaIyFi, obj3) };
-      const show = tmp4(5579).show;
+      const show = tmp4(5643).show;
       AlertActionCreatorsDefault;
       intl = intl3.intl;
       intl2 = intl3.intl;
@@ -477,7 +477,7 @@ export function unfavoriteSticker(id) {
     if (GuildAvailabilityStore.totalUnavailableGuilds <= 0) {
       let found = stickerIds1;
       if (GatewayConnectionStore.isConnected()) {
-        found = stickerIds1.filter(f100470);
+        found = stickerIds1.filter(f100758);
       }
       tmp = found;
     }

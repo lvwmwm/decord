@@ -1,10 +1,10 @@
-// Module ID: 15700
-// Function ID: 15701
+// Module ID: 15768
+// Function ID: 15769
 // Name: AutoclippingDefaultOverrideExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 15700 (AutoclippingDefaultOverrideExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15768 (AutoclippingDefaultOverrideExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

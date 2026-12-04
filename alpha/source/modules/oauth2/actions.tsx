@@ -1,16 +1,16 @@
-// Module ID: 7807
-// Function ID: 7808
+// Module ID: 7872
+// Function ID: 7873
 // Name: oauth2/actions
-// Dependencies: [5, 5003, 5057, 1071, 1286, 5820, 1080, 2]
+// Dependencies: [5, 5067, 5121, 1071, 1287, 5884, 1080, 2]
 // Exports: acceptWhitelist, authorize, fetchAuthorization, fetchChannels, finishUserCode, finishUserCodeTwoWayLinkError, logoutWithRedirect, startSamsungAuthorization, verifyUserCode
 
-// Module 7807 (oauth2/actions)
+// Module 7872 (oauth2/actions)
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5820 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

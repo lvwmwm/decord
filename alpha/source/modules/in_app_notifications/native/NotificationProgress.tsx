@@ -1,17 +1,17 @@
-// Module ID: 10752
-// Function ID: 10753
+// Module ID: 10818
+// Function ID: 10819
 // Name: NotificationProgress
-// Dependencies: [32, 19, 17, 21, 5154, 575, 1657, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 1658, 2]
 // Exports: default
 
-// Module 10752 (NotificationProgress)
+// Module 10818 (NotificationProgress)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
+import _mod1658 from "module_1658" /* 1658 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -35,7 +35,7 @@ export default function NotificationProgress(percent) {
   [tmp3, c0] = react.useState(0);
   _slicedToArray(react.useState(0), 2);
   const callback = react.useCallback((nativeEvent) => _undefined(nativeEvent.nativeEvent.layout.width), []);
-  let obj = _mod1657;
+  let obj = _mod1658;
   let items = [closure_8, percent, tmp3];
   c0 = undefined;
   let c1;

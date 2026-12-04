@@ -1,10 +1,10 @@
-// Module ID: 8591
-// Function ID: 8592
+// Module ID: 8656
+// Function ID: 8657
 // Name: getFallbackHeroColor
 // Dependencies: [575, 2]
 // Exports: getFallbackHeroColor
 
-// Module 8591 (getFallbackHeroColor)
+// Module 8656 (getFallbackHeroColor)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

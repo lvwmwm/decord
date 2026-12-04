@@ -1,13 +1,13 @@
-// Module ID: 16178
-// Function ID: 16179
+// Module ID: 16246
+// Function ID: 16247
 // Name: VoiceSettingsEventsFactory
-// Dependencies: [5830, 1071, 5788, 12, 2]
+// Dependencies: [5894, 1071, 5852, 12, 2]
 // Exports: default
 
-// Module 16178 (VoiceSettingsEventsFactory)
+// Module 16246 (VoiceSettingsEventsFactory)
 import _modDef12 from "module_12" /* 12 */;
 import Constants2 from "Constants" /* 1071 */;
-import Constants from "Constants" /* 5830 */;
+import Constants from "Constants" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

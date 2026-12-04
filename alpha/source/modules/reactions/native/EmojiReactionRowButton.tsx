@@ -1,21 +1,21 @@
-// Module ID: 11857
-// Function ID: 11858
+// Module ID: 11924
+// Function ID: 11925
 // Name: EmojiReactionRowButton
-// Dependencies: [19, 17, 1391, 21, 5154, 575, 5161, 6768, 1112, 9415, 7535, 1415, 5103, 2]
+// Dependencies: [19, 17, 1392, 21, 5218, 575, 5225, 6833, 1113, 9478, 7600, 1416, 5167, 2]
 // Exports: EmojiPickerRowButton, EmojiReactionRowButton, getEmojiKey
 
-// Module 11857 (EmojiReactionRowButton)
+// Module 11924 (EmojiReactionRowButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import EmojiTypes from "EmojiTypes" /* 5103 */;
-import shared from "shared" /* 5161 */;
-import Pressables from "Pressables" /* 6768 */;
-import EmojiDefault from "Emoji" /* 7535 */;
+import intl2 from "intl" /* 1113 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import EmojiTypes from "EmojiTypes" /* 5167 */;
+import shared from "shared" /* 5225 */;
+import Pressables from "Pressables" /* 6833 */;
+import EmojiDefault from "Emoji" /* 7600 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const Platform = react_native.Platform;
@@ -48,10 +48,10 @@ export function EmojiPickerRowButton(iconSize) {
   const isThemeLightResult = obj2.isThemeLight(theme);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   const tmp5 = isThemeLightResult ? unsafe_rawColors.PRIMARY_500 : unsafe_rawColors.PRIMARY_300;
-  const PressableOpacity = tmp2(6768).PressableOpacity;
-  const intl = tmp2(1112).intl;
+  const PressableOpacity = tmp2(6833).PressableOpacity;
+  const intl = tmp2(1113).intl;
   const items = [tmp.emojiContainer, styles];
-  const ReactionIcon = tmp2(9415).ReactionIcon;
+  const ReactionIcon = tmp2(9478).ReactionIcon;
   if (str == null) {
     str = "md";
   }
@@ -92,7 +92,7 @@ export function EmojiReactionRowButton(emoji) {
     if (null != emoji.id) {
       const obj6 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
       ({ id: obj4.id, animated: obj4.animated } = emoji);
-      const tmp9Result = tmp9(1415);
+      const tmp9Result = tmp9(1416);
       url = tmp9Result.getEmojiURL(obj6);
     } else {
       url = emoji.url;

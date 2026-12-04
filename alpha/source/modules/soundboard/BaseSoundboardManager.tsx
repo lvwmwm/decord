@@ -1,13 +1,13 @@
-// Module ID: 16196
-// Function ID: 16197
+// Module ID: 16264
+// Function ID: 16265
 // Name: BaseSoundboardManager
-// Dependencies: [502, 2135, 2125, 572, 2]
+// Dependencies: [502, 2136, 2126, 572, 2]
 
-// Module 16196 (BaseSoundboardManager)
+// Module 16264 (BaseSoundboardManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import LifecycleManager from "LifecycleManager" /* 2125 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

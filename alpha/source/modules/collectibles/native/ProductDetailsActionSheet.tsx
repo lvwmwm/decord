@@ -1,30 +1,30 @@
-// Module ID: 8619
-// Function ID: 8620
+// Module ID: 8684
+// Function ID: 8685
 // Name: ProductDetailsActionSheet
-// Dependencies: [32, 19, 17, 8244, 1073, 1071, 1082, 21, 3, 5154, 575, 5691, 5215, 5161, 1112, 6888, 2116, 8620, 5723, 8618, 8255, 8621, 8622, 8623, 7569, 7596, 8635, 8640, 8636, 5679, 1265, 1257, 504, 8641, 8649, 8652, 8256, 8654, 8655, 8657, 8669, 6898, 8670, 8762, 8764, 14563, 14572, 1187, 14573, 14590, 7555, 9467, 10268, 9439, 10003, 11313, 5686, 14593, 8616, 2]
+// Dependencies: [32, 19, 17, 8309, 1073, 1071, 1082, 21, 3, 5218, 575, 5755, 5279, 5225, 1113, 6953, 2117, 8685, 5787, 8683, 8320, 8686, 8687, 8688, 7634, 7661, 8700, 8705, 8701, 5743, 1266, 1258, 504, 8706, 8714, 8716, 8321, 8718, 8719, 8721, 8733, 6963, 8734, 8825, 8827, 14630, 14639, 1188, 14640, 14657, 7620, 9530, 10335, 9502, 10067, 11380, 5750, 14660, 8681, 2]
 // Exports: default
 
-// Module 8619 (ProductDetailsActionSheet)
+// Module 8684 (ProductDetailsActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants2 from "Constants" /* 1082 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ButtonConstants from "ButtonConstants" /* 5691 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
-import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8616 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8636 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9439 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ButtonConstants from "ButtonConstants" /* 5755 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
+import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8681 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8701 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9502 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import "react";
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import native_mod from "native" /* 5215 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import native_mod from "native" /* 5279 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -56,9 +56,9 @@ function PreviewProfileTrigger(handlePreviewPress) {
   const onTrackPress = handlePreviewPress.onTrackPress;
   const tmp = closure_19();
   dependencyMap = tmp;
-  const obj = handlePreviewPress(5215);
+  const obj = handlePreviewPress(5279);
   const theme = obj.useThemeContext().theme;
-  const obj2 = handlePreviewPress(5161);
+  const obj2 = handlePreviewPress(5225);
   const isThemeLightResult = obj2.isThemeLight(theme);
   let closure_3 = theme === ThemeTypes.ONYX;
   react = isThemeLightResult ? tmp.previewProfileButtonLight : tmp.previewProfileButtonDark;
@@ -79,12 +79,12 @@ function PreviewProfileTrigger(handlePreviewPress) {
       handlePreviewPress();
     }, items),
     accessibilityRole: "button",
-    accessibilityLabel: intl.string(handlePreviewPress(1112).t["3Qcx6K"]),
+    accessibilityLabel: intl.string(handlePreviewPress(1113).t["3Qcx6K"]),
     children: closure_14(EyeIcon, obj4)
   };
-  intl = tmp2(1112).intl;
+  intl = tmp2(1113).intl;
   obj4 = { size: "md", color: onTrackPress(575).colors.INTERACTIVE_ICON_DEFAULT };
-  EyeIcon = tmp2(6888).EyeIcon;
+  EyeIcon = tmp2(6953).EyeIcon;
   return closure_14(closure_7, obj3);
 }
 function ProductDetailsActionSheetContent(product) {
@@ -117,7 +117,7 @@ function ProductDetailsActionSheetContent(product) {
   let tmp55;
   let tmp57;
   let type;
-  const f95480 = () => {
+  const f95745 = () => {
     let tmp;
     if (closure_6) {
       const first = require.items[0];
@@ -258,8 +258,8 @@ function ProductDetailsActionSheetContent(product) {
   }, items3);
   const tmp39 = product.type === require("CollectiblesItemType").CollectiblesItemType.BUNDLE;
   closure_6 = tmp39;
-  [type, c7] = selectedProduct(obj2.useState(f95480), 2);
-  selectedProduct(obj2.useState(f95480), 2);
+  [type, c7] = selectedProduct(obj2.useState(f95745), 2);
+  selectedProduct(obj2.useState(f95745), 2);
   const tmp41 = c5((type) => {
     _undefined(type);
     _undefined2(type.type);
@@ -463,12 +463,12 @@ function ManagedProductDetailsActionSheetInner(skuId) {
   let ref1;
   const tmp = skuId;
   ({ analyticsLocations, stageCollectibleChangeForEditProfile } = skuId);
-  let obj = skuId(9467);
+  let obj = skuId(9530);
   const collectiblesShopProduct = obj.useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
   ({ state, retry } = collectiblesShopProduct);
-  const obj2 = skuId(10268);
+  const obj2 = skuId(10335);
   const getOrFetchPurchases = obj2.useGetOrFetchPurchases();
   let items = [product];
   ({ hasPreviouslyFetched, fetchPurchasesError } = getOrFetchPurchases);
@@ -483,7 +483,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
     return googleSkuIds;
   }, items);
-  const obj4 = initialVariantIndex(10003);
+  const obj4 = initialVariantIndex(10067);
   set = obj4.useLoadedGoogleSkuIds(obj3);
   const everyResult = obj3.every((item) => set.has(item));
   const ref = ref1.useRef(null);
@@ -520,22 +520,22 @@ function ManagedProductDetailsActionSheetInner(skuId) {
           ref,
           children: tmp11
         };
-        return tmp10(tmp(7555).BottomSheet, obj6);
+        return tmp10(tmp(7620).BottomSheet, obj6);
       }
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11313).NoResults, body: intl.string(tmp(1112).t.eAn6z2), children: closure_14(Button, obj8) };
-    const EmptyState = tmp(1187).EmptyState;
-    intl = tmp(1112).intl;
-    obj8 = { text: intl2.string(tmp(1112).t["+hivLW"]), onPress: retry };
-    Button = tmp(5686).Button;
-    intl2 = tmp(1112).intl;
+    const obj7 = { Illustration: tmp(11380).NoResults, body: intl.string(tmp(1113).t.eAn6z2), children: closure_14(Button, obj8) };
+    const EmptyState = tmp(1188).EmptyState;
+    intl = tmp(1113).intl;
+    obj8 = { text: intl2.string(tmp(1113).t["+hivLW"]), onPress: retry };
+    Button = tmp(5750).Button;
+    intl2 = tmp(1113).intl;
     tmp11 = closure_14(EmptyState, obj7);
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(14593), {});
+    tmp11 = closure_14(tmp5(14660), {});
   }
 }
 function ProductDetailsActionSheetWithOrderCTX(skuId) {

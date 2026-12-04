@@ -1,19 +1,19 @@
-// Module ID: 20152
-// Function ID: 20153
+// Module ID: 20221
+// Function ID: 20222
 // Name: VoicePanelStageAudienceButton
-// Dependencies: [19, 1189, 21, 5154, 11427, 20133, 5986, 5998, 5992, 20134, 20153, 1112, 4486, 20142, 6614, 6717, 1187, 2]
+// Dependencies: [19, 1190, 21, 5218, 11494, 20202, 6050, 6062, 6056, 20203, 20222, 1113, 4500, 20211, 6678, 6781, 1188, 2]
 // Exports: default
 
-// Module 20152 (VoicePanelStageAudienceButton)
-import NativeViewDefault from "NativeView" /* 6614 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20134 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20142 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20153 */;
+// Module 20221 (VoicePanelStageAudienceButton)
+import NativeViewDefault from "NativeView" /* 6678 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20203 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20211 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20222 */;
 import react from "react" /* 19 */;
-import BadgeConstants from "BadgeConstants" /* 1189 */;
+import BadgeConstants from "BadgeConstants" /* 1190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let BADGE_PADDING;
@@ -36,15 +36,15 @@ export default function StageAudienceButton(props) {
   const wrapperSpecs = props.wrapperSpecs;
   const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const obj = channelId(20133);
+  const obj = channelId(20202);
   const voicePanelButtonStyles = obj.useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(5986);
+  const obj2 = channelId(6050);
   const canModerateRequestToSpeak = obj2.useCanModerateRequestToSpeak(channelId);
-  const useStageParticipantsCount = channelId(5998).useStageParticipantsCount;
+  const useStageParticipantsCount = channelId(6062).useStageParticipantsCount;
   let num = 0;
-  channelId(5998);
+  channelId(6062);
   if (canModerateRequestToSpeak) {
-    num = useStageParticipantsCount(channelId, channelId(5992).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
+    num = useStageParticipantsCount(channelId, channelId(6056).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
   }
   const element = {
     onPress() {
@@ -55,22 +55,22 @@ export default function StageAudienceButton(props) {
     children: items
   };
   const tmpResult = VoicePanelAnimatedButtonWrapperDefault;
-  const intl = tmp4(1112).intl;
+  const intl = tmp4(1113).intl;
   const tmp9 = closure_5;
   if (num > 0) {
     const obj3 = { count: num };
-    formatToPlainStringResult = intl.formatToPlainString(tmp(4486).IQmRBE, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp(4500).IQmRBE, obj3);
   } else {
-    formatToPlainStringResult = intl.string(tmp(4486).Ds8IST);
+    formatToPlainStringResult = intl.string(tmp(4500).Ds8IST);
   }
   items = [, , ];
   const obj4 = { fill: voicePanelButtonStyles.iconBg.backgroundColor, circleRadius: props.width / 2, cutoutRadius, enableCutout: num > 0, cutoutPositionInDegrees: 45, alignBadgeEdgeWithCircleEdge: true, badgeRadius, scaleToPixelDensity: true };
   items[0] = closure_4(CircleWithCutoutDefault, obj4);
-  const obj5 = { style: tmp3.iconContainer, children: closure_4(channelId(6717).GroupIcon, obj6) };
+  const obj5 = { style: tmp3.iconContainer, children: closure_4(channelId(6781).GroupIcon, obj6) };
   obj6 = { color: voicePanelButtonStyles.iconFill.color };
   const tmpResult3 = NativeViewDefault;
   items[1] = closure_4(tmpResult3, obj5);
-  const obj7 = { style: tmp3.badge, pointerEvents: "none", children: closure_4(channelId(1187).Badge, { value: num, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" }) };
+  const obj7 = { style: tmp3.badge, pointerEvents: "none", children: closure_4(channelId(1188).Badge, { value: num, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" }) };
   const tmpResult4 = NativeViewDefault;
   items[2] = closure_4(tmpResult4, obj7);
   return tmp9(tmpResult, element);

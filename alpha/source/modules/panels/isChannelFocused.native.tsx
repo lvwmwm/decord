@@ -1,21 +1,21 @@
-// Module ID: 10683
-// Function ID: 10684
+// Module ID: 10750
+// Function ID: 10751
 // Name: isChannelFocused
-// Dependencies: [32, 19, 5348, 10684, 7905, 5332, 5330, 5331, 5333, 10685, 10686, 2]
+// Dependencies: [32, 19, 5412, 10751, 7970, 5396, 5394, 5395, 5397, 10752, 10753, 2]
 // Exports: isChannelFocused, isChannelFocusedForReadStateAck, useIsChannelFocused
 
-// Module 10683 (isChannelFocused)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5332 */;
-import useChatLayout from "useChatLayout" /* 5333 */;
-import NavigationHistoryStore2 from "NavigationHistoryStore" /* 10684 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 10685 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10686 */;
+// Module 10750 (isChannelFocused)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5396 */;
+import useChatLayout from "useChatLayout" /* 5397 */;
+import NavigationHistoryStore2 from "NavigationHistoryStore" /* 10751 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 10752 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10753 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import VoicePanelStore from "VoicePanelStore" /* 7905 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import VoicePanelStore from "VoicePanelStore" /* 7970 */;
 import size from "module_2" /* 2 */;
 
 const useChatLayoutDefault = useChatLayout;
@@ -193,7 +193,7 @@ export function isChannelFocusedForReadStateAck(channelId, arg1) {
       const tmp10 = require;
       if (tmp12) {
         const rootState = rootNavigationRef.getRootState();
-        const tmp10Result = tmp10(5330);
+        const tmp10Result = tmp10(5394);
         const result = tmp10Result.coerceChannelSecondaryViewChatRoute(rootState.routes[rootState.index]);
         channelId = undefined;
         if (result != null) {

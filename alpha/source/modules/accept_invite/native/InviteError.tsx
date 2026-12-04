@@ -1,28 +1,28 @@
-// Module ID: 13518
-// Function ID: 13519
+// Module ID: 13584
+// Function ID: 13585
 // Name: InviteError
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 5161, 5958, 13519, 13520, 13521, 1112, 5866, 5672, 5686, 1415, 1187, 13522, 6611, 2191, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 5225, 6022, 13585, 13586, 13587, 1113, 5930, 5736, 5750, 1416, 1188, 13588, 6675, 2192, 2]
 // Exports: default
 
-// Module 13518 (InviteError)
+// Module 13584 (InviteError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import shared from "shared" /* 5161 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13521 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13522 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import shared from "shared" /* 5225 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13587 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13588 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -46,7 +46,7 @@ function InviteErrorBase(invite) {
   const tmp = closure_10();
   const obj = shared;
   let code;
-  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 13519 : 13520);
+  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 13585 : 13586);
   const getDescriptiveInviteError = InviteErrorUtils.getDescriptiveInviteError;
   InviteErrorUtils;
   if (inviteError != null) {
@@ -54,16 +54,16 @@ function InviteErrorBase(invite) {
   }
   const descriptiveInviteError = getDescriptiveInviteError(code);
   if (invite.state === metroRequire.BANNED) {
-    const intl2 = tmp2(1112).intl;
-    stringResult = intl2.string(tmp2(1112).t["GzD/aa"]);
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t["GzD/aa"]);
   } else {
     stringResult = undefined;
     if (descriptiveInviteError != null) {
       stringResult = descriptiveInviteError.description;
     }
     if (stringResult == null) {
-      const intl = tmp2(1112).intl;
-      stringResult = intl.string(tmp2(1112).t.FWkU6P);
+      const intl = tmp2(1113).intl;
+      stringResult = intl.string(tmp2(1113).t.FWkU6P);
     }
   }
   const items = [, , , ];
@@ -71,15 +71,15 @@ function InviteErrorBase(invite) {
   items[0] = metroImportDefault(FastImageDefault, obj2);
   const obj3 = { style: tmp.expiredTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: title };
   title = undefined;
-  const Text = tmp2(5672).Text;
+  const Text = tmp2(5736).Text;
   const tmp10 = React4;
   const tmp11 = metroImportAll;
   if (descriptiveInviteError != null) {
     title = descriptiveInviteError.title;
   }
   if (title == null) {
-    const intl3 = tmp2(1112).intl;
-    title = intl3.string(tmp2(1112).t.u9zxnX);
+    const intl3 = tmp2(1113).intl;
+    title = intl3.string(tmp2(1113).t.u9zxnX);
   }
   function handlePressClose() {
     closure_1_0();
@@ -89,8 +89,8 @@ function InviteErrorBase(invite) {
   const obj5 = { style: tmp.expiredBody, variant: "body-sm/medium", color: "text-default", children: stringResult };
   items[2] = metroImportDefault(Text_Text.Text, obj5);
   const obj6 = { variant: "primary", size: "lg", text: intl4.string(intl5.t.wcqOoF), onPress: handlePressClose };
-  const Button = tmp2(5686).Button;
-  intl4 = tmp2(1112).intl;
+  const Button = tmp2(5750).Button;
+  intl4 = tmp2(1113).intl;
   items[3] = metroImportDefault(Button, obj6);
   return tmp10(tmp11, obj4);
 }

@@ -1,19 +1,19 @@
-// Module ID: 14689
-// Function ID: 14690
+// Module ID: 14756
+// Function ID: 14757
 // Name: InAppReportsUserPreview
-// Dependencies: [19, 17, 21, 5154, 575, 5151, 5672, 1112, 1187, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5215, 5736, 1113, 1188, 2]
 // Exports: default
 
-// Module 14689 (InAppReportsUserPreview)
+// Module 14756 (InAppReportsUserPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import ColorUtils from "ColorUtils" /* 5151 */;
-import Text_Text from "Text/Text" /* 5672 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import ColorUtils from "ColorUtils" /* 5215 */;
+import Text_Text from "Text/Text" /* 5736 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -47,14 +47,14 @@ export default function UserPreview(user) {
   items = [_false(Text, obj3), ];
   const obj4 = { style: items1, children: items2 };
   items1 = [tmp.userContainer, { borderColor: hexWithOpacityResult }];
-  const obj5 = { size: native.AvatarSizes.LARGE_48, user, guildId: "fileBytes" };
+  const obj5 = { size: native.AvatarSizes.LARGE_48, user, guildId: "t" };
   const Avatar = native.Avatar;
   items2 = [_false(Avatar, obj5), ];
   let tmp7Result = null != user.globalName;
   const obj6 = { style: tmp.userProfileInfo, children: items3 };
   if (tmp7Result) {
     const obj7 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: user.globalName };
-    tmp7Result = tmp7(tmp2(5672).Text, obj7);
+    tmp7Result = tmp7(tmp2(5736).Text, obj7);
   }
   items3 = [tmp7Result, ];
   const obj8 = { color: "text-default", variant: "body-sm/normal", children: user.username };

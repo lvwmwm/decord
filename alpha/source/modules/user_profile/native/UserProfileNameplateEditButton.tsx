@@ -1,20 +1,20 @@
-// Module ID: 16387
-// Function ID: 16388
+// Module ID: 16455
+// Function ID: 16456
 // Name: UserProfileNameplateEditButton
-// Dependencies: [19, 17, 5066, 7620, 1082, 21, 5154, 575, 504, 8608, 16388, 5581, 16389, 2123, 16296, 1112, 8734, 1187, 14602, 2]
+// Dependencies: [19, 17, 5130, 7685, 1082, 21, 5218, 575, 504, 8673, 16456, 5645, 16457, 2124, 16364, 1113, 8798, 1188, 14669, 2]
 // Exports: default
 
-// Module 16387 (UserProfileNameplateEditButton)
+// Module 16455 (UserProfileNameplateEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Constants2 from "Constants" /* 7620 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Constants2 from "Constants" /* 7685 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -65,8 +65,8 @@ export default function UserProfileNameplateEditButton(user) {
   let obj2 = { pendingValue: pendingNameplate, userValue: nameplate1, guildValue: nameplate2, guildId };
   const collectibles = user.collectibles;
   nameplate1 = undefined;
-  const getProfilePreviewValue = user(8608).getProfilePreviewValue;
-  user(8608);
+  const getProfilePreviewValue = user(8673).getProfilePreviewValue;
+  user(8673);
   if (collectibles != null) {
     nameplate1 = collectibles.nameplate;
   }
@@ -79,8 +79,8 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj2);
   let skuId;
-  const useFetchNameplate = tmp3(16388).useFetchNameplate;
-  user(16388);
+  const useFetchNameplate = tmp3(16456).useFetchNameplate;
+  user(16456);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -106,31 +106,31 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const items1 = [user, nameplate, guildId];
   if (isFetching) {
-    const UserProfileEditFormButton2 = tmp3(16296).UserProfileEditFormButton;
-    const intl4 = tmp3(1112).intl;
-    const intl5 = tmp3(1112).intl;
-    return <UserProfileEditFormButton2 label={intl4.string(user(1112).t.x5CoXR)} buttonText={intl5.string(user(1112).t.MKDeyL)} onPress={NOOP} leading={null} loading disabled hideArrow />;
+    const UserProfileEditFormButton2 = tmp3(16364).UserProfileEditFormButton;
+    const intl4 = tmp3(1113).intl;
+    const intl5 = tmp3(1113).intl;
+    return <UserProfileEditFormButton2 label={intl4.string(user(1113).t.x5CoXR)} buttonText={intl5.string(user(1113).t.MKDeyL)} onPress={NOOP} leading={null} loading disabled hideArrow />;
   } else {
     let name;
     if (nameplateProduct != null) {
       name = nameplateProduct.name;
     }
     if (name == null) {
-      const intl = tmp3(1112).intl;
-      name = intl.string(tmp3(1112).t.PoWNfe);
+      const intl = tmp3(1113).intl;
+      name = intl.string(tmp3(1113).t.PoWNfe);
     }
     let formatToPlainStringResult = name;
     if (null != guildId) {
       formatToPlainStringResult = name;
       if (null == nameplate) {
-        const intl2 = tmp3(1112).intl;
+        const intl2 = tmp3(1113).intl;
         const obj4 = { label: name };
-        formatToPlainStringResult = intl2.formatToPlainString(tmp3(1112).t.ep5D4i, obj4);
+        formatToPlainStringResult = intl2.formatToPlainString(tmp3(1113).t.ep5D4i, obj4);
       }
     }
-    const obj5 = { label: intl3.string(user(1112).t.x5CoXR), buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: tmp14, leading: null };
-    const UserProfileEditFormButton = tmp3(16296).UserProfileEditFormButton;
-    intl3 = tmp3(1112).intl;
+    const obj5 = { label: intl3.string(user(1113).t.x5CoXR), buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: tmp14, leading: null };
+    const UserProfileEditFormButton = tmp3(16364).UserProfileEditFormButton;
+    intl3 = tmp3(1113).intl;
     obj6 = { text: formatToPlainStringResult };
     if (null != nameplateData) {
       if (null != nameplateRecord) {
@@ -143,8 +143,8 @@ export default function UserProfileNameplateEditButton(user) {
         return <UserProfileEditFormButton {...obj5} />;
       }
     }
-    const obj9 = { source: guildId(14602), style: tmp.noneIcon };
-    const Icon = tmp3(1187).Icon;
+    const obj9 = { source: guildId(14669), style: tmp.noneIcon };
+    const Icon = tmp3(1188).Icon;
     tmp17Result = tmp17(Icon, obj9);
   }
 };

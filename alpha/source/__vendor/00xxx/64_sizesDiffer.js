@@ -7,7 +7,7 @@
 // Module 64 (sizesDiffer)
 let size;
 
-let closure_0 = { width: "useEffect", height: "color" };
+let closure_0 = { width: "fileBytes", height: "AnalyticEvents" };
 
 export default function sizesDiffer(arg0, arg1) {
   size = arg0 || closure_0;

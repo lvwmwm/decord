@@ -1,9 +1,9 @@
-// Module ID: 9034
-// Function ID: 9035
+// Module ID: 9097
+// Function ID: 9098
 // Name: CreateGuildScheduledEventConstants
 // Dependencies: [2]
 
-// Module 9034 (CreateGuildScheduledEventConstants)
+// Module 9097 (CreateGuildScheduledEventConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/CreateGuildScheduledEventConstants.tsx");

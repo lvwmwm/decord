@@ -1,15 +1,101 @@
 // Module ID: 5230
 // Function ID: 5231
 // Dependencies: []
+// Exports: createStore
 
 // Module 5230
-const require = globalThis.__r;
+let set;
 
-let items1;
-let obj2;
-const obj = { name: "react-native-nitro-modules", version: "0.37.1", description: "Fast, type-safe native modules for React Native with statically compiled JSI bindings.", main: "lib/commonjs/index", module: "lib/module/index", types: "lib/typescript/index.d.ts", "react-native": "src/index", source: "src/index", files: ["src", "!src/__tests__", "react-native.config.js", "lib", "android/build.gradle", "android/gradle.properties", "android/fix-prefab.gradle", "android/CMakeLists.txt", "android/src/", "ios/", "cpp/", "app.plugin.js", "*.podspec", "nitro_pod_utils.rb", "README.md"], keywords: ["react-native", "nitro", "ios", "android", "visionOS", "tvOS", "macOS", "cpp", "framework", "react", "swift", "native", "modules", "fast", "jsi", "turbo", "scaffold", "template", "views"], repository: { type: "git", url: "git+https://github.com/mrousavy/nitro.git" }, author: "Marc Rousavy <me@mrousavy.com> (https://github.com/mrousavy)", license: "MIT", bugs: { url: "https://github.com/mrousavy/nitro/issues" }, homepage: "https://nitro.margelo.com", publishConfig: { registry: "https://registry.npmjs.org/" }, scripts: { "write-native-version": "version=$(node -p \"require('./package.json').version\") && sed -i '' \"s/#define NITRO_VERSION \\\".*\\\"/#define NITRO_VERSION \\\"$version\\\"/\" ./cpp/utils/NitroDefines.hpp", postversion: "bun run write-native-version", build: "rm -rf lib && bun typecheck && bob build", typecheck: "tsc --noEmit", lint: "eslint \"**/*.{js,ts,tsx}\" --fix", "lint-ci": "eslint \"**/*.{js,ts,tsx}\" -f @jamesacarr/github-actions --max-warnings 0", test: "jest", clean: "rm -rf android/build node_modules/**/android/build lib", release: "release-it" }, devDependencies: { "@types/jest": "*", "@types/react": "^19.2.15", jest: "*", "@react-native/jest-preset": "0.85.3", react: "19.2.3", "react-native": "0.85.3", "react-native-builder-bob": "^0.41.0", "react-native-worklets": "^0.9.1" }, peerDependencies: { react: "*", "react-native": "*" }, codegenConfig: { name: "NitroModulesSpec", type: "modules", jsSrcsDir: "./src", android: { javaPackageName: "com.margelo.nitro" } }, jest: { preset: "@react-native/jest-preset", modulePathIgnorePatterns: ["<rootDir>/example/node_modules", "<rootDir>/lib/"] }, "release-it": { npm: { publish: true }, git: false, github: { release: false }, hooks: { "before:init": "bun typecheck && bun lint", "after:bump": "bun run build" } }, "react-native-builder-bob": obj2 };
-const items = ["typescript", { project: "tsconfig.build.json", tsc: "../../node_modules/typescript/bin/tsc" }];
-obj2 = { source: "src", output: "lib", targets: items1 };
-items1 = ["commonjs", "module", items];
+function createStoreImpl(fn) {
+  new Set();
+  function setState(fn, arg1) {
+    let merged;
+    let tmp = fn;
+    if (typeof fn === "function") {
+      tmp = fn(merged);
+    }
+    if (!Object.is(tmp, merged)) {
+      let tmp2 = arg1;
+      if (null == arg1) {
+        tmp2 = typeof tmp !== "object" || null === tmp;
+      }
+      merged = tmp;
+      if (!tmp2) {
+        const _Object = Object;
+        merged = Object.assign({}, merged, tmp);
+      }
+      const item = set.forEach((fn) => fn(closure_0, merged));
+    }
+  }
+  function getState() {
+    return closure_0;
+  }
+  const store = {
+    setState,
+    getState,
+    getInitialState() {
+      return closure_2;
+    },
+    subscribe(arg0) {
+      closure_0 = arg0;
+      set.add(arg0);
+      return () => set.delete(closure_0);
+    }
+  };
+  const tmp2 = fn(setState, getState, store);
+  let closure_0 = tmp2;
+  let closure_2 = tmp2;
+  return store;
+}
 
-export default obj;
+export const createStore = function(fn) {
+  let tmp2;
+  let tmp = fn;
+  if (tmp) {
+    const _Set = Set;
+    const self = this;
+    const self2 = this;
+    set = new Set();
+    function setState(fn, arg1) {
+      let merged;
+      let tmp = fn;
+      if (typeof fn === "function") {
+        tmp = fn(merged);
+      }
+      if (!Object.is(tmp, merged)) {
+        let tmp2 = arg1;
+        if (null == arg1) {
+          tmp2 = typeof tmp !== "object" || null === tmp;
+        }
+        merged = tmp;
+        if (!tmp2) {
+          const _Object = Object;
+          merged = Object.assign({}, merged, tmp);
+        }
+        const item = set.forEach((fn) => fn(closure_0, merged));
+      }
+    }
+    function getState() {
+      return closure_0;
+    }
+    const store = {
+      setState,
+      getState,
+      getInitialState() {
+          return closure_2;
+        },
+      subscribe(arg0) {
+          closure_0 = arg0;
+          set.add(arg0);
+          return () => set.delete(closure_0);
+        }
+    };
+    const tmp6 = fn(setState, getState, store);
+    let closure_0 = tmp6;
+    let closure_2 = tmp6;
+    tmp2 = store;
+  } else {
+    tmp2 = createStoreImpl;
+  }
+  return tmp2;
+};

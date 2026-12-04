@@ -1,23 +1,23 @@
-// Module ID: 20099
-// Function ID: 20100
+// Module ID: 20168
+// Function ID: 20169
 // Name: VoicePanelDismissableContent
-// Dependencies: [32, 19, 5348, 11428, 5362, 21, 20100, 2123, 11427, 1657, 1710, 4987, 11227, 11228, 2]
+// Dependencies: [32, 19, 5412, 11495, 5426, 21, 20169, 2124, 11494, 1658, 1711, 5051, 11294, 11295, 2]
 
-// Module 20099 (VoicePanelDismissableContent)
+// Module 20168 (VoicePanelDismissableContent)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import CallConstants from "CallConstants" /* 5362 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import CallConstants from "CallConstants" /* 5426 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const SelectedDismissibleContentDefault = tmp(11227);
+const SelectedDismissibleContentDefault = tmp(11294);
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequire(20100, dependencyMap.paths);
+  return asyncRequire(20169, dependencyMap.paths);
 }
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const isActivityParticipant = CallConstants.isActivityParticipant;
@@ -54,7 +54,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   let c1;
   let c2;
   [tmp9, tmp10, tmp11, tmp12] = items1;
-  const tmp8 = channelId(1657);
+  const tmp8 = channelId(1658);
   class VoicePanelDismissableContentTsx1 {
     constructor() {
       let tmp;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx1.__initData = tmp9;
   const items3 = [closure_11, , ];
   const useAnimatedReaction = tmp8.useAnimatedReaction;
-  items3[1] = channelId(1710).scheduleOnRN;
+  items3[1] = channelId(1711).scheduleOnRN;
   items3[2] = callback;
   c0 = undefined;
   c1 = undefined;
@@ -93,7 +93,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx2.__initData = tmp13;
   const animatedReaction = useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
   if (first) {
-    const items5 = [channelId(4987).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
+    const items5 = [channelId(5051).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
     items6 = items5;
   } else {
     items6 = [];

@@ -1,56 +1,56 @@
-// Module ID: 13886
-// Function ID: 13887
+// Module ID: 13951
+// Function ID: 13952
 // Name: PremiumManagePlan
-// Dependencies: [5, 32, 19, 17, 6757, 2174, 1388, 2178, 2181, 2182, 8292, 2122, 5948, 1071, 5896, 1390, 21, 3, 5154, 575, 1504, 6768, 6791, 5672, 1112, 7569, 10153, 7596, 504, 5215, 5161, 1091, 5901, 6622, 10070, 10160, 1257, 10150, 10159, 2177, 38, 5938, 5866, 13887, 13888, 10118, 10128, 8520, 5686, 10107, 10158, 6719, 10155, 10001, 10167, 8001, 2191, 6761, 5699, 1187, 8504, 1632, 13834, 8291, 5681, 7649, 8518, 13836, 10195, 5020, 5657, 7263, 7267, 10164, 13865, 2]
+// Dependencies: [5, 32, 19, 17, 6822, 2175, 1389, 2179, 2182, 2183, 8357, 2123, 6012, 1071, 5960, 1391, 21, 3, 5218, 575, 1505, 6833, 6856, 5736, 1113, 7634, 10219, 7661, 504, 5279, 5225, 1091, 5965, 6686, 10135, 10226, 1258, 10216, 10225, 2178, 38, 6002, 5930, 13952, 13953, 10184, 10194, 8585, 5750, 10173, 10224, 6783, 10221, 10065, 10233, 8066, 2192, 6826, 5763, 1188, 8569, 1633, 13899, 8356, 5745, 7714, 8583, 13901, 10261, 5084, 5721, 7328, 7332, 10230, 13930, 2]
 // Exports: default
 
-// Module 13886 (PremiumManagePlan)
+// Module 13951 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl13 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import useNavigation from "useNavigation" /* 1504 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2174 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5657 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useMountEffectDefault from "useMountEffect" /* 5681 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import PaymentConstants from "PaymentConstants" /* 5896 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5901 */;
-import TableRowConstants from "TableRowConstants" /* 6757 */;
-import Card_Card from "Card/Card" /* 6761 */;
-import Pressables from "Pressables" /* 6768 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6791 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7267 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8291 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8504 */;
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10001 */;
-import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10107 */;
-import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10158 */;
-import PremiumManagementUtils from "PremiumManagementUtils" /* 10160 */;
-import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10164 */;
-import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10195 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 13836 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 13865 */;
+import intl13 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2175 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5721 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useMountEffectDefault from "useMountEffect" /* 5745 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import PaymentConstants from "PaymentConstants" /* 5960 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5965 */;
+import TableRowConstants from "TableRowConstants" /* 6822 */;
+import Card_Card from "Card/Card" /* 6826 */;
+import Pressables from "Pressables" /* 6833 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6856 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8356 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8569 */;
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10065 */;
+import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10173 */;
+import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10224 */;
+import PremiumManagementUtils from "PremiumManagementUtils" /* 10226 */;
+import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10230 */;
+import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10261 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 13901 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 13930 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2178 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2181 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import EntitlementStore from "EntitlementStore" /* 8292 */;
-import AppStateStore from "AppStateStore" /* 2122 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import UserStore from "UserStore" /* 1389 */;
+import BillingInfoStore from "BillingInfoStore" /* 2179 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2182 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import EntitlementStore from "EntitlementStore" /* 8357 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
+import IAPStore from "IAPStore" /* 6012 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c4, forApplication, importDefault, navigation;
@@ -247,7 +247,7 @@ function SubscriptionAndBillingInfo(subscription) {
           let tmp3 = externalManagementMessage;
           if (!react.isValidElement(externalManagementMessage)) {
             let obj = { variant: "body-sm/medium", color: "text-default", children: externalManagementMessage };
-            tmp3 = results(tmp6(5672).Text, obj);
+            tmp3 = results(tmp6(5736).Text, obj);
           }
           tmp5 = tmp3;
         }
@@ -601,7 +601,7 @@ function FractionalPremiumCredits(durationText) {
     let tmp8Result;
     if (fractionalPremiumInfo.fractionalState === constants4.NONE) {
       const obj16 = { variant: "body-sm/medium", children: unactivatedHoursString };
-      tmp8Result = tmp8(tmp9(5672).Text, obj16);
+      tmp8Result = tmp8(tmp9(5736).Text, obj16);
     }
     items4[1] = tmp8Result;
     obj14.children = items4;
@@ -617,14 +617,14 @@ function FractionalPremiumCredits(durationText) {
       let tmp8Result5;
       if (fractionalPremiumInfo.fractionalState === constants4.NONE) {
         const obj21 = { variant: "body-md/semibold", children: intl6.string(intl13.t["hT6i/0"]) };
-        const Text6 = tmp9(5672).Text;
-        intl6 = tmp9(1112).intl;
+        const Text6 = tmp9(5736).Text;
+        intl6 = tmp9(1113).intl;
         const items6 = [results(Text6, obj21), ];
         let tmp8Result3 = undefined !== activationDate;
         if (tmp8Result3) {
           const obj22 = { variant: "body-xs/medium", color: "text-subtle", children: intl7.format(intl13.t["0Vwb/l"], obj23) };
-          const Text7 = tmp9(5672).Text;
-          intl7 = tmp9(1112).intl;
+          const Text7 = tmp9(5736).Text;
+          intl7 = tmp9(1113).intl;
           obj23 = { activateDate: activationDate };
           tmp8Result3 = tmp8(Text7, obj22);
         }
@@ -656,13 +656,13 @@ function FractionalPremiumCredits(durationText) {
       tmp8Result4 = tmp8(tmp3, obj28);
     }
     const obj30 = { variant: "body-md/semibold", style: tmp.fpTimeRemaining, children: intl5.string(intl13.t["3G0CTC"]) };
-    const Text5 = tmp9(5672).Text;
-    intl5 = tmp9(1112).intl;
+    const Text5 = tmp9(5736).Text;
+    intl5 = tmp9(1113).intl;
     tmp8Result5 = tmp8(Text5, obj30);
   }
   const obj31 = { variant: "body-sm/medium", style: tmp.fpUnitsStatusText, children: intl4.string(intl13.t["B66Z+f"]) };
-  const Text4 = tmp9(5672).Text;
-  intl4 = tmp9(1112).intl;
+  const Text4 = tmp9(5736).Text;
+  intl4 = tmp9(1113).intl;
   tmp8Result = tmp8(Text4, obj31);
 }
 let _asyncToGenerator = _asyncToGenerator_mod;
@@ -724,7 +724,7 @@ export default function PremiumManagePlan() {
   let items9;
   let tmp10;
   let tmp11;
-  const f107067 = () => {
+  const f107356 = () => {
     const items = [SubscriptionStore.getPremiumTypeSubscription(), SubscriptionStore.hasFetchedSubscriptions()];
     return items;
   };
@@ -732,9 +732,9 @@ export default function PremiumManagePlan() {
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
   const bottom = rect.bottom;
-  let obj = navigation(13834);
+  let obj = navigation(13899);
   const youBarSettingsOutsideSafeAreaTop = obj.useYouBarSettingsOutsideSafeAreaTop();
-  let obj2 = navigation(1504);
+  let obj2 = navigation(1505);
   navigation = obj2.useNavigation();
   let obj3 = react;
   let items = [navigation];
@@ -746,8 +746,8 @@ export default function PremiumManagePlan() {
   const stateFromStores = obj4.useStateFromStores(items1, () => SubscriptionPlanStore.isLoadedForPremiumSKUs());
   const items2 = [SubscriptionStore];
   const obj5 = navigation(504);
-  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f107067);
-  _slicedToArray(obj5.useStateFromStoresArray(items2, f107067), 2);
+  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f107356);
+  _slicedToArray(obj5.useStateFromStoresArray(items2, f107356), 2);
   const items3 = [UserStore];
   const obj6 = navigation(504);
   const stateFromStores1 = obj6.useStateFromStores(items3, () => currentUser.getCurrentUser());
@@ -764,11 +764,11 @@ export default function PremiumManagePlan() {
       const premiumSubscriptionPlans = obj3.fetchPremiumSubscriptionPlans();
     }
   });
-  const obj8 = navigation(8518);
+  const obj8 = navigation(8583);
   let isInReverseTrial = obj8.useIsInReverseTrial();
   const tmp15 = useFPDurationLeftDefault;
-  const tmp15Result = tmp15(tmp12.endsAt, navigation(13836).CountDownMessageTypes.SHORT_TIME);
-  const obj9 = navigation(2177);
+  const tmp15Result = tmp15(tmp12.endsAt, navigation(13901).CountDownMessageTypes.SHORT_TIME);
+  const obj9 = navigation(2178);
   const unactivatedFractionalPremiumDurationString = obj9.getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
     if (!tmp10.isPurchasedExternally) {
@@ -782,7 +782,7 @@ export default function PremiumManagePlan() {
   if (!tmp29Result4) {
     tmp29Result4 = tmp17;
   }
-  const tmp4Result = navigation(5215);
+  const tmp4Result = navigation(5279);
   const theme = tmp4Result.useThemeContext().theme;
   importDefault = obj3.useRef(false);
   const callback = obj3.useCallback((nativeEvent) => {
@@ -802,7 +802,7 @@ export default function PremiumManagePlan() {
       forApplication = new Set();
     }
     return forApplication;
-  }, [], tmp4(5020).areSetsEqual);
+  }, [], tmp4(5084).areSetsEqual);
   if (tmp23) {
     tmp23 = !tmp10.isBoostOnly;
   }
@@ -848,13 +848,13 @@ export default function PremiumManagePlan() {
   items9 = [tmp29Result, , , , , , ];
   if (isInReverseTrial) {
     const obj13 = { premiumType: closure_26.TIER_2, forFractionalPremium: true, hideButton: true };
-    isInReverseTrial = tmp29(tmp2(10001), obj13);
+    isInReverseTrial = tmp29(tmp2(10065), obj13);
   }
   items9[1] = isInReverseTrial;
   let tmp29Result3 = result && !tmp23;
   if (tmp29Result3) {
     const obj14 = { premiumType: closure_26.TIER_2, hideButton: true, hidePrice: true, isPremiumGroup: true, premiumGroupRole };
-    tmp29Result3 = tmp29(tmp2(10001), obj14);
+    tmp29Result3 = tmp29(tmp2(10065), obj14);
   }
   items9[2] = tmp29Result3;
   if (tmp29Result4) {
@@ -882,7 +882,7 @@ export default function PremiumManagePlan() {
         },
       subscription: tmp10
     };
-    items10 = [closure_28(tmp2(10107), obj17), ];
+    items10 = [closure_28(tmp2(10173), obj17), ];
     const obj18 = { style: tmp.billingInfo, subscription: tmp10 };
     items10[1] = closure_28(PremiumBillingInfoDefault, obj18);
     tmp27Result = tmp27(tmp28, obj16);
@@ -895,9 +895,9 @@ export default function PremiumManagePlan() {
     flag = false;
   }
   items9[5] = closure_28(tmp2Result3, obj19);
-  const obj20 = { style: tmp.featuresTable, variant: "nitro_home", titleOverride: intl.string(navigation(1112).t.QXx2gs), isFractionalOnly: tmp12.fractionalState === constants4.FP_ONLY, isPremiumGroup: result, premiumGroupRole };
+  const obj20 = { style: tmp.featuresTable, variant: "nitro_home", titleOverride: intl.string(navigation(1113).t.QXx2gs), isFractionalOnly: tmp12.fractionalState === constants4.FP_ONLY, isPremiumGroup: result, premiumGroupRole };
   const tmp2Result4 = PremiumFeaturesTableDefault;
-  intl = tmp4(1112).intl;
+  intl = tmp4(1113).intl;
   items9[6] = closure_28(tmp2Result4, obj20);
   items8[1] = closure_29(closure_7, obj11);
   items6[1] = closure_29(tmp31, obj10);

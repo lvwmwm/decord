@@ -1,18 +1,18 @@
-// Module ID: 10156
-// Function ID: 10157
+// Module ID: 10222
+// Function ID: 10223
 // Name: SubscriptionAccountHoldNotice
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 1187, 10157, 5672, 1112, 2177, 5686, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1188, 10223, 5736, 1113, 2178, 5750, 2]
 // Exports: default
 
-// Module 10156 (SubscriptionAccountHoldNotice)
+// Module 10222 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10157 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10223 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -42,29 +42,29 @@ export default function SubscriptionAccountHoldNotice(subscription) {
   if (subscription.status === SubscriptionStatusTypes.ACCOUNT_HOLD) {
     let obj = { style: tmp.container, children: items1 };
     const obj2 = { style: tmp.textContainer, children: items };
-    const obj3 = { size: subscription(1187).IconSizes.MEDIUM, style: tmp.icon, source: AssetRegistryDefault };
-    const Icon = subscription(1187).Icon;
+    const obj3 = { size: subscription(1188).IconSizes.MEDIUM, style: tmp.icon, source: AssetRegistryDefault };
+    const Icon = subscription(1188).Icon;
     items = [closure_6(Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: format(v7I21Iz, obj5) };
-    const Text = subscription(5672).Text;
-    const intl = subscription(1112).intl;
+    const Text = subscription(5736).Text;
+    const intl = subscription(1113).intl;
     format = intl.format;
     obj5 = { endDate: subscription.currentPeriodEnd, planDescription: obj6.getDisplayName(subscription.planId) };
-    v7I21Iz = subscription(1112).t["7I21Iz"];
-    obj6 = subscription(2177);
+    v7I21Iz = subscription(1113).t["7I21Iz"];
+    obj6 = subscription(2178);
     items[1] = closure_6(Text, obj4);
     items1 = [closure_7(closure_4, obj2), ];
     const obj7 = {
       size: "sm",
-      text: intl2.string(subscription(1112).t.VJmUNy),
+      text: intl2.string(subscription(1113).t.VJmUNy),
       onPress() {
           c3 = c3.openURL;
           const obj = PremiumUtils;
           return c3(obj.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"));
         }
     };
-    const Button = subscription(5686).Button;
-    intl2 = subscription(1112).intl;
+    const Button = subscription(5750).Button;
+    intl2 = subscription(1113).intl;
     items1[1] = closure_6(Button, obj7);
     tmp2 = closure_7(closure_4, obj);
   }

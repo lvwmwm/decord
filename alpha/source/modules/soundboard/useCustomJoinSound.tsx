@@ -1,12 +1,12 @@
-// Module ID: 14199
-// Function ID: 14200
+// Module ID: 14264
+// Function ID: 14265
 // Name: useCustomJoinSound
-// Dependencies: [1232, 6648, 504, 2]
+// Dependencies: [1233, 6712, 504, 2]
 // Exports: getCustomJoinSound, useCustomJoinSound
 
-// Module 14199 (useCustomJoinSound)
-import SoundboardConstants from "SoundboardConstants" /* 6648 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+// Module 14264 (useCustomJoinSound)
+import SoundboardConstants from "SoundboardConstants" /* 6712 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

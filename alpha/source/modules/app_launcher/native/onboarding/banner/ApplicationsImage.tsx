@@ -1,17 +1,17 @@
-// Module ID: 12762
-// Function ID: 12763
+// Module ID: 12829
+// Function ID: 12830
 // Name: ApplicationsImage
-// Dependencies: [19, 17, 21, 5154, 575, 12763, 5866, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 12830, 5930, 2]
 // Exports: default
 
-// Module 12762 (ApplicationsImage)
+// Module 12829 (ApplicationsImage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12763 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12830 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

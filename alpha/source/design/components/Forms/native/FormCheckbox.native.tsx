@@ -1,23 +1,23 @@
-// Module ID: 6778
-// Function ID: 6779
+// Module ID: 6843
+// Function ID: 6844
 // Name: FormCheckbox
-// Dependencies: [19, 21, 5154, 575, 1657, 5688, 5168, 6779, 5683, 5689, 2]
+// Dependencies: [19, 21, 5218, 575, 1658, 5752, 5232, 6844, 5747, 5753, 2]
 // Exports: FormCheckbox
 
-// Module 6778 (FormCheckbox)
+// Module 6843 (FormCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import react2 from "react" /* 5168 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import IconDefault from "Icon" /* 5688 */;
-import springPresets from "springPresets" /* 5689 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6779 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import react2 from "react" /* 5232 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import IconDefault from "Icon" /* 5752 */;
+import springPresets from "springPresets" /* 5753 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6844 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 let backgroundColor, borderColor, num, num2, num3, obj1, tmp2;
 
 let obj2;
@@ -31,7 +31,7 @@ obj2 = { backgroundColor: nativeDefault.colors.CHECKBOX_BACKGROUND_DEFAULT, bord
 ({ borderColor: nativeDefault.colors.CHECKBOX_BORDER_SELECTED_DEFAULT, backgroundColor: nativeDefault.colors.CHECKBOX_BACKGROUND_SELECTED_DEFAULT });
 ({ tintColor: nativeDefault.colors.CHECKBOX_ICON_ACTIVE });
 let closure_5 = createStyles(obj);
-const Icon = module_1657.createAnimatedComponent(IconDefault);
+const Icon = module_1658.createAnimatedComponent(IconDefault);
 let closure_7 = { code: "(function FormCheckboxNativeTsx1(){let[withSpring,checked,selected,unselected,SUBTLE_SPRING]=this.__closure;const defaultAnimation={borderColor:withSpring(checked?selected.borderColor:unselected.borderColor,SUBTLE_SPRING,'animate-always'),backgroundColor:withSpring(checked?selected.backgroundColor:unselected.backgroundColor,SUBTLE_SPRING,'animate-always')};return defaultAnimation;})" };
 let closure_8 = { code: "(function FormCheckboxNativeTsx2(){let[useReducedMotion,withSpring,checked,SUBTLE_SPRING]=this.__closure;const uncheckedScale=useReducedMotion?1:0.5;return{opacity:withSpring(checked?1:0,SUBTLE_SPRING,'animate-always'),transform:[{scale:withSpring(checked?1:uncheckedScale,SUBTLE_SPRING)}]};})" };
 size = size_mod;
@@ -58,7 +58,7 @@ export function FormCheckbox(checked) {
   const enabled = react.useContext(react2.AccessibilityPreferencesContext).reducedMotion.enabled;
   ({ selected, unselected } = closure_5());
   const tmp4 = closure_5();
-  let tmp5 = _mod1657;
+  let tmp5 = _mod1658;
   let items = [closure_7, , , , , ];
   const useAnimatedStyle = tmp5.useAnimatedStyle;
   items[1] = spring_spring.withSpring;
@@ -102,8 +102,8 @@ export function FormCheckbox(checked) {
   FormCheckboxNativeTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(FormCheckboxNativeTsx1);
   const items2 = [closure_8, enabled, , , ];
-  const useAnimatedStyle2 = tmp2(1657).useAnimatedStyle;
-  _mod1657;
+  const useAnimatedStyle2 = tmp2(1658).useAnimatedStyle;
+  _mod1658;
   items2[2] = spring_spring.withSpring;
   items2[3] = checked;
   items2[4] = springPresets.SUBTLE_SPRING;
@@ -144,7 +144,7 @@ export function FormCheckbox(checked) {
   const animatedStyle2 = useAnimatedStyle2(FormCheckboxNativeTsx2);
   const items4 = [tmp.checkbox, animatedStyle];
   const obj2 = { source: AssetRegistryDefault, size: IconDefault.Sizes.SMALL_20, style: items5 };
-  const View = module_1657.View;
+  const View = module_1658.View;
   items5 = [tmp.checkmark, animatedStyle2];
   return <View style={items4}>{null}</View>;
 }

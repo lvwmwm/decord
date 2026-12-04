@@ -1,11 +1,11 @@
-// Module ID: 13253
-// Function ID: 13254
+// Module ID: 13317
+// Function ID: 13318
 // Name: ExpiringPowerupCoachmarkExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useExpiringPowerupCoachmarkEnabled
 
-// Module 13253 (ExpiringPowerupCoachmarkExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
+// Module 13317 (ExpiringPowerupCoachmarkExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-02-expiring-powerup-coachmark", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

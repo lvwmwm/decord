@@ -1,19 +1,19 @@
-// Module ID: 16504
-// Function ID: 16505
+// Module ID: 16571
+// Function ID: 16572
 // Name: UserSettingsAccountBackupCodes
-// Dependencies: [19, 17, 15408, 21, 5154, 575, 7602, 5860, 6759, 7538, 1112, 5663, 504, 16494, 5671, 5672, 6850, 2]
+// Dependencies: [19, 17, 15478, 21, 5218, 575, 7667, 5924, 6824, 7603, 1113, 5727, 504, 16561, 5735, 5736, 6915, 2]
 // Exports: default
 
-// Module 16504 (UserSettingsAccountBackupCodes)
+// Module 16571 (UserSettingsAccountBackupCodes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import ClipboardUtils from "ClipboardUtils" /* 7602 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 16494 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 16561 */;
 import react from "react" /* 19 */;
-import MFAStore from "MFAStore" /* 15408 */;
+import MFAStore from "MFAStore" /* 15478 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -31,7 +31,7 @@ function CodeRow(code) {
     const result = obj2.presentCopiedToClipboard();
   }, items);
   let tmp5;
-  const TableRow = code(6759).TableRow;
+  const TableRow = code(6824).TableRow;
   const tmp3 = code;
   if (!showCheckMark) {
     tmp5 = callback;
@@ -40,7 +40,7 @@ function CodeRow(code) {
   tmp2Result = null;
   if (showCheckMark) {
     let obj2 = { color: nativeDefault.colors.TEXT_BRAND };
-    const CheckmarkSmallIcon = tmp3(7538).CheckmarkSmallIcon;
+    const CheckmarkSmallIcon = tmp3(7603).CheckmarkSmallIcon;
     tmp2Result = tmp2(CheckmarkSmallIcon, obj2);
   }
   return closure_6(TableRow, obj);
@@ -67,11 +67,11 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
   headerLabel = headerLabel.headerLabel;
   const onGenerate = headerLabel.onGenerate;
   if (headerLabel === undefined) {
-    const intl = stateFromStores(1112).intl;
-    headerLabel = intl.format(stateFromStores(1112).t.OhmvYt, {});
+    const intl = stateFromStores(1113).intl;
+    headerLabel = intl.format(stateFromStores(1113).t.OhmvYt, {});
   }
   stateFromStores = undefined;
-  let obj = stateFromStores(5663);
+  let obj = stateFromStores(5727);
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);
   const items = [MFAStore];
   const tmp6 = closure_8();
@@ -98,7 +98,7 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
     obj.clearBackupCodes();
   }, []);
   const obj3 = { spacing: nativeDefault.space.PX_24, style: { paddingHorizontal: token, paddingTop: nativeDefault.space.PX_16 }, children: items2 };
-  const Stack = stateFromStores(5671).Stack;
+  const Stack = stateFromStores(5735).Stack;
   items2 = [, , , ];
   ({ paddingHorizontal: token, paddingTop: nativeDefault.space.PX_16 });
   items2[0] = headerLabel.map((children, index) => {
@@ -110,37 +110,37 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
   const tmp12 = closure_7;
   if (tmp10Result) {
     const obj5 = {
-      title: intl2.string(stateFromStores(1112).t.zdzyFo),
+      title: intl2.string(stateFromStores(1113).t.zdzyFo),
       hasIcons: false,
       children: unusedCodes.map((code, index) => {
           const obj = { code: code.code, showCheckMark: false };
           return closure_1_6(CodeRow, obj, index);
         })
     };
-    const TableRowGroup = tmp3(6850).TableRowGroup;
-    intl2 = tmp3(1112).intl;
+    const TableRowGroup = tmp3(6915).TableRowGroup;
+    intl2 = tmp3(1113).intl;
     tmp10Result = tmp10(TableRowGroup, obj5);
   }
   items2[1] = tmp10Result;
   let tmp10Result3 = usedCodes.length > 0;
   if (tmp10Result3) {
     const obj6 = {
-      title: intl3.string(stateFromStores(1112).t.FkFLDN),
+      title: intl3.string(stateFromStores(1113).t.FkFLDN),
       hasIcons: false,
       children: usedCodes.map((code, index) => {
           const obj = { code: code.code, showCheckMark: true };
           return closure_1_6(CodeRow, obj, index);
         })
     };
-    const TableRowGroup2 = tmp3(6850).TableRowGroup;
-    intl3 = tmp3(1112).intl;
+    const TableRowGroup2 = tmp3(6915).TableRowGroup;
+    intl3 = tmp3(1113).intl;
     tmp10Result3 = tmp10(TableRowGroup2, obj6);
   }
   items2[2] = tmp10Result3;
   let tmp10Result4 = null !== onGenerate;
   if (tmp10Result4) {
     const obj7 = { hasIcons: false, children: closure_6(TableRow, obj8) };
-    const TableRowGroup3 = tmp3(6850).TableRowGroup;
+    const TableRowGroup3 = tmp3(6915).TableRowGroup;
     obj8 = {
       label: closure_6(Text, obj9),
       onPress() {
@@ -149,10 +149,10 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
           const result = obj.confirmViewBackupCodes(verificationKey, true);
         }
     };
-    TableRow = tmp3(6759).TableRow;
-    obj9 = { variant: "body-md/semibold", style: tmp6.generateCode, children: intl4.string(stateFromStores(1112).t.RIThUu) };
-    Text = tmp3(5672).Text;
-    intl4 = tmp3(1112).intl;
+    TableRow = tmp3(6824).TableRow;
+    obj9 = { variant: "body-md/semibold", style: tmp6.generateCode, children: intl4.string(stateFromStores(1113).t.RIThUu) };
+    Text = tmp3(5736).Text;
+    intl4 = tmp3(1113).intl;
     tmp10Result4 = tmp10(TableRowGroup3, obj7);
   }
   items2[3] = tmp10Result4;

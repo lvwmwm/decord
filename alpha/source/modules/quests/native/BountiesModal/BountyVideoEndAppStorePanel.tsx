@@ -1,27 +1,27 @@
-// Module ID: 16807
-// Function ID: 16808
+// Module ID: 16874
+// Function ID: 16875
 // Name: BountyVideoEndAppStorePanel
-// Dependencies: [19, 17, 1192, 7556, 21, 5154, 575, 9774, 5681, 1657, 9630, 5854, 9769, 6926, 1710, 5698, 6599, 7560, 504, 5215, 2]
+// Dependencies: [19, 17, 1193, 7621, 21, 5218, 575, 9837, 5745, 1658, 9693, 5918, 9832, 6991, 1711, 5762, 6663, 7625, 504, 5279, 2]
 // Exports: default
 
-// Module 16807 (BountyVideoEndAppStorePanel)
+// Module 16874 (BountyVideoEndAppStorePanel)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import native from "native" /* 5215 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import openURLDefault from "openURL" /* 5854 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
-import AnalyticsActions from "AnalyticsActions" /* 9630 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9769 */;
-import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9774 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import native from "native" /* 5279 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import openURLDefault from "openURL" /* 5918 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
+import AnalyticsActions from "AnalyticsActions" /* 9693 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9832 */;
+import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9837 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let num, tmp2;
@@ -167,7 +167,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
     const items4 = [closure_13, tmp4, 0.5, 800, , , , ];
     const onEnd = onBeginResult.onUpdate(BountyVideoEndAppStorePanelTsx3).onEnd;
     onBeginResult.onUpdate(BountyVideoEndAppStorePanelTsx3);
-    items4[4] = _mod1710.scheduleOnRN;
+    items4[4] = _mod1711.scheduleOnRN;
     items4[5] = callback;
     items4[6] = timing_timing.withTiming;
     items4[7] = timingPresets.timingStandard;

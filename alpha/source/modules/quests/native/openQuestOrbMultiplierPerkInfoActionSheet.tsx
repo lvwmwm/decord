@@ -1,12 +1,12 @@
-// Module ID: 16995
-// Function ID: 16996
+// Module ID: 17059
+// Function ID: 17060
 // Name: openQuestOrbMultiplierPerkInfoActionSheet
-// Dependencies: [5581, 16996, 2123, 2]
+// Dependencies: [5645, 17060, 2124, 2]
 // Exports: default
 
-// Module 16995 (openQuestOrbMultiplierPerkInfoActionSheet)
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+// Module 17059 (openQuestOrbMultiplierPerkInfoActionSheet)
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/openQuestOrbMultiplierPerkInfoActionSheet.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/quests/native/openQuestOrbMul
 export default function openQuestOrbMultiplierPerkInfoActionSheet(multiplier, orbMultiplierEligibility) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { multiplier, orbMultiplierEligibility };
-  obj.openLazy(asyncRequire(16996, dependencyMap.paths), "QuestOrbMultiplierPerkInfoActionSheet", obj2);
+  obj.openLazy(asyncRequire(17060, dependencyMap.paths), "QuestOrbMultiplierPerkInfoActionSheet", obj2);
 };

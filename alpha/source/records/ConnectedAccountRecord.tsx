@@ -1,10 +1,10 @@
-// Module ID: 7379
-// Function ID: 7380
+// Module ID: 7444
+// Function ID: 7445
 // Name: ConnectedAccountRecord
-// Dependencies: [1408, 2]
+// Dependencies: [1409, 2]
 
-// Module 7379 (ConnectedAccountRecord)
-import Record from "Record" /* 1408 */;
+// Module 7444 (ConnectedAccountRecord)
+import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("records/ConnectedAccountRecord.tsx");

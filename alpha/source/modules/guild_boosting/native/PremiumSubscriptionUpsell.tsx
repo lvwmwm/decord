@@ -1,31 +1,31 @@
-// Module ID: 13928
-// Function ID: 13929
+// Module ID: 13993
+// Function ID: 13994
 // Name: PremiumSubscriptionUpsell
-// Dependencies: [19, 17, 2192, 1388, 1071, 5951, 1390, 21, 5154, 575, 6782, 1112, 2029, 504, 2177, 5699, 1091, 5672, 5866, 13929, 13930, 10029, 5686, 2]
+// Dependencies: [19, 17, 2193, 1389, 1071, 6015, 1391, 21, 5218, 575, 6847, 1113, 2030, 504, 2178, 5763, 1091, 5736, 5930, 13994, 13995, 10094, 5750, 2]
 // Exports: default
 
-// Module 13928 (PremiumSubscriptionUpsell)
+// Module 13993 (PremiumSubscriptionUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl7 from "intl" /* 1112 */;
-import NumberUtils from "NumberUtils" /* 2029 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ColorConstants from "ColorConstants" /* 5951 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6782 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10029 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13929 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13930 */;
+import intl7 from "intl" /* 1113 */;
+import NumberUtils from "NumberUtils" /* 2030 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ColorConstants from "ColorConstants" /* 6015 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6847 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10094 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13994 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13995 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserStore from "UserStore" /* 1388 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserStore from "UserStore" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -97,19 +97,19 @@ export default function PremiumSubscriptionUpsell(arg0) {
     if (tmp5Result5.isPremium(stateFromStores)) {
       const obj5 = { children: items2 };
       const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "text-overlay-light", children: intl2.string(intl7.t.YYfHlx) };
-      const Text2 = tmp2(5672).Text;
-      intl2 = tmp2(1112).intl;
+      const Text2 = tmp2(5736).Text;
+      intl2 = tmp2(1113).intl;
       items2 = [React4(Text2, obj6), ];
       const obj7 = { style: tmp.subtitle, variant: "body-md/semibold", color: "text-overlay-light", children: intl3.format(intl7.t.Af0zEZ, obj8) };
-      const Text3 = tmp2(5672).Text;
-      intl3 = tmp2(1112).intl;
+      const Text3 = tmp2(5736).Text;
+      intl3 = tmp2(1113).intl;
       obj8 = { numFreeGuildSubscriptions: metroImportDefault };
       items2[1] = React4(Text3, obj7);
       tmp7Result1 = tmp9(authStore, obj5);
     } else {
       const obj9 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "text-overlay-light", children: intl.string(intl7.t["qUl+K4"]) };
-      const Text = tmp2(5672).Text;
-      intl = tmp2(1112).intl;
+      const Text = tmp2(5736).Text;
+      intl = tmp2(1113).intl;
       tmp7Result1 = tmp7(Text, obj9);
     }
     items3 = [tmp7Result1, , ];
@@ -123,14 +123,14 @@ export default function PremiumSubscriptionUpsell(arg0) {
     const obj13 = { style: tmp.upsellFeatureList, features: items5, labelStyle: null, rowStyle: null };
     const obj15 = { IconComponent: CheckmarkLargeIcon.CheckmarkLargeIcon, label: formatToPlainString(P3aEj6, obj16), color: nativeDefault.unsafe_rawColors.WHITE };
     const tmp5Result8 = PremiumFeatureListDefault;
-    const intl4 = tmp2(1112).intl;
+    const intl4 = tmp2(1113).intl;
     formatToPlainString = intl4.formatToPlainString;
     obj16 = { discountPercentage: tmp2Result.formatPercent(LocaleStore.locale, metroImportAll / 100) };
-    P3aEj6 = tmp2(1112).t.P3aEj6;
+    P3aEj6 = tmp2(1113).t.P3aEj6;
     items5 = [obj15, ];
     tmp2Result = NumberUtils;
     const obj17 = { IconComponent: CheckmarkLargeIcon.CheckmarkLargeIcon, label: intl5.formatToPlainString(intl7.t.Ntlzbd, obj18), color: nativeDefault.unsafe_rawColors.WHITE };
-    intl5 = tmp2(1112).intl;
+    intl5 = tmp2(1113).intl;
     obj18 = { numFreeGuildSubscriptions: metroImportDefault };
     items5[1] = obj17;
     ({ upsellLabel: obj14.labelStyle, upsellRow: obj14.rowStyle } = tmp);
@@ -138,8 +138,8 @@ export default function PremiumSubscriptionUpsell(arg0) {
     items3[1] = unpackModuleId(_false, obj10);
     const obj19 = { style: tmp.upsellButton, children: React4(Button, obj20) };
     obj20 = { variant: "experimental_premium-secondary", text: intl6.string(intl7.t.fJOECn), onPress: onLearnMorePremium };
-    Button = tmp2(5686).Button;
-    intl6 = tmp2(1112).intl;
+    Button = tmp2(5750).Button;
+    intl6 = tmp2(1113).intl;
     items3[2] = React4(_false, obj19);
     tmp7Result = tmp7(tmp8, obj3);
   }

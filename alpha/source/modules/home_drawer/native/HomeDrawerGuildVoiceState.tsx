@@ -1,28 +1,28 @@
-// Module ID: 18671
-// Function ID: 18672
+// Module ID: 18737
+// Function ID: 18738
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5084, 5096, 6008, 5365, 1071, 21, 5154, 575, 15247, 1187, 5672, 1112, 14286, 5866, 5699, 18670, 504, 12, 15371, 2]
+// Dependencies: [19, 17, 5148, 5160, 6072, 5429, 1071, 21, 5218, 575, 15317, 1188, 5736, 1113, 14351, 5930, 5763, 18736, 504, 12, 15441, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
-// Module 18671 (HomeDrawerGuildVoiceState)
+// Module 18737 (HomeDrawerGuildVoiceState)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5084 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14286 */;
-import AvatarPile2 from "AvatarPile" /* 15247 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5148 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14351 */;
+import AvatarPile2 from "AvatarPile" /* 15317 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// Module ID: 18693
-// Function ID: 18694
+// Module ID: 18759
+// Function ID: 18760
 // Name: useChannelUnreadBadgeState
-// Dependencies: [9689, 5347, 6008, 504, 8985, 2]
+// Dependencies: [9752, 5411, 6072, 504, 9048, 2]
 // Exports: useBaseChannelUnreadBadgeState, useChannelUnreadBadgeState
 
-// Module 18693 (useChannelUnreadBadgeState)
-import NewChannelsStore from "NewChannelsStore" /* 9689 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
+// Module 18759 (useChannelUnreadBadgeState)
+import NewChannelsStore from "NewChannelsStore" /* 9752 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

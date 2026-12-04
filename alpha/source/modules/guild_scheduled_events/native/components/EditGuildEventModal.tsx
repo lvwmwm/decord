@@ -1,26 +1,26 @@
-// Module ID: 9080
-// Function ID: 9081
+// Module ID: 9143
+// Function ID: 9144
 // Name: EditGuildEventModal
-// Dependencies: [5, 32, 19, 17, 5009, 21, 5154, 575, 1632, 9046, 9043, 2022, 9045, 5163, 1112, 9047, 9081, 9051, 9082, 9146, 9147, 7271, 2]
+// Dependencies: [5, 32, 19, 17, 5073, 21, 5218, 575, 1633, 9109, 9106, 2023, 9108, 5227, 1113, 9110, 9144, 9114, 9145, 9209, 9210, 7336, 2]
 
-// Module 9080 (EditGuildEventModal)
+// Module 9143 (EditGuildEventModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2022 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9045 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9046 */;
-import EntityUtils from "EntityUtils" /* 9047 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9051 */;
-import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9081 */;
-import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9082 */;
-import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9146 */;
-import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9147 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9108 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9109 */;
+import EntityUtils from "EntityUtils" /* 9110 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9114 */;
+import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9144 */;
+import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9145 */;
+import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9209 */;
+import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9210 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,7 +46,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
   let onClose;
   let right;
   let tmp8;
-  const f96701 = () => {
+  const f96958 = () => {
     obj = KeyboardManagerUtilsAll;
     const result = obj.dismissGlobalKeyboard();
     const tmp3 = first1;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
     }
     return items1;
   }), 1)[0];
-  [c6, tmp8] = first1(require("LazyAPIPromise")(f96701), 2);
+  [c6, tmp8] = first1(require("LazyAPIPromise")(f96958), 2);
   constants = {
     guild,
     guildEvent,
@@ -226,7 +226,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
     },
     fullscreen: true
   };
-  const tmp7 = first1(require("LazyAPIPromise")(f96701), 2);
+  const tmp7 = first1(require("LazyAPIPromise")(f96958), 2);
   const CHANNEL_SELECTOR = guild(guildEvent[9]).EditGuildEventScreens.CHANNEL_SELECTOR;
   const CHANNEL_SELECTOR2 = guild(guildEvent[9]).EditGuildEventScreens.CHANNEL_SELECTOR;
   obj3[CHANNEL_SELECTOR] = obj4;

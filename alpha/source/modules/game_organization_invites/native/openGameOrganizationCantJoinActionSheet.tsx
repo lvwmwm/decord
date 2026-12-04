@@ -1,13 +1,13 @@
-// Module ID: 12077
-// Function ID: 12078
+// Module ID: 12144
+// Function ID: 12145
 // Name: openGameOrganizationCantJoinActionSheet
-// Dependencies: [11333, 5581, 12078, 2123, 2]
+// Dependencies: [11400, 5645, 12145, 2124, 2]
 // Exports: default
 
-// Module 12077 (openGameOrganizationCantJoinActionSheet)
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11333 */;
+// Module 12144 (openGameOrganizationCantJoinActionSheet)
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationInviteConstants.GAME_ORGANIZATION_CANT_JOIN_ACTION_SHEET_KEY;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 export default function openGameOrganizationCantJoinActionSheet(code, reason) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { code, reason };
-  obj.openLazy(asyncRequire(12078, dependencyMap.paths), closure_3, obj2);
+  obj.openLazy(asyncRequire(12145, dependencyMap.paths), closure_3, obj2);
 };

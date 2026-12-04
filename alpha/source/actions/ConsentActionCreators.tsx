@@ -1,14 +1,14 @@
-// Module ID: 16590
-// Function ID: 16591
+// Module ID: 16657
+// Function ID: 16658
 // Name: ConsentActionCreators
-// Dependencies: [1071, 572, 1112, 1286, 2]
+// Dependencies: [1071, 572, 1113, 1287, 2]
 // Exports: fetchConsents, setConsents
 
-// Module 16590 (ConsentActionCreators)
+// Module 16657 (ConsentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import intl3 from "intl" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 function handleRequestSuccess(body) {

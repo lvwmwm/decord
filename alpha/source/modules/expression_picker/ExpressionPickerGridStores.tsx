@@ -1,21 +1,21 @@
-// Module ID: 10865
-// Function ID: 10866
+// Module ID: 10931
+// Function ID: 10932
 // Name: ExpressionPickerGridStores
-// Dependencies: [1259, 5742, 1264, 2]
+// Dependencies: [1260, 5806, 1265, 2]
 // Exports: default
 
-// Module 10865 (ExpressionPickerGridStores)
-import react_native from "react-native" /* 1264 */;
-import module_1259_mod from "module_1259" /* 1259 */;
-import combine_mod from "combine" /* 5742 */;
+// Module 10931 (ExpressionPickerGridStores)
+import react_native from "react-native" /* 1265 */;
+import module_1260_mod from "module_1260" /* 1260 */;
+import combine_mod from "combine" /* 5806 */;
 import size from "module_2" /* 2 */;
 
-const f100282 = () => closure_1_2;
+const f100554 = () => closure_1_2;
 let closure_2 = Object.freeze({ inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0 }, hasInteracted: false, activeCategoryIndex: 0, searchPlaceholder: null, bottomPosition: null, analyticsId: null });
-let module_1259 = module_1259_mod;
-module_1259 = module_1259.createWithEqualityFn();
+let module_1260 = module_1260_mod;
+module_1260 = module_1260.createWithEqualityFn();
 let combine = combine_mod;
-let withEqualityFnResult = module_1259(combine.subscribeWithSelector(f100282));
+let withEqualityFnResult = module_1260(combine.subscribeWithSelector(f100554));
 let store = {
   useStore: withEqualityFnResult,
   getState() {
@@ -71,10 +71,10 @@ let store = {
     return require.getState().analyticsId;
   }
 };
-module_1259 = module_1259_mod;
-module_1259 = module_1259.createWithEqualityFn();
+module_1260 = module_1260_mod;
+module_1260 = module_1260.createWithEqualityFn();
 combine = combine_mod;
-const withEqualityFn1Result = module_1259(combine.subscribeWithSelector(f100282));
+const withEqualityFn1Result = module_1260(combine.subscribeWithSelector(f100554));
 const store1 = {
   useStore: withEqualityFn1Result,
   getState() {
@@ -130,10 +130,10 @@ const store1 = {
     return require.getState().analyticsId;
   }
 };
-module_1259 = module_1259_mod;
-module_1259 = module_1259.createWithEqualityFn();
+module_1260 = module_1260_mod;
+module_1260 = module_1260.createWithEqualityFn();
 combine = combine_mod;
-const withEqualityFn2Result = module_1259(combine.subscribeWithSelector(f100282));
+const withEqualityFn2Result = module_1260(combine.subscribeWithSelector(f100554));
 const store2 = {
   useStore: withEqualityFn2Result,
   getState() {
@@ -189,10 +189,10 @@ const store2 = {
     return require.getState().analyticsId;
   }
 };
-module_1259 = module_1259_mod;
-module_1259 = module_1259.createWithEqualityFn();
+module_1260 = module_1260_mod;
+module_1260 = module_1260.createWithEqualityFn();
 combine = combine_mod;
-const withEqualityFn3Result = module_1259(combine.subscribeWithSelector(f100282));
+const withEqualityFn3Result = module_1260(combine.subscribeWithSelector(f100554));
 let c0 = withEqualityFn3Result;
 const store3 = {
   useStore: withEqualityFn3Result,
@@ -252,10 +252,10 @@ const store3 = {
 const result = size.fileFinishedImporting("modules/expression_picker/ExpressionPickerGridStores.tsx");
 
 export default function createStore() {
-  let obj = module_1259;
+  let obj = module_1260;
   const withEqualityFn = obj.createWithEqualityFn();
   let obj2 = combine;
-  const withEqualityFnResult = withEqualityFn(obj2.subscribeWithSelector(f100282));
+  const withEqualityFnResult = withEqualityFn(obj2.subscribeWithSelector(f100554));
   require = withEqualityFnResult;
   const store = {
     useStore: withEqualityFnResult,

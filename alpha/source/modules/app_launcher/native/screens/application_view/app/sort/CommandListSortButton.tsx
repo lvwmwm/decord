@@ -1,19 +1,19 @@
-// Module ID: 12870
-// Function ID: 12871
+// Module ID: 12937
+// Function ID: 12938
 // Name: CommandListSortButton
-// Dependencies: [19, 17, 12853, 1191, 21, 5154, 575, 1112, 6768, 5581, 12871, 2123, 5672, 12678, 2]
+// Dependencies: [19, 17, 12920, 1192, 21, 5218, 575, 1113, 6833, 5645, 12938, 2124, 5736, 12745, 2]
 // Exports: default
 
-// Module 12870 (CommandListSortButton)
+// Module 12937 (CommandListSortButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FormConstants from "FormConstants" /* 1191 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import AppLauncherConstants from "AppLauncherConstants" /* 12853 */;
+import FormConstants from "FormConstants" /* 1192 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import AppLauncherConstants from "AppLauncherConstants" /* 12920 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -40,11 +40,11 @@ export default function CommandListSortButton(sortOrder) {
   const onSortOptionPress = sortOrder.onSortOptionPress;
   const tmp = closure_8();
   if (CommandListSortOrder.POPULAR === sortOrder) {
-    const intl2 = sortOrder(1112).intl;
-    stringResult = intl2.string(sortOrder(1112).t.SzxiqK);
+    const intl2 = sortOrder(1113).intl;
+    stringResult = intl2.string(sortOrder(1113).t.SzxiqK);
   } else if (tmp2.ALPHABETICAL === sortOrder) {
-    const intl = sortOrder(1112).intl;
-    stringResult = intl.string(sortOrder(1112).t.m8xsti);
+    const intl = sortOrder(1113).intl;
+    stringResult = intl.string(sortOrder(1113).t.m8xsti);
   }
   let obj = {
     accessibilityRole: "button",
@@ -61,15 +61,15 @@ export default function CommandListSortButton(sortOrder) {
           obj.hideActionSheet("CommandListSortActionSheet");
         }
       };
-      obj.openLazy(asyncRequire(12871, dependencyMap.paths), "CommandListSortActionSheet", obj2);
+      obj.openLazy(asyncRequire(12938, dependencyMap.paths), "CommandListSortActionSheet", obj2);
     },
     children: closure_7(View, obj2)
   };
   obj2 = { style: tmp.button, children: items };
-  const PressableOpacity = sortOrder(6768).PressableOpacity;
-  items = [closure_6(sortOrder(5672).Text, { variant: "body-sm/medium", color: "text-default", children: stringResult }), ];
+  const PressableOpacity = sortOrder(6833).PressableOpacity;
+  items = [closure_6(sortOrder(5736).Text, { variant: "body-sm/medium", color: "text-default", children: stringResult }), ];
   const obj3 = { size: "xs", color: onSortOptionPress(575).colors.TEXT_DEFAULT };
-  const ChevronSmallDownIcon = sortOrder(12678).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = sortOrder(12745).ChevronSmallDownIcon;
   items[1] = closure_6(ChevronSmallDownIcon, obj3);
   return closure_6(PressableOpacity, obj);
 };

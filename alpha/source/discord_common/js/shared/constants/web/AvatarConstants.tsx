@@ -1,10 +1,10 @@
-// Module ID: 1417
-// Function ID: 1418
+// Module ID: 1418
+// Function ID: 1419
 // Name: AvatarConstants
 // Dependencies: [2]
 // Exports: getAvatarSize, getAvatarSpecs, getStatusSize, getVoiceStatus
 
-// Module 1417 (AvatarConstants)
+// Module 1418 (AvatarConstants)
 import size_mod from "module_2" /* 2 */;
 
 let DEPRECATED_SIZE_100;

@@ -1,23 +1,23 @@
-// Module ID: 6571
-// Function ID: 6572
+// Module ID: 6635
+// Function ID: 6636
 // Name: ImpersonateActionCreators
-// Dependencies: [5003, 5084, 5066, 5060, 5086, 5057, 6008, 5059, 1071, 5010, 1257, 5535, 5065, 572, 1098, 2]
+// Dependencies: [5067, 5148, 5130, 5124, 5150, 5121, 6072, 5123, 1071, 5074, 1258, 5599, 5129, 572, 1099, 2]
 // Exports: startImpersonating, stopImpersonating, updateImpersonatedChannels, updateImpersonatedData, updateImpersonatedRoles
 
-// Module 6571 (ImpersonateActionCreators)
+// Module 6635 (ImpersonateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5065 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import ImpersonateStore from "ImpersonateStore" /* 5059 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5129 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let closure_12;
 let map1;
 let tmp3;
 let unpackModuleId;
-const router_utils = tmp3(1098);
+const router_utils = tmp3(1099);
 function updateImpersonating(guildId, type) {
   let obj4;
   const data = ImpersonateStore.getData(guildId);
@@ -54,7 +54,7 @@ function updateImpersonating(guildId, type) {
       if (!PermissionStore.can(unpackModuleId.VIEW_CHANNEL, tmp23)) {
         const defaultChannel = GuildChannelStore.getDefaultChannel(guildId);
         if (null != defaultChannel) {
-          const tmp8Result = tmp8(1098);
+          const tmp8Result = tmp8(1099);
           tmp8Result.transitionTo(authStore2.CHANNEL(guildId, defaultChannel.id));
         }
       }

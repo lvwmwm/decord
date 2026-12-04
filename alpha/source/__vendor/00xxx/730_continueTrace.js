@@ -24,7 +24,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 const require = globalThis.__r;
 let _require, dependencyMap, setPropagationContext;
 
-const f81729 = (fn) => fn();
+const f81926 = (fn) => fn();
 function createChildOrRootSpan(arg0) {
   let forceTransaction;
   let parentSpan;
@@ -480,7 +480,7 @@ export function startSpan(experimental, callback) {
           });
         }
         return withActiveSpanResult;
-      }) : f81729(function() {
+      }) : f81926(function() {
         let sentryNonRecordingSpan;
         let tmp = experimental;
         let tmp2 = callback;
@@ -606,7 +606,7 @@ export function startSpanManual(experimental, arg1) {
           });
         }
         return withActiveSpanResult;
-      }) : f81729(function() {
+      }) : f81926(function() {
         let sentryNonRecordingSpan;
         let tmp = experimental;
         let tmp2 = closure_1_1;

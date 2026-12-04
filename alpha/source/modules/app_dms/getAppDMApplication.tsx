@@ -1,13 +1,13 @@
-// Module ID: 12917
-// Function ID: 12918
+// Module ID: 12984
+// Function ID: 12985
 // Name: getAppDMApplication
-// Dependencies: [2168, 7750, 1388, 2]
+// Dependencies: [2169, 7815, 1389, 2]
 // Exports: getAppDMApplication
 
-// Module 12917 (getAppDMApplication)
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 12984 (getAppDMApplication)
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_dms/getAppDMApplication.tsx");

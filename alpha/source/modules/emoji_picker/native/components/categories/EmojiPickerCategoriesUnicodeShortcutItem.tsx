@@ -1,20 +1,20 @@
-// Module ID: 10944
-// Function ID: 10945
+// Module ID: 11010
+// Function ID: 11011
 // Name: EmojiPickerCategoriesUnicodeShortcutItem
-// Dependencies: [32, 19, 17, 1071, 21, 5154, 1657, 9843, 1710, 6768, 1112, 10929, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 1658, 9906, 1711, 6833, 1113, 10995, 2]
 // Exports: default
 
-// Module 10944 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11010 (EmojiPickerCategoriesUnicodeShortcutItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9843 */;
+import intl2 from "intl" /* 1113 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9906 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let end, num, tmp, tmp2, tmp5;
@@ -55,7 +55,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   const items = [closure_9, blockRef];
   let c0;
   [tmp7, tmp8] = items;
-  const tmp6 = _mod1657;
+  const tmp6 = _mod1658;
   class EmojiPickerCategoriesUnicodeShortcutItemTsx1 {
     constructor() {
       return closure_0.get();
@@ -71,7 +71,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   items2[2] = categoryIndex;
   items2[3] = metroRequire;
   items2[4] = first;
-  items2[5] = _mod1710.scheduleOnRN;
+  items2[5] = _mod1711.scheduleOnRN;
   items2[6] = tmp3;
   c0 = undefined;
   let c1;
@@ -111,8 +111,8 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   let tmp19 = null;
   const tmp17 = closure_8();
   if (first) {
-    const PressableOpacity = tmp4(6768).PressableOpacity;
-    const intl = tmp4(1112).intl;
+    const PressableOpacity = tmp4(6833).PressableOpacity;
+    const intl = tmp4(1113).intl;
     const items5 = [, ];
     ({ itemInner: arr6[0], fadedItemOpacity: arr6[1] } = tmp17);
     tmp19 = <PressableOpacity style={style} onPress={tmp18} accessibilityRole="button" accessibilityLabel={intl.string(intl2.t.gg3lOG)}>{null}</PressableOpacity>;

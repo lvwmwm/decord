@@ -1,26 +1,26 @@
-// Module ID: 17478
-// Function ID: 17479
+// Module ID: 17541
+// Function ID: 17542
 // Name: DevToolsDataStorageScreen
-// Dependencies: [32, 19, 17, 505, 502, 21, 5154, 575, 6759, 5032, 5861, 504, 5049, 1505, 7255, 7322, 10394, 10391, 7323, 5581, 5672, 7328, 7610, 7554, 7612, 2]
+// Dependencies: [32, 19, 17, 505, 502, 21, 5218, 575, 6824, 5096, 5925, 504, 5113, 1506, 7320, 7387, 10460, 10457, 7388, 5645, 5736, 7393, 7675, 7619, 7677, 2]
 // Exports: default
 
-// Module 17478 (DevToolsDataStorageScreen)
+// Module 17541 (DevToolsDataStorageScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import PersistedStore2 from "PersistedStore" /* 505 */;
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1505 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5049 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import TableRow3 from "TableRow" /* 6759 */;
+import Link from "Link" /* 1506 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import TableRow3 from "TableRow" /* 6824 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -28,10 +28,10 @@ let obj3;
 function DevToolsPersistedStoresActionSheet(store) {
   store = store.store;
   const close = store.close;
-  const ActionSheet = store(7610).ActionSheet;
+  const ActionSheet = store(7675).ActionSheet;
   ({ title: store.getName() });
-  const BottomSheetTitleHeader = store(7554).BottomSheetTitleHeader;
-  const Group = store(7612).ActionSheetRow.Group;
+  const BottomSheetTitleHeader = store(7619).BottomSheetTitleHeader;
+  const Group = store(7677).ActionSheetRow.Group;
   return <ActionSheet header={null}>{null}</ActionSheet>;
 }
 const View = react_native.View;

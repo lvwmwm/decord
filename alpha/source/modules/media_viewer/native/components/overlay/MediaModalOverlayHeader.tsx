@@ -1,25 +1,25 @@
-// Module ID: 14490
-// Function ID: 14491
+// Module ID: 14558
+// Function ID: 14559
 // Name: MediaModalOverlayHeader
-// Dependencies: [19, 17, 8904, 21, 5154, 14487, 8873, 11818, 5330, 1657, 5698, 8908, 8909, 1112, 6843, 1187, 575, 5672, 14491, 9927, 1380, 14492, 7813, 2]
+// Dependencies: [19, 17, 8967, 21, 5218, 14555, 8936, 11885, 5394, 1658, 5762, 8971, 8972, 1113, 6908, 1188, 575, 5736, 14559, 9990, 1381, 14560, 7878, 2]
 // Exports: MediaModalOverlayHeader
 
-// Module 14490 (MediaModalOverlayHeader)
+// Module 14558 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import MediaShareActions from "MediaShareActions" /* 8873 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8904 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8909 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11818 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14487 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14491 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import MediaShareActions from "MediaShareActions" /* 8936 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8967 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8972 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11885 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14555 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14559 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -27,12 +27,12 @@ let closure_4;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const intl2 = tmp2(1112);
-const native = tmp2(1187);
-const Text_Text = tmp2(5672);
-const XSmallIcon = tmp2(6843);
-const MediaModalOverlayHeaderWrapper2 = tmp2(8908);
-const ContextMenu = tmp2(9927);
+const intl2 = tmp2(1113);
+const native = tmp2(1188);
+const Text_Text = tmp2(5736);
+const XSmallIcon = tmp2(6908);
+const MediaModalOverlayHeaderWrapper2 = tmp2(8971);
+const ContextMenu = tmp2(9990);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const SHARE_PREPARING_MODAL_KEY = SharePreparingModalConstants.SHARE_PREPARING_MODAL_KEY;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -79,8 +79,8 @@ export function MediaModalOverlayHeader(arg0) {
   const obj3 = NavigationRouteUtils;
   const isModalOpen = obj3.useIsModalOpen(SHARE_PREPARING_MODAL_KEY);
   const items = [closure_9, , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  _mod1657;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items[1] = timing_timing.withTiming;
   items[2] = isModalOpen;
   let c0;
@@ -104,12 +104,12 @@ export function MediaModalOverlayHeader(arg0) {
   const animatedStyle = useAnimatedStyle(MediaModalOverlayHeaderTsx1);
   const obj4 = { style: items2, children: metroRequire(View2, obj6) };
   const obj5 = { bottom: undefined };
-  const View = tmp6(1657).View;
+  const View = tmp6(1658).View;
   let merged = Object.assign(absoluteFillObject.absoluteFillObject);
   items2 = [obj5, headerLayoutAnimation];
   obj6 = { style: animatedStyle, pointerEvents: str, children: metroImportDefault(MediaModalOverlayHeaderWrapper, obj7) };
   str = "box-none";
-  View2 = tmp6(1657).View;
+  View2 = tmp6(1658).View;
   if (isModalOpen) {
     str = "none";
   }

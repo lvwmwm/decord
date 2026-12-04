@@ -1,19 +1,19 @@
-// Module ID: 14718
-// Function ID: 14719
+// Module ID: 14785
+// Function ID: 14786
 // Name: useGameNameAndCoverImage
-// Dependencies: [9266, 1112, 2]
+// Dependencies: [9329, 1113, 2]
 // Exports: default
 
-// Module 14718 (useGameNameAndCoverImage)
-import useGame from "useGame" /* 9266 */;
+// Module 14785 (useGameNameAndCoverImage)
+import useGame from "useGame" /* 9329 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/hooks/useGameNameAndCoverImage.tsx");
 
-export default function useGameNameAndCoverImage(arg0, arg1, imageSize) {
+export default function useGameNameAndCoverImage(arg0, arg1, PX_24) {
   let iconURL;
   let name;
-  let num = imageSize;
+  let num = PX_24;
   const obj = useGame;
   const game = obj.useGame(arg0);
   const data = game.data;
@@ -45,8 +45,8 @@ export default function useGameNameAndCoverImage(arg0, arg1, imageSize) {
     name = arg1;
   }
   if (name == null) {
-    const intl = tmp(1112).intl;
-    name = intl.string(tmp(1112).t.GIWFlF);
+    const intl = tmp(1113).intl;
+    name = intl.string(tmp(1113).t.GIWFlF);
   }
   return obj2;
 };

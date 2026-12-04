@@ -1,18 +1,18 @@
-// Module ID: 19166
-// Function ID: 19167
+// Module ID: 19234
+// Function ID: 19235
 // Name: ConjurePublishStatusBadge
-// Dependencies: [19, 17, 21, 5154, 19165, 575, 5663, 1657, 5698, 13341, 2]
+// Dependencies: [19, 17, 21, 5218, 19233, 575, 5727, 1658, 5762, 13407, 2]
 // Exports: conjurePublishBadgeSize, default
 
-// Module 19166 (ConjurePublishStatusBadge)
+// Module 19234 (ConjurePublishStatusBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19165 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19233 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -23,17 +23,17 @@ function ConjurePublishSpinner() {
   let tmp7;
   let tmp8;
   const tmp = closure_6();
-  let obj = sharedValue(5663);
+  let obj = sharedValue(5727);
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BRAND);
-  let obj2 = sharedValue(1657);
+  let obj2 = sharedValue(1658);
   sharedValue = obj2.useSharedValue(0);
   let items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1657.withRepeat;
-    _mod1657;
+    const withRepeat = _mod1658.withRepeat;
+    _mod1658;
     let obj = timing_timing;
-    const obj2 = { duration: 800, easing: _mod1657.Easing.linear };
+    const obj2 = { duration: 800, easing: _mod1658.Easing.linear };
     const result = set(withRepeat(obj.withTiming(360, obj2), -1, false));
     return () => {
       const obj = sharedValue(dependencyMap[7]);
@@ -43,7 +43,7 @@ function ConjurePublishSpinner() {
   const items1 = [closure_7, sharedValue];
   let c0;
   [tmp7, tmp8] = items1;
-  const obj3 = sharedValue(1657);
+  const obj3 = sharedValue(1658);
   class ConjurePublishStatusBadgeTsx1 {
     constructor() {
       let items;
@@ -59,7 +59,7 @@ function ConjurePublishSpinner() {
   ConjurePublishStatusBadgeTsx1.__initData = tmp7;
   const animatedStyle = obj3.useAnimatedStyle(ConjurePublishStatusBadgeTsx1);
   const items3 = [tmp.spinner, animatedStyle];
-  View = tmp3(1657).View;
+  View = tmp3(1658).View;
   return <View style={items3}>{null}</View>;
 }
 let View = react_native.View;

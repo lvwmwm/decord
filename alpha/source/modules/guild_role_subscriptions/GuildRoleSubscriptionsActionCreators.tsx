@@ -1,13 +1,13 @@
-// Module ID: 7647
-// Function ID: 7648
+// Module ID: 7712
+// Function ID: 7713
 // Name: GuildRoleSubscriptionsActionCreators
-// Dependencies: [32, 5, 1071, 7648, 572, 5901, 7649, 1257, 5535, 5370, 1088, 2]
+// Dependencies: [32, 5, 1071, 7713, 572, 5965, 7714, 1258, 5599, 5434, 1088, 2]
 // Exports: archiveSubscriptionListing, createSubscriptionGroupListing, createSubscriptionListing, deleteSubscriptionGroupListing, deleteSubscriptionListing, fetchAllSubscriptionListingsDataForGuild, fetchMonetizationRestrictions, fetchSubscriptionListingForPlan, fetchSubscriptionsSettings, updateSubscriptionGroupListing, updateSubscriptionListing, updateSubscriptionTrial, updateSubscriptionsSettings
 
-// Module 7647 (GuildRoleSubscriptionsActionCreators)
+// Module 7712 (GuildRoleSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7648 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7713 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

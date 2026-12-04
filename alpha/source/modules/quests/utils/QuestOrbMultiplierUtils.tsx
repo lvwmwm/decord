@@ -1,12 +1,12 @@
-// Module ID: 9748
-// Function ID: 9749
+// Module ID: 9811
+// Function ID: 9812
 // Name: QuestOrbMultiplierUtils
-// Dependencies: [2177, 1394, 1401, 2]
+// Dependencies: [2178, 1395, 1402, 2]
 // Exports: getQuestOrbMultiplierSource, shouldReceiveQuestOrbMultiplier
 
-// Module 9748 (QuestOrbMultiplierUtils)
-import PerksStateUtils from "PerksStateUtils" /* 1394 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+// Module 9811 (QuestOrbMultiplierUtils)
+import PerksStateUtils from "PerksStateUtils" /* 1395 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 let obj = { UPSELL: "UPSELL", NITRO: "NITRO", XBOX_GAME_PASS: "XBOX_GAME_PASS", INELIGIBLE: "INELIGIBLE" };
@@ -29,10 +29,10 @@ export function getQuestOrbMultiplierSource(perks) {
     if (perks != null) {
       perks = perks.perks;
     }
-    const perkSource = getPerkSource(perks, tmp4(1401).Perk.MORE_QUEST_ORBS);
+    const perkSource = getPerkSource(perks, tmp4(1402).Perk.MORE_QUEST_ORBS);
     let hasItem;
     if (perkSource != null) {
-      hasItem = perkSource.includes(tmp4(1401).PerkSource.SOURCE_NITRO);
+      hasItem = perkSource.includes(tmp4(1402).PerkSource.SOURCE_NITRO);
     }
     if (!hasItem) {
       let XBOX_GAME_PASS;
@@ -40,7 +40,7 @@ export function getQuestOrbMultiplierSource(perks) {
       if (!tmpResult.canUseQuestOrbMultiplier(perks)) {
         let hasItem1;
         if (perkSource != null) {
-          hasItem1 = perkSource.includes(tmp4(1401).PerkSource.SOURCE_THIRDPARTY_CROISSANT);
+          hasItem1 = perkSource.includes(tmp4(1402).PerkSource.SOURCE_THIRDPARTY_CROISSANT);
         }
         XBOX_GAME_PASS = null;
         if (hasItem1) {

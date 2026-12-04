@@ -1,12 +1,12 @@
-// Module ID: 19457
-// Function ID: 19458
+// Module ID: 19526
+// Function ID: 19527
 // Name: ConjureDebugSnapshot
-// Dependencies: [7769, 7764, 2]
+// Dependencies: [7834, 7829, 2]
 // Exports: conjureDebugSnapshot
 
-// Module 19457 (ConjureDebugSnapshot)
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7769 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7764 */;
+// Module 19526 (ConjureDebugSnapshot)
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7834 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7829 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugSnapshot.tsx");

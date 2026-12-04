@@ -1,15 +1,15 @@
-// Module ID: 9010
-// Function ID: 9011
+// Module ID: 9073
+// Function ID: 9074
 // Name: ForumActionCreators
-// Dependencies: [5, 1071, 5579, 1112, 572, 1286, 8173, 9011, 9012, 9013, 8175, 2]
+// Dependencies: [5, 1071, 5643, 1113, 572, 1287, 8238, 9074, 9075, 9076, 8240, 2]
 
-// Module 9010 (ForumActionCreators)
+// Module 9073 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl3 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9011 */;
-import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9012 */;
-import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9013 */;
+import intl3 from "intl" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9074 */;
+import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9075 */;
+import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9076 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -112,9 +112,9 @@ body = {
     }
     tmpResult = HTTPUtils;
     let closure_0 = put(request);
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const stringResult = intl.string(intl3.t.T8sBLJ);
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     withErrorHandling(() => closure_0, stringResult, intl2.string(intl3.t.imcb5u));
   },
   deleteForumTag(channelId, id) {

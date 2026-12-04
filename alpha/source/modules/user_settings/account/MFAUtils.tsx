@@ -1,16 +1,16 @@
-// Module ID: 16499
-// Function ID: 16500
+// Module ID: 16566
+// Function ID: 16567
 // Name: account/MFAUtils
-// Dependencies: [5025, 5086, 1388, 1071, 1112, 563, 7234, 2]
+// Dependencies: [5089, 5150, 1389, 1071, 1113, 563, 7299, 2]
 // Exports: getSMSBackupDisabledMessage, use2FARemoveDisableReason, useIsMFAEnabled, useMFAAvailability
 
-// Module 16499 (account/MFAUtils)
+// Module 16566 (account/MFAUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import intl4 from "intl" /* 1112 */;
-import MFAUtils from "MFAUtils" /* 7234 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl4 from "intl" /* 1113 */;
+import MFAUtils from "MFAUtils" /* 7299 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

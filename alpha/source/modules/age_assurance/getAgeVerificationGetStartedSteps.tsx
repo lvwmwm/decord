@@ -1,14 +1,14 @@
-// Module ID: 12297
-// Function ID: 12298
+// Module ID: 12364
+// Function ID: 12365
 // Name: getAgeVerificationGetStartedSteps
-// Dependencies: [1071, 1112, 7939, 2191, 5808, 2]
+// Dependencies: [1071, 1113, 8004, 2192, 5872, 2]
 // Exports: getAgeVerificationGetStartedSteps
 
-// Module 12297 (getAgeVerificationGetStartedSteps)
+// Module 12364 (getAgeVerificationGetStartedSteps)
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7939 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

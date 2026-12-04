@@ -1,21 +1,21 @@
-// Module ID: 18049
-// Function ID: 18050
+// Module ID: 18112
+// Function ID: 18113
 // Name: HappeningNowAvatarStack
-// Dependencies: [32, 19, 17, 2192, 15249, 21, 5154, 575, 1187, 1657, 563, 5683, 1710, 8729, 5672, 2029, 18050, 2]
+// Dependencies: [32, 19, 17, 2193, 15319, 21, 5218, 575, 1188, 1658, 563, 5747, 1711, 8793, 5736, 2030, 18113, 2]
 // Exports: HappeningNowAvatarStack
 
-// Module 18049 (HappeningNowAvatarStack)
+// Module 18112 (HappeningNowAvatarStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import ClipView from "ClipView" /* 8729 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15249 */;
+import native from "native" /* 1188 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import ClipView from "ClipView" /* 8793 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15319 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore_mod from "LocaleStore" /* 2192 */;
+import LocaleStore_mod from "LocaleStore" /* 2193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ let set;
 let c9;
 let metroImportAll;
 let tmp2;
-const _mod1710 = tmp2(1710);
+const _mod1711 = tmp2(1711);
 let View = react_native.View;
 let LocaleStore = LocaleStore_mod;
 const CHANNEL_SPRING_CONFIG = ChannelAnimationConstants.CHANNEL_SPRING_CONFIG;
@@ -114,7 +114,7 @@ export function HappeningNowAvatarStack(userLimit) {
   [tmp5, c7] = tmp4;
   let tmp6 = require;
   let tmp7 = isStage;
-  const tmp8 = require("module_1657");
+  const tmp8 = require("module_1658");
   let num4 = 0;
   const useSharedValue = tmp8.useSharedValue;
   if (isTyping) {
@@ -160,7 +160,7 @@ export function HappeningNowAvatarStack(userLimit) {
     if (isTyping) {
       num = 1;
     }
-    const items = [closure_13, _mod1710.scheduleOnRN, c7, tmp5];
+    const items = [closure_13, _mod1711.scheduleOnRN, c7, tmp5];
     let c0;
     let c1;
     let c2;

@@ -1,28 +1,28 @@
-// Module ID: 12622
-// Function ID: 12623
+// Module ID: 12689
+// Function ID: 12690
 // Name: CheckpointVoiceStatsScreen
-// Dependencies: [19, 17, 12362, 6081, 21, 5154, 575, 12605, 1498, 504, 6451, 1112, 3576, 12599, 12623, 12624, 12595, 12387, 12597, 12625, 12626, 12628, 2]
+// Dependencies: [19, 17, 12429, 6145, 21, 5218, 575, 12672, 1499, 504, 6515, 1113, 3590, 12666, 12690, 12691, 12662, 12454, 12664, 12692, 12693, 12695, 2]
 // Exports: default
 
-// Module 12622 (CheckpointVoiceStatsScreen)
+// Module 12689 (CheckpointVoiceStatsScreen)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import _modDef3576 from "module_3576" /* 3576 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6451 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12595 */;
-import CheckpointTextDefault from "CheckpointText" /* 12597 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12599 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12605 */;
-import _modDef12623 from "module_12623" /* 12623 */;
-import _modDef12624 from "module_12624" /* 12624 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12626 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12628 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import _modDef3590 from "module_3590" /* 3590 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12662 */;
+import CheckpointTextDefault from "CheckpointText" /* 12664 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12666 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12672 */;
+import _modDef12690 from "module_12690" /* 12690 */;
+import _modDef12691 from "module_12691" /* 12691 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12693 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12695 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 12362 */;
+import CheckpointStore from "CheckpointStore" /* 12429 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -106,15 +106,15 @@ export default function CheckpointVoiceStatsScreen() {
     return obj.formatCheckpointPeakHour(stateFromStores1);
   }, items2);
   let prop;
-  const getCheckpointTopPercent = stateFromStores1(6451).getCheckpointTopPercent;
-  stateFromStores1(6451);
+  const getCheckpointTopPercent = stateFromStores1(6515).getCheckpointTopPercent;
+  stateFromStores1(6515);
   if (stateFromStores != null) {
     prop = stateFromStores.totalVoiceMinutesPercentile;
   }
   const checkpointTopPercent = getCheckpointTopPercent(prop);
-  const intl = tmp4(1112).intl;
+  const intl = tmp4(1113).intl;
   const string = intl.string;
-  const tmp2Result = _modDef3576;
+  const tmp2Result = _modDef3590;
   if (roundResult <= 0) {
     stringResult = string(tmp2Result.ZCwB8J);
   } else {
@@ -123,12 +123,12 @@ export default function CheckpointVoiceStatsScreen() {
   let formatToPlainStringResult;
   if (roundResult > 0) {
     if (null != checkpointTopPercent) {
-      const intl2 = tmp4(1112).intl;
+      const intl2 = tmp4(1113).intl;
       const obj3 = { percent: checkpointTopPercent };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp2(3576)["5vpcvA"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp2(3590)["5vpcvA"], obj3);
     }
   }
-  const obj4 = { animatedUri: _modDef12623, staticUri: _modDef12624, style: items3 };
+  const obj4 = { animatedUri: _modDef12690, staticUri: _modDef12691, style: items3 };
   items3 = [tmp.image, ];
   let tmp17 = wideText;
   const tmp2Result5 = CheckpointApngPlayerDefault;
@@ -163,7 +163,7 @@ export default function CheckpointVoiceStatsScreen() {
   items7[1] = tmp26;
   items8 = [, ];
   const obj12 = { size: "xs", color: CHECKPOINT_PRIMARY };
-  items8[0] = closure_7(stateFromStores1(12387).MicrophoneIcon, obj12);
+  items8[0] = closure_7(stateFromStores1(12454).MicrophoneIcon, obj12);
   const obj13 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: stringResult.toLocaleUpperCase() };
   const tmp2Result7 = CheckpointTextDefault;
   items8[1] = closure_7(tmp2Result7, obj13);
@@ -172,17 +172,17 @@ export default function CheckpointVoiceStatsScreen() {
   if (tmp15Result7) {
     const obj14 = { value: null, accessibilityLabel: null };
     ({ value: obj15.value, label: obj15.accessibilityLabel } = memo);
-    tmp15Result7 = tmp15(tmp2(12625), obj14);
+    tmp15Result7 = tmp15(tmp2(12692), obj14);
   }
   items9[1] = tmp15Result7;
   let tmp15Result8 = !tmp8;
   if (tmp15Result8) {
     const obj16 = { accessible: true, accessibilityLabel: formatToPlainString(lw35aH, obj17), style: tmp.number, children: closure_7(CheckpointCountUpStatNumberDefault, obj19) };
-    const intl3 = tmp4(1112).intl;
+    const intl3 = tmp4(1113).intl;
     formatToPlainString = intl3.formatToPlainString;
-    obj17 = { duration: intl4.formatToPlainString(_modDef3576.x7PkHm, obj18) };
-    lw35aH = tmp2(3576).lw35aH;
-    intl4 = tmp4(1112).intl;
+    obj17 = { duration: intl4.formatToPlainString(_modDef3590.x7PkHm, obj18) };
+    lw35aH = tmp2(3590).lw35aH;
+    intl4 = tmp4(1113).intl;
     obj18 = { minutes: roundResult };
     obj19 = { end: roundResult };
     tmp15Result8 = tmp15(tmp24, obj16);
@@ -194,10 +194,10 @@ export default function CheckpointVoiceStatsScreen() {
     wideText = tmp.wideText;
   }
   if (roundResult <= 0) {
-    const intl7 = tmp4(1112).intl;
-    stringResult1 = intl7.string(tmp2(3576).huiTne);
+    const intl7 = tmp4(1113).intl;
+    stringResult1 = intl7.string(tmp2(3590).huiTne);
   } else if (null != checkpointTopPercent) {
-    const intl6 = tmp4(1112).intl;
+    const intl6 = tmp4(1113).intl;
     const obj21 = {
       percent: checkpointTopPercent,
       percentHook(children, arg1) {
@@ -205,11 +205,11 @@ export default function CheckpointVoiceStatsScreen() {
           return closure_1_7(CheckpointEmphasisDefault, obj, arg1);
         }
     };
-    stringResult1 = intl6.format(tmp2(3576).RqXsIs, obj21);
+    stringResult1 = intl6.format(tmp2(3590).RqXsIs, obj21);
   } else {
-    const intl5 = tmp4(1112).intl;
+    const intl5 = tmp4(1113).intl;
     const obj22 = { numMinutes: roundResult };
-    stringResult1 = intl5.format(tmp2(3576).Y3poDW, obj22);
+    stringResult1 = intl5.format(tmp2(3590).Y3poDW, obj22);
   }
   const obj23 = { children: items5 };
   items9[3] = closure_7(tmp2Result8, obj20);

@@ -1,12 +1,12 @@
-// Module ID: 18750
-// Function ID: 18751
+// Module ID: 18816
+// Function ID: 18817
 // Name: useICYMITabBadge
-// Dependencies: [8874, 504, 2]
+// Dependencies: [8937, 504, 2]
 // Exports: default, icymiTabBadgeShown
 
-// Module 18750 (useICYMITabBadge)
+// Module 18816 (useICYMITabBadge)
 import get_initialized from "get initialized" /* 504 */;
-import ICYMIStore from "ICYMIStore" /* 8874 */;
+import ICYMIStore from "ICYMIStore" /* 8937 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/useICYMITabBadge.tsx");

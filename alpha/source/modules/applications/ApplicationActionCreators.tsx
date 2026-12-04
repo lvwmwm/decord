@@ -1,14 +1,14 @@
-// Module ID: 7570
-// Function ID: 7571
+// Module ID: 7635
+// Function ID: 7636
 // Name: ApplicationActionCreators
-// Dependencies: [5, 7571, 2146, 2168, 1071, 572, 1286, 504, 2]
+// Dependencies: [5, 7636, 2147, 2169, 1071, 572, 1287, 504, 2]
 // Exports: useApplicationWithLoggedOutContext
 
-// Module 7570 (ApplicationActionCreators)
+// Module 7635 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7571 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7636 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
@@ -356,16 +356,16 @@ obj = {
 const QueryIds = Constants.QueryIds;
 let obj2 = {
   getQueryId: QueryIds.APPLICATIONS,
-  get(applicationId) {
+  get(application_id) {
     let flag = arg1;
     if (arg1 === undefined) {
       flag = false;
     }
     let tmp = null;
-    if (null != applicationId) {
+    if (null != application_id) {
       let tmp3;
       if (flag) {
-        let application = ApplicationStore.getApplication(applicationId);
+        let application = ApplicationStore.getApplication(application_id);
         if (application == null) {
           application = null;
         }

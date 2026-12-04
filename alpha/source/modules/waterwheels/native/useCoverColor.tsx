@@ -1,13 +1,13 @@
-// Module ID: 18290
-// Function ID: 18291
+// Module ID: 18333
+// Function ID: 18334
 // Name: useCoverColor
-// Dependencies: [5, 32, 19, 5161, 1457, 671, 1495, 2]
+// Dependencies: [5, 32, 19, 5225, 1458, 671, 1496, 2]
 // Exports: coverArtColor, default
 
-// Module 18290 (useCoverColor)
+// Module 18333 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import shared from "shared" /* 5161 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import shared from "shared" /* 5225 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

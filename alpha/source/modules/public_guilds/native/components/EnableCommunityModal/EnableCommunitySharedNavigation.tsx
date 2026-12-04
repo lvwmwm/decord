@@ -1,17 +1,17 @@
-// Module ID: 20724
-// Function ID: 20725
+// Module ID: 20796
+// Function ID: 20797
 // Name: EnableCommunitySharedNavigation
-// Dependencies: [19, 17, 9139, 1071, 21, 5154, 504, 1504, 5655, 5665, 20722, 7311, 7527, 5686, 1112, 2]
+// Dependencies: [19, 17, 9202, 1071, 21, 5218, 504, 1505, 5719, 5729, 20794, 7376, 7592, 5750, 1113, 2]
 // Exports: EnableCommunityModalScreen
 
-// Module 20724 (EnableCommunitySharedNavigation)
+// Module 20796 (EnableCommunitySharedNavigation)
 import Constants from "Constants" /* 1071 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20722 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20794 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

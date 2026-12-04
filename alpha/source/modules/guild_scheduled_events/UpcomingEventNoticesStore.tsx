@@ -1,15 +1,15 @@
-// Module ID: 9031
-// Function ID: 9032
+// Module ID: 9094
+// Function ID: 9095
 // Name: UpcomingEventNoticesStore
-// Dependencies: [502, 5782, 5009, 9032, 504, 572, 2]
+// Dependencies: [502, 5846, 5073, 9095, 504, 572, 2]
 
-// Module 9031 (UpcomingEventNoticesStore)
+// Module 9094 (UpcomingEventNoticesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9032 */;
+import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9095 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

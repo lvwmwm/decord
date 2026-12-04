@@ -1,30 +1,30 @@
-// Module ID: 17892
-// Function ID: 17893
+// Module ID: 17955
+// Function ID: 17956
 // Name: Auth
-// Dependencies: [32, 19, 17, 13141, 1071, 21, 17893, 17894, 6787, 17902, 7274, 7234, 5154, 575, 17945, 7227, 17899, 1646, 6600, 17946, 6597, 7250, 7271, 1360, 1112, 17947, 9648, 17956, 2]
+// Dependencies: [32, 19, 17, 13208, 1071, 21, 17956, 17957, 6852, 17965, 7339, 7299, 5218, 575, 18008, 7292, 17962, 1647, 6664, 18009, 6661, 7315, 7336, 1361, 1113, 18010, 9711, 18019, 2]
 
-// Module 17892 (Auth)
+// Module 17955 (Auth)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1646 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6600 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7227 */;
-import MFAUtils from "MFAUtils" /* 7234 */;
-import _mod7274 from "module_7274" /* 7274 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 17893 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 17899 */;
-import RegistrationUtils from "RegistrationUtils" /* 17902 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 17945 */;
-import AssetRegistry from "AssetRegistry" /* 17946 */;
-import AuthManagerDefault from "AuthManager" /* 17947 */;
-import useOrientationLockDefault from "useOrientationLock" /* 17956 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6664 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7292 */;
+import MFAUtils from "MFAUtils" /* 7299 */;
+import _mod7339 from "module_7339" /* 7339 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 17956 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 17962 */;
+import RegistrationUtils from "RegistrationUtils" /* 17965 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18008 */;
+import AssetRegistry from "AssetRegistry" /* 18009 */;
+import AuthManagerDefault from "AuthManager" /* 18010 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18019 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import MultiAccountStore from "MultiAccountStore" /* 13141 */;
+import MultiAccountStore from "MultiAccountStore" /* 13208 */;
 import Fragment from "Fragment" /* 21 */;
-import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 17894 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 17957 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -39,10 +39,10 @@ let obj4;
 let size;
 let tmp;
 let unpackModuleId;
-const intl2 = tmp(1112);
-const utils_PlatformUtils = tmp(1360);
-const react2 = tmp(7250);
-const Navigator3 = tmp(7271);
+const intl2 = tmp(1113);
+const utils_PlatformUtils = tmp(1361);
+const react2 = tmp(7315);
+const Navigator3 = tmp(7336);
 function getInitialAuthRouteStack() {
   let items1;
   obj = RegistrationHandoff;
@@ -112,7 +112,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp19Result = null;
       if (tmp7) {
-        tmp19Result = tmp19(tmp4(6597), {});
+        tmp19Result = tmp19(tmp4(6661), {});
       }
     }
   }
@@ -219,8 +219,8 @@ const screens = fromEntries(RegistrationStepsUtils.map((item) => {
   let tmp8 = null;
   set = new Set(items1);
   if (set.has(tmp)) {
-    tmp8 = { cardStyleInterpolator: _mod7274.CardStyleInterpolators.forFadeFromCenter };
-    const obj4 = { cardStyleInterpolator: _mod7274.CardStyleInterpolators.forFadeFromCenter };
+    tmp8 = { cardStyleInterpolator: _mod7339.CardStyleInterpolators.forFadeFromCenter };
+    const obj4 = { cardStyleInterpolator: _mod7339.CardStyleInterpolators.forFadeFromCenter };
   }
   const merged3 = Object.assign(tmp8);
   items[1] = obj;

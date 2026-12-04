@@ -1,19 +1,19 @@
-// Module ID: 14047
-// Function ID: 14048
+// Module ID: 14112
+// Function ID: 14113
 // Name: AnimatedEffectEmoji
-// Dependencies: [19, 17, 5155, 21, 1088, 5154, 575, 5866, 1187, 504, 1657, 5698, 14018, 2]
+// Dependencies: [19, 17, 5219, 21, 1088, 5218, 575, 5930, 1188, 504, 1658, 5762, 14083, 2]
 // Exports: default
 
-// Module 14047 (AnimatedEffectEmoji)
+// Module 14112 (AnimatedEffectEmoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import native from "native" /* 1187 */;
-import FastImageDefault from "FastImage" /* 5866 */;
+import native from "native" /* 1188 */;
+import FastImageDefault from "FastImage" /* 5930 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import createStyles from "createStyles" /* 5154 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let rect;
@@ -92,8 +92,8 @@ export default function AnimatedEffectEmoji(userId) {
       }
     };
   }, items1);
-  const tmp6 = onComplete(1657);
-  const items2 = [closure_11, onComplete(1657).withSequence, onComplete(5698).withTiming, -120, onComplete(1657).withDelay, stateFromStores, onComplete(1187).STANDARD_EASING];
+  const tmp6 = onComplete(1658);
+  const items2 = [closure_11, onComplete(1658).withSequence, onComplete(5762).withTiming, -120, onComplete(1658).withDelay, stateFromStores, onComplete(1188).STANDARD_EASING];
   let c0;
   let c1;
   let c2;
@@ -129,9 +129,9 @@ export default function AnimatedEffectEmoji(userId) {
   let tmp16Result = null;
   if (null != emoji) {
     const items4 = [tmp.voiceChannelEffectEmojiContainer, , , ];
-    View = sentAt(1657).View;
-    let tmp2Result = tmp2(1187);
-    items4[1] = tmp2Result.generateBoxShadowStyle(tmp2(1187).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+    View = sentAt(1658).View;
+    let tmp2Result = tmp2(1188);
+    items4[1] = tmp2Result.generateBoxShadowStyle(tmp2(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
     items4[2] = tmp14;
     if (hasNotch) {
       hasNotch = tmp.voiceChannelEffectEmojiContainerTileNotch;
@@ -140,7 +140,7 @@ export default function AnimatedEffectEmoji(userId) {
     items4[3] = hasNotch;
     const obj3 = { style: tmp.voiceChannelEffectEmoji, children: null };
     ({ url: tmp2Result2.getEffectUrl(emoji), surrogates: emoji.name });
-    tmp2Result2 = tmp2(14018);
+    tmp2Result2 = tmp2(14083);
     tmp16Result = tmp16(View, obj2);
   }
   return tmp16Result;

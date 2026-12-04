@@ -1,16 +1,16 @@
-// Module ID: 10729
-// Function ID: 10730
+// Module ID: 10795
+// Function ID: 10796
 // Name: Timestamp
-// Dependencies: [19, 21, 5154, 575, 10730, 5861, 5672, 1187, 2]
+// Dependencies: [19, 21, 5218, 575, 10796, 5925, 5736, 1188, 2]
 // Exports: default
 
-// Module 10729 (Timestamp)
+// Module 10795 (Timestamp)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10730 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10796 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -44,7 +44,7 @@ export default function Timestamp(node) {
   if (null != variant) {
     let obj2 = { variant, color: "none", style: timestamp2, onPress: fn, children: tmp3 };
     timestamp2 = tmp.timestamp;
-    const Text = node(5672).Text;
+    const Text = node(5736).Text;
     const tmp7 = jsx;
     if (timestamp2 == null) {
       timestamp2 = style;
@@ -52,7 +52,7 @@ export default function Timestamp(node) {
     tmp4Result = tmp7(Text, obj2);
   } else {
     let timestamp = tmp.timestamp;
-    const LegacyText = node(1187).LegacyText;
+    const LegacyText = node(1188).LegacyText;
     const tmp4 = jsx;
     if (timestamp == null) {
       timestamp = style;

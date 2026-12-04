@@ -1,11 +1,11 @@
-// Module ID: 10907
-// Function ID: 10908
+// Module ID: 10973
+// Function ID: 10974
 // Name: analytics
-// Dependencies: [19, 1257, 2]
+// Dependencies: [19, 1258, 2]
 // Exports: useAnalyticsContext
 
-// Module 10907 (analytics)
-import AnalyticsUtils from "AnalyticsUtils" /* 1257 */;
+// Module 10973 (analytics)
+import AnalyticsUtils from "AnalyticsUtils" /* 1258 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

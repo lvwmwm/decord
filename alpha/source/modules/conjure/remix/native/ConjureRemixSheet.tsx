@@ -1,26 +1,26 @@
-// Module ID: 10593
-// Function ID: 10594
+// Module ID: 10659
+// Function ID: 10660
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 5025, 21, 5154, 575, 10594, 10598, 10599, 1657, 8765, 10595, 1112, 4356, 10600, 10608, 5698, 5581, 10609, 6771, 6734, 10610, 5860, 10641, 7610, 7554, 7527, 5672, 5686, 10642, 6872, 5339, 6850, 6759, 6611, 6848, 6851, 5879, 10645, 2]
+// Dependencies: [5, 32, 19, 17, 5089, 21, 5218, 575, 10660, 10664, 10665, 1658, 8828, 10661, 1113, 4370, 10667, 10675, 5762, 5645, 10676, 6836, 6798, 10677, 5924, 10708, 7675, 7619, 7592, 5736, 5750, 10709, 6937, 5403, 6915, 6824, 6675, 6913, 6916, 5943, 10712, 2]
 // Exports: default
 
-// Module 10593 (ConjureRemixSheet)
+// Module 10659 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import AppsIcon from "AppsIcon" /* 6734 */;
-import TableRowIcon4 from "TableRowIcon" /* 6771 */;
-import ConjureRemix from "ConjureRemix" /* 10595 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10598 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10609 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import AppsIcon from "AppsIcon" /* 6798 */;
+import TableRowIcon4 from "TableRowIcon" /* 6836 */;
+import ConjureRemix from "ConjureRemix" /* 10661 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10664 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10676 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, set;
@@ -225,8 +225,8 @@ export default function ConjureRemixSheet(project) {
       num = 32;
     }
     set = sharedValue.set;
-    const withSequence = _mod1657.withSequence;
-    _mod1657;
+    const withSequence = _mod1658.withSequence;
+    _mod1658;
     const obj = timing_timing;
     const withTimingResult = obj.withTiming(num, { duration: 0 });
     const obj2 = timing_timing;

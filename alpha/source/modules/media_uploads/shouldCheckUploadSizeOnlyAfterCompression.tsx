@@ -1,12 +1,12 @@
-// Module ID: 10831
-// Function ID: 10832
+// Module ID: 10897
+// Function ID: 10898
 // Name: shouldCheckUploadSizeOnlyAfterCompression
-// Dependencies: [1388, 2112, 2]
+// Dependencies: [1389, 2113, 2]
 // Exports: shouldCheckUploadSizeOnlyAfterCompression
 
-// Module 10831 (shouldCheckUploadSizeOnlyAfterCompression)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 10897 (shouldCheckUploadSizeOnlyAfterCompression)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/shouldCheckUploadSizeOnlyAfterCompression.tsx");

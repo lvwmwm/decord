@@ -1,15 +1,15 @@
-// Module ID: 14503
-// Function ID: 14504
+// Module ID: 14571
+// Function ID: 14572
 // Name: MediaModalYoutubeEmbedError
-// Dependencies: [19, 17, 21, 5154, 575, 5672, 1112, 5686, 5858, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 5750, 5922, 2]
 
-// Module 14503 (MediaModalYoutubeEmbedError)
+// Module 14571 (MediaModalYoutubeEmbedError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5858 */;
+import LinkingDefault from "Linking" /* 5922 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -31,12 +31,12 @@ const memoResult = react.memo(function MediaModalYoutubeEmbedError(videoId) {
   videoId = videoId.videoId;
   const tmp = closure_6();
   let obj = { style: tmp.container, children: items };
-  const obj2 = { style: tmp.text, variant: "body-md/semibold", color: "text-overlay-light", children: intl.string(videoId(1112).t.u7vKPs) };
-  const Text = videoId(5672).Text;
-  intl = videoId(1112).intl;
+  const obj2 = { style: tmp.text, variant: "body-md/semibold", color: "text-overlay-light", children: intl.string(videoId(1113).t.u7vKPs) };
+  const Text = videoId(5736).Text;
+  intl = videoId(1113).intl;
   items = [closure_4(Text, obj2), ];
   const obj3 = {
-    text: intl2.string(videoId(1112).t.LLpxJ5),
+    text: intl2.string(videoId(1113).t.LLpxJ5),
     variant: "secondary",
     size: "md",
     shrink: true,
@@ -46,8 +46,8 @@ const memoResult = react.memo(function MediaModalYoutubeEmbedError(videoId) {
       obj.openURL("https://youtube.com/watch?v=" + videoId);
     }
   };
-  const Button = videoId(5686).Button;
-  intl2 = videoId(1112).intl;
+  const Button = videoId(5750).Button;
+  intl2 = videoId(1113).intl;
   items[1] = closure_4(Button, obj3);
   return closure_5(View, obj);
 });

@@ -1,31 +1,31 @@
-// Module ID: 10351
-// Function ID: 10352
+// Module ID: 10417
+// Function ID: 10418
 // Name: PremiumGiftBackgroundSelect
-// Dependencies: [32, 19, 17, 21, 1657, 5154, 575, 1498, 1187, 5698, 10352, 10251, 2]
+// Dependencies: [32, 19, 17, 21, 1658, 5218, 575, 1499, 1188, 5762, 10418, 10318, 2]
 // Exports: default
 
-// Module 10351 (PremiumGiftBackgroundSelect)
+// Module 10417 (PremiumGiftBackgroundSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import NativeGiftContext from "NativeGiftContext" /* 10251 */;
+import native from "native" /* 1188 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import NativeGiftContext from "NativeGiftContext" /* 10318 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const PremiumGiftBackgroundAnimationDefault = tmp2(10352);
+const PremiumGiftBackgroundAnimationDefault = tmp2(10418);
 class GiftBackgroundSelect {
   constructor(withConsistentHeight) {
     let closure_1;
@@ -46,15 +46,15 @@ class GiftBackgroundSelect {
     let tmp = closure_9();
     const width = useWindowDimensionsDefault().width;
     [first, closure_1] = react.useState();
-    let obj = _mod1657;
+    let obj = _mod1658;
     const sharedValue = obj.useSharedValue(false);
     const items = [first, sharedValue];
     const effect = react.useEffect(() => {
       const result = sharedValue.set(null != first);
     }, items);
     const items1 = [closure_10, , , ];
-    const useAnimatedStyle = _mod1657.useAnimatedStyle;
-    _mod1657;
+    const useAnimatedStyle = _mod1658.useAnimatedStyle;
+    _mod1658;
     items1[1] = native.STANDARD_EASING;
     items1[2] = timing_timing.withTiming;
     items1[3] = sharedValue;
@@ -111,7 +111,7 @@ class GiftBackgroundSelect {
 }
 const ScrollView = react_native.ScrollView;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
-let closure_8 = module_1657.createAnimatedComponent(ScrollView);
+let closure_8 = module_1658.createAnimatedComponent(ScrollView);
 let obj = { scrollView: obj2, contentContainer: { justifyContent: "center" } };
 obj2 = { flex: 1, marginTop: nativeDefault.space.PX_24 };
 const React4 = createStyles.createStyles(obj);

@@ -1,13 +1,16 @@
 // Module ID: 7104
 // Function ID: 7105
-// Dependencies: [7105, 7107]
+// Dependencies: [7105, 7077]
 
 // Module 7104
-import BottomSheetFooter from "BottomSheetFooter" /* 7105 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7107 */;
+import _mod7077 from "module_7077" /* 7077 */;
+import _mod7105 from "module_7105" /* 7105 */;
 
-const BottomSheetFooter_export = BottomSheetFooter.BottomSheetFooter;
-const BottomSheetFooterContainer_export = BottomSheetFooterContainer.BottomSheetFooterContainer;
-
-export { BottomSheetFooter_export as BottomSheetFooter };
-export { BottomSheetFooterContainer_export as BottomSheetFooterContainer };
+for (const key10013 in _mod7105) {
+  exports[key10013] = _mod7105[key10013];
+  continue;
+}
+for (const key10017 in _mod7077) {
+  exports[key10017] = _mod7077[key10017];
+  continue;
+}

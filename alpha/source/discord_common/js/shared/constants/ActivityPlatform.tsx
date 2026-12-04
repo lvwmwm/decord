@@ -1,9 +1,9 @@
-// Module ID: 14070
-// Function ID: 14071
+// Module ID: 14135
+// Function ID: 14136
 // Name: ActivityPlatform
 // Dependencies: [2]
 
-// Module 14070 (ActivityPlatform)
+// Module 14135 (ActivityPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/constants/ActivityPlatform.tsx");

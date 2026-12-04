@@ -1,12 +1,12 @@
-// Module ID: 9105
-// Function ID: 9106
+// Module ID: 9168
+// Function ID: 9169
 // Name: getAppChannelApplicationUnsupportedText
-// Dependencies: [9106, 1112, 2]
+// Dependencies: [9169, 1113, 2]
 // Exports: default
 
-// Module 9105 (getAppChannelApplicationUnsupportedText)
-import intl4 from "intl" /* 1112 */;
-import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9106 */;
+// Module 9168 (getAppChannelApplicationUnsupportedText)
+import intl4 from "intl" /* 1113 */;
+import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9169 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/getAppChannelApplicationUnsupportedText.tsx");
@@ -15,13 +15,13 @@ export default function getAppChannelApplicationUnsupportedText(supported) {
   if (!supported.supported) {
     const reason = supported.reason;
     if (GuildEmbeddedApplicationUnsupportedReason.GuildEmbeddedApplicationUnsupportedReason.REQUIRES_BOT === reason) {
-      const intl3 = tmp(1112).intl;
+      const intl3 = tmp(1113).intl;
       return intl3.string(intl4.t.V4y5nG);
     } else if (GuildEmbeddedApplicationUnsupportedReason.GuildEmbeddedApplicationUnsupportedReason.SURFACE_NOT_SUPPORTED === reason) {
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       return intl2.string(intl4.t["iUWcU/"]);
     } else {
-      const intl = tmp(1112).intl;
+      const intl = tmp(1113).intl;
       return intl.string(intl4.t.GZa4J0);
     }
   }

@@ -1,11 +1,11 @@
-// Module ID: 7747
-// Function ID: 7748
+// Module ID: 7812
+// Function ID: 7813
 // Name: frameRunsInBackground
-// Dependencies: [5350, 2]
+// Dependencies: [5414, 2]
 // Exports: default
 
-// Module 7747 (frameRunsInBackground)
-import FramesConstants from "FramesConstants" /* 5350 */;
+// Module 7812 (frameRunsInBackground)
+import FramesConstants from "FramesConstants" /* 5414 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

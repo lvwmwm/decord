@@ -1,38 +1,38 @@
-// Module ID: 14565
-// Function ID: 14566
+// Module ID: 14632
+// Function ID: 14633
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 5948, 1071, 21, 5154, 5672, 2116, 8255, 8256, 8655, 1112, 8620, 2177, 9461, 9439, 9442, 504, 9454, 1380, 8762, 8651, 14566, 575, 2]
+// Dependencies: [19, 17, 6012, 1071, 21, 5218, 5736, 2117, 8320, 8321, 8719, 1113, 8685, 2178, 9524, 9502, 9505, 504, 9517, 1381, 8825, 8715, 14633, 575, 2]
 // Exports: default
 
-// Module 14565 (InlinePriceTag)
+// Module 14632 (InlinePriceTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
-import useCurrentUser from "useCurrentUser" /* 8620 */;
-import OrbsIcon from "OrbsIcon" /* 8655 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9439 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9442 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9454 */;
-import useProductDisableState from "useProductDisableState" /* 9461 */;
+import intl3 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
+import useCurrentUser from "useCurrentUser" /* 8685 */;
+import OrbsIcon from "OrbsIcon" /* 8719 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9502 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9505 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9517 */;
+import useProductDisableState from "useProductDisableState" /* 9524 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import IAPStore from "IAPStore" /* 6012 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp6;
-const ExpressiveNitroUpsellDefault = tmp6(14566);
+const ExpressiveNitroUpsellDefault = tmp6(14633);
 function PriceTag(color) {
   let icon;
   let items;
@@ -90,7 +90,7 @@ function OrbsPriceTag(arg0) {
     const productDiscount = tmp17Result2.getProductDiscount(product, eligibleForShopDiscount, CurrencyCodes.DISCORD_ORB);
     ({ original, discountPercentage } = productDiscount);
     if (result) {
-      result = discountPercentage >= tmp17(8256).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+      result = discountPercentage >= tmp17(8321).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
     }
     const items = [tmp.priceTagRow, ];
     const canAfford = vcData.canAfford;
@@ -109,10 +109,10 @@ function OrbsPriceTag(arg0) {
     if (tmp7) {
       const obj2 = { priceFormatted: original.toString(), variant: "body-md/medium", style: tmp.strikedOrbPrice, icon: metroRequire(OrbsIcon.OrbsIcon, obj3), accessibilityLabel: formatToPlainString(QfcKZ5, obj4) };
       obj3 = { color: "interactive-text-active", size: "sm", style: tmp.orbsIcon };
-      const intl = tmp17(1112).intl;
+      const intl = tmp17(1113).intl;
       formatToPlainString = intl.formatToPlainString;
       obj4 = { orbAmount: original.toString() };
-      QfcKZ5 = tmp17(1112).t.QfcKZ5;
+      QfcKZ5 = tmp17(1113).t.QfcKZ5;
       tmp7 = metroRequire(PriceTag, obj2);
     }
     items1 = [tmp7, , ];
@@ -122,11 +122,11 @@ function OrbsPriceTag(arg0) {
     const tmp11 = PriceTag;
     if (!result) {
       const obj6 = { color: "interactive-text-active", size: "sm", style: tmp.orbsIcon };
-      tmp10Result = tmp10(tmp17(8655).OrbsIcon, obj6);
+      tmp10Result = tmp10(tmp17(8719).OrbsIcon, obj6);
     }
-    const intl2 = tmp17(1112).intl;
+    const intl2 = tmp17(1113).intl;
     const formatToPlainString2 = intl2.formatToPlainString;
-    const t = tmp17(1112).t;
+    const t = tmp17(1113).t;
     if (result) {
       const ckguyq = t.ckguyq;
       const obj7 = { orbAmount: str3.toString(), discountPercentage };
@@ -235,7 +235,7 @@ export default function InlinePriceTag(product) {
     const obj12 = { priceFormatted: formattedPriceForCollectiblesProduct, variant: "heading-sm/semibold", style: canUseShopDiscountsResult ? tmp.strikedPrice : tmp.regularPrice, color: "interactive-text-active", accessibilityLabel: intl.formatToPlainString(intl3.t.sPvyr8, obj13) };
     const tmp2Result3 = CollectiblesUtils;
     const discountPercentage = tmp2Result3.getProductDiscount(product, canUseShopDiscountsResult).discountPercentage;
-    intl = tmp2(1112).intl;
+    intl = tmp2(1113).intl;
     obj13 = { price: formattedPriceForCollectiblesProduct };
     items1 = [metroRequire(PriceTag, obj12), , ];
     let tmp26Result = null;
@@ -250,7 +250,7 @@ export default function InlinePriceTag(product) {
     let tmp26Result6 = null != formattedPriceForCollectiblesProduct1 && canUseShopDiscountsResult;
     if (tmp26Result6) {
       const obj15 = { priceFormatted: formattedPriceForCollectiblesProduct1, variant: "body-md/medium", color: "interactive-text-active", accessibilityLabel: intl2.formatToPlainString(intl3.t.kWkpdG, obj16), style: androidTextPadding, icon: tmp26Result5 };
-      intl2 = tmp2(1112).intl;
+      intl2 = tmp2(1113).intl;
       androidTextPadding = undefined;
       obj16 = { price: formattedPriceForCollectiblesProduct1 };
       const tmp2Result4 = PlatformUtils;
@@ -259,10 +259,10 @@ export default function InlinePriceTag(product) {
       }
       if (shopDiscountSource === CollectiblesUtils.ShopDiscountSource.THIRDPARTY) {
         const obj17 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(8762).TagIcon, obj17);
+        tmp26Result5 = tmp26(tmp2(8825).TagIcon, obj17);
       } else {
         const obj18 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(8651).NitroWheelIcon, obj18);
+        tmp26Result5 = tmp26(tmp2(8715).NitroWheelIcon, obj18);
       }
       tmp26Result6 = tmp26(tmp27, obj15);
     }

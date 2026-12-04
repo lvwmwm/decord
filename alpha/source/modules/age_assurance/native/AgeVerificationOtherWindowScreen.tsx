@@ -1,21 +1,21 @@
-// Module ID: 7995
-// Function ID: 7996
+// Module ID: 8060
+// Function ID: 8061
 // Name: AgeVerificationOtherWindowScreen
-// Dependencies: [19, 21, 5154, 1112, 3580, 7947, 7949, 5671, 7243, 575, 5672, 2]
+// Dependencies: [19, 21, 5218, 1113, 3594, 8012, 8014, 5735, 7308, 575, 5736, 2]
 // Exports: default
 
-// Module 7995 (AgeVerificationOtherWindowScreen)
+// Module 8060 (AgeVerificationOtherWindowScreen)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import _modDef3580 from "module_3580" /* 3580 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import MobilePhoneIcon2 from "MobilePhoneIcon" /* 7243 */;
-import ModalScreen2 from "ModalScreen" /* 7947 */;
-import ModalContent2 from "ModalContent" /* 7949 */;
+import intl3 from "intl" /* 1113 */;
+import _modDef3594 from "module_3594" /* 3594 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import MobilePhoneIcon2 from "MobilePhoneIcon" /* 7308 */;
+import ModalScreen2 from "ModalScreen" /* 8012 */;
+import ModalContent2 from "ModalContent" /* 8014 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -39,7 +39,7 @@ export default function AgeVerificationOtherWindowScreen(copy) {
   }
   if (title == null) {
     const intl = intl3.intl;
-    title = intl.string(_modDef3580.MLPgsX);
+    title = intl.string(_modDef3594.MLPgsX);
   }
   let description;
   if (copy != null) {
@@ -47,7 +47,7 @@ export default function AgeVerificationOtherWindowScreen(copy) {
   }
   if (description == null) {
     const intl2 = intl3.intl;
-    description = intl2.string(_modDef3580.VcZF1q);
+    description = intl2.string(_modDef3594.VcZF1q);
   }
   const obj = { children: _false(ModalContent, obj2) };
   const ModalScreen = ModalScreen2.ModalScreen;

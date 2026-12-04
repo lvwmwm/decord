@@ -1,14 +1,14 @@
-// Module ID: 10460
-// Function ID: 10461
+// Module ID: 10526
+// Function ID: 10527
 // Name: ChatGDMCustomizeActionSheet
-// Dependencies: [19, 21, 10461, 10464, 1112, 10476, 2]
+// Dependencies: [19, 21, 10527, 10530, 1113, 10542, 2]
 // Exports: default
 
-// Module 10460 (ChatGDMCustomizeActionSheet)
+// Module 10526 (ChatGDMCustomizeActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10461 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10464 */;
-import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10476 */;
+import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10527 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10530 */;
+import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10542 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -28,8 +28,8 @@ export default function ChatGDMCustomizeActionSheet(channelId) {
   ({ onGoBack: c1, ref: c2 } = useNavigatorConfirmChangesOnBackDefault());
   useNavigatorConfirmChangesOnBackDefault();
   ModalStackNavigatorDefault;
-  const intl = channelId(1112).intl;
-  return <tmp2 screenKey="kick" title={intl.string(channelId(1112).t["1r5E+m"])} render={function render() {
+  const intl = channelId(1113).intl;
+  return <tmp2 screenKey="kick" title={intl.string(channelId(1113).t["1r5E+m"])} render={function render() {
     return jsx(ChatGDMCustomizeDefault, { ref, onFinish, channelId });
   }} />;
 };

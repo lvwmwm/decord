@@ -1,10 +1,10 @@
-// Module ID: 19423
-// Function ID: 19424
+// Module ID: 19492
+// Function ID: 19493
 // Name: ConjureLandingModelChoices
 // Dependencies: [2]
 // Exports: landingModelChoices
 
-// Module 19423 (ConjureLandingModelChoices)
+// Module 19492 (ConjureLandingModelChoices)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { main: [], subagent: [], thinking: ["low", "medium", "high", "xhigh", "max"] };

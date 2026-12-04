@@ -1,29 +1,29 @@
-// Module ID: 17690
-// Function ID: 17691
+// Module ID: 17753
+// Function ID: 17754
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5154, 575, 7949, 5672, 7947, 6850, 6759, 6794, 12087, 15246, 6000, 5686, 7271, 6787, 5719, 17691, 7819, 5671, 6848, 6851, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 8014, 5736, 8012, 6915, 6824, 6859, 12154, 15316, 6064, 5750, 7336, 6852, 5783, 17754, 7884, 5735, 6913, 6916, 2]
 // Exports: default
 
-// Module 17690 (UserSettingsDesignSystemNavigator)
+// Module 17753 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import ButtonGroup2 from "ButtonGroup" /* 6000 */;
-import TableRow from "TableRow" /* 6759 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6787 */;
-import _mod6794 from "module_6794" /* 6794 */;
-import TableRowGroup2 from "TableRowGroup" /* 6850 */;
-import Navigator from "Navigator" /* 7271 */;
-import ModalScreen2 from "ModalScreen" /* 7947 */;
-import ModalContent2 from "ModalContent" /* 7949 */;
-import ModalFooter2 from "ModalFooter" /* 12087 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15246 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import ButtonGroup2 from "ButtonGroup" /* 6064 */;
+import TableRow from "TableRow" /* 6824 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6852 */;
+import _mod6859 from "module_6859" /* 6859 */;
+import TableRowGroup2 from "TableRowGroup" /* 6915 */;
+import Navigator from "Navigator" /* 7336 */;
+import ModalScreen2 from "ModalScreen" /* 8012 */;
+import ModalContent2 from "ModalContent" /* 8014 */;
+import ModalFooter2 from "ModalFooter" /* 12154 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15316 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let screen;
@@ -58,7 +58,7 @@ function HomeScreen(navigation) {
   let obj = { children: closure_7(DemoScreen, obj2) };
   obj2 = { title: "Header variants", description: "Each row opens a screen with a different header setup.", children: closure_7(closure_6, obj3) };
   obj3 = { style: closure_9().fullWidth, children: closure_7(TableRowGroup, obj4) };
-  const ModalScreen = navigation(7947).ModalScreen;
+  const ModalScreen = navigation(8012).ModalScreen;
   obj4 = {
     hasIcons: false,
     children: items.map((screen) => {
@@ -74,7 +74,7 @@ function HomeScreen(navigation) {
       return closure_1_7(navigation(dependencyMap[10]).TableRow, obj, screen);
     })
   };
-  TableRowGroup = navigation(6850).TableRowGroup;
+  TableRowGroup = navigation(6915).TableRowGroup;
   return closure_7(ModalScreen, obj);
 }
 function SimpleScreen(arg0) {
@@ -88,7 +88,7 @@ function SimpleScreen(arg0) {
 function FullscreenScreen() {
   let obj3;
   const tmp = closure_9();
-  const obj = _mod6794;
+  const obj = _mod6859;
   const headerHeight = obj.useHeaderHeight();
   const obj2 = { children: metroImportDefault(metroRequire, obj3) };
   obj3 = { style: items, children: metroImportDefault(DemoScreen, obj4) };
@@ -342,7 +342,7 @@ export default function UserSettingsDesignSystemNavigator() {
   [first1, tmp7] = react.useState("center");
   let obj = { children: closure_8(Stack, obj2) };
   obj2 = { spacing: first1(575).space.PX_16, style: tmp.container, children: items };
-  Stack = value(5671).Stack;
+  Stack = value(5735).Stack;
   const obj3 = {
     title: "Gradient",
     value,
@@ -353,11 +353,11 @@ export default function UserSettingsDesignSystemNavigator() {
       return closure_1_7(first(dependencyMap[23]).TableRadioRow, { label: label.label, value }, value);
     })
   };
-  const TableRadioGroup = value(6848).TableRadioGroup;
+  const TableRadioGroup = value(6913).TableRadioGroup;
   items = [closure_7(TableRadioGroup, obj3), , ];
   obj4 = { title: "Title alignment", value: first1, onChange: tmp7, hasIcons: false, children: items1 };
-  const TableRadioGroup2 = value(6848).TableRadioGroup;
-  items1 = [closure_7(value(6851).TableRadioRow, { label: "Center", value: "center" }), closure_7(value(6851).TableRadioRow, { label: "Left", value: "left" })];
+  const TableRadioGroup2 = value(6913).TableRadioGroup;
+  items1 = [closure_7(value(6916).TableRadioRow, { label: "Center", value: "center" }), closure_7(value(6916).TableRadioRow, { label: "Left", value: "left" })];
   items[1] = closure_8(TableRadioGroup2, obj4);
   const obj5 = {
     onPress: function openNavigator() {
@@ -373,6 +373,6 @@ export default function UserSettingsDesignSystemNavigator() {
     },
     text: "Show Navigator"
   };
-  items[2] = closure_7(value(5686).Button, obj5);
+  items[2] = closure_7(value(5750).Button, obj5);
   return closure_7(closure_5, obj);
 };

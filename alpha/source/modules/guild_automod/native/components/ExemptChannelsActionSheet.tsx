@@ -1,21 +1,21 @@
-// Module ID: 20534
-// Function ID: 20535
+// Module ID: 20606
+// Function ID: 20607
 // Name: ExemptChannelsActionSheet
-// Dependencies: [19, 7515, 5025, 5096, 1388, 21, 504, 7516, 5768, 6658, 6759, 20533, 1112, 2]
+// Dependencies: [19, 7580, 5089, 5160, 1389, 21, 504, 7581, 5832, 6722, 6824, 20605, 1113, 2]
 // Exports: default
 
-// Module 20534 (ExemptChannelsActionSheet)
+// Module 20606 (ExemptChannelsActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
 import react from "react" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7515 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const TableRow = tmp(6759);
+const TableRow = tmp(6824);
 function getChannelOptionId(channel) {
   return channel.channel.id;
 }
@@ -64,8 +64,8 @@ export default function ExemptChannelsActionSheet(guildId) {
     }
     return tmp4;
   }, items5);
-  stateFromStores(20533);
-  const intl = guildId(1112).intl;
-  const intl2 = guildId(1112).intl;
-  return <tmp5 title={intl.string(guildId(1112).t.OGiMXJ)} searchPlaceholder={intl2.string(guildId(1112).t.vephiL)} listId="automod-exempt-channels" items={memo} initialSelected={exemptChannels} getId={getChannelOptionId} getSearchText={getChannelOptionName} renderLabel={getChannelOptionName} renderIcon={callback} onSave={onSave} />;
+  stateFromStores(20605);
+  const intl = guildId(1113).intl;
+  const intl2 = guildId(1113).intl;
+  return <tmp5 title={intl.string(guildId(1113).t.OGiMXJ)} searchPlaceholder={intl2.string(guildId(1113).t.vephiL)} listId="automod-exempt-channels" items={memo} initialSelected={exemptChannels} getId={getChannelOptionId} getSearchText={getChannelOptionName} renderLabel={getChannelOptionName} renderIcon={callback} onSave={onSave} />;
 };

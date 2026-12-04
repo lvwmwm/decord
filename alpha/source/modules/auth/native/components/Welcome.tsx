@@ -1,38 +1,38 @@
-// Module ID: 17897
-// Function ID: 17898
+// Module ID: 17960
+// Function ID: 17961
 // Name: Welcome
-// Dependencies: [19, 17, 17898, 5570, 5974, 1407, 5770, 9406, 1071, 5975, 5783, 21, 5154, 575, 13421, 1112, 38, 1187, 5210, 5672, 5866, 14648, 7228, 15026, 1504, 1632, 504, 17899, 5681, 9648, 1257, 510, 5820, 6622, 17900, 17894, 1505, 6000, 5686, 5215, 6845, 11955, 2]
+// Dependencies: [19, 17, 17961, 5634, 6038, 1408, 5834, 9469, 1071, 6039, 5847, 21, 5218, 575, 13487, 1113, 38, 1188, 5274, 5736, 5930, 14715, 7293, 15096, 1505, 1633, 504, 17962, 5745, 9711, 1258, 510, 5884, 6686, 17963, 17957, 1506, 6064, 5750, 5279, 6910, 12022, 2]
 // Exports: default
 
-// Module 17897 (Welcome)
+// Module 17960 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Link from "Link" /* 1505 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import Constants2 from "Constants" /* 5783 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 5975 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7228 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9648 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13421 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14648 */;
-import AssetRegistry from "AssetRegistry" /* 15026 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17894 */;
+import intl4 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Link from "Link" /* 1506 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import Constants2 from "Constants" /* 5847 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6039 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9711 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13487 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14715 */;
+import AssetRegistry from "AssetRegistry" /* 15096 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17957 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AgeGateStore from "AgeGateStore" /* 17898 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 5974 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import InviteStore from "InviteStore" /* 5770 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9406 */;
+import AgeGateStore from "AgeGateStore" /* 17961 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6038 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import InviteStore from "InviteStore" /* 5834 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9469 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -114,9 +114,9 @@ function InviteCard(invite) {
     items1 = [tmp12, ];
     const obj6 = { style: tmp.text, children: items2 };
     const obj7 = { variant: "body-sm/medium", color: "text-subtle", children: stringResult };
-    items2 = [tmp16(tmp15(5672).Text, obj7), ];
+    items2 = [tmp16(tmp15(5736).Text, obj7), ];
     const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: name };
-    items2[1] = tmp16(tmp15(5672).Text, obj8);
+    items2[1] = tmp16(tmp15(5736).Text, obj8);
     items1[1] = closure_20(React3, obj6);
     return closure_20(React3, obj5);
   }
@@ -171,15 +171,15 @@ function Centerpiece(inlineButtons) {
   items[0] = closure_19(FastImageDefault, obj3);
   const obj4 = { style: tmp4.header, lineClamp: num, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: intl.string(intl4.t["3S2xmm"]) };
   num = 2;
-  const Heading = tmp5(5672).Heading;
+  const Heading = tmp5(5736).Heading;
   tmp13 = hasOwnProperty;
   if (tmp3) {
     num = 1;
   }
-  intl = tmp5(1112).intl;
+  intl = tmp5(1113).intl;
   const items1 = [closure_19(Heading, obj4), , , ];
   const items2 = [tmp4.subHeader, ];
-  const Text = tmp5(5672).Text;
+  const Text = tmp5(5736).Text;
   if (null != invite) {
     subHeaderWithInvite = tmp4.subHeaderWithInvite;
   } else {
@@ -187,7 +187,7 @@ function Centerpiece(inlineButtons) {
   }
   items2[1] = subHeaderWithInvite;
   const obj5 = { variant: "body-md/medium", color: "text-overlay-light", style: items2, maxFontSizeMultiplier: 3, children: intl2.string(intl4.t.Gtcthl) };
-  intl2 = tmp5(1112).intl;
+  intl2 = tmp5(1113).intl;
   items1[1] = closure_19(Text, obj5);
   let tmp10Result = null;
   if (null != invite) {

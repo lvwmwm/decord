@@ -1,13 +1,13 @@
-// Module ID: 15482
-// Function ID: 15483
+// Module ID: 15552
+// Function ID: 15553
 // Name: useConjurePresenceActivityImage
-// Dependencies: [5161, 5958, 15483, 2]
+// Dependencies: [5225, 6022, 15553, 2]
 // Exports: default
 
-// Module 15482 (useConjurePresenceActivityImage)
-import shared from "shared" /* 5161 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import conjurePresenceActivityImageDefault from "conjurePresenceActivityImage" /* 15483 */;
+// Module 15552 (useConjurePresenceActivityImage)
+import shared from "shared" /* 5225 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import conjurePresenceActivityImageDefault from "conjurePresenceActivityImage" /* 15553 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/presence/useConjurePresenceActivityImage.tsx");

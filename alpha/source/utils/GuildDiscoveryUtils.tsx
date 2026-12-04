@@ -1,17 +1,17 @@
-// Module ID: 8898
-// Function ID: 8899
+// Module ID: 8961
+// Function ID: 8962
 // Name: GuildDiscoveryUtils
-// Dependencies: [5, 5087, 5536, 5025, 1071, 1098, 8899, 7635, 6541, 1257, 1286, 1491, 2]
+// Dependencies: [5, 5151, 5600, 5089, 1071, 1099, 8962, 7700, 6605, 1258, 1287, 1492, 2]
 // Exports: fetchPublicDiscoveryGuild, getDiscoverableGuild, startLurking, trackDiscoveryExited, trackGuildDiscoveryGetFeaturedGuildsFailed, trackGuildDiscoverySearchStart, trackGuildJoinClicked, trackSearchClosed, trackSearchFailed, trackSearchResultsViewed, trackSearchStarted
 
-// Module 8898 (GuildDiscoveryUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef1491 from "module_1491" /* 1491 */;
+// Module 8961 (GuildDiscoveryUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef1492 from "module_1492" /* 1492 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -192,7 +192,7 @@ obj = function _getDiscoverableGuild() {
       const request = { url: constants.GUILD_DISCOVERY, query: obj7.stringify(obj4), oldFormErrors: true, rejectWithError: true };
       const get = HTTP.get;
       obj4 = { guild_ids };
-      obj7 = _modDef1491;
+      obj7 = _modDef1492;
       guild_ids = await get(request);
       const body = guild_ids.body;
       if (body != null) {

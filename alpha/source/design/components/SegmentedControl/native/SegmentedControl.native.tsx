@@ -1,15 +1,15 @@
-// Module ID: 9174
-// Function ID: 9175
+// Module ID: 9237
+// Function ID: 9238
 // Name: SegmentedControl
-// Dependencies: [19, 17, 21, 5154, 575, 5663, 1657, 5683, 9175, 6926, 1710, 1380, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5727, 1658, 5747, 9238, 6991, 1711, 1381, 2]
 // Exports: SegmentedControl
 
-// Module 9174 (SegmentedControl)
+// Module 9237 (SegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

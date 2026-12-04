@@ -1,19 +1,19 @@
-// Module ID: 5981
-// Function ID: 5982
+// Module ID: 6045
+// Function ID: 6046
 // Name: IdleStore
-// Dependencies: [502, 1071, 5366, 1380, 4979, 1088, 572, 4965, 5982, 551, 504, 2]
+// Dependencies: [502, 1071, 5430, 1381, 5043, 1088, 572, 5028, 6046, 551, 504, 2]
 
-// Module 5981 (IdleStore)
+// Module 6045 (IdleStore)
 import _mod2 from "module_2" /* 2 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import DiscordNativeDefault from "DiscordNative" /* 4965 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import Constants2 from "Constants" /* 5366 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import DiscordNativeDefault from "DiscordNative" /* 5028 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import Constants2 from "Constants" /* 5430 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 
@@ -49,7 +49,7 @@ function checkIdleAFK() {
         if (diff <= Math.min(setting * DurationsDefault.Millis.SECOND, tmp)) {
           let tmp18 = c11 || c12;
           if (!tmp18) {
-            const tmp15Result = tmp15(1380);
+            const tmp15Result = tmp15(1381);
             tmp18 = tmp15Result.isAndroid() && closure_13;
             tmp15Result.isAndroid() && closure_13;
           }
@@ -103,7 +103,7 @@ if (PlatformUtils.isPlatformEmbedded) {
         }
       }
       if (null != getSystemIdleTimeMs) {
-        const powerMonitor2 = tmp(4965).powerMonitor;
+        const powerMonitor2 = tmp(5028).powerMonitor;
         const systemIdleTimeMs = powerMonitor2.getSystemIdleTimeMs();
         if (systemIdleTimeMs instanceof Promise) {
           systemIdleTimeMs.then(function handleIdleTime(result) {

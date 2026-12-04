@@ -1,15 +1,15 @@
-// Module ID: 19561
-// Function ID: 19562
+// Module ID: 19630
+// Function ID: 19631
 // Name: GenericTextRow
-// Dependencies: [5, 19, 17, 21, 5154, 5672, 19514, 2]
+// Dependencies: [5, 19, 17, 21, 5218, 5736, 19583, 2]
 
-// Module 19561 (GenericTextRow)
+// Module 19630 (GenericTextRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import SearchListRow2 from "SearchListRow" /* 19514 */;
+import SearchListRow2 from "SearchListRow" /* 19583 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;

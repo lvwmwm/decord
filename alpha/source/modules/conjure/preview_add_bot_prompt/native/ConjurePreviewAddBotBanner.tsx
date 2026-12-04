@@ -1,20 +1,20 @@
-// Module ID: 19168
-// Function ID: 19169
+// Module ID: 19236
+// Function ID: 19237
 // Name: ConjurePreviewAddBotBanner
-// Dependencies: [19, 17, 21, 5154, 575, 19069, 5672, 1112, 4356, 5686, 8003, 6843, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 19137, 5736, 1113, 4370, 5750, 8068, 6908, 2]
 // Exports: default
 
-// Module 19168 (ConjurePreviewAddBotBanner)
+// Module 19236 (ConjurePreviewAddBotBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import XSmallIcon from "XSmallIcon" /* 6843 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19069 */;
+import intl5 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import XSmallIcon from "XSmallIcon" /* 6908 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19137 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -53,17 +53,17 @@ export default function ConjurePreviewAddBotBanner(loading) {
   const Text = Text_Text.Text;
   const intl = intl5.intl;
   const string = intl.string;
-  const tmp10 = _modDef4356;
+  const tmp10 = _modDef4370;
   items = [, , ];
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: string(permissions.length > 0 ? tmp10.cSQsHm : tmp10.sRzJdk) };
   items[0] = React3(Text, obj3);
   let tmp8Result = "" !== reason;
   const tmp7 = View;
   if (tmp8Result) {
-    const Text2 = tmp9(5672).Text;
-    const intl2 = tmp9(1112).intl;
+    const Text2 = tmp9(5736).Text;
+    const intl2 = tmp9(1113).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const tmp4Result = _modDef4356;
+    const tmp4Result = _modDef4370;
     const obj4 = { variant: "body-sm/normal", color: "text-muted", children: formatToPlainString(permissions.length > 0 ? tmp4Result["y++jD4"] : tmp4Result.cbU1iq, obj5) };
     obj5 = { reason };
     tmp8Result = tmp8(Text2, obj4);
@@ -72,20 +72,20 @@ export default function ConjurePreviewAddBotBanner(loading) {
   let tmp8Result2 = tmp2;
   if (tmp8Result2) {
     const obj6 = { variant: "body-sm/medium", color: "text-default", children: permissions.join(", ") };
-    const Text3 = tmp9(5672).Text;
+    const Text3 = tmp9(5736).Text;
     tmp8Result2 = tmp8(Text3, obj6);
   }
   items[2] = tmp8Result2;
   items1 = [hasOwnProperty(tmp7, obj2), , ];
-  const Button = tmp9(5686).Button;
-  const intl3 = tmp9(1112).intl;
+  const Button = tmp9(5750).Button;
+  const intl3 = tmp9(1113).intl;
   const string2 = intl3.string;
-  const tmp4Result2 = _modDef4356;
+  const tmp4Result2 = _modDef4370;
   const obj7 = { variant: "primary", size: "sm", text: string2(permissions.length > 0 ? tmp4Result2.MPmoqj : tmp4Result2.RGeB11), onPress: onAddBot, loading };
   items1[1] = React3(Button, obj7);
-  const obj8 = { variant: "tertiary", size: "sm", icon: React3(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: onDismiss, disabled: loading, accessibilityLabel: intl4.string(_modDef4356.fTN8Xq) };
-  const IconButton = tmp9(8003).IconButton;
-  intl4 = tmp9(1112).intl;
+  const obj8 = { variant: "tertiary", size: "sm", icon: React3(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: onDismiss, disabled: loading, accessibilityLabel: intl4.string(_modDef4370.fTN8Xq) };
+  const IconButton = tmp9(8068).IconButton;
+  intl4 = tmp9(1113).intl;
   items1[2] = React3(IconButton, obj8);
   return hasOwnProperty(tmp6, obj);
 };

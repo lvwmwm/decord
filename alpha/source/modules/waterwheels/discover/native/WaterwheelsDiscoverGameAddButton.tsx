@@ -1,20 +1,22 @@
-// Module ID: 18269
-// Function ID: 18270
+// Module ID: 18334
+// Function ID: 18335
 // Name: WaterwheelsDiscoverGameAddButton
-// Dependencies: [19, 8887, 18270, 21, 504, 1112, 2711, 5583, 5861, 5163, 18271, 8003, 6782, 13556, 2]
+// Dependencies: [19, 2145, 8950, 18335, 21, 504, 18336, 1113, 2712, 5647, 5925, 5227, 18337, 8068, 7603, 13622, 2]
 // Exports: default
 
-// Module 18269 (WaterwheelsDiscoverGameAddButton)
+// Module 18334 (WaterwheelsDiscoverGameAddButton)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1112 */;
-import _modDef2711 from "module_2711" /* 2711 */;
-import AccessibilityAnnouncer3 from "AccessibilityAnnouncer" /* 5163 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18270 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18271 */;
+import intl3 from "intl" /* 1113 */;
+import _modDef2712 from "module_2712" /* 2712 */;
+import AccessibilityAnnouncer3 from "AccessibilityAnnouncer" /* 5227 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18335 */;
+import InterestPickerGameAvailability from "InterestPickerGameAvailability" /* 18336 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18337 */;
 import react from "react" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8887 */;
+import GameStore from "GameStore" /* 2145 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8950 */;
 import size from "module_2" /* 2 */;
 
 let picks;
@@ -27,59 +29,80 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
   let PlusMediumIcon;
   let formatToPlainString;
   let handlePress;
-  let tmp6;
   let tmp7;
   let tmp8;
+  let tmp9;
   gameId = gameId.gameId;
   const gameName = gameId.gameName;
-  let tmp2 = dependencyMap;
-  let obj = gameId(504);
+  const onAdded = gameId.onAdded;
+  let obj = gameId(onAdded[5]);
   let items = [InterestPickerSessionStore];
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => picks.getPicks());
+  let obj2 = gameId(onAdded[5]);
+  const items1 = [GameStore];
+  const items2 = [gameId];
+  const stateFromStores = obj2.useStateFromStores(items1, () => {
+    const game = GameStore.getGame(gameId);
+    let result = null == game;
+    if (!result) {
+      const obj = InterestPickerGameAvailability;
+      result = obj.isInterestPickerGameAvailable(game);
+    }
+    return result;
+  }, items2);
   const hasItem = stateFromStoresArray.includes(gameId);
-  const tmp4 = stateFromStoresArray.length >= MAX_SELECTIONS;
-  const IconButton = gameId(8003).IconButton;
+  const tmp6 = jsx;
+  const IconButton = gameId(onAdded[13]).IconButton;
   if (hasItem) {
-    PlusMediumIcon = tmp(6782).CheckmarkLargeIcon;
+    PlusMediumIcon = tmp(tmp2[14]).CheckmarkSmallIcon;
   } else {
-    PlusMediumIcon = tmp(13556).PlusMediumIcon;
+    PlusMediumIcon = tmp(tmp2[15]).PlusMediumIcon;
   }
-  let obj2 = { size: "sm", variant: "secondary", icon: tmp5(PlusMediumIcon, {}), accessibilityLabel: formatToPlainString(hasItem ? tmp6["4N+QTM"] : tmp6.zNyrm8, { game: gameName }), accessibilityState: { selected: hasItem }, disabled: tmp7, onPress: handlePress, onPressDisabled: tmp8 };
-  let intl = tmp(1112).intl;
+  let obj3 = { size: "sm", variant: "secondary", icon: tmp6(PlusMediumIcon, {}), accessibilityLabel: formatToPlainString(hasItem ? tmp7["4N+QTM"] : tmp7.zNyrm8, { game: gameName }), accessibilityState: { selected: hasItem }, disabled: tmp8, onPress: handlePress, onPressDisabled: tmp9 };
+  let intl = tmp(tmp2[7]).intl;
   formatToPlainString = intl.formatToPlainString;
-  tmp6 = gameName(2711);
+  tmp7 = gameName(onAdded[8]);
   handlePress = function handlePress() {
     picks = InterestPickerSessionStore.getPicks();
-    const tmp2 = gameId;
-    if (!picks.includes(gameId)) {
-      if (picks.length >= MAX_SELECTIONS) {
-        const intl = intl3.intl;
-        const obj = { count: MAX_SELECTIONS, max: MAX_SELECTIONS };
-        const formatToPlainStringResult = intl.formatToPlainString(_modDef2711.v9v0uY, obj);
-        const obj2 = HapticUtils;
-        const result = obj2.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
-        const obj4 = { text: formatToPlainStringResult };
-        const obj3 = ToastActionCreatorsDefault;
-        obj3.open("INTEREST_GAME_PICKER_LIMIT", obj4);
-        const AccessibilityAnnouncer = AccessibilityAnnouncer3.AccessibilityAnnouncer;
-        AccessibilityAnnouncer.announce(formatToPlainStringResult);
-      } else {
-        const items = [];
-        items[HermesBuiltin.arraySpread(items, picks, 0)] = tmp2;
-        const obj5 = InterestPickerActionCreators;
-        const result1 = obj5.setInterestPickerPicks(items);
-        const AccessibilityAnnouncer2 = AccessibilityAnnouncer3.AccessibilityAnnouncer;
-        const announce = AccessibilityAnnouncer2.announce;
-        const intl2 = intl3.intl;
-        const obj6 = { game: gameName };
-        announce(intl2.formatToPlainString(_modDef2711["4N+QTM"], obj6));
+    const game = GameStore.getGame(gameId);
+    if (null == game) {
+      if (!picks.includes(gameId)) {
+        if (picks.length >= MAX_SELECTIONS) {
+          const intl = intl3.intl;
+          const obj2 = { max: tmp6 };
+          const formatToPlainStringResult = intl.formatToPlainString(_modDef2712.EKVE9x, obj2);
+          const obj3 = HapticUtils;
+          const result = obj3.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
+          const obj5 = { text: formatToPlainStringResult };
+          const obj4 = ToastActionCreatorsDefault;
+          obj4.open("INTEREST_GAME_PICKER_LIMIT", obj5);
+          const AccessibilityAnnouncer = AccessibilityAnnouncer3.AccessibilityAnnouncer;
+          AccessibilityAnnouncer.announce(formatToPlainStringResult);
+        } else {
+          const items = [];
+          items[HermesBuiltin.arraySpread(items, picks, 0)] = gameId;
+          const obj6 = InterestPickerActionCreators;
+          const result1 = obj6.setInterestPickerPicks(items);
+          onAdded();
+          const AccessibilityAnnouncer2 = AccessibilityAnnouncer3.AccessibilityAnnouncer;
+          const announce = AccessibilityAnnouncer2.announce;
+          const intl2 = intl3.intl;
+          const obj7 = { game: gameName };
+          announce(intl2.formatToPlainString(_modDef2712["4N+QTM"], obj7));
+        }
       }
+    } else {
+      InterestPickerGameAvailability;
     }
   };
-  tmp8 = undefined;
-  tmp7 = hasItem || tmp4;
+  tmp9 = undefined;
+  tmp8 = hasItem || stateFromStoresArray.length >= MAX_SELECTIONS || !stateFromStores;
   if (!hasItem) {
-    tmp8 = handlePress;
+    if (stateFromStores) {
+      if (stateFromStoresArray.length >= MAX_SELECTIONS) {
+        tmp9 = handlePress;
+      }
+    }
   }
-  return jsx(IconButton, obj2);
+  return tmp6(IconButton, obj3);
 };

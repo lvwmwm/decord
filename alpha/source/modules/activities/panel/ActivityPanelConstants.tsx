@@ -1,9 +1,9 @@
-// Module ID: 5352
-// Function ID: 5353
+// Module ID: 5416
+// Function ID: 5417
 // Name: ActivityPanelConstants
 // Dependencies: [2]
 
-// Module 5352 (ActivityPanelConstants)
+// Module 5416 (ActivityPanelConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/panel/ActivityPanelConstants.tsx");

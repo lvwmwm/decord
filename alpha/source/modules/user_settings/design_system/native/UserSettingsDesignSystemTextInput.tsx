@@ -1,32 +1,32 @@
-// Module ID: 17677
-// Function ID: 17678
+// Module ID: 17740
+// Function ID: 17741
 // Name: UserSettingsDesignSystemTextInput
-// Dependencies: [32, 19, 17, 21, 5154, 575, 6761, 5671, 6872, 6718, 15241, 7555, 7554, 7246, 7357, 5672, 6708, 6873, 7323, 8003, 10521, 6879, 5686, 5581, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 6826, 5735, 6937, 6782, 15311, 7620, 7619, 7311, 7422, 5736, 6772, 6938, 7388, 8068, 10587, 6944, 5750, 5645, 2]
 // Exports: default
 
-// Module 17677 (UserSettingsDesignSystemTextInput)
+// Module 17740 (UserSettingsDesignSystemTextInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import TextIcon from "TextIcon" /* 6708 */;
-import Card_Card from "Card/Card" /* 6761 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6872 */;
-import Input2 from "Input" /* 6873 */;
-import TextField from "TextField" /* 6879 */;
-import SearchBar from "SearchBar" /* 7323 */;
-import TextArea from "TextArea" /* 7357 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import IconButton2 from "IconButton" /* 8003 */;
-import SettingsIcon from "SettingsIcon" /* 10521 */;
-import GhostInput2 from "GhostInput" /* 15241 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import TextIcon from "TextIcon" /* 6772 */;
+import Card_Card from "Card/Card" /* 6826 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6937 */;
+import Input2 from "Input" /* 6938 */;
+import TextField from "TextField" /* 6944 */;
+import SearchBar from "SearchBar" /* 7388 */;
+import TextArea from "TextArea" /* 7422 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import IconButton2 from "IconButton" /* 8068 */;
+import SettingsIcon from "SettingsIcon" /* 10587 */;
+import GhostInput2 from "GhostInput" /* 15311 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,8 +36,8 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp6;
-const AtIcon = tmp6(6718);
-const f114832 = () => {
+const AtIcon = tmp6(6782);
+const f115124 = () => {
   let tmp = closure_0((arg0) => {
     let tmp = closure_1_8[(closure_1_8.indexOf(closure_1_8, arg0) + 1) % closure_1_8.length];
     if (tmp == null) {
@@ -203,7 +203,7 @@ function CountryCodeExample(label) {
   label = label.label;
   const tmp = _slicedToArray(react.useState("US +1"), 2);
   _require = tmp[1];
-  const items = [tmp[0], react.useCallback(f114832, [])];
+  const items = [tmp[0], react.useCallback(f115124, [])];
   const tmp2 = _slicedToArray(items, 2);
   const first = tmp2[0];
   const obj = { label, description: "Tap the country code to cycle through a few examples.", placeholder: "Phone number", keyboardType: "phone-pad", leadingText: first, leadingPressableProps: obj2 };
@@ -221,7 +221,7 @@ function PhoneOrEmailExample() {
   let tmp7;
   let tmp = _slicedToArray(react.useState("US +1"), 2);
   _require = tmp[1];
-  const items = [tmp[0], react.useCallback(f114832, [])];
+  const items = [tmp[0], react.useCallback(f115124, [])];
   [first, tmp4] = items;
   [tmp6, tmp7] = react.useState("");
   _slicedToArray(react.useState(""), 2);

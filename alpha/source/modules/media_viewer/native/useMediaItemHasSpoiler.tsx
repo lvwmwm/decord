@@ -1,13 +1,13 @@
-// Module ID: 8807
-// Function ID: 8808
+// Module ID: 8870
+// Function ID: 8871
 // Name: useMediaItemHasSpoiler
-// Dependencies: [19, 5003, 8803, 8808, 563, 8814, 2]
+// Dependencies: [19, 5067, 8866, 8871, 563, 8877, 2]
 // Exports: useMediaItemHasSpoiler
 
-// Module 8807 (useMediaItemHasSpoiler)
-import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
+// Module 8870 (useMediaItemHasSpoiler)
+import MediaSourceUtil from "MediaSourceUtil" /* 8871 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

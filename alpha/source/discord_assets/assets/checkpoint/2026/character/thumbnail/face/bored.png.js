@@ -1,8 +1,8 @@
-// Module ID: 6335
-// Function ID: 6336
+// Module ID: 6399
+// Function ID: 6400
 // Dependencies: [2]
 
-// Module 6335
+// Module 6399
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/bored.png.js");

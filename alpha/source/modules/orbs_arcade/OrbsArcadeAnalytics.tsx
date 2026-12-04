@@ -1,14 +1,14 @@
-// Module ID: 16876
-// Function ID: 16877
+// Module ID: 16942
+// Function ID: 16943
 // Name: OrbsArcadeAnalytics
-// Dependencies: [9445, 16866, 1071, 1257, 2]
+// Dependencies: [9508, 16932, 1071, 1258, 2]
 // Exports: trackOrbsArcadeCtaClicked, trackOrbsArcadeGameClosed, trackOrbsArcadeGameTileViewed
 
-// Module 16876 (OrbsArcadeAnalytics)
+// Module 16942 (OrbsArcadeAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9445 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16866 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9508 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16932 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,9 +1,9 @@
-// Module ID: 10349
-// Function ID: 10350
+// Module ID: 10415
+// Function ID: 10416
 // Name: UnifiedGiftModalTypes
 // Dependencies: [2]
 
-// Module 10349 (UnifiedGiftModalTypes)
+// Module 10415 (UnifiedGiftModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkout/native/gifting/UnifiedGiftModalTypes.tsx");

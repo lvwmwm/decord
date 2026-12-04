@@ -1,10 +1,10 @@
-// Module ID: 20817
-// Function ID: 20818
+// Module ID: 20889
+// Function ID: 20890
 // Name: useCreateCreatorMonetizationEnableRequest
-// Dependencies: [5, 32, 19, 20768, 5826, 2]
+// Dependencies: [5, 32, 19, 20840, 5890, 2]
 // Exports: default
 
-// Module 20817 (useCreateCreatorMonetizationEnableRequest)
+// Module 20889 (useCreateCreatorMonetizationEnableRequest)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

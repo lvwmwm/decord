@@ -1,35 +1,35 @@
-// Module ID: 13889
-// Function ID: 13890
+// Module ID: 13954
+// Function ID: 13955
 // Name: UserSettingsPremiumGuildSubscriptions
-// Dependencies: [19, 17, 1388, 2178, 8409, 2181, 2182, 1071, 1390, 21, 5154, 6011, 5215, 8411, 7649, 5901, 7263, 7267, 5672, 1112, 2191, 13890, 1401, 13904, 13906, 13908, 13912, 10169, 8291, 8518, 13836, 504, 1504, 10160, 1629, 2]
+// Dependencies: [19, 17, 1389, 2179, 8474, 2182, 2183, 1071, 1391, 21, 5218, 6075, 5279, 8476, 7714, 5965, 7328, 7332, 5736, 1113, 2192, 13955, 1402, 13969, 13971, 13973, 13977, 10235, 8356, 8583, 13901, 504, 1505, 10226, 1630, 2]
 // Exports: default
 
-// Module 13889 (UserSettingsPremiumGuildSubscriptions)
-import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import user from "user" /* 1401 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import native from "native" /* 5215 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5901 */;
-import LegacyTokens from "LegacyTokens" /* 6011 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7267 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7649 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8411 */;
-import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 13904 */;
-import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 13906 */;
-import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 13912 */;
+// Module 13954 (UserSettingsPremiumGuildSubscriptions)
+import intl3 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import user from "user" /* 1402 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import native from "native" /* 5279 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5965 */;
+import LegacyTokens from "LegacyTokens" /* 6075 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7714 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8476 */;
+import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 13969 */;
+import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 13971 */;
+import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 13977 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2178 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8409 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2181 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import UserStore from "UserStore" /* 1389 */;
+import BillingInfoStore from "BillingInfoStore" /* 2179 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8474 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2182 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let _require, dependencyMap, navigation;
@@ -42,7 +42,7 @@ let hasOwnProperty;
 let obj2;
 let tmp2;
 let unpackModuleId;
-const TopPattern = tmp2(13908);
+const TopPattern = tmp2(13973);
 ({ View: closure_4, ScrollView: hasOwnProperty } = react_native);
 ({ HelpdeskArticles: unpackModuleId, UserSettingsSections: closure_12 } = Constants);
 const FractionalPremiumStates = PremiumConstants.FractionalPremiumStates;
@@ -126,11 +126,11 @@ class UserSettingsPremiumGuildSubscriptions extends PureComponent {
       const tmp9 = importDefault;
       if (tmp6Result) {
         const obj6 = { style: tmp.externalManagement, variant: "body-sm/medium", color: "text-default", children: externalManagementMessage };
-        tmp6Result = tmp6(tmp7(5672).Text, obj6);
+        tmp6Result = tmp6(tmp7(5736).Text, obj6);
       }
       const obj7 = { children: items2 };
       items1[2] = tmp6Result;
-      items2 = [closure_15(tmp5, obj), gesture(tmp9(13890), {})];
+      items2 = [closure_15(tmp5, obj), gesture(tmp9(13955), {})];
       tmp3Result = tmp3(Fragment, obj7);
     }
     return tmp3Result;
@@ -207,12 +207,12 @@ export default function ConnectedUserSettingsPremiumGuildSubscriptions(route) {
   if (flag == null) {
     flag = true;
   }
-  ({ fractionalState: c2, endsAt } = flag(8291)({ forceFetch: true }));
-  flag(8291)({ forceFetch: true });
+  ({ fractionalState: c2, endsAt } = flag(8356)({ forceFetch: true }));
+  flag(8356)({ forceFetch: true });
   const tmpResult = require("ReverseTrialUtils");
   isInReverseTrial = tmpResult.useIsInReverseTrial();
-  const tmp4 = flag(13836);
-  fpDurationText = tmp4(endsAt, tmp(13836).CountDownMessageTypes.LONG_TIME_LEFT);
+  const tmp4 = flag(13901);
+  fpDurationText = tmp4(endsAt, tmp(13901).CountDownMessageTypes.LONG_TIME_LEFT);
   const items = [GuildBoostSlotStore, BillingInfoStore, SubscriptionPlanStore, UserStore];
   const tmpResult6 = require("get initialized");
   const stateFromStoresObject = tmpResult6.useStateFromStoresObject(items, () => {

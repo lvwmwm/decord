@@ -1,16 +1,16 @@
-// Module ID: 17001
-// Function ID: 17002
+// Module ID: 17065
+// Function ID: 17066
 // Name: QuestCardPreview
-// Dependencies: [21, 14321, 6017, 17002, 1112, 16911, 575, 2]
+// Dependencies: [21, 14389, 6081, 17066, 1113, 16977, 575, 2]
 // Exports: QuestCardPreview
 
-// Module 17001 (QuestCardPreview)
+// Module 17065 (QuestCardPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import QuestTypes from "QuestTypes" /* 6017 */;
-import QuestCard2 from "QuestCard" /* 16911 */;
-import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 17002 */;
+import intl2 from "intl" /* 1113 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import QuestCard2 from "QuestCard" /* 16977 */;
+import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 17066 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -18,8 +18,8 @@ const result = size.fileFinishedImporting("modules/user_settings/quests/native/Q
 
 export function QuestCardPreview(quest) {
   quest = quest.quest;
-  const QuestContentImpressionTrackerNative = quest(14321).QuestContentImpressionTrackerNative;
-  return <QuestContentImpressionTrackerNative questOrQuests={quest} questContent={quest(6017).QuestContent.INTERNAL_PREVIEW_TOOL} sourceQuestContent={quest(6017).QuestContent.INTERNAL_PREVIEW_TOOL} trackGuildAndChannelMetadata={false}>{function children() {
+  const QuestContentImpressionTrackerNative = quest(14389).QuestContentImpressionTrackerNative;
+  return <QuestContentImpressionTrackerNative questOrQuests={quest} questContent={quest(6081).QuestContent.INTERNAL_PREVIEW_TOOL} sourceQuestContent={quest(6081).QuestContent.INTERNAL_PREVIEW_TOOL} trackGuildAndChannelMetadata={false}>{function children() {
     MobileQuestPreviewContainerDefault;
     const intl = intl2.intl;
     ({ quest, containerPadding: nativeDefault.space.PX_16, sourceQuestContent: QuestTypes.QuestContent.INTERNAL_PREVIEW_TOOL });

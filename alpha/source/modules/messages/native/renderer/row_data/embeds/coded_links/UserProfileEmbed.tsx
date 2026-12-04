@@ -1,15 +1,15 @@
-// Module ID: 14658
-// Function ID: 14659
+// Module ID: 14725
+// Function ID: 14726
 // Name: UserProfileEmbed
-// Dependencies: [5783, 8339, 1112, 11631, 11630, 2]
+// Dependencies: [5847, 8404, 1113, 11698, 11697, 2]
 // Exports: createUserProfileEmbed
 
-// Module 14658 (UserProfileEmbed)
-import intl9 from "intl" /* 1112 */;
-import Constants from "Constants" /* 5783 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11630 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11631 */;
+// Module 14725 (UserProfileEmbed)
+import intl9 from "intl" /* 1113 */;
+import Constants from "Constants" /* 5847 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8404 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11697 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11698 */;
 import size from "module_2" /* 2 */;
 
 const InviteTypes = Constants.InviteTypes;
@@ -54,7 +54,7 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
       const colors3 = tmp24.colors;
       const baseColors2 = tmp24.baseColors;
       const obj2 = { headerText: str6.toUpperCase(), resolvingGradientEnd: null, resolvingGradientStart: null, type: InviteTypes.GUILD };
-      const intl8 = tmp(1112).intl;
+      const intl8 = tmp(1113).intl;
       ({ resolvingGradientEnd: obj6.resolvingGradientEnd, resolvingGradientStart: obj6.resolvingGradientStart } = colors3);
       str6 = intl8.string(intl9.t.ZTNur7);
       const merged = Object.assign(baseColors2);
@@ -67,18 +67,18 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
       const colors2 = tmp18.colors;
       const obj5 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri2, headerText: str4.toUpperCase(), titleText: intl5.string(intl9.t.b33pLD), titleColor: colors2.titleColor, subtitle: formatToPlainString(prop, obj11), subtitleColor: colors2.subtitleColor, acceptLabelText: intl7.string(intl9.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
       const merged1 = Object.assign(tmp18.baseColors);
-      const intl4 = tmp(1112).intl;
+      const intl4 = tmp(1113).intl;
       str4 = intl4.string(intl9.t.JxM9jQ);
-      intl5 = tmp(1112).intl;
-      const intl6 = tmp(1112).intl;
+      intl5 = tmp(1113).intl;
+      const intl6 = tmp(1113).intl;
       formatToPlainString = intl6.formatToPlainString;
       if ("block" === speedBumpType) {
-        prop = tmp(1112).t["8F+WNz"];
+        prop = tmp(1113).t["8F+WNz"];
       } else {
-        prop = tmp(1112).t["/cZp5s"];
+        prop = tmp(1113).t["/cZp5s"];
       }
       obj11 = { username: displayName };
-      intl7 = tmp(1112).intl;
+      intl7 = tmp(1113).intl;
       ({ acceptLabelGreenColor: obj4.acceptLabelColor, acceptLabelGreenBackgroundColor: obj4.acceptLabelBackgroundColor } = colors2);
       return obj5;
     } else if ("card" === type) {
@@ -88,17 +88,17 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
       let formatToPlainStringResult = username;
       getEmbedThemeColorsDefault(arg2);
       if ("" !== pronouns) {
-        const intl = tmp(1112).intl;
+        const intl = tmp(1113).intl;
         const obj12 = { username, pronouns };
-        formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t["lD2bO/"], obj12);
+        formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t["lD2bO/"], obj12);
       }
       const obj13 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri, headerText: str3.toUpperCase(), titleText: title, titleColor: colors.titleColor, subtitle: formatToPlainStringResult, subtitleColor: colors.subtitleColor, acceptLabelText: intl3.string(intl9.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
       const merged2 = Object.assign(baseColors);
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       const string = intl2.string;
-      const t = tmp(1112).t;
+      const t = tmp(1113).t;
       str3 = string(isPrivate ? t.KPnd2O : t.JxM9jQ);
-      intl3 = tmp(1112).intl;
+      intl3 = tmp(1113).intl;
       ({ acceptLabelGreenColor: obj3.acceptLabelColor, acceptLabelGreenBackgroundColor: obj3.acceptLabelBackgroundColor } = colors);
       return obj13;
     }

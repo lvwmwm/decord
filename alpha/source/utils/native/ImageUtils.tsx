@@ -1,22 +1,22 @@
-// Module ID: 1497
-// Function ID: 1498
+// Module ID: 1498
+// Function ID: 1499
 // Name: utils/ImageUtils
-// Dependencies: [32, 17, 1071, 1451, 1498, 1491, 1452, 2026, 12, 1494, 1418, 1415, 2027, 2]
+// Dependencies: [32, 17, 1071, 1452, 1499, 1492, 1453, 2027, 12, 1495, 1419, 1416, 2028, 2]
 // Exports: getMobileOptimizedSrc, getPaletteForAvatarMobile
 
-// Module 1497 (utils/ImageUtils)
+// Module 1498 (utils/ImageUtils)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1415 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1451 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1452 */;
-import _modDef1491 from "module_1491" /* 1491 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1494 */;
-import useWindowDimensions from "useWindowDimensions" /* 1498 */;
-import react_nativeDefault from "react-native" /* 2026 */;
-import react_nativeDefault2 from "react-native" /* 2027 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
+import _modDef1492 from "module_1492" /* 1492 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1495 */;
+import useWindowDimensions from "useWindowDimensions" /* 1499 */;
+import react_nativeDefault from "react-native" /* 2027 */;
+import react_nativeDefault2 from "react-native" /* 2028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -56,7 +56,7 @@ function getSrcWithWidthAndHeight(animated) {
   let tmp5 = dependencyMap;
   [tmp2, tmp3] = _slicedToArray(src.split("?"), 2);
   const tmp = _slicedToArray(src.split("?"), 2);
-  let obj = _modDef1491;
+  let obj = _modDef1492;
   const parsed = obj.parse(tmp3);
   delete tmp6[""];
   const items = [tmp2, parsed];
@@ -95,7 +95,7 @@ function getSrcWithWidthAndHeight(animated) {
   let text = tmp8;
   const tmp4Result = _modDef12;
   if (!tmp4Result.isEmpty(tmp9)) {
-    _modDef1491;
+    _modDef1492;
     text = `${tmp8}?${obj5.stringify(tmp9)}`;
   }
   return text;

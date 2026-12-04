@@ -1,27 +1,27 @@
-// Module ID: 9121
-// Function ID: 9122
+// Module ID: 9184
+// Function ID: 9185
 // Name: ChannelOverwritesItem
-// Dependencies: [19, 17, 1388, 7912, 21, 5154, 5598, 1112, 7917, 5860, 6768, 6882, 6759, 9122, 9092, 5672, 1187, 9123, 9124, 5216, 6778, 2]
+// Dependencies: [19, 17, 1389, 7977, 21, 5218, 5662, 1113, 7982, 5924, 6833, 6947, 6824, 9185, 9155, 5736, 1188, 9186, 9187, 5280, 6843, 2]
 // Exports: ChannelOverwritesCheckboxItem
 
-// Module 9121 (ChannelOverwritesItem)
+// Module 9184 (ChannelOverwritesItem)
 import react_native from "react-native" /* 17 */;
-import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import react_native2 from "react-native" /* 5216 */;
-import AlertModal from "AlertModal" /* 5598 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import TableRow2 from "TableRow" /* 6759 */;
-import FormCheckbox from "FormCheckbox" /* 6778 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7912 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9092 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9122 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9123 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9124 */;
+import intl4 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import react_native2 from "react-native" /* 5280 */;
+import AlertModal from "AlertModal" /* 5662 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import TableRow2 from "TableRow" /* 6824 */;
+import FormCheckbox from "FormCheckbox" /* 6843 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9155 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9185 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9186 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9187 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -38,7 +38,7 @@ function RemoveIcon(item) {
     let obj = {
       disabled: item.disabled,
       accessibilityRole: "button",
-      accessibilityLabel: intl.string(item(1112).t.N86XcP),
+      accessibilityLabel: intl.string(item(1113).t.N86XcP),
       onPress() {
           let id;
           let intl;
@@ -77,10 +77,10 @@ function RemoveIcon(item) {
         },
       children: tmp3(CircleXIcon, obj2)
     };
-    const PressableOpacity = item(6768).PressableOpacity;
-    intl = item(1112).intl;
+    const PressableOpacity = item(6833).PressableOpacity;
+    intl = item(1113).intl;
     let prop;
-    CircleXIcon = item(6882).CircleXIcon;
+    CircleXIcon = item(6947).CircleXIcon;
     if (item.disabled) {
       prop = tmp.rowRemoveIconDisabled;
     }
@@ -149,13 +149,13 @@ function MemberItem(arg0) {
   const tmp3 = View;
   if (item.rowType === RowType.OWNER) {
     const obj3 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: AssetRegistryDefault, disableColor: true, style: tmp.ownerIcon };
-    const Icon = tmp5(1187).Icon;
+    const Icon = tmp5(1188).Icon;
     tmp4Result = tmp4(Icon, obj3);
   }
   items1[1] = tmp4Result;
   const tmp2Result = tmp2(tmp3, obj);
-  const TableRow = tmp5(6759).TableRow;
-  const Avatar = tmp5(1187).Avatar;
+  const TableRow = tmp5(6824).TableRow;
+  const Avatar = tmp5(1188).Avatar;
   const user = UserStore.getUser(item.id);
   let avatarSource;
   if (user != null) {

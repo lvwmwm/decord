@@ -1,18 +1,18 @@
-// Module ID: 8459
-// Function ID: 8460
+// Module ID: 8524
+// Function ID: 8525
 // Name: PollResultSystemMessage
-// Dependencies: [1391, 8365, 8367, 8460, 1112, 1415, 5100, 8461, 8495, 8369, 2]
+// Dependencies: [1392, 8430, 8432, 8525, 1113, 1416, 5164, 8526, 8560, 8434, 2]
 // Exports: createPollResultSystemMessage
 
-// Module 8459 (PollResultSystemMessage)
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import PollTextUtils from "PollTextUtils" /* 8460 */;
-import MarkupParsers from "MarkupParsers" /* 8461 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8495 */;
+// Module 8524 (PollResultSystemMessage)
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import PollTextUtils from "PollTextUtils" /* 8525 */;
+import MarkupParsers from "MarkupParsers" /* 8526 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8560 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -35,7 +35,7 @@ export function createPollResultSystemMessage(message) {
     tmp5 = null;
     if (null != message.message.messageReference) {
       const obj = { content: formatToParts3Result };
-      const merged = Object.assign(tmp2(8369)(message));
+      const merged = Object.assign(tmp2(8434)(message));
       message = message.message;
       const roleStyle = message.roleStyle;
       const obj2 = useAuthorWithProcessedColor;
@@ -45,10 +45,10 @@ export function createPollResultSystemMessage(message) {
       obj5 = PollTextUtils;
       obj6 = { action: "bindJumpToMessage", targetChannelId: message.messageReference.channel_id, targetMessageId: message.messageReference.message_id, medium: true };
       if (0 === tmp4.totalVotes) {
-        const intl3 = tmp8(1112).intl;
+        const intl3 = tmp8(1113).intl;
         const formatToParts3 = intl3.formatToParts;
         const obj7 = { sadEmojiHook };
-        const v9dPxsm = tmp8(1112).t["9dPxsm"];
+        const v9dPxsm = tmp8(1113).t["9dPxsm"];
         const merged1 = Object.assign(obj3);
         let closure_0 = { type: "emoji", content: "frowning", surrogate: "\u{1F626}" };
         formatToParts3Result = formatToParts3(v9dPxsm, obj7);
@@ -57,10 +57,10 @@ export function createPollResultSystemMessage(message) {
         const _HermesInternal = HermesInternal;
         const combined = "" + Math.round(tmp4.victorAnswerVotes / tmp4.totalVotes * 100) + "%";
         if (null == tmp4.victorAnswerId) {
-          const intl2 = tmp8(1112).intl;
+          const intl2 = tmp8(1113).intl;
           const formatToParts2 = intl2.formatToParts;
           const obj8 = { percentage: combined };
-          const dqftZ2 = tmp8(1112).t.dqftZ2;
+          const dqftZ2 = tmp8(1113).t.dqftZ2;
           const merged2 = Object.assign(obj3);
           formatToParts3Result = formatToParts2(dqftZ2, obj8);
         } else {
@@ -99,10 +99,10 @@ export function createPollResultSystemMessage(message) {
             HermesBuiltin.arraySpread(items2, tmp15, 0);
             HermesBuiltin.apply(push3, items2, items);
           }
-          const intl = tmp8(1112).intl;
+          const intl = tmp8(1113).intl;
           const formatToParts = intl.formatToParts;
           const obj15 = { answerHook: sadEmojiHook, percentage: combined };
-          const zFwIxC = tmp8(1112).t.zFwIxC;
+          const zFwIxC = tmp8(1113).t.zFwIxC;
           const merged3 = Object.assign(obj3);
           formatToParts3Result = formatToParts(zFwIxC, obj15);
         }

@@ -1,11 +1,11 @@
-// Module ID: 20855
-// Function ID: 20856
+// Module ID: 20927
+// Function ID: 20928
 // Name: useTrialActiveUserLimitOptions
-// Dependencies: [19, 1112, 2]
+// Dependencies: [19, 1113, 2]
 // Exports: default
 
-// Module 20855 (useTrialActiveUserLimitOptions)
-import intl2 from "intl" /* 1112 */;
+// Module 20927 (useTrialActiveUserLimitOptions)
+import intl2 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

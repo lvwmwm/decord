@@ -1,19 +1,19 @@
-// Module ID: 5737
-// Function ID: 5738
+// Module ID: 5801
+// Function ID: 5802
 // Name: ChatInputUtils
-// Dependencies: [5738, 2022, 5739, 1630, 1502, 5740, 2]
+// Dependencies: [5802, 2023, 5803, 1631, 1503, 5804, 2]
 // Exports: createInputRefTracker, dismissKeyboard, getBestActiveInput, getBestActiveInputForChannelId, getChatInputRef, getHighestActiveScreenIndex
 
-// Module 5737 (ChatInputUtils)
-import KeyboardUIStore from "KeyboardUIStore" /* 1502 */;
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2022 */;
-import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5738 */;
-import useKeyboardType from "useKeyboardType" /* 5739 */;
-import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5740 */;
+// Module 5801 (ChatInputUtils)
+import KeyboardUIStore from "KeyboardUIStore" /* 1503 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
+import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5802 */;
+import useKeyboardType from "useKeyboardType" /* 5803 */;
+import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5804 */;
 import size from "module_2" /* 2 */;
 
-const f90587 = (item) => {
+const f90851 = (item) => {
   let tmp = typeof item === "number";
   if (typeof item === "number") {
     const obj = ScreenIndexFrozen;
@@ -40,7 +40,7 @@ function getHighestIndexForScreenIndexMap(map1) {
             if (!obj.has("conjure-preview")) {
               const _Array = Array;
               const arr = Array.from(obj.keys());
-              const found = arr.filter(f90587);
+              const found = arr.filter(f90851);
               if (0 !== found.length) {
                 const _Math = Math;
                 const items = [];
@@ -165,7 +165,7 @@ export function getHighestActiveScreenIndex() {
     } else {
       const _Array = Array;
       const arr = Array.from(obj.keys());
-      const found = arr.filter(f90587);
+      const found = arr.filter(f90851);
       if (0 !== found.length) {
         const _Math = Math;
         const items = [];

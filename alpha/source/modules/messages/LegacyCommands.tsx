@@ -1,27 +1,27 @@
-// Module ID: 12179
-// Function ID: 12180
+// Module ID: 12246
+// Function ID: 12247
 // Name: LegacyCommands
-// Dependencies: [32, 6026, 6076, 1071, 4979, 9872, 2072, 8350, 5098, 5971, 5535, 2]
+// Dependencies: [32, 6090, 6140, 1071, 5043, 9935, 2073, 8415, 5162, 6035, 5599, 2]
 // Exports: handleLegacyCommands
 
-// Module 12179 (LegacyCommands)
-import UserSettings from "UserSettings" /* 4979 */;
-import ReactionUtils from "ReactionUtils" /* 5098 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8350 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 9872 */;
+// Module 12246 (LegacyCommands)
+import UserSettings from "UserSettings" /* 5043 */;
+import ReactionUtils from "ReactionUtils" /* 5162 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8415 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 9935 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import MessageStore from "MessageStore" /* 6076 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import MessageStore from "MessageStore" /* 6140 */;
 import Constants from "Constants" /* 1071 */;
-import module_2072_mod from "module_2072" /* 2072 */;
+import module_2073_mod from "module_2073" /* 2073 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-let module_2072;
+let module_2073;
 let obj2;
 let obj3;
 ({ AnalyticEvents: metroRequire, MARKDOWN_SPOILER_WRAPPER: metroImportDefault, ME: metroImportAll } = Constants);
@@ -87,7 +87,7 @@ const COMMANDS = {
   }
 };
 obj2 = {
-  match: module_2072.anyScopeRegex(/^\+:(.+?): *$/),
+  match: module_2073.anyScopeRegex(/^\+:(.+?): *$/),
   action(str, channel) {
     channel = channel.channel;
     if (!channel.isEdit) {
@@ -116,9 +116,9 @@ obj2 = {
     }
   }
 };
-module_2072 = module_2072_mod;
+module_2073 = module_2073_mod;
 obj3 = {
-  match: module_2072.anyScopeRegex(/^s\/([^\/\\]*(?:\\.[^\/\\]*)*)\/([^\/\\]*(?:\\.[^\/\\]*)*)(?:\/([g]*))?$/),
+  match: module_2073.anyScopeRegex(/^s\/([^\/\\]*(?:\\.[^\/\\]*)*)\/([^\/\\]*(?:\\.[^\/\\]*)*)(?:\/([g]*))?$/),
   action(str, channel) {
     let str2;
     let str3;
@@ -168,7 +168,7 @@ obj3 = {
     }
   }
 };
-module_2072 = module_2072_mod;
+module_2073 = module_2073_mod;
 Object.setPrototypeOf(COMMANDS, null);
 const result = size.fileFinishedImporting("modules/messages/LegacyCommands.tsx");
 

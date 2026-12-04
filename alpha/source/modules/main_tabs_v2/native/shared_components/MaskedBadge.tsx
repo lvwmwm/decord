@@ -1,21 +1,21 @@
-// Module ID: 8988
-// Function ID: 8989
+// Module ID: 9051
+// Function ID: 9052
 // Name: MaskedBadge
-// Dependencies: [19, 21, 5154, 575, 1187, 8989, 2]
+// Dependencies: [19, 21, 5218, 575, 1188, 9052, 2]
 // Exports: default
 
-// Module 8988 (MaskedBadge)
+// Module 9051 (MaskedBadge)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import shared_components_BadgeDefault from "shared_components/Badge" /* 8989 */;
+import native from "native" /* 1188 */;
+import shared_components_BadgeDefault from "shared_components/Badge" /* 9052 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 const jsx = Fragment.jsx;
-const obj = { maskStyle: { position: "relative", right: "code" }, unreadDot: { width: 0, height: 0 }, badgeStyle: { flexGrow: 1, flexShrink: 0 }, unreadBadge: { position: "relative", bottom: -3 }, lowPriorityBadge: obj2 };
+const obj = { maskStyle: { position: "relative", right: "JSON" }, unreadDot: { width: 0, height: 0 }, badgeStyle: { flexGrow: 1, flexShrink: 0 }, unreadBadge: { position: "relative", bottom: -3 }, lowPriorityBadge: obj2 };
 obj2 = { backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_400 };
 let closure_5 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/MaskedBadge.tsx");

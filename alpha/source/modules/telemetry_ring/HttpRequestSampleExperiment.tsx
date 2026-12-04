@@ -1,11 +1,11 @@
-// Module ID: 20193
-// Function ID: 20194
+// Module ID: 20262
+// Function ID: 20263
 // Name: HttpRequestSampleExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getHttpRequestSampleRate
 
-// Module 20193 (HttpRequestSampleExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20262 (HttpRequestSampleExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

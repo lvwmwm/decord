@@ -1,16 +1,16 @@
-// Module ID: 14393
-// Function ID: 14394
+// Module ID: 14461
+// Function ID: 14462
 // Name: StartEventUtils
-// Dependencies: [5, 5007, 5003, 5025, 5009, 1071, 9091, 38, 7937, 9045, 2]
+// Dependencies: [5, 5071, 5067, 5089, 5073, 1071, 9154, 38, 8002, 9108, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14393 (StartEventUtils)
+// Module 14461 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
 import size from "module_2" /* 2 */;
 
 let permissionOverwrites;

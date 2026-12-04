@@ -1,20 +1,20 @@
-// Module ID: 10164
-// Function ID: 10165
+// Module ID: 10230
+// Function ID: 10231
 // Name: PremiumAccountCredit
-// Dependencies: [19, 17, 8292, 1071, 21, 5154, 575, 7579, 2177, 1112, 3772, 10012, 5672, 504, 12, 2]
+// Dependencies: [19, 17, 8357, 1071, 21, 5218, 575, 7644, 2178, 1113, 3786, 10076, 5736, 504, 12, 2]
 // Exports: default
 
-// Module 10164 (PremiumAccountCredit)
+// Module 10230 (PremiumAccountCredit)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import GameIcon from "GameIcon" /* 7579 */;
+import intl6 from "intl" /* 1113 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import GameIcon from "GameIcon" /* 7644 */;
 import react from "react" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8292 */;
+import EntitlementStore from "EntitlementStore" /* 8357 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -59,8 +59,8 @@ function AccountCreditTier(arg0) {
     displayName = obj3.getTierDisplayNameByPlanId(planId);
   }
   if (hasPremiumGroup) {
-    const intl3 = tmp2(1112).intl;
-    stringResult = intl3.string(tmp5(3772)["5asczk"]);
+    const intl3 = tmp2(1113).intl;
+    stringResult = intl3.string(tmp5(3786)["5asczk"]);
   } else {
     if (null != currentSubscription) {
       if (currentSubscription.planId === planId) {
@@ -74,9 +74,9 @@ function AccountCreditTier(arg0) {
           }
           const tmp2Result = PremiumUtils;
           let num = tmp2Result.extendDateWithUnconsumedFractionalPremium(date, unconsumedFractionalPremiumUnits);
-          const intl2 = tmp2(1112).intl;
+          const intl2 = tmp2(1113).intl;
           const formatToPlainString = intl2.formatToPlainString;
-          const v5CNRRA = tmp2(1112).t["5CNRRA"];
+          const v5CNRRA = tmp2(1113).t["5CNRRA"];
           if (num == null) {
             num = 0;
           }
@@ -89,9 +89,9 @@ function AccountCreditTier(arg0) {
         date = new Date(currentSubscription.currentPeriodEnd);
       }
     }
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     const obj5 = { planName: displayName };
-    stringResult = intl.formatToPlainString(tmp2(1112).t.eNXZ5O, obj5);
+    stringResult = intl.formatToPlainString(tmp2(1113).t.eNXZ5O, obj5);
   }
   let tmp16 = result1;
   if (!tmp16) {
@@ -107,7 +107,7 @@ function AccountCreditTier(arg0) {
   if (result1) {
     const obj7 = { style: tmp.boostIcon, children: metroRequire(BoostGemIcon, obj8) };
     obj8 = { size: "md", color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
-    BoostGemIcon = tmp2(10012).BoostGemIcon;
+    BoostGemIcon = tmp2(10076).BoostGemIcon;
     tmp22Result = tmp22(tmp20, obj7);
     tmp25 = tmp22;
   } else {
@@ -119,19 +119,19 @@ function AccountCreditTier(arg0) {
   items1 = [tmp22Result, , ];
   const obj10 = { style: tmp.textContainer, children: items2 };
   const obj11 = { style: tmp.headerText, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl4.format(intl6.t.LzobT9, { planName: displayName }) };
-  const Text = tmp2(5672).Text;
-  intl4 = tmp2(1112).intl;
+  const Text = tmp2(5736).Text;
+  intl4 = tmp2(1113).intl;
   items2 = [tmp25(Text, obj11), ];
   let tmp25Result = !tmp16;
   if (tmp25Result) {
     const obj12 = { style: tmp.subText, variant: "body-xs/medium", color: "text-default", children: stringResult };
-    tmp25Result = tmp25(tmp2(5672).Text, obj12);
+    tmp25Result = tmp25(tmp2(5736).Text, obj12);
   }
   items2[1] = tmp25Result;
   items1[1] = metroImportDefault(View, obj10);
   const obj13 = { style: tmp.timeText, variant: "body-md/medium", color: "text-default", children: intl5.format(intl6.t["ess/xl"], { count: months }) };
-  const Text2 = tmp2(5672).Text;
-  intl5 = tmp2(1112).intl;
+  const Text2 = tmp2(5736).Text;
+  intl5 = tmp2(1113).intl;
   items1[2] = tmp25(Text2, obj13);
   return metroImportDefault(View, obj6);
 }
@@ -192,9 +192,9 @@ export default function PremiumAccountCredit(currentSubscription) {
       const valueResult = iter.value();
       c3 = valueResult;
       const obj2 = { style, children: items1 };
-      const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(currentSubscription(1112).t.YugZY0) };
-      const Text = tmp2(5672).Text;
-      intl = tmp2(1112).intl;
+      const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(currentSubscription(1113).t.YugZY0) };
+      const Text = tmp2(5736).Text;
+      intl = tmp2(1113).intl;
       items1 = [closure_6(Text, obj3), , , ];
       const obj4 = {
         style: items2,
@@ -208,9 +208,9 @@ export default function PremiumAccountCredit(currentSubscription) {
       const _Object = Object;
       keys = Object.keys(valueResult);
       items1[1] = closure_6(c3, obj4);
-      const obj5 = { style: tmp.creditDescription, variant: "body-sm/medium", children: intl2.string(currentSubscription(1112).t.Z5b2Gf) };
-      const Text2 = tmp2(5672).Text;
-      intl2 = tmp2(1112).intl;
+      const obj5 = { style: tmp.creditDescription, variant: "body-sm/medium", children: intl2.string(currentSubscription(1113).t.Z5b2Gf) };
+      const Text2 = tmp2(5736).Text;
+      intl2 = tmp2(1113).intl;
       items1[2] = closure_6(Text2, obj5);
       let tmp9Result = null;
       const tmp7 = closure_7;
@@ -219,9 +219,9 @@ export default function PremiumAccountCredit(currentSubscription) {
       if (null != currentSubscription) {
         tmp9Result = null;
         if (currentSubscription.isPurchasedExternally) {
-          const obj6 = { style: tmp.creditDescription, variant: "body-sm/medium", children: intl3.string(currentSubscription(1112).t.azRP0E) };
-          const Text3 = tmp2(5672).Text;
-          intl3 = tmp2(1112).intl;
+          const obj6 = { style: tmp.creditDescription, variant: "body-sm/medium", children: intl3.string(currentSubscription(1113).t.azRP0E) };
+          const Text3 = tmp2(5736).Text;
+          intl3 = tmp2(1113).intl;
           tmp9Result = tmp9(Text3, obj6);
         }
       }

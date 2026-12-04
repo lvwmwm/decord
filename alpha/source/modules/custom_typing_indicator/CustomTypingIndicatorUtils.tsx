@@ -1,25 +1,25 @@
-// Module ID: 12714
-// Function ID: 12715
+// Module ID: 12781
+// Function ID: 12782
 // Name: CustomTypingIndicatorUtils
-// Dependencies: [5675, 6026, 8602, 5003, 6005, 1388, 1071, 1391, 1401, 4358, 5100, 5104, 1410, 1083, 5091, 504, 2]
+// Dependencies: [5739, 6090, 8667, 5067, 6069, 1389, 1071, 1392, 1402, 4372, 5164, 5168, 1411, 1083, 5155, 504, 2]
 // Exports: getCustomTypingIndicatorSuggestionMessage, getCustomTypingIndicatorSuggestionPresets, getCustomTypingIndicatorSuggestionWithNameMessage, getRandomCustomTypingIndicatorAnimation, getRandomCustomTypingIndicatorSuggestion, getSurpriseMeEmojiPool, getViewableCustomTypingIndicatorConfig, pickRandomCustomTypingIndicatorEmojis, useCurrentCustomTypingIndicatorConfig, useIsPreviewingOwnTypingIndicator
 
-// Module 12714 (CustomTypingIndicatorUtils)
+// Module 12781 (CustomTypingIndicatorUtils)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import user2 from "user" /* 1401 */;
-import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1410 */;
-import _modDef4358 from "module_4358" /* 4358 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import DevSettingsStore from "DevSettingsStore" /* 5675 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserStore from "UserStore" /* 1388 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import user2 from "user" /* 1402 */;
+import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
+import _modDef4372 from "module_4372" /* 4372 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import DevSettingsStore from "DevSettingsStore" /* 5739 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserStore from "UserStore" /* 1389 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,33 +28,33 @@ let _require, set, usableGuildEmoji;
 const Permissions = Constants.Permissions;
 const EmojiIntention = EmojiConstants.EmojiIntention;
 let obj = {};
-obj[user2.TypingSuggestion.UNSPECIFIED] = _modDef4358["6Cdy4a"];
-obj[user2.TypingSuggestion.YAPPING] = _modDef4358.E5VRaj;
-obj[user2.TypingSuggestion.VENTING] = _modDef4358.xmxdPC;
-obj[user2.TypingSuggestion.OVERSHARING] = _modDef4358["qGaH/9"];
-obj[user2.TypingSuggestion.BARKING] = _modDef4358.M282uk;
-obj[user2.TypingSuggestion.BABBLING] = _modDef4358.myNZDT;
-obj[user2.TypingSuggestion.DAYDREAMING] = _modDef4358.F7RLTP;
-obj[user2.TypingSuggestion.MEOWING] = _modDef4358.EfxyQI;
-obj[user2.TypingSuggestion.PURRING] = _modDef4358.PXYYXj;
-obj[user2.TypingSuggestion.CHIRPING] = _modDef4358.mnCAqf;
-obj[user2.TypingSuggestion.KEYSMASHING] = _modDef4358["123+VB"];
-obj[user2.TypingSuggestion.THINKING] = _modDef4358["/wXIQV"];
-obj[user2.TypingSuggestion.SQUEAKING] = _modDef4358.khnYc8;
+obj[user2.TypingSuggestion.UNSPECIFIED] = _modDef4372["6Cdy4a"];
+obj[user2.TypingSuggestion.YAPPING] = _modDef4372.E5VRaj;
+obj[user2.TypingSuggestion.VENTING] = _modDef4372.xmxdPC;
+obj[user2.TypingSuggestion.OVERSHARING] = _modDef4372["qGaH/9"];
+obj[user2.TypingSuggestion.BARKING] = _modDef4372.M282uk;
+obj[user2.TypingSuggestion.BABBLING] = _modDef4372.myNZDT;
+obj[user2.TypingSuggestion.DAYDREAMING] = _modDef4372.F7RLTP;
+obj[user2.TypingSuggestion.MEOWING] = _modDef4372.EfxyQI;
+obj[user2.TypingSuggestion.PURRING] = _modDef4372.PXYYXj;
+obj[user2.TypingSuggestion.CHIRPING] = _modDef4372.mnCAqf;
+obj[user2.TypingSuggestion.KEYSMASHING] = _modDef4372["123+VB"];
+obj[user2.TypingSuggestion.THINKING] = _modDef4372["/wXIQV"];
+obj[user2.TypingSuggestion.SQUEAKING] = _modDef4372.khnYc8;
 let obj2 = {};
-obj2[user2.TypingSuggestion.UNSPECIFIED] = _modDef4358.kh4K4F;
-obj2[user2.TypingSuggestion.YAPPING] = _modDef4358.m9AeqG;
-obj2[user2.TypingSuggestion.VENTING] = _modDef4358["SZ0/Qu"];
-obj2[user2.TypingSuggestion.OVERSHARING] = _modDef4358.N8cWE8;
-obj2[user2.TypingSuggestion.BARKING] = _modDef4358.L5aWEN;
-obj2[user2.TypingSuggestion.BABBLING] = _modDef4358.AoBaEw;
-obj2[user2.TypingSuggestion.DAYDREAMING] = _modDef4358["3hOLod"];
-obj2[user2.TypingSuggestion.MEOWING] = _modDef4358["0Z9/o9"];
-obj2[user2.TypingSuggestion.PURRING] = _modDef4358.oK1MLW;
-obj2[user2.TypingSuggestion.CHIRPING] = _modDef4358.JPVvqj;
-obj2[user2.TypingSuggestion.KEYSMASHING] = _modDef4358.JfieQ4;
-obj2[user2.TypingSuggestion.THINKING] = _modDef4358.kz3mf0;
-obj2[user2.TypingSuggestion.SQUEAKING] = _modDef4358.HyvucT;
+obj2[user2.TypingSuggestion.UNSPECIFIED] = _modDef4372.kh4K4F;
+obj2[user2.TypingSuggestion.YAPPING] = _modDef4372.m9AeqG;
+obj2[user2.TypingSuggestion.VENTING] = _modDef4372["SZ0/Qu"];
+obj2[user2.TypingSuggestion.OVERSHARING] = _modDef4372.N8cWE8;
+obj2[user2.TypingSuggestion.BARKING] = _modDef4372.L5aWEN;
+obj2[user2.TypingSuggestion.BABBLING] = _modDef4372.AoBaEw;
+obj2[user2.TypingSuggestion.DAYDREAMING] = _modDef4372["3hOLod"];
+obj2[user2.TypingSuggestion.MEOWING] = _modDef4372["0Z9/o9"];
+obj2[user2.TypingSuggestion.PURRING] = _modDef4372.oK1MLW;
+obj2[user2.TypingSuggestion.CHIRPING] = _modDef4372.JPVvqj;
+obj2[user2.TypingSuggestion.KEYSMASHING] = _modDef4372.JfieQ4;
+obj2[user2.TypingSuggestion.THINKING] = _modDef4372.kz3mf0;
+obj2[user2.TypingSuggestion.SQUEAKING] = _modDef4372.HyvucT;
 let items = [user2.TypingSuggestion.UNSPECIFIED, user2.TypingSuggestion.YAPPING, user2.TypingSuggestion.VENTING, user2.TypingSuggestion.OVERSHARING, user2.TypingSuggestion.BARKING, user2.TypingSuggestion.BABBLING, user2.TypingSuggestion.DAYDREAMING, user2.TypingSuggestion.MEOWING];
 let items1 = [user2.TypingSuggestion.PURRING, user2.TypingSuggestion.CHIRPING, user2.TypingSuggestion.KEYSMASHING, user2.TypingSuggestion.THINKING, user2.TypingSuggestion.SQUEAKING];
 const items2 = [...items1];

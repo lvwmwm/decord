@@ -1,18 +1,18 @@
-// Module ID: 10476
-// Function ID: 10477
+// Module ID: 10542
+// Function ID: 10543
 // Name: ChatGDMCustomize
-// Dependencies: [5, 32, 19, 17, 5003, 1071, 21, 5154, 575, 7255, 504, 5768, 6622, 1415, 10477, 7917, 1112, 5861, 10478, 6768, 5672, 6872, 5686, 10480, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 1071, 21, 5218, 575, 7320, 504, 5832, 6686, 1416, 10543, 7982, 1113, 5925, 10544, 6833, 5736, 6937, 5750, 10546, 2]
 
-// Module 10476 (ChatGDMCustomize)
+// Module 10542 (ChatGDMCustomize)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, maxLength;

@@ -1,12 +1,12 @@
-// Module ID: 14611
-// Function ID: 14612
+// Module ID: 14678
+// Function ID: 14679
 // Name: formatPollMessageChatData
-// Dependencies: [11843, 8461, 2]
+// Dependencies: [11910, 8526, 2]
 // Exports: default
 
-// Module 14611 (formatPollMessageChatData)
-import MarkupParsers from "MarkupParsers" /* 8461 */;
-import formatPollMessageChatDataDefault from "formatPollMessageChatData" /* 11843 */;
+// Module 14678 (formatPollMessageChatData)
+import MarkupParsers from "MarkupParsers" /* 8526 */;
+import formatPollMessageChatDataDefault from "formatPollMessageChatData" /* 11910 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/native/formatPollMessageChatData.tsx");

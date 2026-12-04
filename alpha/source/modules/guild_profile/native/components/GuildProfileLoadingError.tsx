@@ -1,20 +1,20 @@
-// Module ID: 14374
-// Function ID: 14375
+// Module ID: 14442
+// Function ID: 14443
 // Name: GuildProfileLoadingError
-// Dependencies: [19, 17, 21, 9274, 5958, 5663, 575, 5699, 8001, 5672, 1112, 6768, 2]
+// Dependencies: [19, 17, 21, 9337, 6022, 5727, 575, 5763, 8066, 5736, 1113, 6833, 2]
 // Exports: default
 
-// Module 14374 (GuildProfileLoadingError)
+// Module 14442 (GuildProfileLoadingError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import useToken from "useToken" /* 5663 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import Pressables from "Pressables" /* 6768 */;
-import WarningIcon3 from "WarningIcon" /* 8001 */;
-import GuildProfileView from "GuildProfileView" /* 9274 */;
+import intl4 from "intl" /* 1113 */;
+import useToken from "useToken" /* 5727 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import Pressables from "Pressables" /* 6833 */;
+import WarningIcon3 from "WarningIcon" /* 8066 */;
+import GuildProfileView from "GuildProfileView" /* 9337 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

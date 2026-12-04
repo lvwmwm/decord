@@ -1,16 +1,16 @@
-// Module ID: 17386
-// Function ID: 17387
+// Module ID: 17449
+// Function ID: 17450
 // Name: AppIconsSetting
-// Dependencies: [1071, 16453, 4987, 11619, 1112, 17387, 13822, 17388, 2]
+// Dependencies: [1071, 16520, 5051, 11686, 1113, 17450, 13887, 17451, 2]
 
-// Module 17386 (AppIconsSetting)
+// Module 17449 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import AppIconUtils from "AppIconUtils" /* 13822 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17387 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16453 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import intl2 from "intl" /* 1113 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import AppIconUtils from "AppIconUtils" /* 13887 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17450 */;
+import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16520 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

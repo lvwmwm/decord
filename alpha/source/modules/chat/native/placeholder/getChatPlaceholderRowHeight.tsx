@@ -1,12 +1,12 @@
-// Module ID: 13400
-// Function ID: 13401
+// Module ID: 13466
+// Function ID: 13467
 // Name: getChatPlaceholderRowHeight
-// Dependencies: [575, 1187, 2]
+// Dependencies: [575, 1188, 2]
 // Exports: default
 
-// Module 13400 (getChatPlaceholderRowHeight)
+// Module 13466 (getChatPlaceholderRowHeight)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
+import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
 const PX_24 = nativeDefault.space.PX_24;

@@ -1,16 +1,16 @@
-// Module ID: 17805
-// Function ID: 17806
+// Module ID: 17868
+// Function ID: 17869
 // Name: DataAndPrivacySetting
-// Dependencies: [19, 1071, 16590, 16593, 11619, 1112, 14383, 17806, 2]
+// Dependencies: [19, 1071, 16657, 16660, 11686, 1113, 14451, 17869, 2]
 
-// Module 17805 (DataAndPrivacySetting)
+// Module 17868 (DataAndPrivacySetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 14383 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 16590 */;
-import RequestYourDataSetting from "RequestYourDataSetting" /* 16593 */;
+import intl2 from "intl" /* 1113 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 14451 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 16657 */;
+import RequestYourDataSetting from "RequestYourDataSetting" /* 16660 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

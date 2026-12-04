@@ -1,18 +1,18 @@
-// Module ID: 5109
-// Function ID: 5110
+// Module ID: 5173
+// Function ID: 5174
 // Name: SubscriptionRoleStore
-// Dependencies: [5021, 5061, 5066, 5060, 5025, 1388, 1071, 5076, 504, 572, 2]
+// Dependencies: [5085, 5125, 5130, 5124, 5089, 1389, 1071, 5140, 504, 572, 2]
 
-// Module 5109 (SubscriptionRoleStore)
+// Module 5173 (SubscriptionRoleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5061 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5076 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5140 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ function computeRolesForGuild(guildId) {
           let obj2 = PremiumRoleUtils;
           if (obj2.isSubscriptionRole(nextResult)) {
             let addResult = set.add(tmp13.id);
-            let tmp14Result = tmp14(5076);
+            let tmp14Result = tmp14(5140);
             if (tmp14Result.isSubscriptionRoleAvailableForPurchase(tmp13)) {
               let addResult1 = set1.add(tmp13.id);
               if (_Set1.has(tmp13.id)) {

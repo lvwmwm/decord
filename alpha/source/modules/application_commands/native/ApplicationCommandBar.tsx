@@ -1,23 +1,23 @@
-// Module ID: 13127
-// Function ID: 13128
+// Module ID: 13194
+// Function ID: 13195
 // Name: ApplicationCommandBar
-// Dependencies: [32, 19, 17, 5066, 21, 5154, 575, 6011, 6768, 1112, 1187, 504, 12939, 5866, 5672, 8147, 5812, 13128, 2]
+// Dependencies: [32, 19, 17, 5130, 21, 5218, 575, 6075, 6833, 1113, 1188, 504, 13006, 5930, 5736, 8212, 5876, 13195, 2]
 // Exports: default
 
-// Module 13127 (ApplicationCommandBar)
+// Module 13194 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import usePreviousDefault from "usePrevious" /* 5812 */;
-import LegacyTokens from "LegacyTokens" /* 6011 */;
-import Pressables from "Pressables" /* 6768 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 12939 */;
+import intl2 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import usePreviousDefault from "usePrevious" /* 5876 */;
+import LegacyTokens from "LegacyTokens" /* 6075 */;
+import Pressables from "Pressables" /* 6833 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13006 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -40,8 +40,8 @@ let size;
 let size1;
 let tmp2;
 let tmp4;
-const native = tmp4(1187);
-const DescriptionEllipsisDefault = tmp2(13128);
+const native = tmp4(1188);
+const DescriptionEllipsisDefault = tmp2(13195);
 function ApplicationCommandOptionItem(arg0) {
   let LegacyText;
   let intl;
@@ -341,11 +341,11 @@ export default function _default(command) {
   const tmp21 = closure_6;
   if (tmp22) {
     const obj4 = { style: tmp.applicationIcon, source: memo };
-    tmp22 = ref(section(5866), obj4);
+    tmp22 = ref(section(5930), obj4);
   }
   items5 = [tmp22, , , ];
   const obj5 = { style: tmp.applicationName, lineClamp: 1, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: `/ ${command.displayName}` };
-  items5[1] = ref(command(5672).Text, obj5);
+  items5[1] = ref(command(5736).Text, obj5);
   let options = command.options;
   let mapped;
   if (options != null) {
@@ -384,9 +384,9 @@ export default function _default(command) {
     const obj6 = { style: items6 };
     items6[1] = applicationOptionalOptionsDividerWithNoRequired;
     const items7 = [ref(onPressOption, obj6), , ];
-    const obj7 = { style: tmp.applicationOptionalOptionsIndicator, lineClamp: 1, variant: "body-sm/medium", color: "text-muted", children: intl.string(command(1112).t.U19GM3) };
-    const Text = tmp12(5672).Text;
-    intl = tmp12(1112).intl;
+    const obj7 = { style: tmp.applicationOptionalOptionsIndicator, lineClamp: 1, variant: "body-sm/medium", color: "text-muted", children: intl.string(command(1113).t.U19GM3) };
+    const Text = tmp12(5736).Text;
+    intl = tmp12(1113).intl;
     items7[1] = ref(Text, obj7);
     const options1 = command.options;
     let mapped1;
@@ -417,9 +417,9 @@ export default function _default(command) {
   items5[3] = tmp19Result;
   items8 = [c10(tmp21, obj3), , , ];
   const obj9 = { style: tmp.applicationDescriptionDivider };
-  items8[1] = ref(command(8147).FormDivider, obj9);
+  items8[1] = ref(command(8212).FormDivider, obj9);
   items8[2] = ref(stateFromStores, { command, option: currentOption, optionState: tmp17 });
   const obj10 = { style: tmp.applicationDescriptionDivider };
-  items8[3] = ref(command(8147).FormDivider, obj10);
+  items8[3] = ref(command(8212).FormDivider, obj10);
   return c10(onPressOption, obj2);
 };

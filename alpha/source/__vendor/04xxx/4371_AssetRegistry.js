@@ -1,10 +1,10 @@
 // Module ID: 4371
 // Function ID: 4372
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4371 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jdXN0b21fdHlwaW5nX2luZGljYXRvci9pbnRs", scales: [1], hash: "4c6c8819b484342cd5ac5be07d0cbdea", name: "hu.messages.4c6c8819b484342cd5ac5be07d0cbdea.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/intl", scales: [1], hash: "e0bcc4f41fd23de4aca4876b53a249c8", name: "ConjureUntranslated.compiled.messages", type: "jsona" });

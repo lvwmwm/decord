@@ -1,14 +1,14 @@
-// Module ID: 14994
-// Function ID: 14995
+// Module ID: 15064
+// Function ID: 15065
 // Name: applicationDirectoryAnalytics
-// Dependencies: [5057, 5187, 1071, 1257, 2]
+// Dependencies: [5121, 5251, 1071, 1258, 2]
 // Exports: trackAppDirectoryProfileEmbed
 
-// Module 14994 (applicationDirectoryAnalytics)
+// Module 15064 (applicationDirectoryAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

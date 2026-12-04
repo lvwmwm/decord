@@ -1,14 +1,14 @@
-// Module ID: 17874
-// Function ID: 17875
+// Module ID: 17937
+// Function ID: 17938
 // Name: RedesignSettingsCategoryDiscoveryHighlightsScreen
-// Dependencies: [19, 8379, 21, 17865, 11619, 17866, 2]
+// Dependencies: [19, 8444, 21, 17928, 11686, 17929, 2]
 
-// Module 17874 (RedesignSettingsCategoryDiscoveryHighlightsScreen)
+// Module 17937 (RedesignSettingsCategoryDiscoveryHighlightsScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17865 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17866 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17928 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17929 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 10755
-// Function ID: 10756
+// Module ID: 10821
+// Function ID: 10822
 // Name: Sticker
-// Dependencies: [19, 17, 1192, 21, 6069, 6462, 1112, 8401, 5866, 5161, 7536, 7537, 2]
+// Dependencies: [19, 17, 1193, 21, 6133, 6526, 1113, 8466, 5930, 5225, 7601, 7602, 2]
 // Exports: default, getStickerAssetUrl
 
-// Module 10755 (Sticker)
+// Module 10821 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import shared from "shared" /* 5161 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import StickersTypes from "StickersTypes" /* 6069 */;
-import StickersUtils from "StickersUtils" /* 6462 */;
-import NativeLottieViewDefault from "NativeLottieView" /* 8401 */;
+import intl2 from "intl" /* 1113 */;
+import shared from "shared" /* 5225 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import StickersTypes from "StickersTypes" /* 6133 */;
+import StickersUtils from "StickersUtils" /* 6526 */;
+import NativeLottieViewDefault from "NativeLottieView" /* 8466 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = react_native.PixelRatio;
@@ -59,7 +59,7 @@ export default function Sticker(opaque) {
   if (str == null) {
     str = "";
   }
-  const intl = tmp(1112).intl;
+  const intl = tmp(1113).intl;
   const obj3 = { stickerName: sticker.name };
   const formatToPlainStringResult = intl.formatToPlainString(intl2.t.rk6pOw, obj3);
   if (sticker.format_type === StickersTypes.StickerFormat.LOTTIE) {
@@ -70,7 +70,7 @@ export default function Sticker(opaque) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(8401).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(8466).NativeLottieRenderMode;
     tmp11Result = tmp8(tmp10, size1);
   } else {
     const obj4 = { enableAnimation: animated, resizeMode: "contain", style: size2, placeholder: tmp12Result, source: obj5, accessible: true, accessibilityLabel: formatToPlainStringResult };
@@ -79,9 +79,9 @@ export default function Sticker(opaque) {
     const tmp11 = jsx;
     const tmpResult6 = shared;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      tmp12Result = tmp12(7536);
+      tmp12Result = tmp12(7601);
     } else {
-      tmp12Result = tmp12(7537);
+      tmp12Result = tmp12(7602);
     }
     obj5 = { uri: str };
     tmp11Result = tmp11(tmp13, obj4);

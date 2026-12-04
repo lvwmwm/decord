@@ -1,18 +1,18 @@
-// Module ID: 12251
-// Function ID: 12252
+// Module ID: 12318
+// Function ID: 12319
 // Name: KickConfirm
-// Dependencies: [32, 19, 17, 5025, 1388, 21, 5154, 575, 7255, 11271, 504, 12252, 6541, 5866, 12253, 5672, 1112, 5210, 12254, 4356, 12255, 12256, 7357, 5686, 2]
+// Dependencies: [32, 19, 17, 5089, 1389, 21, 5218, 575, 7320, 11338, 504, 12319, 6605, 5930, 12320, 5736, 1113, 5274, 12321, 4370, 12322, 12323, 7422, 5750, 2]
 
-// Module 12251 (KickConfirm)
+// Module 12318 (KickConfirm)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function KickConfirm(guildId) {
   let tmp4Result9;
   let tmp7Result4;
   let v1Ie87p;
-  const f103735 = () => ({ kicking: false, kickError: false });
+  const f104024 = () => ({ kicking: false, kickError: false });
   guildId = guildId.guildId;
   const userId = guildId.userId;
   const onKick = guildId.onKick;
@@ -107,10 +107,10 @@ const memoResult = react.memo(function KickConfirm(guildId) {
   }
   const conjureServerApp = useConjureServerApp(guildId, result);
   ref = obj.useRef("");
-  [tmp16, c6] = stateFromStores(stateFromStores1.useState(f103735), 2);
+  [tmp16, c6] = stateFromStores(stateFromStores1.useState(f104024), 2);
   const items3 = [stateFromStores, onKick, stateFromStores1];
   let tmp19Result6 = null;
-  stateFromStores(stateFromStores1.useState(f103735), 2);
+  stateFromStores(stateFromStores1.useState(f104024), 2);
   if (null != stateFromStores1) {
     tmp19Result6 = null;
     if (null != stateFromStores) {

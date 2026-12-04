@@ -1,20 +1,20 @@
-// Module ID: 14311
-// Function ID: 14312
+// Module ID: 14376
+// Function ID: 14377
 // Name: useModalPanGesture
-// Dependencies: [1657, 6926, 1710, 5683, 5719, 2]
+// Dependencies: [1658, 6991, 1711, 5747, 5783, 2]
 // Exports: default
 
-// Module 14311 (useModalPanGesture)
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+// Module 14376 (useModalPanGesture)
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
 import size from "module_2" /* 2 */;
 
 let _undefined;
 
 let tmp;
-const spring_spring = tmp(5683);
+const spring_spring = tmp(5747);
 let closure_3 = { code: "(function useModalPanGestureTsx1(){let[onStart,scheduleOnRN,start,translateY]=this.__closure;if(onStart!=null){scheduleOnRN(onStart);}start.set({y:translateY.get()});})" };
 let closure_4 = { code: "(function useModalPanGestureTsx2({translationY:translationY}){let[translateY,interpolate,start,maxTranslate,Extrapolate]=this.__closure;translateY.set(interpolate(start.get().y+translationY,[0,maxTranslate],[0,maxTranslate],Extrapolate.CLAMP));})" };
 let closure_5 = { code: "(function useModalPanGestureTsx3(){let[scheduleOnRN,ModalActionCreators]=this.__closure;scheduleOnRN(ModalActionCreators.pop);})" };
@@ -58,14 +58,14 @@ export default function useModalPanGesture(thresholdVelocity) {
   const translateY = thresholdVelocity.translateY;
   const tmp = require;
   ({ gestureEnabled, maxTranslate, thresholdTranslate, height, onStart, onEnd, onClose } = thresholdVelocity);
-  let obj = _mod1657;
+  let obj = _mod1658;
   const sharedValue = obj.useSharedValue({ y: 0 });
   const Gesture = LegacyBaseButton.Gesture;
   const PanResult = Gesture.Pan();
   let items = [closure_3, onStart, , , ];
   const onStart2 = PanResult.enabled(gestureEnabled).onStart;
   PanResult.enabled(gestureEnabled);
-  items[2] = _mod1710.scheduleOnRN;
+  items[2] = _mod1711.scheduleOnRN;
   items[3] = sharedValue;
   items[4] = translateY;
   [tmp5, tmp6, tmp7, tmp8, tmp9] = items;
@@ -83,10 +83,10 @@ export default function useModalPanGesture(thresholdVelocity) {
   const items2 = [closure_4, translateY, , , , ];
   const onUpdate = onStart2(useModalPanGestureTsx1).onUpdate;
   onStart2(useModalPanGestureTsx1);
-  items2[2] = _mod1657.interpolate;
+  items2[2] = _mod1658.interpolate;
   items2[3] = sharedValue;
   items2[4] = maxTranslate;
-  items2[5] = _mod1657.Extrapolate;
+  items2[5] = _mod1658.Extrapolate;
   [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items2;
   function useModalPanGestureTsx2(translationY) {
     const items = [0, c3];
@@ -103,7 +103,7 @@ export default function useModalPanGesture(thresholdVelocity) {
   items4[4] = spring_spring.withSpring;
   items4[5] = height;
   items4[6] = closure_5;
-  items4[7] = _mod1710.scheduleOnRN;
+  items4[7] = _mod1711.scheduleOnRN;
   items4[8] = ModalActionCreatorsDefault;
   items4[9] = onClose;
   items4[10] = onEnd;

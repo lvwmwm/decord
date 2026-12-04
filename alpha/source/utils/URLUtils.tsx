@@ -1,15 +1,15 @@
-// Module ID: 1381
-// Function ID: 1382
+// Module ID: 1382
+// Function ID: 1383
 // Name: URLUtils
-// Dependencies: [1071, 1382, 1256, 1383, 1381, 12, 2]
+// Dependencies: [1071, 1383, 1257, 1384, 1382, 12, 2]
 
-// Module 1381 (URLUtils)
+// Module 1382 (URLUtils)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import urlParseAll from "urlParse" /* 1383 */;
-import ip from "ip" /* 1382 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import urlParseAll from "urlParse" /* 1384 */;
+import ip from "ip" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 function isDiscordDirectAssetUrl(shareURI) {

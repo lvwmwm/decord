@@ -1,17 +1,17 @@
-// Module ID: 11573
-// Function ID: 11574
+// Module ID: 11640
+// Function ID: 11641
 // Name: useAllowedChatOverlays
-// Dependencies: [5002, 5003, 11571, 5352, 563, 5075, 11574, 2]
+// Dependencies: [5066, 5067, 11638, 5416, 563, 5139, 11641, 2]
 // Exports: default
 
-// Module 11573 (useAllowedChatOverlays)
+// Module 11640 (useAllowedChatOverlays)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5352 */;
-import ChatOverlayConstants from "ChatOverlayConstants" /* 11571 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11574 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
+import ChatOverlayConstants from "ChatOverlayConstants" /* 11638 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11641 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 let items;

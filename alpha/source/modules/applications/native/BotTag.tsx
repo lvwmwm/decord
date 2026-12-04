@@ -1,17 +1,17 @@
-// Module ID: 9188
-// Function ID: 9189
+// Module ID: 9251
+// Function ID: 9252
 // Name: BotTag
-// Dependencies: [19, 17, 1365, 21, 5154, 575, 1112, 9189, 5672, 2]
+// Dependencies: [19, 17, 1366, 21, 5218, 575, 1113, 9252, 5736, 2]
 
-// Module 9188 (BotTag)
+// Module 9251 (BotTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import ApplicationConstants from "ApplicationConstants" /* 1365 */;
-import CheckmarkSmallBoldIcon2 from "CheckmarkSmallBoldIcon" /* 9189 */;
+import intl5 from "intl" /* 1113 */;
+import ApplicationConstants from "ApplicationConstants" /* 1366 */;
+import CheckmarkSmallBoldIcon2 from "CheckmarkSmallBoldIcon" /* 9252 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -105,7 +105,7 @@ class BotTag {
     items = [tmp2.tag, tmp11, style, prop];
     items1 = [tmp7Result, ];
     let str3 = "body-xs/semibold";
-    const Text = tmp17(5672).Text;
+    const Text = tmp17(5736).Text;
     const tmp24 = metroRequire;
     const tmp25 = View;
     const tmp26 = hasOwnProperty;

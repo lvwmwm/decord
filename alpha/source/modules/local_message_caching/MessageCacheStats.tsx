@@ -1,9 +1,9 @@
-// Module ID: 9661
-// Function ID: 9662
+// Module ID: 9724
+// Function ID: 9725
 // Name: MessageCacheStats
 // Dependencies: [2]
 
-// Module 9661 (MessageCacheStats)
+// Module 9724 (MessageCacheStats)
 import size from "module_2" /* 2 */;
 
 class MessageCacheStats {

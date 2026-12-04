@@ -1,15 +1,15 @@
-// Module ID: 17331
-// Function ID: 17332
+// Module ID: 17394
+// Function ID: 17395
 // Name: SelectWebBrowserSetting
-// Dependencies: [8379, 5890, 1112, 1091, 11619, 2]
+// Dependencies: [8444, 5954, 1113, 1091, 11686, 2]
 // Exports: useWebBrowserSettingOptions
 
-// Module 17331 (SelectWebBrowserSetting)
+// Module 17394 (SelectWebBrowserSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl3 from "intl" /* 1112 */;
-import BrowserManager from "BrowserManager" /* 5890 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import intl3 from "intl" /* 1113 */;
+import BrowserManager from "BrowserManager" /* 5954 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 function useWebBrowserSettingOptions() {
@@ -20,12 +20,12 @@ function useWebBrowserSettingOptions() {
   if (obj.useBrowserManagerSupportsInAppBrowser()) {
     const push = items.push;
     const obj2 = { label: intl.string(intl3.t.YayR6P), value: ConstantsIOS.WebBrowserType.IN_APP };
-    intl = tmp(1112).intl;
+    intl = tmp(1113).intl;
     push(obj2);
   }
   const push2 = items.push;
   const obj3 = { label: intl2.string(intl3.t.kEfv89), value: ConstantsIOS.WebBrowserType.EXTERNAL };
-  intl2 = tmp(1112).intl;
+  intl2 = tmp(1113).intl;
   push2(obj3);
   return items;
 }

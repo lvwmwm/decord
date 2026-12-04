@@ -1,26 +1,26 @@
-// Module ID: 19229
-// Function ID: 19230
+// Module ID: 19297
+// Function ID: 19298
 // Name: useConjureTipContext
-// Dependencies: [19, 1388, 7728, 7777, 10613, 504, 19230, 10636, 10635, 10631, 10629, 19231, 7786, 19206, 19228, 19226, 2]
+// Dependencies: [19, 1389, 7793, 7842, 10680, 504, 19298, 10703, 10702, 10698, 10696, 19299, 7851, 19274, 19296, 19294, 2]
 // Exports: default
 
-// Module 19229 (useConjureTipContext)
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10613 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10629 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19226 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19228 */;
-import conjureTipTurn from "conjureTipTurn" /* 19230 */;
+// Module 19297 (useConjureTipContext)
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10680 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10696 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19294 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19296 */;
+import conjureTipTurn from "conjureTipTurn" /* 19298 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7777 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7842 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, currentUser, dependencyMap, importDefault;
 
 let tmp;
-const useConjureRemixSettingsRequestDefault = tmp(19231);
+const useConjureRemixSettingsRequestDefault = tmp(19299);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
 
 export default function useConjureTipContext(projectId, arr, draftHasText, onAskForIdeas, memo) {

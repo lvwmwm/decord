@@ -1,21 +1,21 @@
-// Module ID: 11558
-// Function ID: 11559
+// Module ID: 11625
+// Function ID: 11626
 // Name: PinotMemberNoticeBar
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 11559, 11548, 5858, 2191, 5672, 1112, 3644, 6768, 6843, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 11626, 11615, 5922, 2192, 5736, 1113, 3658, 6833, 6908, 2]
 // Exports: PinotMemberNoticeBar
 
-// Module 11558 (PinotMemberNoticeBar)
+// Module 11625 (PinotMemberNoticeBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import PinotAnalytics from "PinotAnalytics" /* 11548 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11559 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import PinotAnalytics from "PinotAnalytics" /* 11615 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11626 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -64,9 +64,9 @@ export function PinotMemberNoticeBar(channel) {
   }, items);
   let obj = { style: tmp.underlay, children: closure_7(View, obj2) };
   obj2 = { style: tmp.bar, children: items1 };
-  let obj3 = { variant: "body-sm/normal", color: "text-default", style: tmp.text, children: intl.format(onDismiss(3644).Jry6Gr, obj4) };
-  const Text = channel(5672).Text;
-  intl = channel(1112).intl;
+  let obj3 = { variant: "body-sm/normal", color: "text-default", style: tmp.text, children: intl.format(onDismiss(3658).Jry6Gr, obj4) };
+  const Text = channel(5736).Text;
+  intl = channel(1113).intl;
   obj4 = {
     learnMoreHook(children, arg1) {
       const obj = { variant: "body-sm/normal", color: "text-default", style: link.link, accessibilityRole: "link", onPress: handleLearnMore, children };
@@ -76,7 +76,7 @@ export function PinotMemberNoticeBar(channel) {
   items1 = [closure_6(Text, obj3), ];
   const obj5 = {
     accessibilityRole: "button",
-    accessibilityLabel: intl2.string(channel(1112).t.WAI6xu),
+    accessibilityLabel: intl2.string(channel(1113).t.WAI6xu),
     hitSlop,
     onPress: function handleDismiss() {
       const obj = PinotAnalytics;
@@ -84,10 +84,10 @@ export function PinotMemberNoticeBar(channel) {
       const result = obj.trackPinotNoticeAction(obj2, "dismiss");
       onDismiss();
     },
-    children: closure_6(channel(6843).XSmallIcon, { size: "sm", color: "icon-muted" })
+    children: closure_6(channel(6908).XSmallIcon, { size: "sm", color: "icon-muted" })
   };
-  const PressableOpacity = channel(6768).PressableOpacity;
-  intl2 = channel(1112).intl;
+  const PressableOpacity = channel(6833).PressableOpacity;
+  intl2 = channel(1113).intl;
   items1[1] = closure_6(PressableOpacity, obj5);
   return closure_6(View, obj);
 }

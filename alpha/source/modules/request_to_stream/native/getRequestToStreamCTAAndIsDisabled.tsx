@@ -1,15 +1,15 @@
-// Module ID: 14677
-// Function ID: 14678
+// Module ID: 14744
+// Function ID: 14745
 // Name: getRequestToStreamCTAAndIsDisabled
-// Dependencies: [32, 502, 12034, 11, 11980, 1112, 3480, 2]
+// Dependencies: [32, 502, 12101, 11, 12047, 1113, 3494, 2]
 // Exports: default
 
-// Module 14677 (getRequestToStreamCTAAndIsDisabled)
+// Module 14744 (getRequestToStreamCTAAndIsDisabled)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl8 from "intl" /* 1112 */;
-import _modDef3480 from "module_3480" /* 3480 */;
-import isInviteActive from "isInviteActive" /* 11980 */;
-import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12034 */;
+import intl8 from "intl" /* 1113 */;
+import _modDef3494 from "module_3494" /* 3494 */;
+import isInviteActive from "isInviteActive" /* 12047 */;
+import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12101 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ export default function getRequestToStreamCTAAndIsDisabled(id, arg1) {
   const tmp10 = sum < Date.now();
   const intl = intl8.intl;
   const string = intl.string;
-  const tmp11 = _modDef3480;
+  const tmp11 = _modDef3494;
   const tmp12 = arg1;
   if (tmp12) {
     stringResult = string(tmp11.K0spYL);
@@ -38,35 +38,35 @@ export default function getRequestToStreamCTAAndIsDisabled(id, arg1) {
     stringResult = string(tmp11["5+172e"]);
   }
   if (tmp10) {
-    const intl6 = tmp(1112).intl;
-    text = intl6.string(tmp7(3480).u4QmWl);
+    const intl6 = tmp(1113).intl;
+    text = intl6.string(tmp7(3494).u4QmWl);
     isDisabled = true;
   } else if (id.author.id === id) {
-    const intl5 = tmp(1112).intl;
-    text = intl5.string(tmp7(3480)["8HU1M2"]);
+    const intl5 = tmp(1113).intl;
+    text = intl5.string(tmp7(3494)["8HU1M2"]);
     isDisabled = true;
   } else {
     isDisabled = false;
     text = stringResult;
     if (!first) {
       if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.ALREADY_STREAMING === tmp3[1]) {
-        const intl4 = tmp(1112).intl;
-        text = intl4.string(tmp7(3480).P0wwmM);
+        const intl4 = tmp(1113).intl;
+        text = intl4.string(tmp7(3494).P0wwmM);
         isDisabled = true;
       } else if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.NOT_RUNNING_GAME === tmp3[1]) {
-        const intl3 = tmp(1112).intl;
-        text = intl3.string(tmp7(3480)["43zohO"]);
+        const intl3 = tmp(1113).intl;
+        text = intl3.string(tmp7(3494)["43zohO"]);
         isDisabled = true;
       } else if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.NOT_IN_VOICE_CHANNEL === tmp3[1]) {
-        const intl2 = tmp(1112).intl;
-        text = intl2.string(tmp7(3480).qRXats);
+        const intl2 = tmp(1113).intl;
+        text = intl2.string(tmp7(3494).qRXats);
         isDisabled = true;
       } else {
         isDisabled = false;
         text = stringResult;
         if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.NO_PERMISSION === tmp3[1]) {
-          const intl7 = tmp(1112).intl;
-          text = intl7.string(tmp7(3480)["fac+eE"]);
+          const intl7 = tmp(1113).intl;
+          text = intl7.string(tmp7(3494)["fac+eE"]);
           isDisabled = true;
         }
       }

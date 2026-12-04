@@ -1,30 +1,30 @@
-// Module ID: 7920
-// Function ID: 7921
+// Module ID: 7985
+// Function ID: 7986
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5096, 1388, 1071, 7921, 7910, 6572, 5579, 6543, 1112, 7922, 7923, 7924, 7925, 7932, 1286, 5210, 5161, 7916, 572, 7915, 2]
+// Dependencies: [32, 5, 5160, 1389, 1071, 7986, 7975, 6636, 5643, 6607, 1113, 7987, 7988, 7989, 7990, 7997, 1287, 5274, 5225, 7981, 572, 7980, 2]
 
-// Module 7920 (RelationshipActionCreators)
+// Module 7985 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl10 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import shared from "shared" /* 5161 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6543 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6572 */;
-import Constants2 from "Constants" /* 7910 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7915 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7916 */;
-import RelationshipConstants from "RelationshipConstants" /* 7921 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7922 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7923 */;
-import FriendsUtils from "FriendsUtils" /* 7924 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7925 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7932 */;
+import intl10 from "intl" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import shared from "shared" /* 5225 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6607 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6636 */;
+import Constants2 from "Constants" /* 7975 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7980 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 7981 */;
+import RelationshipConstants from "RelationshipConstants" /* 7986 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7987 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7988 */;
+import FriendsUtils from "FriendsUtils" /* 7989 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7997 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -97,12 +97,12 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
               }
               humanizeAbortCodeResult = humanizeAbortCode(num, userTag);
             } else {
-              const intl = tmp19(1112).intl;
-              humanizeAbortCodeResult = intl.string(tmp19(1112).t.paDJBM);
+              const intl = tmp19(1113).intl;
+              humanizeAbortCodeResult = intl.string(tmp19(1113).t.paDJBM);
             }
             obj = { title: intl2.string(intl10.t["6moJ8s"]), body: humanizeAbortCodeResult, confirmText: intl3.string(intl10.t.BddRzS) };
-            intl2 = tmp19(1112).intl;
-            intl3 = tmp19(1112).intl;
+            intl2 = tmp19(1113).intl;
+            intl3 = tmp19(1113).intl;
             const tmp19Result2 = ContextMenuActionCreators;
             tmp19Result2.closeContextMenu();
             const obj3 = AlertActionCreatorsDefault;
@@ -251,12 +251,12 @@ let obj2 = {
     }
     dependencyMap = UserStore.getUser(userId);
     const relationshipType = RelationshipStore.getRelationshipType(userId);
-    const HTTP = type(1286).HTTP;
+    const HTTP = type(1287).HTTP;
     const request = { url: closure_8.USER_RELATIONSHIP(userId), body, context, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
     const put = HTTP.put;
     body = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
     const merged = Object.assign(captchaPayload);
-    obj3 = type(1286);
+    obj3 = type(1287);
     const putResult = put(request);
     const nextPromise = putResult.then(() => {
       if (type === constants.BLOCKED) {

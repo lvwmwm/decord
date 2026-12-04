@@ -1,20 +1,20 @@
-// Module ID: 6451
-// Function ID: 6452
+// Module ID: 6515
+// Function ID: 6516
 // Name: CheckpointStatsUtils
-// Dependencies: [1407, 2156, 1112, 5017, 11, 2]
+// Dependencies: [1408, 2157, 1113, 5081, 11, 2]
 // Exports: formatCheckpointCompactNumber, formatCheckpointPeakHour, getCheckpointOdysseyCopies, getCheckpointTopPercent, getGuildAcronymCharacter, globalStatsFromServer, hasCheckpointEmojis, hasCheckpointGameDays, hasCheckpointGames, hasCheckpointGuilds, hasCheckpointMessages, hasCheckpointSidekick, hasCheckpointSquad, hasCheckpointVoiceMinutes, statsFromServer
 
-// Module 6451 (CheckpointStatsUtils)
+// Module 6515 (CheckpointStatsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let game, guild;
 
 let tmp;
-const intl = tmp(1112);
+const intl = tmp(1113);
 let closure_4 = { hour: "numeric", minute: "2-digit", numberingSystem: "latn" };
 const re5 = /^[A-Za-z.\s]+$/;
 const re6 = /\s/g;
@@ -81,7 +81,7 @@ export function formatCheckpointPeakHour(stateFromStores1) {
     const _Intl = Intl;
     const self = this;
     const self2 = this;
-    const dateTimeFormat1 = new Intl.DateTimeFormat(tmp15(1112).intl.currentLocale, tmp2);
+    const dateTimeFormat1 = new Intl.DateTimeFormat(tmp15(1113).intl.currentLocale, tmp2);
     const str2 = dateTimeFormat1.format(date);
     const obj2 = { value: str2.replace(re6, ""), label: str2 };
     return obj2;

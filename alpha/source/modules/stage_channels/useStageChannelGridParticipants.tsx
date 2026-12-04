@@ -1,27 +1,27 @@
-// Module ID: 14149
-// Function ID: 14150
+// Module ID: 14214
+// Function ID: 14215
 // Name: useStageChannelGridParticipants
-// Dependencies: [32, 19, 5348, 5988, 504, 5999, 5992, 12, 5998, 14150, 2]
+// Dependencies: [32, 19, 5412, 6052, 504, 6063, 6056, 12, 6062, 14215, 2]
 // Exports: useStageChannelParticipantsList, useStageChannelParticipantsListThrottled, useThrottleDurationForChannel, useThrottledStageAudience
 
-// Module 14149 (useStageChannelGridParticipants)
+// Module 14214 (useStageChannelGridParticipants)
 import _mod12 from "module_12" /* 12 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 5992 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 5998 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6056 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6062 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5988 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f107454 = () => {
+const f107743 = () => {
   const items = [id, StageChannelParticipantStore.getParticipantsVersion(id)];
   return items;
 };
-const f107455 = () => ChannelRTCStore.getSelectedParticipantId(id);
+const f107744 = () => ChannelRTCStore.getSelectedParticipantId(id);
 let closure_6 = { SELECTED: 0, [0]: "SELECTED", SPEAKER: 1, [1]: "SPEAKER", AUDIENCE: 2, [2]: "AUDIENCE", MEDIA: 3, [3]: "MEDIA" };
 const result = size.fileFinishedImporting("modules/stage_channels/useStageChannelGridParticipants.tsx");
 
@@ -35,11 +35,11 @@ export function useStageChannelParticipantsList(arg0, arg1, arg2) {
   const items = [StageChannelParticipantStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f107454, items1, require("SecondaryIndexMapUtils").isVersionEqual);
+  const stateFromStores = obj.useStateFromStores(items, f107743, items1, require("SecondaryIndexMapUtils").isVersionEqual);
   const items2 = [stateFromStores1];
   const items3 = [arg0];
   const obj2 = require("get initialized");
-  stateFromStores1 = obj2.useStateFromStores(items2, f107455, items3);
+  stateFromStores1 = obj2.useStateFromStores(items2, f107744, items3);
   const items4 = [stateFromStores, arg1, stateFromStores1, arg2, arg0];
   return stateFromStores.useMemo(() => {
     let items4;
@@ -147,11 +147,11 @@ export function useStageChannelParticipantsListThrottled(id, memo, throttleDurat
   let obj = require("get initialized");
   let items = [StageChannelParticipantStore];
   let items1 = [id];
-  const stateFromStores = obj.useStateFromStores(items, f107454, items1, require("SecondaryIndexMapUtils").isVersionEqual);
+  const stateFromStores = obj.useStateFromStores(items, f107743, items1, require("SecondaryIndexMapUtils").isVersionEqual);
   let items2 = [stateFromStores1];
   let items3 = [id];
   const obj2 = require("get initialized");
-  stateFromStores1 = obj2.useStateFromStores(items2, f107455, items3);
+  stateFromStores1 = obj2.useStateFromStores(items2, f107744, items3);
   let items4 = [stateFromStores, memo, stateFromStores1, flag, id];
   memo = stateFromStores.useMemo(() => {
     let items4;

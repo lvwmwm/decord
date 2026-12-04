@@ -1,13 +1,13 @@
-// Module ID: 14273
-// Function ID: 14274
+// Module ID: 14338
+// Function ID: 14339
 // Name: getParticipantTitle
-// Dependencies: [5362, 14274, 5767, 1112, 2]
+// Dependencies: [5426, 14339, 5831, 1113, 2]
 // Exports: default
 
-// Module 14273 (getParticipantTitle)
-import CallConstants from "CallConstants" /* 5362 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import useIsGuestOrLurker from "useIsGuestOrLurker" /* 14274 */;
+// Module 14338 (getParticipantTitle)
+import CallConstants from "CallConstants" /* 5426 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import useIsGuestOrLurker from "useIsGuestOrLurker" /* 14339 */;
 import size from "module_2" /* 2 */;
 
 const ParticipantTypes = CallConstants.ParticipantTypes;
@@ -37,9 +37,9 @@ export default function getParticipantTitle(guild_id, type, name) {
     const obj = NicknameUtilsDefault;
     const name1 = obj.getName(guild_id.getGuildId(), guild_id.id, type.user);
     if (result) {
-      const intl = tmp10(1112).intl;
+      const intl = tmp10(1113).intl;
       const _HermesInternal = HermesInternal;
-      str = " " + intl.string(tmp10(1112).t["pFO/Ph"]);
+      str = " " + intl.string(tmp10(1113).t["pFO/Ph"]);
     }
     return name1 + str;
   }

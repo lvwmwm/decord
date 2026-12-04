@@ -1,26 +1,26 @@
-// Module ID: 13933
-// Function ID: 13934
+// Module ID: 13998
+// Function ID: 13999
 // Name: TreasureChestBannerSpotIllustration
-// Dependencies: [19, 21, 13934, 13935, 13936, 6859, 5866, 2]
+// Dependencies: [19, 21, 13999, 14000, 14001, 6924, 5930, 2]
 // Exports: TreasureChestBannerSpotIllustration
 
-// Module 13933 (TreasureChestBannerSpotIllustration)
+// Module 13998 (TreasureChestBannerSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6859 */;
-import _modDef13934 from "module_13934" /* 13934 */;
-import _modDef13935 from "module_13935" /* 13935 */;
-import _modDef13936 from "module_13936" /* 13936 */;
+import react_native from "react-native" /* 6924 */;
+import _modDef13999 from "module_13999" /* 13999 */;
+import _modDef14000 from "module_14000" /* 14000 */;
+import _modDef14001 from "module_14001" /* 14001 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13934 };
+let obj2 = { uri: _modDef13999 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13935 };
+let obj3 = { uri: _modDef14000 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13936 };
-({ uri: _modDef13936 });
+obj[3] = { uri: _modDef14001 };
+({ uri: _modDef14001 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/TreasureChestBannerSpotIllustration.native.tsx");
 

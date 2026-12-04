@@ -1,8 +1,8 @@
-// Module ID: 11918
-// Function ID: 11919
+// Module ID: 11985
+// Function ID: 11986
 // Dependencies: [2]
 
-// Module 11918
+// Module 11985
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/img_group_dm_illustration-3x.png.js");

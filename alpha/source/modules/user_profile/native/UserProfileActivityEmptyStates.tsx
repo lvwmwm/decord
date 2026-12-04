@@ -1,23 +1,23 @@
-// Module ID: 15607
-// Function ID: 15608
+// Module ID: 15676
+// Function ID: 15677
 // Name: UserProfileActivityEmptyStates
-// Dependencies: [32, 19, 17, 1071, 21, 1112, 5154, 575, 5672, 5767, 12, 7917, 5581, 5686, 8168, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 1113, 5218, 575, 5736, 5831, 12, 7982, 5645, 5750, 8233, 2]
 
-// Module 15607 (UserProfileActivityEmptyStates)
+// Module 15676 (UserProfileActivityEmptyStates)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import openUserSettings from "openUserSettings" /* 8168 */;
+import intl4 from "intl" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import openUserSettings from "openUserSettings" /* 8233 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -130,11 +130,11 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   let tmp = closure_10();
-  let obj = name(5767);
+  let obj = name(5831);
   name = obj.getName(guildId, channelId, user);
-  const intl = user(1112).intl;
+  const intl = user(1113).intl;
   items = [user.id];
-  const formatToPlainStringResult = intl.formatToPlainString(user(1112).t.sjSitP, { name });
+  const formatToPlainStringResult = intl.formatToPlainString(user(1113).t.sjSitP, { name });
   let obj2 = {
     heading: formatToPlainStringResult,
     bodyText: _slicedToArray(react.useState(() => {
@@ -156,9 +156,9 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideAllActionSheets();
   }, items);
-  obj4 = { size: "sm", variant: "secondary", text: intl2.string(user(1112).t["g33r/P"]), onPress: callback };
-  Button = user(5686).Button;
-  intl2 = user(1112).intl;
+  obj4 = { size: "sm", variant: "secondary", text: intl2.string(user(1113).t["g33r/P"]), onPress: callback };
+  Button = user(5750).Button;
+  intl2 = user(1113).intl;
   return closure_7(EmptyState, obj2);
 });
 const memoResult1 = react.memo(function UserProfileActivityEmptyCurrentUser() {

@@ -1,17 +1,17 @@
-// Module ID: 8605
-// Function ID: 8606
+// Module ID: 8670
+// Function ID: 8671
 // Name: useTrackCollectiblesItemTryOut
-// Dependencies: [19, 8244, 1071, 1390, 2116, 563, 1257, 8256, 2]
+// Dependencies: [19, 8309, 1071, 1391, 2117, 563, 1258, 8321, 2]
 // Exports: default
 
-// Module 8605 (useTrackCollectiblesItemTryOut)
+// Module 8670 (useTrackCollectiblesItemTryOut)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

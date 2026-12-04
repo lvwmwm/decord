@@ -1,11 +1,11 @@
-// Module ID: 18914
-// Function ID: 18915
+// Module ID: 18982
+// Function ID: 18983
 // Name: ThumbhashUtils
-// Dependencies: [17026, 2]
+// Dependencies: [17090, 2]
 // Exports: createThumbhashImageFromPlaceholder
 
-// Module 18914 (ThumbhashUtils)
-import _slicedToArray from "_slicedToArray" /* 17026 */;
+// Module 18982 (ThumbhashUtils)
+import _slicedToArray from "_slicedToArray" /* 17090 */;
 import size from "module_2" /* 2 */;
 
 function thumbHashToRGBA(arg0) {

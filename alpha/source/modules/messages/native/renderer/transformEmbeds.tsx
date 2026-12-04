@@ -1,28 +1,28 @@
-// Module ID: 8561
-// Function ID: 8562
+// Module ID: 8626
+// Function ID: 8627
 // Name: transformEmbeds
-// Dependencies: [17, 1071, 8562, 8563, 6460, 8564, 8565, 1380, 8341, 5764, 1112, 1089, 8461, 4976, 8553, 8558, 5798, 8566, 2]
+// Dependencies: [17, 1071, 8627, 8628, 6524, 8629, 8630, 1381, 8406, 5828, 1113, 1089, 8526, 5040, 8618, 8623, 5862, 8631, 2]
 // Exports: default
 
-// Module 8561 (transformEmbeds)
+// Module 8626 (transformEmbeds)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import intl6 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
-import EmbedUtils from "EmbedUtils" /* 6460 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
-import MarkupParsers from "MarkupParsers" /* 8461 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8558 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8562 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
-import utils from "utils" /* 8564 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8565 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8566 */;
+import intl6 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5828 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
+import EmbedUtils from "EmbedUtils" /* 6524 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
+import MarkupParsers from "MarkupParsers" /* 8526 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8618 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8623 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8627 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8628 */;
+import utils from "utils" /* 8629 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8630 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8631 */;
 import size from "module_2" /* 2 */;
 
 let borderLeftColor, type;
@@ -197,7 +197,7 @@ export default function transformEmbeds(arg0) {
                               }
                               ({ proxyURL: proxyURL4, url: url4 } = type.video);
                               let tmp51 = url4;
-                              const isWebPlayerVideoUrl = tmp3(5764).isWebPlayerVideoUrl;
+                              const isWebPlayerVideoUrl = tmp3(5828).isWebPlayerVideoUrl;
                               MediaFormatTesters;
                               if (null != proxyURL4) {
                                 tmp51 = url4;
@@ -241,8 +241,8 @@ export default function transformEmbeds(arg0) {
                       if (tmp55) {
                         const obj7 = { role: intl.string(intl6.t.OBp3V3), hint: intl2.string(intl6.t.IPzNKE) };
                         const merged5 = Object.assign(tmp33);
-                        intl = tmp3(1112).intl;
-                        intl2 = tmp3(1112).intl;
+                        intl = tmp3(1113).intl;
+                        intl2 = tmp3(1113).intl;
                         tmp56 = obj7;
                       }
                       const tmp60 = borderLeftColor;
@@ -254,7 +254,7 @@ export default function transformEmbeds(arg0) {
                       if (null != type.url) {
                         let parseEmbedTitleMarkup;
                         if ("" !== type.url) {
-                          parseEmbedTitleMarkup = tmp3(8461).parseEmbedTitleMarkupWithoutLinks;
+                          parseEmbedTitleMarkup = tmp3(8526).parseEmbedTitleMarkupWithoutLinks;
                         }
                         if (type.type === MessageEmbedTypes.RICH) {
                           let rawTitle;
@@ -366,14 +366,14 @@ export default function transformEmbeds(arg0) {
                             tmp84 = closure_13(mapped2);
                           }
                           const obj12 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: type };
-                          const getMediaObscuredReasonFromBitmask = tmp3(8553).getMediaObscuredReasonFromBitmask;
+                          const getMediaObscuredReasonFromBitmask = tmp3(8618).getMediaObscuredReasonFromBitmask;
                           ObscuredMediaUtils;
                           let isMediaScanPendingResult = !closure_10;
                           const mediaObscuredReasonFromBitmask = getMediaObscuredReasonFromBitmask(obj12, closure_9);
                           const tmp89 = closure_9;
                           if (!closure_10) {
                             const obj13 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: type };
-                            const isMediaScanPending = tmp3(8553).isMediaScanPending;
+                            const isMediaScanPending = tmp3(8618).isMediaScanPending;
                             ObscuredMediaUtils;
                             isMediaScanPendingResult = isMediaScanPending(obj13, tmp89);
                           }
@@ -398,18 +398,18 @@ export default function transformEmbeds(arg0) {
                           str10 = "";
                           str11 = "";
                           if (dependencyMap) {
-                            const intl3 = tmp3(1112).intl;
+                            const intl3 = tmp3(1113).intl;
                             const str12 = intl3.string(intl6.t["F+x38C"]);
                             str11 = str12.toUpperCase();
                           }
                           stringResult = str10;
                           if (mediaObscuredReasonFromBitmask.length > 0) {
-                            const intl4 = tmp3(1112).intl;
-                            stringResult = intl4.string(tmp3(1112).t.SpxcUR);
+                            const intl4 = tmp3(1113).intl;
+                            stringResult = intl4.string(tmp3(1113).t.SpxcUR);
                           }
                           if (isMediaScanPendingResult) {
-                            const intl5 = tmp3(1112).intl;
-                            str10 = intl5.string(tmp3(1112).t.MRdR7z);
+                            const intl5 = tmp3(1113).intl;
+                            str10 = intl5.string(tmp3(1113).t.MRdR7z);
                           }
                           provider = type.provider;
                           url5 = type.url;
@@ -424,7 +424,7 @@ export default function transformEmbeds(arg0) {
                         }
                         rawTitle = type.rawTitle;
                       }
-                      parseEmbedTitleMarkup = tmp3(8461).parseEmbedTitleMarkup;
+                      parseEmbedTitleMarkup = tmp3(8526).parseEmbedTitleMarkup;
                     }
                     let tmp29 = null == tmp27;
                     if (!tmp29) {

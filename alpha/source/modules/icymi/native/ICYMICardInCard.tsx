@@ -1,27 +1,27 @@
-// Module ID: 18909
-// Function ID: 18910
+// Module ID: 18977
+// Function ID: 18978
 // Name: ICYMICardInCard
-// Dependencies: [19, 17, 5003, 5066, 5025, 1071, 21, 18868, 575, 8729, 6611, 1187, 5693, 504, 6454, 9258, 5767, 5672, 5768, 18910, 1112, 6708, 18908, 6768, 8984, 7813, 2]
+// Dependencies: [19, 17, 5067, 5130, 5089, 1071, 21, 18936, 575, 8793, 6675, 1188, 5757, 504, 6518, 9321, 5831, 5736, 5832, 18978, 1113, 6772, 18976, 6833, 9047, 7878, 2]
 // Exports: default
 
-// Module 18909 (ICYMICardInCard)
+// Module 18977 (ICYMICardInCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import TextIcon2 from "TextIcon" /* 6708 */;
-import ClipView from "ClipView" /* 8729 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 18908 */;
-import getIconForChannel from "getIconForChannel" /* 18910 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import TextIcon2 from "TextIcon" /* 6772 */;
+import ClipView from "ClipView" /* 8793 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 18976 */;
+import getIconForChannel from "getIconForChannel" /* 18978 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18868 */;
+import createICYMIStyles from "createICYMIStyles" /* 18936 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

@@ -1,8 +1,8 @@
-// Module ID: 6332
-// Function ID: 6333
+// Module ID: 6396
+// Function ID: 6397
 // Dependencies: [2]
 
-// Module 6332
+// Module 6396
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/face/cry_baby.png.js");

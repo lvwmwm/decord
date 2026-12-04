@@ -1,21 +1,21 @@
-// Module ID: 16585
-// Function ID: 16586
+// Module ID: 16652
+// Function ID: 16653
 // Name: ProfilePrivacySetting
-// Dependencies: [8379, 4979, 16586, 5581, 16587, 2123, 16550, 1112, 1196, 11619, 2]
+// Dependencies: [8444, 5043, 16653, 5645, 16654, 2124, 16617, 1113, 1197, 11686, 2]
 
-// Module 16585 (ProfilePrivacySetting)
-import intl7 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16550 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16586 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+// Module 16652 (ProfilePrivacySetting)
+import intl7 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16617 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16653 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const asyncRequire = tmp2(2123);
+const asyncRequire = tmp2(2124);
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle() {
@@ -40,7 +40,7 @@ let obj = {
       const obj4 = { direction: null, affectedGuildIds: null, settingName: null, mappedActivityValue: null };
       ({ direction: obj3.direction, affectedGuildIds: obj3.affectedGuildIds, settingName: obj3.settingName, mappedActivityValue: obj3.mappedActivityValue } = profileToActivityUpsell);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(16587, tmp3.paths), "ProfileToActivityPrivacyUpsellActionSheet", obj4);
+      obj2.openLazy(asyncRequire(16654, tmp3.paths), "ProfileToActivityPrivacyUpsellActionSheet", obj4);
     }
   },
   useOptions() {

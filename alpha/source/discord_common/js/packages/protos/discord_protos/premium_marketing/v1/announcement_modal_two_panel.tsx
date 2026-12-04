@@ -1,14 +1,14 @@
-// Module ID: 9569
-// Function ID: 9570
+// Module ID: 9632
+// Function ID: 9633
 // Name: announcement_modal_two_panel
-// Dependencies: [32, 1197, 9534, 9530, 9532, 9568, 2]
+// Dependencies: [32, 1198, 9597, 9593, 9595, 9631, 2]
 
-// Module 9569 (announcement_modal_two_panel)
-import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9530 */;
-import cta_button from "cta_button" /* 9532 */;
-import theme_aware_asset from "theme_aware_asset" /* 9534 */;
-import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9568 */;
+// Module 9632 (announcement_modal_two_panel)
+import _mod1198 from "module_1198" /* 1198 */;
+import localized_string from "localized_string" /* 9593 */;
+import cta_button from "cta_button" /* 9595 */;
+import theme_aware_asset from "theme_aware_asset" /* 9597 */;
+import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9631 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ const T6 = function T() {
 const T7 = function T() {
   return require("announcement_modal_perk_card").AnnouncementModalPerkCard;
 };
-const MessageType = _mod1197.MessageType;
+const MessageType = _mod1198.MessageType;
 class AnnouncementModalTwoPanel$Type extends MessageType {
   constructor() {
     const items = [, , , , , , , , , , , ];
@@ -64,9 +64,9 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
     const obj = { termsUrl: "", perkCards: [], title: "", body: "", legalese: "", perkTitle: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1197;
+      const tmpResult = _mod1198;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -89,7 +89,7 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
       const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
       internalBinaryWrite = ThemeAwareAsset.internalBinaryWrite;
       asset = asset.asset;
-      const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(asset, tagResult.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
@@ -97,7 +97,7 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
       const LocalizedString = localized_string.LocalizedString;
       internalBinaryWrite2 = LocalizedString.internalBinaryWrite;
       const titleLocalized = asset.titleLocalized;
-      const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite2Result = internalBinaryWrite2(titleLocalized, tagResult1.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
@@ -105,7 +105,7 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
       const LocalizedString2 = localized_string.LocalizedString;
       internalBinaryWrite3 = LocalizedString2.internalBinaryWrite;
       const bodyLocalized = asset.bodyLocalized;
-      const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite3Result = internalBinaryWrite3(bodyLocalized, tagResult2.fork(), writeUnknownFields);
       const joined2 = internalBinaryWrite3Result.join();
     }
@@ -113,19 +113,19 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
       const LocalizedString3 = localized_string.LocalizedString;
       internalBinaryWrite4 = LocalizedString3.internalBinaryWrite;
       const legaleseLocalized = asset.legaleseLocalized;
-      const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite4Result = internalBinaryWrite4(legaleseLocalized, tagResult3.fork(), writeUnknownFields);
       const joined3 = internalBinaryWrite4Result.join();
     }
     if ("" !== asset.termsUrl) {
-      const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
       tagResult4.string(asset.termsUrl);
     }
     if (asset.button) {
       const CTAButton = cta_button.CTAButton;
       internalBinaryWrite5 = CTAButton.internalBinaryWrite;
       const button = asset.button;
-      const tagResult5 = tag.tag(6, _mod1197.WireType.LengthDelimited);
+      const tagResult5 = tag.tag(6, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite5Result = internalBinaryWrite5(button, tagResult5.fork(), writeUnknownFields);
       const joined4 = internalBinaryWrite5Result.join();
     }
@@ -133,7 +133,7 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
       const LocalizedString4 = localized_string.LocalizedString;
       internalBinaryWrite6 = LocalizedString4.internalBinaryWrite;
       const perkTitleLocalized = asset.perkTitleLocalized;
-      const tagResult6 = tag.tag(7, _mod1197.WireType.LengthDelimited);
+      const tagResult6 = tag.tag(7, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite6Result = internalBinaryWrite6(perkTitleLocalized, tagResult6.fork(), writeUnknownFields);
       const joined5 = internalBinaryWrite6Result.join();
     }
@@ -143,7 +143,7 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
         let AnnouncementModalPerkCard = announcement_modal_perk_card.AnnouncementModalPerkCard;
         internalBinaryWrite7 = AnnouncementModalPerkCard.internalBinaryWrite;
         let tmp24 = asset.perkCards[num8];
-        let tagResult7 = tag.tag(8, _mod1197.WireType.LengthDelimited);
+        let tagResult7 = tag.tag(8, _mod1198.WireType.LengthDelimited);
         let internalBinaryWrite7Result = internalBinaryWrite7(tmp24, tagResult7.fork(), writeUnknownFields);
         let joined6 = internalBinaryWrite7Result.join();
         num8 = num8 + 1;
@@ -151,25 +151,25 @@ class AnnouncementModalTwoPanel$Type extends MessageType {
       } while (num8 < length);
     }
     if ("" !== asset.title) {
-      const tagResult8 = tag.tag(9, _mod1197.WireType.LengthDelimited);
+      const tagResult8 = tag.tag(9, _mod1198.WireType.LengthDelimited);
       tagResult8.string(asset.title);
     }
     if ("" !== asset.body) {
-      const tagResult9 = tag.tag(10, _mod1197.WireType.LengthDelimited);
+      const tagResult9 = tag.tag(10, _mod1198.WireType.LengthDelimited);
       tagResult9.string(asset.body);
     }
     if ("" !== asset.legalese) {
-      const tagResult10 = tag.tag(11, _mod1197.WireType.LengthDelimited);
+      const tagResult10 = tag.tag(11, _mod1198.WireType.LengthDelimited);
       tagResult10.string(asset.legalese);
     }
     if ("" !== asset.perkTitle) {
-      const tagResult11 = tag.tag(12, _mod1197.WireType.LengthDelimited);
+      const tagResult11 = tag.tag(12, _mod1198.WireType.LengthDelimited);
       tagResult11.string(asset.perkTitle);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1197.UnknownFieldHandler.onWrite;
+        onWrite = _mod1198.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, asset, tag);

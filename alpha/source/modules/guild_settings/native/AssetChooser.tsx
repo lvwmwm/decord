@@ -1,21 +1,21 @@
-// Module ID: 20491
-// Function ID: 20492
+// Module ID: 20563
+// Function ID: 20564
 // Name: AssetChooser
-// Dependencies: [5, 19, 17, 1071, 21, 5154, 575, 5215, 6487, 6768, 1112, 5866, 20492, 20495, 1187, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5218, 575, 5279, 6551, 6833, 1113, 5930, 20564, 20567, 1188, 2]
 
-// Module 20491 (AssetChooser)
+// Module 20563 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 5215 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import Pressables from "Pressables" /* 6768 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20495 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 5279 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import Pressables from "Pressables" /* 6833 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20567 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3;
@@ -164,7 +164,7 @@ class AssetChooser extends PureComponent {
       tmp5Result = tmp5(FastImageDefault, obj3);
     } else {
       const obj4 = { style: tmp.assetImage };
-      tmp5Result = tmp5(tmp6(20492).AssetChooserGradientImage, obj4);
+      tmp5Result = tmp5(tmp6(20564).AssetChooserGradientImage, obj4);
     }
     items = [tmp5Result, ];
     let tmp5Result3 = null;
@@ -182,8 +182,8 @@ class AssetChooser extends PureComponent {
       if (!disabled) {
         const obj7 = { accessibilityRole: "button", onPress: this.handleRemoveAsset, children: metroImportDefault(LegacyText, obj8) };
         obj8 = { style: tmp.remove, children: intl2.string(intl3.t.N86XcP) };
-        LegacyText = tmp6(1187).LegacyText;
-        intl2 = tmp6(1112).intl;
+        LegacyText = tmp6(1188).LegacyText;
+        intl2 = tmp6(1113).intl;
         tmp5Result4 = tmp5(hasOwnProperty, obj7);
       }
     }

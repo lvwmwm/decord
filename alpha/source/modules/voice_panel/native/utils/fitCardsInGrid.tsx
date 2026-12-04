@@ -1,10 +1,10 @@
-// Module ID: 11435
-// Function ID: 11436
+// Module ID: 11502
+// Function ID: 11503
 // Name: fitCardsInGrid
 // Dependencies: [2]
 // Exports: default
 
-// Module 11435 (fitCardsInGrid)
+// Module 11502 (fitCardsInGrid)
 import size from "module_2" /* 2 */;
 
 function isNewLayoutBetter(unusedSpace, unusedSpace2) {

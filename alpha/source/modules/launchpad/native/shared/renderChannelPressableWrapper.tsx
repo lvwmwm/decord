@@ -1,13 +1,13 @@
-// Module ID: 19924
-// Function ID: 19925
+// Module ID: 19993
+// Function ID: 19994
 // Name: renderChannelPressableWrapper
-// Dependencies: [19, 17, 21, 19540, 2]
+// Dependencies: [19, 17, 21, 19609, 2]
 // Exports: default
 
-// Module 19924 (renderChannelPressableWrapper)
+// Module 19993 (renderChannelPressableWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19540 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19609 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

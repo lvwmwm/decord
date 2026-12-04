@@ -1,18 +1,18 @@
-// Module ID: 16886
-// Function ID: 16887
+// Module ID: 16952
+// Function ID: 16953
 // Name: OrbsArcadeSheetActions
-// Dependencies: [19, 16866, 21, 5154, 1112, 5581, 16877, 504, 16867, 6000, 16887, 16890, 5686, 2]
+// Dependencies: [19, 16932, 21, 5218, 1113, 5645, 16943, 504, 16933, 6064, 16953, 16956, 5750, 2]
 // Exports: default
 
-// Module 16886 (OrbsArcadeSheetActions)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16867 */;
-import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 16887 */;
-import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 16890 */;
+// Module 16952 (OrbsArcadeSheetActions)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16933 */;
+import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 16953 */;
+import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 16956 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16866 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16932 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -46,13 +46,13 @@ export default function OrbsArcadeSheetActions(game) {
   const tmp2 = closure_6();
   if (obj2.CLOSE === secondaryAction) {
     obj2 = {
-      text: intl2.string(game(1112).t.cpT0Cq),
+      text: intl2.string(game(1113).t.cpT0Cq),
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           return obj.hideActionSheet(sheetKey);
         }
     };
-    intl2 = game(1112).intl;
+    intl2 = game(1113).intl;
     tmp7 = obj2;
   } else if (tmp3.HOW_TO_PLAY === secondaryAction) {
     let tmp4 = null;
@@ -60,13 +60,13 @@ export default function OrbsArcadeSheetActions(game) {
       tmp4 = null;
       if ("" !== game.instructions) {
         obj = {
-          text: intl.string(game(1112).t["uz4M/z"]),
+          text: intl.string(game(1113).t["uz4M/z"]),
           onPress() {
                   const obj = game(dependencyMap[6]);
                   return obj.openOrbsArcadeInfoSheet(game.id, surface);
                 }
         };
-        intl = game(1112).intl;
+        intl = game(1113).intl;
         tmp4 = obj;
       }
     }
@@ -95,7 +95,7 @@ export default function OrbsArcadeSheetActions(game) {
       if (null != tmp7) {
         const obj5 = { grow: true, size: "lg", variant: "secondary", text: null, onPress: null };
         ({ text: obj6.text, onPress: obj6.onPress } = tmp7);
-        tmp19 = closure_4(tmp10(5686).Button, obj5);
+        tmp19 = closure_4(tmp10(5750).Button, obj5);
       }
       items3[1] = tmp19;
       obj4.children = items3;

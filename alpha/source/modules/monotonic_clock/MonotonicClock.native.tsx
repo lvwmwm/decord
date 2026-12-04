@@ -1,11 +1,11 @@
-// Module ID: 14987
-// Function ID: 14988
+// Module ID: 15057
+// Function ID: 15058
 // Name: MonotonicClock
-// Dependencies: [1369, 2]
+// Dependencies: [1370, 2]
 // Exports: monotonicNowMs
 
-// Module 14987 (MonotonicClock)
-import clock from "clock" /* 1369 */;
+// Module 15057 (MonotonicClock)
+import clock from "clock" /* 1370 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/monotonic_clock/MonotonicClock.native.tsx");

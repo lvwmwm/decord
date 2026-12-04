@@ -1,16 +1,16 @@
-// Module ID: 19063
-// Function ID: 19064
+// Module ID: 19131
+// Function ID: 19132
 // Name: ConjureSmartContext
-// Dependencies: [32, 19, 7710, 7763, 7768, 504, 14900, 1112, 4356, 7787, 2]
+// Dependencies: [32, 19, 7775, 7828, 7833, 504, 14970, 1113, 4370, 7852, 2]
 // Exports: useConjureContextSwitchRow, useConjureSmartContextSetting
 
-// Module 19063 (ConjureSmartContext)
-import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14900 */;
+// Module 19131 (ConjureSmartContext)
+import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14970 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7710 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
-import ConjureSmartContextStore from "ConjureSmartContextStore" /* 7768 */;
+import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
+import ConjureSmartContextStore from "ConjureSmartContextStore" /* 7833 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ export function useConjureContextSwitchRow(projectId, contextSwitch) {
   if ("undone" === status) {
     return null;
   } else if ("reverted" === status) {
-    const obj3 = { label: intl5.string(require("module_4356").uQRAzS), body: intl6.string(require("module_4356")["24OcbD"]), note: null, action: null };
+    const obj3 = { label: intl5.string(require("module_4370").uQRAzS), body: intl6.string(require("module_4370")["24OcbD"]), note: null, action: null };
     intl5 = tmp(tmp2[7]).intl;
     intl6 = tmp(tmp2[7]).intl;
     return obj3;
@@ -84,7 +84,7 @@ export function useConjureContextSwitchRow(projectId, contextSwitch) {
       }
       tmp13 = false === ok1;
     }
-    const obj4 = { label: intl.string(require("module_4356").iBrh0c), body: intl2.string(require("module_4356").sRY8wn), note: stringResult, action: tmp16 };
+    const obj4 = { label: intl.string(require("module_4370").iBrh0c), body: intl2.string(require("module_4370").sRY8wn), note: stringResult, action: tmp16 };
     intl = tmp(tmp2[7]).intl;
     intl2 = tmp(tmp2[7]).intl;
     if ("busy" === error) {

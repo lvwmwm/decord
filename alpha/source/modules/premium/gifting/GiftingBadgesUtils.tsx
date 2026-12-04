@@ -1,17 +1,17 @@
-// Module ID: 10275
-// Function ID: 10276
+// Module ID: 10342
+// Function ID: 10343
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 8794, 1388, 1112, 2999, 504, 5186, 4987, 8678, 8799, 2]
+// Dependencies: [19, 8857, 1389, 1113, 3000, 504, 5250, 5051, 8742, 8862, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useIsEligibleToShowGiftingBadgeCoachmark
 
-// Module 10275 (GiftingBadgesUtils)
-import intl2 from "intl" /* 1112 */;
-import _modDef2999 from "module_2999" /* 2999 */;
-import BadgeId from "BadgeId" /* 8678 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8794 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
+// Module 10342 (GiftingBadgesUtils)
+import intl2 from "intl" /* 1113 */;
+import _modDef3000 from "module_3000" /* 3000 */;
+import BadgeId from "BadgeId" /* 8742 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8857 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8862 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const BadgeDirectoryStore = BadgeDirectoryStore2;
@@ -30,7 +30,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = intl2.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2999.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef3000.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   let num3;
@@ -89,8 +89,8 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     }
     return flag;
   });
-  const obj3 = stateFromStores(5186);
-  const result = obj3.useIsDismissibleContentDismissed_UNSAFE(stateFromStores(4987).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  const obj3 = stateFromStores(5250);
+  const result = obj3.useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5051).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const obj4 = stateFromStores(504);

@@ -1,9 +1,9 @@
-// Module ID: 19488
-// Function ID: 19489
+// Module ID: 19557
+// Function ID: 19558
 // Name: CallChatToastsStore
 // Dependencies: [504, 572, 2]
 
-// Module 19488 (CallChatToastsStore)
+// Module 19557 (CallChatToastsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

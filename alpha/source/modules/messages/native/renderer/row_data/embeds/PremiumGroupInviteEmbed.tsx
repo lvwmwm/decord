@@ -1,17 +1,17 @@
-// Module ID: 8500
-// Function ID: 8501
+// Module ID: 8565
+// Function ID: 8566
 // Name: PremiumGroupInviteEmbed
-// Dependencies: [2190, 5154, 575, 8341, 8501, 8502, 1112, 3772, 2]
+// Dependencies: [2191, 5218, 575, 8406, 8566, 8567, 1113, 3786, 2]
 // Exports: createPremiumGroupInviteEmbed
 
-// Module 8500 (PremiumGroupInviteEmbed)
+// Module 8565 (PremiumGroupInviteEmbed)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import createStyles from "createStyles" /* 5154 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8501 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8502 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2190 */;
+import intl3 from "intl" /* 1113 */;
+import createStyles from "createStyles" /* 5218 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8566 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8567 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2191 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -47,12 +47,12 @@ export function createPremiumGroupInviteEmbed(message, theme, id, channel) {
     const tmp9 = importDefault;
     if (null != premiumGroupInviteEmbedText) {
       ({ header, body } = premiumGroupInviteEmbedText);
-      const intl = tmp6(1112).intl;
+      const intl = tmp6(1113).intl;
       const obj = { learnMoreLinkOnClick: obj4 };
       obj4 = { action: "bindOpenUrl", url, linkColor: linkTextColor };
       const obj7 = { headerText: header, headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, headerImageUrl: assetUriForEmbed, betaPillText: str.toUpperCase(), betaPillTextColor, betaPillBackgroundColor, bodyText: body, bodyTextColor, learnMoreLink: formatToPartsResult };
-      formatToPartsResult = intl.formatToParts(tmp9(3772)["9VTnfI"], obj);
-      const intl2 = tmp6(1112).intl;
+      formatToPartsResult = intl.formatToParts(tmp9(3786)["9VTnfI"], obj);
+      const intl2 = tmp6(1113).intl;
       str = intl2.string(intl3.t.oW0eUd);
       return obj7;
     }

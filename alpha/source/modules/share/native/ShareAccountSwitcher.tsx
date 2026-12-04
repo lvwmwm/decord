@@ -1,23 +1,23 @@
-// Module ID: 15075
-// Function ID: 15076
+// Module ID: 15145
+// Function ID: 15146
 // Name: ShareAccountSwitcher
-// Dependencies: [19, 17, 13141, 502, 15016, 13142, 21, 5154, 575, 15068, 504, 5581, 15071, 1112, 13145, 7610, 7554, 15076, 2]
+// Dependencies: [19, 17, 13208, 502, 15086, 13209, 21, 5218, 575, 15138, 504, 5645, 15141, 1113, 13212, 7675, 7619, 15146, 2]
 // Exports: default
 
-// Module 15075 (ShareAccountSwitcher)
+// Module 15145 (ShareAccountSwitcher)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import MultiAccountStore from "MultiAccountStore" /* 13141 */;
-import Constants from "Constants" /* 13142 */;
-import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13145 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15016 */;
-import ShareUtils from "ShareUtils" /* 15071 */;
+import intl2 from "intl" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import MultiAccountStore from "MultiAccountStore" /* 13208 */;
+import Constants from "Constants" /* 13209 */;
+import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13212 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15086 */;
+import ShareUtils from "ShareUtils" /* 15141 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -36,7 +36,7 @@ export default function ShareAccountSwitcher() {
   let intl;
   let stateFromStores;
   let tmp = closure_10();
-  let obj = stateFromStores(15068);
+  let obj = stateFromStores(15138);
   const multiAccountUsers = obj.useMultiAccountUsers().multiAccountUsers;
   let obj2 = stateFromStores(504);
   const items = [AuthenticationStore];
@@ -59,10 +59,10 @@ export default function ShareAccountSwitcher() {
       }
     }
   }, items1);
-  const ActionSheet = stateFromStores(7610).ActionSheet;
-  ({ title: intl.string(stateFromStores(1112).t.WbFpq4) });
-  const BottomSheetTitleHeader = stateFromStores(7554).BottomSheetTitleHeader;
-  intl = stateFromStores(1112).intl;
+  const ActionSheet = stateFromStores(7675).ActionSheet;
+  ({ title: intl.string(stateFromStores(1113).t.WbFpq4) });
+  const BottomSheetTitleHeader = stateFromStores(7619).BottomSheetTitleHeader;
+  intl = stateFromStores(1113).intl;
   ({
     style: tmp.list,
     children: multiAccountUsers.map((user) => {

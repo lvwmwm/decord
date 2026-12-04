@@ -1,17 +1,17 @@
-// Module ID: 20420
-// Function ID: 20421
+// Module ID: 20492
+// Function ID: 20493
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 13141, 502, 3, 17622, 17620, 20421, 7522, 2]
+// Dependencies: [5, 13208, 502, 3, 17685, 17683, 20493, 7587, 2]
 
-// Module 20420 (PhoenixRolloutManager)
+// Module 20492 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17620 */;
-import LaunchClient from "LaunchClient" /* 17622 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20421 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17683 */;
+import LaunchClient from "LaunchClient" /* 17685 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20493 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13141 */;
+import MultiAccountStore from "MultiAccountStore" /* 13208 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;
@@ -198,7 +198,7 @@ function trackClientStarted(id, arg1) {
     const users = MultiAccountStore.getUsers();
     const tmp7 = importDefault;
     if (users.every((id) => id.id === closure_0)) {
-      const tmp7Result = tmp7(20421);
+      const tmp7Result = tmp7(20493);
       const config1 = tmp7Result.getConfig({ location: "client_started_single_account" });
     }
   }

@@ -1,26 +1,26 @@
-// Module ID: 12103
-// Function ID: 12104
+// Module ID: 12170
+// Function ID: 12171
 // Name: GuildRolesAbstractUI
-// Dependencies: [19, 21, 12104, 12105, 12106, 6859, 5866, 2]
+// Dependencies: [19, 21, 12171, 12172, 12173, 6924, 5930, 2]
 // Exports: GuildRolesAbstractUI
 
-// Module 12103 (GuildRolesAbstractUI)
+// Module 12170 (GuildRolesAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6859 */;
-import _modDef12104 from "module_12104" /* 12104 */;
-import _modDef12105 from "module_12105" /* 12105 */;
-import _modDef12106 from "module_12106" /* 12106 */;
+import react_native from "react-native" /* 6924 */;
+import _modDef12171 from "module_12171" /* 12171 */;
+import _modDef12172 from "module_12172" /* 12172 */;
+import _modDef12173 from "module_12173" /* 12173 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12104 };
+let obj2 = { uri: _modDef12171 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12105 };
+let obj3 = { uri: _modDef12172 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12106 };
-({ uri: _modDef12106 });
+obj[3] = { uri: _modDef12173 };
+({ uri: _modDef12173 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildRolesAbstractUI.native.tsx");
 

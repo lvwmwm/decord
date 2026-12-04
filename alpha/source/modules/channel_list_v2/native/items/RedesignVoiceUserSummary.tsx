@@ -1,15 +1,15 @@
-// Module ID: 18094
-// Function ID: 18095
+// Module ID: 18157
+// Function ID: 18158
 // Name: RedesignVoiceUserSummary
-// Dependencies: [19, 5057, 5365, 21, 504, 5759, 18093, 2]
+// Dependencies: [19, 5121, 5429, 21, 504, 5823, 18156, 2]
 // Exports: default
 
-// Module 18094 (RedesignVoiceUserSummary)
+// Module 18157 (RedesignVoiceUserSummary)
 import Fragment from "Fragment" /* 21 */;
-import ChannelUtils from "ChannelUtils" /* 5759 */;
+import ChannelUtils from "ChannelUtils" /* 5823 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,18 +1,18 @@
-// Module ID: 16232
-// Function ID: 16233
+// Module ID: 16300
+// Function ID: 16301
 // Name: DevToolsLazy
-// Dependencies: [19, 17, 9632, 9631, 21, 5667, 16233, 2123, 504, 1380, 17882, 2]
+// Dependencies: [19, 17, 9695, 9694, 21, 5731, 16301, 2124, 504, 1381, 17945, 2]
 // Exports: default
 
-// Module 16232 (DevToolsLazy)
+// Module 16300 (DevToolsLazy)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import KeyCommands from "KeyCommands" /* 5667 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import KeyCommands from "KeyCommands" /* 5731 */;
 import react from "react" /* 19 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9632 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9631 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9695 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9694 */;
 import size from "module_2" /* 2 */;
 
 let NSUserDefaultsBridge;
@@ -25,7 +25,7 @@ let obj = {
   eventName: "keyCommandShowDevTools",
   discoverabilityTitle: "Open DevTools Panel",
   onKeyCommand() {
-    const promise = asyncRequire(16233, dependencyMap.paths);
+    const promise = asyncRequire(16301, dependencyMap.paths);
     promise.then((navigateToDevTools) => {
       navigateToDevTools.navigateToDevTools();
     });
@@ -57,11 +57,11 @@ export default function DevToolsLazy() {
       });
     }
   });
-  const obj3 = stateFromStores(5667);
+  const obj3 = stateFromStores(5731);
   const keyCommands = obj3.useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(17882).default, {});
+      return jsx(tmp(17945).default, {});
     }
   }
   return null;

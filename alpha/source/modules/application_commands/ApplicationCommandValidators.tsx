@@ -1,17 +1,17 @@
-// Module ID: 12878
-// Function ID: 12879
+// Module ID: 12945
+// Function ID: 12946
 // Name: ApplicationCommandValidators
-// Dependencies: [2192, 8183, 2121, 11016, 38, 1112, 11014, 8208, 11017, 2]
+// Dependencies: [2193, 8248, 2122, 11083, 38, 1113, 11081, 8273, 11084, 2]
 
-// Module 12878 (ApplicationCommandValidators)
+// Module 12945 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
-import intl5 from "intl" /* 1112 */;
-import Server from "Server" /* 2121 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
-import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11014 */;
-import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11016 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
+import intl5 from "intl" /* 1113 */;
+import Server from "Server" /* 2122 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
+import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11081 */;
+import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11083 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
 import size from "module_2" /* 2 */;
 
 function validateNumericOptionRange(NumberResult, minValue, v8Y5zsp, CyRLmH, VD3Q_S) {
@@ -113,10 +113,10 @@ let obj = {
         if (null == surrogate) {
           return { success: false };
         } else {
-          const prop = tmp3(1112).t["e+9/SY"];
-          const IE1sTh = tmp3(1112).t.IE1sTh;
-          const rXAFQD = tmp3(1112).t.rXAFQD;
-          const prop1 = tmp3(1112).t["ycEPx/"];
+          const prop = tmp3(1113).t["e+9/SY"];
+          const IE1sTh = tmp3(1113).t.IE1sTh;
+          const rXAFQD = tmp3(1113).t.rXAFQD;
+          const prop1 = tmp3(1113).t["ycEPx/"];
           if (undefined === type2.minLength) {
             if (undefined !== type2.maxLength) {
               if (!obj2.success) {
@@ -129,7 +129,7 @@ let obj = {
             if (undefined !== type2.minLength) {
               if (type2.minLength === type2.maxLength) {
                 const obj3 = { success: false, error: formatToPlainString4(prop, obj4) };
-                const intl4 = tmp3(1112).intl;
+                const intl4 = tmp3(1113).intl;
                 obj4 = { value: minLength3.toLocaleString(intl5.intl.currentLocale, { useGrouping: false }) };
                 minLength3 = type2.minLength;
                 formatToPlainString4 = intl4.formatToPlainString;
@@ -140,7 +140,7 @@ let obj = {
           if (undefined !== type2.maxLength) {
             if (undefined !== type2.minLength) {
               const obj5 = { success: false, error: formatToPlainString3(IE1sTh, obj6) };
-              const intl3 = tmp3(1112).intl;
+              const intl3 = tmp3(1113).intl;
               obj6 = { minimum: minLength2.toLocaleString(intl5.intl.currentLocale, { useGrouping: false }), maximum: maxLength2.toLocaleString(intl5.intl.currentLocale, { useGrouping: false }) };
               minLength2 = type2.minLength;
               formatToPlainString3 = intl3.formatToPlainString;
@@ -150,14 +150,14 @@ let obj = {
           }
           if (undefined !== type2.minLength) {
             const obj7 = { success: false, error: formatToPlainString2(rXAFQD, obj8) };
-            const intl2 = tmp3(1112).intl;
+            const intl2 = tmp3(1113).intl;
             obj8 = { minimum: minLength.toLocaleString(intl5.intl.currentLocale, { useGrouping: false }) };
             minLength = type2.minLength;
             formatToPlainString2 = intl2.formatToPlainString;
             obj2 = obj7;
           } else if (undefined !== type2.maxLength) {
             const obj9 = { success: false, error: formatToPlainString(prop1, obj10) };
-            const intl = tmp3(1112).intl;
+            const intl = tmp3(1113).intl;
             obj10 = { maximum: maxLength.toLocaleString(intl5.intl.currentLocale, { useGrouping: false }) };
             maxLength = type2.maxLength;
             formatToPlainString = intl.formatToPlainString;
@@ -201,8 +201,8 @@ let obj = {
                 let obj3;
                 const _Number3 = Number;
                 if (Number.isSafeInteger(NumberResult)) {
-                  const v8Y5zsp = tmp3(1112).t["8Y5zsp"];
-                  obj3 = validateNumericOptionRange(NumberResult, type2, v8Y5zsp, tmp3(1112).t.CyRLmH, tmp3(1112).t["VD3Q+S"]);
+                  const v8Y5zsp = tmp3(1113).t["8Y5zsp"];
+                  obj3 = validateNumericOptionRange(NumberResult, type2, v8Y5zsp, tmp3(1113).t.CyRLmH, tmp3(1113).t["VD3Q+S"]);
                 }
                 return obj3;
               }
@@ -246,8 +246,8 @@ let obj = {
               let obj3;
               const _Number3 = Number;
               if (NumberResult >= Number.MIN_SAFE_INTEGER) {
-                const v8Y5zsp = tmp3(1112).t["8Y5zsp"];
-                obj3 = validateNumericOptionRange(NumberResult, type2, v8Y5zsp, tmp3(1112).t.CyRLmH, tmp3(1112).t["VD3Q+S"]);
+                const v8Y5zsp = tmp3(1113).t["8Y5zsp"];
+                obj3 = validateNumericOptionRange(NumberResult, type2, v8Y5zsp, tmp3(1113).t.CyRLmH, tmp3(1113).t["VD3Q+S"]);
               }
               return obj3;
             }
@@ -265,7 +265,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmpResult = tmp(11017);
+        const tmpResult = tmp(11084);
         const applicationCommandOption = tmpResult.resolveApplicationCommandOption(type.text, id5, id, { allowRoles: false });
         type = undefined;
         if (applicationCommandOption != null) {
@@ -284,7 +284,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmpResult = tmp(11017);
+        const tmpResult = tmp(11084);
         const applicationCommandOption = tmpResult.resolveApplicationCommandOption(type.text, id5, id);
         type = undefined;
         if (applicationCommandOption != null) {
@@ -303,7 +303,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmp3Result = tmp3(11017);
+        const tmp3Result = tmp3(11084);
         const applicationCommandOption = tmp3Result.resolveApplicationCommandOption(type.text, id5, id, { allowUsers: false });
         type = undefined;
         if (applicationCommandOption != null) {
@@ -327,7 +327,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmp4Result = tmp4(11017);
+        const tmp4Result = tmp4(11084);
         const applicationCommandOption = tmp4Result.resolveApplicationCommandOption(type.text, id5, id);
         let tmp10 = null != applicationCommandOption;
         if (tmp10) {

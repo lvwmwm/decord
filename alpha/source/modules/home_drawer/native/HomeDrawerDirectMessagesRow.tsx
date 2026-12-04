@@ -1,21 +1,21 @@
-// Module ID: 18663
-// Function ID: 18664
+// Module ID: 18729
+// Function ID: 18730
 // Name: HomeDrawerDirectMessagesRow
-// Dependencies: [19, 17, 5537, 5096, 1071, 21, 5154, 575, 504, 5672, 1112, 18660, 15679, 5333, 2]
+// Dependencies: [19, 17, 5601, 5160, 1071, 21, 5218, 575, 504, 5736, 1113, 18726, 15747, 5397, 2]
 // Exports: default
 
-// Module 18663 (HomeDrawerDirectMessagesRow)
+// Module 18729 (HomeDrawerDirectMessagesRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15679 */;
+import intl3 from "intl" /* 1113 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15747 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let friendIDs;
@@ -44,17 +44,17 @@ function HomeDrawerDMsRow() {
     const obj3 = { style: tmp.onlineDot };
     items1 = [metroImportDefault(View, obj3), ];
     const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, children: intl.format(intl3.t.N5UIKr, obj5) };
-    const Text = tmp2(5672).Text;
-    intl = tmp2(1112).intl;
+    const Text = tmp2(5736).Text;
+    intl = tmp2(1113).intl;
     obj5 = { numFriends: stateFromStores };
     items1[1] = metroImportDefault(Text, obj4);
     tmp5 = metroImportAll(View, obj2);
   }
   const obj6 = { title: metroImportDefault(Text2, obj7), subtitle: tmp5 };
-  const HomeDrawerSharedItem = tmp2(18660).HomeDrawerSharedItem;
+  const HomeDrawerSharedItem = tmp2(18726).HomeDrawerSharedItem;
   obj7 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: intl2.string(intl3.t.YUU0RF) };
-  Text2 = tmp2(5672).Text;
-  intl2 = tmp2(1112).intl;
+  Text2 = tmp2(5736).Text;
+  intl2 = tmp2(1113).intl;
   return metroImportDefault(HomeDrawerSharedItem, obj6);
 }
 const View = react_native.View;

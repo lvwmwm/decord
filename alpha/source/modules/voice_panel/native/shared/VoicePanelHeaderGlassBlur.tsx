@@ -1,24 +1,24 @@
-// Module ID: 12985
-// Function ID: 12986
+// Module ID: 13052
+// Function ID: 13053
 // Name: VoicePanelHeaderGlassBlur
-// Dependencies: [19, 17, 21, 5154, 1380, 1657, 5683, 5689, 5958, 5657, 5161, 6614, 2]
+// Dependencies: [19, 17, 21, 5218, 1381, 1658, 5747, 5753, 6022, 5721, 5225, 6678, 2]
 
-// Module 12985 (VoicePanelHeaderGlassBlur)
+// Module 13052 (VoicePanelHeaderGlassBlur)
 import react_native from "react-native" /* 17 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import shared from "shared" /* 5161 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5657 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import springPresets from "springPresets" /* 5689 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import NativeViewDefault from "NativeView" /* 6614 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import shared from "shared" /* 5225 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5721 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import springPresets from "springPresets" /* 5753 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import NativeViewDefault from "NativeView" /* 6678 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles from "createStyles" /* 5218 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 let num, num2, opacity;
 
 let closure_4;
@@ -47,7 +47,7 @@ const memoResult = react.memo(function HeaderGlassBlur(shown) {
   shown = shown.shown;
   ({ blurStyle, style } = shown);
   let tmp = closure_6();
-  let obj = _mod1657;
+  let obj = _mod1658;
   const items = [closure_8, shown, closure_7];
   let c0;
   let c1;
@@ -72,8 +72,8 @@ const memoResult = react.memo(function HeaderGlassBlur(shown) {
   VoicePanelHeaderGlassBlurTsx1.__initData = tmp4;
   const animatedStyle = obj.useAnimatedStyle(VoicePanelHeaderGlassBlurTsx1);
   const items2 = [closure_9, , , ];
-  const useAnimatedProps = _mod1657.useAnimatedProps;
-  _mod1657;
+  const useAnimatedProps = _mod1658.useAnimatedProps;
+  _mod1658;
   items2[1] = spring_spring.withSpring;
   items2[2] = shown;
   items2[3] = springPresets.Reanimated3DefaultSpringConfig;
@@ -100,7 +100,7 @@ const memoResult = react.memo(function HeaderGlassBlur(shown) {
   const tmp15 = useThemeDefault();
   const obj2 = { style: items4, children: items6 };
   items4 = [tmp.blur, style, animatedStyle];
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   let str = "light";
   const tmp18 = VisualEffectViewAnimatedDefault;
   const tmp2Result3 = shared;

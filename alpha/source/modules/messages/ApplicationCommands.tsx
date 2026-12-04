@@ -1,10 +1,10 @@
-// Module ID: 8427
-// Function ID: 8428
+// Module ID: 8492
+// Function ID: 8493
 // Name: _slicedToArray
 // Dependencies: [32, 2]
 // Exports: getApplicationCommand
 
-// Module 8427 (_slicedToArray)
+// Module 8492 (_slicedToArray)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

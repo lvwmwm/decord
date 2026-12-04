@@ -1,17 +1,17 @@
-// Module ID: 11304
-// Function ID: 11305
+// Module ID: 11371
+// Function ID: 11372
 // Name: AnimatedCoachmark
-// Dependencies: [32, 19, 17, 21, 1657, 11305, 5168, 8646, 8647, 2]
+// Dependencies: [32, 19, 17, 21, 1658, 11372, 5232, 8711, 8712, 2]
 // Exports: AnimatedCoachmark
 
-// Module 11304 (AnimatedCoachmark)
+// Module 11371 (AnimatedCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import react2 from "react" /* 5168 */;
-import TooltipConstants from "TooltipConstants" /* 8646 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8647 */;
-import Coachmark from "Coachmark" /* 11305 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import react2 from "react" /* 5232 */;
+import TooltipConstants from "TooltipConstants" /* 8711 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8712 */;
+import Coachmark from "Coachmark" /* 11372 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ const jsx = Fragment.jsx;
 function renderTooltipItem(arg0, enterExitAnimatedStyles) {
   const items = [enterExitAnimatedStyles, StyleSheet.absoluteFill];
   let tmpResult = null;
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   if (null != arg0) {
     const obj2 = { enterExitAnimatedStyles };
     const CoachmarkContainer = Coachmark.CoachmarkContainer;

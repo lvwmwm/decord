@@ -1,24 +1,24 @@
-// Module ID: 16354
-// Function ID: 16355
+// Module ID: 16422
+// Function ID: 16423
 // Name: UserProfileDisplayNameStylesEditButton
-// Dependencies: [32, 19, 17, 1071, 5000, 21, 5154, 575, 1504, 9608, 4987, 8608, 6454, 10243, 1399, 16355, 1257, 1112, 16336, 1187, 14602, 10240, 16358, 16296, 3384, 16360, 2]
+// Dependencies: [32, 19, 17, 1071, 5064, 21, 5218, 575, 1505, 9671, 5051, 8673, 6518, 10310, 1400, 16423, 1258, 1113, 16404, 1188, 14669, 10307, 16426, 16364, 3398, 16428, 2]
 // Exports: default
 
-// Module 16354 (UserProfileDisplayNameStylesEditButton)
+// Module 16422 (UserProfileDisplayNameStylesEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14602 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16336 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16358 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14669 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16404 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16426 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

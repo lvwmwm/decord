@@ -1,22 +1,22 @@
-// Module ID: 17920
-// Function ID: 17921
+// Module ID: 17983
+// Function ID: 17984
 // Name: RegisterUsernameInput
-// Dependencies: [109, 32, 19, 17895, 21, 5154, 1657, 16435, 5671, 6876, 575, 5672, 1112, 15245, 6872, 1380, 2]
+// Dependencies: [109, 32, 19, 17958, 21, 5218, 1658, 16502, 5735, 6941, 575, 5736, 1113, 15315, 6937, 1381, 2]
 // Exports: RegisterUsernameInput
 
-// Module 17920 (RegisterUsernameInput)
+// Module 17983 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15245 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16435 */;
+import intl3 from "intl" /* 1113 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15315 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16502 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17895 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -44,12 +44,12 @@ function UsernameStatusMessage(arg0) {
   }
   if (type === UniqueUsernamesTypes.NameValidationState.ERROR) {
     obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", children: items };
-    const Stack = tmp3(5671).Stack;
+    const Stack = tmp3(5735).Stack;
     const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
-    const CircleErrorIcon = tmp3(6876).CircleErrorIcon;
+    const CircleErrorIcon = tmp3(6941).CircleErrorIcon;
     items = [React4(CircleErrorIcon, obj3), ];
     const obj4 = { variant: "body-xs/medium", color: "text-feedback-critical", style: tmp.status, animated: true, children: usernameStatus.message };
-    const Text3 = tmp3(5672).Text;
+    const Text3 = tmp3(5736).Text;
     const merged = Object.assign(obj);
     const merged1 = Object.assign(obj2);
     items[1] = React4(Text3, obj4);
@@ -62,7 +62,7 @@ function UsernameStatusMessage(arg0) {
       }
       if (type1 === UniqueUsernamesTypes.NameValidationState.AVAILABLE) {
         const obj5 = { style: tmp.status, variant: "body-xs/medium", animated: true, children: React4(Text_Text.Text, obj6) };
-        const Text2 = tmp3(5672).Text;
+        const Text2 = tmp3(5736).Text;
         const merged2 = Object.assign(obj);
         const merged3 = Object.assign(obj2);
         obj6 = { variant: "body-xs/medium", color: "text-feedback-positive", children: usernameStatus.message };
@@ -72,10 +72,10 @@ function UsernameStatusMessage(arg0) {
     tmp6 = null;
     if (isUsernameFocused) {
       obj = { style: tmp.inputHint, variant: "body-xs/medium", color: "text-muted", animated: true, children: intl.string(intl3.t.y7LSyU) };
-      const Text = tmp3(5672).Text;
+      const Text = tmp3(5736).Text;
       const merged4 = Object.assign(obj);
       const merged5 = Object.assign(obj2);
-      intl = tmp3(1112).intl;
+      intl = tmp3(1113).intl;
       tmp6 = React4(Text, obj);
     }
   }
@@ -86,13 +86,13 @@ let closure_3 = ["username"];
 ({ jsx: c9, jsxs: c10, Fragment: unpackModuleId } = Fragment);
 let closure_12 = createStyles.createStyles({ status: { width: "90%" }, inputHint: { width: "100%" } });
 let obj = { entering: FadeIn.duration(300), exiting: FadeOut.duration(300) };
-FadeIn = _mod1657.FadeIn;
-FadeOut = _mod1657.FadeOut;
+FadeIn = _mod1658.FadeIn;
+FadeOut = _mod1658.FadeOut;
 let obj2 = { layout: easingResult.duration(300) };
-const LinearTransition = _mod1657.LinearTransition;
+const LinearTransition = _mod1658.LinearTransition;
 const easing = LinearTransition.easing;
-const Easing = _mod1657.Easing;
-easingResult = easing(Easing.inOut(_mod1657.Easing.quad));
+const Easing = _mod1658.Easing;
+easingResult = easing(Easing.inOut(_mod1658.Easing.quad));
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterUsernameInput.tsx");
 
 export function RegisterUsernameInput(setUsername) {
@@ -142,13 +142,13 @@ export function RegisterUsernameInput(setUsername) {
   const callback2 = obj.useCallback(() => {
     closure_1(false);
   }, items2);
-  const obj3 = { ref, label: intl.string(setUsername(1112).t.IEpCBQ), accessibilityHint: intl2.string(setUsername(1112).t["47dcUZ"]), onChange: callback, autoCorrect: false, secureTextEntry: obj4.isAndroid(), keyboardType: str, value: username, onSubmitEditing, returnKeyType: "next", autoComplete: "username", textContentType: "username", autoCapitalize: "none", onFocus: callback1, onBlur: callback2, clearable: true, status: str2, submitBehavior };
-  const TextInput = setUsername(6872).TextInput;
-  intl = setUsername(1112).intl;
-  intl2 = setUsername(1112).intl;
+  const obj3 = { ref, label: intl.string(setUsername(1113).t.IEpCBQ), accessibilityHint: intl2.string(setUsername(1113).t["47dcUZ"]), onChange: callback, autoCorrect: false, secureTextEntry: obj4.isAndroid(), keyboardType: str, value: username, onSubmitEditing, returnKeyType: "next", autoComplete: "username", textContentType: "username", autoCapitalize: "none", onFocus: callback1, onBlur: callback2, clearable: true, status: str2, submitBehavior };
+  const TextInput = setUsername(6937).TextInput;
+  intl = setUsername(1113).intl;
+  intl2 = setUsername(1113).intl;
   str = "default";
-  obj4 = setUsername(1380);
-  const obj5 = setUsername(1380);
+  obj4 = setUsername(1381);
+  const obj5 = setUsername(1381);
   const tmp12 = closure_10;
   const tmp13 = closure_11;
   const tmp15 = setUsername;
@@ -160,7 +160,7 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   str2 = undefined;
-  if (type === tmp15(16435).NameValidationState.ERROR) {
+  if (type === tmp15(16502).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: items3 };

@@ -1,21 +1,21 @@
-// Module ID: 16637
-// Function ID: 16638
+// Module ID: 16704
+// Function ID: 16705
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8240, 21, 5154, 575, 12336, 8303, 16632, 5672, 5860, 1112, 2903, 12332, 16638, 6768, 2]
+// Dependencies: [32, 19, 17, 8305, 21, 5218, 575, 12403, 8368, 16699, 5736, 5924, 1113, 2904, 12399, 16705, 6833, 2]
 // Exports: default
 
-// Module 16637 (FamilyCenterActivitySection)
+// Module 16704 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8303 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16632 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8368 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12403 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16699 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8240 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -70,7 +70,7 @@ function FamilyCenterActivitySectionHeader(displayType) {
     const tmp16 = React4;
     if (null !== tmp12) {
       const obj3 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: tmp12 };
-      tmp16Result = tmp16(tmp3(5672).Text, obj3);
+      tmp16Result = tmp16(tmp3(5736).Text, obj3);
     }
     const obj6 = { children: items };
     items[1] = tmp16Result;
@@ -101,9 +101,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(16632);
+  let obj = displayType(16699);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(16632);
+  const obj2 = displayType(16699);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[11]).presentFailedToast;
@@ -111,7 +111,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[12]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[13]).Wu8BK2));
   }, []);
-  const obj3 = displayType(12332);
+  const obj3 = displayType(12399);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;
@@ -123,11 +123,11 @@ export default function FamilyCenterActivitySection(displayType) {
   if (0 === actionsForDisplayType.length) {
     return null;
   } else {
-    let intl = tmp2(1112).intl;
+    let intl = tmp2(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const _Math = Math;
     const obj4 = { pageSize: Math.min(actionTotalsForDisplayType - substr.length, tmp7) };
-    const v7dMmJY = loadMore(2903)["7dMmJY"];
+    const v7dMmJY = loadMore(2904)["7dMmJY"];
     const formatToPlainStringResult = formatToPlainString(v7dMmJY, obj4);
     const obj5 = { style: tmp.container, children: items1 };
     const obj6 = { displayType };
@@ -148,8 +148,8 @@ export default function FamilyCenterActivitySection(displayType) {
         obj9 = { style: tmp.loadMoreButton, animating: true, color: "#fff", size: "small" };
         tmp20Result = tmp20(tmp19, obj8);
       } else {
-        const obj10 = { style: tmp.loadMore, accessibilityLabel: formatToPlainStringResult, accessibilityRole: "button", onPress: tmp9, children: closure_9(displayType(5672).Text, obj11) };
-        const PressableOpacity = tmp2(6768).PressableOpacity;
+        const obj10 = { style: tmp.loadMore, accessibilityLabel: formatToPlainStringResult, accessibilityRole: "button", onPress: tmp9, children: closure_9(displayType(5736).Text, obj11) };
+        const PressableOpacity = tmp2(6833).PressableOpacity;
         obj11 = { style: tmp.loadMoreButton, variant: "body-xs/semibold", color: "text-overlay-light", children: formatToPlainStringResult };
         tmp20Result = tmp20(PressableOpacity, obj10);
       }

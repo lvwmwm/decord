@@ -1,21 +1,21 @@
-// Module ID: 16817
-// Function ID: 16818
+// Module ID: 16884
+// Function ID: 16885
 // Name: BountiesNuxPromoSheet
-// Dependencies: [19, 17, 21, 5154, 575, 5581, 16816, 10579, 1112, 16818, 5686, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5645, 16883, 10645, 1113, 16885, 5750, 2]
 // Exports: default
 
-// Module 16817 (BountiesNuxPromoSheet)
+// Module 16884 (BountiesNuxPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import PromoSheet2 from "PromoSheet" /* 10579 */;
-import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 16816 */;
-import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 16818 */;
+import intl5 from "intl" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import PromoSheet2 from "PromoSheet" /* 10645 */;
+import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 16883 */;
+import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 16885 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

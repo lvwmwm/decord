@@ -1,17 +1,17 @@
-// Module ID: 12232
-// Function ID: 12233
+// Module ID: 12299
+// Function ID: 12300
 // Name: GuildRaidLockdownFeedbackActionSheet
-// Dependencies: [32, 19, 1071, 21, 5154, 1112, 8326, 5581, 7610, 7554, 6606, 6850, 6758, 7357, 5686, 5535, 2]
+// Dependencies: [32, 19, 1071, 21, 5218, 1113, 8391, 5645, 7675, 7619, 6670, 6915, 6823, 7422, 5750, 5599, 2]
 // Exports: default
 
-// Module 12232 (GuildRaidLockdownFeedbackActionSheet)
+// Module 12299 (GuildRaidLockdownFeedbackActionSheet)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, value;
@@ -52,29 +52,29 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
   const tmp3 = first1(react.useState(), 2);
   first1 = tmp3[0];
   react = tmp3[1];
-  let obj = { text: intl.string(guildId(1112).t["//3pvi"]), value: guildId(8326).RaidLockdownFeedbackType.DM_SPAM };
-  intl = guildId(1112).intl;
+  let obj = { text: intl.string(guildId(1113).t["//3pvi"]), value: guildId(8391).RaidLockdownFeedbackType.DM_SPAM };
+  intl = guildId(1113).intl;
   let items = [obj, , , , , ];
-  let obj2 = { text: intl2.string(guildId(1112).t.SdVsip), value: guildId(8326).RaidLockdownFeedbackType.MENTION_SPAM };
-  intl2 = guildId(1112).intl;
+  let obj2 = { text: intl2.string(guildId(1113).t.SdVsip), value: guildId(8391).RaidLockdownFeedbackType.MENTION_SPAM };
+  intl2 = guildId(1113).intl;
   items[1] = obj2;
-  let obj3 = { text: intl3.string(guildId(1112).t.uTiSVL), value: guildId(8326).RaidLockdownFeedbackType.CHANNEL_SPAM };
-  intl3 = guildId(1112).intl;
+  let obj3 = { text: intl3.string(guildId(1113).t.uTiSVL), value: guildId(8391).RaidLockdownFeedbackType.CHANNEL_SPAM };
+  intl3 = guildId(1113).intl;
   items[2] = obj3;
-  const obj4 = { text: intl4.string(guildId(1112).t.GQczU8), value: guildId(8326).RaidLockdownFeedbackType.SUS_NEW_MEMBERS };
-  intl4 = guildId(1112).intl;
+  const obj4 = { text: intl4.string(guildId(1113).t.GQczU8), value: guildId(8391).RaidLockdownFeedbackType.SUS_NEW_MEMBERS };
+  intl4 = guildId(1113).intl;
   items[3] = obj4;
-  const obj5 = { text: intl5.string(guildId(1112).t.AAgqy3), value: guildId(8326).RaidLockdownFeedbackType.CHANGING_SETTINGS };
-  intl5 = guildId(1112).intl;
+  const obj5 = { text: intl5.string(guildId(1113).t.AAgqy3), value: guildId(8391).RaidLockdownFeedbackType.CHANGING_SETTINGS };
+  intl5 = guildId(1113).intl;
   items[4] = obj5;
-  const obj6 = { text: intl6.string(guildId(1112).t.ryPKb7), value: guildId(8326).RaidLockdownFeedbackType.OTHER };
-  intl6 = guildId(1112).intl;
+  const obj6 = { text: intl6.string(guildId(1113).t.ryPKb7), value: guildId(8391).RaidLockdownFeedbackType.OTHER };
+  intl6 = guildId(1113).intl;
   items[5] = obj6;
   const obj7 = { startExpanded: true, header: closure_6(BottomSheetTitleHeader, obj8), children: tmp8(tmp9, obj9) };
-  const ActionSheet = guildId(7610).ActionSheet;
-  obj8 = { title: intl7.string(guildId(1112).t.f5hd9P) };
-  BottomSheetTitleHeader = guildId(7554).BottomSheetTitleHeader;
-  intl7 = guildId(1112).intl;
+  const ActionSheet = guildId(7675).ActionSheet;
+  obj8 = { title: intl7.string(guildId(1113).t.f5hd9P) };
+  BottomSheetTitleHeader = guildId(7619).BottomSheetTitleHeader;
+  intl7 = guildId(1113).intl;
   obj9 = { style: tmp.container, children: items1 };
   const obj10 = {
     hasIcons: false,
@@ -98,22 +98,22 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
       return closure_1_6(TableCheckboxRow, obj, value);
     })
   };
-  tmp9 = raid_lockdown_feedback_type(6606);
-  const TableRowGroup = guildId(6850).TableRowGroup;
+  tmp9 = raid_lockdown_feedback_type(6670);
+  const TableRowGroup = guildId(6915).TableRowGroup;
   items1 = [closure_6(TableRowGroup, obj10), , ];
-  let hasItem = raid_lockdown_feedback_type.includes(guildId(8326).RaidLockdownFeedbackType.OTHER);
+  let hasItem = raid_lockdown_feedback_type.includes(guildId(8391).RaidLockdownFeedbackType.OTHER);
   tmp8 = closure_7;
   if (hasItem) {
     const obj11 = {
       autoComplete: "off",
       value: first1,
-      placeholder: intl8.string(guildId(1112).t["PAM+JR"]),
+      placeholder: intl8.string(guildId(1113).t["PAM+JR"]),
       onChange: function handleTextInputChange(arg0) {
           closure_4(arg0);
         }
     };
-    const TextArea = tmp5(7357).TextArea;
-    intl8 = tmp5(1112).intl;
+    const TextArea = tmp5(7422).TextArea;
+    intl8 = tmp5(1113).intl;
     hasItem = tmp7(TextArea, obj11);
   }
   items1[1] = hasItem;
@@ -125,10 +125,10 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
       const obj3 = ActionSheetActionCreatorsDefault;
       obj3.hideActionSheet("GuildRaidLockdownFeedbackActionSheet");
     },
-    text: intl9.string(guildId(1112).t.nAt0rE)
+    text: intl9.string(guildId(1113).t.nAt0rE)
   };
-  const Button = tmp5(5686).Button;
-  intl9 = tmp5(1112).intl;
+  const Button = tmp5(5750).Button;
+  intl9 = tmp5(1113).intl;
   items1[2] = closure_6(Button, obj12);
   return closure_6(ActionSheet, obj7);
 };

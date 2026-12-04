@@ -1,8 +1,8 @@
-// Module ID: 18131
-// Function ID: 18132
+// Module ID: 18194
+// Function ID: 18195
 // Dependencies: [2]
 
-// Module 18131
+// Module 18194
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/powerups/level_background.png.js");

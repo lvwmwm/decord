@@ -1,15 +1,15 @@
-// Module ID: 1410
-// Function ID: 1411
+// Module ID: 1411
+// Function ID: 1412
 // Name: CustomTypingIndicatorTypes
-// Dependencies: [1401, 1411, 2]
+// Dependencies: [1402, 1412, 2]
 // Exports: getCustomTypingIndicatorConfigToSave, getCustomTypingIndicatorEmojisKey, getEffectiveCustomTypingIndicatorAnimation, hasCustomTypingIndicatorEmojis, isSameCustomTypingIndicatorStyle, isValidCustomTypingIndicatorEmojiSelection, parseServerTypingIndicatorStyle, serializeTypingIndicatorStyle, toCustomTypingIndicatorEmoji
 
-// Module 1410 (CustomTypingIndicatorTypes)
-import user from "user" /* 1401 */;
-import isEqualDefault from "isEqual" /* 1411 */;
+// Module 1411 (CustomTypingIndicatorTypes)
+import user from "user" /* 1402 */;
+import isEqualDefault from "isEqual" /* 1412 */;
 import size from "module_2" /* 2 */;
 
-const f83610 = (id) => {
+const f83808 = (id) => {
   let obj;
   if (null != id.id) {
     obj = { custom_emoji_id: id.id };
@@ -73,11 +73,11 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
   if (null != tmp) {
     let tmp15Result;
     if (null != tmp6) {
-      obj = { emojis: emojis.map(f83610), animation: null, typing_suggestion: null };
+      obj = { emojis: emojis.map(f83808), animation: null, typing_suggestion: null };
       emojis = tmp.emojis;
       ({ animation: obj.animation, typingSuggestion: obj.typing_suggestion } = tmp);
       const tmp15 = isEqualDefault;
-      const obj3 = { emojis: emojis1.map(f83610), animation: null, typing_suggestion: null };
+      const obj3 = { emojis: emojis1.map(f83808), animation: null, typing_suggestion: null };
       emojis1 = tmp6.emojis;
       ({ animation: obj2.animation, typingSuggestion: obj2.typing_suggestion } = tmp6);
       tmp15Result = tmp15(obj, obj3);
@@ -123,7 +123,7 @@ export function getEffectiveCustomTypingIndicatorAnimation(config) {
 }
 export function serializeTypingIndicatorStyle(typingIndicatorStyle) {
   let emojis;
-  const obj = { emojis: emojis.map(f83610), animation: typingIndicatorStyle.animation, typing_suggestion: typingIndicatorStyle.typingSuggestion };
+  const obj = { emojis: emojis.map(f83808), animation: typingIndicatorStyle.animation, typing_suggestion: typingIndicatorStyle.typingSuggestion };
   emojis = typingIndicatorStyle.emojis;
   return obj;
 }

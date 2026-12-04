@@ -1,9 +1,9 @@
-// Module ID: 5845
-// Function ID: 5846
+// Module ID: 5909
+// Function ID: 5910
 // Name: SoundshareStatsAggregator
 // Dependencies: [2]
 
-// Module 5845 (SoundshareStatsAggregator)
+// Module 5909 (SoundshareStatsAggregator)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/SoundshareStatsAggregator.tsx");

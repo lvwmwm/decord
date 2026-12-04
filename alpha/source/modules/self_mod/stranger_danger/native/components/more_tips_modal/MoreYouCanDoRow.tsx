@@ -1,12 +1,12 @@
-// Module ID: 11504
-// Function ID: 11505
+// Module ID: 11571
+// Function ID: 11572
 // Name: MoreYouCanDoRow
-// Dependencies: [19, 21, 6759, 2]
+// Dependencies: [19, 21, 6824, 2]
 // Exports: default
 
-// Module 11504 (MoreYouCanDoRow)
+// Module 11571 (MoreYouCanDoRow)
 import Fragment from "Fragment" /* 21 */;
-import TableRow from "TableRow" /* 6759 */;
+import TableRow from "TableRow" /* 6824 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

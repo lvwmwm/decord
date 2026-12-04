@@ -1,16 +1,16 @@
-// Module ID: 17974
-// Function ID: 17975
+// Module ID: 18037
+// Function ID: 18038
 // Name: getJankSurfaceName
-// Dependencies: [19, 5582, 17970, 17969, 5333, 17973, 2]
+// Dependencies: [19, 5646, 18033, 18032, 5397, 18036, 2]
 // Exports: attachJankActionSheetReporter, getJankSurfaceName, recordJankChannelDetailsOpen, setJankChannelDetailsOpen, setJankPanelOpen, setJankVoicePanelFocus, setJankVoicePanelTab
 
-// Module 17974 (getJankSurfaceName)
-import useChatLayout from "useChatLayout" /* 5333 */;
-import getJankScreenName from "getJankScreenName" /* 17969 */;
-import react_nativeDefault from "react-native" /* 17973 */;
+// Module 18037 (getJankSurfaceName)
+import useChatLayout from "useChatLayout" /* 5397 */;
+import getJankScreenName from "getJankScreenName" /* 18032 */;
+import react_nativeDefault from "react-native" /* 18036 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5582 */;
-import JankScreenConstants from "JankScreenConstants" /* 17970 */;
+import ActionSheetStore from "ActionSheetStore" /* 5646 */;
+import JankScreenConstants from "JankScreenConstants" /* 18033 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

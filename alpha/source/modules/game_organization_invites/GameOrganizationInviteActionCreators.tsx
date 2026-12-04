@@ -1,14 +1,14 @@
-// Module ID: 11899
-// Function ID: 11900
+// Module ID: 11966
+// Function ID: 11967
 // Name: GameOrganizationInviteActionCreators
-// Dependencies: [5, 11900, 11332, 11333, 1071, 5015, 572, 1286, 5826, 5824, 1265, 2]
+// Dependencies: [5, 11967, 11399, 11400, 1071, 5079, 572, 1287, 5890, 5888, 1266, 2]
 
-// Module 11899 (GameOrganizationInviteActionCreators)
+// Module 11966 (GameOrganizationInviteActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11900 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11332 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11333 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11967 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11399 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, characters, closure_2, invite;
@@ -96,7 +96,7 @@ let obj = {
             const tmp19 = new tmp(closure_2[8])(closure_2);
             tmp = tmp19;
             const obj12 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE", code: closure_129_0, error: obj13 };
-            obj13 = { code: tmp.code, message: tmp.message };
+            obj13 = { code: tmp.code, message: tmp.message, status: tmp.status };
             const obj4 = tmp(closure_2[6]);
             obj4.dispatch(obj12);
             throw closure_2;
@@ -117,11 +117,11 @@ let obj = {
             c5 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp39) {
-          closure_2 = tmp39;
+        } catch (tmp40) {
+          closure_2 = tmp40;
           if (0 === c3) {
             c5 = 3;
-            throw tmp39;
+            throw tmp40;
           } else {
             c4 = 2;
           }

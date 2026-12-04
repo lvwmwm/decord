@@ -1,19 +1,19 @@
-// Module ID: 15597
-// Function ID: 15598
+// Module ID: 15666
+// Function ID: 15667
 // Name: ConjureCustomWidgetSheet
-// Dependencies: [5, 32, 19, 17, 7763, 21, 5154, 575, 7638, 1112, 4356, 7718, 15595, 10607, 7722, 7610, 7554, 7357, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 7828, 21, 5218, 575, 7703, 1113, 4370, 7783, 15664, 10674, 7787, 7675, 7619, 7422, 5750, 2]
 // Exports: default
 
-// Module 15597 (ConjureCustomWidgetSheet)
+// Module 15666 (ConjureCustomWidgetSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4356 from "module_4356" /* 4356 */;
+import _modDef4370 from "module_4370" /* 4370 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap;
@@ -178,22 +178,22 @@ export default function ConjureCustomWidgetSheet() {
     }
   }), items);
   let obj = { startExpanded: true, keyboardShouldPersistTaps: "handled", header: closure_9(BottomSheetTitleHeader, obj2), children: tmp15(tmp16, obj3) };
-  const ActionSheet = value(7610).ActionSheet;
-  obj2 = { title: intl.string(_modDef4356.yI85oV) };
-  BottomSheetTitleHeader = value(7554).BottomSheetTitleHeader;
-  intl = value(1112).intl;
+  const ActionSheet = value(7675).ActionSheet;
+  obj2 = { title: intl.string(_modDef4370.yI85oV) };
+  BottomSheetTitleHeader = value(7619).BottomSheetTitleHeader;
+  intl = value(1113).intl;
   obj3 = { style: tmp.body, children: items1 };
-  let obj4 = { label: intl2.string(_modDef4356["09BSx3"]), placeholder: intl3.string(_modDef4356.K7zdCZ), description: intl4.string(_modDef4356.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(15595).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
-  const TextArea = value(7357).TextArea;
-  intl2 = value(1112).intl;
-  intl3 = value(1112).intl;
-  intl4 = value(1112).intl;
+  let obj4 = { label: intl2.string(_modDef4370["09BSx3"]), placeholder: intl3.string(_modDef4370.K7zdCZ), description: intl4.string(_modDef4370.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(15664).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
+  const TextArea = value(7422).TextArea;
+  intl2 = value(1113).intl;
+  intl3 = value(1113).intl;
+  intl4 = value(1113).intl;
   tmp15 = closure_10;
   tmp16 = View;
   items1 = [tmp11(TextArea, obj4), ];
-  let obj5 = { variant: "primary", text: intl5.string(_modDef4356.MDZXiK), onPress: callback1, loading: tmp7, disabled: null == memo };
-  const Button = tmp12(5686).Button;
-  intl5 = tmp12(1112).intl;
+  let obj5 = { variant: "primary", text: intl5.string(_modDef4370.MDZXiK), onPress: callback1, loading: tmp7, disabled: null == memo };
+  const Button = tmp12(5750).Button;
+  intl5 = tmp12(1113).intl;
   items1[1] = closure_9(Button, obj5);
   return closure_9(ActionSheet, obj);
 };

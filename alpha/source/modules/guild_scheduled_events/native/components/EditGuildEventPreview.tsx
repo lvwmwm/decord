@@ -1,23 +1,23 @@
-// Module ID: 9147
-// Function ID: 9148
+// Module ID: 9210
+// Function ID: 9211
 // Name: EditGuildEventPreview
-// Dependencies: [19, 17, 5003, 1071, 21, 5154, 575, 1380, 504, 5768, 9047, 9148, 5672, 1112, 9149, 1187, 9150, 9046, 7527, 9151, 5686, 9033, 5580, 9167, 2123, 2]
+// Dependencies: [19, 17, 5067, 1071, 21, 5218, 575, 1381, 504, 5832, 9110, 9211, 5736, 1113, 9212, 1188, 9213, 9109, 7592, 9214, 5750, 9096, 5644, 9230, 2124, 2]
 // Exports: default
 
-// Module 9147 (EditGuildEventPreview)
+// Module 9210 (EditGuildEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1187 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ScheduleUtils from "ScheduleUtils" /* 9033 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9046 */;
+import native from "native" /* 1188 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ScheduleUtils from "ScheduleUtils" /* 9096 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9109 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp9;
-const guildEventDetailsParser = tmp9(9150);
+const guildEventDetailsParser = tmp9(9213);
 function PreviewBody(event) {
   let channelContainer;
   let closure_2;
@@ -54,7 +54,7 @@ function PreviewBody(event) {
   const items1 = [channel_id];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channel_id), items1);
   const tmp5 = channel_id;
-  const tmp6 = channel_id(5768)(stateFromStores);
+  const tmp6 = channel_id(5832)(stateFromStores);
   dependencyMap = tmp6;
   let obj2 = require("EntityUtils");
   let locationFromEvent = obj2.getLocationFromEvent(event);
@@ -63,29 +63,29 @@ function PreviewBody(event) {
     tmp8 = locationFromEvent;
   }
   locationFromEvent = tmp8;
-  let tmp2Result = tmp2(9148);
+  let tmp2Result = tmp2(9211);
   eventLocationIconSource = tmp2Result.getEventLocationIconSource(event, stateFromStores, true);
   let obj3 = { style: tmp.header, children: items2 };
   let tmp9 = closure_7;
   let tmp11 = closure_6;
-  const obj4 = { style: tmp.headerTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp2(1112).t.yBsFE3) };
-  let Text = tmp2(5672).Text;
-  intl = tmp2(1112).intl;
+  const obj4 = { style: tmp.headerTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp2(1113).t.yBsFE3) };
+  let Text = tmp2(5736).Text;
+  intl = tmp2(1113).intl;
   items2 = [closure_6(Text, obj4), ];
   const obj5 = { style: tmp.headerSubtitle, accessibilityLabel: formatToPlainStringResult, variant: "body-sm/medium", color: "text-default", children: formatResult };
   formatToPlainStringResult = undefined;
-  const Text2 = tmp2(5672).Text;
+  const Text2 = tmp2(5736).Text;
   const tmp10 = locationFromEvent;
   if (null != stateFromStores) {
-    const intl2 = tmp2(1112).intl;
+    const intl2 = tmp2(1113).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const obj6 = { channelName: tmp5(9149)(obj7) };
-    const sxcQPE = tmp2(1112).t.sxcQPE;
+    const obj6 = { channelName: tmp5(9212)(obj7) };
+    const sxcQPE = tmp2(1113).t.sxcQPE;
     obj7 = { channel: stateFromStores };
     formatToPlainStringResult = formatToPlainString(sxcQPE, obj6);
   }
   if (null != stateFromStores) {
-    const intl4 = tmp2(1112).intl;
+    const intl4 = tmp2(1113).intl;
     const obj8 = {
       channelName: tmp8,
       channelHook() {
@@ -120,10 +120,10 @@ function PreviewBody(event) {
           return tmp(Fragment, obj3, str);
         }
     };
-    formatResult = intl4.format(tmp2(1112).t.f55NX0, obj8);
+    formatResult = intl4.format(tmp2(1113).t.f55NX0, obj8);
   } else {
-    const intl3 = tmp2(1112).intl;
-    formatResult = intl3.string(tmp2(1112).t.KDPFi9);
+    const intl3 = tmp2(1113).intl;
+    formatResult = intl3.string(tmp2(1113).t.KDPFi9);
   }
   items2[1] = tmp11(Text2, obj5);
   return tmp9(tmp10, obj3);

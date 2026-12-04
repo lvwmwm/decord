@@ -1,19 +1,19 @@
-// Module ID: 19108
-// Function ID: 19109
+// Module ID: 19176
+// Function ID: 19177
 // Name: ConjureLinkedAppConnector
-// Dependencies: [19, 17, 5155, 21, 575, 5154, 504, 1657, 5698, 6599, 19109, 7621, 2]
+// Dependencies: [19, 17, 5219, 21, 575, 5218, 504, 1658, 5762, 6663, 19177, 7686, 2]
 // Exports: default
 
-// Module 19108 (ConjureLinkedAppConnector)
+// Module 19176 (ConjureLinkedAppConnector)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import timingPresets from "timingPresets" /* 6599 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import timingPresets from "timingPresets" /* 6663 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -80,15 +80,15 @@ export default function ConjureLinkedAppConnector(flow) {
       const result = sharedValue.set(0);
       set = sharedValue.set;
       if ("both" === tmp) {
-        const withSequence = _mod1657.withSequence;
-        _mod1657;
+        const withSequence = _mod1658.withSequence;
+        _mod1658;
         const obj = timing_timing;
         const withTimingResult = obj.withTiming(1, timingPresets.timingSlow);
         const obj2 = timing_timing;
         withSequenceResult = withSequence(withTimingResult, obj2.withTiming(0, timingPresets.timingSlow));
       } else {
-        const withSequence2 = _mod1657.withSequence;
-        _mod1657;
+        const withSequence2 = _mod1658.withSequence;
+        _mod1658;
         const obj3 = timing_timing;
         const withTimingResult1 = obj3.withTiming(1, timingPresets.timingSlow);
         const obj4 = timing_timing;

@@ -1,41 +1,41 @@
-// Module ID: 7750
-// Function ID: 7751
+// Module ID: 7815
+// Function ID: 7816
 // Name: UserProfileStore
-// Dependencies: [2192, 1407, 502, 5025, 1070, 5537, 6005, 1071, 7751, 12, 7752, 7754, 7755, 1256, 4998, 2116, 2109, 7756, 1112, 7757, 7380, 7758, 510, 2]
+// Dependencies: [2193, 1408, 502, 5089, 1070, 5601, 6069, 1071, 7816, 12, 7817, 7819, 7820, 1257, 5062, 2117, 2110, 7821, 1113, 7822, 7445, 7823, 510, 2]
 
-// Module 7750 (UserProfileStore)
+// Module 7815 (UserProfileStore)
 import _modDef12 from "module_12" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
-import Timers from "Timers" /* 4998 */;
-import WidgetType from "WidgetType" /* 7751 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7756 */;
-import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7757 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7758 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import intl4 from "intl" /* 1113 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import Timers from "Timers" /* 5062 */;
+import WidgetType from "WidgetType" /* 7816 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7821 */;
+import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7822 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7823 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c24, set2, set3;
 
 let tmp;
-const GlobalUtils = tmp(1256);
-const UserProfileGameWidgetTypes = tmp(7752);
-const UserProfileApplicationWidgetTypes = tmp(7754);
-const UserProfileClipsGalleryWidgetTypes = tmp(7755);
-const f93831 = (user) => {
+const GlobalUtils = tmp(1257);
+const UserProfileGameWidgetTypes = tmp(7817);
+const UserProfileApplicationWidgetTypes = tmp(7819);
+const UserProfileClipsGalleryWidgetTypes = tmp(7820);
+const f94096 = (user) => {
   const str = user.user.username;
   return str.toLowerCase();
 };
-const f93837 = (id) => id.id;
+const f94102 = (id) => id.id;
 function createUserWidgetFromServer(data) {
   let mapped;
   const type = data.data.type;
@@ -104,14 +104,14 @@ function createUserWidgetFromSnapshot(type) {
             const self3 = this;
             const self4 = this;
             const obj2 = { id: id2, applicationId };
-            const applicationWidget = new tmp(7754).ApplicationWidget(obj2);
+            const applicationWidget = new tmp(7819).ApplicationWidget(obj2);
             return applicationWidget;
           } else if (WidgetType.WidgetType.CLIPS_GALLERY === type) {
             ({ id, clips } = type);
             const self = this;
             const self2 = this;
             obj = { id, clips };
-            const clipsGalleryWidget = new tmp(7755).ClipsGalleryWidget(obj);
+            const clipsGalleryWidget = new tmp(7820).ClipsGalleryWidget(obj);
             return clipsGalleryWidget;
           } else {
             const type2 = type.type;
@@ -122,7 +122,7 @@ function createUserWidgetFromSnapshot(type) {
   }
   ({ id: id3, type: type3, games } = type);
   const obj3 = { id: id3, type: type3, games };
-  const baseGameWidget = new tmp(7752).BaseGameWidget(obj3);
+  const baseGameWidget = new tmp(7817).BaseGameWidget(obj3);
   return baseGameWidget;
 }
 function checkUserProfileCollectiblesExpiration(id, guild_id) {
@@ -271,7 +271,7 @@ function handleMutualFriendsFetchSuccess(userId) {
     new UserRecord(obj2);
     return obj;
   });
-  const iter = mapped.sortBy(f93831);
+  const iter = mapped.sortBy(f94096);
   const result = set(userId, iter.value());
   const result1 = map4.set(userId.userId, userId.mutualFriends.length);
 }
@@ -356,7 +356,7 @@ function handleProfileFetch(arg0) {
       new UserRecord(obj2);
       return obj;
     });
-    const iter = mapped.sortBy(f93831);
+    const iter = mapped.sortBy(f94096);
     set3(id3, iter.value());
     const result3 = map4.set(userProfile.user.id, userProfile.mutual_friends.length);
   }
@@ -384,13 +384,13 @@ function handleProfileFetch(arg0) {
       const tieredTenureBadgeData = obj.getTieredTenureBadgeData(id.id);
       if ("premium" === id.id) {
         if (null != date) {
-          const intl2 = tmp(1112).intl;
+          const intl2 = tmp(1113).intl;
           const obj2 = { date };
-          let formatToPlainStringResult = intl2.formatToPlainString(tmp(1112).t["8zbGNR"], obj2);
+          let formatToPlainStringResult = intl2.formatToPlainString(tmp(1113).t["8zbGNR"], obj2);
           if (null != tieredTenureBadgeData) {
-            const intl3 = tmp(1112).intl;
+            const intl3 = tmp(1113).intl;
             const obj3 = { date };
-            formatToPlainStringResult = intl3.formatToPlainString(tmp(1112).t.Hu4jfi, obj3);
+            formatToPlainStringResult = intl3.formatToPlainString(tmp(1113).t.Hu4jfi, obj3);
           }
           const obj4 = { description: formatToPlainStringResult };
           const merged = Object.assign(id);
@@ -404,7 +404,7 @@ function handleProfileFetch(arg0) {
         if (null != date1) {
           const obj5 = { description: intl.formatToPlainString(intl4.t.IWkAq7, obj6) };
           const merged1 = Object.assign(id);
-          intl = tmp(1112).intl;
+          intl = tmp(1113).intl;
           tmp7 = obj5;
           obj6 = { date: tmp8 };
         }
@@ -423,7 +423,7 @@ function handleProfileFetch(arg0) {
       const _Set = Set;
       const self7 = this;
       const self8 = this;
-      new Set(mapped1.map(f93837));
+      new Set(mapped1.map(f94102));
       let found1;
       if (c24 != null) {
         const badges1 = tmp61.badges;
@@ -587,8 +587,8 @@ function handleProfileFetchFailure(arg0) {
   let value4 = map1.get(userId);
   obj = map1;
   if (value4 == null) {
-    value4 = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "color" };
-    const obj2 = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "color" };
+    value4 = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "unicodeVersion" };
+    const obj2 = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "unicodeVersion" };
   }
   const timestamp = Date.now();
   value4.fetchStartedAt = fetchStartedAt;
@@ -722,7 +722,7 @@ function handlePinBadgesToProfile(badges) {
       let found;
       const self = this;
       const self2 = this;
-      const set1 = new Set(badges.map(f93837));
+      const set1 = new Set(badges.map(f94102));
       if (obj != null) {
         const badges1 = tmp3.badges;
         found = badges1.filter((id) => !set1.has(id.id));

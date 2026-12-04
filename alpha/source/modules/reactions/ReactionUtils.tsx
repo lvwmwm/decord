@@ -1,16 +1,16 @@
-// Module ID: 5098
-// Function ID: 5099
+// Module ID: 5162
+// Function ID: 5163
 // Name: ReactionUtils
-// Dependencies: [502, 1071, 5099, 5100, 1112, 8351, 4979, 1257, 2]
+// Dependencies: [502, 1071, 5163, 5164, 1113, 8416, 5043, 1258, 2]
 // Exports: emojiEquals, getAccessibleEmojiDisplayName, getBurstAnalyticsSection, getReactionEmojiName, isCustomReactionEmojiId, isMeReaction, shouldApplyReaction, toReactionEmoji, updateReactionNotificationsSetting
 
-// Module 5098 (ReactionUtils)
-import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import NotificationConstants from "NotificationConstants" /* 5099 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8351 */;
+// Module 5162 (ReactionUtils)
+import intl2 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import NotificationConstants from "NotificationConstants" /* 5163 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ export function getAccessibleEmojiDisplayName(me, count, emoji, arg3) {
     PirBBE = t.PirBBE;
     tmp6 = tmp;
   }
-  const intl = tmp6(1112).intl;
+  const intl = tmp6(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { reactions: count, emojiName: str3 };
   if (null == emoji.id) {

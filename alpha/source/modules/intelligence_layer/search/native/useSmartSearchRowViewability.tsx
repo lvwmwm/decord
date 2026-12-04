@@ -1,15 +1,15 @@
-// Module ID: 19564
-// Function ID: 19565
+// Module ID: 19633
+// Function ID: 19634
 // Name: useSmartSearchRowViewability
-// Dependencies: [19, 2122, 5330, 13163, 1505, 5333, 13070, 13065, 504, 1091, 2]
+// Dependencies: [19, 2123, 5394, 13230, 1506, 5397, 13137, 13132, 504, 1091, 2]
 // Exports: useSmartSearchRowViewability
 
-// Module 19564 (useSmartSearchRowViewability)
-import useChatLayoutDefault from "useChatLayout" /* 5333 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13065 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13070 */;
+// Module 19633 (useSmartSearchRowViewability)
+import useChatLayoutDefault from "useChatLayout" /* 5397 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13132 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13137 */;
 import react from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2122 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 let state;
@@ -18,18 +18,18 @@ let result = size.fileFinishedImporting("modules/intelligence_layer/search/nativ
 
 export function useSmartSearchRowViewability() {
   let stateFromStores;
-  let obj = stateFromStores(5330);
+  let obj = stateFromStores(5394);
   const currentNavigationRouteName = obj.useCurrentNavigationRouteName();
-  const context = react.useContext(stateFromStores(13163).SwipeForMemberListContext);
-  const obj3 = stateFromStores(1505);
+  const context = react.useContext(stateFromStores(13230).SwipeForMemberListContext);
+  const obj3 = stateFromStores(1506);
   const isFocused = obj3.useIsFocused();
   let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
-  const obj4 = stateFromStores(5330);
+  const obj4 = stateFromStores(5394);
   let tmp6 = null != obj4.coerceChannelRoute({ name: currentNavigationRouteName });
   if (!tmp6) {
     if (isChatLockedOpen) {
       const obj5 = { name: currentNavigationRouteName };
-      const tmpResult = stateFromStores(5330);
+      const tmpResult = stateFromStores(5394);
       isChatLockedOpen = null != tmpResult.coerceGuildsRoute(obj5);
     }
     tmp6 = isChatLockedOpen;

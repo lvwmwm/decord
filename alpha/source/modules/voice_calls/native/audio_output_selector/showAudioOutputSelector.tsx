@@ -1,18 +1,18 @@
-// Module ID: 9199
-// Function ID: 9200
+// Module ID: 9262
+// Function ID: 9263
 // Name: showAudioOutputSelector
-// Dependencies: [17, 9200, 1380, 5581, 9201, 2123, 2]
+// Dependencies: [17, 9263, 1381, 5645, 9264, 2124, 2]
 // Exports: showAudioOutputSelector
 
-// Module 9199 (showAudioOutputSelector)
+// Module 9262 (showAudioOutputSelector)
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9200 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9263 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const asyncRequire = tmp(2123);
+const asyncRequire = tmp(2124);
 const NativeModules = react_native.NativeModules;
 let closure_4 = VoicePanelHeaderConstants.VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
 const result = size.fileFinishedImporting("modules/voice_calls/native/audio_output_selector/showAudioOutputSelector.tsx");
@@ -23,7 +23,7 @@ export function showAudioOutputSelector(channelId, isConnectedToVoiceChannel) {
   if (obj.isAndroid()) {
     const obj3 = { channelId, isConnectedToVoiceChannel };
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(9201, tmp2.paths), closure_4, obj3);
+    obj2.openLazy(asyncRequire(9264, tmp2.paths), closure_4, obj3);
   } else {
     const AudioRoutePicker = NativeModules.AudioRoutePicker;
     if (AudioRoutePicker != null) {

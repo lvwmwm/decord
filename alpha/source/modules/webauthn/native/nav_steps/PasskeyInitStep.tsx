@@ -1,20 +1,20 @@
-// Module ID: 16507
-// Function ID: 16508
+// Module ID: 16574
+// Function ID: 16575
 // Name: PasskeyInitStep
-// Dependencies: [5, 32, 19, 17, 16410, 1071, 21, 5154, 575, 504, 16508, 5672, 1112, 6000, 8003, 5886, 16500, 5579, 1187, 16512, 5581, 16513, 2123, 9926, 6850, 6759, 16514, 1504, 5835, 7234, 7819, 8147, 2]
+// Dependencies: [5, 32, 19, 17, 16477, 1071, 21, 5218, 575, 504, 16575, 5736, 1113, 6064, 8068, 5950, 16567, 5643, 1188, 16579, 5645, 16580, 2124, 9989, 6915, 6824, 16581, 1505, 5899, 7299, 7884, 8212, 2]
 // Exports: default
 
-// Module 16507 (PasskeyInitStep)
+// Module 16574 (PasskeyInitStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5835 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5899 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16410 */;
+import WebAuthnStore from "WebAuthnStore" /* 16477 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2, deleting, dependencyMap, setDeleting;
@@ -53,16 +53,16 @@ function CredentialList(navigation) {
     let tmp7 = View;
     let obj2 = { style: tmp3.upsellContainer, children: items1 };
     let tmp8 = closure_9;
-    items1 = [closure_9(tmp(16508).PasskeysSpotIllustration, { scale: 0.6 }), ];
-    let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: intl2.string(tmp(1112).t.FSNwFW) };
-    const Text = tmp(5672).Text;
-    intl2 = tmp(1112).intl;
+    items1 = [closure_9(tmp(16575).PasskeysSpotIllustration, { scale: 0.6 }), ];
+    let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: intl2.string(tmp(1113).t.FSNwFW) };
+    const Text = tmp(5736).Text;
+    intl2 = tmp(1113).intl;
     items1[1] = closure_9(Text, obj3);
     return closure_10(View, obj2);
   } else {
     let tmp5 = closure_9;
     let obj4 = {
-      title: intl.string(tmp(1112).t["4RIqrQ"]),
+      title: intl.string(tmp(1113).t["4RIqrQ"]),
       hasIcons: false,
       children: credentials.map((label) => {
           let ButtonGroup;
@@ -273,8 +273,8 @@ function CredentialList(navigation) {
           return tmp(TableRow, obj, label.id);
         })
     };
-    const TableRowGroup = tmp(6850).TableRowGroup;
-    intl = tmp(1112).intl;
+    const TableRowGroup = tmp(6915).TableRowGroup;
+    intl = tmp(1113).intl;
     return closure_9(TableRowGroup, obj4);
   }
 }

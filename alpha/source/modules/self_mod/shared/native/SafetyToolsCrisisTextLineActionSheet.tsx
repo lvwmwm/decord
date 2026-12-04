@@ -1,19 +1,19 @@
-// Module ID: 11516
-// Function ID: 11517
+// Module ID: 11583
+// Function ID: 11584
 // Name: SafetyToolsCrisisTextLineActionSheet
-// Dependencies: [19, 17, 11467, 21, 5154, 575, 11517, 1112, 5672, 5686, 5858, 11480, 2]
+// Dependencies: [19, 17, 11534, 21, 5218, 575, 11584, 1113, 5736, 5750, 5922, 11547, 2]
 // Exports: default
 
-// Module 11516 (SafetyToolsCrisisTextLineActionSheet)
+// Module 11583 (SafetyToolsCrisisTextLineActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11480 */;
-import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11517 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11547 */;
+import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11584 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 11467 */;
+import Constants from "Constants" /* 11534 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -48,18 +48,18 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   ({ channelId, recipientId, warningId, warningType, onClose } = trackAnalyticsEvent);
   const tmp = closure_8();
-  let obj = { hasHeaderBack: true, recipientId, warningId, warningType, headerTitle: intl.string(trackAnalyticsEvent(1112).t.NUMAsF), channelId, onClose, children: closure_7(View, obj2) };
+  let obj = { hasHeaderBack: true, recipientId, warningId, warningType, headerTitle: intl.string(trackAnalyticsEvent(1113).t.NUMAsF), channelId, onClose, children: closure_7(View, obj2) };
   const tmp2 = SafetyToolsActionSheetWrapperDefault;
-  intl = trackAnalyticsEvent(1112).intl;
+  intl = trackAnalyticsEvent(1113).intl;
   obj2 = { style: tmp.container, children: items };
-  const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.description, children: intl2.string(trackAnalyticsEvent(1112).t.uicS5l) };
-  const Text = trackAnalyticsEvent(5672).Text;
-  intl2 = trackAnalyticsEvent(1112).intl;
+  const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.description, children: intl2.string(trackAnalyticsEvent(1113).t.uicS5l) };
+  const Text = trackAnalyticsEvent(5736).Text;
+  intl2 = trackAnalyticsEvent(1113).intl;
   items = [closure_6(Text, obj3), , ];
   const obj4 = {
     variant: "secondary",
     size: "lg",
-    text: intl3.string(trackAnalyticsEvent(1112).t.lkUb4S),
+    text: intl3.string(trackAnalyticsEvent(1113).t.lkUb4S),
     grow: true,
     onPress() {
       const obj = LinkingDefault;
@@ -67,13 +67,13 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_SAFETY_TOOLS_CTL_SMS);
     }
   };
-  const Button = trackAnalyticsEvent(5686).Button;
-  intl3 = trackAnalyticsEvent(1112).intl;
+  const Button = trackAnalyticsEvent(5750).Button;
+  intl3 = trackAnalyticsEvent(1113).intl;
   items[1] = closure_6(Button, obj4);
   const obj5 = {
     variant: "secondary",
     size: "lg",
-    text: intl4.string(trackAnalyticsEvent(1112).t.ogLlvy),
+    text: intl4.string(trackAnalyticsEvent(1113).t.ogLlvy),
     grow: true,
     onPress() {
       const obj = LinkingDefault;
@@ -81,8 +81,8 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_SAFETY_TOOLS_CTL_WEB);
     }
   };
-  const Button2 = trackAnalyticsEvent(5686).Button;
-  intl4 = trackAnalyticsEvent(1112).intl;
+  const Button2 = trackAnalyticsEvent(5750).Button;
+  intl4 = trackAnalyticsEvent(1113).intl;
   items[2] = closure_6(Button2, obj5);
   return closure_6(tmp2, obj);
 };

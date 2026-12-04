@@ -1,13 +1,13 @@
-// Module ID: 10070
-// Function ID: 10071
+// Module ID: 10135
+// Function ID: 10136
 // Name: PremiumAnalyticsUtils
-// Dependencies: [1071, 1270, 2177, 1257, 2]
+// Dependencies: [1071, 1271, 2178, 1258, 2]
 // Exports: getBasePurchaseFlowAnalyticsFields, getNewAnalyticsLoadId, getPaymentFlowCompletedAnalyticsFields, getPaymentFlowStepAnalyticsFields, trackPremiumSubscriptionCancellationFlowStep, trackPremiumSubscriptionCancellationStarted
 
-// Module 10070 (PremiumAnalyticsUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
+// Module 10135 (PremiumAnalyticsUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 17780
-// Function ID: 17781
+// Module ID: 17843
+// Function ID: 17844
 // Name: CollectiblesShopViewAllCategoryItemsSetting
-// Dependencies: [1071, 11619, 16577, 17781, 2]
+// Dependencies: [1071, 11686, 16644, 17844, 2]
 
-// Module 17780 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 17843 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16577 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16644 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

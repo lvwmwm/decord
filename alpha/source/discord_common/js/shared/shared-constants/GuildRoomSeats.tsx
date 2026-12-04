@@ -1,9 +1,9 @@
-// Module ID: 11757
-// Function ID: 11758
+// Module ID: 11824
+// Function ID: 11825
 // Name: GuildRoomSeats
 // Dependencies: [2]
 
-// Module 11757 (GuildRoomSeats)
+// Module 11824 (GuildRoomSeats)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildRoomSeats.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 19146
-// Function ID: 19147
+// Module ID: 19214
+// Function ID: 19215
 // Name: conjurePageVisibility
-// Dependencies: [2122, 1071, 2]
+// Dependencies: [2123, 1071, 2]
 // Exports: isPageHidden, subscribePageVisibility
 
-// Module 19146 (conjurePageVisibility)
+// Module 19214 (conjurePageVisibility)
 import Constants from "Constants" /* 1071 */;
-import AppStateStore_mod from "AppStateStore" /* 2122 */;
+import AppStateStore_mod from "AppStateStore" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 let AppStateStore = AppStateStore_mod;

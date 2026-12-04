@@ -1,17 +1,17 @@
-// Module ID: 18177
-// Function ID: 18178
+// Module ID: 18240
+// Function ID: 18241
 // Name: ConjureNumberBadge
-// Dependencies: [19, 17, 21, 575, 5154, 5699, 1187, 2]
+// Dependencies: [19, 17, 21, 575, 5218, 5763, 1188, 2]
 // Exports: default
 
-// Module 18177 (ConjureNumberBadge)
+// Module 18240 (ConjureNumberBadge)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import native from "native" /* 1188 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;

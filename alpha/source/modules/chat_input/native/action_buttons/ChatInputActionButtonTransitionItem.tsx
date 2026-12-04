@@ -1,18 +1,18 @@
-// Module ID: 12954
-// Function ID: 12955
+// Module ID: 13021
+// Function ID: 13022
 // Name: ChatInputActionButtonTransitionItem
-// Dependencies: [19, 17, 12709, 21, 5215, 1657, 5698, 1710, 12955, 2]
+// Dependencies: [19, 17, 12776, 21, 5279, 1658, 5762, 1711, 13022, 2]
 // Exports: default, interactivityProps
 
-// Module 12954 (ChatInputActionButtonTransitionItem)
+// Module 13021 (ChatInputActionButtonTransitionItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import native from "native" /* 5215 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import ChatInputConstants from "ChatInputConstants" /* 12709 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 12955 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import native from "native" /* 5279 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import ChatInputConstants from "ChatInputConstants" /* 12776 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13022 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ function FadeTransitionItem(state) {
       const items = [closure_7, , ];
       const withTiming = timing_timing.withTiming;
       const tmpResult = timing_timing;
-      items[1] = _mod1710.scheduleOnRN;
+      items[1] = _mod1711.scheduleOnRN;
       items[2] = cleanup;
       let c0;
       let c1;
@@ -122,7 +122,7 @@ function BounceTransitionItem(state) {
   items = [closure_6.transitionItemCentered, animatedStyle];
   let str = "none";
   tmp(obj);
-  const View = _modDef1657.View;
+  const View = _modDef1658.View;
   const tmp3 = jsx;
   if (isInteractive) {
     str = "auto";

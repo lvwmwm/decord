@@ -1,19 +1,20 @@
-// Module ID: 6626
-// Function ID: 6627
+// Module ID: 6690
+// Function ID: 6691
 // Name: TermsFieldList
-// Dependencies: [19, 17, 21, 5154, 575, 5672, 1112, 6627, 6756, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 6691, 6820, 6821, 2]
 // Exports: default
 
-// Module 6626 (TermsFieldList)
+// Module 6690 (TermsFieldList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
-import TableRowDivider from "TableRowDivider" /* 6756 */;
+import intl2 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
+import MentionPillOffset from "MentionPillOffset" /* 6820 */;
+import TableRowDivider from "TableRowDivider" /* 6821 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -28,6 +29,7 @@ function TermsFieldListItem(rowNumber) {
   let intl;
   let items;
   let obj4;
+  let obj5;
   let rowCount;
   let rule;
   let rulesChannelId;
@@ -39,9 +41,10 @@ function TermsFieldListItem(rowNumber) {
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [hasOwnProperty(Text, obj2), ];
-  const obj3 = { style: tmp.termsRowContent, variant: "body-md/medium", children: obj4.parseGuildVerificationFormRule(rule, true, { channelId: rulesChannelId }) };
+  const obj3 = { style: tmp.termsRowContent, variant: "body-md/medium", children: obj4.parseGuildVerificationFormRule(rule, true, obj5) };
   const Text2 = Text_Text.Text;
   obj4 = MarkupUtilsDefault;
+  obj5 = { channelId: rulesChannelId, mentionPillOffsetY: MentionPillOffset.MENTION_PILL_OFFSET_Y };
   items[1] = hasOwnProperty(Text2, obj3);
   return metroRequire(View, obj);
 }
@@ -66,9 +69,9 @@ export default function TermsFieldList(rules) {
   let tmp = closure_8();
   dependencyMap = tmp;
   let obj = { children: items };
-  let obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(rules(1112).t.prJqwT) };
-  const Text = rules(5672).Text;
-  intl = rules(1112).intl;
+  let obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(rules(1113).t.prJqwT) };
+  const Text = rules(5736).Text;
+  intl = rules(1113).intl;
   items = [closure_5(Text, obj2), ];
   const obj3 = {
     accessibilityRole: "list",

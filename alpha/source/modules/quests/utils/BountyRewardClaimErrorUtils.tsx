@@ -1,11 +1,11 @@
-// Module ID: 16771
-// Function ID: 16772
+// Module ID: 16838
+// Function ID: 16839
 // Name: BountyRewardClaimErrorUtils
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: resolveBountyRewardClaimErrorMessage
 
-// Module 16771 (BountyRewardClaimErrorUtils)
-import intl2 from "intl" /* 1112 */;
+// Module 16838 (BountyRewardClaimErrorUtils)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set([260021]);

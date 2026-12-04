@@ -1,20 +1,20 @@
-// Module ID: 13905
-// Function ID: 13906
+// Module ID: 13970
+// Function ID: 13971
 // Name: PremiumGroupEducationActionSheet
-// Dependencies: [17, 2190, 21, 5154, 575, 7555, 6876, 5672, 1112, 3772, 2]
+// Dependencies: [17, 2191, 21, 5218, 575, 7620, 6941, 5736, 1113, 3786, 2]
 // Exports: default
 
-// Module 13905 (PremiumGroupEducationActionSheet)
+// Module 13970 (PremiumGroupEducationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2190 */;
-import _modDef3772 from "module_3772" /* 3772 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6876 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
+import intl2 from "intl" /* 1113 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2191 */;
+import _modDef3786 from "module_3786" /* 3786 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -46,7 +46,7 @@ export default function PremiumGroupEducationActionSheet(aboutText) {
   const obj5 = { style: tmp.aboutTextContainer, children: hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-overlay-light", children: aboutText }) };
   items[1] = hasOwnProperty(View, obj5);
   items1 = [metroRequire(View, obj3), ];
-  const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: intl.format(_modDef3772.ah1Ecm, obj7) };
+  const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: intl.format(_modDef3786.ah1Ecm, obj7) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   obj7 = { helpCenterLink: HELP_CENTER_LINK };

@@ -1,17 +1,17 @@
-// Module ID: 19931
-// Function ID: 19932
+// Module ID: 20000
+// Function ID: 20001
 // Name: useTextChannelPressEvents
-// Dependencies: [19, 5003, 7917, 5712, 10809, 18079, 10453, 2]
+// Dependencies: [19, 5067, 7982, 5776, 10875, 18142, 10519, 2]
 // Exports: useTextChannelPressEvents
 
-// Module 19931 (useTextChannelPressEvents)
-import transitionToChannel from "transitionToChannel" /* 5712 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10809 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18079 */;
+// Module 20000 (useTextChannelPressEvents)
+import transitionToChannel from "transitionToChannel" /* 5776 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10875 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18142 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/guild_channels/useTextChannelPressEvents.tsx");

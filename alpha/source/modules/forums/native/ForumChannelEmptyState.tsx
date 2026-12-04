@@ -1,16 +1,16 @@
-// Module ID: 13570
-// Function ID: 13571
+// Module ID: 13636
+// Function ID: 13637
 // Name: ForumChannelEmptyState
-// Dependencies: [19, 17, 21, 5154, 5161, 1632, 5866, 13571, 13572, 5672, 1112, 2]
+// Dependencies: [19, 17, 21, 5218, 5225, 1633, 5930, 13637, 13638, 5736, 1113, 2]
 
-// Module 13570 (ForumChannelEmptyState)
+// Module 13636 (ForumChannelEmptyState)
 import react_native from "react-native" /* 17 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import shared from "shared" /* 5161 */;
-import FastImageDefault from "FastImage" /* 5866 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import shared from "shared" /* 5225 */;
+import FastImageDefault from "FastImage" /* 5930 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -41,28 +41,28 @@ const memoResult = react.memo(function ForumChannelEmptyState(topViewHeight) {
   const tmp6 = hasOwnProperty;
   const tmp7 = View;
   if (obj3.isThemeLight(theme)) {
-    tmp4Result = tmp4(13571);
+    tmp4Result = tmp4(13637);
   } else {
-    tmp4Result = tmp4(13572);
+    tmp4Result = tmp4(13638);
   }
   items1 = [, , ];
   const obj4 = { source: tmp4Result, style: tmp.image };
   items1[0] = React3(tmp9, obj4);
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: formatToPlainStringResult };
-  const Text = tmp2(5672).Text;
-  const intl = tmp2(1112).intl;
+  const Text = tmp2(5736).Text;
+  const intl = tmp2(1113).intl;
   if (tagFilter.size > 0) {
     const obj6 = { numTags: tagFilter.size };
-    formatToPlainStringResult = intl.formatToPlainString(tmp2(1112).t.lvPci0, obj6);
+    formatToPlainStringResult = intl.formatToPlainString(tmp2(1113).t.lvPci0, obj6);
   } else {
-    formatToPlainStringResult = intl.string(tmp2(1112).t.PwTMG0);
+    formatToPlainStringResult = intl.string(tmp2(1113).t.PwTMG0);
   }
   items1[1] = React3(Text, obj5);
   const obj7 = { style: tmp.subtext, variant: "body-sm/medium", color: "text-default", children: formatToPlainStringResult1 };
-  const Text2 = tmp2(5672).Text;
-  const intl2 = tmp2(1112).intl;
+  const Text2 = tmp2(5736).Text;
+  const intl2 = tmp2(1113).intl;
   const formatToPlainString = intl2.formatToPlainString;
-  const t = tmp2(1112).t;
+  const t = tmp2(1113).t;
   if (tagFilter.size > 0) {
     const obj8 = { numTags: tagFilter.size };
     formatToPlainStringResult1 = formatToPlainString(t.AAeye1, obj8);

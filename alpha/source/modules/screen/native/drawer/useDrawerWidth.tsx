@@ -1,15 +1,15 @@
-// Module ID: 11642
-// Function ID: 11643
+// Module ID: 11709
+// Function ID: 11710
 // Name: useDrawerWidth
-// Dependencies: [5187, 1071, 5335, 5333, 11643, 504, 2]
+// Dependencies: [5251, 1071, 5399, 5397, 11710, 504, 2]
 // Exports: useDrawerWidth
 
-// Module 11642 (useDrawerWidth)
+// Module 11709 (useDrawerWidth)
 import get_initialized from "get initialized" /* 504 */;
-import useChatLayoutDefault from "useChatLayout" /* 5333 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5335 */;
-import useFoldSeamDefault from "useFoldSeam" /* 11643 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import useChatLayoutDefault from "useChatLayout" /* 5397 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5399 */;
+import useFoldSeamDefault from "useFoldSeam" /* 11710 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

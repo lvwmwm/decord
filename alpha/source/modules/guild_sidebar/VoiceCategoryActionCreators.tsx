@@ -1,10 +1,10 @@
-// Module ID: 18155
-// Function ID: 18156
+// Module ID: 18218
+// Function ID: 18219
 // Name: VoiceCategoryActionCreators
 // Dependencies: [572, 2]
 // Exports: voiceCategoryCollapse, voiceCategoryExpand
 
-// Module 18155 (VoiceCategoryActionCreators)
+// Module 18218 (VoiceCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

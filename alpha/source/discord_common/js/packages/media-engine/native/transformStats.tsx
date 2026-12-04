@@ -1,11 +1,11 @@
-// Module ID: 5450
-// Function ID: 5451
+// Module ID: 5514
+// Function ID: 5515
 // Name: transformStats
-// Dependencies: [5451, 2]
+// Dependencies: [5515, 2]
 // Exports: default
 
-// Module 5450 (transformStats)
-import transformStatsUtils from "transformStatsUtils" /* 5451 */;
+// Module 5514 (transformStats)
+import transformStatsUtils from "transformStatsUtils" /* 5515 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

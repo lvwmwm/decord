@@ -1,10 +1,10 @@
-// Module ID: 18028
-// Function ID: 18029
+// Module ID: 18091
+// Function ID: 18092
 // Name: ActiveChannelsActionCreators
-// Dependencies: [5, 1071, 572, 1286, 5826, 2]
+// Dependencies: [5, 1071, 572, 1287, 5890, 2]
 // Exports: fetchActiveChannels
 
-// Module 18028 (ActiveChannelsActionCreators)
+// Module 18091 (ActiveChannelsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

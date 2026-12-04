@@ -1,14 +1,14 @@
-// Module ID: 6843
-// Function ID: 6844
+// Module ID: 6908
+// Function ID: 6909
 // Name: XSmallIcon
-// Dependencies: [19, 21, 575, 5865, 6844, 2]
+// Dependencies: [19, 21, 575, 5929, 6909, 2]
 // Exports: XSmallIcon
 
-// Module 6843 (XSmallIcon)
+// Module 6908 (XSmallIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5865 */;
-import AssetRegistry from "AssetRegistry" /* 6844 */;
+import BaseIconImage2 from "BaseIconImage" /* 5929 */;
+import AssetRegistry from "AssetRegistry" /* 6909 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

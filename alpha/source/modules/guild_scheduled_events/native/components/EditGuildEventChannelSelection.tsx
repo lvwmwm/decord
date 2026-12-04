@@ -1,24 +1,24 @@
-// Module ID: 9083
-// Function ID: 9084
+// Module ID: 9146
+// Function ID: 9147
 // Name: EditGuildEventChannelSelection
-// Dependencies: [19, 17, 5086, 5096, 1388, 5782, 1071, 21, 5154, 9081, 9067, 5768, 504, 6658, 9069, 9070, 1112, 5672, 6759, 2022, 9084, 9040, 5581, 9065, 2123, 1187, 9066, 2]
+// Dependencies: [19, 17, 5150, 5160, 1389, 5846, 1071, 21, 5218, 9144, 9130, 5832, 504, 6722, 9132, 9133, 1113, 5736, 6824, 2023, 9147, 9103, 5645, 9128, 2124, 1188, 9129, 2]
 // Exports: default
 
-// Module 9083 (EditGuildEventChannelSelection)
+// Module 9146 (EditGuildEventChannelSelection)
 import react_native from "react-native" /* 17 */;
-import intl3 from "intl" /* 1112 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2022 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import StageChannelUpsellDefault from "StageChannelUpsell" /* 9084 */;
+import intl3 from "intl" /* 1113 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import StageChannelUpsellDefault from "StageChannelUpsell" /* 9147 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let constants;
@@ -58,11 +58,11 @@ export default function EditGuildEventChannelSelection(guild) {
   let closure_5 = tmp2;
   let tmp3 = guild;
   let tmp4 = dependencyMap;
-  let obj = guild(9081);
+  let obj = guild(9144);
   let closure_6 = obj.useGetEventChannelsByType(guild.id, channelType);
-  let obj2 = guild(9067);
+  let obj2 = guild(9130);
   const length = obj2.useChannelsUserCanStartStageIn(guild);
-  const tmp6 = channel(5768)(channel);
+  const tmp6 = channel(5832)(channel);
   let obj3 = guild(504);
   const items = [closure_5];
   let closure_8 = obj3.useStateFromStores(items, () => PermissionStore.can(constants.MANAGE_CHANNELS, guild));
@@ -71,20 +71,20 @@ export default function EditGuildEventChannelSelection(guild) {
   const obj4 = guild(504);
   constants = obj4.useStateFromStores(items1, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId), items2);
   if (null != channel) {
-    const tmp3Result = tmp3(6658);
+    const tmp3Result = tmp3(6722);
     channelIcon = tmp3Result.getChannelIcon(channel);
   } else {
-    channelIcon = tmp5(9069);
+    channelIcon = tmp5(9132);
   }
   if (null != channel) {
-    const tmp3Result2 = tmp3(6658);
+    const tmp3Result2 = tmp3(6722);
     LocationIcon = tmp3Result2.getChannelIconComponent(channel);
   } else {
-    LocationIcon = tmp3(9070).LocationIcon;
+    LocationIcon = tmp3(9133).LocationIcon;
   }
-  let intl = tmp3(1112).intl;
+  let intl = tmp3(1113).intl;
   let string = intl.string;
-  let t = tmp3(1112).t;
+  let t = tmp3(1113).t;
   if (tmp2) {
     stringResult = string(t.S7GjDz);
   } else {
@@ -96,12 +96,12 @@ export default function EditGuildEventChannelSelection(guild) {
   let tmp10 = View;
   items4 = [, ];
   const obj6 = { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult };
-  items4[0] = closure_11(tmp3(5672).Heading, obj6);
+  items4[0] = closure_11(tmp3(5736).Heading, obj6);
   const obj7 = {
     start: true,
     end: true,
     accessibilityLabel: stringResult,
-    accessibilityHint: intl2.string(tmp3(1112).t.AaXbMD),
+    accessibilityHint: intl2.string(tmp3(1113).t.AaXbMD),
     accessibilityValue: { text: tmp12 },
     accessibilityRole: "button",
     onPress: function handleSelectChannel() {
@@ -137,7 +137,7 @@ export default function EditGuildEventChannelSelection(guild) {
       }
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
-      const tmp10 = asyncRequire(9065, tmp.paths);
+      const tmp10 = asyncRequire(9128, tmp.paths);
       const intl = intl3.intl;
       const string = intl.string;
       const t = intl3.t;
@@ -169,21 +169,21 @@ export default function EditGuildEventChannelSelection(guild) {
       openLazy(tmp10, "SelectUpdatesChannel", obj3);
     },
     icon: tmp11Result,
-    label: closure_11(tmp3(5672).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 }),
+    label: closure_11(tmp3(5736).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 }),
     trailing: closure_11(Icon, obj9),
     arrow: false
   };
-  const TableRow = tmp3(6759).TableRow;
-  intl2 = tmp3(1112).intl;
+  const TableRow = tmp3(6824).TableRow;
+  intl2 = tmp3(1113).intl;
   tmp12 = tmp6;
   if (null != LocationIcon) {
     tmp11Result = tmp11(LocationIcon, {});
   } else {
     const obj8 = { source: channelIcon };
-    tmp11Result = tmp11(tmp3(1187).Icon, obj8);
+    tmp11Result = tmp11(tmp3(1188).Icon, obj8);
   }
-  obj9 = { source: channel(9066) };
-  Icon = tmp3(1187).Icon;
+  obj9 = { source: channel(9129) };
+  Icon = tmp3(1188).Icon;
   items4[1] = closure_11(TableRow, obj7);
   return tmp9(tmp10, obj5);
 };

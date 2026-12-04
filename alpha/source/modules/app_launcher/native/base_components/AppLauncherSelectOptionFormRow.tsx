@@ -1,15 +1,15 @@
-// Module ID: 12897
-// Function ID: 12898
+// Module ID: 12964
+// Function ID: 12965
 // Name: AppLauncherSelectOptionFormRow
-// Dependencies: [19, 21, 5154, 575, 12890, 8147, 5672, 6772, 2]
+// Dependencies: [19, 21, 5218, 575, 12957, 8212, 5736, 6837, 2]
 // Exports: default
 
-// Module 12897 (AppLauncherSelectOptionFormRow)
+// Module 12964 (AppLauncherSelectOptionFormRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
+import Text_Text from "Text/Text" /* 5736 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ export default function AppLauncherSelectOptionFormRow(arg0) {
   const tmp2 = closure_3();
   const obj = require("useAnimationDelayedAutoFocus");
   const animationDelayedAutoFocus = obj.useAnimationDelayedAutoFocus(autoFocus, onPress);
-  const FormRow = require("module_8147").FormRow;
+  const FormRow = require("module_8212").FormRow;
   let str = "body-md/medium";
   const Text = require("Text/Text").Text;
   if (selected) {

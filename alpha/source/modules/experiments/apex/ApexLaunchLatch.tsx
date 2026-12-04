@@ -1,15 +1,15 @@
-// Module ID: 1387
-// Function ID: 1388
+// Module ID: 1388
+// Function ID: 1389
 // Name: ApexLaunchLatch
-// Dependencies: [32, 502, 1082, 4, 510, 1252, 1253, 1254, 2]
+// Dependencies: [32, 502, 1082, 4, 510, 1253, 1254, 1255, 2]
 
-// Module 1387 (ApexLaunchLatch)
+// Module 1388 (ApexLaunchLatch)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1082 */;
-import _modDef1252 from "module_1252" /* 1252 */;
-import ApexLaunchLatchFlags from "ApexLaunchLatchFlags" /* 1253 */;
-import ApexUnitUtils from "ApexUnitUtils" /* 1254 */;
+import _modDef1253 from "module_1253" /* 1253 */;
+import ApexLaunchLatchFlags from "ApexLaunchLatchFlags" /* 1254 */;
+import ApexUnitUtils from "ApexUnitUtils" /* 1255 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -241,7 +241,7 @@ class ApexLaunchLatch {
       let tmp4;
       if (launchUserEvaluation != null) {
         const assignments = launchUserEvaluation.assignments;
-        const obj = _modDef1252;
+        const obj = _modDef1253;
         tmp4 = assignments[obj.v3(obj, experimentName)];
       }
       hasItem = null != tmp4;
@@ -277,7 +277,7 @@ class ApexLaunchLatch {
       }
       if (launchUserEvaluation != null) {
         const assignments = launchUserEvaluation.assignments;
-        const obj = _modDef1252;
+        const obj = _modDef1253;
         tmp8 = assignments[obj.v3(obj, experimentName)];
       }
       let str3 = "latch_no_unit";

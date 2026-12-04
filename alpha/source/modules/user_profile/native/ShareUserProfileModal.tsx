@@ -1,28 +1,28 @@
-// Module ID: 15460
-// Function ID: 15461
+// Module ID: 15530
+// Function ID: 15531
 // Name: ShareUserProfileModal
-// Dependencies: [5, 32, 19, 17, 8914, 8915, 21, 5154, 575, 14482, 2123, 5594, 1112, 15459, 15461, 15462, 1256, 8938, 5712, 5861, 8972, 5583, 5584, 7602, 5860, 1498, 1380, 8975, 7819, 5875, 10392, 13599, 13609, 2]
+// Dependencies: [5, 32, 19, 17, 8977, 8978, 21, 5218, 575, 14550, 2124, 5658, 1113, 15529, 15531, 15532, 1257, 9001, 5776, 5925, 9035, 5647, 5648, 7667, 5924, 1499, 1381, 9038, 7884, 5939, 10458, 13665, 13675, 2]
 // Exports: default
 
-// Module 15460 (ShareUserProfileModal)
+// Module 15530 (ShareUserProfileModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5584 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import LinkIcon from "LinkIcon" /* 5875 */;
-import ClipboardUtils from "ClipboardUtils" /* 7602 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7819 */;
-import ForwardConstants from "ForwardConstants" /* 8914 */;
-import UserRowConstants from "UserRowConstants" /* 8915 */;
-import getUserProfileLinkDefault from "getUserProfileLink" /* 15461 */;
+import intl5 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import LinkIcon from "LinkIcon" /* 5939 */;
+import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7884 */;
+import ForwardConstants from "ForwardConstants" /* 8977 */;
+import UserRowConstants from "UserRowConstants" /* 8978 */;
+import getUserProfileLinkDefault from "getUserProfileLink" /* 15531 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c3, dependencyMap;
@@ -210,7 +210,7 @@ export default function ShareUserProfileModal(userId) {
     const obj3 = ToastUtils;
     obj3.presentLinkCopied();
   }, items2);
-  height = memo(1498)({ ignoreKeyboard: true }).height;
+  height = memo(1499)({ ignoreKeyboard: true }).height;
   const items3 = [height];
   let obj = {
     style: height.useMemo(() => {
@@ -221,7 +221,7 @@ export default function ShareUserProfileModal(userId) {
     children: items4
   };
   let obj2 = {
-    title: intl.string(userId(1112).t["sFN1/M"]),
+    title: intl.string(userId(1113).t["sFN1/M"]),
     subtitleColor: "text-feedback-warning",
     subtitle: formatToPlainStringResult,
     headerRight(arg0) {
@@ -232,35 +232,35 @@ export default function ShareUserProfileModal(userId) {
       intl = intl5.intl;
       return React4(HeaderActionButton, obj);
     },
-    onClose: tmp16(15459).closeShareUserProfileModal
+    onClose: tmp16(15529).closeShareUserProfileModal
   };
-  const tmp15 = memo(8975);
-  intl = userId(1112).intl;
+  const tmp15 = memo(9038);
+  intl = userId(1113).intl;
   formatToPlainStringResult = undefined;
   const tmp7 = MAX_DESTINATION_COUNT;
   if (length >= MAX_DESTINATION_COUNT) {
-    let intl2 = tmp16(1112).intl;
+    let intl2 = tmp16(1113).intl;
     let obj3 = { count: tmp7 };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp16(1112).t["3Fbkir"], obj3);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp16(1113).t["3Fbkir"], obj3);
   }
   items4 = [tmp14(tmp15, obj2), ];
   let obj4 = { style: tmp.container, children: items5 };
-  items5 = [tmp14(tmp10(10392), { absolute: true }), , ];
+  items5 = [tmp14(tmp10(10458), { absolute: true }), , ];
   let obj5 = { disableGradient: true, disableStickySections: true, initialSelectedDestinations, insetEnd: 0, onSelectedDestinationChange: tmp6, rowMode: UserRowModes.TOGGLE, disableSelection: tmp8 };
-  items5[1] = closure_9(memo(13599), obj5);
+  items5[1] = closure_9(memo(13665), obj5);
   let obj6 = { disabled: tmp4, floatingBackgroundColor: tmp.container.backgroundColor, isVisible: length > 0, loading: tmp4, onPress: tmp18, text: stringResult };
   tmp18 = undefined;
-  const ModalFloatingAction = tmp16(13609).ModalFloatingAction;
+  const ModalFloatingAction = tmp16(13675).ModalFloatingAction;
   if (!tmp4) {
     tmp18 = callback;
   }
   if (1 === first.length) {
-    const intl4 = tmp16(1112).intl;
-    stringResult = intl4.string(tmp16(1112).t.TXNS7S);
+    const intl4 = tmp16(1113).intl;
+    stringResult = intl4.string(tmp16(1113).t.TXNS7S);
   } else {
-    const intl3 = tmp16(1112).intl;
+    const intl3 = tmp16(1113).intl;
     let obj7 = { count: first.length };
-    stringResult = intl3.formatToPlainString(tmp16(1112).t.jWtYUm, obj7);
+    stringResult = intl3.formatToPlainString(tmp16(1113).t.jWtYUm, obj7);
   }
   items5[2] = closure_9(ModalFloatingAction, obj6);
   items4[1] = closure_10(View, obj4);

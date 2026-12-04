@@ -1,18 +1,18 @@
-// Module ID: 11872
-// Function ID: 11873
+// Module ID: 11939
+// Function ID: 11940
 // Name: contentHandlers
-// Dependencies: [5, 11812, 8969, 7885, 5858, 11873, 11674, 5723, 7596, 5581, 11888, 2123, 11, 4979, 1112, 7602, 5860, 5579, 10909, 2]
+// Dependencies: [5, 11879, 9032, 7950, 5922, 11940, 11741, 5787, 7661, 5645, 11955, 2124, 11, 5043, 1113, 7667, 5924, 5643, 10975, 2]
 
-// Module 11872 (contentHandlers)
+// Module 11939 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import ClipboardUtils from "ClipboardUtils" /* 7602 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10909 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11812 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10975 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11879 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = {
     let roleId;
     let roleName;
     let userId;
-    let obj = parsedUserId(11674);
+    let obj = parsedUserId(11741);
     const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
     ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
     ({ roleId, guildId } = nativeSyntheticEventData);
@@ -64,7 +64,7 @@ let obj = {
         if (null != guildId) {
           const obj3 = { guildId, roleId, channelId };
           const obj7 = ActionSheetActionCreatorsDefault;
-          obj7.openLazy(parsedUserId(2123)(11888, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+          obj7.openLazy(parsedUserId(2124)(11955, dependencyMap.paths), "RoleMembersActionSheet", obj3);
         }
       }
       if ("@everyone" === roleName) {
@@ -72,18 +72,18 @@ let obj = {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj4 = { guildId, roleId: obj6.castGuildIdAsEveryoneGuildRoleId(guildId), channelId };
           ActionSheetActionCreatorsDefault;
-          const tmp12 = parsedUserId(2123)(11888, dependencyMap.paths);
+          const tmp12 = parsedUserId(2124)(11955, dependencyMap.paths);
           obj6 = SnowflakeUtilsDefault;
           openLazy(tmp12, "RoleMembersActionSheet", obj4);
         }
       }
       if (null == roleName) {
-        const DeveloperMode = tmp(4979).DeveloperMode;
+        const DeveloperMode = tmp(5043).DeveloperMode;
         if (DeveloperMode.getSetting()) {
           let obj9;
           if (null != parsedUserId) {
             const obj5 = {
-              secondaryConfirmText: intl.string(parsedUserId(1112).t["/AXYnE"]),
+              secondaryConfirmText: intl.string(parsedUserId(1113).t["/AXYnE"]),
               onConfirmSecondary() {
                         const obj = ClipboardUtils;
                         obj.copy(parsedUserId);
@@ -91,15 +91,15 @@ let obj = {
                         const result = obj2.presentCopiedToClipboard();
                       }
             };
-            intl = tmp(1112).intl;
+            intl = tmp(1113).intl;
             obj9 = obj5;
           }
-          const obj8 = { title: intl2.string(parsedUserId(1112).t.r0DLNm), body: intl3.string(parsedUserId(1112).t.Fqqbhg), confirmText: intl4.string(parsedUserId(1112).t.BddRzS), isDismissable: true };
+          const obj8 = { title: intl2.string(parsedUserId(1113).t.r0DLNm), body: intl3.string(parsedUserId(1113).t.Fqqbhg), confirmText: intl4.string(parsedUserId(1113).t.BddRzS), isDismissable: true };
           const show = AlertActionCreatorsDefault.show;
           AlertActionCreatorsDefault;
-          intl2 = tmp(1112).intl;
-          intl3 = tmp(1112).intl;
-          intl4 = tmp(1112).intl;
+          intl2 = tmp(1113).intl;
+          intl3 = tmp(1113).intl;
+          intl4 = tmp(1113).intl;
           const merged = Object.assign(obj9);
           show(obj8);
         }

@@ -1,20 +1,20 @@
-// Module ID: 14067
-// Function ID: 14068
+// Module ID: 14132
+// Function ID: 14133
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 5002, 5349, 5830, 1071, 5350, 1088, 14068, 568, 1107, 1257, 5075, 7694, 7744, 7742, 5356, 14069, 7745, 5357, 7690, 2123, 14071, 14072, 2]
+// Dependencies: [5, 32, 5066, 5413, 5894, 1071, 5414, 1088, 14133, 568, 1108, 1258, 5139, 7759, 7809, 7807, 5420, 14134, 7810, 5421, 7755, 2124, 14136, 14137, 2]
 
-// Module 14067 (PostMessageTransport)
+// Module 14132 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5350 */;
-import RPCErrorDefault from "RPCError" /* 7694 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7744 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14068 */;
+import FramesConstants from "FramesConstants" /* 5414 */;
+import RPCErrorDefault from "RPCError" /* 7759 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7809 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14133 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import FramesStore from "FramesStore" /* 5349 */;
-import Constants_mod from "Constants" /* 5830 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import FramesStore from "FramesStore" /* 5413 */;
+import Constants_mod from "Constants" /* 5894 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7742).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7807).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {

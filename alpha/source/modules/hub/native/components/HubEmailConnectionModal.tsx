@@ -1,22 +1,22 @@
-// Module ID: 13526
-// Function ID: 13527
+// Module ID: 13592
+// Function ID: 13593
 // Name: HubEmailConnectionModal
-// Dependencies: [19, 13516, 21, 5154, 6845, 6787, 13527, 1265, 13530, 13537, 13539, 13540, 13541, 13544, 7527, 1504, 6622, 13546, 7271, 1112, 2]
+// Dependencies: [19, 13582, 21, 5218, 6910, 6852, 13593, 1266, 13596, 13603, 13605, 13606, 13607, 13610, 7592, 1505, 6686, 13612, 7336, 1113, 2]
 // Exports: HubEmailConnectionScreen, default
 
-// Module 13526 (HubEmailConnectionModal)
+// Module 13592 (HubEmailConnectionModal)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import useNavigation from "useNavigation" /* 1504 */;
-import reactDefault from "react" /* 6622 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
-import Navigator2 from "Navigator" /* 7271 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import HubConstants from "HubConstants" /* 13516 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13546 */;
+import intl2 from "intl" /* 1113 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import reactDefault from "react" /* 6686 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import Navigator2 from "Navigator" /* 7336 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import HubConstants from "HubConstants" /* 13582 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13612 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -106,7 +106,7 @@ export default function HubEmailConnectionModal(arg0) {
         return navigation(tmp, obj);
       }
     };
-    obj6[HubEmailConnectionSteps.VERIFY_EMAIL] = { impressionName: tmp9(1265).ImpressionNames.HUB_EMAIL_SIGNUP, impressionProperties, fullscreen: true, headerLeft: headerBackButton, headerTitle, render };
+    obj6[HubEmailConnectionSteps.VERIFY_EMAIL] = { impressionName: tmp9(1266).ImpressionNames.HUB_EMAIL_SIGNUP, impressionProperties, fullscreen: true, headerLeft: headerBackButton, headerTitle, render };
     obj6[HubEmailConnectionSteps.EMAIL_WAITLIST] = {
       fullscreen: true,
       headerTitle() {
@@ -165,7 +165,7 @@ export default function HubEmailConnectionModal(arg0) {
         return navigation(tmp, obj);
       }
     };
-    ({ impressionName: tmp9(1265).ImpressionNames.HUB_EMAIL_SIGNUP, impressionProperties, fullscreen: true, headerLeft: headerBackButton, headerTitle, render });
+    ({ impressionName: tmp9(1266).ImpressionNames.HUB_EMAIL_SIGNUP, impressionProperties, fullscreen: true, headerLeft: headerBackButton, headerTitle, render });
     return obj5;
   });
   ({ screens, initialRouteStack } = tmp);

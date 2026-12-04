@@ -1,17 +1,17 @@
-// Module ID: 17260
-// Function ID: 17261
+// Module ID: 17323
+// Function ID: 17324
 // Name: FloatingApplyButton
-// Dependencies: [19, 5155, 1628, 21, 504, 1632, 1657, 575, 5683, 5583, 5686, 2]
+// Dependencies: [19, 5219, 1629, 21, 504, 1633, 1658, 575, 5747, 5647, 5750, 2]
 // Exports: default
 
-// Module 17260 (FloatingApplyButton)
+// Module 17323 (FloatingApplyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1628 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = MediaKeyboardConstants.MEDIA_PICKER_SEND_BUTTON_SPRING;
@@ -44,7 +44,7 @@ export default function FloatingApplyButton(renderButton) {
   const items1 = [closure_7, visible];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = onPress(1657);
+  const obj2 = onPress(1658);
   class FloatingApplyButtonTsx1 {
     constructor() {
       let pointerEvents = "none";
@@ -60,11 +60,11 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx1.__initData = tmp5;
   const animatedProps = obj2.useAnimatedProps(FloatingApplyButtonTsx1);
   const items3 = [closure_8, visible, , , , ];
-  const useAnimatedStyle = tmp(1657).useAnimatedStyle;
-  onPress(1657);
+  const useAnimatedStyle = tmp(1658).useAnimatedStyle;
+  onPress(1658);
   items3[2] = nativeDefault;
   items3[3] = stateFromStores;
-  items3[4] = onPress(5683).withSpring;
+  items3[4] = onPress(5747).withSpring;
   items3[5] = closure_5;
   c0 = undefined;
   let c1;
@@ -117,16 +117,16 @@ export default function FloatingApplyButton(renderButton) {
     const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     onPress();
   }, items5);
-  const View = tmp4(1657).View;
+  const View = tmp4(1658).View;
   let renderButtonResult;
-  const View2 = tmp4(1657).View;
+  const View2 = tmp4(1658).View;
   if (renderButton != null) {
     const obj5 = { text, disabled, onPress: callback };
     renderButtonResult = renderButton(obj5);
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading };
-    renderButtonResult = tmp17(tmp(5686).Button, obj6);
+    renderButtonResult = tmp17(tmp(5750).Button, obj6);
   }
   return <View style={animatedStyle}>{null}</View>;
 };

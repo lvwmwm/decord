@@ -1,22 +1,22 @@
-// Module ID: 14480
-// Function ID: 14481
+// Module ID: 14548
+// Function ID: 14549
 // Name: ShareChatInput
-// Dependencies: [32, 19, 17, 1071, 21, 5154, 575, 1380, 9873, 8155, 1112, 6768, 9415, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 1381, 9936, 8220, 1113, 6833, 9478, 2]
 // Exports: default
 
-// Module 14480 (ShareChatInput)
+// Module 14548 (ShareChatInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import Pressables from "Pressables" /* 6768 */;
-import ReactionIcon from "ReactionIcon" /* 9415 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9873 */;
+import intl4 from "intl" /* 1113 */;
+import Pressables from "Pressables" /* 6833 */;
+import ReactionIcon from "ReactionIcon" /* 9478 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9936 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let PX_8;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FormInputDefault = tmp2(8155);
+const FormInputDefault = tmp2(8220);
 const View = react_native.View;
 const Fonts = Constants.Fonts;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);

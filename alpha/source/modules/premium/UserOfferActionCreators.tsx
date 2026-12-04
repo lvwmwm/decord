@@ -1,17 +1,17 @@
-// Module ID: 8516
-// Function ID: 8517
+// Module ID: 8581
+// Function ID: 8582
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8517, 5969, 5965, 1071, 1380, 572, 1257, 1286, 1243, 5186, 4987, 4984, 2]
+// Dependencies: [5, 8582, 6033, 6029, 1071, 1381, 572, 1258, 1287, 1244, 5250, 5051, 5048, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8516 (UserOfferActionCreators)
+// Module 8581 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8517 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 5969 */;
-import UserOfferStore from "UserOfferStore" /* 5965 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8582 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
+import UserOfferStore from "UserOfferStore" /* 6029 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "useEffect", paymentGatewayOverride: "color" };
+                obj5 = { offerId: "fileBytes", paymentGatewayOverride: "AnalyticEvents" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;
@@ -405,7 +405,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
     }
     const _JSON = JSON;
     const obj5 = { payment_gateway: GOOGLE, trigger_type: triggerType, trigger_location_stack, trigger_metadata: JSON.stringify(tmp6), trigger_uptime_app: obj.getUptimeForTrigger() };
-    const HTTP = tmp7(1286).HTTP;
+    const HTTP = tmp7(1287).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     const postResult = HTTP.post(request);
     postResult.then((body) => {

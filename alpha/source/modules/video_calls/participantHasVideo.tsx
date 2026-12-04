@@ -1,14 +1,14 @@
-// Module ID: 11433
-// Function ID: 11434
+// Module ID: 11500
+// Function ID: 11501
 // Name: participantHasVideo
-// Dependencies: [502, 2135, 5362, 5366, 504, 2]
+// Dependencies: [502, 2136, 5426, 5430, 504, 2]
 // Exports: default, useCanRenderParticipantVideo
 
-// Module 11433 (participantHasVideo)
-import Constants from "Constants" /* 5366 */;
+// Module 11500 (participantHasVideo)
+import Constants from "Constants" /* 5430 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import CallConstants from "CallConstants" /* 5362 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import CallConstants from "CallConstants" /* 5426 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

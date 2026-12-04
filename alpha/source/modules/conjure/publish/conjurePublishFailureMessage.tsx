@@ -1,12 +1,12 @@
-// Module ID: 10630
-// Function ID: 10631
+// Module ID: 10697
+// Function ID: 10698
 // Name: conjurePublishFailureMessage
-// Dependencies: [1112, 4356, 2]
+// Dependencies: [1113, 4370, 2]
 // Exports: default
 
-// Module 10630 (conjurePublishFailureMessage)
-import intl3 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
+// Module 10697 (conjurePublishFailureMessage)
+import intl3 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishFailureMessage.tsx");
@@ -20,10 +20,10 @@ export default function conjurePublishFailureMessage(detail) {
     let stringResult;
     if (20088 === detail.code) {
       const intl2 = intl3.intl;
-      stringResult = intl2.string(_modDef4356.UXEDPw);
+      stringResult = intl2.string(_modDef4370.UXEDPw);
     } else {
       const intl = intl3.intl;
-      stringResult = intl.string(_modDef4356.gMWZeG);
+      stringResult = intl.string(_modDef4370.gMWZeG);
     }
     trimmed = stringResult;
   }

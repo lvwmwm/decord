@@ -1,23 +1,23 @@
-// Module ID: 19705
-// Function ID: 19706
+// Module ID: 19774
+// Function ID: 19775
 // Name: ChannelDetailsNavigator
-// Dependencies: [19, 17, 5003, 10456, 1071, 19521, 21, 10465, 563, 7678, 11263, 8976, 1112, 13576, 1257, 8171, 19706, 7271, 6793, 5331, 19765, 1380, 19766, 19767, 11724, 11725, 11737, 19768, 19769, 19601, 11722, 2]
+// Dependencies: [19, 17, 5067, 10522, 1071, 19590, 21, 10531, 563, 7743, 11330, 9039, 1113, 13642, 1258, 8236, 19775, 7336, 6858, 5395, 19834, 1381, 19835, 19836, 11791, 11792, 11804, 19837, 19838, 19670, 11789, 2]
 
-// Module 19705 (ChannelDetailsNavigator)
+// Module 19774 (ChannelDetailsNavigator)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HeaderShared from "HeaderShared" /* 8976 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10456 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11263 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13576 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19521 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 19706 */;
+import intl2 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HeaderShared from "HeaderShared" /* 9039 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10522 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11330 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13642 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19590 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 19775 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10465 */;
+import NativeStackView from "NativeStackView" /* 10531 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -37,14 +37,14 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   let intl;
   channel = channel.channel;
-  let obj = channel(7678);
+  let obj = channel(7743);
   [][0] = channel;
   const canStartThread = obj.useCanStartThread(channel);
   let tmp5 = null;
   if (canStartThread) {
-    const obj2 = { accessibilityLabel: intl.string(channel(1112).t.rBIGBL), onPress: tmp4, source: AssetRegistryDefault };
-    const HeaderIconButton = tmp(8976).HeaderIconButton;
-    intl = tmp(1112).intl;
+    const obj2 = { accessibilityLabel: intl.string(channel(1113).t.rBIGBL), onPress: tmp4, source: AssetRegistryDefault };
+    const HeaderIconButton = tmp(9039).HeaderIconButton;
+    intl = tmp(1113).intl;
     tmp5 = closure_9(HeaderIconButton, obj2);
   }
   return tmp5;

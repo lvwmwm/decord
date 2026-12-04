@@ -1,18 +1,18 @@
-// Module ID: 11362
-// Function ID: 11363
+// Module ID: 11429
+// Function ID: 11430
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5086, 1071, 21, 5154, 575, 6761, 6876, 5672, 1112, 8003, 5887, 11363, 11367, 5719, 1257, 11353, 2172, 11368, 11369, 504, 11377, 9913, 9915, 2]
+// Dependencies: [5, 19, 17, 5150, 1071, 21, 5218, 575, 6826, 6941, 5736, 1113, 8068, 5951, 11430, 11434, 5783, 1258, 11420, 2173, 11435, 11436, 504, 11444, 9976, 9978, 2]
 
-// Module 11362 (ForLaterMessageCard)
+// Module 11429 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11363 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11430 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let obj2;
 let tmp6;
 let unpackModuleId;
-const AssetRegistryDefault = tmp6(5887);
+const AssetRegistryDefault = tmp6(5951);
 class ForLaterDeletedMessageCard {
   constructor(savedMessage) {
     let IconButton;
@@ -38,30 +38,30 @@ class ForLaterDeletedMessageCard {
     let obj = { variant: "primary", border: "subtle", shadow: "none", style: items, children: items1 };
     items = [, ];
     ({ card: arr[0], deletedCard: arr[1] } = tmp);
-    const Card = savedMessage(6761).Card;
+    const Card = savedMessage(6826).Card;
     const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = savedMessage(6876).CircleErrorIcon;
+    const CircleErrorIcon = savedMessage(6941).CircleErrorIcon;
     items1 = [closure_10(CircleErrorIcon, obj2), , ];
     const obj3 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.deletedText, children: stringResult };
-    const Text = savedMessage(5672).Text;
+    const Text = savedMessage(5736).Text;
     const tmp2 = closure_11;
     if (null != savedMessage.saveData.dueAt) {
-      const intl2 = tmp3(1112).intl;
-      stringResult = intl2.string(tmp3(1112).t["wuQm+j"]);
+      const intl2 = tmp3(1113).intl;
+      stringResult = intl2.string(tmp3(1113).t["wuQm+j"]);
     } else {
-      const intl = tmp3(1112).intl;
-      stringResult = intl.string(tmp3(1112).t.o572Fe);
+      const intl = tmp3(1113).intl;
+      stringResult = intl.string(tmp3(1113).t.o572Fe);
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(8003).IconButton;
-    const intl3 = tmp3(1112).intl;
+    IconButton = tmp3(8068).IconButton;
+    const intl3 = tmp3(1113).intl;
     const string = intl3.string;
     const tmp8 = View;
     if (null != savedMessage.saveData.dueAt) {
-      SvXS1Z = tmp3(1112).t["a6gcZ/"];
+      SvXS1Z = tmp3(1113).t["a6gcZ/"];
     } else {
-      SvXS1Z = tmp3(1112).t.SvXS1Z;
+      SvXS1Z = tmp3(1113).t.SvXS1Z;
     }
     obj5 = {
       variant: "secondary",

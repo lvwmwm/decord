@@ -1,17 +1,17 @@
-// Module ID: 5890
-// Function ID: 5891
+// Module ID: 5954
+// Function ID: 5955
 // Name: BrowserManager
-// Dependencies: [5, 17, 1380, 5891, 5892, 560, 1091, 5858, 1256, 2]
+// Dependencies: [5, 17, 1381, 5955, 5956, 560, 1091, 5922, 1257, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 5890 (BrowserManager)
+// Module 5954 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import react_native2 from "react-native" /* 5891 */;
-import react_nativeDefault2 from "react-native" /* 5892 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import react_native2 from "react-native" /* 5955 */;
+import react_nativeDefault2 from "react-native" /* 5956 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c0, c1, closure_7;
 
 let importDefaultResult;
 let tmp2;
-const GlobalUtils = tmp2(1256);
+const GlobalUtils = tmp2(1257);
 let obj = function _browserManagerClearWebsiteData() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj3;

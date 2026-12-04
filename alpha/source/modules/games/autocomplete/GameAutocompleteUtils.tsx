@@ -1,11 +1,11 @@
-// Module ID: 6737
-// Function ID: 6738
+// Module ID: 6801
+// Function ID: 6802
 // Name: GameAutocompleteUtils
-// Dependencies: [6738, 2]
+// Dependencies: [6802, 2]
 // Exports: isGameAutocompleteResultAllowedInGameWidgets, isRetryableGameSearchError, normalizeGameAutocompleteQuery, shouldSuppressAutocompleteFetch
 
-// Module 6737 (GameAutocompleteUtils)
-import GameWidgetLimits from "GameWidgetLimits" /* 6738 */;
+// Module 6801 (GameAutocompleteUtils)
+import GameWidgetLimits from "GameWidgetLimits" /* 6802 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/autocomplete/GameAutocompleteUtils.tsx");
@@ -36,11 +36,11 @@ export function isRetryableGameSearchError(status) {
   }
   return tmp;
 }
-export function normalizeGameAutocompleteQuery(name) {
-  if (null == name) {
+export function normalizeGameAutocompleteQuery(arr3) {
+  if (null == arr3) {
     return null;
   } else {
-    const str = name.trim();
+    const str = arr3.trim();
     const formatted = str.toLowerCase();
     const replaced = formatted.replaceAll("_", " ");
     const substr = replaced.slice(0, 100);

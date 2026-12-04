@@ -1,27 +1,27 @@
-// Module ID: 15081
-// Function ID: 15082
+// Module ID: 15151
+// Function ID: 15152
 // Name: useMessageRequestPrivacyOption
-// Dependencies: [19, 21, 4979, 7267, 7612, 1112, 13186, 2]
+// Dependencies: [19, 21, 5043, 7332, 7677, 1113, 13253, 2]
 // Exports: useMessageRequestPrivacyOption
 
-// Module 15081 (useMessageRequestPrivacyOption)
+// Module 15151 (useMessageRequestPrivacyOption)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7267 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13186 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13253 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserSettings = tmp(4979);
+const UserSettings = tmp(5043);
 function MessageRequestRestrictedGuildPrivacyOption(guild) {
   let intl;
   let intl2;
   guild = guild.guild;
   const id = guild.id;
-  let MessageRequestRestrictedGuildIds = id(4979).MessageRequestRestrictedGuildIds;
+  let MessageRequestRestrictedGuildIds = id(5043).MessageRequestRestrictedGuildIds;
   const setting = MessageRequestRestrictedGuildIds.useSetting();
   const hasItem = setting.includes(id);
-  const RestrictedGuildIds = id(4979).RestrictedGuildIds;
+  const RestrictedGuildIds = id(5043).RestrictedGuildIds;
   const setting1 = RestrictedGuildIds.useSetting();
   const hasItem1 = setting1.includes(guild.id);
   const items = [id];
@@ -37,10 +37,10 @@ function MessageRequestRestrictedGuildPrivacyOption(guild) {
     const MessageRequestRestrictedGuildIds = UserSettings.MessageRequestRestrictedGuildIds;
     MessageRequestRestrictedGuildIds.updateSetting(Array.from(sanitizedMessageRequestRestrictedGuilds));
   }, items);
-  let obj = { label: intl.string(id(1112).t["7UgSGP"]), subLabel: intl2.string(id(1112).t.INRaYb), value: !hasItem1 && !hasItem, onValueChange: callback, disabled: hasItem1 };
-  const ActionSheetSwitchRow = id(7612).ActionSheetSwitchRow;
-  intl = id(1112).intl;
-  intl2 = id(1112).intl;
+  let obj = { label: intl.string(id(1113).t["7UgSGP"]), subLabel: intl2.string(id(1113).t.INRaYb), value: !hasItem1 && !hasItem, onValueChange: callback, disabled: hasItem1 };
+  const ActionSheetSwitchRow = id(7677).ActionSheetSwitchRow;
+  intl = id(1113).intl;
+  intl2 = id(1113).intl;
   return jsx(ActionSheetSwitchRow, obj);
 }
 const jsx = Fragment.jsx;

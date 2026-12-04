@@ -1,9 +1,9 @@
-// Module ID: 20456
-// Function ID: 20457
+// Module ID: 20528
+// Function ID: 20529
 // Name: Constants
 // Dependencies: [2]
 
-// Module 20456 (Constants)
+// Module 20528 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/urgent_system_dm/Constants.tsx");

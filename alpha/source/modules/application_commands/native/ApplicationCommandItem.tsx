@@ -1,18 +1,18 @@
-// Module ID: 13124
-// Function ID: 13125
+// Module ID: 13191
+// Function ID: 13192
 // Name: ApplicationCommandItem
-// Dependencies: [19, 17, 5066, 10842, 21, 5154, 575, 5693, 504, 12939, 6768, 1112, 5866, 5672, 2]
+// Dependencies: [19, 17, 5130, 10908, 21, 5218, 575, 5757, 504, 13006, 6833, 1113, 5930, 5736, 2]
 // Exports: default
 
-// Module 13124 (ApplicationCommandItem)
+// Module 13191 (ApplicationCommandItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10842 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 12939 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10908 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13006 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

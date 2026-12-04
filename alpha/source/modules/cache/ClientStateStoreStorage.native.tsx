@@ -1,11 +1,11 @@
-// Module ID: 15837
-// Function ID: 15838
+// Module ID: 15905
+// Function ID: 15906
 // Name: react-native
-// Dependencies: [15838, 2]
+// Dependencies: [15906, 2]
 // Exports: setClientState
 
-// Module 15837 (react-native)
-import react_nativeDefault from "react-native" /* 15838 */;
+// Module 15905 (react-native)
+import react_nativeDefault from "react-native" /* 15906 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/cache/ClientStateStoreStorage.native.tsx");

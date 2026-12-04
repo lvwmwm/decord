@@ -1,9 +1,9 @@
-// Module ID: 5912
-// Function ID: 5913
+// Module ID: 5976
+// Function ID: 5977
 // Name: CaptchaConstants
 // Dependencies: [2]
 
-// Module 5912 (CaptchaConstants)
+// Module 5976 (CaptchaConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/captcha/CaptchaConstants.tsx");

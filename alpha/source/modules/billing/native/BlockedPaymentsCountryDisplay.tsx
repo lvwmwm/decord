@@ -1,22 +1,22 @@
-// Module ID: 10067
-// Function ID: 10068
+// Module ID: 10132
+// Function ID: 10133
 // Name: BlockedPaymentsCountryDisplay
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 5958, 1187, 1112, 2191, 5866, 5161, 10068, 10069, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 6022, 1188, 1113, 2192, 5930, 5225, 10133, 10134, 2]
 // Exports: default
 
-// Module 10067 (BlockedPaymentsCountryDisplay)
+// Module 10132 (BlockedPaymentsCountryDisplay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import shared from "shared" /* 5161 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useThemeDefault from "useTheme" /* 5958 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import shared from "shared" /* 5225 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useThemeDefault from "useTheme" /* 6022 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -60,9 +60,9 @@ export default function BlockedPaymentsCountryDisplay() {
   const tmp6 = View;
   const tmp7 = hasOwnProperty;
   if (obj7.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(10068);
+    tmp2Result = tmp2(10133);
   } else {
-    tmp2Result = tmp2(10069);
+    tmp2Result = tmp2(10134);
   }
   items[2] = tmp7(tmp8, obj6);
   return tmp5(tmp6, obj);

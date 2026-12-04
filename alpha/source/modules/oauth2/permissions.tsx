@@ -1,13 +1,13 @@
-// Module ID: 7762
-// Function ID: 7763
+// Module ID: 7827
+// Function ID: 7828
 // Name: permissions
-// Dependencies: [1071, 1083, 1112, 2]
+// Dependencies: [1071, 1083, 1113, 2]
 // Exports: containsDisallowedPermission, getPermissionName
 
-// Module 7762 (permissions)
+// Module 7827 (permissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import intl2 from "intl" /* 1112 */;
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 let ADD_REACTIONS;

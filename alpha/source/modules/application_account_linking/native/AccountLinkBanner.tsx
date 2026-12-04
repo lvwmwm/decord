@@ -1,20 +1,20 @@
-// Module ID: 18153
-// Function ID: 18154
+// Module ID: 18216
+// Function ID: 18217
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1388, 5000, 21, 575, 7579, 5710, 5691, 5154, 563, 7569, 7596, 6761, 6768, 6843, 1187, 5672, 1112, 5686, 9401, 2]
+// Dependencies: [19, 17, 1389, 5064, 21, 575, 7644, 5774, 5755, 5218, 563, 7634, 7661, 6826, 6833, 6908, 1188, 5736, 1113, 5750, 9464, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
-// Module 18153 (AccountLinkBanner)
+// Module 18216 (AccountLinkBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import ButtonConstants from "ButtonConstants" /* 5691 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5710 */;
-import GameIcon from "GameIcon" /* 7579 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import ButtonConstants from "ButtonConstants" /* 5755 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
+import GameIcon from "GameIcon" /* 7644 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ function AccountLinkLargeBanner(arg0) {
     const obj9 = { style: tmp.ellipsisDot };
     items3[2] = closure_6(View, obj9);
     items2[1] = closure_7(View, obj6);
-    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "fileBytes" };
+    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "t" };
     const Avatar = tmp2(tmp3[16]).Avatar;
     items2[2] = closure_6(Avatar, obj10);
     items1[1] = closure_7(View, obj4);

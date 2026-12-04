@@ -1,14 +1,14 @@
-// Module ID: 10949
-// Function ID: 10950
+// Module ID: 11015
+// Function ID: 11016
 // Name: GIFPickerViewStore
-// Dependencies: [1071, 1233, 1112, 504, 572, 2]
+// Dependencies: [1071, 1234, 1113, 504, 572, 2]
 
-// Module 10949 (GIFPickerViewStore)
+// Module 11015 (GIFPickerViewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import frecency_user_settings from "frecency_user_settings" /* 1233 */;
+import intl2 from "intl" /* 1113 */;
+import frecency_user_settings from "frecency_user_settings" /* 1234 */;
 import size_mod from "module_2" /* 2 */;
 
 function getFormatFromUrl(src) {

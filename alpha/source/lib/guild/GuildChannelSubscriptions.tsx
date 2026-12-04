@@ -1,11 +1,11 @@
-// Module ID: 11891
-// Function ID: 11892
+// Module ID: 11958
+// Function ID: 11959
 // Name: GuildChannelSubscriptions
-// Dependencies: [1457, 12, 2]
+// Dependencies: [1458, 12, 2]
 
-// Module 11891 (GuildChannelSubscriptions)
+// Module 11958 (GuildChannelSubscriptions)
 import _modDef12 from "module_12" /* 12 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("lib/guild/GuildChannelSubscriptions.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 8915
-// Function ID: 8916
+// Module ID: 8978
+// Function ID: 8979
 // Name: UserRowConstants
 // Dependencies: [2]
 
-// Module 8915 (UserRowConstants)
+// Module 8978 (UserRowConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/UserRowConstants.tsx");

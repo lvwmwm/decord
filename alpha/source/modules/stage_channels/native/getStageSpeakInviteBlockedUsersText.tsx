@@ -1,11 +1,11 @@
-// Module ID: 14121
-// Function ID: 14122
+// Module ID: 14186
+// Function ID: 14187
 // Name: getStageSpeakInviteBlockedUsersText
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: default
 
-// Module 14121 (getStageSpeakInviteBlockedUsersText)
-import intl4 from "intl" /* 1112 */;
+// Module 14186 (getStageSpeakInviteBlockedUsersText)
+import intl4 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/native/getStageSpeakInviteBlockedUsersText.tsx");

@@ -1,28 +1,28 @@
-// Module ID: 16208
-// Function ID: 16209
+// Module ID: 16276
+// Function ID: 16277
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 5097, 502, 5003, 6076, 11824, 1071, 16209, 3, 1088, 510, 2172, 4976, 11022, 5971, 11975, 11832, 2123, 2125, 572, 6464, 8938, 2]
+// Dependencies: [5, 32, 5161, 502, 5067, 6140, 11891, 1071, 16277, 3, 1088, 510, 2173, 5040, 11089, 6035, 12042, 11899, 2124, 2126, 572, 6528, 9001, 2]
 
-// Module 16208 (LocalMessageCacheManager)
+// Module 16276 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import createMessageDefault from "createMessage" /* 11022 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 11975 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import createMessageDefault from "createMessage" /* 11089 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12042 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11824 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11891 */;
 import Constants from "Constants" /* 1071 */;
-import MutexUtils from "MutexUtils" /* 16209 */;
-import LifecycleManager from "LifecycleManager" /* 2125 */;
+import MutexUtils from "MutexUtils" /* 16277 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 let _self, channel, closure_8, set;
@@ -55,8 +55,8 @@ function getAllCachedMessages() {
 }
 function messageTimestampIsInInterval(arg0, arg1) {
   if (null != arg0) {
-    const tmp4 = _modDef2172();
-    const tmp5 = _modDef2172(arg0);
+    const tmp4 = _modDef2173();
+    const tmp5 = _modDef2173(arg0);
     obj = DateUtils;
     return obj.isWithinInterval(tmp4, tmp5, arg1);
   } else {

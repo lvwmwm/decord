@@ -1,19 +1,19 @@
-// Module ID: 12801
-// Function ID: 12802
+// Module ID: 12868
+// Function ID: 12869
 // Name: ActivityShelfBadge
-// Dependencies: [19, 17, 1071, 21, 5154, 575, 1187, 2121, 5672, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1188, 2122, 5736, 1113, 2]
 // Exports: default
 
-// Module 12801 (ActivityShelfBadge)
+// Module 12868 (ActivityShelfBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import Server from "Server" /* 2121 */;
+import intl3 from "intl" /* 1113 */;
+import Server from "Server" /* 2122 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import native_mod from "native" /* 1187 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import native_mod from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
 let native;
@@ -48,8 +48,8 @@ export default function ActivityShelfBadge(arg0) {
     const items = [replacementStyles, , ];
     ({ newBadge: arr[1], elevationShadow: arr[2] } = tmp);
     ({ variant: "body-xs/semibold", style: tmp.badgeText, color: "text-overlay-light", children: intl.string(intl3.t.y2b7CA) });
-    const Text = tmp2(5672).Text;
-    intl = tmp2(1112).intl;
+    const Text = tmp2(5736).Text;
+    intl = tmp2(1113).intl;
     tmp6 = <View style={items}>{null}</View>;
   } else {
     tmp6 = null;
@@ -57,8 +57,8 @@ export default function ActivityShelfBadge(arg0) {
       const items1 = [replacementStyles, , ];
       ({ updatedBadge: arr2[1], elevationShadow: arr2[2] } = tmp);
       ({ variant: "body-xs/semibold", style: tmp.badgeText, color: "text-overlay-light", children: intl2.string(intl3.t["/qdhkk"]) });
-      const Text2 = tmp2(5672).Text;
-      intl2 = tmp2(1112).intl;
+      const Text2 = tmp2(5736).Text;
+      intl2 = tmp2(1113).intl;
       tmp6 = <View style={items1}>{null}</View>;
     }
   }

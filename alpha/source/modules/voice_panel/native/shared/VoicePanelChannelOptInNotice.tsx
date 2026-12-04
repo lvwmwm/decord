@@ -1,11 +1,11 @@
-// Module ID: 18781
-// Function ID: 18782
+// Module ID: 18847
+// Function ID: 18848
 // Name: VoicePanelChannelOptInNotice
-// Dependencies: [19, 21, 7517, 6614, 6759, 1112, 6771, 15666, 2]
+// Dependencies: [19, 21, 7582, 6678, 6824, 1113, 6836, 15735, 2]
 
-// Module 18781 (VoicePanelChannelOptInNotice)
+// Module 18847 (VoicePanelChannelOptInNotice)
 import Fragment from "Fragment" /* 21 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7517 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,13 +22,13 @@ const memoResult = react.memo(function VoicePanelChannelOptInNotice(channel) {
     const obj2 = { section: analyticsSection };
     obj.setOptInChannel(channel.guild_id, channel.id, true, obj2);
   }, items);
-  let obj2 = { label: intl.string(channel(1112).t["9mysCh"]), subLabel: intl2.string(channel(1112).t.PDUCIN), icon: null, onPress: callback, start: true, end: true, arrow: true };
-  analyticsSection(6614);
-  const TableRow = channel(6759).TableRow;
-  intl = channel(1112).intl;
-  intl2 = channel(1112).intl;
-  ({ IconComponent: channel(15666).ChannelListMagnifyingGlassIcon });
-  const TableRowIcon = channel(6771).TableRowIcon;
+  let obj2 = { label: intl.string(channel(1113).t["9mysCh"]), subLabel: intl2.string(channel(1113).t.PDUCIN), icon: null, onPress: callback, start: true, end: true, arrow: true };
+  analyticsSection(6678);
+  const TableRow = channel(6824).TableRow;
+  intl = channel(1113).intl;
+  intl2 = channel(1113).intl;
+  ({ IconComponent: channel(15735).ChannelListMagnifyingGlassIcon });
+  const TableRowIcon = channel(6836).TableRowIcon;
   return <tmp2 style={style}>{null}</tmp2>;
 });
 const result = size.fileFinishedImporting("modules/voice_panel/native/shared/VoicePanelChannelOptInNotice.tsx");

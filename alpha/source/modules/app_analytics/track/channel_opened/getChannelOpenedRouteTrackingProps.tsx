@@ -1,16 +1,16 @@
-// Module ID: 19638
-// Function ID: 19639
+// Module ID: 19707
+// Function ID: 19708
 // Name: getChannelOpenedRouteTrackingProps
-// Dependencies: [5003, 8189, 1098, 2]
+// Dependencies: [5067, 8254, 1099, 2]
 // Exports: getChannelOpenedRouteTrackingProps
 
-// Module 19638 (getChannelOpenedRouteTrackingProps)
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8189 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+// Module 19707 (getChannelOpenedRouteTrackingProps)
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8254 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const router_utils = tmp(1098);
+const router_utils = tmp(1099);
 let result = size.fileFinishedImporting("modules/app_analytics/track/channel_opened/getChannelOpenedRouteTrackingProps.tsx");
 
 export function getChannelOpenedRouteTrackingProps(selectedChannelId) {

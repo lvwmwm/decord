@@ -1,14 +1,14 @@
-// Module ID: 15420
-// Function ID: 15421
+// Module ID: 15490
+// Function ID: 15491
 // Name: HubLinkNoticeStore
-// Dependencies: [7626, 5025, 1071, 504, 572, 2]
+// Dependencies: [7691, 5089, 1071, 504, 572, 2]
 
-// Module 15420 (HubLinkNoticeStore)
+// Module 15490 (HubLinkNoticeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7626 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7691 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 function checkGuildIsHub(id) {

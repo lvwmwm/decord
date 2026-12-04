@@ -1,13 +1,14 @@
-// Module ID: 18279
-// Function ID: 18280
+// Module ID: 18342
+// Function ID: 18343
 // Name: openWaterwheelsInterestPicker
-// Dependencies: [5, 502, 8887, 18247, 572, 18271, 5719, 18280, 2123, 18280, 2]
+// Dependencies: [5, 502, 8950, 18343, 18310, 572, 18337, 5783, 18344, 2124, 2]
 // Exports: default
 
-// Module 18279 (openWaterwheelsInterestPicker)
+// Module 18342 (openWaterwheelsInterestPicker)
+import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18343 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8887 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8950 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _openWaterwheelsInterestPicker() {
@@ -22,40 +23,38 @@ let obj = function _openWaterwheelsInterestPicker() {
     let closure_0 = arg0;
     if (1 === tmp4) {
       if (arg0 === 1) {
-        c6 = 3;
+        let c6 = 3;
         throw value;
       } else if (arg0 === 2) {
         c6 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
+        const obj7 = { value, done: true };
+        return obj7;
       } else {
         pushLazyResult = pickerOpen;
         if (!pickerOpen.isPickerOpen()) {
-          const obj2 = closure_130_0(closure_130_2[3]);
+          const obj2 = closure_130_0(closure_130_2[4]);
           pushLazyResult = obj2.captureDiscoverJoinAttribution(closure_130_4, () => {
 
-          }, closure_130_1(closure_130_2[4]));
+          }, closure_130_1(closure_130_2[5]));
           if (pushLazyResult.isValid()) {
             sum = sum + 1;
             let c2 = sum;
             closure_130_4.addChangeListener(handleAccountChange);
-            const obj3 = closure_130_0(closure_130_2[5]);
+            const obj3 = closure_130_0(closure_130_2[6]);
             let result = obj3.setInterestPickerOpen(true);
             let c4 = 2;
-            const pushLazy = closure_130_1(closure_130_2[6]).pushLazy;
-            const obj7 = { edit: flag };
-            const tmp42 = closure_130_1(closure_130_2[6]);
-            const tmp44 = closure_130_3(async () => {
+            const obj4 = closure_130_1(closure_130_2[7]);
+            const obj8 = { edit: flag };
+            pushLazyResult = obj4.pushLazy(closure_130_3(async () => {
               let c1;
               let v3;
-              await c0(paths[8])(paths[7], paths.paths);
+              await c0(paths[9])(paths[8], paths.paths);
               return arg1.default;
-            });
-            pushLazyResult = pushLazy(tmp44, obj7, closure_130_0(closure_130_2[9]).WATERWHEELS_INTEREST_PICKER_MODAL_KEY);
+            }), obj8, closure_130_6);
             let c5 = 4;
             c6 = 1;
-            const obj8 = { value: pushLazyResult, done: false };
-            return obj8;
+            const obj9 = { value: pushLazyResult, done: false };
+            return obj9;
           } else {
             const disposeResult = pushLazyResult.dispose();
           }
@@ -90,8 +89,8 @@ let obj = function _openWaterwheelsInterestPicker() {
       flag = false;
     }
     releaseOpenFlag = function releaseOpenFlag() {
-      if (c2 === closure_2_6) {
-        obj = closure_2_0(closure_2_2[5]);
+      if (c2 === closure_2_7) {
+        obj = closure_2_0(closure_2_2[6]);
         const result = obj.setInterestPickerOpen(false);
       }
     };
@@ -101,8 +100,8 @@ let obj = function _openWaterwheelsInterestPicker() {
     };
     handleAccountChange = function handleAccountChange() {
       if (!assert.isValid()) {
-        if (c2 === closure_2_6) {
-          obj = closure_2_0(closure_2_2[5]);
+        if (c2 === closure_2_7) {
+          obj = closure_2_0(closure_2_2[6]);
           const result = obj.setInterestPickerOpen(false);
         }
         closure_2_4.removeChangeListener(handleAccountChange);
@@ -113,7 +112,8 @@ let obj = function _openWaterwheelsInterestPicker() {
   });
   return obj(...arguments);
 };
-let c6 = 0;
+let closure_6 = WaterwheelsInterestPickerModalConstants.WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
+let c7 = 0;
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/openWaterwheelsInterestPicker.tsx");
 
 export default function openWaterwheelsInterestPicker() {

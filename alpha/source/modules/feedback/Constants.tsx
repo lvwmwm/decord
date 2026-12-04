@@ -1,10 +1,10 @@
-// Module ID: 11789
-// Function ID: 11790
+// Module ID: 11856
+// Function ID: 11857
 // Name: Constants
-// Dependencies: [1196, 2]
+// Dependencies: [1197, 2]
 
-// Module 11789 (Constants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+// Module 11856 (Constants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 let obj = { BAD: "bad", NEUTRAL: "neutral", GOOD: "good" };

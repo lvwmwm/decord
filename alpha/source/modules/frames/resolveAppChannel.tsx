@@ -1,13 +1,13 @@
-// Module ID: 12022
-// Function ID: 12023
+// Module ID: 12089
+// Function ID: 12090
 // Name: resolveAppChannel
-// Dependencies: [5, 5003, 5086, 1071, 7718, 2]
+// Dependencies: [5, 5067, 5150, 1071, 7783, 2]
 // Exports: default
 
-// Module 12022 (resolveAppChannel)
+// Module 12089 (resolveAppChannel)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

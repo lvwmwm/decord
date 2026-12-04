@@ -1,11 +1,11 @@
-// Module ID: 8920
-// Function ID: 8921
+// Module ID: 8983
+// Function ID: 8984
 // Name: LinkRecord
-// Dependencies: [1408, 1071, 2]
+// Dependencies: [1409, 1071, 2]
 
-// Module 8920 (LinkRecord)
+// Module 8983 (LinkRecord)
 import Constants from "Constants" /* 1071 */;
-import Record from "Record" /* 1408 */;
+import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

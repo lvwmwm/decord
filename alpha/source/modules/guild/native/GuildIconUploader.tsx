@@ -1,22 +1,22 @@
-// Module ID: 12057
-// Function ID: 12058
+// Module ID: 12124
+// Function ID: 12125
 // Name: GuildIconUploader
-// Dependencies: [19, 17, 1192, 21, 5154, 575, 5215, 5866, 5161, 12058, 12059, 5672, 1112, 12060, 12061, 6768, 2]
+// Dependencies: [19, 17, 1193, 21, 5218, 575, 5279, 5930, 5225, 12125, 12126, 5736, 1113, 12127, 12128, 6833, 2]
 
-// Module 12057 (GuildIconUploader)
+// Module 12124 (GuildIconUploader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import shared from "shared" /* 5161 */;
-import native from "native" /* 5215 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import Pressables from "Pressables" /* 6768 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12060 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12061 */;
+import intl3 from "intl" /* 1113 */;
+import shared from "shared" /* 5225 */;
+import native from "native" /* 5279 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import Pressables from "Pressables" /* 6833 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12127 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12128 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -61,15 +61,15 @@ class GuildIconUploader extends PureComponent {
       const tmp7 = metroRequire;
       const tmp8 = View;
       if (obj6.isThemeDark(ThemeStore.theme)) {
-        tmp10Result = tmp10(12058);
+        tmp10Result = tmp10(12125);
       } else {
-        tmp10Result = tmp10(12059);
+        tmp10Result = tmp10(12126);
       }
       const obj = { source: tmp10Result };
       items2 = [hasOwnProperty(tmp12, obj), ];
       const obj5 = { style: tmp.emptyGuildIconText, variant: "body-xs/semibold", color: "text-default", children: str.toUpperCase() };
-      const Text = tmp13(5672).Text;
-      const intl = tmp13(1112).intl;
+      const Text = tmp13(5736).Text;
+      const intl = tmp13(1113).intl;
       str = intl.string(intl3.t["3UB9ad"]);
       items2[1] = hasOwnProperty(Text, obj5);
       tmp7Result = tmp7(tmp8, obj4);
@@ -120,11 +120,11 @@ class GuildIconUploader extends PureComponent {
     ({ style, onPress, icon } = this.props);
     const PressableOpacity = Pressables.PressableOpacity;
     if (null != icon) {
-      const intl2 = tmp3(1112).intl;
-      stringResult = intl2.string(tmp3(1112).t.VATxfe);
+      const intl2 = tmp3(1113).intl;
+      stringResult = intl2.string(tmp3(1113).t.VATxfe);
     } else {
-      const intl = tmp3(1112).intl;
-      stringResult = intl.string(tmp3(1112).t["MsUY/S"]);
+      const intl = tmp3(1113).intl;
+      stringResult = intl.string(tmp3(1113).t["MsUY/S"]);
     }
     const obj = { accessibilityRole: "button", accessibilityLabel: stringResult, onPress, children: metroRequire(View, obj2) };
     obj2 = { style: items, children: items1 };

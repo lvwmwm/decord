@@ -1,23 +1,23 @@
-// Module ID: 12414
-// Function ID: 12415
+// Module ID: 12481
+// Function ID: 12482
 // Name: CheckpointFadeLayer
-// Dependencies: [32, 19, 5155, 21, 1657, 504, 5812, 7247, 12415, 5698, 2]
+// Dependencies: [32, 19, 5219, 21, 1658, 504, 5876, 7312, 12482, 5762, 2]
 // Exports: default
 
-// Module 12414 (CheckpointFadeLayer)
+// Module 12481 (CheckpointFadeLayer)
 import Fragment from "Fragment" /* 21 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, tmp5, tmp6;
 
 const jsx = Fragment.jsx;
-const Easing = _mod1657.Easing;
-let closure_7 = Easing.inOut(_mod1657.Easing.quad);
+const Easing = _mod1658.Easing;
+let closure_7 = Easing.inOut(_mod1658.Easing.quad);
 let closure_8 = { code: "(function CheckpointFadeLayerTsx1(finished){let[visible,runOnJS,handleEnterComplete,handleExitComplete]=this.__closure;if(finished!==true)return;if(visible)runOnJS(handleEnterComplete)();else runOnJS(handleExitComplete)();})" };
 let closure_9 = { code: "(function CheckpointFadeLayerTsx2(){let[opacity,hiddenScale,scale]=this.__closure;return{opacity:opacity.get(),transform:hiddenScale===1?undefined:[{scale:scale.get()}]};})" };
 let result = size.fileFinishedImporting("modules/checkpoint/native/components/CheckpointFadeLayer.tsx");
@@ -71,7 +71,7 @@ export default function CheckpointFadeLayer(visible) {
   let obj = visible(504);
   let items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
-  const tmp4 = visible(1657);
+  const tmp4 = visible(1658);
   let num2 = 0;
   const useSharedValue = tmp4.useSharedValue;
   if (visible) {
@@ -79,8 +79,8 @@ export default function CheckpointFadeLayer(visible) {
   }
   sharedValue = useSharedValue(num2);
   let num3 = 1;
-  const useSharedValue2 = tmp(1657).useSharedValue;
-  const tmpResult = tmp(1657);
+  const useSharedValue2 = tmp(1658).useSharedValue;
+  const tmpResult = tmp(1658);
   if (!visible) {
     num3 = num;
   }
@@ -92,17 +92,17 @@ export default function CheckpointFadeLayer(visible) {
   const tmp10 = keepMounted(num.useState(visible), 2);
   first1 = tmp10[0];
   closure_12 = tmp10[1];
-  const tmpResult3 = tmp(5812);
+  const tmpResult3 = tmp(5876);
   let currentWhen = tmpResult3.useCurrentWhen({ value: children, shouldUpdate: visible });
   let tmp13 = enter;
-  closure_13 = enter(7247)(() => {
+  closure_13 = enter(7312)(() => {
     closure_10(false);
     if (AccessibilityStore != null) {
       AccessibilityStore();
     }
   });
   closure_14 = num.useCallback(() => closure_12(true), []);
-  context = num.useContext(enter(12415));
+  context = num.useContext(enter(12482));
   const tmp15 = keepMounted(num.useState(null), 2);
   first2 = tmp15[0];
   closure_17 = tmp15[1];
@@ -185,14 +185,14 @@ export default function CheckpointFadeLayer(visible) {
         }
         const obj = { duration: tmp11.duration, easing };
         set = sharedValue.set;
-        const withDelay = _mod1657.withDelay;
-        _mod1657;
+        const withDelay = _mod1658.withDelay;
+        _mod1658;
         let num2 = 0;
         const withTiming = timing_timing.withTiming;
         if (visible) {
           num2 = 1;
         }
-        const items = [closure_8, tmp2, _mod1657.runOnJS, closure_14, closure_13];
+        const items = [closure_8, tmp2, _mod1658.runOnJS, closure_14, closure_13];
         let c0;
         let c1;
         let c2;
@@ -222,8 +222,8 @@ export default function CheckpointFadeLayer(visible) {
         let num4 = 1;
         if (1 !== num) {
           set2 = sharedValue2.set;
-          const withDelay2 = _mod1657.withDelay;
-          _mod1657;
+          const withDelay2 = _mod1658.withDelay;
+          _mod1658;
           const withTiming2 = timing_timing.withTiming;
           timing_timing;
           if (!visible) {
@@ -245,7 +245,7 @@ export default function CheckpointFadeLayer(visible) {
       }
     }
   }, items3);
-  tmp(1657);
+  tmp(1658);
   const items4 = [first, sharedValue, num, sharedValue2];
   let c0;
   let c1;
@@ -273,7 +273,7 @@ export default function CheckpointFadeLayer(visible) {
     const obj3 = { style: items6, pointerEvents: str, accessibilityElementsHidden: !visible, importantForAccessibility: str2, children: tmp29(Provider, obj4) };
     items6 = [style, tmp27];
     str = "none";
-    const View = tmp13(1657).View;
+    const View = tmp13(1658).View;
     if (visible) {
       str = "auto";
     }
@@ -282,7 +282,7 @@ export default function CheckpointFadeLayer(visible) {
       str2 = "auto";
     }
     obj4 = { value: callback, children: currentWhen };
-    Provider = tmp13(12415).Provider;
+    Provider = tmp13(12482).Provider;
     if (visible) {
       currentWhen = children;
     }

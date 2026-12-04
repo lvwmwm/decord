@@ -1,28 +1,28 @@
-// Module ID: 13732
-// Function ID: 13733
+// Module ID: 13797
+// Function ID: 13798
 // Name: useTimeUntilNextBadge
-// Dependencies: [19, 2172, 13733, 13728, 2]
+// Dependencies: [19, 2173, 13798, 13793, 2]
 // Exports: computeDaysUntilNextBadgeDate, useTimeUntilNextBadge
 
-// Module 13732 (useTimeUntilNextBadge)
+// Module 13797 (useTimeUntilNextBadge)
 import react from "react" /* 19 */;
-import _modDef2172 from "module_2172" /* 2172 */;
+import _modDef2173 from "module_2173" /* 2173 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = react.useMemo;
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/hooks/useTimeUntilNextBadge.tsx");
 
 export function computeDaysUntilNextBadgeDate(arg0, arg1) {
-  const obj = _modDef2172(arg0);
+  const obj = _modDef2173(arg0);
   const addResult = obj.add(arg1, "months");
   const addResult1 = addResult.add(1, "day");
-  return max(0, addResult1.diff(_modDef2172(), "days"));
+  return max(0, addResult1.diff(_modDef2173(), "days"));
 }
 export function useTimeUntilNextBadge() {
   let nextTenureBadge;
-  let obj = nextTenureBadge(13733);
+  let obj = nextTenureBadge(13798);
   nextTenureBadge = obj.useNextTenureBadge();
-  let obj2 = nextTenureBadge(13728);
+  let obj2 = nextTenureBadge(13793);
   const premiumSince = obj2.usePremiumSince();
   const items = [nextTenureBadge, premiumSince];
   return useMemo(() => {
@@ -32,13 +32,13 @@ export function useTimeUntilNextBadge() {
     if (null != nextTenureBadge) {
       if (null != premiumSince) {
         const tenureReqNumMonths = tmp.tenureReqNumMonths;
-        const obj = _modDef2172(premiumSince);
+        const obj = _modDef2173(premiumSince);
         const addResult = obj.add(tenureReqNumMonths, "months");
         const _Math = Math;
-        const obj2 = { days: max(0, addResult3.diff(_modDef2172(), "days")), months: Math.max(0, Math.round(addResult1.diff(_modDef2172(), "months", true))) };
+        const obj2 = { days: max(0, addResult3.diff(_modDef2173(), "days")), months: Math.max(0, Math.round(addResult1.diff(_modDef2173(), "months", true))) };
         max = Math.max;
         addResult1 = addResult.add(1, "day");
-        const obj5 = _modDef2172(premiumSince);
+        const obj5 = _modDef2173(premiumSince);
         const addResult2 = obj5.add(tenureReqNumMonths, "months");
         const _Math2 = Math;
         const _Math3 = Math;

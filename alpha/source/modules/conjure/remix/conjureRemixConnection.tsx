@@ -1,13 +1,13 @@
-// Module ID: 10596
-// Function ID: 10597
+// Module ID: 10662
+// Function ID: 10663
 // Name: conjureRemixConnection
-// Dependencies: [32, 5, 572, 7725, 7724, 2]
+// Dependencies: [32, 5, 572, 7790, 7789, 2]
 // Exports: acceptRemix, sendRetryRemix
 
-// Module 10596 (conjureRemixConnection)
+// Module 10662 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7725 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7790 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 17116
-// Function ID: 17117
+// Module ID: 17179
+// Function ID: 17180
 // Name: FontScaleStore
-// Dependencies: [1380, 5711, 1259, 2]
+// Dependencies: [1381, 5775, 1260, 2]
 
-// Module 17116 (FontScaleStore)
-import react_nativeDefault from "react-native" /* 5711 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import module_1259 from "module_1259" /* 1259 */;
+// Module 17179 (FontScaleStore)
+import react_nativeDefault from "react-native" /* 5775 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 let customFontScale;
@@ -17,7 +17,7 @@ if (PlatformUtils.isAndroid()) {
   customFontScale = { fontScale: 1, isClassicChatFontScaleEnabled: false };
 }
 const DEFAULT_FONT_SCALE_STORE_STATE = { persistedFontScale: customFontScale.fontScale, persistedIsClassicChatFontScaleEnabled: customFontScale.isClassicChatFontScaleEnabled, fontScale: customFontScale.fontScale, isClassicChatFontScaleEnabled: customFontScale.isClassicChatFontScaleEnabled };
-const withEqualityFn = module_1259.createWithEqualityFn(() => obj);
+const withEqualityFn = module_1260.createWithEqualityFn(() => obj);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/FontScaleStore.tsx");
 
 export { DEFAULT_FONT_SCALE_STORE_STATE };

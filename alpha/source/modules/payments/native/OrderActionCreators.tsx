@@ -1,14 +1,14 @@
-// Module ID: 5944
-// Function ID: 5945
+// Module ID: 6008
+// Function ID: 6009
 // Name: OrderActionCreators
-// Dependencies: [5, 5896, 1071, 3, 1286, 4967, 572, 5945, 2]
+// Dependencies: [5, 5960, 1071, 3, 1287, 5030, 572, 6009, 2]
 // Exports: cancelOrderSigning, discardOrder, getOrCreateOrder, markOrderAsSigningInProgress, patchOrder, patchOrderLineItem, updateOrder
 
-// Module 5944 (OrderActionCreators)
+// Module 6008 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PaymentConstants from "PaymentConstants" /* 5896 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PaymentConstants from "PaymentConstants" /* 5960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

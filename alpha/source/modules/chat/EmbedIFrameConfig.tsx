@@ -1,12 +1,12 @@
-// Module ID: 14508
-// Function ID: 14509
+// Module ID: 14576
+// Function ID: 14577
 // Name: EmbedIFrameConfig
-// Dependencies: [1071, 1381, 2]
+// Dependencies: [1071, 1382, 2]
 // Exports: formatProviderSrc
 
-// Module 14508 (EmbedIFrameConfig)
+// Module 14576 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 function dynamicParams(autoMute) {

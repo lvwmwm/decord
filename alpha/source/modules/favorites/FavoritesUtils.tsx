@@ -1,13 +1,13 @@
-// Module ID: 5028
-// Function ID: 5029
+// Module ID: 5092
+// Function ID: 5093
 // Name: FavoritesUtils
-// Dependencies: [5016, 1071, 1112, 2]
+// Dependencies: [5080, 1071, 1113, 2]
 // Exports: getFavoritesAwareGuildName, isFavoritableChannel, isFavoritesGuildCategoryNameValid, isFavoritesGuildId
 
-// Module 5028 (FavoritesUtils)
+// Module 5092 (FavoritesUtils)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import FavoritesConstants from "FavoritesConstants" /* 5016 */;
+import intl2 from "intl" /* 1113 */;
+import FavoritesConstants from "FavoritesConstants" /* 5080 */;
 import size from "module_2" /* 2 */;
 
 const FAVORITES_RAW_GUILD_ID = FavoritesConstants.FAVORITES_RAW_GUILD_ID;

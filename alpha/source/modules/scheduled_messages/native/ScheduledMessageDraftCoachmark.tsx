@@ -1,14 +1,14 @@
-// Module ID: 13174
-// Function ID: 13175
+// Module ID: 13241
+// Function ID: 13242
 // Name: ScheduledMessageDraftCoachmark
-// Dependencies: [19, 5000, 21, 1112, 9933, 11303, 2]
+// Dependencies: [19, 5064, 21, 1113, 9996, 11370, 2]
 // Exports: default
 
-// Module 13174 (ScheduledMessageDraftCoachmark)
+// Module 13241 (ScheduledMessageDraftCoachmark)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
-import useCoachmark from "useCoachmark" /* 11303 */;
+import intl3 from "intl" /* 1113 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import useCoachmark from "useCoachmark" /* 11370 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

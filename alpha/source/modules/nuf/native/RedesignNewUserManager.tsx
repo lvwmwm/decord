@@ -1,25 +1,25 @@
-// Module ID: 20377
-// Function ID: 20378
+// Module ID: 20446
+// Function ID: 20447
 // Name: RedesignNewUserManager
-// Dependencies: [5, 13433, 502, 4997, 5725, 20378, 5331, 5330, 20381, 7522, 10499, 20382, 5719, 20383, 2123, 1380, 2]
+// Dependencies: [5, 13499, 502, 5061, 5789, 20447, 5395, 5394, 20450, 7587, 10565, 20451, 5783, 20452, 2124, 1381, 2]
 
-// Module 20377 (RedesignNewUserManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20378 */;
+// Module 20446 (RedesignNewUserManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20447 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13433 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13499 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4997 */;
-import NewUserStore from "NewUserStore" /* 5725 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
+import NewUserStore from "NewUserStore" /* 5789 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
 
 let closure_4;
 let hasOwnProperty;
-const f121876 = (item) => {
+const f122224 = (item) => {
   const obj = closure_1_0(closure_1_2[7]);
   const coerceModalRouteResult = obj.coerceModalRoute(item);
   let key;
@@ -47,7 +47,7 @@ function isNewUserModalInStack() {
   null == rootNavigationRef || !rootNavigationRef.isReady();
   if (someResult) {
     const routes = rootNavigationRef.getRootState().routes;
-    someResult = routes.some(f121876);
+    someResult = routes.some(f122224);
   }
   return someResult;
 }
@@ -86,7 +86,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
         const tmp5 = null == rootNavigationRef || !rootNavigationRef.isReady();
         if (someResult) {
           const routes = rootNavigationRef.getRootState().routes;
-          someResult = routes.some(f121876);
+          someResult = routes.some(f122224);
         }
         if (!someResult) {
           let str = "nuf-verification-gate";
@@ -263,7 +263,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
           null == rootNavigationRef || !rootNavigationRef.isReady();
           if (someResult) {
             const routes = rootNavigationRef.getRootState().routes;
-            someResult = routes.some(f121876);
+            someResult = routes.some(f122224);
           }
           if (!someResult) {
             require.startOnboarding();

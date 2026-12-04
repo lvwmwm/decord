@@ -1,22 +1,22 @@
-// Module ID: 11378
-// Function ID: 11379
+// Module ID: 11445
+// Function ID: 11446
 // Name: ForLaterIntro
-// Dependencies: [17, 7556, 21, 5154, 575, 11353, 11379, 11383, 5672, 1112, 5866, 11387, 11365, 5888, 7621, 2]
+// Dependencies: [17, 7621, 21, 5218, 575, 11420, 11446, 11450, 5736, 1113, 5930, 11454, 11432, 5952, 7686, 2]
 // Exports: default
 
-// Module 11378 (ForLaterIntro)
+// Module 11445 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ClockIcon from "ClockIcon" /* 5888 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11353 */;
-import BookmarkIcon from "BookmarkIcon" /* 11365 */;
-import _modDef11387 from "module_11387" /* 11387 */;
+import intl7 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ClockIcon from "ClockIcon" /* 5952 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11420 */;
+import BookmarkIcon from "BookmarkIcon" /* 11432 */;
+import _modDef11454 from "module_11454" /* 11454 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -35,7 +35,7 @@ let obj9;
 let size;
 let size1;
 let tmp8;
-const ChevronSmallRightIcon2 = tmp8(7621);
+const ChevronSmallRightIcon2 = tmp8(7686);
 function IntroDemo(isReminder) {
   let intl;
   let intl2;
@@ -53,7 +53,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items2 };
   const obj2 = { style: tmp.messages, children: items };
   const obj3 = { source: obj4, style: tmp.avatar };
-  obj4 = { uri: _modDef11387 };
+  obj4 = { uri: _modDef11454 };
   const tmp2 = FastImageDefault;
   items = [hasOwnProperty(tmp2, obj3), ];
   const obj5 = { style: tmp.messageLines, children: items1 };
@@ -158,9 +158,9 @@ export default function ForLaterIntro(type) {
   const tmp = closure_7();
   const tmp4 = type === SavedMessagesTypes.SavedMessageSortTypes.REMINDER;
   if (tmp4) {
-    BookmarksSpotIllustration = tmp2(11379).ReminderWatchSpotIllustration;
+    BookmarksSpotIllustration = tmp2(11446).ReminderWatchSpotIllustration;
   } else {
-    BookmarksSpotIllustration = tmp2(11383).BookmarksSpotIllustration;
+    BookmarksSpotIllustration = tmp2(11450).BookmarksSpotIllustration;
   }
   const obj = { style: tmp.scrollView, contentContainerStyle: tmp.pageContainer, children: metroRequire(React3, obj2) };
   obj2 = { style: tmp.container, children: items };
@@ -169,20 +169,20 @@ export default function ForLaterIntro(type) {
   items[0] = hasOwnProperty(React3, obj3);
   const obj4 = { style: tmp.textContainer, children: items1 };
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: string(tmp4 ? t["5Iw19e"] : t["93WOd1"]) };
-  const Heading = tmp2(5672).Heading;
-  const intl = tmp2(1112).intl;
+  const Heading = tmp2(5736).Heading;
+  const intl = tmp2(1113).intl;
   string = intl.string;
-  t = tmp2(1112).t;
+  t = tmp2(1113).t;
   items1 = [hasOwnProperty(Heading, obj5), ];
   const obj6 = { variant: "body-sm/medium", color: "text-default", style: tmp.text, includeFontPadding: true, children: format(tmp9, obj7) };
-  const Text = tmp2(5672).Text;
-  const intl2 = tmp2(1112).intl;
+  const Text = tmp2(5736).Text;
+  const intl2 = tmp2(1113).intl;
   format = intl2.format;
-  const t2 = tmp2(1112).t;
+  const t2 = tmp2(1113).t;
   tmp9 = tmp4 ? t2.YI4UjI : t2["5TSj/g"];
-  const intl3 = tmp2(1112).intl;
+  const intl3 = tmp2(1113).intl;
   const string2 = intl3.string;
-  const t3 = tmp2(1112).t;
+  const t3 = tmp2(1113).t;
   obj7 = { itemName: string2(tmp4 ? t3.mJ3P0N : t3.tpxJto) };
   items1[1] = hasOwnProperty(Text, obj6);
   items[1] = metroRequire(React3, obj4);

@@ -1,33 +1,36 @@
-// Module ID: 14059
-// Function ID: 14060
+// Module ID: 14124
+// Function ID: 14125
 // Name: createWebViewController
-// Dependencies: [5, 14060, 1071, 5830, 7955, 14061, 1243, 14062, 14065, 1107, 2]
+// Dependencies: [5, 14125, 1071, 5894, 8020, 14126, 1244, 14127, 14130, 14129, 1108, 2]
 // Exports: default
 
-// Module 14059 (createWebViewController)
+// Module 14124 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14060 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14065 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import bridgeProtocol from "bridgeProtocol" /* 14129 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14130 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants from "Constants" /* 5830 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14125 */;
+import Constants from "Constants" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c6, c7;
 
+let closure_4;
+let hasOwnProperty;
+let metroImportAll;
 let metroImportDefault;
-let metroRequire;
-let closure_4 = EmbeddedAppConstants.EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE;
+({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: closure_4, EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty } = EmbeddedAppConstants);
 const ComponentActions = Constants2.ComponentActions;
-({ MAX_POST_MESSAGE_STRING_LENGTH: metroRequire, TransportTypes: metroImportDefault } = Constants);
+({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, TransportTypes: metroImportAll } = Constants);
 let result = size.fileFinishedImporting("modules/embedded_apps/native/webview/createWebViewController.tsx");
 
 export default function createWebViewController(id, contextSource) {
   let shellBridgeSecret;
   _require = id;
-  ({ getOrigin: importDefault, onDisallowedNavigation: dependencyMap, shellBridgeSecret } = contextSource);
+  ({ getOrigin: importDefault, onDisallowedNavigation: dependencyMap, onPageLoaded: _asyncToGenerator, shellBridgeSecret } = contextSource);
   function postMessageToWebView() {
     return obj(...arguments);
   }
@@ -107,8 +110,7 @@ export default function createWebViewController(id, contextSource) {
   const webViewProxy = obj.getWebViewProxy(id);
   let tmp = require("createEmbeddedAppShimMessageHandler");
   const createEmbeddedAppShimMessageHandler = tmp.createEmbeddedAppShimMessageHandler;
-  _require = webViewProxy(function*(arg0, value) {
-    let closure_3;
+  _require = _asyncToGenerator(async (arg0, value) => {
     closure_0 = arg0;
     if (c6 === 2) {
       c6 = 3;
@@ -140,13 +142,13 @@ export default function createWebViewController(id, contextSource) {
             c4 = 1;
             c5 = 2;
             c6 = 1;
-            const obj5 = { value: tmp15.injectJavaScript(closure_0), done: false };
+            const obj5 = { value: c5.injectJavaScript(closure_0), done: false };
             return obj5;
           }
         } else {
           if (1 === c5) {
             c4 = 0;
-            closure_0 = tmp15;
+            closure_0 = closure_3;
             const obj2 = SentryUtilsDefault;
             obj2.captureException(closure_0);
           } else if (arg0 === 1) {
@@ -164,6 +166,7 @@ export default function createWebViewController(id, contextSource) {
           return { value: "JSON", done: null };
         }
       } catch (tmp15) {
+        closure_3 = tmp15;
         if (0 === c4) {
           c6 = 3;
           throw tmp15;
@@ -173,15 +176,15 @@ export default function createWebViewController(id, contextSource) {
       }
     }
   });
-  let closure_6 = createEmbeddedAppShimMessageHandler(id, shellBridgeSecret, function() {
+  let closure_8 = createEmbeddedAppShimMessageHandler(id, shellBridgeSecret, function() {
     return closure_0(...arguments);
   });
-  let closure_7 = webViewProxy.addOnMessageListener((data) => {
+  let closure_9 = webViewProxy.addOnMessageListener((data) => {
     const tmp = importDefault();
     if (null != tmp) {
-      const obj2 = { type: metroImportDefault.POST_MESSAGE, origin: tmp, iframeId: id };
+      const obj2 = { type: metroImportAll.POST_MESSAGE, origin: tmp, iframeId: id };
       if (typeof data.data === "string") {
-        if (data.data.length > metroRequire) {
+        if (data.data.length > metroImportDefault) {
           obj = WebViewPostMessageTransportDefault;
           const result = obj.rejectOversizedMessage(obj2, postMessageToWebView);
         }
@@ -189,36 +192,46 @@ export default function createWebViewController(id, contextSource) {
       try {
         const _JSON = JSON;
         const parsed = JSON.parse(data.data);
-        if (!metroRequire.handleMessage(parsed)) {
+        let type;
+        if (parsed != null) {
+          type = parsed.type;
+        }
+        if (type === hasOwnProperty) {
+          if (parsed[bridgeProtocol.SHELL_BRIDGE_KEY] === shellBridgeSecret) {
+            if (_asyncToGenerator != null) {
+              _asyncToGenerator();
+            }
+          }
+        } else if (!closure_8.handleMessage(parsed)) {
           if (typeof parsed === "object") {
             const obj3 = WebViewPostMessageTransportDefault;
             obj3.handleMessage(parsed, obj2, postMessageToWebView);
           }
         }
-      } catch (tmp7) {
+      } catch (tmp16) {
         const _SyntaxError = SyntaxError;
-        if (tmp7 instanceof SyntaxError) {
-          if (data.data === closure_4) {
+        if (tmp16 instanceof SyntaxError) {
+          if (data.data === React3) {
             dependencyMap();
           }
         } else {
-          throw tmp7;
+          throw tmp16;
         }
       }
     }
   });
   let ComponentDispatch = require("ComponentDispatchUtils").ComponentDispatch;
   let obj2 = { id, data: { contextSource } };
-  ComponentDispatch.dispatch(obj.IFRAME_MOUNT, obj2);
+  ComponentDispatch.dispatch(postMessageToWebView.IFRAME_MOUNT, obj2);
   let obj3 = {
     iframeId: id,
     shellBridgeSecret,
     release() {
-      closure_7.remove();
+      closure_9.remove();
       const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
       obj = { id };
       ComponentDispatch.dispatch(ComponentActions.IFRAME_UNMOUNT, obj);
-      closure_6.close();
+      closure_8.close();
       webViewProxy.releaseWebView();
     }
   };

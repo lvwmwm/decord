@@ -1,8 +1,8 @@
-// Module ID: 6233
-// Function ID: 6234
+// Module ID: 6297
+// Function ID: 6298
 // Dependencies: [2]
 
-// Module 6233
+// Module 6297
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/streamer_flames.png.js");

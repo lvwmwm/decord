@@ -1,16 +1,16 @@
-// Module ID: 10688
-// Function ID: 10689
+// Module ID: 10755
+// Function ID: 10756
 // Name: FocusModeUtils
-// Dependencies: [7705, 5099, 1071, 4979, 4984, 1227, 1257, 5579, 1112, 10689, 2]
+// Dependencies: [7770, 5163, 1071, 5043, 5048, 1228, 1258, 5643, 1113, 10756, 2]
 // Exports: getFocusModeEnabled, setFocusMode, useFocusModeEnabled
 
-// Module 10688 (FocusModeUtils)
-import wrappers from "wrappers" /* 1227 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import NotificationConstants from "NotificationConstants" /* 5099 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
+// Module 10755 (FocusModeUtils)
+import wrappers from "wrappers" /* 1228 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import NotificationConstants from "NotificationConstants" /* 5163 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -107,21 +107,21 @@ export function setFocusMode(quiet_mode_enabled, arg1) {
   }
   if (tmp7) {
     const obj3 = {
-      title: intl.string(tmp(1112).t["B+cbLS"]),
-      body: intl2.string(tmp(1112).t.CYVgLI),
-      cancelText: intl3.string(tmp(1112).t.f3Pet9),
-      confirmText: intl4.string(tmp(1112).t.BddRzS),
+      title: intl.string(tmp(1113).t["B+cbLS"]),
+      body: intl2.string(tmp(1113).t.CYVgLI),
+      cancelText: intl3.string(tmp(1113).t.f3Pet9),
+      confirmText: intl4.string(tmp(1113).t.BddRzS),
       onConfirm() {
           const obj = { nextStatus: constants.ONLINE };
           closure_1(dependencyMap[9])(obj);
         }
     };
-    const show = tmp5(5579).show;
+    const show = tmp5(5643).show;
     AlertActionCreatorsDefault;
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
-    intl3 = tmp(1112).intl;
-    intl4 = tmp(1112).intl;
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
+    intl3 = tmp(1113).intl;
+    intl4 = tmp(1113).intl;
     show(obj3);
   }
 }

@@ -1,21 +1,21 @@
-// Module ID: 14496
-// Function ID: 14497
+// Module ID: 14564
+// Function ID: 14565
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5154, 575, 1657, 11662, 5698, 1187, 14497, 6926, 1710, 7527, 7560, 14498, 14488, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 1658, 11729, 5762, 1188, 14565, 6991, 1711, 7592, 7625, 14566, 14556, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14496 (MediaModalOverlayFooter)
+// Module 14564 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11662 */;
+import native from "native" /* 1188 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11729 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_0, closure_1, closure_2, flag, flag2, flag3, num3, obj1, result2, result3, set, str, str2, tmp23, tmp39, translationY;
@@ -25,10 +25,10 @@ let metroRequire;
 let obj2;
 let tmp;
 let tmp3;
-const _mod1657 = tmp(1657);
+const _mod1658 = tmp(1658);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "assign" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "raw" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "applicationId" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 obj2 = { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 };
 let closure_8 = createStyles.createStyles(obj);
 let c9 = -1;
@@ -407,7 +407,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items = [closure_17, , ];
     const onStart = FlingResult.direction(LegacyBaseButton.Directions.UP).onStart;
     FlingResult.direction(LegacyBaseButton.Directions.UP);
-    items[1] = _mod1710.scheduleOnRN;
+    items[1] = _mod1711.scheduleOnRN;
     items[2] = callback2;
     let c0;
     let c1;
@@ -453,7 +453,7 @@ export function MediaModalOverlayFooter(channelId) {
     items[5] = native.STANDARD_EASING;
     items[6] = closure_18;
     items[7] = 0;
-    items[8] = _mod1710.scheduleOnRN;
+    items[8] = _mod1711.scheduleOnRN;
     items[9] = callback2;
     let c0;
     let c1;
@@ -560,7 +560,7 @@ export function MediaModalOverlayFooter(channelId) {
     const onUpdate = maxPointersResult.activeOffsetY(10).onUpdate;
     const tmp4 = sharedValue1;
     maxPointersResult.activeOffsetY(10);
-    items[11] = _mod1710.scheduleOnRN;
+    items[11] = _mod1711.scheduleOnRN;
     items[12] = closure_6;
     items[13] = 3;
     items[14] = 40;
@@ -625,12 +625,12 @@ export function MediaModalOverlayFooter(channelId) {
     let items2 = [closure_23, tmp5, 0.75, , , , , , , , , , , , ];
     const onEnd = onUpdate(MediaModalOverlayFooterTsx11).onEnd;
     onUpdate(MediaModalOverlayFooterTsx11);
-    items2[3] = _mod1710.scheduleOnRN;
+    items2[3] = _mod1711.scheduleOnRN;
     items2[4] = closure_6;
     items2[5] = sharedValue;
     items2[6] = 0;
     items2[7] = tmp4;
-    items2[8] = _mod1657.withDelay;
+    items2[8] = _mod1658.withDelay;
     items2[9] = timing_timing.withTiming;
     items2[10] = c9;
     items2[11] = native.STANDARD_EASING;

@@ -1,16 +1,16 @@
-// Module ID: 10825
-// Function ID: 10826
+// Module ID: 10891
+// Function ID: 10892
 // Name: UploaderBase
-// Dependencies: [5, 1071, 5159, 3, 568, 12, 6524, 6485, 6486, 2]
+// Dependencies: [5, 1071, 5223, 3, 568, 12, 6588, 6549, 6550, 2]
 
-// Module 10825 (UploaderBase)
+// Module 10891 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5159 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6485 */;
-import UploadTargets from "UploadTargets" /* 6524 */;
+import MessageConstants from "MessageConstants" /* 5223 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6549 */;
+import UploadTargets from "UploadTargets" /* 6588 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ class UploaderBase extends EventEmitter {
     };
     let obj = _modDef12;
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "backgroundColor" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "applicationId" };
     return tmp3;
   }
   _fileSize() {

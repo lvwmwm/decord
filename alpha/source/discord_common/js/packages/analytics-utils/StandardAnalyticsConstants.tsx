@@ -1,9 +1,9 @@
-// Module ID: 1343
-// Function ID: 1344
+// Module ID: 1344
+// Function ID: 1345
 // Name: StandardAnalyticsConstants
 // Dependencies: [2]
 
-// Module 1343 (StandardAnalyticsConstants)
+// Module 1344 (StandardAnalyticsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/StandardAnalyticsConstants.tsx");

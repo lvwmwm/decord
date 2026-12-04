@@ -1,11 +1,11 @@
-// Module ID: 15773
-// Function ID: 15774
+// Module ID: 15841
+// Function ID: 15842
 // Name: InputWatcher
-// Dependencies: [32, 5, 5729, 4, 4998, 5387, 1360, 15713, 4965, 6579, 572, 2]
+// Dependencies: [32, 5, 5793, 4, 5062, 5451, 1361, 15781, 5028, 6643, 572, 2]
 
-// Module 15773 (InputWatcher)
+// Module 15841 (InputWatcher)
 import logger_Logger from "logger/Logger" /* 4 */;
-import Constants from "Constants" /* 5729 */;
+import Constants from "Constants" /* 5793 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/media_engine/InputWatcher.tsx
 class InputWatcher {
   constructor(mediaEngine, mediaEngineStore) {
     let obj = Object.create(new.target.prototype);
-    const timeout = new obj(4998).Timeout();
+    const timeout = new obj(5062).Timeout();
     obj.stateChangeTimeout = timeout;
     obj.inputDetected = undefined;
     obj.lastUpdateTime = performance.now();
@@ -219,7 +219,7 @@ class InputWatcher {
     obj.mediaEngine = mediaEngine;
     obj.mediaEngineStore = mediaEngineStore;
     mediaEngine = obj.mediaEngine;
-    mediaEngine.on(obj(5387).MediaEngineEvent.Silence, obj.handleSilence);
+    mediaEngine.on(obj(5451).MediaEngineEvent.Silence, obj.handleSilence);
     return obj;
   }
   reset() {

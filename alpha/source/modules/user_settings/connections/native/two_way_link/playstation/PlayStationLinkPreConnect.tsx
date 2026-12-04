@@ -1,15 +1,15 @@
-// Module ID: 7856
-// Function ID: 7857
+// Module ID: 7921
+// Function ID: 7922
 // Name: PlayStationLinkPreConnect
-// Dependencies: [19, 7853, 21, 5154, 1504, 7857, 7832, 1112, 2]
+// Dependencies: [19, 7918, 21, 5218, 1505, 7922, 7897, 1113, 2]
 // Exports: PlayStationLinkPreConnect
 
-// Module 7856 (PlayStationLinkPreConnect)
+// Module 7921 (PlayStationLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7853 */;
-import _modDef7857 from "module_7857" /* 7857 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7918 */;
+import _modDef7922 from "module_7922" /* 7922 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -25,7 +25,7 @@ export function PlayStationLinkPreConnect(arg0) {
   navigation = undefined;
   ({ platformType, autoStart } = arg0);
   const tmp = closure_6();
-  let obj = navigation(1504);
+  let obj = navigation(1505);
   navigation = obj.useNavigation();
   const items = [navigation];
   const items1 = [navigation];
@@ -36,11 +36,11 @@ export function PlayStationLinkPreConnect(arg0) {
     navigation.push(constants.ERROR, {});
   }, items1);
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef7857 };
+    const obj = { uri: _modDef7922 };
     return obj;
   }, []);
-  const TwoWayLinkPreConnect = navigation(7832).TwoWayLinkPreConnect;
-  const intl = navigation(1112).intl;
-  const intl2 = navigation(1112).intl;
-  return <TwoWayLinkPreConnect platformType={platformType} onError={callback1} onNext={callback} img={memo} imgStyle={tmp.image} title={intl.string(navigation(1112).t["6n+UPR"])} body={intl2.string(navigation(1112).t.JaaqIf)} autoStart={autoStart} />;
+  const TwoWayLinkPreConnect = navigation(7897).TwoWayLinkPreConnect;
+  const intl = navigation(1113).intl;
+  const intl2 = navigation(1113).intl;
+  return <TwoWayLinkPreConnect platformType={platformType} onError={callback1} onNext={callback} img={memo} imgStyle={tmp.image} title={intl.string(navigation(1113).t["6n+UPR"])} body={intl2.string(navigation(1113).t.JaaqIf)} autoStart={autoStart} />;
 }

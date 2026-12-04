@@ -1,16 +1,16 @@
-// Module ID: 15381
-// Function ID: 15382
+// Module ID: 15451
+// Function ID: 15452
 // Name: NoticeStore
-// Dependencies: [5965, 1390, 1071, 510, 2172, 504, 572, 2]
+// Dependencies: [6029, 1391, 1071, 510, 2173, 504, 572, 2]
 
-// Module 15381 (NoticeStore)
+// Module 15451 (NoticeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import UserOfferStore from "UserOfferStore" /* 5965 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import UserOfferStore from "UserOfferStore" /* 6029 */;
 import size from "module_2" /* 2 */;
 
 function clearDismissUntil(arg0) {
@@ -26,10 +26,10 @@ function isNoticeDismissed(PREMIUM_TIER_0_TRIAL_ENDING) {
       const value = Storage.get(`${tmp10[PREMIUM_TIER_0_TRIAL_ENDING]}-untilAtLeast`);
       let tmp4 = null;
       if (null != value) {
-        tmp4 = _modDef2172(value);
+        tmp4 = _modDef2173(value);
       }
       if (null != tmp4) {
-        return tmp4.isAfter(_modDef2172());
+        return tmp4.isAfter(_modDef2173());
       }
     }
     let tmp6 = null != tmp11 && "" !== tmp11;

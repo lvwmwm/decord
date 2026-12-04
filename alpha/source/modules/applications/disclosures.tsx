@@ -1,14 +1,14 @@
-// Module ID: 7802
-// Function ID: 7803
+// Module ID: 7867
+// Function ID: 7868
 // Name: disclosures
-// Dependencies: [5, 1071, 1286, 7803, 1112, 2]
+// Dependencies: [5, 1071, 1287, 7868, 1113, 2]
 // Exports: ackDisclosures, getDisclosures, getTextForDisclosure
 
-// Module 7802 (disclosures)
+// Module 7867 (disclosures)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import applications from "applications" /* 7803 */;
+import intl3 from "intl" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import applications from "applications" /* 7868 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -102,10 +102,10 @@ export function ackDisclosures() {
 }
 export function getTextForDisclosure(disclosure) {
   if (applications.ApplicationDisclosureType.IP_LOCATION === disclosure) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     return intl2.string(intl3.t["6wPmjo"]);
   } else if (applications.ApplicationDisclosureType.DISPLAYS_ADVERTISEMENTS === disclosure) {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     return intl.string(intl3.t["/uOMKZ"]);
   } else {
     return null;

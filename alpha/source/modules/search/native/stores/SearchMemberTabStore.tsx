@@ -1,15 +1,15 @@
-// Module ID: 13074
-// Function ID: 13075
+// Module ID: 13141
+// Function ID: 13142
 // Name: SearchMemberTabStore
-// Dependencies: [5003, 1071, 8918, 5091, 6540, 504, 572, 2]
+// Dependencies: [5067, 1071, 8981, 5155, 6604, 504, 572, 2]
 
-// Module 13074 (SearchMemberTabStore)
+// Module 13141 (SearchMemberTabStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildUtilsDefault from "GuildUtils" /* 6540 */;
-import _modDef8918 from "module_8918" /* 8918 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildUtilsDefault from "GuildUtils" /* 6604 */;
+import _modDef8981 from "module_8981" /* 8981 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 let results;
@@ -49,8 +49,8 @@ class GuildMemberSearchManager {
       }
     };
     const items = [];
-    const tmp2 = _modDef8918;
-    items[0] = obj(8918).AutocompleterResultTypes.USER;
+    const tmp2 = _modDef8981;
+    items[0] = obj(8981).AutocompleterResultTypes.USER;
     obj.autocompleter = new tmp2(obj.onAutocompleterResultsChange, items, 50);
     const autocompleter = obj.autocompleter;
     new tmp2(obj.onAutocompleterResultsChange, items, 50);
@@ -174,8 +174,8 @@ let obj = {
           }
         };
         let tmp2 = importDefault;
-        const tmp4 = _modDef8918;
-        let items = [obj2(8918).AutocompleterResultTypes.USER];
+        const tmp4 = _modDef8981;
+        let items = [obj2(8981).AutocompleterResultTypes.USER];
         const self = this;
         const self2 = this;
         obj2.autocompleter = new tmp4(obj2.onAutocompleterResultsChange, items, 50);

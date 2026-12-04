@@ -1,12 +1,12 @@
-// Module ID: 19716
-// Function ID: 19717
+// Module ID: 19785
+// Function ID: 19786
 // Name: getCannotSwapApplicationText
-// Dependencies: [2192, 5086, 5093, 1112, 7762, 2]
+// Dependencies: [2193, 5150, 5157, 1113, 7827, 2]
 // Exports: default
 
-// Module 19716 (getCannotSwapApplicationText)
-import LocaleStore from "LocaleStore" /* 2192 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 19785 (getCannotSwapApplicationText)
+import LocaleStore from "LocaleStore" /* 2193 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,10 +24,10 @@ export default function getCannotSwapApplicationText(arg0) {
     const self = this;
     const self2 = this;
     const listFormat = new Intl.ListFormat(LocaleStore.locale);
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj = { permissions: listFormat.format(found.map(require("permissions").getPermissionName)), count: found.length };
-    const na1rJc = tmp(1112).t.na1rJc;
+    const na1rJc = tmp(1113).t.na1rJc;
     return formatToPlainString(na1rJc, obj);
   }
 };

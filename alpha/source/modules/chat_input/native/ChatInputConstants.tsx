@@ -1,10 +1,10 @@
-// Module ID: 12709
-// Function ID: 12710
+// Module ID: 12776
+// Function ID: 12777
 // Name: ChatInputConstants
-// Dependencies: [1187, 2]
+// Dependencies: [1188, 2]
 
-// Module 12709 (ChatInputConstants)
-import native from "native" /* 1187 */;
+// Module 12776 (ChatInputConstants)
+import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
 const obj = { easing: native.STANDARD_EASING, duration: 250 };

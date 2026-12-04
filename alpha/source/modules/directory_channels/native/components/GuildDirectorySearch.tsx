@@ -1,26 +1,26 @@
-// Module ID: 13005
-// Function ID: 13006
+// Module ID: 13072
+// Function ID: 13073
 // Name: GuildDirectorySearch
-// Dependencies: [32, 19, 17, 5025, 13006, 1071, 21, 5154, 575, 5866, 13009, 5672, 1112, 1187, 504, 13010, 13011, 1632, 13038, 13039, 7529, 6787, 13041, 13019, 13003, 1257, 2]
+// Dependencies: [32, 19, 17, 5089, 13073, 1071, 21, 5218, 575, 5930, 13076, 5736, 1113, 1188, 504, 13077, 13078, 1633, 13105, 13106, 7594, 6852, 13108, 13086, 13070, 1258, 2]
 // Exports: default
 
-// Module 13005 (GuildDirectorySearch)
+// Module 13072 (GuildDirectorySearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13003 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13009 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13011 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13019 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13070 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13076 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13078 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13086 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13006 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,9 +65,9 @@ function EmptyState(channel) {
   let obj = channel(504);
   const items = [GuildStore];
   importDefault = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.getGuildId()));
-  let obj2 = channel(13010);
+  let obj2 = channel(13077);
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
-  const intl = channel(1112).intl;
+  const intl = channel(1113).intl;
   if (canCreateOrAddGuildInDirectory) {
     const obj3 = {
       addServerHook() {
@@ -76,20 +76,20 @@ function EmptyState(channel) {
           obj.open(obj2);
         }
     };
-    formatResult = intl.format(tmp2(1112).t.ZxNVMy, obj3);
+    formatResult = intl.format(tmp2(1113).t.ZxNVMy, obj3);
   } else {
-    formatResult = intl.string(tmp2(1112).t.vYyEnv);
+    formatResult = intl.string(tmp2(1113).t.vYyEnv);
   }
   const obj4 = { style: tmp.emptyWrapper, children: items1 };
   const obj5 = { style: tmp.emptyStateImage, source: AssetRegistryDefault };
   const tmp6 = FastImageDefault;
   items1 = [closure_10(tmp6, obj5), , ];
-  const obj6 = { style: tmp.emptyStateTitle, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: intl2.string(channel(1112).t["6HXiuE"]) };
-  const Text = tmp2(5672).Text;
-  intl2 = tmp2(1112).intl;
+  const obj6 = { style: tmp.emptyStateTitle, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: intl2.string(channel(1113).t["6HXiuE"]) };
+  const Text = tmp2(5736).Text;
+  intl2 = tmp2(1113).intl;
   items1[1] = closure_10(Text, obj6);
   const obj7 = { style: tmp.emptyStateText, variant: "body-sm/medium", color: "text-default", children: formatResult };
-  items1[2] = closure_10(channel(5672).Text, obj7);
+  items1[2] = closure_10(channel(5736).Text, obj7);
   return closure_11(View, obj4);
 }
 const View = react_native.View;

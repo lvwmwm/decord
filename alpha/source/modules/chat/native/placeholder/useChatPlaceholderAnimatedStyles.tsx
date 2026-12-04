@@ -1,16 +1,16 @@
-// Module ID: 13399
-// Function ID: 13400
+// Module ID: 13465
+// Function ID: 13466
 // Name: useChatPlaceholderAnimatedStyles
-// Dependencies: [5155, 1187, 504, 1657, 5698, 6599, 2]
+// Dependencies: [5219, 1188, 504, 1658, 5762, 6663, 2]
 // Exports: default
 
-// Module 13399 (useChatPlaceholderAnimatedStyles)
+// Module 13465 (useChatPlaceholderAnimatedStyles)
 import get_initialized from "get initialized" /* 504 */;
-import native from "native" /* 1187 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import native from "native" /* 1188 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let obj = { duration: 1300, easing: native.STANDARD_EASING };
@@ -34,11 +34,11 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
   obj = get_initialized;
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let tmp2 = _mod1657;
+  let tmp2 = _mod1658;
   const items1 = [closure_4, visible, animated, stateFromStores, , , , , ];
   const useAnimatedStyle = tmp2.useAnimatedStyle;
-  items1[4] = _mod1657.withRepeat;
-  items1[5] = _mod1657.withSequence;
+  items1[4] = _mod1658.withRepeat;
+  items1[5] = _mod1658.withSequence;
   items1[6] = timing_timing.withTiming;
   items1[7] = timingPresets.timingNone;
   items1[8] = obj;

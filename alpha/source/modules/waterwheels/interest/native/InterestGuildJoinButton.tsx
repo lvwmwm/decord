@@ -1,19 +1,19 @@
-// Module ID: 18262
-// Function ID: 18263
+// Module ID: 18327
+// Function ID: 18328
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5005, 21, 5154, 575, 504, 6564, 5190, 8782, 18263, 1112, 2711, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 5069, 21, 5218, 575, 504, 6628, 5254, 8845, 18328, 1113, 2712, 5750, 2]
 // Exports: default
 
-// Module 18262 (InterestGuildJoinButton)
+// Module 18327 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import reactDefault from "react" /* 8782 */;
+import reactDefault from "react" /* 8845 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5005 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5069 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -141,34 +141,34 @@ export default function InterestGuildJoinButton(guildId) {
   const items = [closure_7];
   const items1 = [guildId];
   let stateFromStores = obj.useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
-  let obj2 = guildId(6564);
+  let obj2 = guildId(6628);
   const currentUserGuildJoinRequest = obj2.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  const tmp7 = applicationStatus === guildId(5190).GuildJoinRequestApplicationStatuses.SUBMITTED;
+  const tmp7 = applicationStatus === guildId(5254).GuildJoinRequestApplicationStatuses.SUBMITTED;
   _slicedToArray = tmp7;
   [loading, closure_6] = loading.useState(false);
   closure_7 = reactDefault();
-  const intl = tmp2(1112).intl;
+  const intl = tmp2(1113).intl;
   const string = intl.string;
-  const t = tmp2(1112).t;
+  const t = tmp2(1113).t;
   if (stateFromStores) {
     stringResult = string(t.cEnaWx);
-    const intl4 = tmp2(1112).intl;
+    const intl4 = tmp2(1113).intl;
     let obj3 = { guild: guildName };
-    formatToPlainStringResult = intl4.formatToPlainString(tmp10(2711).t1du0D, obj3);
+    formatToPlainStringResult = intl4.formatToPlainString(tmp10(2712).t1du0D, obj3);
   } else if (tmp7) {
     stringResult = string(t.tQqnak);
-    const intl3 = tmp2(1112).intl;
+    const intl3 = tmp2(1113).intl;
     let obj4 = { guild: guildName };
-    formatToPlainStringResult = intl3.formatToPlainString(tmp10(2711).nQnkb3, obj4);
+    formatToPlainStringResult = intl3.formatToPlainString(tmp10(2712).nQnkb3, obj4);
   } else {
     stringResult = string(t.VJlc0S);
-    const intl2 = tmp2(1112).intl;
+    const intl2 = tmp2(1113).intl;
     let obj5 = { guild: guildName };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp10(2711).NOfX8z, obj5);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp10(2712).NOfX8z, obj5);
   }
   let button;
   const tmp14 = closure_6;
@@ -177,7 +177,7 @@ export default function InterestGuildJoinButton(guildId) {
   }
   let str = "sm";
   const obj6 = { style: button, children: obj(Button, obj7) };
-  Button = tmp2(5686).Button;
+  Button = tmp2(5750).Button;
   if (fullWidth) {
     str = "lg";
   }

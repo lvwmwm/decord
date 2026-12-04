@@ -1,29 +1,29 @@
-// Module ID: 15642
-// Function ID: 15643
+// Module ID: 15711
+// Function ID: 15712
 // Name: UserProfileWishlistSuggestionsGrid
-// Dependencies: [19, 17, 5155, 8684, 8677, 7620, 1071, 1073, 21, 575, 5154, 504, 15643, 8792, 15457, 7569, 6622, 1270, 15644, 8690, 5581, 8243, 7596, 5686, 12856, 1112, 15645, 1657, 5672, 8003, 6843, 15646, 2]
+// Dependencies: [19, 17, 5219, 8748, 8741, 7685, 1071, 1073, 21, 575, 5218, 504, 15712, 8855, 15527, 7634, 6686, 1271, 15713, 8754, 5645, 8308, 7661, 5750, 12923, 1113, 15714, 1658, 5736, 8068, 6908, 15715, 2]
 // Exports: default
 
-// Module 15642 (UserProfileWishlistSuggestionsGrid)
+// Module 15711 (UserProfileWishlistSuggestionsGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import reactDefault from "react" /* 6622 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
-import Constants3 from "Constants" /* 8677 */;
-import useCardGridLayoutDefault from "useCardGridLayout" /* 15457 */;
-import useWishlistSuggestionsDismissibleContentDefault from "useWishlistSuggestionsDismissibleContent" /* 15643 */;
-import AddToWishlistGridDefault from "AddToWishlistGrid" /* 15646 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import reactDefault from "react" /* 6686 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
+import Constants3 from "Constants" /* 8741 */;
+import useCardGridLayoutDefault from "useCardGridLayout" /* 15527 */;
+import useWishlistSuggestionsDismissibleContentDefault from "useWishlistSuggestionsDismissibleContent" /* 15712 */;
+import AddToWishlistGridDefault from "AddToWishlistGrid" /* 15715 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import WishlistStore from "WishlistStore" /* 8684 */;
-import Constants from "Constants" /* 7620 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import WishlistStore from "WishlistStore" /* 8748 */;
+import Constants from "Constants" /* 7685 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -107,7 +107,7 @@ function WishlistSuggestionsGridContents(arg0) {
   let trackUserProfileWishlistAction;
   let tmp = trackUserProfileWishlistAction;
   ({ wishlistId, containerWidth, maxWidth, markAsDismissed } = arg0);
-  let obj = trackUserProfileWishlistAction(8792);
+  let obj = trackUserProfileWishlistAction(8855);
   trackUserProfileWishlistAction = obj.useUserProfileAnalyticsContext().trackUserProfileWishlistAction;
   const tmp3 = closure_15();
   let obj2 = trackUserProfileWishlistAction(504);
@@ -137,8 +137,8 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj = trackUserProfileWishlistAction(dependencyMap[17]);
     return obj.v4();
   });
-  const obj4 = trackUserProfileWishlistAction(15644);
-  const obj5 = { userId, wishlist, numWishlistItemsToRecommend: 15, maxWishlistItemsToShow: 9, source: trackUserProfileWishlistAction(8690).WishlistFetchSource.USER_PROFILE };
+  const obj4 = trackUserProfileWishlistAction(15713);
+  const obj5 = { userId, wishlist, numWishlistItemsToRecommend: 15, maxWishlistItemsToShow: 9, source: trackUserProfileWishlistAction(8754).WishlistFetchSource.USER_PROFILE };
   const items2 = obj4.useAddToWishlistGridItems(obj5).items;
   const items3 = [trackUserProfileWishlistAction];
   const callback = react.useCallback(() => {
@@ -158,21 +158,21 @@ function WishlistSuggestionsGridContents(arg0) {
   }, items3);
   if (0 === items2.length) {
     const obj6 = { style: tmp3.shopButtonContainer, children: closure_12(Button2, obj7) };
-    obj7 = { size: "md", variant: "secondary", icon: closure_12(tmp(12856).ShopIcon, { size: "sm" }), text: intl3.string(tmp(1112).t.RSyoZu), onPress: callback };
-    Button2 = tmp(5686).Button;
-    intl3 = tmp(1112).intl;
+    obj7 = { size: "md", variant: "secondary", icon: closure_12(tmp(12923).ShopIcon, { size: "sm" }), text: intl3.string(tmp(1113).t.RSyoZu), onPress: callback };
+    Button2 = tmp(5750).Button;
+    intl3 = tmp(1113).intl;
     tmp13Result = closure_12(View, obj6);
   } else {
     const obj8 = { newValue: obj9, children: closure_13(View, obj10) };
     obj9 = { impressionSessionId: tmp7, surface: "user_profile_wishlist_suggestions_grid", wishlistOwnerId: userId, wishlistId, analyticsLocations };
-    const WishlistAnalyticsProvider = tmp(15645).WishlistAnalyticsProvider;
+    const WishlistAnalyticsProvider = tmp(15714).WishlistAnalyticsProvider;
     obj10 = { style: tmp3.container, entering: null, exiting: null, layout: null, children: items6 };
     ({ entering: obj16.entering, exiting: obj16.exiting, layout: obj16.layout } = memo);
     const obj11 = { style: tmp3.headerRow, children: items4 };
-    View = tmp6(1657).View;
-    const obj12 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-strong", lineClamp: 1, children: intl4.string(tmp(1112).t["+GB8Kt"]) };
-    const Text = tmp(5672).Text;
-    intl4 = tmp(1112).intl;
+    View = tmp6(1658).View;
+    const obj12 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-strong", lineClamp: 1, children: intl4.string(tmp(1113).t["+GB8Kt"]) };
+    const Text = tmp(5736).Text;
+    intl4 = tmp(1113).intl;
     items4 = [closure_12(Text, obj12), ];
     const items5 = [tmp3.dismissButton, ];
     const tmp9 = !isDismissible && tmp3.hiddenDismissButton;
@@ -186,19 +186,19 @@ function WishlistSuggestionsGridContents(arg0) {
     if (isDismissible) {
       str2 = "auto";
     }
-    obj14 = { size: "sm", variant: "icon-only", icon: closure_12(XSmallIcon, obj15), onPress: markAsDismissed, accessibilityLabel: intl.string(tmp(1112).t.WAI6xu) };
-    IconButton = tmp(8003).IconButton;
+    obj14 = { size: "sm", variant: "icon-only", icon: closure_12(XSmallIcon, obj15), onPress: markAsDismissed, accessibilityLabel: intl.string(tmp(1113).t.WAI6xu) };
+    IconButton = tmp(8068).IconButton;
     obj15 = { size: "sm", color: nativeDefault.colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    XSmallIcon = tmp(6843).XSmallIcon;
-    intl = tmp(1112).intl;
+    XSmallIcon = tmp(6908).XSmallIcon;
+    intl = tmp(1113).intl;
     items4[1] = closure_12(View, obj13);
     items6 = [closure_13(View, obj11), , ];
     const obj17 = { items: items2, wishlist, analyticsLocations, cardSize: cardWidth };
     items6[1] = closure_12(AddToWishlistGridDefault, obj17);
     const obj18 = { style: tmp3.shopButtonContainer, children: closure_12(Button, obj33) };
-    obj33 = { size: "md", variant: "secondary", icon: closure_12(tmp(12856).ShopIcon, { size: "sm" }), text: intl2.string(tmp(1112).t.RSyoZu), onPress: callback };
-    Button = tmp(5686).Button;
-    intl2 = tmp(1112).intl;
+    obj33 = { size: "md", variant: "secondary", icon: closure_12(tmp(12923).ShopIcon, { size: "sm" }), text: intl2.string(tmp(1113).t.RSyoZu), onPress: callback };
+    Button = tmp(5750).Button;
+    intl2 = tmp(1113).intl;
     items6[2] = closure_12(View, obj18);
     tmp13Result = tmp13(WishlistAnalyticsProvider, obj8);
   }

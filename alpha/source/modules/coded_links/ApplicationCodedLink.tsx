@@ -1,14 +1,14 @@
-// Module ID: 14627
-// Function ID: 14628
+// Module ID: 14694
+// Function ID: 14695
 // Name: ApplicationCodedLink
-// Dependencies: [5773, 1256, 5792, 12690, 2]
+// Dependencies: [5837, 1257, 5856, 12757, 2]
 // Exports: getApplicationCodedLinkData, isApplicationCodedLink, isApplicationCodedLinkMobileSupported
 
-// Module 14627 (ApplicationCodedLink)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import CodedLink from "CodedLink" /* 5773 */;
-import _slicedToArray from "_slicedToArray" /* 5792 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 12690 */;
+// Module 14694 (ApplicationCodedLink)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import CodedLink from "CodedLink" /* 5837 */;
+import _slicedToArray from "_slicedToArray" /* 5856 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 12757 */;
 import size from "module_2" /* 2 */;
 
 const items = [CodedLink.CodedLinkType.APP_DIRECTORY_PROFILE, CodedLink.CodedLinkType.ACTIVITY_BOOKMARK, CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT, CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT_SKU, CodedLink.CodedLinkType.APP_OAUTH2_LINK];

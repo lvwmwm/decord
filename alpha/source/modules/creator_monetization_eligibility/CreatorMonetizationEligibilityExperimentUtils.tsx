@@ -1,14 +1,14 @@
-// Module ID: 7653
-// Function ID: 7654
+// Module ID: 7718
+// Function ID: 7719
 // Name: CreatorMonetizationEligibilityExperimentUtils
-// Dependencies: [1388, 2178, 1071, 504, 2]
+// Dependencies: [1389, 2179, 1071, 504, 2]
 // Exports: isExpeditedMonetizationOnboardingGuild, isRavenOnboardingGuild, isUserInCreatorMonetizationEligibleCountry, isWhitegloveOnboardingGuild, useIsExpeditedOnboardingGuild, useIsRavenOnboardingGuild, useIsUserInCreatorMonetizationEligibleCountry, useIsWhitegloveOnboardingGuild
 
-// Module 7653 (CreatorMonetizationEligibilityExperimentUtils)
+// Module 7718 (CreatorMonetizationEligibilityExperimentUtils)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2178 */;
+import UserStore from "UserStore" /* 1389 */;
+import BillingInfoStore from "BillingInfoStore" /* 2179 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

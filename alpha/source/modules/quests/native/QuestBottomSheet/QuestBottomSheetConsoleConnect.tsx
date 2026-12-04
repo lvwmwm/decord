@@ -1,31 +1,31 @@
-// Module ID: 16992
-// Function ID: 16993
+// Module ID: 17056
+// Function ID: 17057
 // Name: QuestBottomSheetConsoleConnect
-// Dependencies: [19, 17, 1071, 21, 575, 5154, 9623, 9765, 9767, 5581, 8168, 16950, 2123, 9629, 9730, 6021, 9641, 6017, 7815, 6850, 6759, 9481, 1112, 9322, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5218, 9686, 9828, 9830, 5645, 8233, 17014, 2124, 9692, 9793, 6085, 9704, 6081, 7880, 6915, 6824, 9544, 1113, 9385, 2]
 // Exports: default
 
-// Module 16992 (QuestBottomSheetConsoleConnect)
+// Module 17056 (QuestBottomSheetConsoleConnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import QuestTypes from "QuestTypes" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import TableRow3 from "TableRow" /* 6759 */;
-import TableRowGroup2 from "TableRowGroup" /* 6850 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7815 */;
-import openUserSettings from "openUserSettings" /* 8168 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9322 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9481 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9629 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9730 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9767 */;
+import intl5 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import TableRow3 from "TableRow" /* 6824 */;
+import TableRowGroup2 from "TableRowGroup" /* 6915 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7880 */;
+import openUserSettings from "openUserSettings" /* 8233 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9385 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9544 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9692 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let Fragment;
@@ -72,8 +72,8 @@ function ConsoleRow(onPress) {
     stringResult = undefined;
     const tmp7 = metroRequire;
     if (null != merged.account) {
-      const intl4 = tmp8(1112).intl;
-      stringResult = intl4.string(tmp8(1112).t["u30/ut"]);
+      const intl4 = tmp8(1113).intl;
+      stringResult = intl4.string(tmp8(1113).t["u30/ut"]);
     }
     return tmp7(TableRow2, obj2);
   } else if (tmp2.XBOX === type) {
@@ -91,8 +91,8 @@ function ConsoleRow(onPress) {
     stringResult1 = undefined;
     const tmp3 = metroRequire;
     if (null != merged.account) {
-      const intl2 = tmp4(1112).intl;
-      stringResult1 = intl2.string(tmp4(1112).t["u30/ut"]);
+      const intl2 = tmp4(1113).intl;
+      stringResult1 = intl2.string(tmp4(1113).t["u30/ut"]);
     }
     return tmp3(TableRow, obj);
   } else {
@@ -118,11 +118,11 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   function openQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, initialStep: importDefault, sourceQuestContent: dependencyMap };
-    obj.openLazy(asyncRequire(16950, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(17014, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
-  let obj = quest(9623);
+  let obj = quest(9686);
   const xboxAndPlaystationAccounts = obj.useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj2 = quest(9765);
+  let obj2 = quest(9828);
   let closure_4 = obj2.useGetQuestImpressionId();
   const items = [quest, xboxAndPlaystationAccounts];
   let obj3 = {

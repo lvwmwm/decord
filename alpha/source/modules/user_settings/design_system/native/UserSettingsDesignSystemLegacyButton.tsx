@@ -1,20 +1,20 @@
-// Module ID: 17653
-// Function ID: 17654
+// Module ID: 17716
+// Function ID: 17717
 // Name: UserSettingsDesignSystemLegacyButton
-// Dependencies: [19, 17, 21, 1187, 5672, 5686, 5154, 575, 5671, 8147, 2]
+// Dependencies: [19, 17, 21, 1188, 5736, 5750, 5218, 575, 5735, 8212, 2]
 // Exports: default
 
-// Module 17653 (UserSettingsDesignSystemLegacyButton)
+// Module 17716 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import _mod8147 from "module_8147" /* 8147 */;
+import native from "native" /* 1188 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import _mod8212 from "module_8212" /* 8212 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -43,7 +43,7 @@ function ComparisonRow(entry) {
   const tmp9 = hasItem && tmp.darkBg;
   items[1] = tmp9;
   let str = "text-muted";
-  const Text = tmp4(5672).Text;
+  const Text = tmp4(5736).Text;
   if (hasItem) {
     str = "text-default";
   }
@@ -69,7 +69,7 @@ function ComparisonRow(entry) {
 
     }
   };
-  const Button = tmp4(1187).Button;
+  const Button = tmp4(1188).Button;
   darkText = null;
   if (hasItem) {
     darkText = null;
@@ -142,7 +142,7 @@ function ComboRow(combo) {
     }
   };
   darkText = null;
-  const Button = tmp6(1187).Button;
+  const Button = tmp6(1188).Button;
   const tmp8 = hasOwnProperty;
   if (hasItem) {
     darkText = null;
@@ -326,7 +326,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_8, obj, index);
       })
     };
-    const FormSection = _mod8147.FormSection;
+    const FormSection = _mod8212.FormSection;
     return closure_1_5(FormSection, obj, "cmp-" + tmp);
   });
   const obj4 = { spacing: 4, style: tmp.header, children: items2 };
@@ -345,7 +345,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_9, obj, index);
       })
     };
-    const FormSection = _mod8147.FormSection;
+    const FormSection = _mod8212.FormSection;
     return closure_1_5(FormSection, obj, tmp);
   });
   return React3(React2, obj2);

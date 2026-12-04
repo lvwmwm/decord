@@ -1,14 +1,14 @@
-// Module ID: 15246
-// Function ID: 15247
+// Module ID: 15316
+// Function ID: 15317
 // Name: ModalDisclaimer
-// Dependencies: [19, 17, 21, 5154, 5672, 2]
+// Dependencies: [19, 17, 21, 5218, 5736, 2]
 // Exports: ModalDisclaimer
 
-// Module 15246 (ModalDisclaimer)
+// Module 15316 (ModalDisclaimer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

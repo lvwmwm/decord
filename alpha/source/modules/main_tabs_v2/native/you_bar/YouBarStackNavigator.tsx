@@ -1,18 +1,18 @@
-// Module ID: 17976
-// Function ID: 17977
+// Module ID: 18039
+// Function ID: 18040
 // Name: YouBarStackNavigator
-// Dependencies: [19, 17, 5057, 5187, 10211, 21, 10465, 5154, 17977, 18817, 18865, 504, 18938, 8889, 11723, 7271, 7563, 2]
+// Dependencies: [19, 17, 5121, 5251, 10278, 21, 10531, 5218, 18040, 18885, 18933, 504, 19006, 8954, 11790, 7336, 7628, 2]
 
-// Module 17976 (YouBarStackNavigator)
-import MainTabsConstants from "MainTabsConstants" /* 10211 */;
-import Notifications from "Notifications" /* 18817 */;
+// Module 18039 (YouBarStackNavigator)
+import MainTabsConstants from "MainTabsConstants" /* 10278 */;
+import Notifications from "Notifications" /* 18885 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10465 */;
-import createStyles from "createStyles" /* 5154 */;
+import NativeStackView from "NativeStackView" /* 10531 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,12 +69,12 @@ const memoResult = react.memo(function YouBarStackNavigator() {
     ref.current = obj3;
   }
   current = ref.current;
-  iCYMIEnabled(18938)();
-  const tmp2Result = tmp2(8889);
+  iCYMIEnabled(19006)();
+  const tmp2Result = tmp2(8954);
   iCYMIEnabled = tmp2Result.useICYMIEnabled("TabsNavigator");
-  const tmp10 = closure_13(iCYMIEnabled(11723)().topGap);
+  const tmp10 = closure_13(iCYMIEnabled(11790)().topGap);
   dependencyMap = tmp10;
-  const tmp2Result2 = tmp2(7271);
+  const tmp2Result2 = tmp2(7336);
   accessibilityNativeStackOptions = tmp2Result2.useAccessibilityNativeStackOptions();
   const items1 = [accessibilityNativeStackOptions, tmp10];
   let obj4 = { style: tmp10.container, children: closure_9(LayerScope, obj5) };
@@ -130,7 +130,7 @@ const memoResult = react.memo(function YouBarStackNavigator() {
     }, items2)
   };
   items2 = [current, iCYMIEnabled, accessibilityNativeStackOptions];
-  LayerScope = tmp2(7563).LayerScope;
+  LayerScope = tmp2(7628).LayerScope;
   Navigator = Navigator.Navigator;
   return closure_9(closure_5, obj4);
 });

@@ -1,8 +1,8 @@
-// Module ID: 10438
-// Function ID: 10439
+// Module ID: 10504
+// Function ID: 10505
 // Dependencies: [2]
 
-// Module 10438
+// Module 10504
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-1x.png.js");

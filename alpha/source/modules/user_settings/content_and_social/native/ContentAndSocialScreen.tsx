@@ -1,25 +1,25 @@
-// Module ID: 17808
-// Function ID: 17809
+// Module ID: 17871
+// Function ID: 17872
 // Name: ContentAndSocialScreen
-// Dependencies: [32, 19, 17, 8379, 1071, 21, 5154, 575, 1112, 2191, 17809, 16548, 13436, 17814, 8236, 11619, 16546, 16417, 17815, 5672, 2]
+// Dependencies: [32, 19, 17, 8444, 1071, 21, 5218, 575, 1113, 2192, 17872, 16615, 13502, 17877, 8301, 11686, 16613, 16484, 17878, 5736, 2]
 // Exports: ConnectedGamesPage, DiscordPermissionsPage, default
 
-// Module 17808 (ContentAndSocialScreen)
+// Module 17871 (ContentAndSocialScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl16 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13436 */;
-import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 17809 */;
-import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 17815 */;
+import intl16 from "intl" /* 1113 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13502 */;
+import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 17872 */;
+import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 17878 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -42,7 +42,7 @@ let closure_12 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/native/ContentAndSocialScreen.tsx");
 
 export default function ContentAndSocialSettings(route) {
-  const f115100 = () => {
+  const f115392 = () => {
     let tab;
     if (route != null) {
       const params = route.params;
@@ -62,9 +62,9 @@ export default function ContentAndSocialSettings(route) {
     ({ CONTENT_AND_SOCIAL_DISCORD: arr[0], CONNECTED_GAMES: arr[1] } = MobileUserSettings);
     return items;
   }, []);
-  const defaultIndex = _slicedToArray(react.useState(f115100), 2)[0];
+  const defaultIndex = _slicedToArray(react.useState(f115392), 2)[0];
   let items = [defaultIndex, memo];
-  _slicedToArray(react.useState(f115100), 2);
+  _slicedToArray(react.useState(f115392), 2);
   const node = react.useMemo(() => {
     const obj = SettingBuilders;
     const obj2 = { defaultIndex, settings: memo };
@@ -193,12 +193,12 @@ export function DiscordPermissionsPage() {
     tmp16 = undefined;
     if (allServersOptionSelected) {
       if (tmp9) {
-        tmp16 = React4(tmp3(16548).MessageRequestsNotice, {});
+        tmp16 = React4(tmp3(16615).MessageRequestsNotice, {});
       }
     }
     items8[5] = obj16;
     const obj17 = { label: intl9.string(intl16.t.XlGG9c), settings: items14 };
-    intl9 = tmp3(1112).intl;
+    intl9 = tmp3(1113).intl;
     items14 = [, , ];
     ({ SAFETY_SEND_FRIEND_REQUESTS_EVERYONE: arr15[0], SAFETY_SEND_FRIEND_REQUESTS_MUTUAL_FRIENDS: arr15[1], SAFETY_SEND_FRIEND_REQUESTS_MUTUAL_GUILDS: arr15[2] } = MobileUserSettings);
     items8[6] = obj17;
@@ -206,31 +206,31 @@ export function DiscordPermissionsPage() {
     items15 = [MobileUserSettings.FRIEND_REQUEST_NOTES];
     items8[7] = obj18;
     const obj19 = { label: intl10.string(intl16.t["3wRort"]), settings: items16, subLabel: format4(v0aNQo9, obj20) };
-    intl10 = tmp3(1112).intl;
+    intl10 = tmp3(1113).intl;
     items16 = [, ];
     ({ ACCOUNT_BLOCKED_USERS_V2: arr17[0], ACCOUNT_IGNORED_USERS: arr17[1] } = MobileUserSettings);
-    const intl11 = tmp3(1112).intl;
+    const intl11 = tmp3(1113).intl;
     format4 = intl11.format;
     obj20 = { helpArticle: tmp5Result.getArticleURL(tmp6.STEALTH_REMEDIATION_FEATURE_GUIDE) };
-    v0aNQo9 = tmp3(1112).t["0aNQo9"];
+    v0aNQo9 = tmp3(1113).t["0aNQo9"];
     items8[8] = obj19;
     tmp5Result = HelpdeskUtilsDefault;
     const obj21 = { label: intl12.string(intl16.t.bGSsnc), settings: items17, subLabel: format5(prop, obj22) };
-    intl12 = tmp3(1112).intl;
+    intl12 = tmp3(1113).intl;
     items17 = [, , ];
     ({ SYNC_CONTACTS: arr18[0], SYNC_CONTACTS_NAME: arr18[1], STAFF_ONLY_FIND_YOUR_FRIENDS_DELETION: arr18[2] } = MobileUserSettings);
-    const intl13 = tmp3(1112).intl;
+    const intl13 = tmp3(1113).intl;
     format5 = intl13.format;
     obj22 = { onClick: ContactSyncUtils.handleOpenLearnMoreLink };
-    prop = tmp3(1112).t["TWz/S+"];
+    prop = tmp3(1113).t["TWz/S+"];
     items8[9] = obj21;
     const obj23 = { label: intl14.string(intl16.t["aBZ/oQ"]), settings: items18 };
-    intl14 = tmp3(1112).intl;
+    intl14 = tmp3(1113).intl;
     items18 = [, ];
     ({ DISCOVERY_BY_PHONE: arr19[0], DISCOVERY_BY_EMAIL: arr19[1] } = MobileUserSettings);
     items8[10] = obj23;
     const obj24 = { label: intl15.string(intl16.t["+KNdnt"]), settings: items19 };
-    intl15 = tmp3(1112).intl;
+    intl15 = tmp3(1113).intl;
     items19 = [MobileUserSettings.IOS_CONVERSATION_SUGGESTIONS];
     items8[11] = obj24;
     HermesBuiltin.arraySpread(items5, items8, tmp7);
@@ -282,7 +282,7 @@ export function ConnectedGamesPage() {
     tmp7 = unpackModuleId(metroRequire, obj3);
   } else {
     let obj = { node: tmp5 };
-    tmp7 = React4(tmp2(16417), obj);
+    tmp7 = React4(tmp2(16484), obj);
   }
   return tmp7;
 }

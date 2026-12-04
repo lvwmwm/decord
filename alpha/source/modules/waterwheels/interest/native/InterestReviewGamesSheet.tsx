@@ -1,93 +1,119 @@
-// Module ID: 18296
-// Function ID: 18297
+// Module ID: 18361
+// Function ID: 18362
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5154, 575, 1498, 1632, 7610, 1112, 2711, 5672, 18297, 5686, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 7675, 1113, 2712, 5736, 9409, 18356, 8068, 6908, 2]
 // Exports: default
 
-// Module 18296 (InterestReviewGamesSheet)
+// Module 18361 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import _modDef2711 from "module_2711" /* 2711 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ActionSheet2 from "ActionSheet" /* 7610 */;
-import InterestReviewCardsDefault from "InterestReviewCards" /* 18297 */;
+import _modDef2712 from "module_2712" /* 2712 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9409 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
+
+let dependencyMap, importDefault;
 
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let obj3;
+let obj4;
+let obj5;
+let obj6;
+let rect;
 const View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { header: obj2, content: obj3 };
+let obj = { header: obj2, content: obj3, carousel: obj4, cards: obj5, card: { width: 105, height: 140 }, art: obj6, remove: rect };
 obj2 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
 createStyles = createStyles.createStyles;
 obj3 = { gap: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16 };
+obj4 = { marginHorizontal: -nativeDefault.space.PX_16 };
+obj5 = { gap: nativeDefault.space.PX_10, paddingHorizontal: nativeDefault.space.PX_16 };
+obj6 = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.md };
+rect = { position: "absolute", top: nativeDefault.space.PX_4, right: nativeDefault.space.PX_4 };
 let closure_8 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestReviewGamesSheet.tsx");
 
 export default function InterestReviewGamesSheet(onRemove) {
+  let _undefined;
   let arr;
-  let c1;
-  let hasUnresolvedSelection;
+  let c2;
+  let closure_1;
   let initialGames;
   let intl;
   let intl2;
   let intl3;
-  let intl4;
   let items;
   let items1;
-  let minSelection;
   let obj2;
   let obj6;
   let onDismiss;
-  let onNext;
   onRemove = onRemove.onRemove;
-  c1 = undefined;
-  ({ initialGames, minSelection, hasUnresolvedSelection, onNext, onDismiss } = onRemove);
+  dependencyMap = undefined;
+  ({ initialGames, onDismiss } = onRemove);
   const tmp = closure_8();
-  const height = useWindowDimensionsDefault({ ignoreKeyboard: true }).height;
-  const rect = useSafeAreaInsetsDefault();
-  const bound = Math.min(height - rect.top, 320 + rect.bottom);
-  [arr, c1] = react.useState(initialGames);
-  const obj = { scrollable: true, startExpanded: true, startHeight: bound, maxHeight: bound, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2711.e2w2u2), children: metroImportDefault(View, obj2) };
-  _slicedToArray(react.useState(initialGames), 2);
-  const ActionSheet = ActionSheet2.ActionSheet;
-  intl = intl5.intl;
+  importDefault = tmp;
+  [arr, c2] = _slicedToArray(react.useState(initialGames), 2);
+  const tmp2 = _slicedToArray(react.useState(initialGames), 2);
+  let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2712.e2w2u2), children: closure_7(View, obj2) };
+  const ActionSheet = onRemove(7675).ActionSheet;
+  intl = onRemove(1113).intl;
   obj2 = { style: tmp.content, children: items1 };
-  const obj3 = { style: tmp.header, children: items };
-  const obj4 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2711.FMkmoG) };
-  const Heading = Text_Text.Heading;
-  intl2 = intl5.intl;
-  items = [metroRequire(Heading, obj4), ];
-  const obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(intl5.t.DbUmqv, obj6) };
-  const Text = Text_Text.Text;
-  intl3 = intl5.intl;
+  let obj3 = { style: tmp.header, children: items };
+  let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2712.FMkmoG) };
+  const Heading = onRemove(5736).Heading;
+  intl2 = onRemove(1113).intl;
+  items = [closure_6(Heading, obj4), ];
+  let obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(onRemove(1113).t.DbUmqv, obj6) };
+  const Text = onRemove(5736).Text;
+  intl3 = onRemove(1113).intl;
   obj6 = { num: arr.length };
-  items[1] = metroRequire(Text, obj5);
-  items1 = [metroImportDefault(View, obj3), , ];
-  const obj7 = {
-    games: arr,
-    onRemove: function remove(arg0) {
-      let closure_0 = arg0;
-      _undefined((arr) => arr.filter((id) => id.id !== closure_1_0));
-      onRemove(arg0);
-    },
-    sheet: true
+  items[1] = closure_6(Text, obj5);
+  items1 = [closure_7(View, obj3), ];
+  let obj7 = {
+    style: tmp.carousel,
+    contentContainerStyle: tmp.cards,
+    showsHorizontalScrollIndicator: false,
+    children: arr.map((game) => {
+      let IconButton;
+      let XSmallIcon;
+      let intl;
+      let items;
+      let obj3;
+      let obj5;
+      let obj6;
+      let obj7;
+      const obj = { style: closure_1.card, children: items };
+      const obj2 = { style: closure_1.art, children: closure_1_6(closure_1(c2[11]), obj3) };
+      obj3 = { game, width: 105 };
+      items = [closure_1_6(View, obj2), ];
+      const obj4 = { style: closure_1.remove, children: closure_1_6(IconButton, obj5) };
+      obj5 = {
+        size: "sm",
+        variant: "secondary-overlay",
+        icon: closure_1_6(XSmallIcon, obj6),
+        accessibilityLabel: intl.formatToPlainString(onRemove(c2[7]).t.unLAkl, obj7),
+        onPress() {
+          const id = game.id;
+          c2((arr) => arr.filter((id) => id.id !== id));
+          onRemove(id);
+        }
+      };
+      IconButton = onRemove(c2[12]).IconButton;
+      obj6 = { size: "xs", color: closure_1(c2[5]).colors.ICON_OVERLAY_LIGHT };
+      XSmallIcon = onRemove(c2[13]).XSmallIcon;
+      intl = onRemove(c2[7]).intl;
+      obj7 = { gameName: game.name };
+      items[1] = closure_1_6(View, obj4);
+      return closure_1_7(View, obj, game.id);
+    })
   };
-  items1[1] = metroRequire(InterestReviewCardsDefault, obj7);
-  const obj8 = { text: intl4.string(intl5.t.PDTjLN), disabled: arr.length < minSelection || hasUnresolvedSelection, onPress: onNext, variant: "primary", size: "lg" };
-  const Button = components_Button_Button.Button;
-  intl4 = intl5.intl;
-  items1[2] = metroRequire(Button, obj8);
-  return metroRequire(ActionSheet, obj);
+  const tmp3 = GameProfileHorizontalScrollViewDefault;
+  items1[1] = closure_6(tmp3, obj7);
+  return closure_6(ActionSheet, obj);
 };

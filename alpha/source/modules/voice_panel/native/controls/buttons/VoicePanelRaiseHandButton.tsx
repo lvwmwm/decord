@@ -1,20 +1,20 @@
-// Module ID: 20151
-// Function ID: 20152
+// Module ID: 20220
+// Function ID: 20221
 // Name: VoicePanelRaiseHandButton
-// Dependencies: [19, 5003, 21, 20133, 14159, 14165, 11396, 20134, 1112, 11427, 504, 2]
+// Dependencies: [19, 5067, 21, 20202, 14224, 14230, 11463, 20203, 1113, 11494, 504, 2]
 // Exports: default
 
-// Module 20151 (VoicePanelRaiseHandButton)
+// Module 20220 (VoicePanelRaiseHandButton)
 import Fragment from "Fragment" /* 21 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
-import useRaiseHandControlDefault from "useRaiseHandControl" /* 14159 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20133 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import useRaiseHandControlDefault from "useRaiseHandControl" /* 14224 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20202 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const VoicePanelAnimatedButtonWrapperDefault = tmp4(20134);
+const VoicePanelAnimatedButtonWrapperDefault = tmp4(20203);
 function RaiseHandButtonInner(arg0) {
   let channel;
   let disabled;
@@ -29,9 +29,9 @@ function RaiseHandButtonInner(arg0) {
   const tmp5 = useRaiseHandControlDefault(channel);
   ({ hasRequestedToSpeak, disabled, handlePress } = tmp5);
   if (tmp5.shouldAgeVerifyToSpeak) {
-    let HandRequestSpeakIcon = tmp(14165).HandRequestDenyIcon;
+    let HandRequestSpeakIcon = tmp(14230).HandRequestDenyIcon;
   } else {
-    HandRequestSpeakIcon = tmp(11396).HandRequestSpeakIcon;
+    HandRequestSpeakIcon = tmp(11463).HandRequestSpeakIcon;
   }
   let color = voicePanelButtonStyles.iconFill.color;
   if (disabled) {
@@ -40,9 +40,9 @@ function RaiseHandButtonInner(arg0) {
     color = voicePanelButtonStyles.iconFillSelected.color;
   }
   VoicePanelAnimatedButtonWrapperDefault;
-  const intl = tmp(1112).intl;
+  const intl = tmp(1113).intl;
   const string = intl.string;
-  const t = tmp(1112).t;
+  const t = tmp(1113).t;
   if (hasRequestedToSpeak) {
     stringResult = string(t.GCimTk);
   } else {

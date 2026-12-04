@@ -1,9 +1,9 @@
-// Module ID: 13456
-// Function ID: 13457
+// Module ID: 13522
+// Function ID: 13523
 // Name: FriendsScreenConstants
 // Dependencies: [2]
 
-// Module 13456 (FriendsScreenConstants)
+// Module 13522 (FriendsScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/screens/FriendsScreenConstants.tsx");

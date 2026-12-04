@@ -1,14 +1,14 @@
-// Module ID: 13624
-// Function ID: 13625
+// Module ID: 13690
+// Function ID: 13691
 // Name: useConjureProjectOwner
-// Dependencies: [5, 32, 19, 1388, 11656, 504, 2]
+// Dependencies: [5, 32, 19, 1389, 11723, 504, 2]
 // Exports: default
 
-// Module 13624 (useConjureProjectOwner)
+// Module 13690 (useConjureProjectOwner)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

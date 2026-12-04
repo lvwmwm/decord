@@ -1,31 +1,31 @@
-// Module ID: 18647
-// Function ID: 18648
+// Module ID: 18713
+// Function ID: 18714
 // Name: GuildsBarGuildFolder
-// Dependencies: [19, 5155, 8979, 5025, 5187, 6005, 18639, 18644, 17958, 21, 5154, 575, 5663, 504, 6611, 5683, 5151, 1089, 1657, 5215, 1710, 5866, 6661, 18648, 18651, 13377, 18658, 1112, 5583, 6541, 6614, 18641, 18659, 2]
+// Dependencies: [19, 5219, 9042, 5089, 5251, 6069, 18705, 18710, 18021, 21, 5218, 575, 5727, 504, 6675, 5747, 5215, 1089, 1658, 5279, 1711, 5930, 6725, 18714, 18717, 13443, 18724, 1113, 5647, 6605, 6678, 18707, 18725, 2]
 
-// Module 18647 (GuildsBarGuildFolder)
+// Module 18713 (GuildsBarGuildFolder)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 5215 */;
-import useToken from "useToken" /* 5663 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6005 */;
-import NativeViewDefault from "NativeView" /* 6614 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6661 */;
-import ListUtils from "ListUtils" /* 13377 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18641 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 5279 */;
+import useToken from "useToken" /* 5727 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6069 */;
+import NativeViewDefault from "NativeView" /* 6678 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6725 */;
+import ListUtils from "ListUtils" /* 13443 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18707 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 8979 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18639 */;
-import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 18644 */;
-import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 17958 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18705 */;
+import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 18710 */;
+import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 18021 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const SortedGuildStore = SortedGuildStore2;
@@ -42,9 +42,9 @@ let map1;
 let tmp;
 let tmp3;
 let unpackModuleId;
-const ColorUtils = tmp(5151);
-const GuildIcon = tmp(6611);
-const GuildIconDefault = tmp3(6611);
+const ColorUtils = tmp(5215);
+const GuildIcon = tmp(6675);
+const GuildIconDefault = tmp3(6675);
 function MiniGuildIcon(arg0) {
   let guildPreview3;
   let position;

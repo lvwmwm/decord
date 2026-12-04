@@ -1,10 +1,10 @@
 // Module ID: 17506
 // Function ID: 17507
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 17506 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs", scales: [1], hash: "880baabfc7feb98fb5f5e21e1c109092", name: "nl.messages.880baabfc7feb98fb5f5e21e1c109092.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "16aad056858b421d37d14aba161c7c8a", name: "StaffBadgeIcon", type: "png" });

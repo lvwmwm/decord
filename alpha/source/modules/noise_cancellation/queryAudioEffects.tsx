@@ -1,15 +1,15 @@
-// Module ID: 15768
-// Function ID: 15769
+// Module ID: 15836
+// Function ID: 15837
 // Name: queryAudioEffects
-// Dependencies: [5, 1071, 4, 1360, 15713, 4965, 572, 1257, 2]
+// Dependencies: [5, 1071, 4, 1361, 15781, 5028, 572, 1258, 2]
 // Exports: default
 
-// Module 15768 (queryAudioEffects)
+// Module 15836 (queryAudioEffects)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import DiscordNativeDefault from "DiscordNative" /* 4965 */;
-import _modDef15713 from "module_15713" /* 15713 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import DiscordNativeDefault from "DiscordNative" /* 5028 */;
+import _modDef15781 from "module_15781" /* 15781 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let obj = function _queryAudioEffects() {
         const error1 = new Error("Audio effects querying not supported on non-Windows platforms");
         return reject(error1);
       }
-      const obj5 = _modDef15713;
+      const obj5 = _modDef15781;
       if (!obj5.satisfies(DiscordNativeDefault.os.release, ">=10.0.22000")) {
         const _Error2 = Error;
         const self3 = this;

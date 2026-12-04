@@ -1,12 +1,12 @@
-// Module ID: 8330
-// Function ID: 8331
+// Module ID: 8395
+// Function ID: 8396
 // Name: useIsFirstMessageInMediaPost
-// Dependencies: [5003, 563, 11, 2]
+// Dependencies: [5067, 563, 11, 2]
 // Exports: isFirstMessageIdInMediaPost, isFirstMessageInMediaPost, useIsFirstMessageInMediaPost
 
-// Module 8330 (useIsFirstMessageInMediaPost)
+// Module 8395 (useIsFirstMessageInMediaPost)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

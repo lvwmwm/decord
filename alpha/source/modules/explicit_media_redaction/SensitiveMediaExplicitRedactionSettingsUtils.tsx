@@ -1,17 +1,17 @@
-// Module ID: 8232
-// Function ID: 8233
+// Module ID: 8297
+// Function ID: 8298
 // Name: SensitiveMediaExplicitRedactionSettingsUtils
-// Dependencies: [1388, 4981, 1196, 5811, 8233, 5798, 4979, 8234, 2]
+// Dependencies: [1389, 5045, 1197, 5875, 8298, 5862, 5043, 8299, 2]
 // Exports: getExplicitContentSettingOrDefault, resolveSettingWithDefaultsForTeen, shouldRedactMessageMediaForForum, updateExplicitContentSetting
 
-// Module 8232 (SensitiveMediaExplicitRedactionSettingsUtils)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 4981 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8233 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 8297 (SensitiveMediaExplicitRedactionSettingsUtils)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5045 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8298 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 function resolveExplicitContentSettingWithDefaults(isFriend) {
@@ -47,10 +47,10 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
       }
       if (flag2) {
         if (!flag3) {
-          BLUR = tmp4(1196).ExplicitContentRedaction.BLOCK;
+          BLUR = tmp4(1197).ExplicitContentRedaction.BLOCK;
         }
       }
-      BLUR = tmp4(1196).ExplicitContentRedaction.BLUR;
+      BLUR = tmp4(1197).ExplicitContentRedaction.BLUR;
     }
     return BLUR;
   }
@@ -68,7 +68,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
     }
     if (isDm) {
       let tmp12;
-      const ExplicitContentFilter2 = tmp4(4979).ExplicitContentFilter;
+      const ExplicitContentFilter2 = tmp4(5043).ExplicitContentFilter;
       const setting1 = ExplicitContentFilter2.getSetting();
       if (flag) {
         tmp12 = obj3[setting1];
@@ -77,7 +77,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
       }
       BLUR2 = tmp12;
     } else {
-      BLUR2 = tmp4(1196).ExplicitContentRedaction.BLUR;
+      BLUR2 = tmp4(1197).ExplicitContentRedaction.BLUR;
     }
     SHOW = BLUR2;
   } else {
@@ -90,7 +90,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
       flag5 = false;
     }
     if (flag4) {
-      const ExplicitContentFilter = tmp4(4979).ExplicitContentFilter;
+      const ExplicitContentFilter = tmp4(5043).ExplicitContentFilter;
       const setting2 = ExplicitContentFilter.getSetting();
       if (flag5) {
         SHOW = obj[setting2];
@@ -98,7 +98,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
         SHOW = obj2[setting2];
       }
     } else {
-      SHOW = tmp4(1196).ExplicitContentRedaction.SHOW;
+      SHOW = tmp4(1197).ExplicitContentRedaction.SHOW;
     }
   }
   BLUR = SHOW;
@@ -160,7 +160,7 @@ export function resolveSettingWithDefaultsForTeen(isDm) {
   }
   if (flag) {
     let tmp5;
-    const ExplicitContentFilter = tmp(4979).ExplicitContentFilter;
+    const ExplicitContentFilter = tmp(5043).ExplicitContentFilter;
     const setting = ExplicitContentFilter.getSetting();
     if (flag2) {
       tmp5 = obj3[setting];
@@ -245,7 +245,7 @@ export function shouldRedactMessageMediaForForum() {
     }
     obj3 = { setting: prop2, isDm: true, isFriend: true };
     resolveExplicitContentSettingWithDefaults(obj3);
-    const tmp7Result = tmp7(8234);
+    const tmp7Result = tmp7(8299);
     return tmp7Result.getShouldObscureForSetting(tmp10Result);
   }
 }

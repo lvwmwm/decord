@@ -1,18 +1,18 @@
-// Module ID: 20075
-// Function ID: 20076
+// Module ID: 20144
+// Function ID: 20145
 // Name: ActivityAccessibilityLayer
-// Dependencies: [32, 19, 17, 11428, 21, 5154, 5665, 1112, 5652, 5655, 2]
+// Dependencies: [32, 19, 17, 11495, 21, 5218, 5729, 1113, 5716, 5719, 2]
 // Exports: default
 
-// Module 20075 (ActivityAccessibilityLayer)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
-import react_native from "react-native" /* 5665 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
+// Module 20144 (ActivityAccessibilityLayer)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5719 */;
+import react_native from "react-native" /* 5729 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

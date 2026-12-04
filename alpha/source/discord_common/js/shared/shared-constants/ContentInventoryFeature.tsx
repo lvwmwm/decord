@@ -1,9 +1,9 @@
-// Module ID: 20917
-// Function ID: 20918
+// Module ID: 20989
+// Function ID: 20990
 // Name: ContentInventoryFeature
 // Dependencies: [2]
 
-// Module 20917 (ContentInventoryFeature)
+// Module 20989 (ContentInventoryFeature)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryFeature.tsx");

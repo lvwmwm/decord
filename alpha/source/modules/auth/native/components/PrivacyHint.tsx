@@ -1,21 +1,21 @@
-// Module ID: 17932
-// Function ID: 17933
+// Module ID: 17995
+// Function ID: 17996
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5821, 17895, 1071, 21, 5154, 5672, 1112, 5216, 6778, 8147, 17933, 2]
+// Dependencies: [19, 17, 5885, 17958, 1071, 21, 5218, 5736, 1113, 5280, 6843, 8212, 17996, 2]
 // Exports: default
 
-// Module 17932 (PrivacyHint)
+// Module 17995 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import react_native from "react-native" /* 5216 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5821 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17895 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 17933 */;
+import intl3 from "intl" /* 1113 */;
+import react_native from "react-native" /* 5280 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5885 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 17996 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -49,22 +49,22 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
   const obj = react_native;
   const checkboxA11yNative = obj.useCheckboxA11yNative({ checked: consent });
   const obj2 = { style: asCheckbox ? tmp.checkbox : tmp.radio, accessibilityState: checkboxA11yNative.accessibilityState, accessibilityRole: checkboxA11yNative.accessibilityRole, accessibilityLabel: intl.string(intl3.t.Y7Kgvf), onPress: onToggleConsent, hitSlop: { top: 11, bottom: 11, left: 11 }, children: items };
-  intl = tmp2(1112).intl;
+  intl = tmp2(1113).intl;
   const tmp5 = React4;
   const tmp6 = React3;
   if (asCheckbox) {
     const obj3 = { checked: consent };
-    tmp7Result = tmp7(tmp2(6778).FormCheckbox, obj3);
+    tmp7Result = tmp7(tmp2(6843).FormCheckbox, obj3);
     tmp9 = tmp7;
   } else {
     const obj4 = { selected: consent };
-    tmp7Result = tmp7(tmp2(8147).FormRow.Radio, obj4);
+    tmp7Result = tmp7(tmp2(8212).FormRow.Radio, obj4);
     tmp9 = tmp7;
   }
   items = [tmp7Result, ];
   const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.checkboxLabel, children: intl2.format(intl3.t.qMDAP0, obj6) };
-  const Text = tmp2(5672).Text;
-  intl2 = tmp2(1112).intl;
+  const Text = tmp2(5736).Text;
+  intl2 = tmp2(1113).intl;
   obj6 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
   items[1] = tmp9(Text, obj5);
   return tmp5(tmp6, obj2);

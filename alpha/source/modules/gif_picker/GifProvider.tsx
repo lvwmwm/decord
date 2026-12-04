@@ -1,11 +1,11 @@
-// Module ID: 10951
-// Function ID: 10952
+// Module ID: 11017
+// Function ID: 11018
 // Name: GifProvider
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getSearchPlaceholder
 
-// Module 10951 (GifProvider)
-import intl2 from "intl" /* 1112 */;
+// Module 11017 (GifProvider)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gif_picker/GifProvider.tsx");

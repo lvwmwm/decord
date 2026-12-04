@@ -1,10 +1,10 @@
-// Module ID: 11852
-// Function ID: 11853
+// Module ID: 11919
+// Function ID: 11920
 // Name: PollsHttpApi
-// Dependencies: [5, 1071, 1286, 5825, 2]
+// Dependencies: [5, 1071, 1287, 5889, 2]
 // Exports: endPollEarly, submitPollVote
 
-// Module 11852 (PollsHttpApi)
+// Module 11919 (PollsHttpApi)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

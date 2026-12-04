@@ -1,9 +1,9 @@
-// Module ID: 18883
-// Function ID: 18884
+// Module ID: 18951
+// Function ID: 18952
 // Name: ICYMIInfoModalTypes
 // Dependencies: [2]
 
-// Module 18883 (ICYMIInfoModalTypes)
+// Module 18951 (ICYMIInfoModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/native/info_modal/ICYMIInfoModalTypes.tsx");

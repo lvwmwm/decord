@@ -1,19 +1,19 @@
-// Module ID: 15818
-// Function ID: 15819
+// Module ID: 15886
+// Function ID: 15887
 // Name: RoleDot
-// Dependencies: [19, 17, 21, 5154, 575, 1380, 5693, 6637, 5699, 1256, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1381, 5757, 6701, 5763, 1257, 2]
 // Exports: RoleDot
 
-// Module 15818 (RoleDot)
+// Module 15886 (RoleDot)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useFontScale from "useFontScale" /* 5693 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6637 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import useFontScale from "useFontScale" /* 5757 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6701 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -22,7 +22,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp5;
-const LinearGradientDefault = tmp5(5699);
+const LinearGradientDefault = tmp5(5763);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;

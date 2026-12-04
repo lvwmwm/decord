@@ -1,16 +1,16 @@
-// Module ID: 16767
-// Function ID: 16768
+// Module ID: 16834
+// Function ID: 16835
 // Name: QuestCustomAppStoreOverlayUtils
-// Dependencies: [9763, 9767, 9769, 2]
+// Dependencies: [9826, 9830, 9832, 2]
 // Exports: canOpenCustomAppStoreOverlayFromCta, prefetchCustomAppStoreOverlayContent
 
-// Module 16767 (QuestCustomAppStoreOverlayUtils)
-import apexExperiment from "apexExperiment" /* 9763 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9769 */;
+// Module 16834 (QuestCustomAppStoreOverlayUtils)
+import apexExperiment from "apexExperiment" /* 9826 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9832 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const QuestPlatformUtils = tmp(9767);
+const QuestPlatformUtils = tmp(9830);
 function fetchCustomAppStoreOverlayContent(cta) {
   let resolved;
   const CustomAppStoreOverlayExperiment = apexExperiment.CustomAppStoreOverlayExperiment;

@@ -1,16 +1,16 @@
-// Module ID: 11486
-// Function ID: 11487
+// Module ID: 11553
+// Function ID: 11554
 // Name: SafetyTipsSection
-// Dependencies: [19, 17, 21, 5154, 575, 5671, 11487, 5672, 1112, 11491, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5735, 11554, 5736, 1113, 11558, 2]
 // Exports: default
 
-// Module 11486 (SafetyTipsSection)
+// Module 11553 (SafetyTipsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SafetyTipsRowDefault from "SafetyTipsRow" /* 11491 */;
+import SafetyTipsRowDefault from "SafetyTipsRow" /* 11558 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -30,22 +30,22 @@ export default function SafetyTipsContainer(safetyTips) {
   let showHeader = safetyTips.showHeader;
   const description = safetyTips.description;
   const tmp = closure_6();
-  let obj = { style: tmp.image, children: closure_4(safetyTips(11487).SafetyBookletSpotIllustration, {}) };
-  const Stack = safetyTips(5671).Stack;
+  let obj = { style: tmp.image, children: closure_4(safetyTips(11554).SafetyBookletSpotIllustration, {}) };
+  const Stack = safetyTips(5735).Stack;
   const items = [closure_4(View, obj), , ];
-  const Stack2 = safetyTips(5671).Stack;
+  const Stack2 = safetyTips(5735).Stack;
   const tmp6 = View;
   if (showHeader) {
-    const obj2 = { style: tmp.text, variant: "heading-xl/semibold", children: intl.string(safetyTips(1112).t.eAbVfS) };
-    const Text = tmp3(5672).Text;
-    intl = tmp3(1112).intl;
+    const obj2 = { style: tmp.text, variant: "heading-xl/semibold", children: intl.string(safetyTips(1113).t.eAbVfS) };
+    const Text = tmp3(5736).Text;
+    intl = tmp3(1113).intl;
     showHeader = tmp5(Text, obj2);
   }
   const obj4 = { spacing: 8, align: "center", justify: "center", children: items1 };
   items1 = [showHeader, ];
   const obj3 = { spacing: 16, children: items };
   const obj5 = { style: tmp.text, accessibilityRole: "header", variant: "body-md/medium", color: "text-default", children: description };
-  items1[1] = closure_4(safetyTips(5672).Text, obj5);
+  items1[1] = closure_4(safetyTips(5736).Text, obj5);
   items[1] = closure_5(Stack2, obj4);
   const obj6 = {
     style: tmp.tips,

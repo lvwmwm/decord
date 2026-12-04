@@ -1,34 +1,34 @@
-// Module ID: 5726
-// Function ID: 5727
+// Module ID: 5790
+// Function ID: 5791
 // Name: GatewayConnectionStore
-// Dependencies: [5, 5727, 1232, 5552, 502, 7934, 5003, 2135, 5364, 5460, 5057, 7705, 5728, 1071, 1081, 5366, 15272, 15314, 3, 510, 15425, 5982, 1380, 9756, 15305, 12, 5733, 15284, 504, 572, 2]
+// Dependencies: [5, 5791, 1233, 5616, 502, 7999, 5067, 2136, 5428, 5524, 5121, 7770, 5792, 1071, 1081, 5430, 15342, 15384, 3, 510, 15495, 6046, 1381, 9819, 15375, 12, 5797, 15354, 504, 572, 2]
 
-// Module 5726 (GatewayConnectionStore)
+// Module 5790 (GatewayConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Constants2 from "Constants" /* 5366 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9756 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15272 */;
-import ConnectionStateDefault from "ConnectionState" /* 15284 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15305 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15314 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Constants2 from "Constants" /* 5430 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9819 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15342 */;
+import ConnectionStateDefault from "ConnectionState" /* 15354 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15375 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15384 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5727 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5552 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5791 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7934 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import RTCRegionStore from "RTCRegionStore" /* 5460 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5728 */;
+import CallStore from "CallStore" /* 7999 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCRegionStore from "RTCRegionStore" /* 5524 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -261,9 +261,9 @@ obj = {
     const socket2 = GatewaySocketSingleton.socket;
     let connectResult = socket2.isSessionEstablished();
     if (connectResult) {
-      const socket3 = tmp(15272).socket;
+      const socket3 = tmp(15342).socket;
       socket3.close();
-      const socket4 = tmp(15272).socket;
+      const socket4 = tmp(15342).socket;
       connectResult = socket4.connect();
     }
     return connectResult;
@@ -291,12 +291,12 @@ obj = {
         tmp6 = obj2.getState() !== constants2.BACKGROUND;
       }
       if (!tmp6) {
-        tmp6 = null != tmp(15272).localVoiceState.channelId;
+        tmp6 = null != tmp(15342).localVoiceState.channelId;
       }
       if (tmp6) {
         const obj3 = PauseGatewaySocketAll;
         obj3.setIsPaused(false);
-        const socket2 = tmp(15272).socket;
+        const socket2 = tmp(15342).socket;
         socket2.connect();
       }
     }
@@ -348,14 +348,14 @@ obj = {
     const isIOSResult = tmpResult.isIOS() && state === constants2.BACKGROUND;
     if (isIOSResult) {
       if (null == guildId.channelId) {
-        const socket3 = tmp(15272).socket;
+        const socket3 = tmp(15342).socket;
         socket3.close(true);
       } else {
-        const socket = tmp(15272).socket;
+        const socket = tmp(15342).socket;
         if (socket.isClosed()) {
           const obj3 = PauseGatewaySocketAll;
           obj3.setIsPaused(false);
-          const socket2 = tmp(15272).socket;
+          const socket2 = tmp(15342).socket;
           socket2.connect();
         }
       }
@@ -424,20 +424,20 @@ obj = {
         if (state === constants2.INACTIVE) {
           if (state.state === constants2.BACKGROUND) {
             if (null == GatewaySocketSingleton.localVoiceState.channelId) {
-              const socket4 = tmp(15272).socket;
+              const socket4 = tmp(15342).socket;
               socket4.close(true);
             }
           }
         }
         let isClosedResult = state === tmp7.BACKGROUND && state.state === tmp7.ACTIVE;
         if (isClosedResult) {
-          const socket2 = tmp(15272).socket;
+          const socket2 = tmp(15342).socket;
           isClosedResult = socket2.isClosed();
         }
         if (isClosedResult) {
           const obj2 = PauseGatewaySocketAll;
           obj2.setIsPaused(false);
-          const socket3 = tmp(15272).socket;
+          const socket3 = tmp(15342).socket;
           socket3.connect();
         }
       }
@@ -446,7 +446,7 @@ obj = {
       const obj3 = PauseGatewaySocketAll;
       obj3.setIsPaused(false);
       if (AuthenticationStore.isAuthenticated()) {
-        const socket = tmp(15272).socket;
+        const socket = tmp(15342).socket;
         socket.resetBackoff("App state is active");
       }
     }
@@ -466,7 +466,7 @@ obj = {
           const guildMembers = socket.requestGuildMembers(userIds.guildIds, obj);
         });
       } else {
-        const socket2 = tmp(15272).socket;
+        const socket2 = tmp(15342).socket;
         obj = { query: null, limit: null, presences: userIds.presences };
         ({ query: obj.query, limit: obj.limit } = userIds);
         let guildMembers = socket2.requestGuildMembers(userIds.guildIds, obj);
@@ -537,14 +537,14 @@ obj = {
           region = call.region;
         }
       }
-      const socket2 = tmp(15272).socket;
+      const socket2 = tmp(15342).socket;
       const streamCreate = socket2.streamCreate;
       if (region == null) {
         region = RTCRegionStore.getPreferredRegion();
       }
       streamCreate(streamType, guildId, channelId, region);
     }
-    const localVoiceState = tmp(15272).localVoiceState;
+    const localVoiceState = tmp(15342).localVoiceState;
     localVoiceState.update();
     return false;
   },
@@ -576,7 +576,7 @@ obj = {
           }
         });
       }
-      let socket2 = tmp(15272).socket;
+      let socket2 = tmp(15342).socket;
       socket2.streamWatch(streamKey);
     }
     return false;
@@ -585,10 +585,10 @@ obj = {
     streamKey = streamKey.streamKey;
     const socket = GatewaySocketSingleton.socket;
     if (socket.isSessionEstablished()) {
-      const socket2 = tmp(15272).socket;
+      const socket2 = tmp(15342).socket;
       socket2.streamDelete(streamKey);
     }
-    const localVoiceState = tmp(15272).localVoiceState;
+    const localVoiceState = tmp(15342).localVoiceState;
     localVoiceState.update();
     return false;
   },

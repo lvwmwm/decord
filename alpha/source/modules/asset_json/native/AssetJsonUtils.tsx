@@ -1,43 +1,43 @@
-// Module ID: 1116
-// Function ID: 1117
+// Module ID: 1117
+// Function ID: 1118
 // Name: AssetJsonUtils
-// Dependencies: [5, 17, 1117, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1148, 1118, 1149, 2]
+// Dependencies: [5, 17, 1118, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1148, 1149, 1119, 1150, 2]
 // Exports: loadDeliveredJsonAsset, loadJsonAssetSync, loadLottieJson, waitForLottieJson
 
-// Module 1116 (AssetJsonUtils)
+// Module 1117 (AssetJsonUtils)
 import react_native from "react-native" /* 17 */;
-import AssetRegistry2 from "AssetRegistry" /* 1117 */;
-import AssetRegistry3 from "AssetRegistry" /* 1118 */;
-import AssetRegistry4 from "AssetRegistry" /* 1119 */;
-import AssetRegistry5 from "AssetRegistry" /* 1120 */;
-import AssetRegistry6 from "AssetRegistry" /* 1121 */;
-import AssetRegistry7 from "AssetRegistry" /* 1122 */;
-import AssetRegistry8 from "AssetRegistry" /* 1123 */;
-import AssetRegistry9 from "AssetRegistry" /* 1124 */;
-import AssetRegistry10 from "AssetRegistry" /* 1125 */;
-import AssetRegistry11 from "AssetRegistry" /* 1126 */;
-import AssetRegistry12 from "AssetRegistry" /* 1127 */;
-import AssetRegistry13 from "AssetRegistry" /* 1128 */;
-import AssetRegistry14 from "AssetRegistry" /* 1129 */;
-import AssetRegistry15 from "AssetRegistry" /* 1130 */;
-import AssetRegistry16 from "AssetRegistry" /* 1131 */;
-import AssetRegistry17 from "AssetRegistry" /* 1132 */;
-import AssetRegistry18 from "AssetRegistry" /* 1133 */;
-import AssetRegistry19 from "AssetRegistry" /* 1134 */;
-import AssetRegistry20 from "AssetRegistry" /* 1135 */;
-import AssetRegistry21 from "AssetRegistry" /* 1136 */;
-import AssetRegistry22 from "AssetRegistry" /* 1137 */;
-import AssetRegistry23 from "AssetRegistry" /* 1138 */;
-import AssetRegistry24 from "AssetRegistry" /* 1139 */;
-import AssetRegistry25 from "AssetRegistry" /* 1140 */;
-import AssetRegistry26 from "AssetRegistry" /* 1141 */;
-import AssetRegistry27 from "AssetRegistry" /* 1142 */;
-import AssetRegistry28 from "AssetRegistry" /* 1143 */;
-import AssetRegistry29 from "AssetRegistry" /* 1144 */;
-import AssetRegistry30 from "AssetRegistry" /* 1145 */;
-import AssetRegistry31 from "AssetRegistry" /* 1146 */;
-import AssetRegistry32 from "AssetRegistry" /* 1147 */;
-import react_nativeDefault from "react-native" /* 1148 */;
+import AssetRegistry2 from "AssetRegistry" /* 1118 */;
+import AssetRegistry3 from "AssetRegistry" /* 1119 */;
+import AssetRegistry4 from "AssetRegistry" /* 1120 */;
+import AssetRegistry5 from "AssetRegistry" /* 1121 */;
+import AssetRegistry6 from "AssetRegistry" /* 1122 */;
+import AssetRegistry7 from "AssetRegistry" /* 1123 */;
+import AssetRegistry8 from "AssetRegistry" /* 1124 */;
+import AssetRegistry9 from "AssetRegistry" /* 1125 */;
+import AssetRegistry10 from "AssetRegistry" /* 1126 */;
+import AssetRegistry11 from "AssetRegistry" /* 1127 */;
+import AssetRegistry12 from "AssetRegistry" /* 1128 */;
+import AssetRegistry13 from "AssetRegistry" /* 1129 */;
+import AssetRegistry14 from "AssetRegistry" /* 1130 */;
+import AssetRegistry15 from "AssetRegistry" /* 1131 */;
+import AssetRegistry16 from "AssetRegistry" /* 1132 */;
+import AssetRegistry17 from "AssetRegistry" /* 1133 */;
+import AssetRegistry18 from "AssetRegistry" /* 1134 */;
+import AssetRegistry19 from "AssetRegistry" /* 1135 */;
+import AssetRegistry20 from "AssetRegistry" /* 1136 */;
+import AssetRegistry21 from "AssetRegistry" /* 1137 */;
+import AssetRegistry22 from "AssetRegistry" /* 1138 */;
+import AssetRegistry23 from "AssetRegistry" /* 1139 */;
+import AssetRegistry24 from "AssetRegistry" /* 1140 */;
+import AssetRegistry25 from "AssetRegistry" /* 1141 */;
+import AssetRegistry26 from "AssetRegistry" /* 1142 */;
+import AssetRegistry27 from "AssetRegistry" /* 1143 */;
+import AssetRegistry28 from "AssetRegistry" /* 1144 */;
+import AssetRegistry29 from "AssetRegistry" /* 1145 */;
+import AssetRegistry30 from "AssetRegistry" /* 1146 */;
+import AssetRegistry31 from "AssetRegistry" /* 1147 */;
+import AssetRegistry32 from "AssetRegistry" /* 1148 */;
+import react_nativeDefault from "react-native" /* 1149 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

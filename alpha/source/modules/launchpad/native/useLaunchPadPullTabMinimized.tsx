@@ -1,10 +1,10 @@
-// Module ID: 19914
-// Function ID: 19915
+// Module ID: 19983
+// Function ID: 19984
 // Name: useLaunchPadPullTabMinimized
-// Dependencies: [19, 17, 1657, 11394, 2]
+// Dependencies: [19, 17, 1658, 11461, 2]
 // Exports: default
 
-// Module 19914 (useLaunchPadPullTabMinimized)
+// Module 19983 (useLaunchPadPullTabMinimized)
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -33,10 +33,10 @@ export default function useLaunchPadPullTabMinimized(arg0) {
   let tmp7;
   let tmp8;
   ({ launchPadSharedState, launchPadPullTabState } = arg0);
-  let obj = sharedValue(11394);
+  let obj = sharedValue(11461);
   sharedValue = undefined;
   const isVoicePanelFullscreen = obj.useIsVoicePanelFullscreen();
-  const obj2 = sharedValue(1657);
+  const obj2 = sharedValue(1658);
   sharedValue = obj2.useSharedValue(false);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
@@ -81,6 +81,6 @@ export default function useLaunchPadPullTabMinimized(arg0) {
   useLaunchPadPullTabMinimizedTsx1.__closure = items2;
   useLaunchPadPullTabMinimizedTsx1.__workletHash = 11967190027017;
   useLaunchPadPullTabMinimizedTsx1.__initData = tmp4;
-  const obj3 = sharedValue(1657);
+  const obj3 = sharedValue(1658);
   return obj3.useDerivedValue(useLaunchPadPullTabMinimizedTsx1);
 };

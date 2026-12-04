@@ -1,12 +1,12 @@
-// Module ID: 19949
-// Function ID: 19950
+// Module ID: 20018
+// Function ID: 20019
 // Name: getFrameSurfaceQueryParams
-// Dependencies: [5351, 38, 2]
+// Dependencies: [5415, 38, 2]
 // Exports: default
 
-// Module 19949 (getFrameSurfaceQueryParams)
+// Module 20018 (getFrameSurfaceQueryParams)
 import _modDef38 from "module_38" /* 38 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/getFrameSurfaceQueryParams.tsx");

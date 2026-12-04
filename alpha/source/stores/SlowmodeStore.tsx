@@ -1,14 +1,14 @@
-// Module ID: 9875
-// Function ID: 9876
+// Module ID: 9938
+// Function ID: 9939
 // Name: SlowmodeStore
-// Dependencies: [5003, 5086, 8935, 4998, 572, 1088, 504, 2]
+// Dependencies: [5067, 5150, 8998, 5062, 572, 1088, 504, 2]
 
-// Module 9875 (SlowmodeStore)
+// Module 9938 (SlowmodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ function setCooldown(channel, SendMessage, cooldownMs) {
       const self2 = this;
       const obj2 = { rateLimitPerUser: channel.rateLimitPerUser, cooldownMs, cooldownEndTimestamp: sum, timer: timeout };
       const tmp8 = tmp[SendMessage];
-      timeout = new tmp3(4998).Timeout();
+      timeout = new tmp3(5062).Timeout();
       tmp8[id] = obj2;
       const timer2 = tmp[SendMessage][channel.id].timer;
       timer2.start(1000, () => {

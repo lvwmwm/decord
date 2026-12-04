@@ -1,18 +1,18 @@
-// Module ID: 17875
-// Function ID: 17876
+// Module ID: 17938
+// Function ID: 17939
 // Name: RedesignSettingsCategoryFriendsActivityScreen
-// Dependencies: [19, 8379, 21, 17865, 1112, 11619, 3288, 5681, 17340, 17866, 2]
+// Dependencies: [19, 8444, 21, 17928, 1113, 11686, 3302, 5745, 17403, 17929, 2]
 
-// Module 17875 (RedesignSettingsCategoryFriendsActivityScreen)
+// Module 17938 (RedesignSettingsCategoryFriendsActivityScreen)
 import Fragment from "Fragment" /* 21 */;
-import intl5 from "intl" /* 1112 */;
-import _modDef3288 from "module_3288" /* 3288 */;
-import useMountEffectDefault from "useMountEffect" /* 5681 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
-import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17340 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17865 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17866 */;
+import intl5 from "intl" /* 1113 */;
+import _modDef3302 from "module_3302" /* 3302 */;
+import useMountEffectDefault from "useMountEffect" /* 5745 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
+import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17403 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17928 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17929 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,20 +45,20 @@ const memoResult = react.memo(function RedesignSettingsCategoryFriendsActivitySc
     ({ REDESIGN_SCREEN_DOWNTIME_SCHEDULE_NOTIFICATIONS: arr2[0], REDESIGN_SCREEN_DOWNTIME_REMINDER_NOTIFICATIONS: arr2[1] } = constants);
     const obj4 = { node: createList(obj5), unavailableNode: createList2(obj8) };
     obj5 = { sections: items3 };
-    const obj6 = { label: intl2.string(_modDef3288.B0OBFd), settings: items2 };
+    const obj6 = { label: intl2.string(_modDef3302.B0OBFd), settings: items2 };
     createList = SettingBuilders.createList;
     SettingBuilders;
     const merged = Object.assign(friendActivityTitleSettingsSection);
     intl2 = intl5.intl;
     items2 = [...items];
     items3 = [obj6, , ];
-    const obj7 = { label: intl3.string(_modDef3288.wB1ASV) };
+    const obj7 = { label: intl3.string(_modDef3302.wB1ASV) };
     const merged1 = Object.assign(categoryFriendsActivitySettingsSection);
     intl3 = intl5.intl;
     items3[1] = obj7;
     items3[2] = obj3;
     obj8 = { sections: items4 };
-    const obj9 = { label: intl4.string(_modDef3288.B0OBFd), settings: items };
+    const obj9 = { label: intl4.string(_modDef3302.B0OBFd), settings: items };
     createList2 = SettingBuilders.createList;
     SettingBuilders;
     intl4 = intl5.intl;

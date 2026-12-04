@@ -1,10 +1,10 @@
-// Module ID: 9153
-// Function ID: 9154
+// Module ID: 9216
+// Function ID: 9217
 // Name: canViewInviteModal
 // Dependencies: [1071, 2]
 // Exports: canViewInviteModal
 
-// Module 9153 (canViewInviteModal)
+// Module 9216 (canViewInviteModal)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

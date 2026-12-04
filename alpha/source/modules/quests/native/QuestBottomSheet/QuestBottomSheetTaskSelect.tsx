@@ -1,11 +1,11 @@
-// Module ID: 16991
-// Function ID: 16992
+// Module ID: 17055
+// Function ID: 17056
 // Name: QuestBottomSheetTaskSelect
-// Dependencies: [19, 6014, 21, 6850, 6759, 9479, 1112, 7824, 2]
+// Dependencies: [19, 6078, 21, 6915, 6824, 9542, 1113, 7889, 2]
 // Exports: default
 
-// Module 16991 (QuestBottomSheetTaskSelect)
-import QuestConstants from "QuestConstants" /* 6014 */;
+// Module 17055 (QuestBottomSheetTaskSelect)
+import QuestConstants from "QuestConstants" /* 6078 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -22,11 +22,11 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   let items;
   onTaskSelect = onTaskSelect.onTaskSelect;
   const obj = { hasIcons: true, children: items };
-  const TableRowGroup = onTaskSelect(6850).TableRowGroup;
+  const TableRowGroup = onTaskSelect(6915).TableRowGroup;
   const obj2 = {
     arrow: true,
-    icon: closure_3(onTaskSelect(9479).ScreenIcon, {}),
-    label: intl.string(onTaskSelect(1112).t["QXc01+"]),
+    icon: closure_3(onTaskSelect(9542).ScreenIcon, {}),
+    label: intl.string(onTaskSelect(1113).t["QXc01+"]),
     onPress() {
       let tmpResult;
       if (onTaskSelect != null) {
@@ -35,13 +35,13 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
       return tmpResult;
     }
   };
-  const TableRow = onTaskSelect(6759).TableRow;
-  intl = onTaskSelect(1112).intl;
+  const TableRow = onTaskSelect(6824).TableRow;
+  intl = onTaskSelect(1113).intl;
   items = [closure_3(TableRow, obj2), ];
   const obj3 = {
     arrow: true,
-    icon: closure_3(onTaskSelect(7824).GameControllerIcon, {}),
-    label: intl2.string(onTaskSelect(1112).t["8lAfuB"]),
+    icon: closure_3(onTaskSelect(7889).GameControllerIcon, {}),
+    label: intl2.string(onTaskSelect(1113).t["8lAfuB"]),
     onPress() {
       let tmpResult;
       if (onTaskSelect != null) {
@@ -50,8 +50,8 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
       return tmpResult;
     }
   };
-  const TableRow2 = onTaskSelect(6759).TableRow;
-  intl2 = onTaskSelect(1112).intl;
+  const TableRow2 = onTaskSelect(6824).TableRow;
+  intl2 = onTaskSelect(1113).intl;
   items[1] = closure_3(TableRow2, obj3);
   return closure_4(TableRowGroup, obj);
 };

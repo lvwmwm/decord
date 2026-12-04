@@ -1,10 +1,10 @@
 // Module ID: 4291
 // Function ID: 4292
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4291 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/spatial_audio", scales: [1], hash: "f3a2ddb0cb8e5293ad55679523803863", name: "SpatialAudio.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zcGF0aWFsX2F1ZGlv", scales: [1], hash: "4ad9b96d2c5c6cfadb8d470126a3b259", name: "lt.messages.4ad9b96d2c5c6cfadb8d470126a3b259.compiled.messages", type: "jsona" });

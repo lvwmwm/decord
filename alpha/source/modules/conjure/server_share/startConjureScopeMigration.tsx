@@ -1,19 +1,19 @@
-// Module ID: 10601
-// Function ID: 10602
+// Module ID: 10668
+// Function ID: 10669
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7728, 4, 4356, 1112, 10602, 10597, 10603, 5370, 7725, 10605, 10606, 2]
+// Dependencies: [5, 7793, 4, 4370, 1113, 10669, 10663, 10670, 5434, 7790, 10672, 10673, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
-// Module 10601 (startConjureScopeMigration)
+// Module 10668 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import createNonce from "createNonce" /* 10597 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10602 */;
-import conjureSendToProject from "conjureSendToProject" /* 10603 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10606 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import createNonce from "createNonce" /* 10663 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10669 */;
+import conjureSendToProject from "conjureSendToProject" /* 10670 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10673 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_4, err;
@@ -187,12 +187,12 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = tmp4;
   }
-  const tmp9Result = tmp9(10605);
+  const tmp9Result = tmp9(10672);
   tmp9Result.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
 }
 const logger = new logger_Logger.Logger("startConjureScopeMigration");
-obj = { added: _modDef4356.YXmrDJ, removed: _modDef4356.OYaecm, moved: _modDef4356.EmQX8f };
-const obj2 = { added: _modDef4356.QxOTur, removed: _modDef4356.vmlwZE, moved: _modDef4356.Ot15Gc };
+obj = { added: _modDef4370.YXmrDJ, removed: _modDef4370.OYaecm, moved: _modDef4370.EmQX8f };
+const obj2 = { added: _modDef4370.QxOTur, removed: _modDef4370.vmlwZE, moved: _modDef4370.Ot15Gc };
 const result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 
 export default function startConjureScopeMigration(id, removed) {

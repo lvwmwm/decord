@@ -1,12 +1,12 @@
-// Module ID: 11444
-// Function ID: 11445
+// Module ID: 11511
+// Function ID: 11512
 // Name: SummaryConstants
-// Dependencies: [1088, 1112, 2]
+// Dependencies: [1088, 1113, 2]
 // Exports: getSummaryFeedbackReasons
 
-// Module 11444 (SummaryConstants)
+// Module 11511 (SummaryConstants)
 import DurationsDefault from "Durations" /* 1088 */;
-import intl7 from "intl" /* 1112 */;
+import intl7 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const SummaryFeedbackReasons = { DUPLICATED: "DUPLICATED", TOO_GENERIC: "TOO_GENERIC", TOO_MANY: "TOO_MANY", INACCURATE: "INACCURATE", NOT_USEFUL: "NOT_USEFUL", OTHER: "OTHER" };

@@ -1,10 +1,11 @@
 // Module ID: 1119
 // Function ID: 1120
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [84]
 
 // Module 1119 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 84 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/aW50bA==", scales: [1], hash: "cc97e8fc224a2466469225b676e73fab", name: "cs.messages.cc97e8fc224a2466469225b676e73fab.compiled.messages", type: "jsona" });
+export const registerAsset = AssetRegistry.registerAsset;
+export const getAssetByID = AssetRegistry.getAssetByID;

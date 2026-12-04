@@ -1,19 +1,19 @@
-// Module ID: 7521
-// Function ID: 7522
+// Module ID: 7586
+// Function ID: 7587
 // Name: CategoryCollapseStore
-// Dependencies: [1232, 5003, 6007, 5084, 1071, 1196, 1256, 5028, 504, 572, 2]
+// Dependencies: [1233, 5067, 6071, 5148, 1071, 1197, 1257, 5092, 504, 572, 2]
 
-// Module 7521 (CategoryCollapseStore)
+// Module 7586 (CategoryCollapseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6007 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import size from "module_2" /* 2 */;
 
 let closure_7, set;

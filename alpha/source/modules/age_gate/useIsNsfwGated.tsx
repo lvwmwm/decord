@@ -1,12 +1,12 @@
-// Module ID: 9006
-// Function ID: 9007
+// Module ID: 9069
+// Function ID: 9070
 // Name: useIsNsfwGated
-// Dependencies: [5815, 1388, 504, 2]
+// Dependencies: [5879, 1389, 504, 2]
 // Exports: default
 
-// Module 9006 (useIsNsfwGated)
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5815 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 9069 (useIsNsfwGated)
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5879 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

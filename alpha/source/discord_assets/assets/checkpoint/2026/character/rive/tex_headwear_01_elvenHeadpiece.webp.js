@@ -1,8 +1,8 @@
-// Module ID: 12467
-// Function ID: 12468
+// Module ID: 12534
+// Function ID: 12535
 // Dependencies: [2]
 
-// Module 12467
+// Module 12534
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_01_elvenHeadpiece.webp.js");

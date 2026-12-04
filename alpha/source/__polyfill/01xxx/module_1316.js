@@ -4,4 +4,4 @@
 
 // Module 1316
 
-export default RangeError;
+export default EvalError;

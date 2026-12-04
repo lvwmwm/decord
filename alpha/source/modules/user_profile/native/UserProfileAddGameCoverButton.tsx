@@ -1,16 +1,16 @@
-// Module ID: 14741
-// Function ID: 14742
+// Module ID: 14811
+// Function ID: 14812
 // Name: UserProfileAddGameCoverButton
-// Dependencies: [19, 21, 5154, 14692, 575, 6768, 14697, 1112, 9937, 2]
+// Dependencies: [19, 21, 5218, 14759, 575, 6833, 14764, 1113, 10000, 2]
 // Exports: default
 
-// Module 14741 (UserProfileAddGameCoverButton)
+// Module 14811 (UserProfileAddGameCoverButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14692 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14697 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14759 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14764 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -25,13 +25,13 @@ export default function UserProfileAddGameCoverButton(ref) {
   const widgetType = ref.widgetType;
   const coverWidth = ref.coverWidth;
   const tmp = closure_4();
-  const PressableOpacity = ref(6768).PressableOpacity;
-  const intl = ref(1112).intl;
+  const PressableOpacity = ref(6833).PressableOpacity;
+  const intl = ref(1113).intl;
   const items = [tmp.button, { width: coverWidth }];
   ({ size: "md", color: widgetType(575).colors.ICON_MUTED });
-  const PlusLargeIcon = ref(9937).PlusLargeIcon;
+  const PlusLargeIcon = ref(10000).PlusLargeIcon;
   return <PressableOpacity ref={ref} onPress={function onPress() {
     const obj = { widgetType, returnFocusRef: ref };
     return openUserProfileAddGameActionSheetDefault(obj);
-  }} accessibilityRole="button" accessibilityLabel={intl.string(ref(1112).t.E3l3Zx)} style={items}>{null}</PressableOpacity>;
+  }} accessibilityRole="button" accessibilityLabel={intl.string(ref(1113).t.E3l3Zx)} style={items}>{null}</PressableOpacity>;
 };

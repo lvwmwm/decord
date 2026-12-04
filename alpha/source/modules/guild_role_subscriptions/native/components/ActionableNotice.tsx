@@ -1,16 +1,16 @@
-// Module ID: 20880
-// Function ID: 20881
+// Module ID: 20952
+// Function ID: 20953
 // Name: ActionableNotice
-// Dependencies: [19, 17, 21, 5154, 5672, 5686, 2]
+// Dependencies: [19, 17, 21, 5218, 5736, 5750, 2]
 // Exports: default
 
-// Module 20880 (ActionableNotice)
+// Module 20952 (ActionableNotice)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c3;

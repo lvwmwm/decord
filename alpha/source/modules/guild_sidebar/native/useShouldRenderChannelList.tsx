@@ -1,17 +1,17 @@
-// Module ID: 18225
-// Function ID: 18226
+// Module ID: 18288
+// Function ID: 18289
 // Name: useShouldRenderChannelList
-// Dependencies: [32, 19, 9649, 5726, 1071, 5330, 5331, 1107, 2]
+// Dependencies: [32, 19, 9712, 5790, 1071, 5394, 5395, 1108, 2]
 // Exports: useShouldRenderChannelList
 
-// Module 18225 (useShouldRenderChannelList)
+// Module 18288 (useShouldRenderChannelList)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CacheStore from "CacheStore" /* 9649 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import CacheStore from "CacheStore" /* 9712 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;

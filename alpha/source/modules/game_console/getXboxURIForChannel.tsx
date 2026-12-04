@@ -1,17 +1,17 @@
-// Module ID: 14237
-// Function ID: 14238
+// Module ID: 14302
+// Function ID: 14303
 // Name: getXboxURIForChannel
-// Dependencies: [5025, 2135, 5096, 1388, 7835, 1071, 5768, 1112, 1286, 2]
+// Dependencies: [5089, 2136, 5160, 1389, 7900, 1071, 5832, 1113, 1287, 2]
 // Exports: default
 
-// Module 14237 (getXboxURIForChannel)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7835 */;
+// Module 14302 (getXboxURIForChannel)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7900 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,8 +44,8 @@ export default function getXboxURIForChannel(channelId, arg1) {
     name = guild.name;
   }
   if (name == null) {
-    const intl = tmp5(1112).intl;
-    name = intl.string(tmp5(1112).t.LJpTRF);
+    const intl = tmp5(1113).intl;
+    name = intl.string(tmp5(1113).t.LJpTRF);
   }
   const str = tmp3(obj);
   if (forQRCode) {

@@ -1,26 +1,110 @@
-// Module ID: 14716
-// Function ID: 14717
+// Module ID: 14783
+// Function ID: 14784
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 14710, 14717, 504, 14700, 7752, 14704, 14730, 14733, 14734, 1112, 2]
+// Dependencies: [32, 19, 17, 502, 21, 14777, 14784, 1113, 1658, 14797, 14771, 14800, 14801, 14802, 575, 14803, 14804, 504, 14767, 7817, 14808, 2]
 // Exports: default
 
-// Module 14716 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14783 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import WidgetUtils from "WidgetUtils" /* 14704 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14710 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14730 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 14733 */;
+import intl2 from "intl" /* 1113 */;
+import WidgetUtils from "WidgetUtils" /* 14771 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14777 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14797 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14800 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 14803 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
 const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
-let dependencyMap;
+let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(14717);
+const UserProfileGameDetailsRowDefault = tmp(14784);
+function getGameMovedAnnouncement(from, to) {
+  const intl = intl2.intl;
+  const obj = { from, to };
+  return intl.formatToPlainString(intl2.t.ndXhdC, obj);
+}
+function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
+  widgetType = widgetType.widgetType;
+  const currentUserId = widgetType.currentUserId;
+  const games = widgetType.games;
+  const gameIds = widgetType.gameIds;
+  let memo;
+  const returnFocusRef = widgetType.returnFocusRef;
+  let obj = widgetType(games[8]);
+  const animatedRef = obj.useAnimatedRef();
+  let items = [games];
+  memo = memo.useMemo(() => {
+    map = new Map(games.map((gameId) => {
+      const items = [gameId.gameId, gameId];
+      return items;
+    }));
+    return map;
+  }, items);
+  const items1 = [memo, currentUserId];
+  const items2 = [gameIds, widgetType];
+  const callback = memo.useCallback((arg0, handleGesture) => {
+    const value = memo.get(arg0);
+    let tmp2 = null;
+    if (null != value) {
+      const UserProfileWidgetHandleDraggableCard = UserProfileWidgetDraggableCard.UserProfileWidgetHandleDraggableCard;
+      tmp2 = <UserProfileWidgetHandleDraggableCard handleGesture={arg1}>{null}</UserProfileWidgetHandleDraggableCard>;
+    }
+    return tmp2;
+  }, items1);
+  const callback1 = memo.useCallback((index, clampResult) => {
+    const setGameOrderInWidget = WidgetUtils.setGameOrderInWidget;
+    WidgetUtils;
+    const obj = useReorderAutoScroll;
+    return setGameOrderInWidget(widgetType, obj.moveItem(gameIds, index, clampResult));
+  }, items2);
+  currentUserId(games[12]);
+  const intl = widgetType(games[7]).intl;
+  ({ ids: gameIds, gap: currentUserId(games[14]).space.PX_16, scrollRef: animatedRef, onMove: callback1, getMovedAnnouncement: getGameMovedAnnouncement, renderItem: callback });
+  currentUserId(games[13]);
+  return <tmp5 dismissAccessibilityLabel={intl.string(widgetType(games[7]).t.rnh54p)} returnFocusRef={returnFocusRef} scrollRef={animatedRef}>{null}</tmp5>;
+}
+function ManaDragAndDropGameDetailsReorderActionSheet(widgetType) {
+  widgetType = widgetType.widgetType;
+  const currentUserId = widgetType.currentUserId;
+  const games = widgetType.games;
+  const gameIds = widgetType.gameIds;
+  let items = [games, currentUserId];
+  const returnFocusRef = widgetType.returnFocusRef;
+  const items1 = [gameIds, widgetType];
+  const callback = react.useCallback((arg0) => {
+    let closure_0 = arg0;
+    const found = games.find((gameId) => gameId.gameId === closure_0);
+    let tmp2 = null;
+    if (null != found) {
+      const UserProfileWidgetDraggableCardBase = UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase;
+      tmp2 = <UserProfileWidgetDraggableCardBase>{null}</UserProfileWidgetDraggableCardBase>;
+    }
+    return tmp2;
+  }, items);
+  const callback1 = react.useCallback((canceled) => {
+    const obj = getSortableReorderIndices;
+    const sortableReorderIndices = obj.getSortableReorderIndices(gameIds, canceled);
+    if (null != sortableReorderIndices) {
+      const items = [];
+      HermesBuiltin.arraySpread(items, gameIds, 0);
+      items.splice(sortableReorderIndices.dropIndex, 0, _slicedToArray(items.splice(sortableReorderIndices.dragIndex, 1), 1)[0]);
+      const tmp2Result = WidgetUtils;
+      tmp2Result.setGameOrderInWidget(widgetType, items);
+    }
+  }, items1);
+  currentUserId(games[16]);
+  const intl = widgetType(games[7]).intl;
+  return <tmp3 dismissAccessibilityLabel={intl.string(widgetType(games[7]).t.rnh54p)} returnFocusRef={returnFocusRef} renderDragPreview={callback} onDragEnd={callback1}>{games.map((game) => {
+    UserProfileWidgetDraggableCardDefault;
+    return <tmp key={arg0.gameId} id={arg0.gameId}>{null}</tmp>;
+  })}</tmp3>;
+}
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_8 = react.memo(function CompactGameWithDetails(arg0) {
@@ -38,21 +122,22 @@ let closure_8 = react.memo(function CompactGameWithDetails(arg0) {
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetGameDetailsReorderActionSheet.tsx");
 
 export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetType) {
-  let closure_2;
+  let closure_1;
   let id;
   widgetType = widgetType.widgetType;
-  let memo1;
+  importDefault = undefined;
+  let games;
   const returnFocusRef = widgetType.returnFocusRef;
-  let obj = widgetType(504);
-  let items = [AuthenticationStore];
-  const stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  let tmp2 = stateFromStores(14700)(stateFromStores);
-  dependencyMap = tmp2;
+  let obj = widgetType(games[17]);
+  const items = [AuthenticationStore];
+  const currentUserId = obj.useStateFromStores(items, () => id.getId());
+  const tmp2 = require("useUserProfileWidgets")(currentUserId);
+  importDefault = tmp2;
   const items1 = [tmp2, widgetType];
-  const memo = memo1.useMemo(() => {
+  games = react.useMemo(() => {
     let uniqueWidgetGames;
-    const found = closure_2.find((type) => {
-      const obj = widgetType(closure_2[9]);
+    const found = closure_1.find((type) => {
+      const obj = widgetType(games[19]);
       const isGameWidgetResult = obj.isGameWidget(type) && type.type === closure_1_0;
       return isGameWidgetResult;
     });
@@ -64,35 +149,8 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
     }
     return uniqueWidgetGames;
   }, items1);
-  const items2 = [memo];
-  memo1 = memo1.useMemo(() => memo.map((gameId) => gameId.gameId), items2);
-  const items3 = [memo, stateFromStores];
-  const items4 = [memo1, widgetType];
-  const callback = memo1.useCallback((arg0) => {
-    let closure_0 = arg0;
-    const found = memo.find((gameId) => gameId.gameId === closure_0);
-    let tmp2 = null;
-    if (null != found) {
-      const UserProfileWidgetDraggableCardBase = UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase;
-      tmp2 = <UserProfileWidgetDraggableCardBase>{null}</UserProfileWidgetDraggableCardBase>;
-    }
-    return tmp2;
-  }, items3);
-  const callback1 = memo1.useCallback((canceled) => {
-    const obj = getSortableReorderIndices;
-    const sortableReorderIndices = obj.getSortableReorderIndices(memo1, canceled);
-    if (null != sortableReorderIndices) {
-      const items = [];
-      HermesBuiltin.arraySpread(items, memo1, 0);
-      items.splice(sortableReorderIndices.dropIndex, 0, _slicedToArray(items.splice(sortableReorderIndices.dragIndex, 1), 1)[0]);
-      const tmp2Result = WidgetUtils;
-      tmp2Result.setGameOrderInWidget(widgetType, items);
-    }
-  }, items4);
-  stateFromStores(14734);
-  const intl = widgetType(1112).intl;
-  return <tmp6 dismissAccessibilityLabel={intl.string(widgetType(1112).t.rnh54p)} returnFocusRef={returnFocusRef} renderDragPreview={callback} onDragEnd={callback1}>{memo.map((game) => {
-    UserProfileWidgetDraggableCardDefault;
-    return <tmp key={arg0.gameId} id={arg0.gameId}>{null}</tmp>;
-  })}</tmp6>;
+  const items2 = [games];
+  const gameIds = react.useMemo(() => games.map((gameId) => gameId.gameId), items2);
+  const obj2 = widgetType(games[20]);
+  return jsx(obj2.useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetGameDetailsReorderActionSheet") ? ManaDragAndDropGameDetailsReorderActionSheet : CustomDragAndDropGameDetailsReorderActionSheet, { widgetType, returnFocusRef, currentUserId, games, gameIds });
 };

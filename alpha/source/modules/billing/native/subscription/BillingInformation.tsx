@@ -1,10 +1,10 @@
-// Module ID: 10159
-// Function ID: 10160
+// Module ID: 10225
+// Function ID: 10226
 // Name: BillingInformation
-// Dependencies: [5, 1071, 10150, 2177, 1360, 1112, 10040, 2]
+// Dependencies: [5, 1071, 10216, 2178, 1361, 1113, 10105, 2]
 // Exports: useBillingInformationNative
 
-// Module 10159 (BillingInformation)
+// Module 10225 (BillingInformation)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -36,10 +36,10 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
   if (null == subscriptionPeriodStart) {
     return null;
   } else {
-    const tmp2Result = tmp2(2177);
+    const tmp2Result = tmp2(2178);
     const billingInformationString = tmp2Result.getBillingInformationString(subscription, subscriptionPeriodStart, tmp, flag, fractionalPremiumInfo);
     let formatResult = billingInformationString;
-    const tmp2Result2 = tmp2(1360);
+    const tmp2Result2 = tmp2(1361);
     if (tmp2Result2.isIOS()) {
       formatResult = billingInformationString;
       if (subscription.isPurchasedViaApple) {
@@ -47,7 +47,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
         if (subscription.status === SubscriptionStatusTypes.ACTIVE) {
           formatResult = billingInformationString;
           if (!appleSubscriptionOwnership.isMismatch()) {
-            const intl = tmp2(1112).intl;
+            const intl = tmp2(1113).intl;
             const format = intl.format;
             let obj3 = {
               renewalDate: subscriptionPeriodStart.subscriptionPeriodStart,
@@ -56,7 +56,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
                         }
             };
             const tmp6 = _asyncToGenerator;
-            const gknRR3 = tmp2(1112).t.gknRR3;
+            const gknRR3 = tmp2(1113).t.gknRR3;
             _require = _asyncToGenerator(async (arg0, value) => {
               let v3;
               if (c0 === 2) {

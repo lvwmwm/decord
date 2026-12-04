@@ -1,18 +1,18 @@
-// Module ID: 7546
-// Function ID: 7547
+// Module ID: 7611
+// Function ID: 7612
 // Name: FormArrow
-// Dependencies: [19, 17, 21, 5154, 575, 5672, 1187, 7547, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1188, 7612, 2]
 // Exports: default
 
-// Module 7546 (FormArrow)
+// Module 7611 (FormArrow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7547 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7612 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

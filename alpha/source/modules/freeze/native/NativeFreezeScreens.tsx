@@ -1,16 +1,16 @@
-// Module ID: 17985
-// Function ID: 17986
+// Module ID: 18048
+// Function ID: 18049
 // Name: NativeFreezeScreens
-// Dependencies: [32, 19, 17, 21, 38, 5600, 5154, 2]
+// Dependencies: [32, 19, 17, 21, 38, 5664, 5218, 2]
 // Exports: NativeFreezeScreens
 
-// Module 17985 (NativeFreezeScreens)
+// Module 18048 (NativeFreezeScreens)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import enableScreens from "enableScreens" /* 5600 */;
+import enableScreens from "enableScreens" /* 5664 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;

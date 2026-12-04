@@ -1,13 +1,13 @@
-// Module ID: 8340
-// Function ID: 8341
+// Module ID: 8405
+// Function ID: 8406
 // Name: MessageCountUtils
-// Dependencies: [1111, 11, 1112, 2]
+// Dependencies: [1112, 11, 1113, 2]
 // Exports: formatMessageCountLabel, formatMobileMessageCountLabel, getMessageCountText, shouldUseOldMaxMessageCount
 
-// Module 8340 (MessageCountUtils)
+// Module 8405 (MessageCountUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl3 from "intl" /* 1112 */;
-import ThreadConstants from "ThreadConstants" /* 1111 */;
+import intl3 from "intl" /* 1113 */;
+import ThreadConstants from "ThreadConstants" /* 1112 */;
 import size from "module_2" /* 2 */;
 
 let c3;

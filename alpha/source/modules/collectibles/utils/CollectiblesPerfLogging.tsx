@@ -1,12 +1,12 @@
-// Module ID: 8296
-// Function ID: 8297
+// Module ID: 8361
+// Function ID: 8362
 // Name: CollectiblesPerfLogging
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: trackShopPerf
 
-// Module 8296 (CollectiblesPerfLogging)
+// Module 8361 (CollectiblesPerfLogging)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

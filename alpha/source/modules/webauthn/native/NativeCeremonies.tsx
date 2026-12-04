@@ -1,12 +1,12 @@
-// Module ID: 7232
-// Function ID: 7233
+// Module ID: 7297
+// Function ID: 7298
 // Name: NativeCeremonies
-// Dependencies: [5, 3, 5839, 5835, 1112, 1380, 7233, 7234, 1629, 2]
+// Dependencies: [5, 3, 5903, 5899, 1113, 1381, 7298, 7299, 1630, 2]
 
-// Module 7232 (NativeCeremonies)
+// Module 7297 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
-import intl2 from "intl" /* 1112 */;
-import react_nativeDefault from "react-native" /* 5839 */;
+import intl2 from "intl" /* 1113 */;
+import react_nativeDefault from "react-native" /* 5903 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -219,7 +219,7 @@ obj = {
   },
   registerAndroidCredentialManagerPasskey(setError) {
     let setRegistering;
-    const registerPasskey = setRegistering(5839).registerPasskey;
+    const registerPasskey = setRegistering(5903).registerPasskey;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -250,7 +250,7 @@ obj = {
   },
   registerAndroidDevicePasskey(setError) {
     let setRegistering;
-    const register = setRegistering(5839).register;
+    const register = setRegistering(5903).register;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -282,9 +282,9 @@ obj = {
   registerPasskey(setError) {
     let cleanupPromise;
     let setRegistering;
-    obj = setError(1380);
+    obj = setError(1381);
     const isAndroidResult = obj.isAndroid();
-    const tmp2 = setRegistering(5839);
+    const tmp2 = setRegistering(5903);
     if (isAndroidResult) {
       const registerPasskey = tmp2.registerPasskey;
       setError = undefined;
@@ -347,7 +347,7 @@ obj = {
     let setRegistering;
     let register = fn;
     if (fn === undefined) {
-      register = setRegistering(5839).register;
+      register = setRegistering(5903).register;
     }
     setError = undefined;
     setError = setError.setError;
@@ -386,7 +386,7 @@ Object.defineProperty(obj, "shouldDisplayAndroidFidoSelector", {
     let isAndroidResult = obj.isAndroid();
     const tmp = require;
     if (isAndroidResult) {
-      const tmpResult = tmp(1629);
+      const tmpResult = tmp(1630);
       isAndroidResult = !tmpResult.isMetaQuest();
     }
     return isAndroidResult;

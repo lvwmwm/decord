@@ -1,12 +1,12 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13356
+// Function ID: 13357
 // Name: GuildPowerupAnalytics
-// Dependencies: [19, 1071, 1257, 2]
+// Dependencies: [19, 1071, 1258, 2]
 // Exports: useLogPowerupModalOpened
 
-// Module 13290 (GuildPowerupAnalytics)
+// Module 13356 (GuildPowerupAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

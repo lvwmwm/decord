@@ -1,12 +1,12 @@
-// Module ID: 9462
-// Function ID: 9463
+// Module ID: 9525
+// Function ID: 9526
 // Name: OneDayFractionalNitroExperiment
-// Dependencies: [1453, 9463, 2]
+// Dependencies: [1454, 9526, 2]
 // Exports: useOneDayFractionalNitroEnabled
 
-// Module 9462 (OneDayFractionalNitroExperiment)
-import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9463 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9525 (OneDayFractionalNitroExperiment)
+import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9526 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-04-one-day-fractional-nitro", kind: "user", defaultConfig: false, variations: { 1: true } });

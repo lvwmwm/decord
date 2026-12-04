@@ -1,16 +1,16 @@
-// Module ID: 19932
-// Function ID: 19933
+// Module ID: 20001
+// Function ID: 20002
 // Name: shared/DMChannel
-// Dependencies: [19, 6009, 21, 5712, 10453, 5154, 575, 19540, 18693, 17169, 11, 5693, 19924, 6768, 19539, 19925, 10712, 8999, 5768, 2]
+// Dependencies: [19, 6073, 21, 5776, 10519, 5218, 575, 19609, 18759, 17232, 11, 5757, 19993, 6833, 19608, 19994, 10779, 9062, 5832, 2]
 
-// Module 19932 (shared/DMChannel)
+// Module 20001 (shared/DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5712 */;
-import ReadStateConstants from "ReadStateConstants" /* 6009 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
+import transitionToChannel from "transitionToChannel" /* 5776 */;
+import ReadStateConstants from "ReadStateConstants" /* 6073 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -36,11 +36,11 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(19540)();
-  let obj = channel(18693);
+  const tmp4 = flag(19609)();
+  let obj = channel(18759);
   const baseChannelUnreadBadgeState = obj.useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
-  const tmp7 = flag(17169)(channel, { unread });
+  const tmp7 = flag(17232)(channel, { unread });
   let extractTimestampResult;
   if (null != tmp7) {
     const tmp2Result = flag(11);
@@ -53,10 +53,10 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
       str = "text-default";
     }
   }
-  const tmp5Result = channel(5693);
+  const tmp5Result = channel(5757);
   const fontScale = tmp5Result.useFontScale();
   const items = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
-  const tmp2Result3 = flag(19924);
+  const tmp2Result3 = flag(19993);
   const obj3 = {
     onPress: react.useCallback(() => {
       const obj = transitionToChannel;
@@ -69,15 +69,15 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
     }, items2)
   };
   items1 = [channel.id, flag];
-  const PressableHighlight = tmp5(6768).PressableHighlight;
+  const PressableHighlight = tmp5(6833).PressableHighlight;
   items2 = [channel.id];
   const merged = Object.assign(obj3);
-  const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(5768)(channel), fontScale };
+  const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(5832)(channel), fontScale };
   tmp11Result = null != tmp7;
-  const tmp2Result4 = flag(19539);
+  const tmp2Result4 = flag(19608);
   if (tmp11Result) {
-    const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(8999).ChannelListLayoutTypes.COMPACT };
-    const ChannelRowPreview = tmp5(10712).ChannelRowPreview;
+    const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9062).ChannelListLayoutTypes.COMPACT };
+    const ChannelRowPreview = tmp5(10779).ChannelRowPreview;
     tmp11Result = tmp11(ChannelRowPreview, obj6);
   }
   return tmp2Result3(<PressableHighlight style={items} underlayColor={tmp.pressableUnderlayColor.backgroundColor}>{tmp2Result4(obj4)}</PressableHighlight>);

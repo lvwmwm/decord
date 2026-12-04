@@ -1,18 +1,18 @@
-// Module ID: 14859
-// Function ID: 14860
+// Module ID: 14929
+// Function ID: 14930
 // Name: useConjureProjectCreator
-// Dependencies: [19, 1388, 7710, 1112, 4356, 13377, 504, 11656, 5210, 2]
+// Dependencies: [19, 1389, 7775, 1113, 4370, 13443, 504, 11723, 5274, 2]
 // Exports: default, getConjureProjectCreatorLabel
 
-// Module 14859 (useConjureProjectCreator)
-import intl3 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import UserUtils from "UserUtils" /* 5210 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11656 */;
-import ListUtils from "ListUtils" /* 13377 */;
+// Module 14929 (useConjureProjectCreator)
+import intl3 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import UserUtils from "UserUtils" /* 5274 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11723 */;
+import ListUtils from "ListUtils" /* 13443 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureChatStore from "ConjureChatStore" /* 7710 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureChatStore from "ConjureChatStore" /* 7775 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -109,14 +109,14 @@ export default function useConjureProjectCreator(project) {
         return obj.getName(item);
       });
       if (0 === mapped.length) {
-        const intl2 = tmp4(1112).intl;
+        const intl2 = tmp4(1113).intl;
         const obj3 = { creator: name };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4356.t5RWBS, obj3);
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4370.t5RWBS, obj3);
       } else {
-        const intl = tmp4(1112).intl;
+        const intl = tmp4(1113).intl;
         const formatToPlainString = intl.formatToPlainString;
         const obj4 = { creator: name, collaborators: tmp4Result.getListSummaryLabel(mapped) };
-        const prop = _modDef4356["b5uCe/"];
+        const prop = _modDef4370["b5uCe/"];
         tmp4Result = ListUtils;
         formatToPlainStringResult = formatToPlainString(prop, obj4);
       }
@@ -131,12 +131,12 @@ export function getConjureProjectCreatorLabel(creator, names) {
   if (0 === names.length) {
     const intl2 = intl3.intl;
     const obj3 = { creator };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4356.t5RWBS, obj3);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4370.t5RWBS, obj3);
   } else {
     const intl = intl3.intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj = { creator, collaborators: obj2.getListSummaryLabel(names) };
-    const prop = _modDef4356["b5uCe/"];
+    const prop = _modDef4370["b5uCe/"];
     obj2 = ListUtils;
     formatToPlainStringResult = formatToPlainString(prop, obj);
   }

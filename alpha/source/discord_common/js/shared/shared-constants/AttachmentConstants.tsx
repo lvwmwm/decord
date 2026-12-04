@@ -1,9 +1,9 @@
-// Module ID: 11270
-// Function ID: 11271
+// Module ID: 11337
+// Function ID: 11338
 // Name: AttachmentConstants
 // Dependencies: [2]
 
-// Module 11270 (AttachmentConstants)
+// Module 11337 (AttachmentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AttachmentConstants.tsx");

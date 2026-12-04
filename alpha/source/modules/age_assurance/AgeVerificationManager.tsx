@@ -1,27 +1,27 @@
-// Module ID: 20226
-// Function ID: 20227
+// Module ID: 20295
+// Function ID: 20296
 // Name: AgeVerificationManager
-// Dependencies: [5, 8203, 5003, 6076, 5057, 1388, 1071, 3, 1093, 12325, 8142, 5971, 11344, 4984, 7522, 5798, 5811, 8233, 6464, 2]
+// Dependencies: [5, 8268, 5067, 6140, 5121, 1389, 1071, 3, 1093, 12392, 8207, 6035, 11411, 5048, 7587, 5862, 5875, 8298, 6528, 2]
 
-// Module 20226 (AgeVerificationManager)
+// Module 20295 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import UserStore2 from "UserStore" /* 1388 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6464 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8142 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8233 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12325 */;
+import UserStore2 from "UserStore" /* 1389 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6528 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8207 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8298 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8268 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 const UserStore = UserStore2;

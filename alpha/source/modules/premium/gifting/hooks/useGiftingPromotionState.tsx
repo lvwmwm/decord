@@ -1,14 +1,14 @@
-// Module ID: 13717
-// Function ID: 13718
+// Module ID: 13783
+// Function ID: 13784
 // Name: useGiftingPromotionState
-// Dependencies: [19, 8244, 9523, 504, 10281, 10270, 13718, 10268, 8693, 13719, 2]
+// Dependencies: [19, 8309, 9586, 504, 10348, 10337, 13784, 10335, 8757, 13785, 2]
 // Exports: useGiftingPromotionState
 
-// Module 13717 (useGiftingPromotionState)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
+// Module 13783 (useGiftingPromotionState)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
-import PromotionsStore from "PromotionsStore" /* 9523 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
+import PromotionsStore from "PromotionsStore" /* 9586 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -68,7 +68,8 @@ export function useGiftingPromotionState(claimedRewardSkuIds) {
   const obj9 = {
     rewards: memo.useMemo(() => {
       const mapped = stateFromStoresArray1.map((product) => {
-        let hasItem = claimedRewardSkuIds.includes(product.skuId) || null != purchases.get(product.skuId);
+        let tmp = null != purchases.get(product.skuId);
+        let hasItem = tmp || claimedRewardSkuIds.includes(product.skuId);
         let hasItem1 = equippedCollectibleSkuIds.includes(product.skuId);
         if (!hasItem1) {
           let everyResult = product.items.length > 0;
@@ -78,9 +79,12 @@ export function useGiftingPromotionState(claimedRewardSkuIds) {
           }
           hasItem1 = everyResult;
         }
-        const obj = { product, isUnlocked: hasItem, isEquipped: hasItem };
+        const obj = { product, isUnlocked: hasItem, isPending: hasItem, isEquipped: tmp };
         if (hasItem) {
-          hasItem = hasItem1;
+          hasItem = !tmp;
+        }
+        if (tmp) {
+          tmp = hasItem1;
         }
         return obj;
       });

@@ -1,13 +1,13 @@
-// Module ID: 9684
-// Function ID: 9685
+// Module ID: 9747
+// Function ID: 9748
 // Name: CollapsedVoiceChannelStore
-// Dependencies: [5003, 11, 504, 572, 2]
+// Dependencies: [5067, 11, 504, 572, 2]
 
-// Module 9684 (CollapsedVoiceChannelStore)
+// Module 9747 (CollapsedVoiceChannelStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionOpen() {

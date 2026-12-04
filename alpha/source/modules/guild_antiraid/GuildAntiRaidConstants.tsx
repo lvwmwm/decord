@@ -1,12 +1,12 @@
-// Module ID: 8433
-// Function ID: 8434
+// Module ID: 8498
+// Function ID: 8499
 // Name: GuildAntiRaidConstants
-// Dependencies: [1082, 1112, 1083, 2]
+// Dependencies: [1082, 1113, 1083, 2]
 // Exports: getTimeframes
 
-// Module 8433 (GuildAntiRaidConstants)
+// Module 8498 (GuildAntiRaidConstants)
 import Constants from "Constants" /* 1082 */;
-import intl7 from "intl" /* 1112 */;
+import intl7 from "intl" /* 1113 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

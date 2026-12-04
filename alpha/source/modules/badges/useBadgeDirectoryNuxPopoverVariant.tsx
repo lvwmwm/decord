@@ -1,60 +1,49 @@
-// Module ID: 15548
-// Function ID: 15549
+// Module ID: 15618
+// Function ID: 15619
 // Name: useBadgeDirectoryNuxPopoverVariant
-// Dependencies: [32, 19, 8794, 504, 559, 1088, 8799, 13762, 15549, 2]
+// Dependencies: [32, 19, 8857, 504, 559, 1088, 8862, 13827, 15619, 2]
 // Exports: useBadgeDirectoryNuxPopoverVariant
 
-// Module 15548 (useBadgeDirectoryNuxPopoverVariant)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
-import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15549 */;
+// Module 15618 (useBadgeDirectoryNuxPopoverVariant)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8862 */;
+import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15619 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
 import size from "module_2" /* 2 */;
 
-function useBadgeDirectoryNuxPopoverState(fetchCatalog) {
-  let currentUserId;
-  let enabled;
-  let tmp9;
-  let flag = fetchCatalog.fetchCatalog;
-  ({ currentUserId, enabled } = fetchCatalog);
+function useBadgeDirectoryNuxPopoverState(currentUserId) {
+  let tmp8;
+  currentUserId = currentUserId.currentUserId;
+  let flag = currentUserId.fetchCatalog;
   if (flag === undefined) {
     flag = true;
   }
-  currentUserId = undefined;
   let stateFromStores;
-  let stateFromStores1;
   let first;
   let ref;
-  let stateFromStores2;
-  let stateFromStoresArray;
-  let tmp = null;
-  if (enabled) {
-    tmp = currentUserId;
-  }
-  currentUserId = tmp;
-  let obj = flag(stateFromStores[3]);
+  let obj = currentUserId(stateFromStores[3]);
   const items = [ref];
-  const items1 = [tmp];
+  const items1 = [currentUserId];
   stateFromStores = obj.useStateFromStores(items, () => {
     const hasCatalogForResult = null != currentUserId && BadgeDirectoryStore.hasCatalogFor(tmp);
     return hasCatalogForResult;
   }, items1);
-  let obj2 = flag(stateFromStores[3]);
+  let obj2 = currentUserId(stateFromStores[3]);
   const items2 = [ref];
-  const items3 = [tmp];
-  stateFromStores1 = obj2.useStateFromStores(items2, () => {
+  const items3 = [currentUserId];
+  const stateFromStores1 = obj2.useStateFromStores(items2, () => {
     const result = null != currentUserId && BadgeDirectoryStore.hasCatalogFetchErrorFor(tmp);
     return result;
   }, items3);
   first = stateFromStores1(first.useState(() => {
-    const tmp = currentUserId(stateFromStores[4]);
-    const result = 5 * currentUserId(stateFromStores[5]).Millis.SECOND;
-    const tmp2 = new tmp(result, 5 * currentUserId(stateFromStores[5]).Millis.MINUTE);
+    const tmp = flag(stateFromStores[4]);
+    const result = 5 * flag(stateFromStores[5]).Millis.SECOND;
+    const tmp2 = new tmp(result, 5 * flag(stateFromStores[5]).Millis.MINUTE);
     return tmp2;
   }), 1)[0];
   ref = first.useRef(null);
-  const items4 = [tmp, flag, stateFromStores, stateFromStores1, first];
+  const items4 = [currentUserId, flag, stateFromStores, stateFromStores1, first];
   const effect = first.useEffect(() => {
     if (null != currentUserId) {
       const tmp10 = flag;
@@ -68,8 +57,8 @@ function useBadgeDirectoryNuxPopoverState(fetchCatalog) {
             const obj2 = first;
             if (first.fails < 3) {
               obj2.fail(() => {
-                const obj = flag(stateFromStores[6]);
-                return obj.fetchBadgeDirectory(currentUserId, { isRetry: true });
+                const obj = currentUserId(stateFromStores[6]);
+                return obj.fetchBadgeDirectory(closure_1_0, { isRetry: true });
               });
               return () => first.cancel();
             }
@@ -83,15 +72,15 @@ function useBadgeDirectoryNuxPopoverState(fetchCatalog) {
     }
   }, items4);
   const items5 = [ref];
-  const items6 = [tmp];
-  const obj3 = flag(stateFromStores[3]);
-  stateFromStores2 = obj3.useStateFromStores(items5, () => {
+  const items6 = [currentUserId];
+  const obj3 = currentUserId(stateFromStores[3]);
+  const stateFromStores2 = obj3.useStateFromStores(items5, () => {
     let tmp;
     let num = 0;
     if (null != currentUserId) {
       const badges = BadgeDirectoryStore.getBadges(tmp);
       num = badges.filter((badge_id) => {
-        const BETA_BADGE_IDS = flag(stateFromStores[7]).BETA_BADGE_IDS;
+        const BETA_BADGE_IDS = currentUserId(stateFromStores[7]).BETA_BADGE_IDS;
         const tmp = BETA_BADGE_IDS.has(badge_id.badge_id) && badge_id.owned;
         return tmp;
       }).length;
@@ -99,9 +88,9 @@ function useBadgeDirectoryNuxPopoverState(fetchCatalog) {
     return num;
   }, items6);
   const items7 = [ref];
-  const items8 = [tmp];
-  const obj4 = flag(stateFromStores[3]);
-  stateFromStoresArray = obj4.useStateFromStoresArray(items7, () => {
+  const items8 = [currentUserId];
+  const obj4 = currentUserId(stateFromStores[3]);
+  const stateFromStoresArray = obj4.useStateFromStoresArray(items7, () => {
     let badgeDirectoryNuxGraphicIconUrls;
     if (null != currentUserId) {
       const obj = BadgeDirectoryNuxGraphicUtils;
@@ -111,7 +100,7 @@ function useBadgeDirectoryNuxPopoverState(fetchCatalog) {
     }
     return badgeDirectoryNuxGraphicIconUrls;
   }, items8);
-  const items9 = [tmp, stateFromStores, stateFromStores2, stateFromStoresArray];
+  const items9 = [currentUserId, stateFromStores, stateFromStores2, stateFromStoresArray];
   const memo = first.useMemo(() => {
     let tmp = null;
     if (null != currentUserId) {
@@ -133,20 +122,20 @@ function useBadgeDirectoryNuxPopoverState(fetchCatalog) {
     let num = 3;
     flag = first.fails < 3;
   }
-  const obj5 = { variantProps: memo, isPending: tmp9 };
-  tmp9 = null != tmp && !stateFromStores;
-  if (tmp9) {
-    let tmp10 = !stateFromStores1;
+  const obj5 = { variantProps: memo, isPending: tmp8 };
+  tmp8 = null != currentUserId && !stateFromStores;
+  if (tmp8) {
+    let tmp9 = !stateFromStores1;
     if (stateFromStores1) {
-      tmp10 = flag;
+      tmp9 = flag;
     }
-    tmp9 = tmp10;
+    tmp8 = tmp9;
   }
   return obj5;
 }
 let result = size.fileFinishedImporting("modules/badges/useBadgeDirectoryNuxPopoverVariant.tsx");
 
 export { useBadgeDirectoryNuxPopoverState };
-export function useBadgeDirectoryNuxPopoverVariant(fetchCatalog) {
-  return useBadgeDirectoryNuxPopoverState(fetchCatalog).variantProps;
+export function useBadgeDirectoryNuxPopoverVariant(currentUserId) {
+  return useBadgeDirectoryNuxPopoverState(currentUserId).variantProps;
 }

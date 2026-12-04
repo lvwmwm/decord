@@ -1,16 +1,16 @@
-// Module ID: 15156
-// Function ID: 15157
+// Module ID: 15226
+// Function ID: 15227
 // Name: GuildHeaderCountsStore
-// Dependencies: [7704, 5003, 5536, 1388, 5360, 504, 572, 2]
+// Dependencies: [7769, 5067, 5600, 1389, 5424, 504, 572, 2]
 
-// Module 15156 (GuildHeaderCountsStore)
+// Module 15226 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7704 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7769 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "skuId" };
+      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "Symbol", memberCount: "clearTimeout" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "skuId" };
+      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "Symbol", memberCount: "clearTimeout" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "skuId" };
+      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "Symbol", memberCount: "clearTimeout" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

@@ -1,14 +1,14 @@
-// Module ID: 8120
-// Function ID: 8121
+// Module ID: 8185
+// Function ID: 8186
 // Name: AppStoreAgeVerificationScreen
-// Dependencies: [5, 32, 19, 17, 21, 5906, 5911, 1504, 5798, 8121, 8138, 7947, 7949, 5671, 5672, 1112, 3580, 6000, 5686, 5808, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5970, 5975, 1505, 5862, 8186, 8203, 8012, 8014, 5735, 5736, 1113, 3594, 6064, 5750, 5872, 2]
 // Exports: default
 
-// Module 8120 (AppStoreAgeVerificationScreen)
+// Module 8185 (AppStoreAgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
-import MetricEvents from "MetricEvents" /* 5911 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
+import MetricEvents from "MetricEvents" /* 5975 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -52,11 +52,11 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   react = undefined;
   let tmp = modalSessionId;
   const onClose = modalSessionId.onClose;
-  let obj = modalSessionId(1504);
+  let obj = modalSessionId(1505);
   navigation = obj.useNavigation();
   const tmp4 = callback1(react.useState({ type: "loading" }), 2);
   [tmp5, c2] = tmp4;
-  let obj2 = modalSessionId(5798);
+  let obj2 = modalSessionId(5862);
   const watchAgeVerificationStatusChange = obj2.useWatchAgeVerificationStatusChange(onClose);
   const items = [navigation];
   const callback = react.useCallback(() => {
@@ -192,29 +192,29 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       clearTimeout(closure_1);
     };
   }, items2);
-  const ModalScreen = modalSessionId(7947).ModalScreen;
-  const ModalContent = modalSessionId(7949).ModalContent;
-  const Stack = modalSessionId(5671).Stack;
+  const ModalScreen = modalSessionId(8012).ModalScreen;
+  const ModalContent = modalSessionId(8014).ModalContent;
+  const Stack = modalSessionId(5735).Stack;
   if ("loading" === tmp5.type) {
     let obj3 = { children: items3 };
     items3 = [tmp10(ActivityIndicator, { size: "large" }), ];
-    let obj4 = { variant: "body-md/medium", color: "text-strong", children: intl.string(navigation(3580).MN6I4Y) };
-    const Text = tmp(5672).Text;
-    intl = tmp(1112).intl;
+    let obj4 = { variant: "body-md/medium", color: "text-strong", children: intl.string(navigation(3594).MN6I4Y) };
+    const Text = tmp(5736).Text;
+    intl = tmp(1113).intl;
     items3[1] = closure_7(Text, obj4);
     tmp15 = closure_9(closure_8, obj3);
   } else {
     let obj5 = { children: items4 };
-    let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: intl2.string(navigation(3580).tBwanH) };
-    const Text2 = tmp(5672).Text;
-    intl2 = tmp(1112).intl;
+    let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: intl2.string(navigation(3594).tBwanH) };
+    const Text2 = tmp(5736).Text;
+    intl2 = tmp(1113).intl;
     items4 = [tmp10(Text2, obj6), ];
     const obj7 = { children: closure_7(Button, obj8) };
-    const ButtonGroup = tmp(6000).ButtonGroup;
+    const ButtonGroup = tmp(6064).ButtonGroup;
     obj8 = {
       variant: "primary",
       size: "lg",
-      text: intl3.string(navigation(3580)["Jx33+I"]),
+      text: intl3.string(navigation(3594)["Jx33+I"]),
       onPress() {
           const trackAgeVerificationModalClicked = AgeVerificationAnalyticsUtils.trackAgeVerificationModalClicked;
           AgeVerificationAnalyticsUtils;
@@ -222,8 +222,8 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
           callback();
         }
     };
-    Button = tmp(5686).Button;
-    intl3 = tmp(1112).intl;
+    Button = tmp(5750).Button;
+    intl3 = tmp(1113).intl;
     items4[1] = closure_7(ButtonGroup, obj7);
     tmp15 = closure_9(closure_8, obj5);
   }

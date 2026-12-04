@@ -1,18 +1,18 @@
-// Module ID: 6574
-// Function ID: 6575
+// Module ID: 6638
+// Function ID: 6639
 // Name: Spellchecker
-// Dependencies: [5, 32, 2192, 3, 4965, 6575, 6576, 6577, 6578, 1256, 12, 2159, 2]
+// Dependencies: [5, 32, 2193, 3, 5028, 6639, 6640, 6641, 6642, 1257, 12, 2160, 2]
 // Exports: install
 
-// Module 6574 (Spellchecker)
+// Module 6638 (Spellchecker)
 import LoggerDefault from "Logger" /* 3 */;
-import DOMUtils from "DOMUtils" /* 2159 */;
-import fallbackLocalesDefault from "fallbackLocales" /* 6575 */;
-import _mod6576 from "module_6576" /* 6576 */;
+import DOMUtils from "DOMUtils" /* 2160 */;
+import fallbackLocalesDefault from "fallbackLocales" /* 6639 */;
+import _mod6640 from "module_6640" /* 6640 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import DiscordNative from "DiscordNative" /* 4965 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import DiscordNative from "DiscordNative" /* 5028 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -71,7 +71,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod6576;
+      obj = _mod6640;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {
@@ -207,7 +207,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod6576;
+      obj = _mod6640;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {
@@ -237,7 +237,7 @@ class Spellchecker {
       }
       logger.error("" + str2 + " is not a valid locale.");
     });
-    set = new Set(mapped.filter(mapped1(1256).isNotNullish));
+    set = new Set(mapped.filter(mapped1(1257).isNotNullish));
     const fromResult = from(set);
     if (0 !== fromResult.length) {
       mapped1 = fromResult.map((item) => {

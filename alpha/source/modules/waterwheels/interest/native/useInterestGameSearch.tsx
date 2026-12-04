@@ -1,18 +1,18 @@
-// Module ID: 18293
-// Function ID: 18294
+// Module ID: 18358
+// Function ID: 18359
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 6736, 8927, 6737, 8926, 9508, 8925, 2]
+// Dependencies: [5, 32, 19, 6800, 8990, 6801, 8989, 9571, 8988, 2]
 // Exports: default
 
-// Module 18293 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6737 */;
-import GameSearchSession from "GameSearchSession" /* 8926 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8927 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9508 */;
+// Module 18358 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6801 */;
+import GameSearchSession from "GameSearchSession" /* 8989 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8990 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9571 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6736 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6800 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;
@@ -21,7 +21,7 @@ let closure_6 = [];
 const DEFAULT = GameSearchFilterGroup.GameSearchFilterGroup.DEFAULT;
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 
-export default function useInterestGameSearch(name) {
+export default function useInterestGameSearch(arr3) {
   let closure_1;
   let error;
   let first;
@@ -29,7 +29,7 @@ export default function useInterestGameSearch(name) {
   let tmp5;
   let tmp9;
   let obj = GameAutocompleteUtils;
-  const result = obj.normalizeGameAutocompleteQuery(name);
+  const result = obj.normalizeGameAutocompleteQuery(arr3);
   require = result;
   let obj2 = react;
   const tmp2 = first;

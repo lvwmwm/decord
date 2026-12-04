@@ -1,13 +1,13 @@
-// Module ID: 15648
-// Function ID: 15649
+// Module ID: 15717
+// Function ID: 15718
 // Name: UserProfileTabPages
-// Dependencies: [32, 19, 17, 21, 1657, 1498, 1632, 5655, 1710, 13372, 2]
+// Dependencies: [32, 19, 17, 21, 1658, 1499, 1633, 5719, 1711, 13438, 2]
 // Exports: useMeasuredTabItems
 
-// Module 15648 (UserProfileTabPages)
+// Module 15717 (UserProfileTabPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5719 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -355,7 +355,7 @@ export function useMeasuredTabItems(items) {
   let items1;
   let ref;
   _require = items;
-  let obj = require("module_1657");
+  let obj = require("module_1658");
   const sharedValue = obj.useSharedValue([]);
   dependencyMap = react.useRef([]);
   items = [sharedValue];

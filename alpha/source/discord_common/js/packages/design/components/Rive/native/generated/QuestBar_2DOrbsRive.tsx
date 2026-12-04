@@ -1,13 +1,13 @@
-// Module ID: 5311
-// Function ID: 5312
+// Module ID: 5375
+// Function ID: 5376
 // Name: QuestBar_2DOrbsRive
-// Dependencies: [109, 19, 21, 5223, 5312, 5276, 2]
+// Dependencies: [109, 19, 21, 5287, 5376, 5340, 2]
 // Exports: QuestBar_2DOrbsRive
 
-// Module 5311 (QuestBar_2DOrbsRive)
+// Module 5375 (QuestBar_2DOrbsRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5223 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5276 */;
+import BaseRive2 from "BaseRive" /* 5287 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5340 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

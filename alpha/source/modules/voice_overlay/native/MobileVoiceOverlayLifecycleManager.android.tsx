@@ -1,32 +1,32 @@
-// Module ID: 16179
-// Function ID: 16180
+// Module ID: 16247
+// Function ID: 16248
 // Name: MobileVoiceOverlayLifecycleManager
-// Dependencies: [5003, 5084, 5025, 2135, 5086, 5364, 5096, 5989, 1388, 5360, 14181, 1071, 16180, 16181, 16182, 16183, 7820, 14408, 16184, 16185, 8167, 1112, 16186, 14202, 10827, 5768, 6012, 1257, 5535, 2125, 2]
+// Dependencies: [5067, 5148, 5089, 2136, 5150, 5428, 5160, 6053, 1389, 5424, 14246, 1071, 16248, 16249, 16250, 16251, 7885, 14476, 16252, 16253, 8232, 1113, 16254, 14267, 10893, 5832, 6076, 1258, 5599, 2126, 2]
 
-// Module 16179 (MobileVoiceOverlayLifecycleManager)
-import intl12 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6012 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10827 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14202 */;
-import react_nativeDefault from "react-native" /* 16186 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import SpeakingStore from "SpeakingStore" /* 5989 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14181 */;
+// Module 16247 (MobileVoiceOverlayLifecycleManager)
+import intl12 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6076 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10893 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14267 */;
+import react_nativeDefault from "react-native" /* 16254 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import SpeakingStore from "SpeakingStore" /* 6053 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14246 */;
 import Constants from "Constants" /* 1071 */;
 import "AssetRegistry";
-import AssetRegistry from "AssetRegistry" /* 8167 */;
-import LifecycleManager from "LifecycleManager" /* 2125 */;
+import AssetRegistry from "AssetRegistry" /* 8232 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 let _changeCallbacks, guildId, record, speaking, user;

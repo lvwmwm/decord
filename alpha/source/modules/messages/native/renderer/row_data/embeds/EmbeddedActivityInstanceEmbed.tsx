@@ -1,26 +1,26 @@
-// Module ID: 14661
-// Function ID: 14662
+// Module ID: 14728
+// Function ID: 14729
 // Name: EmbeddedActivityInstanceEmbed
-// Dependencies: [5002, 2168, 502, 5003, 5537, 1388, 12684, 12685, 1112, 12686, 14645, 14662, 12687, 12689, 7570, 12846, 2]
+// Dependencies: [5066, 2169, 502, 5067, 5601, 1389, 12751, 12752, 1113, 12753, 14712, 14729, 12754, 12756, 7635, 12913, 2]
 // Exports: createActivityInstanceEmbed
 
-// Module 14661 (EmbeddedActivityInstanceEmbed)
-import intl10 from "intl" /* 1112 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12684 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12685 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12686 */;
-import getPlayInContext from "getPlayInContext" /* 12687 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12689 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 12846 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14645 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14662 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+// Module 14728 (EmbeddedActivityInstanceEmbed)
+import intl10 from "intl" /* 1113 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7635 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12751 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12752 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12753 */;
+import getPlayInContext from "getPlayInContext" /* 12754 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12756 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 12913 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14712 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14729 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;
@@ -96,20 +96,20 @@ export function createActivityInstanceEmbed(message) {
           EmbeddedApplicationInstanceUtils;
           if (null != found) {
             if (stringResult == null) {
-              const intl5 = tmp5(1112).intl;
-              stringResult = intl5.string(tmp5(1112).t.oQn0h4);
+              const intl5 = tmp5(1113).intl;
+              stringResult = intl5.string(tmp5(1113).t.oQn0h4);
             }
             const length = embeddedActivityParticipantAvatarUris.length;
-            const intl6 = tmp5(1112).intl;
+            const intl6 = tmp5(1113).intl;
             const _HermesInternal = HermesInternal;
-            combined = "" + length + " " + intl6.string(tmp5(1112).t.BMTj28);
+            combined = "" + length + " " + intl6.string(tmp5(1113).t.BMTj28);
             str2 = stringResult;
           } else {
             let stringResult1;
             const disabled = tmp17.disabled;
-            const intl4 = tmp5(1112).intl;
+            const intl4 = tmp5(1113).intl;
             const string = intl4.string;
-            const t = tmp5(1112).t;
+            const t = tmp5(1113).t;
             if (disabled) {
               stringResult1 = string(t.JBnc7N);
             } else {
@@ -131,11 +131,11 @@ export function createActivityInstanceEmbed(message) {
             appIconSrc = tmp5Result9.getAppIconSrc(application.id, application.icon, application.bot);
           }
           if (null == instanceId) {
-            const intl8 = tmp5(1112).intl;
-            stringResult2 = intl8.string(tmp5(1112).t.RscU7I);
+            const intl8 = tmp5(1113).intl;
+            stringResult2 = intl8.string(tmp5(1113).t.RscU7I);
           } else {
-            const intl7 = tmp5(1112).intl;
-            stringResult2 = intl7.string(tmp5(1112).t.VJlc0S);
+            const intl7 = tmp5(1113).intl;
+            stringResult2 = intl7.string(tmp5(1113).t.VJlc0S);
           }
           const obj4 = { id: "play_in_channel", label: stringResult2, disabled: isCurrentlyInInstance };
           if (!isCurrentlyInInstance) {
@@ -152,7 +152,7 @@ export function createActivityInstanceEmbed(message) {
             const application1 = tmp5Result10.fetchApplication(application.id);
           }
           const obj6 = { displayType: CodedLinksTypes.AppMessageEmbedDisplayType.DISPLAY, appId: application.id, messageId: message.id, title: intl9.string(intl10.t.pkq6Vq), header: str2, info: null, tagline: null, staticBannerSrc: null, iconSrc: appIconSrc, embedUrl: getActivityLaunchURL(obj7), bannerRatio: "bot", actions: items, extendedType: CodedLinkExtendedType.APP_MESSAGE_EMBED, gradientColors: getAppGradientColors(appIconSrc), backgroundColor: 0, borderColor: 0, headerColor: 0, headerText: null, type: null };
-          intl9 = tmp5(1112).intl;
+          intl9 = tmp5(1113).intl;
           if (str2 == null) {
             str2 = "";
           }
@@ -168,15 +168,15 @@ export function createActivityInstanceEmbed(message) {
           const id2 = activityInstance.id;
           const id3 = message.id;
           if (contentClassificationVisibility === ContentClassificationVisibility.ContentClassificationVisibility.BLOCK_UNDERAGE) {
-            const intl2 = tmp5(1112).intl;
-            stringResult3 = intl2.string(tmp5(1112).t.LPOzxB);
+            const intl2 = tmp5(1113).intl;
+            stringResult3 = intl2.string(tmp5(1113).t.LPOzxB);
           } else {
-            const intl = tmp5(1112).intl;
-            stringResult3 = intl.string(tmp5(1112).t.NIZyKq);
+            const intl = tmp5(1113).intl;
+            stringResult3 = intl.string(tmp5(1113).t.NIZyKq);
           }
           const obj10 = { applicationId: id, instanceId: id2, participantAvatarUris: [], participantsDescription: null, appMessageEmbedModel: obj11 };
           obj11 = { displayType: CodedLinksTypes.AppMessageEmbedDisplayType.BLOCKED, appId: id, messageId: id3, title: null, header: intl3.string(intl10.t.bZBN64), info: stringResult3, tagline: null, iconSrc: null, staticBannerSrc: null, bannerRatio: "bot", actions: [], embedUrl: null, extendedType: CodedLinkExtendedType.APP_MESSAGE_EMBED, gradientColors: [], backgroundColor: 0, borderColor: 0, headerColor: 0, headerText: null, type: null };
-          intl3 = tmp5(1112).intl;
+          intl3 = tmp5(1113).intl;
           return obj10;
         }
       }

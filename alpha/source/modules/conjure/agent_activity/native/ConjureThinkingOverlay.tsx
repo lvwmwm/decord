@@ -1,19 +1,19 @@
-// Module ID: 19390
-// Function ID: 19391
+// Module ID: 19459
+// Function ID: 19460
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7710, 21, 5154, 575, 19391, 19142, 504, 19144, 6761, 10930, 5672, 1112, 4356, 2]
+// Dependencies: [19, 17, 7775, 21, 5218, 575, 19460, 19210, 504, 19212, 6826, 10996, 5736, 1113, 4370, 2]
 // Exports: default
 
-// Module 19390 (ConjureThinkingOverlay)
+// Module 19459 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19142 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19391 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19210 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19460 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7710 */;
+import ConjureChatStore from "ConjureChatStore" /* 7775 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, nativeEvent;
@@ -104,8 +104,8 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureChatStore.getThinkingActivity(projectId), items1);
   let str;
-  const useConjureRevealedText = projectId(19144).useConjureRevealedText;
-  projectId(19144);
+  const useConjureRevealedText = projectId(19212).useConjureRevealedText;
+  projectId(19212);
   if (stateFromStores != null) {
     str = stateFromStores.text;
   }
@@ -118,13 +118,13 @@ export default function ConjureThinkingOverlay(projectId) {
   obj3 = { style: tmp.opaque, children: closure_7(Card, obj10) };
   const obj4 = { style: tmp.body, children: items3 };
   const obj5 = { style: tmp.header, children: items2 };
-  Card = tmp2(6761).Card;
+  Card = tmp2(6826).Card;
   const obj6 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const LightbulbIcon = tmp2(10930).LightbulbIcon;
+  const LightbulbIcon = tmp2(10996).LightbulbIcon;
   items2 = [closure_7(LightbulbIcon, obj6), ];
-  const obj7 = { variant: "body-sm/semibold", color: "text-strong", children: intl.string(_modDef4356.XXYIeI) };
-  const Text = tmp2(5672).Text;
-  intl = tmp2(1112).intl;
+  const obj7 = { variant: "body-sm/semibold", color: "text-strong", children: intl.string(_modDef4370.XXYIeI) };
+  const Text = tmp2(5736).Text;
+  intl = tmp2(1113).intl;
   items2[1] = closure_7(Text, obj7);
   items3 = [closure_8(closure_5, obj5), ];
   const tmp9 = closure_8;
@@ -132,9 +132,9 @@ export default function ConjureThinkingOverlay(projectId) {
     const obj8 = { style: tmp.panel, text };
     tmp7Result = tmp7(ThinkingScroll, obj8);
   } else {
-    const obj9 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4356.LfoD6c) };
-    const Text2 = tmp2(5672).Text;
-    intl2 = tmp2(1112).intl;
+    const obj9 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4370.LfoD6c) };
+    const Text2 = tmp2(5736).Text;
+    intl2 = tmp2(1113).intl;
     tmp7Result = tmp7(Text2, obj9);
   }
   items3[1] = tmp7Result;

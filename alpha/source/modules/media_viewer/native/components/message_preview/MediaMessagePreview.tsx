@@ -1,32 +1,32 @@
-// Module ID: 14498
-// Function ID: 14499
+// Module ID: 14566
+// Function ID: 14567
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8178, 8204, 5003, 6076, 8900, 1071, 21, 8308, 8584, 5154, 8835, 9916, 1657, 1710, 575, 14499, 504, 11347, 1112, 11, 14500, 11674, 11284, 8350, 11812, 6926, 11947, 11741, 5712, 2]
+// Dependencies: [32, 19, 17, 8243, 8269, 5067, 6140, 8963, 1071, 21, 8373, 8649, 5218, 8898, 9979, 1658, 1711, 575, 14567, 504, 11414, 1113, 11, 14568, 11741, 11351, 8415, 11879, 6991, 12014, 11808, 5776, 2]
 // Exports: default
 
-// Module 14498 (MediaMessagePreview)
+// Module 14566 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import RowGeneratorDefault from "RowGenerator" /* 8308 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8584 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11284 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11674 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 11741 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14500 */;
+import intl2 from "intl" /* 1113 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import RowGeneratorDefault from "RowGenerator" /* 8373 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8649 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11351 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11741 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 11808 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14568 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8178 */;
-import SearchMessageStore from "SearchMessageStore" /* 8204 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8900 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8243 */;
+import SearchMessageStore from "SearchMessageStore" /* 8269 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8963 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let flag, rowGenerator;
@@ -37,7 +37,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp5;
-const _mod1710 = tmp5(1710);
+const _mod1711 = tmp5(1711);
 function MeasureMessage(message) {
   let closure_4;
   let items1;
@@ -105,7 +105,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   let c0;
   [tmp8, tmp9] = items;
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  const tmp7 = _mod1657;
+  const tmp7 = _mod1658;
   class MediaMessagePreviewTsx1 {
     constructor() {
       return closure_0.get() >= 1;
@@ -117,7 +117,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   MediaMessagePreviewTsx1.__initData = tmp8;
   const items2 = [closure_20, , ];
   const useAnimatedReaction = tmp7.useAnimatedReaction;
-  items2[1] = _mod1710.scheduleOnRN;
+  items2[1] = _mod1711.scheduleOnRN;
   items2[2] = tmp4;
   c0 = undefined;
   let c1;
@@ -234,7 +234,7 @@ export default function MediaMessagePreview(channelId) {
     const tmp3 = full;
     if (!tmp3) {
       const obj = { numberOfLines: 3, expandable: true, seeMoreLabel: " " + intl.string(intl2.t["7qbp3B"]), seeMoreLabelColor, outAnimationDuration: Math.min(0.25 * animationDriver.get(), 0.1), outAnimation: "fade" };
-      intl = tmp(1112).intl;
+      intl = tmp(1113).intl;
       const _HermesInternal = HermesInternal;
       const _Math = Math;
       message.truncation = obj;
@@ -314,7 +314,7 @@ export default function MediaMessagePreview(channelId) {
           const merged = Object.assign(reaction);
           tmp7 = obj;
         }
-        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8350).ReactionLocations.MOBILE_MEDIA_VIEWER);
+        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8415).ReactionLocations.MOBILE_MEDIA_VIEWER);
       }
     }
   }, items7);

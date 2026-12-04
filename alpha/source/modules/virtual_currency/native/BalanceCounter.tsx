@@ -1,14 +1,14 @@
-// Module ID: 10228
-// Function ID: 10229
+// Module ID: 10295
+// Function ID: 10296
 // Name: BalanceCounter
-// Dependencies: [32, 19, 21, 1657, 5168, 5683, 1710, 10229, 5672, 2]
+// Dependencies: [32, 19, 21, 1658, 5232, 5747, 1711, 10296, 5736, 2]
 
-// Module 10228 (BalanceCounter)
+// Module 10295 (BalanceCounter)
 import Fragment from "Fragment" /* 21 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import react2 from "react" /* 5168 */;
-import spring_spring from "spring/spring" /* 5683 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import react2 from "react" /* 5232 */;
+import spring_spring from "spring/spring" /* 5747 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const Text_Text = tmp(5672);
+const Text_Text = tmp(5736);
 let react = react_mod;
 ({ useState: closure_4, useEffect: hasOwnProperty, useRef: metroRequire, useCallback: metroImportDefault } = react);
 react = react_mod;
@@ -80,7 +80,7 @@ class BalanceCounter {
     dependencyMap = closure_6(null);
     const tmp2 = dependencyMap;
     let tmp = require;
-    let obj = _mod1657;
+    let obj = _mod1658;
     const sharedValue = obj.useSharedValue(0);
     const ref2 = closure_6(null);
     const enabled = react.useContext(react2.AccessibilityPreferencesContext).reducedMotion.enabled;
@@ -112,7 +112,7 @@ class BalanceCounter {
       items[0] = closure_10;
       const withSpring = spring_spring.withSpring;
       spring_spring;
-      items[1] = _mod1710.scheduleOnRN;
+      items[1] = _mod1711.scheduleOnRN;
       items[2] = _undefined2;
       let c0;
       let c1;
@@ -170,8 +170,8 @@ class BalanceCounter {
         ref.current = duration;
       }
     }, items);
-    _mod1657;
-    let items1 = [closure_11, tmp13, sharedValue, _mod1710.scheduleOnRN, tmp8, tmp11];
+    _mod1658;
+    let items1 = [closure_11, tmp13, sharedValue, _mod1711.scheduleOnRN, tmp8, tmp11];
     let c0;
     let c1;
     let c2;
@@ -199,7 +199,7 @@ class BalanceCounter {
       const items3 = [tmp23, ];
       const obj3 = { minWidth: 7 * tmp10, marginBottom: num };
       num = 0;
-      const View = onValueChange(1657).View;
+      const View = onValueChange(1658).View;
       if (trimBottomFontSpace) {
         num = -first;
       }

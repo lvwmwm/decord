@@ -1,12 +1,12 @@
-// Module ID: 14702
-// Function ID: 14703
+// Module ID: 14769
+// Function ID: 14770
 // Name: useGameRecords
-// Dependencies: [2144, 9266, 504, 1256, 2]
+// Dependencies: [2145, 9329, 504, 1257, 2]
 // Exports: default
 
-// Module 14702 (useGameRecords)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import GameStore from "GameStore" /* 2144 */;
+// Module 14769 (useGameRecords)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

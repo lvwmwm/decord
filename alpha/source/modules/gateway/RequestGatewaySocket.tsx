@@ -1,12 +1,12 @@
-// Module ID: 10828
-// Function ID: 10829
+// Module ID: 10894
+// Function ID: 10895
 // Name: RequestGatewaySocket
-// Dependencies: [5, 1071, 10829, 1257, 2]
+// Dependencies: [5, 1071, 10895, 1258, 2]
 // Exports: describeConnectionReasons, isRequested, recordStartHeadlessTask, startBridgeTo, withRequest
 
-// Module 10828 (RequestGatewaySocket)
+// Module 10894 (RequestGatewaySocket)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -148,7 +148,7 @@ export function startBridgeTo(arg0) {
     num = 0;
   }
   let result = obj.set(combined, num + 1);
-  let obj2 = combined(10829);
+  let obj2 = combined(10895);
   obj2.requestSafeIdleCallback(() => {
     if (map.has(combined)) {
       const _performance = performance;

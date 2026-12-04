@@ -1,16 +1,16 @@
-// Module ID: 8303
-// Function ID: 8304
+// Module ID: 8368
+// Function ID: 8369
 // Name: FamilyCenterUtils
-// Dependencies: [8239, 8240, 1112, 2903, 2172, 8241, 2]
+// Dependencies: [8304, 8305, 1113, 2904, 2173, 8306, 2]
 // Exports: formatLinkTimestamp, formatTotalTime, formatUserActivityTimestamp, getActivityTypeTextConfigs, getActivityWindowTimestampFormatter, getEmptyActivityFormatter, getFailureCodeForAPIError, getOrFetchLinkedUsers, getSortedActivityTypeConfigs, getTopUserOrGuildDescription, hasActiveParentLinks, isGift, isGuildAction, isParentallyControlled, isPurchase, isUserAction
 
-// Module 8303 (FamilyCenterUtils)
-import intl5 from "intl" /* 1112 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import _modDef2903 from "module_2903" /* 2903 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8241 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8239 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8240 */;
+// Module 8368 (FamilyCenterUtils)
+import intl5 from "intl" /* 1113 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import _modDef2904 from "module_2904" /* 2904 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8306 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f95111 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
+const f95376 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
 ({ ACTION_TO_TEXT: closure_4, FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty, FamilyCenterFailureCode: metroRequire, TeenActionDisplayType: metroImportDefault, UserLinkStatus: metroImportAll, UserLinkType: c9 } = FamilyCenterConstants);
 let c10 = 86400;
 let c11 = 172800;
@@ -30,7 +30,7 @@ let result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterUtils.
 export function getEmptyActivityFormatter() {
   let intl;
   let intl2;
-  const obj = { today: intl.string(_modDef2903.VjIAQQ), yesterday: intl2.string(_modDef2903["2a8xHY"]), days: _modDef2903.Xt6oND };
+  const obj = { today: intl.string(_modDef2904.VjIAQQ), yesterday: intl2.string(_modDef2904["2a8xHY"]), days: _modDef2904.Xt6oND };
   intl = intl5.intl;
   intl2 = intl5.intl;
   return obj;
@@ -40,29 +40,29 @@ export function getActivityWindowTimestampFormatter(arg0) {
   const obj = { today: null, yesterday: null, days: null };
   const intl = intl5.intl;
   const string = intl.string;
-  const tmp4 = _modDef2903;
+  const tmp4 = _modDef2904;
   const tmp5 = arg0;
   if (tmp5) {
     obj.today = string(tmp4["2AtcIs"]);
-    const intl3 = tmp(1112).intl;
-    obj.yesterday = intl3.string(_modDef2903.stOECr);
-    obj.days = _modDef2903.n8n5Ba;
+    const intl3 = tmp(1113).intl;
+    obj.yesterday = intl3.string(_modDef2904.stOECr);
+    obj.days = _modDef2904.n8n5Ba;
     tmp6 = obj;
   } else {
     obj.today = string(tmp4.g1ZX6m);
-    const intl2 = tmp(1112).intl;
-    obj.yesterday = intl2.string(_modDef2903.s3qSVt);
-    obj.days = _modDef2903.f1UJiC;
+    const intl2 = tmp(1113).intl;
+    obj.yesterday = intl2.string(_modDef2904.s3qSVt);
+    obj.days = _modDef2904.f1UJiC;
     tmp6 = obj;
   }
   return tmp6;
 }
 export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
   let yesterday;
-  const obj = _modDef2172();
-  const diffResult = obj.diff(_modDef2172(time), "s");
+  const obj = _modDef2173();
+  const diffResult = obj.diff(_modDef2173(time), "s");
   const tmp3 = timestampFormatter();
-  const obj2 = _modDef2172(time);
+  const obj2 = _modDef2173(time);
   obj2.format("LL");
   if (diffResult < c10) {
     yesterday = tmp3.today;
@@ -86,10 +86,10 @@ export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
 }
 export function formatLinkTimestamp(arg0, SENT_TIMESTAMP_FORMATTER) {
   let yesterday;
-  const obj = _modDef2172();
-  const diffResult = obj.diff(_modDef2172(arg0), "s");
+  const obj = _modDef2173();
+  const diffResult = obj.diff(_modDef2173(arg0), "s");
   const time = SENT_TIMESTAMP_FORMATTER();
-  _modDef2172(arg0);
+  _modDef2173(arg0);
   if (diffResult < 60) {
     yesterday = time.seconds;
   } else if (diffResult < 3600) {
@@ -181,11 +181,11 @@ export function getOrFetchLinkedUsers() {
 }
 export function hasActiveParentLinks() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f95111);
+  return values.some(f95376);
 }
 export function isParentallyControlled() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f95111);
+  return values.some(f95376);
 }
 export function getTopUserOrGuildDescription(dms_sent, call_count) {
   let formatToPlainStringResult;
@@ -193,7 +193,7 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === dms_sent) {
       const intl3 = intl5.intl;
       const obj2 = { callCount: call_count };
-      formatToPlainStringResult = intl3.formatToPlainString(_modDef2903["L/Cj7S"], obj2);
+      formatToPlainStringResult = intl3.formatToPlainString(_modDef2904["L/Cj7S"], obj2);
     }
     return formatToPlainStringResult;
   }
@@ -201,10 +201,10 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === call_count) {
       const intl2 = intl5.intl;
       const obj3 = { messageCount: dms_sent };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2903["6X1F0i"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2904["6X1F0i"], obj3);
     }
   }
   const intl = intl5.intl;
   const obj = { messageCount: dms_sent, callCount: call_count };
-  formatToPlainStringResult = intl.formatToPlainString(_modDef2903.IYqGMG, obj);
+  formatToPlainStringResult = intl.formatToPlainString(_modDef2904.IYqGMG, obj);
 }

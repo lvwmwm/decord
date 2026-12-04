@@ -1,28 +1,28 @@
-// Module ID: 12243
-// Function ID: 12244
+// Module ID: 12310
+// Function ID: 12311
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5068, 1071, 21, 1112, 5154, 575, 7255, 11271, 5681, 1257, 12244, 5861, 5767, 5672, 6848, 6851, 7357, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 5132, 1071, 21, 1113, 5218, 575, 7320, 11338, 5745, 1258, 12311, 5925, 5831, 5736, 6913, 6916, 7422, 5750, 2]
 
-// Module 12243 (GuildDisableCommunication)
+// Module 12310 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useMountEffectDefault from "useMountEffect" /* 5681 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6848 */;
-import TableRadioRow2 from "TableRadioRow" /* 6851 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
-import TextArea2 from "TextArea" /* 7357 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11271 */;
+import intl6 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useMountEffectDefault from "useMountEffect" /* 5745 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6913 */;
+import TableRadioRow2 from "TableRadioRow" /* 6916 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import TextArea2 from "TextArea" /* 7422 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11338 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5068 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5132 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,16 +1,16 @@
-// Module ID: 6763
-// Function ID: 6764
+// Module ID: 6828
+// Function ID: 6829
 // Name: DragHandle
-// Dependencies: [19, 21, 5154, 12, 6764, 1112, 6765, 2]
+// Dependencies: [19, 21, 5218, 12, 6829, 1113, 6830, 2]
 // Exports: DragHandle
 
-// Module 6763 (DragHandle)
+// Module 6828 (DragHandle)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import BaseIconButton2 from "BaseIconButton" /* 6764 */;
-import DragIcon from "DragIcon" /* 6765 */;
+import BaseIconButton2 from "BaseIconButton" /* 6829 */;
+import DragIcon from "DragIcon" /* 6830 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -67,8 +67,8 @@ export function DragHandle(variant) {
     str3 = "button";
   }
   if (accessibilityLabel == null) {
-    const intl = tmp7(1112).intl;
-    accessibilityLabel = intl.string(tmp7(1112).t["0dOFq+"]);
+    const intl = tmp7(1113).intl;
+    accessibilityLabel = intl.string(tmp7(1113).t["0dOFq+"]);
   }
   let str4 = "icon-only";
   if ("overlay" === str) {

@@ -1,12 +1,12 @@
-// Module ID: 20702
-// Function ID: 20703
+// Module ID: 20774
+// Function ID: 20775
 // Name: ChangeVanityURLActionCreators
-// Dependencies: [1071, 572, 1286, 2]
+// Dependencies: [1071, 572, 1287, 2]
 
-// Module 20702 (ChangeVanityURLActionCreators)
+// Module 20774 (ChangeVanityURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;
@@ -34,7 +34,7 @@ let obj = {
     const self = this;
     let obj = DispatcherDefault;
     obj.dispatch({ type: "CHANGE_VANITY_URL_MODAL_SUBMIT" });
-    const HTTP = self(1286).HTTP;
+    const HTTP = self(1287).HTTP;
     const request = { url: Endpoints.GUILD_VANITY_URL(id), body: obj2, oldFormErrors: true, rejectWithError: true };
     obj2 = { code: vanityURLCode };
     const patchResult = HTTP.patch(request);

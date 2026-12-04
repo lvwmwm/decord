@@ -1,12 +1,12 @@
-// Module ID: 14608
-// Function ID: 14609
+// Module ID: 14675
+// Function ID: 14676
 // Name: InteractionStatus
-// Dependencies: [8573, 1112, 2]
+// Dependencies: [8638, 1113, 2]
 // Exports: createInteractionStatus
 
-// Module 14608 (InteractionStatus)
-import intl5 from "intl" /* 1112 */;
-import InteractionUtils from "InteractionUtils" /* 8573 */;
+// Module 14675 (InteractionStatus)
+import intl5 from "intl" /* 1113 */;
+import InteractionUtils from "InteractionUtils" /* 8638 */;
 import size from "module_2" /* 2 */;
 
 const constants = { LOADING: 0, [0]: "LOADING", FAILED: 1, [1]: "FAILED", EPHEMERAL_SUCCESS: 999, [999]: "EPHEMERAL_SUCCESS" };
@@ -20,21 +20,21 @@ export function createInteractionStatus(message, interaction) {
   const interactionStatusViewState = obj.getInteractionStatusViewState(message, interaction);
   if (InteractionUtils.InteractionStatusViewState.SENDING === interactionStatusViewState) {
     const obj2 = { text: intl4.string(intl5.t.RiLfBY), state: constants.LOADING };
-    intl4 = tmp(1112).intl;
+    intl4 = tmp(1113).intl;
     return obj2;
   } else if (InteractionUtils.InteractionStatusViewState.CREATED === interactionStatusViewState) {
     const obj3 = { text: intl3.formatToPlainString(intl5.t["7ePV4t"], obj4), state: constants.LOADING };
-    intl3 = tmp(1112).intl;
+    intl3 = tmp(1113).intl;
     return obj3;
   } else if (InteractionUtils.InteractionStatusViewState.TIMED_OUT === interactionStatusViewState) {
     const obj5 = { text: intl2.string(intl5.t.h8hzPd), state: constants.FAILED };
-    intl2 = tmp(1112).intl;
+    intl2 = tmp(1113).intl;
     return obj5;
   } else if (InteractionUtils.InteractionStatusViewState.FAILED === interactionStatusViewState) {
     let interactionError = message.interactionError;
     if (interactionError == null) {
-      const intl = tmp(1112).intl;
-      interactionError = intl.string(tmp(1112).t.VCsUJu);
+      const intl = tmp(1113).intl;
+      interactionError = intl.string(tmp(1113).t.VCsUJu);
     }
     return { text: interactionError, state: constants.FAILED };
   } else if (InteractionUtils.InteractionStatusViewState.EPHEMERAL_SUCCESS === interactionStatusViewState) {

@@ -1,16 +1,16 @@
-// Module ID: 19437
-// Function ID: 19438
+// Module ID: 19506
+// Function ID: 19507
 // Name: ConjureTemplateWizard
-// Dependencies: [5, 7763, 1112, 4356, 19438, 7638, 2]
+// Dependencies: [5, 7828, 1113, 4370, 19507, 7703, 2]
 // Exports: canLeaveConjureWizardQuestion, conjureTemplateWizardGuilds, conjureTemplateWizardSteps, conjureWizardIntro, conjureWizardQuestions, conjureWizardServerCopy, conjureWizardServerStep, formatConjureWizardAnswers, isConjureWizardComplete, latestConjureIntake, startConjureTemplateWizard
 
-// Module 19437 (ConjureTemplateWizard)
-import intl3 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19438 */;
+// Module 19506 (ConjureTemplateWizard)
+import intl3 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19507 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, name;
@@ -21,7 +21,7 @@ function conjureTemplateStartMessage(templateName) {
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
   obj = { templateName, locale: intl3.intl.currentLocale };
-  const prop = _modDef4356["/qSx7+"];
+  const prop = _modDef4370["/qSx7+"];
   return formatToPlainString(prop, obj);
 }
 let obj = function _startConjureTemplateWizard() {
@@ -205,7 +205,7 @@ export function conjureWizardServerCopy(stateFromStores1) {
     server = stateFromStores1.server;
   }
   if (server == null) {
-    obj = { title: intl.string(_modDef4356.vcxYIA), hint: intl2.string(_modDef4356.auUHPZ) };
+    obj = { title: intl.string(_modDef4370.vcxYIA), hint: intl2.string(_modDef4370.auUHPZ) };
     intl = intl3.intl;
     intl2 = intl3.intl;
     server = obj;

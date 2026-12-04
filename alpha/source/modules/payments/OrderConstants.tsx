@@ -1,9 +1,9 @@
-// Module ID: 5941
-// Function ID: 5942
+// Module ID: 6005
+// Function ID: 6006
 // Name: OrderConstants
 // Dependencies: [2]
 
-// Module 5941 (OrderConstants)
+// Module 6005 (OrderConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/payments/OrderConstants.tsx");

@@ -1,26 +1,26 @@
-// Module ID: 16348
-// Function ID: 16349
+// Module ID: 16416
+// Function ID: 16417
 // Name: ProfileCustomizationSettingScreen
-// Dependencies: [109, 19, 17, 10216, 8602, 14699, 1081, 1071, 8677, 21, 5154, 575, 1112, 16349, 16401, 16265, 15568, 5663, 5215, 8765, 16269, 7266, 9173, 16270, 16275, 504, 16278, 5535, 10218, 16279, 14298, 16283, 13369, 13372, 2]
+// Dependencies: [109, 19, 17, 10283, 8667, 14766, 1081, 1071, 8741, 21, 5218, 575, 1113, 16417, 16468, 16333, 14808, 5727, 5279, 8828, 16337, 7331, 9236, 16338, 16343, 504, 16346, 5599, 10285, 16347, 14363, 16351, 13435, 13438, 2]
 
-// Module 16348 (ProfileCustomizationSettingScreen)
+// Module 16416 (ProfileCustomizationSettingScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import intl2 from "intl" /* 1112 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import Constants2 from "Constants" /* 8677 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10218 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16349 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16401 */;
+import intl2 from "intl" /* 1113 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import Constants2 from "Constants" /* 8741 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10285 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16417 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16468 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
-import WidgetStore from "WidgetStore" /* 14699 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import WidgetStore from "WidgetStore" /* 14766 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

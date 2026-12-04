@@ -1,13 +1,13 @@
-// Module ID: 19027
-// Function ID: 19028
+// Module ID: 19095
+// Function ID: 19096
 // Name: useConjureSafetyRecheck
-// Dependencies: [7728, 1112, 4356, 504, 2]
+// Dependencies: [7793, 1113, 4370, 504, 2]
 // Exports: default, getConjureSafetyHoldCopy, getConjureSafetyRecheckNotice
 
-// Module 19027 (useConjureSafetyRecheck)
-import intl5 from "intl" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
+// Module 19095 (useConjureSafetyRecheck)
+import intl5 from "intl" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,12 +34,12 @@ export function getConjureSafetyHoldCopy(status) {
     status = status.status;
   }
   if ("cleared" === status) {
-    const obj2 = { title: intl3.string(_modDef4356.vVnbEq), body: intl4.string(_modDef4356["qY/RLI"]) };
+    const obj2 = { title: intl3.string(_modDef4370.vVnbEq), body: intl4.string(_modDef4370["qY/RLI"]) };
     intl3 = intl5.intl;
     intl4 = intl5.intl;
     obj = obj2;
   } else {
-    obj = { title: intl.string(_modDef4356.ebqlWe), body: intl2.string(_modDef4356.UOr0cK) };
+    obj = { title: intl.string(_modDef4370.ebqlWe), body: intl2.string(_modDef4370.UOr0cK) };
     intl = intl5.intl;
     intl2 = intl5.intl;
   }
@@ -56,11 +56,11 @@ export function getConjureSafetyRecheckNotice(status) {
   if (undefined !== status) {
     if ("cleared" !== status) {
       if ("pending" === status) {
-        const obj2 = { message: intl4.string(_modDef4356.HsOGKK), type: "info" };
+        const obj2 = { message: intl4.string(_modDef4370.HsOGKK), type: "info" };
         intl4 = intl5.intl;
         return obj2;
       } else if ("held" === status) {
-        const obj3 = { message: intl3.formatToPlainString(_modDef4356.t8GlRz, obj4), type: "critical" };
+        const obj3 = { message: intl3.formatToPlainString(_modDef4370.t8GlRz, obj4), type: "critical" };
         intl3 = intl5.intl;
         return obj3;
       } else if ("limited" === status) {
@@ -68,14 +68,14 @@ export function getConjureSafetyRecheckNotice(status) {
         const intl2 = intl5.intl;
         const string = intl2.string;
         if ("daily" === status.limit) {
-          ikIoxj = _modDef4356["TtE+rz"];
+          ikIoxj = _modDef4370["TtE+rz"];
         } else {
-          ikIoxj = _modDef4356.ikIoxj;
+          ikIoxj = _modDef4370.ikIoxj;
         }
         const obj5 = { message: string(ikIoxj), type: "warning" };
         return obj5;
       } else if ("unavailable" === status) {
-        const obj = { message: intl.string(_modDef4356.FxilA2), type: "warning" };
+        const obj = { message: intl.string(_modDef4370.FxilA2), type: "warning" };
         intl = intl5.intl;
         return obj;
       }

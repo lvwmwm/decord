@@ -1,25 +1,25 @@
-// Module ID: 6787
-// Function ID: 6788
+// Module ID: 6852
+// Function ID: 6853
 // Name: NavigatorHeader
-// Dependencies: [5, 19, 17, 1071, 21, 5154, 575, 5672, 5693, 6788, 6791, 1505, 6793, 1112, 6794, 6843, 1632, 6845, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5218, 575, 5736, 5757, 6853, 6856, 1506, 6858, 1113, 6859, 6908, 1633, 6910, 2]
 // Exports: FauxHeader, HeaderSubmittingIndicator, NavigatorHeader, getHeaderBackButton, getHeaderCloseButton, getHeaderConditionalBackButton, getHeaderNoTitle, getHeaderTextButton, renderBackImage, useNavigatorHeaderSize
 
-// Module 6787 (NavigatorHeader)
+// Module 6852 (NavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useFontScale from "useFontScale" /* 5693 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6788 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6791 */;
-import _mod6794 from "module_6794" /* 6794 */;
-import XSmallIcon from "XSmallIcon" /* 6843 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useFontScale from "useFontScale" /* 5757 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6853 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6856 */;
+import _mod6859 from "module_6859" /* 6859 */;
+import XSmallIcon from "XSmallIcon" /* 6908 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,7 +79,7 @@ function CloseButton(onPress) {
 function CustomHeaderBackButton(onPress) {
   onPress = onPress.onPress;
   const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
-  const obj = onPress(6793);
+  const obj = onPress(6858);
   obj.useNavigatorBackPressHandler(() => {
     if (null != onPress) {
       tmp();
@@ -93,7 +93,7 @@ function CustomHeaderBackButton(onPress) {
       return closure_1_6(HeaderBackImage, {});
     }
   };
-  const HeaderBackButton = onPress(6794).HeaderBackButton;
+  const HeaderBackButton = onPress(6859).HeaderBackButton;
   const merged1 = Object.assign(merged);
   return closure_6(HeaderBackButton, obj2);
 }
@@ -113,7 +113,7 @@ function HeaderTextButton(text) {
     },
     accessibilityLabel: text
   };
-  const HeaderBackButton = _mod6794.HeaderBackButton;
+  const HeaderBackButton = _mod6859.HeaderBackButton;
   const merged2 = Object.assign(merged);
   return metroRequire(HeaderBackButton, obj2);
 }
@@ -182,7 +182,7 @@ export function NavigatorHeader(subtitle) {
   }
   if (tmp9Result) {
     const obj4 = { lineClamp: 1, allowFontScaling: false, style: tmp.navigatorHeaderSubtitle, variant: subtitleVariant, color: "text-subtle", children: subtitle };
-    tmp9Result = tmp9(tmp4(5672).Text, obj4);
+    tmp9Result = tmp9(tmp4(5736).Text, obj4);
   }
   items1[1] = tmp9Result;
   items1[2] = tmp3;

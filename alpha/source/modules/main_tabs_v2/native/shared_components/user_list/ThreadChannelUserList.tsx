@@ -1,18 +1,18 @@
-// Module ID: 19585
-// Function ID: 19586
+// Module ID: 19654
+// Function ID: 19655
 // Name: ThreadChannelUserList
-// Dependencies: [19, 5003, 5066, 5025, 1388, 1071, 21, 7569, 504, 19586, 7322, 550, 11890, 5210, 5723, 10389, 2]
+// Dependencies: [19, 5067, 5130, 5089, 1389, 1071, 21, 7634, 504, 19655, 7387, 550, 11957, 5274, 5787, 10455, 2]
 
-// Module 19585 (ThreadChannelUserList)
+// Module 19654 (ThreadChannelUserList)
 import Fragment from "Fragment" /* 21 */;
 import throttleDefault from "throttle" /* 550 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const RelationshipTypes = Constants.RelationshipTypes;

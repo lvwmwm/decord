@@ -1,21 +1,21 @@
-// Module ID: 13370
-// Function ID: 13371
+// Module ID: 13436
+// Function ID: 13437
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1657, 5154, 575, 5683, 5672, 1710, 13371, 1380, 1112, 8712, 2]
+// Dependencies: [19, 17, 21, 1658, 5218, 575, 5747, 5736, 1711, 13437, 1381, 1113, 8776, 2]
 // Exports: TabItem
 
-// Module 13370 (TabItem)
+// Module 13436 (TabItem)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import spring_spring from "spring/spring" /* 5683 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import spring_spring from "spring/spring" /* 5747 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 let active, value;
 
 let Pressable;
@@ -25,7 +25,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5672);
+const Text_Text = tmp2(5736);
 function useAnimatedTextStyle(arg0) {
   let activeIndex;
   let index;
@@ -43,7 +43,7 @@ function useAnimatedTextStyle(arg0) {
   if ("overlay" === variant) {
     tmp = closure_12();
   }
-  let tmp2 = _mod1657;
+  let tmp2 = _mod1658;
   const items = [closure_13, tmp, pressed, index, activeIndex, , ];
   const useAnimatedStyle = tmp2.useAnimatedStyle;
   items[5] = spring_spring.withSpring;
@@ -94,19 +94,19 @@ function TabItemCount(arg0) {
   let variant;
   ({ count, index, activeIndex, pressed, variant } = arg0);
   const tmp = closure_10();
-  let obj = _mod1657;
+  let obj = _mod1658;
   const sharedValue = obj.useSharedValue(0);
   let items = [sharedValue];
   const layoutEffect = react.useLayoutEffect(() => {
     const result = sharedValue.set(1);
   }, items);
   const items1 = [closure_15, , , , ];
-  const useAnimatedStyle = _mod1657.useAnimatedStyle;
-  _mod1657;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items1[1] = spring_spring.withSpring;
   items1[2] = sharedValue;
   items1[3] = closure_9;
-  items1[4] = _mod1657.interpolate;
+  items1[4] = _mod1658.interpolate;
   let c0;
   let c1;
   let c2;
@@ -129,12 +129,12 @@ function TabItemCount(arg0) {
   const obj2 = { style: items3, children: hasOwnProperty(Text_Text.Text, { animated: true, variant: "body-sm/medium", style: tmp13, lineClamp: 1, children: count }) };
   items3 = [tmp.count, animatedStyle];
   tmp13 = useAnimatedTextStyle({ index, activeIndex, pressed, variant });
-  const View = module_1657.View;
+  const View = module_1658.View;
   return hasOwnProperty(View, obj2);
 }
 ({ View: closure_4, Pressable } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let closure_7 = module_1657.createAnimatedComponent(Pressable);
+let closure_7 = module_1658.createAnimatedComponent(Pressable);
 let closure_8 = { mass: 0.3, damping: 13, stiffness: 250, overshootClamping: true };
 let closure_9 = { mass: 2, damping: 30, stiffness: 300, overshootClamping: true };
 let createStyles = createStyles_mod;
@@ -180,7 +180,7 @@ export function TabItem(arg0) {
   const merged = Object.assign(arg0, Object.assign({ label: 0, count: 0, indicatorDot: 0, index: 0, itemCount: 0, state: 0, pressed: 0, grow: 0, variant: 0 }));
   ({ activeIndex, setItemDimensions: c1 } = state);
   const tmp2 = closure_10();
-  let obj = index(1657);
+  let obj = index(1658);
   const items = [closure_17, activeIndex, index];
   let c0;
   c1 = undefined;
@@ -208,7 +208,7 @@ export function TabItem(arg0) {
   const obj2 = {
     style: items2,
     onLayout: function handleLayout(nativeEvent) {
-      const obj = _mod1710;
+      const obj = _mod1711;
       obj.scheduleOnUI(c1, index, nativeEvent.nativeEvent.layout);
     },
     accessibilityRole: "tab",
@@ -220,14 +220,14 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(13371);
-  const tmp3Result2 = index(1380);
+  tmp3Result = index(13437);
+  const tmp3Result2 = index(1381);
   if (tmp3Result2.isAndroid()) {
-    const intl = tmp3(1112).intl;
+    const intl = tmp3(1113).intl;
     const obj3 = { position: index + 1, tabCount: itemCount };
-    formatToPlainStringResult = intl.formatToPlainString(tmp3(1112).t["4EsQA1"], obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp3(1113).t["4EsQA1"], obj3);
   }
-  items3 = [closure_5(index(5672).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
+  items3 = [closure_5(index(5736).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
   let tmp14Result = null;
   if (null != count) {
     const obj4 = { count, index, activeIndex, pressed, variant };
@@ -238,7 +238,7 @@ export function TabItem(arg0) {
   if (null != indicatorDot) {
     let str = "primary";
     const obj5 = { style: tmp2.indicatorDot, children: closure_5(IndicatorDot, obj6) };
-    IndicatorDot = tmp3(8712).IndicatorDot;
+    IndicatorDot = tmp3(8776).IndicatorDot;
     const tmp18 = closure_4;
     if ("overlay" === variant) {
       str = "neutral";

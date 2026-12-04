@@ -1,21 +1,21 @@
-// Module ID: 14154
-// Function ID: 14155
+// Module ID: 14219
+// Function ID: 14220
 // Name: ChannelCallNavigatorIcon
-// Dependencies: [19, 17, 9814, 1071, 21, 5154, 575, 6768, 5161, 5658, 1187, 2]
+// Dependencies: [19, 17, 9877, 1071, 21, 5218, 575, 6833, 5225, 5722, 1188, 2]
 // Exports: default
 
-// Module 14154 (ChannelCallNavigatorIcon)
+// Module 14219 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import shared from "shared" /* 5161 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5658 */;
-import Pressables from "Pressables" /* 6768 */;
-import ChannelCallStore from "ChannelCallStore" /* 9814 */;
+import native from "native" /* 1188 */;
+import shared from "shared" /* 5225 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
+import Pressables from "Pressables" /* 6833 */;
+import ChannelCallStore from "ChannelCallStore" /* 9877 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -106,14 +106,14 @@ export default function ChannelCallNavigatorIcon(disableBackground) {
     tmp3Result3 = tmp3(IconComponent, obj5);
   } else {
     const obj6 = { source, color: tmp2.iconColor.color, size: native.Icon.Sizes.SMALL_20 };
-    const Icon = tmp6(1187).Icon;
+    const Icon = tmp6(1188).Icon;
     tmp3Result3 = tmp3(Icon, obj6);
   }
   items1[1] = tmp3Result3;
   let tmp3Result4 = null != membersCount && membersCount > 0;
   if (tmp3Result4) {
     const obj7 = { style: tmp2.text, children: membersCount };
-    tmp3Result4 = tmp3(tmp6(1187).LegacyText, obj7);
+    tmp3Result4 = tmp3(tmp6(1188).LegacyText, obj7);
   }
   items1[2] = tmp3Result4;
   items2 = [closure_8(closure_3, obj3), children];

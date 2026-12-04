@@ -1,57 +1,59 @@
-// Module ID: 9623
-// Function ID: 9624
+// Module ID: 9686
+// Function ID: 9687
 // Name: hooks/QuestHooks
-// Dependencies: [5, 32, 19, 9624, 2192, 5003, 7378, 1388, 9625, 9591, 9590, 6014, 1071, 1390, 504, 9615, 9626, 1380, 9756, 9597, 1088, 9636, 9638, 9640, 9745, 12, 1252, 9762, 9763, 9635, 9748, 9765, 2191, 9767, 6022, 9795, 9641, 7575, 9798, 6021, 9800, 1112, 2029, 5923, 6017, 9630, 5958, 5161, 9740, 2177, 9801, 9750, 1257, 5185, 1256, 5183, 14312, 14313, 4979, 7932, 7925, 2]
+// Dependencies: [5, 32, 19, 9687, 2193, 5067, 7443, 1389, 9688, 9654, 9653, 6078, 1071, 1391, 504, 9678, 9689, 1381, 9819, 9660, 1088, 9699, 9701, 9703, 9808, 12, 1253, 9825, 9826, 9698, 9811, 9828, 2192, 9830, 6086, 9858, 9704, 7640, 9861, 6085, 9863, 1113, 2030, 5987, 6081, 9693, 6022, 5225, 9803, 2178, 9864, 9813, 1258, 5249, 1257, 5247, 14377, 14378, 14379, 14380, 9670, 5043, 7997, 7990, 2]
 // Exports: useClaimedCollectibleRewardMessage, useClaimedQuests, useConnectedAccounts, useConnectedConsoleLinkOnClick, useCosponsoredLogotypeAsset, useFetchQuestHomeBounties, useFilteredQuests, useGetOrFetchApplicationForConsoleQuests, useIsPreviewerOnAnyQuest, useIsQuestAccessSuspended, useIsQuestEligibleForMembersListPopout, useIsQuestExpired, useIsQuestProgressingOnConsole, useIsQuestProgressingOnDesktop, useIsQuestProgressingVideoQuest, useLaunchInGameActivityQuest, useManuallyStartConsoleQuest, useNonNullableQuest, useOnOpenGameClick, useProgressState, useQuest, useQuestBarImpressionSurvey, useQuestBarOrDockModeChangeTracking, useQuestCompletionDetails, useQuestForMemberListSocialEntryPoint, useQuestFormattedDate, useQuestHomeBounties, useQuestHomeFilterOptions, useQuestHomeHeroShelf, useQuestHomeSortOptions, useQuestHomeSortingFilteringAnalytics, useQuestHowToHelpArticle, useQuestOrbRewardMultiplier, useQuestPreviewActions, useQuestSeries, useQuestWarningTips, useQuestsWithPreviewAccess, useRewardModalQuest, useSelectedTaskPlatform, useShouldShowBonusOrbsUX, useShouldShowPreviewToolTab, useShouldShowQuestPreviewOverrides, useShouldShowQuestsActivityPanelItem, useThirdPartyTaskDetails, useWaitingForConsoleConnection
 
-// Module 9623 (hooks/QuestHooks)
+// Module 9686 (hooks/QuestHooks)
 import get_initialized from "get initialized" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl7 from "intl" /* 1112 */;
-import _modDef1252 from "module_1252" /* 1252 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import shared from "shared" /* 5161 */;
-import merged5 from "merged5" /* 5923 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6022 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7575 */;
-import QualtricsActionCreators from "QualtricsActionCreators" /* 7925 */;
-import SurveyActionTypes2 from "SurveyActionTypes" /* 7932 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9591 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9597 */;
-import QuestActionCreators from "QuestActionCreators" /* 9626 */;
-import AnalyticsActions from "AnalyticsActions" /* 9630 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9636 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9638 */;
-import QuestType from "QuestType" /* 9640 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import AssetUtils from "AssetUtils" /* 9740 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9745 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9756 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9767 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9798 */;
-import QuestConsoleStartError from "QuestConsoleStartError" /* 9800 */;
-import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 9801 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import intl7 from "intl" /* 1113 */;
+import _modDef1253 from "module_1253" /* 1253 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import shared from "shared" /* 5225 */;
+import merged5 from "merged5" /* 5987 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6086 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7640 */;
+import QualtricsActionCreators from "QualtricsActionCreators" /* 7990 */;
+import SurveyActionTypes2 from "SurveyActionTypes" /* 7997 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9654 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9660 */;
+import QuestActionCreators from "QuestActionCreators" /* 9689 */;
+import AnalyticsActions from "AnalyticsActions" /* 9693 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9699 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
+import QuestType from "QuestType" /* 9703 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import AssetUtils from "AssetUtils" /* 9803 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9808 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9819 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9861 */;
+import QuestConsoleStartError from "QuestConsoleStartError" /* 9863 */;
+import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 9864 */;
+import QuestHomeBountiesSharedAdRefreshExperiment2 from "QuestHomeBountiesSharedAdRefreshExperiment" /* 14378 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9624 */;
-import LocaleStore_mod from "LocaleStore" /* 2192 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
-import UserStore from "UserStore" /* 1388 */;
-import BountyStore from "BountyStore" /* 9625 */;
-import QuestStore from "QuestStore" /* 9590 */;
-import QuestConstants from "QuestConstants" /* 6014 */;
+import AdDeliveryStore_mod from "AdDeliveryStore" /* 9687 */;
+import LocaleStore_mod from "LocaleStore" /* 2193 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import UserStore from "UserStore" /* 1389 */;
+import BountyStore from "BountyStore" /* 9688 */;
+import QuestStore from "QuestStore" /* 9653 */;
+import QuestConstants from "QuestConstants" /* 6078 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c1, c4, c5, dependencyMap, importDefault, map, set;
+let _require, c1, c5, creative, dependencyMap, importDefault, map, set;
 
 let closure_14;
 let closure_15;
@@ -68,36 +70,36 @@ let closure_25;
 let closure_26;
 let closure_27;
 let tmp;
-const QuestDataUtils = tmp(9635);
-const f98021 = () => {
+const QuestDataUtils = tmp(9698);
+const f98278 = () => {
   const isQuestExpiredResult = null != c0 && QuestStore.isQuestExpired(tmp.id);
   return isQuestExpiredResult;
 };
-const f98023 = () => {
+const f98280 = () => {
   const obj = quest(first[22]);
   return obj.isQuestProgressingOnConsole(quest);
 };
-const f98024 = () => optimisticProgress.getOptimisticProgress(closure_0.id, closure_0(dependencyMap[34]).FirstPartyQuestTaskTypes.WATCH_VIDEO);
-const f98025 = () => {
+const f98281 = () => optimisticProgress.getOptimisticProgress(closure_0.id, closure_0(dependencyMap[34]).FirstPartyQuestTaskTypes.WATCH_VIDEO);
+const f98282 = () => {
   const obj = quest(dependencyMap[35]);
   return obj.isVideoQuestProgressing(quest);
 };
-const f98026 = () => {
+const f98283 = () => {
   const obj = quest(closure_2[22]);
   return obj.getThirdPartyTaskDetails(quest);
 };
-const f98028 = () => {
+const f98285 = () => {
   const obj = { fetching: ConnectedAccountsStore.isFetching(), accounts: ConnectedAccountsStore.getAccounts() };
   return obj;
 };
-const f98035 = () => quests.quests;
-const f98036 = () => {
+const f98292 = () => quests.quests;
+const f98293 = () => {
   quests = quests.quests;
   const items = [...quests.values()];
   return items;
 };
-const f98037 = (preview) => preview.preview;
-const f98038 = () => quests.quests;
+const f98294 = (preview) => preview.preview;
+const f98295 = () => quests.quests;
 function useQuests(arg0) {
   let closure_2;
   let obj = arg0;
@@ -128,7 +130,7 @@ function useQuests(arg0) {
   const stateFromStoresObject = obj4.useStateFromStoresObject(items2, () => ({ isFetchingCurrentQuests: QuestStore.isFetchingCurrentQuests, lastFetchedCurrentQuests: QuestStore.lastFetchedCurrentQuests }));
   const isFetchingCurrentQuests = stateFromStoresObject.isFetchingCurrentQuests;
   lastFetchedCurrentQuests = stateFromStoresObject.lastFetchedCurrentQuests;
-  const obj5 = obj(9615);
+  const obj5 = obj(9678);
   isEligibleForQuests = obj5.getIsEligibleForQuests();
   const items3 = [obj.fetchPolicy, isEligibleForQuests, hasFetched, isFetchingCurrentQuests, lastFetchedCurrentQuests, obj.callerSource];
   const effect = isEligibleForQuests.useEffect(() => {
@@ -527,7 +529,7 @@ function doesQuestPassRewardFilter(config, arg1) {
     let hasInGameQuestRewardResult = obj.hasInGameQuestReward(config.config);
     const tmp2 = require;
     if (!hasInGameQuestRewardResult) {
-      const tmp2Result = tmp2(9745);
+      const tmp2Result = tmp2(9808);
       hasInGameQuestRewardResult = tmp2Result.hasQuestRewardCode(config.config);
     }
     return hasInGameQuestRewardResult;
@@ -632,7 +634,7 @@ function sortQuests(arr, arg1, memo) {
   });
 }
 function seededQuestSortKey(arg0, arg1) {
-  const obj = _modDef1252;
+  const obj = _modDef1253;
   return obj.v3("" + arg0 + ":" + arg1) >>> 0;
 }
 function useAllQuests(quests, sortMethod) {
@@ -647,7 +649,7 @@ function useAllQuests(quests, sortMethod) {
   let shouldShowHexagonCampaignIntroCard;
   const items1 = [QuestStore];
   obj2 = require("get initialized");
-  const stateFromStores1 = obj2.useStateFromStores(items1, f98038);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f98295);
   let questIds;
   if (stateFromStores != null) {
     questIds = stateFromStores.questIds;
@@ -748,12 +750,12 @@ function useIsQuestProgressing(quest) {
   let stateFromStores = obj.useStateFromStores(items, () => QuestStore.isProgressingOnDesktop(id.id));
   const items1 = [quest];
   _require = quest;
-  const memo = react.useMemo(f98023, items1);
+  const memo = react.useMemo(f98280, items1);
   const items2 = [QuestStore];
   const items3 = [quest, ];
   obj2 = require("get initialized");
-  items3[1] = obj2.useStateFromStores(items2, f98024);
-  const memo1 = react.useMemo(f98025, items3);
+  items3[1] = obj2.useStateFromStores(items2, f98281);
+  const memo1 = react.useMemo(f98282, items3);
   if (!stateFromStores) {
     stateFromStores = memo;
   }
@@ -796,7 +798,7 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
   const items5 = [quest];
   const stateFromStores = obj4.useStateFromStores(items4, () => QuestStore.isProgressingOnDesktop(id.id));
   const items6 = [questTaskDetails];
-  const memo1 = memo2.useMemo(f98023, items5);
+  const memo1 = memo2.useMemo(f98280, items5);
   memo2 = memo2.useMemo(() => {
     const str = merged5;
     const match = str.match(questTaskDetails);
@@ -820,7 +822,7 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
     const obj9 = { taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY };
     const withResult9 = withResult8.with(obj9, () => constants.DESKTOP);
     const obj10 = { taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM };
-    const withResult10 = withResult9.with(obj10, () => null);
+    const withResult10 = withResult9.with(obj10, () => constants.DESKTOP);
     return withResult10.exhaustive();
   }, items6);
   if (stateFromStores) {
@@ -868,8 +870,76 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
   ];
   return items8;
 }
+function useQuestHomeBountiesData(enabled, flag) {
+  let adDecisionsForPlacement;
+  let closure_4;
+  let first;
+  _require = enabled;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let stateFromStores;
+  first = undefined;
+  _slicedToArray = undefined;
+  let items = [AdDeliveryStore];
+  const obj = require("get initialized");
+  stateFromStores = obj.useStateFromStores(items, () => adDecisionsForPlacement.getAdDecisionsForPlacement(enabled(stateFromStores[44]).AdPlacement.VIDEO_MODAL_MOBILE));
+  [first, _slicedToArray] = react.useState(Date.now);
+  let items1 = [enabled, flag];
+  const effect = react.useEffect(() => {
+    let closure_0;
+    let interval;
+    const tmp = interval;
+    if (tmp) {
+      const tmp2 = flag;
+      if (!tmp2) {
+        const _setInterval = setInterval;
+        interval = setInterval(() => closure_1_4(Date.now()), 30000);
+        return () => clearInterval(closure_0);
+      }
+    }
+  }, items1);
+  const items2 = [BountyStore, QuestStore];
+  const items3 = [enabled, flag, stateFromStores, first];
+  obj2 = require("get initialized");
+  return obj2.useStateFromStoresArray(items2, () => {
+    let adContentDismissed;
+    let flatMapResult;
+    const tmp = enabled;
+    if (tmp) {
+      let tmp3 = stateFromStores;
+      flatMapResult = stateFromStores.flatMap((creative) => {
+        let items;
+        creative = creative.creative;
+        let type;
+        if (creative != null) {
+          type = creative.type;
+        }
+        const tmp2 = enabled;
+        const tmp3 = stateFromStores;
+        if (type !== enabled(stateFromStores[39]).AdCreativeType.BOUNTY) {
+          items = [];
+        } else {
+          const tmp4 = flag;
+          if (!tmp4) {
+            tmp2(tmp3[60]);
+          }
+          const items1 = [creative.creative.bounty];
+          items = items1;
+        }
+        return items;
+      });
+    } else {
+      let tmp2 = BountyStore;
+      flatMapResult = BountyStore.questHomeBounties;
+    }
+    return flatMapResult.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
+  }, items3);
+}
+let _asyncToGenerator = _asyncToGenerator_mod;
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
+let AdDeliveryStore = AdDeliveryStore_mod;
 let LocaleStore = LocaleStore_mod;
 const useConsoleQuestUIStore = ConsoleQuestUIStore.useConsoleQuestUIStore;
 ({ QuestTaskPlatform: closure_14, QuestsExperimentLocations: closure_15, MEMBER_LIST_SOCIAL_ENTRY_POINT_ALLOWED_TASK_TYPES: closure_16, QuestHomeSortMethods: closure_17, SORTED_QUEST_HOME_FILTER_GROUPS: closure_18, TaskFilterTypes: closure_19, RewardFilterTypes: closure_20, MOBILE_ORBS_INTRO_QUEST_ID: closure_21, ORBS_INTRO_QUEST_ID: closure_22, QuestVariants: closure_23 } = QuestConstants);
@@ -1079,7 +1149,7 @@ export function useShouldShowBonusOrbsUX(quest, questOrbMultiplierEligibility) {
   const items = [QuestStore];
   const items1 = [quest];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f98021, items1);
+  const stateFromStores = obj.useStateFromStores(items, f98278, items1);
   obj2 = require("QuestRewardUtils");
   const result = obj2.hasVirtualCurrencyReward(quest.config);
   const obj3 = require("QuestRewardUtils");
@@ -1117,7 +1187,7 @@ export function useIsQuestExpired(questDockQuest) {
   const items = [QuestStore];
   const items1 = [questDockQuest];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f98021, items1);
+  return obj.useStateFromStores(items, f98278, items1);
 }
 export function useIsQuestAccessSuspended() {
   const items = [QuestStore];
@@ -1171,7 +1241,7 @@ export function useIsQuestEligibleForMembersListPopout(userStatus, arg1, arg2) {
             claimedAt = userStatus.claimedAt;
           }
           let tmp8 = null != claimedAt;
-          const tmpResult = tmp(9636);
+          const tmpResult = tmp(9699);
           if (tmp8) {
             tmp8 = !tmpResult.isStreamingAndCanWatch(arg1, stateFromStores);
           }
@@ -1237,7 +1307,7 @@ export function useIsQuestProgressingOnDesktop(arg0) {
 export function useIsQuestProgressingOnConsole(arg0) {
   let closure_0 = arg0;
   const items = [arg0];
-  return react.useMemo(f98023, items);
+  return react.useMemo(f98280, items);
 }
 export function useIsQuestProgressingVideoQuest(arg0) {
   let closure_0;
@@ -1245,15 +1315,15 @@ export function useIsQuestProgressingVideoQuest(arg0) {
   const items = [QuestStore];
   const items1 = [arg0, ];
   const obj = require("get initialized");
-  items1[1] = obj.useStateFromStores(items, f98024);
-  return react.useMemo(f98025, items1);
+  items1[1] = obj.useStateFromStores(items, f98281);
+  return react.useMemo(f98282, items1);
 }
 export { useIsQuestProgressing };
 export { useQuestTaskDetails };
 export function useThirdPartyTaskDetails(quest) {
   let closure_0 = quest;
   const items = [quest];
-  return react.useMemo(f98026, items);
+  return react.useMemo(f98283, items);
 }
 export function useConnectedConsoleLinkOnClick(quest) {
   let accounts;
@@ -1268,7 +1338,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   let tmp = quest;
   let obj = quest(504);
   const items = [ConnectedAccountsStore];
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98028);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98285);
   ({ fetching, accounts } = stateFromStoresObject);
   const items1 = [accounts];
   const memo = react.useMemo(() => {
@@ -1282,10 +1352,10 @@ export function useConnectedConsoleLinkOnClick(quest) {
   const prop = memo.xboxAndPlaystationAccounts;
   const length = prop.length;
   const tmp5 = useIsQuestProgressing(quest);
-  obj2 = quest(9638);
+  obj2 = quest(9701);
   let c3 = obj2.isConsoleQuest(quest) && 0 === length && !tmp5;
   const isConsoleQuestResult = obj2.isConsoleQuest(quest) && 0 === length && !tmp5;
-  const tmpResult = tmp(9765);
+  const tmpResult = tmp(9828);
   let closure_4 = tmpResult.useGetQuestImpressionId();
   return () => {
     const tmp = QuestPlatformUtils;
@@ -1342,7 +1412,7 @@ export function useQuestForMemberListSocialEntryPoint(arg0) {
     }
     return Array.from(set);
   }, items1);
-  const items2 = [arg0, stateFromStores, stateFromStores(7575)(memo)];
+  const items2 = [arg0, stateFromStores, stateFromStores(7640)(memo)];
   const memo1 = react.useMemo(() => {
     const obj = utils_QuestUtils;
     const result = obj.filterQuestsForSocialEntrypoints(stateFromStores, authStore3);
@@ -1353,7 +1423,7 @@ export function useQuestForMemberListSocialEntryPoint(arg0) {
   const items4 = [memo1];
   let tmp4 = null;
   const obj3 = require("get initialized");
-  if (!obj3.useStateFromStores(items3, f98021, items4)) {
+  if (!obj3.useStateFromStores(items3, f98278, items4)) {
     tmp4 = memo1;
   }
   return tmp4;
@@ -1396,7 +1466,7 @@ export function useConnectedAccounts() {
   let accounts;
   const items = [ConnectedAccountsStore];
   const obj = accounts(504);
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98028);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98285);
   accounts = stateFromStoresObject.accounts;
   const items1 = [accounts];
   const fetching = stateFromStoresObject.fetching;
@@ -1538,7 +1608,7 @@ export function useWaitingForConsoleConnection(quest) {
   accounts = undefined;
   const items = [ConnectedAccountsStore];
   const obj = accounts(504);
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98028);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98285);
   ({ fetching, accounts } = stateFromStoresObject);
   const items1 = [accounts];
   const memo = react.useMemo(() => {
@@ -1552,7 +1622,7 @@ export function useWaitingForConsoleConnection(quest) {
   const prop = memo.xboxAndPlaystationAccounts;
   const length = prop.length;
   const tmp3 = useIsQuestProgressing(quest);
-  obj2 = accounts(9638);
+  obj2 = accounts(9701);
   const isConsoleQuestResult = obj2.isConsoleQuest(quest) && 0 === length && !tmp3;
   return isConsoleQuestResult;
 }
@@ -1561,7 +1631,7 @@ export function useQuestHowToHelpArticle() {
   let fetching;
   let obj = accounts(504);
   const items = [ConnectedAccountsStore];
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98028);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f98285);
   ({ fetching, accounts } = stateFromStoresObject);
   const items1 = [accounts];
   const memo = react.useMemo(() => {
@@ -1575,12 +1645,12 @@ export function useQuestHowToHelpArticle() {
   const articleURL = obj2.getArticleURL(constants7.QUEST_HOW_TO_PLAYSTATION);
   const obj3 = HelpdeskUtilsDefault;
   const articleURL1 = obj3.getArticleURL(constants7.QUEST_HOW_TO_XBOX);
-  const intl = accounts(1112).intl;
-  const formatResult = intl.format(accounts(1112).t.beN4DG, { psHelpdeskArticle: articleURL, xboxHelpdeskArticle: articleURL1 });
-  const intl2 = accounts(1112).intl;
+  const intl = accounts(1113).intl;
+  const formatResult = intl.format(accounts(1113).t.beN4DG, { psHelpdeskArticle: articleURL, xboxHelpdeskArticle: articleURL1 });
+  const intl2 = accounts(1113).intl;
   const format = intl2.format;
   let tmp8 = articleURL1;
-  const HVS7nh = accounts(1112).t.HVS7nh;
+  const HVS7nh = accounts(1113).t.HVS7nh;
   if (memo.playstationAccounts.length > 0) {
     tmp8 = articleURL;
   }
@@ -1744,7 +1814,7 @@ export function useQuestCompletionDetails(quest) {
     let percentComplete = first.percentComplete;
     _require = quest;
     const items3 = [quest];
-    const memo = react.useMemo(f98026, items3);
+    const memo = react.useMemo(f98283, items3);
     if (null != memo) {
       percentComplete = memo.percentComplete;
     }
@@ -1766,7 +1836,7 @@ export function useQuestCompletionDetails(quest) {
       obj.completedRatioDisplay = combined;
       return obj;
     }
-    const tmpResult = tmp(2029);
+    const tmpResult = tmp(2030);
     combined = tmpResult.formatPercent(tmp4, percentComplete, { roundingMode: "floor" });
   } else {
     throw new TypeError("Trying to call a non-function");
@@ -1849,7 +1919,7 @@ export function useQuestWarningTips(userStatus) {
     userStatus = userStatus.userStatus;
     let enrolledAt;
     obj2 = require("get initialized");
-    const stateFromStores = obj2.useStateFromStores(items3, f98021, items4);
+    const stateFromStores = obj2.useStateFromStores(items3, f98278, items4);
     if (userStatus != null) {
       enrolledAt = userStatus.enrolledAt;
     }
@@ -1860,7 +1930,7 @@ export function useQuestWarningTips(userStatus) {
       completedAt = userStatus2.completedAt;
     }
     const tmp20 = null != completedAt;
-    const DESKTOP = tmp12(6022).FirstPartyQuestTaskTypesSets.DESKTOP;
+    const DESKTOP = tmp12(6086).FirstPartyQuestTaskTypesSets.DESKTOP;
     let hasItem = DESKTOP.has(tmp5.taskType) && tmp5.percentComplete > 0;
     const percentComplete = tmp5.percentComplete;
     if (tmp18) {
@@ -1887,15 +1957,15 @@ export function useQuestWarningTips(userStatus) {
     }
     const tmp12Result4 = require("PlatformUtils");
     const items5 = [];
-    const isMacResult = tmp12Result4.isMac() && tmp5.taskType === tmp12(6022).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP && tmp18;
+    const isMacResult = tmp12Result4.isMac() && tmp5.taskType === tmp12(6086).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP && tmp18;
     if (isMacResult) {
       const push = items5.push;
-      const intl = tmp12(1112).intl;
+      const intl = tmp12(1113).intl;
       push(intl.string(require("intl").t.MFGxFM));
     }
     if (tmp23) {
       const push2 = items5.push;
-      const intl2 = tmp12(1112).intl;
+      const intl2 = tmp12(1113).intl;
       push2(intl2.string(require("intl").t.BV6xDm));
     }
     return items5;
@@ -1906,7 +1976,7 @@ export function useQuestWarningTips(userStatus) {
 export function useQuest(arg0) {
   const items = [QuestStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f98035);
+  const stateFromStores = obj.useStateFromStores(items, f98292);
   let value = stateFromStores.get(arg0);
   if (value == null) {
     value = null;
@@ -1920,7 +1990,7 @@ export function useRewardModalQuest(id, id2) {
   const tmp2 = dependencyMap;
   const items = [QuestStore];
   const obj = id1(504);
-  const stateFromStores = obj.useStateFromStores(items, f98035);
+  const stateFromStores = obj.useStateFromStores(items, f98292);
   let value = stateFromStores.get(id);
   const tmp = id1;
   if (value == null) {
@@ -2093,23 +2163,23 @@ export function useClaimedCollectibleRewardMessage(config) {
   const obj7 = PremiumUtils;
   const isPremiumResult = obj7.isPremium(stateFromStores, PremiumTypes.TIER_2);
   if (null == collectibleQuestRewardDuration) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const obj8 = { decorationName: defaultRewardName };
     return intl2.formatToPlainString(intl7.t.l9uXL8, obj8);
   } else {
     let formatToPlainStringResult4;
-    const intl3 = tmp(1112).intl;
+    const intl3 = tmp(1113).intl;
     const obj9 = { rewardName: defaultRewardName };
     const formatToPlainStringResult = intl3.formatToPlainString(intl7.t.o97tNn, obj9);
-    const intl4 = tmp(1112).intl;
+    const intl4 = tmp(1113).intl;
     const obj10 = { rewardName: defaultRewardName, expirationDate: collectibleQuestRewardExtendableExpirationDate };
     const formatToPlainStringResult1 = intl4.formatToPlainString(intl7.t.PkyRZo, obj10);
-    const intl5 = tmp(1112).intl;
+    const intl5 = tmp(1113).intl;
     const obj11 = { rewardName: defaultRewardName, duration: collectibleQuestRewardDuration };
-    let formatToPlainStringResult2 = intl5.formatToPlainString(tmp(1112).t.ie4YK0, obj11);
-    const intl6 = tmp(1112).intl;
+    let formatToPlainStringResult2 = intl5.formatToPlainString(tmp(1113).t.ie4YK0, obj11);
+    const intl6 = tmp(1113).intl;
     const obj12 = { duration: collectibleQuestRewardDuration, rewardName: defaultRewardName };
-    let formatToPlainStringResult3 = intl6.formatToPlainString(tmp(1112).t.yCpc0U, obj12);
+    let formatToPlainStringResult3 = intl6.formatToPlainString(tmp(1113).t.yCpc0U, obj12);
     if (result1) {
       if (result) {
         if (isPremiumResult) {
@@ -2121,9 +2191,9 @@ export function useClaimedCollectibleRewardMessage(config) {
       }
       formatToPlainStringResult4 = formatToPlainStringResult3;
     } else {
-      const intl = tmp(1112).intl;
+      const intl = tmp(1113).intl;
       const obj13 = { duration: collectibleQuestRewardDuration, decorationName: defaultRewardName };
-      formatToPlainStringResult4 = intl.formatToPlainString(tmp(1112).t.tTlItm, obj13);
+      formatToPlainStringResult4 = intl.formatToPlainString(tmp(1113).t.tTlItm, obj13);
     }
     return formatToPlainStringResult4;
   }
@@ -2138,14 +2208,14 @@ export function useLaunchInGameActivityQuest(quest) {
 export function useIsPreviewerOnAnyQuest() {
   const items = [QuestStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f98036);
-  return stateFromStoresArray.some(f98037);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f98293);
+  return stateFromStoresArray.some(f98294);
 }
 export function useShouldShowPreviewToolTab() {
   let items = [QuestStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f98036);
-  return stateFromStoresArray.some(f98037);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f98293);
+  return stateFromStoresArray.some(f98294);
 }
 export function useShouldShowQuestsActivityPanelItem(userStatus) {
   let c0;
@@ -2167,7 +2237,7 @@ export function useShouldShowQuestsActivityPanelItem(userStatus) {
   const items1 = [tmp5];
   let claimedAt;
   obj2 = require("get initialized");
-  const stateFromStores = obj2.useStateFromStores(items, f98021, items1);
+  const stateFromStores = obj2.useStateFromStores(items, f98278, items1);
   const tmp6 = _require;
   const tmp8 = QuestStore;
   if (userStatus != null) {
@@ -2273,7 +2343,7 @@ export function useQuestHomeHeroShelf(questIds) {
   let tmp = stateFromStores;
   let obj = stateFromStores(shouldShowHexagonCampaignIntroCard[14]);
   const items = [QuestStore];
-  stateFromStores = obj.useStateFromStores(items, f98038);
+  stateFromStores = obj.useStateFromStores(items, f98295);
   questIds = undefined;
   const tmp2 = shouldShowHexagonCampaignIntroCard;
   if (questIds != null) {
@@ -2382,42 +2452,152 @@ export function useQuestSeries(id) {
   }, items2);
 }
 export function useFetchQuestHomeBounties(arg0) {
-  let c2;
+  let c4;
+  let closure_3;
+  let closure_6;
+  let first;
   let obj6;
-  let tmp2;
+  let tmp8;
   let obj = arg0;
   if (arg0 === undefined) {
     obj = {};
   }
   const previewAdCreativeIds = obj.previewAdCreativeIds;
-  dependencyMap = undefined;
-  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(14312).QuestHomeBountiesFeatureGateExperiment;
+  let enabled2;
+  _asyncToGenerator = undefined;
+  _slicedToArray = undefined;
+  let adDecisionsForPlacement;
+  AdDeliveryStore = undefined;
+  let tmp = previewAdCreativeIds;
+  let tmp2 = enabled2;
+  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(enabled2[56]).QuestHomeBountiesFeatureGateExperiment;
   obj2 = { location: constants2.QUEST_HOME_MOBILE };
+  const tmp3 = constants2;
   const enabled = QuestHomeBountiesFeatureGateExperiment.useConfig(obj2).enabled;
-  const tmp = _slicedToArray(react.useState(enabled), 2);
-  [tmp2, c2] = tmp;
-  let obj3 = previewAdCreativeIds(504);
-  const items = [BountyStore];
-  const stateFromStores = obj3.useStateFromStores(items, () => BountyStore.isFetchingQuestHomeBounties);
-  let obj4 = previewAdCreativeIds(504);
-  const items1 = [BountyStore, QuestStore];
-  const items2 = [enabled, previewAdCreativeIds];
-  const stateFromStoresArray = obj4.useStateFromStoresArray(items1, () => {
-    let adContentDismissed;
-    const questHomeBounties = BountyStore.questHomeBounties;
-    return questHomeBounties.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
-  });
-  const effect = react.useEffect(() => {
-    let _true;
+  let tmp4 = null != previewAdCreativeIds;
+  if (tmp4) {
+    tmp4 = previewAdCreativeIds.length > 0;
+  }
+  const QuestHomeBountiesSharedAdRefreshExperiment = tmp(tmp2[57]).QuestHomeBountiesSharedAdRefreshExperiment;
+  let obj3 = { location: tmp3.QUEST_HOME_MOBILE };
+  let tmp5 = enabled;
+  const useConfig = QuestHomeBountiesSharedAdRefreshExperiment.useConfig;
+  if (enabled) {
+    tmp5 = !tmp4;
+  }
+  enabled2 = useConfig(obj3, { autoTrackExposure: tmp5 }).enabled;
+  const tmp6 = enabled2 && enabled && !tmp4;
+  _asyncToGenerator = tmp6;
+  let obj4 = adDecisionsForPlacement;
+  [tmp8, c4] = _slicedToArray(adDecisionsForPlacement.useState(enabled), 2);
+  const tmp7 = _slicedToArray(adDecisionsForPlacement.useState(enabled), 2);
+  const items = [BountyStore, AdDeliveryStore];
+  const items1 = [tmp6];
+  const tmp9 = useQuestHomeBountiesData(enabled2);
+  const tmpResult = tmp(tmp2[14]);
+  let stateFromStores = tmpResult.useStateFromStores(items, () => {
+    let isFetchingQuestHomeBounties;
+    const tmp = closure_3;
+    if (tmp) {
+      isFetchingQuestHomeBounties = AdDeliveryStore.isFetchingAdToDeliverByPlacement(QuestTypes.AdPlacement.VIDEO_MODAL_MOBILE);
+    } else {
+      isFetchingQuestHomeBounties = BountyStore.isFetchingQuestHomeBounties;
+    }
+    return isFetchingQuestHomeBounties;
+  }, items1);
+  adDecisionsForPlacement = AdDeliveryStore.getAdDecisionsForPlacement(tmp(tmp2[44]).AdPlacement.VIDEO_MODAL_MOBILE);
+  [first, AdDeliveryStore] = adDecisionsForPlacement.useState(false);
+  const items2 = [tmp6, adDecisionsForPlacement];
+  const effect = adDecisionsForPlacement.useEffect(() => {
+    const tmp = closure_3 && 0 === adDecisionsForPlacement.length;
+    if (tmp) {
+      closure_6(false);
+    }
+  }, items2);
+  const callback = adDecisionsForPlacement.useCallback(_asyncToGenerator(async (arg0, value) => {
+    let closure_0;
     let closure_2;
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c3;
+      try {
+        c4 = 2;
+        if (0 === c1) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            c3 = 1;
+            c1 = 2;
+            c4 = 1;
+            const obj5 = { value: obj2.fetchQuestHomeBounties(tmp(enabled2[44]).AdPlacement.VIDEO_MODAL_MOBILE, true), done: false };
+            obj2 = tmp(enabled2[58]);
+            return obj5;
+          }
+        } else if (1 === tmp4) {
+          c3 = 0;
+          closure_128_6(true);
+          throw enabled2;
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 0;
+          closure_128_6(true);
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          c3 = 0;
+          closure_128_6(true);
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp18) {
+        enabled2 = tmp18;
+        if (0 === c3) {
+          c4 = 3;
+          throw tmp18;
+        } else {
+          c1 = 1;
+        }
+      }
+    }
+  }), []);
+  let VIDEO_MODAL_MOBILE = null;
+  const useAdRefreshLoop = tmp(tmp2[59]).useAdRefreshLoop;
+  tmp(tmp2[59]);
+  if (tmp6) {
+    VIDEO_MODAL_MOBILE = tmp(tmp2[44]).AdPlacement.VIDEO_MODAL_MOBILE;
+  }
+  const adRefreshLoop = useAdRefreshLoop(VIDEO_MODAL_MOBILE, { fetch: callback, callerSource: "questHomeBounties", refetchOnFocus: true });
+  const items3 = [enabled, previewAdCreativeIds, enabled2, tmp6];
+  const effect1 = obj4.useEffect(() => {
+    let _true;
+    let interval;
     function loadBounties() {
       return obj(...arguments);
     }
     let obj = function _loadBounties() {
       obj = _asyncToGenerator(async (arg0, value) => {
         let closure_0;
-        let obj3;
-        let obj5;
+        let obj4;
+        let v3;
         if (c4 === 2) {
           c4 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -2440,8 +2620,8 @@ export function useFetchQuestHomeBounties(arg0) {
                 throw value;
               } else if (arg0 === 2) {
                 c4 = 3;
-                const obj4 = { value, done: true };
-                return obj4;
+                const obj3 = { value, done: true };
+                return obj3;
               } else {
                 length = tmp;
                 const _Date = Date;
@@ -2449,26 +2629,35 @@ export function useFetchQuestHomeBounties(arg0) {
                 c3 = 1;
                 if (null != length) {
                   if (length.length > 0) {
-                    c1 = 3;
-                    c4 = 1;
-                    const obj6 = { value: obj5.fetchBountyPreview(length, _true(closure_2_2[44]).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
-                    obj5 = _true(closure_2_2[57]);
-                    return obj6;
+                    const fetchBountyPreview = _true(closure_2_2[58]).fetchBountyPreview;
+                    const tmp32 = _true(closure_2_2[58]);
+                    const VIDEO_MODAL_MOBILE = _true(closure_2_2[44]).AdPlacement.VIDEO_MODAL_MOBILE;
+                    if (closure_2) {
+                      c1 = 4;
+                      c4 = 1;
+                      const obj5 = { value: fetchBountyPreview(length, VIDEO_MODAL_MOBILE, true), done: false };
+                      return obj5;
+                    } else {
+                      c1 = 3;
+                      c4 = 1;
+                      const obj6 = { value: fetchBountyPreview(length, VIDEO_MODAL_MOBILE), done: false };
+                      return obj6;
+                    }
                   }
                 }
                 c1 = 2;
                 c4 = 1;
-                const obj7 = { value: obj3.fetchQuestHomeBounties(_true(closure_2_2[44]).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
-                obj3 = _true(closure_2_2[57]);
+                const obj7 = { value: obj4.fetchQuestHomeBounties(_true(closure_2_2[44]).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
+                obj4 = _true(closure_2_2[58]);
                 return obj7;
               }
             } else if (1 === c1) {
               c3 = 0;
-              const tmp18 = tmp31;
+              const tmp20 = closure_2;
               if (!closure_128_0) {
-                tmp31(false);
+                c4(false);
               }
-              throw tmp18;
+              throw tmp20;
             } else {
               if (2 === c1) {
                 if (arg0 === 1) {
@@ -2476,39 +2665,54 @@ export function useFetchQuestHomeBounties(arg0) {
                   throw value;
                 } else if (arg0 === 2) {
                   c3 = 0;
-                  const tmp14 = closure_128_0;
-                  if (!tmp14) {
-                    tmp31(false);
+                  const tmp16 = closure_128_0;
+                  if (!tmp16) {
+                    c4(false);
                   }
                   c4 = 3;
                   const obj8 = { value, done: true };
                   return obj8;
+                }
+              } else if (3 === c1) {
+                if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c3 = 0;
+                  const tmp8 = closure_128_0;
+                  if (!tmp8) {
+                    c4(false);
+                  }
+                  c4 = 3;
+                  const obj9 = { value, done: true };
+                  return obj9;
                 }
               } else if (arg0 === 1) {
                 c4 = 3;
                 throw value;
               } else if (arg0 === 2) {
                 c3 = 0;
-                const tmp6 = closure_128_0;
-                if (!tmp6) {
-                  tmp31(false);
+                const tmp44 = closure_128_0;
+                if (!tmp44) {
+                  c4(false);
                 }
                 c4 = 3;
                 obj = { value, done: true };
                 return obj;
               }
               c3 = 0;
-              const tmp10 = closure_128_0;
-              if (!tmp10) {
-                tmp31(false);
+              const tmp12 = closure_128_0;
+              if (!tmp12) {
+                c4(false);
               }
               c4 = 3;
               return { value: "JSON", done: null };
             }
-          } catch (tmp31) {
+          } catch (tmp35) {
+            closure_2 = tmp35;
             if (0 === c3) {
               c4 = 3;
-              throw tmp31;
+              throw tmp35;
             } else {
               c1 = 1;
             }
@@ -2517,27 +2721,45 @@ export function useFetchQuestHomeBounties(arg0) {
       });
       return obj(...arguments);
     };
-    if (c1) {
-      let c0 = false;
-      c1 = 0;
-      const bounties = loadBounties();
-      const _window = window;
-      const tmp3 = MINUTE;
-      const interval = window.setInterval(() => {
-        if (Date.now() - c1 > closure_49) {
-          loadBounties();
+    const tmp = c1;
+    if (tmp) {
+      const tmp2 = loadBounties;
+      if (!tmp2) {
+        let c0 = false;
+        c1 = 0;
+        const bounties = loadBounties();
+        const tmp4 = interval;
+        if (tmp4) {
+          return () => {
+            let c0 = true;
+          };
+        } else {
+          const _window = window;
+          interval = window.setInterval(() => {
+            if (Date.now() - c1 > closure_49) {
+              loadBounties();
+            }
+          }, MINUTE);
+          return () => {
+            let c0 = true;
+            window.clearInterval(closure_2);
+          };
         }
-      }, MINUTE);
-      return () => {
-        let c0 = true;
-        window.clearInterval(closure_2);
-      };
+      }
     }
-  }, items2);
+  }, items3);
   if (enabled) {
-    let obj5 = { questHomeBounties: stateFromStoresArray, isLoading: tmp2 };
-    if (!tmp2) {
-      tmp2 = stateFromStores;
+    let obj5 = { questHomeBounties: tmp9, isLoading: tmp8 };
+    if (tmp6) {
+      if (stateFromStores) {
+        stateFromStores = 0 === adDecisionsForPlacement.length;
+      }
+      if (stateFromStores) {
+        stateFromStores = !first;
+      }
+      tmp8 = stateFromStores;
+    } else if (!tmp8) {
+      tmp8 = stateFromStores;
     }
     obj6 = obj5;
   } else {
@@ -2545,23 +2767,25 @@ export function useFetchQuestHomeBounties(arg0) {
   }
   return obj6;
 }
-export function useQuestHomeBounties() {
+export function useQuestHomeBounties(arg0) {
+  let QuestHomeBountiesSharedAdRefreshExperiment;
   let items;
-  let items1;
   let obj3;
-  const obj = {
-    questHomeBounties: obj2.useStateFromStoresArray(items, () => {
-      let adContentDismissed;
-      const questHomeBounties = BountyStore.questHomeBounties;
-      return questHomeBounties.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
-    }),
-    isFetching: obj3.useStateFromStores(items1, () => BountyStore.isFetchingQuestHomeBounties)
-  };
-  items = [BountyStore, QuestStore];
-  items1 = [BountyStore];
-  obj2 = get_initialized;
-  obj3 = get_initialized;
-  return obj;
+  let obj4;
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.includeExpired;
+  if (flag === undefined) {
+    flag = false;
+  }
+  obj2 = { questHomeBounties: useQuestHomeBountiesData(QuestHomeBountiesSharedAdRefreshExperiment.useConfig(obj3, { autoTrackExposure: false }).enabled, flag), isFetching: obj4.useStateFromStores(items, () => BountyStore.isFetchingQuestHomeBounties) };
+  QuestHomeBountiesSharedAdRefreshExperiment = QuestHomeBountiesSharedAdRefreshExperiment2.QuestHomeBountiesSharedAdRefreshExperiment;
+  items = [BountyStore];
+  obj3 = { location: constants2.QUEST_HOME_MOBILE };
+  obj4 = get_initialized;
+  return obj2;
 }
 export function useQuestBarImpressionSurvey(quest) {
   let closure_2;

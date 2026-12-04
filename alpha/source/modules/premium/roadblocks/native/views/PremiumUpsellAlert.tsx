@@ -1,36 +1,36 @@
-// Module ID: 9962
-// Function ID: 9963
+// Module ID: 10025
+// Function ID: 10026
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1194, 1388, 1390, 1071, 9963, 21, 5154, 575, 5215, 5866, 5672, 5962, 1112, 2177, 9885, 9886, 5958, 5161, 9990, 9991, 9992, 9873, 9993, 9994, 9995, 9996, 504, 7613, 5541, 9884, 1498, 7569, 7596, 5681, 1257, 9997, 5831, 5704, 1187, 9998, 9999, 9888, 2]
+// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10026, 21, 5218, 575, 5279, 5930, 5736, 6026, 1113, 2178, 9948, 9949, 6022, 5225, 10053, 10054, 10055, 9936, 10056, 10057, 10058, 10059, 504, 7678, 5605, 9947, 1499, 7634, 7661, 5745, 1258, 10060, 5895, 5768, 1188, 10062, 10063, 9951, 2]
 
-// Module 9962 (PremiumUpsellAlert)
+// Module 10025 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import shared from "shared" /* 5161 */;
-import native from "native" /* 5215 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5541 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5962 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9873 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9885 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9886 */;
-import AppIconConstants from "AppIconConstants" /* 9963 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9992 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9998 */;
+import intl6 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import shared from "shared" /* 5225 */;
+import native from "native" /* 5279 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5605 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9936 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9948 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9949 */;
+import AppIconConstants from "AppIconConstants" /* 10026 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10055 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10062 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import UserStore from "UserStore" /* 1388 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import UserStore from "UserStore" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -90,23 +90,23 @@ function GlobalEmojiUpsell(arg0) {
       skuId = subscriptionTrial.skuId;
     }
   }
-  const intl = tmp(1112).intl;
+  const intl = tmp(1113).intl;
   const formatResult = intl.format(intl6.t["KEn+LY"], {});
   if (null != skuId) {
     if (metroImportAll.TIER_0 === skuId) {
-      const intl3 = tmp(1112).intl;
+      const intl3 = tmp(1113).intl;
       const format2 = intl3.format;
       const obj2 = { planName: tmpResult.getPremiumTypeDisplayName(React4.TIER_0) };
-      const v1P7x8p = tmp(1112).t["1P7x8p"];
+      const v1P7x8p = tmp(1113).t["1P7x8p"];
       tmpResult = PremiumUtils;
       format2Result = format2(v1P7x8p, obj2);
     } else {
       format2Result = formatResult;
       if (tmp8.TIER_2 === skuId) {
-        const intl5 = tmp(1112).intl;
+        const intl5 = tmp(1113).intl;
         const format3 = intl5.format;
         const obj3 = { planName: tmpResult3.getPremiumTypeDisplayName(React4.TIER_2) };
-        const v1P7x8p1 = tmp(1112).t["1P7x8p"];
+        const v1P7x8p1 = tmp(1113).t["1P7x8p"];
         tmpResult3 = PremiumUtils;
         format2Result = format3(v1P7x8p1, obj3);
       }
@@ -114,17 +114,17 @@ function GlobalEmojiUpsell(arg0) {
   } else {
     format2Result = formatResult;
     if (useTier0Description) {
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       const format = intl2.format;
       const obj4 = { planName: tmpResult4.getPremiumTypeDisplayName(React4.TIER_0) };
-      const kWBwlJ = tmp(1112).t.kWBwlJ;
+      const kWBwlJ = tmp(1113).t.kWBwlJ;
       tmpResult4 = PremiumUtils;
       format2Result = format(kWBwlJ, obj4);
     }
   }
   const obj5 = { alertWidth, upsellItem: obj6 };
   obj6 = { image: AssetRegistryDefault, title: intl4.string(intl6.t.UNtcBV), description: format2Result };
-  intl4 = tmp(1112).intl;
+  intl4 = tmp(1113).intl;
   return map1(PremiumUpsellItem, obj5);
 }
 function AnimatedEmojiUpsell(alertWidth) {
@@ -165,13 +165,13 @@ function PremiumGuildIdentityUpsell(alertWidth) {
   const tmp6 = map1;
   const tmp7 = PremiumUpsellItem;
   if (obj3.isThemeDark(tmp5)) {
-    tmp4Result = tmp4(9990);
+    tmp4Result = tmp4(10053);
   } else {
-    tmp4Result = tmp4(9991);
+    tmp4Result = tmp4(10054);
   }
   obj4 = { image: tmp4Result, title: intl.string(intl6.t.OVN9la), description: intl2.string(intl6.t.j0dyAG) };
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   return tmp6(tmp7, obj2);
 }
 function CustomProfilesUpsell(alertWidth) {
@@ -212,8 +212,8 @@ function CustomAppIconsUpsell(imageSource) {
     imageSource = iconSource;
   }
   obj4 = { image: imageSource, title: intl.string(intl6.t["1B1Cyn"]), description: intl2.string(intl6.t.VL5TYT) };
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   return tmp5(tmp6, obj3);
 }
 function LongerMessageUpsell(alertWidth) {
@@ -231,13 +231,13 @@ function LongerMessageUpsell(alertWidth) {
   const tmp7 = map1;
   const tmp8 = PremiumUpsellItem;
   if (obj3.isThemeDark(tmp5)) {
-    tmp4Result = tmp4(9993);
+    tmp4Result = tmp4(10056);
   } else {
-    tmp4Result = tmp4(9994);
+    tmp4Result = tmp4(10057);
   }
   obj4 = { image: tmp4Result, title: intl.string(intl6.t["8cjmTj"]), description: intl2.formatToPlainString(intl6.t.moN9wh, { maxLength: tmp6 }) };
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   return tmp7(tmp8, obj2);
 }
 function GuildCapUpsell(alertWidth) {
@@ -254,13 +254,13 @@ function GuildCapUpsell(alertWidth) {
   const tmp6 = map1;
   const tmp7 = PremiumUpsellItem;
   if (obj3.isThemeDark(tmp5)) {
-    tmp4Result = tmp4(9995);
+    tmp4Result = tmp4(10058);
   } else {
-    tmp4Result = tmp4(9996);
+    tmp4Result = tmp4(10059);
   }
   obj4 = { image: tmp4Result, title: intl.string(intl6.t["CoNXB+"]), description: intl2.format(intl6.t.mkXb2F, {}) };
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   return tmp6(tmp7, obj2);
 }
 function UploadUpsell(arg0) {
@@ -292,9 +292,9 @@ function UploadUpsell(arg0) {
           const result = obj.updatedUnsyncedSettings(obj2);
         }
     };
-    const TableSwitchRow = tmp(7613).TableSwitchRow;
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
+    const TableSwitchRow = tmp(7678).TableSwitchRow;
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
     tmp7Result = tmp7(TableSwitchRow, obj2);
   }
   children[1] = tmp7Result;

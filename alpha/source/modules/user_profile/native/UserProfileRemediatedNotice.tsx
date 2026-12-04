@@ -1,20 +1,20 @@
-// Module ID: 15656
-// Function ID: 15657
+// Module ID: 15725
+// Function ID: 15726
 // Name: UserProfileRemediatedNotice
-// Dependencies: [19, 17, 5096, 1071, 21, 5154, 575, 8773, 563, 5672, 1112, 7920, 2]
+// Dependencies: [19, 17, 5160, 1071, 21, 5218, 575, 8836, 563, 5736, 1113, 7985, 2]
 // Exports: default
 
-// Module 15656 (UserProfileRemediatedNotice)
+// Module 15725 (UserProfileRemediatedNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7920 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8773 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -54,19 +54,19 @@ export default function RemediatedUserNotice(user) {
     items1 = [tmp.container, tmp3.card, style];
     const tmp9 = View;
     if (isBlocked) {
-      const obj3 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.string(user(1112).t["oC/fU6"]) };
-      const Text = tmp4(5672).Text;
-      intl = tmp4(1112).intl;
+      const obj3 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.string(user(1113).t["oC/fU6"]) };
+      const Text = tmp4(5736).Text;
+      intl = tmp4(1113).intl;
       isBlocked = closure_6(Text, obj3);
     }
     items2 = [isBlocked, ];
     if (isIgnored) {
       const obj4 = { children: items3 };
-      const obj5 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl2.string(user(1112).t.HXz5An) };
-      const Text2 = tmp4(5672).Text;
-      intl2 = tmp4(1112).intl;
-      items3 = [closure_6(Text2, obj5), closure_6(user(5672).Text, { variant: "body-sm/semibold", color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no", children: "\u2022" }), ];
-      const intl3 = tmp4(1112).intl;
+      const obj5 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl2.string(user(1113).t.HXz5An) };
+      const Text2 = tmp4(5736).Text;
+      intl2 = tmp4(1113).intl;
+      items3 = [closure_6(Text2, obj5), closure_6(user(5736).Text, { variant: "body-sm/semibold", color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no", children: "\u2022" }), ];
+      const intl3 = tmp4(1113).intl;
       const obj6 = {
         unignoreHook(children) {
               let id;
@@ -83,7 +83,7 @@ export default function RemediatedUserNotice(user) {
               return metroRequire(Text_Text.Text, obj);
             }
       };
-      items3[2] = intl3.format(user(1112).t.PrtAqy, obj6);
+      items3[2] = intl3.format(user(1113).t.PrtAqy, obj6);
       isIgnored = tmp8(closure_7, obj4);
     }
     items2[1] = isIgnored;

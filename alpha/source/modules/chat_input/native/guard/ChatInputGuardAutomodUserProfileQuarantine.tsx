@@ -1,17 +1,17 @@
-// Module ID: 13205
-// Function ID: 13206
+// Module ID: 13272
+// Function ID: 13273
 // Name: ChatInputGuardAutomodUserProfileQuarantine
-// Dependencies: [19, 502, 5066, 5072, 21, 504, 5092, 12270, 1112, 13189, 13206, 2]
+// Dependencies: [19, 502, 5130, 5136, 21, 504, 5156, 12337, 1113, 13256, 13273, 2]
 
-// Module 13205 (ChatInputGuardAutomodUserProfileQuarantine)
+// Module 13272 (ChatInputGuardAutomodUserProfileQuarantine)
 import Fragment from "Fragment" /* 21 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5072 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5092 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12270 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13189 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5156 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12337 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13256 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -44,22 +44,22 @@ const memoResult = react.memo(function ChatInputGuardAutomodUserProfileQuarantin
     const obj = GuildAutomodActionActionCreators;
     const result = obj.openAutomodProfileQuarantineAlert(guildId);
   }, items2);
-  const obj2 = guildId(5092);
+  const obj2 = guildId(5156);
   const automodReason = obj2.getAutomodReason(stateFromStores);
   const tmp6 = GuildMemberFlags;
   if (automodReason === GuildMemberFlags.AUTOMOD_QUARANTINED_SERVER_TAG) {
-    const intl2 = tmp(1112).intl;
-    stringResult = intl2.string(tmp(1112).t.Viksoo);
+    const intl2 = tmp(1113).intl;
+    stringResult = intl2.string(tmp(1113).t.Viksoo);
   } else {
-    const intl = tmp(1112).intl;
-    stringResult = intl.string(tmp(1112).t["/PGQf0"]);
+    const intl = tmp(1113).intl;
+    stringResult = intl.string(tmp(1113).t["/PGQf0"]);
   }
   if (automodReason === tmp6.AUTOMOD_QUARANTINED_SERVER_TAG) {
-    const intl4 = tmp(1112).intl;
-    stringResult1 = intl4.string(tmp(1112).t.ml72ZU);
+    const intl4 = tmp(1113).intl;
+    stringResult1 = intl4.string(tmp(1113).t.ml72ZU);
   } else {
-    const intl3 = tmp(1112).intl;
-    stringResult1 = intl3.string(tmp(1112).t["8HW7r9"]);
+    const intl3 = tmp(1113).intl;
+    stringResult1 = intl3.string(tmp(1113).t["8HW7r9"]);
   }
   ChatInputGuardDefault;
   return <tmp9 type="simple-action" actionOnPress={callback} actionLabel={stringResult} icon={null} message={stringResult1} />;

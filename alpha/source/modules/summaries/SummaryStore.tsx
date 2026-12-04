@@ -1,27 +1,27 @@
-// Module ID: 11443
-// Function ID: 11444
+// Module ID: 11510
+// Function ID: 11511
 // Name: SummaryStore
-// Dependencies: [32, 5570, 8917, 5003, 5025, 5347, 5057, 6008, 1388, 11444, 8918, 504, 11, 1088, 11445, 572, 11446, 12, 2]
+// Dependencies: [32, 5634, 8980, 5067, 5089, 5411, 5121, 6072, 1389, 11511, 8981, 504, 11, 1088, 11512, 572, 11513, 12, 2]
 
-// Module 11443 (SummaryStore)
+// Module 11510 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _mod8918 from "module_8918" /* 8918 */;
-import SummaryConstants from "SummaryConstants" /* 11444 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11445 */;
-import Summary from "Summary" /* 11446 */;
+import _mod8981 from "module_8981" /* 8981 */;
+import SummaryConstants from "SummaryConstants" /* 11511 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11512 */;
+import Summary from "Summary" /* 11513 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8917 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 8980 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ let dependencyMap, findIndexResult, flag, id, results, startId;
 function handleQuickSwitcherUpdate() {
   results = QuickSwitcherStore.getProps().results;
   const found = results.filter((type) => {
-    const tmp = type.type === _mod8918.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
+    const tmp = type.type === _mod8981.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
     return tmp;
   });
   closure_24 = found.map((record) => record.record.id);

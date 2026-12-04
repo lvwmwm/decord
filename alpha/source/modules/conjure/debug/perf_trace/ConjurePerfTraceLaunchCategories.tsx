@@ -1,10 +1,10 @@
-// Module ID: 19453
-// Function ID: 19454
+// Module ID: 19522
+// Function ID: 19523
 // Name: ConjurePerfTraceLaunchCategories
-// Dependencies: [7785, 2]
+// Dependencies: [7850, 2]
 
-// Module 19453 (ConjurePerfTraceLaunchCategories)
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7785 */;
+// Module 19522 (ConjurePerfTraceLaunchCategories)
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7850 */;
 import size from "module_2" /* 2 */;
 
 let items;

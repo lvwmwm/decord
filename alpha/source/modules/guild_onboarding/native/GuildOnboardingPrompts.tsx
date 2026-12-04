@@ -1,36 +1,36 @@
-// Module ID: 7526
-// Function ID: 7527
+// Module ID: 7591
+// Function ID: 7592
 // Name: GuildOnboardingPrompts
-// Dependencies: [32, 5, 19, 17, 5155, 6592, 5003, 5025, 5057, 7371, 7372, 7368, 1071, 21, 1098, 5154, 6845, 575, 1495, 5151, 5866, 5699, 1091, 504, 1632, 1504, 1657, 7376, 7377, 1415, 2026, 1257, 5535, 5698, 6787, 7527, 7528, 1256, 6549, 5672, 1112, 2]
+// Dependencies: [32, 5, 19, 17, 5219, 6656, 5067, 5089, 5121, 7436, 7437, 7433, 1071, 21, 1099, 5218, 6910, 575, 1496, 5215, 5930, 5763, 1091, 504, 1633, 1505, 1658, 7441, 7442, 1416, 2027, 1258, 5599, 5762, 6852, 7592, 7593, 1257, 6613, 5736, 1113, 2]
 // Exports: default
 
-// Module 7526 (GuildOnboardingPrompts)
+// Module 7591 (GuildOnboardingPrompts)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ColorUtils from "ColorUtils" /* 5151 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7368 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7372 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7376 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7377 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ColorUtils from "ColorUtils" /* 5215 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7433 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7437 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7441 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7442 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6592 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7371 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6656 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7436 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -693,7 +693,7 @@ export default function GuildOnboardingPrompt(guildId) {
             const tmp8 = guildId;
             if (currentPromptIdx < prompts.length - 1) {
               const obj3 = { step: currentPromptIdx + 1, required: prompts[currentPromptIdx + 1].required };
-              const track2 = tmp3(1257).track;
+              const track2 = tmp3(1258).track;
               const GUILD_ONBOARDING_STEP_VIEWED = tmp6.GUILD_ONBOARDING_STEP_VIEWED;
               AnalyticsUtilsDefault;
               const tmp7Result = AppAnalyticsUtils;

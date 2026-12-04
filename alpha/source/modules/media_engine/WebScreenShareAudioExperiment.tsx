@@ -1,10 +1,10 @@
-// Module ID: 5485
-// Function ID: 5486
+// Module ID: 5549
+// Function ID: 5550
 // Name: WebScreenShareAudioExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 5485 (WebScreenShareAudioExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5549 (WebScreenShareAudioExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

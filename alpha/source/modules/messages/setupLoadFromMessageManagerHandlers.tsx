@@ -1,13 +1,13 @@
-// Module ID: 20354
-// Function ID: 20355
+// Module ID: 20423
+// Function ID: 20424
 // Name: setupLoadFromMessageManagerHandlers
-// Dependencies: [8203, 5057, 1088, 2]
+// Dependencies: [8268, 5121, 1088, 2]
 // Exports: default
 
-// Module 20354 (setupLoadFromMessageManagerHandlers)
+// Module 20423 (setupLoadFromMessageManagerHandlers)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8268 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 let map, map1, set;

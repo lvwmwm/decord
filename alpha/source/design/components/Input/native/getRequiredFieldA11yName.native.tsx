@@ -1,11 +1,11 @@
-// Module ID: 6874
-// Function ID: 6875
+// Module ID: 6939
+// Function ID: 6940
 // Name: getRequiredFieldA11yName
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getRequiredFieldA11yName
 
-// Module 6874 (getRequiredFieldA11yName)
-import intl2 from "intl" /* 1112 */;
+// Module 6939 (getRequiredFieldA11yName)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Input/native/getRequiredFieldA11yName.native.tsx");

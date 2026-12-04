@@ -1,28 +1,28 @@
-// Module ID: 8587
-// Function ID: 8588
+// Module ID: 8652
+// Function ID: 8653
 // Name: transformContentInventoryEntryMessageComponent
-// Dependencies: [17, 2168, 2192, 1388, 2148, 8588, 5767, 1418, 8118, 8589, 8590, 5151, 8592, 1088, 1112, 8548, 7825, 6663, 7702, 8594, 8595, 8593, 2]
+// Dependencies: [17, 2169, 2193, 1389, 2149, 8653, 5831, 1419, 8183, 8654, 8655, 5215, 8657, 1088, 1113, 8613, 7890, 6727, 7767, 8659, 8660, 8658, 2]
 // Exports: transformToRowGeneratedContentInventoryEntryComponent
 
-// Module 8587 (transformContentInventoryEntryMessageComponent)
+// Module 8652 (transformContentInventoryEntryMessageComponent)
 import react_native from "react-native" /* 17 */;
-import intl5 from "intl" /* 1112 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import Constants from "Constants" /* 2148 */;
-import ColorUtils from "ColorUtils" /* 5151 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7702 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7825 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8118 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8548 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8588 */;
-import useAvatarColor from "useAvatarColor" /* 8589 */;
-import useHeroColors from "useHeroColors" /* 8590 */;
-import utils from "utils" /* 8592 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 8595 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl5 from "intl" /* 1113 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import Constants from "Constants" /* 2149 */;
+import ColorUtils from "ColorUtils" /* 5215 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7767 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7890 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8183 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8613 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8653 */;
+import useAvatarColor from "useAvatarColor" /* 8654 */;
+import useHeroColors from "useHeroColors" /* 8655 */;
+import utils from "utils" /* 8657 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 8660 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -105,7 +105,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           const items2 = [];
           const match = exec(str);
           if (null != match) {
-            const intl4 = tmp(1112).intl;
+            const intl4 = tmp(1113).intl;
             const obj2 = { seasonNum: match[1], episodeNum: match[2] };
             const formatToPlainStringResult = intl4.formatToPlainString(intl5.t.ijVm6y, obj2);
             let sum = formatToPlainStringResult;
@@ -116,8 +116,8 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const obj3 = { text: sum };
             items2.push(obj3);
           }
-          tmp50 = { imageUrl: tmp46, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp48, platformIconUrl: obj27.resolveAssetSource(tmp47(8594)).uri };
-          const obj4 = { imageUrl: tmp46, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp48, platformIconUrl: obj27.resolveAssetSource(tmp47(8594)).uri };
+          tmp50 = { imageUrl: tmp46, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp48, platformIconUrl: obj27.resolveAssetSource(tmp47(8659)).uri };
+          const obj4 = { imageUrl: tmp46, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp48, platformIconUrl: obj27.resolveAssetSource(tmp47(8659)).uri };
         }
         tmp21 = tmp50;
       } else if (ContentInventoryEntryType.ContentInventoryEntryType.TOP_ARTIST === content_type) {
@@ -135,14 +135,14 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const tmpResult36 = ColorUtils;
             items3[1] = tmpResult36.hexToRgba(secondaryColor3);
             const tmpResult37 = utils;
-            const trait = tmpResult37.getTrait(contentInventoryEntry, tmp(8593).ContentInventoryTraitType.AGGREGATE_COUNT);
+            const trait = tmpResult37.getTrait(contentInventoryEntry, tmp(8658).ContentInventoryTraitType.AGGREGATE_COUNT);
             let count;
             if (trait != null) {
               count = trait.count;
             }
             if (null != count) {
               const items4 = [];
-              const intl = tmp(1112).intl;
+              const intl = tmp(1113).intl;
               const obj5 = { count };
               const push2 = items4.push;
               const obj6 = { badgeUrl: Image.resolveAssetSource(AssetRegistryDefault3).uri, text: formatToPlainStringResult1 };
@@ -216,7 +216,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const items8 = [];
             const push = items8.push;
             const timestamp = message.timestamp;
-            const obj10 = { badgeUrl: obj.resolveAssetSource(tmp6(6663)).uri };
+            const obj10 = { badgeUrl: obj.resolveAssetSource(tmp6(6727)).uri };
             const time = timestamp.getTime();
             const obj11 = { text: tmpResult46.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time), ariaDescription: formatEntryTimestamp(contentInventoryEntry, locale, time, obj12) };
             const merged = Object.assign(obj10);
@@ -287,13 +287,13 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
         if (null != entryDuration) {
           const _Math = Math;
           const rounded = Math.round(entryDuration / tmp60(1088).Seconds.HOUR);
-          const intl2 = tmp(1112).intl;
+          const intl2 = tmp(1113).intl;
           const stringResult = intl2.string(intl5.t["/50eHi"]);
-          const intl3 = tmp(1112).intl;
+          const intl3 = tmp(1113).intl;
           const _HermesInternal2 = HermesInternal;
           const obj17 = { hours: rounded };
           const obj18 = { badgeUrl: Image.resolveAssetSource(AssetRegistryDefault3).uri, text: combined };
-          combined = "" + stringResult + " - " + intl3.formatToPlainString(tmp(1112).t.C0AxoR, obj17);
+          combined = "" + stringResult + " - " + intl3.formatToPlainString(tmp(1113).t.C0AxoR, obj17);
           const push4 = items10.push;
           push4(obj18);
         }

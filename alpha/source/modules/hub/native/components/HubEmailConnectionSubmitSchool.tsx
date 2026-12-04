@@ -1,26 +1,26 @@
-// Module ID: 13539
-// Function ID: 13540
+// Module ID: 13605
+// Function ID: 13606
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13516, 1071, 21, 5154, 575, 1504, 7255, 13532, 5825, 13526, 1187, 1112, 5672, 6871, 5686, 2]
+// Dependencies: [5, 32, 19, 17, 13582, 1071, 21, 5218, 575, 1505, 7320, 13598, 5889, 13592, 1188, 1113, 5736, 6936, 5750, 2]
 // Exports: default
 
-// Module 13539 (HubEmailConnectionSubmitSchool)
+// Module 13605 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import useNavigation from "useNavigation" /* 1504 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 6871 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
-import HubConstants from "HubConstants" /* 13516 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13526 */;
+import intl6 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 6936 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import HubConstants from "HubConstants" /* 13582 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13592 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, dependencyMap;
@@ -233,8 +233,8 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5686).Button;
-  intl5 = tmp2(1112).intl;
+  Button = tmp2(5750).Button;
+  intl5 = tmp2(1113).intl;
   items2[2] = closure_9(first1, obj12);
   return closure_9(HubEmailConnectionScreen, obj10);
 };

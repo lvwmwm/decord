@@ -1,10 +1,10 @@
-// Module ID: 12795
-// Function ID: 12796
+// Module ID: 12862
+// Function ID: 12863
 // Name: useAndroidOrientationSheetResync
-// Dependencies: [19, 1380, 2]
+// Dependencies: [19, 1381, 2]
 // Exports: default
 
-// Module 12795 (useAndroidOrientationSheetResync)
+// Module 12862 (useAndroidOrientationSheetResync)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 18257
-// Function ID: 18258
+// Module ID: 18322
+// Function ID: 18323
 // Name: WaterwheelsDiscoverAnalyticsSession
-// Dependencies: [5, 32, 1270, 2]
+// Dependencies: [5, 32, 1271, 2]
 
-// Module 18257 (WaterwheelsDiscoverAnalyticsSession)
-import v1 from "v1" /* 1270 */;
+// Module 18322 (WaterwheelsDiscoverAnalyticsSession)
+import v1 from "v1" /* 1271 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let _self, c1, map, previousSessionCount;
+let _self, c1, map, previousSessionCount, set;
 
 function getItemKey(loadId) {
   return "" + loadId.loadId + ":" + loadId.itemId;
@@ -37,39 +37,55 @@ class WaterwheelsDiscoverAnalyticsSession {
     if (arg1 === undefined) {
       tmp = closure_4;
     }
-    const merged = Object.assign({ visible: false, loadId: null, feedItems: null, dwellItems: null, activeImpressions: null, sessionId: null, sessionStartMs: 0, impressionCount: 0, dwellCount: 0, visibleItemsChangedCount: 0, interactionCount: 0, actionCount: 0, pendingActionGeneration: 0, latestDwellStartMs: 0 });
+    const merged = Object.assign({ visible: false, loadId: null, feedItems: null, dwellItems: null, seenItems: null, activeImpressions: null, sessionId: null, sessionStartMs: 0, lastActivityMs: 0, impressionCount: 0, uniqueImpressions: null, impressionItemTypes: null, feedReloadCount: 0, lastSessionLoadId: null, inactivityTimer: null, dwellCount: 0, visibleItemsChangedCount: 0, interactionCount: 0, actionCount: 0, pendingActionGeneration: 0, latestDwellStartMs: 0 });
     merged[2] = [];
     merged[3] = [];
-    merged[4] = new Map();
+    merged[4] = [];
+    merged[5] = new Map();
+    new Map();
+    merged[10] = new Set();
+    new Set();
+    merged[11] = new Set();
     merged.tracker = discoverAnalyticsTracker;
     merged.environment = tmp;
-    new Map();
+    new Set();
     return merged;
   }
-  setFeed(loadId, memo) {
+  setFeed(lastSessionLoadId, memo) {
     const self = this;
-    if (loadId !== this.loadId) {
+    const tmp = null != this.sessionId && null != lastSessionLoadId;
+    if (tmp) {
+      const tmp2 = null != self.lastSessionLoadId && lastSessionLoadId !== self.lastSessionLoadId;
+      if (tmp2) {
+        self.feedReloadCount = self.feedReloadCount + 1;
+      }
+      self.lastSessionLoadId = lastSessionLoadId;
+    }
+    if (lastSessionLoadId !== self.loadId) {
       self.endAllImpressions();
       self.dwellItems = [];
+      self.seenItems = [];
     }
-    self.loadId = loadId;
+    self.loadId = lastSessionLoadId;
     self.feedItems = memo;
     map = new Map(memo.map((loadId) => {
       const items = ["" + loadId.loadId + ":" + loadId.itemId, loadId];
       return items;
     }));
     self.dwellItems = self.getCurrentItems(self.dwellItems);
-    const tmp2 = self.activeImpressions[Symbol.iterator]();
-    while (tmp2 !== undefined) {
-      let tmp5 = _slicedToArray(tmp3, 2);
-      let tmp6 = tmp5[1];
-      let value = map.get(tmp5[0]);
+    self.seenItems = self.getCurrentItems(self.seenItems);
+    const tmp4 = self.activeImpressions[Symbol.iterator]();
+    while (tmp4 !== undefined) {
+      let tmp7 = _slicedToArray(tmp5, 2);
+      let tmp8 = tmp7[1];
+      let value = map.get(tmp7[0]);
       if (null != value) {
-        tmp6.item = tmp8;
+        tmp8.item = tmp10;
       }
       continue;
     }
-    if (self.visible) {
+    const tmp13 = self.visible && null != self.sessionId;
+    if (tmp13) {
       self.startDwell(self.dwellItems, "list", false);
     }
   }
@@ -78,9 +94,7 @@ class WaterwheelsDiscoverAnalyticsSession {
     if (visible !== this.visible) {
       self.visible = visible;
       if (visible) {
-        if (self.dwellItems.length > 0) {
-          self.startDwell(self.dwellItems, "focus", true);
-        }
+        self.recordActivity("focus");
       } else {
         self.endAllImpressions();
         self.endSession();
@@ -90,21 +104,37 @@ class WaterwheelsDiscoverAnalyticsSession {
   updateDwellItems(dwellItems) {
     const self = this;
     const currentItems = this.getCurrentItems(dwellItems);
+    dwellItems = this.dwellItems;
+    set = new Set(dwellItems.map(getItemKey));
     this.dwellItems = currentItems;
     if (this.visible) {
-      self.startDwell(currentItems, "list", false);
+      const tmp2 = (currentItems.length !== set.size || currentItems.some((loadId) => !set.has("" + loadId.loadId + ":" + loadId.itemId))) && null != self.sessionId;
+      if (tmp2) {
+        self.recordActivity();
+      }
+      if (null != self.sessionId) {
+        self.startDwell(currentItems, "list", false);
+      }
     }
   }
   trackSeenBatch(dwellItems) {
     const self = this;
     const currentItems = this.getCurrentItems(dwellItems);
-    const visible = this.visible && 0 !== currentItems.length;
-    if (visible) {
-      self.report(() => {
-        const tracker = self.tracker;
-        const obj = { items: currentItems };
-        return tracker.seenBatch(obj);
-      });
+    const seenItems = this.seenItems;
+    set = new Set(seenItems.map(getItemKey));
+    this.seenItems = currentItems;
+    if (this.visible) {
+      const tmp2 = (currentItems.length !== set.size || currentItems.some((loadId) => !set.has("" + loadId.loadId + ":" + loadId.itemId))) && null != self.sessionId;
+      if (tmp2) {
+        self.recordActivity();
+      }
+      if (currentItems.length > 0) {
+        self.report(() => {
+          const tracker = self.tracker;
+          const obj = { items: currentItems };
+          return tracker.seenBatch(obj);
+        });
+      }
     }
   }
   trackAction(dependencyMap, discoverActionParameters, button) {
@@ -124,6 +154,7 @@ class WaterwheelsDiscoverAnalyticsSession {
     let pendingActionGeneration;
     let c0;
     if (self.visible) {
+      self.recordActivity();
       const ensureSessionResult = self.ensureSession();
       c3 = ensureSessionResult;
       const activeImpressions = self.activeImpressions;
@@ -182,6 +213,32 @@ class WaterwheelsDiscoverAnalyticsSession {
       }
     }
   }
+  recordActivity(focus) {
+    const self = this;
+    let str = focus;
+    if (focus === undefined) {
+      str = "list";
+    }
+    if (self.visible) {
+      const tmp2 = null == self.sessionId;
+      self.ensureSession();
+      const environment = self.environment;
+      self.lastActivityMs = environment.now();
+      if (tmp2) {
+        self.startDwell(self.dwellItems, str, "focus" === str);
+      }
+      if (null != self.inactivityTimer) {
+        const environment2 = self.environment;
+        environment2.clearTimer(self.inactivityTimer);
+      }
+      const environment3 = self.environment;
+      self.inactivityTimer = environment3.setTimer(() => {
+        self.inactivityTimer = null;
+        self.endAllImpressions();
+        self.endSession(self.lastActivityMs);
+      }, 300000);
+    }
+  }
   invalidatePendingActions() {
     this.pendingActionGeneration = this.pendingActionGeneration + 1;
   }
@@ -190,6 +247,7 @@ class WaterwheelsDiscoverAnalyticsSession {
     this.endAllImpressions();
     this.endSession();
     this.dwellItems = [];
+    this.seenItems = [];
   }
   getCurrentItems(dwellItems) {
     const self = this;
@@ -209,6 +267,7 @@ class WaterwheelsDiscoverAnalyticsSession {
     });
   }
   ensureSession() {
+    let environment2;
     const self = this;
     if (null != this.sessionId) {
       return self.sessionId;
@@ -216,7 +275,7 @@ class WaterwheelsDiscoverAnalyticsSession {
       const environment = self.environment;
       const id = environment.createId();
       self.sessionId = id;
-      const environment2 = self.environment;
+      ({ loadId: self.lastSessionLoadId, environment: environment2 } = self);
       self.sessionStartMs = environment2.now();
       self.report(() => {
         const tracker = self.tracker;
@@ -275,25 +334,29 @@ class WaterwheelsDiscoverAnalyticsSession {
     environment3 = this.environment;
     return obj;
   }
-  trackDwell1s(arg0, arg1) {
+  trackDwell1s(arg0, item) {
     const self = this;
-    let closure_1 = arg1;
-    arg1.dwell1sTimer = null;
+    let closure_1 = item;
+    item.dwell1sTimer = null;
     const sessionId = this.sessionId;
     let tmp = this.visible && null != sessionId;
     if (tmp) {
       const activeImpressions = self.activeImpressions;
-      tmp = activeImpressions.get(arg0) === arg1;
+      tmp = activeImpressions.get(arg0) === item;
     }
     if (tmp) {
       const sum = self.impressionCount + 1;
       self.impressionCount = sum;
-      arg1.sessionImpressionIndex = sum;
+      item.sessionImpressionIndex = sum;
+      const uniqueImpressions = self.uniqueImpressions;
+      uniqueImpressions.add(arg0);
+      const impressionItemTypes = self.impressionItemTypes;
+      impressionItemTypes.add(item.item.cardType);
       self.report(() => {
         const tracker = self.tracker;
         const dwell1s = tracker.dwell1s;
         const obj = { isDwelling: true };
-        const merged = Object.assign(self.toImpressionEvent(sessionId, closure_1));
+        const merged = Object.assign(self.toImpressionEvent(sessionId, item));
         return dwell1s(obj);
       });
     }
@@ -340,17 +403,37 @@ class WaterwheelsDiscoverAnalyticsSession {
     return obj;
   }
   endSession() {
-    let environment;
+    let items;
     const self = this;
-    const sessionId = this.sessionId;
+    let nowResult = arg0;
+    if (arg0 === undefined) {
+      const environment = self.environment;
+      nowResult = environment.now();
+    }
+    let obj;
+    if (null != self.inactivityTimer) {
+      const environment2 = self.environment;
+      environment2.clearTimer(self.inactivityTimer);
+      self.inactivityTimer = null;
+    }
+    const sessionId = self.sessionId;
     if (null != sessionId) {
-      const obj = { sessionId, loadId: null, startMs: null, endMs: environment.now(), impressionCount: null, dwellCount: null, visibleItemsChangedCount: null, interactionCount: null, latestDwellStartMs: null, previousSessionCount };
-      ({ loadId: obj.loadId, sessionStartMs: obj.startMs, environment } = self);
-      ({ impressionCount: obj.impressionCount, dwellCount: obj.dwellCount, visibleItemsChangedCount: obj.visibleItemsChangedCount, interactionCount: obj.interactionCount, latestDwellStartMs: obj.latestDwellStartMs } = self);
+      obj = { sessionId, loadId: null, startMs: null, endMs: nowResult, impressionCount: self.impressionCount, uniqueImpressionCount: self.uniqueImpressions.size, impressionItemTypes: items, feedReloadCount: null, dwellCount: null, visibleItemsChangedCount: null, interactionCount: null, latestDwellStartMs: null, previousSessionCount };
+      ({ loadId: obj.loadId, sessionStartMs: obj.startMs } = self);
+      items = [];
+      HermesBuiltin.arraySpread(items, self.impressionItemTypes, 0);
+      ({ feedReloadCount: obj.feedReloadCount, dwellCount: obj.dwellCount, visibleItemsChangedCount: obj.visibleItemsChangedCount, interactionCount: obj.interactionCount, latestDwellStartMs: obj.latestDwellStartMs } = self);
       previousSessionCount = previousSessionCount + 1;
       self.sessionId = null;
       self.sessionStartMs = 0;
+      self.lastActivityMs = 0;
       self.impressionCount = 0;
+      const uniqueImpressions = self.uniqueImpressions;
+      uniqueImpressions.clear();
+      const impressionItemTypes = self.impressionItemTypes;
+      impressionItemTypes.clear();
+      self.feedReloadCount = 0;
+      self.lastSessionLoadId = null;
       self.dwellCount = 0;
       self.visibleItemsChangedCount = 0;
       self.interactionCount = 0;

@@ -1,16 +1,16 @@
-// Module ID: 20925
-// Function ID: 20926
+// Module ID: 20997
+// Function ID: 20998
 // Name: SocialRpcNetworkConfigManager
-// Dependencies: [17, 2192, 502, 1257, 1286, 7522, 1380, 2]
+// Dependencies: [17, 2193, 502, 1258, 1287, 7587, 1381, 2]
 
-// Module 20925 (SocialRpcNetworkConfigManager)
+// Module 20997 (SocialRpcNetworkConfigManager)
 import react_native from "react-native" /* 17 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 import size from "module_2" /* 2 */;
 
 function updateSocialRpcNetworkConfig() {

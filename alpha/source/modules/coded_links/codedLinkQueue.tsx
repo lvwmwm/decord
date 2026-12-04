@@ -1,17 +1,17 @@
-// Module ID: 20343
-// Function ID: 20344
+// Module ID: 20412
+// Function ID: 20413
 // Name: codedLinkQueue
-// Dependencies: [3, 20344, 2]
+// Dependencies: [3, 20413, 2]
 // Exports: queueMessageLinkFetch
 
-// Module 20343 (codedLinkQueue)
+// Module 20412 (codedLinkQueue)
 import LoggerDefault from "Logger" /* 3 */;
-import _modDef20344 from "module_20344" /* 20344 */;
+import _modDef20413 from "module_20413" /* 20413 */;
 import size from "module_2" /* 2 */;
 
 const logger = new LoggerDefault("codedLinkQueue");
 const tmp2 = new LoggerDefault("codedLinkQueue");
-const obj = new _modDef20344({ concurrency: 5, intervalCap: 10, interval: 2000 });
+const obj = new _modDef20413({ concurrency: 5, intervalCap: 10, interval: 2000 });
 obj.on("add", () => {
   if (obj.size > 0) {
     logger.warn("Message link fetch queue backlog:", tmp.size);

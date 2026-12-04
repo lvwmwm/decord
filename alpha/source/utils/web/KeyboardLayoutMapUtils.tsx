@@ -1,18 +1,18 @@
-// Module ID: 15765
-// Function ID: 15766
+// Module ID: 15833
+// Function ID: 15834
 // Name: KeyboardLayoutMapUtils
-// Dependencies: [32, 5, 1362, 9676, 3, 1380, 15764, 510, 2]
+// Dependencies: [32, 5, 1363, 9739, 3, 1381, 15832, 510, 2]
 // Exports: __DEV_overrideLayoutMapKey, getKeyboardEventShapeFromAny, getKeyboardEventShapeFromKey, getKeyboardEventShapeFromKeycode, getLayoutMap, initializeKeyboardMapper, resetKeyboardMapper
 
-// Module 15765 (KeyboardLayoutMapUtils)
+// Module 15833 (KeyboardLayoutMapUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import keyCodeDefault from "keyCode" /* 15764 */;
+import keyCodeDefault from "keyCode" /* 15832 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import KeyboardConstants from "KeyboardConstants" /* 9676 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
+import KeyboardConstants from "KeyboardConstants" /* 9739 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c4, c5;
@@ -23,7 +23,7 @@ let WindowsKeyToCode;
 function createKeyboardMapper() {
   return obj(...arguments);
 }
-const f110921 = (item) => {
+const f111223 = (item) => {
   let tmp;
   [tmp, obj] = item;
   const items = [tmp, ];
@@ -389,8 +389,8 @@ class DiscordKeyboardLayoutMap {
     }
     obj = Object.create(new.target.prototype);
     const entries = Object.entries(tmp);
-    obj.map = new Map(entries.map(f110921));
-    new Map(entries.map(f110921));
+    obj.map = new Map(entries.map(f111223));
+    new Map(entries.map(f111223));
     return obj;
   }
   get(arg0) {
@@ -430,7 +430,7 @@ Object.defineProperty(DiscordKeyboardLayoutMap.prototype, "size", {
 });
 obj = Object.create(DiscordKeyboardLayoutMap.prototype);
 let entries = Object.entries(frozen);
-let map = new Map(entries.map(f110921));
+let map = new Map(entries.map(f111223));
 obj.map = map;
 let c15 = "keyboard-layout-map";
 class BaseKeyboardMapper {

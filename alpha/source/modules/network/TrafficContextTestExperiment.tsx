@@ -1,10 +1,10 @@
-// Module ID: 20191
-// Function ID: 20192
+// Module ID: 20260
+// Function ID: 20261
 // Name: TrafficContextTestExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 20191 (TrafficContextTestExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20260 (TrafficContextTestExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-12-super-lettuce", kind: "user", defaultConfig: { tc: null }, variations: { 0: { tc: null }, 1: { tc: "sl-v1" } } };

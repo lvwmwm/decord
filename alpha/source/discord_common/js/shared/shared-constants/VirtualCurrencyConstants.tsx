@@ -1,9 +1,9 @@
-// Module ID: 15012
-// Function ID: 15013
+// Module ID: 15082
+// Function ID: 15083
 // Name: VirtualCurrencyConstants
 // Dependencies: [2]
 
-// Module 15012 (VirtualCurrencyConstants)
+// Module 15082 (VirtualCurrencyConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/VirtualCurrencyConstants.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 19359
-// Function ID: 19360
+// Module ID: 19427
+// Function ID: 19428
 // Name: ConjurePlanCommandText
-// Dependencies: [19, 6634, 21, 5154, 575, 5672, 19343, 2]
+// Dependencies: [19, 6698, 21, 5218, 575, 5736, 19411, 2]
 // Exports: ConjurePlanCommandMarkup, ConjurePlanCommandText
 
-// Module 19359 (ConjurePlanCommandText)
+// Module 19427 (ConjurePlanCommandText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6634 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6698 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -50,9 +50,9 @@ export function ConjurePlanCommandText(text) {
   let commandNames;
   text = text.text;
   ({ commandNames, size } = text);
-  const obj = size(19343);
+  const obj = size(19411);
   const conjurePlanCommandPattern = obj.useConjurePlanCommandPattern(commandNames);
-  const obj2 = size(19343);
+  const obj2 = size(19411);
   const result = obj2.splitConjurePlanCommandText(text, conjurePlanCommandPattern);
   if (null != result) {
     text = result.map((kind) => {
@@ -78,7 +78,7 @@ export function ConjurePlanCommandMarkup(markup) {
   return conjurePlanCommandPattern.useMemo(() => {
     let mapped;
     let validElement;
-    const f118967 = (icon) => {
+    const f119314 = (icon) => {
       let Children;
       let cloneElement;
       let cloneElementResult;
@@ -107,7 +107,7 @@ export function ConjurePlanCommandMarkup(markup) {
           cloneElementResult = mapped;
           if (null != mapped.props.children) {
             ({ Children, cloneElement } = tmp11);
-            cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, f118967));
+            cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, f119314));
           }
         }
       }
@@ -119,7 +119,7 @@ export function ConjurePlanCommandMarkup(markup) {
       let closure_0 = tmp;
       let closure_1 = size;
       const Children = react.Children;
-      mapped = Children.map(markup, f118967);
+      mapped = Children.map(markup, f119314);
     }
     return mapped;
   }, items);

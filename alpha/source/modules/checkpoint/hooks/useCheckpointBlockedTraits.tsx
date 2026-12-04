@@ -1,14 +1,14 @@
-// Module ID: 12409
-// Function ID: 12410
+// Module ID: 12476
+// Function ID: 12477
 // Name: useCheckpointBlockedTraits
-// Dependencies: [1388, 12362, 504, 2112, 6126, 6125, 2]
+// Dependencies: [1389, 12429, 504, 2113, 6190, 6189, 2]
 // Exports: default
 
-// Module 12409 (useCheckpointBlockedTraits)
+// Module 12476 (useCheckpointBlockedTraits)
 import get_initialized from "get initialized" /* 504 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6125 */;
-import UserStore from "UserStore" /* 1388 */;
-import CheckpointStore from "CheckpointStore" /* 12362 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
+import UserStore from "UserStore" /* 1389 */;
+import CheckpointStore from "CheckpointStore" /* 12429 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/checkpoint/hooks/useCheckpointBlockedTraits.tsx");

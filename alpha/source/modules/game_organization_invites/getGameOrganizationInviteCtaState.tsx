@@ -1,12 +1,12 @@
-// Module ID: 11339
-// Function ID: 11340
+// Module ID: 11406
+// Function ID: 11407
 // Name: getGameOrganizationInviteCtaState
-// Dependencies: [1112, 2707, 2]
+// Dependencies: [1113, 2708, 2]
 // Exports: default
 
-// Module 11339 (getGameOrganizationInviteCtaState)
-import intl6 from "intl" /* 1112 */;
-import _modDef2707 from "module_2707" /* 2707 */;
+// Module 11406 (getGameOrganizationInviteCtaState)
+import intl6 from "intl" /* 1113 */;
+import _modDef2708 from "module_2708" /* 2708 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteCtaState.tsx");
@@ -22,7 +22,7 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
   if (displayNoun.accepted) {
     let obj3;
     if (displayNoun.canGoToGuild) {
-      const obj2 = { kind: "go_to_server", label: intl5.string(_modDef2707.H1wMHV), actionable: true };
+      const obj2 = { kind: "go_to_server", label: intl5.string(_modDef2708.H1wMHV), actionable: true };
       intl5 = intl6.intl;
       obj3 = obj2;
     } else {
@@ -33,7 +33,7 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
   } else if (tmp2) {
     const intl3 = intl6.intl;
     const formatToPlainString2 = intl3.formatToPlainString;
-    const rMimTG = _modDef2707.rMimTG;
+    const rMimTG = _modDef2708.rMimTG;
     if (str == null) {
       str = "other";
     }
@@ -41,14 +41,14 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
     obj = obj4;
     obj5 = { displayNoun: str };
   } else if (tmp) {
-    const obj6 = { kind: "awaiting", label: intl2.string(_modDef2707.OkMPbI), actionable: false };
+    const obj6 = { kind: "awaiting", label: intl2.string(_modDef2708.OkMPbI), actionable: false };
     intl2 = intl6.intl;
     obj = obj6;
   } else {
     const intl = intl6.intl;
     const formatToPlainString = intl.formatToPlainString;
     let str2 = str;
-    const prop = _modDef2707["Cz/ZUM"];
+    const prop = _modDef2708["Cz/ZUM"];
     if (str == null) {
       str2 = "other";
     }

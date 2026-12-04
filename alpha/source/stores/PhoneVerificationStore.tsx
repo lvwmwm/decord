@@ -1,9 +1,9 @@
-// Module ID: 20467
-// Function ID: 20468
+// Module ID: 20539
+// Function ID: 20540
 // Name: PhoneVerificationStore
 // Dependencies: [504, 572, 2]
 
-// Module 20467 (PhoneVerificationStore)
+// Module 20539 (PhoneVerificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

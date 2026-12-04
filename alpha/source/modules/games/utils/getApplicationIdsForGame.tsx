@@ -1,12 +1,12 @@
-// Module ID: 9799
-// Function ID: 9800
+// Module ID: 9862
+// Function ID: 9863
 // Name: getApplicationIdsForGame
-// Dependencies: [2168, 2144, 504, 2]
+// Dependencies: [2169, 2145, 504, 2]
 // Exports: default, useApplicationIdsForGame
 
-// Module 9799 (getApplicationIdsForGame)
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import GameStore from "GameStore" /* 2144 */;
+// Module 9862 (getApplicationIdsForGame)
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

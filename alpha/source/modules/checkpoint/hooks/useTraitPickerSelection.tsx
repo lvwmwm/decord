@@ -1,18 +1,18 @@
-// Module ID: 12671
-// Function ID: 12672
+// Module ID: 12738
+// Function ID: 12739
 // Name: useTraitPickerSelection
-// Dependencies: [19, 1388, 12362, 6448, 6125, 6188, 504, 12672, 2112, 12360, 2]
+// Dependencies: [19, 1389, 12429, 6512, 6189, 6252, 504, 12739, 2113, 12427, 2]
 // Exports: useTraitPickerSelection
 
-// Module 12671 (useTraitPickerSelection)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6125 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6448 */;
-import Tracking from "Tracking" /* 12360 */;
-import useTraitPickerOptions from "useTraitPickerOptions" /* 12672 */;
+// Module 12738 (useTraitPickerSelection)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
+import Tracking from "Tracking" /* 12427 */;
+import useTraitPickerOptions from "useTraitPickerOptions" /* 12739 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import CheckpointStore from "CheckpointStore" /* 12362 */;
+import UserStore from "UserStore" /* 1389 */;
+import CheckpointStore from "CheckpointStore" /* 12429 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

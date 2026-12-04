@@ -1,20 +1,20 @@
-// Module ID: 5762
-// Function ID: 5763
+// Module ID: 5826
+// Function ID: 5827
 // Name: MediaPostEmbedUtils
-// Dependencies: [5025, 5096, 1388, 1071, 5763, 1112, 5767, 1415, 1406, 5768, 5769, 5716, 2]
+// Dependencies: [5089, 5160, 1389, 1071, 5827, 1113, 5831, 1416, 1407, 5832, 5833, 5780, 2]
 // Exports: canUseMediaPostEmbed, getMediaPostEmbedChannelId, getMediaPostEmbedChannelPath, getMediaPostEmbedCommonData
 
-// Module 5762 (MediaPostEmbedUtils)
-import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import LinkUtils from "LinkUtils" /* 5716 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5763 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import findCodedLinks from "findCodedLinks" /* 5769 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 5826 (MediaPostEmbedUtils)
+import FlagUtils from "FlagUtils" /* 1407 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import LinkUtils from "LinkUtils" /* 5780 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5827 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import findCodedLinks from "findCodedLinks" /* 5833 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,9 +52,9 @@ export function getMediaPostEmbedCommonData(arg0) {
     if (!canAccess) {
       has_media_attachment = mediaPostEmbedData.has_media_attachment;
     }
-    const intl = tmp18(1112).intl;
+    const intl = tmp18(1113).intl;
     const string = intl.string;
-    const t = tmp18(1112).t;
+    const t = tmp18(1113).t;
     if (canAccess) {
       stringResult = string(t.UsZEBI);
     } else {
@@ -108,8 +108,8 @@ export function getMediaPostEmbedCommonData(arg0) {
     const obj8 = { title: str, subtitle: mediaPostEmbedData.description, ctaText: stringResult, coverImage: thumbnailImage, coverImageOverlayText: stringResult1, parentChannelId: null, threadId: null, postThread, messageId: mediaPostEmbedData.message_id, canAccess, guildId: mediaPostEmbedData.guild_id, guildName: name1, authorId: author_id, authorName: name, channelName, avatarUrl: avatarURL, shouldShowBlurredThumbnailImage: has_media_attachment, shouldContainMediaWithBackground: flag, shouldSpoiler: hasFlagResult, obscureAwaitingScan: false, flags: null, contentScanVersion: null };
     stringResult1 = undefined;
     if (has_media_attachment) {
-      const intl2 = tmp18(1112).intl;
-      stringResult1 = intl2.string(tmp18(1112).t.Yonlia);
+      const intl2 = tmp18(1113).intl;
+      stringResult1 = intl2.string(tmp18(1113).t.Yonlia);
     }
     ({ parent_channel_id: obj4.parentChannelId, channel_id: obj4.threadId } = mediaPostEmbedData);
     name1 = undefined;

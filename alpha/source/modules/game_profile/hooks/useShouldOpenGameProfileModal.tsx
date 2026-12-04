@@ -1,17 +1,17 @@
-// Module ID: 9292
-// Function ID: 9293
+// Module ID: 9355
+// Function ID: 9356
 // Name: useShouldOpenGameProfileModal
-// Dependencies: [19, 2144, 1071, 1257, 1406, 9293, 6740, 9294, 38, 2]
+// Dependencies: [19, 2145, 1071, 1258, 1407, 9356, 6804, 9357, 38, 2]
 // Exports: default, gameIdIsAcceptable, gameIsAcceptable, isGameDisabled, trackEntryPoint
 
-// Module 9292 (useShouldOpenGameProfileModal)
+// Module 9355 (useShouldOpenGameProfileModal)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import FlagUtilsAll from "FlagUtils" /* 1406 */;
-import GameFlags from "GameFlags" /* 9293 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import FlagUtilsAll from "FlagUtils" /* 1407 */;
+import GameFlags from "GameFlags" /* 9356 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2144 */;
+import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,14 +81,14 @@ export default function useShouldOpenGameProfileModal(applicationId) {
           items1.push(obj.Disabled);
         }
         tmp14 = items1;
-        const tmp21Result = tmp21(6740);
+        const tmp21Result = tmp21(6804);
         if (tmp21Result.isAgeRestrictedContentClassification(gameRecord.contentClassification)) {
           items1.push(obj.NSFW);
           tmp14 = items1;
         }
       }
       obj = { game_profile_available: tmp10, application_id: id, rejection_reason: tmp14, source: tmp7 };
-      const tmp5Result = tmp5(1257);
+      const tmp5Result = tmp5(1258);
       tmp5Result.track(AnalyticEvents.GAME_PROFILE_ENTRY_POINT_AVAILABLE, obj);
       tmp.current = true;
     }
@@ -121,7 +121,7 @@ export function gameIsAcceptable(gameFlags) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp8Result = tmp8(6740);
+    const tmp8Result = tmp8(6804);
     if (tmp8Result.isAgeRestrictedContentClassification(gameFlags.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;
@@ -143,7 +143,7 @@ export function gameIdIsAcceptable(arg0) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp9Result = tmp9(6740);
+    const tmp9Result = tmp9(6804);
     if (tmp9Result.isAgeRestrictedContentClassification(game.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;

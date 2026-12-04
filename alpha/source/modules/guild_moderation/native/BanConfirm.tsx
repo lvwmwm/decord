@@ -1,20 +1,20 @@
-// Module ID: 12258
-// Function ID: 12259
+// Module ID: 12325
+// Function ID: 12326
 // Name: BanConfirm
-// Dependencies: [32, 19, 17, 5025, 1388, 21, 1112, 1088, 5154, 575, 7255, 11271, 504, 6541, 5866, 12259, 5672, 5210, 6848, 6851, 7357, 5686, 2]
+// Dependencies: [32, 19, 17, 5089, 1389, 21, 1113, 1088, 5218, 575, 7320, 11338, 504, 6605, 5930, 12326, 5736, 5274, 6913, 6916, 7422, 5750, 2]
 
-// Module 12258 (BanConfirm)
+// Module 12325 (BanConfirm)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl7 from "intl" /* 1112 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import intl7 from "intl" /* 1113 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
+import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function BanConfirm(arg0) {
   let tmp4Result5;
   let tmp4Result6;
   let v8jV9fx;
-  const f103777 = () => ({ banning: false, banError: false });
+  const f104066 = () => ({ banning: false, banError: false });
   ({ guildId: require, userId: importDefault, onBan } = arg0);
   let stateFromStores1;
   c7 = undefined;
@@ -146,10 +146,10 @@ const memoResult = react.memo(function BanConfirm(arg0) {
   stateFromStores1 = obj3.useStateFromStores(items2, () => UserStore.getUser(importDefault));
   ref = stateFromStores1.useRef(0);
   const ref2 = stateFromStores1.useRef("");
-  [tmp11, c7] = stateFromStores(stateFromStores1.useState(f103777), 2);
+  [tmp11, c7] = stateFromStores(stateFromStores1.useState(f104066), 2);
   const items3 = [stateFromStores, stateFromStores1, onBan];
   let tmp14Result2 = null;
-  const tmp10 = stateFromStores(stateFromStores1.useState(f103777), 2);
+  const tmp10 = stateFromStores(stateFromStores1.useState(f104066), 2);
   if (null != stateFromStores1) {
     tmp14Result2 = null;
     if (null != stateFromStores) {

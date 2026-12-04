@@ -1,9 +1,9 @@
-// Module ID: 12738
-// Function ID: 12739
+// Module ID: 12805
+// Function ID: 12806
 // Name: TypingActionCreators
 // Dependencies: [572, 2]
 
-// Module 12738 (TypingActionCreators)
+// Module 12805 (TypingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

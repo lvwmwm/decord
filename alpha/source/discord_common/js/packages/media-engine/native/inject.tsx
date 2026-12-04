@@ -1,10 +1,10 @@
-// Module ID: 2137
-// Function ID: 2138
+// Module ID: 2138
+// Function ID: 2139
 // Name: inject
 // Dependencies: [2]
 // Exports: getOpenH264LibraryPath, getVoiceEngine, inject, setProcessPriority, supported, supportsFeature
 
-// Module 2137 (inject)
+// Module 2138 (inject)
 import size from "module_2" /* 2 */;
 
 let voiceEngine;

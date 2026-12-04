@@ -1,27 +1,27 @@
-// Module ID: 14926
-// Function ID: 14927
+// Module ID: 14996
+// Function ID: 14997
 // Name: GuildBoostingMarketingCtaBar
-// Dependencies: [32, 19, 17, 1388, 8409, 1071, 1390, 21, 1088, 5154, 575, 1187, 1657, 5698, 7569, 7596, 563, 13836, 8518, 8414, 2177, 1401, 13904, 13906, 5699, 14927, 5672, 1112, 6611, 6768, 13891, 13335, 14930, 14931, 5686, 6001, 10248, 14932, 10030, 2]
+// Dependencies: [32, 19, 17, 1389, 8474, 1071, 1391, 21, 1088, 5218, 575, 1188, 1658, 5762, 7634, 7661, 563, 13901, 8583, 8479, 2178, 1402, 13969, 13971, 5763, 14997, 5736, 1113, 6675, 6833, 13956, 13401, 15000, 15001, 5750, 6065, 10315, 15002, 10095, 2]
 // Exports: default
 
-// Module 14926 (GuildBoostingMarketingCtaBar)
+// Module 14996 (GuildBoostingMarketingCtaBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6001 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10248 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6065 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8409 */;
+import UserStore from "UserStore" /* 1389 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8474 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5154 */;
-import native from "native" /* 1187 */;
+import createStyles_mod from "createStyles" /* 5218 */;
+import native from "native" /* 1188 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, num;
@@ -39,7 +39,7 @@ function useBoostCountAnimatedStyles(arg0) {
   let tmp2;
   let tmp3;
   let tmp4;
-  let tmp = _mod1657;
+  let tmp = _mod1658;
   const items = [closure_16, , ];
   const useAnimatedStyle = tmp.useAnimatedStyle;
   items[1] = timing_timing.withTiming;
@@ -126,8 +126,8 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
   const tmp2 = analyticsLocations(stateFromStores1.useState(false), 2);
   const first = tmp2[0];
   dependencyMap = tmp2[1];
-  const tmp6 = first(7569);
-  analyticsLocations = tmp6(first(7596).BOOSTED_GUILD_PERKS_MODAL).analyticsLocations;
+  const tmp6 = first(7634);
+  analyticsLocations = tmp6(first(7661).BOOSTED_GUILD_PERKS_MODAL).analyticsLocations;
   let obj = guild(563);
   const items = [ref];
   const stateFromStores = obj.useStateFromStores(items, () => ref.getCurrentUser());
@@ -142,11 +142,11 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
   }, items2);
   const tmp11 = useBoostCountAnimatedStyles(first);
   const tmp12 = useBoostCountAnimatedStyles(!first);
-  const tmp13 = first(13836);
-  const tmp13Result = tmp13(fractionalPremiumInfo.endsAt, guild(13836).CountDownMessageTypes.LONG_TIME_LEFT);
-  let obj3 = guild(8518);
+  const tmp13 = first(13901);
+  const tmp13Result = tmp13(fractionalPremiumInfo.endsAt, guild(13901).CountDownMessageTypes.LONG_TIME_LEFT);
+  let obj3 = guild(8583);
   const isInReverseTrial = obj3.useIsInReverseTrial();
-  const total = first(8414)(premiumGroupRole.guild.id).total;
+  const total = first(8479)(premiumGroupRole.guild.id).total;
   ref = stateFromStores1.useRef(-1);
   const items3 = [first, memo];
   const effect = stateFromStores1.useEffect(() => {
@@ -161,21 +161,21 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
       window.clearTimeout(ref.current);
     };
   }, items3);
-  let obj4 = first(2177);
+  let obj4 = first(2178);
   const isPremiumResult = obj4.isPremium(stateFromStores);
-  if (premiumGroupRole === guild(1401).PremiumSubscriptionGroupRole.MEMBER) {
+  if (premiumGroupRole === guild(1402).PremiumSubscriptionGroupRole.MEMBER) {
     const obj5 = { style: tmp.boostingUnavailablePill };
-    tmp19 = closure_12(tmp4(13904), obj5);
+    tmp19 = closure_12(tmp4(13969), obj5);
   } else {
     tmp19 = null;
     if (fractionalPremiumInfo.fractionalState !== FractionalPremiumStates.NONE) {
       const obj6 = { fpDurationText: tmp13Result, isInReverseTrial, style: tmp.boostingUnavailablePill };
-      tmp19 = closure_12(tmp4(13906), obj6);
+      tmp19 = closure_12(tmp4(13971), obj6);
     }
   }
   const obj7 = { onLayout, angle: 160, angleCenter: { x: 0.5, y: 0.5 }, colors: items4, locations: [0, 0.3221, 0.429, 0.7606, 1], useAngle: true, style: tmp.gradient, children: closure_13(tmp4Result3, obj8) };
   items4 = [, , , , ];
-  const tmp4Result = first(5699);
+  const tmp4Result = first(5763);
   items4[0] = first(575).unsafe_rawColors.PREMIUM_TIER_0_HEADER_GRADIENT_1;
   items4[1] = first(575).unsafe_rawColors.PREMIUM_TIER_0_HEADER_GRADIENT_2;
   items4[2] = first(575).unsafe_rawColors.PREMIUM_TIER_0_HEADER_GRADIENT_3;
@@ -183,15 +183,15 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
   items4[4] = first(575).unsafe_rawColors.PREMIUM_TIER_0_HEADER_GRADIENT_5;
   obj8 = { angle: 0, angleCenter: { x: 0.5, y: 0.5 }, colors: ["rgba(0, 0, 0, 0.7)", "rgba(0, 0, 0, 0)"], locations: [0.12, 0.5], useAngle: true, style: tmp.gradient, children: items5 };
   items5 = [, , , ];
-  tmp4Result3 = first(5699);
-  items5[0] = closure_12(first(14927), { guild });
+  tmp4Result3 = first(5763);
+  items5[0] = closure_12(first(14997), { guild });
   const obj9 = { style: tmp.headerContent, children: items6 };
-  const obj10 = { style: tmp.heading, color: "text-overlay-light", variant: "display-sm", children: intl.string(guild(1112).t["AF+Tyh"]) };
-  const Heading = tmp7(5672).Heading;
-  intl = tmp7(1112).intl;
+  const obj10 = { style: tmp.heading, color: "text-overlay-light", variant: "display-sm", children: intl.string(guild(1113).t["AF+Tyh"]) };
+  const Heading = tmp7(5736).Heading;
+  intl = tmp7(1113).intl;
   items6 = [closure_12(Heading, obj10), , , , ];
-  const obj11 = { style: tmp.guildIcon, textStyle: tmp.guildIconText, guild, size: guild(6611).GuildIconSizes.LARGE };
-  const tmp4Result4 = first(6611);
+  const obj11 = { style: tmp.guildIcon, textStyle: tmp.guildIconText, guild, size: guild(6675).GuildIconSizes.LARGE };
+  const tmp4Result4 = first(6675);
   items6[1] = closure_12(tmp4Result4, obj11);
   const obj12 = {
     onPress: function handleBoostCountPress() {
@@ -200,30 +200,30 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
     },
     children: items7
   };
-  const PressableOpacity = tmp7(6768).PressableOpacity;
+  const PressableOpacity = tmp7(6833).PressableOpacity;
   items7 = [, ];
   const obj13 = { style: tmp.guildName, color: "text-overlay-light", variant: "body-md/semibold", children: guild.name };
-  items7[0] = closure_12(guild(5672).Text, obj13);
+  items7[0] = closure_12(guild(5736).Text, obj13);
   const obj15 = { style: items8, children: items9 };
   items8 = [tmp12, tmp.totalBoostCountWrapper];
   const obj14 = { style: tmp.guildBoostCountWrapper, children: items10 };
-  View = tmp4(1657).View;
-  const obj16 = { style: tmp.guildBoostCountIcon, source: first(13891), color: first(575).unsafe_rawColors.GUILD_BOOSTING_PINK, size: guild(1187).Icon.Sizes.SMALL };
-  const Icon = tmp7(1187).Icon;
+  View = tmp4(1658).View;
+  const obj16 = { style: tmp.guildBoostCountIcon, source: first(13956), color: first(575).unsafe_rawColors.GUILD_BOOSTING_PINK, size: guild(1188).Icon.Sizes.SMALL };
+  const Icon = tmp7(1188).Icon;
   items9 = [closure_12(Icon, obj16), ];
-  const obj17 = { style: tmp.guildBoostCount, accessibilityRole: "header", variant: "body-sm/semibold", color: "text-overlay-light", children: intl2.format(guild(1112).t["pob/cL"], { subscriptions: total }) };
-  const Text = tmp7(5672).Text;
-  intl2 = tmp7(1112).intl;
+  const obj17 = { style: tmp.guildBoostCount, accessibilityRole: "header", variant: "body-sm/semibold", color: "text-overlay-light", children: intl2.format(guild(1113).t["pob/cL"], { subscriptions: total }) };
+  const Text = tmp7(5736).Text;
+  intl2 = tmp7(1113).intl;
   items9[1] = closure_12(Text, obj17);
   items10 = [closure_13(View, obj15), ];
   const obj18 = { style: items11, children: closure_12(Text2, obj19) };
   items11 = [tmp11, tmp.guildBoostCurrentUserCountWrapper];
-  const View2 = tmp4(1657).View;
-  obj19 = { style: items12, variant: "body-sm/semibold", color: "text-overlay-light", children: intl3.format(guild(1112).t.xXb78j, { numSubscriptions: memo }) };
+  const View2 = tmp4(1658).View;
+  obj19 = { style: items12, variant: "body-sm/semibold", color: "text-overlay-light", children: intl3.format(guild(1113).t.xXb78j, { numSubscriptions: memo }) };
   items12 = [, ];
   ({ guildBoostCount: arr13[0], guildBoostCurrentUserCount: arr13[1] } = tmp);
-  Text2 = tmp7(5672).Text;
-  intl3 = tmp7(1112).intl;
+  Text2 = tmp7(5736).Text;
+  intl3 = tmp7(1113).intl;
   items10[1] = closure_12(View2, obj18);
   items7[1] = closure_13(memo, obj14);
   items6[2] = closure_13(PressableOpacity, obj12);
@@ -231,22 +231,22 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
   const obj20 = { styles: items13, guild, previousGuildSubscriptionSlot, analyticsSection: constants3.HEADER, fractionalPremiumState: fractionalPremiumInfo.fractionalState, premiumGroupRole, intent, onResult };
   items13 = [, ];
   ({ cta: arr14[0], ctaPrimary: arr14[1] } = tmp);
-  items6[4] = closure_12(first(13335), obj20);
+  items6[4] = closure_12(first(13401), obj20);
   items5[1] = closure_13(memo, obj9);
   const obj21 = { style: tmp.headerStars };
-  items5[2] = closure_12(first(14930), obj21);
+  items5[2] = closure_12(first(15000), obj21);
   const obj22 = { style: tmp.headerWave };
-  items5[3] = closure_12(first(14931), obj22);
+  items5[3] = closure_12(first(15001), obj22);
   const items14 = [closure_12(tmp4Result, obj7), ];
   const obj23 = { style: items15, children: closure_12(Button, obj26) };
   items15 = [, ];
   ({ cta: arr16[0], ctaSecondary: arr16[1] } = tmp);
-  Button = tmp7(5686).Button;
+  Button = tmp7(5750).Button;
   const tmp22 = closure_13;
   if (isPremiumResult) {
     const obj24 = {
       variant: "secondary",
-      text: intl5.string(guild(1112).t["8MYSQw"]),
+      text: intl5.string(guild(1113).t["8MYSQw"]),
       onPress: function handleGiftPress() {
           let obj4;
           const obj = BoostingActionCreators;
@@ -259,14 +259,14 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
       icon: closure_12(Icon2, obj25),
       grow: true
     };
-    intl5 = tmp7(1112).intl;
-    obj25 = { size: guild(1187).Icon.Sizes.SMALL, source: first(14932), style: tmp.giftIcon };
-    Icon2 = tmp7(1187).Icon;
+    intl5 = tmp7(1113).intl;
+    obj25 = { size: guild(1188).Icon.Sizes.SMALL, source: first(15002), style: tmp.giftIcon };
+    Icon2 = tmp7(1188).Icon;
     obj26 = obj24;
   } else {
     obj26 = {
       variant: "secondary",
-      text: intl4.string(guild(1112).t.pj0XBN),
+      text: intl4.string(guild(1113).t.pj0XBN),
       onPress: function handleNavigateToPremium() {
           let obj2;
           const obj = { analyticsLocation: obj2, analyticsLocations };
@@ -275,7 +275,7 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
         },
       grow: true
     };
-    intl4 = tmp7(1112).intl;
+    intl4 = tmp7(1113).intl;
   }
   const obj27 = { children: items14 };
   items14[1] = closure_12(memo, obj23);

@@ -1,14 +1,14 @@
-// Module ID: 7941
-// Function ID: 7942
+// Module ID: 8006
+// Function ID: 8007
 // Name: AgeVerificationIncodeModal
-// Dependencies: [19, 21, 5154, 575, 5719, 7819, 1112, 7942, 7954, 7271, 2]
+// Dependencies: [19, 21, 5218, 575, 5783, 7884, 1113, 8007, 8019, 7336, 2]
 // Exports: default
 
-// Module 7941 (AgeVerificationIncodeModal)
+// Module 8006 (AgeVerificationIncodeModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

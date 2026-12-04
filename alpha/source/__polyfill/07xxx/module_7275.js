@@ -1,79 +1,71 @@
 // Module ID: 7275
 // Function ID: 7276
-// Dependencies: [19, 21, 1505, 7276]
-// Exports: createStackNavigator
+// Dependencies: [19, 17, 21, 6968, 7276, 6964]
 
 // Module 7275
+import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import react from "react" /* 19 */;
-import Link from "Link" /* 1505 */;
+import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6964 */;
+import react_native2 from "react-native" /* 7276 */;
+import react_mod from "react" /* 19 */;
 
-let focused, navigation;
-
-function StackNavigator(arg0) {
-  let NavigationContent;
-  let UNSTABLE_routeNamesChangeBehavior;
-  let UNSTABLE_router;
-  let children;
-  let describe;
-  let descriptors;
-  let id;
-  let initialRouteName;
-  let layout;
-  let screenLayout;
-  let screenListeners;
-  let screenOptions;
-  ({ id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router } = arg0);
-  let merged = Object.assign(arg0, Object.assign({ id: 0, initialRouteName: 0, UNSTABLE_routeNamesChangeBehavior: 0, children: 0, layout: 0, screenListeners: 0, screenOptions: 0, screenLayout: 0, UNSTABLE_router: 0 }));
-  let state;
-  navigation = undefined;
-  let obj = state(navigation[2]);
-  const direction = obj.useLocale().direction;
-  const obj2 = state(navigation[2]);
-  const navigationBuilder = obj2.useNavigationBuilder(state(navigation[2]).StackRouter, { id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router });
-  state = navigationBuilder.state;
-  navigation = navigationBuilder.navigation;
-  const items = [navigation, , ];
-  ({ index: arr[1], key: arr[2] } = state);
-  ({ describe, descriptors, NavigationContent } = navigationBuilder);
-  const effect = react.useEffect(() => {
-    let index;
-    const addListener = navigation.addListener;
-    let addListenerResult;
-    if (addListener != null) {
-      addListenerResult = addListener("tabPress", (arg0) => {
-        let closure_1;
-        const defaultPrevented = arg0;
-        focused = focused.isFocused();
-        const animationFrame = requestAnimationFrame(() => {
-          let tmp2 = index.index > 0;
-          const tmp = index;
-          if (tmp2) {
-            tmp2 = closure_1;
-          }
-          if (tmp2) {
-            tmp2 = !defaultPrevented.defaultPrevented;
-          }
-          if (tmp2) {
-            const dispatch = focused.dispatch;
-            const obj = { target: tmp.key };
-            const StackActions = state(navigation[2]).StackActions;
-            const merged = Object.assign(StackActions.popToTop());
-            dispatch(obj);
-          }
-        });
-      });
-    }
-    return addListenerResult;
-  }, items);
-  const StackView = state(navigation[3]).StackView;
-  const merged1 = Object.assign(merged);
-  return <NavigationContent>{null}</NavigationContent>;
-}
+let c2;
+let c3;
+let closure_4;
+let react = react_mod;
+({ useEffect: c2, useCallback: c3, useMemo: closure_4 } = react);
+const memo = react.memo;
+react = react_mod;
+const View = react_native.View;
 const jsx = Fragment.jsx;
+const memoResult = memo(function BottomSheetViewComponent(focusHook) {
+  let animatedScrollableType;
+  let children;
+  let style;
+  focusHook = focusHook.focusHook;
+  if (focusHook === undefined) {
+    focusHook = animatedScrollableType;
+  }
+  let flag = focusHook.enableFooterMarginAdjustment;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const onLayout = focusHook.onLayout;
+  ({ style, children } = focusHook);
+  const merged = Object.assign(focusHook, Object.assign({ focusHook: 0, enableFooterMarginAdjustment: 0, onLayout: 0, style: 0, children: 0 }));
+  let animatedScrollableContentOffsetY;
+  const obj = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetInternal = obj.useBottomSheetInternal();
+  animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
+  animatedScrollableType = bottomSheetInternal.animatedScrollableType;
+  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
+  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
+  const obj2 = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetContentContainerStyle = obj2.useBottomSheetContentContainerStyle(flag, style);
+  let items = [bottomSheetContentContainerStyle];
+  const items1 = [animatedScrollableContentOffsetY, animatedScrollableType];
+  const tmp4 = animatedContentHeight(() => {
+    const items = [bottomSheetContentContainerStyle, react_native2.styles.container];
+    return items;
+  }, items);
+  const items2 = [onLayout, animatedContentHeight, enableDynamicSizing];
+  const tmp5 = enableDynamicSizing(() => {
+    animatedScrollableContentOffsetY.value = 0;
+    animatedScrollableType.value = GESTURE_SOURCE.SCROLLABLE_TYPE.VIEW;
+  }, items1);
+  const tmp6 = enableDynamicSizing((nativeEvent) => {
+    const tmp = enableDynamicSizing;
+    if (tmp) {
+      const result = animatedContentHeight.set(nativeEvent.nativeEvent.layout.height);
+    }
+    if (onLayout) {
+      tmp4(nativeEvent);
+    }
+  }, items2);
+  focusHook(tmp5);
+  const merged1 = Object.assign(merged);
+  return <bottomSheetContentContainerStyle onLayout={tmp6} style={tmp4}>{children}</bottomSheetContentContainerStyle>;
+});
+memoResult.displayName = "BottomSheetView";
 
-export function createStackNavigator(arg0) {
-  const obj = Link;
-  return obj.createNavigatorFactory(StackNavigator)(arg0);
-}
-export const createStackScreen = Link.createScreenFactory();
+export default memoResult;

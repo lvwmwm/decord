@@ -1,22 +1,22 @@
-// Module ID: 13822
-// Function ID: 13823
+// Module ID: 13887
+// Function ID: 13888
 // Name: AppIconUtils
-// Dependencies: [32, 5, 19, 9963, 1071, 1390, 3, 13823, 5180, 5681, 572, 1257, 5861, 1112, 8168, 1629, 2]
+// Dependencies: [32, 5, 19, 10026, 1071, 1391, 3, 13888, 5244, 5745, 572, 1258, 5925, 1113, 8233, 1630, 2]
 // Exports: isAppIconsSupported, navigateToAppIconSettings, setAppIcon, useAppIcons, useCurrentAppIcon
 
-// Module 13822 (AppIconUtils)
+// Module 13887 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
-import AppIconTypes from "AppIconTypes" /* 5180 */;
-import useMountEffectDefault from "useMountEffect" /* 5681 */;
-import openUserSettings from "openUserSettings" /* 8168 */;
-import react_nativeDefault from "react-native" /* 13823 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+import AppIconTypes from "AppIconTypes" /* 5244 */;
+import useMountEffectDefault from "useMountEffect" /* 5745 */;
+import openUserSettings from "openUserSettings" /* 8233 */;
+import react_nativeDefault from "react-native" /* 13888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AppIconConstants from "AppIconConstants" /* 9963 */;
+import AppIconConstants from "AppIconConstants" /* 10026 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

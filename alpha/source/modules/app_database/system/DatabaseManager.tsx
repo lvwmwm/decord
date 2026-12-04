@@ -1,14 +1,14 @@
-// Module ID: 5049
-// Function ID: 5050
+// Module ID: 5113
+// Function ID: 5114
 // Name: DatabaseManager
-// Dependencies: [5, 502, 3, 504, 572, 5050, 5033, 2]
+// Dependencies: [5, 502, 3, 504, 572, 5114, 5097, 2]
 
-// Module 5049 (DatabaseManager)
+// Module 5113 (DatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
-import _mod5033 from "module_5033" /* 5033 */;
-import react_nativeAll from "react-native" /* 5050 */;
+import _mod5097 from "module_5097" /* 5097 */;
+import react_nativeAll from "react-native" /* 5114 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -64,7 +64,7 @@ let obj = function _trySpeculativelyOpenDatabaseAsync() {
             const _HermesInternal = HermesInternal;
             closure_2_6.verbose("speculatively opening " + tmp21);
             c4 = 1;
-            const Database = require("module_5033").Database;
+            const Database = require("module_5097").Database;
             c5 = 2;
             c6 = 1;
             const obj4 = { value: Database.open(tmp21), done: false };
@@ -181,7 +181,7 @@ class DatabaseManager extends Store {
           logger.verbose("synchronously opening " + combined);
           let num = 50;
           const tmp6 = tryUntil(50, () => {
-            const Database = _mod5033.Database;
+            const Database = _mod5097.Database;
             return Database.openSyncUnsafe(combined, { invalidateDisabledHandles: true });
           });
           const _HermesInternal3 = HermesInternal;
@@ -246,7 +246,7 @@ class DatabaseManager extends Store {
     if (value != null) {
       stateResult = value.state();
     }
-    const tmp3 = null == value && stateResult !== _mod5033.DatabaseState.Open;
+    const tmp3 = null == value && stateResult !== _mod5097.DatabaseState.Open;
     if (tmp3) {
       self.remove(id);
     }

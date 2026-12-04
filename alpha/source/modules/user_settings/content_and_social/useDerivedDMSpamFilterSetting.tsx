@@ -1,17 +1,17 @@
-// Module ID: 16574
-// Function ID: 16575
+// Module ID: 16641
+// Function ID: 16642
 // Name: useDerivedDMSpamFilterSetting
-// Dependencies: [1388, 4981, 4979, 504, 5811, 8233, 1196, 2]
+// Dependencies: [1389, 5045, 5043, 504, 5875, 8298, 1197, 2]
 // Exports: useDerivedDmSpamFilterSettingValue
 
-// Module 16574 (useDerivedDMSpamFilterSetting)
+// Module 16641 (useDerivedDMSpamFilterSetting)
 import get_initialized from "get initialized" /* 504 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 4981 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8233 */;
-import UserStore from "UserStore" /* 1388 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5045 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8298 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = DMSafetyConstants.ExplicitContentFilterToDmSpamFilterV2;
@@ -36,13 +36,13 @@ export function useDerivedDmSpamFilterSettingValue() {
     }
     if (false === nsfwAllowed) {
       if (isSettingTeenByDefault) {
-        NON_FRIENDS = tmp(1196).DmSpamFilterV2.FRIENDS_AND_NON_FRIENDS;
+        NON_FRIENDS = tmp(1197).DmSpamFilterV2.FRIENDS_AND_NON_FRIENDS;
       }
       setting = NON_FRIENDS;
     }
     NON_FRIENDS = closure_3.get(setting1);
     if (NON_FRIENDS == null) {
-      NON_FRIENDS = tmp(1196).DmSpamFilterV2.NON_FRIENDS;
+      NON_FRIENDS = tmp(1197).DmSpamFilterV2.NON_FRIENDS;
     }
   }
   return setting;

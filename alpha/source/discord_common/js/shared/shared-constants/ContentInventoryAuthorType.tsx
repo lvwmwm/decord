@@ -1,9 +1,9 @@
-// Module ID: 8891
-// Function ID: 8892
+// Module ID: 8956
+// Function ID: 8957
 // Name: ContentInventoryAuthorType
 // Dependencies: [2]
 
-// Module 8891 (ContentInventoryAuthorType)
+// Module 8956 (ContentInventoryAuthorType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryAuthorType.tsx");
