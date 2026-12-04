@@ -1,10 +1,10 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13173
+// Function ID: 13174
 // Name: useLaunchingActivityButtonState
-// Dependencies: [19, 4949, 6994, 7573, 504, 10144, 6889, 2]
+// Dependencies: [19, 4949, 6994, 7573, 504, 10145, 6889, 2]
 // Exports: default
 
-// Module 13172 (useLaunchingActivityButtonState)
+// Module 13173 (useLaunchingActivityButtonState)
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import FramesStore from "FramesStore" /* 6994 */;

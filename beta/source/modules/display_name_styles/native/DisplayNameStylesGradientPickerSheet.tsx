@@ -1,7 +1,7 @@
 // Module ID: 17038
 // Function ID: 17039
 // Name: DisplayNameStylesGradientPickerSheet
-// Dependencies: [32, 19, 17, 17029, 1071, 21, 5101, 575, 1399, 9870, 1396, 17030, 5317, 1257, 5315, 16104, 5329, 17025, 5699, 1112, 5656, 1089, 17039, 12, 6210, 2]
+// Dependencies: [32, 19, 17, 17029, 1071, 21, 5101, 575, 1399, 9871, 1396, 17030, 5317, 1257, 5315, 16104, 5329, 17025, 5699, 1112, 5656, 1089, 17039, 12, 6210, 2]
 // Exports: default
 
 // Module 17038 (DisplayNameStylesGradientPickerSheet)

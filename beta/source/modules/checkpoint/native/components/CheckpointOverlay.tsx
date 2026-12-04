@@ -1,27 +1,27 @@
-// Module ID: 12925
-// Function ID: 12926
+// Module ID: 12926
+// Function ID: 12927
 // Name: CheckpointOverlay
-// Dependencies: [6454, 21, 6825, 12926, 12941, 12943, 10563, 1112, 3515, 12944, 7195, 12951, 11504, 3483, 12954, 12960, 12703, 12961, 7814, 12966, 12968, 12971, 12979, 2]
+// Dependencies: [6454, 21, 6825, 12927, 12942, 12944, 10564, 1112, 3515, 12945, 7195, 12952, 11505, 3483, 12955, 12961, 12704, 12962, 7814, 12967, 12969, 12972, 12980, 2]
 // Exports: default
 
-// Module 12925 (CheckpointOverlay)
+// Module 12926 (CheckpointOverlay)
 import Fragment from "Fragment" /* 21 */;
 import _modDef3483 from "module_3483" /* 3483 */;
 import _modDef3515 from "module_3515" /* 3515 */;
 import CheckpointConstants from "CheckpointConstants" /* 6454 */;
 import CheckpointNavigation from "CheckpointNavigation" /* 6825 */;
-import CheckpointWelcomeScreenDefault from "CheckpointWelcomeScreen" /* 12926 */;
-import CheckpointCharacterUnavailableScreenDefault from "CheckpointCharacterUnavailableScreen" /* 12941 */;
-import CheckpointStatsIntroScreenDefault from "CheckpointStatsIntroScreen" /* 12943 */;
-import CheckpointVoiceStatsScreenDefault from "CheckpointVoiceStatsScreen" /* 12944 */;
-import CheckpointMessagesStatsScreenDefault from "CheckpointMessagesStatsScreen" /* 12951 */;
-import CheckpointServersStatsScreenDefault from "CheckpointServersStatsScreen" /* 12954 */;
-import CheckpointTopServerStatsScreenDefault from "CheckpointTopServerStatsScreen" /* 12960 */;
-import CheckpointEmojiStatsScreenDefault from "CheckpointEmojiStatsScreen" /* 12961 */;
-import CheckpointGamesStatsScreenDefault from "CheckpointGamesStatsScreen" /* 12966 */;
-import CheckpointGameTimeStatsScreenDefault from "CheckpointGameTimeStatsScreen" /* 12968 */;
-import CheckpointFriendsStatsScreenDefault from "CheckpointFriendsStatsScreen" /* 12971 */;
-import CheckpointSummaryStatsScreenDefault from "CheckpointSummaryStatsScreen" /* 12979 */;
+import CheckpointWelcomeScreenDefault from "CheckpointWelcomeScreen" /* 12927 */;
+import CheckpointCharacterUnavailableScreenDefault from "CheckpointCharacterUnavailableScreen" /* 12942 */;
+import CheckpointStatsIntroScreenDefault from "CheckpointStatsIntroScreen" /* 12944 */;
+import CheckpointVoiceStatsScreenDefault from "CheckpointVoiceStatsScreen" /* 12945 */;
+import CheckpointMessagesStatsScreenDefault from "CheckpointMessagesStatsScreen" /* 12952 */;
+import CheckpointServersStatsScreenDefault from "CheckpointServersStatsScreen" /* 12955 */;
+import CheckpointTopServerStatsScreenDefault from "CheckpointTopServerStatsScreen" /* 12961 */;
+import CheckpointEmojiStatsScreenDefault from "CheckpointEmojiStatsScreen" /* 12962 */;
+import CheckpointGamesStatsScreenDefault from "CheckpointGamesStatsScreen" /* 12967 */;
+import CheckpointGameTimeStatsScreenDefault from "CheckpointGameTimeStatsScreen" /* 12969 */;
+import CheckpointFriendsStatsScreenDefault from "CheckpointFriendsStatsScreen" /* 12972 */;
+import CheckpointSummaryStatsScreenDefault from "CheckpointSummaryStatsScreen" /* 12980 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_PRIMARY = CheckpointConstants.CHECKPOINT_PRIMARY;

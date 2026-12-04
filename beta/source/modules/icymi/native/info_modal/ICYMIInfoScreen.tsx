@@ -1,7 +1,7 @@
 // Module ID: 18391
 // Function ID: 18392
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5101, 575, 5655, 1630, 5310, 1502, 15901, 18392, 6188, 9062, 9070, 1112, 5788, 18394, 18395, 18396, 18397, 5692, 11504, 14973, 7583, 5315, 18398, 2121, 5699, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5101, 575, 5655, 1630, 5310, 1502, 15901, 18392, 6188, 9062, 9070, 1112, 5788, 18394, 18395, 18396, 18397, 5692, 11505, 14974, 7583, 5315, 18398, 2121, 5699, 2]
 // Exports: default
 
 // Module 18391 (ICYMIInfoScreen)
@@ -215,7 +215,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items9 = [, ];
   const obj14 = { children: items13 };
   const obj15 = { style: tmp.body, children: items10 };
-  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(11504).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(11505).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
   items9[0] = closure_9(closure_6, obj17);
   const obj18 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl4.string(extendedOnboarding(1112).t.knxfqR) };
   const Text3 = tmp6(5692).Text;
@@ -226,7 +226,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[1] = closure_9(closure_6, obj19);
   const obj20 = { style: tmp.infoRow, children: items11 };
   items11 = [, ];
-  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(14973).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(14974).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
   items11[0] = closure_9(closure_6, obj21);
   const obj22 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl5.string(extendedOnboarding(1112).t.BnUXZi) };
   const Text4 = tmp6(5692).Text;

@@ -1,17 +1,17 @@
-// Module ID: 13464
-// Function ID: 13465
+// Module ID: 13465
+// Function ID: 13466
 // Name: EmojiSuggestionBarUtils
-// Dependencies: [32, 19, 5102, 1071, 21, 1187, 1655, 5702, 5162, 5311, 1708, 504, 6437, 6438, 13430, 13465, 13467, 9781, 9644, 2]
+// Dependencies: [32, 19, 5102, 1071, 21, 1187, 1655, 5702, 5162, 5311, 1708, 504, 6437, 6438, 13431, 13466, 13468, 9782, 9645, 2]
 // Exports: EmojiEntranceAnimation, getEmojiEntranceKey, getEmojiIdentity, sortEmojisForDisplay, useEmojiSuggestionBarState, useSuggestionBarHeight
 
-// Module 13464 (EmojiSuggestionBarUtils)
+// Module 13465 (EmojiSuggestionBarUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import native2 from "native" /* 5162 */;
 import spring_spring from "spring/spring" /* 5702 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
@@ -210,13 +210,13 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   const stateFromStores = obj2.useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   let tmp5 = chatInputStateRef(6437);
   analyticsLocations = tmp5(chatInputStateRef(6438).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp6 = chatInputStateRef(13430)(tmp3, 16);
+  const tmp6 = chatInputStateRef(13431)(tmp3, 16);
   setData = tmp6.setData;
   setDataImmediate = tmp6.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: focused, maxCount: MAX_SUGGESTIONS_LARGE, minUnlockedEmojis };
-  const tmp8 = chatInputStateRef(13465);
+  const tmp8 = chatInputStateRef(13466);
   if (focused) {
     focused = !suppressed;
   }

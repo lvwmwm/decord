@@ -1,10 +1,10 @@
-// Module ID: 12184
-// Function ID: 12185
+// Module ID: 12185
+// Function ID: 12186
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 4950, 5013, 5007, 4972, 5033, 1071, 21, 5101, 575, 1630, 504, 1502, 5717, 12185, 8585, 1112, 5329, 7565, 6210, 5315, 8170, 12186, 10513, 8148, 12183, 10608, 7999, 5333, 8614, 5692, 2]
+// Dependencies: [19, 17, 4950, 5013, 5007, 4972, 5033, 1071, 21, 5101, 575, 1630, 504, 1502, 5717, 12186, 8585, 1112, 5329, 7565, 6210, 5315, 8170, 12187, 10514, 8148, 12184, 10609, 7999, 5333, 8614, 5692, 2]
 // Exports: default
 
-// Module 12184 (ChannelMembersActionSheet)
+// Module 12185 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import useChannelNameDefault from "useChannelName" /* 5717 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8170 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8585 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 8614 */;
-import SettingsIcon from "SettingsIcon" /* 10513 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10608 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12183 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12185 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12186 */;
+import SettingsIcon from "SettingsIcon" /* 10514 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10609 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12184 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12186 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12187 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;

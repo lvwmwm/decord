@@ -1,7 +1,7 @@
 // Module ID: 18566
 // Function ID: 18567
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5101, 575, 5692, 1112, 4284, 5699, 11327, 7244, 9125, 14860, 7332, 7766, 8002, 5808, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 1112, 4284, 5699, 11328, 7244, 9125, 14861, 7332, 7766, 8002, 5808, 2]
 // Exports: default
 
 // Module 18566 (ConjureViewPlacementSection)
@@ -31,7 +31,7 @@ let obj6;
 let obj7;
 let obj8;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(14860);
+const ChevronLargeDownIcon = tmp2(14861);
 function ViewPicker(label) {
   let items1;
   label = label.label;
@@ -255,7 +255,7 @@ export default function ConjureViewPlacementSection(placement) {
     }
     items3[3] = tmp4Result7;
     const obj13 = { style: tmp.addRow, children: items4 };
-    const obj14 = { variant: "secondary", size: "sm", text: intl8.string(disabled(4284)["3g7BVY"]), icon: closure_5(placement(11327).PlusSmallIcon, { size: "xs" }), disabled, onPress: placement.addAppChannel };
+    const obj14 = { variant: "secondary", size: "sm", text: intl8.string(disabled(4284)["3g7BVY"]), icon: closure_5(placement(11328).PlusSmallIcon, { size: "xs" }), disabled, onPress: placement.addAppChannel };
     const Button = tmp5(5699).Button;
     intl8 = tmp5(1112).intl;
     if (!disabled) {

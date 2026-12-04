@@ -1,10 +1,10 @@
-// Module ID: 12502
-// Function ID: 12503
+// Module ID: 12503
+// Function ID: 12504
 // Name: AddMediaToOriginalForumPostActionSheet
-// Dependencies: [32, 5, 19, 17, 4950, 8175, 4972, 6449, 1071, 21, 5101, 575, 10835, 8191, 8206, 5315, 10124, 10121, 11, 8186, 10123, 8172, 1286, 12503, 8303, 8995, 6105, 1112, 504, 6437, 8174, 8195, 5329, 12504, 5692, 5700, 2]
+// Dependencies: [32, 5, 19, 17, 4950, 8175, 4972, 6449, 1071, 21, 5101, 575, 10836, 8191, 8206, 5315, 10125, 10122, 11, 8186, 10124, 8172, 1286, 12504, 8303, 8995, 6105, 1112, 504, 6437, 8174, 8195, 5329, 12505, 5692, 5700, 2]
 // Exports: default
 
-// Module 12502 (AddMediaToOriginalForumPostActionSheet)
+// Module 12503 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;

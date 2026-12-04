@@ -1,14 +1,14 @@
-// Module ID: 14544
-// Function ID: 14545
+// Module ID: 14545
+// Function ID: 14546
 // Name: formatSharedClientThemeData
-// Dependencies: [17, 9696, 1112, 3131, 2]
+// Dependencies: [17, 9697, 1112, 3131, 2]
 // Exports: formatSharedClientThemeData
 
-// Module 14544 (formatSharedClientThemeData)
+// Module 14545 (formatSharedClientThemeData)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1112 */;
 import _modDef3131 from "module_3131" /* 3131 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9696 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9697 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

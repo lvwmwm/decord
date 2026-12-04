@@ -1,7 +1,7 @@
 // Module ID: 16568
 // Function ID: 16569
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 16569, 16570, 6438, 5315, 16571, 2121, 9516, 5847, 16582, 16573, 2]
+// Dependencies: [5, 19, 16569, 16570, 6438, 5315, 16571, 2121, 9517, 5847, 16582, 16573, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
 // Module 16568 (useOrbBalanceEntrypoint)

@@ -1,7 +1,7 @@
 // Module ID: 19054
 // Function ID: 19055
 // Name: ChannelContent
-// Dependencies: [19, 17, 6181, 6226, 21, 5101, 1380, 10702, 7186, 19055, 7219, 8000, 17918, 5692, 2]
+// Dependencies: [19, 17, 6181, 6226, 21, 5101, 1380, 10703, 7186, 19055, 7219, 8000, 17918, 5692, 2]
 // Exports: renderChannelContent
 
 // Module 19054 (ChannelContent)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
 import ReadStateConstants from "ReadStateConstants" /* 6226 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 7186 */;
-import ChannelListLayout from "ChannelListLayout" /* 10702 */;
+import ChannelListLayout from "ChannelListLayout" /* 10703 */;
 import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19055 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

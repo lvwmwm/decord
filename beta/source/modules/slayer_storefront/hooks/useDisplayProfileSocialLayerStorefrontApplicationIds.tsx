@@ -1,10 +1,10 @@
-// Module ID: 11194
-// Function ID: 11195
+// Module ID: 11195
+// Function ID: 11196
 // Name: useDisplayProfileSocialLayerStorefrontApplicationIds
-// Dependencies: [19, 7648, 6220, 11195, 504, 6229, 6232, 12, 2]
+// Dependencies: [19, 7648, 6220, 11196, 504, 6229, 6232, 12, 2]
 // Exports: default
 
-// Module 11194 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 11195 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import _mod12 from "module_12" /* 12 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6229 */;
 import react from "react" /* 19 */;

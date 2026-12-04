@@ -1,10 +1,10 @@
-// Module ID: 11232
-// Function ID: 11233
+// Module ID: 11233
+// Function ID: 11234
 // Name: DominantColorUtils
 // Dependencies: [32, 19, 17, 1456, 5098, 575, 558, 2025, 2]
 // Exports: getCachedSourceFromURI, useDominantColorFromImage, useDominantRGBFromImage
 
-// Module 11232 (DominantColorUtils)
+// Module 11233 (DominantColorUtils)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;

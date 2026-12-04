@@ -1,10 +1,10 @@
-// Module ID: 12623
-// Function ID: 12624
+// Module ID: 12624
+// Function ID: 12625
 // Name: useEmitAppealIngestionEvent
-// Dependencies: [19, 7970, 7944, 1071, 504, 12606, 12608, 1257, 2]
+// Dependencies: [19, 7970, 7944, 1071, 504, 12607, 12609, 1257, 2]
 // Exports: useEmitAppealIngestionEvent
 
-// Module 12623 (useEmitAppealIngestionEvent)
+// Module 12624 (useEmitAppealIngestionEvent)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
 import react from "react" /* 19 */;

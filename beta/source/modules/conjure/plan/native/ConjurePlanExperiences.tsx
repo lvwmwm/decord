@@ -1,7 +1,7 @@
 // Module ID: 18872
 // Function ID: 18873
 // Name: ConjurePlanExperiences
-// Dependencies: [19, 17, 21, 7814, 18558, 11469, 12336, 10137, 5101, 575, 5692, 7230, 18856, 1112, 4284, 18873, 18879, 18864, 2]
+// Dependencies: [19, 17, 21, 7814, 18558, 11470, 12337, 10138, 5101, 575, 5692, 7230, 18856, 1112, 4284, 18873, 18879, 18864, 2]
 // Exports: default
 
 // Module 18872 (ConjurePlanExperiences)
@@ -12,9 +12,9 @@ import _modDef4284 from "module_4284" /* 4284 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import AppsIcon2 from "AppsIcon" /* 7230 */;
 import GameControllerIcon from "GameControllerIcon" /* 7814 */;
-import ShieldIcon from "ShieldIcon" /* 10137 */;
-import UserCircleIcon from "UserCircleIcon" /* 11469 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
+import ShieldIcon from "ShieldIcon" /* 10138 */;
+import UserCircleIcon from "UserCircleIcon" /* 11470 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
 import WindowTopIcon from "WindowTopIcon" /* 18558 */;
 import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 18856 */;
 import conjurePlanFormat from "conjurePlanFormat" /* 18864 */;

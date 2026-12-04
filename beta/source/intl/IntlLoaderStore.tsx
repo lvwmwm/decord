@@ -337,7 +337,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
     isLoading: false,
     inProgressLocale: "y",
     error: "backgroundColor",
-    localeData: "padding",
+    localeData: "body",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);

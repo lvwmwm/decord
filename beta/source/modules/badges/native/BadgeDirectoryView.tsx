@@ -1,21 +1,21 @@
-// Module ID: 9928
-// Function ID: 9929
+// Module ID: 9929
+// Function ID: 9930
 // Name: BadgeDirectoryView
-// Dependencies: [19, 17, 9495, 1388, 6441, 1071, 21, 5101, 575, 1496, 5692, 8548, 1112, 9914, 9921, 1630, 504, 6446, 9929, 9924, 9930, 9926, 8167, 9932, 5699, 7105, 2]
+// Dependencies: [19, 17, 9496, 1388, 6441, 1071, 21, 5101, 575, 1496, 5692, 8548, 1112, 9915, 9922, 1630, 504, 6446, 9930, 9925, 9931, 9927, 8167, 9933, 5699, 7105, 2]
 // Exports: default
 
-// Module 9928 (BadgeDirectoryView)
+// Module 9929 (BadgeDirectoryView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6446 */;
 import native from "native" /* 8548 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 9914 */;
-import BadgeUtils from "BadgeUtils" /* 9929 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 9932 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 9915 */;
+import BadgeUtils from "BadgeUtils" /* 9930 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 9933 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9495 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9496 */;
 import UserStore from "UserStore" /* 1388 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
 import Fragment from "Fragment" /* 21 */;
@@ -156,7 +156,7 @@ export default function BadgeDirectoryView(arg0) {
   let badgeIndicatorIds;
   let tmp = targetUsername;
   let tmp2 = dependencyMap;
-  let obj = targetUsername(9921);
+  let obj = targetUsername(9922);
   let isBadgeManagementEnabled = obj.useIsBadgeManagementEnabled({ location: "BadgeDirectoryView" });
   const tmp4 = closure_12();
   const diff = stateFromStores(1496)().width - 2 * stateFromStores(575).space.PX_16;
@@ -232,13 +232,13 @@ export default function BadgeDirectoryView(arg0) {
   ({ owned, earnable } = memo);
   let tmp36Result = !tmp8;
   let someResult = tmp36Result;
-  const useIsBadgeUnreadStateEnabled = tmp(9924).useIsBadgeUnreadStateEnabled;
-  tmp(9924);
+  const useIsBadgeUnreadStateEnabled = tmp(9925).useIsBadgeUnreadStateEnabled;
+  tmp(9925);
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
   isBadgeUnreadStateEnabled = useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
-  const tmpResult8 = tmp(9930);
+  const tmpResult8 = tmp(9931);
   badgeIndicatorIds = tmpResult8.useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp36Result }).badgeIndicatorIds;
   const items11 = [stateFromStoresArray, isBadgeUnreadStateEnabled, tmp8, badgeIndicatorIds];
   const memo1 = obj8.useMemo(function() {

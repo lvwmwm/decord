@@ -1,7 +1,7 @@
 // Module ID: 19579
 // Function ID: 19580
 // Name: useTapGestures
-// Dependencies: [19, 11848, 5361, 1708, 5311, 5702, 5317, 2]
+// Dependencies: [19, 11849, 5361, 1708, 5311, 5702, 5317, 2]
 // Exports: default
 
 // Module 19579 (useTapGestures)
@@ -29,7 +29,7 @@ export default function useTapGestures(onSingleTap) {
   let closure_3;
   let isFocusedVideoZoomed;
   let current = onSingleTap;
-  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11848)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11849)).isFocusedVideoZoomed;
   dependencyMap = react.useRef(onSingleTap);
   const tmp = null != onSingleTap.onSingleTap;
   react = tmp;

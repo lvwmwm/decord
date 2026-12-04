@@ -1,7 +1,7 @@
 // Module ID: 18134
 // Function ID: 18135
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5907, 4953, 504, 10800, 2]
+// Dependencies: [5, 19, 5907, 4953, 504, 10801, 2]
 // Exports: default
 
 // Module 18134 (useFavoritesPruneInactiveThreads)

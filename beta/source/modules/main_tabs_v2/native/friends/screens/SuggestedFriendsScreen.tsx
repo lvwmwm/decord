@@ -1,7 +1,7 @@
 // Module ID: 19182
 // Function ID: 19183
 // Name: SuggestedFriendsScreen
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 6437, 6438, 1257, 17845, 19171, 6191, 19175, 10650, 11413, 11604, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 6437, 6438, 1257, 17845, 19171, 6191, 19175, 10651, 11414, 11605, 1112, 2]
 // Exports: default
 
 // Module 19182 (SuggestedFriendsScreen)

@@ -1,7 +1,7 @@
 // Module ID: 18323
 // Function ID: 18324
 // Name: useVoicePanelDockMicLive
-// Dependencies: [19, 4950, 504, 10561, 10464, 1655, 5311, 2]
+// Dependencies: [19, 4950, 504, 10562, 10465, 1655, 5311, 2]
 // Exports: default
 
 // Module 18323 (useVoicePanelDockMicLive)

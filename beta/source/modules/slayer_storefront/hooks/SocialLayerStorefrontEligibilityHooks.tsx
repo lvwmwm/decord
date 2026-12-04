@@ -1,14 +1,14 @@
-// Module ID: 11195
-// Function ID: 11196
+// Module ID: 11196
+// Function ID: 11197
 // Name: SocialLayerStorefrontEligibilityHooks
-// Dependencies: [19, 11196, 2141, 6221, 4972, 6072, 7648, 504, 8815, 11197, 2]
+// Dependencies: [19, 11197, 2141, 6221, 4972, 6072, 7648, 504, 8815, 11198, 2]
 // Exports: useAreUsersInSocialLayerStorefrontMutualGuildsApplicationIds, useAreUsersPlayingStorefrontEnabledGames, useCurrentUserPlayedSocialLayerStorefrontGamesApplicationIds, useCurrentUserPlayingSocialLayerStorefrontGamesApplicationIds, useIsCurrentUserInSocialLayerStorefrontGuildsApplicationIds, useIsCurrentUserPlayingSocialLayerStorefrontGames, useUsersPlayedSocialLayerStorefrontGamesInOutboxApplicationIds, useUsersPlayingStorefrontEnabledGamesApplicationIds
 
-// Module 11195 (SocialLayerStorefrontEligibilityHooks)
+// Module 11196 (SocialLayerStorefrontEligibilityHooks)
 import get_initialized from "get initialized" /* 504 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
 import react from "react" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11196 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11197 */;
 import RunningGameStore from "RunningGameStore" /* 2141 */;
 import UserProfileStore from "UserProfileStore" /* 6221 */;
 import GuildStore from "GuildStore" /* 4972 */;

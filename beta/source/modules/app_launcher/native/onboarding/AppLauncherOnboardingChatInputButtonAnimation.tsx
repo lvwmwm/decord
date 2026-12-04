@@ -1,10 +1,10 @@
-// Module ID: 13262
-// Function ID: 13263
+// Module ID: 13263
+// Function ID: 13264
 // Name: AppLauncherOnboardingChatInputButtonAnimation
-// Dependencies: [19, 17, 5102, 21, 5101, 5705, 575, 5311, 5314, 504, 9071, 13067, 1655, 5686, 13263, 13092, 2]
+// Dependencies: [19, 17, 5102, 21, 5101, 5705, 575, 5311, 5314, 504, 9071, 13068, 1655, 5686, 13264, 13093, 2]
 // Exports: AppLauncherOnboardingChatInputButtonAnimation
 
-// Module 13262 (AppLauncherOnboardingChatInputButtonAnimation)
+// Module 13263 (AppLauncherOnboardingChatInputButtonAnimation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
@@ -13,9 +13,9 @@ import timingPresets from "timingPresets" /* 5314 */;
 import LottieAnimationViewDefault from "LottieAnimationView" /* 5686 */;
 import ButtonConstants from "ButtonConstants" /* 5705 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9071 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13067 */;
-import AssetRegistry from "AssetRegistry" /* 13092 */;
-import AssetRegistry2 from "AssetRegistry" /* 13263 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13068 */;
+import AssetRegistry from "AssetRegistry" /* 13093 */;
+import AssetRegistry2 from "AssetRegistry" /* 13264 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;

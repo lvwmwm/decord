@@ -1,17 +1,17 @@
-// Module ID: 11515
-// Function ID: 11516
+// Module ID: 11516
+// Function ID: 11517
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7764, 4, 4284, 1112, 11516, 10129, 11517, 5885, 7732, 11519, 11520, 2]
+// Dependencies: [5, 7764, 4, 4284, 1112, 11517, 10130, 11518, 5885, 7732, 11520, 11521, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
-// Module 11515 (startConjureScopeMigration)
+// Module 11516 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
-import createNonce from "createNonce" /* 10129 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11516 */;
-import conjureSendToProject from "conjureSendToProject" /* 11517 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11520 */;
+import createNonce from "createNonce" /* 10130 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11517 */;
+import conjureSendToProject from "conjureSendToProject" /* 11518 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11521 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 import size from "module_2" /* 2 */;
@@ -187,7 +187,7 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = tmp4;
   }
-  const tmp9Result = tmp9(11519);
+  const tmp9Result = tmp9(11520);
   tmp9Result.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
 }
 const logger = new logger_Logger.Logger("startConjureScopeMigration");

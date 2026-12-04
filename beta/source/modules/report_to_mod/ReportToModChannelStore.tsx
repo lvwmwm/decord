@@ -1,10 +1,10 @@
-// Module ID: 13868
-// Function ID: 13869
+// Module ID: 13869
+// Function ID: 13870
 // Name: ReportToModChannelStore
 // Dependencies: [560, 5291, 1264, 8437, 2]
 // Exports: useShouldShowResolvedFlagsForChannel
 
-// Module 13868 (ReportToModChannelStore)
+// Module 13869 (ReportToModChannelStore)
 import module_560 from "module_560" /* 560 */;
 import combine_mod from "combine" /* 5291 */;
 import size from "module_2" /* 2 */;

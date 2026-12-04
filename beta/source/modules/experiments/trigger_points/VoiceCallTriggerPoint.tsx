@@ -1,12 +1,12 @@
 // Module ID: 19763
 // Function ID: 19764
 // Name: VoiceCallTriggerPoint
-// Dependencies: [5719, 9318, 19764, 18876, 19765, 19766, 14546, 2]
+// Dependencies: [5719, 9318, 19764, 18876, 19765, 19766, 14547, 2]
 
 // Module 19763 (VoiceCallTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5719 */;
 import Helpers from "Helpers" /* 9318 */;
-import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14546 */;
+import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14547 */;
 import HangoutWindowExperiment from "HangoutWindowExperiment" /* 18876 */;
 import VoiceChannelHoistingExperiment from "VoiceChannelHoistingExperiment" /* 19764 */;
 import PastVcActivityMessagesExperimentDefault from "PastVcActivityMessagesExperiment" /* 19765 */;

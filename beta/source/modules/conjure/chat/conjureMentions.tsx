@@ -1,12 +1,12 @@
 // Module ID: 18766
 // Function ID: 18767
 // Name: conjureMentions
-// Dependencies: [19, 1388, 18596, 5157, 18593, 11620, 504, 1112, 4284, 2]
+// Dependencies: [19, 1388, 18596, 5157, 18593, 11621, 504, 1112, 4284, 2]
 // Exports: filterConjureMentionCandidates, findConjureMentionQuery, matchesConjureMentionQuery, resolveConjureTypedMentions, useConjureMentionNames, useRequestConjureMentionedUsers, withConjureMentionNames
 
 // Module 18766 (conjureMentions)
 import UserUtils from "UserUtils" /* 5157 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11620 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11621 */;
 import conjureFileMentions from "conjureFileMentions" /* 18593 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;

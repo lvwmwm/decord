@@ -1,13 +1,13 @@
-// Module ID: 9959
-// Function ID: 9960
+// Module ID: 9960
+// Function ID: 9961
 // Name: AdCreativeServerUtils
-// Dependencies: [6936, 9960, 9976, 2]
+// Dependencies: [6936, 9961, 9977, 2]
 // Exports: adCreativeFromServer
 
-// Module 9959 (AdCreativeServerUtils)
+// Module 9960 (AdCreativeServerUtils)
 import AdCreativeType from "AdCreativeType" /* 6936 */;
-import BountyTypes from "BountyTypes" /* 9960 */;
-import PlayableTypes from "PlayableTypes" /* 9976 */;
+import BountyTypes from "BountyTypes" /* 9961 */;
+import PlayableTypes from "PlayableTypes" /* 9977 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/utils/AdCreativeServerUtils.tsx");

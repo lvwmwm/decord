@@ -1,7 +1,7 @@
 // Module ID: 19192
 // Function ID: 19193
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 6221, 2190, 16258, 7034, 1388, 18234, 1071, 1073, 4947, 7615, 21, 1655, 10540, 5101, 1360, 575, 671, 5278, 563, 1112, 6210, 16135, 8545, 14915, 6174, 1265, 6220, 1630, 9543, 5310, 14921, 5280, 1496, 4926, 1503, 19193, 1414, 9569, 7367, 14326, 6439, 10101, 9548, 14912, 6438, 9562, 5058, 4934, 9619, 5788, 19194, 13031, 5679, 19202, 19203, 5162, 19204, 9563, 9554, 14918, 1089, 11162, 9528, 19206, 12637, 6367, 11174, 8167, 6368, 9587, 8308, 2]
+// Dependencies: [32, 19, 17, 6221, 2190, 16258, 7034, 1388, 18234, 1071, 1073, 4947, 7615, 21, 1655, 10541, 5101, 1360, 575, 671, 5278, 563, 1112, 6210, 16135, 8545, 14916, 6174, 1265, 6220, 1630, 9544, 5310, 14922, 5280, 1496, 4926, 1503, 19193, 1414, 9570, 7367, 14327, 6439, 10102, 9549, 14913, 6438, 9563, 5058, 4934, 9620, 5788, 19194, 13032, 5679, 19202, 19203, 5162, 19204, 9564, 9555, 14919, 1089, 11163, 9529, 19206, 12638, 6367, 11175, 8167, 6368, 9588, 8308, 2]
 // Exports: default
 
 // Module 19192 (YouScreen)
@@ -15,8 +15,8 @@ import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10540 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 14326 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10541 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 14327 */;
 import BackIconWithBadge from "BackIconWithBadge" /* 16135 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

@@ -1,7 +1,7 @@
 // Module ID: 17792
 // Function ID: 17793
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5101, 575, 5273, 9073, 17793, 5665, 5162, 10650, 17794, 19150, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5273, 9073, 17793, 5665, 5162, 10651, 17794, 19150, 2]
 
 // Module 17792 (MainTabs)
 import nativeDefault from "native" /* 575 */;
@@ -9,7 +9,7 @@ import native from "native" /* 5162 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5273 */;
 import useToken from "useToken" /* 5665 */;
 import useActiveTheme from "useActiveTheme" /* 9073 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
 import useAppFrameDefault from "useAppFrame" /* 17793 */;
 import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 17794 */;
 import react from "react" /* 19 */;
@@ -60,7 +60,7 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = hasOwnProperty(tmp(10650), { absolute: true, mix: true });
+      tmp10 = hasOwnProperty(tmp(10651), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;

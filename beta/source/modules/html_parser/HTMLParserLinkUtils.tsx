@@ -1,15 +1,15 @@
-// Module ID: 10036
-// Function ID: 10037
+// Module ID: 10037
+// Function ID: 10038
 // Name: HTMLParserLinkUtils
-// Dependencies: [109, 10010, 5846, 5819, 1381, 2070, 7133, 10035, 2]
+// Dependencies: [109, 10011, 5846, 5819, 1381, 2070, 7133, 10036, 2]
 // Exports: addTextLinks
 
-// Module 10036 (HTMLParserLinkUtils)
+// Module 10037 (HTMLParserLinkUtils)
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5846 */;
 import MarkupLinkRule2 from "MarkupLinkRule" /* 7133 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 10035 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 10036 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import HTMLParserConstants from "HTMLParserConstants" /* 10010 */;
+import HTMLParserConstants from "HTMLParserConstants" /* 10011 */;
 import module_2070_mod from "module_2070" /* 2070 */;
 import size from "module_2" /* 2 */;
 

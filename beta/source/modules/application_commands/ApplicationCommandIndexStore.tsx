@@ -1,10 +1,10 @@
-// Module ID: 10106
-// Function ID: 10107
+// Module ID: 10107
+// Function ID: 10108
 // Name: ApplicationCommandIndexStore
-// Dependencies: [32, 5, 19, 10107, 2190, 502, 4950, 5013, 4972, 1388, 10108, 7131, 1071, 3, 10109, 10110, 8242, 8243, 7049, 38, 504, 10111, 1257, 2119, 10112, 572, 10113, 10114, 4931, 10142, 5753, 7046, 2]
+// Dependencies: [32, 5, 19, 10108, 2190, 502, 4950, 5013, 4972, 1388, 10109, 7131, 1071, 3, 10110, 10111, 8242, 8243, 7049, 38, 504, 10112, 1257, 2119, 10113, 572, 10114, 10115, 4931, 10143, 5753, 7046, 2]
 // Exports: appLauncherOnlyCompareNames, getOrFetchApplicationCommandIndexForTarget, getSection, isStale, useContextIndexState, useDiscoveryState, useGuildIndexState, useUserIndexState
 
-// Module 10106 (ApplicationCommandIndexStore)
+// Module 10107 (ApplicationCommandIndexStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -15,22 +15,22 @@ import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
 import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10110 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10111 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10112 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10114 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 10142 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10111 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10112 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10113 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10115 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 10143 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10107 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10108 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10108 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10109 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -746,7 +746,7 @@ function queryIndex(allowApplicationCommands) {
   ({ permissionContext, contextState, userState, applicationStates, text, builtIns } = allowApplicationCommands);
   if (builtIns === undefined) {
     let tmp = NONE;
-    builtIns = NONE(10112).BuiltInCommandFilter.ALLOW;
+    builtIns = NONE(10113).BuiltInCommandFilter.ALLOW;
   }
   let flag = allowApplicationCommands.allowApplicationCommands;
   if (flag === undefined) {
@@ -762,7 +762,7 @@ function queryIndex(allowApplicationCommands) {
   }
   NONE = allowApplicationCommands.scoreMethod;
   if (NONE === undefined) {
-    NONE = NONE(10112).ScoreMethod.NONE;
+    NONE = NONE(10113).ScoreMethod.NONE;
   }
   let sortOptions = allowApplicationCommands.sortOptions;
   if (sortOptions === undefined) {
@@ -782,11 +782,11 @@ function queryIndex(allowApplicationCommands) {
   if (formatted != null) {
     parts = formatted.split(" ");
   }
-  const ONLY_TEXT = NONE(10112).BuiltInCommandFilter.ONLY_TEXT;
+  const ONLY_TEXT = NONE(10113).BuiltInCommandFilter.ONLY_TEXT;
   const tmp9 = NONE;
-  if (builtIns !== NONE(10112).BuiltInCommandFilter.DENY) {
+  if (builtIns !== NONE(10113).BuiltInCommandFilter.DENY) {
     const tmp12 = builtIns === ONLY_TEXT;
-    const tmp9Result = tmp9(10114);
+    const tmp9Result = tmp9(10115);
     builtInCommands = tmp9Result.getBuiltInCommands(commandTypes, true, tmp12);
   } else {
     builtInCommands = [];
@@ -956,7 +956,7 @@ function queryIndex(allowApplicationCommands) {
   });
   if (builtInCommands.length > 0) {
     let num2 = 0;
-    const tmp88 = queryIndexSection(NONE(10114).BUILT_IN_SECTIONS[constants.BUILT_IN], builtInCommands, true, true, obj);
+    const tmp88 = queryIndexSection(NONE(10115).BUILT_IN_SECTIONS[constants.BUILT_IN], builtInCommands, true, true, obj);
     if (null != tmp88) {
       items.push(tmp88);
     }
@@ -969,7 +969,7 @@ function queryIndex(allowApplicationCommands) {
       return obj;
     });
   });
-  if (NONE === NONE(10112).ScoreMethod.COMMAND_ONLY) {
+  if (NONE === NONE(10113).ScoreMethod.COMMAND_ONLY) {
     const context = permissionContext.context;
     let guild_id;
     const getGuild = GuildStore.getGuild;

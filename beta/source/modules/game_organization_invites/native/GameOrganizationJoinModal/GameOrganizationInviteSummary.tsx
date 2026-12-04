@@ -1,16 +1,16 @@
-// Module ID: 12401
-// Function ID: 12402
+// Module ID: 12402
+// Function ID: 12403
 // Name: GameOrganizationInviteSummary
-// Dependencies: [19, 21, 5101, 6173, 575, 12193, 5692, 1112, 2671, 7213, 2]
+// Dependencies: [19, 21, 5101, 6173, 575, 12194, 5692, 1112, 2671, 7213, 2]
 // Exports: default
 
-// Module 12401 (GameOrganizationInviteSummary)
+// Module 12402 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import _modDef2671 from "module_2671" /* 2671 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12193 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12194 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

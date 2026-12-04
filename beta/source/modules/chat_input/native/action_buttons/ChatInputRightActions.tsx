@@ -1,17 +1,17 @@
-// Module ID: 13470
-// Function ID: 13471
+// Module ID: 13471
+// Function ID: 13472
 // Name: ChatInputRightActions
-// Dependencies: [32, 19, 17, 13027, 21, 5101, 575, 5665, 5162, 13471, 1628, 13207, 13267, 1655, 13266, 13265, 2]
+// Dependencies: [32, 19, 17, 13028, 21, 5101, 575, 5665, 5162, 13472, 1628, 13208, 13268, 1655, 13267, 13266, 2]
 
-// Module 13470 (ChatInputRightActions)
+// Module 13471 (ChatInputRightActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
 import native from "native" /* 5162 */;
-import ChatInputConstants from "ChatInputConstants" /* 13027 */;
-import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread" /* 13265 */;
-import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem" /* 13266 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13267 */;
+import ChatInputConstants from "ChatInputConstants" /* 13028 */;
+import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread" /* 13266 */;
+import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem" /* 13267 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13268 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -80,12 +80,12 @@ class ChatInputRightActions {
     items1 = [tmp15Result, ];
     if (null != suggestedExpressions) {
       const obj5 = { ref: suggestedExpressionsRef, active: keyboardType === channel(1628).KeyboardTypes.EXPRESSION, showKeyboardIcon, onPress: onPressExpression, channel };
-      const EmojiSuggestionChatButton = tmp(13471).EmojiSuggestionChatButton;
+      const EmojiSuggestionChatButton = tmp(13472).EmojiSuggestionChatButton;
       const merged = Object.assign(suggestedExpressions);
       tmp19 = closure_7(EmojiSuggestionChatButton, obj5);
     } else {
       const obj6 = { active: keyboardType === channel(1628).KeyboardTypes.EXPRESSION, showKeyboardIcon, onPress: onPressExpression };
-      const tmp3Result = tmp3(13207);
+      const tmp3Result = tmp3(13208);
       tmp19 = closure_7(tmp3Result, obj6);
     }
     items1[1] = tmp19;
@@ -106,7 +106,7 @@ function LeftSlot(state) {
   const YEETED = native.TransitionStates.YEETED;
   const obj = { visible: state !== YEETED, initiallyVisible: state !== native.TransitionStates.ENTERED, enterDelayMs, onExitComplete: cleanup };
   ({ animatedStyle, isInteractive } = useChatInputFloatingBounceDefault(obj));
-  const obj2 = { style: items, children: metroImportDefault(ChatInputActionButtonGiftOrThreadDefault, { canStartThreads: false, channel, onPress, styleButton: "formatToPlainString", shouldShowThread: "M3 8H2v1h1V8ZM2 9H1v1h1V9Z" }) };
+  const obj2 = { style: items, children: metroImportDefault(ChatInputActionButtonGiftOrThreadDefault, { canStartThreads: false, channel, onPress, styleButton: "formatToPlainString", shouldShowThread: "M5 11H4v1h1v-1Z" }) };
   items = [wrapperStyle, { width: slotWidth }, animatedStyle];
   useChatInputFloatingBounceDefault(obj);
   View = _modDef1655.View;

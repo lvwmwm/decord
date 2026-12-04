@@ -1,7 +1,7 @@
 // Module ID: 19992
 // Function ID: 19993
 // Name: useChannelsAllowedToUnlink
-// Dependencies: [5031, 5033, 11485, 504, 2]
+// Dependencies: [5031, 5033, 11486, 504, 2]
 // Exports: getChannelsAllowedToUnlink, useChannelsAllowedToUnlink
 
 // Module 19992 (useChannelsAllowedToUnlink)

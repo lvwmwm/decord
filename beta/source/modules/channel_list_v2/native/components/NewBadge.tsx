@@ -1,10 +1,10 @@
-// Module ID: 13310
-// Function ID: 13311
+// Module ID: 13311
+// Function ID: 13312
 // Name: NewBadge
 // Dependencies: [19, 17, 21, 5101, 1380, 575, 5108, 9072, 5310, 5692, 1112, 2]
 // Exports: default
 
-// Module 13310 (NewBadge)
+// Module 13311 (NewBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

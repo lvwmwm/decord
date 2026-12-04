@@ -1,15 +1,15 @@
-// Module ID: 10523
-// Function ID: 10524
+// Module ID: 10524
+// Function ID: 10525
 // Name: InstantInviteQRCodeActionSheet
-// Dependencies: [19, 17, 4972, 1388, 1071, 21, 5101, 575, 7110, 504, 1112, 572, 5782, 7604, 7565, 10524, 5692, 2]
+// Dependencies: [19, 17, 4972, 1388, 1071, 21, 5101, 575, 7110, 504, 1112, 572, 5782, 7604, 7565, 10525, 5692, 2]
 // Exports: default
 
-// Module 10523 (InstantInviteQRCodeActionSheet)
+// Module 10524 (InstantInviteQRCodeActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10524 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10525 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;

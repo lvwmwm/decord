@@ -1,13 +1,13 @@
 // Module ID: 15439
 // Function ID: 15440
 // Name: GameOrganizationInviteActionSheet
-// Dependencies: [19, 17, 15384, 21, 5101, 575, 10497, 15440, 15441, 15437, 504, 1112, 2671, 7604, 6173, 5692, 7464, 15442, 15443, 2]
+// Dependencies: [19, 17, 15384, 21, 5101, 575, 10498, 15440, 15441, 15437, 504, 1112, 2671, 7604, 6173, 5692, 7464, 15442, 15443, 2]
 // Exports: default
 
 // Module 15439 (GameOrganizationInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10497 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10498 */;
 import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15440 */;
 import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15441 */;
 import react from "react" /* 19 */;

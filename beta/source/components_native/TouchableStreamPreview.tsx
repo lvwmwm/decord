@@ -1,10 +1,10 @@
-// Module ID: 10632
-// Function ID: 10633
+// Module ID: 10633
+// Function ID: 10634
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5910, 6871, 502, 4950, 4972, 5033, 5749, 1071, 21, 5101, 5098, 575, 6859, 504, 1112, 6855, 8478, 8507, 6187, 6874, 5662, 10633, 5692, 2]
+// Dependencies: [19, 17, 5910, 6871, 502, 4950, 4972, 5033, 5749, 1071, 21, 5101, 5098, 575, 6859, 504, 1112, 6855, 8478, 8507, 6187, 6874, 5662, 10634, 5692, 2]
 // Exports: default
 
-// Module 10632 (TouchableStreamPreview)
+// Module 10633 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

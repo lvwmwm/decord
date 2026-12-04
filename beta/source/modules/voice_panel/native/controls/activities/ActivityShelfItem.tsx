@@ -1,7 +1,7 @@
 // Module ID: 19594
 // Function ID: 19595
 // Name: ActivityShelfItem
-// Dependencies: [19, 1071, 1191, 21, 5101, 575, 5098, 13172, 13087, 7113, 19592, 2024, 5753, 10310, 9371, 6210, 5162, 19591, 13115, 1187, 19595, 19593, 6865, 13883, 5692, 13179, 1112, 2]
+// Dependencies: [19, 1071, 1191, 21, 5101, 575, 5098, 13173, 13088, 7113, 19592, 2024, 5753, 10311, 9371, 6210, 5162, 19591, 13116, 1187, 19595, 19593, 6865, 13884, 5692, 13180, 1112, 2]
 // Exports: default
 
 // Module 19594 (ActivityShelfItem)
@@ -15,11 +15,11 @@ import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
 import NativeViewDefault from "NativeView" /* 7113 */;
 import TestModeUtils from "TestModeUtils" /* 9371 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10310 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13087 */;
-import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13172 */;
-import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13179 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13883 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10311 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13088 */;
+import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13173 */;
+import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13180 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13884 */;
 import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 19591 */;
 import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 19592 */;
 import useActivityUsersDefault from "useActivityUsers" /* 19593 */;
@@ -59,7 +59,7 @@ function ActivityActionOverlay(arg0) {
       return null;
     }
   }
-  let tmp8 = action === tmp4(13087).ActivityAction.LEAVE;
+  let tmp8 = action === tmp4(13088).ActivityAction.LEAVE;
   const tmp6 = metroImportAll;
   const tmp7 = metroImportDefault;
   if (tmp8) {
@@ -208,7 +208,7 @@ export default function ActivityShelfItem(arg0) {
   let tmp15Result = null;
   if (tmp11) {
     const obj8 = { labelType };
-    tmp15Result = tmp15(tmp3(13115), obj8);
+    tmp15Result = tmp15(tmp3(13116), obj8);
   }
   items3[1] = tmp15Result;
   let tmp15Result3 = null;
@@ -224,7 +224,7 @@ export default function ActivityShelfItem(arg0) {
   }
   items3[2] = tmp15Result3;
   items4 = [metroImportAll(ThemeContextProvider, obj4), ];
-  let tmp15Result4 = activityAction === tmp8(13087).ActivityAction.START;
+  let tmp15Result4 = activityAction === tmp8(13088).ActivityAction.START;
   if (tmp15Result4) {
     const obj11 = { action: activityAction, channelId: id1, guildId: guildId1, activityItem };
     id1 = undefined;

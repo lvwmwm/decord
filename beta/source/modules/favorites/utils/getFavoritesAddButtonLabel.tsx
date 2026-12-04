@@ -1,10 +1,10 @@
-// Module ID: 11607
-// Function ID: 11608
+// Module ID: 11608
+// Function ID: 11609
 // Name: getFavoritesAddButtonLabel
 // Dependencies: [1112, 3877, 2]
 // Exports: getFavoritesAddButtonLabel
 
-// Module 11607 (getFavoritesAddButtonLabel)
+// Module 11608 (getFavoritesAddButtonLabel)
 import intl3 from "intl" /* 1112 */;
 import _modDef3877 from "module_3877" /* 3877 */;
 import size from "module_2" /* 2 */;

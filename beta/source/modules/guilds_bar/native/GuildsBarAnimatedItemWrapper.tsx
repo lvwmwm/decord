@@ -1,7 +1,7 @@
 // Module ID: 18155
 // Function ID: 18156
 // Name: GuildsBarAnimatedItemWrapper
-// Dependencies: [19, 5709, 18143, 21, 5101, 575, 5665, 5162, 1655, 5702, 1708, 18156, 17822, 17825, 1112, 5110, 18157, 7113, 9478, 2]
+// Dependencies: [19, 5709, 18143, 21, 5101, 575, 5665, 5162, 1655, 5702, 1708, 18156, 17822, 17825, 1112, 5110, 18157, 7113, 9479, 2]
 // Exports: default, useGuildsBarAnimatedWrapperStyles
 
 // Module 18155 (GuildsBarAnimatedItemWrapper)

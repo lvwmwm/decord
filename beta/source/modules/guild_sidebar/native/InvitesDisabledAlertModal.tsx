@@ -1,10 +1,10 @@
-// Module ID: 13312
-// Function ID: 13313
+// Module ID: 13313
+// Function ID: 13314
 // Name: InvitesDisabledAlertModal
 // Dependencies: [19, 21, 6110, 1112, 6110, 2]
 // Exports: default
 
-// Module 13312 (InvitesDisabledAlertModal)
+// Module 13313 (InvitesDisabledAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;
 import AlertModal2 from "AlertModal" /* 6110 */;

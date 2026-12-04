@@ -1,10 +1,10 @@
 // Module ID: 20412
 // Function ID: 20413
 // Name: VoicePanelManager
-// Dependencies: [4950, 5909, 7023, 10330, 7533, 2]
+// Dependencies: [4950, 5909, 7023, 10331, 7533, 2]
 
 // Module 20412 (VoicePanelManager)
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10330 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10331 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import VoicePanelStore from "VoicePanelStore" /* 7023 */;

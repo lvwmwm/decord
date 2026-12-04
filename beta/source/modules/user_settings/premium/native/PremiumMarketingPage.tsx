@@ -1,10 +1,10 @@
-// Module ID: 13985
-// Function ID: 13986
+// Module ID: 13986
+// Function ID: 13987
 // Name: PremiumMarketingPage
-// Dependencies: [32, 19, 17, 1388, 1071, 4947, 21, 5101, 575, 6926, 13986, 13969, 13970, 1502, 6437, 13979, 1630, 13987, 1655, 9457, 9224, 5133, 4934, 4935, 13988, 1112, 13300, 2175, 504, 9194, 9217, 13989, 13990, 9463, 13993, 9753, 13998, 14003, 14020, 7411, 1257, 14023, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 4947, 21, 5101, 575, 6926, 13987, 13970, 13971, 1502, 6437, 13980, 1630, 13988, 1655, 9457, 9224, 5133, 4934, 4935, 13989, 1112, 13301, 2175, 504, 9194, 9217, 13990, 13991, 9463, 13994, 9754, 13999, 14004, 14021, 7411, 1257, 14024, 2]
 // Exports: default
 
-// Module 13985 (PremiumMarketingPage)
+// Module 13986 (PremiumMarketingPage)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -17,10 +17,10 @@ import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 513
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import LegacyTokens from "LegacyTokens" /* 6926 */;
 import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 9463 */;
-import NitroMobileRefreshExperiment from "NitroMobileRefreshExperiment" /* 13986 */;
-import PremiumMarketingFloatingSubscribeExperimentDefault from "PremiumMarketingFloatingSubscribeExperiment" /* 13987 */;
-import PlanSelectHeaderDefault from "PlanSelectHeader" /* 13989 */;
-import HeaderDefault from "Header" /* 13990 */;
+import NitroMobileRefreshExperiment from "NitroMobileRefreshExperiment" /* 13987 */;
+import PremiumMarketingFloatingSubscribeExperimentDefault from "PremiumMarketingFloatingSubscribeExperiment" /* 13988 */;
+import PlanSelectHeaderDefault from "PlanSelectHeader" /* 13990 */;
+import HeaderDefault from "Header" /* 13991 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -104,8 +104,8 @@ export default function PremiumMarketingPage(userHasSubscription) {
   let surface;
   let tmp = userHasSubscription;
   let tmp2 = dependencyMap;
-  let obj = userHasSubscription(13969);
-  const commonTriggerPoint = obj.useCommonTriggerPoint(userHasSubscription(13970).OpenNitroTriggerPoint);
+  let obj = userHasSubscription(13970);
+  const commonTriggerPoint = obj.useCommonTriggerPoint(userHasSubscription(13971).OpenNitroTriggerPoint);
   const tmp4 = bottom();
   let closure_8 = tmp4;
   let obj2 = userHasSubscription(1502);
@@ -114,7 +114,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   let obj3 = react;
   [c11, c12] = _slicedToArray(react.useState(false), 2);
   const tmp7 = _slicedToArray(react.useState(false), 2);
-  let obj4 = userHasSubscription(13979);
+  let obj4 = userHasSubscription(13980);
   let top = obj4.useYouBarSettingsCustomHeaderPaddingTop();
   const rect = useSafeAreaInsetsDefault();
   bottom = rect.bottom;
@@ -169,8 +169,8 @@ export default function PremiumMarketingPage(userHasSubscription) {
     const obj5 = {
       style: items2,
       accessibilityLabel: intl.string(tmp(1112).t["13/7kX"]),
-      source: tmp6(13300),
-      size: tmp(13988).CircularIconButton.Sizes.MEDIUM_32,
+      source: tmp6(13301),
+      size: tmp(13989).CircularIconButton.Sizes.MEDIUM_32,
       iconStyle: tmp4.arrowIcon,
       onPress() {
           return onClose();
@@ -178,7 +178,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
     };
     items2 = [, ];
     ({ backButton: arr3[0], backButtonBackground: arr3[1] } = tmp4);
-    const CircularIconButton = tmp(13988).CircularIconButton;
+    const CircularIconButton = tmp(13989).CircularIconButton;
     intl = tmp(1112).intl;
     tmp14 = c11(CircularIconButton, obj5);
   }
@@ -274,7 +274,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
       const obj7 = { style: items4, order, applicationId: react, onPaymentSuccess, onPaymentDismiss: UserStore, onLayout, onFirstCardLayout };
       items4 = [, ];
       ({ planSelectCardsSection: arr6[0], sectionWidth: arr6[1] } = closure_8);
-      tmp29Result = tmp29(tmp30(13993), obj7);
+      tmp29Result = tmp29(tmp30(13994), obj7);
       tmp40 = tmp29;
       tmp42 = tmp30;
       tmp32 = closure_8;
@@ -283,7 +283,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
       const obj8 = { style: items5, order, applicationId: react, onPaymentSuccess, onPaymentDismiss: UserStore, onLayout, onFirstCardLayout };
       items5 = [, ];
       ({ sectionWithPadding: arr5[0], sectionWidth: arr5[1] } = closure_8);
-      tmp29Result = tmp29(tmp30(9753), obj8);
+      tmp29Result = tmp29(tmp30(9754), obj8);
       tmp40 = tmp29;
       tmp42 = tmp30;
     }
@@ -291,15 +291,15 @@ export default function PremiumMarketingPage(userHasSubscription) {
     const obj9 = { style: items6 };
     items6 = [, ];
     ({ sectionWithTopMargin: arr7[0], sectionWidth: arr7[1] } = tmp32);
-    items[7] = tmp40(tmp42(13998), obj9);
+    items[7] = tmp40(tmp42(13999), obj9);
     const obj10 = { style: items7, isFractionalOnly: flag };
     items7 = [, , ];
     ({ sectionWithTopMargin: arr8[0], sectionWithPadding: arr8[1], sectionWidth: arr8[2] } = tmp32);
-    items[8] = tmp40(tmp42(14003), obj10);
+    items[8] = tmp40(tmp42(14004), obj10);
     const items8 = [, , , ];
     ({ sectionWithTopMargin: arr9[0], sectionWithPadding: arr9[1], sectionWidth: arr9[2] } = tmp32);
     let tmp51 = null;
-    const tmp42Result = tmp42(14020);
+    const tmp42Result = tmp42(14021);
     if (closure_16) {
       const _Math = Math;
       tmp51 = { marginBottom: Math.max(bottom, tmp42(575).space.PX_16) + 48 };
@@ -361,7 +361,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
       let tmp21Result2 = null;
       if (tmp9) {
         let obj9 = { style: tmp4.sectionWidth, isVisible: sharedValue, backgroundColor: tmp4.themedBackground.backgroundColor };
-        tmp21Result2 = tmp21(tmp6(14023), obj9);
+        tmp21Result2 = tmp21(tmp6(14024), obj9);
       }
       items5[2] = tmp21Result2;
       obj6.children = items5;

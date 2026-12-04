@@ -1,7 +1,7 @@
 // Module ID: 19973
 // Function ID: 19974
 // Name: DeprecatedModalManager
-// Dependencies: [8633, 10488, 19974, 4944, 1071, 5278, 5277, 6189, 19888, 19975, 19983, 7533, 19984, 20404, 20406, 2]
+// Dependencies: [8633, 10489, 19974, 4944, 1071, 5278, 5277, 6189, 19888, 19975, 19983, 7533, 19984, 20404, 20406, 2]
 
 // Module 19973 (DeprecatedModalManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
@@ -9,7 +9,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 6189 */;
 import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 19888 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 8633 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10488 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10489 */;
 import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 19974 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 4944 */;
 import Constants from "Constants" /* 1071 */;

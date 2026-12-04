@@ -1,10 +1,10 @@
-// Module ID: 9582
-// Function ID: 9583
+// Module ID: 9583
+// Function ID: 9584
 // Name: openUserProfileAvatarMediaViewer
 // Dependencies: [5102, 1071, 8862, 2]
 // Exports: default
 
-// Module 9582 (openUserProfileAvatarMediaViewer)
+// Module 9583 (openUserProfileAvatarMediaViewer)
 import Constants from "Constants" /* 1071 */;
 import openMediaModal from "openMediaModal" /* 8862 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;

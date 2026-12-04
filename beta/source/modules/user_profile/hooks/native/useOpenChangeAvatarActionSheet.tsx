@@ -1,7 +1,7 @@
 // Module ID: 16221
 // Function ID: 16222
 // Name: useOpenChangeAvatarActionSheet
-// Dependencies: [19, 2175, 12011, 16117, 5315, 16118, 2121, 16112, 16112, 14521, 6433, 2]
+// Dependencies: [19, 2175, 12012, 16117, 5315, 16118, 2121, 16112, 16112, 14522, 6433, 2]
 // Exports: default
 
 // Module 16221 (useOpenChangeAvatarActionSheet)

@@ -1,10 +1,10 @@
-// Module ID: 13841
-// Function ID: 13842
+// Module ID: 13842
+// Function ID: 13843
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13820, 1071, 21, 5101, 575, 1502, 5676, 13834, 5850, 13828, 1187, 1112, 5692, 7331, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 13821, 1071, 21, 5101, 575, 1502, 5676, 13835, 5850, 13829, 1187, 1112, 5692, 7331, 5699, 2]
 // Exports: default
 
-// Module 13841 (HubEmailConnectionSubmitSchool)
+// Module 13842 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
@@ -13,8 +13,8 @@ import useNavigation from "useNavigation" /* 1502 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7331 */;
-import HubConstants from "HubConstants" /* 13820 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13828 */;
+import HubConstants from "HubConstants" /* 13821 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

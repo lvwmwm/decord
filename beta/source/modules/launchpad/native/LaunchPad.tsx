@@ -1,7 +1,7 @@
 // Module ID: 19423
 // Function ID: 19424
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5316, 8343, 7022, 6989, 4954, 502, 4950, 8443, 7034, 4972, 15310, 6990, 6222, 6225, 5749, 1071, 21, 575, 5101, 6210, 5692, 504, 1655, 5286, 1708, 7464, 1112, 14975, 8656, 17275, 1380, 16089, 11571, 9017, 5277, 9018, 9005, 1496, 1630, 9006, 13894, 1257, 19424, 19431, 17468, 19444, 19445, 2]
+// Dependencies: [32, 19, 17, 5316, 8343, 7022, 6989, 4954, 502, 4950, 8443, 7034, 4972, 15311, 6990, 6222, 6225, 5749, 1071, 21, 575, 5101, 6210, 5692, 504, 1655, 5286, 1708, 7464, 1112, 14976, 8656, 17275, 1380, 16089, 11572, 9017, 5277, 9018, 9005, 1496, 1630, 9006, 13895, 1257, 19424, 19431, 17468, 19444, 19445, 2]
 
 // Module 19423 (LaunchPad)
 import react_native from "react-native" /* 17 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import Pressables from "Pressables" /* 6210 */;
 import _mod9005 from "module_9005" /* 9005 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9017 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 11571 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 11572 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5316 */;
@@ -26,7 +26,7 @@ import ChannelStore from "ChannelStore" /* 4950 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8443 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
 import GuildStore from "GuildStore" /* 4972 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15310 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15311 */;
 import ReadStateStore from "ReadStateStore" /* 6990 */;
 import SortedGuildStore from "SortedGuildStore" /* 6222 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;

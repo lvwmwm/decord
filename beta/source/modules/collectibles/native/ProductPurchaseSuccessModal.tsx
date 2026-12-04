@@ -1,10 +1,10 @@
-// Module ID: 9469
-// Function ID: 9470
+// Module ID: 9470
+// Function ID: 9471
 // Name: ProductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5102, 1071, 21, 5101, 575, 2114, 9468, 7256, 7305, 1112, 1655, 5702, 5311, 5317, 6379, 9470, 5665, 5656, 9473, 9474, 504, 9482, 9486, 9498, 8968, 9489, 5788, 7538, 9501, 9524, 9475, 9541, 11346, 12010, 5692, 6381, 5699, 2]
+// Dependencies: [32, 717, 19, 17, 5102, 1071, 21, 5101, 575, 2114, 9469, 7256, 7305, 1112, 1655, 5702, 5311, 5317, 6379, 9471, 5665, 5656, 9474, 9475, 504, 9483, 9487, 9499, 8968, 9490, 5788, 7538, 9502, 9525, 9476, 9542, 11347, 12011, 5692, 6381, 5699, 2]
 // Exports: default
 
-// Module 9469 (ProductPurchaseSuccessModal)
+// Module 9470 (ProductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
@@ -12,7 +12,7 @@ import HapticUtils from "HapticUtils" /* 5317 */;
 import _modDef6379 from "module_6379" /* 6379 */;
 import _mod7256 from "module_7256" /* 7256 */;
 import XSmallIcon from "XSmallIcon" /* 7305 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9468 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9469 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
@@ -247,7 +247,7 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
   const stageCollectibleChangeForEditProfile = orbBalancePriorToPurchase.stageCollectibleChangeForEditProfile;
   let obj = require("useCurrentUser");
   const currentUser = obj.useCurrentUser();
-  const backgroundColors = callback(9470)(product.styles).backgroundColors;
+  const backgroundColors = callback(9471)(product.styles).backgroundColors;
   let tertiary;
   if (backgroundColors != null) {
     tertiary = backgroundColors.tertiary;
@@ -446,7 +446,7 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
     const obj8 = { style: tmp6.headerLeading, children: showOrbBalancePill };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance };
-      showOrbBalancePill = tmp44(tmp2(9501).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp44(tmp2(9502).BalanceWidgetPill, obj9);
     }
     items11 = [tmp44(closure_7, obj8), ];
     let toHexStringResult;
@@ -473,23 +473,23 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
       if (tmp43Result) {
         const obj14 = { deco: null, pfx: null, nameplate: null, previewAssets: product.previewAssets, disableStaticBackground: true, size: "large", targetSize: tmp38 };
         ({ firstAvatarDecoration: obj28.deco, firstProfileEffect: obj28.pfx, firstNameplate: obj28.nameplate } = shopProductItems);
-        tmp43Result = tmp43(tmp4(9524), obj14);
+        tmp43Result = tmp43(tmp4(9525), obj14);
       }
       tmp43Result2 = tmp43(tmp41, obj13);
     } else if (require("CollectiblesItemType").CollectiblesItemType.AVATAR_DECORATION === type) {
       const obj15 = { item: first, size: avatarDecorationSize, avatarSource, animate: !stateFromStores };
-      tmp43Result2 = tmp43(tmp4(9475), obj15);
+      tmp43Result2 = tmp43(tmp4(9476), obj15);
     } else if (require("CollectiblesItemType").CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp43Result2 = tmp43(tmp4(9541), obj16);
+      tmp43Result2 = tmp43(tmp4(9542), obj16);
     } else if (require("CollectiblesItemType").CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp43Result2 = tmp43(tmp4(11346), obj17);
+      tmp43Result2 = tmp43(tmp4(11347), obj17);
     } else {
       tmp43Result2 = null;
       if (require("CollectiblesItemType").CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp43Result2 = tmp43(tmp2(12010).NameplatePreview, obj18);
+        tmp43Result2 = tmp43(tmp2(12011).NameplatePreview, obj18);
       }
     }
     items14 = [tmp44(View, obj12), ];

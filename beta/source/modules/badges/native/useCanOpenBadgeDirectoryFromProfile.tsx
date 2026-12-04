@@ -1,12 +1,12 @@
-// Module ID: 9922
-// Function ID: 9923
+// Module ID: 9923
+// Function ID: 9924
 // Name: useCanOpenBadgeDirectoryFromProfile
-// Dependencies: [9921, 9923, 2]
+// Dependencies: [9922, 9924, 2]
 // Exports: useCanOpenBadgeDirectoryFromProfile
 
-// Module 9922 (useCanOpenBadgeDirectoryFromProfile)
-import BadgeManagementExperiment from "BadgeManagementExperiment" /* 9921 */;
-import BadgeDirectoryUpdatesExperiment from "BadgeDirectoryUpdatesExperiment" /* 9923 */;
+// Module 9923 (useCanOpenBadgeDirectoryFromProfile)
+import BadgeManagementExperiment from "BadgeManagementExperiment" /* 9922 */;
+import BadgeDirectoryUpdatesExperiment from "BadgeDirectoryUpdatesExperiment" /* 9924 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/useCanOpenBadgeDirectoryFromProfile.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 9971
-// Function ID: 9972
+// Module ID: 9972
+// Function ID: 9973
 // Name: FractionalPremiumUtils
 // Dependencies: [8430, 2175, 1112, 4923, 1088, 2]
 // Exports: getFractionalPremiumQuestRewardName, getFractionalPremiumQuestRewards
 
-// Module 9971 (FractionalPremiumUtils)
+// Module 9972 (FractionalPremiumUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl2 from "intl" /* 1112 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;

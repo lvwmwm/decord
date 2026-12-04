@@ -1,7 +1,7 @@
 // Module ID: 17313
 // Function ID: 17314
 // Name: DevToolsDismissableContentsScreen
-// Dependencies: [32, 19, 17, 4937, 21, 5101, 575, 4934, 17314, 7607, 6198, 5760, 6202, 4931, 5808, 6214, 17315, 7464, 5692, 9798, 7046, 1630, 10395, 504, 7540, 2]
+// Dependencies: [32, 19, 17, 4937, 21, 5101, 575, 4934, 17314, 7607, 6198, 5760, 6202, 4931, 5808, 6214, 17315, 7464, 5692, 9799, 7046, 1630, 10396, 504, 7540, 2]
 // Exports: default
 
 // Module 17313 (DevToolsDismissableContentsScreen)
@@ -19,7 +19,7 @@ import TableRowArrow from "TableRowArrow" /* 6214 */;
 import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
 import SearchBar from "SearchBar" /* 7464 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7607 */;
-import SearchEmpty from "SearchEmpty" /* 9798 */;
+import SearchEmpty from "SearchEmpty" /* 9799 */;
 import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17314 */;
 import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17315 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -135,7 +135,7 @@ export default function DevToolsDismissableContentsScreen() {
   let tmp2 = useSafeAreaInsetsDefault();
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
-  let obj = ref(10395);
+  let obj = ref(10396);
   let tmp4 = _slicedToArray(obj.useLocalStorageState("devtools-dc-search", ""), 2);
   [dependencyMap, tmp5] = tmp4;
   _slicedToArray = tmp5;

@@ -1,7 +1,7 @@
 // Module ID: 20135
 // Function ID: 20136
 // Name: GuildSettingsModalIntegrationCommandPermissions
-// Dependencies: [5, 32, 19, 20136, 1071, 21, 1502, 504, 20137, 20139, 20138, 5851, 7249, 20140, 7809, 1112, 6173, 575, 20141, 12209, 5692, 7999, 20142, 20156, 2]
+// Dependencies: [5, 32, 19, 20136, 1071, 21, 1502, 504, 20137, 20139, 20138, 5851, 7249, 20140, 7809, 1112, 6173, 575, 20141, 12210, 5692, 7999, 20142, 20156, 2]
 // Exports: default
 
 // Module 20135 (GuildSettingsModalIntegrationCommandPermissions)

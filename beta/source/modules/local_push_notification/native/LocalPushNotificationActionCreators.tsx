@@ -1,7 +1,7 @@
 // Module ID: 20519
 // Function ID: 20520
 // Name: LocalPushNotificationActionCreators
-// Dependencies: [7786, 1071, 8308, 572, 1243, 1257, 7049, 12364, 2121, 6184, 6842, 11521, 2]
+// Dependencies: [7786, 1071, 8308, 572, 1243, 1257, 7049, 12365, 2121, 6184, 6842, 11522, 2]
 // Exports: receiveLocalNotification
 
 // Module 20519 (LocalPushNotificationActionCreators)

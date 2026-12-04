@@ -1,7 +1,7 @@
 // Module ID: 17355
 // Function ID: 17356
 // Name: DevToolsOTATestScreen
-// Dependencies: [5, 32, 19, 17, 1082, 21, 5101, 575, 5329, 7565, 5692, 12385, 5315, 6173, 6198, 6202, 17258, 7596, 9102, 5803, 17356, 2]
+// Dependencies: [5, 32, 19, 17, 1082, 21, 5101, 575, 5329, 7565, 5692, 12386, 5315, 6173, 6198, 6202, 17258, 7596, 9102, 5803, 17356, 2]
 // Exports: default
 
 // Module 17355 (DevToolsOTATestScreen)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12385 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12386 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

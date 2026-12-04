@@ -1,13 +1,13 @@
-// Module ID: 13097
-// Function ID: 13098
+// Module ID: 13098
+// Function ID: 13099
 // Name: ApplicationDirectorySearchStore
-// Dependencies: [13098, 1456, 504, 572, 2]
+// Dependencies: [13099, 1456, 504, 572, 2]
 
-// Module 13097 (ApplicationDirectorySearchStore)
+// Module 13098 (ApplicationDirectorySearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13098 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13099 */;
 import size from "module_2" /* 2 */;
 
 let set;

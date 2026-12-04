@@ -1,10 +1,10 @@
-// Module ID: 10870
-// Function ID: 10871
+// Module ID: 10871
+// Function ID: 10872
 // Name: gif_picker/GIFPickerUtils
-// Dependencies: [19, 1071, 1381, 9055, 10871, 1112, 2]
+// Dependencies: [19, 1071, 1381, 9055, 10872, 1112, 2]
 // Exports: useFavoriteGIFsMobile
 
-// Module 10870 (gif_picker/GIFPickerUtils)
+// Module 10871 (gif_picker/GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
@@ -71,7 +71,7 @@ let result = size.fileFinishedImporting("modules/gif_picker/native/GIFPickerUtil
 export const GIF_HEADER_HEIGHT = 56;
 export function useFavoriteGIFsMobile() {
   let sortedFavoriteGIFs;
-  let obj = sortedFavoriteGIFs(10871);
+  let obj = sortedFavoriteGIFs(10872);
   sortedFavoriteGIFs = obj.useSortedFavoriteGIFs(transformFavoriteGifUrl);
   const items = [sortedFavoriteGIFs];
   const obj2 = {

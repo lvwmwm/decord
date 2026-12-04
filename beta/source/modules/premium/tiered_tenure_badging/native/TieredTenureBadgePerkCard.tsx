@@ -1,18 +1,18 @@
-// Module ID: 13938
-// Function ID: 13939
+// Module ID: 13939
+// Function ID: 13940
 // Name: TieredTenureBadgePerkCard
-// Dependencies: [19, 17, 1388, 1071, 21, 5101, 9923, 13939, 9921, 9909, 13940, 504, 9883, 1257, 9932, 6196, 5315, 9882, 2121, 9882, 1112, 13942, 5692, 9908, 9433, 5788, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 5101, 9924, 13940, 9922, 9910, 13941, 504, 9884, 1257, 9933, 6196, 5315, 9883, 2121, 9883, 1112, 13943, 5692, 9909, 9433, 5788, 2]
 // Exports: TieredTenureBadgePerkCard
 
-// Module 13938 (TieredTenureBadgePerkCard)
+// Module 13939 (TieredTenureBadgePerkCard)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import BadgeId from "BadgeId" /* 6196 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9882 */;
-import openBadgeDetailsSheet2 from "openBadgeDetailsSheet" /* 9932 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9883 */;
+import openBadgeDetailsSheet2 from "openBadgeDetailsSheet" /* 9933 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;

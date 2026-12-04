@@ -1,13 +1,13 @@
 // Module ID: 18683
 // Function ID: 18684
 // Name: openConjureRemoveAppAlert
-// Dependencies: [32, 5, 19, 21, 5101, 12573, 1112, 4284, 5783, 6110, 12571, 6173, 5692, 12569, 12574, 7725, 6106, 2]
+// Dependencies: [32, 5, 19, 21, 5101, 12574, 1112, 4284, 5783, 6110, 12572, 6173, 5692, 12570, 12575, 7725, 6106, 2]
 // Exports: ConjureRemoveBotAlert, default
 
 // Module 18683 (openConjureRemoveAppAlert)
 import useAlertStore from "useAlertStore" /* 6106 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12573 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12574 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12574 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -104,7 +104,7 @@ function ConjureRemoveFromServerAlert(target) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(12573)(target);
+  const tmp3 = obj(12574)(target);
   ({ optionalItems, notes, error, submit: c0 } = tmp3);
   const body = tmp3.body;
   const tmp4 = closure_9();
@@ -118,7 +118,7 @@ function ConjureRemoveFromServerAlert(target) {
   Stack = require("Stack/Stack").Stack;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = tmp5(tmp(12571), obj5);
+    tmp5Result = tmp5(tmp(12572), obj5);
   }
   items = [
     tmp5Result,
@@ -449,7 +449,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  let obj = conjureServerApp(12569);
+  let obj = conjureServerApp(12570);
   conjureServerApp = obj.useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;

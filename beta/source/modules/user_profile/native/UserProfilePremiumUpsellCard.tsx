@@ -1,7 +1,7 @@
 // Module ID: 16239
 // Function ID: 16240
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 6438, 5101, 16170, 5692, 1502, 7405, 1112, 9193, 6437, 9159, 9753, 1630, 2]
+// Dependencies: [19, 1071, 21, 6438, 5101, 16170, 5692, 1502, 7405, 1112, 9193, 6437, 9159, 9754, 1630, 2]
 // Exports: UserProfilePremiumUpsellCard
 
 // Module 16239 (UserProfilePremiumUpsellCard)
@@ -11,7 +11,7 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
 import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16170 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

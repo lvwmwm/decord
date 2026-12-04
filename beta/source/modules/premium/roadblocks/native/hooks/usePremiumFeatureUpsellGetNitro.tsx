@@ -1,10 +1,10 @@
-// Module ID: 9691
-// Function ID: 9692
+// Module ID: 9692
+// Function ID: 9693
 // Name: usePremiumFeatureUpsellGetNitro
 // Dependencies: [32, 19, 2180, 9197, 1390, 1071, 6437, 9174, 5864, 9373, 5782, 1112, 5286, 2]
 // Exports: default
 
-// Module 9691 (usePremiumFeatureUpsellGetNitro)
+// Module 9692 (usePremiumFeatureUpsellGetNitro)
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import ChatInputUtils from "ChatInputUtils" /* 5286 */;

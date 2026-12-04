@@ -1,10 +1,10 @@
-// Module ID: 14326
-// Function ID: 14327
+// Module ID: 14327
+// Function ID: 14328
 // Name: YouBannerDecorations
-// Dependencies: [19, 17, 2191, 1388, 4947, 1390, 21, 1360, 575, 5101, 14088, 9196, 5133, 4934, 1112, 504, 6220, 9543, 9547, 5108, 671, 2175, 14327, 14328, 9952, 14330, 14332, 9948, 6932, 14333, 14340, 14362, 14364, 9695, 10513, 14342, 5656, 2]
+// Dependencies: [19, 17, 2191, 1388, 4947, 1390, 21, 1360, 575, 5101, 14089, 9196, 5133, 4934, 1112, 504, 6220, 9544, 9548, 5108, 671, 2175, 14328, 14329, 9953, 14331, 14333, 9949, 6932, 14334, 14341, 14363, 14365, 9696, 10514, 14343, 5656, 2]
 // Exports: getFloatingNavBottomMargin, useHasSettingsBadge
 
-// Module 14326 (YouBannerDecorations)
+// Module 14327 (YouBannerDecorations)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
@@ -15,9 +15,9 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import useTrialOffer from "useTrialOffer" /* 9196 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import PromotionsHooks from "PromotionsHooks" /* 14088 */;
-import Tracking from "Tracking" /* 14332 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import PromotionsHooks from "PromotionsHooks" /* 14089 */;
+import Tracking from "Tracking" /* 14333 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;

@@ -1,14 +1,14 @@
 // Module ID: 19449
 // Function ID: 19450
 // Name: AppComponents
-// Dependencies: [21, 18699, 1380, 5277, 18444, 19339, 5292, 19358, 10652, 15529, 6110, 19450, 5111, 19458, 19468, 19477, 19504, 19518, 19686, 2]
+// Dependencies: [21, 18699, 1380, 5277, 18444, 19339, 5292, 19358, 10653, 15529, 6110, 19450, 5111, 19458, 19468, 19477, 19504, 19518, 19686, 2]
 
 // Module 19449 (AppComponents)
 import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5111 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
 import PortalKeyboard from "PortalKeyboard" /* 5292 */;
 import AlertModal from "AlertModal" /* 6110 */;
-import NotificationsDefault from "Notifications" /* 10652 */;
+import NotificationsDefault from "Notifications" /* 10653 */;
 import ContextMenuContainer from "ContextMenuContainer" /* 15529 */;
 import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18699 */;
 import MainShared from "MainShared" /* 19339 */;

@@ -1,15 +1,15 @@
-// Module ID: 11820
-// Function ID: 11821
+// Module ID: 11821
+// Function ID: 11822
 // Name: StageSpeakInviteNotification
-// Dependencies: [19, 17, 10686, 21, 5101, 575, 5717, 1112, 10325, 10329, 10724, 10734, 10401, 6173, 8002, 7305, 7897, 7549, 11821, 5692, 7893, 2]
+// Dependencies: [19, 17, 10687, 21, 5101, 575, 5717, 1112, 10326, 10330, 10725, 10735, 10402, 6173, 8002, 7305, 7897, 7549, 11822, 5692, 7893, 2]
 
-// Module 11820 (StageSpeakInviteNotification)
+// Module 11821 (StageSpeakInviteNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7893 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 7897 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10686 */;
-import speakOnStageDefault from "speakOnStage" /* 11821 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10687 */;
+import speakOnStageDefault from "speakOnStage" /* 11822 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -61,11 +61,11 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     stringResult = intl.string(channel(1112).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(10325)();
+  const tmp6 = guild(10326)();
   react = tmp6;
-  let obj = channel(10329);
+  let obj = channel(10330);
   isVoicePanelOpen = obj.useIsVoicePanelOpen(channel.id);
-  const obj2 = channel(10724);
+  const obj2 = channel(10725);
   handleDismissNotification = obj2.useInAppNotificationContext().handleDismissNotification;
   ref = react.useRef(false);
   const items = [handleDismissNotification];
@@ -112,9 +112,9 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     notification
   };
   obj4 = { style: tmp.iconContainer, children: ref(HandRequestSpeakIcon, obj5) };
-  const NotificationPressable = channel(10734).NotificationPressable;
+  const NotificationPressable = channel(10735).NotificationPressable;
   obj5 = { size: "md", color: guild(575).colors.WHITE };
-  HandRequestSpeakIcon = channel(10401).HandRequestSpeakIcon;
+  HandRequestSpeakIcon = channel(10402).HandRequestSpeakIcon;
   obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: items4 };
   Stack = channel(6173).Stack;
   const obj7 = {

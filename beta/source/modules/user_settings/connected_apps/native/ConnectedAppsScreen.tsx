@@ -1,7 +1,7 @@
 // Module ID: 16515
 // Function ID: 16516
 // Name: ConnectedAppsScreen
-// Dependencies: [19, 17, 6447, 502, 7520, 2190, 1071, 21, 5101, 575, 5310, 8335, 504, 15108, 1503, 7590, 5692, 1112, 4734, 6173, 16516, 16517, 6203, 7805, 16525, 5788, 1414, 5108, 5699, 1630, 16526, 1502, 5315, 16527, 2121, 7540, 2]
+// Dependencies: [19, 17, 6447, 502, 7520, 2190, 1071, 21, 5101, 575, 5310, 8335, 504, 15109, 1503, 7590, 5692, 1112, 4734, 6173, 16516, 16517, 6203, 7805, 16525, 5788, 1414, 5108, 5699, 1630, 16526, 1502, 5315, 16527, 2121, 7540, 2]
 // Exports: default
 
 // Module 16515 (ConnectedAppsScreen)
@@ -13,7 +13,7 @@ import shared from "shared" /* 5108 */;
 import useThemeDefault from "useTheme" /* 5310 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import Card_Card from "Card/Card" /* 6203 */;
-import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15108 */;
+import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15109 */;
 import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 16516 */;
 import ConnectedAccountDefault from "ConnectedAccount" /* 16517 */;
 import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16526 */;

@@ -1,10 +1,10 @@
-// Module ID: 11602
-// Function ID: 11603
+// Module ID: 11603
+// Function ID: 11604
 // Name: useAutocompleter
 // Dependencies: [32, 19, 5680, 9005, 2]
 // Exports: default
 
-// Module 11602 (useAutocompleter)
+// Module 11603 (useAutocompleter)
 import _modDef9005 from "module_9005" /* 9005 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

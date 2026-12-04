@@ -1,7 +1,7 @@
 // Module ID: 19290
 // Function ID: 19291
 // Name: SearchNavigatorScreen
-// Dependencies: [19, 17, 21, 5101, 575, 19012, 5282, 19291, 6210, 1112, 7253, 10650, 18221, 19014, 19023, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 19012, 5282, 19291, 6210, 1112, 7253, 10651, 18221, 19014, 19023, 2]
 // Exports: default
 
 // Module 19290 (SearchNavigatorScreen)
@@ -11,7 +11,7 @@ import intl2 from "intl" /* 1112 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5282 */;
 import Pressables from "Pressables" /* 6210 */;
 import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 7253 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
 import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19014 */;
 import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19023 */;
 import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 19291 */;

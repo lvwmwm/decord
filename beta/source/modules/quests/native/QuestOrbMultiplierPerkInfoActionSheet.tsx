@@ -1,7 +1,7 @@
 // Module ID: 16831
 // Function ID: 16832
 // Name: QuestOrbMultiplierPerkInfoActionSheet
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 5315, 8167, 9691, 5780, 2189, 5699, 1112, 1630, 5664, 5252, 5692, 9970, 4069, 5329, 16828, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 5315, 8167, 9692, 5780, 2189, 5699, 1112, 1630, 5664, 5252, 5692, 9971, 4069, 5329, 16828, 2]
 // Exports: default
 
 // Module 16831 (QuestOrbMultiplierPerkInfoActionSheet)
@@ -18,8 +18,8 @@ import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import LinkingDefault from "Linking" /* 5780 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9691 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9970 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9692 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9971 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -148,12 +148,12 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   multiplier = multiplier.multiplier;
   const orbMultiplierEligibility = multiplier.orbMultiplierEligibility;
   const tmp = multiplier;
-  let obj = multiplier(9970);
+  let obj = multiplier(9971);
   const result = obj.shouldReceiveQuestOrbMultiplier(orbMultiplierEligibility);
   dependencyMap = result;
   const items = [orbMultiplierEligibility];
   const items1 = [result, orbMultiplierEligibility, multiplier];
-  const tmp4 = orbMultiplierEligibility === multiplier(9970).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === tmp(9970).QuestOrbMultiplierEligibilityType.UPSELL;
+  const tmp4 = orbMultiplierEligibility === multiplier(9971).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === tmp(9971).QuestOrbMultiplierEligibilityType.UPSELL;
   const memo = react.useMemo(() => {
     let stringResult;
     if (orbMultiplierEligibility === QuestOrbMultiplierUtils.QuestOrbMultiplierEligibilityType.XBOX_GAME_PASS) {

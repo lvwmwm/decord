@@ -1,7 +1,7 @@
 // Module ID: 16314
 // Function ID: 16315
 // Name: SafetyHubAccountStanding
-// Dependencies: [32, 19, 17, 1388, 7970, 7944, 21, 7945, 16315, 5101, 575, 1112, 16307, 7583, 7336, 10242, 7342, 7361, 504, 1414, 9476, 1187, 5692, 2]
+// Dependencies: [32, 19, 17, 1388, 7970, 7944, 21, 7945, 16315, 5101, 575, 1112, 16307, 7583, 7336, 10243, 7342, 7361, 504, 1414, 9477, 1187, 5692, 2]
 // Exports: default
 
 // Module 16314 (SafetyHubAccountStanding)
@@ -15,7 +15,7 @@ import AssetRegistryDefault from "AssetRegistry" /* 7361 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7583 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
 import SafetyHubModels from "SafetyHubModels" /* 7945 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10242 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10243 */;
 import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 16307 */;
 import SafetyHubAccountStandingSubwayMarker from "SafetyHubAccountStandingSubwayMarker" /* 16315 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -178,7 +178,7 @@ export default function SafetyHubAccountStanding() {
     let obj2 = height(1414);
     userAvatarSource = obj2.getUserAvatarSource(stateFromStores);
   } else {
-    userAvatarSource = height(9476);
+    userAvatarSource = height(9477);
   }
   const style = tmp13.style;
   let obj3 = { style: tmp4.container, children: items3 };

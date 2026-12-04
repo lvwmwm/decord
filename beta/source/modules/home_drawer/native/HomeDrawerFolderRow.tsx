@@ -1,7 +1,7 @@
 // Module ID: 18166
 // Function ID: 18167
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 7034, 4972, 6222, 6225, 5749, 1071, 21, 5101, 504, 11564, 5692, 1112, 18167, 5283, 5280, 2]
+// Dependencies: [19, 17, 7034, 4972, 6222, 6225, 5749, 1071, 21, 5101, 504, 11565, 5692, 1112, 18167, 5283, 5280, 2]
 // Exports: default
 
 // Module 18166 (HomeDrawerFolderRow)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11564 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11565 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
 import GuildStore from "GuildStore" /* 4972 */;

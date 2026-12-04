@@ -1,16 +1,16 @@
 // Module ID: 19824
 // Function ID: 19825
 // Name: HolidayEventsManager
-// Dependencies: [1247, 10358, 502, 10359, 7533, 19825, 19827, 19828, 19829, 10360, 2]
+// Dependencies: [1247, 10359, 502, 10360, 7533, 19825, 19827, 19828, 19829, 10361, 2]
 
 // Module 19824 (HolidayEventsManager)
-import Constants from "Constants" /* 10359 */;
+import Constants from "Constants" /* 10360 */;
 import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 19825 */;
 import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 19827 */;
 import SoundpackActions from "SoundpackActions" /* 19828 */;
 import react_native from "react-native" /* 19829 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
-import SoundpackStore from "SoundpackStore" /* 10358 */;
+import SoundpackStore from "SoundpackStore" /* 10359 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let map;
 
 let tmp;
-const getSoundsForPackDefault = tmp(10360);
+const getSoundsForPackDefault = tmp(10361);
 const Soundpacks = Constants.Soundpacks;
 class HolidayEventsManager extends AutomaticLifecycleManager {
   constructor() {

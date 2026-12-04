@@ -1,7 +1,7 @@
 // Module ID: 16959
 // Function ID: 16960
 // Name: SettingsAppearanceThemeSelectorItem
-// Dependencies: [19, 17, 1192, 16958, 1082, 21, 5101, 575, 5099, 5123, 10650, 1187, 16960, 563, 5665, 16961, 5307, 1242, 5163, 6210, 1112, 2]
+// Dependencies: [19, 17, 1192, 16958, 1082, 21, 5101, 575, 5099, 5123, 10651, 1187, 16960, 563, 5665, 16961, 5307, 1242, 5163, 6210, 1112, 2]
 // Exports: default
 
 // Module 16959 (SettingsAppearanceThemeSelectorItem)
@@ -15,7 +15,7 @@ import themes from "themes" /* 5123 */;
 import react_native2 from "react-native" /* 5163 */;
 import MobileThemesUtils from "MobileThemesUtils" /* 5307 */;
 import useToken from "useToken" /* 5665 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16958 */;
@@ -114,7 +114,7 @@ function CustomThemeBackground(arg0) {
   items[1] = obj2;
   const obj4 = { componentStyles: obj5, mix: true, mixColorOverride: isThemeDarkResult ? closure_10 : closure_11, customTheme: item };
   obj5 = { borderRadius: nativeDefault.radii.sm };
-  const CustomThemedGradient = tmp(10650).CustomThemedGradient;
+  const CustomThemedGradient = tmp(10651).CustomThemedGradient;
   items1 = [metroRequire(CustomThemedGradient, obj4), ];
   if (isThemeLocked) {
     const obj6 = { source: AssetRegistryDefault, style: tmp4.lock };

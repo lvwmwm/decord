@@ -1,7 +1,7 @@
 // Module ID: 17421
 // Function ID: 17422
 // Name: UserSettingsSurveyChangelogOverride
-// Dependencies: [32, 19, 17, 7906, 7914, 21, 5101, 575, 7604, 7565, 7606, 5801, 7596, 7332, 5699, 17422, 5315, 504, 6889, 6198, 6202, 5692, 13489, 6173, 2]
+// Dependencies: [32, 19, 17, 7906, 7914, 21, 5101, 575, 7604, 7565, 7606, 5801, 7596, 7332, 5699, 17422, 5315, 504, 6889, 6198, 6202, 5692, 13490, 6173, 2]
 
 // Module 17421 (UserSettingsSurveyChangelogOverride)
 import react_native from "react-native" /* 17 */;
@@ -15,7 +15,7 @@ import usePreviousDefault from "usePrevious" /* 6889 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7565 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7606 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 13489 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 13490 */;
 import SurveyActionCreatorsAll from "SurveyActionCreators" /* 17422 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

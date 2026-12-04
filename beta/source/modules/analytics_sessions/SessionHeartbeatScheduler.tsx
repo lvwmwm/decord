@@ -1,7 +1,7 @@
 // Module ID: 6853
 // Function ID: 6854
 // Name: SessionHeartbeatScheduler
-// Dependencies: [5, 5907, 502, 6854, 5909, 1071, 1088, 3, 9956, 14902, 14903, 1243, 8234, 14904, 1257, 14905, 510, 8445, 1355, 572, 504, 1270, 2]
+// Dependencies: [5, 5907, 502, 6854, 5909, 1071, 1088, 3, 9957, 14903, 14904, 1243, 8234, 14905, 1257, 14906, 510, 8445, 1355, 572, 504, 1270, 2]
 // Exports: getActiveSessionUnsafe, initSessionHeartbeatScheduler
 
 // Module 6853 (SessionHeartbeatScheduler)
@@ -12,16 +12,16 @@ import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import Clickstream from "Clickstream" /* 8234 */;
 import SessionUtils from "SessionUtils" /* 8445 */;
-import MonotonicClock from "MonotonicClock" /* 14903 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 14905 */;
+import MonotonicClock from "MonotonicClock" /* 14904 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 14906 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import IdleStore from "IdleStore" /* 6854 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import Constants from "Constants" /* 1071 */;
-import react_native from "react-native" /* 9956 */;
-import SessionRouteUtils from "SessionRouteUtils" /* 14902 */;
+import react_native from "react-native" /* 9957 */;
+import SessionRouteUtils from "SessionRouteUtils" /* 14903 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

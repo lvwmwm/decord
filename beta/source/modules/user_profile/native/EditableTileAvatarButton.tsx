@@ -1,7 +1,7 @@
 // Module ID: 16233
 // Function ID: 16234
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5102, 6434, 21, 504, 4926, 9560, 1187, 1414, 16232, 1112, 16224, 16119, 2]
+// Dependencies: [19, 5102, 6434, 21, 504, 4926, 9561, 1187, 1414, 16232, 1112, 16224, 16119, 2]
 // Exports: TryItOutEditableTileAvatarButton
 
 // Module 16233 (EditableTileAvatarButton)
@@ -11,7 +11,7 @@ import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
 import UserSettings from "UserSettings" /* 4926 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9560 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9561 */;
 import SpinAnimationDefault from "SpinAnimation" /* 16119 */;
 import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16224 */;
 import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16232 */;

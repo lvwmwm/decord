@@ -1,7 +1,7 @@
 // Module ID: 19912
 // Function ID: 19913
 // Name: NotificationsManager
-// Dependencies: [5, 5035, 502, 4950, 6225, 13448, 1071, 7930, 13449, 5315, 19913, 2121, 1265, 2170, 7937, 13451, 10662, 1257, 1380, 7533, 17170, 1091, 2]
+// Dependencies: [5, 5035, 502, 4950, 6225, 13449, 1071, 7930, 13450, 5315, 19913, 2121, 1265, 2170, 7937, 13452, 10663, 1257, 1380, 7533, 17170, 1091, 2]
 
 // Module 19912 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
@@ -10,15 +10,15 @@ import _modDef2170 from "module_2170" /* 2170 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
 import react_nativeDefault from "react-native" /* 7937 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13448 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13451 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13449 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13452 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13449 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

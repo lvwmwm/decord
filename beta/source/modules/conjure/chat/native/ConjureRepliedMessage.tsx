@@ -1,7 +1,7 @@
 // Module ID: 18765
 // Function ID: 18766
 // Name: ConjureRepliedMessage
-// Dependencies: [19, 17, 21, 18755, 5101, 575, 11620, 5157, 18677, 18766, 1112, 4284, 18767, 1187, 5692, 18773, 2]
+// Dependencies: [19, 17, 21, 18755, 5101, 575, 11621, 5157, 18677, 18766, 1112, 4284, 18767, 1187, 5692, 18773, 2]
 // Exports: default
 
 // Module 18765 (ConjureRepliedMessage)
@@ -44,7 +44,7 @@ export default function ConjureRepliedMessage(replied) {
   replied = replied.replied;
   const onJump = replied.onJump;
   const tmp = closure_8();
-  let obj = replied(11620);
+  let obj = replied(11621);
   const messageAuthorUser = obj.useMessageAuthorUser(replied.userId);
   const obj2 = replied(5157);
   let str = obj2.useName(messageAuthorUser);

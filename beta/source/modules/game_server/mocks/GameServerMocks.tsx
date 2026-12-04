@@ -1,11 +1,11 @@
-// Module ID: 13538
-// Function ID: 13539
+// Module ID: 13539
+// Function ID: 13540
 // Name: GameServerMocks
-// Dependencies: [8358, 13539, 2]
+// Dependencies: [8358, 13540, 2]
 
-// Module 13538 (GameServerMocks)
+// Module 13539 (GameServerMocks)
 import GameServerProviderType from "GameServerProviderType" /* 8358 */;
-import GameServerStatus from "GameServerStatus" /* 13539 */;
+import GameServerStatus from "GameServerStatus" /* 13540 */;
 import size from "module_2" /* 2 */;
 
 let items;

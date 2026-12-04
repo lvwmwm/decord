@@ -1,10 +1,10 @@
-// Module ID: 10105
-// Function ID: 10106
+// Module ID: 10106
+// Function ID: 10107
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 10106, 2166, 6991, 8479, 502, 4950, 4972, 5033, 1388, 5749, 4949, 2146, 1071, 1365, 4947, 10144, 10129, 10055, 10159, 10160, 10164, 10165, 572, 7746, 7738, 10166, 7742, 5851, 6457, 2152, 5745, 10167, 10168, 2119, 10169, 10175, 10149, 1257, 10176, 10184, 6891, 10185, 6104, 1112, 5748, 10186, 1265, 6193, 5022, 7000, 6187, 1286, 7877, 5835, 8303, 7905, 8403, 4935, 4934, 2]
+// Dependencies: [32, 5, 10107, 2166, 6991, 8479, 502, 4950, 4972, 5033, 1388, 5749, 4949, 2146, 1071, 1365, 4947, 10145, 10130, 10056, 10160, 10161, 10165, 10166, 572, 7746, 7738, 10167, 7742, 5851, 6457, 2152, 5745, 10168, 10169, 2119, 10170, 10176, 10150, 1257, 10177, 10185, 6891, 10186, 6104, 1112, 5748, 10187, 1265, 6193, 5022, 7000, 6187, 1286, 7877, 5835, 8303, 7905, 8403, 4935, 4934, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
-// Module 10105 (EmbeddedActivitiesActionCreators)
+// Module 10106 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import ApplicationConstants from "ApplicationConstants" /* 1365 */;
@@ -15,7 +15,7 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5022 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 7000 */;
 import createProxyTicket2 from "createProxyTicket" /* 7746 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10106 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10107 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

@@ -1,9 +1,9 @@
-// Module ID: 11152
-// Function ID: 11153
+// Module ID: 11153
+// Function ID: 11154
 // Name: MediaKeyboardBottomSheetHandle
 // Dependencies: [19, 21, 8678, 1112, 8548, 2]
 
-// Module 11152 (MediaKeyboardBottomSheetHandle)
+// Module 11153 (MediaKeyboardBottomSheetHandle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import useStateFromSharedValue from "useStateFromSharedValue" /* 8678 */;

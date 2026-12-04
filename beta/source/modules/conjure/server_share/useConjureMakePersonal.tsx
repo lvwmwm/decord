@@ -1,7 +1,7 @@
 // Module ID: 18907
 // Function ID: 18908
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 6992, 7725, 12574, 18633, 11519, 1112, 4284, 11515, 2]
+// Dependencies: [5, 32, 19, 6992, 7725, 12575, 18633, 11520, 1112, 4284, 11516, 2]
 // Exports: default
 
 // Module 18907 (useConjureMakePersonal)
@@ -155,7 +155,7 @@ export default function useConjureMakePersonal(id) {
     }
   }), items2);
   if (null != target) {
-    const tmp6Result = tmp6(12574);
+    const tmp6Result = tmp6(12575);
     result = tmp6Result.conjureRemoveAppKeptChannels(target);
   }
   return obj3;

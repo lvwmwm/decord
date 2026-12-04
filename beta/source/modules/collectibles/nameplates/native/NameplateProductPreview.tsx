@@ -1,10 +1,10 @@
-// Module ID: 11348
-// Function ID: 11349
+// Module ID: 11349
+// Function ID: 11350
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5102, 21, 5101, 575, 9489, 2111, 1112, 5692, 5656, 9473, 9580, 6433, 504, 5157, 6829, 9867, 9868, 1187, 11349, 6202, 2]
+// Dependencies: [19, 17, 5102, 21, 5101, 575, 9490, 2111, 1112, 5692, 5656, 9474, 9581, 6433, 504, 5157, 6829, 9868, 9869, 1187, 11350, 6202, 2]
 // Exports: default
 
-// Module 11348 (NameplateProductPreview)
+// Module 11349 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -12,7 +12,7 @@ import native from "native" /* 1187 */;
 import utils from "utils" /* 2111 */;
 import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import TableRow2 from "TableRow" /* 6202 */;
-import useShopProductItems from "useShopProductItems" /* 9489 */;
+import useShopProductItems from "useShopProductItems" /* 9490 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;

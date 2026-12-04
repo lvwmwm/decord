@@ -1,7 +1,7 @@
 // Module ID: 17931
 // Function ID: 17932
 // Name: RedesignGuildHeader
-// Dependencies: [19, 17, 5102, 5316, 6181, 1071, 21, 9072, 5310, 5108, 5707, 17932, 4975, 17904, 6182, 5665, 575, 5705, 11603, 5101, 1655, 10650, 17933, 1496, 504, 1503, 5702, 5703, 15380, 1414, 1112, 5788, 17971, 2]
+// Dependencies: [19, 17, 5102, 5316, 6181, 1071, 21, 9072, 5310, 5108, 5707, 17932, 4975, 17904, 6182, 5665, 575, 5705, 11604, 5101, 1655, 10651, 17933, 1496, 504, 1503, 5702, 5703, 15380, 1414, 1112, 5788, 17971, 2]
 // Exports: useRedesignGuildHeaderHeight
 
 // Module 17931 (RedesignGuildHeader)
@@ -17,8 +17,8 @@ import springPresets from "springPresets" /* 5703 */;
 import useFontScale from "useFontScale" /* 5707 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9072 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11603 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
 import openGuildActionSheetDefault from "openGuildActionSheet" /* 15380 */;
 import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 17904 */;
 import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 17932 */;

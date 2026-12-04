@@ -1,10 +1,10 @@
-// Module ID: 13743
-// Function ID: 13744
+// Module ID: 13744
+// Function ID: 13745
 // Name: NewUserAnalyticsUtils
 // Dependencies: [1071, 1257, 2]
 // Exports: trackNUFStep
 
-// Module 13743 (NewUserAnalyticsUtils)
+// Module 13744 (NewUserAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 11751
-// Function ID: 11752
+// Module ID: 11752
+// Function ID: 11753
 // Name: navigateToThreadCreation
 // Dependencies: [8172, 5277, 6184, 2]
 // Exports: navigateToThreadCreation
 
-// Module 11751 (navigateToThreadCreation)
+// Module 11752 (navigateToThreadCreation)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;
 import size from "module_2" /* 2 */;

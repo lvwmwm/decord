@@ -1,12 +1,12 @@
-// Module ID: 14336
-// Function ID: 14337
+// Module ID: 14337
+// Function ID: 14338
 // Name: conjureHomeProjectState
-// Dependencies: [1232, 6990, 7717, 6992, 7764, 7727, 7728, 504, 11544, 2]
+// Dependencies: [1232, 6990, 7717, 6992, 7764, 7727, 7728, 504, 11545, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectLastActivityTime, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14336 (conjureHomeProjectState)
+// Module 14337 (conjureHomeProjectState)
 import conjureUnread from "conjureUnread" /* 7727 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11544 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11545 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import ReadStateStore from "ReadStateStore" /* 6990 */;
 import ConjureChatStore from "ConjureChatStore" /* 7717 */;

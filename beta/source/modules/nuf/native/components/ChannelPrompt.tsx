@@ -1,10 +1,10 @@
-// Module ID: 13850
-// Function ID: 13851
+// Module ID: 13851
+// Function ID: 13852
 // Name: ChannelPrompt
 // Dependencies: [5, 32, 19, 17, 5031, 4972, 21, 5101, 5655, 504, 1502, 7249, 1112, 7905, 5850, 7538, 7110, 1414, 5692, 7331, 5699, 7362, 2]
 // Exports: default
 
-// Module 13850 (ChannelPrompt)
+// Module 13851 (ChannelPrompt)
 import intl5 from "intl" /* 1112 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;

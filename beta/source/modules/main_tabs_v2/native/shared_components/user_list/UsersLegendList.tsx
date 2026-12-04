@@ -1,9 +1,9 @@
-// Module ID: 11636
-// Function ID: 11637
+// Module ID: 11637
+// Function ID: 11638
 // Name: UsersLegendList
-// Dependencies: [32, 19, 17, 21, 5101, 5333, 1655, 1708, 1496, 7478, 11637, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 5333, 1655, 1708, 1496, 7478, 11638, 2]
 
-// Module 11636 (UsersLegendList)
+// Module 11637 (UsersLegendList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import BottomSheetModal from "BottomSheetModal" /* 5333 */;

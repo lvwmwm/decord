@@ -1,10 +1,10 @@
-// Module ID: 14542
-// Function ID: 14543
+// Module ID: 14543
+// Function ID: 14544
 // Name: transformMessageAttachments
-// Dependencies: [8283, 1071, 1406, 14128, 6461, 8906, 6864, 1380, 8907, 1112, 12149, 8897, 8875, 8192, 8895, 2]
+// Dependencies: [8283, 1071, 1406, 14129, 6461, 8906, 6864, 1380, 8907, 1112, 12150, 8897, 8875, 8192, 8895, 2]
 // Exports: default
 
-// Module 14542 (transformMessageAttachments)
+// Module 14543 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -18,8 +18,8 @@ import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8895 */;
 import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8897 */;
 import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8906 */;
 import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8907 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12149 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14128 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12150 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14129 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

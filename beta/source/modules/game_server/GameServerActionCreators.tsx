@@ -1,22 +1,22 @@
-// Module ID: 13536
-// Function ID: 13537
+// Module ID: 13537
+// Function ID: 13538
 // Name: GameServerActionCreators
-// Dependencies: [2190, 1388, 13537, 8357, 1071, 572, 13538, 5861, 1286, 13540, 10431, 1257, 13541, 13539, 2]
+// Dependencies: [2190, 1388, 13538, 8357, 1071, 572, 13539, 5861, 1286, 13541, 10432, 1257, 13542, 13540, 2]
 // Exports: acceptGameServerToS, disableGameServerForGuild, enableGameServerForGuild, fetchGameServerCatalog, fetchGameServerGlobalCatalog, fetchGameServerInstances, fetchGameServerInstructions, fetchGameServerRegions, fetchMyGameServerRegions, fetchMyGameServers, optimisticallyMarkGameServerResizing, resetGameServerRegionState, updateGameServerForGuild, updateGameServerRegionPingState, updateMyGameServerName, wakeGameServer, wakeMyGameServer
 
-// Module 13536 (GameServerActionCreators)
+// Module 13537 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import StoreUtils from "StoreUtils" /* 5861 */;
 import GameServerConstants from "GameServerConstants" /* 8357 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10431 */;
-import GameServerMocks from "GameServerMocks" /* 13538 */;
-import GameServerStatus from "GameServerStatus" /* 13539 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13541 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10432 */;
+import GameServerMocks from "GameServerMocks" /* 13539 */;
+import GameServerStatus from "GameServerStatus" /* 13540 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13542 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import UserStore from "UserStore" /* 1388 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13537 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13538 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

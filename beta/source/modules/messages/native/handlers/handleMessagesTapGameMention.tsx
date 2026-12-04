@@ -1,10 +1,10 @@
-// Module ID: 12215
-// Function ID: 12216
+// Module ID: 12216
+// Function ID: 12217
 // Name: handleMessagesTapGameMention
 // Dependencies: [8807, 8812, 2]
 // Exports: handleMessagesTapGameMention
 
-// Module 12215 (handleMessagesTapGameMention)
+// Module 12216 (handleMessagesTapGameMention)
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import size from "module_2" /* 2 */;

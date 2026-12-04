@@ -1,17 +1,17 @@
-// Module ID: 10685
-// Function ID: 10686
+// Module ID: 10686
+// Function ID: 10687
 // Name: InAppNotificationUtils
-// Dependencies: [19, 10686, 1071, 12, 1270, 1360, 1088, 5715, 6071, 2]
+// Dependencies: [19, 10687, 1071, 12, 1270, 1360, 1088, 5715, 6071, 2]
 // Exports: extractMetadataFromNotification, generateInAppNotificationId, getMessagePreviewTextVariant, getNotificationDuration, isReactionMilestoneNotification, trackDismissed, useHasPreviewableMedia
 
-// Module 10685 (InAppNotificationUtils)
+// Module 10686 (InAppNotificationUtils)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import v1 from "v1" /* 1270 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import isForwardMessageDefault from "isForwardMessage" /* 5715 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10686 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10687 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

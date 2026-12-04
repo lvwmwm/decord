@@ -1,7 +1,7 @@
 // Module ID: 19485
 // Function ID: 19486
 // Name: ActivityPanelPIPView
-// Dependencies: [19, 17, 5102, 10316, 4950, 4949, 5727, 19336, 1071, 11850, 10250, 21, 1187, 5101, 575, 1630, 504, 1496, 19481, 11853, 1655, 19486, 5162, 1708, 5311, 5702, 19487, 19488, 1112, 5361, 5022, 19483, 10259, 2]
+// Dependencies: [19, 17, 5102, 10317, 4950, 4949, 5727, 19336, 1071, 11851, 10251, 21, 1187, 5101, 575, 1630, 504, 1496, 19481, 11854, 1655, 19486, 5162, 1708, 5311, 5702, 19487, 19488, 1112, 5361, 5022, 19483, 10260, 2]
 // Exports: useBaseActivityPanelPIPView
 
 // Module 19485 (ActivityPanelPIPView)
@@ -11,14 +11,14 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import Constants2 from "Constants" /* 10250 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11850 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11853 */;
+import Constants2 from "Constants" /* 10251 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
 import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19336 */;
 import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19483 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10316 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10317 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;

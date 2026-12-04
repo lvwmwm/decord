@@ -1,7 +1,7 @@
 // Module ID: 18997
 // Function ID: 18998
 // Name: AppChannel
-// Dependencies: [19, 17, 18998, 21, 5101, 575, 2023, 5676, 18691, 18999, 16013, 18690, 18692, 7660, 6184, 18695, 16022, 19002, 7783, 19003, 19006, 1112, 7029, 5788, 1414, 11624, 5699, 5745, 19007, 9079, 7026, 19008, 11841, 2]
+// Dependencies: [19, 17, 18998, 21, 5101, 575, 2023, 5676, 18691, 18999, 16013, 18690, 18692, 7660, 6184, 18695, 16022, 19002, 7783, 19003, 19006, 1112, 7029, 5788, 1414, 11625, 5699, 5745, 19007, 9079, 7026, 19008, 11842, 2]
 // Exports: default
 
 // Module 18997 (AppChannel)
@@ -16,8 +16,8 @@ import conjureDMAppChannel from "conjureDMAppChannel" /* 7026 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7029 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7783 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9079 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11624 */;
-import useChannelContentGate from "useChannelContentGate" /* 11841 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11625 */;
+import useChannelContentGate from "useChannelContentGate" /* 11842 */;
 import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 18691 */;
 import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 18998 */;
 import FrameSurfaceState from "FrameSurfaceState" /* 19006 */;

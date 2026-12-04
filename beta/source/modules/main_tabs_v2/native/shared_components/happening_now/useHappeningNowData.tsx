@@ -1,7 +1,7 @@
 // Module ID: 17862
 // Function ID: 17863
 // Name: useHappeningNowData
-// Dependencies: [32, 19, 4949, 5907, 15265, 5833, 4955, 8381, 6871, 502, 7711, 4950, 5031, 4972, 5033, 6072, 5043, 6225, 1388, 5749, 16980, 1071, 10505, 504, 17863, 17864, 12152, 12153, 572, 10329, 10, 12, 6891, 17865, 17866, 17867, 8460, 17868, 10490, 1256, 7112, 2]
+// Dependencies: [32, 19, 4949, 5907, 15266, 5833, 4955, 8381, 6871, 502, 7711, 4950, 5031, 4972, 5033, 6072, 5043, 6225, 1388, 5749, 16980, 1071, 10506, 504, 17863, 17864, 12153, 12154, 572, 10330, 10, 12, 6891, 17865, 17866, 17867, 8460, 17868, 10491, 1256, 7112, 2]
 // Exports: default
 
 // Module 17862 (useHappeningNowData)
@@ -9,15 +9,15 @@ import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
 import ChannelMemberStore2 from "ChannelMemberStore" /* 7711 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12152 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12153 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12153 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12154 */;
 import HappeningNowConstants from "HappeningNowConstants" /* 16980 */;
 import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 17863 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 15265 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 15266 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5833 */;
 import StageInstanceStore from "StageInstanceStore" /* 4955 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;

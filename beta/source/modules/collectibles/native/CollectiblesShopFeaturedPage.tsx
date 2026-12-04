@@ -1,7 +1,7 @@
 // Module ID: 17569
 // Function ID: 17570
 // Name: CollectiblesShopFeaturedPage
-// Dependencies: [19, 17, 1073, 21, 5101, 1187, 11663, 1112, 17570, 2]
+// Dependencies: [19, 17, 1073, 21, 5101, 1187, 11664, 1112, 17570, 2]
 // Exports: default
 
 // Module 17569 (CollectiblesShopFeaturedPage)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import NoResults from "NoResults" /* 11663 */;
+import NoResults from "NoResults" /* 11664 */;
 import ShopBlockItemDefault from "ShopBlockItem" /* 17570 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;

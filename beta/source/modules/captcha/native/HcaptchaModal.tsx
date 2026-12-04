@@ -1,7 +1,7 @@
 // Module ID: 19716
 // Function ID: 19717
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2190, 1388, 1071, 21, 5101, 504, 1502, 2119, 1630, 1112, 5867, 6168, 6173, 575, 5692, 1380, 19714, 6210, 10820, 2]
+// Dependencies: [109, 19, 17, 2190, 1388, 1071, 21, 5101, 504, 1502, 2119, 1630, 1112, 5867, 6168, 6173, 575, 5692, 1380, 19714, 6210, 10821, 2]
 
 // Module 19716 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
@@ -100,7 +100,7 @@ class HcaptchaModal {
     PressableOpacity = tmp3(6210).PressableOpacity;
     intl2 = tmp3(1112).intl;
     obj12 = { color: onPress(575).colors.INTERACTIVE_ICON_DEFAULT };
-    XLargeIcon = tmp3(10820).XLargeIcon;
+    XLargeIcon = tmp3(10821).XLargeIcon;
     items3[2] = closure_11(closure_7, obj9);
     return closure_12(closure_7, obj3);
   }

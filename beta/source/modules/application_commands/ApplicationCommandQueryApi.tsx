@@ -1,22 +1,22 @@
-// Module ID: 10154
-// Function ID: 10155
+// Module ID: 10155
+// Function ID: 10156
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 4972, 10106, 7131, 1071, 8242, 10112, 504, 10114, 1256, 2119, 10111, 10142, 5753, 2]
+// Dependencies: [32, 19, 4972, 10107, 7131, 1071, 8242, 10113, 504, 10115, 1256, 2119, 10112, 10143, 5753, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useCommandsForApplication, useDiscovery, useQuery
 
-// Module 10154 (ApplicationCommandQueryApi)
+// Module 10155 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2119 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10112 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10114 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 10142 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10113 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10115 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 10143 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10106 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10107 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -448,7 +448,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "hideActionSheet", application: "fill" };
   }, items);
 }
 export function useCommandsForApplication(arg0, arg1, arg2) {

@@ -1,10 +1,10 @@
-// Module ID: 10046
-// Function ID: 10047
+// Module ID: 10047
+// Function ID: 10048
 // Name: IosAttributionMetrics
 // Dependencies: [1071, 5869, 5874, 1257, 2]
 // Exports: trackIosAttributionClick, trackIosAttributionImpression
 
-// Module 10046 (IosAttributionMetrics)
+// Module 10047 (IosAttributionMetrics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;

@@ -1,10 +1,10 @@
-// Module ID: 9759
-// Function ID: 9760
+// Module ID: 9760
+// Function ID: 9761
 // Name: usePremiumFeatures
-// Dependencies: [19, 1390, 2188, 1401, 5786, 1112, 3711, 9760, 2175, 9762, 9617, 9695, 7812, 9423, 9764, 575, 2]
+// Dependencies: [19, 1390, 2188, 1401, 5786, 1112, 3711, 9761, 2175, 9763, 9618, 9696, 7812, 9423, 9765, 575, 2]
 // Exports: default
 
-// Module 9759 (usePremiumFeatures)
+// Module 9760 (usePremiumFeatures)
 import intl11 from "intl" /* 1112 */;
 import user from "user" /* 1401 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;
@@ -13,11 +13,11 @@ import _modDef3711 from "module_3711" /* 3711 */;
 import FriendsIcon from "FriendsIcon" /* 5786 */;
 import ScreenStreamIcon from "ScreenStreamIcon" /* 7812 */;
 import BoostGemIcon from "BoostGemIcon" /* 9423 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 9617 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 9695 */;
-import UploadIcon from "UploadIcon" /* 9760 */;
-import ReactionIcon from "ReactionIcon" /* 9762 */;
-import UserSquareIcon from "UserSquareIcon" /* 9764 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 9618 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 9696 */;
+import UploadIcon from "UploadIcon" /* 9761 */;
+import ReactionIcon from "ReactionIcon" /* 9763 */;
+import UserSquareIcon from "UserSquareIcon" /* 9765 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 18910
 // Function ID: 18911
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7717, 21, 5101, 575, 18911, 18663, 504, 18665, 6203, 9837, 5692, 1112, 4284, 2]
+// Dependencies: [19, 17, 7717, 21, 5101, 575, 18911, 18663, 504, 18665, 6203, 9838, 5692, 1112, 4284, 2]
 // Exports: default
 
 // Module 18910 (ConjureThinkingOverlay)
@@ -120,7 +120,7 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj5 = { style: tmp.header, children: items2 };
   Card = tmp2(6203).Card;
   const obj6 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const LightbulbIcon = tmp2(9837).LightbulbIcon;
+  const LightbulbIcon = tmp2(9838).LightbulbIcon;
   items2 = [closure_7(LightbulbIcon, obj6), ];
   const obj7 = { variant: "body-sm/semibold", color: "text-strong", children: intl.string(_modDef4284.XXYIeI) };
   const Text = tmp2(5692).Text;

@@ -1,7 +1,7 @@
 // Module ID: 18389
 // Function ID: 18390
 // Name: ICYMIInfoModal
-// Dependencies: [19, 21, 7413, 18390, 7249, 18391, 1265, 6188, 7809, 1112, 15901, 18399, 18405, 11685, 12431, 2]
+// Dependencies: [19, 21, 7413, 18390, 7249, 18391, 1265, 6188, 7809, 1112, 15901, 18399, 18405, 11686, 12432, 2]
 // Exports: default
 
 // Module 18389 (ICYMIInfoModal)
@@ -106,12 +106,12 @@ export default function ICYMIInfoModal(extendedOnboarding) {
   let items1 = [extendedOnboarding, skipIntro];
   if (extendedOnboarding) {
     let obj2 = { screens: navigatorScreens, steps: tmp4, initialRouteName: skipIntro ? ICYMIInfoScreens.TOPICS_CLOUD : ICYMIInfoScreens.DEFAULT };
-    const StepModal = tmp(12431).StepModal;
+    const StepModal = tmp(12432).StepModal;
     ICYMIInfoScreens = tmp(18390).ICYMIInfoScreens;
     tmp5Result = tmp5(StepModal, obj2);
   } else {
     let obj3 = { screens: navigatorScreens, initialRouteName: tmp(18390).ICYMIInfoScreens.DEFAULT };
-    const Modal = tmp(11685).Modal;
+    const Modal = tmp(11686).Modal;
     tmp5Result = tmp5(Modal, obj3);
   }
   return tmp5Result;

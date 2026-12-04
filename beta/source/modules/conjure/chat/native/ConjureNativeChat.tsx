@@ -1,7 +1,7 @@
 // Module ID: 18708
 // Function ID: 18709
 // Name: ConjureNativeChat
-// Dependencies: [32, 19, 17, 2120, 7751, 7764, 7768, 7717, 21, 575, 671, 5101, 504, 18709, 18710, 18711, 11546, 1630, 7727, 18712, 18713, 18714, 18715, 18717, 18719, 18720, 18724, 18725, 18726, 18727, 1112, 4284, 18728, 18730, 5783, 18731, 7718, 18718, 1380, 18733, 7356, 5286, 18734, 14339, 18735, 18736, 18737, 14803, 18738, 18582, 7540, 18741, 18581, 5692, 18763, 18910, 18912, 18913, 18918, 7999, 18896, 18920, 18921, 7289, 5656, 2]
+// Dependencies: [32, 19, 17, 2120, 7751, 7764, 7768, 7717, 21, 575, 671, 5101, 504, 18709, 18710, 18711, 11547, 1630, 7727, 18712, 18713, 18714, 18715, 18717, 18719, 18720, 18724, 18725, 18726, 18727, 1112, 4284, 18728, 18730, 5783, 18731, 7718, 18718, 1380, 18733, 7356, 5286, 18734, 14340, 18735, 18736, 18737, 14804, 18738, 18582, 7540, 18741, 18581, 5692, 18763, 18910, 18912, 18913, 18918, 7999, 18896, 18920, 18921, 7289, 5656, 2]
 // Exports: default
 
 // Module 18708 (ConjureNativeChat)
@@ -265,7 +265,7 @@ export default function ConjureNativeChat(projectId) {
   let tmp6 = num(18709)(projectId);
   const tmp7 = num(18710)(projectId);
   let tmp8 = num(18711)(projectId);
-  let obj2 = projectId(11546);
+  let obj2 = projectId(11547);
   const pendingConjurePublishEval = obj2.usePendingConjurePublishEval(projectId);
   let obj3 = projectId(18711);
   const conjureRemixStartedAt = obj3.useConjureRemixStartedAt(projectId);
@@ -960,7 +960,7 @@ export default function ConjureNativeChat(projectId) {
   }
   let conjureTurnStartedAtResult;
   if (null != tmp102) {
-    const tmp2Result22 = tmp2(14339);
+    const tmp2Result22 = tmp2(14340);
     conjureTurnStartedAtResult = tmp2Result22.conjureTurnStartedAt(tmp102);
   }
   const items54 = [memo7];
@@ -1134,7 +1134,7 @@ export default function ConjureNativeChat(projectId) {
     connectionLabelResult = tmp2Result23.connectionLabel(stateFromStores8);
   }
   const obj7 = { style: tmp.container, children: null };
-  const tmp2Result24 = tmp2(14803);
+  const tmp2Result24 = tmp2(14804);
   const conjureControlActive = tmp2Result24.useConjureControlActive(projectId);
   const items62 = [c15(tmp5(18738), { thinking: stateFromStores3, bleedBottom: bottom }), , ];
   const obj14 = { style: tmp.transcriptArea, onTouchEnd: callback21, onTouchCancel: callback20, children: onToggleChecklist(Provider, obj15) };

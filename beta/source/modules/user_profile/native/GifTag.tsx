@@ -1,10 +1,10 @@
-// Module ID: 9577
-// Function ID: 9578
+// Module ID: 9578
+// Function ID: 9579
 // Name: GifTag
 // Dependencies: [17, 21, 5101, 575, 671, 5692, 1112, 2]
 // Exports: default
 
-// Module 9577 (GifTag)
+// Module 9578 (GifTag)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

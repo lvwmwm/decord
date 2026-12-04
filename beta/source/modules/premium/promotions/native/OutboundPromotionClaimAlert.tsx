@@ -1,10 +1,10 @@
-// Module ID: 14094
-// Function ID: 14095
+// Module ID: 14095
+// Function ID: 14096
 // Name: OutboundPromotionClaimAlert
-// Dependencies: [32, 19, 17, 21, 5101, 575, 14095, 6437, 6438, 9459, 5788, 14096, 5692, 1112, 5699, 7596, 14097, 6176, 5780, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 14096, 6437, 6438, 9459, 5788, 14097, 5692, 1112, 5699, 7596, 14098, 6176, 5780, 2]
 // Exports: default
 
-// Module 14094 (OutboundPromotionClaimAlert)
+// Module 14095 (OutboundPromotionClaimAlert)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5780 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;

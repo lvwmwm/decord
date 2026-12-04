@@ -1,10 +1,10 @@
-// Module ID: 11727
-// Function ID: 11728
+// Module ID: 11728
+// Function ID: 11729
 // Name: SocialLayerStorefrontGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 9176, 1388, 1071, 1390, 21, 5101, 575, 5676, 7573, 504, 1257, 11643, 11719, 1380, 572, 11712, 1112, 11723, 5692, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 9176, 1388, 1071, 1390, 21, 5101, 575, 5676, 7573, 504, 1257, 11644, 11720, 1380, 572, 11713, 1112, 11724, 5692, 5699, 2]
 // Exports: default
 
-// Module 11727 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 11728 (SocialLayerStorefrontGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import NativeCheckoutStore from "NativeCheckoutStore" /* 9176 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 11712 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 11713 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

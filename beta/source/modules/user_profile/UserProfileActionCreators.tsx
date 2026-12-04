@@ -1,10 +1,10 @@
-// Module ID: 9492
-// Function ID: 9493
+// Module ID: 9493
+// Function ID: 9494
 // Name: UserProfileActionCreators
-// Dependencies: [5, 1388, 1071, 1390, 1107, 5108, 1112, 1257, 9493, 8403, 572, 7401, 1286, 7397, 5850, 2]
+// Dependencies: [5, 1388, 1071, 1390, 1107, 5108, 1112, 1257, 9494, 8403, 572, 7401, 1286, 7397, 5850, 2]
 // Exports: notifyUnsavedUserProfileChangesInModal, pinUserProfileBadgesOnClient, resetAllPendingChanges, resetAllTryItOutChanges, resetPendingProfileChanges, saveProfileChanges, setTryItOutAvatar, setTryItOutAvatarDecoration, setTryItOutBanner, setTryItOutCustomTypingIndicatorStyle, setTryItOutDisplayNameStyles, setTryItOutPreset, setTryItOutProfileEffect, setTryItOutThemeColors
 
-// Module 9492 (UserProfileActionCreators)
+// Module 9493 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import intl3 from "intl" /* 1112 */;
@@ -14,7 +14,7 @@ import shared from "shared" /* 5108 */;
 import InlineUploaderDefault from "InlineUploader" /* 7397 */;
 import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7401 */;
 import MessageParserDefault from "MessageParser" /* 8403 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 9493 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 9494 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;

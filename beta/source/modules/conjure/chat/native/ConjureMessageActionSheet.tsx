@@ -1,7 +1,7 @@
 // Module ID: 18769
 // Function ID: 18770
 // Name: ConjureMessageActionSheet
-// Dependencies: [19, 21, 6191, 5315, 7596, 5783, 1112, 5801, 7604, 7606, 4284, 18770, 7305, 12475, 16768, 17463, 2]
+// Dependencies: [19, 21, 6191, 5315, 7596, 5783, 1112, 5801, 7604, 7606, 4284, 18770, 7305, 12476, 16768, 17463, 2]
 // Exports: openMessageAuthorProfile, showConjureMessageActions
 
 // Module 18769 (ConjureMessageActionSheet)

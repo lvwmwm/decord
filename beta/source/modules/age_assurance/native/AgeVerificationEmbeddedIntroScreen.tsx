@@ -1,17 +1,17 @@
-// Module ID: 12616
-// Function ID: 12617
+// Module ID: 12617
+// Function ID: 12618
 // Name: AgeVerificationEmbeddedIntroScreen
-// Dependencies: [19, 1071, 21, 5101, 575, 7943, 12612, 12617, 7946, 7948, 6173, 7949, 5692, 6883, 12619, 1112, 3519, 7928, 2189, 2]
+// Dependencies: [19, 1071, 21, 5101, 575, 7943, 12613, 12618, 7946, 7948, 6173, 7949, 5692, 6883, 12620, 1112, 3519, 7928, 2189, 2]
 // Exports: default
 
-// Module 12616 (AgeVerificationEmbeddedIntroScreen)
+// Module 12617 (AgeVerificationEmbeddedIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import _modDef3519 from "module_3519" /* 3519 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
-import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal" /* 12612 */;
-import useAgeVerificationMethodsDefault from "useAgeVerificationMethods" /* 12617 */;
+import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal" /* 12613 */;
+import useAgeVerificationMethodsDefault from "useAgeVerificationMethods" /* 12618 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
@@ -72,7 +72,7 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   obj10 = navigation(6883);
   items2[1] = closure_5(Text2, obj9);
   items1[1] = closure_6(Stack3, obj6);
-  items3 = [closure_6(Stack2, obj5), closure_5(navigation(12619).AgeVerificationMethodsContainer, { ageVerificationMethods, modalSessionId })];
+  items3 = [closure_6(Stack2, obj5), closure_5(navigation(12620).AgeVerificationMethodsContainer, { ageVerificationMethods, modalSessionId })];
   items4 = [closure_6(Stack, obj4), ];
   const obj11 = { variant: "body-xs/medium", color: "text-muted", style: tmp.helpLink, children: intl.format(_modDef3519.lG69e1, obj12) };
   const Text3 = navigation(5692).Text;

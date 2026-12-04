@@ -1,9 +1,9 @@
-// Module ID: 15300
-// Function ID: 15301
+// Module ID: 15301
+// Function ID: 15302
 // Name: ActivityInviteModalStore
-// Dependencies: [4950, 4972, 7713, 6072, 5043, 1388, 7636, 1071, 9005, 1112, 5717, 12033, 504, 572, 2]
+// Dependencies: [4950, 4972, 7713, 6072, 5043, 1388, 7636, 1071, 9005, 1112, 5717, 12034, 504, 572, 2]
 
-// Module 15300 (ActivityInviteModalStore)
+// Module 15301 (ActivityInviteModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1112 */;
@@ -283,7 +283,7 @@ let obj = {
       const userId = channelId.userId;
       if (null != channelId) {
         let tmp = userId;
-        let obj = userId(12033);
+        let obj = userId(12034);
         const obj2 = { channelId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
         const sendActivityInviteResult = obj.sendActivityInvite(obj2);
         sendActivityInviteResult.then(() => {
@@ -295,7 +295,7 @@ let obj = {
         });
       } else if (null != userId) {
         const obj4 = { userId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
-        const obj3 = userId(12033);
+        const obj3 = userId(12034);
         const result = obj3.sendActivityInviteUser(obj4);
         result.then(() => {
           items = [];

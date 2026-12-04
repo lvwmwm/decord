@@ -1,21 +1,21 @@
 // Module ID: 17651
 // Function ID: 17652
 // Name: SafetyGuildSettingDirectMessages
-// Dependencies: [4972, 17643, 9613, 12030, 16389, 17646, 4926, 6104, 1112, 6176, 7409, 17652, 12029, 2]
+// Dependencies: [4972, 17643, 9614, 12031, 16389, 17646, 4926, 6104, 1112, 6176, 7409, 17652, 12030, 2]
 
 // Module 17651 (SafetyGuildSettingDirectMessages)
 import intl5 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4926 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import AlertDefault from "Alert" /* 6176 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12030 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12031 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16389 */;
 import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17646 */;
 import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17652 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17643 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,7 +1,7 @@
 // Module ID: 18472
 // Function ID: 18473
 // Name: Elements
-// Dependencies: [32, 19, 17, 2179, 1071, 21, 5101, 575, 5692, 1112, 6210, 1187, 18473, 9327, 16909, 563, 9756, 6383, 2]
+// Dependencies: [32, 19, 17, 2179, 1071, 21, 5101, 575, 5692, 1112, 6210, 1187, 18473, 9327, 16909, 563, 9757, 6383, 2]
 // Exports: ArrowButton, TruncatedText, useFormattedSubscriptionPlan
 
 // Module 18472 (Elements)
@@ -12,7 +12,7 @@ import native from "native" /* 1187 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import Pressables from "Pressables" /* 6210 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 9327 */;
-import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 9756 */;
+import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 9757 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
 import AssetRegistryDefault from "AssetRegistry" /* 18473 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

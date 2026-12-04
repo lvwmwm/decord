@@ -1,13 +1,13 @@
 // Module ID: 18785
 // Function ID: 18786
 // Name: useConjureVoiceChannelPin
-// Dependencies: [5, 32, 19, 4950, 5031, 5033, 5043, 1388, 6992, 7770, 1071, 504, 5717, 11539, 2]
+// Dependencies: [5, 32, 19, 4950, 5031, 5033, 5043, 1388, 6992, 7770, 1071, 504, 5717, 11540, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
 // Module 18785 (useConjureVoiceChannelPin)
 import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
 import useChannelName from "useChannelName" /* 5717 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11539 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11540 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

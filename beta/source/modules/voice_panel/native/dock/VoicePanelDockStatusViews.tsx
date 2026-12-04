@@ -1,7 +1,7 @@
 // Module ID: 18293
 // Function ID: 18294
 // Name: VoicePanelDockStatusViews
-// Dependencies: [19, 17, 5102, 6981, 4950, 4972, 5043, 6910, 1388, 18292, 11872, 21, 5101, 575, 1380, 18294, 11848, 504, 18295, 7110, 1187, 7186, 5717, 1112, 7222, 7225, 5692, 6865, 1655, 5311, 18296, 7546, 12679, 5665, 5702, 13477, 13479, 5788, 2]
+// Dependencies: [19, 17, 5102, 6981, 4950, 4972, 5043, 6910, 1388, 18292, 11873, 21, 5101, 575, 1380, 18294, 11849, 504, 18295, 7110, 1187, 7186, 5717, 1112, 7222, 7225, 5692, 6865, 1655, 5311, 18296, 7546, 12680, 5665, 5702, 13478, 13480, 5788, 2]
 // Exports: DockChannelIcon, DockChannelTitle, DockFace, DockUserTitle
 
 // Module 18293 (VoicePanelDockStatusViews)
@@ -11,7 +11,7 @@ import timing_timing from "timing/timing" /* 5311 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import useChannelName from "useChannelName" /* 5717 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 7186 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18292 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -22,7 +22,7 @@ import GuildStore from "GuildStore" /* 4972 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import SpeakingStore from "SpeakingStore" /* 6910 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -147,7 +147,7 @@ let closure_24 = react.memo(function DockSpeakerHalo(isSpeaking) {
   const tmp3 = closure_19();
   let obj = isSpeaking(5665);
   const token = obj.useToken(ICON_VOICE_SPEAKING);
-  let obj2 = isSpeaking(13477);
+  let obj2 = isSpeaking(13478);
   const voicePanelDockSpeakerLevelProps = obj2.useVoicePanelDockSpeakerLevelProps();
   const obj3 = isSpeaking(1655);
   sharedValue = obj3.useSharedValue(0);
@@ -189,7 +189,7 @@ let closure_24 = react.memo(function DockSpeakerHalo(isSpeaking) {
   items3 = [tmp3.halo, animatedStyle];
   View = sharedValue(1655).View;
   obj6 = { style: StyleSheet.absoluteFill, userId, minScale: 0.84, maxScale: 1, children: closure_16(View, obj7) };
-  tmp14 = sharedValue(13479);
+  tmp14 = sharedValue(13480);
   const merged = Object.assign(voicePanelDockSpeakerLevelProps);
   obj7 = { style: items4 };
   items4 = [tmp3.haloDisc, { backgroundColor: token }];
@@ -217,7 +217,7 @@ export function DockChannelIcon(streaming) {
   const tmp = closure_19();
   const tmp4 = guildId(18294);
   const tmp4Result = tmp4(channelId(575).Shadow.SHADOW_MEDIUM);
-  const context = react.useContext(guildId(11848));
+  const context = react.useContext(guildId(11849));
   channelId = context.channelId;
   guildId = context.guildId;
   const items = [GuildStore];

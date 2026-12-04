@@ -1,7 +1,7 @@
 // Module ID: 20485
 // Function ID: 20486
 // Name: SafetyFlowTaskScreen
-// Dependencies: [19, 21, 5101, 7946, 7948, 6173, 5692, 11682, 20483, 11606, 2]
+// Dependencies: [19, 21, 5101, 7946, 7948, 6173, 5692, 11683, 20483, 11607, 2]
 // Exports: default
 
 // Module 20485 (SafetyFlowTaskScreen)
@@ -65,7 +65,7 @@ export default function SafetyFlowTaskScreen(title) {
   items1 = [React3(Stack, { align: "center", justify: "center", spacing: 8, children: items }), children];
   const children1 = [React3(ModalContent, obj3), ];
   if (undefined === footer) {
-    const ModalFooter = tmp4(11682).ModalFooter;
+    const ModalFooter = tmp4(11683).ModalFooter;
     if (withLogout) {
       withLogout = tmp7(LogOutDisclaimerDefault, {});
     }
@@ -73,7 +73,7 @@ export default function SafetyFlowTaskScreen(title) {
     let tmp7Result2 = null != action;
     if (tmp7Result2) {
       const obj4 = { variant: "primary", text: action, onPress: onAction, loading: submitting };
-      tmp7Result2 = tmp7(tmp4(11606).ModalActionButton, obj4);
+      tmp7Result2 = tmp7(tmp4(11607).ModalActionButton, obj4);
     }
     const obj5 = { children: items3 };
     items3[1] = tmp7Result2;

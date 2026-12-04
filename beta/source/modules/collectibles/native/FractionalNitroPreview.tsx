@@ -1,10 +1,10 @@
-// Module ID: 11350
-// Function ID: 11351
+// Module ID: 11351
+// Function ID: 11352
 // Name: FractionalNitroPreview
-// Dependencies: [19, 17, 1071, 1390, 21, 5101, 575, 1112, 8187, 2175, 5656, 5788, 11351, 11352, 7549, 5692, 2]
+// Dependencies: [19, 17, 1071, 1390, 21, 5101, 575, 1112, 8187, 2175, 5656, 5788, 11352, 11353, 7549, 5692, 2]
 // Exports: FractionalNitroPreview
 
-// Module 11350 (FractionalNitroPreview)
+// Module 11351 (FractionalNitroPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7549 */;
-import _modDef11351 from "module_11351" /* 11351 */;
-import NitroIconDefault from "NitroIcon" /* 11352 */;
+import _modDef11352 from "module_11352" /* 11352 */;
+import NitroIconDefault from "NitroIcon" /* 11353 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -75,7 +75,7 @@ export function FractionalNitroPreview() {
   const obj5 = { colors: ["#000000", "#36266d"], start: VerticalGradient.START, end: VerticalGradient.END, style: tmp.gradient };
   items1[0] = closure_6(LinearGradientDefault, obj5);
   const obj6 = { source: obj7, style: tmp.headerImage };
-  obj7 = { uri: _modDef11351 };
+  obj7 = { uri: _modDef11352 };
   const tmp3 = FastImageDefault;
   items1[1] = closure_6(tmp3, obj6);
   const obj8 = { style: tmp.nitroIconContainer, children: closure_6(NitroIconDefault, {}) };

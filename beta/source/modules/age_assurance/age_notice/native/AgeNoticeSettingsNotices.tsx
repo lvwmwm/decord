@@ -1,7 +1,7 @@
 // Module ID: 16388
 // Function ID: 16389
 // Name: AgeNoticeSettingsNotices
-// Dependencies: [19, 17, 1388, 6894, 7898, 21, 5101, 575, 16255, 12222, 7999, 1112, 3551, 16295, 7928, 6886, 6895, 5763, 6883, 16389, 8269, 2]
+// Dependencies: [19, 17, 1388, 6894, 7898, 21, 5101, 575, 16255, 12223, 7999, 1112, 3551, 16295, 7928, 6886, 6895, 5763, 6883, 16389, 8269, 2]
 // Exports: ContentFiltersTeenNotice, ContentFiltersUnconfirmedNotice, MessageRequestsNotice, shouldShowTeenNotice, shouldShowUnconfirmedNotice, useIsEnabled, useMessageRequestsNoticeVariant
 
 // Module 16388 (AgeNoticeSettingsNotices)
@@ -15,7 +15,7 @@ import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 688
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6894 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
 import useUserIsTeen from "useUserIsTeen" /* 8269 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12222 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12223 */;
 import SafetySettingsUtils from "SafetySettingsUtils" /* 16255 */;
 import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16295 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16389 */;

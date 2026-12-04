@@ -1,7 +1,7 @@
 // Module ID: 16497
 // Function ID: 16498
 // Name: FamilyCenterModalDisconnect
-// Dependencies: [32, 19, 17, 21, 5101, 575, 6188, 5157, 8270, 5782, 1112, 12657, 12660, 2867, 7946, 7948, 16498, 7810, 5692, 16447, 6173, 12540, 11682, 6921, 5699, 7249, 11685, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 6188, 5157, 8270, 5782, 1112, 12658, 12661, 2867, 7946, 7948, 16498, 7810, 5692, 16447, 6173, 12541, 11683, 6921, 5699, 7249, 11686, 2]
 // Exports: default
 
 // Module 16497 (FamilyCenterModalDisconnect)
@@ -70,36 +70,36 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
     _undefined(false);
     c2(false);
   }, []);
-  const obj3 = otherUser(12657);
+  const obj3 = otherUser(12658);
   const familyCenterActions = obj3.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   disconnectLinkRequest = familyCenterActions.disconnectLinkRequest;
   isDisconnectLoading = familyCenterActions.isDisconnectLoading;
-  const useAgeSpecificText = otherUser(12660).useAgeSpecificText;
-  otherUser(12660);
+  const useAgeSpecificText = otherUser(12661).useAgeSpecificText;
+  otherUser(12661);
   let intl = otherUser(1112).intl;
   const formatResult = intl.format(_modDef2867.F2lccv, { username: name });
   const intl2 = otherUser(1112).intl;
   const ageSpecificText = useAgeSpecificText(formatResult, intl2.string(_modDef2867["WH+Gba"]));
-  const useAgeSpecificText2 = otherUser(12660).useAgeSpecificText;
-  otherUser(12660);
+  const useAgeSpecificText2 = otherUser(12661).useAgeSpecificText;
+  otherUser(12661);
   const intl3 = otherUser(1112).intl;
   const stringResult = intl3.string(_modDef2867.hOEHFn);
   const intl4 = otherUser(1112).intl;
   const ageSpecificText2 = useAgeSpecificText2(stringResult, intl4.format(_modDef2867.Or6hgl, { username: name }));
-  const useAgeSpecificText3 = otherUser(12660).useAgeSpecificText;
-  otherUser(12660);
+  const useAgeSpecificText3 = otherUser(12661).useAgeSpecificText;
+  otherUser(12661);
   const intl5 = otherUser(1112).intl;
   const formatResult1 = intl5.format(_modDef2867.XyRW4c, { username: name });
   const intl6 = otherUser(1112).intl;
   const ageSpecificText3 = useAgeSpecificText3(formatResult1, intl6.format(_modDef2867.PlrZal, { username: name }));
-  const useAgeSpecificText4 = otherUser(12660).useAgeSpecificText;
-  otherUser(12660);
+  const useAgeSpecificText4 = otherUser(12661).useAgeSpecificText;
+  otherUser(12661);
   const intl7 = otherUser(1112).intl;
   const stringResult1 = intl7.string(_modDef2867.eiABQz);
   const intl8 = otherUser(1112).intl;
   const ageSpecificText4 = useAgeSpecificText4(stringResult1, intl8.string(_modDef2867.PGQBnk));
-  const useAgeSpecificText5 = otherUser(12660).useAgeSpecificText;
-  otherUser(12660);
+  const useAgeSpecificText5 = otherUser(12661).useAgeSpecificText;
+  otherUser(12661);
   const intl9 = otherUser(1112).intl;
   const stringResult2 = intl9.string(_modDef2867.sCbKs4);
   const intl10 = otherUser(1112).intl;
@@ -146,10 +146,10 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   items4[2] = closure_6(otherUser(5692).Text, obj10);
   const obj11 = { spacing: nativeDefault.space.PX_12, children: items5 };
   const Stack = tmp6(6173).Stack;
-  items5 = [closure_6(otherUser(12540).Checkbox, { label: ageSpecificText4, checked: tmp9, onToggle: callback3 }), closure_6(otherUser(12540).Checkbox, { label: ageSpecificText5, checked: tmp11, onToggle: callback4 })];
+  items5 = [closure_6(otherUser(12541).Checkbox, { label: ageSpecificText4, checked: tmp9, onToggle: callback3 }), closure_6(otherUser(12541).Checkbox, { label: ageSpecificText5, checked: tmp11, onToggle: callback4 })];
   items4[3] = closure_7(Stack, obj11);
   const items6 = [closure_7(ModalContent, obj9), ];
-  const ModalFooter = tmp6(11682).ModalFooter;
+  const ModalFooter = tmp6(11683).ModalFooter;
   const ButtonGroup = tmp6(6921).ButtonGroup;
   let tmp36 = !tmp9;
   const Button = tmp6(5699).Button;
@@ -209,7 +209,7 @@ export default function FamilyCenterModalDisconnect(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "DISCONNECT", screens: memo, headerBackTitle: intl.string(otherUser(1112).t["13/7kX"]) };
-  const Modal = otherUser(11685).Modal;
+  const Modal = otherUser(11686).Modal;
   intl = otherUser(1112).intl;
   return closure_6(Modal, obj);
 };

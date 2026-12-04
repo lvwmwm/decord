@@ -1,7 +1,7 @@
 // Module ID: 16501
 // Function ID: 16502
 // Name: FamilyCenterModalAccept
-// Dependencies: [19, 17, 21, 5101, 575, 6188, 5782, 1112, 12657, 7946, 7948, 16498, 5798, 5692, 2867, 16465, 12659, 11682, 6921, 5699, 7249, 11685, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6188, 5782, 1112, 12658, 7946, 7948, 16498, 5798, 5692, 2867, 16465, 12660, 11683, 6921, 5699, 7249, 11686, 2]
 // Exports: default
 
 // Module 16501 (FamilyCenterModalAccept)
@@ -45,7 +45,7 @@ function FamilyCenterModalAcceptScreen(otherUser) {
     const intl = otherUser(dependencyMap[7]).intl;
     presentFailedToast(intl.string(otherUser(dependencyMap[7]).t.R0RpRX));
   }, []);
-  const obj = otherUser(12657);
+  const obj = otherUser(12658);
   const familyCenterActions = obj.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   const acceptLinkRequest = familyCenterActions.acceptLinkRequest;
   const isAcceptLoading = familyCenterActions.isAcceptLoading;
@@ -66,7 +66,7 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   intl = otherUser(1112).intl;
   items1[1] = closure_5(Text, obj6);
   items1[2] = closure_5(acceptLinkRequest(16465), { user: otherUser });
-  items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12659), {}), ];
+  items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12660), {}), ];
   const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: intl2.format(acceptLinkRequest(2867).snlFqR, obj8) };
   const Text2 = otherUser(5692).Text;
   intl2 = otherUser(1112).intl;
@@ -74,7 +74,7 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   items2[2] = closure_5(Text2, obj7);
   items3 = [closure_6(ModalContent, obj3), ];
   const obj9 = { children: closure_6(ButtonGroup, obj10) };
-  const ModalFooter = otherUser(11682).ModalFooter;
+  const ModalFooter = otherUser(11683).ModalFooter;
   obj10 = { children: items4 };
   ButtonGroup = otherUser(6921).ButtonGroup;
   const obj11 = { variant: "primary", disabled: isAcceptLoading, loading: isAcceptLoading, text: intl3.string(acceptLinkRequest(2867)["wI/jo3"]), onPress: callback2 };
@@ -125,7 +125,7 @@ export default function FamilyCenterModalAccept(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "ACCEPT", screens: memo, headerBackTitle: intl.string(otherUser(1112).t["13/7kX"]) };
-  const Modal = otherUser(11685).Modal;
+  const Modal = otherUser(11686).Modal;
   intl = otherUser(1112).intl;
   return closure_5(Modal, obj);
 };

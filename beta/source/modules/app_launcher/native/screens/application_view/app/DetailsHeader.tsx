@@ -1,14 +1,14 @@
-// Module ID: 13177
-// Function ID: 13178
+// Module ID: 13178
+// Function ID: 13179
 // Name: DetailsHeader
-// Dependencies: [32, 19, 17, 21, 5101, 575, 1655, 10146, 13178, 10101, 6889, 7112, 5692, 1112, 5311, 5314, 1708, 7289, 5656, 1091, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 1655, 10147, 13179, 10102, 6889, 7112, 5692, 1112, 5311, 5314, 1708, 7289, 5656, 1091, 2]
 
-// Module 13177 (DetailsHeader)
+// Module 13178 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import timingPresets from "timingPresets" /* 5314 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13178 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13179 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -91,7 +91,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   let closure_18;
   viewContainerStyle = viewContainerStyle.viewContainerStyle;
   let tmp = ref2();
-  let obj = ref(10146);
+  let obj = ref(10147);
   const isPartnerApplicationResult = obj.isPartnerApplication(application);
   ref = react.useRef(null);
   let tmp7 = first1(react.useState(false), 2);
@@ -118,9 +118,9 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   DetailsHeaderTsx1.__workletHash = 9372666213791;
   DetailsHeaderTsx1.__initData = tmp12;
   const animatedStyle = obj4.useAnimatedStyle(DetailsHeaderTsx1);
-  const tmp2Result = ref(10146);
+  const tmp2Result = ref(10147);
   const sectionName = tmp2Result.getSectionName(application);
-  const tmp2Result3 = ref(10146);
+  const tmp2Result3 = ref(10147);
   str = tmp2Result3.getSectionDescription(application);
   let tmp30Result5 = null != str;
   if (tmp30Result5) {
@@ -148,7 +148,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     }
     return result;
   }, items2);
-  const tmp2Result4 = ref(10101);
+  const tmp2Result4 = ref(10102);
   isScreenLandscape = tmp2Result4.useIsScreenLandscape();
   const tmp25 = first;
   const tmp26 = first(6889)(isScreenLandscape);

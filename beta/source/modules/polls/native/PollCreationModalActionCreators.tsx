@@ -1,10 +1,10 @@
-// Module ID: 13230
-// Function ID: 13231
+// Module ID: 13231
+// Function ID: 13232
 // Name: PollCreationModalActionCreators
-// Dependencies: [6188, 13231, 2121, 2]
+// Dependencies: [6188, 13232, 2121, 2]
 // Exports: closeCreatePollModal, openCreatePollModal
 
-// Module 13230 (PollCreationModalActionCreators)
+// Module 13231 (PollCreationModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import size from "module_2" /* 2 */;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/polls/native/PollCreationModa
 
 export function openCreatePollModal(merged) {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(13231, dependencyMap.paths), merged, c3);
+  obj.pushLazy(asyncRequire(13232, dependencyMap.paths), merged, c3);
 }
 export function closeCreatePollModal() {
   const obj = ModalActionCreatorsDefault;

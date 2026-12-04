@@ -1,7 +1,7 @@
 // Module ID: 18598
 // Function ID: 18599
 // Name: ConjureFileThumbnail
-// Dependencies: [19, 21, 575, 18563, 10720, 18599, 5788, 2]
+// Dependencies: [19, 21, 575, 18563, 10721, 18599, 5788, 2]
 // Exports: default
 
 // Module 18598 (ConjureFileThumbnail)
@@ -14,7 +14,7 @@ import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const FileIcon = tmp(10720);
+const FileIcon = tmp(10721);
 function ImageThumbnail(style) {
   let attachmentId;
   let iconColor;

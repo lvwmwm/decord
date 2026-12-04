@@ -1,18 +1,18 @@
-// Module ID: 12513
-// Function ID: 12514
+// Module ID: 12514
+// Function ID: 12515
 // Name: ForumPostMedia
-// Dependencies: [32, 19, 17, 1192, 1191, 21, 5101, 575, 5788, 5669, 12514, 8995, 12515, 1380, 8873, 6210, 7928, 6886, 12516, 5108, 4926, 10795, 1495, 2]
+// Dependencies: [32, 19, 17, 1192, 1191, 21, 5101, 575, 5788, 5669, 12515, 8995, 12516, 1380, 8873, 6210, 7928, 6886, 12517, 5108, 4926, 10796, 1495, 2]
 // Exports: ForumPostGridMedia, ForumPostMediaThumbnail, useSharedMediaProps
 
-// Module 12513 (ForumPostMedia)
+// Module 12514 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
 import FormConstants from "FormConstants" /* 1191 */;
 import utils_ImageUtils from "utils/ImageUtils" /* 1495 */;
 import shared from "shared" /* 5108 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5669 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 12514 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12516 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 12515 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12517 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -108,7 +108,7 @@ function ForumPostMedia(obscureReason) {
   const shouldAgeVerifyForReason = obj.useShouldAgeVerifyForReason(obscureReason.obscureReason);
   if (obscureReason.isMediaPost) {
     let obj2 = {};
-    const tmp19 = ref(12515);
+    const tmp19 = ref(12516);
     const merged = Object.assign(obscureReason);
     tmp6Result = closure_9(tmp19, obj2);
     tmp12 = closure_9;

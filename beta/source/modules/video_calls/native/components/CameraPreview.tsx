@@ -1,16 +1,16 @@
-// Module ID: 10080
-// Function ID: 10081
+// Module ID: 10081
+// Function ID: 10082
 // Name: CameraPreview
-// Dependencies: [32, 19, 17, 4949, 6991, 9148, 6871, 502, 10081, 10067, 10068, 1071, 5751, 21, 5361, 1708, 1187, 504, 10082, 10075, 10090, 10076, 10101, 1630, 10088, 8968, 6889, 10083, 5655, 1655, 5311, 10102, 1112, 10103, 10187, 10188, 10085, 10070, 7000, 10312, 10313, 2]
+// Dependencies: [32, 19, 17, 4949, 6991, 9148, 6871, 502, 10082, 10068, 10069, 1071, 5751, 21, 5361, 1708, 1187, 504, 10083, 10076, 10091, 10077, 10102, 1630, 10089, 8968, 6889, 10084, 5655, 1655, 5311, 10103, 1112, 10104, 10188, 10189, 10086, 10071, 7000, 10313, 10314, 2]
 // Exports: default
 
-// Module 10080 (CameraPreview)
+// Module 10081 (CameraPreview)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9148 */;
-import ChannelCallStore from "ChannelCallStore" /* 10067 */;
-import PictureInPicture from "PictureInPicture" /* 10083 */;
+import ChannelCallStore from "ChannelCallStore" /* 10068 */;
+import PictureInPicture from "PictureInPicture" /* 10084 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -18,8 +18,8 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10081 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10068 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10082 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10069 */;
 import CallConstants from "CallConstants" /* 5751 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -89,23 +89,23 @@ function CameraPreview(arg0) {
   const items = [c12];
   const stateFromStores = obj.useStateFromStores(items, () => _undefined2.isReactingToThermalState());
   const tmp4 = stateFromStores;
-  let tmp6 = reveal(stateFromStores(10082)(), 2);
+  let tmp6 = reveal(stateFromStores(10083)(), 2);
   dependencyMap = tmp8;
   const first = tmp6[0];
-  reveal = react.useContext(participantScreenIsFocused(10075).RevealContext).reveal;
-  const tmp9 = stateFromStores(10090)();
+  reveal = react.useContext(participantScreenIsFocused(10076).RevealContext).reveal;
+  const tmp9 = stateFromStores(10091)();
   react = tmp9;
   const tmp10 = closure_9();
   let closure_5 = tmp10;
-  const tmp11 = stateFromStores(10076)(channel.id);
+  const tmp11 = stateFromStores(10077)(channel.id);
   let closure_6 = tmp11;
-  const obj3 = participantScreenIsFocused(10101);
+  const obj3 = participantScreenIsFocused(10102);
   const isScreenLandscape = obj3.useIsScreenLandscape();
   const rect = stateFromStores(1630)();
   const bottom = rect.bottom;
   const top = rect.top;
   ({ left, right } = rect);
-  const obj4 = participantScreenIsFocused(10088);
+  const obj4 = participantScreenIsFocused(10089);
   const obj5 = { channelId: channel.id };
   let isViewingActivity = obj4.useIsViewingActivity(obj5);
   const items1 = [c12];
@@ -194,7 +194,7 @@ function CameraPreview(arg0) {
     const items6 = [obj7];
     items8 = items6;
   } else if (tmp35.HANDLE_THERMAL_EVENT === tmp34) {
-    const obj8 = { text: intl.string(tmp(1112).t["1fRDnT"]), onClick: tmp(10103).openIgnoreThermalStateAlert };
+    const obj8 = { text: intl.string(tmp(1112).t["1fRDnT"]), onClick: tmp(10104).openIgnoreThermalStateAlert };
     intl = tmp(1112).intl;
     const items7 = [obj8];
     items8 = items7;
@@ -223,7 +223,7 @@ function CameraPreview(arg0) {
   obj15 = {
     ref,
     disabled: !isViewingActivity,
-    trigger: closure_21(tmp4(10188), { channel, selfParticipant, pipParticipant: nonSelfPipParticipant }),
+    trigger: closure_21(tmp4(10189), { channel, selfParticipant, pipParticipant: nonSelfPipParticipant }),
     rows: items8,
     onOpen() {
       _undefined3(stateFromStores ? constants3.HANDLE_THERMAL_EVENT : constants3.HIDE_PIP);
@@ -232,9 +232,9 @@ function CameraPreview(arg0) {
       _undefined3(null);
     }
   };
-  tmp4Result = tmp4(10083);
+  tmp4Result = tmp4(10084);
   const tmp44 = closure_6;
-  tmp4Result2 = tmp4(10187);
+  tmp4Result2 = tmp4(10188);
   if (isViewingActivity) {
     isViewingActivity = stateFromStores;
   }
@@ -278,7 +278,7 @@ export default function CameraPreviewContainer(channel) {
   let id;
   let tmp = flag;
   let tmp2 = dependencyMap;
-  const tmp3 = flag(10070)(channel);
+  const tmp3 = flag(10071)(channel);
   dependencyMap = tmp3;
   let tmp4 = channel;
   obj = channel(504);
@@ -345,10 +345,10 @@ export default function CameraPreviewContainer(channel) {
   if (!tmp9) {
     tmp12 = stateFromStores1;
   }
-  const tmp4Result = tmp4(10312);
+  const tmp4Result = tmp4(10313);
   const isStreamFocused = tmp4Result.useIsStreamFocused(channel.id);
   const obj4 = { channelId: channel.id };
-  const tmp4Result7 = tmp4(10088);
+  const tmp4Result7 = tmp4(10089);
   const isViewingActivity = tmp4Result7.useIsViewingActivity(obj4);
   const items2 = [tmp5, obj2];
   const tmp4Result8 = tmp4(504);
@@ -455,7 +455,7 @@ export default function CameraPreviewContainer(channel) {
   const items5 = [tmp5];
   const tmp4Result11 = tmp4(504);
   const stateFromStores5 = tmp4Result11.useStateFromStores(items5, () => selectedParticipant.getSelectedParticipant(channel.id));
-  const tmp19 = tmp(10085)(channel.id);
+  const tmp19 = tmp(10086)(channel.id);
   let tmp20 = null;
   if (null != tmp19) {
     tmp20 = null;
@@ -497,7 +497,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  tmp(10313)(channel);
+  tmp(10314)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       tmp25 = null;

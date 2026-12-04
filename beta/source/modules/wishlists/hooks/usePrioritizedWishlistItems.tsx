@@ -1,11 +1,11 @@
-// Module ID: 15120
-// Function ID: 15121
+// Module ID: 15121
+// Function ID: 15122
 // Name: usePrioritizedWishlistItems
-// Dependencies: [32, 19, 11226, 2]
+// Dependencies: [32, 19, 11227, 2]
 // Exports: default, doesWishlistReorderChangePreview, prioritizeSoonToUnpublishWishlistItems
 
-// Module 15120 (usePrioritizedWishlistItems)
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 11226 */;
+// Module 15121 (usePrioritizedWishlistItems)
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 11227 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

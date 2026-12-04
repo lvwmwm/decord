@@ -1,10 +1,10 @@
-// Module ID: 12479
-// Function ID: 12480
+// Module ID: 12480
+// Function ID: 12481
 // Name: useIsComponentTreeLoading
 // Dependencies: [19, 6453, 8882, 6463, 6889, 2]
 // Exports: useIsComponentTreeLoading
 
-// Module 12479 (useIsComponentTreeLoading)
+// Module 12480 (useIsComponentTreeLoading)
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6453 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6463 */;
 import usePreviousDefault from "usePrevious" /* 6889 */;

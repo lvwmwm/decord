@@ -1,17 +1,17 @@
-// Module ID: 11667
-// Function ID: 11668
+// Module ID: 11668
+// Function ID: 11669
 // Name: useCollectiblesShopProducts
-// Dependencies: [32, 19, 11339, 11668, 6370, 6371, 11669, 11670, 504, 6368, 11671, 11673, 2]
+// Dependencies: [32, 19, 11340, 11669, 6370, 6371, 11670, 11671, 504, 6368, 11672, 11674, 2]
 // Exports: useCollectiblesShopProduct, useCollectiblesShopProducts, useFetchResolvedAbsent
 
-// Module 11667 (useCollectiblesShopProducts)
+// Module 11668 (useCollectiblesShopProducts)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11670 */;
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11671 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11671 */;
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11672 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11339 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11668 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11340 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 11669 */;
 import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6370 */;
 import CollectiblesProductRecord from "CollectiblesProductRecord" /* 6371 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, set, set2;
 
 let tmp;
-const StorefrontCollectionActionCreators = tmp(11673);
+const StorefrontCollectionActionCreators = tmp(11674);
 function computeEntryState(arg0) {
   let needsCategory;
   let product;

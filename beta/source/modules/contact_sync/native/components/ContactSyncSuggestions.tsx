@@ -1,10 +1,10 @@
-// Module ID: 13759
-// Function ID: 13760
+// Module ID: 13760
+// Function ID: 13761
 // Name: ContactSyncSuggestions
-// Dependencies: [32, 19, 17, 1071, 13760, 21, 5101, 575, 5655, 5707, 5692, 5157, 1414, 7239, 1187, 1112, 5665, 5098, 11, 8146, 7540, 5656, 1091, 5699, 1257, 2]
+// Dependencies: [32, 19, 17, 1071, 13761, 21, 5101, 575, 5655, 5707, 5692, 5157, 1414, 7239, 1187, 1112, 5665, 5098, 11, 8146, 7540, 5656, 1091, 5699, 1257, 2]
 // Exports: default
 
-// Module 13759 (ContactSyncSuggestions)
+// Module 13760 (ContactSyncSuggestions)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,7 +16,7 @@ import UserUtils from "UserUtils" /* 5157 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import _mod8146 from "module_8146" /* 8146 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13760 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13761 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;

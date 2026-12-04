@@ -1,7 +1,7 @@
 // Module ID: 17570
 // Function ID: 17571
 // Name: ShopBlockItem
-// Dependencies: [19, 17, 6369, 21, 5101, 575, 504, 5759, 11273, 17571, 17596, 17598, 17604, 2]
+// Dependencies: [19, 17, 6369, 21, 5101, 575, 504, 5759, 11274, 17571, 17596, 17598, 17604, 2]
 // Exports: default
 
 // Module 17570 (ShopBlockItem)

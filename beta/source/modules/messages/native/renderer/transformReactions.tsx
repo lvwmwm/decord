@@ -1,10 +1,10 @@
-// Module ID: 14436
-// Function ID: 14437
+// Module ID: 14437
+// Function ID: 14438
 // Name: transformReactions
-// Dependencies: [5051, 1414, 8904, 5045, 11776, 1380, 1243, 2]
+// Dependencies: [5051, 1414, 8904, 5045, 11777, 1380, 1243, 2]
 // Exports: default
 
-// Module 14436 (transformReactions)
+// Module 14437 (transformReactions)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
@@ -69,7 +69,7 @@ export default function transformReactions(arg0) {
       if (Array.isArray(obj5.burst_colors)) {
         if (obj5.burst_colors.length > 0) {
           const obj7 = { colors: obj5.burst_colors, shouldProcessMobileColors: tmp9Result.isIOS() };
-          const buildPlatformedThemedEmojiColorPalette = tmp9(11776).buildPlatformedThemedEmojiColorPalette;
+          const buildPlatformedThemedEmojiColorPalette = tmp9(11777).buildPlatformedThemedEmojiColorPalette;
           tmp9Result = PlatformUtils;
           obj5.themedBurstColors = buildPlatformedThemedEmojiColorPalette(obj7);
         }

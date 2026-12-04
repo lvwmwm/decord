@@ -1,10 +1,10 @@
-// Module ID: 14533
-// Function ID: 14534
+// Module ID: 14534
+// Function ID: 14535
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1388, 1073, 21, 5101, 575, 6210, 5317, 5318, 1187, 14534, 5692, 1112, 6437, 6368, 5315, 14535, 11283, 504, 2175, 14524, 6381, 2]
+// Dependencies: [19, 17, 1388, 1073, 21, 5101, 575, 6210, 5317, 5318, 1187, 14535, 5692, 1112, 6437, 6368, 5315, 14536, 11284, 504, 2175, 14525, 6381, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 14533 (CollectiblesEditUserProfileListItems)
+// Module 14534 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,8 +19,8 @@ import Text_Text from "Text/Text" /* 5692 */;
 import Pressables from "Pressables" /* 6210 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 14524 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14534 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 14525 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14535 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
@@ -138,7 +138,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(14535), size: analyticsSource(1187).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(14536), size: analyticsSource(1187).IconSizes.LARGE };
   const Icon = analyticsSource(1187).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1112).t.pWG4ze) };
@@ -146,7 +146,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   intl = analyticsSource(1112).intl;
   items1[1] = closure_7(Text, obj3);
   const obj4 = { style: tmp2.newIcon };
-  items1[2] = closure_7(analyticsSource(11283).NewBadge, obj4);
+  items1[2] = closure_7(analyticsSource(11284).NewBadge, obj4);
   return closure_8(EditCollectibleListItem, obj);
 }
 export function EditCollectiblesListItemProduct(skuId) {
@@ -184,7 +184,7 @@ export function EditCollectiblesListItemProduct(skuId) {
     let tmp14;
     if (!result) {
       const obj6 = { style: tmp2.lockIcon, isNew: isProductNewResult };
-      tmp14 = metroImportDefault(tmp3(11283).LockBadge, obj6);
+      tmp14 = metroImportDefault(tmp3(11284).LockBadge, obj6);
     }
     items1[1] = tmp14;
     obj5.children = items1;
@@ -196,7 +196,7 @@ export function EditCollectiblesListItemProduct(skuId) {
     if (!isTryItOut) {
       if (null == purchase) {
         const obj7 = { style: tmp2.lockIcon, isNew: isProductNewResult };
-        tmp15 = metroImportDefault(tmp3(11283).PremiumBadge, obj7);
+        tmp15 = metroImportDefault(tmp3(11284).PremiumBadge, obj7);
       } else {
         tmp15 = null;
       }

@@ -1,14 +1,14 @@
-// Module ID: 14489
-// Function ID: 14490
+// Module ID: 14490
+// Function ID: 14491
 // Name: ChangelogInlineImage
-// Dependencies: [32, 19, 17, 21, 5101, 575, 1496, 4926, 14488, 5788, 1112, 9577, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 1496, 4926, 14489, 5788, 1112, 9578, 2]
 // Exports: default
 
-// Module 14489 (ChangelogInlineImage)
+// Module 14490 (ChangelogInlineImage)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import UserSettings from "UserSettings" /* 4926 */;
-import ChangelogImageUtils from "ChangelogImageUtils" /* 14488 */;
+import ChangelogImageUtils from "ChangelogImageUtils" /* 14489 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -25,7 +25,7 @@ let obj3;
 let rect;
 let tmp2;
 const FastImageDefault = tmp2(5788);
-const GifTagDefault = tmp2(9577);
+const GifTagDefault = tmp2(9578);
 ({ Pressable: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;

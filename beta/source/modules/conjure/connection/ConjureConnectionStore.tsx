@@ -1,7 +1,7 @@
 // Module ID: 7751
 // Function ID: 7752
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1388, 7717, 7752, 6992, 7755, 7756, 7757, 7759, 7760, 7761, 7762, 7763, 7764, 7767, 7768, 7769, 7770, 572, 7771, 7773, 7774, 7777, 7779, 7780, 7781, 7782, 14814, 11530, 11550, 14815, 11512, 14817, 14819, 14820, 14821, 14822, 7772, 14823, 14811, 7732, 11518, 559, 14824, 7731, 14825, 7785, 14826, 10129, 14808, 504, 2]
+// Dependencies: [32, 5, 1388, 7717, 7752, 6992, 7755, 7756, 7757, 7759, 7760, 7761, 7762, 7763, 7764, 7767, 7768, 7769, 7770, 572, 7771, 7773, 7774, 7777, 7779, 7780, 7781, 7782, 14815, 11531, 11551, 14816, 11513, 14818, 14820, 14821, 14822, 14823, 7772, 14824, 14812, 7732, 11519, 559, 14825, 7731, 14826, 7785, 14827, 10130, 14809, 504, 2]
 // Exports: closeConnection, ensureConnection, interruptTurn, loadOlderHistory, optimisticMessageId, prepareTemplate, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
 // Module 7751 (ConjureConnectionStore)
@@ -18,20 +18,20 @@ import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7780 
 import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7781 */;
 import conjurePreviewConnection from "conjurePreviewConnection" /* 7782 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7785 */;
-import createNonce from "createNonce" /* 10129 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 11512 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 11530 */;
-import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 11550 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 14808 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 14811 */;
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14814 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 14815 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 14817 */;
-import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14819 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 14820 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 14821 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 14822 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 14826 */;
+import createNonce from "createNonce" /* 10130 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 11513 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 11531 */;
+import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 11551 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 14809 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 14812 */;
+import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14815 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 14816 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 14818 */;
+import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14820 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 14821 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 14822 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 14823 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 14827 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;

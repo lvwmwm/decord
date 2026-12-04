@@ -1,10 +1,10 @@
-// Module ID: 9493
-// Function ID: 9494
+// Module ID: 9494
+// Function ID: 9495
 // Name: useShouldConvertBioEmoji
 // Dependencies: [4926, 2]
 // Exports: default, getShouldConvertBioEmoji
 
-// Module 9493 (useShouldConvertBioEmoji)
+// Module 9494 (useShouldConvertBioEmoji)
 import UserSettings from "UserSettings" /* 4926 */;
 import size from "module_2" /* 2 */;
 

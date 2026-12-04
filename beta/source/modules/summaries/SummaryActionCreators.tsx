@@ -1,10 +1,10 @@
-// Module ID: 11862
-// Function ID: 11863
+// Module ID: 11863
+// Function ID: 11864
 // Name: SummaryActionCreators
-// Dependencies: [5, 19, 5907, 4950, 11863, 1071, 1088, 572, 1286, 5850, 12, 11865, 563, 2]
+// Dependencies: [5, 19, 5907, 4950, 11864, 1071, 1088, 572, 1286, 5850, 12, 11866, 563, 2]
 // Exports: deleteSummary, fetchSummaries, setHighlightedSummary, setSelectedSummary, setSummaryFeedback, stopPolling, toggleTopicsBar, updateVisibleMessages, useChannelSummaries, useMaybeFetchChannelAffinitiesAndSummaries
 
-// Module 11862 (SummaryActionCreators)
+// Module 11863 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -13,7 +13,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import SummaryStore from "SummaryStore" /* 11863 */;
+import SummaryStore from "SummaryStore" /* 11864 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;

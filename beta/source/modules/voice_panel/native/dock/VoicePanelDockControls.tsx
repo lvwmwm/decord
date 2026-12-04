@@ -1,7 +1,7 @@
 // Module ID: 18297
 // Function ID: 18298
 // Name: VoicePanelDockControls
-// Dependencies: [19, 17, 4950, 2133, 7023, 11872, 1071, 21, 5101, 575, 504, 10561, 10464, 5665, 5317, 8002, 1112, 8714, 8716, 10563, 6855, 9083, 13583, 11848, 18294, 18298, 18318, 18321, 2]
+// Dependencies: [19, 17, 4950, 2133, 7023, 11873, 1071, 21, 5101, 575, 504, 10562, 10465, 5665, 5317, 8002, 1112, 8714, 8716, 10564, 6855, 9083, 13584, 11849, 18294, 18298, 18318, 18321, 2]
 
 // Module 18297 (VoicePanelDockControls)
 import react_native from "react-native" /* 17 */;
@@ -13,10 +13,10 @@ import HapticUtils from "HapticUtils" /* 5317 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
 import IconButton2 from "IconButton" /* 8002 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9083 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 10561 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13583 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 10562 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13584 */;
 import useDockBoxShadowDefault from "useDockBoxShadow" /* 18294 */;
 import useSoundboardConfig from "useSoundboardConfig" /* 18298 */;
 import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18321 */;

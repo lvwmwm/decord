@@ -1,7 +1,7 @@
 // Module ID: 16852
 // Function ID: 16853
 // Name: QuestDockEnrolledHeader
-// Dependencies: [32, 19, 17, 16753, 21, 575, 5101, 16787, 9951, 13905, 6932, 6182, 16797, 5692, 2]
+// Dependencies: [32, 19, 17, 16753, 21, 575, 5101, 16787, 9952, 13906, 6932, 6182, 16797, 5692, 2]
 
 // Module 16852 (QuestDockEnrolledHeader)
 import react_native from "react-native" /* 17 */;
@@ -9,8 +9,8 @@ import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9951 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 13905 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9952 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 13906 */;
 import QuestDockConstants from "QuestDockConstants" /* 16753 */;
 import QuestDockCreativeContext from "QuestDockCreativeContext" /* 16787 */;
 import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 16797 */;

@@ -1,10 +1,10 @@
-// Module ID: 11480
-// Function ID: 11481
+// Module ID: 11481
+// Function ID: 11482
 // Name: IconUploader
-// Dependencies: [5, 19, 17, 1071, 21, 5101, 8195, 7110, 1414, 5788, 11481, 6210, 1112, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5101, 8195, 7110, 1414, 5788, 11482, 6210, 1112, 2]
 // Exports: default
 
-// Module 11480 (IconUploader)
+// Module 11481 (IconUploader)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
@@ -12,7 +12,7 @@ import AvatarUtils from "AvatarUtils" /* 1414 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import Pressables from "Pressables" /* 6210 */;
 import GuildIcon from "GuildIcon" /* 7110 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11481 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11482 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

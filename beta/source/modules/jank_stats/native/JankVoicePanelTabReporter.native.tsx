@@ -1,12 +1,12 @@
 // Module ID: 19669
 // Function ID: 19670
 // Name: JankVoicePanelTabReporter
-// Dependencies: [19, 11849, 11847, 17809, 1655, 1708, 2]
+// Dependencies: [19, 11850, 11848, 17809, 1655, 1708, 2]
 // Exports: reportJankVoicePanelTabRequest
 
 // Module 19669 (JankVoicePanelTabReporter)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import getJankSurfaceName from "getJankSurfaceName" /* 17809 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

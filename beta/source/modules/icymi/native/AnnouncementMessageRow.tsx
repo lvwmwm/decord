@@ -1,7 +1,7 @@
 // Module ID: 18412
 // Function ID: 18413
 // Name: AnnouncementMessageRow
-// Dependencies: [19, 17, 4950, 4972, 5043, 6225, 1388, 18413, 21, 18375, 575, 504, 7049, 8981, 11465, 12269, 18414, 18406, 18416, 1112, 11, 6210, 8646, 18418, 18422, 2]
+// Dependencies: [19, 17, 4950, 4972, 5043, 6225, 1388, 18413, 21, 18375, 575, 504, 7049, 8981, 11466, 12270, 18414, 18406, 18416, 1112, 11, 6210, 8646, 18418, 18422, 2]
 // Exports: default
 
 // Module 18412 (AnnouncementMessageRow)
@@ -9,8 +9,8 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12269 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12270 */;
 import DesignConstants from "DesignConstants" /* 18413 */;
 import ICYMIShared from "ICYMIShared" /* 18414 */;
 import react from "react" /* 19 */;

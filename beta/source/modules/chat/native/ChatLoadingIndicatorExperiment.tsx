@@ -1,9 +1,9 @@
-// Module ID: 14159
-// Function ID: 14160
+// Module ID: 14160
+// Function ID: 14161
 // Name: ChatLoadingIndicatorExperiment
 // Dependencies: [1452, 2]
 
-// Module 14159 (ChatLoadingIndicatorExperiment)
+// Module 14160 (ChatLoadingIndicatorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

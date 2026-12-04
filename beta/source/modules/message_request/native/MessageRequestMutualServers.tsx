@@ -1,7 +1,7 @@
 // Module ID: 19304
 // Function ID: 19305
 // Name: MessageRequestMutualServers
-// Dependencies: [19, 17, 21, 5101, 7110, 19305, 1112, 13683, 5692, 6210, 2]
+// Dependencies: [19, 17, 21, 5101, 7110, 19305, 1112, 13684, 5692, 6210, 2]
 // Exports: default
 
 // Module 19304 (MessageRequestMutualServers)
@@ -64,7 +64,7 @@ export default function MessageRequestMutualServers(textVariant) {
           return React3(GuildIconDefault, obj, guild.id);
         })
     };
-    const GuildIconPile = tmp4(13683).GuildIconPile;
+    const GuildIconPile = tmp4(13684).GuildIconPile;
     tmp9 = closure_4(GuildIconPile, obj4);
   }
   items1 = [tmp9, ];

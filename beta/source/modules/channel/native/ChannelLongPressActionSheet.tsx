@@ -1,17 +1,17 @@
-// Module ID: 11466
-// Function ID: 11467
+// Module ID: 11467
+// Function ID: 11468
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 11467, 6908, 4955, 7009, 4954, 7532, 4950, 8344, 4972, 5033, 6990, 5043, 5004, 6225, 1388, 1071, 11468, 21, 7892, 2121, 8508, 1112, 11469, 6191, 5795, 7905, 5717, 10117, 9682, 11471, 5797, 6188, 11483, 3877, 11504, 1098, 9689, 7198, 11506, 10799, 4284, 11507, 5315, 11509, 11521, 11554, 10608, 10487, 11556, 7528, 5278, 7305, 11558, 8000, 11559, 11560, 11562, 10815, 10816, 10818, 7348, 7525, 11564, 8656, 7534, 7529, 11566, 8170, 7197, 11568, 11569, 7221, 7195, 11570, 11571, 6187, 7893, 9849, 8250, 11572, 11573, 10372, 11574, 7346, 7049, 10513, 5801, 8588, 11140, 7596, 5782, 6437, 6438, 10801, 504, 4958, 7033, 9084, 4926, 7110, 1187, 11578, 11585, 11586, 11608, 7660, 11614, 11615, 1452, 10293, 11617, 11522, 7604, 1627, 11631, 7606, 2]
+// Dependencies: [5, 19, 11468, 6908, 4955, 7009, 4954, 7532, 4950, 8344, 4972, 5033, 6990, 5043, 5004, 6225, 1388, 1071, 11469, 21, 7892, 2121, 8508, 1112, 11470, 6191, 5795, 7905, 5717, 10118, 9683, 11472, 5797, 6188, 11484, 3877, 11505, 1098, 9690, 7198, 11507, 10800, 4284, 11508, 5315, 11510, 11522, 11555, 10609, 10488, 11557, 7528, 5278, 7305, 11559, 8000, 11560, 11561, 11563, 10816, 10817, 10819, 7348, 7525, 11565, 8656, 7534, 7529, 11567, 8170, 7197, 11569, 11570, 7221, 7195, 11571, 11572, 6187, 7893, 9850, 8250, 11573, 11574, 10373, 11575, 7346, 7049, 10514, 5801, 8588, 11141, 7596, 5782, 6437, 6438, 10802, 504, 4958, 7033, 9084, 4926, 7110, 1187, 11579, 11586, 11587, 11609, 7660, 11615, 11616, 1452, 10294, 11618, 11523, 7604, 1627, 11632, 7606, 2]
 // Exports: default
 
-// Module 11466 (ChannelLongPressActionSheet)
+// Module 11467 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 4958 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7606 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 10293 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11467 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11468 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 10294 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11468 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11469 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6908 */;

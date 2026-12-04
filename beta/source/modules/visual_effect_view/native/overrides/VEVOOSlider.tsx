@@ -1,7 +1,7 @@
 // Module ID: 17718
 // Function ID: 17719
 // Name: VEVOOSlider
-// Dependencies: [19, 17, 21, 5101, 1380, 575, 10457, 2]
+// Dependencies: [19, 17, 21, 5101, 1380, 575, 10458, 2]
 
 // Module 17718 (VEVOOSlider)
 import react_native from "react-native" /* 17 */;

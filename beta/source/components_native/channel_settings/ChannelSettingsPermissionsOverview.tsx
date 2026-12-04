@@ -1,7 +1,7 @@
 // Module ID: 19251
 // Function ID: 19252
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5008, 4950, 5007, 4972, 5043, 1388, 1071, 21, 5101, 575, 6104, 1112, 5717, 5038, 12185, 8587, 8170, 12, 6198, 6202, 14143, 1502, 13858, 10856, 16997, 504, 2119, 11495, 19252, 13818, 9062, 7905, 1655, 2]
+// Dependencies: [32, 5, 19, 17, 5008, 4950, 5007, 4972, 5043, 1388, 1071, 21, 5101, 575, 6104, 1112, 5717, 5038, 12186, 8587, 8170, 12, 6198, 6202, 14144, 1502, 13859, 10857, 16997, 504, 2119, 11496, 19252, 13819, 9062, 7905, 1655, 2]
 // Exports: default
 
 // Module 19251 (ChannelSettingsPermissionsOverview)
@@ -14,8 +14,8 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
 import TableRow3 from "TableRow" /* 6202 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import RoleLabel from "RoleLabel" /* 10856 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 11495 */;
+import RoleLabel from "RoleLabel" /* 10857 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 11496 */;
 import CircleMinusIcon2 from "CircleMinusIcon" /* 16997 */;
 import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19252 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -165,7 +165,7 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   obj5 = { title: formatToPlainStringResult, hasIcons: true, children: tmp6(TableRow, obj6) };
-  obj6 = { icon: tmp6(tmp3(14143).RefreshIcon, {}), label: intl2.string(tmp3(1112).t.NVwuHq), onPress: callback };
+  obj6 = { icon: tmp6(tmp3(14144).RefreshIcon, {}), label: intl2.string(tmp3(1112).t.NVwuHq), onPress: callback };
   TableRow = tmp3(6202).TableRow;
   intl2 = tmp3(1112).intl;
   return closure_16(tmp7, obj2);

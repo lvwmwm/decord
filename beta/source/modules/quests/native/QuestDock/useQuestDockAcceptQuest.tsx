@@ -1,7 +1,7 @@
 // Module ID: 16865
 // Function ID: 16866
 // Name: useQuestDockAcceptQuest
-// Dependencies: [5, 19, 8433, 6929, 16787, 563, 16747, 16757, 9951, 16669, 13905, 6932, 8451, 16783, 9953, 16790, 2]
+// Dependencies: [5, 19, 8433, 6929, 16787, 563, 16747, 16757, 9952, 16669, 13906, 6932, 8451, 16783, 9954, 16790, 2]
 // Exports: useQuestDockAcceptQuest
 
 // Module 16865 (useQuestDockAcceptQuest)

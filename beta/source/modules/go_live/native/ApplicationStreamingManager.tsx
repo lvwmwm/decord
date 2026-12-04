@@ -1,7 +1,7 @@
 // Module ID: 20465
 // Function ID: 20466
 // Name: ApplicationStreamingManager
-// Dependencies: [19, 6087, 6001, 5913, 21, 3, 20466, 6105, 20467, 2121, 10433, 6054, 2]
+// Dependencies: [19, 6087, 6001, 5913, 21, 3, 20466, 6105, 20467, 2121, 10434, 6054, 2]
 
 // Module 20465 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 5913 */;
 import StreamSettingsConstants from "StreamSettingsConstants" /* 6001 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10433 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10434 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6087 */;
 import ApplicationStreamingManager2 from "go_live/ApplicationStreamingManager" /* 20466 */;

@@ -1,10 +1,10 @@
-// Module ID: 10109
-// Function ID: 10110
+// Module ID: 10110
+// Function ID: 10111
 // Name: Future
 // Dependencies: [2]
 // Exports: Future
 
-// Module 10109 (Future)
+// Module 10110 (Future)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/Future.tsx");

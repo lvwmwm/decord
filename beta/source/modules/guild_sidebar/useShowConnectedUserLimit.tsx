@@ -1,10 +1,10 @@
-// Module ID: 13308
-// Function ID: 13309
+// Module ID: 13309
+// Function ID: 13310
 // Name: useShowConnectedUserLimit
 // Dependencies: [1071, 8698, 2]
 // Exports: default, useConnectedUserLimit, useConnectedUserLimitFormatted
 
-// Module 13308 (useShowConnectedUserLimit)
+// Module 13309 (useShowConnectedUserLimit)
 import Constants from "Constants" /* 1071 */;
 import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 8698 */;
 import size from "module_2" /* 2 */;

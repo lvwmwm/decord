@@ -1,13 +1,13 @@
-// Module ID: 14674
-// Function ID: 14675
+// Module ID: 14675
+// Function ID: 14676
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2190, 502, 21, 5101, 575, 14675, 14676, 14725, 14726, 14727, 14728, 5707, 504, 14677, 7573, 8777, 8803, 8812, 14729, 7570, 6437, 6438, 6439, 13655, 14735, 14716, 14739, 5839, 7617, 14644, 7614, 5692, 1112, 5699, 14740, 6210, 10744, 2]
+// Dependencies: [19, 17, 2190, 502, 21, 5101, 575, 14676, 14677, 14726, 14727, 14728, 14729, 5707, 504, 14678, 7573, 8777, 8803, 8812, 14730, 7570, 6437, 6438, 6439, 13656, 14736, 14717, 14740, 5839, 7617, 14645, 7614, 5692, 1112, 5699, 14741, 6210, 10745, 2]
 // Exports: default
 
-// Module 14674 (UserProfileApplicationWidgetCard)
+// Module 14675 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod14677 from "module_14677" /* 14677 */;
+import _mod14678 from "module_14678" /* 14678 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -85,7 +85,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod14677;
+    const obj = _mod14678;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];

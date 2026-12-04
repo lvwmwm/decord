@@ -1,13 +1,13 @@
-// Module ID: 11989
-// Function ID: 11990
+// Module ID: 11990
+// Function ID: 11991
 // Name: MediaPostSharePromptStore
-// Dependencies: [5005, 502, 4950, 11990, 11, 504, 572, 2]
+// Dependencies: [5005, 502, 4950, 11991, 11, 504, 572, 2]
 
-// Module 11989 (MediaPostSharePromptStore)
+// Module 11990 (MediaPostSharePromptStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import useIsFirstMessageInMediaPost from "useIsFirstMessageInMediaPost" /* 11990 */;
+import useIsFirstMessageInMediaPost from "useIsFirstMessageInMediaPost" /* 11991 */;
 import GatedChannelStore from "GatedChannelStore" /* 5005 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

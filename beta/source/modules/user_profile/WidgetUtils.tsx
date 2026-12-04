@@ -1,22 +1,22 @@
-// Module ID: 14636
-// Function ID: 14637
+// Module ID: 14637
+// Function ID: 14638
 // Name: WidgetUtils
-// Dependencies: [32, 1388, 6221, 14631, 6230, 14637, 6231, 1112, 12, 6229, 14638, 6233, 14626, 8777, 5730, 2]
+// Dependencies: [32, 1388, 6221, 14632, 6230, 14638, 6231, 1112, 12, 6229, 14639, 6233, 14627, 8777, 5730, 2]
 // Exports: addPendingGameToWidget, addUploadingClipToClipsGalleryWidget, addWidgetToPending, commitUploadedClipInClipsGalleryWidget, getGameWidgetSubtitle, getRandomElement, getRandomElements, getSavedWidgets, getUniqueWidgetGames, getWidgetTitle, hasUploadingClipInClipsGalleryWidget, isGameAllowedInGameWidgets, isGameLimitReached, removeClipFromClipsGalleryWidget, removePendingGameFromWidget, removeTagFromClip, removeTagFromGame, removeWidgetFromPending, reorderClipsInClipsGalleryWidget, reorderGamesInWidget, reorderWidgets, setGameOrderInWidget, updateClipTagsInClipsGalleryWidget, updateClipTitleInClipsGalleryWidget, updatePendingGameComment, updatePendingGameTags, updateUnsavedClipThumbnailInClipsGalleryWidget, widgetMaxGames
 
-// Module 14636 (WidgetUtils)
+// Module 14637 (WidgetUtils)
 import _modDef12 from "module_12" /* 12 */;
 import utils from "utils" /* 5730 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6229 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6230 */;
 import GameWidgetLimits from "GameWidgetLimits" /* 6231 */;
-import WidgetGameTag from "WidgetGameTag" /* 14626 */;
-import shared_ClipsConstants from "shared/ClipsConstants" /* 14637 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14638 */;
+import WidgetGameTag from "WidgetGameTag" /* 14627 */;
+import shared_ClipsConstants from "shared/ClipsConstants" /* 14638 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14639 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 import UserProfileStore from "UserProfileStore" /* 6221 */;
-import WidgetStore from "WidgetStore" /* 14631 */;
+import WidgetStore from "WidgetStore" /* 14632 */;
 import size from "module_2" /* 2 */;
 
 let map, set, uniqueKey;
@@ -1066,7 +1066,7 @@ export function setGameOrderInWidget(widgetType, arr) {
           const self = this;
           const self2 = this;
           const baseGameWidget = new BaseGameWidget(obj);
-          const tmp13Result = tmp13(14638);
+          const tmp13Result = tmp13(14639);
           tmp13Result.setPendingWidgets(replaceWidgetInList(baseGameWidget));
         }
       }

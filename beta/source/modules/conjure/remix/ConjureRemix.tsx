@@ -1,15 +1,15 @@
-// Module ID: 11511
-// Function ID: 11512
+// Module ID: 11512
+// Function ID: 11513
 // Name: ConjureRemix
-// Dependencies: [5, 4972, 7751, 6993, 7660, 572, 1112, 4284, 7732, 11512, 10129, 7725, 2]
+// Dependencies: [5, 4972, 7751, 6993, 7660, 572, 1112, 4284, 7732, 11513, 10130, 7725, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 11511 (ConjureRemix)
+// Module 11512 (ConjureRemix)
 import _modDef4284 from "module_4284" /* 4284 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7732 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 11512 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 11513 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore_mod from "GuildStore" /* 4972 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
@@ -199,7 +199,7 @@ function startRemix(id, guildId, arg2, arg3) {
     tmp6 = tmp9;
   }
   closure_11 = tmp6;
-  const tmpResult3 = tmp(10129);
+  const tmpResult3 = tmp(10130);
   nonce = tmpResult3.createNonce();
   let result = map.set(nonce, (id, ws_ticket) => {
     map.delete(nonce);

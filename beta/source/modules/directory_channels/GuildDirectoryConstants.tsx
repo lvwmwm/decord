@@ -1,10 +1,10 @@
-// Module ID: 13319
-// Function ID: 13320
+// Module ID: 13320
+// Function ID: 13321
 // Name: GuildDirectoryConstants
 // Dependencies: [1071, 1112, 5038, 1083, 2]
 // Exports: getHubCategories, getHubGuildTemplatesMap
 
-// Module 13319 (GuildDirectoryConstants)
+// Module 13320 (GuildDirectoryConstants)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl72 from "intl" /* 1112 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5038 */;

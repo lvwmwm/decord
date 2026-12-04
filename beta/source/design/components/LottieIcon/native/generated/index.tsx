@@ -1,11 +1,11 @@
 // Module ID: 17829
 // Function ID: 17830
-// Dependencies: [2, 15490, 15492, 15494, 15496, 15498, 10410, 15500, 15502, 15504, 15506, 15508, 15510, 15512, 15514, 15516, 15518, 9508, 9505]
+// Dependencies: [2, 15490, 15492, 15494, 15496, 15498, 10411, 15500, 15502, 15504, 15506, 15508, 15510, 15512, 15514, 15516, 15518, 9509, 9506]
 
 // Module 17829
-import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 9505 */;
-import SpendEarnOrbsLottie from "SpendEarnOrbsLottie" /* 9508 */;
-import CameraLottie from "CameraLottie" /* 10410 */;
+import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 9506 */;
+import SpendEarnOrbsLottie from "SpendEarnOrbsLottie" /* 9509 */;
+import CameraLottie from "CameraLottie" /* 10411 */;
 import MessagesTabLottie from "MessagesTabLottie" /* 15490 */;
 import ServerTabLottie from "ServerTabLottie" /* 15492 */;
 import YouTabLottie from "YouTabLottie" /* 15494 */;

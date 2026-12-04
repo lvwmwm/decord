@@ -1,14 +1,14 @@
 // Module ID: 18258
 // Function ID: 18259
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11785, 16756, 21, 5101, 575, 16136, 1655, 5702, 504, 5317, 11780, 11781, 1112, 8656, 18255, 8002, 1187, 5278, 2]
+// Dependencies: [19, 17, 11786, 16756, 21, 5101, 575, 16136, 1655, 5702, 504, 5317, 11781, 11782, 1112, 8656, 18255, 8002, 1187, 5278, 2]
 
 // Module 18258 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16136 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11785 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11786 */;
 import YouBarConstants from "YouBarConstants" /* 16756 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

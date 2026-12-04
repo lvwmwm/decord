@@ -1,7 +1,7 @@
 // Module ID: 18358
 // Function ID: 18359
 // Name: ForYouSuggestedFriendRow
-// Dependencies: [19, 17, 5102, 5043, 1071, 21, 5101, 10702, 575, 1380, 6437, 5707, 563, 6191, 2121, 5157, 17842, 1112, 1655, 18359, 6210, 18360, 1187, 5692, 18361, 18362, 1257, 2]
+// Dependencies: [19, 17, 5102, 5043, 1071, 21, 5101, 10703, 575, 1380, 6437, 5707, 563, 6191, 2121, 5157, 17842, 1112, 1655, 18359, 6210, 18360, 1187, 5692, 18361, 18362, 1257, 2]
 // Exports: default
 
 // Module 18358 (ForYouSuggestedFriendRow)
@@ -12,7 +12,7 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import ChannelListLayout from "ChannelListLayout" /* 10702 */;
+import ChannelListLayout from "ChannelListLayout" /* 10703 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
@@ -72,11 +72,11 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
   let sharedValue;
   let stateFromStores;
   let tmp = suggestedFriend;
-  let obj = suggestedFriend(10702);
+  let obj = suggestedFriend(10703);
   const messagesTabLayout = obj.useMessagesTabLayout(panelVariant);
   const tmp4 = closure_12(messagesTabLayout);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj2 = suggestedFriend(10702);
+  let obj2 = suggestedFriend(10703);
   const layoutStyles = obj2.getLayoutStyles(messagesTabLayout);
   const obj3 = suggestedFriend(5707);
   const fontScale = obj3.useFontScale();
@@ -166,7 +166,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       };
       const ContactSuggestionActions = tmp(18362).ContactSuggestionActions;
       str4 = "sm";
-      const tmpResult14 = tmp(10702);
+      const tmpResult14 = tmp(10703);
       if (tmpResult14.isLayoutCozy(messagesTabLayout)) {
         str4 = "md";
       }

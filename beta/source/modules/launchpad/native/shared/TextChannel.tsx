@@ -1,7 +1,7 @@
 // Module ID: 19435
 // Function ID: 19436
 // Name: shared/TextChannel
-// Dependencies: [19, 17, 6989, 2190, 4950, 1191, 6226, 21, 5101, 19057, 575, 18200, 7686, 504, 5717, 9085, 17002, 6907, 5707, 19436, 7139, 13089, 10697, 5762, 19438, 10167, 18031, 19432, 6210, 19439, 19056, 19433, 19434, 2]
+// Dependencies: [19, 17, 6989, 2190, 4950, 1191, 6226, 21, 5101, 19057, 575, 18200, 7686, 504, 5717, 9085, 17002, 6907, 5707, 19436, 7139, 13090, 10698, 5762, 19438, 10168, 18031, 19432, 6210, 19439, 19056, 19433, 19434, 2]
 
 // Module 19435 (shared/TextChannel)
 import react_native from "react-native" /* 17 */;
@@ -106,17 +106,17 @@ const memoResult = react.memo(function TextChannel(channel) {
   const tmp17 = arr4(19436)();
   ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(7139)(channel.id));
   arr4(7139)(channel.id);
-  arr4 = tmp8(13089)(channel);
+  arr4 = tmp8(13090)(channel);
   if (null != tmp8ResultResult) {
     let result;
     if (!isChannelSpoilerGated) {
       const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: channel(5762).ChannelListLayoutTypes.COMPACT };
-      const ChannelRowPreview = tmp2(10697).ChannelRowPreview;
+      const ChannelRowPreview = tmp2(10698).ChannelRowPreview;
       result = closure_10(ChannelRowPreview, obj5);
     }
     dependencyMap = tmp22;
     const items3 = [arr4.length > 0, arr4];
-    const tmp2Result11 = channel(10167);
+    const tmp2Result11 = channel(10168);
     const isActivitiesInTextEnabled = tmp2Result11.useIsActivitiesInTextEnabled(channel.id);
     const memo = react.useMemo(() => {
       let tmp = null;

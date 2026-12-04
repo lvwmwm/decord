@@ -1,7 +1,7 @@
 // Module ID: 19592
 // Function ID: 19593
 // Name: ActivityShelfItemSummary
-// Dependencies: [32, 19, 17, 21, 5101, 575, 5098, 19593, 10628, 1187, 5710, 5692, 1655, 5712, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 5098, 19593, 10629, 1187, 5710, 5692, 1655, 5712, 2]
 // Exports: default
 
 // Module 19592 (ActivityShelfItemSummary)
@@ -11,7 +11,7 @@ import native from "native" /* 1187 */;
 import _modDef1655 from "module_1655" /* 1655 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import ButtonPill from "ButtonPill" /* 5710 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 10628 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 10629 */;
 import useActivityUsersDefault from "useActivityUsers" /* 19593 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

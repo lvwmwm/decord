@@ -1,7 +1,7 @@
 // Module ID: 16236
 // Function ID: 16237
 // Name: UserProfileWidgetEditingHeader
-// Dependencies: [19, 17, 502, 6195, 21, 5101, 575, 504, 14743, 5692, 1112, 5699, 11327, 6440, 5315, 15082, 2121, 8002, 13184, 16237, 2]
+// Dependencies: [19, 17, 502, 6195, 21, 5101, 575, 504, 14744, 5692, 1112, 5699, 11328, 6440, 5315, 15083, 2121, 8002, 13185, 16237, 2]
 // Exports: default
 
 // Module 16236 (UserProfileWidgetEditingHeader)
@@ -43,7 +43,7 @@ export default function UserProfileWidgetEditingHeader() {
   let obj = stateFromStores(504);
   const items = [AuthenticationStore];
   stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  let obj2 = stateFromStores(14743);
+  let obj2 = stateFromStores(14744);
   const length = obj2.useBoardWidgets(stateFromStores).length;
   const ref = react.useRef(null);
   let obj3 = { style: tmp.header, children: items1 };
@@ -61,12 +61,12 @@ export default function UserProfileWidgetEditingHeader() {
       const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15082, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(15083, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
   const Button = stateFromStores(5699).Button;
   obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  PlusSmallIcon = stateFromStores(11327).PlusSmallIcon;
+  PlusSmallIcon = stateFromStores(11328).PlusSmallIcon;
   intl2 = stateFromStores(1112).intl;
   items1[1] = closure_7(Button, obj5);
   const obj7 = {
@@ -84,7 +84,7 @@ export default function UserProfileWidgetEditingHeader() {
   };
   const IconButton = stateFromStores(8002).IconButton;
   obj8 = { size: "sm", color: ref(575).colors.ICON_DEFAULT };
-  ArrowsUpDownIcon = stateFromStores(13184).ArrowsUpDownIcon;
+  ArrowsUpDownIcon = stateFromStores(13185).ArrowsUpDownIcon;
   intl3 = stateFromStores(1112).intl;
   items1[2] = closure_7(IconButton, obj7);
   return closure_8(View, obj3);

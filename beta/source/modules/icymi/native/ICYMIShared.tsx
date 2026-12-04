@@ -1,7 +1,7 @@
 // Module ID: 18414
 // Function ID: 18415
 // Name: ICYMIShared
-// Dependencies: [19, 17, 8181, 4950, 5013, 5033, 1388, 1071, 21, 8975, 14369, 7211, 10005, 9837, 7525, 7662, 7452, 8303, 6842, 18375, 1380, 575, 1187, 9478, 7110, 5707, 6210, 5692, 7008, 18415, 7803, 504, 6865, 8981, 6191, 7218, 8980, 12530, 8667, 1112, 18376, 5310, 5665, 5098, 1655, 5311, 7905, 7195, 7616, 7125, 2]
+// Dependencies: [19, 17, 8181, 4950, 5013, 5033, 1388, 1071, 21, 8975, 14370, 7211, 10006, 9838, 7525, 7662, 7452, 8303, 6842, 18375, 1380, 575, 1187, 9479, 7110, 5707, 6210, 5692, 7008, 18415, 7803, 504, 6865, 8981, 6191, 7218, 8980, 12531, 8667, 1112, 18376, 5310, 5665, 5098, 1655, 5311, 7905, 7195, 7616, 7125, 2]
 // Exports: AnnouncementContentPost, GuildEventPost, MessageContentPost, SimplePost, ThreadAsComments, navigateToPost, truncateUsername
 
 // Module 18414 (ICYMIShared)
@@ -21,7 +21,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
 import ICYMIUtils from "ICYMIUtils" /* 8980 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import ClipView from "ClipView" /* 9478 */;
+import ClipView from "ClipView" /* 9479 */;
 import openDetailsActionSheet2 from "openDetailsActionSheet" /* 18415 */;
 import react from "react" /* 19 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8181 */;

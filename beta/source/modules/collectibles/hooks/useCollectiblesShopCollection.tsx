@@ -1,14 +1,14 @@
 // Module ID: 17616
 // Function ID: 17617
 // Name: useCollectiblesShopCollection
-// Dependencies: [19, 11339, 6370, 11669, 11670, 504, 11667, 11673, 2]
+// Dependencies: [19, 11340, 6370, 11670, 11671, 504, 11668, 11674, 2]
 // Exports: default
 
 // Module 17616 (useCollectiblesShopCollection)
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11670 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11673 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11671 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11674 */;
 import react from "react" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11339 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11340 */;
 import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6370 */;
 import size from "module_2" /* 2 */;
 

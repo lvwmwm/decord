@@ -1,7 +1,7 @@
 // Module ID: 16726
 // Function ID: 16727
 // Name: useOrbsArcadePlayButtonLabel
-// Dependencies: [16701, 504, 11681, 1112, 2]
+// Dependencies: [16701, 504, 11682, 1112, 2]
 // Exports: default
 
 // Module 16726 (useOrbsArcadePlayButtonLabel)

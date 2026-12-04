@@ -1,7 +1,7 @@
 // Module ID: 19136
 // Function ID: 19137
 // Name: SearchAutocompleteStore
-// Dependencies: [4950, 5013, 4972, 5004, 5158, 1388, 13363, 1071, 7044, 13360, 9008, 5157, 5991, 7048, 6927, 13364, 13361, 504, 572, 2]
+// Dependencies: [4950, 5013, 4972, 5004, 5158, 1388, 13364, 1071, 7044, 13361, 9008, 5157, 5991, 7048, 6927, 13365, 13362, 504, 572, 2]
 
 // Module 19136 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -12,16 +12,16 @@ import AutocompleteUtils from "AutocompleteUtils" /* 6927 */;
 import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 7044 */;
 import GuildUtilsDefault from "GuildUtils" /* 7048 */;
 import UserSearchManagerDefault from "UserSearchManager" /* 9008 */;
-import SearchUtils from "SearchUtils" /* 13360 */;
-import SearchTokens from "SearchTokens" /* 13361 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13364 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
+import SearchTokens from "SearchTokens" /* 13362 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13365 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import StreamerModeStore from "StreamerModeStore" /* 5158 */;
 import UserStore from "UserStore" /* 1388 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13363 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13364 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

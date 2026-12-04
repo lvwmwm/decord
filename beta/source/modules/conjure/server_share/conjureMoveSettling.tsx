@@ -1,10 +1,10 @@
-// Module ID: 11519
-// Function ID: 11520
+// Module ID: 11520
+// Function ID: 11521
 // Name: conjureMoveSettling
 // Dependencies: [32, 5, 109, 19, 7717, 510, 7725, 7718, 7720, 2]
 // Exports: cancelConjureMoveSettling, getConjureMoveSettlingState, startConjureMoveSettling, useConjureMoveSettlingState, watchConjureMoveTurn
 
-// Module 11519 (conjureMoveSettling)
+// Module 11520 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
 import conjureChatTurns from "conjureChatTurns" /* 7718 */;
 import conjureChatHistory from "conjureChatHistory" /* 7720 */;

@@ -1,10 +1,10 @@
-// Module ID: 13664
-// Function ID: 13665
+// Module ID: 13665
+// Function ID: 13666
 // Name: useIsEmptyMessageRequestChat
-// Dependencies: [6449, 504, 11889, 2]
+// Dependencies: [6449, 504, 11890, 2]
 // Exports: isEmptyLoadedChat, useIsEmptyChat, useIsEmptyMessageRequestChat
 
-// Module 13664 (useIsEmptyMessageRequestChat)
+// Module 13665 (useIsEmptyMessageRequestChat)
 import MessageStore from "MessageStore" /* 6449 */;
 import size from "module_2" /* 2 */;
 

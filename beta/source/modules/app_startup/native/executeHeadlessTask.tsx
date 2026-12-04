@@ -1,7 +1,7 @@
 // Module ID: 20545
 // Function ID: 20546
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 19696, 1071, 3, 1243, 10415, 15, 9, 15204, 1257, 1265, 19794, 4945, 2]
+// Dependencies: [5, 17, 502, 19696, 1071, 3, 1243, 10416, 15, 9, 15205, 1257, 1265, 19794, 4945, 2]
 // Exports: default
 
 // Module 20545 (executeHeadlessTask)
@@ -12,8 +12,8 @@ import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10415 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15204 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10416 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15205 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import NativeAppStartup from "NativeAppStartup" /* 19696 */;

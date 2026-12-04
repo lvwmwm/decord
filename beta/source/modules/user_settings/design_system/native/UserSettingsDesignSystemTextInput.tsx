@@ -1,7 +1,7 @@
 // Module ID: 17510
 // Function ID: 17511
 // Name: UserSettingsDesignSystemTextInput
-// Dependencies: [32, 19, 17, 21, 5101, 575, 6203, 6173, 7332, 7214, 15538, 5329, 7565, 7385, 7498, 5692, 7204, 7333, 7464, 8002, 10513, 7339, 5699, 5315, 15539, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 6203, 6173, 7332, 7214, 15538, 5329, 7565, 7385, 7498, 5692, 7204, 7333, 7464, 8002, 10514, 7339, 5699, 5315, 15539, 2]
 // Exports: default
 
 // Module 17510 (UserSettingsDesignSystemTextInput)
@@ -21,7 +21,7 @@ import SearchBar from "SearchBar" /* 7464 */;
 import TextArea from "TextArea" /* 7498 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7565 */;
 import IconButton2 from "IconButton" /* 8002 */;
-import SettingsIcon from "SettingsIcon" /* 10513 */;
+import SettingsIcon from "SettingsIcon" /* 10514 */;
 import GhostInput2 from "GhostInput" /* 15538 */;
 import SplitTextInput from "SplitTextInput" /* 15539 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

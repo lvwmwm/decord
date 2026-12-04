@@ -1,9 +1,9 @@
-// Module ID: 14911
-// Function ID: 14912
+// Module ID: 14912
+// Function ID: 14913
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 4950, 5013, 1388, 6434, 7615, 1071, 5330, 21, 5101, 5333, 1655, 1630, 504, 6220, 6437, 6438, 8782, 4926, 6439, 10101, 9548, 14912, 14913, 14914, 9563, 9554, 9535, 9543, 14915, 1496, 5655, 9562, 5310, 5665, 575, 14910, 14916, 6192, 5002, 6367, 1257, 5278, 5280, 14917, 5315, 1502, 6191, 5329, 1187, 11663, 1112, 5162, 14918, 1380, 14919, 8167, 14920, 14923, 15029, 9528, 5664, 15147, 1196, 2]
+// Dependencies: [32, 19, 17, 4950, 5013, 1388, 6434, 7615, 1071, 5330, 21, 5101, 5333, 1655, 1630, 504, 6220, 6437, 6438, 8782, 4926, 6439, 10102, 9549, 14913, 14914, 14915, 9564, 9555, 9536, 9544, 14916, 1496, 5655, 9563, 5310, 5665, 575, 14911, 14917, 6192, 5002, 6367, 1257, 5278, 5280, 14918, 5315, 1502, 6191, 5329, 1187, 11664, 1112, 5162, 14919, 1380, 14920, 8167, 14921, 14924, 15030, 9529, 5664, 15148, 1196, 2]
 
-// Module 14911 (UserProfileActionSheet)
+// Module 14912 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import isChangelogUserDefault from "isChangelogUser" /* 5002 */;
@@ -15,10 +15,10 @@ import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import Constants2 from "Constants" /* 7615 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9554 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9562 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9563 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 14916 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9555 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 9563 */;
+import ProfileFrameDefault from "ProfileFrame" /* 9564 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 14917 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

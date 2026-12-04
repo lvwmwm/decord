@@ -1,14 +1,14 @@
-// Module ID: 15178
-// Function ID: 15179
+// Module ID: 15179
+// Function ID: 15180
 // Name: DispatcherWorkScheduler
-// Dependencies: [15177, 1071, 15179, 572, 2]
+// Dependencies: [15178, 1071, 15180, 572, 2]
 // Exports: createDispatcherWorkScheduler
 
-// Module 15178 (DispatcherWorkScheduler)
+// Module 15179 (DispatcherWorkScheduler)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import BasicWorkScheduler2 from "BasicWorkScheduler" /* 15179 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15177 */;
+import BasicWorkScheduler2 from "BasicWorkScheduler" /* 15180 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15178 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

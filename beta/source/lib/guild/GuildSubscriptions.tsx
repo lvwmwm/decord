@@ -1,16 +1,16 @@
-// Module ID: 14832
-// Function ID: 14833
+// Module ID: 14833
+// Function ID: 14834
 // Name: GuildSubscriptions
-// Dependencies: [1071, 4975, 14833, 12153, 14834, 4945, 12, 2]
+// Dependencies: [1071, 4975, 14834, 12154, 14835, 4945, 12, 2]
 
-// Module 14832 (GuildSubscriptions)
+// Module 14833 (GuildSubscriptions)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import Timers from "Timers" /* 4945 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12153 */;
-import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 14833 */;
-import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 14834 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12154 */;
+import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 14834 */;
+import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 14835 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelSubscriptionsDefault = GuildChannelSubscriptions;

@@ -1,7 +1,7 @@
 // Module ID: 16476
 // Function ID: 16477
 // Name: FamilyCenterActivityItemPreview
-// Dependencies: [19, 17, 9564, 21, 5101, 16475, 575, 5788, 9538, 9548, 11228, 13169, 9423, 9695, 2114, 2111, 2]
+// Dependencies: [19, 17, 9565, 21, 5101, 16475, 575, 5788, 9539, 9549, 11229, 13170, 9423, 9696, 2114, 2111, 2]
 // Exports: default
 
 // Module 16476 (FamilyCenterActivityItemPreview)
@@ -11,10 +11,10 @@ import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2111 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import NameplateUtils from "NameplateUtils" /* 9538 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9548 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 9564 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11228 */;
+import NameplateUtils from "NameplateUtils" /* 9539 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9549 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 9565 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11229 */;
 import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16475 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -87,7 +87,7 @@ function SubscriptionPreview(arg0) {
     if (obj4.isGuildBoostSubscription(subscriptionPlanId)) {
       let NitroWheelIcon = tmp5(9423).BoostGemIcon;
     } else {
-      NitroWheelIcon = tmp5(9695).NitroWheelIcon;
+      NitroWheelIcon = tmp5(9696).NitroWheelIcon;
     }
     return <tmp8 style={styles.purchasePlaceholder}>{null}</tmp8>;
   }

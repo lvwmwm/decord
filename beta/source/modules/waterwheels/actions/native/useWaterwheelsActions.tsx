@@ -1,7 +1,7 @@
 // Module ID: 18081
 // Function ID: 18082
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2142, 502, 4972, 13448, 1071, 7930, 5783, 8990, 8993, 1112, 2675, 7870, 18082, 572, 8804, 8778, 8807, 8812, 7805, 7053, 7938, 13456, 5137, 7049, 7183, 8983, 1286, 18083, 7054, 2]
+// Dependencies: [5, 19, 2142, 502, 4972, 13449, 1071, 7930, 5783, 8990, 8993, 1112, 2675, 7870, 18082, 572, 8804, 8778, 8807, 8812, 7805, 7053, 7938, 13457, 5137, 7049, 7183, 8983, 1286, 18083, 7054, 2]
 // Exports: useWaterwheelsActions
 
 // Module 18081 (useWaterwheelsActions)
@@ -13,14 +13,14 @@ import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
 import react_nativeDefault from "react-native" /* 7938 */;
 import GameActionCreators from "GameActionCreators" /* 8778 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8990 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13456 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13457 */;
 import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18082 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 4972 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13448 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13449 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

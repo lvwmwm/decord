@@ -1,7 +1,7 @@
 // Module ID: 16288
 // Function ID: 16289
 // Name: AgeNoticePromoSheet
-// Dependencies: [19, 6894, 1071, 4947, 21, 5101, 575, 6883, 16289, 5315, 16287, 7928, 6886, 2189, 8167, 1112, 3551, 10806, 5788, 16290, 6921, 5699, 2]
+// Dependencies: [19, 6894, 1071, 4947, 21, 5101, 575, 6883, 16289, 5315, 16287, 7928, 6886, 2189, 8167, 1112, 3551, 10807, 5788, 16290, 6921, 5699, 2]
 // Exports: default
 
 // Module 16288 (AgeNoticePromoSheet)
@@ -112,7 +112,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     tmp15 = obj3;
   }
   const obj4 = { illustration: closure_8(tmp14Result, obj5), title: intl2.string(tmp14(3551).GdTVPF), description: formatResult, onDismiss: callback, actions: closure_9(ButtonGroup, obj8) };
-  const PromoSheet = tmp2(10806).PromoSheet;
+  const PromoSheet = tmp2(10807).PromoSheet;
   obj5 = { source: tmp14(16290), style: tmp.illustration, resizeMode: "contain" };
   tmp14Result = tmp14(5788);
   intl2 = tmp2(1112).intl;

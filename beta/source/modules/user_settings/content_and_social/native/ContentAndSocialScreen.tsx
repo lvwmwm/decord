@@ -1,7 +1,7 @@
 // Module ID: 17641
 // Function ID: 17642
 // Name: ContentAndSocialScreen
-// Dependencies: [32, 19, 17, 9613, 1071, 21, 5101, 575, 1112, 2189, 17642, 16387, 13740, 17647, 8268, 12029, 16385, 16256, 17648, 5692, 2]
+// Dependencies: [32, 19, 17, 9614, 1071, 21, 5101, 575, 1112, 2189, 17642, 16387, 13741, 17647, 8268, 12030, 16385, 16256, 17648, 5692, 2]
 // Exports: ConnectedGamesPage, DiscordPermissionsPage, default
 
 // Module 17641 (ContentAndSocialScreen)
@@ -10,9 +10,9 @@ import Constants from "Constants" /* 1071 */;
 import intl16 from "intl" /* 1112 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13740 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13741 */;
 import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 17642 */;
 import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 17648 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

@@ -1,7 +1,7 @@
 // Module ID: 18222
 // Function ID: 18223
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5125, 5134, 1388, 16756, 1071, 4947, 21, 5101, 575, 16747, 13029, 11871, 11879, 12051, 16755, 16760, 1655, 5702, 8979, 8984, 14330, 18223, 16284, 504, 11442, 18232, 5278, 5317, 1256, 12, 18233, 2121, 5277, 12214, 8659, 4934, 1112, 8167, 11874, 5361, 1708, 1187, 18247, 18248, 18249, 18254, 18256, 18258, 13475, 5162, 18259, 18260, 2]
+// Dependencies: [5, 19, 17, 5125, 5134, 1388, 16756, 1071, 4947, 21, 5101, 575, 16747, 13030, 11872, 11880, 12052, 16755, 16760, 1655, 5702, 8979, 8984, 14331, 18223, 16284, 504, 11443, 18232, 5278, 5317, 1256, 12, 18233, 2121, 5277, 12215, 8659, 4934, 1112, 8167, 11875, 5361, 1708, 1187, 18247, 18248, 18249, 18254, 18256, 18258, 13476, 5162, 18259, 18260, 2]
 
 // Module 18222 (YouBar)
 import _mod12 from "module_12" /* 12 */;
@@ -17,7 +17,7 @@ import HapticUtils from "HapticUtils" /* 5317 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
 import transitionToGuild from "transitionToGuild" /* 8659 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12214 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12215 */;
 import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18259 */;
 import ConnectionBannerDefault from "ConnectionBanner" /* 18260 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

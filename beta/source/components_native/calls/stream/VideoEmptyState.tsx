@@ -1,10 +1,10 @@
-// Module ID: 10197
-// Function ID: 10198
+// Module ID: 10198
+// Function ID: 10199
 // Name: VideoEmptyState
-// Dependencies: [19, 17, 4950, 1071, 21, 5101, 575, 10198, 1187, 1112, 6093, 504, 5662, 8478, 6874, 5692, 5699, 2]
+// Dependencies: [19, 17, 4950, 1071, 21, 5101, 575, 10199, 1187, 1112, 6093, 504, 5662, 8478, 6874, 5692, 5699, 2]
 // Exports: default
 
-// Module 10197 (VideoEmptyState)
+// Module 10198 (VideoEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -68,7 +68,7 @@ export default function VideoEmptyState(style) {
     const tmp8 = closure_7;
     const tmp9 = closure_6;
     if (!removeSplashImage) {
-      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(10198).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
+      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(10199).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
       tmp10 = closure_5(View, obj2);
     }
     const obj3 = { children: items };

@@ -1,10 +1,10 @@
-// Module ID: 12436
-// Function ID: 12437
+// Module ID: 12437
+// Function ID: 12438
 // Name: usePendingFolderGuildIds
 // Dependencies: [5135, 4972, 504, 2]
 // Exports: default, getPendingFolderGuildIds
 
-// Module 12436 (usePendingFolderGuildIds)
+// Module 12437 (usePendingFolderGuildIds)
 import get_initialized from "get initialized" /* 504 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
 import GuildStore from "GuildStore" /* 4972 */;

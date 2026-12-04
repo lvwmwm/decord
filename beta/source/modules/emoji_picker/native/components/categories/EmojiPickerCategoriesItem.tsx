@@ -1,9 +1,9 @@
-// Module ID: 9835
-// Function ID: 9836
+// Module ID: 9836
+// Function ID: 9837
 // Name: EmojiPickerCategoriesItem
-// Dependencies: [32, 19, 17, 6944, 1071, 21, 5101, 575, 1655, 5311, 5314, 1708, 6210, 7110, 9836, 7219, 2]
+// Dependencies: [32, 19, 17, 6944, 1071, 21, 5101, 575, 1655, 5311, 5314, 1708, 6210, 7110, 9837, 7219, 2]
 
-// Module 9835 (EmojiPickerCategoriesItem)
+// Module 9836 (EmojiPickerCategoriesItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
@@ -177,7 +177,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
     tmp25Result = tmp25(tmp28Result, obj4);
   } else {
     const obj5 = { id: category.id };
-    tmp25Result = tmp25(tmp28(9836), obj5);
+    tmp25Result = tmp25(tmp28(9837), obj5);
   }
   items8 = [tmp25Result, ];
   if (locked) {

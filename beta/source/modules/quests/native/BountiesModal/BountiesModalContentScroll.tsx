@@ -1,7 +1,7 @@
 // Module ID: 16590
 // Function ID: 16591
 // Name: BountiesModalContentScroll
-// Dependencies: [32, 19, 17, 8432, 6929, 16591, 1071, 4947, 21, 1360, 575, 5101, 1655, 1496, 1630, 16592, 9951, 8420, 16587, 5311, 5314, 8441, 9990, 1107, 504, 16595, 16596, 1270, 8451, 16597, 9953, 6936, 6934, 10048, 1708, 16598, 16637, 16601, 13908, 16638, 7540, 16642, 5656, 16643, 5162, 16157, 2]
+// Dependencies: [32, 19, 17, 8432, 6929, 16591, 1071, 4947, 21, 1360, 575, 5101, 1655, 1496, 1630, 16592, 9952, 8420, 16587, 5311, 5314, 8441, 9991, 1107, 504, 16595, 16596, 1270, 8451, 16597, 9954, 6936, 6934, 10049, 1708, 16598, 16637, 16601, 13909, 16638, 7540, 16642, 5656, 16643, 5162, 16157, 2]
 // Exports: default
 
 // Module 16590 (BountiesModalContentScroll)
@@ -17,9 +17,9 @@ import AdCreativeType from "AdCreativeType" /* 6936 */;
 import QuestDataUtils from "QuestDataUtils" /* 8420 */;
 import AnalyticsActions from "AnalyticsActions" /* 8441 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import QuestActionCreators from "QuestActionCreators" /* 9953 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9990 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10048 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9991 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10049 */;
 import shared_ThemeTypes from "shared/ThemeTypes" /* 16157 */;
 import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16587 */;
 import BountiesScrollVideoItem2 from "BountiesScrollVideoItem" /* 16598 */;
@@ -305,7 +305,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     size = { top: rect.top, left: Math.floor(rect.left + (diff - result1) / 2), width: Math.floor(result1), height: Math.floor(result) };
     return size;
   }, items);
-  let obj2 = initialBountyId(9951);
+  let obj2 = initialBountyId(9952);
   const questHomeBounties = obj2.useQuestHomeBounties().questHomeBounties;
   const data = height(react.useState(() => {
     let items;
@@ -1131,7 +1131,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
               return authStore4(BountiesScrollRecapPage.BountiesScrollRecapPage, obj);
             }
       };
-      QuestContentImpressionTrackerNative = tmp5(13908).QuestContentImpressionTrackerNative;
+      QuestContentImpressionTrackerNative = tmp5(13909).QuestContentImpressionTrackerNative;
       tmp194Result = tmp194(View, obj15);
     }
     items70 = [tmp194Result, , , , , ];

@@ -1,7 +1,7 @@
 // Module ID: 17566
 // Function ID: 17567
 // Name: useOpenDeepLinkedProduct
-// Dependencies: [19, 6412, 504, 11667, 6380, 5315, 11329, 2]
+// Dependencies: [19, 6412, 504, 11668, 6380, 5315, 11330, 2]
 // Exports: default
 
 // Module 17566 (useOpenDeepLinkedProduct)
@@ -51,7 +51,7 @@ export default function useOpenDeepLinkedProduct(analyticsLocations) {
         const obj = ActionSheetActionCreatorsDefault;
         obj.hideActionSheet();
         const obj2 = { product, initialVariantIndex: num, analyticsLocations, shopAnalyticsContext };
-        const tmp8Result = tmp8(11329);
+        const tmp8Result = tmp8(11330);
         const result = tmp8Result.openProductDetailsActionSheet(obj2);
       }
     }

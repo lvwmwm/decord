@@ -1,7 +1,7 @@
 // Module ID: 17722
 // Function ID: 17723
 // Name: MainNavigator
-// Dependencies: [32, 19, 17, 502, 17723, 1071, 21, 5101, 1380, 5058, 15543, 17724, 17725, 17792, 19151, 19158, 19191, 19223, 9104, 19288, 19289, 19292, 19296, 19298, 19327, 19333, 19334, 5286, 1500, 1628, 19335, 6071, 9062, 19339, 19413, 563, 10079, 5280, 7413, 12070, 19204, 19416, 19447, 10332, 19449, 11477, 2]
+// Dependencies: [32, 19, 17, 502, 17723, 1071, 21, 5101, 1380, 5058, 15543, 17724, 17725, 17792, 19151, 19158, 19191, 19223, 9104, 19288, 19289, 19292, 19296, 19298, 19327, 19333, 19334, 5286, 1500, 1628, 19335, 6071, 9062, 19339, 19413, 563, 10080, 5280, 7413, 12071, 19204, 19416, 19447, 10333, 19449, 11478, 2]
 // Exports: getChannelScreen
 
 // Module 17722 (MainNavigator)
@@ -10,8 +10,8 @@ import KeyboardUIStore from "KeyboardUIStore" /* 1500 */;
 import KeyboardTypes from "KeyboardTypes" /* 1628 */;
 import DeviceUtils from "DeviceUtils" /* 5058 */;
 import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 10332 */;
-import StartupProfiler from "StartupProfiler" /* 12070 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 10333 */;
+import StartupProfiler from "StartupProfiler" /* 12071 */;
 import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15543 */;
 import NavigationConstants from "NavigationConstants" /* 17723 */;
 import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 17724 */;
@@ -38,7 +38,7 @@ let closure_12;
 let metroImportAll;
 let tmp2;
 let unpackModuleId;
-const getNavigationModalPresentationDefault = tmp2(11477);
+const getNavigationModalPresentationDefault = tmp2(11478);
 function getId(params) {
   return params.params.screenKey;
 }
@@ -224,7 +224,7 @@ const memoResult = react.memo(function StackNavigator() {
       tmpResult = tmp(WrappedAutoAnalytics, {});
     }
     let items = [tmpResult, ];
-    let obj3 = { profile: tmp5(12070).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
+    let obj3 = { profile: tmp5(12071).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
     obj4 = {
       id: "root",
       screenOptions() {

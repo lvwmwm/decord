@@ -1,11 +1,11 @@
-// Module ID: 12630
-// Function ID: 12631
+// Module ID: 12631
+// Function ID: 12632
 // Name: useNavigationTTIContentPainted
-// Dependencies: [19, 12631, 12632, 2]
+// Dependencies: [19, 12632, 12633, 2]
 // Exports: useNavigationTTIContentPainted
 
-// Module 12630 (useNavigationTTIContentPainted)
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12632 */;
+// Module 12631 (useNavigationTTIContentPainted)
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12633 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ export function useNavigationTTIContentPainted() {
   let navTTISurface;
   let ref2;
   let ref3;
-  let obj = navTTISurface(12631);
+  let obj = navTTISurface(12632);
   navTTISurface = obj.useNavTTISurface();
   let obj2 = react;
   const ref = react.useRef(null);

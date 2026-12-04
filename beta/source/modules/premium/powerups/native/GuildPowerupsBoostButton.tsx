@@ -1,16 +1,16 @@
-// Module ID: 13644
-// Function ID: 13645
+// Module ID: 13645
+// Function ID: 13646
 // Name: GuildPowerupsBoostButton
-// Dependencies: [19, 4972, 1388, 10423, 1071, 21, 504, 6416, 1401, 6922, 13645, 2]
+// Dependencies: [19, 4972, 1388, 10424, 1071, 21, 504, 6416, 1401, 6922, 13646, 2]
 // Exports: GuildPowerupsBoostButton
 
-// Module 13644 (GuildPowerupsBoostButton)
+// Module 13645 (GuildPowerupsBoostButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10423 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10424 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsSections = Constants.AnalyticsSections;
@@ -46,7 +46,7 @@ export function GuildPowerupsBoostButton(guildId) {
   }, items3);
   let tmp10 = null;
   if (null != stateFromStores) {
-    tmp10 = jsx(tmp5(13645), { guild: stateFromStores, previousGuildSubscriptionSlot: memo, analyticsSection: AnalyticsSections.GUILD_POWERUPS_OVERVIEW_SIDEBAR, fractionalPremiumState: tmp6.fractionalState, onAvailableSlotPress: tmp9, premiumGroupRole: UNSPECIFIED });
+    tmp10 = jsx(tmp5(13646), { guild: stateFromStores, previousGuildSubscriptionSlot: memo, analyticsSection: AnalyticsSections.GUILD_POWERUPS_OVERVIEW_SIDEBAR, fractionalPremiumState: tmp6.fractionalState, onAvailableSlotPress: tmp9, premiumGroupRole: UNSPECIFIED });
   }
   return tmp10;
 }

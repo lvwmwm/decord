@@ -1,7 +1,7 @@
 // Module ID: 16028
 // Function ID: 16029
 // Name: crossPlatformRPCEventHandlers
-// Dependencies: [2166, 2141, 4968, 6871, 4950, 5013, 4972, 2133, 5909, 5004, 1388, 5749, 5855, 1071, 10277, 10280, 7702, 6891, 15935, 15930, 5839, 12, 15939, 15931, 7695, 5903, 15938, 1083, 558, 7700, 16029, 2]
+// Dependencies: [2166, 2141, 4968, 6871, 4950, 5013, 4972, 2133, 5909, 5004, 1388, 5749, 5855, 1071, 10278, 10281, 7702, 6891, 15935, 15930, 5839, 12, 15939, 15931, 7695, 5903, 15938, 1083, 558, 7700, 16029, 2]
 
 // Module 16028 (crossPlatformRPCEventHandlers)
 import _modDef12 from "module_12" /* 12 */;
@@ -13,8 +13,8 @@ import frameDeepLinks from "frameDeepLinks" /* 5903 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7695 */;
 import transformUserDefault from "transformUser" /* 7700 */;
 import RPCErrorDefault from "RPCError" /* 7702 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10277 */;
-import RPCHelpers from "RPCHelpers" /* 10280 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10278 */;
+import RPCHelpers from "RPCHelpers" /* 10281 */;
 import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15930 */;
 import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15931 */;
 import guildVoice from "guildVoice" /* 15935 */;

@@ -1,7 +1,7 @@
 // Module ID: 18780
 // Function ID: 18781
 // Name: ConjureContextBoundaryRow
-// Dependencies: [19, 17, 21, 5101, 575, 18575, 12175, 5692, 6106, 6110, 1112, 4284, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 18575, 12176, 5692, 6106, 6110, 1112, 4284, 2]
 // Exports: default
 
 // Module 18780 (ConjureContextBoundaryRow)
@@ -62,7 +62,7 @@ export default function ConjureContextBoundaryRow(arg0) {
     items = [closure_4(View, obj4), , ];
     const obj5 = { style: tmp.contextLabel, accessible: true, accessibilityRole: "header", children: items1 };
     const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const ChatPlusIcon = tmp2(12175).ChatPlusIcon;
+    const ChatPlusIcon = tmp2(12176).ChatPlusIcon;
     items1 = [closure_4(ChatPlusIcon, obj6), ];
     const obj7 = { variant: "body-xs/semibold", color: "text-default", children: conjureContextSwitchRow.label };
     items1[1] = closure_4(action(5692).Text, obj7);

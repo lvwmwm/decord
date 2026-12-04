@@ -1,7 +1,7 @@
 // Module ID: 18142
 // Function ID: 18143
 // Name: HomePanelContent
-// Dependencies: [19, 17, 17816, 1071, 18143, 21, 5101, 17822, 18144, 1496, 1655, 11603, 10650, 17825, 9073, 5665, 575, 1360, 6167, 18220, 2]
+// Dependencies: [19, 17, 17816, 1071, 18143, 21, 5101, 17822, 18144, 1496, 1655, 11604, 10651, 17825, 9073, 5665, 575, 1360, 6167, 18220, 2]
 
 // Module 18142 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
@@ -9,8 +9,8 @@ import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11603 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17822 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18143 */;
 import GuildsBarDefault from "GuildsBar" /* 18144 */;

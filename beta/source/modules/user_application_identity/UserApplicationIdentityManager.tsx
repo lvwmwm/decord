@@ -1,10 +1,10 @@
 // Module ID: 20501
 // Function ID: 20502
 // Name: UserApplicationIdentityManager
-// Dependencies: [14732, 7533, 2]
+// Dependencies: [14733, 7533, 2]
 
 // Module 20501 (UserApplicationIdentityManager)
-import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14732 */;
+import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14733 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 19176
 // Function ID: 19177
 // Name: AddFriendsContactSyncEmptyState
-// Dependencies: [19, 17, 21, 5101, 575, 19177, 5692, 1112, 13740, 5699, 13736, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 19177, 5692, 1112, 13741, 5699, 13737, 2]
 // Exports: default
 
 // Module 19176 (AddFriendsContactSyncEmptyState)
@@ -10,8 +10,8 @@ import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13736 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13740 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13737 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13741 */;
 import CompassSpotIllustration from "CompassSpotIllustration" /* 19177 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 19191
 // Function ID: 19192
 // Name: YouScreenContainer
-// Dependencies: [19, 17, 9487, 21, 5101, 575, 1630, 17813, 1496, 5280, 5058, 19190, 19192, 1360, 2]
+// Dependencies: [19, 17, 9488, 21, 5101, 575, 1630, 17813, 1496, 5280, 5058, 19190, 19192, 1360, 2]
 
 // Module 19191 (YouScreenContainer)
 import react_native from "react-native" /* 17 */;
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import DeviceUtils from "DeviceUtils" /* 5058 */;
-import MainTabsConstants from "MainTabsConstants" /* 9487 */;
+import MainTabsConstants from "MainTabsConstants" /* 9488 */;
 import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17813 */;
 import AppFrameContainerDefault from "AppFrameContainer" /* 19190 */;
 import react from "react" /* 19 */;

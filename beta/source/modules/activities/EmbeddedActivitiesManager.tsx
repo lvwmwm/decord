@@ -1,7 +1,7 @@
 // Module ID: 16045
 // Function ID: 16046
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2166, 6991, 4954, 502, 4950, 5909, 5004, 1388, 15949, 4949, 1071, 15948, 1286, 5022, 10177, 6099, 1257, 10055, 10144, 10160, 10164, 6187, 1270, 2154, 10111, 2123, 1107, 572, 5748, 5742, 10060, 10065, 7029, 10096, 1112, 10254, 10098, 10258, 12357, 6458, 6438, 2]
+// Dependencies: [5, 2166, 6991, 4954, 502, 4950, 5909, 5004, 1388, 15949, 4949, 1071, 15948, 1286, 5022, 10178, 6099, 1257, 10056, 10145, 10161, 10165, 6187, 1270, 2154, 10112, 2123, 1107, 572, 5748, 5742, 10061, 10066, 7029, 10097, 1112, 10255, 10099, 10259, 12358, 6458, 6438, 2]
 
 // Module 16045 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,12 +16,12 @@ import ThermalUtilsDefault from "ThermalUtils" /* 6099 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import InteractionTypes from "InteractionTypes" /* 6458 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10111 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 10144 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 10160 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 10164 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 10177 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10112 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 10145 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 10161 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 10165 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 10178 */;
 import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15948 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

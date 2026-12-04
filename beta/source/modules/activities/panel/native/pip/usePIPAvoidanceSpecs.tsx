@@ -1,12 +1,12 @@
 // Module ID: 19469
 // Function ID: 19470
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [1655, 18519, 19470, 9854, 19341, 19471, 11853, 2]
+// Dependencies: [1655, 18519, 19470, 9855, 19341, 19471, 11854, 2]
 // Exports: default
 
 // Module 19469 (usePIPAvoidanceSpecs)
 import _mod1655 from "module_1655" /* 1655 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11853 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18519 */;
 import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19341 */;
 import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19470 */;
@@ -14,7 +14,7 @@ import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19471 
 import size from "module_2" /* 2 */;
 
 let tmp;
-const cheapWorkletShallowEqual = tmp(9854);
+const cheapWorkletShallowEqual = tmp(9855);
 let closure_3 = { code: "(function usePIPAvoidanceSpecsTsx1(){let[keyboardHeight,safeArea,screenName]=this.__closure;return{keyboardHeight:keyboardHeight.get(),safeAreaBottom:safeArea.bottom,screenName:screenName.get()};})" };
 let closure_4 = { code: "(function usePIPAvoidanceSpecsTsx2(props,previous){let[cheapWorkletShallowEqual,getPIPBottomOffsetForPIPMode,getAdjustedBottomOffsets,updateSharedValueIfChanged,pipAvoidanceSpecs]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{keyboardHeight:keyboardHeight,safeAreaBottom:safeAreaBottom,screenName:screenName}=props;const screenBottomOffset=getPIPBottomOffsetForPIPMode(screenName);const{bottomOffset:bottomOffset}=getAdjustedBottomOffsets({screenBottomOffset:screenBottomOffset,safeAreaBottom:safeAreaBottom,keyboardHeight:keyboardHeight});updateSharedValueIfChanged(pipAvoidanceSpecs,{top:0,bottom:bottomOffset});})" };
 const result = size.fileFinishedImporting("modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx");

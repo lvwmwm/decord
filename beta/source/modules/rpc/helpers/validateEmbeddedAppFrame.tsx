@@ -1,7 +1,7 @@
 // Module ID: 15932
 // Function ID: 15933
 // Name: validateEmbeddedAppFrame
-// Dependencies: [14806, 1071, 7695, 5745, 7735, 10280, 2152, 7702, 7696, 2]
+// Dependencies: [14807, 1071, 7695, 5745, 7735, 10281, 2152, 7702, 7696, 2]
 // Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
 
 // Module 15932 (validateEmbeddedAppFrame)
@@ -12,8 +12,8 @@ import getSocketFrameDefault from "getSocketFrame" /* 7695 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7696 */;
 import RPCErrorDefault from "RPCError" /* 7702 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
-import RPCHelpers from "RPCHelpers" /* 10280 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14806 */;
+import RPCHelpers from "RPCHelpers" /* 10281 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14807 */;
 import size from "module_2" /* 2 */;
 
 function validateEmbeddedAppFrame(socket) {

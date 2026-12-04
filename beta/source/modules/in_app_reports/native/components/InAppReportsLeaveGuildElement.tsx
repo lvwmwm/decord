@@ -1,10 +1,10 @@
-// Module ID: 14757
-// Function ID: 14758
+// Module ID: 14758
+// Function ID: 14759
 // Name: InAppReportsLeaveGuildElement
-// Dependencies: [32, 19, 1071, 21, 8632, 6071, 14752, 1112, 6105, 6176, 10372, 2]
+// Dependencies: [32, 19, 1071, 21, 8632, 6071, 14753, 1112, 6105, 6176, 10373, 2]
 // Exports: default
 
-// Module 14757 (InAppReportsLeaveGuildElement)
+// Module 14758 (InAppReportsLeaveGuildElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;

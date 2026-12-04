@@ -1,10 +1,10 @@
-// Module ID: 11475
-// Function ID: 11476
+// Module ID: 11476
+// Function ID: 11477
 // Name: maybeShowDiscardChangesAlert
 // Dependencies: [6105, 1112, 2]
 // Exports: default, showDiscardChangesAlert
 
-// Module 11475 (maybeShowDiscardChangesAlert)
+// Module 11476 (maybeShowDiscardChangesAlert)
 import intl5 from "intl" /* 1112 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
 import size from "module_2" /* 2 */;

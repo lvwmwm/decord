@@ -1,7 +1,7 @@
 // Module ID: 18307
 // Function ID: 18308
 // Name: SoundboardSoundPickerList
-// Dependencies: [19, 17, 1388, 18302, 21, 5101, 575, 7147, 1112, 9832, 504, 2175, 9710, 9786, 18308, 5707, 12, 7110, 1187, 18315, 10895, 5810, 8857, 9785, 7486, 5692, 2]
+// Dependencies: [19, 17, 1388, 18302, 21, 5101, 575, 7147, 1112, 9833, 504, 2175, 9711, 9787, 18308, 5707, 12, 7110, 1187, 18315, 10896, 5810, 8857, 9786, 7486, 5692, 2]
 
 // Module 18307 (SoundboardSoundPickerList)
 import react_native from "react-native" /* 17 */;
@@ -15,11 +15,11 @@ import GuildIcon from "GuildIcon" /* 7110 */;
 import SoundboardTypes from "SoundboardTypes" /* 7147 */;
 import FastListDefault from "FastList" /* 7486 */;
 import TrophyIcon from "TrophyIcon" /* 8857 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9710 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9785 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9786 */;
-import chunkDefault from "chunk" /* 9832 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10895 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9711 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9786 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9787 */;
+import chunkDefault from "chunk" /* 9833 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10896 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 18315 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -81,7 +81,7 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (result) {
-      const tmp2Result = section(9710);
+      const tmp2Result = section(9711);
       result = tmp2Result.isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
     }
     c3 = result;
@@ -89,7 +89,7 @@ function SoundPickerButtonRow(section) {
     const obj2 = { style: tmp.row, children: items1 };
     const tmp6 = closure_8;
     if (result) {
-      result = closure_7(tmp2(9786).PremiumUpsellGradientBackground, {});
+      result = closure_7(tmp2(9787).PremiumUpsellGradientBackground, {});
     }
     items1 = [result, ];
     const arr3 = section.soundsByRow[row];

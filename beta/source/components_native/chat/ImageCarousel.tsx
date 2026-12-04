@@ -1,9 +1,9 @@
-// Module ID: 11142
-// Function ID: 11143
+// Module ID: 11143
+// Function ID: 11144
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8175, 8182, 11143, 21, 5101, 575, 1655, 5311, 1187, 5702, 38, 8185, 504, 11144, 1112, 11763, 10540, 5692, 7856, 7348, 6210, 10772, 7361, 1496, 10121, 11146, 8184, 2]
+// Dependencies: [19, 17, 8175, 8182, 11144, 21, 5101, 575, 1655, 5311, 1187, 5702, 38, 8185, 504, 11145, 1112, 11764, 10541, 5692, 7856, 7348, 6210, 10773, 7361, 1496, 10122, 11147, 8184, 2]
 
-// Module 11142 (ImageCarousel)
+// Module 11143 (ImageCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
@@ -15,14 +15,14 @@ import Pressables from "Pressables" /* 6210 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7361 */;
 import DraftStore from "DraftStore" /* 8175 */;
 import Upload from "Upload" /* 8184 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10121 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10772 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11144 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11146 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10122 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10773 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11145 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11147 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8182 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11143 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11144 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

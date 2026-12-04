@@ -1,19 +1,19 @@
 // Module ID: 19354
 // Function ID: 19355
 // Name: SoundPlayer
-// Dependencies: [19, 4949, 2166, 14806, 6992, 6994, 5910, 5908, 4954, 6871, 502, 4950, 4972, 2133, 10658, 5909, 5004, 6910, 5749, 5912, 1071, 6995, 21, 504, 10357, 18035, 6861, 6874, 19355, 5022, 1256, 6997, 7735, 7660, 15167, 2]
+// Dependencies: [19, 4949, 2166, 14807, 6992, 6994, 5910, 5908, 4954, 6871, 502, 4950, 4972, 2133, 10659, 5909, 5004, 6910, 5749, 5912, 1071, 6995, 21, 504, 10358, 18035, 6861, 6874, 19355, 5022, 1256, 6997, 7735, 7660, 15168, 2]
 // Exports: default
 
 // Module 19354 (SoundPlayer)
 import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 4949 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import FramesConstants from "FramesConstants" /* 6995 */;
-import SoundUtils from "SoundUtils" /* 10357 */;
+import SoundUtils from "SoundUtils" /* 10358 */;
 import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18035 */;
 import _modDef19355 from "module_19355" /* 19355 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14806 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14807 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import FramesStore from "FramesStore" /* 6994 */;
 import GameConsoleStore from "GameConsoleStore" /* 5910 */;
@@ -23,7 +23,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10658 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10659 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import SpeakingStore from "SpeakingStore" /* 6910 */;

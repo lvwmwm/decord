@@ -1,7 +1,7 @@
 // Module ID: 18266
 // Function ID: 18267
 // Name: VoicePanelDockGlow
-// Dependencies: [32, 19, 17, 11872, 21, 11848, 1655, 5311, 5665, 575, 18267, 8004, 8678, 13477, 13476, 13479, 5098, 11879, 5656, 2]
+// Dependencies: [32, 19, 17, 11873, 21, 11849, 1655, 5311, 5665, 575, 18267, 8004, 8678, 13478, 13477, 13480, 5098, 11880, 5656, 2]
 // Exports: VoicePanelDockBottomLine, VoicePanelDockGlow
 
 // Module 18266 (VoicePanelDockGlow)
@@ -12,11 +12,11 @@ import ColorUtils from "ColorUtils" /* 5098 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import inlineStyles from "inlineStyles" /* 8004 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8678 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
-import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13476 */;
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13477 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13479 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
+import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13477 */;
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13478 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13480 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -341,12 +341,12 @@ export function VoicePanelDockBottomLine(micLive) {
     items[2] = obj2.hexWithOpacity(token, 0);
     return items;
   }, items);
-  let obj2 = token(13477);
+  let obj2 = token(13478);
   const voicePanelDockGlowLevelProps = obj2.useVoicePanelDockGlowLevelProps();
   const items1 = [closure_21, getDockInset, dockPressProgress, isDockConnected, wrapperDimensions, , , , , , , ];
   const useAnimatedStyle = token(1655).useAnimatedStyle;
   const tmp7 = token(1655);
-  items1[5] = token(11879).getDockRowOpacity;
+  items1[5] = token(11880).getDockRowOpacity;
   items1[6] = dockMinimizeProgress;
   items1[7] = isDockExpanding;
   items1[8] = dockContentSwap;

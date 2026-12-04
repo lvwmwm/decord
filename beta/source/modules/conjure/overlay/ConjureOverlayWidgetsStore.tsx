@@ -1,15 +1,15 @@
-// Module ID: 15233
-// Function ID: 15234
+// Module ID: 15234
+// Function ID: 15235
 // Name: ConjureOverlayWidgetsStore
-// Dependencies: [15234, 6992, 1071, 15237, 15240, 504, 572, 2]
+// Dependencies: [15235, 6992, 1071, 15238, 15241, 504, 572, 2]
 
-// Module 15233 (ConjureOverlayWidgetsStore)
+// Module 15234 (ConjureOverlayWidgetsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15237 */;
-import conjureOverlayApps from "conjureOverlayApps" /* 15240 */;
-import LayoutStore from "LayoutStore" /* 15234 */;
+import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15238 */;
+import conjureOverlayApps from "conjureOverlayApps" /* 15241 */;
+import LayoutStore from "LayoutStore" /* 15235 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ function syncProjects() {
     return set;
   }
   const ownedProjects = ConjureProjectStore.getOwnedProjects();
-  found = ownedProjects.filter(set(15240).isConjureOverlayApp);
+  found = ownedProjects.filter(set(15241).isConjureOverlayApp);
   let closure_0 = found;
   const obj = ConjureProjectStore;
   const tmp = found.length === found.length && found.every(f108652);

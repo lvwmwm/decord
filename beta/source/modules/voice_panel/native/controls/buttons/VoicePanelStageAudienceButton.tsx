@@ -1,12 +1,12 @@
 // Module ID: 19665
 // Function ID: 19666
 // Name: VoicePanelStageAudienceButton
-// Dependencies: [19, 1189, 21, 5101, 11848, 19646, 6867, 6919, 6913, 19647, 19666, 1112, 4414, 19655, 7113, 7213, 1187, 2]
+// Dependencies: [19, 1189, 21, 5101, 11849, 19646, 6867, 6919, 6913, 19647, 19666, 1112, 4414, 19655, 7113, 7213, 1187, 2]
 // Exports: default
 
 // Module 19665 (VoicePanelStageAudienceButton)
 import NativeViewDefault from "NativeView" /* 7113 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19647 */;
 import CircleWithCutoutDefault from "CircleWithCutout" /* 19655 */;
 import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 19666 */;

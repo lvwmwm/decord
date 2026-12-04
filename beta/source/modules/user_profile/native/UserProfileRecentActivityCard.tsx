@@ -1,10 +1,10 @@
-// Module ID: 15092
-// Function ID: 15093
+// Module ID: 15093
+// Function ID: 15094
 // Name: UserProfileRecentActivityCard
-// Dependencies: [19, 17, 21, 14972, 8647, 14977, 5101, 575, 8815, 5162, 8116, 5108, 5788, 1414, 2154, 5692, 14959, 6437, 6438, 14984, 14985, 8803, 8812, 6210, 1112, 2]
+// Dependencies: [19, 17, 21, 14973, 8647, 14978, 5101, 575, 8815, 5162, 8116, 5108, 5788, 1414, 2154, 5692, 14960, 6437, 6438, 14985, 14986, 8803, 8812, 6210, 1112, 2]
 // Exports: default
 
-// Module 15092 (UserProfileRecentActivityCard)
+// Module 15093 (UserProfileRecentActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
@@ -17,11 +17,11 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import utils from "utils" /* 8647 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 14959 */;
-import BadgesAll from "Badges" /* 14972 */;
-import TrendingType from "TrendingType" /* 14977 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 14984 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 14985 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 14960 */;
+import BadgesAll from "Badges" /* 14973 */;
+import TrendingType from "TrendingType" /* 14978 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 14985 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 14986 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

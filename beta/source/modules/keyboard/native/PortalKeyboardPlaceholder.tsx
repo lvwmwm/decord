@@ -1,9 +1,9 @@
-// Module ID: 13275
-// Function ID: 13276
+// Module ID: 13276
+// Function ID: 13277
 // Name: PortalKeyboardPlaceholder
 // Dependencies: [19, 17, 21, 5101, 1380, 575, 1628, 1630, 7367, 1496, 5677, 9071, 5288, 2023, 2]
 
-// Module 13275 (PortalKeyboardPlaceholder)
+// Module 13276 (PortalKeyboardPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

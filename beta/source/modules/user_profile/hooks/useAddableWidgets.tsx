@@ -1,15 +1,15 @@
-// Module ID: 15062
-// Function ID: 15063
+// Module ID: 15063
+// Function ID: 15064
 // Name: useAddableWidgets
-// Dependencies: [19, 11542, 1388, 6230, 14716, 4926, 563, 14632, 14423, 15063, 6438, 11541, 6232, 15064, 6228, 1256, 6233, 6229, 2]
+// Dependencies: [19, 11543, 1388, 6230, 14717, 4926, 563, 14633, 14424, 15064, 6438, 11542, 6232, 15065, 6228, 1256, 6233, 6229, 2]
 // Exports: default
 
-// Module 15062 (useAddableWidgets)
+// Module 15063 (useAddableWidgets)
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6230 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11541 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 14716 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11542 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 14717 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11542 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11543 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 let importDefault, set;
 
 function hasAddableApplicationWidgetSurfaces(arg0) {
-  const tmp3 = null != arg0.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != arg0.surfaces[tmp(undefined, 14716).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != arg0.surfaces[tmp(undefined, 14716).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
+  const tmp3 = null != arg0.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != arg0.surfaces[tmp(undefined, 14717).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != arg0.surfaces[tmp(undefined, 14717).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
   return tmp3;
 }
 const WIDGET_SORT_ORDER = UserProfileWidgetConstants.WIDGET_SORT_ORDER;

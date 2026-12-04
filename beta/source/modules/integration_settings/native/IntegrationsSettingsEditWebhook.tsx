@@ -1,7 +1,7 @@
 // Module ID: 19274
 // Function ID: 19275
 // Name: IntegrationsSettingsEditWebhook
-// Dependencies: [19, 5031, 5033, 5043, 1388, 1071, 21, 5101, 575, 5162, 1380, 9069, 7249, 9062, 1112, 19267, 11829, 1286, 7596, 6105, 6176, 5692, 8146, 6173, 19275, 1414, 7332, 6198, 6202, 5717, 1187, 7154, 1502, 5675, 2]
+// Dependencies: [19, 5031, 5033, 5043, 1388, 1071, 21, 5101, 575, 5162, 1380, 9069, 7249, 9062, 1112, 19267, 11830, 1286, 7596, 6105, 6176, 5692, 8146, 6173, 19275, 1414, 7332, 6198, 6202, 5717, 1187, 7154, 1502, 5675, 2]
 // Exports: default
 
 // Module 19274 (IntegrationsSettingsEditWebhook)
@@ -18,7 +18,7 @@ import AlertDefault from "Alert" /* 6176 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import HeaderShared from "HeaderShared" /* 9062 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9069 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11829 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11830 */;
 import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19267 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5033 */;

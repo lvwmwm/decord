@@ -1,10 +1,10 @@
-// Module ID: 12122
-// Function ID: 12123
+// Module ID: 12123
+// Function ID: 12124
 // Name: LegacyUserProfileConnections
-// Dependencies: [19, 17, 2190, 1407, 5158, 6221, 1071, 1191, 6429, 21, 5101, 575, 6428, 12123, 6236, 1414, 5108, 1187, 12126, 12127, 5665, 12128, 12129, 5317, 7596, 5782, 1112, 7870, 6071, 5780, 6210, 5692, 5162, 504, 8335, 12130, 2]
+// Dependencies: [19, 17, 2190, 1407, 5158, 6221, 1071, 1191, 6429, 21, 5101, 575, 6428, 12124, 6236, 1414, 5108, 1187, 12127, 12128, 5665, 12129, 12130, 5317, 7596, 5782, 1112, 7870, 6071, 5780, 6210, 5692, 5162, 504, 8335, 12131, 2]
 // Exports: default, useAppplicationRoleConnectionItems, useConnectedAccountItems
 
-// Module 12122 (LegacyUserProfileConnections)
+// Module 12123 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
@@ -92,32 +92,32 @@ class ConnectedUserAccount {
     if (showMetadata) {
       const type = account.type;
       if (constants.REDDIT === type) {
-        const obj8 = account(12123);
+        const obj8 = account(12124);
         redditMetadataItems = obj8.generateRedditMetadataItems(metadata, tmp.metadataItem);
       } else if (constants.STEAM === type) {
-        const obj7 = account(12123);
+        const obj7 = account(12124);
         redditMetadataItems = obj7.generateSteamMetadataItems(metadata, tmp.metadataItem);
       } else if (constants.LETTERBOXD === type) {
-        const obj6 = account(12123);
+        const obj6 = account(12124);
         redditMetadataItems = obj6.generateLetterboxdMetadataItems(metadata, tmp.metadataItem);
       } else {
         if (constants.BLUESKY !== type) {
           if (constants.MASTODON !== type) {
             if (constants.TWITTER !== type) {
               if (constants.PAYPAL === type) {
-                const obj4 = account(12123);
+                const obj4 = account(12124);
                 redditMetadataItems = obj4.generatePaypalMetadataItems(metadata, tmp.metadataItem);
               } else if (constants.EBAY === type) {
-                let obj3 = account(12123);
+                let obj3 = account(12124);
                 redditMetadataItems = obj3.generateEbayMetadataItems(metadata, tmp.metadataItem);
               } else if (constants.TIKTOK === type) {
-                const obj28 = account(12123);
+                const obj28 = account(12124);
                 redditMetadataItems = obj28.generateTikTokMetadataItems(metadata, tmp.metadataItem);
               }
             }
           }
         }
-        const obj5 = account(12123);
+        const obj5 = account(12124);
         const twitterMetadataItems = obj5.generateTwitterMetadataItems(metadata, tmp.metadataItem);
         let str = "1";
         redditMetadataItems = twitterMetadataItems;
@@ -154,7 +154,7 @@ class ConnectedUserAccount {
     if (null != showInvisibleIcon) {
       let PressableOpacity;
       if (showInvisibleIcon) {
-        let obj = { style: tmp.connectedAccountOpenHide, source: userId(12126) };
+        let obj = { style: tmp.connectedAccountOpenHide, source: userId(12127) };
         const Icon2 = tmp24(1187).Icon;
         tmp30 = closure_14(Icon2, obj);
       }
@@ -175,10 +175,10 @@ class ConnectedUserAccount {
       let tmp37 = null;
       if (account.verified) {
         const obj11 = { style: tmp.verifiedCheckContainer, children: items };
-        const obj12 = { style: tmp.verifiedCheck, size: account(1187).Icon.Sizes.REFRESH_SMALL_16, source: userId(12128), color: tmp36 };
+        const obj12 = { style: tmp.verifiedCheck, size: account(1187).Icon.Sizes.REFRESH_SMALL_16, source: userId(12129), color: tmp36 };
         const Icon3 = tmp24(1187).Icon;
         items = [closure_14(Icon3, obj12), ];
-        const obj13 = { style: tmp.verifiedCheck, size: account(1187).Icon.Sizes.REFRESH_SMALL_16, source: userId(12129), color: WHITE };
+        const obj13 = { style: tmp.verifiedCheck, size: account(1187).Icon.Sizes.REFRESH_SMALL_16, source: userId(12130), color: WHITE };
         const Icon4 = tmp24(1187).Icon;
         items[1] = closure_14(Icon4, obj13);
         tmp37 = closure_15(closure_5, obj11);
@@ -285,7 +285,7 @@ class ConnectedUserAccount {
     }
     tmp30 = null;
     if (null != platformUserUrl) {
-      const obj25 = { style: tmp.connectedAccountOpenLink, source: userId(12127) };
+      const obj25 = { style: tmp.connectedAccountOpenLink, source: userId(12128) };
       const Icon = tmp24(1187).Icon;
       tmp30 = closure_14(Icon, obj25);
     }
@@ -307,7 +307,7 @@ class ConnectedApplicationUserRoleAccount {
     let closure_1 = tmp;
     let tmp2 = applicationRoleConnection;
     const tmp3 = dependencyMap;
-    let obj = applicationRoleConnection(12123);
+    let obj = applicationRoleConnection(12124);
     const roleConnectionMetadataItems = obj.generateRoleConnectionMetadataItems(applicationRoleConnection);
     let tmp5 = closure_5;
     let obj2 = { style: items, children: items1 };
@@ -476,14 +476,14 @@ export default function LegacyUserProfileConnections(user) {
       }
       if (tmp11) {
         const obj3 = { title: intl.string(user(1112).t.PHjkRE), showContainer: true, children: mapped };
-        const tmp14 = stateFromStores(12130);
+        const tmp14 = stateFromStores(12131);
         intl = tmp(1112).intl;
         tmp11 = closure_14(tmp14, obj3);
       }
       const obj4 = { children: items6 };
       items6 = [tmp11, ];
       const obj5 = { title: intl2.string(user(1112).t["3fe7U5"]), showContainer: true, children: tmp9 };
-      const tmp17 = stateFromStores(12130);
+      const tmp17 = stateFromStores(12131);
       intl2 = tmp(1112).intl;
       items6[1] = closure_14(tmp17, obj5);
       tmp18Result = tmp18(tmp19, obj4);

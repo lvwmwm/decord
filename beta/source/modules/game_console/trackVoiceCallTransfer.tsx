@@ -1,10 +1,10 @@
-// Module ID: 10577
-// Function ID: 10578
+// Module ID: 10578
+// Function ID: 10579
 // Name: trackVoiceCallTransfer
 // Dependencies: [4950, 5909, 5911, 1071, 1257, 2]
 // Exports: default
 
-// Module 10577 (trackVoiceCallTransfer)
+// Module 10578 (trackVoiceCallTransfer)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

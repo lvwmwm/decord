@@ -1,9 +1,9 @@
-// Module ID: 15310
-// Function ID: 15311
+// Module ID: 15311
+// Function ID: 15312
 // Name: PrivateChannelReadStateStore
 // Dependencies: [4954, 4950, 6990, 5004, 7636, 2162, 504, 572, 2]
 
-// Module 15310 (PrivateChannelReadStateStore)
+// Module 15311 (PrivateChannelReadStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FunctionUtils from "FunctionUtils" /* 2162 */;

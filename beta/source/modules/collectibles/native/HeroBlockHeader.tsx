@@ -1,7 +1,7 @@
 // Module ID: 17572
 // Function ID: 17573
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 11270, 5101, 575, 9948, 6934, 1502, 11273, 5310, 5665, 5098, 9952, 5108, 17573, 17574, 5656, 5788, 5692, 5699, 1112, 6210, 1257, 7616, 2]
+// Dependencies: [19, 17, 1071, 21, 11271, 5101, 575, 9949, 6934, 1502, 11274, 5310, 5665, 5098, 9953, 5108, 17573, 17574, 5656, 5788, 5692, 5699, 1112, 6210, 1257, 7616, 2]
 // Exports: default
 
 // Module 17572 (HeroBlockHeader)
@@ -9,8 +9,8 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import QuestContent from "QuestContent" /* 6934 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11270 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11271 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ export default function HeroBlockHeader(heroBlock) {
   const tmp2 = dependencyMap;
   let obj = heroBlock(1502);
   dependencyMap = obj.useNavigation();
-  let obj2 = heroBlock(11273);
+  let obj2 = heroBlock(11274);
   const analyticsContext = obj2.useCollectiblesAnalyticsContext();
   const tmp4 = category(5310)();
   const tmp5 = closure_10();
@@ -85,7 +85,7 @@ export default function HeroBlockHeader(heroBlock) {
   const hexToRgbaStringResult = hexToRgbaString(obj4.hexWithOpacity(token, 0));
   const obj5 = heroBlock(5665);
   const token1 = obj5.useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
-  const obj6 = heroBlock(9952);
+  const obj6 = heroBlock(9953);
   let isEligibleForQuests = obj6.getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {

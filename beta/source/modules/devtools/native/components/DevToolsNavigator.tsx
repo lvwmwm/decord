@@ -1,7 +1,7 @@
 // Module ID: 16089
 // Function ID: 16090
 // Name: DevToolsNavigator
-// Dependencies: [19, 17, 21, 9105, 7413, 16090, 9062, 17468, 12581, 5692, 575, 17278, 16260, 5315, 6188, 5285, 2]
+// Dependencies: [19, 17, 21, 9105, 7413, 16090, 9062, 17468, 12582, 5692, 575, 17278, 16260, 5315, 6188, 5285, 2]
 // Exports: navigateToDevTools
 
 // Module 16089 (DevToolsNavigator)

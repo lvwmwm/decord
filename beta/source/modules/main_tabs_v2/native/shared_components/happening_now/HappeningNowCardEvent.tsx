@@ -1,7 +1,7 @@
 // Module ID: 17889
 // Function ID: 17890
 // Name: HappeningNowCardEvent
-// Dependencies: [19, 17, 2190, 1388, 16980, 1071, 21, 5101, 575, 1187, 9478, 504, 12530, 8525, 8662, 1257, 8672, 1414, 8661, 16981, 7213, 5692, 2027, 5788, 1112, 2]
+// Dependencies: [19, 17, 2190, 1388, 16980, 1071, 21, 5101, 575, 1187, 9479, 504, 12531, 8525, 8662, 1257, 8672, 1414, 8661, 16981, 7213, 5692, 2027, 5788, 1112, 2]
 
 // Module 17889 (HappeningNowCardEvent)
 import react_native from "react-native" /* 17 */;
@@ -10,7 +10,7 @@ import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 8672 */;
-import ClipView from "ClipView" /* 9478 */;
+import ClipView from "ClipView" /* 9479 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import UserStore from "UserStore" /* 1388 */;

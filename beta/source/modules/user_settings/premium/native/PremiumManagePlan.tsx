@@ -1,10 +1,10 @@
-// Module ID: 14024
-// Function ID: 14025
+// Module ID: 14025
+// Function ID: 14026
 // Name: PremiumManagePlan
-// Dependencies: [5, 32, 19, 17, 6200, 2172, 1388, 2176, 2179, 2180, 6417, 2120, 9162, 1071, 5818, 1390, 21, 3, 5101, 575, 1502, 6210, 7253, 5692, 1112, 6437, 9414, 6438, 504, 5162, 5108, 1091, 5864, 5680, 9287, 9420, 1257, 9411, 9419, 2175, 38, 6383, 5788, 14025, 14026, 9386, 9396, 9302, 5699, 9375, 9418, 7215, 9754, 9427, 8000, 2189, 6203, 5656, 1187, 9696, 1630, 13979, 6416, 5662, 7672, 9432, 13981, 9462, 4967, 5668, 7405, 7409, 9422, 14003, 2]
+// Dependencies: [5, 32, 19, 17, 6200, 2172, 1388, 2176, 2179, 2180, 6417, 2120, 9162, 1071, 5818, 1390, 21, 3, 5101, 575, 1502, 6210, 7253, 5692, 1112, 6437, 9414, 6438, 504, 5162, 5108, 1091, 5864, 5680, 9287, 9420, 1257, 9411, 9419, 2175, 38, 6383, 5788, 14026, 14027, 9386, 9396, 9302, 5699, 9375, 9418, 7215, 9755, 9427, 8000, 2189, 6203, 5656, 1187, 9697, 1630, 13980, 6416, 5662, 7672, 9432, 13982, 9462, 4967, 5668, 7405, 7409, 9422, 14004, 2]
 // Exports: default
 
-// Module 14024 (PremiumManagePlan)
+// Module 14025 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -32,10 +32,10 @@ import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 9418 */;
 import PremiumManagementUtils from "PremiumManagementUtils" /* 9420 */;
 import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 9422 */;
 import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 9462 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9696 */;
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 9754 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 13981 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14003 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9697 */;
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 9755 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 13982 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14004 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -727,7 +727,7 @@ export default function PremiumManagePlan() {
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
   const bottom = rect.bottom;
-  let obj = navigation(13979);
+  let obj = navigation(13980);
   const youBarSettingsOutsideSafeAreaTop = obj.useYouBarSettingsOutsideSafeAreaTop();
   let obj2 = navigation(1502);
   navigation = obj2.useNavigation();
@@ -762,7 +762,7 @@ export default function PremiumManagePlan() {
   const obj8 = navigation(9432);
   let isInReverseTrial = obj8.useIsInReverseTrial();
   const tmp15 = useFPDurationLeftDefault;
-  const tmp15Result = tmp15(tmp12.endsAt, navigation(13981).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = tmp15(tmp12.endsAt, navigation(13982).CountDownMessageTypes.SHORT_TIME);
   const obj9 = navigation(2175);
   const unactivatedFractionalPremiumDurationString = obj9.getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
@@ -843,13 +843,13 @@ export default function PremiumManagePlan() {
   items9 = [tmp29Result, , , , , , ];
   if (isInReverseTrial) {
     const obj13 = { premiumType: closure_26.TIER_2, forFractionalPremium: true, hideButton: true };
-    isInReverseTrial = tmp29(tmp2(9754), obj13);
+    isInReverseTrial = tmp29(tmp2(9755), obj13);
   }
   items9[1] = isInReverseTrial;
   let tmp29Result3 = result && !tmp23;
   if (tmp29Result3) {
     const obj14 = { premiumType: closure_26.TIER_2, hideButton: true, hidePrice: true, isPremiumGroup: true, premiumGroupRole };
-    tmp29Result3 = tmp29(tmp2(9754), obj14);
+    tmp29Result3 = tmp29(tmp2(9755), obj14);
   }
   items9[2] = tmp29Result3;
   if (tmp29Result4) {

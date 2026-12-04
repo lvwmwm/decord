@@ -1,7 +1,7 @@
 // Module ID: 20208
 // Function ID: 20209
 // Name: GuildSettingsModalVanityURL
-// Dependencies: [19, 17, 20209, 4972, 8633, 1071, 21, 5101, 575, 7249, 7809, 1112, 20210, 10498, 5692, 19988, 7332, 5788, 20211, 1502, 504, 5675, 2]
+// Dependencies: [19, 17, 20209, 4972, 8633, 1071, 21, 5101, 575, 7249, 7809, 1112, 20210, 10499, 5692, 19988, 7332, 5788, 20211, 1502, 504, 5675, 2]
 // Exports: default
 
 // Module 20208 (GuildSettingsModalVanityURL)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7332 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
-import getInviteURLDefault from "getInviteURL" /* 10498 */;
+import getInviteURLDefault from "getInviteURL" /* 10499 */;
 import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 19988 */;
 import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20210 */;
 import AssetRegistryDefault from "AssetRegistry" /* 20211 */;

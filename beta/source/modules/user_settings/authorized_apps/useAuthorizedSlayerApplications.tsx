@@ -1,7 +1,7 @@
 // Module ID: 17648
 // Function ID: 17649
 // Name: useAuthorizedSlayerApplications
-// Dependencies: [19, 6447, 504, 13660, 7575, 2]
+// Dependencies: [19, 6447, 504, 13661, 7575, 2]
 // Exports: default
 
 // Module 17648 (useAuthorizedSlayerApplications)

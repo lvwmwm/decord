@@ -1,14 +1,14 @@
 // Module ID: 19821
 // Function ID: 19822
 // Name: GuildVerificationManager
-// Dependencies: [1071, 14772, 1406, 7891, 14773, 7533, 2]
+// Dependencies: [1071, 14773, 1406, 7891, 14774, 7533, 2]
 
 // Module 19821 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 7891 */;
-import HubUtilsDefault from "HubUtils" /* 14772 */;
-import GuildVerificationUtils from "GuildVerificationUtils" /* 14773 */;
+import HubUtilsDefault from "HubUtils" /* 14773 */;
+import GuildVerificationUtils from "GuildVerificationUtils" /* 14774 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

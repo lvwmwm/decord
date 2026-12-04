@@ -1,10 +1,10 @@
-// Module ID: 15328
-// Function ID: 15329
+// Module ID: 9467
+// Function ID: 9468
 // Name: getStorefrontSkuFetchOptions
 // Dependencies: [9170, 1071, 1360, 2]
 // Exports: default
 
-// Module 15328 (getStorefrontSkuFetchOptions)
+// Module 9467 (getStorefrontSkuFetchOptions)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import GenericIAPStore from "GenericIAPStore" /* 9170 */;

@@ -1,7 +1,7 @@
 // Module ID: 17439
 // Function ID: 17440
 // Name: DevToolsInAppNotificationTestingScreen
-// Dependencies: [19, 17, 6985, 4954, 5044, 4950, 4972, 5004, 1388, 1071, 21, 5101, 575, 5783, 10685, 10687, 6838, 11, 1630, 1187, 6198, 6202, 17281, 6214, 2]
+// Dependencies: [19, 17, 6985, 4954, 5044, 4950, 4972, 5004, 1388, 1071, 21, 5101, 575, 5783, 10686, 10688, 6838, 11, 1630, 1187, 6198, 6202, 17281, 6214, 2]
 // Exports: default
 
 // Module 17439 (DevToolsInAppNotificationTestingScreen)
@@ -14,8 +14,8 @@ import ChannelRecord from "ChannelRecord" /* 4954 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
 import TableRowGroup2 from "TableRowGroup" /* 6198 */;
 import StickersTypes from "StickersTypes" /* 6838 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10685 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10687 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10686 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10688 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6985 */;
 import MessageRecord from "MessageRecord" /* 5044 */;

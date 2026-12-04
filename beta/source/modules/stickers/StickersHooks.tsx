@@ -1,17 +1,17 @@
-// Module ID: 10889
-// Function ID: 10890
+// Module ID: 10890
+// Function ID: 10891
 // Name: StickersHooks
-// Dependencies: [5, 32, 19, 4972, 5134, 6222, 1388, 6984, 6985, 1071, 504, 10890, 4926, 6837, 8530, 6838, 10422, 1112, 5038, 10872, 10891, 2]
+// Dependencies: [5, 32, 19, 4972, 5134, 6222, 1388, 6984, 6985, 1071, 504, 10891, 4926, 6837, 8530, 6838, 10423, 1112, 5038, 10873, 10892, 2]
 // Exports: useFavoriteStickerIds, useFavoriteStickers, useFetchStickerPack, useFetchStickerPacks, useFilteredStickerPackCategories, useHasSendableSticker, useLatestFrecentStickerIds, useLatestFrecentStickers, useShouldAnimateSticker, useStickerForRenderableSticker, useStickersGrid
 
-// Module 10889 (StickersHooks)
+// Module 10890 (StickersHooks)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4926 */;
 import StickersUtils from "StickersUtils" /* 6837 */;
 import StickersTypes from "StickersTypes" /* 6838 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10872 */;
-import StickersActionCreators from "StickersActionCreators" /* 10890 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10873 */;
+import StickersActionCreators from "StickersActionCreators" /* 10891 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -410,7 +410,7 @@ export function useFavoriteStickerIds() {
 }
 export function useFavoriteStickers() {
   let stickerIds;
-  const obj = stickerIds(10872);
+  const obj = stickerIds(10873);
   const favoriteStickers = obj.useFrecencySettings().favoriteStickers;
   const tmp = stickerIds;
   stickerIds = undefined;
@@ -470,7 +470,7 @@ export function useLatestFrecentStickerIds() {
 }
 export function useLatestFrecentStickers() {
   let keys1;
-  const obj = keys1(10872);
+  const obj = keys1(10873);
   const frecencySettings = obj.useFrecencySettings();
   const tmp = keys1;
   keys1 = closure_13;

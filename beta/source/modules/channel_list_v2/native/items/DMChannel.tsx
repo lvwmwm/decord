@@ -1,7 +1,7 @@
 // Module ID: 18038
 // Function ID: 18039
 // Name: DMChannel
-// Dependencies: [19, 6990, 6225, 6181, 6226, 21, 5101, 575, 11465, 6184, 504, 17832, 17916, 8646, 2]
+// Dependencies: [19, 6990, 6225, 6181, 6226, 21, 5101, 575, 11466, 6184, 504, 17832, 17916, 8646, 2]
 
 // Module 18038 (DMChannel)
 import Fragment from "Fragment" /* 21 */;
@@ -10,7 +10,7 @@ import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 
 import transitionToChannel from "transitionToChannel" /* 6184 */;
 import ReadStateConstants from "ReadStateConstants" /* 6226 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8646 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
 import useCallA11yStateDefault from "useCallA11yState" /* 17832 */;
 import ChannelItemDefault from "ChannelItem" /* 17916 */;
 import react from "react" /* 19 */;

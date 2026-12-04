@@ -1,7 +1,7 @@
 // Module ID: 17222
 // Function ID: 17223
 // Name: AppIconRows
-// Dependencies: [32, 19, 17, 1388, 21, 5101, 5127, 6198, 1112, 17223, 13967, 504, 2110, 5129, 17224, 2]
+// Dependencies: [32, 19, 17, 1388, 21, 5101, 5127, 6198, 1112, 17223, 13968, 504, 2110, 5129, 17224, 2]
 // Exports: default
 
 // Module 17222 (AppIconRows)
@@ -12,7 +12,7 @@ import intl4 from "intl" /* 1112 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
 import AppIconTypes from "AppIconTypes" /* 5127 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5129 */;
-import AppIconUtils from "AppIconUtils" /* 13967 */;
+import AppIconUtils from "AppIconUtils" /* 13968 */;
 import AppIconRowDefault from "AppIconRow" /* 17223 */;
 import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17224 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

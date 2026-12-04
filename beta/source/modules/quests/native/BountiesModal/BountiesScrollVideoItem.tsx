@@ -1,7 +1,7 @@
 // Module ID: 16598
 // Function ID: 16599
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9499, 8432, 6929, 21, 16599, 504, 16600, 13900, 16605, 16607, 16608, 16603, 16611, 13908, 6936, 6934, 16633, 2]
+// Dependencies: [5, 32, 19, 17, 9500, 8432, 6929, 21, 16599, 504, 16600, 13901, 16605, 16607, 16608, 16603, 16611, 13909, 6936, 6934, 16633, 2]
 // Exports: BountiesScrollVideoItem
 
 // Module 16598 (BountiesScrollVideoItem)
@@ -10,11 +10,11 @@ import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
 import QuestContent from "QuestContent" /* 6934 */;
 import AdCreativeType from "AdCreativeType" /* 6936 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13908 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13909 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9499 */;
+import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9500 */;
 import BountyStore from "BountyStore" /* 8432 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -367,6 +367,6 @@ export function BountiesScrollVideoItem(bounty) {
       return <BountiesScrollVideoItemInner bounty={bounty} sourceQuestContent={sourceQuestContent} width={dependencyMap} height={_asyncToGenerator} index={_slicedToArray} isActive={isActive} isRecapPageRevealed={flag} isRecapPageOnTop={flag2} isScrollingInBoundsSharedValue={BountyStore} shouldLoadHls={shouldLoadHls} softDownloadCapsEnabled={flag3} isScrollIndicatorEnabled={flag4} />;
     }
   };
-  const BillableAdPlacementImpressionTrackerNative = bounty(13908).BillableAdPlacementImpressionTrackerNative;
+  const BillableAdPlacementImpressionTrackerNative = bounty(13909).BillableAdPlacementImpressionTrackerNative;
   return flag3(BillableAdPlacementImpressionTrackerNative, obj);
 }

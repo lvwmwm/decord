@@ -1,10 +1,10 @@
-// Module ID: 9472
-// Function ID: 9473
+// Module ID: 9473
+// Function ID: 9474
 // Name: UserProfileGradientUtils
 // Dependencies: [32, 1071, 1089, 5099, 12, 5108, 671, 2]
 // Exports: calculateGradientSplitColors, calculateOverlayedColor, getGradientPercentageColorInRgb, getProfileTheme, getUserProfileGradientContainerColors, getValueInColorGradientByPercentage
 
-// Module 9472 (UserProfileGradientUtils)
+// Module 9473 (UserProfileGradientUtils)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;

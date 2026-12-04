@@ -1,7 +1,7 @@
 // Module ID: 17875
 // Function ID: 17876
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 4955, 1388, 16980, 1071, 1082, 21, 17876, 17877, 5101, 575, 6437, 504, 7573, 6073, 1257, 12364, 2121, 6191, 17871, 6865, 17878, 16981, 17872, 1187, 17881, 11436, 17882, 10368, 14966, 8841, 7221, 7814, 1112, 5098, 1380, 10633, 5788, 17873, 17884, 10636, 7709, 17886, 9570, 2]
+// Dependencies: [19, 17, 4955, 1388, 16980, 1071, 1082, 21, 17876, 17877, 5101, 575, 6437, 504, 7573, 6073, 1257, 12365, 2121, 6191, 17871, 6865, 17878, 16981, 17872, 1187, 17881, 11437, 17882, 10369, 14967, 8841, 7221, 7814, 1112, 5098, 1380, 10634, 5788, 17873, 17884, 10637, 7709, 17886, 9571, 2]
 
 // Module 17875 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
@@ -13,10 +13,10 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import ActivityTypes from "ActivityTypes" /* 6073 */;
-import StreamPreviewDefault from "StreamPreview" /* 10633 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10636 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11436 */;
-import isOnXboxDefault from "isOnXbox" /* 14966 */;
+import StreamPreviewDefault from "StreamPreview" /* 10634 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10637 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11437 */;
+import isOnXboxDefault from "isOnXbox" /* 14967 */;
 import useLiveStageData from "useLiveStageData" /* 17873 */;
 import AssetRegistryDefault from "AssetRegistry" /* 17876 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 17877 */;
@@ -367,7 +367,7 @@ const memoResult = react.memo(function ActivityCard(userId) {
     }
     track(ACTIVITY_CARD_CLICKED, obj);
     if (null != stream) {
-      const promise2 = asyncRequire(12364, dependencyMap.paths);
+      const promise2 = asyncRequire(12365, dependencyMap.paths);
       promise2.then((result) => result.default(channelId.channelId, true));
     } else {
       const promise = asyncRequire(6191, dependencyMap.paths);

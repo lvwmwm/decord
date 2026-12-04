@@ -1,10 +1,10 @@
-// Module ID: 14953
-// Function ID: 14954
+// Module ID: 14954
+// Function ID: 14955
 // Name: useIsUserProfileObfuscated
 // Dependencies: [6221, 504, 2]
 // Exports: default
 
-// Module 14953 (useIsUserProfileObfuscated)
+// Module 14954 (useIsUserProfileObfuscated)
 import UserProfileStore from "UserProfileStore" /* 6221 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 13318
-// Function ID: 13319
+// Module ID: 13319
+// Function ID: 13320
 // Name: GuildDirectoryUtils
-// Dependencies: [13319, 38, 12, 2]
+// Dependencies: [13320, 38, 12, 2]
 // Exports: guildDirectoryEntryFromServer, orderByDateAdded, orderByTotalMemberCount, rankByDateAdded, rankGuildEntries
 
-// Module 13318 (GuildDirectoryUtils)
+// Module 13319 (GuildDirectoryUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13319 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13320 */;
 import size from "module_2" /* 2 */;
 
 const f104361 = (approximateMemberCount) => approximateMemberCount.approximateMemberCount;

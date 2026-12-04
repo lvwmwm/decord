@@ -1,10 +1,10 @@
-// Module ID: 15250
-// Function ID: 15251
+// Module ID: 15251
+// Function ID: 15252
 // Name: ContentInventoryExperiments
 // Dependencies: [5719, 1452, 6102, 8984, 2]
 // Exports: isEligibleForContentInventoryV1, isEligibleForImpressionCapping
 
-// Module 15250 (ContentInventoryExperiments)
+// Module 15251 (ContentInventoryExperiments)
 import ExperimentConstants from "ExperimentConstants" /* 5719 */;
 import ICYMIExperiment from "ICYMIExperiment" /* 8984 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;

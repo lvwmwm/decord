@@ -1,7 +1,7 @@
 // Module ID: 7893
 // Function ID: 7894
 // Name: StageChannelActionCreatorExtras
-// Dependencies: [7023, 7894, 6858, 1071, 5315, 7896, 2121, 8142, 8145, 14764, 10330, 1107, 8508, 5277, 6188, 10073, 6191, 8144, 2]
+// Dependencies: [7023, 7894, 6858, 1071, 5315, 7896, 2121, 8142, 8145, 14765, 10331, 1107, 8508, 5277, 6188, 10074, 6191, 8144, 2]
 // Exports: navigateToStage, openEndGuildEventConfirmationModal, openEndStageModal, openStageBlockedUsersSheet, openStageChannelSettings, openStageSettingsSheet, shouldShowBlockedUsers, showChannelChangeConfirmationAlert, showPlatformUserProfile
 
 // Module 7893 (StageChannelActionCreatorExtras)
@@ -14,7 +14,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 61
 import useIsOnStartStageScreenStore from "useIsOnStartStageScreenStore" /* 7894 */;
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8144 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10330 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10331 */;
 import VoicePanelStore from "VoicePanelStore" /* 7023 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6858 */;
 import size from "module_2" /* 2 */;
@@ -42,7 +42,7 @@ function openStageChannel(channel) {
       if (!tmpResult2.isModalOpen(voiceChannelKey)) {
         const obj3 = { channel };
         const obj5 = ModalActionCreatorsDefault;
-        obj5.pushLazy(asyncRequire(10073, tmp2.paths), obj3, voiceChannelKey);
+        obj5.pushLazy(asyncRequire(10074, tmp2.paths), obj3, voiceChannelKey);
       }
     }
   }
@@ -73,7 +73,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
 export function openEndStageModal(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(14764, dependencyMap.paths), metroImportAll, obj2);
+  obj.openLazy(asyncRequire(14765, dependencyMap.paths), metroImportAll, obj2);
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

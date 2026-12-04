@@ -1,10 +1,10 @@
-// Module ID: 9485
-// Function ID: 9486
+// Module ID: 9486
+// Function ID: 9487
 // Name: useMaybeFetchCollectiblesCategoriesShared
 // Dependencies: [32, 19, 5718, 6369, 1073, 504, 6415, 6368, 2]
 // Exports: useMaybeFetchCollectiblesCategoriesShared
 
-// Module 9485 (useMaybeFetchCollectiblesCategoriesShared)
+// Module 9486 (useMaybeFetchCollectiblesCategoriesShared)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 6415 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

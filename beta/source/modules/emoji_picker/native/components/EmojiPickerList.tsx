@@ -1,9 +1,9 @@
-// Module ID: 9638
-// Function ID: 9639
+// Module ID: 9639
+// Function ID: 9640
 // Name: EmojiPickerList
-// Dependencies: [19, 6944, 9598, 1071, 1391, 1228, 1390, 21, 6437, 6438, 9639, 9603, 9602, 9640, 9641, 9642, 9644, 9710, 9655, 5317, 5318, 5051, 5286, 9776, 5783, 1112, 9781, 9599, 9782, 4926, 9788, 9785, 9790, 9794, 9786, 9796, 9797, 9804, 9806, 9808, 2]
+// Dependencies: [19, 6944, 9599, 1071, 1391, 1228, 1390, 21, 6437, 6438, 9640, 9604, 9603, 9641, 9642, 9643, 9645, 9711, 9656, 5317, 5318, 5051, 5286, 9777, 5783, 1112, 9782, 9600, 9783, 4926, 9789, 9786, 9791, 9795, 9787, 9797, 9798, 9805, 9807, 9809, 2]
 
-// Module 9638 (EmojiPickerList)
+// Module 9639 (EmojiPickerList)
 import intl2 from "intl" /* 1112 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
@@ -14,15 +14,15 @@ import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import EmojiPickerConstants from "EmojiPickerConstants" /* 6944 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9598 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 9599 */;
-import TopEmojisActionCreators from "TopEmojisActionCreators" /* 9602 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
-import RoleSubscriptionUpsellUtilsDefault from "RoleSubscriptionUpsellUtils" /* 9776 */;
-import trackEmojiSuggestionSelectedDefault from "trackEmojiSuggestionSelected" /* 9781 */;
-import useEmojiPickerData from "useEmojiPickerData" /* 9782 */;
-import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 9785 */;
-import EmojiPickerListComponents from "EmojiPickerListComponents" /* 9788 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9599 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 9600 */;
+import TopEmojisActionCreators from "TopEmojisActionCreators" /* 9603 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
+import RoleSubscriptionUpsellUtilsDefault from "RoleSubscriptionUpsellUtils" /* 9777 */;
+import trackEmojiSuggestionSelectedDefault from "trackEmojiSuggestionSelected" /* 9782 */;
+import useEmojiPickerData from "useEmojiPickerData" /* 9783 */;
+import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 9786 */;
+import EmojiPickerListComponents from "EmojiPickerListComponents" /* 9789 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
@@ -291,12 +291,12 @@ const memoResult = react.memo(function EmojiPickerList(emojiPickerListRef) {
             if (useEmojiPickerData.EmojiPickerItemType.EMOJI_ROW === type) {
               ({ emojis, emojisDisabled, footer, row, isSectionNitroLocked } = item);
               const obj4 = { emojis, emojisDisabled, category: footer, rowSize: rounded, containerWidth, onPressEmoji, onLongPressEmoji: callback1, animateEmoji: setting, row, isSectionNitroLocked };
-              tmp27Result = gesture(tmp(9790).EmojiPickerListRow, obj4);
+              tmp27Result = gesture(tmp(9791).EmojiPickerListRow, obj4);
             } else if (useEmojiPickerData.EmojiPickerItemType.EMOJI_ROW_NSFW === type) {
-              tmp27Result = gesture(tmp(9788).NSFWRow, {});
+              tmp27Result = gesture(tmp(9789).NSFWRow, {});
             } else if (useEmojiPickerData.EmojiPickerItemType.FOOTER_UPSELL === type) {
               let guild_id;
-              const PremiumSearchUpsell = tmp(9794).PremiumSearchUpsell;
+              const PremiumSearchUpsell = tmp(9795).PremiumSearchUpsell;
               const tmp27 = gesture;
               if (channel != null) {
                 guild_id = channel.guild_id;
@@ -309,7 +309,7 @@ const memoResult = react.memo(function EmojiPickerList(emojiPickerListRef) {
             const tmp15 = closure_15;
             if (tmp16) {
               const obj5 = { useTier0UpsellContent };
-              tmp16 = gesture(tmp(9786).PremiumUpsellGradientBackground, obj5);
+              tmp16 = gesture(tmp(9787).PremiumUpsellGradientBackground, obj5);
             }
             const obj6 = { children: items };
             items = [tmp16, tmp27Result];

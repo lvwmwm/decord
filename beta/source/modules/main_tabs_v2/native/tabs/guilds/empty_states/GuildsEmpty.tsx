@@ -1,7 +1,7 @@
 // Module ID: 18127
 // Function ID: 18128
 // Name: GuildsEmpty
-// Dependencies: [32, 19, 17, 4968, 502, 4972, 5134, 1071, 21, 5101, 575, 5692, 13769, 18128, 1112, 6173, 5699, 1503, 563, 6174, 1265, 4975, 5279, 10101, 16759, 2]
+// Dependencies: [32, 19, 17, 4968, 502, 4972, 5134, 1071, 21, 5101, 575, 5692, 13770, 18128, 1112, 6173, 5699, 1503, 563, 6174, 1265, 4975, 5279, 10102, 16759, 2]
 
 // Module 18127 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
@@ -11,7 +11,7 @@ import FavoritesUtils from "FavoritesUtils" /* 4975 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13769 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13770 */;
 import CheersSpotIllustration from "CheersSpotIllustration" /* 18128 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -204,7 +204,7 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
       }
     }
   }, items1);
-  const tmp2Result = navigation(10101);
+  const tmp2Result = navigation(10102);
   const isScreenLandscape = tmp2Result.useIsScreenLandscape();
   navigation(16759);
   let tmp14Result = null;

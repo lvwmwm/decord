@@ -1,7 +1,7 @@
 // Module ID: 19230
 // Function ID: 19231
 // Name: openConjureDeleteAppChannelAlert
-// Dependencies: [5, 32, 19, 21, 12569, 19231, 1112, 4284, 6110, 12571, 6173, 5692, 6106, 2]
+// Dependencies: [5, 32, 19, 21, 12570, 19231, 1112, 4284, 6110, 12572, 6173, 5692, 6106, 2]
 // Exports: default
 
 // Module 19230 (openConjureDeleteAppChannelAlert)

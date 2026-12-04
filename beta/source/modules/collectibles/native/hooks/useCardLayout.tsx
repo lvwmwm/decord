@@ -1,7 +1,7 @@
 // Module ID: 17594
 // Function ID: 17595
 // Name: useCardLayout
-// Dependencies: [32, 19, 11270, 1496, 2]
+// Dependencies: [32, 19, 11271, 1496, 2]
 // Exports: useCardLayout
 
 // Module 17594 (useCardLayout)
@@ -71,9 +71,9 @@ export function useCardLayout() {
       const _Math = Math;
       bound = Math.max(4, diff1);
     } else {
-      bound = 2 * tmp6(11270).COLLECTIBLES_SHOP_CARD_GAP;
+      bound = 2 * tmp6(11271).COLLECTIBLES_SHOP_CARD_GAP;
     }
-    const result1 = (tmp3 - (bound + tmp6(11270).COLLECTIBLES_SHOP_CARD_GAP * diff)) / num;
+    const result1 = (tmp3 - (bound + tmp6(11271).COLLECTIBLES_SHOP_CARD_GAP * diff)) / num;
     let tmp15 = tmp6;
     let tmp16 = result1;
     let tmp17 = num;
@@ -105,11 +105,11 @@ export function useCardLayout() {
     }
     const _Math2 = Math;
     const _Math3 = Math;
-    const bound1 = Math.max(tmp16, tmp19(11270).COLLECTIBLES_SHOP_CARD_WIDTH);
-    const minResult = min(bound1, tmp19(11270).COLLECTIBLES_SHOP_CARD_MAX_WIDTH);
+    const bound1 = Math.max(tmp16, tmp19(11271).COLLECTIBLES_SHOP_CARD_WIDTH);
+    const minResult = min(bound1, tmp19(11271).COLLECTIBLES_SHOP_CARD_MAX_WIDTH);
     const result3 = minResult * tmp17;
     const diff2 = tmp17 - 1;
-    if (result3 + (bound + tmp15(11270).COLLECTIBLES_SHOP_CARD_GAP * diff2) > tmp3) {
+    if (result3 + (bound + tmp15(11271).COLLECTIBLES_SHOP_CARD_GAP * diff2) > tmp3) {
       let obj;
       if (1 < tmp17) {
         obj = { columns: 1, cardWidth: "isArray", rowWidth: "round", ref: callback, onLayout: callback1 };
@@ -117,7 +117,7 @@ export function useCardLayout() {
       }
       return obj;
     }
-    obj = { columns: tmp17, cardWidth: minResult, rowWidth: result4 + tmp19(11270).COLLECTIBLES_SHOP_CARD_GAP * diff2, ref: callback, onLayout: callback1 };
+    obj = { columns: tmp17, cardWidth: minResult, rowWidth: result4 + tmp19(11271).COLLECTIBLES_SHOP_CARD_GAP * diff2, ref: callback, onLayout: callback1 };
     result4 = minResult * tmp17;
   }
 }

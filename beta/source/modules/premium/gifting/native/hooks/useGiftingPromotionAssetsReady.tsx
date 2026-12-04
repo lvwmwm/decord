@@ -1,7 +1,7 @@
 // Module ID: 19408
 // Function ID: 19409
 // Name: useGiftingPromotionAssetsReady
-// Dependencies: [32, 19, 11221, 2025, 2]
+// Dependencies: [32, 19, 11222, 2025, 2]
 // Exports: default
 
 // Module 19408 (useGiftingPromotionAssetsReady)
@@ -49,7 +49,7 @@ export default function useGiftingPromotionAssetsReady(asset, asset2) {
   }
   const tmp2 = themeAndReducedMotionAwareAssetUrl;
   let tmp3 = dependencyMap;
-  let obj = themeAndReducedMotionAwareAssetUrl(11221);
+  let obj = themeAndReducedMotionAwareAssetUrl(11222);
   themeAndReducedMotionAwareAssetUrl = obj.useThemeAndReducedMotionAwareAssetUrl(asset);
   let obj2 = react;
   [first, closure_1] = react.useState(null);
@@ -61,7 +61,7 @@ export default function useGiftingPromotionAssetsReady(asset, asset2) {
   if (asset2 != null) {
     asset1 = asset2.asset;
   }
-  const tmp2Result = tmp2(11221);
+  const tmp2Result = tmp2(11222);
   themeAndReducedMotionAwareAssetUrl1 = tmp2Result.useThemeAndReducedMotionAwareAssetUrl(asset1);
   const tmp5Result = tmp5(obj2.useState(null), 2);
   closure_1 = tmp5Result[1];

@@ -1,10 +1,10 @@
-// Module ID: 10487
-// Function ID: 10488
+// Module ID: 10488
+// Function ID: 10489
 // Name: instant_invite/InstantInviteUtils
-// Dependencies: [8305, 4954, 4950, 10488, 5031, 5820, 6072, 1388, 10492, 10493, 1071, 1257, 5835, 8458, 10494, 10495, 5821, 5315, 8749, 5782, 10498, 7596, 8472, 38, 10490, 2]
+// Dependencies: [8305, 4954, 4950, 10489, 5031, 5820, 6072, 1388, 10493, 10494, 1071, 1257, 5835, 8458, 10495, 10496, 5821, 5315, 8749, 5782, 10499, 7596, 8472, 38, 10491, 2]
 // Exports: getShareMessage, handleCopy, handleOpenInviteActionsheet, handleOpenShareSheet, handlePressSettings, hasDeferredInvite, isAppInstalled, showInstantInviteActionSheetForChannel, showVanityUrlInviteActionSheet
 
-// Module 10487 (instant_invite/InstantInviteUtils)
+// Module 10488 (instant_invite/InstantInviteUtils)
 import _modDef38 from "module_38" /* 38 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
@@ -15,19 +15,19 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5835 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8458 */;
 import DCDSendUtils from "DCDSendUtils" /* 8472 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10490 */;
-import InstantInviteConstants from "InstantInviteConstants" /* 10493 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10494 */;
-import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10495 */;
-import getInviteURLDefault from "getInviteURL" /* 10498 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10491 */;
+import InstantInviteConstants from "InstantInviteConstants" /* 10494 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10495 */;
+import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10496 */;
+import getInviteURLDefault from "getInviteURL" /* 10499 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 8305 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10488 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10489 */;
 import GuildChannelStore from "GuildChannelStore" /* 5031 */;
 import InviteStore from "InviteStore" /* 5820 */;
 import PresenceStore from "PresenceStore" /* 6072 */;
 import UserStore from "UserStore" /* 1388 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 10492 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 10493 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

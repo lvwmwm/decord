@@ -1,21 +1,21 @@
-// Module ID: 13713
-// Function ID: 13714
+// Module ID: 13714
+// Function ID: 13715
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5102, 13025, 13026, 21, 1655, 5101, 575, 1380, 5702, 5703, 5311, 5665, 8213, 5692, 2]
+// Dependencies: [32, 19, 17, 5102, 13026, 13027, 21, 1655, 5101, 575, 1380, 5702, 5703, 5311, 5665, 8213, 5692, 2]
 
-// Module 13713 (VoiceMessageChat)
+// Module 13714 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import springPresets from "springPresets" /* 5703 */;
 import utils_TimeUtils from "utils/TimeUtils" /* 8213 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13025 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13026 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13026 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13027 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;

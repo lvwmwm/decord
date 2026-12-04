@@ -1,10 +1,10 @@
-// Module ID: 10633
-// Function ID: 10634
+// Module ID: 10634
+// Function ID: 10635
 // Name: StreamPreview
-// Dependencies: [19, 17, 1192, 21, 5101, 575, 5162, 5788, 5108, 10634, 10635, 1112, 6210, 10636, 504, 2]
+// Dependencies: [19, 17, 1192, 21, 5101, 575, 5162, 5788, 5108, 10635, 10636, 1112, 6210, 10637, 504, 2]
 // Exports: default
 
-// Module 10633 (StreamPreview)
+// Module 10634 (StreamPreview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -12,7 +12,7 @@ import shared from "shared" /* 5108 */;
 import native from "native" /* 5162 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import Pressables from "Pressables" /* 6210 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10636 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10637 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
@@ -50,9 +50,9 @@ class DefaultFallback extends PureComponent {
     const obj3 = shared;
     const tmp3 = _false;
     if (obj3.isThemeDark(theme)) {
-      tmp4Result = tmp4(10634);
-    } else {
       tmp4Result = tmp4(10635);
+    } else {
+      tmp4Result = tmp4(10636);
     }
     return hasOwnProperty(tmp3, obj);
   }

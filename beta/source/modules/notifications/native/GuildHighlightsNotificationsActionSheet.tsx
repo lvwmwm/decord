@@ -1,10 +1,10 @@
-// Module ID: 12233
-// Function ID: 12234
+// Module ID: 12234
+// Function ID: 12235
 // Name: GuildHighlightsNotificationsActionSheet
-// Dependencies: [32, 19, 17, 4972, 6225, 1071, 12234, 21, 5101, 575, 7110, 5692, 12235, 563, 1112, 12236, 1630, 5329, 5333, 2189, 6203, 8146, 7534, 7529, 5315, 2]
+// Dependencies: [32, 19, 17, 4972, 6225, 1071, 12235, 21, 5101, 575, 7110, 5692, 12236, 563, 1112, 12237, 1630, 5329, 5333, 2189, 6203, 8146, 7534, 7529, 5315, 2]
 // Exports: default
 
-// Module 12233 (GuildHighlightsNotificationsActionSheet)
+// Module 12234 (GuildHighlightsNotificationsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5692 */;
 import GuildIcon from "GuildIcon" /* 7110 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7529 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7534 */;
-import Constants2 from "Constants" /* 12234 */;
-import PushFeedbackActions from "PushFeedbackActions" /* 12235 */;
+import Constants2 from "Constants" /* 12235 */;
+import PushFeedbackActions from "PushFeedbackActions" /* 12236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;

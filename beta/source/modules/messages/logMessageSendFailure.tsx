@@ -1,10 +1,10 @@
-// Module ID: 10125
-// Function ID: 10126
+// Module ID: 10126
+// Function ID: 10127
 // Name: logMessageSendFailure
 // Dependencies: [1071, 6071, 2]
 // Exports: getAttachmentMimeTypes, logMessageSendFailure
 
-// Module 10125 (logMessageSendFailure)
+// Module 10126 (logMessageSendFailure)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
 import size from "module_2" /* 2 */;

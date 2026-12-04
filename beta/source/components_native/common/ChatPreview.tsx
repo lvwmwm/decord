@@ -1,7 +1,7 @@
 // Module ID: 9144
 // Function ID: 9145
 // Name: ChatPreview
-// Dependencies: [19, 17, 5102, 5316, 4950, 1388, 8283, 21, 5101, 575, 5162, 9145, 8282, 9147, 12075, 13014, 4923, 1112, 12081, 12, 9098, 6184, 12224, 12133, 12092, 6463, 2020, 12269, 9610, 9150, 9149, 12091, 12093, 12132, 12135, 11844, 11846, 12629, 1380, 7538, 6210, 5692, 4926, 504, 1496, 6907, 6891, 2]
+// Dependencies: [19, 17, 5102, 5316, 4950, 1388, 8283, 21, 5101, 575, 5162, 9145, 8282, 9147, 12076, 13015, 4923, 1112, 12082, 12, 9098, 6184, 12225, 12134, 12093, 6463, 2020, 12270, 9611, 9150, 9149, 12092, 12094, 12133, 12136, 11845, 11847, 12630, 1380, 7538, 6210, 5692, 4926, 504, 1496, 6907, 6891, 2]
 // Exports: ChatPreview
 
 // Module 9144 (ChatPreview)
@@ -18,19 +18,19 @@ import RowGeneratorDefault from "RowGenerator" /* 8282 */;
 import ChatManagerDefault from "ChatManager" /* 9145 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9147 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9150 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 9610 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11844 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11846 */;
-import NativeChatUtils from "NativeChatUtils" /* 12075 */;
-import computeScrollDataDefault from "computeScrollData" /* 12081 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 12091 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12092 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12093 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12133 */;
-import contentHandlers2 from "contentHandlers" /* 12135 */;
-import handleMessagesTapLink2 from "handleMessagesTapLink" /* 12224 */;
-import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12269 */;
-import ChatDefault from "Chat" /* 12629 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 9611 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11845 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11847 */;
+import NativeChatUtils from "NativeChatUtils" /* 12076 */;
+import computeScrollDataDefault from "computeScrollData" /* 12082 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 12092 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12093 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12094 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12134 */;
+import contentHandlers2 from "contentHandlers" /* 12136 */;
+import handleMessagesTapLink2 from "handleMessagesTapLink" /* 12225 */;
+import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12270 */;
+import ChatDefault from "Chat" /* 12630 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
@@ -56,7 +56,7 @@ let obj3;
 let obj4;
 let tmp;
 let unpackModuleId;
-const handleMessagesLongPressChannel = tmp(12132);
+const handleMessagesLongPressChannel = tmp(12133);
 ({ View: hasOwnProperty, StyleSheet } = react_native);
 ({ Changeset: c10, RowType: unpackModuleId, SeparatorType: closure_12 } = RowGeneratorConstants);
 ({ jsx: map1, jsxs: closure_14 } = Fragment);
@@ -256,7 +256,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = require.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "column", scrollPosition: "center", focusTargetId: 8 };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: true, scrollPosition: "secondary", focusTargetId: null };
         require.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (obj.didPositionInitialScroll) {

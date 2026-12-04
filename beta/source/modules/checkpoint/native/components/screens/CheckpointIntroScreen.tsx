@@ -1,10 +1,10 @@
-// Module ID: 12915
-// Function ID: 12916
+// Module ID: 12916
+// Function ID: 12917
 // Name: CheckpointIntroScreen
-// Dependencies: [32, 19, 17, 5102, 6454, 21, 575, 5101, 1630, 12916, 504, 1655, 5311, 12917, 1496, 12918, 12920, 12919, 1112, 3515, 2]
+// Dependencies: [32, 19, 17, 5102, 6454, 21, 575, 5101, 1630, 12917, 504, 1655, 5311, 12918, 1496, 12919, 12921, 12920, 1112, 3515, 2]
 // Exports: default
 
-// Module 12915 (CheckpointIntroScreen)
+// Module 12916 (CheckpointIntroScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

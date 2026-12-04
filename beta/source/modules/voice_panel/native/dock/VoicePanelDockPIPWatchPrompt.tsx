@@ -1,7 +1,7 @@
 // Module ID: 19615
 // Function ID: 19616
 // Name: VoicePanelDockPIPWatchPrompt
-// Dependencies: [19, 17, 6871, 1388, 1071, 21, 5101, 575, 11848, 6437, 6438, 8478, 1257, 19616, 504, 6865, 5162, 1655, 5311, 1708, 7113, 6217, 1112, 5692, 3451, 5699, 8002, 7305, 2]
+// Dependencies: [19, 17, 6871, 1388, 1071, 21, 5101, 575, 11849, 6437, 6438, 8478, 1257, 19616, 504, 6865, 5162, 1655, 5311, 1708, 7113, 6217, 1112, 5692, 3451, 5699, 8002, 7305, 2]
 // Exports: useVoicePanelDockWatchPromptActions
 
 // Module 19615 (VoicePanelDockPIPWatchPrompt)
@@ -13,7 +13,7 @@ import native from "native" /* 5162 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -60,7 +60,7 @@ function WatchPrompt(ownerId) {
   let tmp = closure_10();
   const tmp2 = cleanUp;
   let tmp3 = dependencyMap;
-  const context = sharedValue.useContext(cleanUp(11848));
+  const context = sharedValue.useContext(cleanUp(11849));
   const tmp5 = ownerId;
   ({ channelId, guildId } = context);
   let obj = ownerId(504);
@@ -69,7 +69,7 @@ function WatchPrompt(ownerId) {
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(ownerId), items1);
   let obj2 = cleanUp(6865);
   const name = obj2.useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11848));
+  const context1 = sharedValue.useContext(cleanUp(11849));
   const channelId2 = context1.channelId;
   const guildId2 = context1.guildId;
   const tmp9 = cleanUp(6437);

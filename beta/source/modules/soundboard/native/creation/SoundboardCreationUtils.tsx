@@ -1,7 +1,7 @@
 // Module ID: 20102
 // Function ID: 20103
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1112, 6105, 10760, 1380, 10761, 20103, 1148, 9552, 10465, 7602, 5315, 20104, 2121, 20105, 2]
+// Dependencies: [32, 5, 1112, 6105, 10761, 1380, 10762, 20103, 1148, 9553, 10466, 7602, 5315, 20104, 2121, 20105, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
 // Module 20102 (SoundboardCreationUtils)

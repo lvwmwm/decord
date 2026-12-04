@@ -1,7 +1,7 @@
 // Module ID: 19181
 // Function ID: 19182
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 1257, 5676, 5331, 9071, 1380, 7106, 10650, 15325, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1257, 5676, 5331, 9071, 1380, 7106, 10651, 15326, 1112, 2]
 // Exports: default
 
 // Module 19181 (UsernameSearchScreen)
@@ -90,12 +90,12 @@ export default function UsernameSearchScreen(navigation) {
   items1 = [tmp.content, clientThemesOverride];
   items2 = [, ];
   tmp3Result = ref(7106);
-  items2[0] = closure_8(ref(10650), { absolute: true });
+  items2[0] = closure_8(ref(10651), { absolute: true });
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: items3, children: closure_8(tmp3Result2, obj7) };
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];
   obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: intl.string(navigation(1112).t.YEOwDM), headerTextStyle: tmp.headerText, ref };
   ({ paddingBottom: insets.bottom + ref(575).space.PX_16 });
-  tmp3Result2 = ref(15325);
+  tmp3Result2 = ref(15326);
   intl = tmp7(1112).intl;
   items2[1] = closure_8(closure_4, obj5);
   return closure_8(closure_5, obj3);

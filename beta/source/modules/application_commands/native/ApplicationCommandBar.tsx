@@ -1,17 +1,17 @@
-// Module ID: 13442
-// Function ID: 13443
+// Module ID: 13443
+// Function ID: 13444
 // Name: ApplicationCommandBar
-// Dependencies: [32, 19, 17, 5013, 21, 5101, 575, 6926, 6210, 1112, 1187, 504, 13251, 5788, 5692, 8146, 6889, 13443, 2]
+// Dependencies: [32, 19, 17, 5013, 21, 5101, 575, 6926, 6210, 1112, 1187, 504, 13252, 5788, 5692, 8146, 6889, 13444, 2]
 // Exports: default
 
-// Module 13442 (ApplicationCommandBar)
+// Module 13443 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import Pressables from "Pressables" /* 6210 */;
 import usePreviousDefault from "usePrevious" /* 6889 */;
 import LegacyTokens from "LegacyTokens" /* 6926 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13251 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13252 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -41,7 +41,7 @@ let size1;
 let tmp2;
 let tmp4;
 const native = tmp4(1187);
-const DescriptionEllipsisDefault = tmp2(13443);
+const DescriptionEllipsisDefault = tmp2(13444);
 function ApplicationCommandOptionItem(arg0) {
   let LegacyText;
   let intl;

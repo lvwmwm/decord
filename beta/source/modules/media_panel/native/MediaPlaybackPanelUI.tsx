@@ -1,7 +1,7 @@
 // Module ID: 19689
 // Function ID: 19690
 // Name: MediaPlaybackPanelUI
-// Dependencies: [32, 19, 10316, 16050, 11850, 11849, 21, 5101, 575, 1630, 1496, 19688, 1655, 9854, 11853, 19486, 5311, 5314, 5702, 19488, 5679, 5361, 19690, 2]
+// Dependencies: [32, 19, 10317, 16050, 11851, 11850, 21, 5101, 575, 1630, 1496, 19688, 1655, 9855, 11854, 19486, 5311, 5314, 5702, 19488, 5679, 5361, 19690, 2]
 // Exports: default
 
 // Module 19689 (MediaPlaybackPanelUI)
@@ -10,11 +10,11 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11850 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
 import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 19688 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10316 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10317 */;
 import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16050 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
@@ -36,8 +36,8 @@ const timingPresets = tmp7(5314);
 const LegacyBaseButton = tmp7(5361);
 const LayerScope2 = tmp7(5679);
 const spring_spring = tmp7(5702);
-const cheapWorkletShallowEqual = tmp7(9854);
-const updateSharedValueIfChangedDefault = tmp3(11853);
+const cheapWorkletShallowEqual = tmp7(9855);
+const updateSharedValueIfChangedDefault = tmp3(11854);
 const MorphablePanelUtils = tmp7(19486);
 const useMorphablePanelGesture = tmp7(19488);
 const useMorphablePanelGestureDefault = tmp3(19488);

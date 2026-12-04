@@ -1,7 +1,7 @@
 // Module ID: 17944
 // Function ID: 17945
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 4950, 4972, 5033, 5043, 1388, 17942, 1071, 21, 5101, 6880, 575, 4975, 5162, 1112, 5108, 1089, 8146, 1187, 17945, 504, 7154, 5717, 6210, 1630, 5699, 7601, 8588, 11327, 7809, 5038, 11612, 17946, 5675, 8170, 17947, 17943, 12381, 16983, 10800, 12185, 7049, 6104, 1502, 38, 5707, 2]
+// Dependencies: [19, 17, 4950, 4972, 5033, 5043, 1388, 17942, 1071, 21, 5101, 6880, 575, 4975, 5162, 1112, 5108, 1089, 8146, 1187, 17945, 504, 7154, 5717, 6210, 1630, 5699, 7601, 8588, 11328, 7809, 5038, 11613, 17946, 5675, 8170, 17947, 17943, 12382, 16983, 10801, 12186, 7049, 6104, 1502, 38, 5707, 2]
 // Exports: default
 
 // Module 17944 (GuildSettingsModalChannels)
@@ -23,9 +23,9 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7601 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
 import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8170 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10800 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 11612 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12381 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10801 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 11613 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12382 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 16983 */;
 import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17943 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 17947 */;
@@ -213,7 +213,7 @@ function CreateButton(guild) {
           items[1] = obj4;
           const result = showSimpleActionSheet(obj);
         },
-      icon: closure_16(tmp(11327).PlusSmallIcon, { color: "white" })
+      icon: closure_16(tmp(11328).PlusSmallIcon, { color: "white" })
     };
     Button = tmp(5699).Button;
     intl = tmp(1112).intl;

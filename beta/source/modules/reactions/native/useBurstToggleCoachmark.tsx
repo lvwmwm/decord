@@ -1,17 +1,17 @@
-// Module ID: 9616
-// Function ID: 9617
+// Module ID: 9617
+// Function ID: 9618
 // Name: useBurstToggleCoachmark
-// Dependencies: [32, 19, 17, 1388, 4947, 21, 4934, 5101, 575, 9617, 504, 2175, 9619, 1112, 9626, 2]
+// Dependencies: [32, 19, 17, 1388, 4947, 21, 4934, 5101, 575, 9618, 504, 2175, 9620, 1112, 9627, 2]
 // Exports: default
 
-// Module 9616 (useBurstToggleCoachmark)
+// Module 9617 (useBurstToggleCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import dismissible_content from "dismissible_content" /* 4934 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import SuperReactionIcon2 from "SuperReactionIcon" /* 9617 */;
+import SuperReactionIcon2 from "SuperReactionIcon" /* 9618 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -48,7 +48,7 @@ export default function useBurstToggleCoachmark(targetRef) {
   } else {
     items2 = [];
   }
-  const tmpResult = first(9619);
+  const tmpResult = first(9620);
   const tmp5 = _slicedToArray(tmpResult.useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   let closure_1 = tmp7;
@@ -72,7 +72,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     intl2 = intl3.intl;
     return obj;
   }, items3);
-  const tmpResult2 = first(9626);
+  const tmpResult2 = first(9627);
   const coachmark = tmpResult2.useCoachmark(targetRef, memo);
   return tmp5[1];
 };

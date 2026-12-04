@@ -1,11 +1,11 @@
-// Module ID: 10572
-// Function ID: 10573
+// Module ID: 10573
+// Function ID: 10574
 // Name: game_console/GameConsoleActionCreators
-// Dependencies: [5, 10573, 6104, 1112, 2]
+// Dependencies: [5, 10574, 6104, 1112, 2]
 // Exports: transferToPlaystationWithAlert
 
-// Module 10572 (game_console/GameConsoleActionCreators)
-import transferToPlayStation from "transferToPlayStation" /* 10573 */;
+// Module 10573 (game_console/GameConsoleActionCreators)
+import transferToPlayStation from "transferToPlayStation" /* 10574 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

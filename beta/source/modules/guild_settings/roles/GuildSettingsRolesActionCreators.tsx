@@ -1,7 +1,7 @@
 // Module ID: 20188
 // Function ID: 20189
 // Name: GuildSettingsRolesActionCreators
-// Dependencies: [5, 1071, 572, 7049, 12121, 1107, 2]
+// Dependencies: [5, 1071, 572, 7049, 12122, 1107, 2]
 // Exports: clearRolePermissions, commitSectionChanges, discardConnectionsChanges, discardSectionChanges, init, saveRoleSettings, toggleRoleSettings, updateRoleColor, updateRoleColors, updateRoleConnectionConfigurations, updateRoleDescription, updateRoleIcon, updateRoleName, updateRolePermissionSet, updateRolePermissions, updateRoleSort, updateRoleStyles
 
 // Module 20188 (GuildSettingsRolesActionCreators)

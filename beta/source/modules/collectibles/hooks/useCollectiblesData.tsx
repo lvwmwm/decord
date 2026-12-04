@@ -1,10 +1,10 @@
-// Module ID: 14524
-// Function ID: 14525
+// Module ID: 14525
+// Function ID: 14526
 // Name: useCollectiblesData
 // Dependencies: [32, 6369, 6387, 563, 2]
 // Exports: default
 
-// Module 14524 (useCollectiblesData)
+// Module 14525 (useCollectiblesData)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6387 */;

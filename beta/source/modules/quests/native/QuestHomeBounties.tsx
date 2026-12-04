@@ -1,7 +1,7 @@
 // Module ID: 16650
 // Function ID: 16651
 // Name: QuestHomeBounties
-// Dependencies: [32, 19, 17, 8432, 4947, 21, 575, 5101, 4934, 9619, 16651, 572, 16657, 9951, 504, 16664, 16670, 2]
+// Dependencies: [32, 19, 17, 8432, 4947, 21, 575, 5101, 4934, 9620, 16651, 572, 16657, 9952, 504, 16664, 16670, 2]
 
 // Module 16650 (QuestHomeBounties)
 import react_native from "react-native" /* 17 */;
@@ -49,7 +49,7 @@ const memoResult = react.memo(function QuestHomeBounties(shopCarouselConfig) {
   shopCarouselConfig = shopCarouselConfig.shopCarouselConfig;
   let questHomeBounties;
   let tmp = questHomeBounties;
-  let obj = questHomeBounties(9951);
+  let obj = questHomeBounties(9952);
   questHomeBounties = obj.useQuestHomeBounties().questHomeBounties;
   const tmp3 = closure_11();
   let first;
@@ -61,7 +61,7 @@ const memoResult = react.memo(function QuestHomeBounties(shopCarouselConfig) {
   } else {
     items1 = [];
   }
-  const tmpResult = tmp(9619);
+  const tmpResult = tmp(9620);
   const tmp4 = _slicedToArray(tmpResult.useSelectedDismissibleContent(items1), 2);
   first = tmp4[0];
   closure_1 = tmp6;

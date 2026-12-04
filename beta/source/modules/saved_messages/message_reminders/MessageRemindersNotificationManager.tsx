@@ -1,11 +1,11 @@
 // Module ID: 19944
 // Function ID: 19945
 // Name: MessageRemindersNotificationManager
-// Dependencies: [11785, 572, 1088, 7533, 2]
+// Dependencies: [11786, 572, 1088, 7533, 2]
 
 // Module 19944 (MessageRemindersNotificationManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11785 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11786 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

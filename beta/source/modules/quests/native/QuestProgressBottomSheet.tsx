@@ -1,7 +1,7 @@
 // Module ID: 19501
 // Function ID: 19502
 // Name: QuestProgressBottomSheet
-// Dependencies: [5, 19, 17, 6994, 8433, 6929, 5727, 21, 5101, 575, 504, 13908, 6932, 8002, 7804, 1112, 10101, 7573, 8448, 10310, 9951, 13905, 16788, 10055, 5315, 9948, 8749, 9972, 5329, 5788, 5656, 1091, 13901, 8655, 16816, 6173, 5692, 5699, 16783, 2]
+// Dependencies: [5, 19, 17, 6994, 8433, 6929, 5727, 21, 5101, 575, 504, 13909, 6932, 8002, 7804, 1112, 10102, 7573, 8448, 10311, 9952, 13906, 16788, 10056, 5315, 9949, 8749, 9973, 5329, 5788, 5656, 1091, 13902, 8655, 16816, 6173, 5692, 5699, 16783, 2]
 // Exports: default
 
 // Module 19501 (QuestProgressBottomSheet)
@@ -14,8 +14,8 @@ import QuestTypes from "QuestTypes" /* 6932 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7804 */;
 import IconButton2 from "IconButton" /* 8002 */;
 import showShareActionSheet2 from "showShareActionSheet" /* 8749 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9972 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9973 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -32,7 +32,7 @@ let hasOwnProperty;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const FramesActionCreatorsDefault = tmp(10055);
+const FramesActionCreatorsDefault = tmp(10056);
 function contextMenuButton(arg0) {
   let intl;
   const obj = { icon: AssetRegistryDefault, variant: "secondary-overlay", accessibilityLabel: intl.string(intl5.t["UKOtz+"]), size: "sm" };
@@ -61,7 +61,7 @@ function QuestProgressBottomSheet(quest) {
   quest = quest.quest;
   claim = undefined;
   let tmp = quest;
-  let obj = quest(10101);
+  let obj = quest(10102);
   const isScreenLandscape = obj.useIsScreenLandscape();
   const tmp4 = closure_13(isScreenLandscape);
   const gradientEnd = closure_14().gradientEnd;
@@ -70,17 +70,17 @@ function QuestProgressBottomSheet(quest) {
   let obj2 = quest(8448);
   const getOrFetchApplication = useGetOrFetchApplication(obj2.getActivityApplicationId(quest));
   let id;
-  const tmp8 = claim(10310);
+  const tmp8 = claim(10311);
   if (getOrFetchApplication != null) {
     id = getOrFetchApplication.id;
   }
   const url = tmp8({ applicationId: id, size: 600, names: ["embedded_cover"] }).url;
-  let tmpResult = tmp(9951);
+  let tmpResult = tmp(9952);
   const questTaskDetails = tmpResult.useQuestTaskDetails(quest);
   const intl = tmp(1112).intl;
   let obj3 = { questName: quest.config.messages.questName };
   const formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t.EAYZAr, obj3);
-  const tmpResult4 = tmp(13905);
+  const tmpResult4 = tmp(13906);
   let obj4 = { quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: tmp(6932).QuestContent.RUNNING_ACTIVITY };
   const userStatus = quest.userStatus;
   let completedAt;
@@ -98,7 +98,7 @@ function QuestProgressBottomSheet(quest) {
     }
     tmp15 = null == claimedAt;
   }
-  const tmpResult5 = tmp(9951);
+  const tmpResult5 = tmp(9952);
   const isQuestAccessSuspended = tmpResult5.useIsQuestAccessSuspended();
   const tmpResult6 = tmp(16788);
   let obj5 = { quest, questContent: tmp(6932).QuestContent.RUNNING_ACTIVITY, sourceQuestContent: tmp(6932).QuestContent.RUNNING_ACTIVITY };
@@ -208,7 +208,7 @@ function QuestProgressBottomSheet(quest) {
   size = { quest, height: num2, width: num };
   num = 80;
   num2 = 80;
-  tmp7Result4 = claim(13901);
+  tmp7Result4 = claim(13902);
   if (isScreenLandscape) {
     num2 = 56;
   }
@@ -342,7 +342,7 @@ export default function QuestProgressBottomSheetConnected(questId) {
           return unpackModuleId(QuestProgressBottomSheet, obj);
         }
     };
-    const QuestContentImpressionTrackerNative = tmp(13908).QuestContentImpressionTrackerNative;
+    const QuestContentImpressionTrackerNative = tmp(13909).QuestContentImpressionTrackerNative;
     tmp4 = closure_11(QuestContentImpressionTrackerNative, obj2);
   }
   return tmp4;

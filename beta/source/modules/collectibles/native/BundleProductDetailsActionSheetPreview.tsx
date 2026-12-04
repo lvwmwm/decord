@@ -1,18 +1,18 @@
-// Module ID: 11343
-// Function ID: 11344
+// Module ID: 11344
+// Function ID: 11345
 // Name: BundleProductDetailsActionSheetPreview
-// Dependencies: [32, 19, 17, 1073, 21, 5101, 575, 11344, 5361, 1112, 9489, 6381, 11345, 5692, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 5101, 575, 11345, 5361, 1112, 9490, 6381, 11346, 5692, 2]
 // Exports: default
 
-// Module 11343 (BundleProductDetailsActionSheetPreview)
+// Module 11344 (BundleProductDetailsActionSheetPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1112 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
-import useShopProductItems from "useShopProductItems" /* 9489 */;
-import IndividualProductPreview from "IndividualProductPreview" /* 11345 */;
+import useShopProductItems from "useShopProductItems" /* 9490 */;
+import IndividualProductPreview from "IndividualProductPreview" /* 11346 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

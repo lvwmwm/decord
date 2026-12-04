@@ -1,26 +1,26 @@
-// Module ID: 11597
-// Function ID: 11598
+// Module ID: 11598
+// Function ID: 11599
 // Name: ChannelTabsActionCreators
-// Dependencies: [4950, 6990, 5043, 5004, 11598, 6225, 1388, 11594, 1071, 6187, 1098, 6184, 11596, 11595, 4975, 6071, 572, 2]
+// Dependencies: [4950, 6990, 5043, 5004, 11599, 6225, 1388, 11595, 1071, 6187, 1098, 6184, 11597, 11596, 4975, 6071, 572, 2]
 // Exports: closeChannelTab, closeOtherChannelTabs, cycleChannelTab, goBackInActiveTab, goForwardInActiveTab, moveChannelTab, navigateToRoute, openChannelTab, openChannelTabActive, openFriendsTabActive, openTabWithoutHistory, setChannelTabPinned, showCallViewOnJoin, switchToOpenChannelTab
 
-// Module 11597 (ChannelTabsActionCreators)
+// Module 11598 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
 import transitionToChannel from "transitionToChannel" /* 6184 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 11595 */;
-import TabsExperiment from "TabsExperiment" /* 11596 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 11596 */;
+import TabsExperiment from "TabsExperiment" /* 11597 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import ReadStateStore from "ReadStateStore" /* 6990 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import TypingStore from "TypingStore" /* 11598 */;
+import TypingStore from "TypingStore" /* 11599 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import UserStore from "UserStore" /* 1388 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 11594 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 11595 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

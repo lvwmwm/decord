@@ -1,12 +1,12 @@
 // Module ID: 19214
 // Function ID: 19215
 // Name: useOwnsAnyBadge
-// Dependencies: [1388, 6441, 504, 6220, 9561, 2]
+// Dependencies: [1388, 6441, 504, 6220, 9562, 2]
 // Exports: default
 
 // Module 19214 (useOwnsAnyBadge)
 import useDisplayProfileDefault from "useDisplayProfile" /* 6220 */;
-import useBadgesDefault from "useBadges" /* 9561 */;
+import useBadgesDefault from "useBadges" /* 9562 */;
 import UserStore from "UserStore" /* 1388 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
 import size from "module_2" /* 2 */;

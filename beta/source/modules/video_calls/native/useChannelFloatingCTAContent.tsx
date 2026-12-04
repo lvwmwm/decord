@@ -1,7 +1,7 @@
 // Module ID: 19526
 // Function ID: 19527
 // Name: useChannelFloatingCTAContent
-// Dependencies: [19, 2133, 5909, 563, 10567, 4934, 2]
+// Dependencies: [19, 2133, 5909, 563, 10568, 4934, 2]
 // Exports: default
 
 // Module 19526 (useChannelFloatingCTAContent)

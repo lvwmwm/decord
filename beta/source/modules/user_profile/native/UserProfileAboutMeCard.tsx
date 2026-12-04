@@ -1,10 +1,10 @@
-// Module ID: 13932
-// Function ID: 13933
+// Module ID: 13933
+// Function ID: 13934
 // Name: UserProfileAboutMeCard
-// Dependencies: [19, 17, 2190, 5013, 4972, 7615, 1071, 1501, 21, 5101, 5665, 575, 5692, 6439, 1112, 13933, 504, 6428, 11, 11721, 7110, 13934, 1187, 7870, 6437, 13935, 5315, 5278, 1098, 7452, 5286, 1628, 6191, 13936, 5699, 7614, 2]
+// Dependencies: [19, 17, 2190, 5013, 4972, 7615, 1071, 1501, 21, 5101, 5665, 575, 5692, 6439, 1112, 13934, 504, 6428, 11, 11722, 7110, 13935, 1187, 7870, 6437, 13936, 5315, 5278, 1098, 7452, 5286, 1628, 6191, 13937, 5699, 7614, 2]
 // Exports: default
 
-// Module 13932 (UserProfileAboutMeCard)
+// Module 13933 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,9 +18,9 @@ import Text_Text from "Text/Text" /* 5692 */;
 import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 6439 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7614 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7870 */;
-import BioTextDefault from "BioText" /* 13933 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 13934 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 13936 */;
+import BioTextDefault from "BioText" /* 13934 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 13935 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 13937 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
@@ -193,7 +193,7 @@ function MemberJoinDates(userId) {
   const items3 = [closure_11(Heading, obj5), ];
   const obj6 = { style: items4, children: items5 };
   items4 = [tmp.memberJoinDates, { columnGap }];
-  const obj7 = { themeType, icon: closure_11(userId(11721).ClydeIcon, { size: "xs" }), accessibilityLabel: intl2.formatToPlainString(userId(1112).t["9t7w53"], { date: createdAtDate }), children: createdAtDate };
+  const obj7 = { themeType, icon: closure_11(userId(11722).ClydeIcon, { size: "xs" }), accessibilityLabel: intl2.formatToPlainString(userId(1112).t["9t7w53"], { date: createdAtDate }), children: createdAtDate };
   intl2 = tmp4(1112).intl;
   items5 = [closure_11(TextWithIcon, obj7), ];
   let tmp15Result = null != stateFromStores1 && null != createdAtDate2;

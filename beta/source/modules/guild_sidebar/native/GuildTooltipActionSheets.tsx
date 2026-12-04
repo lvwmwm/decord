@@ -1,7 +1,7 @@
 // Module ID: 18041
 // Function ID: 18042
 // Name: GuildTooltipActionSheets
-// Dependencies: [32, 19, 4947, 21, 18042, 2121, 18044, 18047, 18049, 18050, 4934, 18051, 6979, 18052, 11134, 11135, 1708, 2]
+// Dependencies: [32, 19, 4947, 21, 18042, 2121, 18044, 18047, 18049, 18050, 4934, 18051, 6979, 18052, 11135, 11136, 1708, 2]
 // Exports: default
 
 // Module 18041 (GuildTooltipActionSheets)
@@ -10,8 +10,8 @@ import _mod1708 from "module_1708" /* 1708 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import dismissible_content from "dismissible_content" /* 4934 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11134 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11135 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11135 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11136 */;
 import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 18051 */;
 import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 18052 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

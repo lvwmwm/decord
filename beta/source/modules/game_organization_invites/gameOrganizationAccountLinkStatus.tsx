@@ -1,10 +1,10 @@
-// Module ID: 12389
-// Function ID: 12390
+// Module ID: 12390
+// Function ID: 12391
 // Name: gameOrganizationAccountLinkStatus
 // Dependencies: [2166, 6447, 7572, 504, 2]
 // Exports: useGameOrganizationAccountLinkStatus
 
-// Module 12389 (gameOrganizationAccountLinkStatus)
+// Module 12390 (gameOrganizationAccountLinkStatus)
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6447 */;
 import useAuthorizationApp from "useAuthorizationApp" /* 7572 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

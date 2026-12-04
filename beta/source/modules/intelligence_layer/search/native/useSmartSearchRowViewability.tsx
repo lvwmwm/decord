@@ -1,13 +1,13 @@
 // Module ID: 19081
 // Function ID: 19082
 // Name: useSmartSearchRowViewability
-// Dependencies: [19, 2120, 5277, 13473, 1503, 5280, 13383, 13381, 504, 1091, 2]
+// Dependencies: [19, 2120, 5277, 13474, 1503, 5280, 13384, 13382, 504, 1091, 2]
 // Exports: useSmartSearchRowViewability
 
 // Module 19081 (useSmartSearchRowViewability)
 import useChatLayoutDefault from "useChatLayout" /* 5280 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13381 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13383 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13382 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13384 */;
 import react from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ export function useSmartSearchRowViewability() {
   let stateFromStores;
   let obj = stateFromStores(5277);
   const currentNavigationRouteName = obj.useCurrentNavigationRouteName();
-  const context = react.useContext(stateFromStores(13473).SwipeForMemberListContext);
+  const context = react.useContext(stateFromStores(13474).SwipeForMemberListContext);
   const obj3 = stateFromStores(1503);
   const isFocused = obj3.useIsFocused();
   let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;

@@ -1,13 +1,13 @@
-// Module ID: 13165
-// Function ID: 13166
+// Module ID: 13166
+// Function ID: 13167
 // Name: useSortedSectionCommands
-// Dependencies: [32, 19, 13166, 13100, 1088, 2]
+// Dependencies: [32, 19, 13167, 13101, 1088, 2]
 // Exports: default
 
-// Module 13165 (useSortedSectionCommands)
+// Module 13166 (useSortedSectionCommands)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13100 */;
-import AppLauncherConstants from "AppLauncherConstants" /* 13166 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13101 */;
+import AppLauncherConstants from "AppLauncherConstants" /* 13167 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

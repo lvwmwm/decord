@@ -1,7 +1,7 @@
 // Module ID: 20395
 // Function ID: 20396
 // Name: GuildRoleSubscriptionTierTemplatePreviewCard
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 5692, 5315, 20396, 2121, 20400, 1187, 20399, 1112, 14121, 1502, 16909, 20401, 1257, 6071, 16915, 20397, 16920, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 5692, 5315, 20396, 2121, 20400, 1187, 20399, 1112, 14122, 1502, 16909, 20401, 1257, 6071, 16915, 20397, 16920, 2]
 // Exports: default
 
 // Module 20395 (GuildRoleSubscriptionTierTemplatePreviewCard)
@@ -12,7 +12,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14121 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14122 */;
 import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 20399 */;
 import GuildRoleSubscriptionTierTemplateActionCreators from "GuildRoleSubscriptionTierTemplateActionCreators" /* 20401 */;
 import react from "react" /* 19 */;

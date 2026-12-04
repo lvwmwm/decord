@@ -1,10 +1,10 @@
-// Module ID: 15006
-// Function ID: 15007
+// Module ID: 15007
+// Function ID: 15008
 // Name: GroupAvatar
 // Dependencies: [19, 17, 5102, 21, 5101, 575, 5108, 7112, 563, 1655, 5311, 5702, 5692, 5788, 2]
 // Exports: default
 
-// Module 15006 (GroupAvatar)
+// Module 15007 (GroupAvatar)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;

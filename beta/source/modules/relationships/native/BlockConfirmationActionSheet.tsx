@@ -1,9 +1,9 @@
-// Module ID: 11911
-// Function ID: 11912
+// Module ID: 11912
+// Function ID: 11913
 // Name: BlockConfirmationActionSheet
-// Dependencies: [5, 32, 19, 17, 4950, 5043, 1388, 7909, 11910, 1071, 7898, 21, 5101, 575, 6197, 1112, 5807, 6198, 6202, 1187, 1630, 6437, 6438, 11479, 504, 6192, 5329, 1257, 5333, 9135, 5692, 6865, 7347, 5315, 11912, 2121, 1265, 5699, 7908, 5331, 7904, 7903, 2189, 5780, 2]
+// Dependencies: [5, 32, 19, 17, 4950, 5043, 1388, 7909, 11911, 1071, 7898, 21, 5101, 575, 6197, 1112, 5807, 6198, 6202, 1187, 1630, 6437, 6438, 11480, 504, 6192, 5329, 1257, 5333, 9135, 5692, 6865, 7347, 5315, 11913, 2121, 1265, 5699, 7908, 5331, 7904, 7903, 2189, 5780, 2]
 
-// Module 11911 (BlockConfirmationActionSheet)
+// Module 11912 (BlockConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
@@ -27,7 +27,7 @@ import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11910 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11911 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -183,7 +183,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
   const analyticsLocations = tmp4(items).analyticsLocations;
   const tmp5 = _slicedToArray(react.useState(false), 2);
   [tmp6, c5] = tmp5;
-  let closure_6 = channelId(11479)();
+  let closure_6 = channelId(11480)();
   let obj = userId(504);
   const items1 = [UserStore];
   const items2 = [userId];
@@ -277,7 +277,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
               obj.track(constants3.USER_REMEDIATION_ACTION, obj2);
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
-              const tmp3 = asyncRequire(11912, dependencyMap.paths);
+              const tmp3 = asyncRequire(11913, dependencyMap.paths);
               const obj3 = { userId, channelId, onBlock: dependencyMap, onSuccess: _slicedToArray, onIgnore: _asyncToGenerator, impressionName: discord_common_AnalyticsUtils.ImpressionNames.IGNORE_USER_CONFIRMATION };
               openLazy(tmp3, authStore2, obj3, "replaceTopSheet");
             },

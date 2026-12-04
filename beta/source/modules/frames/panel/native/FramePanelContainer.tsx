@@ -1,12 +1,12 @@
 // Module ID: 19504
 // Function ID: 19505
 // Name: FramePanelContainer
-// Dependencies: [19, 6994, 6995, 21, 504, 10306, 19505, 19507, 2]
+// Dependencies: [19, 6994, 6995, 21, 504, 10307, 19505, 19507, 2]
 
 // Module 19504 (FramePanelContainer)
 import get_initialized from "get initialized" /* 504 */;
 import FramesConstants from "FramesConstants" /* 6995 */;
-import WakeLockDefault from "WakeLock" /* 10306 */;
+import WakeLockDefault from "WakeLock" /* 10307 */;
 import FramePanelControllerDefault from "FramePanelController" /* 19505 */;
 import FramePanelUIDefault from "FramePanelUI" /* 19507 */;
 import react from "react" /* 19 */;

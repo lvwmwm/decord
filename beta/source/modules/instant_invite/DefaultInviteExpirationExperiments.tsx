@@ -1,11 +1,11 @@
-// Module ID: 10491
-// Function ID: 10492
+// Module ID: 10492
+// Function ID: 10493
 // Name: DefaultInviteExpirationExperiments
-// Dependencies: [4972, 1071, 10489, 6102, 563, 2]
+// Dependencies: [4972, 1071, 10490, 6102, 563, 2]
 // Exports: useDefaultInviteExpiration, useMaxAgeOptions
 
-// Module 10491 (DefaultInviteExpirationExperiments)
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10489 */;
+// Module 10492 (DefaultInviteExpirationExperiments)
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10490 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
 import createExperiment_mod from "module_6102" /* 6102 */;

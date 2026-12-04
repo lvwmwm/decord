@@ -1,7 +1,7 @@
 // Module ID: 18424
 // Function ID: 18425
 // Name: GamingLikeEntryRow
-// Dependencies: [19, 17, 1388, 21, 14972, 8647, 14977, 18375, 575, 504, 6829, 8772, 7573, 8900, 8803, 8812, 8649, 18425, 2121, 8981, 8999, 18427, 1112, 18429, 5692, 5157, 7008, 11, 671, 6210, 5788, 18430, 2]
+// Dependencies: [19, 17, 1388, 21, 14973, 8647, 14978, 18375, 575, 504, 6829, 8772, 7573, 8900, 8803, 8812, 8649, 18425, 2121, 8981, 8999, 18427, 1112, 18429, 5692, 5157, 7008, 11, 671, 6210, 5788, 18430, 2]
 // Exports: default
 
 // Module 18424 (GamingLikeEntryRow)
@@ -11,8 +11,8 @@ import asyncRequire from "asyncRequire" /* 2121 */;
 import utils from "utils" /* 8647 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8649 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import BadgesAll from "Badges" /* 14972 */;
-import TrendingType from "TrendingType" /* 14977 */;
+import BadgesAll from "Badges" /* 14973 */;
+import TrendingType from "TrendingType" /* 14978 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;

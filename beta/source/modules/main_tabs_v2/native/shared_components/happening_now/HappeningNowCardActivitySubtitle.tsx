@@ -1,7 +1,7 @@
 // Module ID: 17881
 // Function ID: 17882
 // Name: HappeningNowCardActivitySubtitle
-// Dependencies: [19, 17, 4950, 21, 5101, 504, 5717, 16981, 8646, 6073, 1112, 9581, 11436, 2]
+// Dependencies: [19, 17, 4950, 21, 5101, 504, 5717, 16981, 8646, 6073, 1112, 9582, 11437, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
 // Module 17881 (HappeningNowCardActivitySubtitle)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import useChannelNameDefault from "useChannelName" /* 5717 */;
 import ActivityTypes from "ActivityTypes" /* 6073 */;
-import isStreamingDefault from "isStreaming" /* 9581 */;
+import isStreamingDefault from "isStreaming" /* 9582 */;
 import HappeningNowCard from "HappeningNowCard" /* 16981 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -82,7 +82,7 @@ export function HappeningNowActivityCardSubtitle(activity) {
         }
         name2 = activity.name;
       } else {
-        if (tmp5(11436)(activity)) {
+        if (tmp5(11437)(activity)) {
           if (null != activity.details) {
             if (null != activity.state) {
               const _HermesInternal = HermesInternal;

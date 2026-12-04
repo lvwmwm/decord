@@ -1,7 +1,7 @@
 // Module ID: 17907
 // Function ID: 17908
 // Name: useFavoritesGuildCategoryFullNotice
-// Dependencies: [4953, 4963, 1071, 504, 10801, 4975, 1112, 3877, 2]
+// Dependencies: [4953, 4963, 1071, 504, 10802, 4975, 1112, 3877, 2]
 // Exports: default
 
 // Module 17907 (useFavoritesGuildCategoryFullNotice)
@@ -9,7 +9,7 @@ import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef3877 from "module_3877" /* 3877 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
-import FavoritesHooks from "FavoritesHooks" /* 10801 */;
+import FavoritesHooks from "FavoritesHooks" /* 10802 */;
 import FavoriteStore from "FavoriteStore" /* 4953 */;
 import FavoritesConstants from "FavoritesConstants" /* 4963 */;
 import size from "module_2" /* 2 */;

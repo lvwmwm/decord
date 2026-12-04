@@ -1,12 +1,12 @@
-// Module ID: 12522
-// Function ID: 12523
+// Module ID: 12523
+// Function ID: 12524
 // Name: useTypingUsersIds
-// Dependencies: [5043, 11598, 1388, 504, 2]
+// Dependencies: [5043, 11599, 1388, 504, 2]
 // Exports: useTypingUserIds
 
-// Module 12522 (useTypingUsersIds)
+// Module 12523 (useTypingUsersIds)
 import RelationshipStore from "RelationshipStore" /* 5043 */;
-import TypingStore from "TypingStore" /* 11598 */;
+import TypingStore from "TypingStore" /* 11599 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

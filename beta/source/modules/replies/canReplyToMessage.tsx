@@ -1,10 +1,10 @@
-// Module ID: 12272
-// Function ID: 12273
+// Module ID: 12273
+// Function ID: 12274
 // Name: canReplyToMessage
 // Dependencies: [32, 5033, 1388, 1071, 1082, 1087, 7686, 8885, 504, 2]
 // Exports: canReplyToMessage, useCanReplyToMessage
 
-// Module 12272 (canReplyToMessage)
+// Module 12273 (canReplyToMessage)
 import Constants2 from "Constants" /* 1082 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import ThreadHooks from "ThreadHooks" /* 7686 */;

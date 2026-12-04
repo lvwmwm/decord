@@ -1,13 +1,13 @@
 // Module ID: 18443
 // Function ID: 18444
 // Name: NewContentPill
-// Dependencies: [32, 19, 17, 4972, 8971, 21, 5101, 575, 9478, 7110, 504, 5310, 8975, 8980, 1655, 5702, 1505, 6210, 17470, 5692, 1112, 5108, 2]
+// Dependencies: [32, 19, 17, 4972, 8971, 21, 5101, 575, 9479, 7110, 504, 5310, 8975, 8980, 1655, 5702, 1505, 6210, 17470, 5692, 1112, 5108, 2]
 // Exports: default
 
 // Module 18443 (NewContentPill)
 import nativeDefault from "native" /* 575 */;
 import GuildIcon from "GuildIcon" /* 7110 */;
-import ClipView from "ClipView" /* 9478 */;
+import ClipView from "ClipView" /* 9479 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,7 +1,7 @@
 // Module ID: 20158
 // Function ID: 20159
 // Name: GuildSettingsModalIntegrationBot
-// Dependencies: [19, 1071, 21, 5101, 575, 1502, 20159, 6173, 5788, 1414, 5692, 1112, 8691, 7593, 6202, 20074, 20141, 12336, 6203, 20072, 2]
+// Dependencies: [19, 1071, 21, 5101, 575, 1502, 20159, 6173, 5788, 1414, 5692, 1112, 8691, 7593, 6202, 20074, 20141, 12337, 6203, 20072, 2]
 // Exports: default
 
 // Module 20158 (GuildSettingsModalIntegrationBot)
@@ -12,7 +12,7 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
 import BotTagDefault from "BotTag" /* 8691 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
 import IntegrationAppUtils from "IntegrationAppUtils" /* 20074 */;
 import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20141 */;
 import useIntegrationBotDefault from "useIntegrationBot" /* 20159 */;

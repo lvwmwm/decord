@@ -1,7 +1,7 @@
 // Module ID: 16900
 // Function ID: 16901
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 4957, 21, 5101, 575, 1112, 5692, 6210, 7110, 9875, 16901, 6105, 16902, 2121, 9327, 6437, 5864, 7336, 1187, 16904, 5805, 5782, 6198, 6202, 5780, 2175, 1098, 9779, 16905, 1502, 6203, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 4957, 21, 5101, 575, 1112, 5692, 6210, 7110, 9876, 16901, 6105, 16902, 2121, 9327, 6437, 5864, 7336, 1187, 16904, 5805, 5782, 6198, 6202, 5780, 2175, 1098, 9780, 16905, 1502, 6203, 2]
 // Exports: default
 
 // Module 16900 (ManageSubscriptionCard)
@@ -123,7 +123,7 @@ function Header(guild) {
   items2[1] = unpackModuleId(Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name });
   items1[1] = authStore2(View, obj3);
   let expandIconExpanded;
-  const ChevronSmallDownIcon = tmp3(9875).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = tmp3(9876).ChevronSmallDownIcon;
   if (expanded) {
     expandIconExpanded = tmp.expandIconExpanded;
   }

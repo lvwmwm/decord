@@ -1,10 +1,10 @@
-// Module ID: 10463
-// Function ID: 10464
+// Module ID: 10464
+// Function ID: 10465
 // Name: SoundboardUtils
-// Dependencies: [5, 1232, 4954, 5033, 1388, 6981, 6983, 1071, 1228, 4926, 2175, 10464, 10465, 10467, 572, 10470, 10471, 10472, 563, 5157, 4934, 4931, 7147, 1257, 6071, 2]
+// Dependencies: [5, 1232, 4954, 5033, 1388, 6981, 6983, 1071, 1228, 4926, 2175, 10465, 10466, 10468, 572, 10471, 10472, 10473, 563, 5157, 4934, 4931, 7147, 1257, 6071, 2]
 // Exports: getAmplitudinalSoundboardVolume, hasSetAnyCustomJoinSound, maybePlayCustomJoinSound, playEcho, playSound, removeCustomJoinSound, trackCustomCallSoundExternallyDeleted, trackSoundFavorited, updateCustomJoinSound, useSoundBoardDismissContentTypes
 
-// Module 10463 (SoundboardUtils)
+// Module 10464 (SoundboardUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
@@ -16,10 +16,10 @@ import ChannelRecord from "ChannelRecord" /* 4954 */;
 import UserUtils from "UserUtils" /* 5157 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
 import SoundboardTypes from "SoundboardTypes" /* 7147 */;
-import useMuteStates from "useMuteStates" /* 10464 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 10465 */;
-import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 10467 */;
-import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 10470 */;
+import useMuteStates from "useMuteStates" /* 10465 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 10466 */;
+import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 10468 */;
+import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 10471 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import PermissionStore from "PermissionStore" /* 5033 */;

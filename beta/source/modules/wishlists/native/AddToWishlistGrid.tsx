@@ -1,15 +1,15 @@
-// Module ID: 15130
-// Function ID: 15131
+// Module ID: 15131
+// Function ID: 15132
 // Name: AddToWishlistGrid
-// Dependencies: [19, 17, 7615, 21, 5101, 15129, 15131, 2]
+// Dependencies: [19, 17, 7615, 21, 5101, 15130, 15132, 2]
 // Exports: default
 
-// Module 15130 (AddToWishlistGrid)
+// Module 15131 (AddToWishlistGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 7615 */;
-import WishlistAnalyticsContext from "WishlistAnalyticsContext" /* 15129 */;
-import AddToWishlistItemCardDefault from "AddToWishlistItemCard" /* 15131 */;
+import WishlistAnalyticsContext from "WishlistAnalyticsContext" /* 15130 */;
+import AddToWishlistItemCardDefault from "AddToWishlistItemCard" /* 15132 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

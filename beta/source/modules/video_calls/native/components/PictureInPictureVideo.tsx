@@ -1,18 +1,18 @@
-// Module ID: 10188
-// Function ID: 10189
+// Module ID: 10189
+// Function ID: 10190
 // Name: PictureInPictureVideo
-// Dependencies: [32, 19, 17, 4949, 6991, 502, 2133, 5004, 6910, 10081, 10067, 5751, 21, 5101, 1187, 575, 10189, 12, 10076, 10190, 504, 6187, 10191, 10194, 10202, 10215, 10216, 10249, 10066, 10311, 5665, 6427, 10242, 10088, 10084, 10087, 1496, 1380, 8968, 2]
+// Dependencies: [32, 19, 17, 4949, 6991, 502, 2133, 5004, 6910, 10082, 10068, 5751, 21, 5101, 1187, 575, 10190, 12, 10077, 10191, 504, 6187, 10192, 10195, 10203, 10216, 10217, 10250, 10067, 10312, 5665, 6427, 10243, 10089, 10085, 10088, 1496, 1380, 8968, 2]
 
-// Module 10188 (PictureInPictureVideo)
+// Module 10189 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import CallConstants from "CallConstants" /* 5751 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import transitionToActivityDefault from "transitionToActivity" /* 10066 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10084 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10087 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10088 */;
+import transitionToActivityDefault from "transitionToActivity" /* 10067 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10085 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10088 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10089 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -22,8 +22,8 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import SpeakingStore from "SpeakingStore" /* 6910 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10081 */;
-import ChannelCallStore from "ChannelCallStore" /* 10067 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10082 */;
+import ChannelCallStore from "ChannelCallStore" /* 10068 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import native_mod from "native" /* 1187 */;

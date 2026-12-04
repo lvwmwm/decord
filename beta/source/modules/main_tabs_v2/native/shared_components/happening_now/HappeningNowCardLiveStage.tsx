@@ -1,7 +1,7 @@
 // Module ID: 17872
 // Function ID: 17873
 // Name: HappeningNowCardLiveStage
-// Dependencies: [19, 17, 16980, 1071, 21, 5101, 575, 1257, 12364, 2121, 17873, 17874, 17875, 16981, 7221, 1187, 17884, 5717, 1112, 6865, 2]
+// Dependencies: [19, 17, 16980, 1071, 21, 5101, 575, 1257, 12365, 2121, 17873, 17874, 17875, 16981, 7221, 1187, 17884, 5717, 1112, 6865, 2]
 
 // Module 17872 (HappeningNowCardLiveStage)
 import react_native from "react-native" /* 17 */;
@@ -250,7 +250,7 @@ const memoResult = react.memo(function HappeningNowCardLiveStage(arg0) {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { order: index, guild_id, type: hasOwnProperty.GUILD_LIVE_STAGE_CARD, destination_channel_id: channel_id };
     obj.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
-    const promise = asyncRequire(12364, dependencyMap.paths);
+    const promise = asyncRequire(12365, dependencyMap.paths);
     promise.then((result) => {
       result.default(channel_id, true);
     });

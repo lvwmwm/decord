@@ -1,9 +1,9 @@
-// Module ID: 10725
-// Function ID: 10726
+// Module ID: 10726
+// Function ID: 10727
 // Name: InAppNotificationSettingsModal
-// Dependencies: [19, 4954, 4950, 5043, 6225, 1388, 1071, 21, 7534, 7529, 5717, 8146, 1112, 10726, 8167, 504, 7249, 7413, 2]
+// Dependencies: [19, 4954, 4950, 5043, 6225, 1388, 1071, 21, 7534, 7529, 5717, 8146, 1112, 10727, 8167, 504, 7249, 7413, 2]
 
-// Module 10725 (InAppNotificationSettingsModal)
+// Module 10726 (InAppNotificationSettingsModal)
 import intl4 from "intl" /* 1112 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import useChannelName from "useChannelName" /* 5717 */;
@@ -12,7 +12,7 @@ import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7529 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7534 */;
 import _mod8146 from "module_8146" /* 8146 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10726 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10727 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;

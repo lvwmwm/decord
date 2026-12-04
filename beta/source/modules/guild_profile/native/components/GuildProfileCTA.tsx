@@ -1,10 +1,10 @@
-// Module ID: 14381
-// Function ID: 14382
+// Module ID: 14382
+// Function ID: 14383
 // Name: GuildProfileCTA
-// Dependencies: [19, 5820, 1071, 1081, 21, 12435, 9494, 5315, 8659, 7877, 12218, 14382, 5137, 7055, 7072, 7089, 8993, 7053, 5699, 1112, 2]
+// Dependencies: [19, 5820, 1071, 1081, 21, 12436, 9495, 5315, 8659, 7877, 12219, 14383, 5137, 7055, 7072, 7089, 8993, 7053, 5699, 1112, 2]
 // Exports: default
 
-// Module 14381 (GuildProfileCTA)
+// Module 14382 (GuildProfileCTA)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -15,7 +15,7 @@ import MemberVerificationAlertActionCreators from "MemberVerificationAlertAction
 import GuildProfileTypes from "GuildProfileTypes" /* 7072 */;
 import transitionToGuild from "transitionToGuild" /* 8659 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8993 */;
-import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12218 */;
+import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12219 */;
 import react_mod from "react" /* 19 */;
 import InviteStore from "InviteStore" /* 5820 */;
 import size from "module_2" /* 2 */;

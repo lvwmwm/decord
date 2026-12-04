@@ -1,7 +1,7 @@
 // Module ID: 16259
 // Function ID: 16260
 // Name: SettingRenderer
-// Dependencies: [32, 109, 19, 17, 2190, 16258, 4972, 12030, 21, 5101, 575, 1187, 6202, 504, 1502, 16260, 1112, 11721, 7110, 16262, 16263, 5692, 7608, 7607, 5115, 7309, 7311, 7596, 5782, 10456, 5317, 5318, 6203, 6173, 2027, 1380, 10457, 6210, 5699, 5665, 16264, 2020, 2]
+// Dependencies: [32, 109, 19, 17, 2190, 16258, 4972, 12031, 21, 5101, 575, 1187, 6202, 504, 1502, 16260, 1112, 11722, 7110, 16262, 16263, 5692, 7608, 7607, 5115, 7309, 7311, 7596, 5782, 10457, 5317, 5318, 6203, 6173, 2027, 1380, 10458, 6210, 5699, 5665, 16264, 2020, 2]
 // Exports: renderSettingItem, renderSettingSearchResultItem, renderSettingSearchResultPlaceholderItem
 
 // Module 16259 (SettingRenderer)
@@ -20,8 +20,8 @@ import GuildIcon from "GuildIcon" /* 7110 */;
 import TableRadioRow from "TableRadioRow" /* 7311 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import FormSwitch from "FormSwitch" /* 7608 */;
-import VolumeSliderDefault from "VolumeSlider" /* 10456 */;
-import ClydeIcon from "ClydeIcon" /* 11721 */;
+import VolumeSliderDefault from "VolumeSlider" /* 10457 */;
+import ClydeIcon from "ClydeIcon" /* 11722 */;
 import SettingRendererUtils from "SettingRendererUtils" /* 16260 */;
 import useHighlightSettingItem from "useHighlightSettingItem" /* 16262 */;
 import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 16263 */;
@@ -32,7 +32,7 @@ import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
 import GuildStore from "GuildStore" /* 4972 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12030 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12031 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

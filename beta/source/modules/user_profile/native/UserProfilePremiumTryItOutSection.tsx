@@ -1,7 +1,7 @@
 // Module ID: 16195
 // Function ID: 16196
 // Name: UserProfilePremiumTryItOutSection
-// Dependencies: [19, 17, 21, 5101, 575, 6437, 16196, 9159, 9753, 16218, 1112, 7219, 16219, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6437, 16196, 9159, 9754, 16218, 1112, 7219, 16219, 2]
 // Exports: default
 
 // Module 16195 (UserProfilePremiumTryItOutSection)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
 import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16196 */;
 import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16218 */;
 import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16219 */;

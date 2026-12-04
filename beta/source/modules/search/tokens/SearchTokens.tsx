@@ -1,19 +1,19 @@
-// Module ID: 13361
-// Function ID: 13362
+// Module ID: 13362
+// Function ID: 13363
 // Name: SearchTokens
-// Dependencies: [32, 4950, 5031, 5043, 5004, 5158, 1388, 13362, 13363, 1071, 2170, 12, 1112, 5717, 5157, 13364, 13365, 7046, 6927, 9005, 13366, 13359, 2]
+// Dependencies: [32, 4950, 5031, 5043, 5004, 5158, 1388, 13363, 13364, 1071, 2170, 12, 1112, 5717, 5157, 13365, 13366, 7046, 6927, 9005, 13367, 13360, 2]
 // Exports: buildCrossDMSearchTokensConfig, getLocalizedAuthorTypeAnswer, getLocalizedHasAnswer, getRandomDateShortcut, isMeAutcompleteAnswer, isSearchFilterTokenType, isValidFilterAnswerForSubmit, rebuildSearchTokenConfigs
 
-// Module 13361 (SearchTokens)
+// Module 13362 (SearchTokens)
 import _modDef12 from "module_12" /* 12 */;
 import intl50 from "intl" /* 1112 */;
 import _modDef2170 from "module_2170" /* 2170 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import useChannelName from "useChannelName" /* 5717 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6927 */;
-import QueryTokenizer from "QueryTokenizer" /* 13359 */;
-import SearchTokensUtils from "SearchTokensUtils" /* 13365 */;
-import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13366 */;
+import QueryTokenizer from "QueryTokenizer" /* 13360 */;
+import SearchTokensUtils from "SearchTokensUtils" /* 13366 */;
+import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13367 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
@@ -21,8 +21,8 @@ import RelationshipStore from "RelationshipStore" /* 5043 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import StreamerModeStore from "StreamerModeStore" /* 5158 */;
 import UserStore from "UserStore" /* 1388 */;
-import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13362 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13363 */;
+import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13363 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13364 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -252,7 +252,7 @@ function isValidChannelAutocomplete(token, items) {
       const substr = str.substring(1, str.length - 1);
       replaced = substr.replaceAll(/\\(.)/g, (arg0, arg1) => arg1);
     }
-    obj2 = replaced(13364);
+    obj2 = replaced(13365);
     if (obj2.isGuildLikeSearchContext(items)) {
       let allThreadsForGuild;
       const guildId = items.guildId;

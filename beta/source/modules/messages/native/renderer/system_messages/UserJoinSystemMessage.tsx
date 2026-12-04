@@ -1,18 +1,18 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 14449
+// Function ID: 14450
 // Name: UserJoinSystemMessage
-// Dependencies: [4950, 4972, 1071, 12067, 14438, 1112, 14439, 10665, 14449, 14450, 12544, 2]
+// Dependencies: [4950, 4972, 1071, 12068, 14439, 1112, 14440, 10666, 14450, 14451, 12545, 2]
 // Exports: createUserJoinSystemMessage
 
-// Module 14448 (UserJoinSystemMessage)
+// Module 14449 (UserJoinSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 10665 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12067 */;
-import WelcomeCTAUtils from "WelcomeCTAUtils" /* 12544 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14438 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 14449 */;
-import transformSticker2 from "transformSticker" /* 14450 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 10666 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
+import WelcomeCTAUtils from "WelcomeCTAUtils" /* 12545 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 14450 */;
+import transformSticker2 from "transformSticker" /* 14451 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ export function createUserJoinSystemMessage(message) {
     if (null == actor) {
       const obj5 = { content: intl3.formatToParts(intl5.t.EAkHd2, obj2) };
       intl3 = tmp23(1112).intl;
-      const merged = Object.assign(tmp26(14439)(message));
+      const merged = Object.assign(tmp26(14440)(message));
       obj6 = obj5;
     } else {
       const tmp23Result = useAuthorWithProcessedColor;
@@ -57,7 +57,7 @@ export function createUserJoinSystemMessage(message) {
       prop = tmp23(1112).t["x6G/Rr"];
       obj8 = { userId: actor.id, message: message2, author: userAuthorWithProcessedColor, roleStyle };
       const merged1 = Object.assign(obj2);
-      const merged2 = Object.assign(tmp26(14439)(message));
+      const merged2 = Object.assign(tmp26(14440)(message));
     }
     return obj6;
   } else {
@@ -90,7 +90,7 @@ export function createUserJoinSystemMessage(message) {
     obj11 = { username: messageAuthorWithProcessedColor1.nick, usernameOnClick: formatUsernameOnClickDefault(obj12) };
     obj12 = { message, author: messageAuthorWithProcessedColor1, roleStyle: tmp };
     intl2 = tmp2(1112).intl;
-    const merged3 = Object.assign(tmp6(14439)(message));
+    const merged3 = Object.assign(tmp6(14440)(message));
     return obj10;
   }
 }

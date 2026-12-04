@@ -1,27 +1,27 @@
-// Module ID: 13784
-// Function ID: 13785
+// Module ID: 13785
+// Function ID: 13786
 // Name: AppleIllocon
-// Dependencies: [19, 21, 13785, 13786, 13787, 7319, 5788, 2]
+// Dependencies: [19, 21, 13786, 13787, 13788, 7319, 5788, 2]
 // Exports: AppleIllocon
 
-// Module 13784 (AppleIllocon)
+// Module 13785 (AppleIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import react_native from "react-native" /* 7319 */;
-import _modDef13785 from "module_13785" /* 13785 */;
 import _modDef13786 from "module_13786" /* 13786 */;
 import _modDef13787 from "module_13787" /* 13787 */;
+import _modDef13788 from "module_13788" /* 13788 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13785 };
+let obj2 = { uri: _modDef13786 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13786 };
-({ uri: _modDef13786 });
-obj[3] = { uri: _modDef13787 };
+obj[2] = { uri: _modDef13787 };
 ({ uri: _modDef13787 });
+obj[3] = { uri: _modDef13788 };
+({ uri: _modDef13788 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppleIllocon.native.tsx");
 

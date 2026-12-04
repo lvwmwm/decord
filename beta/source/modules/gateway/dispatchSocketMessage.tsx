@@ -1,10 +1,10 @@
-// Module ID: 15212
-// Function ID: 15213
+// Module ID: 15213
+// Function ID: 15214
 // Name: dispatchSocketMessage
-// Dependencies: [109, 4954, 10427, 1407, 4950, 5013, 1388, 5749, 2179, 2180, 3, 6073, 15184, 15169, 9, 504, 15213, 1234, 15214, 8325, 15230, 15316, 572, 1410, 12, 8247, 2107, 1396, 5021, 11781, 5683, 15318, 5864, 7672, 6192, 6446, 5883, 6453, 8486, 2106, 15319, 2]
+// Dependencies: [109, 4954, 10428, 1407, 4950, 5013, 1388, 5749, 2179, 2180, 3, 6073, 15185, 15170, 9, 504, 15214, 1234, 15215, 8325, 15231, 15317, 572, 1410, 12, 8247, 2107, 1396, 5021, 11782, 5683, 15319, 5864, 7672, 6192, 6446, 5883, 6453, 8486, 2106, 15320, 2]
 // Exports: default
 
-// Module 15212 (dispatchSocketMessage)
+// Module 15213 (dispatchSocketMessage)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import _modDef12 from "module_12" /* 12 */;
@@ -16,19 +16,19 @@ import UserActionCreatorsAll from "UserActionCreators" /* 6192 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6446 */;
 import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7672 */;
 import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8247 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15169 */;
-import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15213 */;
-import isUserSettingsOpen from "isUserSettingsOpen" /* 15318 */;
-import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15319 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15170 */;
+import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15214 */;
+import isUserSettingsOpen from "isUserSettingsOpen" /* 15319 */;
+import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15320 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 10427 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 10428 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import UserStore from "UserStore" /* 1388 */;
 import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import ActionBatcher_mod from "ActionBatcher" /* 15184 */;
+import ActionBatcher_mod from "ActionBatcher" /* 15185 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -775,9 +775,9 @@ defineSimpleDispatch(["EXPERIMENT_SESSION_OVERRIDE_DELETE"], (experimentName) =>
 });
 defineSimpleDispatch(["RESUMED"], () => {
   let obj;
-  const localPresenceState = obj(15169).localPresenceState;
+  const localPresenceState = obj(15170).localPresenceState;
   localPresenceState.forceUpdate();
-  const localVoiceState = obj(15169).localVoiceState;
+  const localVoiceState = obj(15170).localVoiceState;
   localVoiceState.forceUpdate();
   obj = { type: "CONNECTION_RESUMED" };
   const obj2 = DispatcherDefault;
@@ -2018,8 +2018,8 @@ defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
   let obj3;
   const obj = { type: "SAVED_MESSAGE_CREATE", savedMessage: obj2.savedMessageCreateObjectToClient(body), messages: obj3.getSavedMessagesRawMessages(items) };
   items = [body];
-  obj2 = obj(11781);
-  obj3 = obj(11781);
+  obj2 = obj(11782);
+  obj3 = obj(11782);
   const obj4 = DispatcherDefault;
   const dispatchResult = obj4.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -2032,7 +2032,7 @@ defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
 defineSimpleDispatch(["SAVED_MESSAGE_DELETE"], (channelId) => {
   let obj2;
   const obj = { type: "SAVED_MESSAGE_DELETE", savedMessageData: obj2.savedMessageDeleteObjectToClient(channelId) };
-  obj2 = obj(11781);
+  obj2 = obj(11782);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -3160,7 +3160,7 @@ defineSimpleDispatch(["NOTIFICATION_SETTINGS_UPDATE"], (flags) => {
   }
   let result;
   if (null != prop) {
-    const obj = obj2(15214);
+    const obj = obj2(15215);
     result = obj.b64ToDeclarativeSettingsProto(flags.declarative_settings_proto);
   }
   obj2 = { type: "NOTIFICATION_SETTINGS_UPDATE", settings: { flags: flags.flags, declarativeSettings: result } };

@@ -1,14 +1,14 @@
 // Module ID: 16240
 // Function ID: 16241
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 6434, 1388, 21, 5101, 575, 6437, 6438, 504, 16129, 9497, 6367, 16241, 6202, 7110, 9860, 5315, 16243, 2121, 16244, 2]
+// Dependencies: [19, 17, 6434, 1388, 21, 5101, 575, 6437, 6438, 504, 16129, 9498, 6367, 16241, 6202, 7110, 9861, 5315, 16243, 2121, 16244, 2]
 // Exports: default
 
 // Module 16240 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9497 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9860 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9498 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9861 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;

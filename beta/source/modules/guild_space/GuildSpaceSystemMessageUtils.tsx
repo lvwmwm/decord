@@ -1,15 +1,15 @@
-// Module ID: 10672
-// Function ID: 10673
+// Module ID: 10673
+// Function ID: 10674
 // Name: GuildSpaceSystemMessageUtils
-// Dependencies: [5044, 1388, 10673, 10674, 6865, 1112, 5021, 10675, 2]
+// Dependencies: [5044, 1388, 10674, 10675, 6865, 1112, 5021, 10676, 2]
 // Exports: stringifyGuildSpaceSystemMessage
 
-// Module 10672 (GuildSpaceSystemMessageUtils)
+// Module 10673 (GuildSpaceSystemMessageUtils)
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5021 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10673 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10674 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10675 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10674 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10675 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10676 */;
 import MessageRecord from "MessageRecord" /* 5044 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;

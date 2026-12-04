@@ -1,7 +1,7 @@
 // Module ID: 17962
 // Function ID: 17963
 // Name: BoostProgressBarCoachmark
-// Dependencies: [19, 17, 4947, 21, 5101, 8632, 1112, 2899, 5226, 9626, 2]
+// Dependencies: [19, 17, 4947, 21, 5101, 8632, 1112, 2899, 5226, 9627, 2]
 // Exports: default
 
 // Module 17962 (BoostProgressBarCoachmark)
@@ -66,7 +66,7 @@ export default function BoostProgressBarCoachmark(guild) {
     intl3 = intl4.intl;
     return obj;
   }, items2);
-  let obj = guild(9626);
+  let obj = guild(9627);
   const coachmark = obj.useCoachmark(targetRef, memo);
   return null;
 };

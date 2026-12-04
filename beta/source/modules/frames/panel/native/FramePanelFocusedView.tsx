@@ -1,11 +1,11 @@
 // Module ID: 19509
 // Function ID: 19510
 // Name: FramePanelFocusedView
-// Dependencies: [19, 6994, 6995, 5727, 21, 504, 19490, 19506, 19510, 19511, 19513, 10055, 19002, 18695, 16022, 19515, 19516, 2]
+// Dependencies: [19, 6994, 6995, 5727, 21, 504, 19490, 19506, 19510, 19511, 19513, 10056, 19002, 18695, 16022, 19515, 19516, 2]
 
 // Module 19509 (FramePanelFocusedView)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
 import FrameRenderTargetDefault from "FrameRenderTarget" /* 18695 */;
 import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19002 */;
 import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 19490 */;

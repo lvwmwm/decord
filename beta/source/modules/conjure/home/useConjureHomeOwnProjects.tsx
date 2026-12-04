@@ -1,11 +1,11 @@
-// Module ID: 14337
-// Function ID: 14338
+// Module ID: 14338
+// Function ID: 14339
 // Name: useConjureHomeOwnProjects
-// Dependencies: [7717, 6992, 504, 14338, 7718, 14339, 2]
+// Dependencies: [7717, 6992, 504, 14339, 7718, 14340, 2]
 // Exports: default, useConjureProjectsByActivity
 
-// Module 14337 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14338 */;
+// Module 14338 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14339 */;
 import ConjureChatStore from "ConjureChatStore" /* 7717 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;

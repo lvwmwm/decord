@@ -1,7 +1,7 @@
 // Module ID: 16592
 // Function ID: 16593
 // Name: BountiesScrollPromptFooter
-// Dependencies: [19, 17, 5102, 6929, 21, 5101, 575, 5311, 5314, 504, 1630, 1655, 5228, 16593, 16594, 9632, 2]
+// Dependencies: [19, 17, 5102, 6929, 21, 5101, 575, 5311, 5314, 504, 1630, 1655, 5228, 16593, 16594, 9633, 2]
 // Exports: default
 
 // Module 16592 (BountiesScrollPromptFooter)
@@ -13,7 +13,7 @@ import _modDef1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import timingPresets from "timingPresets" /* 5314 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9632 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9633 */;
 import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16593 */;
 import useVisibilityTransition from "useVisibilityTransition" /* 16594 */;
 import react from "react" /* 19 */;

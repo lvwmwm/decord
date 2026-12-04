@@ -1,21 +1,21 @@
-// Module ID: 14288
-// Function ID: 14289
+// Module ID: 14289
+// Function ID: 14290
 // Name: GameProfileSimilarGames
-// Dependencies: [19, 17, 8849, 21, 575, 5101, 8804, 8812, 8807, 1112, 8854, 14254, 14253, 14260, 14289, 1496, 7540, 14233, 2]
+// Dependencies: [19, 17, 8849, 21, 575, 5101, 8804, 8812, 8807, 1112, 8854, 14255, 14254, 14261, 14290, 1496, 7540, 14234, 2]
 // Exports: default
 
-// Module 14288 (GameProfileSimilarGames)
+// Module 14289 (GameProfileSimilarGames)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import GameProfileConstants from "GameProfileConstants" /* 8849 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 14233 */;
-import GameProfileSectionDefault from "GameProfileSection" /* 14253 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14254 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14260 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 14289 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 14234 */;
+import GameProfileSectionDefault from "GameProfileSection" /* 14254 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14255 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14261 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 14290 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -107,7 +107,7 @@ let closure_15 = react.memo(function GameProfileSimilarGameSkeleton(cardWidth) {
 let closure_16 = react.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   cardWidth = cardWidth.cardWidth;
   const tmp = closure_11();
-  const GameProfileSectionSkeleton = cardWidth(14253).GameProfileSectionSkeleton;
+  const GameProfileSectionSkeleton = cardWidth(14254).GameProfileSectionSkeleton;
   ({ contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, arg1) => <closure_15 key={arg1} animationDelayMs={arg1 * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
   GameProfileSkeletonCardRowDefault;
   return <GameProfileSectionSkeleton style={tmp.container} headerStyle={tmp.header} showViewAllSkeleton={false} skeletonTitleWidth={124}>{null}</GameProfileSectionSkeleton>;

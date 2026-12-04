@@ -1,12 +1,12 @@
 // Module ID: 17413
 // Function ID: 17414
 // Name: DevToolsGuildTagBadgesModal
-// Dependencies: [19, 21, 9105, 7413, 9062, 11477, 17414, 2]
+// Dependencies: [19, 21, 9105, 7413, 9062, 11478, 17414, 2]
 
 // Module 17413 (DevToolsGuildTagBadgesModal)
 import Fragment from "Fragment" /* 21 */;
 import HeaderShared from "HeaderShared" /* 9062 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 11477 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 11478 */;
 import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17414 */;
 import react from "react" /* 19 */;
 import NativeStackView from "NativeStackView" /* 9105 */;

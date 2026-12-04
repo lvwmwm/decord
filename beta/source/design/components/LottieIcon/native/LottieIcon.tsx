@@ -1,10 +1,10 @@
-// Module ID: 9506
-// Function ID: 9507
+// Module ID: 9507
+// Function ID: 9508
 // Name: LottieIcon
 // Dependencies: [19, 17, 21, 575, 7351, 5115, 5665, 5687, 2]
 // Exports: LottieIcon
 
-// Module 9506 (LottieIcon)
+// Module 9507 (LottieIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,26 +1,26 @@
-// Module ID: 14896
-// Function ID: 14897
+// Module ID: 14897
+// Function ID: 14898
 // Name: HoldingGemSpotIllustration
-// Dependencies: [19, 21, 14897, 14898, 14899, 7319, 5788, 2]
+// Dependencies: [19, 21, 14898, 14899, 14900, 7319, 5788, 2]
 // Exports: HoldingGemSpotIllustration
 
-// Module 14896 (HoldingGemSpotIllustration)
+// Module 14897 (HoldingGemSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7319 */;
-import _modDef14897 from "module_14897" /* 14897 */;
 import _modDef14898 from "module_14898" /* 14898 */;
 import _modDef14899 from "module_14899" /* 14899 */;
+import _modDef14900 from "module_14900" /* 14900 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14897 };
+let obj2 = { uri: _modDef14898 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14898 };
+let obj3 = { uri: _modDef14899 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14899 };
-({ uri: _modDef14899 });
+obj[3] = { uri: _modDef14900 };
+({ uri: _modDef14900 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HoldingGemSpotIllustration.native.tsx");
 

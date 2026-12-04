@@ -1,9 +1,9 @@
-// Module ID: 12575
-// Function ID: 12576
+// Module ID: 12576
+// Function ID: 12577
 // Name: BanConfirm
-// Dependencies: [32, 19, 17, 4972, 1388, 21, 1112, 1088, 5101, 575, 5676, 9858, 504, 7049, 5788, 12576, 5692, 5157, 7309, 7311, 7498, 5699, 2]
+// Dependencies: [32, 19, 17, 4972, 1388, 21, 1112, 1088, 5101, 575, 5676, 9859, 504, 7049, 5788, 12577, 5692, 5157, 7309, 7311, 7498, 5699, 2]
 
-// Module 12575 (BanConfirm)
+// Module 12576 (BanConfirm)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1112 */;

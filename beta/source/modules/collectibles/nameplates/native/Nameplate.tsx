@@ -1,10 +1,10 @@
-// Module ID: 9537
-// Function ID: 9538
+// Module ID: 9538
+// Function ID: 9539
 // Name: Nameplate
-// Dependencies: [19, 5102, 21, 5101, 504, 5310, 1655, 5311, 2111, 9538, 5656, 5788, 2]
+// Dependencies: [19, 5102, 21, 5101, 504, 5310, 1655, 5311, 2111, 9539, 5656, 5788, 2]
 // Exports: default
 
-// Module 9537 (Nameplate)
+// Module 9538 (Nameplate)
 import _mod1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import react from "react" /* 19 */;
@@ -105,7 +105,7 @@ function NameplateInner(isFocused) {
   const animatedStyle = tmpResult.useAnimatedStyle(NameplateTsx1);
   const tmpResult3 = tmp(2111);
   const backgroundGradientColors = tmpResult3.getBackgroundGradientColors(nameplate.palette, tmp6);
-  const tmpResult4 = tmp(9538);
+  const tmpResult4 = tmp(9539);
   const nameplateAssets = tmpResult4.getNameplateAssets(nameplate);
   let str = nameplateAssets.staticImageUrl;
   let tmp15 = true === flag7;

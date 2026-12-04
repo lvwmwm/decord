@@ -1,7 +1,7 @@
 // Module ID: 17964
 // Function ID: 17965
 // Name: useGuildPowerupsCoachmark
-// Dependencies: [19, 5102, 4972, 8356, 1071, 4947, 1082, 21, 5101, 575, 504, 5310, 10428, 13567, 13549, 17965, 13533, 13575, 1112, 2899, 13577, 17966, 13574, 8359, 17967, 17968, 17969, 13608, 17970, 9626, 2]
+// Dependencies: [19, 5102, 4972, 8356, 1071, 4947, 1082, 21, 5101, 575, 504, 5310, 10429, 13568, 13550, 17965, 13534, 13576, 1112, 2899, 13578, 17966, 13575, 8359, 17967, 17968, 17969, 13609, 17970, 9627, 2]
 // Exports: default
 
 // Module 17964 (useGuildPowerupsCoachmark)
@@ -9,9 +9,9 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13574 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13575 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13577 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13575 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13576 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13578 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import GuildStore from "GuildStore" /* 4972 */;

@@ -1,7 +1,7 @@
 // Module ID: 19648
 // Function ID: 19649
 // Name: VoicePanelConnectButton
-// Dependencies: [19, 4950, 21, 5101, 575, 11848, 19564, 504, 1112, 6891, 6907, 7892, 6855, 6106, 19649, 19652, 19653, 14771, 19647, 5692, 2]
+// Dependencies: [19, 4950, 21, 5101, 575, 11849, 19564, 504, 1112, 6891, 6907, 7892, 6855, 6106, 19649, 19652, 19653, 14772, 19647, 5692, 2]
 // Exports: default
 
 // Module 19648 (VoicePanelConnectButton)
@@ -11,7 +11,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import useAlertStore from "useAlertStore" /* 6106 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7892 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14771 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14772 */;
 import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19649 */;
 import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19652 */;
 import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19653 */;

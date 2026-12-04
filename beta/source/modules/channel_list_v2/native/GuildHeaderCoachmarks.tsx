@@ -1,7 +1,7 @@
 // Module ID: 17953
 // Function ID: 17954
 // Name: GuildHeaderCoachmarks
-// Dependencies: [32, 19, 5033, 1071, 4947, 21, 504, 17954, 13567, 17961, 13560, 13561, 4934, 9619, 13557, 17962, 17963, 2]
+// Dependencies: [32, 19, 5033, 1071, 4947, 21, 504, 17954, 13568, 17961, 13561, 13562, 4934, 9620, 13558, 17962, 17963, 2]
 // Exports: default
 
 // Module 17953 (GuildHeaderCoachmarks)
@@ -32,11 +32,11 @@ export default function GuildHeaderCoachmarks(arg0) {
   const obj = guild(504);
   const stateFromStores = obj.useStateFromStores(items, () => PermissionStore.can(Permissions.MANAGE_GUILD, guild), items1);
   stateFromStores(17954)(guild.id);
-  const tmp6 = stateFromStores(13567)(guild.id);
+  const tmp6 = stateFromStores(13568)(guild.id);
   const tmp7 = stateFromStores(17961)();
-  const tmp8 = stateFromStores(13560)(guild.id);
+  const tmp8 = stateFromStores(13561)(guild.id);
   const items2 = [stateFromStores, guild.premiumProgressBarEnabled];
-  const tmp9 = stateFromStores(13561)();
+  const tmp9 = stateFromStores(13562)();
   const memo = react.useMemo(() => {
     const items = [];
     const tmp = stateFromStores && !guild.premiumProgressBarEnabled;
@@ -45,13 +45,13 @@ export default function GuildHeaderCoachmarks(arg0) {
     }
     return items;
   }, items2);
-  const obj2 = guild(9619);
+  const obj2 = guild(9620);
   const obj3 = { groupName: constants.GUILD_HEADER_TOOLTIPS };
   [tmp14, tmp15] = obj2.useSelectedDismissibleContent(memo, obj3);
   _slicedToArray(obj2.useSelectedDismissibleContent(memo, obj3), 2);
   let tmp17 = false === tmp6;
-  const useBoostToUnlockCoachmarkDCF = guild(13557).useBoostToUnlockCoachmarkDCF;
-  guild(13557);
+  const useBoostToUnlockCoachmarkDCF = guild(13558).useBoostToUnlockCoachmarkDCF;
+  guild(13558);
   const tmp11 = constants;
   const tmp12 = _slicedToArray;
   if (tmp17) {

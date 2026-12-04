@@ -1,10 +1,10 @@
-// Module ID: 11711
-// Function ID: 11712
+// Module ID: 11712
+// Function ID: 11713
 // Name: WishlistBannerUtils
-// Dependencies: [19, 1112, 11174, 7646, 2]
+// Dependencies: [19, 1112, 11175, 7646, 2]
 // Exports: getBannerMode, useWishlistBannerConfig
 
-// Module 11711 (WishlistBannerUtils)
+// Module 11712 (WishlistBannerUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1112 */;
 import size from "module_2" /* 2 */;

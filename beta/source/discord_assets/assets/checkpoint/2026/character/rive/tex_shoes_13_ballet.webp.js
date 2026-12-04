@@ -1,8 +1,8 @@
-// Module ID: 12886
-// Function ID: 12887
+// Module ID: 12887
+// Function ID: 12888
 // Dependencies: [2]
 
-// Module 12886
+// Module 12887
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_shoes_13_ballet.webp.js");

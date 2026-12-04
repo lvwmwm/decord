@@ -1,7 +1,7 @@
 // Module ID: 7870
 // Function ID: 7871
 // Name: MaskedLinkUtils
-// Dependencies: [7871, 4950, 4972, 7872, 6449, 5043, 5004, 1071, 2070, 6104, 1112, 1257, 7873, 7041, 7874, 7876, 5776, 14779, 14783, 7133, 14784, 14786, 2]
+// Dependencies: [7871, 4950, 4972, 7872, 6449, 5043, 5004, 1071, 2070, 6104, 1112, 1257, 7873, 7041, 7874, 7876, 5776, 14780, 14784, 7133, 14785, 14787, 2]
 // Exports: handleClick, isLinkTrusted
 
 // Module 7870 (MaskedLinkUtils)
@@ -244,7 +244,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
       if (preventDefault != null) {
         preventDefault.preventDefault();
       }
-      const tmpResult11 = tmp(14779);
+      const tmpResult11 = tmp(14780);
       tmpResult11.show(tmp6);
       onCancel();
     } else {
@@ -277,8 +277,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         }
         if (!("http:" === protocol || "https:" === protocol)) {
           const obj8 = { url: tmp6, trustUrl: require("MaskedLinkActionCreators").trustProtocol, onConfirm: handleConfirm, onCancel, isProtocol: true, contextKey };
-          const show2 = tmp(14784).show;
-          tmp(14784);
+          const show2 = tmp(14785).show;
+          tmp(14785);
           show2(obj8);
         } else {
           const tmp52Result = require("MarkupLinkRule");
@@ -288,8 +288,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
             displayTarget = punycodeLinkResult.displayTarget;
           }
           const obj10 = { url: displayTarget, trustUrl: require("MaskedLinkActionCreators").trustDomain, onConfirm: handleConfirm, onCancel, isProtocol: false, contextKey };
-          const show = tmp(14784).show;
-          tmp(14784);
+          const show = tmp(14785).show;
+          tmp(14785);
           show(obj10);
         }
       }

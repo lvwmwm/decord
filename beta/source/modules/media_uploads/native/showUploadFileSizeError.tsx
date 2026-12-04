@@ -1,10 +1,10 @@
-// Module ID: 10124
-// Function ID: 10125
+// Module ID: 10125
+// Function ID: 10126
 // Name: showUploadFileSizeError
-// Dependencies: [1194, 1388, 1071, 5106, 1390, 2110, 10125, 6071, 10126, 10127, 8187, 8195, 9644, 1091, 6438, 1112, 5856, 8186, 6104, 2]
+// Dependencies: [1194, 1388, 1071, 5106, 1390, 2110, 10126, 6071, 10127, 10128, 8187, 8195, 9645, 1091, 6438, 1112, 5856, 8186, 6104, 2]
 // Exports: default
 
-// Module 10124 (showUploadFileSizeError)
+// Module 10125 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1112 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
@@ -16,10 +16,10 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import UploadUtils from "UploadUtils" /* 8186 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 8195 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10125 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10126 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10127 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10126 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10127 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10128 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;

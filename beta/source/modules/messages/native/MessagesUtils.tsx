@@ -1,7 +1,7 @@
 // Module ID: 9147
 // Function ID: 9148
 // Name: messages/MessagesUtils
-// Dependencies: [32, 5, 9148, 8360, 4950, 5013, 6857, 6449, 6039, 5033, 6990, 1388, 8283, 1071, 6461, 6453, 2119, 8874, 9149, 7183, 5020, 5783, 1112, 5805, 9150, 2110, 5683, 5045, 5317, 5318, 7089, 8172, 8174, 6071, 7596, 6859, 11, 5782, 12081, 9, 12, 1380, 1628, 14128, 1257, 12075, 8303, 6932, 6842, 9953, 12047, 8242, 6458, 5021, 10673, 2]
+// Dependencies: [32, 5, 9148, 8360, 4950, 5013, 6857, 6449, 6039, 5033, 6990, 1388, 8283, 1071, 6461, 6453, 2119, 8874, 9149, 7183, 5020, 5783, 1112, 5805, 9150, 2110, 5683, 5045, 5317, 5318, 7089, 8172, 8174, 6071, 7596, 6859, 11, 5782, 12082, 9, 12, 1380, 1628, 14129, 1257, 12076, 8303, 6932, 6842, 9954, 12048, 8242, 6458, 5021, 10674, 2]
 // Exports: canAddNewReactions, clearRows, findMessageIndex, findMessageIndexInRows, getChatRef, getLongPressSelectedMedia, getMessageAuthorMemberUserIds, getVoiceChannelIdChangedAuthorIds, getVoiceStateChannelSummaryFromVoiceStates, handleAddOrRemoveReaction, handleCopyLinkForumPost, handleFirstLayout, handleLongPressSticker, handleMediaPlayFinishedAnalytics, handleMessageVisibilityChanged, handleTapNavBar, handleTapTableView, handleToggleFollowForumPost, handleVisibleMessagesChange, isLoadingAtTop, jumpToPresent, loadMoreAfter, loadMoreBefore, maybeRescrollToMessageId, recordTimings, scrollToBottom, scrollToMessageIdWithRescroll, scrollToNewMessages, scrollToRelativeOffset, scrollToTop, scrollToTopMessage, shouldJumpToOriginalPost, startOrCancelChannelLatestMessagesLoad, syncMessageDisplay, toObscuredMedia
 
 // Module 9147 (messages/MessagesUtils)
@@ -37,12 +37,12 @@ import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8874 
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9148 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9149 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9150 */;
-import QuestActionCreators from "QuestActionCreators" /* 9953 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10673 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12047 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12075 */;
-import computeScrollData from "computeScrollData" /* 12081 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14128 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10674 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12048 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12076 */;
+import computeScrollData from "computeScrollData" /* 12082 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14129 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8360 */;

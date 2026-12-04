@@ -1,7 +1,7 @@
 // Module ID: 20177
 // Function ID: 20178
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5102, 4972, 20173, 1071, 21, 5101, 575, 7367, 1496, 5331, 1655, 1257, 6071, 8917, 6210, 5692, 11235, 1187, 12111, 5699, 1112, 2]
+// Dependencies: [32, 19, 17, 5102, 4972, 20173, 1071, 21, 5101, 575, 7367, 1496, 5331, 1655, 1257, 6071, 8917, 6210, 5692, 11236, 1187, 12112, 5699, 1112, 2]
 // Exports: default
 
 // Module 20177 (GuildSettingsRoleTemplate)
@@ -13,7 +13,7 @@ import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5331 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12111 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12112 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -43,7 +43,7 @@ let tmp2;
 let unpackModuleId;
 const _mod1655 = tmp11(1655);
 const _modDef8917 = tmp2(8917);
-const PaginationDefault = tmp2(11235);
+const PaginationDefault = tmp2(11236);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: hasOwnProperty, Dimensions, ScrollView: metroRequire } = react_native);
 ({ PermissionTemplateTypes: c9, PermissionTemplates: c10, DEFAULT_TEMPLATE_TYPE: unpackModuleId } = GuildSettingsRoleConstants);

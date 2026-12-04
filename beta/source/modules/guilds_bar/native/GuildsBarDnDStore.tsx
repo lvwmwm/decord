@@ -37,7 +37,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: true,
+    windowSize: 60000,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "type" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;

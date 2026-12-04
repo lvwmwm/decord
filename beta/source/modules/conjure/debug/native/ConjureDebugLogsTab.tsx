@@ -1,7 +1,7 @@
 // Module ID: 18975
 // Function ID: 18976
 // Name: ConjureDebugLogsTab
-// Dependencies: [32, 19, 17, 7757, 21, 5101, 575, 18976, 9875, 7616, 5692, 18969, 1112, 4284, 6210, 6203, 1630, 504, 8675, 18977, 8676, 7464, 18979, 18980, 7540, 2]
+// Dependencies: [32, 19, 17, 7757, 21, 5101, 575, 18976, 9876, 7616, 5692, 18969, 1112, 4284, 6210, 6203, 1630, 504, 8675, 18977, 8676, 7464, 18979, 18980, 7540, 2]
 // Exports: default
 
 // Module 18975 (ConjureDebugLogsTab)
@@ -68,7 +68,7 @@ let closure_11 = react.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    ChevronSmallRightIcon = tmp3(9875).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp3(9876).ChevronSmallDownIcon;
     tmp6 = tmp3;
   } else {
     ChevronSmallRightIcon = tmp3(7616).ChevronSmallRightIcon;

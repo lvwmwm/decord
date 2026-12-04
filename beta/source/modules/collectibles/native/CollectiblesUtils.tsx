@@ -1,10 +1,10 @@
-// Module ID: 11304
-// Function ID: 11305
+// Module ID: 11305
+// Function ID: 11306
 // Name: collectibles/CollectiblesUtils
-// Dependencies: [1071, 6383, 2187, 9162, 6381, 2175, 6380, 6445, 11305, 2]
+// Dependencies: [1071, 6383, 2187, 9162, 6381, 2175, 6380, 6445, 11306, 2]
 // Exports: createOrbProfileBadge, extractPriceByPurchaseTypes, filterGPlaySyncedCategories, filterHiddenCategories, getCollectibleGoogleSkuId, getFormattedPriceForCollectiblesProduct, getGoogleSkuIds, isGPlaySynced
 
-// Module 11304 (collectibles/CollectiblesUtils)
+// Module 11305 (collectibles/CollectiblesUtils)
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
@@ -12,7 +12,7 @@ import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6380 */;
 import PriceUtils from "PriceUtils" /* 6383 */;
 import types from "types" /* 6445 */;
 import IAPStoreDefault from "IAPStore" /* 9162 */;
-import _modDef11305 from "module_11305" /* 11305 */;
+import _modDef11306 from "module_11306" /* 11306 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -276,6 +276,6 @@ export function filterHiddenCategories(result2) {
   });
 }
 export function createOrbProfileBadge() {
-  const obj = { id: types.OrbBadges.ORB_PROFILE_BADGE, icon: types.OrbBadges.ORB_PROFILE_BADGE, iconSrc: _modDef11305, description: "", isPreviewMode: true };
+  const obj = { id: types.OrbBadges.ORB_PROFILE_BADGE, icon: types.OrbBadges.ORB_PROFILE_BADGE, iconSrc: _modDef11306, description: "", isPreviewMode: true };
   return obj;
 }

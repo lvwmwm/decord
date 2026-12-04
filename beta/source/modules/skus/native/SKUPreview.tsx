@@ -1,10 +1,10 @@
-// Module ID: 11224
-// Function ID: 11225
+// Module ID: 11225
+// Function ID: 11226
 // Name: SKUPreview
-// Dependencies: [19, 17, 6373, 1071, 21, 5101, 11225, 575, 9489, 9524, 2114, 9475, 9526, 11228, 11230, 11231, 5665, 5262, 1256, 2]
+// Dependencies: [19, 17, 6373, 1071, 21, 5101, 11226, 575, 9490, 9525, 2114, 9476, 9527, 11229, 11231, 11232, 5665, 5262, 1256, 2]
 // Exports: default
 
-// Module 11224 (SKUPreview)
+// Module 11225 (SKUPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,10 +13,10 @@ import GlobalUtils from "GlobalUtils" /* 1256 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import useToken from "useToken" /* 5665 */;
 import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6373 */;
-import useShopProductItems from "useShopProductItems" /* 9489 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 11225 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11228 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11231 */;
+import useShopProductItems from "useShopProductItems" /* 9490 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 11226 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11229 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11232 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(11225).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(11226).DEFAULT_ITEM_SIZE;
   }
   const items = [sku];
   const memo = react.useMemo(() => closure_5(sku), items);

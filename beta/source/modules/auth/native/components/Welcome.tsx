@@ -1,7 +1,7 @@
 // Module ID: 17730
 // Function ID: 17731
 // Name: Welcome
-// Dependencies: [19, 17, 17731, 5718, 8305, 1407, 5820, 10492, 1071, 7925, 5834, 21, 5101, 575, 13725, 1112, 38, 1187, 5157, 5692, 5788, 14579, 7367, 15332, 1502, 1630, 504, 17732, 5662, 8308, 1257, 510, 6897, 5680, 17733, 17727, 1503, 6921, 5699, 5162, 5655, 12637, 2]
+// Dependencies: [19, 17, 17731, 5718, 8305, 1407, 5820, 10493, 1071, 7925, 5834, 21, 5101, 575, 13726, 1112, 38, 1187, 5157, 5692, 5788, 14580, 7367, 15332, 1502, 1630, 504, 17732, 5662, 8308, 1257, 510, 6897, 5680, 17733, 17727, 1503, 6921, 5699, 5162, 5655, 12638, 2]
 // Exports: default
 
 // Module 17730 (Welcome)
@@ -18,8 +18,8 @@ import Constants2 from "Constants" /* 5834 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7925 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8308 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13725 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14579 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13726 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14580 */;
 import AssetRegistry from "AssetRegistry" /* 15332 */;
 import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17727 */;
 import react_mod from "react" /* 19 */;
@@ -29,7 +29,7 @@ import ExperimentStore from "ExperimentStore" /* 5718 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 8305 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import InviteStore from "InviteStore" /* 5820 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 10492 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 10493 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

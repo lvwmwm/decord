@@ -1,7 +1,7 @@
 // Module ID: 20213
 // Function ID: 20214
 // Name: InviteEmpty
-// Dependencies: [19, 21, 8625, 11503, 20214, 11502, 5108, 5788, 2]
+// Dependencies: [19, 21, 8625, 11504, 20214, 11503, 5108, 5788, 2]
 // Exports: InviteEmpty, getInviteEmptySource, useInviteEmptySource
 
 // Module 20213 (InviteEmpty)

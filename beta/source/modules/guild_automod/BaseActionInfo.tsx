@@ -1,7 +1,7 @@
 // Module ID: 20016
 // Function ID: 20017
 // Name: BaseActionInfo
-// Dependencies: [4950, 5043, 1388, 12588, 5015, 1112, 5717, 2]
+// Dependencies: [4950, 5043, 1388, 12589, 5015, 1112, 5717, 2]
 // Exports: getBaseActionInfo
 
 // Module 20016 (BaseActionInfo)
@@ -11,7 +11,7 @@ import useChannelName from "useChannelName" /* 5717 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
-import Constants from "Constants" /* 12588 */;
+import Constants from "Constants" /* 12589 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

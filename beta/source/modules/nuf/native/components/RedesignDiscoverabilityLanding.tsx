@@ -1,7 +1,7 @@
 // Module ID: 19905
 // Function ID: 19906
 // Name: RedesignDiscoverabilityLanding
-// Dependencies: [19, 17, 21, 5101, 575, 1630, 5655, 5692, 1112, 19906, 13740, 5699, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1630, 5655, 5692, 1112, 19906, 13741, 5699, 2]
 // Exports: default
 
 // Module 19905 (RedesignDiscoverabilityLanding)
@@ -11,7 +11,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13740 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13741 */;
 import LanternSpotIllustration from "LanternSpotIllustration" /* 19906 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

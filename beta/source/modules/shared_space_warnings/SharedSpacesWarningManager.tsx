@@ -1,17 +1,17 @@
 // Module ID: 19949
 // Function ID: 19950
 // Name: SharedSpacesWarningManager
-// Dependencies: [4950, 5909, 5043, 15290, 15288, 19950, 1091, 15291, 7533, 2]
+// Dependencies: [4950, 5909, 5043, 15291, 15289, 19950, 1091, 15292, 7533, 2]
 
 // Module 19949 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 15291 */;
+import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 15292 */;
 import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 19950 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15290 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15288 */;
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15291 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15289 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ function handleAppStateChanged(state) {
           set = new Set(items);
           if (!metroImportAll(set)) {
             const items1 = [];
-            const showVoiceChannelBlockedUserWarning = tmp2(15291).showVoiceChannelBlockedUserWarning;
+            const showVoiceChannelBlockedUserWarning = tmp2(15292).showVoiceChannelBlockedUserWarning;
             showVoiceChannelBlockedUserWarning2;
             HermesBuiltin.arraySpread(items1, ignoredUsersForVoiceChannel, HermesBuiltin.arraySpread(items1, blockedUsersForVoiceChannel, 0));
             const result = showVoiceChannelBlockedUserWarning(channelId, items1[0]);

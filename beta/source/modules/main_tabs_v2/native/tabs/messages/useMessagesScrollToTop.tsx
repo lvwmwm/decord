@@ -1,7 +1,7 @@
 // Module ID: 17847
 // Function ID: 17848
 // Name: useMessagesScrollToTop
-// Dependencies: [19, 5102, 5277, 12214, 1503, 2]
+// Dependencies: [19, 5102, 5277, 12215, 1503, 2]
 // Exports: default
 
 // Module 17847 (useMessagesScrollToTop)

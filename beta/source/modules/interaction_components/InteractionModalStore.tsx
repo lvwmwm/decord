@@ -1,9 +1,9 @@
-// Module ID: 12487
-// Function ID: 12488
+// Module ID: 12488
+// Function ID: 12489
 // Name: InteractionModalStore
 // Dependencies: [6458, 38, 8887, 1088, 8303, 504, 572, 2]
 
-// Module 12487 (InteractionModalStore)
+// Module 12488 (InteractionModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;

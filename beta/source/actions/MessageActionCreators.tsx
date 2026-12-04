@@ -1,7 +1,7 @@
 // Module ID: 8303
 // Function ID: 8304
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 8304, 5907, 7064, 8305, 8306, 8399, 8401, 8360, 6985, 6871, 502, 4950, 8402, 4972, 5820, 6449, 5033, 6072, 6990, 8409, 1388, 1071, 8411, 7925, 5106, 17, 3, 5819, 8412, 5823, 8414, 8415, 6071, 8420, 6934, 8441, 1257, 5821, 5832, 8458, 5848, 8461, 1112, 2189, 8186, 572, 10155, 5894, 10129, 8995, 1286, 6451, 7637, 9, 8321, 6840, 11, 4979, 4999, 8310, 14424, 10837, 10498, 14425, 2175, 8405, 1406, 7684, 12297, 14426, 6848, 12345, 14430, 10125, 9671, 9699, 7065, 1088, 8289, 2119, 8172, 5108, 11211, 6104, 2]
+// Dependencies: [32, 5, 8304, 5907, 7064, 8305, 8306, 8399, 8401, 8360, 6985, 6871, 502, 4950, 8402, 4972, 5820, 6449, 5033, 6072, 6990, 8409, 1388, 1071, 8411, 7925, 5106, 17, 3, 5819, 8412, 5823, 8414, 8415, 6071, 8420, 6934, 8441, 1257, 5821, 5832, 8458, 5848, 8461, 1112, 2189, 8186, 572, 10156, 5894, 10130, 8995, 1286, 6451, 7637, 9, 8321, 6840, 11, 4979, 4999, 8310, 14425, 10838, 10499, 14426, 2175, 8405, 1406, 7684, 12298, 14427, 6848, 12346, 14431, 10126, 9672, 9700, 7065, 1088, 8289, 2119, 8172, 5108, 11212, 6104, 2]
 
 // Module 8303 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -26,11 +26,11 @@ import MessageEmbedConstants from "MessageEmbedConstants" /* 8411 */;
 import appMessageEmbedTracking from "appMessageEmbedTracking" /* 8415 */;
 import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8458 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8995 */;
-import createNonce from "createNonce" /* 10129 */;
-import createMessage from "createMessage" /* 10155 */;
-import getInviteURLDefault from "getInviteURL" /* 10498 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11211 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14425 */;
+import createNonce from "createNonce" /* 10130 */;
+import createMessage from "createMessage" /* 10156 */;
+import getInviteURLDefault from "getInviteURL" /* 10499 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11212 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14426 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;

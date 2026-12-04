@@ -1,13 +1,13 @@
 // Module ID: 16536
 // Function ID: 16537
 // Name: UserSettingsSessions
-// Dependencies: [32, 19, 17, 1388, 1071, 21, 5101, 6880, 575, 16353, 504, 16537, 6173, 6198, 1112, 6202, 7538, 5692, 1256, 6210, 1187, 7810, 1502, 16538, 7405, 16539, 13423, 10638, 7382, 16540, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 21, 5101, 6880, 575, 16353, 504, 16537, 6173, 6198, 1112, 6202, 7538, 5692, 1256, 6210, 1187, 7810, 1502, 16538, 7405, 16539, 13424, 10639, 7382, 16540, 2]
 // Exports: default
 
 // Module 16536 (UserSettingsSessions)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10638 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10639 */;
 import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 16537 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 16538 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 16539 */;
@@ -202,7 +202,7 @@ function SessionInfo(session) {
               obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(16540).VrHeadsetIcon };
               const obj2 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(16540).VrHeadsetIcon };
             } else {
-              obj = { text: os, iconSource: AssetRegistryDefault4, IconComponent: session(13423).ScreenIcon };
+              obj = { text: os, iconSource: AssetRegistryDefault4, IconComponent: session(13424).ScreenIcon };
               tmp9 = session;
             }
           }
@@ -273,7 +273,7 @@ function SessionInfo(session) {
       return closure_10(TableRow, obj12);
     }
   }
-  const obj19 = { text: intl.string(session(1112).t.cDHCNY), iconSource: AssetRegistryDefault4, IconComponent: session(13423).ScreenIcon };
+  const obj19 = { text: intl.string(session(1112).t.cDHCNY), iconSource: AssetRegistryDefault4, IconComponent: session(13424).ScreenIcon };
   intl = session(1112).intl;
   tmp9 = session;
   obj = obj19;

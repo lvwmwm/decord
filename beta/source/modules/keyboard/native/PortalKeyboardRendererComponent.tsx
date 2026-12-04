@@ -1,7 +1,7 @@
 // Module ID: 18700
 // Function ID: 18701
 // Name: PortalKeyboardRendererComponent
-// Dependencies: [19, 4950, 21, 5162, 6168, 7637, 1628, 13065, 10148, 18701, 18707, 2]
+// Dependencies: [19, 4950, 21, 5162, 6168, 7637, 1628, 13066, 10149, 18701, 18707, 2]
 
 // Module 18700 (PortalKeyboardRendererComponent)
 import Fragment from "Fragment" /* 21 */;
@@ -65,8 +65,8 @@ const memoResult = react.memo(function PortalKeyboardRendererComponent(item) {
   if (null != memo) {
     if (undefined !== memo1) {
       if (tmp(1628).KeyboardTypes.APP_LAUNCHER === type) {
-        chatInputRef(13065);
-        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(10148).AppLauncherEntrypoint.TEXT} />;
+        chatInputRef(13066);
+        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(10149).AppLauncherEntrypoint.TEXT} />;
       } else if (tmp(1628).KeyboardTypes.MEDIA === type) {
         return jsx(chatInputRef(18701), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1628).KeyboardTypes.EXPRESSION === type) {

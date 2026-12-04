@@ -1,10 +1,10 @@
-// Module ID: 11282
-// Function ID: 11283
+// Module ID: 11283
+// Function ID: 11284
 // Name: useWishlistButtonState
-// Dependencies: [5, 32, 19, 6221, 6437, 2154, 504, 11174, 11182, 5108, 1112, 2]
+// Dependencies: [5, 32, 19, 6221, 6437, 2154, 504, 11175, 11183, 5108, 1112, 2]
 // Exports: useWishlistButtonState
 
-// Module 11282 (useWishlistButtonState)
+// Module 11283 (useWishlistButtonState)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

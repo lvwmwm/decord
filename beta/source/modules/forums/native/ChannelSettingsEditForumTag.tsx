@@ -1,7 +1,7 @@
 // Module ID: 19279
 // Function ID: 19280
 // Name: ChannelSettingsEditForumTag
-// Dependencies: [32, 19, 17, 6941, 4950, 1391, 21, 5101, 575, 1502, 504, 5692, 1112, 9089, 7809, 6173, 6198, 6202, 6210, 9595, 7546, 1414, 9762, 1187, 7342, 7607, 6105, 2]
+// Dependencies: [32, 19, 17, 6941, 4950, 1391, 21, 5101, 575, 1502, 504, 5692, 1112, 9089, 7809, 6173, 6198, 6202, 6210, 9596, 7546, 1414, 9763, 1187, 7342, 7607, 6105, 2]
 // Exports: default
 
 // Module 19279 (ChannelSettingsEditForumTag)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9089 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9595 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9596 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6941 */;
@@ -417,5 +417,5 @@ export default function ChannelSettingsEditForumTag(channelId) {
     }
     tmp27Result4 = tmp27(tmp32, obj21);
   }
-  tmp27Result4 = tmp27(tmp3(9762).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9763).ReactionIcon, {});
 };

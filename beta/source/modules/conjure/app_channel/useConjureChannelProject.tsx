@@ -1,10 +1,10 @@
-// Module ID: 11614
-// Function ID: 11615
+// Module ID: 11615
+// Function ID: 11616
 // Name: useConjureChannelProject
 // Dependencies: [19, 5013, 4972, 5033, 6992, 1071, 7660, 504, 7725, 11, 6993, 2]
 // Exports: default
 
-// Module 11614 (useConjureChannelProject)
+// Module 11615 (useConjureChannelProject)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;

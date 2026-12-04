@@ -1,16 +1,16 @@
-// Module ID: 10453
-// Function ID: 10454
+// Module ID: 10454
+// Function ID: 10455
 // Name: UserSettingsVoiceInputOptions
-// Dependencies: [19, 17, 2133, 1071, 21, 5101, 7601, 1112, 6054, 504, 10447, 6202, 5692, 7607, 10454, 2]
+// Dependencies: [19, 17, 2133, 1071, 21, 5101, 7601, 1112, 6054, 504, 10448, 6202, 5692, 7607, 10455, 2]
 // Exports: default
 
-// Module 10453 (UserSettingsVoiceInputOptions)
+// Module 10454 (UserSettingsVoiceInputOptions)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7601 */;
-import VoiceSensitivityDefault from "VoiceSensitivity" /* 10454 */;
+import VoiceSensitivityDefault from "VoiceSensitivity" /* 10455 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import Fragment from "Fragment" /* 21 */;
@@ -81,7 +81,7 @@ export default function UserSettingsVoiceInputOptions() {
   const vadAutoThreshold = stateFromStoresObject.vadAutoThreshold;
   const vadThreshold = stateFromStoresObject.vadThreshold;
   let obj2 = { title: intl.string(inputMode(1112).t.LKCupB), hasIcons: false, children: items1 };
-  const UserSettingsTableRowGroup = inputMode(10447).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = inputMode(10448).UserSettingsTableRowGroup;
   intl = inputMode(1112).intl;
   const obj3 = { label: intl2.string(inputMode(1112).t["pS+K2L"]), trailing: closure_6(Text, obj4), onPress: handleInputModePress };
   const TableRow = inputMode(6202).TableRow;

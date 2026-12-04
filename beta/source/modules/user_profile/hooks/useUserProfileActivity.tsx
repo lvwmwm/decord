@@ -1,14 +1,14 @@
-// Module ID: 15007
-// Function ID: 15008
+// Module ID: 15008
+// Function ID: 15009
 // Name: useUserProfileActivity
-// Dependencies: [19, 11196, 2133, 6072, 5913, 504, 11424, 15008, 8647, 8815, 8814, 2]
+// Dependencies: [19, 11197, 2133, 6072, 5913, 504, 11425, 15009, 8647, 8815, 8814, 2]
 // Exports: default
 
-// Module 15007 (useUserProfileActivity)
+// Module 15008 (useUserProfileActivity)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 5913 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15008 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11196 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15009 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11197 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import PresenceStore from "PresenceStore" /* 6072 */;
 import size from "module_2" /* 2 */;

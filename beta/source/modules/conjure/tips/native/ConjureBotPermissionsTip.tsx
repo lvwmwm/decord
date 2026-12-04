@@ -1,7 +1,7 @@
 // Module ID: 18752
 // Function ID: 18753
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 11528, 18753, 10137, 1112, 4284, 18757, 2]
+// Dependencies: [5, 19, 21, 11529, 18753, 10138, 1112, 4284, 18757, 2]
 
 // Module 18752 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
@@ -18,7 +18,7 @@ function BotPermissionsHint(projectId) {
   let closure_1;
   let closure_2;
   projectId = projectId.projectId;
-  dependencyMap = react.useContext(projectId(11528).ConjurePublishActionContext);
+  dependencyMap = react.useContext(projectId(11529).ConjurePublishActionContext);
   ConjureTipHintDefault;
   const intl = projectId(1112).intl;
   const format = intl.format;
@@ -76,7 +76,7 @@ function BotPermissionsHint(projectId) {
       }
     }
   });
-  return <tmp icon={projectId(10137).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
+  return <tmp icon={projectId(10138).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
 }
 const jsx = Fragment.jsx;
 let obj = {

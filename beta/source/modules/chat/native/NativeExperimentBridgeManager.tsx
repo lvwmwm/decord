@@ -1,7 +1,7 @@
 // Module ID: 20431
 // Function ID: 20432
 // Name: NativeExperimentBridgeManager
-// Dependencies: [17, 2190, 502, 8940, 1380, 11822, 8397, 1257, 20432, 1286, 7533, 2]
+// Dependencies: [17, 2190, 502, 8940, 1380, 11823, 8397, 1257, 20432, 1286, 7533, 2]
 
 // Module 20431 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
@@ -17,7 +17,7 @@ import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11822);
+const YYTextReplacementExperiment = tmp(11823);
 function syncYYTextReplacementExperiment() {
   const obj = PlatformUtils;
   if (obj.isIOS()) {

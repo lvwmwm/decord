@@ -1,11 +1,11 @@
 // Module ID: 16265
 // Function ID: 16266
 // Name: useAutoScrollToSetting
-// Dependencies: [19, 16258, 12030, 16092, 16260, 1502, 2]
+// Dependencies: [19, 16258, 12031, 16092, 16260, 1502, 2]
 // Exports: useAutoScrollToSearchResultSetting
 
 // Module 16265 (useAutoScrollToSetting)
-import SettingRendererConstants from "SettingRendererConstants" /* 12030 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12031 */;
 import react from "react" /* 19 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
 import size from "module_2" /* 2 */;

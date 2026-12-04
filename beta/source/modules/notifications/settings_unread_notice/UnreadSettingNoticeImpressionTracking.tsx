@@ -1,10 +1,10 @@
-// Module ID: 11973
-// Function ID: 11974
+// Module ID: 11974
+// Function ID: 11975
 // Name: UnreadSettingNoticeImpressionTracking
 // Dependencies: [6174, 1265, 2]
 // Exports: default
 
-// Module 11973 (UnreadSettingNoticeImpressionTracking)
+// Module 11974 (UnreadSettingNoticeImpressionTracking)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 6174 */;
 import size from "module_2" /* 2 */;

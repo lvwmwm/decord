@@ -1,10 +1,10 @@
-// Module ID: 14933
-// Function ID: 14934
+// Module ID: 14934
+// Function ID: 14935
 // Name: useSheetDismissPointerEvents
 // Dependencies: [5333, 1655, 5361, 2]
 // Exports: default
 
-// Module 14933 (useSheetDismissPointerEvents)
+// Module 14934 (useSheetDismissPointerEvents)
 import _mod1655 from "module_1655" /* 1655 */;
 import BottomSheetModal from "BottomSheetModal" /* 5333 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;

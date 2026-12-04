@@ -1,10 +1,10 @@
-// Module ID: 10119
-// Function ID: 10120
+// Module ID: 10120
+// Function ID: 10121
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9086, 502, 4950, 8175, 6449, 8409, 1111, 1071, 5106, 7686, 8403, 8592, 1112, 10120, 11, 1286, 8238, 10121, 8405, 1406, 8186, 10123, 8174, 6071, 8303, 6104, 572, 5108, 1088, 10129, 10130, 2]
+// Dependencies: [32, 5, 19, 9086, 502, 4950, 8175, 6449, 8409, 1111, 1071, 5106, 7686, 8403, 8592, 1112, 10121, 11, 1286, 8238, 10122, 8405, 1406, 8186, 10124, 8174, 6071, 8303, 6104, 572, 5108, 1088, 10130, 10131, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 10119 (ThreadCreationHooks)
+// Module 10120 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import MessageConstants from "MessageConstants" /* 5106 */;
 import ThreadHooks from "ThreadHooks" /* 7686 */;

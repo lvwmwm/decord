@@ -1,9 +1,9 @@
-// Module ID: 11418
-// Function ID: 11419
+// Module ID: 11419
+// Function ID: 11420
 // Name: GameRelationshipActionCreators
 // Dependencies: [5, 1071, 5850, 6104, 1112, 1286, 5108, 2]
 
-// Module 11418 (GameRelationshipActionCreators)
+// Module 11419 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1112 */;
 import shared from "shared" /* 5108 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5850 */;

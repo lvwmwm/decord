@@ -1,10 +1,10 @@
-// Module ID: 9580
-// Function ID: 9581
+// Module ID: 9581
+// Function ID: 9582
 // Name: useAvatarDecorationIfNotExpired
 // Dependencies: [32, 19, 1071, 2106, 4945, 2]
 // Exports: default
 
-// Module 9580 (useAvatarDecorationIfNotExpired)
+// Module 9581 (useAvatarDecorationIfNotExpired)
 import Constants from "Constants" /* 1071 */;
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

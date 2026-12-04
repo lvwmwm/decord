@@ -1,12 +1,12 @@
-// Module ID: 12418
-// Function ID: 12419
+// Module ID: 12419
+// Function ID: 12420
 // Name: GameOrganizationBenefitIllustrations
-// Dependencies: [12419, 12423, 12427, 2]
+// Dependencies: [12420, 12424, 12428, 2]
 
-// Module 12418 (GameOrganizationBenefitIllustrations)
-import GuildRolesAbstractUI from "GuildRolesAbstractUI" /* 12419 */;
-import GuildChatAbstractUI from "GuildChatAbstractUI" /* 12423 */;
-import GuildInviteAbstractUI from "GuildInviteAbstractUI" /* 12427 */;
+// Module 12419 (GameOrganizationBenefitIllustrations)
+import GuildRolesAbstractUI from "GuildRolesAbstractUI" /* 12420 */;
+import GuildChatAbstractUI from "GuildChatAbstractUI" /* 12424 */;
+import GuildInviteAbstractUI from "GuildInviteAbstractUI" /* 12428 */;
 import size from "module_2" /* 2 */;
 
 const obj = { roles: GuildRolesAbstractUI.GuildRolesAbstractUI, chat: GuildChatAbstractUI.GuildChatAbstractUI, invites: GuildInviteAbstractUI.GuildInviteAbstractUI };

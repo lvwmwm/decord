@@ -1,9 +1,9 @@
-// Module ID: 10556
-// Function ID: 10557
+// Module ID: 10557
+// Function ID: 10558
 // Name: InviteQueue
 // Dependencies: [4950, 1088, 6849, 3, 8303, 7905, 2]
 
-// Module 10556 (InviteQueue)
+// Module 10557 (InviteQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;

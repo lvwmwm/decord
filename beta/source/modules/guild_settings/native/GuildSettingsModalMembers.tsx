@@ -1,7 +1,7 @@
 // Module ID: 18501
 // Function ID: 18502
 // Name: GuildSettingsModalMembers
-// Dependencies: [32, 19, 17, 502, 5722, 5013, 5007, 4972, 5033, 1388, 8633, 1071, 21, 9005, 5101, 575, 1502, 11500, 6865, 5157, 1112, 11495, 1630, 504, 7680, 18502, 8585, 9125, 18503, 7809, 8684, 7049, 8632, 11, 5110, 12, 11132, 7464, 7540, 1187, 11663, 5675, 2]
+// Dependencies: [32, 19, 17, 502, 5722, 5013, 5007, 4972, 5033, 1388, 8633, 1071, 21, 9005, 5101, 575, 1502, 11501, 6865, 5157, 1112, 11496, 1630, 504, 7680, 18502, 8585, 9125, 18503, 7809, 8684, 7049, 8632, 11, 5110, 12, 11133, 7464, 7540, 1187, 11664, 5675, 2]
 
 // Module 18501 (GuildSettingsModalMembers)
 import _mod12 from "module_12" /* 12 */;
@@ -13,7 +13,7 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7680 */;
 import _mod9005 from "module_9005" /* 9005 */;
-import RolePillDefault from "RolePill" /* 11500 */;
+import RolePillDefault from "RolePill" /* 11501 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -111,7 +111,7 @@ let closure_20 = react.memo(function GuildSettingsModalMember(guild) {
       end
     };
     tmp12Result = null;
-    const tmp14 = guildMember(11495);
+    const tmp14 = guildMember(11496);
     if (mapped.length > 0) {
       const obj5 = { style: tmp.roleList, pointerEvents: "none", children: mapped };
       tmp12Result = tmp12(View, obj5);

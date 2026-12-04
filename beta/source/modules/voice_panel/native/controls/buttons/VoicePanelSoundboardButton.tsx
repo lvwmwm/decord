@@ -1,15 +1,15 @@
 // Module ID: 19659
 // Function ID: 19660
 // Name: VoicePanelSoundboardButton
-// Dependencies: [19, 21, 5101, 575, 11848, 19646, 18298, 19647, 1112, 7113, 13582, 2]
+// Dependencies: [19, 21, 5101, 575, 11849, 19646, 18298, 19647, 1112, 7113, 13583, 2]
 // Exports: default
 
 // Module 19659 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import NativeViewDefault from "NativeView" /* 7113 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import SoundboardIcon from "SoundboardIcon" /* 13582 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import SoundboardIcon from "SoundboardIcon" /* 13583 */;
 import useSoundboardConfig from "useSoundboardConfig" /* 18298 */;
 import VoicePanelStyles from "VoicePanelStyles" /* 19646 */;
 import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19647 */;

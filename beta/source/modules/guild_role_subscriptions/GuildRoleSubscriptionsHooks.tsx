@@ -1,14 +1,14 @@
 // Module ID: 16896
 // Function ID: 16897
 // Name: GuildRoleSubscriptionsHooks
-// Dependencies: [5, 32, 19, 5907, 5026, 504, 7670, 7112, 16897, 16898, 13236, 1256, 2]
+// Dependencies: [5, 32, 19, 5907, 5026, 504, 7670, 7112, 16897, 16898, 13237, 1256, 2]
 // Exports: useArchiveSubscriptionListing, useCreateSubscriptionGroupListing, useDeleteSubscriptionGroupListing, useDeleteSubscriptionListing, useFetchListingsForSubscriptions, useFetchSubscriptionsSettings, useGroupListingsForGuild, usePublishSubscriptionListing, useSubscriptionGroupListing, useSubscriptionListing, useSubscriptionListingsForGroup, useSubscriptionListingsForGuild, useSubscriptionTrial, useSubscriptionTrialsForGroup, useSubscriptionTrialsForGuild, useSubscriptionsSettings, useUpdateSubscriptionGroupListing, useUpdateSubscriptionsSettings, useUpdateSubscriptionsTrial
 
 // Module 16896 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5026 */;
 import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7670 */;
-import useRequestDefault from "useRequest" /* 13236 */;
+import useRequestDefault from "useRequest" /* 13237 */;
 import subscriptionUtils from "subscriptionUtils" /* 16898 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

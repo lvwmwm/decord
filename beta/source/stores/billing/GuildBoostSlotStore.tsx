@@ -1,9 +1,9 @@
-// Module ID: 10423
-// Function ID: 10424
+// Module ID: 10424
+// Function ID: 10425
 // Name: GuildBoostSlotStore
 // Dependencies: [2180, 504, 572, 2]
 
-// Module 10423 (GuildBoostSlotStore)
+// Module 10424 (GuildBoostSlotStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;

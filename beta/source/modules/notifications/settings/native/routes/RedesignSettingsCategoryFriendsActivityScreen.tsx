@@ -1,15 +1,15 @@
 // Module ID: 17708
 // Function ID: 17709
 // Name: RedesignSettingsCategoryFriendsActivityScreen
-// Dependencies: [19, 9613, 21, 17698, 1112, 12029, 3227, 5662, 17173, 17699, 2]
+// Dependencies: [19, 9614, 21, 17698, 1112, 12030, 3227, 5662, 17173, 17699, 2]
 
 // Module 17708 (RedesignSettingsCategoryFriendsActivityScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1112 */;
 import _modDef3227 from "module_3227" /* 3227 */;
 import useMountEffectDefault from "useMountEffect" /* 5662 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17173 */;
 import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17698 */;
 import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17699 */;

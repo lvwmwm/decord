@@ -1,7 +1,7 @@
 // Module ID: 19422
 // Function ID: 19423
 // Name: useLaunchPadPullTabMinimized
-// Dependencies: [19, 17, 1655, 10329, 2]
+// Dependencies: [19, 17, 1655, 10330, 2]
 // Exports: default
 
 // Module 19422 (useLaunchPadPullTabMinimized)
@@ -33,7 +33,7 @@ export default function useLaunchPadPullTabMinimized(arg0) {
   let tmp7;
   let tmp8;
   ({ launchPadSharedState, launchPadPullTabState } = arg0);
-  let obj = sharedValue(10329);
+  let obj = sharedValue(10330);
   sharedValue = undefined;
   const isVoicePanelFullscreen = obj.useIsVoicePanelFullscreen();
   const obj2 = sharedValue(1655);

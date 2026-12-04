@@ -1,7 +1,7 @@
 // Module ID: 2133
 // Function ID: 2134
 // Name: MediaEngineStore
-// Dependencies: [32, 5, 2134, 2140, 5718, 1247, 2141, 5920, 1232, 502, 15556, 6058, 4950, 5909, 1388, 15557, 1071, 6872, 7930, 1081, 15558, 5913, 3, 1088, 1380, 5926, 14149, 4945, 7931, 15559, 15560, 10347, 12, 15561, 6053, 15166, 15562, 15563, 15564, 15565, 6093, 1257, 572, 10478, 15566, 15567, 15613, 6020, 15568, 15614, 15615, 15616, 15617, 15618, 8474, 5107, 4912, 510, 15619, 7082, 10450, 15623, 15624, 1112, 5863, 15625, 15626, 15627, 15628, 38, 15155, 6029, 1243, 6010, 504, 15629, 15630, 15631, 2]
+// Dependencies: [32, 5, 2134, 2140, 5718, 1247, 2141, 5920, 1232, 502, 15556, 6058, 4950, 5909, 1388, 15557, 1071, 6872, 7930, 1081, 15558, 5913, 3, 1088, 1380, 5926, 14150, 4945, 7931, 15559, 15560, 10348, 12, 15561, 6053, 15167, 15562, 15563, 15564, 15565, 6093, 1257, 572, 10479, 15566, 15567, 15613, 6020, 15568, 15614, 15615, 15616, 15617, 15618, 8474, 5107, 4912, 510, 15619, 7082, 10451, 15623, 15624, 1112, 5863, 15625, 15626, 15627, 15628, 38, 15156, 6029, 1243, 6010, 504, 15629, 15630, 15631, 2]
 // Exports: supportsWindowsGraphicsCapture
 
 // Module 2133 (MediaEngineStore)
@@ -23,11 +23,11 @@ import ExternalPipDefault from "ExternalPip" /* 6010 */;
 import KrispUtilsDefault from "KrispUtils" /* 6029 */;
 import NativeMuteManagerDefault from "NativeMuteManager" /* 6053 */;
 import AVError from "AVError" /* 6093 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 10347 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10450 */;
-import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 10478 */;
-import VideoGuardExperiment2 from "VideoGuardExperiment" /* 14149 */;
-import HookAll from "Hook" /* 15166 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 10348 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10451 */;
+import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 10479 */;
+import VideoGuardExperiment2 from "VideoGuardExperiment" /* 14150 */;
+import HookAll from "Hook" /* 15167 */;
 import UserSettingsVoiceAndVideoConstants from "UserSettingsVoiceAndVideoConstants" /* 15558 */;
 import GoLiveHdrExperiment from "GoLiveHdrExperiment" /* 15559 */;
 import AGC2MobileExperimentDefault from "AGC2MobileExperiment" /* 15560 */;
@@ -103,7 +103,7 @@ let closure_55;
 let tmp;
 let tmp7;
 const DesktopNativeUtilsDefault = tmp7(7082);
-const trackVideoToggleDefault = tmp(15155);
+const trackVideoToggleDefault = tmp(15156);
 const f83798 = (name) => {
   const str = name.name;
   const formatted = str.toLowerCase();
@@ -639,7 +639,7 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   const merged = Object.assign(tmp12);
   result = setAutomaticGainControl(obj2);
   const noiseCancellation = tmp2.noiseCancellation;
-  const tmp11Result = tmp11(10478);
+  const tmp11Result = tmp11(10479);
   const tmp11ResultResult = tmp11Result(noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   if (tmp11ResultResult !== noiseCancellation) {
     CertifiedDeviceStore.info("Falling back to system noise suppression.");
@@ -656,7 +656,7 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   const inputDeviceId2 = tmpResult.inputDeviceId;
   const tmp22 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp23 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp11Result4 = tmp11(10478);
+  const tmp11Result4 = tmp11(10479);
   const tmp11Result2Result = tmp11Result4(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const obj6 = AudioFidelityExperiment;
   const voiceFidelityCaps = obj6.getVoiceFidelityCaps({ location: "updateVoiceFidelityCaps" }, { krispEnabled: tmp11Result2Result, noiseSuppressionEnabled: tmp23, echoCancellationEnabled: tmp22 });
@@ -1097,7 +1097,7 @@ function setLoopback() {
   const inputDeviceId2 = tmpResult.inputDeviceId;
   const tmp16 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp17 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp10Result = tmp10(10478);
+  const tmp10Result = tmp10(10479);
   const tmp10ResultResult = tmp10Result(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const obj6 = AudioFidelityExperiment;
   const voiceFidelityCaps = obj6.getVoiceFidelityCaps({ location: "updateVoiceFidelityCaps" }, { krispEnabled: tmp10ResultResult, noiseSuppressionEnabled: tmp17, echoCancellationEnabled: tmp16 });
@@ -1639,7 +1639,7 @@ let closure_83 = performance.now();
 let c84 = null;
 let obj4 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.AUDIO_INPUT, index: 0, name: "No Input Devices", disabled: true, guid: "fill", hardwareId: "HTTP", containerId: "AnalyticEvents" };
 const inputDevices = { [DEFAULT_DEVICE_ID]: obj4 };
-let obj5 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.AUDIO_OUTPUT, index: 0, name: "No Output Devices", disabled: true, guid: "concat", hardwareId: "items", containerId: "replace" };
+let obj5 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.AUDIO_OUTPUT, index: 0, name: "No Output Devices", disabled: true, guid: "color", hardwareId: "map", containerId: "bottom" };
 const outputDevices = { [DEFAULT_DEVICE_ID]: obj5 };
 let obj6 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.VIDEO_INPUT, index: 0, name: "No Video Devices", disabled: true, guid: "color", hardwareId: "width", containerId: "AnalyticEvents" };
 let closure_87 = { [DEFAULT_DEVICE_ID]: obj6 };

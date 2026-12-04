@@ -1,13 +1,13 @@
 // Module ID: 20121
 // Function ID: 20122
 // Name: GuildSettingsServerTagBadgeGrid
-// Dependencies: [19, 17, 8638, 21, 575, 5101, 20122, 13533, 6173, 5692, 1112, 20123, 20124, 15390, 7616, 2]
+// Dependencies: [19, 17, 8638, 21, 575, 5101, 20122, 13534, 6173, 5692, 1112, 20123, 20124, 15390, 7616, 2]
 // Exports: default
 
 // Module 20121 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8638 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13533 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13534 */;
 import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20122 */;
 import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20123 */;
 import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20124 */;

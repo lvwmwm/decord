@@ -1,7 +1,7 @@
 // Module ID: 16732
 // Function ID: 16733
 // Name: OrbsArcadeRewardUnlockedSheet
-// Dependencies: [19, 17, 16701, 21, 5101, 575, 504, 16702, 16703, 10806, 16733, 1112, 6173, 16714, 16721, 16711, 2]
+// Dependencies: [19, 17, 16701, 21, 5101, 575, 504, 16702, 16703, 10807, 16733, 1112, 6173, 16714, 16721, 16711, 2]
 // Exports: default
 
 // Module 16732 (OrbsArcadeRewardUnlockedSheet)

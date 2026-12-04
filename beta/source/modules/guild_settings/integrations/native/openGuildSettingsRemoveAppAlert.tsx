@@ -1,7 +1,7 @@
 // Module ID: 20162
 // Function ID: 20163
 // Name: openGuildSettingsRemoveAppAlert
-// Dependencies: [5, 32, 19, 2166, 21, 504, 7029, 12569, 8632, 1112, 18683, 6110, 5692, 6106, 2]
+// Dependencies: [5, 32, 19, 2166, 21, 504, 7029, 12570, 8632, 1112, 18683, 6110, 5692, 6106, 2]
 // Exports: default
 
 // Module 20162 (openGuildSettingsRemoveAppAlert)

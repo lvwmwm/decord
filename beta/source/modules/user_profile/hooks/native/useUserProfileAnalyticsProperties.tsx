@@ -1,10 +1,10 @@
-// Module ID: 14910
-// Function ID: 14911
+// Module ID: 14911
+// Function ID: 14912
 // Name: useUserProfileAnalyticsProperties
 // Dependencies: [19, 6195, 2]
 // Exports: default
 
-// Module 14910 (useUserProfileAnalyticsProperties)
+// Module 14911 (useUserProfileAnalyticsProperties)
 import Constants from "Constants" /* 6195 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 14349
-// Function ID: 14350
+// Module ID: 14350
+// Function ID: 14351
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5101, 575, 14350, 1630, 14330, 5662, 7725, 7604, 7565, 1112, 4284, 8002, 11557, 5333, 7464, 6198, 6202, 14353, 11521, 14354, 2]
+// Dependencies: [32, 19, 21, 5101, 575, 14351, 1630, 14331, 5662, 7725, 7604, 7565, 1112, 4284, 8002, 11558, 5333, 7464, 6198, 6202, 14354, 11522, 14355, 2]
 // Exports: default
 
-// Module 14349 (ConjureProjectsSheet)
+// Module 14350 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
@@ -13,12 +13,12 @@ import useMountEffectDefault from "useMountEffect" /* 5662 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11521 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11557 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 14330 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14350 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 14353 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14354 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11522 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11558 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 14331 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14351 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 14354 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14355 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

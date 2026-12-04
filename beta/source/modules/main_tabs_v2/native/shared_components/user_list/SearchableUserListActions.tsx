@@ -1,10 +1,10 @@
-// Module ID: 11411
-// Function ID: 11412
+// Module ID: 11412
+// Function ID: 11413
 // Name: SearchableUserListActions
-// Dependencies: [19, 17, 21, 11412, 6198, 6202, 2]
+// Dependencies: [19, 17, 21, 11413, 6198, 6202, 2]
 // Exports: useUserListActionsProps
 
-// Module 11411 (SearchableUserListActions)
+// Module 11412 (SearchableUserListActions)
 import Fragment from "Fragment" /* 21 */;
 import TableRowGroup2 from "TableRowGroup" /* 6198 */;
 import TableRow2 from "TableRow" /* 6202 */;
@@ -46,7 +46,7 @@ export function useUserListActionsProps(actions) {
   let closure_2;
   actions = actions.actions;
   const style = actions.style;
-  const tmp = style(11412)();
+  const tmp = style(11413)();
   dependencyMap = tmp;
   const items = [actions, tmp, style];
   return react.useMemo(() => {

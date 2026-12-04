@@ -1,10 +1,10 @@
-// Module ID: 11449
-// Function ID: 11450
+// Module ID: 11450
+// Function ID: 11451
 // Name: GuildLeaderboardStatCopy
 // Dependencies: [5021, 1112, 2739, 2]
 // Exports: getStatName
 
-// Module 11449 (GuildLeaderboardStatCopy)
+// Module 11450 (GuildLeaderboardStatCopy)
 import _modDef2739 from "module_2739" /* 2739 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5021 */;
 import size from "module_2" /* 2 */;

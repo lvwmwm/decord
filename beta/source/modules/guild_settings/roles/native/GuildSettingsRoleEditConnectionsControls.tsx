@@ -1,7 +1,7 @@
 // Module ID: 20201
 // Function ID: 20202
 // Name: GuildSettingsRoleEditConnectionsControls
-// Dependencies: [19, 17, 7544, 20174, 1071, 6429, 21, 5101, 575, 6428, 12, 7336, 5692, 1112, 6173, 6210, 2189, 7309, 7311, 20202, 5699, 13162, 5315, 20204, 2121, 20205, 20207, 504, 8146, 20188, 2]
+// Dependencies: [19, 17, 7544, 20174, 1071, 6429, 21, 5101, 575, 6428, 12, 7336, 5692, 1112, 6173, 6210, 2189, 7309, 7311, 20202, 5699, 13163, 5315, 20204, 2121, 20205, 20207, 504, 8146, 20188, 2]
 // Exports: default
 
 // Module 20201 (GuildSettingsRoleEditConnectionsControls)
@@ -18,7 +18,7 @@ import components_Button_Button from "components/Button/Button" /* 5699 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 6428 */;
 import CircleErrorIcon2 from "CircleErrorIcon" /* 7336 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 13162 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 13163 */;
 import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20188 */;
 import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20202 */;
 import react from "react" /* 19 */;
@@ -459,7 +459,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
     handleConnectionTapped(connectionType, applicationId) {
       let values2;
       const items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "marginTop", value: true };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "map", value: true };
       items.push(obj);
       const updateRoleConnectionConfigurations = GuildSettingsRolesActionCreators.updateRoleConnectionConfigurations;
       const id = role.id;

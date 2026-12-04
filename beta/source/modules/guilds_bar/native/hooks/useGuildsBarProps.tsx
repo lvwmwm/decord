@@ -1,7 +1,7 @@
 // Module ID: 18153
 // Function ID: 18154
 // Name: useGuildsBarProps
-// Dependencies: [19, 5907, 5034, 7004, 7005, 15303, 6224, 5013, 4972, 15310, 5134, 6222, 18146, 18143, 21, 18154, 18168, 18169, 18171, 18174, 18198, 18201, 18203, 18204, 18205, 18207, 18208, 18209, 18210, 18211, 18213, 5665, 575, 1630, 16747, 16759, 8979, 17010, 12695, 504, 7032, 18215, 18216, 5331, 1496, 18218, 7486, 2]
+// Dependencies: [19, 5907, 5034, 7004, 7005, 15304, 6224, 5013, 4972, 15311, 5134, 6222, 18146, 18143, 21, 18154, 18168, 18169, 18171, 18174, 18198, 18201, 18203, 18204, 18205, 18207, 18208, 18209, 18210, 18211, 18213, 5665, 575, 1630, 16747, 16759, 8979, 17010, 12696, 504, 7032, 18215, 18216, 5331, 1496, 18218, 7486, 2]
 // Exports: default
 
 // Module 18153 (useGuildsBarProps)
@@ -14,11 +14,11 @@ import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import LurkingStore from "LurkingStore" /* 5034 */;
 import MessageRequestStore from "MessageRequestStore" /* 7004 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 7005 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15303 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15304 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6224 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildStore from "GuildStore" /* 4972 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15310 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15311 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18146 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18143 */;

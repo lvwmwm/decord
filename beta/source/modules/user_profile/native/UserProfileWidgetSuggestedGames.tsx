@@ -1,17 +1,17 @@
-// Module ID: 14673
-// Function ID: 14674
+// Module ID: 14674
+// Function ID: 14675
 // Name: UserProfileWidgetSuggestedGames
-// Dependencies: [19, 17, 502, 6195, 21, 575, 5101, 14650, 1112, 14652, 14639, 6167, 14624, 14636, 5110, 6440, 5692, 8002, 10820, 2]
+// Dependencies: [19, 17, 502, 6195, 21, 575, 5101, 14651, 1112, 14653, 14640, 6167, 14625, 14637, 5110, 6440, 5692, 8002, 10821, 2]
 // Exports: default
 
-// Module 14673 (UserProfileWidgetSuggestedGames)
+// Module 14674 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import react_native from "react-native" /* 6167 */;
 import Constants from "Constants" /* 6195 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
-import WidgetUtils from "WidgetUtils" /* 14636 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14650 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14651 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -27,7 +27,7 @@ let hasOwnProperty;
 let metroImportAll;
 let obj2;
 let tmp;
-const GameCoverImageDefault = tmp(14652);
+const GameCoverImageDefault = tmp(14653);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native2);
 let closure_7 = Constants.TrackUserProfileEditActions;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);

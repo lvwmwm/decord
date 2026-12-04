@@ -1,10 +1,10 @@
-// Module ID: 13969
-// Function ID: 13970
+// Module ID: 13970
+// Function ID: 13971
 // Name: useCommonTriggerPoint
 // Dependencies: [32, 19, 5718, 504, 2]
 // Exports: useCommonTriggerPoint
 
-// Module 13969 (useCommonTriggerPoint)
+// Module 13970 (useCommonTriggerPoint)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5718 */;

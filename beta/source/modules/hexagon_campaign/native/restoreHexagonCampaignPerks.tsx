@@ -1,14 +1,14 @@
 // Module ID: 16683
 // Function ID: 16684
 // Name: restoreHexagonCampaignPerks
-// Dependencies: [5, 1193, 1192, 1388, 15896, 5126, 5160, 16677, 16679, 16678, 13967, 16682, 5129, 2175, 16125, 2]
+// Dependencies: [5, 1193, 1192, 1388, 15896, 5126, 5160, 16677, 16679, 16678, 13968, 16682, 5129, 2175, 16125, 2]
 // Exports: restoreExpiredHexagonCampaignClientTheme, restoreExpiredHexagonCampaignDisplayNameStyle, restoreExpiredHexagonCampaignPerks
 
 // Module 16683 (restoreHexagonCampaignPerks)
 import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5129 */;
 import isPerModeThemingActive from "isPerModeThemingActive" /* 5160 */;
-import AppIconUtils from "AppIconUtils" /* 13967 */;
+import AppIconUtils from "AppIconUtils" /* 13968 */;
 import HexagonActionCreators from "HexagonActionCreators" /* 16125 */;
 import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 16677 */;
 import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 16678 */;

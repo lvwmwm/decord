@@ -1,10 +1,10 @@
-// Module ID: 14088
-// Function ID: 14089
+// Module ID: 14089
+// Function ID: 14090
 // Name: PromotionsHooks
 // Dependencies: [19, 1388, 9220, 1390, 504, 9459, 2175, 9458, 2]
 // Exports: useHasActiveBogoPromotion, useIsInPromotion, useOutboundPromotions, useUnseenOutboundPromotions
 
-// Module 14088 (PromotionsHooks)
+// Module 14089 (PromotionsHooks)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9458 */;

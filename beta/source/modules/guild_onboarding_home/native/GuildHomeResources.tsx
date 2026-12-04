@@ -1,7 +1,7 @@
 // Module ID: 18495
 // Function ID: 18496
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 4950, 5031, 6449, 5033, 1071, 21, 5101, 575, 504, 8987, 12513, 18496, 8303, 13299, 1414, 6210, 5692, 7125, 5788, 18489, 1098, 1112, 18497, 5699, 2]
+// Dependencies: [19, 17, 4950, 5031, 6449, 5033, 1071, 21, 5101, 575, 504, 8987, 12514, 18496, 8303, 13300, 1414, 6210, 5692, 7125, 5788, 18489, 1098, 1112, 18497, 5699, 2]
 // Exports: default
 
 // Module 18495 (GuildHomeResources)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13299 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13300 */;
 import useResourceChannelsDefault from "useResourceChannels" /* 18489 */;
 import AssetRegistryDefault from "AssetRegistry" /* 18497 */;
 import react from "react" /* 19 */;
@@ -70,7 +70,7 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const tmp2Result = channelId(12513);
+  const tmp2Result = channelId(12514);
   let flag = tmp2Result.useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
   const tmp11 = stateFromStores(18496)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
@@ -140,7 +140,7 @@ function ResourceChannelRow(channelId) {
             tmp19Result6 = null;
             if (null != first) {
               const obj17 = { channel: stateFromStores, media: first, isEmbed: firstMediaIsEmbed, embedLeftBorderColor: getEmbedColor(firstResult, flag), firstMessageId: id, containerStyle: tmp.thumbnail };
-              const ForumPostMediaThumbnail = tmp2(12513).ForumPostMediaThumbnail;
+              const ForumPostMediaThumbnail = tmp2(12514).ForumPostMediaThumbnail;
               getEmbedColor = tmp2(8987).getEmbedColor;
               channelId(8987);
               if (flag == null) {

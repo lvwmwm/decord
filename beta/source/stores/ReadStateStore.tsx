@@ -3298,7 +3298,7 @@ obj = {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     const value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "CUSTOMER_CANCELED", isExplicitUserAction: "mosquito", trackAnalytics: "cricket" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "UNKNOWN_ERROR", isExplicitUserAction: null, trackAnalytics: "mosquito" });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(timestamp) {
     timestamp = timestamp.timestamp;
@@ -3698,7 +3698,7 @@ obj = {
     const item = found.forEach((messageId) => {
       messageId = messageId.messageId;
       const value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "runtime_frame", trackAnalytics: null });
+      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "agent", trackAnalytics: null });
     });
     if (context === closure_42) {
       const push = navigation.push;

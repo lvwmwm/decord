@@ -1,7 +1,7 @@
 // Module ID: 19220
 // Function ID: 19221
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15278, 1071, 9184, 1390, 21, 1088, 5101, 575, 19221, 1257, 1112, 2170, 563, 9194, 9191, 19219, 2189, 5692, 2175, 6210, 1187, 9695, 5656, 7614, 2]
+// Dependencies: [19, 17, 15279, 1071, 9184, 1390, 21, 1088, 5101, 575, 19221, 1257, 1112, 2170, 563, 9194, 9191, 19219, 2189, 5692, 2175, 6210, 1187, 9696, 5656, 7614, 2]
 // Exports: default
 
 // Module 19220 (YouExpiringTrialOfferCard)
@@ -16,7 +16,7 @@ import ColorConstants from "ColorConstants" /* 9184 */;
 import useCountdownDefault from "useCountdown" /* 9191 */;
 import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19221 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15278 */;
+import NoticeStore from "NoticeStore" /* 15279 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

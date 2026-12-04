@@ -1,10 +1,10 @@
-// Module ID: 10593
-// Function ID: 10594
+// Module ID: 10594
+// Function ID: 10595
 // Name: useMuteAwareLocalVolume
 // Dependencies: [19, 2133, 504, 6054, 2]
 // Exports: default
 
-// Module 10593 (useMuteAwareLocalVolume)
+// Module 10594 (useMuteAwareLocalVolume)
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;

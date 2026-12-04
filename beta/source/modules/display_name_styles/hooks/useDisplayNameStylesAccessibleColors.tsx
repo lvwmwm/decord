@@ -1,10 +1,10 @@
-// Module ID: 9869
-// Function ID: 9870
+// Module ID: 9870
+// Function ID: 9871
 // Name: useDisplayNameStylesAccessibleColors
-// Dependencies: [19, 5102, 504, 1399, 9870, 1396, 5098, 671, 2]
+// Dependencies: [19, 5102, 504, 1399, 9871, 1396, 5098, 671, 2]
 // Exports: useDisplayNameStylesAccessibleColors
 
-// Module 9869 (useDisplayNameStylesAccessibleColors)
+// Module 9870 (useDisplayNameStylesAccessibleColors)
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;

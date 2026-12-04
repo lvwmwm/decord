@@ -1,7 +1,7 @@
 // Module ID: 19070
 // Function ID: 19071
 // Name: PollBadge
-// Dependencies: [19, 17, 21, 5101, 575, 1187, 11150, 5692, 1112, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1187, 11151, 5692, 1112, 2]
 // Exports: default
 
 // Module 19070 (PollBadge)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11150 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11151 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

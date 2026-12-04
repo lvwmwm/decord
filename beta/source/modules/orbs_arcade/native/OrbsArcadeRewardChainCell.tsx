@@ -1,7 +1,7 @@
 // Module ID: 16715
 // Function ID: 16716
 // Name: OrbsArcadeRewardChainCell
-// Dependencies: [32, 19, 17, 5102, 21, 5101, 575, 1655, 504, 5311, 5108, 5665, 16703, 1708, 671, 5656, 16716, 11295, 16717, 7583, 5686, 16718, 2]
+// Dependencies: [32, 19, 17, 5102, 21, 5101, 575, 1655, 504, 5311, 5108, 5665, 16703, 1708, 671, 5656, 16716, 11296, 16717, 7583, 5686, 16718, 2]
 // Exports: default, useOrbsArcadeRewardChainRowStyle, useOrbsArcadeRewardChainTimeline
 
 // Module 16715 (OrbsArcadeRewardChainCell)
@@ -388,7 +388,7 @@ export default function OrbsArcadeRewardChainCell(arg0) {
   }
   items19[3] = tmp58Result;
   if (reward.type === tmp2(16703).OrbsArcadeRewardType.FRACTIONAL_PREMIUM) {
-    tmp68Result6 = tmp68(tmp2(11295).NitroCoinSpotIllustration, { height: 30 });
+    tmp68Result6 = tmp68(tmp2(11296).NitroCoinSpotIllustration, { height: 30 });
   } else {
     const obj13 = { reward, size: 38 };
     tmp68Result6 = tmp68(tmp4(16717), obj13);

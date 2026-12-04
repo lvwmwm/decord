@@ -1,7 +1,7 @@
 // Module ID: 18086
 // Function ID: 18087
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7520, 13448, 1071, 7930, 21, 5101, 575, 8990, 504, 18087, 5788, 5692, 18088, 5699, 7114, 1112, 7616, 2]
+// Dependencies: [19, 17, 7520, 13449, 1071, 7930, 21, 5101, 575, 8990, 504, 18087, 5788, 5692, 18088, 5699, 7114, 1112, 7616, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
 // Module 18086 (WaterwheelsCard)
@@ -15,7 +15,7 @@ import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18087 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13448 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13449 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

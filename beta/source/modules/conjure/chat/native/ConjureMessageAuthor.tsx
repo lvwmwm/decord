@@ -1,7 +1,7 @@
 // Module ID: 18767
 // Function ID: 18768
 // Name: ConjureMessageAuthor
-// Dependencies: [19, 17, 21, 5101, 575, 18755, 18768, 5692, 6210, 1112, 11620, 5157, 18769, 4284, 1187, 5788, 18772, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 18755, 18768, 5692, 6210, 1112, 11621, 5157, 18769, 4284, 1187, 5788, 18772, 2]
 // Exports: ConjureAvatar, ConjureHeader, ConjureUserAvatar, ConjureUserHeader
 
 // Module 18767 (ConjureMessageAuthor)
@@ -78,7 +78,7 @@ export function ConjureUserHeader(arg0) {
   let userId;
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  let obj = messageAuthorUser(11620);
+  let obj = messageAuthorUser(11621);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
   const obj2 = messageAuthorUser(5157);
   const name = obj2.useName(messageAuthorUser);
@@ -112,7 +112,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1187).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  let obj = messageAuthorUser(11620);
+  let obj = messageAuthorUser(11621);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
   const items = [messageAuthorUser];
   const callback = react.useCallback(() => {

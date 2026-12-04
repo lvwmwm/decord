@@ -1,7 +1,7 @@
 // Module ID: 16670
 // Function ID: 16671
 // Name: QuestHomeOrbShopCarousel
-// Dependencies: [32, 19, 17, 1192, 8432, 8433, 6929, 21, 575, 16657, 5101, 504, 5692, 1112, 14286, 7540, 16157, 16671, 11270, 8441, 8451, 11273, 5162, 2]
+// Dependencies: [32, 19, 17, 1192, 8432, 8433, 6929, 21, 575, 16657, 5101, 504, 5692, 1112, 14287, 7540, 16157, 16671, 11271, 8441, 8451, 11274, 5162, 2]
 // Exports: default, useQuestHomeOrbShopCarouselData
 
 // Module 16670 (QuestHomeOrbShopCarousel)
@@ -12,8 +12,8 @@ import intl3 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
 import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11273 */;
-import SkeletonCardDefault from "SkeletonCard" /* 14286 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11274 */;
+import SkeletonCardDefault from "SkeletonCard" /* 14287 */;
 import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16657 */;
 import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

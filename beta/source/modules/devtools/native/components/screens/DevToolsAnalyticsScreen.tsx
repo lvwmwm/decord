@@ -1,7 +1,7 @@
 // Module ID: 17279
 // Function ID: 17280
 // Name: DevToolsAnalyticsScreen
-// Dependencies: [32, 19, 17, 1388, 15899, 1071, 21, 5101, 575, 5692, 6202, 10886, 2170, 8690, 6210, 7596, 5801, 504, 7540, 6173, 6198, 7607, 13184, 5808, 17274, 7464, 2]
+// Dependencies: [32, 19, 17, 1388, 15899, 1071, 21, 5101, 575, 5692, 6202, 10887, 2170, 8690, 6210, 7596, 5801, 504, 7540, 6173, 6198, 7607, 13185, 5808, 17274, 7464, 2]
 // Exports: default
 
 // Module 17279 (DevToolsAnalyticsScreen)
@@ -70,7 +70,7 @@ function LoggedEvent(arg0) {
   let tmp6 = View;
   let obj = {
     arrow: !tmp5Result2,
-    icon: closure_8(fingerprint(10886).AnalyticsIcon, {}),
+    icon: closure_8(fingerprint(10887).AnalyticsIcon, {}),
     label: event,
     subLabel: str2,
     onPress() {
@@ -224,7 +224,7 @@ export default function DevToolsAnalyticsScreen() {
   const Stack = tmp2(6173).Stack;
   const obj3 = { title: "Actions", hasIcons: true, children: items2 };
   const TableRowGroup = tmp2(6198).TableRowGroup;
-  const obj4 = { icon: closure_8(trimmed(13184).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp7 };
+  const obj4 = { icon: closure_8(trimmed(13185).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp7 };
   const TableSwitchRow = tmp2(7607).TableSwitchRow;
   items2 = [closure_8(TableSwitchRow, obj4), ];
   const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(5808).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(17274).clearAnalyticsLog };

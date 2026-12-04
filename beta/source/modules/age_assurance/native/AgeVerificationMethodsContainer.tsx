@@ -1,10 +1,10 @@
-// Module ID: 12619
-// Function ID: 12620
+// Module ID: 12620
+// Function ID: 12621
 // Name: AgeVerificationMethodsContainer
 // Dependencies: [19, 6885, 7944, 21, 5101, 575, 7943, 5869, 5874, 6173, 7999, 1112, 6198, 5692, 3519, 6921, 5699, 7942, 6202, 7928, 2]
 // Exports: AgeVerificationMethodsContainer
 
-// Module 12619 (AgeVerificationMethodsContainer)
+// Module 12620 (AgeVerificationMethodsContainer)
 import nativeDefault from "native" /* 575 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
 import MetricEvents from "MetricEvents" /* 5874 */;

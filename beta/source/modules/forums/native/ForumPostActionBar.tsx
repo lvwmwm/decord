@@ -1,10 +1,10 @@
-// Module ID: 11968
-// Function ID: 11969
+// Module ID: 11969
+// Function ID: 11970
 // Name: ForumPostActionBar
-// Dependencies: [19, 17, 5034, 5035, 4950, 1071, 21, 5101, 575, 504, 11772, 9147, 9071, 11969, 6210, 1112, 7244, 5692, 8656, 5797, 8303, 11, 6842, 11970, 2]
+// Dependencies: [19, 17, 5034, 5035, 4950, 1071, 21, 5101, 575, 504, 11773, 9147, 9071, 11970, 6210, 1112, 7244, 5692, 8656, 5797, 8303, 11, 6842, 11971, 2]
 // Exports: default
 
-// Module 11968 (ForumPostActionBar)
+// Module 11969 (ForumPostActionBar)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -56,7 +56,7 @@ export default function ForumPostActionBar(channel) {
   let obj = channel(504);
   const items = [ChannelStore];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channel.parent_id));
-  let obj2 = channel(11772);
+  let obj2 = channel(11773);
   const firstMessage = obj2.useFirstForumPostMessage(channel).firstMessage;
   const items1 = [JoinedThreadsStore];
   const obj3 = channel(504);
@@ -74,7 +74,7 @@ export default function ForumPostActionBar(channel) {
   items3[1] = obj5.useGradientTop();
   let tmp9 = null != firstMessage;
   if (tmp9) {
-    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(11969).ForumPostActionBarReactions, obj8) };
+    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(11970).ForumPostActionBarReactions, obj8) };
     obj8 = { thread: channel, parentChannel: stateFromStores, firstMessage };
     tmp9 = closure_8(tmp8, obj7);
   }
@@ -150,7 +150,7 @@ export default function ForumPostActionBar(channel) {
       obj2 = SnowflakeUtilsDefault;
       jumpToMessage(obj);
     },
-    children: closure_8(channel(11970).ArrowLargeUpIcon, { size: "xs" })
+    children: closure_8(channel(11971).ArrowLargeUpIcon, { size: "xs" })
   };
   const PressableOpacity3 = tmp2(6210).PressableOpacity;
   intl5 = tmp2(1112).intl;

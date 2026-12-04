@@ -1,10 +1,10 @@
-// Module ID: 14050
-// Function ID: 14051
+// Module ID: 14051
+// Function ID: 14052
 // Name: GuildBoostingUpsell
-// Dependencies: [19, 17, 6222, 1390, 21, 5101, 575, 14029, 1112, 9423, 14051, 14052, 14054, 8615, 14055, 9762, 14056, 10700, 14057, 13584, 14058, 9760, 14059, 9826, 504, 9434, 14060, 5310, 5788, 9388, 5108, 9397, 9398, 5692, 9775, 14064, 14065, 14066, 2]
+// Dependencies: [19, 17, 6222, 1390, 21, 5101, 575, 14030, 1112, 9423, 14052, 14053, 14055, 8615, 14056, 9763, 14057, 10701, 14058, 13585, 14059, 9761, 14060, 9827, 504, 9434, 14061, 5310, 5788, 9388, 5108, 9397, 9398, 5692, 9776, 14065, 14066, 14067, 2]
 // Exports: default
 
-// Module 14050 (GuildBoostingUpsell)
+// Module 14051 (GuildBoostingUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1112 */;
@@ -16,23 +16,23 @@ import ShieldUserIcon from "ShieldUserIcon" /* 8615 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9388 */;
 import BoostGemIcon from "BoostGemIcon" /* 9423 */;
 import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 9434 */;
-import UploadIcon from "UploadIcon" /* 9760 */;
-import ReactionIcon from "ReactionIcon" /* 9762 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 9775 */;
-import StarIcon from "StarIcon" /* 9826 */;
-import StickerIcon from "StickerIcon" /* 10700 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13584 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14029 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14051 */;
-import BoostTier3Icon2 from "BoostTier3Icon" /* 14052 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14054 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14055 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14056 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 14057 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 14058 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 14059 */;
-import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14060 */;
-import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14065 */;
+import UploadIcon from "UploadIcon" /* 9761 */;
+import ReactionIcon from "ReactionIcon" /* 9763 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 9776 */;
+import StarIcon from "StarIcon" /* 9827 */;
+import StickerIcon from "StickerIcon" /* 10701 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13585 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14030 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14052 */;
+import BoostTier3Icon2 from "BoostTier3Icon" /* 14053 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14055 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14056 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14057 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 14058 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 14059 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 14060 */;
+import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14061 */;
+import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14066 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SortedGuildStore from "SortedGuildStore" /* 6222 */;
@@ -179,7 +179,7 @@ export default function GuildBoostingUpsell(arg0) {
   if (subscriptionPlansLoaded) {
     tmp13Result = null;
     if (fractionalState === tmp9.NONE) {
-      tmp13Result = tmp13(tmp7(14064), {});
+      tmp13Result = tmp13(tmp7(14065), {});
     }
   }
   items4 = [tmp13Result, , ];
@@ -220,7 +220,7 @@ export default function GuildBoostingUpsell(arg0) {
   let tmp13Result2 = null;
   if (subscriptionPlansLoaded) {
     const obj27 = { onLearnMorePremium, style: tmp.subscriptionUpsell };
-    tmp13Result2 = tmp13(tmp7(14066), obj27);
+    tmp13Result2 = tmp13(tmp7(14067), obj27);
   }
   items4[2] = tmp13Result2;
   items2[5] = metroImportDefault(_false, obj19);

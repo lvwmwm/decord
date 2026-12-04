@@ -1,17 +1,17 @@
-// Module ID: 13120
-// Function ID: 13121
+// Module ID: 13121
+// Function ID: 13122
 // Name: RecommendationsBannerCard
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 10146, 6367, 1414, 13112, 6210, 13121, 2119, 13115, 5692, 1112, 13086, 6214, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 10147, 6367, 1414, 13113, 6210, 13122, 2119, 13116, 5692, 1112, 13087, 6214, 2]
 // Exports: default
 
-// Module 13120 (RecommendationsBannerCard)
+// Module 13121 (RecommendationsBannerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13115 */;
-import RecommendationsBannerDefault from "RecommendationsBanner" /* 13121 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13116 */;
+import RecommendationsBannerDefault from "RecommendationsBanner" /* 13122 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -65,10 +65,10 @@ export default function RecommendationsBannerCard(application) {
   const overrideImageUrl = application.overrideImageUrl;
   let tmp = closure_8();
   if (!showsPromoted) {
-    const obj = application(10146);
+    const obj = application(10147);
     showsPromoted = obj.isPromotedApplication(application);
   }
-  const obj2 = application(10146);
+  const obj2 = application(10147);
   const shelfBadgeTypeIfActive = obj2.getShelfBadgeTypeIfActive(application);
   let bot = application.bot;
   let id;
@@ -94,7 +94,7 @@ export default function RecommendationsBannerCard(application) {
   const applicationIconSource = obj3.getApplicationIconSource(obj4);
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    tmp12Result2 = closure_6(tmp4(13112).BaseAppRow, obj5);
+    tmp12Result2 = closure_6(tmp4(13113).BaseAppRow, obj5);
   } else {
     let tmp12Result;
     const items1 = [tmp.container, , ];
@@ -115,7 +115,7 @@ export default function RecommendationsBannerCard(application) {
     const obj10 = { applicationBot: application.bot, isActivity: tmp4Result.isActivityApp(application), applicationId: null, applicationIcon: icon, overrideImageUrl };
     const tmp10Result = RecommendationsBannerDefault;
     ({ id: obj8.applicationId, icon } = application);
-    tmp4Result = application(10146);
+    tmp4Result = application(10147);
     items2 = [closure_6(tmp10Result, obj10), ];
     if (showsPromoted) {
       const obj11 = { style: tmp.notifsContainer, children: items3 };
@@ -139,7 +139,7 @@ export default function RecommendationsBannerCard(application) {
     const obj15 = { style: tmp.appDetailsContainer, children: items5 };
     if (tmp14Result) {
       const obj16 = { iconSource: applicationIconSource, iconSize: 36, wrapperStyle: tmp.appIconContainer };
-      tmp14Result = tmp14(tmp10(13086), obj16);
+      tmp14Result = tmp14(tmp10(13087), obj16);
     }
     items5 = [tmp14Result, , ];
     const obj17 = { style: tmp.appDetails, children: items6 };

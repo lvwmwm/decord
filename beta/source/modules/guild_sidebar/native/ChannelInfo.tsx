@@ -1,14 +1,14 @@
 // Module ID: 18026
 // Function ID: 18027
 // Name: ChannelInfo
-// Dependencies: [19, 8349, 4972, 5033, 6990, 5749, 1071, 21, 5101, 504, 13089, 9085, 18027, 18028, 6860, 1187, 18030, 18031, 17918, 6869, 13308, 17919, 18032, 14972, 2]
+// Dependencies: [19, 8349, 4972, 5033, 6990, 5749, 1071, 21, 5101, 504, 13090, 9085, 18027, 18028, 6860, 1187, 18030, 18031, 17918, 6869, 13309, 17919, 18032, 14973, 2]
 // Exports: default
 
 // Module 18026 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
 import StageMediaHooks from "StageMediaHooks" /* 6869 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13089 */;
-import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13308 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13090 */;
+import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13309 */;
 import showChannelBadgeDefault from "showChannelBadge" /* 18027 */;
 import ChannelBadgeDefault from "ChannelBadge" /* 18028 */;
 import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18032 */;
@@ -26,7 +26,7 @@ let Fonts;
 let c9;
 let metroImportAll;
 let tmp2;
-const Badges = tmp2(14972);
+const Badges = tmp2(14973);
 function LimitAndDurationInfo(channel) {
   let hasMedia;
   let hasVideo;

@@ -1,10 +1,10 @@
-// Module ID: 12301
-// Function ID: 12302
+// Module ID: 12302
+// Function ID: 12303
 // Name: useFormattedExpirationLabel
 // Dependencies: [2170, 1112, 2]
 // Exports: default
 
-// Module 12301 (useFormattedExpirationLabel)
+// Module 12302 (useFormattedExpirationLabel)
 import intl4 from "intl" /* 1112 */;
 import _modDef2170 from "module_2170" /* 2170 */;
 import size from "module_2" /* 2 */;

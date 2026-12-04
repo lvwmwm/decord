@@ -1,18 +1,18 @@
-// Module ID: 13012
-// Function ID: 13013
+// Module ID: 13013
+// Function ID: 13014
 // Name: createChannelStream
-// Dependencies: [11993, 8402, 12022, 8283, 1071, 11, 13013, 13014, 13015, 1112, 4923, 12272, 12338, 7686, 13018, 2]
+// Dependencies: [11994, 8402, 12023, 8283, 1071, 11, 13014, 13015, 13016, 1112, 4923, 12273, 12339, 7686, 13019, 2]
 // Exports: default
 
-// Module 13012 (createChannelStream)
+// Module 13013 (createChannelStream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 13013 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 13014 */;
-import tryInjectMessage from "tryInjectMessage" /* 13015 */;
-import PushFeedbackStore_mod from "PushFeedbackStore" /* 11993 */;
+import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 13014 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 13015 */;
+import tryInjectMessage from "tryInjectMessage" /* 13016 */;
+import PushFeedbackStore_mod from "PushFeedbackStore" /* 11994 */;
 import EditMessageStore from "EditMessageStore" /* 8402 */;
-import UploadStore from "UploadStore" /* 12022 */;
+import UploadStore from "UploadStore" /* 12023 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8283 */;
 import size from "module_2" /* 2 */;
 

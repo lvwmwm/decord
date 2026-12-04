@@ -1,7 +1,7 @@
 // Module ID: 7892
 // Function ID: 7893
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 6871, 4950, 4972, 5033, 5004, 4958, 7893, 14765, 7049, 14766, 6855, 6874, 8478, 14767, 2]
+// Dependencies: [5, 6871, 4950, 4972, 5033, 5004, 4958, 7893, 14766, 7049, 14767, 6855, 6874, 8478, 14768, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
 // Module 7892 (StageChannelModalActionCreators)

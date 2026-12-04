@@ -1,10 +1,10 @@
-// Module ID: 13986
-// Function ID: 13987
+// Module ID: 13987
+// Function ID: 13988
 // Name: NitroMobileRefreshExperiment
 // Dependencies: [1452, 2]
 // Exports: useIsNitroMobileRefreshEnabled
 
-// Module 13986 (NitroMobileRefreshExperiment)
+// Module 13987 (NitroMobileRefreshExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

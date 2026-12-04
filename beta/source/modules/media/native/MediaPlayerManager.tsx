@@ -53,7 +53,7 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "M3 8H2v1h1V8ZM2 9H1v1h1V9Z",
+    showPip: "M5 11H4v1h1v-1Z",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));

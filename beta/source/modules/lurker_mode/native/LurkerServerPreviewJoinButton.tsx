@@ -1,7 +1,7 @@
 // Module ID: 17952
 // Function ID: 17953
 // Name: LurkerServerPreviewJoinButton
-// Dependencies: [5, 32, 19, 4950, 5034, 1071, 21, 10499, 1196, 7049, 7053, 5699, 1112, 2]
+// Dependencies: [5, 32, 19, 4950, 5034, 1071, 21, 10500, 1196, 7049, 7053, 5699, 1112, 2]
 
 // Module 17952 (LurkerServerPreviewJoinButton)
 import Fragment from "Fragment" /* 21 */;

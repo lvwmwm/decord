@@ -1,10 +1,10 @@
-// Module ID: 11772
-// Function ID: 11773
+// Module ID: 11773
+// Function ID: 11774
 // Name: ForumPostDataLoader
-// Dependencies: [5, 4950, 9086, 8177, 10796, 1071, 12, 11, 504, 1286, 572, 2]
+// Dependencies: [5, 4950, 9086, 8177, 10797, 1071, 12, 11, 504, 1286, 572, 2]
 // Exports: preloadForumThreads, useFirstForumPostMessage, useMostRecentForumMessage
 
-// Module 11772 (ForumPostDataLoader)
+// Module 11773 (ForumPostDataLoader)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import ForumActivePostStore from "ForumActivePostStore" /* 9086 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8177 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10796 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10797 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 14195
-// Function ID: 14196
+// Module ID: 14196
+// Function ID: 14197
 // Name: useMediaItemSpoilerState
 // Dependencies: [32, 19, 8867, 1655, 5311, 1187, 1708, 2]
 // Exports: useMediaItemSpoilerState
 
-// Module 14195 (useMediaItemSpoilerState)
+// Module 14196 (useMediaItemSpoilerState)
 import native from "native" /* 1187 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import timing_timing from "timing/timing" /* 5311 */;

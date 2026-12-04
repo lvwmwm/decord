@@ -1,16 +1,16 @@
-// Module ID: 11364
-// Function ID: 11365
+// Module ID: 11365
+// Function ID: 11366
 // Name: ProductDetailsActionSheetVariants
-// Dependencies: [19, 17, 21, 5101, 575, 11290, 6210, 1112, 11326, 7549, 6380, 5692, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 11291, 6210, 1112, 11327, 7549, 6380, 5692, 2]
 // Exports: default
 
-// Module 11364 (ProductDetailsActionSheetVariants)
+// Module 11365 (ProductDetailsActionSheetVariants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Pressables from "Pressables" /* 6210 */;
 import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7549 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11290 */;
-import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 11326 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 11291 */;
+import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 11327 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

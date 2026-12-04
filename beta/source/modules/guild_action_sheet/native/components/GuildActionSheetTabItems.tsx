@@ -1,7 +1,7 @@
 // Module ID: 15456
 // Function ID: 15457
 // Name: GuildActionSheetTabItems
-// Dependencies: [19, 4950, 5031, 5004, 1071, 21, 15436, 10428, 504, 10490, 10487, 6921, 8002, 1112, 9423, 575, 6071, 15457, 15458, 5315, 6922, 10607, 8657, 7534, 10514, 8632, 15459, 2]
+// Dependencies: [19, 4950, 5031, 5004, 1071, 21, 15436, 10429, 504, 10491, 10488, 6921, 8002, 1112, 9423, 575, 6071, 15457, 15458, 5315, 6922, 10608, 8657, 7534, 10515, 8632, 15459, 2]
 // Exports: default
 
 // Module 15456 (GuildActionSheetTabItems)
@@ -10,7 +10,7 @@ import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
 import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6922 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7534 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10490 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10491 */;
 import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15457 */;
 import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15458 */;
 import react from "react" /* 19 */;
@@ -30,7 +30,7 @@ let map1;
 let metroImportAll;
 let tmp3;
 let unpackModuleId;
-const instant_invite_InstantInviteUtils = tmp3(10487);
+const instant_invite_InstantInviteUtils = tmp3(10488);
 ({ AnalyticEvents: metroImportAll, AnalyticsObjects: c9, AnalyticsSections: c10, InstantInviteSources: unpackModuleId } = Constants);
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 let result = size.fileFinishedImporting("modules/guild_action_sheet/native/components/GuildActionSheetTabItems.tsx");
@@ -49,11 +49,11 @@ export default function GuildActionSheetTabItems(guild) {
   let obj = guild(15436);
   let canAccessSettings = obj.useGuildActionSheetPermissions(guild).canAccessSettings;
   let tmp3 = canAccessSettings;
-  const total = canAccessSettings(10428)(guild.id).total;
+  const total = canAccessSettings(10429)(guild.id).total;
   let obj2 = guild(504);
   const items = [GuildChannelStore];
   const stateFromStores = obj2.useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
-  let obj3 = guild(10490);
+  let obj3 = guild(10491);
   let shouldRenderInviteResult = obj3.shouldRenderInvite(stateFromStores, guild);
   const items1 = [stateFromStores, guild];
   dependencyMap = react.useCallback(() => {
@@ -107,7 +107,7 @@ export default function GuildActionSheetTabItems(guild) {
     const obj8 = {
       variant: "secondary",
       label: intl3.string(tmp(1112).t.VINpSK),
-      icon: tmp3(10607),
+      icon: tmp3(10608),
       grow: true,
       onPress() {
           const obj = GuildActionSheetAnalyticsUtils;
@@ -145,7 +145,7 @@ export default function GuildActionSheetTabItems(guild) {
     const obj10 = {
       variant: "secondary",
       label: intl5.string(tmp(1112).t["3D5yo/"]),
-      icon: tmp3(10514),
+      icon: tmp3(10515),
       grow: true,
       onPress() {
           const obj = GuildActionSheetAnalyticsUtils;

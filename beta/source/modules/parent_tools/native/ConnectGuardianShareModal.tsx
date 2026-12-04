@@ -1,7 +1,7 @@
 // Module ID: 19920
 // Function ID: 19921
 // Name: ConnectGuardianShareModal
-// Dependencies: [19, 17, 8271, 21, 5101, 575, 1112, 2867, 5782, 6188, 12657, 563, 16453, 7946, 7948, 6173, 5692, 16454, 7105, 7249, 11685, 2]
+// Dependencies: [19, 17, 8271, 21, 5101, 575, 1112, 2867, 5782, 6188, 12658, 563, 16453, 7946, 7948, 6173, 5692, 16454, 7105, 7249, 11686, 2]
 // Exports: default
 
 // Module 19920 (ConnectGuardianShareModal)
@@ -11,7 +11,7 @@ import intl4 from "intl" /* 1112 */;
 import _modDef2867 from "module_2867" /* 2867 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;
-import Modal2 from "Modal" /* 11685 */;
+import Modal2 from "Modal" /* 11686 */;
 import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16453 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8271 */;
@@ -40,7 +40,7 @@ function ConnectGuardianShareScreen() {
     const arr = ModalActionCreatorsDefault;
     arr.pop();
   }, []);
-  const obj2 = getLinkCode(12657);
+  const obj2 = getLinkCode(12658);
   getLinkCode = obj2.useFamilyCenterActions({ onError: callback }).getLinkCode;
   const items = [FamilyCenterStore];
   const obj3 = getLinkCode(563);

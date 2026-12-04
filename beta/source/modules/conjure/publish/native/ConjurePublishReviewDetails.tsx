@@ -1,7 +1,7 @@
 // Module ID: 18555
 // Function ID: 18556
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 13423, 7225, 7230, 6993, 12336, 18280, 18556, 10137, 18558, 5101, 575, 5783, 7229, 12540, 1112, 4284, 18560, 18562, 7332, 7498, 5788, 5692, 18566, 18536, 18567, 5163, 6210, 7240, 6217, 2]
+// Dependencies: [19, 17, 21, 13424, 7225, 7230, 6993, 12337, 18280, 18556, 10138, 18558, 5101, 575, 5783, 7229, 12541, 1112, 4284, 18560, 18562, 7332, 7498, 5788, 5692, 18566, 18536, 18567, 5163, 6210, 7240, 6217, 2]
 // Exports: default
 
 // Module 18555 (ConjurePublishReviewDetails)
@@ -17,9 +17,9 @@ import VoiceNormalIcon from "VoiceNormalIcon" /* 7225 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 7229 */;
 import AppsIcon from "AppsIcon" /* 7230 */;
 import FormCheckbox from "FormCheckbox" /* 7240 */;
-import ShieldIcon from "ShieldIcon" /* 10137 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
-import ScreenIcon from "ScreenIcon" /* 13423 */;
+import ShieldIcon from "ShieldIcon" /* 10138 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
+import ScreenIcon from "ScreenIcon" /* 13424 */;
 import ActivitiesIcon from "ActivitiesIcon" /* 18280 */;
 import BadgeIcon from "BadgeIcon" /* 18556 */;
 import WindowTopIcon from "WindowTopIcon" /* 18558 */;
@@ -200,7 +200,7 @@ export default function ConjurePublishReviewDetails(review) {
   let tmp5 = null;
   if (true === shared) {
     obj = { label: intl.string(appChannelsPrivate(4284).Td1mlg), checked: null, onToggle: null };
-    const Checkbox = appChannelsPrivate(12540).Checkbox;
+    const Checkbox = appChannelsPrivate(12541).Checkbox;
     intl = appChannelsPrivate(1112).intl;
     const tmp9 = appChannelsPrivate;
     ({ isPrivate: obj.checked, setPrivate: obj.onToggle } = appChannelsPrivate);

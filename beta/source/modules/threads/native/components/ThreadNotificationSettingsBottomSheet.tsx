@@ -1,10 +1,10 @@
-// Module ID: 11771
-// Function ID: 11772
+// Module ID: 11772
+// Function ID: 11773
 // Name: ThreadNotificationSettingsBottomSheet
 // Dependencies: [1111, 21, 7040, 7604, 7565, 1112, 7309, 8172, 7311, 2]
 // Exports: default
 
-// Module 11771 (ThreadNotificationSettingsBottomSheet)
+// Module 11772 (ThreadNotificationSettingsBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;

@@ -1,10 +1,10 @@
-// Module ID: 13243
-// Function ID: 13244
+// Module ID: 13244
+// Function ID: 13245
 // Name: MessageBlock
 // Dependencies: [19, 17, 21, 575, 5101, 5692, 2]
 // Exports: default
 
-// Module 13243 (MessageBlock)
+// Module 13244 (MessageBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

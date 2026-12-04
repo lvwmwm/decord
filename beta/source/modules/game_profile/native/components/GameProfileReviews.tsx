@@ -1,10 +1,10 @@
-// Module ID: 14235
-// Function ID: 14236
+// Module ID: 14236
+// Function ID: 14237
 // Name: GameProfileReviews
-// Dependencies: [19, 17, 21, 5101, 575, 7987, 14236, 5115, 8810, 5780, 14238, 14239, 8812, 1112, 8827, 5692, 2163, 14241, 5788, 14247, 8823, 14248, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 7987, 14237, 5115, 8810, 5780, 14239, 14240, 8812, 1112, 8827, 5692, 2163, 14242, 5788, 14248, 8823, 14249, 2]
 // Exports: default
 
-// Module 14235 (GameProfileReviews)
+// Module 14236 (GameProfileReviews)
 import nativeDefault from "native" /* 575 */;
 import react2 from "react" /* 5115 */;
 import Text_Text from "Text/Text" /* 5692 */;
@@ -12,7 +12,7 @@ import LinkingDefault from "Linking" /* 5780 */;
 import AppleNeutralIcon from "AppleNeutralIcon" /* 7987 */;
 import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 8810 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 14236 */;
+import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 14237 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,10 +56,10 @@ function SteamReviewRow(url) {
   const tmp4 = trackAction(8810);
   const tmp4Result = tmp4(trackAction(5780).openURL);
   dependencyMap = tmp4Result;
-  const obj = url(14238);
+  const obj = url(14239);
   const result = obj.calculateSteamReviewScoreDescription(rating, ratingCount, isRecentRating);
   const items = [tmp4Result, url, trackAction];
-  const obj2 = url(14239);
+  const obj2 = url(14240);
   const steamReviewScoreDescriptionColor = obj2.getSteamReviewScoreDescriptionColor(result);
   const obj3 = {
     onPress: react.useCallback(() => {
@@ -88,7 +88,7 @@ function SteamReviewRow(url) {
     linkText = tmp.linkText;
   }
   items3[1] = linkText;
-  tmp2Result = url(14239);
+  tmp2Result = url(14240);
   items4 = [closure_6(Text, obj7), ];
   let tmp11Result = null != ratingCount && result !== tmp2(2163).SteamReviewScoreDescription.NO_USER_REVIEWS;
   if (tmp11Result) {
@@ -159,11 +159,11 @@ function OpenCriticReview(url) {
     closure_2(url);
   }, items);
   if (null != tier) {
-    const obj2 = url(14241);
+    const obj2 = url(14242);
     str = obj2.getOpenCriticTierText(tier);
   }
   if (null != tier) {
-    const obj4 = url(14241);
+    const obj4 = url(14242);
     openCriticCircleRatingColor = obj4.getOpenCriticCircleRatingColor(tier);
   } else {
     openCriticCircleRatingColor = { foregroundColor: "", backgroundColor: "" };
@@ -183,7 +183,7 @@ function OpenCriticReview(url) {
     obj7 = { source: obj8, style: tmp.opencriticTopCriticImage, accessible: true, accessibilityLabel: str };
     obj8 = { uri: tmp11Result.getOpenCriticTierImage(tier) };
     tmp2Result = trackAction(5788);
-    tmp11Result = url(14241);
+    tmp11Result = url(14242);
     tmp12Result = tmp12(tmp13, obj6);
   }
   items2 = [tmp12Result, , ];
@@ -199,7 +199,7 @@ function OpenCriticReview(url) {
         items3[1] = obj10;
         intl3 = tmp11(1112).intl;
         const obj11 = { rating: topCriticRating, strokeColor: foregroundColor, size: 32 };
-        items4 = [closure_6(tmp2(14247), obj11), ];
+        items4 = [closure_6(tmp2(14248), obj11), ];
         const obj12 = { style: tmp.opencriticTopCriticRatingContainer, children: closure_6(Text2, obj13) };
         const _Math = Math;
         obj13 = { variant: "body-xs/semibold", color: "text-overlay-light", children: Math.floor(topCriticRating) };
@@ -215,7 +215,7 @@ function OpenCriticReview(url) {
     if (null == tier) {
       const obj14 = { variant: "body-xs/medium", color: tmp11Result2.getSteamReviewScoreDescriptionColor(url(2163).SteamReviewScoreDescription.NO_USER_REVIEWS), children: intl4.string(url(1112).t["0xYzpO"]) };
       const Text3 = tmp11(5692).Text;
-      tmp11Result2 = url(14239);
+      tmp11Result2 = url(14240);
       intl4 = tmp11(1112).intl;
       tmp12Result2 = tmp12(Text3, obj14);
     }

@@ -1,7 +1,7 @@
 // Module ID: 18699
 // Function ID: 18700
 // Name: PortalKeyboardRenderer
-// Dependencies: [19, 1498, 21, 5162, 5288, 1628, 1380, 18700, 5289, 5278, 7637, 7021, 1500, 5292, 9803, 2]
+// Dependencies: [19, 1498, 21, 5162, 5288, 1628, 1380, 18700, 5289, 5278, 7637, 7021, 1500, 5292, 9804, 2]
 // Exports: PortalKeyboardRenderer
 
 // Module 18699 (PortalKeyboardRenderer)
@@ -139,7 +139,7 @@ export function PortalKeyboardRenderer(portal) {
     tmp10Result = tmp10(tmp5(5292).PortalKeyboard, obj3);
   } else {
     const obj4 = { value: true, children: tmp11 };
-    tmp10Result = tmp10(tmp5(9803).PortalKeyboardInModalContext.Provider, obj4);
+    tmp10Result = tmp10(tmp5(9804).PortalKeyboardInModalContext.Provider, obj4);
   }
   return tmp10Result;
 }

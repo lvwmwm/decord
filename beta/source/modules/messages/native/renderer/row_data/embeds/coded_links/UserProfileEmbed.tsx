@@ -1,15 +1,15 @@
-// Module ID: 14589
-// Function ID: 14590
+// Module ID: 14590
+// Function ID: 14591
 // Name: UserProfileEmbed
-// Dependencies: [5834, 12451, 1112, 12041, 12040, 2]
+// Dependencies: [5834, 12452, 1112, 12042, 12041, 2]
 // Exports: createUserProfileEmbed
 
-// Module 14589 (UserProfileEmbed)
+// Module 14590 (UserProfileEmbed)
 import intl9 from "intl" /* 1112 */;
 import Constants from "Constants" /* 5834 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12040 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12041 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12451 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12041 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12042 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
 import size from "module_2" /* 2 */;
 
 const InviteTypes = Constants.InviteTypes;

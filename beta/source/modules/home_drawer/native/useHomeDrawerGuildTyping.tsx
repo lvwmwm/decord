@@ -1,7 +1,7 @@
 // Module ID: 18179
 // Function ID: 18180
 // Name: useHomeDrawerGuildTyping
-// Dependencies: [5035, 4954, 4950, 11598, 558, 18176, 18177, 504, 11, 2]
+// Dependencies: [5035, 4954, 4950, 11599, 558, 18176, 18177, 504, 11, 2]
 // Exports: useHomeDrawerGuildTyping
 
 // Module 18179 (useHomeDrawerGuildTyping)
@@ -10,7 +10,7 @@ import shallowEqual from "shallowEqual" /* 558 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import TypingStore from "TypingStore" /* 11598 */;
+import TypingStore from "TypingStore" /* 11599 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

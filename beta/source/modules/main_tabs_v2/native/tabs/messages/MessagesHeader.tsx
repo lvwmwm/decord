@@ -1,7 +1,7 @@
 // Module ID: 17827
 // Function ID: 17828
 // Name: MessagesHeader
-// Dependencies: [19, 17, 1071, 21, 575, 13220, 6182, 5705, 5101, 1655, 5702, 5703, 17822, 5278, 13353, 7250, 8002, 9689, 1112, 5692, 7466, 17828, 5699, 5792, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 13221, 6182, 5705, 5101, 1655, 5702, 5703, 17822, 5278, 13354, 7250, 8002, 9690, 1112, 5692, 7466, 17828, 5699, 5792, 2]
 // Exports: getMessagesHeaderHeight
 
 // Module 17827 (MessagesHeader)
@@ -13,7 +13,7 @@ import AssetRegistryDefault from "AssetRegistry" /* 5792 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 7250 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7466 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13220 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13221 */;
 import MessageRequestsButtonDefault from "MessageRequestsButton" /* 17828 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -142,7 +142,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   const tmp17 = HeaderDebugOverlayDefault("bespoke");
   const IconButton = tmp3(8002).IconButton;
   obj3 = { size: "sm", color: nativeDefault.colors.WHITE };
-  PlusLargeIcon = tmp3(9689).PlusLargeIcon;
+  PlusLargeIcon = tmp3(9690).PlusLargeIcon;
   intl = tmp3(1112).intl;
   const obj4 = { style: memo, children: items3 };
   const obj5 = { style: tmp.headerPanelTitle, children: closure_6(Text, { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: stringResult }) };

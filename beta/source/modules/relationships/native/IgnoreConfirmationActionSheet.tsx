@@ -1,9 +1,9 @@
-// Module ID: 11912
-// Function ID: 11913
+// Module ID: 11913
+// Function ID: 11914
 // Name: IgnoreConfirmationActionSheet
-// Dependencies: [32, 19, 17, 4950, 1388, 7909, 11910, 1071, 21, 5101, 575, 6197, 1112, 5807, 6198, 6202, 1187, 1630, 6437, 6438, 504, 1257, 6192, 5329, 5333, 7347, 5692, 6865, 9135, 5315, 11911, 2121, 1265, 5699, 7908, 2189, 5780, 2]
+// Dependencies: [32, 19, 17, 4950, 1388, 7909, 11911, 1071, 21, 5101, 575, 6197, 1112, 5807, 6198, 6202, 1187, 1630, 6437, 6438, 504, 1257, 6192, 5329, 5333, 7347, 5692, 6865, 9135, 5315, 11912, 2121, 1265, 5699, 7908, 2189, 5780, 2]
 
-// Module 11912 (IgnoreConfirmationActionSheet)
+// Module 11913 (IgnoreConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
@@ -24,7 +24,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import UserStore from "UserStore" /* 1388 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11910 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11911 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -260,7 +260,7 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
           obj.track(unpackModuleId.USER_REMEDIATION_ACTION, obj2);
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(11911, dependencyMap.paths);
+          const tmp3 = asyncRequire(11912, dependencyMap.paths);
           const obj3 = { userId, channelId, onBlock: dependencyMap, onIgnore: _slicedToArray, onSuccess: react, impressionName: discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION };
           openLazy(tmp3, React4, obj3, "replaceTopSheet");
         },

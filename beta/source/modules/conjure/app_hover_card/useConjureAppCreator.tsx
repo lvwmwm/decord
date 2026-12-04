@@ -1,11 +1,11 @@
-// Module ID: 11618
-// Function ID: 11619
+// Module ID: 11619
+// Function ID: 11620
 // Name: useConjureAppCreator
-// Dependencies: [5, 32, 19, 1388, 11619, 11620, 504, 11621, 2]
+// Dependencies: [5, 32, 19, 1388, 11620, 11621, 504, 11622, 2]
 // Exports: default
 
-// Module 11618 (useConjureAppCreator)
-import react_native from "react-native" /* 11621 */;
+// Module 11619 (useConjureAppCreator)
+import react_native from "react-native" /* 11622 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,9 +1,9 @@
-// Module ID: 11177
-// Function ID: 11178
+// Module ID: 11178
+// Function ID: 11179
 // Name: BaseWishlistItemRecord
 // Dependencies: [1408, 2168, 2]
 
-// Module 11177 (BaseWishlistItemRecord)
+// Module 11178 (BaseWishlistItemRecord)
 import Record from "Record" /* 1408 */;
 import SKURecord from "SKURecord" /* 2168 */;
 import size from "module_2" /* 2 */;

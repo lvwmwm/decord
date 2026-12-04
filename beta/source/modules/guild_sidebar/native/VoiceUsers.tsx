@@ -1,7 +1,7 @@
 // Module ID: 17921
 // Function ID: 17922
 // Name: VoiceUsers
-// Dependencies: [19, 17, 5013, 21, 5101, 575, 10702, 9072, 8709, 504, 17922, 6182, 1112, 13584, 5692, 17926, 12530, 17927, 2]
+// Dependencies: [19, 17, 5013, 21, 5101, 575, 10703, 9072, 8709, 504, 17922, 6182, 1112, 13585, 5692, 17926, 12531, 17927, 2]
 // Exports: default, getAudienceItemHeight
 
 // Module 17921 (VoiceUsers)
@@ -11,8 +11,8 @@ import intl2 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9072 */;
-import ChannelListLayout from "ChannelListLayout" /* 10702 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13584 */;
+import ChannelListLayout from "ChannelListLayout" /* 10703 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13585 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import Fragment from "Fragment" /* 21 */;

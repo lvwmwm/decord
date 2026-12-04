@@ -1,9 +1,9 @@
-// Module ID: 10697
-// Function ID: 10698
+// Module ID: 10698
+// Function ID: 10699
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5043, 21, 7211, 10698, 10368, 9676, 5797, 10700, 9080, 9082, 5707, 10679, 10702, 6182, 10707, 10716, 5310, 5101, 575, 5665, 4926, 8282, 9138, 8896, 8286, 504, 2]
+// Dependencies: [19, 17, 5043, 21, 7211, 10699, 10369, 9677, 5797, 10701, 9080, 9082, 5707, 10680, 10703, 6182, 10708, 10717, 5310, 5101, 575, 5665, 4926, 8282, 9138, 8896, 8286, 504, 2]
 
-// Module 10697 (ChannelRowPreview)
+// Module 10698 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
 import UserSettings from "UserSettings" /* 4926 */;
 import createStyles from "createStyles" /* 5101 */;
@@ -14,11 +14,11 @@ import RowGeneratorDefault from "RowGenerator" /* 8282 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8896 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9080 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9082 */;
-import AttachmentIcon2 from "AttachmentIcon" /* 9676 */;
-import MusicIcon2 from "MusicIcon" /* 10368 */;
-import VideoIcon2 from "VideoIcon" /* 10698 */;
-import StickerIcon2 from "StickerIcon" /* 10700 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10707 */;
+import AttachmentIcon2 from "AttachmentIcon" /* 9677 */;
+import MusicIcon2 from "MusicIcon" /* 10369 */;
+import VideoIcon2 from "VideoIcon" /* 10699 */;
+import StickerIcon2 from "StickerIcon" /* 10701 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10708 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import Fragment from "Fragment" /* 21 */;

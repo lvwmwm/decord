@@ -1,7 +1,7 @@
 // Module ID: 19590
 // Function ID: 19591
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5101, 575, 11848, 6437, 10258, 10310, 6210, 19591, 19592, 7113, 2]
+// Dependencies: [5, 19, 17, 21, 5101, 575, 11849, 6437, 10259, 10311, 6210, 19591, 19592, 7113, 2]
 
 // Module 19590 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;

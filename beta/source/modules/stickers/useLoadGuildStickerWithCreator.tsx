@@ -1,7 +1,7 @@
 // Module ID: 20091
 // Function ID: 20092
 // Name: useLoadGuildStickerWithCreator
-// Dependencies: [5, 32, 19, 1388, 6986, 504, 10890, 2]
+// Dependencies: [5, 32, 19, 1388, 6986, 504, 10891, 2]
 // Exports: default
 
 // Module 20091 (useLoadGuildStickerWithCreator)

@@ -1,10 +1,10 @@
-// Module ID: 9938
-// Function ID: 9939
+// Module ID: 9939
+// Function ID: 9940
 // Name: BadgeRarityPill
-// Dependencies: [19, 17, 21, 575, 1392, 9939, 1112, 9941, 5098, 9943, 9945, 5101, 5108, 5310, 5692, 2]
+// Dependencies: [19, 17, 21, 575, 1392, 9940, 1112, 9942, 5098, 9944, 9946, 5101, 5108, 5310, 5692, 2]
 // Exports: default
 
-// Module 9938 (BadgeRarityPill)
+// Module 9939 (BadgeRarityPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -13,10 +13,10 @@ import ColorUtils from "ColorUtils" /* 5098 */;
 import shared from "shared" /* 5108 */;
 import useThemeDefault from "useTheme" /* 5310 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 9939 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 9941 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 9943 */;
-import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 9945 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 9940 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 9942 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 9944 */;
+import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 9946 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

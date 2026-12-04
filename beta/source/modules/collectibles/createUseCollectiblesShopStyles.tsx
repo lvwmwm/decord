@@ -1,13 +1,13 @@
-// Module ID: 9471
-// Function ID: 9472
+// Module ID: 9472
+// Function ID: 9473
 // Name: createUseCollectiblesShopStyles
-// Dependencies: [32, 5102, 9472, 6379, 563, 2]
+// Dependencies: [32, 5102, 9473, 6379, 563, 2]
 // Exports: default
 
-// Module 9471 (createUseCollectiblesShopStyles)
+// Module 9472 (createUseCollectiblesShopStyles)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import _modDef6379 from "module_6379" /* 6379 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 9472 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 9473 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;

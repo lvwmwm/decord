@@ -1,7 +1,7 @@
 // Module ID: 16788
 // Function ID: 16789
 // Name: QuestBottomSheetFooter
-// Dependencies: [32, 19, 17, 5102, 1388, 8433, 5330, 21, 575, 5101, 6932, 9951, 9967, 9972, 11678, 504, 5665, 6379, 9948, 16789, 5699, 10049, 9989, 16747, 13905, 16783, 16785, 8002, 1112, 7253, 9987, 14143, 9916, 9920, 6936, 8451, 1630, 1496, 1655, 5311, 5705, 2]
+// Dependencies: [32, 19, 17, 5102, 1388, 8433, 5330, 21, 575, 5101, 6932, 9952, 9968, 9973, 11679, 504, 5665, 6379, 9949, 16789, 5699, 10050, 9990, 16747, 13906, 16783, 16785, 8002, 1112, 7253, 9988, 14144, 9917, 9921, 6936, 8451, 1630, 1496, 1655, 5311, 5705, 2]
 // Exports: default
 
 // Module 16788 (QuestBottomSheetFooter)
@@ -14,14 +14,14 @@ import components_Button_Button from "components/Button/Button" /* 5699 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import AdCreativeType from "AdCreativeType" /* 6936 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import captureAdUserAction from "captureAdUserAction" /* 9916 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9972 */;
-import ContentImpressionTrackerHooks from "ContentImpressionTrackerHooks" /* 9987 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
-import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10049 */;
-import RefreshIcon from "RefreshIcon" /* 14143 */;
+import captureAdUserAction from "captureAdUserAction" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9973 */;
+import ContentImpressionTrackerHooks from "ContentImpressionTrackerHooks" /* 9988 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
+import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10050 */;
+import RefreshIcon from "RefreshIcon" /* 14144 */;
 import QuestBottomSheetHooks from "QuestBottomSheetHooks" /* 16789 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -389,13 +389,13 @@ export default function QuestBottomSheetFooter(quest) {
   ({ onBack, sourceQuestContent } = quest);
   ({ onConnectConsoleNext, onDefib, style, withSafeArea } = quest);
   const tmp = useQuestRewardClaimHandler({ quest, sourceQuestContent });
-  let obj = quest(9951);
+  let obj = quest(9952);
   const questTaskDetails = obj.useQuestTaskDetails(quest);
-  const obj2 = quest(9951);
+  const obj2 = quest(9952);
   const isQuestProgressing = obj2.useIsQuestProgressing(quest);
-  const obj3 = quest(9951);
+  const obj3 = quest(9952);
   const first = _slicedToArray(obj3.useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
-  const obj4 = quest(9951);
+  const obj4 = quest(9952);
   const xboxAndPlaystationAccounts = obj4.useConnectedAccounts().xboxAndPlaystationAccounts;
   const items = [quest, xboxAndPlaystationAccounts];
   const memo = react.useMemo(() => {
@@ -411,7 +411,7 @@ export default function QuestBottomSheetFooter(quest) {
   const obj6 = quest(16747);
   const mobileActivityQuest = obj6.useMobileActivityQuest(quest);
   ({ isMobileActivityQuest, launchMobileActivity, questApplication } = mobileActivityQuest);
-  const obj7 = quest(13905);
+  const obj7 = quest(13906);
   const primaryCtaCopy = obj7.usePrimaryCtaCopy({ quest, application: questApplication });
   const userStatus = quest.userStatus;
   let completedAt;
@@ -427,7 +427,7 @@ export default function QuestBottomSheetFooter(quest) {
   if (userStatus2 != null) {
     claimedAt = userStatus2.claimedAt;
   }
-  const tmp2Result = quest(9951);
+  const tmp2Result = quest(9952);
   const isQuestAccessSuspended = tmp2Result.useIsQuestAccessSuspended();
   const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(16783) };
   let tmp41Result6 = null;
@@ -470,7 +470,7 @@ export default function QuestBottomSheetFooter(quest) {
           const obj15 = { grow: true, size: "lg", onPress: mobileActivityPressHandler, text: primaryCtaCopy, icon: tmp2Result2.getPrimaryCtaIcon(quest) };
           const Button = tmp2(5699).Button;
           let tmp24 = null;
-          tmp2Result2 = quest(9948);
+          tmp2Result2 = quest(9949);
           if (isQuestAccessSuspended) {
             tmp24 = obj10;
           }

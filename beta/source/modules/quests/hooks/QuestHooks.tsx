@@ -1,10 +1,10 @@
-// Module ID: 9951
-// Function ID: 9952
+// Module ID: 9952
+// Function ID: 9953
 // Name: hooks/QuestHooks
-// Dependencies: [5, 32, 19, 8421, 2190, 4950, 7520, 1388, 8432, 8434, 8433, 6929, 1071, 1390, 504, 9952, 9953, 1380, 7020, 8439, 1088, 8446, 8448, 8450, 9967, 12, 1252, 9984, 9985, 8420, 9970, 9987, 2189, 9989, 6937, 10048, 8451, 7573, 10051, 6936, 10053, 1112, 2027, 5894, 6932, 8441, 5310, 5108, 9962, 2175, 10054, 9972, 1257, 5132, 1256, 5130, 13899, 13900, 4926, 7920, 7913, 2]
+// Dependencies: [5, 32, 19, 8421, 2190, 4950, 7520, 1388, 8432, 8434, 8433, 6929, 1071, 1390, 504, 9953, 9954, 1380, 7020, 8439, 1088, 8446, 8448, 8450, 9968, 12, 1252, 9985, 9986, 8420, 9971, 9988, 2189, 9990, 6937, 10049, 8451, 7573, 10052, 6936, 10054, 1112, 2027, 5894, 6932, 8441, 5310, 5108, 9963, 2175, 10055, 9973, 1257, 5132, 1256, 5130, 13900, 13901, 4926, 7920, 7913, 2]
 // Exports: useClaimedCollectibleRewardMessage, useClaimedQuests, useConnectedAccounts, useConnectedConsoleLinkOnClick, useCosponsoredLogotypeAsset, useFetchQuestHomeBounties, useFilteredQuests, useGetOrFetchApplicationForConsoleQuests, useIsPreviewerOnAnyQuest, useIsQuestAccessSuspended, useIsQuestEligibleForMembersListPopout, useIsQuestExpired, useIsQuestProgressingOnConsole, useIsQuestProgressingOnDesktop, useIsQuestProgressingVideoQuest, useLaunchInGameActivityQuest, useManuallyStartConsoleQuest, useNonNullableQuest, useOnOpenGameClick, useProgressState, useQuest, useQuestBarImpressionSurvey, useQuestBarOrDockModeChangeTracking, useQuestCompletionDetails, useQuestForMemberListSocialEntryPoint, useQuestFormattedDate, useQuestHomeBounties, useQuestHomeFilterOptions, useQuestHomeHeroShelf, useQuestHomeSortOptions, useQuestHomeSortingFilteringAnalytics, useQuestHowToHelpArticle, useQuestOrbRewardMultiplier, useQuestPreviewActions, useQuestSeries, useQuestWarningTips, useQuestsWithPreviewAccess, useSelectedTaskPlatform, useShouldShowBonusOrbsUX, useShouldShowPreviewToolTab, useShouldShowQuestPreviewOverrides, useShouldShowQuestsActivityPanelItem, useThirdPartyTaskDetails, useWaitingForConsoleConnection
 
-// Module 9951 (hooks/QuestHooks)
+// Module 9952 (hooks/QuestHooks)
 import get_initialized from "get initialized" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1112 */;
@@ -29,13 +29,13 @@ import utils_QuestUtils from "utils/QuestUtils" /* 8446 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
 import QuestType from "QuestType" /* 8450 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import QuestActionCreators from "QuestActionCreators" /* 9953 */;
-import AssetUtils from "AssetUtils" /* 9962 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9967 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 10051 */;
-import QuestConsoleStartError from "QuestConsoleStartError" /* 10053 */;
-import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 10054 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
+import AssetUtils from "AssetUtils" /* 9963 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9968 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 10052 */;
+import QuestConsoleStartError from "QuestConsoleStartError" /* 10054 */;
+import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 10055 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -127,7 +127,7 @@ function useQuests(arg0) {
   const stateFromStoresObject = obj4.useStateFromStoresObject(items2, () => ({ isFetchingCurrentQuests: QuestStore.isFetchingCurrentQuests, lastFetchedCurrentQuests: QuestStore.lastFetchedCurrentQuests }));
   const isFetchingCurrentQuests = stateFromStoresObject.isFetchingCurrentQuests;
   lastFetchedCurrentQuests = stateFromStoresObject.lastFetchedCurrentQuests;
-  const obj5 = obj(9952);
+  const obj5 = obj(9953);
   isEligibleForQuests = obj5.getIsEligibleForQuests();
   const items3 = [obj.fetchPolicy, isEligibleForQuests, hasFetched, isFetchingCurrentQuests, lastFetchedCurrentQuests, obj.callerSource];
   const effect = isEligibleForQuests.useEffect(() => {
@@ -526,7 +526,7 @@ function doesQuestPassRewardFilter(config, arg1) {
     let hasInGameQuestRewardResult = obj.hasInGameQuestReward(config.config);
     const tmp2 = require;
     if (!hasInGameQuestRewardResult) {
-      const tmp2Result = tmp2(9967);
+      const tmp2Result = tmp2(9968);
       hasInGameQuestRewardResult = tmp2Result.hasQuestRewardCode(config.config);
     }
     return hasInGameQuestRewardResult;
@@ -1282,7 +1282,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   obj2 = quest(8448);
   let c3 = obj2.isConsoleQuest(quest) && 0 === length && !tmp5;
   const isConsoleQuestResult = obj2.isConsoleQuest(quest) && 0 === length && !tmp5;
-  const tmpResult = tmp(9987);
+  const tmpResult = tmp(9988);
   let closure_4 = tmpResult.useGetQuestImpressionId();
   return () => {
     const tmp = QuestPlatformUtils;
@@ -2343,7 +2343,7 @@ export function useFetchQuestHomeBounties(arg0) {
   }
   const previewAdCreativeIds = obj.previewAdCreativeIds;
   dependencyMap = undefined;
-  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(13899).QuestHomeBountiesFeatureGateExperiment;
+  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(13900).QuestHomeBountiesFeatureGateExperiment;
   obj2 = { location: constants2.QUEST_HOME_MOBILE };
   const enabled = QuestHomeBountiesFeatureGateExperiment.useConfig(obj2).enabled;
   const tmp = _slicedToArray(react.useState(enabled), 2);

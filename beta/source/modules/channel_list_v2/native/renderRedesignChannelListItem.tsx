@@ -1,7 +1,7 @@
 // Module ID: 17983
 // Function ID: 17984
 // Name: renderRedesignChannelListItem
-// Dependencies: [19, 17, 6870, 4954, 4950, 5031, 5912, 6181, 4957, 8351, 21, 17982, 17984, 17988, 575, 7486, 8345, 17905, 1112, 13309, 17977, 17989, 17928, 5705, 17991, 17993, 17995, 17999, 18001, 18002, 18003, 18004, 18005, 18008, 18010, 18013, 18016, 17913, 18020, 1092, 18033, 18036, 18038, 4975, 18039, 17923, 6913, 17921, 18040, 2]
+// Dependencies: [19, 17, 6870, 4954, 4950, 5031, 5912, 6181, 4957, 8351, 21, 17982, 17984, 17988, 575, 7486, 8345, 17905, 1112, 13310, 17977, 17989, 17928, 5705, 17991, 17993, 17995, 17999, 18001, 18002, 18003, 18004, 18005, 18008, 18010, 18013, 18016, 17913, 18020, 1092, 18033, 18036, 18038, 4975, 18039, 17923, 6913, 17921, 18040, 2]
 // Exports: calculateVoiceSummary, getChannelListItemSize, getChannelListSectionFooterSize, getChannelListSectionHasFooterDivider, getChannelListSectionHeaderSize, getFastListRecyclerKey, isMobileGuildActionRow, renderChannelListItem, renderChannelListSectionFooter, renderChannelListSectionHeader
 
 // Module 17983 (renderRedesignChannelListItem)
@@ -14,7 +14,7 @@ import FavoritesUtils from "FavoritesUtils" /* 4975 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6913 */;
 import FastList from "FastList" /* 7486 */;
 import ChannelListState from "ChannelListState" /* 8345 */;
-import Divider from "Divider" /* 13309 */;
+import Divider from "Divider" /* 13310 */;
 import CategoryChannel from "CategoryChannel" /* 17905 */;
 import ThreadChannelDefault from "ThreadChannel" /* 17913 */;
 import VoiceUsers from "VoiceUsers" /* 17921 */;
@@ -307,7 +307,7 @@ export function getChannelListSectionFooterSize(guildChannels, section, result) 
     let num4 = 0;
     const isEmptyResult = guildActionSection.isEmpty();
     if (!isEmptyResult) {
-      num4 = tmp3(13309).DIVIDER_HEIGHT;
+      num4 = tmp3(13310).DIVIDER_HEIGHT;
     }
     return num4;
   } else {
@@ -449,7 +449,7 @@ export function renderChannelListItem(arg0) {
         const tmp45 = View;
         const tmp46 = closure_18;
         if (row < guildActionSection1.getRows().length - 1) {
-          tmp46Result = tmp46(selectedChannelId(13309), {});
+          tmp46Result = tmp46(selectedChannelId(13310), {});
         }
         const obj19 = { children: items };
         items[1] = tmp46Result;
@@ -476,7 +476,7 @@ export function renderChannelListItem(arg0) {
         const tmp31 = closure_18;
         const tmp32 = selectedChannelId;
         if (row < guildActionSection2.getRows().length - 1) {
-          tmp31Result = tmp31(tmp32(13309), {});
+          tmp31Result = tmp31(tmp32(13310), {});
         }
         const obj25 = { children: items1 };
         items1[1] = tmp31Result;
@@ -627,7 +627,7 @@ export function getChannelListItemSize(liveChannelNoticeHeight) {
                       const guildActionSection1 = guildChannels.getGuildActionSection();
                       let num8 = 0;
                       if (row < guildActionSection1.getRows().length - 1) {
-                        num8 = tmp(13309).DIVIDER_HEIGHT;
+                        num8 = tmp(13310).DIVIDER_HEIGHT;
                       }
                       num4 = 48 + num8;
                     } else {
@@ -640,7 +640,7 @@ export function getChannelListItemSize(liveChannelNoticeHeight) {
                             const guildActionSection2 = guildChannels.getGuildActionSection();
                             let num6 = 0;
                             if (row < guildActionSection2.getRows().length - 1) {
-                              num6 = tmp(13309).DIVIDER_HEIGHT;
+                              num6 = tmp(13310).DIVIDER_HEIGHT;
                             }
                             num4 = BOOST_PROGRESS_BAR_HEIGHT + num6;
                           } else {

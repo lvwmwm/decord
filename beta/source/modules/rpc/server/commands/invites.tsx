@@ -1,7 +1,7 @@
 // Module ID: 15963
 // Function ID: 15964
 // Name: invites
-// Dependencies: [5, 4949, 4950, 5855, 1071, 1082, 15939, 5839, 7703, 10165, 15964, 1092, 10105, 2]
+// Dependencies: [5, 4949, 4950, 5855, 1071, 1082, 15939, 5839, 7703, 10166, 15964, 1092, 10106, 2]
 
 // Module 15963 (invites)
 import Constants2 from "Constants" /* 1071 */;

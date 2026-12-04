@@ -1,14 +1,14 @@
 // Module ID: 18109
 // Function ID: 18110
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8982, 18102, 21, 575, 5101, 5317, 18110, 504, 14634, 17291, 5692, 1112, 2675, 5699, 7814, 18126, 2]
+// Dependencies: [19, 17, 8982, 18102, 21, 575, 5101, 5317, 18110, 504, 14635, 17291, 5692, 1112, 2675, 5699, 7814, 18126, 2]
 // Exports: default
 
 // Module 18109 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2675 from "module_2675" /* 2675 */;
 import HapticUtils from "HapticUtils" /* 5317 */;
-import useGameRecordsDefault from "useGameRecords" /* 14634 */;
+import useGameRecordsDefault from "useGameRecords" /* 14635 */;
 import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18110 */;
 import InterestGameCoverDefault from "InterestGameCover" /* 18126 */;
 import react from "react" /* 19 */;

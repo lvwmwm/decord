@@ -1,10 +1,10 @@
-// Module ID: 12297
-// Function ID: 12298
+// Module ID: 12298
+// Function ID: 12299
 // Name: PollsUtils
-// Dependencies: [4950, 12298, 6449, 5033, 5043, 12299, 1071, 1270, 504, 7637, 1088, 2155, 6828, 1112, 5683, 12, 6865, 2]
+// Dependencies: [4950, 12299, 6449, 5033, 5043, 12300, 1071, 1270, 504, 7637, 1088, 2155, 6828, 1112, 5683, 12, 6865, 2]
 // Exports: createPollExpiryTimestamp, createPollServerDataFromCreateRequest, filterOutUUID, formatPollResultNotificationCenterText, generateEmptyPollAnswer, generateLocalCreationAnswerId, getPollAnswerVotesTooltipText, getPollReplyPreview, getPollResultsReplyPreview, getPollResultsReplyPreviewMobile, getTotalVotes, hasNonVoteReactions, isAnswerFilled, isIncompleteAnswer, isPollCreationEmpty, useCanPostPollsInChannel
 
-// Module 12297 (PollsUtils)
+// Module 12298 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1112 */;
 import v1 from "v1" /* 1270 */;
@@ -13,11 +13,11 @@ import useMessageAuthor from "useMessageAuthor" /* 6828 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 7637 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 12298 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 12299 */;
 import MessageStore from "MessageStore" /* 6449 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
-import PollsConstants from "PollsConstants" /* 12299 */;
+import PollsConstants from "PollsConstants" /* 12300 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

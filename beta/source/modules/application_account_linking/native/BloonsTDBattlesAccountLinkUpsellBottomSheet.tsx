@@ -1,14 +1,14 @@
 // Module ID: 19396
 // Function ID: 19397
 // Name: BloonsTDBattlesAccountLinkUpsellBottomSheet
-// Dependencies: [19, 1388, 7571, 21, 563, 19397, 7573, 19398, 19390, 5315, 19400, 2121, 6173, 7577, 19401, 14997, 5692, 1112, 3777, 2]
+// Dependencies: [19, 1388, 7571, 21, 563, 19397, 7573, 19398, 19390, 5315, 19400, 2121, 6173, 7577, 19401, 14998, 5692, 1112, 3777, 2]
 // Exports: default
 
 // Module 19396 (BloonsTDBattlesAccountLinkUpsellBottomSheet)
 import _modDef3777 from "module_3777" /* 3777 */;
 import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7571 */;
 import GameIconDefault from "GameIcon" /* 7577 */;
-import CutoutableAvatarImageDefault from "CutoutableAvatarImage" /* 14997 */;
+import CutoutableAvatarImageDefault from "CutoutableAvatarImage" /* 14998 */;
 import AccountLinkManager from "AccountLinkManager" /* 19390 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -50,7 +50,7 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
       const obj5 = { game: getOrFetchApplication, size: BLOONS_TD_BATTLES_2_APPLICATION_ID(7577).GameIconSizes.LARGE };
       const tmp12 = GameIconDefault;
       const items1 = [closure_6(tmp12, obj5), closure_6(BLOONS_TD_BATTLES_2_APPLICATION_ID(19401).UnionOrbsIcon, {}), ];
-      const obj6 = { guildId: "Array", user: stateFromStores, size: BLOONS_TD_BATTLES_2_APPLICATION_ID(14997).AvatarSizes.XXLARGE, "aria-label": username };
+      const obj6 = { guildId: "Array", user: stateFromStores, size: BLOONS_TD_BATTLES_2_APPLICATION_ID(14998).AvatarSizes.XXLARGE, "aria-label": username };
       username = undefined;
       const tmp13 = CutoutableAvatarImageDefault;
       if (stateFromStores != null) {

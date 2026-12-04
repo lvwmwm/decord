@@ -1,10 +1,10 @@
-// Module ID: 14891
-// Function ID: 14892
+// Module ID: 14892
+// Function ID: 14893
 // Name: SubscribeModalSuccessAlert
-// Dependencies: [32, 19, 17, 4972, 9184, 21, 5101, 575, 14892, 14893, 504, 5310, 6176, 1112, 6105, 6922, 5656, 1091, 5788, 5108, 14894, 14895, 5692, 2]
+// Dependencies: [32, 19, 17, 4972, 9184, 21, 5101, 575, 14893, 14894, 504, 5310, 6176, 1112, 6105, 6922, 5656, 1091, 5788, 5108, 14895, 14896, 5692, 2]
 // Exports: default
 
-// Module 14891 (SubscribeModalSuccessAlert)
+// Module 14892 (SubscribeModalSuccessAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,8 +16,8 @@ import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import AlertDefault from "Alert" /* 6176 */;
 import ColorConstants from "ColorConstants" /* 9184 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 14892 */;
-import AssetRegistry from "AssetRegistry" /* 14893 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 14893 */;
+import AssetRegistry from "AssetRegistry" /* 14894 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
@@ -127,9 +127,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   tmp17 = FastImageDefault;
   const tmp2Result = shared;
   if (tmp2Result.isThemeLight(tmp11)) {
-    tmp10Result = tmp10(14894);
-  } else {
     tmp10Result = tmp10(14895);
+  } else {
+    tmp10Result = tmp10(14896);
   }
   const items2 = [closure_8(tmp16, obj4), ];
   const obj7 = { style: tmp.successInfo, children: items3 };

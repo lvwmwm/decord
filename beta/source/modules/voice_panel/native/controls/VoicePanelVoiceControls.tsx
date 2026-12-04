@@ -1,7 +1,7 @@
 // Module ID: 19673
 // Function ID: 19674
 // Name: VoicePanelVoiceControls
-// Dependencies: [19, 17, 4950, 11847, 21, 5101, 575, 1655, 11848, 19668, 10184, 4926, 19550, 10450, 14414, 10330, 6173, 19674, 6198, 19684, 1112, 10475, 504, 13132, 5331, 5361, 1627, 7113, 7538, 13296, 2]
+// Dependencies: [19, 17, 4950, 11848, 21, 5101, 575, 1655, 11849, 19668, 10185, 4926, 19550, 10451, 14415, 10331, 6173, 19674, 6198, 19684, 1112, 10476, 504, 13133, 5331, 5361, 1627, 7113, 7538, 13297, 2]
 
 // Module 19673 (VoicePanelVoiceControls)
 import react_native from "react-native" /* 17 */;
@@ -11,13 +11,13 @@ import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import UserSettings from "UserSettings" /* 4926 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10184 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10330 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10450 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 10475 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14414 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10185 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10331 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10451 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 10476 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14415 */;
 import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19550 */;
 import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19668 */;
 import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 19674 */;

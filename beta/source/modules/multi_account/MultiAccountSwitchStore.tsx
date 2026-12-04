@@ -1,9 +1,9 @@
-// Module ID: 15170
-// Function ID: 15171
+// Module ID: 15171
+// Function ID: 15172
 // Name: MultiAccountSwitchStore
-// Dependencies: [13452, 1071, 3, 15, 1097, 1257, 504, 572, 2]
+// Dependencies: [13453, 1071, 3, 15, 1097, 1257, 504, 572, 2]
 
-// Module 15170 (MultiAccountSwitchStore)
+// Module 15171 (MultiAccountSwitchStore)
 import LoggerDefault from "Logger" /* 3 */;
 import fast_connect from "fast_connect" /* 15 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,7 +11,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import MultiAccountStore from "MultiAccountStore" /* 13452 */;
+import MultiAccountStore from "MultiAccountStore" /* 13453 */;
 import size from "module_2" /* 2 */;
 
 let _null, c11, from_user_id, has_ever_connected, map, navigateHome, switch_origin;

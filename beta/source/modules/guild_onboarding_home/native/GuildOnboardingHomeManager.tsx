@@ -1,7 +1,7 @@
 // Module ID: 19816
 // Function ID: 19817
 // Name: GuildOnboardingHomeManager
-// Dependencies: [32, 5, 5006, 502, 4950, 5013, 4972, 5134, 7639, 8232, 5019, 7533, 1406, 6188, 19817, 2121, 7640, 1091, 13299, 7638, 7641, 2]
+// Dependencies: [32, 5, 5006, 502, 4950, 5013, 4972, 5134, 7639, 8232, 5019, 7533, 1406, 6188, 19817, 2121, 7640, 1091, 13300, 7638, 7641, 2]
 
 // Module 19816 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

@@ -1,7 +1,7 @@
 // Module ID: 19002
 // Function ID: 19003
 // Name: ConjureFrameUpdateBar
-// Dependencies: [19, 17, 6994, 18998, 21, 5101, 575, 6210, 5692, 1112, 4284, 14143, 14137, 2]
+// Dependencies: [19, 17, 6994, 18998, 21, 5101, 575, 6210, 5692, 1112, 4284, 14144, 14138, 2]
 // Exports: default
 
 // Module 19002 (ConjureFrameUpdateBar)
@@ -11,8 +11,8 @@ import intl3 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import Pressables from "Pressables" /* 6210 */;
-import restartFrames from "restartFrames" /* 14137 */;
-import RefreshIcon2 from "RefreshIcon" /* 14143 */;
+import restartFrames from "restartFrames" /* 14138 */;
+import RefreshIcon2 from "RefreshIcon" /* 14144 */;
 import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 18998 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 6994 */;

@@ -1,12 +1,12 @@
-// Module ID: 11824
-// Function ID: 11825
+// Module ID: 11825
+// Function ID: 11826
 // Name: AnnouncementChannelLurkerBar
-// Dependencies: [19, 17, 21, 5101, 575, 5692, 1112, 5699, 11825, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 1112, 5699, 11826, 2]
 
-// Module 11824 (AnnouncementChannelLurkerBar)
+// Module 11825 (AnnouncementChannelLurkerBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11825 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11826 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

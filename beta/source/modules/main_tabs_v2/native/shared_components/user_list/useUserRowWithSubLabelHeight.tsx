@@ -1,7 +1,7 @@
 // Module ID: 19171
 // Function ID: 19172
 // Name: useUserRowWithSubLabelHeight
-// Dependencies: [5665, 575, 6182, 5707, 11603, 18361, 2]
+// Dependencies: [5665, 575, 6182, 5707, 11604, 18361, 2]
 // Exports: getUserRowWithSubLabelHeight, useUserRowWithSubLabelHeight
 
 // Module 19171 (useUserRowWithSubLabelHeight)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5665 */;
 import useFontScale from "useFontScale" /* 5707 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11603 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
 import ActionStatusSubLabel from "ActionStatusSubLabel" /* 18361 */;
 import size from "module_2" /* 2 */;
 

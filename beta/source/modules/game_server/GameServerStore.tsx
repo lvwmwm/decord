@@ -1,13 +1,13 @@
-// Module ID: 10429
-// Function ID: 10430
+// Module ID: 10430
+// Function ID: 10431
 // Name: GameServerStore
-// Dependencies: [10430, 10431, 504, 572, 2]
+// Dependencies: [10431, 10432, 504, 572, 2]
 
-// Module 10429 (GameServerStore)
+// Module 10430 (GameServerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getPowerupEntitlementPriceDefault from "getPowerupEntitlementPrice" /* 10430 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10431 */;
+import getPowerupEntitlementPriceDefault from "getPowerupEntitlementPrice" /* 10431 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10432 */;
 import size from "module_2" /* 2 */;
 
 let sku;

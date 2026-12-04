@@ -1,9 +1,9 @@
-// Module ID: 15262
-// Function ID: 15263
+// Module ID: 15263
+// Function ID: 15264
 // Name: GlobalDiscoveryServersSearchCountsStore
 // Dependencies: [5850, 504, 572, 2]
 
-// Module 15262 (GlobalDiscoveryServersSearchCountsStore)
+// Module 15263 (GlobalDiscoveryServersSearchCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5850 */;

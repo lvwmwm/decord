@@ -1,10 +1,10 @@
-// Module ID: 10004
-// Function ID: 10005
+// Module ID: 10005
+// Function ID: 10006
 // Name: AppStoreOverlayMediaModalWrapper
-// Dependencies: [19, 5316, 1071, 21, 10003, 6188, 8927, 8928, 2]
+// Dependencies: [19, 5316, 1071, 21, 10004, 6188, 8927, 8928, 2]
 // Exports: default
 
-// Module 10004 (AppStoreOverlayMediaModalWrapper)
+// Module 10005 (AppStoreOverlayMediaModalWrapper)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;

@@ -1,7 +1,7 @@
 // Module ID: 20174
 // Function ID: 20175
 // Name: GuildSettingsRolesStore
-// Dependencies: [4965, 20175, 5008, 5007, 8633, 20169, 1071, 20176, 11613, 7135, 1256, 1083, 5038, 1089, 5010, 12, 504, 572, 2]
+// Dependencies: [4965, 20175, 5008, 5007, 8633, 20169, 1071, 20176, 11614, 7135, 1256, 1083, 5038, 1089, 5010, 12, 504, 572, 2]
 
 // Module 20174 (GuildSettingsRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -14,7 +14,7 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
 import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5010 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
 import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 7135 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 11613 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 11614 */;
 import GuildSettingsConstants from "GuildSettingsConstants" /* 20169 */;
 import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20175 */;
 import GuildRoleStore from "GuildRoleStore" /* 5007 */;

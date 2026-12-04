@@ -1,7 +1,7 @@
 // Module ID: 20196
 // Function ID: 20197
 // Name: InRolePromptNotice
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 1406, 20197, 1187, 10242, 5692, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1406, 20197, 1187, 10243, 5692, 1112, 2]
 // Exports: default
 
 // Module 20196 (InRolePromptNotice)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10242 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10243 */;
 import GuildSettingsUtils from "GuildSettingsUtils" /* 20197 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

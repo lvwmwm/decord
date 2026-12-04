@@ -1,10 +1,10 @@
-// Module ID: 9862
-// Function ID: 9863
+// Module ID: 9863
+// Function ID: 9864
 // Name: CustomStatusPreview
-// Dependencies: [19, 17, 7615, 21, 5101, 575, 6220, 9561, 9543, 9545, 9547, 5286, 5315, 9863, 2121, 5162, 9568, 9578, 9583, 9585, 9866, 9528, 2]
+// Dependencies: [19, 17, 7615, 21, 5101, 575, 6220, 9562, 9544, 9546, 9548, 5286, 5315, 9864, 2121, 5162, 9569, 9579, 9584, 9586, 9867, 9529, 2]
 // Exports: default
 
-// Module 9862 (CustomStatusPreview)
+// Module 9863 (CustomStatusPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
@@ -72,7 +72,7 @@ export default function CustomStatusPreview(user) {
     obj.dismissKeyboard();
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { user, previewText: pendingStatusText, previewEmoji: pendingStatusEmoji };
-    obj2.openLazy(asyncRequire(9863, dependencyMap.paths), "UserProfileCustomStatusActionSheet", obj3, "stack");
+    obj2.openLazy(asyncRequire(9864, dependencyMap.paths), "UserProfileCustomStatusActionSheet", obj3, "stack");
   }, items);
   let obj2 = { theme, primaryColor, secondaryColor, children: closure_8(View, obj3) };
   obj3 = { style: tmp7.profileContainer, children: items1 };

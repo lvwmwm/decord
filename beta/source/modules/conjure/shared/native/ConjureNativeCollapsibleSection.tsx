@@ -1,7 +1,7 @@
 // Module ID: 18853
 // Function ID: 18854
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [19, 17, 21, 5101, 575, 5692, 9875, 7616, 8548, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 9876, 7616, 8548, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
 // Module 18853 (ConjureNativeCollapsibleSection)
@@ -61,7 +61,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   ({ hideLabel, children } = showHeader);
   const tmp = closure_6();
   if (flag3) {
-    ChevronSmallRightIcon = tmp2(9875).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp2(9876).ChevronSmallDownIcon;
     tmp4 = tmp2;
   } else {
     ChevronSmallRightIcon = tmp2(7616).ChevronSmallRightIcon;

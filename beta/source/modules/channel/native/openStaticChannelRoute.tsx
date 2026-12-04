@@ -1,10 +1,10 @@
-// Module ID: 12094
-// Function ID: 12095
+// Module ID: 12095
+// Function ID: 12096
 // Name: openStaticChannelRoute
-// Dependencies: [5013, 5007, 4972, 4957, 1071, 7514, 7510, 6188, 12095, 2121, 7662, 5315, 12109, 12118, 1256, 2]
+// Dependencies: [5013, 5007, 4972, 4957, 1071, 7514, 7510, 6188, 12096, 2121, 7662, 5315, 12110, 12119, 1256, 2]
 // Exports: default
 
-// Module 12094 (openStaticChannelRoute)
+// Module 12095 (openStaticChannelRoute)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ChannelConstants from "ChannelConstants" /* 4957 */;
@@ -44,14 +44,14 @@ export default function openStaticChannelRoute(arg0) {
         if (features3.has(metroImportDefault.COMMUNITY)) {
           const obj2 = { guildId, defaultTab: GuildOnboardingTab.BROWSE };
           const obj8 = ModalActionCreatorsDefault;
-          obj8.pushLazy(asyncRequire(12095, dependencyMap.paths), obj2, closure_10);
+          obj8.pushLazy(asyncRequire(12096, dependencyMap.paths), obj2, closure_10);
         }
       } else if ("customize" === staticRoute) {
         const features2 = guild.features;
         if (features2.has(metroImportDefault.COMMUNITY)) {
           const obj4 = { guildId, defaultTab: GuildOnboardingTab.CUSTOMIZE };
           const obj6 = ModalActionCreatorsDefault;
-          obj6.pushLazy(asyncRequire(12095, dependencyMap.paths), obj4, closure_10);
+          obj6.pushLazy(asyncRequire(12096, dependencyMap.paths), obj4, closure_10);
         }
       } else {
         if ("home" !== staticRoute) {
@@ -68,7 +68,7 @@ export default function openStaticChannelRoute(arg0) {
                       const _HermesInternal = HermesInternal;
                       ActionSheetActionCreatorsDefault;
                       const obj5 = { role, guildId };
-                      const tmp10 = asyncRequire(12109, dependencyMap.paths);
+                      const tmp10 = asyncRequire(12110, dependencyMap.paths);
                       openLazy(tmp10, "GuildRoleConnectionsConnectAccountsActionSheet-" + role.id, obj5);
                     }
                   }
@@ -76,7 +76,7 @@ export default function openStaticChannelRoute(arg0) {
               }
               const obj7 = { guildId };
               const obj3 = ModalActionCreatorsDefault;
-              obj3.pushLazy(asyncRequire(12118, dependencyMap.paths), obj7);
+              obj3.pushLazy(asyncRequire(12119, dependencyMap.paths), obj7);
             } else {
               const obj = GlobalUtils;
               obj.assertNever(staticRoute);

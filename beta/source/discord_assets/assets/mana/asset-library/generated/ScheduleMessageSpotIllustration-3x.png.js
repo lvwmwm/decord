@@ -1,8 +1,8 @@
-// Module ID: 9688
-// Function ID: 9689
+// Module ID: 9689
+// Function ID: 9690
 // Dependencies: [2]
 
-// Module 9688
+// Module 9689
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-3x.png.js");

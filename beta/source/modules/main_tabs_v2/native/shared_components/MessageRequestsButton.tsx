@@ -1,15 +1,15 @@
 // Module ID: 17828
 // Function ID: 17829
 // Name: MessageRequestsButton
-// Dependencies: [19, 17, 7004, 7005, 21, 5101, 504, 17829, 5699, 1112, 8002, 14133, 10544, 2]
+// Dependencies: [19, 17, 7004, 7005, 21, 5101, 504, 17829, 5699, 1112, 8002, 14134, 10545, 2]
 // Exports: default
 
 // Module 17828 (MessageRequestsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1112 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10544 */;
-import IconActionButton from "IconActionButton" /* 14133 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10545 */;
+import IconActionButton from "IconActionButton" /* 14134 */;
 import _mod17829 from "module_17829" /* 17829 */;
 import react from "react" /* 19 */;
 import MessageRequestStore from "MessageRequestStore" /* 7004 */;

@@ -1,7 +1,7 @@
 // Module ID: 17605
 // Function ID: 17606
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1388, 1073, 1071, 6929, 6195, 21, 5101, 575, 13169, 5692, 1112, 504, 9498, 9952, 16568, 6368, 6438, 7549, 1257, 5315, 9948, 6932, 6188, 6191, 9501, 8002, 9847, 9125, 17606, 1502, 2]
+// Dependencies: [19, 17, 1388, 1073, 1071, 6929, 6195, 21, 5101, 575, 13170, 5692, 1112, 504, 9499, 9953, 16568, 6368, 6438, 7549, 1257, 5315, 9949, 6932, 6188, 6191, 9502, 8002, 9848, 9125, 17606, 1502, 2]
 // Exports: default
 
 // Module 17605 (useCollectiblesShopHeader)
@@ -16,7 +16,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 61
 import Constants2 from "Constants" /* 6195 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
-import ShopIcon from "ShopIcon" /* 13169 */;
+import ShopIcon from "ShopIcon" /* 13170 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;

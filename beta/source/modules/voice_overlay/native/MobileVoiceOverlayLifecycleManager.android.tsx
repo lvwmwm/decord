@@ -1,7 +1,7 @@
 // Module ID: 16035
 // Function ID: 16036
 // Name: MobileVoiceOverlayLifecycleManager
-// Dependencies: [4950, 5031, 4972, 2133, 5033, 5909, 5043, 6910, 1388, 5749, 10448, 1071, 16036, 16037, 16038, 16039, 7810, 14408, 16040, 16041, 8166, 1112, 16042, 10474, 10414, 5717, 6927, 1257, 6071, 2123, 2]
+// Dependencies: [4950, 5031, 4972, 2133, 5033, 5909, 5043, 6910, 1388, 5749, 10449, 1071, 16036, 16037, 16038, 16039, 7810, 14409, 16040, 16041, 8166, 1112, 16042, 10475, 10415, 5717, 6927, 1257, 6071, 2123, 2]
 
 // Module 16035 (MobileVoiceOverlayLifecycleManager)
 import intl12 from "intl" /* 1112 */;
@@ -10,8 +10,8 @@ import GuildChannelStore from "GuildChannelStore" /* 5031 */;
 import useChannelName from "useChannelName" /* 5717 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6927 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10414 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 10474 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10415 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 10475 */;
 import react_nativeDefault from "react-native" /* 16042 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;
@@ -22,7 +22,7 @@ import RelationshipStore from "RelationshipStore" /* 5043 */;
 import SpeakingStore from "SpeakingStore" /* 6910 */;
 import UserStore from "UserStore" /* 1388 */;
 import VoiceStateStore from "VoiceStateStore" /* 5749 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 10448 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 10449 */;
 import Constants from "Constants" /* 1071 */;
 import "AssetRegistry";
 import AssetRegistry from "AssetRegistry" /* 8166 */;

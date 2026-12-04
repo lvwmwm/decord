@@ -1,10 +1,10 @@
-// Module ID: 13298
-// Function ID: 13299
+// Module ID: 13299
+// Function ID: 13300
 // Name: getNextResourceChannel
 // Dependencies: [7639, 504, 2]
 // Exports: default, usePreviousAndNextResourceChannel
 
-// Module 13298 (getNextResourceChannel)
+// Module 13299 (getNextResourceChannel)
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7639 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// Module ID: 14245
-// Function ID: 14246
+// Module ID: 14246
+// Function ID: 14247
 // Dependencies: [2]
 
-// Module 14245
+// Module 14246
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-fair.png.js");

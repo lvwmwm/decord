@@ -1,15 +1,15 @@
-// Module ID: 13894
-// Function ID: 13895
+// Module ID: 13895
+// Function ID: 13896
 // Name: RouteManager
-// Dependencies: [5907, 13895, 1071, 1098, 13896, 673, 2]
+// Dependencies: [5907, 13896, 1071, 1098, 13897, 673, 2]
 
-// Module 13894 (RouteManager)
+// Module 13895 (RouteManager)
 import addSentryBreadcrumbDefault from "addSentryBreadcrumb" /* 673 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import convertRouteToNavigation from "convertRouteToNavigation" /* 13896 */;
+import convertRouteToNavigation from "convertRouteToNavigation" /* 13897 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
-import KeybindRouterStore from "KeybindRouterStore" /* 13895 */;
+import KeybindRouterStore from "KeybindRouterStore" /* 13896 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionChange() {

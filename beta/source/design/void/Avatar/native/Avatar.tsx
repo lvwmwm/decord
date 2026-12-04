@@ -1,15 +1,15 @@
 // Module ID: 15668
 // Function ID: 15669
 // Name: Avatar
-// Dependencies: [19, 17, 1071, 1188, 21, 5101, 575, 14997, 15657, 15658, 9478, 14521, 15669, 9477, 15659, 5701, 10244, 10245, 2]
+// Dependencies: [19, 17, 1071, 1188, 21, 5101, 575, 14998, 15657, 15658, 9479, 14522, 15669, 9478, 15659, 5701, 10245, 10246, 2]
 
 // Module 15668 (Avatar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ClipView from "ClipView" /* 9478 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 14521 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 14997 */;
+import ClipView from "ClipView" /* 9479 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 14522 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 14998 */;
 import Status_StatusUtils from "Status/StatusUtils" /* 15657 */;
 import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15658 */;
 import react from "react" /* 19 */;

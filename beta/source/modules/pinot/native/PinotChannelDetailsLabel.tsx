@@ -1,7 +1,7 @@
 // Module ID: 19143
 // Function ID: 19144
 // Name: PinotChannelDetailsLabel
-// Dependencies: [19, 21, 5101, 575, 11943, 1112, 3583, 6210, 5783, 5692, 2]
+// Dependencies: [19, 21, 5101, 575, 11944, 1112, 3583, 6210, 5783, 5692, 2]
 // Exports: PinotChannelDetailsLabel
 
 // Module 19143 (PinotChannelDetailsLabel)
@@ -29,7 +29,7 @@ export function PinotChannelDetailsLabel(channel) {
   let stringResult1;
   channel = channel.channel;
   const tmp = closure_5();
-  let obj = stringResult1(11943);
+  let obj = stringResult1(11944);
   if (obj.useIsPinotChannelLabelVisible(channel, "mobile_channel_details_label")) {
     const intl = tmp2(1112).intl;
     const stringResult = intl.string(_modDef3583.uneDIi);

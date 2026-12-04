@@ -1,7 +1,7 @@
 // Module ID: 19516
 // Function ID: 19517
 // Name: PlayableFrameBanner
-// Dependencies: [19, 16748, 21, 575, 5101, 1630, 504, 9987, 9989, 6936, 8451, 6932, 16631, 16630, 2]
+// Dependencies: [19, 16748, 21, 575, 5101, 1630, 504, 9988, 9990, 6936, 8451, 6932, 16631, 16630, 2]
 // Exports: default
 
 // Module 19516 (PlayableFrameBanner)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import AdCreativeType from "AdCreativeType" /* 6936 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
 import react from "react" /* 19 */;
 import PlayableStore from "PlayableStore" /* 16748 */;
 import createStyles from "createStyles" /* 5101 */;

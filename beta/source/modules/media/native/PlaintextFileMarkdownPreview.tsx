@@ -1,16 +1,16 @@
-// Module ID: 12141
-// Function ID: 12142
+// Module ID: 12142
+// Function ID: 12143
 // Name: PlaintextFileMarkdownPreview
-// Dependencies: [32, 19, 17, 1082, 21, 5101, 575, 5692, 7870, 5780, 12133, 1380, 12142, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5101, 575, 5692, 7870, 5780, 12134, 1380, 12143, 2]
 // Exports: default
 
-// Module 12141 (PlaintextFileMarkdownPreview)
+// Module 12142 (PlaintextFileMarkdownPreview)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7870 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12133 */;
-import PlaintextFileMarkdownParser from "PlaintextFileMarkdownParser" /* 12142 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12134 */;
+import PlaintextFileMarkdownParser from "PlaintextFileMarkdownParser" /* 12143 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

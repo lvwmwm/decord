@@ -1,10 +1,10 @@
-// Module ID: 9603
-// Function ID: 9604
+// Module ID: 9604
+// Function ID: 9605
 // Name: useTopAndNewlyAddedEmojis
 // Dependencies: [6941, 1391, 563, 2]
 // Exports: default, getTopAndNewlyAddedEmojis
 
-// Module 9603 (useTopAndNewlyAddedEmojis)
+// Module 9604 (useTopAndNewlyAddedEmojis)
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import EmojiStore from "EmojiStore" /* 6941 */;
 import size from "module_2" /* 2 */;

@@ -1,26 +1,26 @@
-// Module ID: 10348
-// Function ID: 10349
+// Module ID: 10349
+// Function ID: 10350
 // Name: MicrophoneSpotIllustration
-// Dependencies: [19, 21, 10349, 10350, 10351, 7319, 5788, 2]
+// Dependencies: [19, 21, 10350, 10351, 10352, 7319, 5788, 2]
 // Exports: MicrophoneSpotIllustration
 
-// Module 10348 (MicrophoneSpotIllustration)
+// Module 10349 (MicrophoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7319 */;
-import _modDef10349 from "module_10349" /* 10349 */;
 import _modDef10350 from "module_10350" /* 10350 */;
 import _modDef10351 from "module_10351" /* 10351 */;
+import _modDef10352 from "module_10352" /* 10352 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10349 };
+let obj2 = { uri: _modDef10350 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10350 };
+let obj3 = { uri: _modDef10351 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10351 };
-({ uri: _modDef10351 });
+obj[3] = { uri: _modDef10352 };
+({ uri: _modDef10352 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MicrophoneSpotIllustration.native.tsx");
 

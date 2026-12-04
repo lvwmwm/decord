@@ -1,7 +1,7 @@
 // Module ID: 18364
 // Function ID: 18365
 // Name: ForYouShowAllRow
-// Dependencies: [19, 17, 1071, 13760, 21, 5101, 10702, 575, 1380, 1502, 1257, 1187, 5707, 18359, 6210, 18360, 15546, 5692, 1112, 7558, 2]
+// Dependencies: [19, 17, 1071, 13761, 21, 5101, 10703, 575, 1380, 1502, 1257, 1187, 5707, 18359, 6210, 18360, 15546, 5692, 1112, 7558, 2]
 // Exports: ForYouSuggestedFriendShowAllRow
 
 // Module 18364 (ForYouShowAllRow)
@@ -15,8 +15,8 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import useFontScale from "useFontScale" /* 5707 */;
 import Pressables from "Pressables" /* 6210 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7558 */;
-import ChannelListLayout from "ChannelListLayout" /* 10702 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13760 */;
+import ChannelListLayout from "ChannelListLayout" /* 10703 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13761 */;
 import AvatarDuoPile2 from "AvatarDuoPile" /* 15546 */;
 import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18359 */;
 import ChannelWrapper from "ChannelWrapper" /* 18360 */;

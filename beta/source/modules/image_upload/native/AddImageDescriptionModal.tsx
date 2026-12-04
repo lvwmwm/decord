@@ -1,15 +1,15 @@
-// Module ID: 11757
-// Function ID: 11758
+// Module ID: 11758
+// Function ID: 11759
 // Name: AddImageDescriptionModal
-// Dependencies: [32, 19, 17, 8175, 8182, 11758, 21, 5101, 575, 504, 1496, 1502, 5676, 9858, 9062, 1112, 10121, 11756, 7498, 11476, 2]
+// Dependencies: [32, 19, 17, 8175, 8182, 11759, 21, 5101, 575, 504, 1496, 1502, 5676, 9859, 9062, 1112, 10122, 11757, 7498, 11477, 2]
 // Exports: default
 
-// Module 11757 (AddImageDescriptionModal)
+// Module 11758 (AddImageDescriptionModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import DraftStore from "DraftStore" /* 8175 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11476 */;
-import AttachmentConstants from "AttachmentConstants" /* 11758 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11477 */;
+import AttachmentConstants from "AttachmentConstants" /* 11759 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,7 +1,7 @@
 // Module ID: 19402
 // Function ID: 19403
 // Name: HexagonCampaignExpiredPromoSheet
-// Dependencies: [5, 32, 19, 4947, 21, 16126, 6932, 16683, 5662, 5783, 1112, 8451, 16160, 10806, 16696, 4702, 5692, 5699, 2]
+// Dependencies: [5, 32, 19, 4947, 21, 16126, 6932, 16683, 5662, 5783, 1112, 8451, 16160, 10807, 16696, 4702, 5692, 5699, 2]
 // Exports: default
 
 // Module 19402 (HexagonCampaignExpiredPromoSheet)
@@ -199,7 +199,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     const obj3 = markAsDismissed(ref[12]);
     const result1 = obj3.openHexagonCampaignLearnMore();
   }, []);
-  const PromoSheet = markAsDismissed(10806).PromoSheet;
+  const PromoSheet = markAsDismissed(10807).PromoSheet;
   let intl = markAsDismissed(1112).intl;
   const intl2 = markAsDismissed(1112).intl;
   let obj3 = {

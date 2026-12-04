@@ -1,7 +1,7 @@
 // Module ID: 19035
 // Function ID: 19036
 // Name: RecentScreen
-// Dependencies: [32, 5, 19, 7011, 13386, 19036, 13367, 9077, 13369, 1071, 21, 6210, 13384, 1112, 5692, 11409, 19037, 7905, 13380, 13360, 504, 13356, 19028, 1503, 19040, 13353, 16399, 7928, 6886, 19041, 19042, 19045, 2]
+// Dependencies: [32, 5, 19, 7011, 13387, 19036, 13368, 9077, 13370, 1071, 21, 6210, 13385, 1112, 5692, 11410, 19037, 7905, 13381, 13361, 504, 13357, 19028, 1503, 19040, 13354, 16399, 7928, 6886, 19041, 19042, 19045, 2]
 
 // Module 19035 (RecentScreen)
 import Fragment from "Fragment" /* 21 */;
@@ -10,20 +10,20 @@ import intl3 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import Pressables from "Pressables" /* 6210 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13353 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13356 */;
-import SearchUtils from "SearchUtils" /* 13360 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13369 */;
-import TrackingDefault from "Tracking" /* 13380 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13384 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13354 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13357 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13370 */;
+import TrackingDefault from "Tracking" /* 13381 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
 import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16399 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 7011 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13386 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13387 */;
 import SearchHistoryStore from "SearchHistoryStore" /* 19036 */;
-import SearchQueryStore from "SearchQueryStore" /* 13367 */;
+import SearchQueryStore from "SearchQueryStore" /* 13368 */;
 import SearchConstants from "SearchConstants" /* 9077 */;
 import size from "module_2" /* 2 */;
 

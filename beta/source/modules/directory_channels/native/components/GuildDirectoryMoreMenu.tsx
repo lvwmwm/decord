@@ -1,19 +1,19 @@
-// Module ID: 13327
-// Function ID: 13328
+// Module ID: 13328
+// Function ID: 13329
 // Name: GuildDirectoryMoreMenu
-// Dependencies: [19, 21, 13321, 13328, 6105, 1112, 13330, 1187, 8250, 9682, 5808, 9849, 9125, 8002, 7803, 575, 2]
+// Dependencies: [19, 21, 13322, 13329, 6105, 1112, 13331, 1187, 8250, 9683, 5808, 9850, 9125, 8002, 7803, 575, 2]
 // Exports: default
 
-// Module 13327 (GuildDirectoryMoreMenu)
+// Module 13328 (GuildDirectoryMoreMenu)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
 import ReportModals from "ReportModals" /* 8250 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13321 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13328 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13330 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13322 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13329 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13331 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ export default function GuildDirectoryMoreMenu(entry) {
   if (tmp2.canEdit) {
     let obj = {
       label: intl.string(entry(1112).t.XnuOvN),
-      IconComponent: entry(9682).PencilIcon,
+      IconComponent: entry(9683).PencilIcon,
       action: function handleEdit() {
           const obj = GuildDirectoryEditDescriptionModalActionCreatorsDefault;
           const obj2 = { entry };
@@ -89,7 +89,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const push3 = items.push;
     const obj3 = {
       label: intl3.string(entry(1112).t.Aen9eh),
-      IconComponent: entry(9849).FlagIcon,
+      IconComponent: entry(9850).FlagIcon,
       variant: "destructive",
       action: function handleReport() {
           const obj = ReportModals;

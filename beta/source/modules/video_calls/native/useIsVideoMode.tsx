@@ -1,10 +1,10 @@
-// Module ID: 10445
-// Function ID: 10446
+// Module ID: 10446
+// Function ID: 10447
 // Name: useIsVideoMode
 // Dependencies: [6871, 4950, 2133, 5004, 5749, 504, 2]
 // Exports: default, isVideoMode
 
-// Module 10445 (useIsVideoMode)
+// Module 10446 (useIsVideoMode)
 import get_initialized from "get initialized" /* 504 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

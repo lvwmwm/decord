@@ -1,13 +1,13 @@
-// Module ID: 13248
-// Function ID: 13249
+// Module ID: 13249
+// Function ID: 13250
 // Name: EditPollCreationImageAltTextModal
-// Dependencies: [32, 19, 17, 12299, 21, 5101, 575, 13245, 13247, 7538, 1112, 1187, 7810, 5692, 7106, 13249, 8146, 2]
+// Dependencies: [32, 19, 17, 12300, 21, 5101, 575, 13246, 13248, 7538, 1112, 1187, 7810, 5692, 7106, 13250, 8146, 2]
 // Exports: default
 
-// Module 13248 (EditPollCreationImageAltTextModal)
+// Module 13249 (EditPollCreationImageAltTextModal)
 import nativeDefault from "native" /* 575 */;
-import PollsConstants from "PollsConstants" /* 12299 */;
-import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13247 */;
+import PollsConstants from "PollsConstants" /* 12300 */;
+import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -59,7 +59,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   imageSize = imageSize.imageSize;
   value = undefined;
   const tmp = closure_10();
-  const tmp4 = value(13245)(channelId, answer.localCreationAnswerId, answer.image, imageSize, imageSize);
+  const tmp4 = value(13246)(channelId, answer.localCreationAnswerId, answer.image, imageSize, imageSize);
   const upload = tmp4.upload;
   let obj = react;
   let str;
@@ -82,7 +82,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   }, items);
   const obj2 = { top: true, style: tmp.container, children: items2 };
   const obj3 = { style: tmp.header, children: items1 };
-  const obj4 = { onPress: onSave(13247).closeEditPollCreationImageAltTextModal, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: intl.string(onSave(1112).t.cpT0Cq), children: closure_8(Icon, obj5) };
+  const obj4 = { onPress: onSave(13248).closeEditPollCreationImageAltTextModal, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: intl.string(onSave(1112).t.cpT0Cq), children: closure_8(Icon, obj5) };
   const SafeAreaPaddingView = onSave(7538).SafeAreaPaddingView;
   intl = onSave(1112).intl;
   obj5 = { source: value(7810) };
@@ -108,7 +108,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   const obj12 = { style: tmp.formContainer, children: items4 };
   items4 = [closure_8(onSave(1187).Spacer, { size: 27 }), , , ];
   const obj13 = { children: intl4.string(onSave(1112).t["/2Gnoa"]) };
-  const tmp2Result2 = value(13249);
+  const tmp2Result2 = value(13250);
   intl4 = onSave(1112).intl;
   items4[1] = closure_8(tmp2Result2, obj13);
   const obj14 = { showTopContainer: false, showBorder: false, multiline: false, value, onChange: tmp7, clearButtonVisibility: onSave(1187).ClearButtonVisibility.WITH_CONTENT, style: tmp.textInput, textContentType: "none", maxLength: MAX_POLL_ANSWER_LENGTH, autoFocus: true, autoCorrect: true, accessibilityLabel: intl5.string(onSave(1112).t["/2Gnoa"]) };

@@ -1,7 +1,7 @@
 // Module ID: 17830
 // Function ID: 17831
 // Name: MessagesItemChannel
-// Dependencies: [32, 19, 4950, 21, 6182, 575, 17831, 504, 17840, 7540, 11638, 2]
+// Dependencies: [32, 19, 4950, 21, 6182, 575, 17831, 504, 17840, 7540, 11639, 2]
 // Exports: getMessagesItemChannelSizes
 
 // Module 17830 (MessagesItemChannel)
@@ -10,7 +10,7 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7540 */;
-import LegendList from "LegendList" /* 11638 */;
+import LegendList from "LegendList" /* 11639 */;
 import MessagesItemChannelBase from "MessagesItemChannelBase" /* 17831 */;
 import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 17840 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

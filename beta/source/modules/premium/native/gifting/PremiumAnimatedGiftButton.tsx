@@ -1,10 +1,10 @@
-// Module ID: 13270
-// Function ID: 13271
+// Module ID: 13271
+// Function ID: 13272
 // Name: PremiumAnimatedGiftButton
 // Dependencies: [19, 5102, 21, 5101, 575, 5665, 504, 1380, 1655, 6210, 5686, 2]
 // Exports: PremiumAnimatedGiftButton
 
-// Module 13270 (PremiumAnimatedGiftButton)
+// Module 13271 (PremiumAnimatedGiftButton)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

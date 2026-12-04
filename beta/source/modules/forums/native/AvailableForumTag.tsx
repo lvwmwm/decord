@@ -1,10 +1,10 @@
-// Module ID: 11767
-// Function ID: 11768
+// Module ID: 11768
+// Function ID: 11769
 // Name: AvailableForumTag
-// Dependencies: [19, 6941, 1391, 21, 5101, 575, 504, 11139, 8548, 7546, 1414, 5692, 2]
+// Dependencies: [19, 6941, 1391, 21, 5101, 575, 504, 11140, 8548, 7546, 1414, 5692, 2]
 // Exports: default
 
-// Module 11767 (AvailableForumTag)
+// Module 11768 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import EmojiDefault from "Emoji" /* 7546 */;

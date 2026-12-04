@@ -1,15 +1,15 @@
 // Module ID: 19148
 // Function ID: 19149
 // Name: MainTabsEmptyChatPanel
-// Dependencies: [19, 17, 21, 5101, 575, 12051, 1630, 10801, 19149, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 12052, 1630, 10802, 19149, 2]
 // Exports: default
 
 // Module 19148 (MainTabsEmptyChatPanel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import FavoritesHooks from "FavoritesHooks" /* 10801 */;
-import useDrawerWidth from "useDrawerWidth" /* 12051 */;
+import FavoritesHooks from "FavoritesHooks" /* 10802 */;
+import useDrawerWidth from "useDrawerWidth" /* 12052 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles from "createStyles" /* 5101 */;

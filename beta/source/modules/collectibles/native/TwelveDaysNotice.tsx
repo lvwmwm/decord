@@ -1,7 +1,7 @@
 // Module ID: 17610
 // Function ID: 17611
 // Name: TwelveDaysNotice
-// Dependencies: [32, 19, 17, 1071, 4947, 21, 5693, 5101, 575, 4934, 11273, 6437, 6174, 1265, 5656, 1091, 1502, 17611, 9619, 6210, 1112, 11136, 5692, 8002, 7305, 2]
+// Dependencies: [32, 19, 17, 1071, 4947, 21, 5693, 5101, 575, 4934, 11274, 6437, 6174, 1265, 5656, 1091, 1502, 17611, 9620, 6210, 1112, 11137, 5692, 8002, 7305, 2]
 // Exports: TwelveDaysHomeNagbar, TwelveDaysIndexNotice
 
 // Module 17610 (TwelveDaysNotice)

@@ -1,9 +1,9 @@
-// Module ID: 15267
-// Function ID: 15268
+// Module ID: 15268
+// Function ID: 15269
 // Name: GuildMediaStateStore
-// Dependencies: [4949, 5833, 4955, 4954, 6871, 502, 4950, 4972, 5033, 5043, 5004, 6225, 5749, 1071, 1092, 5022, 15268, 8522, 11, 6868, 10167, 504, 558, 572, 2]
+// Dependencies: [4949, 5833, 4955, 4954, 6871, 502, 4950, 4972, 5033, 5043, 5004, 6225, 5749, 1071, 1092, 5022, 15269, 8522, 11, 6868, 10168, 504, 558, 572, 2]
 
-// Module 15267 (GuildMediaStateStore)
+// Module 15268 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -11,7 +11,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5022 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15268 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15269 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
 import StageInstanceStore from "StageInstanceStore" /* 4955 */;
@@ -257,7 +257,7 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(10167);
+        let tmp29Result = tmp29(10168);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           someResult2 = found.length > 0;
         } else {

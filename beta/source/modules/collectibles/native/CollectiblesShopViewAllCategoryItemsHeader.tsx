@@ -1,7 +1,7 @@
 // Module ID: 17617
 // Function ID: 17618
 // Name: CollectiblesShopViewAllCategoryItemsHeader
-// Dependencies: [19, 17, 21, 5101, 1502, 13979, 9062, 9066, 1112, 5788, 2]
+// Dependencies: [19, 17, 21, 5101, 1502, 13980, 9062, 9066, 1112, 5788, 2]
 // Exports: default
 
 // Module 17617 (CollectiblesShopViewAllCategoryItemsHeader)
@@ -11,7 +11,7 @@ import useNavigation from "useNavigation" /* 1502 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import HeaderShared from "HeaderShared" /* 9062 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9066 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 13979 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 13980 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

@@ -1,12 +1,12 @@
-// Module ID: 11921
-// Function ID: 11922
+// Module ID: 11922
+// Function ID: 11923
 // Name: useHelpLineVisibility
-// Dependencies: [19, 2190, 8271, 8275, 563, 11562, 2]
+// Dependencies: [19, 2190, 8271, 8275, 563, 11563, 2]
 // Exports: useShouldShowHelplineLink, useShouldShowThroughlineLink
 
-// Module 11921 (useHelpLineVisibility)
+// Module 11922 (useHelpLineVisibility)
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8275 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11562 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11563 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8271 */;

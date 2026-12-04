@@ -1,7 +1,7 @@
 // Module ID: 19216
 // Function ID: 19217
 // Name: NitroBadgeUnhiddenCoachmark
-// Dependencies: [19, 1071, 4947, 19213, 1112, 5780, 2189, 9626, 2]
+// Dependencies: [19, 1071, 4947, 19213, 1112, 5780, 2189, 9627, 2]
 // Exports: default
 
 // Module 19216 (NitroBadgeUnhiddenCoachmark)
@@ -54,7 +54,7 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
     intl3 = intl4.intl;
     return obj;
   }, items);
-  let obj = visible(9626);
+  let obj = visible(9627);
   const coachmark = obj.useCoachmark(targetRef, memo);
   return null;
 };

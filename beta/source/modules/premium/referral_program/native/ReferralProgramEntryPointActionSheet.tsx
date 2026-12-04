@@ -1,7 +1,7 @@
 // Module ID: 19395
 // Function ID: 19396
 // Name: ReferralProgramEntryPointActionSheet
-// Dependencies: [19, 17, 4947, 21, 5101, 575, 5315, 13950, 2121, 5329, 5788, 14499, 5692, 1112, 5699, 2]
+// Dependencies: [19, 17, 4947, 21, 5101, 575, 5315, 13951, 2121, 5329, 5788, 14500, 5692, 1112, 5699, 2]
 // Exports: default
 
 // Module 19395 (ReferralProgramEntryPointActionSheet)
@@ -11,7 +11,7 @@ import asyncRequire from "asyncRequire" /* 2121 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import _modDef14499 from "module_14499" /* 14499 */;
+import _modDef14500 from "module_14500" /* 14500 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -53,7 +53,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(13950, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj.openLazy(asyncRequire(13951, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
@@ -62,7 +62,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   obj2 = { style: tmp.container, children: items2 };
   const BottomSheet = markAsDismissed(5329).BottomSheet;
   const obj3 = { source: obj4, style: tmp.image };
-  obj4 = { uri: _modDef14499 };
+  obj4 = { uri: _modDef14500 };
   const tmp4 = FastImageDefault;
   items2 = [closure_6(tmp4, obj3), , , ];
   const obj5 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: intl.string(markAsDismissed(1112).t.u1CFbS) };

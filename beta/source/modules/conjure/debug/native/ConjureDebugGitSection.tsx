@@ -1,7 +1,7 @@
 // Module ID: 18985
 // Function ID: 18986
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5101, 575, 7198, 9682, 13916, 18986, 8667, 18988, 11504, 18990, 10434, 10720, 7583, 8000, 7342, 17470, 17472, 18992, 18980, 5692, 5163, 6110, 6173, 7240, 5699, 10744, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 7198, 9683, 13917, 18986, 8667, 18988, 11505, 18990, 10435, 10721, 7583, 8000, 7342, 17470, 17472, 18992, 18980, 5692, 5163, 6110, 6173, 7240, 5699, 10745, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
 // Module 18985 (ConjureDebugGitSection)
@@ -12,11 +12,11 @@ import CircleXIcon from "CircleXIcon" /* 7342 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7583 */;
 import WarningIcon from "WarningIcon" /* 8000 */;
 import CalendarIcon from "CalendarIcon" /* 8667 */;
-import PencilIcon from "PencilIcon" /* 9682 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10434 */;
-import FileIcon from "FileIcon" /* 10720 */;
-import ServerIcon from "ServerIcon" /* 11504 */;
-import CloudIcon from "CloudIcon" /* 13916 */;
+import PencilIcon from "PencilIcon" /* 9683 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 10435 */;
+import FileIcon from "FileIcon" /* 10721 */;
+import ServerIcon from "ServerIcon" /* 11505 */;
+import CloudIcon from "CloudIcon" /* 13917 */;
 import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17470 */;
 import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17472 */;
 import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18980 */;

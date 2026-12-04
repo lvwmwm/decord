@@ -1,7 +1,7 @@
 // Module ID: 20350
 // Function ID: 20351
 // Name: GuildSettingsRoleSubscriptionTiers
-// Dependencies: [32, 19, 17, 8633, 4972, 5026, 16889, 1071, 21, 5101, 575, 5315, 20351, 2121, 1112, 6383, 16913, 5692, 563, 16909, 6202, 5788, 11768, 1630, 1502, 16897, 20341, 15367, 16896, 12, 7249, 20353, 20354, 38, 6198, 13162, 20349, 2]
+// Dependencies: [32, 19, 17, 8633, 4972, 5026, 16889, 1071, 21, 5101, 575, 5315, 20351, 2121, 1112, 6383, 16913, 5692, 563, 16909, 6202, 5788, 11769, 1630, 1502, 16897, 20341, 15367, 16896, 12, 7249, 20353, 20354, 38, 6198, 13163, 20349, 2]
 // Exports: default
 
 // Module 20350 (GuildSettingsRoleSubscriptionTiers)
@@ -176,7 +176,7 @@ function EditListingButton(editStateId) {
     obj9 = { uri: first2 };
     tmp11Result6 = tmp11(FastImageDefault, obj8);
   } else {
-    const obj10 = { IconComponent: editStateId(11768).TagsIcon };
+    const obj10 = { IconComponent: editStateId(11769).TagsIcon };
     const Icon = tmp2(6202).TableRow.Icon;
     tmp11Result6 = tmp11(Icon, obj10);
   }

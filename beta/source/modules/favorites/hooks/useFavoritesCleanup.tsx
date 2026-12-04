@@ -1,7 +1,7 @@
 // Module ID: 17939
 // Function ID: 17940
 // Name: useFavoritesCleanup
-// Dependencies: [5, 32, 19, 4953, 504, 10800, 2]
+// Dependencies: [5, 32, 19, 4953, 504, 10801, 2]
 // Exports: default
 
 // Module 17939 (useFavoritesCleanup)

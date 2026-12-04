@@ -1,7 +1,7 @@
 // Module ID: 19799
 // Function ID: 19800
 // Name: StreamFeedbackActionSheet
-// Dependencies: [19, 502, 1071, 12234, 21, 8458, 504, 1112, 3163, 12237, 19800, 1257, 19682, 19801, 5315, 19802, 2121, 5782, 2]
+// Dependencies: [19, 502, 1071, 12235, 21, 8458, 504, 1112, 3163, 12238, 19800, 1257, 19682, 19801, 5315, 19802, 2121, 5782, 2]
 // Exports: default
 
 // Module 19799 (StreamFeedbackActionSheet)
@@ -10,12 +10,12 @@ import Constants2 from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ToastUtils from "ToastUtils" /* 5782 */;
-import FeedbackUtils from "FeedbackUtils" /* 12237 */;
+import FeedbackUtils from "FeedbackUtils" /* 12238 */;
 import trackStreamProblemDefault from "trackStreamProblem" /* 19682 */;
 import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 19801 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import Constants from "Constants" /* 12234 */;
+import Constants from "Constants" /* 12235 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -67,7 +67,7 @@ export default function StreamFeedbackActionSheet(stream) {
     tmp10 = tmp8;
   }
   intl5 = tmp(1112).intl;
-  tmpResult = tmp(12237);
+  tmpResult = tmp(12238);
   obj4 = { value: constants2.FREEFORM, label: intl6.string(tmp(1112).t.emlT91) };
   intl6 = tmp(1112).intl;
   let obj5 = {

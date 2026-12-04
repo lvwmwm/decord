@@ -1,7 +1,7 @@
 // Module ID: 17264
 // Function ID: 17265
 // Name: UserSettingsPushNotificationLogs
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5101, 575, 7353, 510, 10754, 1630, 7464, 6210, 1112, 8749, 10755, 12938, 7540, 5692, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5101, 575, 7353, 510, 10755, 1630, 7464, 6210, 1112, 8749, 10756, 12939, 7540, 5692, 2]
 // Exports: default
 
 // Module 17264 (UserSettingsPushNotificationLogs)
@@ -238,7 +238,7 @@ export default function UserSettingsPushNotificationLogs() {
         }
       }
     }),
-    children: closure_7(defaultValue(12938).ShareIcon, {})
+    children: closure_7(defaultValue(12939).ShareIcon, {})
   };
   const PressableOpacity = defaultValue(6210).PressableOpacity;
   intl = defaultValue(1112).intl;

@@ -1,9 +1,9 @@
-// Module ID: 11292
-// Function ID: 11293
+// Module ID: 11293
+// Function ID: 11294
 // Name: CollectiblesShopCardAssetTileV2
-// Dependencies: [32, 19, 17, 1073, 21, 11270, 575, 5101, 8767, 7219, 6380, 2114, 9489, 9524, 5788, 11293, 1074, 11294, 9475, 9526, 11228, 11230, 5098, 5665, 11271, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 11271, 575, 5101, 8767, 7219, 6380, 2114, 9490, 9525, 5788, 11294, 1074, 11295, 9476, 9527, 11229, 11231, 5098, 5665, 11272, 2]
 
-// Module 11292 (CollectiblesShopCardAssetTileV2)
+// Module 11293 (CollectiblesShopCardAssetTileV2)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
@@ -13,14 +13,14 @@ import FastImageDefault from "FastImage" /* 5788 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6380 */;
 import LockIcon from "LockIcon" /* 7219 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8767 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9475 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 9524 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9526 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11228 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 11230 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11270 */;
-import useDefaultVariantIndex from "useDefaultVariantIndex" /* 11271 */;
-import _modDef11293 from "module_11293" /* 11293 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9476 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 9525 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9527 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11229 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 11231 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11271 */;
+import useDefaultVariantIndex from "useDefaultVariantIndex" /* 11272 */;
+import _modDef11294 from "module_11294" /* 11294 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -100,7 +100,7 @@ function ProductPreviewInner(arg0) {
   ({ product, cardWidth } = arg0);
   ({ disableBundleStaticBackground, muteBundleStaticBackground } = arg0);
   const tmp = closure_10();
-  const obj = cardWidth(9489);
+  const obj = cardWidth(9490);
   const shopProductItems = obj.useShopProductItems(product);
   const items = [cardWidth];
   ({ firstProfileEffect, firstAvatarDecoration, firstNameplate } = shopProductItems);
@@ -117,14 +117,14 @@ function ProductPreviewInner(arg0) {
     return closure_7(BundleSampleV2Default, obj2);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj3 = { source: obj4, style: tmp.externalProductImage };
-    obj4 = { uri: _modDef11293 };
+    obj4 = { uri: _modDef11294 };
     const tmp25 = FastImageDefault;
     return closure_7(tmp25, obj3);
   } else {
     const ALL = tmp2(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      size = { skuId: product.skuId, width: tmp2(11294).FRACTIONAL_NITRO_COIN_SIZE.CARD, height: tmp2(11294).FRACTIONAL_NITRO_COIN_SIZE.CARD };
-      const FractionalNitroCoinIllustration = tmp2(11294).FractionalNitroCoinIllustration;
+      size = { skuId: product.skuId, width: tmp2(11295).FRACTIONAL_NITRO_COIN_SIZE.CARD, height: tmp2(11295).FRACTIONAL_NITRO_COIN_SIZE.CARD };
+      const FractionalNitroCoinIllustration = tmp2(11295).FractionalNitroCoinIllustration;
       return closure_7(FractionalNitroCoinIllustration, size);
     } else {
       const first = _slicedToArray(product.items, 1)[0];
@@ -141,7 +141,7 @@ function ProductPreviewInner(arg0) {
         return closure_7(closure_5, obj6);
       } else if (cardWidth(2114).CollectiblesItemType.PROFILE_FRAME === type) {
         const obj8 = { style: tmp.profileFrameContainer, children: closure_7(tmp15, obj9) };
-        obj9 = { profileFrame: first, previewWidth: cardWidth(11270).COLLECTIBLES_SHOP_CARD_WIDTH - nativeDefault.space.PX_32, previewHeight, profileBackgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
+        obj9 = { profileFrame: first, previewWidth: cardWidth(11271).COLLECTIBLES_SHOP_CARD_WIDTH - nativeDefault.space.PX_32, previewHeight, profileBackgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
         tmp15 = ProfileFrameSamplePreviewDefault;
         return closure_7(closure_5, obj8);
       } else if (cardWidth(2114).CollectiblesItemType.NAMEPLATE === type) {

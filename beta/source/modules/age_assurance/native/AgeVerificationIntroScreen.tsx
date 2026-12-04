@@ -1,10 +1,10 @@
-// Module ID: 12613
-// Function ID: 12614
+// Module ID: 12614
+// Function ID: 12615
 // Name: AgeVerificationIntroScreen
-// Dependencies: [5, 19, 17, 1071, 21, 5101, 575, 1630, 7993, 7949, 5692, 6883, 6198, 12614, 11904, 1112, 7928, 2189, 6886, 5699, 12542, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5101, 575, 1630, 7993, 7949, 5692, 6883, 6198, 12615, 11905, 1112, 7928, 2189, 6886, 5699, 12543, 2]
 // Exports: default
 
-// Module 12613 (AgeVerificationIntroScreen)
+// Module 12614 (AgeVerificationIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
@@ -105,7 +105,7 @@ export default function GetStartedScreen(modalSessionId) {
     })
   };
   const TableRowGroup = modalSessionId(6198).TableRowGroup;
-  const obj11 = modalSessionId(12614);
+  const obj11 = modalSessionId(12615);
   ageVerificationGetStartedSteps = obj11.getAgeVerificationGetStartedSteps(modalSessionId);
   items1[1] = closure_7(TableRowGroup, obj10);
   const obj12 = { style: tmp.ageGroupLearnMoreContainer, children: closure_7(Text3, obj13) };
@@ -190,7 +190,7 @@ export default function GetStartedScreen(modalSessionId) {
   Button = modalSessionId(5699).Button;
   intl2 = modalSessionId(1112).intl;
   obj18 = { color: initiateAgeVerification(575).colors.WHITE };
-  LinkExternalSmallIcon = modalSessionId(12542).LinkExternalSmallIcon;
+  LinkExternalSmallIcon = modalSessionId(12543).LinkExternalSmallIcon;
   items2[1] = closure_7(closure_5, obj15);
   return closure_8(closure_9, obj2);
 };

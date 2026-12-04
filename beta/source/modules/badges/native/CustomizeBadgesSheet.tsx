@@ -1,7 +1,7 @@
 // Module ID: 16168
 // Function ID: 16169
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 6434, 1388, 6441, 1071, 5330, 1390, 21, 5101, 575, 5317, 9126, 16169, 9125, 1112, 7348, 7346, 5805, 6203, 9914, 5692, 9929, 8548, 7386, 1655, 5311, 5314, 15099, 1708, 9127, 5361, 5110, 9921, 1630, 504, 2175, 6437, 6438, 5660, 9159, 9753, 6440, 1257, 6446, 5783, 5329, 11603, 16170, 7105, 7565, 5333, 2]
+// Dependencies: [19, 17, 6434, 1388, 6441, 1071, 5330, 1390, 21, 5101, 575, 5317, 9126, 16169, 9125, 1112, 7348, 7346, 5805, 6203, 9915, 5692, 9930, 8548, 7386, 1655, 5311, 5314, 15100, 1708, 9127, 5361, 5110, 9922, 1630, 504, 2175, 6437, 6438, 5660, 9159, 9754, 6440, 1257, 6446, 5783, 5329, 11604, 16170, 7105, 7565, 5333, 2]
 // Exports: default
 
 // Module 16168 (CustomizeBadgesSheet)
@@ -28,10 +28,10 @@ import ContextMenu2 from "ContextMenu" /* 9125 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 9126 */;
 import ContextMenuState from "ContextMenuState" /* 9127 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 9914 */;
-import BadgeUtils from "BadgeUtils" /* 9929 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15099 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 9915 */;
+import BadgeUtils from "BadgeUtils" /* 9930 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15100 */;
 import BadgeGrid from "BadgeGrid" /* 16169 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

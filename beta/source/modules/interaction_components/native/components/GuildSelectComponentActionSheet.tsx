@@ -1,7 +1,7 @@
 // Module ID: 16243
 // Function ID: 16244
 // Name: GuildSelectComponentActionSheet
-// Dependencies: [32, 19, 17, 4972, 6222, 21, 5101, 6463, 1112, 5315, 12469, 7110, 6865, 1187, 5692, 6927, 2]
+// Dependencies: [32, 19, 17, 4972, 6222, 21, 5101, 6463, 1112, 5315, 12470, 7110, 6865, 1187, 5692, 6927, 2]
 // Exports: default
 
 // Module 16243 (GuildSelectComponentActionSheet)
@@ -11,7 +11,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import Text_Text from "Text/Text" /* 5692 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6463 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
-import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 12469 */;
+import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 12470 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;

@@ -1,11 +1,11 @@
-// Module ID: 15136
-// Function ID: 15137
+// Module ID: 15137
+// Function ID: 15138
 // Name: useFriendRequestActions
-// Dependencies: [19, 11417, 2]
+// Dependencies: [19, 11418, 2]
 // Exports: useFriendRequestActions
 
-// Module 15136 (useFriendRequestActions)
-import PeopleUtilsDefault from "PeopleUtils" /* 11417 */;
+// Module 15137 (useFriendRequestActions)
+import PeopleUtilsDefault from "PeopleUtils" /* 11418 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

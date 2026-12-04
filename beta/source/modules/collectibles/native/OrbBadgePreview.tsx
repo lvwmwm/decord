@@ -1,16 +1,16 @@
-// Module ID: 11353
-// Function ID: 11354
+// Module ID: 11354
+// Function ID: 11355
 // Name: OrbBadgePreview
-// Dependencies: [19, 17, 21, 5101, 9473, 9542, 11304, 1112, 2]
+// Dependencies: [19, 17, 21, 5101, 9474, 9543, 11305, 1112, 2]
 // Exports: OrbBadgePreview
 
-// Module 11353 (OrbBadgePreview)
+// Module 11354 (OrbBadgePreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import useCurrentUser from "useCurrentUser" /* 9473 */;
-import UserProfilePreviewDefault from "UserProfilePreview" /* 9542 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11304 */;
+import useCurrentUser from "useCurrentUser" /* 9474 */;
+import UserProfilePreviewDefault from "UserProfilePreview" /* 9543 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11305 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

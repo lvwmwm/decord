@@ -1,11 +1,11 @@
 // Module ID: 18298
 // Function ID: 18299
 // Name: useSoundboardConfig
-// Dependencies: [19, 4950, 2133, 504, 18299, 10472, 1112, 2]
+// Dependencies: [19, 4950, 2133, 504, 18299, 10473, 1112, 2]
 // Exports: default
 
 // Module 18298 (useSoundboardConfig)
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 10472 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 10473 */;
 import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18299 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

@@ -1,7 +1,7 @@
 // Module ID: 17597
 // Function ID: 17598
 // Name: FeaturedCategorySubblock
-// Dependencies: [19, 6369, 1073, 1071, 21, 5101, 1502, 11273, 11324, 504, 17579, 17592, 6210, 1112, 575, 1257, 6368, 6438, 5788, 6381, 11283, 2]
+// Dependencies: [19, 6369, 1073, 1071, 21, 5101, 1502, 11274, 11325, 504, 17579, 17592, 6210, 1112, 575, 1257, 6368, 6438, 5788, 6381, 11284, 2]
 // Exports: default
 
 // Module 17597 (FeaturedCategorySubblock)
@@ -47,10 +47,10 @@ export default function _default(subblock) {
   const tmp = closure_9();
   let obj = subblock(1502);
   importDefault = obj.useNavigation();
-  const obj2 = subblock(11273);
+  const obj2 = subblock(11274);
   dependencyMap = obj2.useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj3 = subblock(11324);
+  let obj3 = subblock(11325);
   let closure_3 = obj3.useIsInImprovedMobileShopLoading();
   let obj4 = subblock(504);
   let items = [closure_3];
@@ -150,7 +150,7 @@ export default function _default(subblock) {
   let result = tmp2Result.shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = tmp9(tmp2(11283).LimitedTimeBadge, obj12);
+    result = tmp9(tmp2(11284).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   return closure_7(tmp11, obj6);

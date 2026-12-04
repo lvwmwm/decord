@@ -1,10 +1,10 @@
-// Module ID: 9924
-// Function ID: 9925
+// Module ID: 9925
+// Function ID: 9926
 // Name: BadgeUnreadStateExperiment
 // Dependencies: [32, 19, 1452, 504, 2]
 // Exports: useIsBadgeUnreadStateEnabled
 
-// Module 9924 (BadgeUnreadStateExperiment)
+// Module 9925 (BadgeUnreadStateExperiment)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;

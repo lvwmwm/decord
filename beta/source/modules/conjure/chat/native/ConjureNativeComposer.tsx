@@ -1,7 +1,7 @@
 // Module ID: 18921
 // Function ID: 18922
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5102, 7761, 18729, 11143, 21, 575, 5101, 1112, 4284, 5665, 11142, 8000, 18922, 14826, 18923, 1380, 13054, 12500, 18727, 18595, 18766, 18924, 18563, 18597, 504, 18891, 10760, 13587, 10368, 10761, 12493, 11801, 5315, 18623, 13259, 18798, 16584, 5799, 13266, 9125, 9689, 13273, 5162, 18925, 5692, 2]
+// Dependencies: [5, 32, 19, 17, 5102, 7761, 18729, 11144, 21, 575, 5101, 1112, 4284, 5665, 11143, 8000, 18922, 14827, 18923, 1380, 13055, 12501, 18727, 18595, 18766, 18924, 18563, 18597, 504, 18891, 10761, 13588, 10369, 10762, 12494, 11802, 5315, 18623, 13260, 18798, 16584, 5799, 13267, 9125, 9690, 13274, 5162, 18925, 5692, 2]
 // Exports: default
 
 // Module 18921 (ConjureNativeComposer)
@@ -12,17 +12,17 @@ import _modDef4284 from "module_4284" /* 4284 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
 import useToken from "useToken" /* 5665 */;
 import SendMessageIcon from "SendMessageIcon" /* 5799 */;
-import PlusLargeIcon from "PlusLargeIcon" /* 9689 */;
-import MusicIcon from "MusicIcon" /* 10368 */;
-import ImageCarousel from "ImageCarousel" /* 11142 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11143 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11801 */;
-import FileUpIcon from "FileUpIcon" /* 12493 */;
-import ChatInputParser from "ChatInputParser" /* 12500 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13054 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13259 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13266 */;
-import ImagesIcon from "ImagesIcon" /* 13587 */;
+import PlusLargeIcon from "PlusLargeIcon" /* 9690 */;
+import MusicIcon from "MusicIcon" /* 10369 */;
+import ImageCarousel from "ImageCarousel" /* 11143 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11144 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11802 */;
+import FileUpIcon from "FileUpIcon" /* 12494 */;
+import ChatInputParser from "ChatInputParser" /* 12501 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13055 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13260 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13267 */;
+import ImagesIcon from "ImagesIcon" /* 13588 */;
 import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16584 */;
 import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18595 */;
 import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18623 */;

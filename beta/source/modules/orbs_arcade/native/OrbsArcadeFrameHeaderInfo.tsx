@@ -1,7 +1,7 @@
 // Module ID: 19337
 // Function ID: 19338
 // Name: OrbsArcadeFrameHeaderInfo
-// Dependencies: [19, 17, 2166, 16701, 21, 5101, 575, 5705, 504, 9498, 5692, 9501, 2]
+// Dependencies: [19, 17, 2166, 16701, 21, 5101, 575, 5705, 504, 9499, 5692, 9502, 2]
 // Exports: default
 
 // Module 19337 (OrbsArcadeFrameHeaderInfo)

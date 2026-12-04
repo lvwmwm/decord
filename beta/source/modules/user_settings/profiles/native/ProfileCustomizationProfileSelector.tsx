@@ -1,7 +1,7 @@
 // Module ID: 16137
 // Function ID: 16138
 // Name: ProfileCustomizationProfileSelector
-// Dependencies: [19, 17, 16138, 21, 5101, 575, 6198, 6202, 1112, 7110, 11721, 9875, 6109, 5315, 16139, 2121, 2]
+// Dependencies: [19, 17, 16138, 21, 5101, 575, 6198, 6202, 1112, 7110, 11722, 9876, 6109, 5315, 16139, 2121, 2]
 // Exports: default
 
 // Module 16137 (ProfileCustomizationProfileSelector)
@@ -85,12 +85,12 @@ export default function ProfileCustomizationProfileSelector(guild) {
     tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp3(11721).ClydeIcon;
+    const ClydeIcon = tmp3(11722).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj4);
     tmp8 = importDefault;
   }
   obj5 = { size: "sm", color: tmp8(575).colors.ICON_SUBTLE };
-  ChevronSmallDownIcon = tmp3(9875).ChevronSmallDownIcon;
+  ChevronSmallDownIcon = tmp3(9876).ChevronSmallDownIcon;
   const intl2 = tmp3(1112).intl;
   formatToPlainString = intl2.formatToPlainString;
   name1 = undefined;

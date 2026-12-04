@@ -1,7 +1,7 @@
 // Module ID: 17406
 // Function ID: 17407
 // Name: OrbWalletEntryRow
-// Dependencies: [19, 17, 15296, 21, 5101, 575, 6217, 1112, 2407, 6203, 9523, 5692, 7616, 2]
+// Dependencies: [19, 17, 15297, 21, 5101, 575, 6217, 1112, 2407, 6203, 9524, 5692, 7616, 2]
 // Exports: OrbWalletEntryRow
 
 // Module 17406 (OrbWalletEntryRow)
@@ -11,7 +11,7 @@ import intl3 from "intl" /* 1112 */;
 import _modDef2407 from "module_2407" /* 2407 */;
 import Card_Card from "Card/Card" /* 6203 */;
 import Badge_Badge from "Badge/Badge" /* 6217 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15296 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15297 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -82,7 +82,7 @@ export function OrbWalletEntryRow(onPress) {
   obj2 = { style: tmp.row, children: items1 };
   const obj3 = { style: tmp.balance, children: items };
   const obj4 = { size: "sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const OrbsIcon = tmp3(9523).OrbsIcon;
+  const OrbsIcon = tmp3(9524).OrbsIcon;
   items = [hasOwnProperty(OrbsIcon, obj4), ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.balanceText, children: intl2.formatToPlainString(intl3.t["8xDISf"], { balance: str }) };
   const Text = tmp3(5692).Text;

@@ -1,7 +1,7 @@
 // Module ID: 20117
 // Function ID: 20118
 // Name: GuildSettingsModalServerTag
-// Dependencies: [5, 32, 19, 17, 8601, 4972, 8633, 1071, 8638, 21, 5101, 575, 1502, 8636, 504, 8602, 8637, 8603, 8632, 5782, 1112, 13533, 8359, 7249, 7809, 1503, 6105, 1187, 7453, 14374, 5692, 6198, 7607, 6202, 6173, 15390, 8146, 15387, 20118, 2]
+// Dependencies: [5, 32, 19, 17, 8601, 4972, 8633, 1071, 8638, 21, 5101, 575, 1502, 8636, 504, 8602, 8637, 8603, 8632, 5782, 1112, 13534, 8359, 7249, 7809, 1503, 6105, 1187, 7453, 14375, 5692, 6198, 7607, 6202, 6173, 15390, 8146, 15387, 20118, 2]
 // Exports: default
 
 // Module 20117 (GuildSettingsModalServerTag)
@@ -12,7 +12,7 @@ import Powerups from "Powerups" /* 8359 */;
 import GuildProfileStore from "GuildProfileStore" /* 8601 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 8603 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13533 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13534 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -383,7 +383,7 @@ export default function GuildSettingsModalServerTag(guildId) {
                   return obj.getGuildProfile(guildId, true);
                 }
         };
-        return closure_13(navigation(14374), obj8);
+        return closure_13(navigation(14375), obj8);
       } else if (null == stateFromStores1) {
         return closure_13(tmp2(7453).SceneLoadingIndicator, {});
       } else {

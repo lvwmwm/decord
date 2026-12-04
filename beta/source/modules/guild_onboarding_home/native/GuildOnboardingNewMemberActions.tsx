@@ -1,7 +1,7 @@
 // Module ID: 18492
 // Function ID: 18493
 // Name: GuildOnboardingNewMemberActions
-// Dependencies: [19, 17, 6941, 4950, 5013, 4972, 5033, 7639, 8232, 1071, 1391, 5019, 21, 5101, 575, 5163, 504, 5717, 1414, 13299, 5788, 5047, 5692, 1187, 12381, 6210, 1112, 13303, 18493, 1406, 18494, 2]
+// Dependencies: [19, 17, 6941, 4950, 5013, 4972, 5033, 7639, 8232, 1071, 1391, 5019, 21, 5101, 575, 5163, 504, 5717, 1414, 13300, 5788, 5047, 5692, 1187, 12382, 6210, 1112, 13304, 18493, 1406, 18494, 2]
 // Exports: default
 
 // Module 18492 (GuildOnboardingNewMemberActions)
@@ -11,7 +11,7 @@ import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13299 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13300 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6941 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

@@ -1,7 +1,7 @@
 // Module ID: 19276
 // Function ID: 19277
 // Name: IntegrationsSettingsEditLinkedLobby
-// Dependencies: [19, 17, 1388, 21, 5101, 575, 5665, 1502, 6437, 6438, 7573, 5717, 504, 11486, 6191, 1112, 5692, 8146, 6173, 1187, 1414, 6198, 6202, 2]
+// Dependencies: [19, 17, 1388, 21, 5101, 575, 5665, 1502, 6437, 6438, 7573, 5717, 504, 11487, 6191, 1112, 5692, 8146, 6173, 1187, 1414, 6198, 6202, 2]
 // Exports: default
 
 // Module 19276 (IntegrationsSettingsEditLinkedLobby)

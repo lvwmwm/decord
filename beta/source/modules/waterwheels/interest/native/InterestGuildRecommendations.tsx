@@ -1,7 +1,7 @@
 // Module ID: 19902
 // Function ID: 19903
 // Name: InterestGuildRecommendations
-// Dependencies: [32, 19, 17, 4952, 1071, 21, 7249, 5101, 575, 5692, 1112, 18118, 5665, 1414, 6210, 2675, 5315, 18094, 9478, 7110, 6173, 8793, 4964, 7616, 18097, 504, 18122, 18123, 1257, 7255, 7538, 9062, 18098, 1655, 19903, 5699, 2]
+// Dependencies: [32, 19, 17, 4952, 1071, 21, 7249, 5101, 575, 5692, 1112, 18118, 5665, 1414, 6210, 2675, 5315, 18094, 9479, 7110, 6173, 8793, 4964, 7616, 18097, 504, 18122, 18123, 1257, 7255, 7538, 9062, 18098, 1655, 19903, 5699, 2]
 // Exports: default
 
 // Module 19902 (InterestGuildRecommendations)
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import Text_Text from "Text/Text" /* 5692 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 8793 */;
-import ClipViewDefault from "ClipView" /* 9478 */;
+import ClipViewDefault from "ClipView" /* 9479 */;
 import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18094 */;
 import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18097 */;
 import InterestGuildActions from "InterestGuildActions" /* 18098 */;

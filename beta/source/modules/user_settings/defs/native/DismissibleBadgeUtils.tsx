@@ -1,7 +1,7 @@
 // Module ID: 16292
 // Function ID: 16293
 // Name: DismissibleBadgeUtils
-// Dependencies: [32, 19, 4947, 21, 9619, 16291, 2]
+// Dependencies: [32, 19, 4947, 21, 9620, 16291, 2]
 // Exports: createDismissibleBadgePreNavigationAction, createDismissibleBadgeRouteProps
 
 // Module 16292 (DismissibleBadgeUtils)

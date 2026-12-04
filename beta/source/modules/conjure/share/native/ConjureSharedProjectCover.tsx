@@ -1,15 +1,15 @@
-// Module ID: 12445
-// Function ID: 12446
+// Module ID: 12446
+// Function ID: 12447
 // Name: ConjureSharedProjectCover
-// Dependencies: [19, 17, 21, 5101, 575, 5788, 11623, 5699, 7856, 1112, 4284, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5788, 11624, 5699, 7856, 1112, 4284, 2]
 // Exports: default
 
-// Module 12445 (ConjureSharedProjectCover)
+// Module 12446 (ConjureSharedProjectCover)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11623 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11624 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

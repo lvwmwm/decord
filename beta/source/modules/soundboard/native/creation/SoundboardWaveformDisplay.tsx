@@ -1,16 +1,16 @@
 // Module ID: 20113
 // Function ID: 20114
 // Name: SoundboardWaveformDisplay
-// Dependencies: [32, 19, 17, 13026, 21, 5101, 13713, 575, 206, 13280, 2]
+// Dependencies: [32, 19, 17, 13027, 21, 5101, 13714, 575, 206, 13281, 2]
 // Exports: default
 
 // Module 20113 (SoundboardWaveformDisplay)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13026 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13280 */;
-import VoiceMessageChat from "VoiceMessageChat" /* 13713 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13027 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13281 */;
+import VoiceMessageChat from "VoiceMessageChat" /* 13714 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -22,11 +22,11 @@ const View = react_native.View;
 const WAVEFORM_WAVE_MAX_VALUE = VoiceMessageConstants.WAVEFORM_WAVE_MAX_VALUE;
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;
-let obj = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: obj2, barActive: { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND }, barTrimmedOut: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED } };
+let obj = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: obj2, barActive: { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND }, barTrimmedOut: { backgroundColor: nativeDefault.colors.ICON_MUTED } };
 obj2 = { width: VoiceMessageChat.WAVE_WIDTH, borderRadius: VoiceMessageChat.WAVE_WIDTH / 2 };
 createStyles = createStyles.createStyles;
 ({ backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND });
-({ backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED });
+({ backgroundColor: nativeDefault.colors.ICON_MUTED });
 let closure_8 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardWaveformDisplay.tsx");
 

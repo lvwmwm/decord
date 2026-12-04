@@ -1,7 +1,7 @@
 // Module ID: 16652
 // Function ID: 16653
 // Name: BountiesNuxPromoSheet
-// Dependencies: [19, 17, 21, 5101, 575, 5315, 16651, 10806, 1112, 16653, 5699, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5315, 16651, 10807, 1112, 16653, 5699, 2]
 // Exports: default
 
 // Module 16652 (BountiesNuxPromoSheet)
@@ -11,7 +11,7 @@ import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
-import PromoSheet2 from "PromoSheet" /* 10806 */;
+import PromoSheet2 from "PromoSheet" /* 10807 */;
 import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 16651 */;
 import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 16653 */;
 import react from "react" /* 19 */;

@@ -1,9 +1,9 @@
-// Module ID: 15232
-// Function ID: 15233
+// Module ID: 15233
+// Function ID: 15234
 // Name: VoiceChannelAnimationStateStore
 // Dependencies: [32, 5134, 5749, 504, 572, 2]
 
-// Module 15232 (VoiceChannelAnimationStateStore)
+// Module 15233 (VoiceChannelAnimationStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

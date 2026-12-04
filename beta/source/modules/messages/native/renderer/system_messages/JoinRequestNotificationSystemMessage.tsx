@@ -1,10 +1,10 @@
-// Module ID: 14493
-// Function ID: 14494
+// Module ID: 14494
+// Function ID: 14495
 // Name: JoinRequestNotificationSystemMessage
-// Dependencies: [7064, 5135, 4972, 1388, 1071, 1112, 11, 14439, 2]
+// Dependencies: [7064, 5135, 4972, 1388, 1071, 1112, 11, 14440, 2]
 // Exports: createJoinRequestNotificationSystemMessage
 
-// Module 14493 (JoinRequestNotificationSystemMessage)
+// Module 14494 (JoinRequestNotificationSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const createCommonMessageDefault = tmp(14439);
+const createCommonMessageDefault = tmp(14440);
 const MessageTypes = Constants.MessageTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/JoinRequestNotificationSystemMessage.tsx");
 

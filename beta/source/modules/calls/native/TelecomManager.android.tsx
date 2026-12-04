@@ -1,7 +1,7 @@
 // Module ID: 19961
 // Function ID: 19962
 // Name: TelecomManager
-// Dependencies: [5, 17, 10358, 6871, 502, 6998, 4950, 2133, 10658, 5909, 5043, 5158, 1388, 1071, 5913, 3, 16044, 7533, 19962, 6855, 7907, 8508, 6054, 10409, 10413, 1627, 5717, 10357, 2]
+// Dependencies: [5, 17, 10359, 6871, 502, 6998, 4950, 2133, 10659, 5909, 5043, 5158, 1388, 1071, 5913, 3, 16044, 7533, 19962, 6855, 7907, 8508, 6054, 10410, 10414, 1627, 5717, 10358, 2]
 
 // Module 19961 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -12,19 +12,19 @@ import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 7907 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 10409 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 10413 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 10410 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 10414 */;
 import react_nativeDefault from "react-native" /* 16044 */;
 import react_nativeDefault2 from "react-native" /* 19962 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import SoundpackStore from "SoundpackStore" /* 10358 */;
+import SoundpackStore from "SoundpackStore" /* 10359 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CallStore from "CallStore" /* 6998 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10658 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10659 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import StreamerModeStore from "StreamerModeStore" /* 5158 */;
@@ -37,7 +37,7 @@ let _require, c4, c5, closure_2, map, set;
 let NativeEventEmitter;
 let closure_4;
 let tmp;
-const SoundUtils = tmp(10357);
+const SoundUtils = tmp(10358);
 ({ DeviceEventEmitter: closure_4, NativeEventEmitter } = react_native);
 const ApplicationStreamStates = Constants.ApplicationStreamStates;
 const MediaEngineContextTypes = Constants2.MediaEngineContextTypes;
@@ -158,7 +158,7 @@ class TelecomManager extends AutomaticLifecycleManager {
                 if (obj3.getOSRequirement()) {
                   if (videoPermission) {
                     obj.info("Starting screen share from Call Bar");
-                    const tmp5Result = tmp5(10413);
+                    const tmp5Result = tmp5(10414);
                     tmp5Result.startStream();
                   } else {
                     obj.warn("Cannot start screen share from Call Bar: user lacks streaming permission in this channel");

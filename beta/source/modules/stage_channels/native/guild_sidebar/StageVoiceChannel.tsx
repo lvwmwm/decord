@@ -1,7 +1,7 @@
 // Module ID: 18036
 // Function ID: 18037
 // Name: StageVoiceChannel
-// Dependencies: [19, 17, 8344, 5033, 6990, 6225, 5912, 4955, 1071, 6181, 21, 1112, 5101, 575, 504, 6869, 18037, 6919, 6913, 7183, 7089, 2020, 8508, 11465, 5717, 10071, 17916, 18026, 17921, 2]
+// Dependencies: [19, 17, 8344, 5033, 6990, 6225, 5912, 4955, 1071, 6181, 21, 1112, 5101, 575, 504, 6869, 18037, 6919, 6913, 7183, 7089, 2020, 8508, 11466, 5717, 10072, 17916, 18026, 17921, 2]
 
 // Module 18036 (StageVoiceChannel)
 import react_native from "react-native" /* 17 */;
@@ -15,7 +15,7 @@ import StageMediaHooks from "StageMediaHooks" /* 6869 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7089 */;
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 7183 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
 import ChannelItemDefault from "ChannelItem" /* 17916 */;
 import ChannelInfoDefault from "ChannelInfo" /* 18026 */;
 import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18037 */;
@@ -96,7 +96,7 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
     const result = obj.openChannelLongPressActionSheet(channel.id);
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
-  const tmp2Result2 = channel(10071);
+  const tmp2Result2 = channel(10072);
   const isConnectedToVoiceChannel = tmp2Result2.useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     topic = stageInstance.topic;

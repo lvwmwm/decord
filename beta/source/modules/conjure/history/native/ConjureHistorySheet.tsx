@@ -1,7 +1,7 @@
 // Module ID: 18654
 // Function ID: 18655
 // Name: ConjureHistorySheet
-// Dependencies: [5, 32, 19, 17, 21, 5101, 575, 6173, 5692, 5699, 1112, 4284, 7105, 18651, 6198, 6202, 15523, 18655, 6203, 9125, 8002, 7804, 8545, 8675, 13678, 5315, 8565, 2121, 2170, 1630, 18656, 18653, 18657, 6110, 18652, 5783, 5782, 18649, 18659, 18659, 7604, 7565, 5333, 18660, 18658, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5101, 575, 6173, 5692, 5699, 1112, 4284, 7105, 18651, 6198, 6202, 15523, 18655, 6203, 9125, 8002, 7804, 8545, 8675, 13679, 5315, 8565, 2121, 2170, 1630, 18656, 18653, 18657, 6110, 18652, 5783, 5782, 18649, 18659, 18659, 7604, 7565, 5333, 18660, 18658, 2]
 // Exports: default
 
 // Module 18654 (ConjureHistorySheet)
@@ -469,7 +469,7 @@ function HistoryTabs(onChange) {
       }
     }
   };
-  let obj3 = { ref, onLayout, accessibilityLabel: intl.string(_modDef4284["/2GnYy"]), children: closure_7(onChange(13678).Tabs, { state: segmentedControlState }) };
+  let obj3 = { ref, onLayout, accessibilityLabel: intl.string(_modDef4284["/2GnYy"]), children: closure_7(onChange(13679).Tabs, { state: segmentedControlState }) };
   segmentedControlState = obj.useSegmentedControlState(obj2);
   intl = onChange(1112).intl;
   return closure_7(View, obj3);

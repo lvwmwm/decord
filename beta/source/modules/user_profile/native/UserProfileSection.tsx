@@ -1,10 +1,10 @@
-// Module ID: 12130
-// Function ID: 12131
+// Module ID: 12131
+// Function ID: 12132
 // Name: UserProfileSection
 // Dependencies: [19, 17, 21, 5101, 575, 5162, 7592, 5098, 8152, 5692, 2]
 // Exports: default
 
-// Module 12130 (UserProfileSection)
+// Module 12131 (UserProfileSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5098 */;

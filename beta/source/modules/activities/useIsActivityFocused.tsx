@@ -1,10 +1,10 @@
-// Module ID: 10076
-// Function ID: 10077
+// Module ID: 10077
+// Function ID: 10078
 // Name: useIsActivityFocused
 // Dependencies: [6991, 4949, 7000, 504, 2]
 // Exports: default, isActivityFocused
 
-// Module 10076 (useIsActivityFocused)
+// Module 10077 (useIsActivityFocused)
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 7000 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;

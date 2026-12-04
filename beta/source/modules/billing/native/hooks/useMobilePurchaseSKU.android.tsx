@@ -1,10 +1,10 @@
-// Module ID: 11645
-// Function ID: 11646
+// Module ID: 11646
+// Function ID: 11647
 // Name: useMobilePurchaseSKU
 // Dependencies: [5, 19, 9176, 1388, 1071, 9163, 3, 9211, 5680, 1257, 572, 9181, 4914, 2154, 9369, 1270, 9214, 2]
 // Exports: default
 
-// Module 11645 (useMobilePurchaseSKU)
+// Module 11646 (useMobilePurchaseSKU)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

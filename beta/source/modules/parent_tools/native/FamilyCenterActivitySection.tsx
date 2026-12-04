@@ -1,7 +1,7 @@
 // Module ID: 16472
 // Function ID: 16473
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8272, 21, 5101, 575, 8275, 8277, 16467, 5692, 5782, 1112, 2867, 12657, 16473, 6210, 2]
+// Dependencies: [32, 19, 17, 8272, 21, 5101, 575, 8275, 8277, 16467, 5692, 5782, 1112, 2867, 12658, 16473, 6210, 2]
 // Exports: default
 
 // Module 16472 (FamilyCenterActivitySection)
@@ -111,7 +111,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[12]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[13]).Wu8BK2));
   }, []);
-  const obj3 = displayType(12657);
+  const obj3 = displayType(12658);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;

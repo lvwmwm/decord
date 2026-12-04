@@ -1,13 +1,13 @@
-// Module ID: 10499
-// Function ID: 10500
+// Module ID: 10500
+// Function ID: 10501
 // Name: HubProgressActionCreators
-// Dependencies: [4972, 10500, 1071, 4931, 1406, 2]
+// Dependencies: [4972, 10501, 1071, 4931, 1406, 2]
 // Exports: setHubProgressActionComplete, skipHubProgress
 
-// Module 10499 (HubProgressActionCreators)
+// Module 10500 (HubProgressActionCreators)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10500 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10501 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 

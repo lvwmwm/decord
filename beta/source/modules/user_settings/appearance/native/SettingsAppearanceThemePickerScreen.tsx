@@ -1,7 +1,7 @@
 // Module ID: 16952
 // Function ID: 16953
 // Name: SettingsAppearanceThemePickerScreen
-// Dependencies: [5, 32, 19, 17, 5125, 1239, 1388, 1193, 1192, 1194, 1195, 5126, 1082, 21, 5101, 575, 1380, 1112, 16953, 11817, 16955, 1496, 563, 5307, 1196, 1242, 5123, 5680, 16679, 5129, 1503, 6437, 6438, 7256, 8545, 8675, 1655, 1708, 5098, 5271, 5311, 5314, 16678, 16125, 16126, 6932, 5783, 5162, 9069, 5692, 7105, 6210, 7255, 16680, 16957, 8676, 16963, 16975, 16984, 7538, 10077, 2]
+// Dependencies: [5, 32, 19, 17, 5125, 1239, 1388, 1193, 1192, 1194, 1195, 5126, 1082, 21, 5101, 575, 1380, 1112, 16953, 11818, 16955, 1496, 563, 5307, 1196, 1242, 5123, 5680, 16679, 5129, 1503, 6437, 6438, 7256, 8545, 8675, 1655, 1708, 5098, 5271, 5311, 5314, 16678, 16125, 16126, 6932, 5783, 5162, 9069, 5692, 7105, 6210, 7255, 16680, 16957, 8676, 16963, 16975, 16984, 7538, 10078, 2]
 // Exports: default
 
 // Module 16952 (SettingsAppearanceThemePickerScreen)
@@ -14,7 +14,7 @@ import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
 import MobileThemesUtils from "MobileThemesUtils" /* 5307 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 11817 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 11818 */;
 import HexagonActionCreators from "HexagonActionCreators" /* 16125 */;
 import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16126 */;
 import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 16678 */;

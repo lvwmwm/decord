@@ -1,9 +1,9 @@
-// Module ID: 10492
-// Function ID: 10493
+// Module ID: 10493
+// Function ID: 10494
 // Name: DisplayedInviteStore
 // Dependencies: [504, 572, 2]
 
-// Module 10492 (DisplayedInviteStore)
+// Module 10493 (DisplayedInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

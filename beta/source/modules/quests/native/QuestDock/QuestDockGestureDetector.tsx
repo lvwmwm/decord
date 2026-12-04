@@ -1,7 +1,7 @@
 // Module ID: 16846
 // Function ID: 16847
 // Name: QuestDockGestureDetector
-// Dependencies: [19, 6929, 16753, 21, 16787, 16750, 16754, 11875, 16757, 16843, 1655, 16759, 16755, 5361, 16752, 1708, 5317, 2]
+// Dependencies: [19, 6929, 16753, 21, 16787, 16750, 16754, 11876, 16757, 16843, 1655, 16759, 16755, 5361, 16752, 1708, 5317, 2]
 
 // Module 16846 (QuestDockGestureDetector)
 import Fragment from "Fragment" /* 21 */;

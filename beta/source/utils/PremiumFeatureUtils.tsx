@@ -1,10 +1,10 @@
-// Module ID: 9750
-// Function ID: 9751
+// Module ID: 9751
+// Function ID: 9752
 // Name: PremiumFeatureUtils
 // Dependencies: [1389, 1071, 1390, 2110, 8187, 2]
 // Exports: getUserMaxFileSize
 
-// Module 9750 (PremiumFeatureUtils)
+// Module 9751 (PremiumFeatureUtils)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

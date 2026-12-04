@@ -1,15 +1,15 @@
 // Module ID: 15344
 // Function ID: 15345
 // Name: BuildOverrideModal
-// Dependencies: [19, 17, 11981, 21, 5101, 575, 5310, 5108, 15345, 15346, 504, 12383, 2170, 7538, 5788, 5692, 1112, 5699, 6188, 2]
+// Dependencies: [19, 17, 11982, 21, 5101, 575, 5310, 5108, 15345, 15346, 504, 12384, 2170, 7538, 5788, 5692, 1112, 5699, 6188, 2]
 // Exports: default
 
 // Module 15344 (BuildOverrideModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12383 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12384 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11981 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11982 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[str(undefined, 12383).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[str(undefined, 12384).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }

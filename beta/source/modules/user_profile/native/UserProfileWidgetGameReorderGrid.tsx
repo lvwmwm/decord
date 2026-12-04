@@ -1,10 +1,10 @@
-// Module ID: 14664
-// Function ID: 14665
+// Module ID: 14665
+// Function ID: 14666
 // Name: UserProfileWidgetGameReorderGrid
-// Dependencies: [32, 19, 17, 21, 5101, 14650, 1655, 5311, 5314, 1708, 5317, 5361, 1112, 5110, 7386, 11603, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 14651, 1655, 5311, 5314, 1708, 5317, 5361, 1112, 5110, 7386, 11604, 2]
 // Exports: default
 
-// Module 14664 (UserProfileWidgetGameReorderGrid)
+// Module 14665 (UserProfileWidgetGameReorderGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;
@@ -805,7 +805,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   const useFrameCallback = gameIds(1655).useFrameCallback;
   items1[5] = gameIds(1655).scrollTo;
   items1[6] = scrollRef;
-  items1[7] = columns(11603);
+  items1[7] = columns(11604);
   items1[8] = scrollOffset;
   let c0;
   let c1;

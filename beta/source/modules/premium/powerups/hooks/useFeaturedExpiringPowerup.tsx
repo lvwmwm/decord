@@ -1,13 +1,13 @@
-// Module ID: 13562
-// Function ID: 13563
+// Module ID: 13563
+// Function ID: 13564
 // Name: useFeaturedExpiringPowerup
-// Dependencies: [19, 10429, 8355, 504, 13563, 6381, 2]
+// Dependencies: [19, 10430, 8355, 504, 13564, 6381, 2]
 // Exports: default
 
-// Module 13562 (useFeaturedExpiringPowerup)
+// Module 13563 (useFeaturedExpiringPowerup)
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 10429 */;
+import GameServerStore from "GameServerStore" /* 10430 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
 import size from "module_2" /* 2 */;
 

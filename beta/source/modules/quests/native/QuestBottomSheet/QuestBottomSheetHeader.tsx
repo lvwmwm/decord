@@ -1,7 +1,7 @@
 // Module ID: 16786
 // Function ID: 16787
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1388, 21, 5101, 575, 9951, 8448, 16747, 504, 9967, 8446, 1112, 16785, 6932, 16787, 16750, 5331, 6167, 5692, 6210, 7803, 2]
+// Dependencies: [32, 19, 17, 1388, 21, 5101, 575, 9952, 8448, 16747, 504, 9968, 8446, 1112, 16785, 6932, 16787, 16750, 5331, 6167, 5692, 6210, 7803, 2]
 // Exports: default
 
 // Module 16786 (QuestBottomSheetHeader)
@@ -69,7 +69,7 @@ export default function QuestBottomSheetHeader(arg0) {
   }
   closure_2 = tmp7;
   gameTitle = quest.config.messages.gameTitle;
-  const tmp2Result = tmp2(9951);
+  const tmp2Result = tmp2(9952);
   const questTaskDetails = tmp2Result.useQuestTaskDetails(quest);
   const tmp2Result9 = tmp2(8448);
   const hasWatchVideoTasksResult = tmp2Result9.hasWatchVideoTasks(quest);
@@ -77,7 +77,7 @@ export default function QuestBottomSheetHeader(arg0) {
   const tmp2Result10 = tmp2(8448);
   const isInGameQuestResult = tmp2Result10.isInGameQuest(quest);
   c5 = isInGameQuestResult;
-  const tmp2Result11 = tmp2(9951);
+  const tmp2Result11 = tmp2(9952);
   first = _slicedToArray(tmp2Result11.useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
   targetMinutes = questTaskDetails.targetMinutes;
   const items = [quest];
@@ -91,7 +91,7 @@ export default function QuestBottomSheetHeader(arg0) {
   const items1 = [UserStore];
   const tmp2Result13 = tmp2(504);
   const stateFromStores = tmp2Result13.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const tmp2Result14 = tmp2(9967);
+  const tmp2Result14 = tmp2(9968);
   defaultRewardNameWithArticle = tmp2Result14.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
   const tmp2Result15 = tmp2(8446);
   const isSponsoredPlayQuestResult = tmp2Result15.isSponsoredPlayQuest(quest);

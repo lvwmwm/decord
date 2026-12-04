@@ -1,7 +1,7 @@
 // Module ID: 17935
 // Function ID: 17936
 // Name: FavoritesGuildActionSheet
-// Dependencies: [19, 4953, 21, 17936, 17937, 504, 7604, 7565, 1112, 7606, 3877, 7197, 6188, 17938, 2121, 13184, 17940, 7346, 5808, 2]
+// Dependencies: [19, 4953, 21, 17936, 17937, 504, 7604, 7565, 1112, 7606, 3877, 7197, 6188, 17938, 2121, 13185, 17940, 7346, 5808, 2]
 // Exports: default
 
 // Module 17935 (FavoritesGuildActionSheet)
@@ -87,7 +87,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     };
     ActionSheetRow2 = tmp4(7606).ActionSheetRow;
     intl3 = tmp4(1112).intl;
-    obj9 = { IconComponent: onClose(13184).ArrowsUpDownIcon };
+    obj9 = { IconComponent: onClose(13185).ArrowsUpDownIcon };
     Icon2 = tmp4(7606).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group2, obj7);
   }

@@ -1,13 +1,13 @@
-// Module ID: 15245
-// Function ID: 15246
+// Module ID: 15246
+// Function ID: 15247
 // Name: DiscordLabsStore
-// Dependencies: [1388, 559, 15246, 504, 572, 2]
+// Dependencies: [1388, 559, 15247, 504, 572, 2]
 
-// Module 15245 (DiscordLabsStore)
+// Module 15246 (DiscordLabsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15246 */;
+import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15247 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

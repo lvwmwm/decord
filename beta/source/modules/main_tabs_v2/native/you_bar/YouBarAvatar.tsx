@@ -1,7 +1,7 @@
 // Module ID: 18251
 // Function ID: 18252
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5102, 7712, 1388, 16756, 1071, 21, 5101, 575, 504, 1187, 5162, 1655, 7002, 9478, 5702, 1708, 5665, 9477, 14521, 5317, 8167, 2121, 5361, 2]
+// Dependencies: [5, 32, 19, 17, 5102, 7712, 1388, 16756, 1071, 21, 5101, 575, 504, 1187, 5162, 1655, 7002, 9479, 5702, 1708, 5665, 9478, 14522, 5317, 8167, 2121, 5361, 2]
 
 // Module 18251 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
@@ -10,7 +10,7 @@ import native from "native" /* 1187 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import native2 from "native" /* 5162 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import ClipView from "ClipView" /* 9478 */;
+import ClipView from "ClipView" /* 9479 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -264,7 +264,7 @@ function YouBarAvatarLarge(transitionState) {
     items7[2] = animatedStyle;
     const View = tmp40(1655).View;
     let nativeCutouts;
-    const tmp40Result = OFFLINE(9478);
+    const tmp40Result = OFFLINE(9479);
     const tmp45 = closure_23;
     if (memo != null) {
       nativeCutouts = memo.nativeCutouts;
@@ -283,7 +283,7 @@ function YouBarAvatarLarge(transitionState) {
     rect = { right: closure_14 - closure_19, bottom: closure_14 - closure_19 };
     items8[1] = closure_22(Avatar, obj6);
     let mapped;
-    const tmp40Result3 = OFFLINE(9478);
+    const tmp40Result3 = OFFLINE(9479);
     if (memo != null) {
       const nativeCutouts1 = memo.nativeCutouts;
       if (nativeCutouts1 != null) {
@@ -302,14 +302,14 @@ function YouBarAvatarLarge(transitionState) {
     let tmp46Result = null != avatarDecoration;
     if (tmp46Result) {
       const obj9 = { size: tmp2Result20.getDecorationSizeForAvatarSize(size), avatarDecoration, decorationStyle: rect1, animate: stateFromStores1 && "always", cutout: getDecorationCutoutForAvatarCutout(memo, (tmp2Result24.getDecorationSizeForAvatarSize(size) - tmp5) / 2) };
-      const tmp40Result4 = OFFLINE(9477);
-      tmp2Result20 = tmp2(14521);
+      const tmp40Result4 = OFFLINE(9478);
+      tmp2Result20 = tmp2(14522);
       rect1 = { position: "absolute", top: -tmp2Result21.getDecorationSizeForAvatarSize(size) - tmp5 / 2, left: -tmp2Result22.getDecorationSizeForAvatarSize(size) - tmp5 / 2 };
-      tmp2Result21 = tmp2(14521);
-      tmp2Result22 = tmp2(14521);
-      getDecorationCutoutForAvatarCutout = tmp2(14521).getDecorationCutoutForAvatarCutout;
-      tmp2(14521);
-      tmp2Result24 = tmp2(14521);
+      tmp2Result21 = tmp2(14522);
+      tmp2Result22 = tmp2(14522);
+      getDecorationCutoutForAvatarCutout = tmp2(14522).getDecorationCutoutForAvatarCutout;
+      tmp2(14522);
+      tmp2Result24 = tmp2(14522);
       tmp46Result = tmp46(tmp40Result4, obj9, avatarDecoration.asset);
     }
     items8[3] = tmp46Result;

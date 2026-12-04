@@ -1,10 +1,10 @@
-// Module ID: 10819
-// Function ID: 10820
+// Module ID: 10820
+// Function ID: 10821
 // Name: markUnread
 // Dependencies: [5, 5035, 4950, 6449, 6990, 1388, 1071, 3, 11, 8172, 1286, 2]
 // Exports: default
 
-// Module 10819 (markUnread)
+// Module 10820 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;

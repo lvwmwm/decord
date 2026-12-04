@@ -1,10 +1,10 @@
-// Module ID: 14371
-// Function ID: 14372
+// Module ID: 14372
+// Function ID: 14373
 // Name: useGuildProfileGames
 // Dependencies: [19, 2143, 2142, 502, 504, 8777, 1256, 2]
 // Exports: default, useAllGuildProfileGames
 
-// Module 14371 (useGuildProfileGames)
+// Module 14372 (useGuildProfileGames)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import react from "react" /* 19 */;
 import GameRecord from "GameRecord" /* 2143 */;

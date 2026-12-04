@@ -1,7 +1,7 @@
 // Module ID: 17531
 // Function ID: 17532
 // Name: UserSettingsDesignSystemBadge
-// Dependencies: [32, 19, 17, 21, 5101, 575, 7219, 11136, 9939, 9941, 9943, 9945, 9826, 6173, 5692, 6217, 7309, 7311, 7332, 7607, 6203, 1187, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 7219, 11137, 9940, 9942, 9944, 9946, 9827, 6173, 5692, 6217, 7309, 7311, 7332, 7607, 6203, 1187, 2]
 // Exports: default
 
 // Module 17531 (UserSettingsDesignSystemBadge)
@@ -12,8 +12,8 @@ import Stack_Stack from "Stack/Stack" /* 6173 */;
 import Card_Card from "Card/Card" /* 6203 */;
 import Badge_Badge from "Badge/Badge" /* 6217 */;
 import TableSwitchRow from "TableSwitchRow" /* 7607 */;
-import StarIcon3 from "StarIcon" /* 9826 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 9943 */;
+import StarIcon3 from "StarIcon" /* 9827 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 9944 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -73,17 +73,17 @@ function Playground() {
     if ("premium" === first) {
       StarIcon = tmp14(7219).LockIcon;
     } else if ("inverted" === first) {
-      StarIcon = tmp14(11136).TagIcon;
+      StarIcon = tmp14(11137).TagIcon;
     } else if ("rarity-common" === first) {
-      StarIcon = tmp14(9939).ExperimentalCommonIcon;
+      StarIcon = tmp14(9940).ExperimentalCommonIcon;
     } else if ("rarity-rare" === first) {
-      StarIcon = tmp14(9941).ExperimentalRareIcon;
+      StarIcon = tmp14(9942).ExperimentalRareIcon;
     } else if ("rarity-epic" === first) {
-      StarIcon = tmp14(9943).ExperimentalEpicIcon;
+      StarIcon = tmp14(9944).ExperimentalEpicIcon;
     } else if ("rarity-mythic" === first) {
-      StarIcon = tmp14(9945).ExperimentalMythicIcon;
+      StarIcon = tmp14(9946).ExperimentalMythicIcon;
     } else {
-      StarIcon = tmp14(9826).StarIcon;
+      StarIcon = tmp14(9827).StarIcon;
     }
     tmp20 = StarIcon;
   }
@@ -156,17 +156,17 @@ function VariantMatrix() {
       if ("premium" === variant) {
         StarIcon = tmp2(7219).LockIcon;
       } else if ("inverted" === variant) {
-        StarIcon = tmp2(11136).TagIcon;
+        StarIcon = tmp2(11137).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon = tmp2(9939).ExperimentalCommonIcon;
+        StarIcon = tmp2(9940).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon = tmp2(9941).ExperimentalRareIcon;
+        StarIcon = tmp2(9942).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon = tmp2(9943).ExperimentalEpicIcon;
+        StarIcon = tmp2(9944).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon = tmp2(9945).ExperimentalMythicIcon;
+        StarIcon = tmp2(9946).ExperimentalMythicIcon;
       } else {
-        StarIcon = tmp2(9826).StarIcon;
+        StarIcon = tmp2(9827).StarIcon;
       }
       items1[3] = metroImportDefault(Badge, obj7);
       const obj8 = { type: { text: "Custom" }, variant, icon: StarIcon2 };
@@ -174,17 +174,17 @@ function VariantMatrix() {
       if ("premium" === variant) {
         StarIcon2 = tmp2(7219).LockIcon;
       } else if ("inverted" === variant) {
-        StarIcon2 = tmp2(11136).TagIcon;
+        StarIcon2 = tmp2(11137).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon2 = tmp2(9939).ExperimentalCommonIcon;
+        StarIcon2 = tmp2(9940).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon2 = tmp2(9941).ExperimentalRareIcon;
+        StarIcon2 = tmp2(9942).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon2 = tmp2(9943).ExperimentalEpicIcon;
+        StarIcon2 = tmp2(9944).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon2 = tmp2(9945).ExperimentalMythicIcon;
+        StarIcon2 = tmp2(9946).ExperimentalMythicIcon;
       } else {
-        StarIcon2 = tmp2(9826).StarIcon;
+        StarIcon2 = tmp2(9827).StarIcon;
       }
       items1[4] = metroImportDefault(Badge2, obj8);
       items[1] = metroImportAll(tmp5, obj3);

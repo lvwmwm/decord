@@ -1,7 +1,7 @@
 // Module ID: 16728
 // Function ID: 16729
 // Name: launchOrbsArcadeGame
-// Dependencies: [5, 2166, 6994, 16701, 1071, 6995, 1112, 5783, 16708, 5851, 5315, 7029, 10144, 16702, 7749, 10055, 5278, 572, 2]
+// Dependencies: [5, 2166, 6994, 16701, 1071, 6995, 1112, 5783, 16708, 5851, 5315, 7029, 10145, 16702, 7749, 10056, 5278, 572, 2]
 // Exports: default
 
 // Module 16728 (launchOrbsArcadeGame)

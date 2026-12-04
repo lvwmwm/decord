@@ -1,7 +1,7 @@
 // Module ID: 18260
 // Function ID: 18261
 // Name: ConnectionBanner
-// Dependencies: [32, 19, 17, 15242, 16756, 1071, 21, 5101, 575, 1112, 5665, 18261, 18263, 5692, 671, 1655, 7289, 5656, 504, 1257, 16755, 5702, 1708, 15243, 2]
+// Dependencies: [32, 19, 17, 15243, 16756, 1071, 21, 5101, 575, 1112, 5665, 18261, 18263, 5692, 671, 1655, 7289, 5656, 504, 1257, 16755, 5702, 1708, 15244, 2]
 // Exports: default
 
 // Module 18260 (ConnectionBanner)
@@ -15,7 +15,7 @@ import useToken from "useToken" /* 5665 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import _modDef7289 from "module_7289" /* 7289 */;
-import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15242 */;
+import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15243 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -278,7 +278,7 @@ export default function ConnectionBanner() {
   let ref;
   let state;
   let stateFromStores;
-  let obj = stateFromStores(15243);
+  let obj = stateFromStores(15244);
   const config = obj.useConfig({ location: "ConnectionBanner" });
   const hidden = config.hidden;
   const timeoutMs = config.timeoutMs;

@@ -1,7 +1,7 @@
 // Module ID: 18004
 // Function ID: 18005
 // Name: NewMemberActionsProgress
-// Dependencies: [19, 17, 5013, 7639, 8232, 4957, 5019, 21, 5101, 575, 5656, 563, 1406, 6210, 1098, 5692, 1112, 1187, 10405, 2]
+// Dependencies: [19, 17, 5013, 7639, 8232, 4957, 5019, 21, 5101, 575, 5656, 563, 1406, 6210, 1098, 5692, 1112, 1187, 10406, 2]
 // Exports: NewMemberActionsProgress
 
 // Module 18004 (NewMemberActionsProgress)

@@ -1,16 +1,16 @@
-// Module ID: 13481
-// Function ID: 13482
+// Module ID: 13482
+// Function ID: 13483
 // Name: EmojiSuggestionBarSmall
-// Dependencies: [19, 9598, 21, 575, 5101, 13464, 1655, 9790, 9812, 5162, 2]
+// Dependencies: [19, 9599, 21, 575, 5101, 13465, 1655, 9791, 9813, 5162, 2]
 // Exports: EmojiSuggestionBarSmall
 
-// Module 13481 (EmojiSuggestionBarSmall)
+// Module 13482 (EmojiSuggestionBarSmall)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9598 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 9790 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13464 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9599 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 9791 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13465 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   ({ onOccupiedHeightChange, cleanUp } = displayEmojis);
   const tmp2 = dependencyMap;
   const tmp = closure_7(displayEmojis.anchorTop);
-  let obj = displayEmojis(13464);
+  let obj = displayEmojis(13465);
   const suggestionBarHeight = obj.useSuggestionBarHeight(transitionState, cleanUp, closure_6, onOccupiedHeightChange);
   let tmp4 = displayEmojis(1655);
   let items = [closure_8, , , ];
@@ -66,7 +66,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
     if (locked) {
       let openEmojiActionSheet = react;
     } else {
-      openEmojiActionSheet = tmp2(9812).openEmojiActionSheet;
+      openEmojiActionSheet = tmp2(9813).openEmojiActionSheet;
     }
     const tmp2Result = EmojiSuggestionBarUtils;
     return <EmojiEntranceAnimation key={tmp2Result.getEmojiEntranceKey(displayEmojis, arg1)} index={arg1} reducedMotion={importDefault}>{null}</EmojiEntranceAnimation>;

@@ -1,10 +1,10 @@
-// Module ID: 14130
-// Function ID: 14131
+// Module ID: 14131
+// Function ID: 14132
 // Name: useFrameBySurface
 // Dependencies: [6994, 504, 2]
 // Exports: default
 
-// Module 14130 (useFrameBySurface)
+// Module 14131 (useFrameBySurface)
 import FramesStore from "FramesStore" /* 6994 */;
 import size from "module_2" /* 2 */;
 

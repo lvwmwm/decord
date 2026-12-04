@@ -1,10 +1,10 @@
-// Module ID: 13866
-// Function ID: 13867
+// Module ID: 13867
+// Function ID: 13868
 // Name: ForumChannel
-// Dependencies: [19, 17, 5034, 7009, 4950, 8175, 6857, 12505, 1071, 11872, 1082, 21, 5101, 575, 6880, 9071, 5692, 1112, 9085, 11772, 504, 13867, 12529, 9, 8804, 8812, 6210, 8807, 7577, 5315, 13869, 2121, 5699, 13184, 13870, 11136, 9091, 13871, 5717, 12535, 12504, 13872, 7540, 8174, 10650, 5783, 5805, 7686, 6437, 6438, 7183, 11977, 11942, 11966, 9089, 13875, 8238, 10824, 10855, 5317, 5318, 10853, 7089, 5676, 11871, 11975, 5705, 13863, 8555, 13878, 13301, 2]
+// Dependencies: [19, 17, 5034, 7009, 4950, 8175, 6857, 12506, 1071, 11873, 1082, 21, 5101, 575, 6880, 9071, 5692, 1112, 9085, 11773, 504, 13868, 12530, 9, 8804, 8812, 6210, 8807, 7577, 5315, 13870, 2121, 5699, 13185, 13871, 11137, 9091, 13872, 5717, 12536, 12505, 13873, 7540, 8174, 10651, 5783, 5805, 7686, 6437, 6438, 7183, 11978, 11943, 11967, 9089, 13876, 8238, 10825, 10856, 5317, 5318, 10854, 7089, 5676, 11872, 11976, 5705, 13864, 8555, 13879, 13302, 2]
 // Exports: default
 
-// Module 13866 (ForumChannel)
+// Module 13867 (ForumChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -19,12 +19,12 @@ import DraftActionCreatorsDefault from "DraftActionCreators" /* 8238 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9071 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 10824 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
-import ForumPostDefault from "ForumPost" /* 12504 */;
-import ForumChannelStore from "ForumChannelStore" /* 12505 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12535 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13875 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 10825 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
+import ForumPostDefault from "ForumPost" /* 12505 */;
+import ForumChannelStore from "ForumChannelStore" /* 12506 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12536 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13876 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5034 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 7009 */;
@@ -187,7 +187,7 @@ function SortAndViewOptions(channel) {
         obj.hideActionSheet(combined);
       }
     };
-    obj.openLazy(asyncRequire(13869, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequire(13870, dependencyMap.paths), combined, obj2);
   }, items);
   const isMediaChannelResult = channel.isMediaChannel();
   const Button = id(5699).Button;
@@ -200,7 +200,7 @@ function SortAndViewOptions(channel) {
   } else {
     stringResult = string(t.xyYt8A);
   }
-  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13184).ArrowsUpDownIcon, { size: "xxs" }) };
+  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13185).ArrowsUpDownIcon, { size: "xxs" }) };
   return closure_15(Button, obj);
 }
 function TagFilter(channel) {
@@ -212,10 +212,10 @@ function TagFilter(channel) {
     onPress: function handlePress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channel };
-      obj.openLazy(asyncRequire(13870, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
+      obj.openLazy(asyncRequire(13871, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
     },
     size: "sm",
-    icon: closure_15(channel(11136).TagIcon, { size: "xxs" })
+    icon: closure_15(channel(11137).TagIcon, { size: "xxs" })
   };
   const Button = channel(5699).Button;
   intl = channel(1112).intl;

@@ -1,13 +1,13 @@
 // Module ID: 19503
 // Function ID: 19504
 // Name: ActivityPanelSystemUIManager
-// Dependencies: [19, 5727, 21, 19483, 1380, 10077, 10079, 2]
+// Dependencies: [19, 5727, 21, 19483, 1380, 10078, 10080, 2]
 
 // Module 19503 (ActivityPanelSystemUIManager)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
-import StatusBarDefault from "StatusBar" /* 10077 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10079 */;
+import StatusBarDefault from "StatusBar" /* 10078 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10080 */;
 import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19483 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,12 +1,12 @@
 // Module ID: 19537
 // Function ID: 19538
 // Name: calculatePIPState
-// Dependencies: [6991, 11849, 5751, 19466, 2]
+// Dependencies: [6991, 11850, 5751, 19466, 2]
 // Exports: default
 
 // Module 19537 (calculatePIPState)
 import CallConstants from "CallConstants" /* 5751 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19466 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
 import size from "module_2" /* 2 */;

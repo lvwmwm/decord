@@ -1,7 +1,7 @@
 // Module ID: 18189
 // Function ID: 18190
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5101, 575, 5665, 7113, 1187, 8667, 8665, 7221, 8165, 13423, 18190, 10698, 18191, 7225, 18192, 7230, 7159, 18188, 2]
+// Dependencies: [19, 21, 5101, 575, 5665, 7113, 1187, 8667, 8665, 7221, 8165, 13424, 18190, 10699, 18191, 7225, 18192, 7230, 7159, 18188, 2]
 // Exports: useActivityIndicatorState
 
 // Module 18189 (GuildsBarActivityIndicator)
@@ -16,8 +16,8 @@ import AppsIcon from "AppsIcon" /* 7230 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8165 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8665 */;
 import CalendarIcon from "CalendarIcon" /* 8667 */;
-import VideoIcon from "VideoIcon" /* 10698 */;
-import ScreenIcon from "ScreenIcon" /* 13423 */;
+import VideoIcon from "VideoIcon" /* 10699 */;
+import ScreenIcon from "ScreenIcon" /* 13424 */;
 import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18188 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 18190 */;
 import AssetRegistryDefault5 from "AssetRegistry" /* 18191 */;

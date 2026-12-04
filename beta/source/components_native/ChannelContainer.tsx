@@ -1,10 +1,10 @@
-// Module ID: 10651
-// Function ID: 10652
+// Module ID: 10652
+// Function ID: 10653
 // Name: ChannelContainer
-// Dependencies: [19, 17, 5034, 4950, 5004, 1071, 4947, 21, 5101, 5280, 10652, 504, 10100, 6889, 5133, 4934, 11823, 11824, 10346, 2]
+// Dependencies: [19, 17, 5034, 4950, 5004, 1071, 4947, 21, 5101, 5280, 10653, 504, 10101, 6889, 5133, 4934, 11824, 11825, 10347, 2]
 // Exports: ChannelContainer
 
-// Module 10651 (ChannelContainer)
+// Module 10652 (ChannelContainer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,8 +26,8 @@ let c10;
 let tmp;
 let tmp2;
 let unpackModuleId;
-const NotificationsDefault = tmp2(10652);
-const useChannelStylesShared = tmp(11823);
+const NotificationsDefault = tmp2(10653);
+const useChannelStylesShared = tmp(11824);
 function NotificationsContainer() {
   let tmp4 = null;
   const tmp = closure_12();
@@ -79,7 +79,7 @@ export function ChannelContainer(children) {
   let voiceChannelId = stateFromStoresObject.voiceChannelId;
   let tmp5 = !isStageChannel;
   if (isStageChannel) {
-    tmp5 = channelId(10100)(voiceChannelId);
+    tmp5 = channelId(10101)(voiceChannelId);
   }
   const items1 = [LurkingStore];
   let isPrivateResult = null != channel;
@@ -128,13 +128,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(tmp4(11824), obj4);
+      tmp15 = closure_10(tmp4(11825), obj4);
     }
   }
   items3 = [tmp15, children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(tmp4(10346), obj5);
+    tmp5 = closure_10(tmp4(10347), obj5);
   }
   items3[2] = tmp5;
   items4 = [closure_11(closure_4, obj3), closure_10(NotificationsContainer, {})];

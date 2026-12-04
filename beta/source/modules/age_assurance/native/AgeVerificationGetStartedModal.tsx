@@ -1,10 +1,10 @@
-// Module ID: 12612
-// Function ID: 12613
+// Module ID: 12613
+// Function ID: 12614
 // Name: AgeVerificationGetStartedModal
-// Dependencies: [19, 21, 5101, 575, 6188, 7249, 12613, 12615, 12616, 8118, 1270, 6886, 7413, 1112, 2]
+// Dependencies: [19, 21, 5101, 575, 6188, 7249, 12614, 12616, 12617, 8118, 1270, 6886, 7413, 1112, 2]
 // Exports: default
 
-// Module 12612 (AgeVerificationGetStartedModal)
+// Module 12613 (AgeVerificationGetStartedModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;

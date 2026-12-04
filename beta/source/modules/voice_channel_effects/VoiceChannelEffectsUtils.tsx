@@ -1,38 +1,38 @@
-// Module ID: 10218
-// Function ID: 10219
+// Module ID: 10219
+// Function ID: 10220
 // Name: VoiceChannelEffectsUtils
-// Dependencies: [1388, 10219, 10220, 10221, 10222, 10223, 10224, 10225, 10226, 10227, 10228, 10229, 10230, 10231, 10232, 10233, 10234, 10235, 10236, 10237, 10238, 10239, 10240, 10241, 12, 1449, 1414, 5047, 5051, 1112, 2]
+// Dependencies: [1388, 10220, 10221, 10222, 10223, 10224, 10225, 10226, 10227, 10228, 10229, 10230, 10231, 10232, 10233, 10234, 10235, 10236, 10237, 10238, 10239, 10240, 10241, 10242, 12, 1449, 1414, 5047, 5051, 1112, 2]
 // Exports: getEffectAnnouncement, getEffectUrl, sampleAnimationId
 
-// Module 10218 (VoiceChannelEffectsUtils)
+// Module 10219 (VoiceChannelEffectsUtils)
 import intl4 from "intl" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10220 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10221 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10222 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10223 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10224 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10225 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10226 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10227 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10228 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10229 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10230 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10231 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10232 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10233 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 10234 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 10235 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 10236 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 10237 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 10238 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 10239 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 10240 */;
-import AssetRegistryDefault22 from "AssetRegistry" /* 10241 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10221 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10222 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10223 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10224 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10225 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10226 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10227 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10228 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10229 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10230 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10231 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10232 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10233 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10234 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10235 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 10236 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 10237 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 10238 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 10239 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 10240 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 10241 */;
+import AssetRegistryDefault22 from "AssetRegistry" /* 10242 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10219 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10220 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

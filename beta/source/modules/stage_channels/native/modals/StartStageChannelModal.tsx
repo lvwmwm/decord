@@ -1,10 +1,10 @@
-// Module ID: 14395
-// Function ID: 14396
+// Module ID: 14396
+// Function ID: 14397
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 4955, 6858, 1071, 4956, 21, 5101, 575, 6188, 6210, 1112, 1187, 7502, 8686, 7110, 504, 7620, 8146, 5692, 12605, 14396, 14397, 5662, 1257, 2020, 7897, 7624, 5850, 13249, 14398, 7927, 5699, 7538, 7106, 2]
+// Dependencies: [5, 32, 19, 17, 4955, 6858, 1071, 4956, 21, 5101, 575, 6188, 6210, 1112, 1187, 7502, 8686, 7110, 504, 7620, 8146, 5692, 12606, 14397, 14398, 5662, 1257, 2020, 7897, 7624, 5850, 13250, 14399, 7927, 5699, 7538, 7106, 2]
 // Exports: default
 
-// Module 14395 (StartStageChannelModal)
+// Module 14396 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,7 +1,7 @@
 // Module ID: 16701
 // Function ID: 16702
 // Name: OrbsArcadeStore
-// Dependencies: [32, 9499, 502, 16702, 16703, 16704, 504, 572, 2]
+// Dependencies: [32, 9500, 502, 16702, 16703, 16704, 504, 572, 2]
 
 // Module 16701 (OrbsArcadeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -9,7 +9,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16702 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16703 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9499 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9500 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

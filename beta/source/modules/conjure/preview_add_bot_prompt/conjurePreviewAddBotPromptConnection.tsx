@@ -1,10 +1,10 @@
-// Module ID: 14814
-// Function ID: 14815
+// Module ID: 14815
+// Function ID: 14816
 // Name: conjurePreviewAddBotPromptConnection
 // Dependencies: [6992, 572, 7731, 2]
 // Exports: answerConjurePreviewAddBotPrompt, conjurePreviewBotAdded
 
-// Module 14814 (conjurePreviewAddBotPromptConnection)
+// Module 14815 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;

@@ -1,9 +1,9 @@
-// Module ID: 12568
-// Function ID: 12569
+// Module ID: 12569
+// Function ID: 12570
 // Name: KickConfirm
-// Dependencies: [32, 19, 17, 4972, 1388, 21, 5101, 575, 5676, 9858, 504, 12569, 7049, 5788, 12570, 5692, 1112, 5157, 12571, 4284, 12572, 12573, 7498, 5699, 2]
+// Dependencies: [32, 19, 17, 4972, 1388, 21, 5101, 575, 5676, 9859, 504, 12570, 7049, 5788, 12571, 5692, 1112, 5157, 12572, 4284, 12573, 12574, 7498, 5699, 2]
 
-// Module 12568 (KickConfirm)
+// Module 12569 (KickConfirm)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

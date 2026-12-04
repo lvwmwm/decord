@@ -1,24 +1,24 @@
-// Module ID: 11647
-// Function ID: 11648
+// Module ID: 11648
+// Function ID: 11649
 // Name: PremiumGiftBackgroundSelectTile
-// Dependencies: [19, 17, 1390, 11648, 21, 11649, 11650, 11651, 11652, 11653, 11654, 11655, 11656, 11657, 5101, 575, 1112, 2931, 5788, 2]
+// Dependencies: [19, 17, 1390, 11649, 21, 11650, 11651, 11652, 11653, 11654, 11655, 11656, 11657, 11658, 5101, 575, 1112, 2931, 5788, 2]
 // Exports: default
 
-// Module 11647 (PremiumGiftBackgroundSelectTile)
+// Module 11648 (PremiumGiftBackgroundSelectTile)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import _modDef2931 from "module_2931" /* 2931 */;
-import PremiumGiftingConstants from "PremiumGiftingConstants" /* 11648 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11649 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11650 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11651 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11652 */;
-import _modDef11653 from "module_11653" /* 11653 */;
+import PremiumGiftingConstants from "PremiumGiftingConstants" /* 11649 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11650 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11651 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11652 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11653 */;
 import _modDef11654 from "module_11654" /* 11654 */;
 import _modDef11655 from "module_11655" /* 11655 */;
 import _modDef11656 from "module_11656" /* 11656 */;
 import _modDef11657 from "module_11657" /* 11657 */;
+import _modDef11658 from "module_11658" /* 11658 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -39,19 +39,19 @@ const GIFT_STYLE_DESCRIPTIONS = PremiumGiftingConstants.GIFT_STYLE_DESCRIPTIONS;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const GIFT_STYLE_IMG = { [STANDARD_BOX]: AssetRegistryDefault, [CAKE]: AssetRegistryDefault2, [CHEST]: AssetRegistryDefault3, [COFFEE]: AssetRegistryDefault4 };
 ({ STANDARD_BOX, CAKE, CHEST, COFFEE } = PremiumGiftStyles);
-let obj2 = { uri: _modDef11653 };
+let obj2 = { uri: _modDef11654 };
 GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = obj2;
 GIFT_STYLE_IMG[PremiumGiftStyles.SNOWGLOBE] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.BOX] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.CUP] = null;
-let obj3 = { uri: _modDef11654 };
+let obj3 = { uri: _modDef11655 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = obj3;
-let obj4 = { uri: _modDef11655 };
+let obj4 = { uri: _modDef11656 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = obj4;
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef11656 };
-({ uri: _modDef11656 });
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef11657 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef11657 };
 ({ uri: _modDef11657 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef11658 };
+({ uri: _modDef11658 });
 let closure_9 = createStyles.createStyles((arg0) => {
   let num;
   let size1;

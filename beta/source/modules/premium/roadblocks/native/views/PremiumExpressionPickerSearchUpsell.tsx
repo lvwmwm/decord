@@ -1,10 +1,10 @@
-// Module ID: 9795
-// Function ID: 9796
+// Module ID: 9796
+// Function ID: 9797
 // Name: PremiumExpressionPickerSearchUpsell
 // Dependencies: [19, 17, 21, 575, 5101, 6210, 5692, 2]
 // Exports: default
 
-// Module 9795 (PremiumExpressionPickerSearchUpsell)
+// Module 9796 (PremiumExpressionPickerSearchUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5692 */;

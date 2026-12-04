@@ -1,7 +1,7 @@
 // Module ID: 18309
 // Function ID: 18310
 // Name: SoundboardHooks
-// Dependencies: [5, 19, 5102, 1192, 18302, 5329, 504, 5108, 5221, 4931, 10465, 2]
+// Dependencies: [5, 19, 5102, 1192, 18302, 5329, 504, 5108, 5221, 4931, 10466, 2]
 // Exports: useMaybeFetchSoundboardSounds, useSoundButtonStyleConfig
 
 // Module 18309 (SoundboardHooks)

@@ -1,20 +1,20 @@
-// Module ID: 11905
-// Function ID: 11906
+// Module ID: 11906
+// Function ID: 11907
 // Name: WasThisHelpfulSection
-// Dependencies: [19, 17, 11467, 11886, 21, 5101, 575, 563, 11894, 5783, 1112, 10137, 11893, 5692, 1187, 11906, 11907, 2]
+// Dependencies: [19, 17, 11468, 11887, 21, 5101, 575, 563, 11895, 5783, 1112, 10138, 11894, 5692, 1187, 11907, 11908, 2]
 // Exports: default
 
-// Module 11905 (WasThisHelpfulSection)
+// Module 11906 (WasThisHelpfulSection)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import ShieldIcon from "ShieldIcon" /* 10137 */;
-import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 11467 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11893 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11894 */;
+import ShieldIcon from "ShieldIcon" /* 10138 */;
+import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 11468 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11894 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11895 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 11886 */;
+import Constants from "Constants" /* 11887 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

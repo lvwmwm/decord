@@ -1,7 +1,7 @@
 // Module ID: 7877
 // Function ID: 7878
 // Name: InstantInviteActionCreators
-// Dependencies: [5, 5905, 5833, 4954, 502, 4950, 5031, 5013, 4972, 7878, 5820, 5033, 5043, 5134, 1388, 1071, 1096, 4957, 6872, 6858, 5835, 1406, 7891, 7638, 1110, 1098, 6855, 2121, 6054, 7892, 5926, 8478, 14768, 5753, 7183, 7089, 10167, 7508, 8672, 572, 14769, 6891, 14770, 7049, 1257, 1286, 5851, 1088, 6193, 1265, 4962, 5821, 7051, 6896, 7625, 4922, 14772, 14773, 11996, 5863, 5860, 14774, 14775, 1255, 14777, 2]
+// Dependencies: [5, 5905, 5833, 4954, 502, 4950, 5031, 5013, 4972, 7878, 5820, 5033, 5043, 5134, 1388, 1071, 1096, 4957, 6872, 6858, 5835, 1406, 7891, 7638, 1110, 1098, 6855, 2121, 6054, 7892, 5926, 8478, 14769, 5753, 7183, 7089, 10168, 7508, 8672, 572, 14770, 6891, 14771, 7049, 1257, 1286, 5851, 1088, 6193, 1265, 4962, 5821, 7051, 6896, 7625, 4922, 14773, 14774, 11997, 5863, 5860, 14775, 14776, 1255, 14778, 2]
 // Exports: trackInviteEmbedActioned, trackInviteServerClicked, transitionToGuildFromEventInvite
 
 // Module 7877 (InstantInviteActionCreators)
@@ -23,9 +23,9 @@ import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6896 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import showNSFWGuildJoinGate2 from "showNSFWGuildJoinGate" /* 7625 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 7891 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11996 */;
-import generateDynamicLinkDefault from "generateDynamicLink" /* 14775 */;
-import ProtocolUtilsDefault from "ProtocolUtils" /* 14777 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11997 */;
+import generateDynamicLinkDefault from "generateDynamicLink" /* 14776 */;
+import ProtocolUtilsDefault from "ProtocolUtils" /* 14778 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -63,7 +63,7 @@ let tmp;
 let tmp13;
 let unpackModuleId;
 const errors_V6OrEarlierAPIErrorDefault = tmp13(4922);
-const resolveInviteDefault = tmp(14769);
+const resolveInviteDefault = tmp(14770);
 const f92549 = () => {
   let c4;
   let guildScheduledEvent;
@@ -1353,7 +1353,7 @@ body = {
         hasItem = features.includes(constants2.HUB);
       }
       if (hasItem) {
-        const obj6 = obj(14772);
+        const obj6 = obj(14773);
         obj6.onOpenHubInvite(flags);
       }
     }
@@ -1370,9 +1370,9 @@ body = {
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
-          const tmp6Result3 = dMFromUserId(14773);
+          const tmp6Result3 = dMFromUserId(14774);
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const tmp6Result4 = dMFromUserId(14773);
+            const tmp6Result4 = dMFromUserId(14774);
             const result1 = tmp6Result4.openVerificationModalOrTransitionToApplication(guild.id);
           }
         }
@@ -1523,7 +1523,7 @@ body = {
       const obj4 = require("DynamicLinkTemplates");
       inviteDynamicLinkTemplate = obj4.getDefaultDynamicLinkTemplate();
     }
-    const tmp18Result = tmp18(14775);
+    const tmp18Result = tmp18(14776);
     const attemptId = tmp18Result.generateAttemptId();
     inviteType = undefined;
     const tmp7Result5 = generateDynamicLinkDefault;

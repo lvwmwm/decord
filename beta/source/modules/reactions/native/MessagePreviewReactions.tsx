@@ -1,10 +1,10 @@
-// Module ID: 14125
-// Function ID: 14126
+// Module ID: 14126
+// Function ID: 14127
 // Name: MessagePreviewReactions
-// Dependencies: [19, 8361, 8364, 8994, 21, 504, 6437, 6438, 12308, 2]
+// Dependencies: [19, 8361, 8364, 8994, 21, 504, 6437, 6438, 12309, 2]
 // Exports: default
 
-// Module 14125 (MessagePreviewReactions)
+// Module 14126 (MessagePreviewReactions)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
@@ -41,9 +41,9 @@ export default function MessagePreviewReactions(emoji) {
   const AnalyticsLocationProvider = channelId(6437).AnalyticsLocationProvider;
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
-    tmp4Result = tmp4(tmp(12308).MessageReactionsContent, obj3);
+    tmp4Result = tmp4(tmp(12309).MessageReactionsContent, obj3);
   } else {
-    tmp4Result = tmp4(tmp(12308).MessageReactionsEmpty, {});
+    tmp4Result = tmp4(tmp(12309).MessageReactionsEmpty, {});
   }
   return jsx(AnalyticsLocationProvider, obj2);
 };

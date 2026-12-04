@@ -1,7 +1,7 @@
 // Module ID: 19017
 // Function ID: 19018
 // Name: SearchFilterSuggestions
-// Dependencies: [32, 19, 17, 9076, 21, 5101, 575, 19018, 6202, 5692, 1655, 5702, 5703, 5162, 1708, 19012, 19021, 13353, 2]
+// Dependencies: [32, 19, 17, 9076, 21, 5101, 575, 19018, 6202, 5692, 1655, 5702, 5703, 5162, 1708, 19012, 19021, 13354, 2]
 
 // Module 19017 (SearchFilterSuggestions)
 import react_native from "react-native" /* 17 */;
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5162 */;
 import TrackingConstants from "TrackingConstants" /* 9076 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13353 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13354 */;
 import SearchFilterUtils from "SearchFilterUtils" /* 19018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

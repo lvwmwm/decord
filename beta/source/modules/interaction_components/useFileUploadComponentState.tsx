@@ -1,10 +1,10 @@
-// Module ID: 12496
-// Function ID: 12497
+// Module ID: 12497
+// Function ID: 12498
 // Name: useFileUploadComponentState
 // Dependencies: [19, 8175, 8182, 8882, 38, 2119, 2]
 // Exports: useFileUploadComponentState
 
-// Module 12496 (useFileUploadComponentState)
+// Module 12497 (useFileUploadComponentState)
 import Server from "Server" /* 2119 */;
 import DraftStore from "DraftStore" /* 8175 */;
 import react from "react" /* 19 */;

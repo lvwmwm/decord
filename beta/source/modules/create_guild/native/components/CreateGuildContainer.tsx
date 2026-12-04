@@ -1,10 +1,10 @@
-// Module ID: 13347
-// Function ID: 13348
+// Module ID: 13348
+// Function ID: 13349
 // Name: CreateGuildContainer
-// Dependencies: [5, 32, 19, 5031, 1388, 1071, 21, 5101, 5655, 7048, 8195, 13334, 7049, 4964, 10504, 7538, 13348, 2]
+// Dependencies: [5, 32, 19, 5031, 1388, 1071, 21, 5101, 5655, 7048, 8195, 13335, 7049, 4964, 10505, 7538, 13349, 2]
 // Exports: default
 
-// Module 13347 (CreateGuildContainer)
+// Module 13348 (CreateGuildContainer)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;

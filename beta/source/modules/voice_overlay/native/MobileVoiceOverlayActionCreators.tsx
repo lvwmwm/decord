@@ -1,9 +1,9 @@
-// Module ID: 10474
-// Function ID: 10475
+// Module ID: 10475
+// Function ID: 10476
 // Name: MobileVoiceOverlayActionCreators
 // Dependencies: [572, 2]
 
-// Module 10474 (MobileVoiceOverlayActionCreators)
+// Module 10475 (MobileVoiceOverlayActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

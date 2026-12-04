@@ -1,7 +1,7 @@
 // Module ID: 19200
 // Function ID: 19201
 // Name: useReferralProgramCoachmark
-// Dependencies: [32, 19, 17, 1071, 4947, 21, 5101, 5788, 19201, 5133, 4934, 9428, 9619, 1112, 575, 8167, 2]
+// Dependencies: [32, 19, 17, 1071, 4947, 21, 5101, 5788, 19201, 5133, 4934, 9428, 9620, 1112, 575, 8167, 2]
 // Exports: useReferralProgramCoachmark
 
 // Module 19200 (useReferralProgramCoachmark)

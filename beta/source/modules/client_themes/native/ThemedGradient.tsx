@@ -1,10 +1,10 @@
-// Module ID: 10650
-// Function ID: 10651
+// Module ID: 10651
+// Function ID: 10652
 // Name: ThemedGradient
 // Dependencies: [19, 17, 5125, 21, 5101, 5108, 5099, 5271, 5098, 1496, 5656, 5310, 575, 5274, 671, 1243, 563, 5276, 5309, 1242, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
-// Module 10650 (ThemedGradient)
+// Module 10651 (ThemedGradient)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;

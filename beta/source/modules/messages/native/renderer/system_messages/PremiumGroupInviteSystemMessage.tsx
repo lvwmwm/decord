@@ -1,14 +1,14 @@
-// Module ID: 14494
-// Function ID: 14495
+// Module ID: 14495
+// Function ID: 14496
 // Name: PremiumGroupInviteSystemMessage
-// Dependencies: [502, 4950, 5101, 575, 14495, 14439, 8879, 9696, 2]
+// Dependencies: [502, 4950, 5101, 575, 14496, 14440, 8879, 9697, 2]
 // Exports: createPremiumGroupInviteSystemMessage
 
-// Module 14494 (PremiumGroupInviteSystemMessage)
+// Module 14495 (PremiumGroupInviteSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9696 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14439 */;
-import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 14495 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9697 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14440 */;
+import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 14496 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import createStyles from "createStyles" /* 5101 */;

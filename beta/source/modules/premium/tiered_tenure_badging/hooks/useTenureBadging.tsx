@@ -1,15 +1,15 @@
-// Module ID: 9909
-// Function ID: 9910
+// Module ID: 9910
+// Function ID: 9911
 // Name: useTenureBadging
-// Dependencies: [19, 6221, 1388, 2180, 1390, 504, 9910, 2110, 9880, 6234, 2]
+// Dependencies: [19, 6221, 1388, 2180, 1390, 504, 9911, 2110, 9881, 6234, 2]
 // Exports: usePremiumSinceForUser, useTieredTenureBadge, useTieredTenureBadgeData, useTieredTenureBadgeDataForUser, useTieredTenureBadgesFromSubscriptionData, useTieredTenureEarnedOnDate
 
-// Module 9909 (useTenureBadging)
+// Module 9910 (useTenureBadging)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6234 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 9880 */;
-import useTieredTenureBadgeForUser2 from "useTieredTenureBadgeForUser" /* 9910 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 9881 */;
+import useTieredTenureBadgeForUser2 from "useTieredTenureBadgeForUser" /* 9911 */;
 import UserProfileStore from "UserProfileStore" /* 6221 */;
 import UserStore from "UserStore" /* 1388 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;

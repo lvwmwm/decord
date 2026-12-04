@@ -1,14 +1,14 @@
 // Module ID: 17639
 // Function ID: 17640
 // Name: DataAndPrivacyScreen
-// Dependencies: [19, 6899, 9613, 1071, 21, 17631, 1112, 2189, 8739, 1502, 16428, 16431, 12029, 16385, 16256, 2]
+// Dependencies: [19, 6899, 9614, 1071, 21, 17631, 1112, 2189, 8739, 1502, 16428, 16431, 12030, 16385, 16256, 2]
 // Exports: default
 
 // Module 17639 (DataAndPrivacyScreen)
 import intl8 from "intl" /* 1112 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 8739 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import react from "react" /* 19 */;
 import ConsentStore from "ConsentStore" /* 6899 */;
 import Constants from "Constants" /* 1071 */;

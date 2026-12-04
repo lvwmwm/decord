@@ -1,7 +1,7 @@
 // Module ID: 19447
 // Function ID: 19448
 // Name: ParentalConsentWarningBanner
-// Dependencies: [19, 17, 8272, 1071, 21, 575, 5101, 1630, 16439, 16438, 19448, 10326, 5665, 6379, 1257, 8273, 8167, 5692, 5656, 1112, 2867, 2]
+// Dependencies: [19, 17, 8272, 1071, 21, 575, 5101, 1630, 16439, 16438, 19448, 10327, 5665, 6379, 1257, 8273, 8167, 5692, 5656, 1112, 2867, 2]
 // Exports: default
 
 // Module 19447 (ParentalConsentWarningBanner)

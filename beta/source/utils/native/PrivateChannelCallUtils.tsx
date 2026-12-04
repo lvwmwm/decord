@@ -1,7 +1,7 @@
 // Module ID: 8508
 // Function ID: 8509
 // Name: PrivateChannelCallUtils
-// Dependencies: [5, 19, 5316, 7023, 4950, 5043, 5004, 1388, 1071, 1096, 7930, 21, 6891, 6187, 7893, 1107, 7452, 6896, 5315, 8509, 2121, 6188, 6855, 6105, 1112, 1257, 6438, 7931, 5286, 14421, 6106, 7907, 2]
+// Dependencies: [5, 19, 5316, 7023, 4950, 5043, 5004, 1388, 1071, 1096, 7930, 21, 6891, 6187, 7893, 1107, 7452, 6896, 5315, 8509, 2121, 6188, 6855, 6105, 1112, 1257, 6438, 7931, 5286, 14422, 6106, 7907, 2]
 // Exports: dismissVoiceChannelScreens, getVoiceChannelKey, getVoiceChannelKeyByChannelId, handleJoinCall, handleRedesignGroupDMCall, handleRedesignJoinCall, handleStartCall, hideVoiceChannelActionSheet, isVoiceChannelModalKey, maybeShowAgeGateModal, navigateToVoiceChannel, openChannelCallModal, openGuildVoiceModal, openVoiceChannelActionSheet, showGuardCallAlert
 
 // Module 8508 (PrivateChannelCallUtils)

@@ -1,10 +1,10 @@
-// Module ID: 10479
-// Function ID: 10480
+// Module ID: 10480
+// Function ID: 10481
 // Name: WindowsEffectsExperiment
 // Dependencies: [1247, 1452, 504, 2]
 // Exports: getWindowsAudioEffectsExperimentConfig, useWindowsAudioEffectsExperimentConfig
 
-// Module 10479 (WindowsEffectsExperiment)
+// Module 10480 (WindowsEffectsExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;

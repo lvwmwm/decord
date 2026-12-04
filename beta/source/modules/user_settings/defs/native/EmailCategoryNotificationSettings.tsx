@@ -1,14 +1,14 @@
 // Module ID: 17187
 // Function ID: 17188
 // Name: EmailCategoryNotificationSettings
-// Dependencies: [15295, 9613, 17185, 504, 1112, 3227, 12029, 17184, 2]
+// Dependencies: [15296, 9614, 17185, 504, 1112, 3227, 12030, 17184, 2]
 
 // Module 17187 (EmailCategoryNotificationSettings)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef3227 from "module_3227" /* 3227 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15295 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15296 */;
 import EmailSettingsConstants from "EmailSettingsConstants" /* 17185 */;
 import size from "module_2" /* 2 */;
 
@@ -63,7 +63,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
     obj4 = { useTitle: null, useDescription: null, parent: EMAIL_NOTIFICATIONS, useValue, onValueChange };
     ({ label: obj3.useTitle, subLabel: obj3.useDescription } = tmp5);
     const SOCIAL = tmp.SOCIAL;
-    obj2 = COMMUNICATION(12029);
+    obj2 = COMMUNICATION(12030);
     const found1 = arr.find(f112281);
     if (null == found1) {
       const _Error4 = Error;
@@ -83,7 +83,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
       }
       const obj6 = { useTitle: null, useDescription: null, parent: EMAIL_NOTIFICATIONS, useValue, onValueChange };
       ({ label: obj5.useTitle, subLabel: obj5.useDescription } = tmp11);
-      const tmp6Result = COMMUNICATION(12029);
+      const tmp6Result = COMMUNICATION(12030);
       obj.social = tmp6Result.createToggle(obj6);
       const UPDATES_AND_ANNOUNCEMENTS = tmp.UPDATES_AND_ANNOUNCEMENTS;
       const found2 = arr.find(f112281);
@@ -105,7 +105,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
         }
         const obj8 = { useTitle: null, useDescription: null, parent: EMAIL_NOTIFICATIONS, useValue, onValueChange };
         ({ label: obj7.useTitle, subLabel: obj7.useDescription } = tmp15);
-        const tmp6Result5 = COMMUNICATION(12029);
+        const tmp6Result5 = COMMUNICATION(12030);
         obj.updatesAndAnnouncements = tmp6Result5.createToggle(obj8);
         const TIPS = tmp.TIPS;
         const found3 = arr.find(f112281);
@@ -127,7 +127,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
           }
           const obj10 = { useTitle: null, useDescription: null, parent: EMAIL_NOTIFICATIONS, useValue, onValueChange };
           ({ label: obj9.useTitle, subLabel: obj9.useDescription } = tmp19);
-          const tmp6Result6 = COMMUNICATION(12029);
+          const tmp6Result6 = COMMUNICATION(12030);
           obj.tips = tmp6Result6.createToggle(obj10);
           const RECOMMENDATIONS_AND_EVENTS = tmp.RECOMMENDATIONS_AND_EVENTS;
           const found4 = arr.find(f112281);
@@ -149,7 +149,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
             }
             const obj12 = { useTitle: null, useDescription: null, parent: EMAIL_NOTIFICATIONS, useValue, onValueChange };
             ({ label: obj11.useTitle, subLabel: obj11.useDescription } = tmp23);
-            const tmp6Result7 = COMMUNICATION(12029);
+            const tmp6Result7 = COMMUNICATION(12030);
             obj.recommendationsAndEvents = tmp6Result7.createToggle(obj12);
             let closure_0 = EMAIL_NOTIFICATIONS;
             const obj18 = {
@@ -170,8 +170,8 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               useIsDisabled: useMarketingEmailsDisabled,
               onPress: COMMUNICATION(17184).updateMarketingEmailSettings
             };
-            const createPressable = COMMUNICATION(12029).createPressable;
-            COMMUNICATION(12029);
+            const createPressable = COMMUNICATION(12030).createPressable;
+            COMMUNICATION(12030);
             obj.unsubscribeFromAllMarketing = createPressable(obj18);
             return obj;
           }

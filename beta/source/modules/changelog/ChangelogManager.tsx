@@ -1,7 +1,7 @@
 // Module ID: 19754
 // Function ID: 19755
 // Name: ChangelogManager
-// Dependencies: [5, 32, 2190, 7906, 7533, 1256, 13489, 19755, 572, 11, 19757, 2]
+// Dependencies: [5, 32, 2190, 7906, 7533, 1256, 13490, 19755, 572, 11, 19757, 2]
 
 // Module 19754 (ChangelogManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

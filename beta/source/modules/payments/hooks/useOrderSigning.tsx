@@ -1,10 +1,10 @@
-// Module ID: 11318
-// Function ID: 11319
+// Module ID: 11319
+// Function ID: 11320
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 5818, 5866, 5852, 7658, 11319, 1112, 7659, 2]
+// Dependencies: [5, 32, 19, 5818, 5866, 5852, 7658, 11320, 1112, 7659, 2]
 // Exports: useOrderSigning
 
-// Module 11318 (useOrderSigning)
+// Module 11319 (useOrderSigning)
 import PaymentConstants from "PaymentConstants" /* 5818 */;
 import BillingErrorDefault from "BillingError" /* 5852 */;
 import ClientBillingError2 from "ClientBillingError" /* 5866 */;

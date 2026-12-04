@@ -1,7 +1,7 @@
 // Module ID: 16218
 // Function ID: 16219
 // Name: UserProfileUpsellCardV2
-// Dependencies: [19, 17, 9184, 21, 5101, 575, 5656, 1091, 5692, 5699, 9695, 2]
+// Dependencies: [19, 17, 9184, 21, 5101, 575, 5656, 1091, 5692, 5699, 9696, 2]
 // Exports: default
 
 // Module 16218 (UserProfileUpsellCardV2)
@@ -86,7 +86,7 @@ export default function UserProfileUpsellCardV2(textAlign) {
   const obj3 = { icon: hasOwnProperty(NitroWheelIcon, obj4), text: buttonText, onPress: onButtonPress, variant: buttonVariant, loading: flag2, disabled: flag, grow: true };
   const Button = tmp6(5699).Button;
   obj4 = { color: nativeDefault.colors.WHITE, size: "xs" };
-  NitroWheelIcon = tmp6(9695).NitroWheelIcon;
+  NitroWheelIcon = tmp6(9696).NitroWheelIcon;
   if (!flag) {
     flag = flag2;
   }

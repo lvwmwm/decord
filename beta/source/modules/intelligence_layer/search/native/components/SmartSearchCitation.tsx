@@ -1,7 +1,7 @@
 // Module ID: 19086
 // Function ID: 19087
 // Name: SmartSearchCitation
-// Dependencies: [5, 19, 9077, 21, 19037, 13383, 13381, 19087, 19068, 2]
+// Dependencies: [5, 19, 9077, 21, 19037, 13384, 13382, 19087, 19068, 2]
 // Exports: SmartSearchCitation
 
 // Module 19086 (SmartSearchCitation)

@@ -1,10 +1,10 @@
-// Module ID: 9989
-// Function ID: 9990
+// Module ID: 9990
+// Function ID: 9991
 // Name: QuestPlatformUtils
-// Dependencies: [6929, 1071, 8448, 6937, 9916, 9920, 6936, 7805, 1112, 1380, 9972, 5812, 9990, 8441, 1107, 9985, 5776, 9991, 9994, 1270, 10041, 10043, 10044, 8451, 8167, 572, 2]
+// Dependencies: [6929, 1071, 8448, 6937, 9917, 9921, 6936, 7805, 1112, 1380, 9973, 5812, 9991, 8441, 1107, 9986, 5776, 9992, 9995, 1270, 10042, 10044, 10045, 8451, 8167, 572, 2]
 // Exports: getExpiredCredentialsHintMessage, getPlatformTypeForHintMessage, isQuestSupportedOnWeb, openAdGameLinkDirectly, openAddConsoleConnectionModal, openAuthorizationConnectionModal, openConsoleConnectionSettings, openGameLinkDirectly, openSingleConsoleConnectionModal, supportedTaskPlatforms
 
-// Module 9989 (QuestPlatformUtils)
+// Module 9990 (QuestPlatformUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -17,11 +17,11 @@ import openUserSettings from "openUserSettings" /* 8167 */;
 import AnalyticsActions from "AnalyticsActions" /* 8441 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9916 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9990 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 10043 */;
-import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 10044 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9991 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 10044 */;
+import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 10045 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -474,7 +474,7 @@ export function openGameLinkDirectly(quest, impressionId) {
   if (null != impressionId) {
     const ctaConfig2 = quest.config.ctaConfig;
     let iosAppId;
-    const getIosAttributionClickFramework = tmp(10041).getIosAttributionClickFramework;
+    const getIosAttributionClickFramework = tmp(10042).getIosAttributionClickFramework;
     require("IosAttributionEligibility");
     if (ctaConfig2 != null) {
       const ios = ctaConfig2.ios;
@@ -559,8 +559,8 @@ export function openAdGameLinkDirectly(adCreativeType, impressionId) {
   if (null != impressionId) {
     const ios = cta.ios;
     let iosAppId;
-    const getIosAttributionClickFramework = tmp2(10041).getIosAttributionClickFramework;
-    adContentId(10041);
+    const getIosAttributionClickFramework = tmp2(10042).getIosAttributionClickFramework;
+    adContentId(10042);
     if (ios != null) {
       iosAppId = ios.iosAppId;
     }

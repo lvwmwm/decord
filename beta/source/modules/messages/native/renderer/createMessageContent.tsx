@@ -1,7 +1,7 @@
 // Module ID: 8301
 // Function ID: 8302
 // Name: createMessageContent
-// Dependencies: [17, 5102, 2166, 5125, 6941, 8288, 8302, 5034, 11989, 8360, 5035, 8181, 1192, 502, 4950, 5013, 4972, 5043, 12022, 1388, 5106, 8283, 1071, 8638, 5717, 12451, 11, 9088, 6907, 1112, 8879, 14431, 14432, 6837, 1406, 12297, 10672, 4926, 14434, 7135, 14435, 14436, 14437, 7036, 14441, 14513, 14483, 14514, 8869, 8995, 14515, 8880, 14478, 14519, 6828, 1417, 1414, 14521, 1187, 7643, 11447, 11456, 11460, 11448, 11452, 14464, 14539, 1256, 14540, 5020, 6428, 14541, 14542, 4923, 14543, 14544, 8637, 7684, 575, 14545, 9137, 14547, 14548, 14507, 14551, 14552, 14558, 14593, 14595, 14610, 14440, 9683, 14611, 14614, 14617, 14618, 12673, 12068, 2]
+// Dependencies: [17, 5102, 2166, 5125, 6941, 8288, 8302, 5034, 11990, 8360, 5035, 8181, 1192, 502, 4950, 5013, 4972, 5043, 12023, 1388, 5106, 8283, 1071, 8638, 5717, 12452, 11, 9088, 6907, 1112, 8879, 14432, 14433, 6837, 1406, 12298, 10673, 4926, 14435, 7135, 14436, 14437, 14438, 7036, 14442, 14514, 14484, 14515, 8869, 8995, 14516, 8880, 14479, 14520, 6828, 1417, 1414, 14522, 1187, 7643, 11448, 11457, 11461, 11449, 11453, 14465, 14540, 1256, 14541, 5020, 6428, 14542, 14543, 4923, 14544, 14545, 8637, 7684, 575, 14546, 9137, 14548, 14549, 14508, 14552, 14553, 14559, 14594, 14596, 14611, 14441, 9684, 14612, 14615, 14618, 14619, 12674, 12069, 2]
 
 // Module 8301 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -15,7 +15,7 @@ import GuildTagConstants from "GuildTagConstants" /* 8638 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
 import transformMessageComponentsDefault from "transformMessageComponents" /* 8880 */;
 import MessageCountUtils from "MessageCountUtils" /* 9088 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12451 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5102 */;
 import ApplicationStore_mod from "ApplicationStore" /* 2166 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
@@ -23,7 +23,7 @@ import EmojiStore from "EmojiStore" /* 6941 */;
 import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8288 */;
 import InteractionStore from "InteractionStore" /* 8302 */;
 import LurkingStore from "LurkingStore" /* 5034 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 11989 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 11990 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8181 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
@@ -32,7 +32,7 @@ import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UploadStore from "UploadStore" /* 12022 */;
+import UploadStore from "UploadStore" /* 12023 */;
 import UserStore from "UserStore" /* 1388 */;
 import MessageConstants from "MessageConstants" /* 5106 */;
 import Constants from "Constants" /* 1071 */;
@@ -90,7 +90,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 archived = threadMetadata.archived;
               }
               if (archived) {
-                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(14431)), backgroundColor };
+                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(14432)), backgroundColor };
                 intl4 = tmp13(1112).intl;
                 obj4 = obj3;
                 tmp13Result2 = renderer_EmbedUtils;

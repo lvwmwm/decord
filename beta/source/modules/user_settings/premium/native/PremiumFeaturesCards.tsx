@@ -1,14 +1,14 @@
-// Module ID: 9753
-// Function ID: 9754
+// Module ID: 9754
+// Function ID: 9755
 // Name: PremiumFeaturesCards
-// Dependencies: [19, 17, 1390, 21, 5101, 9754, 2]
+// Dependencies: [19, 17, 1390, 21, 5101, 9755, 2]
 // Exports: default
 
-// Module 9753 (PremiumFeaturesCards)
+// Module 9754 (PremiumFeaturesCards)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 9754 */;
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 9755 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

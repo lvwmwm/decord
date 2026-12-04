@@ -1,7 +1,7 @@
 // Module ID: 19048
 // Function ID: 19049
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 4950, 6990, 1388, 9077, 21, 5101, 575, 13384, 6210, 7305, 19037, 13380, 19031, 5692, 7465, 563, 19047, 6192, 7905, 19046, 19049, 19062, 1112, 2]
+// Dependencies: [5, 19, 17, 4950, 6990, 1388, 9077, 21, 5101, 575, 13385, 6210, 7305, 19037, 13381, 19031, 5692, 7465, 563, 19047, 6192, 7905, 19046, 19049, 19062, 1112, 2]
 
 // Module 19048 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
@@ -9,8 +9,8 @@ import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import UserActionCreators from "UserActionCreators" /* 6192 */;
 import SearchConstants from "SearchConstants" /* 9077 */;
-import TrackingDefault from "Tracking" /* 13380 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13384 */;
+import TrackingDefault from "Tracking" /* 13381 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

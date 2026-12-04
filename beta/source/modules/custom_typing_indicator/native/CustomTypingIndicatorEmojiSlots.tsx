@@ -1,7 +1,7 @@
 // Module ID: 17048
 // Function ID: 17049
 // Name: CustomTypingIndicatorEmojiSlots
-// Dependencies: [32, 19, 1391, 21, 17049, 17051, 17053, 17055, 17057, 17059, 17061, 17063, 17065, 17067, 17069, 17071, 17073, 17075, 17077, 17079, 17081, 17083, 17085, 17087, 17089, 17091, 5101, 13047, 7546, 1414, 1655, 5702, 5703, 575, 9595, 1112, 4286, 1410, 6203, 12, 6173, 2]
+// Dependencies: [32, 19, 1391, 21, 17049, 17051, 17053, 17055, 17057, 17059, 17061, 17063, 17065, 17067, 17069, 17071, 17073, 17075, 17077, 17079, 17081, 17083, 17085, 17087, 17089, 17091, 5101, 13048, 7546, 1414, 1655, 5702, 5703, 575, 9596, 1112, 4286, 1410, 6203, 12, 6173, 2]
 // Exports: default
 
 // Module 17048 (CustomTypingIndicatorEmojiSlots)
@@ -13,8 +13,8 @@ import _mod1655 from "module_1655" /* 1655 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import springPresets from "springPresets" /* 5703 */;
 import EmojiDefault from "Emoji" /* 7546 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9595 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 13047 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9596 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 13048 */;
 import EmojiAngryFaceWithHornsIcon from "EmojiAngryFaceWithHornsIcon" /* 17049 */;
 import EmojiColdFaceIcon from "EmojiColdFaceIcon" /* 17051 */;
 import EmojiCowboyHatFaceIcon from "EmojiCowboyHatFaceIcon" /* 17053 */;

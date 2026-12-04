@@ -1,7 +1,7 @@
 // Module ID: 19222
 // Function ID: 19223
 // Name: UserProfileYourFriendsCard
-// Dependencies: [32, 19, 17, 8381, 5043, 1388, 1071, 21, 1187, 5101, 504, 15033, 10505, 12, 1256, 6202, 5692, 1112, 2]
+// Dependencies: [32, 19, 17, 8381, 5043, 1388, 1071, 21, 1187, 5101, 504, 15034, 10506, 12, 1256, 6202, 5692, 1112, 2]
 // Exports: default
 
 // Module 19222 (UserProfileYourFriendsCard)

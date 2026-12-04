@@ -1,20 +1,20 @@
 // Module ID: 18067
 // Function ID: 18068
 // Name: GuildUpsellChannelList
-// Dependencies: [19, 17, 15270, 6899, 18068, 1071, 21, 5101, 575, 1112, 14947, 18069, 18073, 5280, 504, 18077, 1257, 13769, 6203, 5692, 5699, 16759, 18078, 2]
+// Dependencies: [19, 17, 15271, 6899, 18068, 1071, 21, 5101, 575, 1112, 14948, 18069, 18073, 5280, 504, 18077, 1257, 13770, 6203, 5692, 5699, 16759, 18078, 2]
 // Exports: default
 
 // Module 18067 (GuildUpsellChannelList)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 14947 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 14948 */;
 import MobileGameCommunitiesConstants from "MobileGameCommunitiesConstants" /* 18068 */;
 import ChatControllersSpotIllustration from "ChatControllersSpotIllustration" /* 18069 */;
 import MiniaturesSpotIllustration from "MiniaturesSpotIllustration" /* 18073 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15270 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15271 */;
 import ConsentStore from "ConsentStore" /* 6899 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

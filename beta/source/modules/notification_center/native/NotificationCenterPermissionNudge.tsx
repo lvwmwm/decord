@@ -1,7 +1,7 @@
 // Module ID: 18331
 // Function ID: 18332
 // Name: NotificationCenterPermissionNudge
-// Dependencies: [32, 19, 17, 1071, 4947, 13449, 21, 5101, 575, 1257, 11564, 5692, 1112, 5699, 13450, 6210, 7305, 17170, 9619, 4934, 2]
+// Dependencies: [32, 19, 17, 1071, 4947, 13450, 21, 5101, 575, 1257, 11565, 5692, 1112, 5699, 13451, 6210, 7305, 17170, 9620, 4934, 2]
 // Exports: default
 
 // Module 18331 (NotificationCenterPermissionNudge)
@@ -13,7 +13,7 @@ import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHo
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13449 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
@@ -58,7 +58,7 @@ function NotificationCenterBannerImpl(onDismiss) {
   let obj = { style: tmp.container, children: items };
   let obj2 = { style: tmp.iconContainer, children: closure_14(BellSlashIcon, obj3) };
   obj3 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-  BellSlashIcon = onDismiss(11564).BellSlashIcon;
+  BellSlashIcon = onDismiss(11565).BellSlashIcon;
   items = [closure_14(View, obj2), , ];
   const obj4 = { style: tmp.contentContainer, children: items1 };
   const obj5 = { variant: "body-md/semibold", color: "text-default", children: intl.string(onDismiss(1112).t.G6YBna) };

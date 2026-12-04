@@ -1,9 +1,9 @@
-// Module ID: 12151
-// Function ID: 12152
+// Module ID: 12152
+// Function ID: 12153
 // Name: GuildChannelUserList
-// Dependencies: [32, 19, 17, 7711, 4950, 5013, 4972, 5004, 1388, 1071, 21, 9005, 504, 11130, 7048, 550, 12152, 6437, 7463, 5038, 12154, 8585, 6865, 5157, 1112, 6191, 575, 7464, 11413, 2]
+// Dependencies: [32, 19, 17, 7711, 4950, 5013, 4972, 5004, 1388, 1071, 21, 9005, 504, 11131, 7048, 550, 12153, 6437, 7463, 5038, 12155, 8585, 6865, 5157, 1112, 6191, 575, 7464, 11414, 2]
 
-// Module 12151 (GuildChannelUserList)
+// Module 12152 (GuildChannelUserList)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5038 */;

@@ -1,7 +1,7 @@
 // Module ID: 19203
 // Function ID: 19204
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 4947, 21, 5101, 575, 1112, 4286, 6437, 6438, 8167, 9626, 13036, 1401, 13039, 13040, 2]
+// Dependencies: [19, 17, 1071, 4947, 21, 5101, 575, 1112, 4286, 6437, 6438, 8167, 9627, 13037, 1401, 13040, 13041, 2]
 // Exports: default
 
 // Module 19203 (CustomTypingIndicatorProfileCoachmark)
@@ -13,9 +13,9 @@ import intl3 from "intl" /* 1112 */;
 import user from "user" /* 1401 */;
 import _modDef4286 from "module_4286" /* 4286 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13036 */;
-import _modDef13039 from "module_13039" /* 13039 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13037 */;
 import _modDef13040 from "module_13040" /* 13040 */;
+import _modDef13041 from "module_13041" /* 13041 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ function CoachmarkPreview() {
   const tmp = closure_8();
   ({ name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
   CustomTypingIndicatorDynamicAssetDefault;
-  items = [_modDef13039, _modDef13040, _modDef13039];
+  items = [_modDef13040, _modDef13041, _modDef13040];
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 let react = react_mod;

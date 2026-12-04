@@ -1,7 +1,7 @@
 // Module ID: 19149
 // Function ID: 19150
 // Name: FavoritesEmptyState
-// Dependencies: [19, 17, 21, 5101, 575, 11587, 10807, 6173, 5692, 1112, 3877, 5699, 13858, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 11588, 10808, 6173, 5692, 1112, 3877, 5699, 13859, 2]
 // Exports: default
 
 // Module 19149 (FavoritesEmptyState)
@@ -12,9 +12,9 @@ import _modDef3877 from "module_3877" /* 3877 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
-import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10807 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 11587 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13858 */;
+import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10808 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 11588 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13859 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

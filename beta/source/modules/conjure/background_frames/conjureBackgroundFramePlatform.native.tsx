@@ -1,12 +1,12 @@
 // Module ID: 16016
 // Function ID: 16017
 // Name: conjureBackgroundFramePlatform
-// Dependencies: [6994, 5727, 6995, 16017, 10055, 16018, 16020, 5745, 6184, 2]
+// Dependencies: [6994, 5727, 6995, 16017, 10056, 16018, 16020, 5745, 6184, 2]
 
 // Module 16016 (conjureBackgroundFramePlatform)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
 import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16017 */;
 import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16018 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 16020 */;

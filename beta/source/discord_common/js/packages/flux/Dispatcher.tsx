@@ -227,7 +227,7 @@ const prototype = ActionHandlersGraph.prototype;
 let result = size.fileFinishedImporting("../discord_common/js/packages/flux/Dispatcher.tsx");
 class Dispatcher {
   constructor(actionLogger, _sentryUtils) {
-    const merged = Object.assign({ _interceptors: null, _subscriptions: null, _waitQueue: null, _processingWaitQueue: false, _currentDispatchActionType: null, _actionHandlers: null, _sentryUtils: "t", functionCache: "\u{1F469}\u{1F3FD}\u200D\u{1F9AF}" });
+    const merged = Object.assign({ _interceptors: null, _subscriptions: null, _waitQueue: null, _processingWaitQueue: false, _currentDispatchActionType: null, _actionHandlers: null, _sentryUtils: "t", functionCache: "\u{1F468}\u{1F3FB}\u200D\u{1F9AF}" });
     merged[0] = [];
     merged[1] = {};
     merged[2] = [];

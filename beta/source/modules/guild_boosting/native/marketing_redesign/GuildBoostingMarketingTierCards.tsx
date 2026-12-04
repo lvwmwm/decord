@@ -1,10 +1,10 @@
-// Module ID: 14854
-// Function ID: 14855
+// Module ID: 14855
+// Function ID: 14856
 // Name: GuildBoostingMarketingTierCards
-// Dependencies: [32, 19, 17, 1071, 1390, 21, 9762, 1112, 10700, 13586, 7225, 7221, 10882, 14855, 9760, 5797, 14857, 1655, 5656, 5101, 575, 14849, 6926, 5311, 5692, 5310, 5108, 6210, 10422, 14858, 14860, 5098, 1187, 14862, 14863, 13621, 2]
+// Dependencies: [32, 19, 17, 1071, 1390, 21, 9763, 1112, 10701, 13587, 7225, 7221, 10883, 14856, 9761, 5797, 14858, 1655, 5656, 5101, 575, 14850, 6926, 5311, 5692, 5310, 5108, 6210, 10423, 14859, 14861, 5098, 1187, 14863, 14864, 13622, 2]
 // Exports: default
 
-// Module 14854 (GuildBoostingMarketingTierCards)
+// Module 14855 (GuildBoostingMarketingTierCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -18,17 +18,17 @@ import LinkIcon from "LinkIcon" /* 5797 */;
 import LegacyTokens from "LegacyTokens" /* 6926 */;
 import StageIcon from "StageIcon" /* 7221 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 7225 */;
-import UploadIcon from "UploadIcon" /* 9760 */;
-import ReactionIcon from "ReactionIcon" /* 9762 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 10422 */;
-import StickerIcon from "StickerIcon" /* 10700 */;
-import GifIcon from "GifIcon" /* 10882 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13586 */;
-import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 14849 */;
-import ServerGridIcon from "ServerGridIcon" /* 14855 */;
-import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 14857 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14862 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14863 */;
+import UploadIcon from "UploadIcon" /* 9761 */;
+import ReactionIcon from "ReactionIcon" /* 9763 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 10423 */;
+import StickerIcon from "StickerIcon" /* 10701 */;
+import GifIcon from "GifIcon" /* 10883 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13587 */;
+import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 14850 */;
+import ServerGridIcon from "ServerGridIcon" /* 14856 */;
+import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 14858 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14863 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14864 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -313,9 +313,9 @@ function GuildBoostingMarketingTierCard(ref) {
   items5 = [React4(Text_Text.Text, { color: "text-overlay-light", variant: "body-md/semibold", children: stringResult }), ];
   const tmp15 = LinearGradient;
   if (isExpanded) {
-    ChevronLargeDownIcon = tmp8(14858).ChevronLargeUpIcon;
+    ChevronLargeDownIcon = tmp8(14859).ChevronLargeUpIcon;
   } else {
-    ChevronLargeDownIcon = tmp8(14860).ChevronLargeDownIcon;
+    ChevronLargeDownIcon = tmp8(14861).ChevronLargeDownIcon;
   }
   const obj13 = { color: nativeDefault.colors.WHITE, style: tmp2.cardFooterIcon };
   items5[1] = React4(ChevronLargeDownIcon, obj13);

@@ -1,10 +1,10 @@
-// Module ID: 10288
-// Function ID: 10289
+// Module ID: 10289
+// Function ID: 10290
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5744, 1071, 21, 5101, 3, 10289, 10290, 7954, 10291, 10293, 1379, 10276, 10294, 10295, 1381, 10296, 10297, 1257, 563, 6104, 1112, 10303, 10267, 6889, 2]
+// Dependencies: [32, 5, 19, 5744, 1071, 21, 5101, 3, 10290, 10291, 7954, 10292, 10294, 1379, 10277, 10295, 10296, 1381, 10297, 10298, 1257, 563, 6104, 1112, 10304, 10268, 6889, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 10288 (BaseEmbeddedAppWebView)
+// Module 10289 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import WebView2 from "WebView" /* 7954 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 10289 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 10290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

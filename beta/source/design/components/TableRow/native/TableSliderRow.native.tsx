@@ -1,15 +1,15 @@
-// Module ID: 15011
-// Function ID: 15012
+// Module ID: 15012
+// Function ID: 15013
 // Name: TableSliderRow
-// Dependencies: [32, 19, 17, 21, 5101, 6201, 10457, 6203, 5692, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 6201, 10458, 6203, 5692, 2]
 // Exports: TableSliderRow
 
-// Module 15011 (TableSliderRow)
+// Module 15012 (TableSliderRow)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import react2 from "react" /* 6201 */;
 import Card_Card from "Card/Card" /* 6203 */;
-import Slider2 from "Slider" /* 10457 */;
+import Slider2 from "Slider" /* 10458 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -88,7 +88,7 @@ export function TableSliderRow(end) {
     },
     accessibilityLabel: label
   };
-  Slider = tmp3(10457).Slider;
+  Slider = tmp3(10458).Slider;
   const merged1 = Object.assign(merged);
   items1[1] = hasOwnProperty(View, obj6);
   return metroRequire(Card, obj2);

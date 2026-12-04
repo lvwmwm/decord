@@ -1,7 +1,7 @@
 // Module ID: 17996
 // Function ID: 17997
 // Name: FavoritesGuildSuggestionsStore
-// Dependencies: [32, 19, 4942, 1071, 4947, 560, 9619, 4934, 2]
+// Dependencies: [32, 19, 4942, 1071, 4947, 560, 9620, 4934, 2]
 // Exports: setFavoritesGuildSuggestions, useFavoritesGuildSuggestionCount, useFavoritesGuildSuggestions, useFavoritesGuildSuggestionsDismissal, useFavoritesGuildSuggestionsVisibility, useHasFavoritesGuildSuggestions
 
 // Module 17996 (FavoritesGuildSuggestionsStore)

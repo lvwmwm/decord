@@ -1,18 +1,18 @@
-// Module ID: 9997
-// Function ID: 9998
+// Module ID: 9998
+// Function ID: 9999
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5101, 9998, 1112, 9999, 5692, 1380, 5361, 8441, 8451, 2]
+// Dependencies: [19, 17, 21, 575, 5101, 9999, 1112, 10000, 5692, 1380, 5361, 8441, 8451, 2]
 // Exports: default
 
-// Module 9997 (AppStoreOverlayStatsCarousel)
+// Module 9998 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9998 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9999 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9999 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 10000 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

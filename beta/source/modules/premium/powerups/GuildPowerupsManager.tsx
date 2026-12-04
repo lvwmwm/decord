@@ -1,14 +1,14 @@
 // Module ID: 19819
 // Function ID: 19820
 // Name: GuildPowerupsManager
-// Dependencies: [4972, 5033, 5134, 8355, 7533, 4975, 7683, 13551, 13552, 13567, 17961, 5860, 13542, 10425, 2]
+// Dependencies: [4972, 5033, 5134, 8355, 7533, 4975, 7683, 13552, 13553, 13568, 17961, 5860, 13543, 10426, 2]
 
 // Module 19819 (GuildPowerupsManager)
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5860 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10425 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13542 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13567 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10426 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13543 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13568 */;
 import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 17961 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
@@ -44,10 +44,10 @@ class GuildPowerupsManager extends AutomaticLifecycleManager {
           const GameServerExperiment = tmp7(7683).GameServerExperiment;
           const obj = { guildId: guild.id, location: "GuildPowerupsManager" };
           GameServerExperiment.trackExposure(obj);
-          const ServerThemeExperiment = tmp7(13551).ServerThemeExperiment;
+          const ServerThemeExperiment = tmp7(13552).ServerThemeExperiment;
           const obj2 = { guildId: guild.id, location: "GuildPowerupsManager" };
           ServerThemeExperiment.trackExposure(obj2);
-          const ServerThemeApexShadowExperiment = tmp7(13552).ServerThemeApexShadowExperiment;
+          const ServerThemeApexShadowExperiment = tmp7(13553).ServerThemeApexShadowExperiment;
           const obj4 = { guildId: guild.id, location: "GuildPowerupsManager" };
           const config = ServerThemeApexShadowExperiment.getConfig(obj4);
           const tmp7Result = useHasAllocateBoostPermission;

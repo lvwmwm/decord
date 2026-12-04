@@ -1,11 +1,11 @@
 // Module ID: 17930
 // Function ID: 17931
 // Name: useChannelListSpecs
-// Dependencies: [19, 6181, 17931, 1496, 17819, 5707, 1630, 11603, 2]
+// Dependencies: [19, 6181, 17931, 1496, 17819, 5707, 1630, 11604, 2]
 // Exports: default
 
 // Module 17930 (useChannelListSpecs)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11603 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
 import react from "react" /* 19 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
 import size from "module_2" /* 2 */;

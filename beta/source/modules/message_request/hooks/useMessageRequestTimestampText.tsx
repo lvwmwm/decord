@@ -1,7 +1,7 @@
 // Module ID: 19302
 // Function ID: 19303
 // Name: useMessageRequestTimestampText
-// Dependencies: [6990, 11, 13656, 504, 2170, 8244, 2]
+// Dependencies: [6990, 11, 13657, 504, 2170, 8244, 2]
 // Exports: useMessageRequestRelativeTimestampText, useMessageRequestTimestampText
 
 // Module 19302 (useMessageRequestTimestampText)

@@ -1,15 +1,15 @@
 // Module ID: 16781
 // Function ID: 16782
 // Name: useAdRefreshLoop
-// Dependencies: [19, 8421, 6929, 9952, 8422, 7020, 9983, 16782, 6932, 504, 2]
+// Dependencies: [19, 8421, 6929, 9953, 8422, 7020, 9984, 16782, 6932, 504, 2]
 // Exports: useAdRefreshLoop
 
 // Module 16781 (useAdRefreshLoop)
 import react from "react" /* 19 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 7020 */;
-import QuestsEligibility from "QuestsEligibility" /* 9952 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9983 */;
+import QuestsEligibility from "QuestsEligibility" /* 9953 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9984 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 8421 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
       }
     } else if (arr.length > 0) {
       const _Math = Math;
-      const clearQuestAdDecision = tmp2(9983).clearQuestAdDecision;
+      const clearQuestAdDecision = tmp2(9984).clearQuestAdDecision;
       const items = [];
       AdDeliveryActionCreators;
       HermesBuiltin.arraySpread(items, arr.map((ttlMillis) => ttlMillis.ttlMillis), 0);

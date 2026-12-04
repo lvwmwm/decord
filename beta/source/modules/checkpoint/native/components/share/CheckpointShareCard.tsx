@@ -1,20 +1,20 @@
-// Module ID: 12699
-// Function ID: 12700
+// Module ID: 12700
+// Function ID: 12701
 // Name: CheckpointShareCard
-// Dependencies: [19, 17, 21, 12700, 575, 12703, 5101, 6479, 12705, 12707, 6480, 12708, 12710, 12711, 12709, 1655, 2]
+// Dependencies: [19, 17, 21, 12701, 575, 12704, 5101, 6479, 12706, 12708, 6480, 12709, 12711, 12712, 12710, 1655, 2]
 // Exports: default, getCheckpointShareCardSize
 
-// Module 12699 (CheckpointShareCard)
+// Module 12700 (CheckpointShareCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointCardTypes from "CheckpointCardTypes" /* 6479 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6480 */;
-import CheckpointCardFrame from "CheckpointCardFrame" /* 12700 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12703 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12705 */;
-import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12707 */;
-import CheckpointShareCardYear from "CheckpointShareCardYear" /* 12708 */;
-import CheckpointShareCardFooterDefault from "CheckpointShareCardFooter" /* 12711 */;
+import CheckpointCardFrame from "CheckpointCardFrame" /* 12701 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12704 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12706 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12708 */;
+import CheckpointShareCardYear from "CheckpointShareCardYear" /* 12709 */;
+import CheckpointShareCardFooterDefault from "CheckpointShareCardFooter" /* 12712 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -94,7 +94,7 @@ export default function CheckpointShareCard(arg0) {
     if (tmp22Result) {
       const obj5 = { stats, layout: obj2, style: null, rowStyle: null };
       ({ characterAndStatsStats: obj11.style, statRow: obj11.rowStyle } = tmp);
-      tmp22Result = tmp22(tmp5(12710), obj5);
+      tmp22Result = tmp22(tmp5(12711), obj5);
     }
     items[1] = tmp22Result;
     items[2] = React3(CheckpointShareCardFooterDefault, { isCharacterAndStats: true });
@@ -119,7 +119,7 @@ export default function CheckpointShareCard(arg0) {
     if (tmp31Result) {
       const obj12 = { stats, layout, style: null, rowStyle: null };
       ({ portraitStats: obj3.style, statRow: obj3.rowStyle } = tmp);
-      tmp31Result = tmp31(tmp5(12710), obj12);
+      tmp31Result = tmp31(tmp5(12711), obj12);
     }
     const obj13 = { children: items2 };
     items2[1] = tmp31Result;
@@ -127,7 +127,7 @@ export default function CheckpointShareCard(arg0) {
     tmp29Result = tmp29(tmp30, obj13);
   }
   const obj14 = { value: cardColors, children: React3(View, obj15) };
-  const Provider = tmp2(12709).CheckpointShareCardColorsContext.Provider;
+  const Provider = tmp2(12710).CheckpointShareCardColorsContext.Provider;
   const items3 = [tmp.card, tmp7, ];
   View = tmp5(1655).View;
   obj15 = { style: items3, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp29Result };

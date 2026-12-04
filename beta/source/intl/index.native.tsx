@@ -1,7 +1,7 @@
 // Module ID: 1112
 // Function ID: 1113
 // Name: intl
-// Dependencies: [19, 1071, 21, 1113, 1114, 1152, 1187, 10064, 2, 15683, 15688]
+// Dependencies: [19, 1071, 21, 1113, 1114, 1152, 1187, 10065, 2, 15683, 15688]
 // Exports: getSystemLocale, useSyncMessages
 
 // Module 1112 (intl)
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 1113 */;
 import native from "native" /* 1187 */;
-import IntlLink from "IntlLink" /* 10064 */;
+import IntlLink from "IntlLink" /* 10065 */;
 import defaultMessageProxy from "defaultMessageProxy" /* 15683 */;
 import _modDef15688 from "module_15688" /* 15688 */;
 import react from "react" /* 19 */;

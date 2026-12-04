@@ -1,9 +1,9 @@
-// Module ID: 9701
-// Function ID: 9702
+// Module ID: 9702
+// Function ID: 9703
 // Name: MessageRemindersCustomDurationModal
 // Dependencies: [32, 19, 17, 21, 5101, 575, 1630, 5110, 2020, 5315, 8565, 2121, 1112, 7256, 9062, 1380, 7249, 7809, 6198, 6202, 5692, 2]
 
-// Module 9701 (MessageRemindersCustomDurationModal)
+// Module 9702 (MessageRemindersCustomDurationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;

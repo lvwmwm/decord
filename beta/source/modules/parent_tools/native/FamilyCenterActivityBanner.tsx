@@ -1,7 +1,7 @@
 // Module ID: 16448
 // Function ID: 16449
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5101, 8270, 8275, 16449, 575, 12660, 1112, 2867, 5788, 16456, 16457, 5692, 2]
+// Dependencies: [19, 17, 21, 5101, 8270, 8275, 16449, 575, 12661, 1112, 2867, 5788, 16456, 16457, 5692, 2]
 // Exports: default
 
 // Module 16448 (FamilyCenterActivityBanner)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import useUserLinks from "useUserLinks" /* 8270 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8275 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12660 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12661 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

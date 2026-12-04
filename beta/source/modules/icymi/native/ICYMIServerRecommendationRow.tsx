@@ -1,7 +1,7 @@
 // Module ID: 18438
 // Function ID: 18439
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5102, 4972, 8971, 1071, 21, 18375, 575, 504, 1414, 4964, 9478, 5788, 7110, 8981, 5783, 1112, 7049, 5692, 5699, 18414, 7469, 2]
+// Dependencies: [32, 5, 19, 17, 5102, 4972, 8971, 1071, 21, 18375, 575, 504, 1414, 4964, 9479, 5788, 7110, 8981, 5783, 1112, 7049, 5692, 5699, 18414, 7469, 2]
 // Exports: ICYMIServerRecommendationRow
 
 // Module 18438 (ICYMIServerRecommendationRow)
@@ -13,7 +13,7 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;
 import FastestListDefault from "FastestList" /* 7469 */;
-import ClipViewDefault from "ClipView" /* 9478 */;
+import ClipViewDefault from "ClipView" /* 9479 */;
 import ICYMIShared from "ICYMIShared" /* 18414 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -67,7 +67,7 @@ function CutoutGuildBanner(guild) {
     return obj.fromClientDiscoverableGuild(guild);
   }, items1);
   const obj4 = { cutouts: items2, children: tmp12Result };
-  size = { shape: guild(9478).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(9479).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items2 = [size];
   const tmp10 = closure_15;
   const tmp14 = ClipViewDefault;

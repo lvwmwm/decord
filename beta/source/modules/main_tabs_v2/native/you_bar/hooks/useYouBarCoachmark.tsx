@@ -1,7 +1,7 @@
 // Module ID: 18223
 // Function ID: 18224
 // Name: useYouBarCoachmark
-// Dependencies: [32, 19, 5134, 4947, 1112, 4934, 1655, 16284, 18224, 1503, 504, 15258, 5885, 9619, 18227, 9626, 2]
+// Dependencies: [32, 19, 5134, 4947, 1112, 4934, 1655, 16284, 18224, 1503, 504, 15259, 5885, 9620, 18227, 9627, 2]
 // Exports: useYouBarCoachmark
 
 // Module 18223 (useYouBarCoachmark)

@@ -1,7 +1,7 @@
 // Module ID: 19985
 // Function ID: 19986
 // Name: GuildSettingsModalLanding
-// Dependencies: [19, 5031, 4972, 5033, 1388, 17942, 8633, 1071, 21, 6071, 5101, 6202, 1112, 5805, 5038, 19986, 19242, 8636, 11136, 19988, 5797, 14579, 6198, 19989, 9762, 10700, 13582, 12330, 7213, 8615, 19990, 12336, 7060, 12581, 17289, 10886, 5665, 575, 1502, 504, 8632, 19992, 7675, 7684, 5782, 8146, 6173, 19275, 1414, 19993, 5675, 2]
+// Dependencies: [19, 5031, 4972, 5033, 1388, 17942, 8633, 1071, 21, 6071, 5101, 6202, 1112, 5805, 5038, 19986, 19242, 8636, 11137, 19988, 5797, 14580, 6198, 19989, 9763, 10701, 13583, 12331, 7213, 8615, 19990, 12337, 7060, 12582, 17289, 10887, 5665, 575, 1502, 504, 8632, 19992, 7675, 7684, 5782, 8146, 6173, 19275, 1414, 19993, 5675, 2]
 // Exports: default
 
 // Module 19985 (GuildSettingsModalLanding)
@@ -15,13 +15,13 @@ import TableRow7 from "TableRow" /* 6202 */;
 import ClipboardListIcon from "ClipboardListIcon" /* 7060 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 8615 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import ReactionIcon from "ReactionIcon" /* 9762 */;
-import StickerIcon from "StickerIcon" /* 10700 */;
-import StampIcon from "StampIcon" /* 12330 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
-import HammerIcon from "HammerIcon" /* 12581 */;
-import SoundboardIcon from "SoundboardIcon" /* 13582 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14579 */;
+import ReactionIcon from "ReactionIcon" /* 9763 */;
+import StickerIcon from "StickerIcon" /* 10701 */;
+import StampIcon from "StampIcon" /* 12331 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
+import HammerIcon from "HammerIcon" /* 12582 */;
+import SoundboardIcon from "SoundboardIcon" /* 13583 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14580 */;
 import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 19989 */;
 import ModerationIcon from "ModerationIcon" /* 19990 */;
 import react from "react" /* 19 */;
@@ -141,7 +141,7 @@ function SettingsSection(guild) {
     };
     const TableRow4 = tmp2(6202).TableRow;
     intl4 = tmp2(1112).intl;
-    obj9 = { IconComponent: guild(11136).TagIcon };
+    obj9 = { IconComponent: guild(11137).TagIcon };
     Icon4 = tmp2(6202).TableRow.Icon;
     items.push(closure_15(TableRow4, obj8, "server-tag"));
   }
@@ -240,6 +240,7 @@ function ExpressionSection(arg0) {
       const obj5 = {
         label: intl3.string(intl8.t.OWQNYr),
         arrow: true,
+        badge: { type: "new", variant: "primary" },
         icon: closure_15(Icon3, obj6),
         onPress() {
               return require(constants.SOUNDBOARD);
@@ -500,7 +501,7 @@ function CommunitySection(pushScreen) {
     };
     const TableRow2 = pushScreen(6202).TableRow;
     intl2 = pushScreen(1112).intl;
-    obj5 = { IconComponent: pushScreen(10886).AnalyticsIcon };
+    obj5 = { IconComponent: pushScreen(10887).AnalyticsIcon };
     Icon3 = pushScreen(6202).TableRow.Icon;
     items.push(closure_15(TableRow2, obj4, "analytics"));
   }

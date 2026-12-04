@@ -1,7 +1,7 @@
 // Module ID: 18255
 // Function ID: 18256
 // Name: YouBarButton
-// Dependencies: [19, 17, 16756, 21, 5101, 575, 9478, 9068, 8002, 2]
+// Dependencies: [19, 17, 16756, 21, 5101, 575, 9479, 9068, 8002, 2]
 
 // Module 18255 (YouBarButton)
 import react_native from "react-native" /* 17 */;
@@ -85,7 +85,7 @@ class YouBarButtonIcon {
       }
       return items1;
     }, items2);
-    items3 = [closure_7(memo(9478), { cutouts: memo2, children: icon }), ];
+    items3 = [closure_7(memo(9479), { cutouts: memo2, children: icon }), ];
     const tmp5 = closure_8;
     const tmp6 = View;
     const tmp7 = closure_7;

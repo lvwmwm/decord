@@ -1,7 +1,7 @@
 // Module ID: 20045
 // Function ID: 20046
 // Name: AuditLogUtils
-// Dependencies: [6941, 7513, 7639, 4955, 6985, 20044, 4950, 5007, 5043, 1388, 20043, 1071, 4957, 12588, 7514, 4956, 3, 5885, 1112, 7891, 11, 20046, 1083, 1406, 5717, 2119, 5157, 14, 1089, 10489, 20008, 4923, 2170, 2]
+// Dependencies: [6941, 7513, 7639, 4955, 6985, 20044, 4950, 5007, 5043, 1388, 20043, 1071, 4957, 12589, 7514, 4956, 3, 5885, 1112, 7891, 11, 20046, 1083, 1406, 5717, 2119, 5157, 14, 1089, 10490, 20008, 4923, 2170, 2]
 // Exports: checkChangesToRender, findChangeByKey, getChangeStrings, getChangeTitle, getSimpleAuditLogChangeDetails, getSimpleAuditLogTitleContextFromChange, getSimpleAuditLogTitleFromChange, getStringForAddedChannelFlag, getStringForPermission, getStringForRemovedChannelFlag, shouldNotRenderChangeDetail, transformLogs
 
 // Module 20045 (AuditLogUtils)
@@ -18,8 +18,8 @@ import UserUtilsDefault from "UserUtils" /* 5157 */;
 import useChannelName from "useChannelName" /* 5717 */;
 import TimeUtils from "TimeUtils" /* 5885 */;
 import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7514 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10489 */;
-import Constants2 from "Constants" /* 12588 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10490 */;
+import Constants2 from "Constants" /* 12589 */;
 import AutomodRuleUtils from "AutomodRuleUtils" /* 20008 */;
 import AuditLogRecord from "AuditLogRecord" /* 20044 */;
 import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20046 */;

@@ -1,26 +1,26 @@
-// Module ID: 13749
-// Function ID: 13750
+// Module ID: 13750
+// Function ID: 13751
 // Name: FindFriendsSpotIllustration
-// Dependencies: [19, 21, 13750, 13751, 13752, 7319, 5788, 2]
+// Dependencies: [19, 21, 13751, 13752, 13753, 7319, 5788, 2]
 // Exports: FindFriendsSpotIllustration
 
-// Module 13749 (FindFriendsSpotIllustration)
+// Module 13750 (FindFriendsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7319 */;
-import _modDef13750 from "module_13750" /* 13750 */;
 import _modDef13751 from "module_13751" /* 13751 */;
 import _modDef13752 from "module_13752" /* 13752 */;
+import _modDef13753 from "module_13753" /* 13753 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13750 };
+let obj2 = { uri: _modDef13751 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13751 };
+let obj3 = { uri: _modDef13752 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13752 };
-({ uri: _modDef13752 });
+obj[3] = { uri: _modDef13753 };
+({ uri: _modDef13753 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FindFriendsSpotIllustration.native.tsx");
 

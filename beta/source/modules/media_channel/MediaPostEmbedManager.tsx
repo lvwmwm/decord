@@ -1,14 +1,14 @@
 // Module ID: 20413
 // Function ID: 20414
 // Name: MediaPostEmbedManager
-// Dependencies: [5005, 502, 5013, 11988, 1071, 1093, 6862, 1406, 12600, 7533, 19864, 2]
+// Dependencies: [5005, 502, 5013, 11989, 1071, 1093, 6862, 1406, 12601, 7533, 19864, 2]
 
 // Module 20413 (MediaPostEmbedManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6862 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11988 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12600 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11989 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12601 */;
 import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19864 */;
 import GatedChannelStore from "GatedChannelStore" /* 5005 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

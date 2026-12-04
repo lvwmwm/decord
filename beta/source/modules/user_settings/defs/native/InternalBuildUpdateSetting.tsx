@@ -1,7 +1,7 @@
 // Module ID: 17466
 // Function ID: 17467
 // Name: InternalBuildUpdateSetting
-// Dependencies: [15895, 21, 15379, 504, 2170, 16415, 5803, 14143, 12029, 2]
+// Dependencies: [15895, 21, 15379, 504, 2170, 16415, 5803, 14144, 12030, 2]
 
 // Module 17466 (InternalBuildUpdateSetting)
 import Fragment from "Fragment" /* 21 */;
@@ -10,7 +10,7 @@ import _modDef2170 from "module_2170" /* 2170 */;
 import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15379 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16415 */;
 import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 15895 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -27,7 +27,7 @@ let obj = {
     if (obj.useStateFromStores(items, () => null !== MobileNativeUpdateStore.latestFetchedBuild().newBuild)) {
       RefreshIcon = tmp(5803).DownloadIcon;
     } else {
-      RefreshIcon = tmp(14143).RefreshIcon;
+      RefreshIcon = tmp(14144).RefreshIcon;
     }
     return tmp3(RefreshIcon, {});
   },

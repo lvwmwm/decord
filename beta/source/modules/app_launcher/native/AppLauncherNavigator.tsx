@@ -1,9 +1,9 @@
-// Module ID: 13111
-// Function ID: 13112
+// Module ID: 13112
+// Function ID: 13113
 // Name: AppLauncherNavigator
-// Dependencies: [109, 19, 1501, 1071, 21, 9105, 5101, 575, 6437, 6438, 1503, 6171, 5288, 1628, 7413, 6071, 13112, 13154, 13186, 13228, 12211, 2]
+// Dependencies: [109, 19, 1501, 1071, 21, 9105, 5101, 575, 6437, 6438, 1503, 6171, 5288, 1628, 7413, 6071, 13113, 13155, 13187, 13229, 12212, 2]
 
-// Module 13111 (AppLauncherNavigator)
+// Module 13112 (AppLauncherNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;

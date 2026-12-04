@@ -1,13 +1,13 @@
-// Module ID: 9609
-// Function ID: 9610
+// Module ID: 9610
+// Function ID: 9611
 // Name: canReactToMessage
-// Dependencies: [5013, 6857, 5033, 1388, 1071, 9610, 1406, 5020, 504, 2]
+// Dependencies: [5013, 6857, 5033, 1388, 1071, 9611, 1406, 5020, 504, 2]
 // Exports: canReactToMessage, useCanReactToMessage
 
-// Module 9609 (canReactToMessage)
+// Module 9610 (canReactToMessage)
 import FlagUtils from "FlagUtils" /* 1406 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5020 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 9610 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 9611 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6857 */;
 import PermissionStore from "PermissionStore" /* 5033 */;

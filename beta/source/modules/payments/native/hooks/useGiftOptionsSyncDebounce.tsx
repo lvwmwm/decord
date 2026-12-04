@@ -1,10 +1,10 @@
-// Module ID: 11203
-// Function ID: 11204
+// Module ID: 11204
+// Function ID: 11205
 // Name: useGiftOptionsSyncDebounce
 // Dependencies: [19, 5680, 12, 2]
 // Exports: default
 
-// Module 11203 (useGiftOptionsSyncDebounce)
+// Module 11204 (useGiftOptionsSyncDebounce)
 import _modDef12 from "module_12" /* 12 */;
 import reactDefault from "react" /* 5680 */;
 import react_mod from "react" /* 19 */;

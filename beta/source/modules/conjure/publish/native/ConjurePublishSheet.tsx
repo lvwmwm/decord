@@ -1,7 +1,7 @@
 // Module ID: 18541
 // Function ID: 18542
 // Name: ConjurePublishSheet
-// Dependencies: [5, 19, 17, 6992, 21, 5101, 575, 5315, 18540, 11528, 504, 8545, 18542, 6168, 5660, 5783, 1112, 4284, 18554, 7604, 7538, 5699, 18555, 7110, 1187, 5692, 2]
+// Dependencies: [5, 19, 17, 6992, 21, 5101, 575, 5315, 18540, 11529, 504, 8545, 18542, 6168, 5660, 5783, 1112, 4284, 18554, 7604, 7538, 5699, 18555, 7110, 1187, 5692, 2]
 // Exports: default
 
 // Module 18541 (ConjurePublishSheet)
@@ -12,7 +12,7 @@ import native from "native" /* 1187 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import GuildIcon from "GuildIcon" /* 7110 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 11528 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11529 */;
 import showConjurePublishSheet from "showConjurePublishSheet" /* 18540 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;

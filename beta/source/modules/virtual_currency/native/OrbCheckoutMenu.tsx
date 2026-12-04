@@ -1,7 +1,7 @@
 // Module ID: 17407
 // Function ID: 17408
 // Name: OrbCheckoutMenu
-// Dependencies: [32, 19, 21, 5101, 6188, 11675, 2121, 5783, 6203, 5692, 7332, 5699, 2]
+// Dependencies: [32, 19, 21, 5101, 6188, 11676, 2121, 5783, 6203, 5692, 7332, 5699, 2]
 // Exports: default
 
 // Module 17407 (OrbCheckoutMenu)
@@ -37,7 +37,7 @@ export default function OrbCheckoutMenu() {
             obj.open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      obj.pushLazy(asyncRequire(11675, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(11676, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: items1 };

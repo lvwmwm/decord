@@ -1,12 +1,12 @@
-// Module ID: 12132
-// Function ID: 12133
+// Module ID: 12133
+// Function ID: 12134
 // Name: handleMessagesLongPressChannel
-// Dependencies: [6859, 12133, 2]
+// Dependencies: [6859, 12134, 2]
 // Exports: handleMessagesLongPressChannel
 
-// Module 12132 (handleMessagesLongPressChannel)
+// Module 12133 (handleMessagesLongPressChannel)
 import ChannelUtils from "ChannelUtils" /* 6859 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12133 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12134 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesLongPressChannel.tsx");

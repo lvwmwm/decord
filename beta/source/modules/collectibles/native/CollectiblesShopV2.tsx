@@ -1,7 +1,7 @@
 // Module ID: 17556
 // Function ID: 17557
 // Name: CollectiblesShopV2
-// Dependencies: [32, 19, 17, 5695, 1192, 1388, 6369, 5758, 6406, 1073, 1071, 21, 5101, 6438, 13969, 17557, 11331, 11332, 504, 5680, 1270, 11208, 17558, 17560, 17561, 11670, 1380, 11304, 9327, 9473, 11174, 5108, 6437, 1502, 17563, 2187, 17565, 1257, 6422, 6367, 17566, 17567, 17569, 17605, 1243, 11273, 11371, 11324, 17608, 17609, 17578, 17610, 17612, 5870, 1627, 2]
+// Dependencies: [32, 19, 17, 5695, 1192, 1388, 6369, 5758, 6406, 1073, 1071, 21, 5101, 6438, 13970, 17557, 11332, 11333, 504, 5680, 1270, 11209, 17558, 17560, 17561, 11671, 1380, 11305, 9327, 9474, 11175, 5108, 6437, 1502, 17563, 2187, 17565, 1257, 6422, 6367, 17566, 17567, 17569, 17605, 1243, 11274, 11372, 11325, 17608, 17609, 17578, 17610, 17612, 5870, 1627, 2]
 
 // Module 17556 (CollectiblesShopV2)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -11,9 +11,9 @@ import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
 import FeedBlockRecord2 from "FeedBlockRecord" /* 6406 */;
 import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 6422 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 9327 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11304 */;
-import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 11324 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11670 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11305 */;
+import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 11325 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11671 */;
 import takeWhileDefault from "takeWhile" /* 17563 */;
 import ShopCategory from "ShopCategory" /* 17567 */;
 import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 17569 */;
@@ -301,7 +301,7 @@ function CollectiblesShopInternal(analyticsSource) {
       if (true !== isFetchingCategories) {
         const obj = PlatformUtils;
         if (false !== obj.isAndroid()) {
-          const getGoogleSkuIds = tmp4(11304).getGoogleSkuIds;
+          const getGoogleSkuIds = tmp4(11305).getGoogleSkuIds;
           const items = [];
           collectibles_CollectiblesUtils;
           HermesBuiltin.arraySpread(items, categories.values(), 0);

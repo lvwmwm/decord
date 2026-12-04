@@ -1,16 +1,16 @@
-// Module ID: 10057
-// Function ID: 10058
+// Module ID: 10058
+// Function ID: 10059
 // Name: launchFrame
-// Dependencies: [32, 5, 6994, 6995, 5727, 7745, 7743, 10058, 572, 6997, 7746, 7737, 10060, 10065, 7749, 2]
+// Dependencies: [32, 5, 6994, 6995, 5727, 7745, 7743, 10059, 572, 6997, 7746, 7737, 10061, 10066, 7749, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10057 (launchFrame)
+// Module 10058 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 6997 */;
 import createProxyTicket2 from "createProxyTicket" /* 7746 */;
 import leaveFrame from "leaveFrame" /* 7749 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10058 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10059 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 6994 */;

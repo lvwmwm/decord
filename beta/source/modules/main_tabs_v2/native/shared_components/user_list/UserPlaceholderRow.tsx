@@ -1,9 +1,9 @@
-// Module ID: 10497
-// Function ID: 10498
+// Module ID: 10498
+// Function ID: 10499
 // Name: UserPlaceholderRow
 // Dependencies: [19, 17, 5102, 21, 5101, 575, 1655, 504, 5311, 5314, 2]
 
-// Module 10497 (UserPlaceholderRow)
+// Module 10498 (UserPlaceholderRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;

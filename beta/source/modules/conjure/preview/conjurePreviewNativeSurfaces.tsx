@@ -1,10 +1,10 @@
-// Module ID: 14804
-// Function ID: 14805
+// Module ID: 14805
+// Function ID: 14806
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [6994, 1071, 14805, 11533, 11531, 7707, 2]
+// Dependencies: [6994, 1071, 14806, 11534, 11532, 7707, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 14804 (conjurePreviewNativeSurfaces)
+// Module 14805 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
 import RpcCommandInterception from "RpcCommandInterception" /* 7707 */;
 import FramesStore from "FramesStore" /* 6994 */;
@@ -96,7 +96,7 @@ function answerFor(cmd) {
                       return conjureDevicePermissionStatus;
                     })
           };
-          prop = tmp9(11533).CONJURE_DEVICE_PERMISSION_NAMES;
+          prop = tmp9(11534).CONJURE_DEVICE_PERMISSION_NAMES;
         }
         tmp8 = obj3;
       }

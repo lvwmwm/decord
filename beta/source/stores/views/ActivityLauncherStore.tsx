@@ -1,9 +1,9 @@
-// Module ID: 12023
-// Function ID: 12024
+// Module ID: 12024
+// Function ID: 12025
 // Name: ActivityLauncherStore
 // Dependencies: [7713, 7712, 1071, 4945, 572, 504, 2]
 
-// Module 12023 (ActivityLauncherStore)
+// Module 12024 (ActivityLauncherStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocalActivityStore from "LocalActivityStore" /* 7713 */;

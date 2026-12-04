@@ -1,7 +1,7 @@
 // Module ID: 16223
 // Function ID: 16224
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5102, 6434, 21, 5101, 575, 504, 6433, 4926, 6210, 1112, 16224, 9867, 9868, 6214, 2]
+// Dependencies: [19, 17, 5102, 6434, 21, 5101, 575, 504, 6433, 4926, 6210, 1112, 16224, 9868, 9869, 6214, 2]
 // Exports: default
 
 // Module 16223 (UserProfileDisplayNameStyleTileButton)
@@ -69,7 +69,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   if (!stateFromStores) {
     let STATIC;
     if (setting) {
-      STATIC = tmp2(9868).EffectDisplayType.ANIMATED;
+      STATIC = tmp2(9869).EffectDisplayType.ANIMATED;
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
@@ -77,5 +77,5 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }
-  STATIC = tmp2(9868).EffectDisplayType.STATIC;
+  STATIC = tmp2(9869).EffectDisplayType.STATIC;
 };

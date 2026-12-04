@@ -7,7 +7,7 @@
 // Module 64 (sizesDiffer)
 let size;
 
-let closure_0 = { width: "t", height: "formatToPlainString" };
+let closure_0 = { width: "hideActionSheet", height: "fill" };
 
 export default function sizesDiffer(arg0, arg1) {
   size = arg0 || closure_0;

@@ -1,7 +1,7 @@
 // Module ID: 19874
 // Function ID: 19875
 // Name: AddAvatarModalActionCreators
-// Dependencies: [19875, 1071, 1257, 7396, 6104, 1112, 12013, 6433, 6188, 19876, 2121, 13765, 2]
+// Dependencies: [19875, 1071, 1257, 7396, 6104, 1112, 12014, 6433, 6188, 19876, 2121, 13766, 2]
 // Exports: handlePressNext, openAddAvatarModal, showSkipAvatarModal
 
 // Module 19874 (AddAvatarModalActionCreators)
@@ -12,8 +12,8 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6433 */;
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7396 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12013 */;
-import NUFActionCreators from "NUFActionCreators" /* 13765 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12014 */;
+import NUFActionCreators from "NUFActionCreators" /* 13766 */;
 import AddAvatarModalConstants from "AddAvatarModalConstants" /* 19875 */;
 import size from "module_2" /* 2 */;
 

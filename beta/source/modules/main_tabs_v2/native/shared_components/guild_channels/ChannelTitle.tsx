@@ -1,7 +1,7 @@
 // Module ID: 19055
 // Function ID: 19056
 // Name: guild_channels/ChannelTitle
-// Dependencies: [19, 6226, 21, 5101, 575, 10702, 5692, 2]
+// Dependencies: [19, 6226, 21, 5101, 575, 10703, 5692, 2]
 
 // Module 19055 (guild_channels/ChannelTitle)
 import Fragment from "Fragment" /* 21 */;

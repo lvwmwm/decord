@@ -1,7 +1,7 @@
 // Module ID: 17429
 // Function ID: 17430
 // Name: SlayerStorefrontDevTools
-// Dependencies: [32, 5, 19, 17, 1388, 6418, 9162, 1071, 21, 5101, 575, 1286, 5676, 504, 9466, 1380, 11712, 9289, 6173, 6198, 7332, 6202, 2]
+// Dependencies: [32, 5, 19, 17, 1388, 6418, 9162, 1071, 21, 5101, 575, 1286, 5676, 504, 9466, 1380, 11713, 9289, 6173, 6198, 7332, 6202, 2]
 // Exports: default
 
 // Module 17429 (SlayerStorefrontDevTools)

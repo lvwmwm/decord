@@ -1,7 +1,7 @@
 // Module ID: 16181
 // Function ID: 16182
 // Name: UserProfileFrameEditButton
-// Dependencies: [32, 19, 17, 7615, 4947, 1082, 21, 575, 5101, 9619, 4934, 6433, 11678, 2114, 5315, 16182, 2121, 1112, 16155, 7105, 11228, 1187, 14534, 2]
+// Dependencies: [32, 19, 17, 7615, 4947, 1082, 21, 575, 5101, 9620, 4934, 6433, 11679, 2114, 5315, 16182, 2121, 1112, 16155, 7105, 11229, 1187, 14535, 2]
 // Exports: default
 
 // Module 16181 (UserProfileFrameEditButton)
@@ -56,9 +56,9 @@ export default function UserProfileFrameEditButton(arg0) {
   ({ pendingProfileFrame, guildId } = arg0);
   let userProfileFrame;
   const tmp = closure_11();
-  const useSelectedDismissibleContent = user(9619).useSelectedDismissibleContent;
+  const useSelectedDismissibleContent = user(9620).useSelectedDismissibleContent;
   const items = [];
-  user(9619);
+  user(9620);
   items[0] = user(4934).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE;
   const tmp5 = userProfileFrame(useSelectedDismissibleContent(items), 2);
   dependencyMap = tmp7;
@@ -82,8 +82,8 @@ export default function UserProfileFrameEditButton(arg0) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj);
   let skuId;
-  const useFetchCollectiblesProduct = tmp2(11678).useFetchCollectiblesProduct;
-  user(11678);
+  const useFetchCollectiblesProduct = tmp2(11679).useFetchCollectiblesProduct;
+  user(11679);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -144,10 +144,10 @@ export default function UserProfileFrameEditButton(arg0) {
     if (null != first2) {
       const obj7 = { style: tmp.previewContainer, children: null };
       ({ profileFrame: first2, previewWidth: COLLECTIBLES_PREVIEW_SIZE - 2 * guildId(575).space.PX_8, previewHeight: COLLECTIBLES_PREVIEW_SIZE - 2 * PX_4, profileBackgroundColor: guildId(575).colors.BACKGROUND_SURFACE_HIGH });
-      guildId(11228);
+      guildId(11229);
       tmp22Result = tmp22(View, obj7);
     } else {
-      const obj9 = { source: guildId(14534), style: tmp.noneIcon };
+      const obj9 = { source: guildId(14535), style: tmp.noneIcon };
       const Icon = tmp2(1187).Icon;
       tmp22Result = tmp22(Icon, obj9);
     }

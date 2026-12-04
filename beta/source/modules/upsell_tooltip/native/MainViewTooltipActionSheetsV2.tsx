@@ -1,7 +1,7 @@
 // Module ID: 19358
 // Function ID: 19359
 // Name: MainViewTooltipActionSheetsV2
-// Dependencies: [32, 19, 5316, 1232, 1071, 4947, 21, 19359, 2121, 19361, 19362, 19363, 17420, 19365, 17392, 19367, 19373, 19375, 19382, 19387, 13035, 19388, 19395, 19396, 19402, 19403, 4934, 4941, 1257, 4938, 11135, 5133, 4935, 19404, 504, 11134, 2]
+// Dependencies: [32, 19, 5316, 1232, 1071, 4947, 21, 19359, 2121, 19361, 19362, 19363, 17420, 19365, 17392, 19367, 19373, 19375, 19382, 19387, 13036, 19388, 19395, 19396, 19402, 19403, 4934, 4941, 1257, 4938, 11136, 5133, 4935, 19404, 504, 11135, 2]
 // Exports: default
 
 // Module 19358 (MainViewTooltipActionSheetsV2)
@@ -67,7 +67,7 @@ class PremiumMarketingMomentActionSheetImporter {
 }
 class CustomTypingIndicatorAnnounceActionSheetImporter {
   constructor() {
-    return asyncRequire(13035, dependencyMap.paths);
+    return asyncRequire(13036, dependencyMap.paths);
   }
 }
 function trackActionSheetImpression(actionSheetConfig) {
@@ -108,7 +108,7 @@ function TrackedDismissibleActionSheet(actionSheetConfig) {
       trackActionSheetImpression(actionSheetConfig);
     }
   }, items);
-  const DismissibleActionSheet = actionSheetConfig(11135).DismissibleActionSheet;
+  const DismissibleActionSheet = actionSheetConfig(11136).DismissibleActionSheet;
   const merged1 = Object.assign(merged);
   return <DismissibleActionSheet />;
 }
@@ -368,7 +368,7 @@ export default function MainViewTooltipActionSheetsV2() {
             }
       };
       str6 = obj5.newSnowflakeId;
-      const SelectedSnowflakeBoundDismissibleContent = tmp(11134).SelectedSnowflakeBoundDismissibleContent;
+      const SelectedSnowflakeBoundDismissibleContent = tmp(11135).SelectedSnowflakeBoundDismissibleContent;
       const tmp18 = jsx;
       if (str6 == null) {
         str6 = "";
@@ -376,7 +376,7 @@ export default function MainViewTooltipActionSheetsV2() {
       return tmp18(SelectedSnowflakeBoundDismissibleContent, obj6);
     } else if ("versioned" === str2) {
       let num = obj5.latestVersion;
-      const SelectedVersionedDismissibleContent = tmp(11134).SelectedVersionedDismissibleContent;
+      const SelectedVersionedDismissibleContent = tmp(11135).SelectedVersionedDismissibleContent;
       const tmp16 = jsx;
       if (num == null) {
         num = 0;
@@ -396,7 +396,7 @@ export default function MainViewTooltipActionSheetsV2() {
       };
       return tmp16(SelectedVersionedDismissibleContent, obj7);
     } else if ("time_recurring" === str2) {
-      const SelectedTimeRecurringDismissibleContent = tmp(11134).SelectedTimeRecurringDismissibleContent;
+      const SelectedTimeRecurringDismissibleContent = tmp(11135).SelectedTimeRecurringDismissibleContent;
       return <SelectedTimeRecurringDismissibleContent contentType={first.id} timeRecurringConfig={obj5.cooldownConfig} groupName={constants.MAIN_VIEW_TOOLTIPS} bypassAutoDismiss={first.id === tmp(4934).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET}>{function children(visibleContent) {
         let tmp3 = null;
         if (visibleContent.visibleContent === first.id) {
@@ -407,7 +407,7 @@ export default function MainViewTooltipActionSheetsV2() {
       }}</SelectedTimeRecurringDismissibleContent>;
     } else if ("single_use" === str2) {
       const items6 = [first.id];
-      return jsx(first(11134), {
+      return jsx(first(11135), {
         contentTypes: items6,
         groupName: constants.MAIN_VIEW_TOOLTIPS,
         children(visibleContent) {

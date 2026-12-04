@@ -1,7 +1,7 @@
 // Module ID: 20167
 // Function ID: 20168
 // Name: GuildSettingsRoles
-// Dependencies: [32, 19, 17, 5008, 502, 5722, 5007, 4972, 5033, 7544, 20168, 20169, 1071, 21, 5101, 575, 6880, 1257, 20170, 504, 17943, 8632, 1502, 5038, 6071, 20171, 20180, 20181, 6198, 1112, 6210, 13184, 5692, 20182, 5699, 20186, 7809, 13878, 1380, 20178, 7049, 7545, 7464, 8146, 1187, 8618, 18241, 5675, 2]
+// Dependencies: [32, 19, 17, 5008, 502, 5722, 5007, 4972, 5033, 7544, 20168, 20169, 1071, 21, 5101, 575, 6880, 1257, 20170, 504, 17943, 8632, 1502, 5038, 6071, 20171, 20180, 20181, 6198, 1112, 6210, 13185, 5692, 20182, 5699, 20186, 7809, 13879, 1380, 20178, 7049, 7545, 7464, 8146, 1187, 8618, 18241, 5675, 2]
 // Exports: default
 
 // Module 20167 (GuildSettingsRoles)
@@ -401,7 +401,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
         const PressableOpacity = tmp7(6210).PressableOpacity;
         intl2 = tmp7(1112).intl;
         const obj5 = { color: nativeDefault.colors.TEXT_LINK, size: "sm" };
-        const ArrowsUpDownIcon = tmp7(13184).ArrowsUpDownIcon;
+        const ArrowsUpDownIcon = tmp7(13185).ArrowsUpDownIcon;
         items2 = [closure_20(ArrowsUpDownIcon, obj5), ];
         const obj6 = { style: closure_1.reorderButtonText, variant: "body-sm/medium", color: "text-link", children: intl3.string(intl5.t["0dOFq+"]) };
         const Text = tmp7(5692).Text;

@@ -1,10 +1,10 @@
-// Module ID: 13666
-// Function ID: 13667
+// Module ID: 13667
+// Function ID: 13668
 // Name: useUserProfileMutuals
 // Dependencies: [32, 19, 8381, 6222, 6221, 504, 12, 8682, 2]
 // Exports: default
 
-// Module 13666 (useUserProfileMutuals)
+// Module 13667 (useUserProfileMutuals)
 import _mod12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
 import reactDefault from "react" /* 8682 */;

@@ -1,11 +1,11 @@
-// Module ID: 13402
-// Function ID: 13403
+// Module ID: 13403
+// Function ID: 13404
 // Name: GuildInvitesDisabledUtils
-// Dependencies: [10654, 5033, 1071, 504, 2]
+// Dependencies: [10655, 5033, 1071, 504, 2]
 // Exports: useInvitesDisabled, useInvitesDisabledPermission, useShouldShowInvitesDisabledNotif
 
-// Module 13402 (GuildInvitesDisabledUtils)
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10654 */;
+// Module 13403 (GuildInvitesDisabledUtils)
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10655 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

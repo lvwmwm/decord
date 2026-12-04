@@ -1,16 +1,16 @@
-// Module ID: 15078
-// Function ID: 15079
+// Module ID: 15079
+// Function ID: 15080
 // Name: useAddProfileWidget
-// Dependencies: [19, 502, 6195, 1071, 9494, 14636, 6440, 5315, 5277, 2]
+// Dependencies: [19, 502, 6195, 1071, 9495, 14637, 6440, 5315, 5277, 2]
 // Exports: default
 
-// Module 15078 (useAddProfileWidget)
+// Module 15079 (useAddProfileWidget)
 import Constants2 from "Constants" /* 1071 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
-import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 9494 */;
-import WidgetUtils from "WidgetUtils" /* 14636 */;
+import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 9495 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 6195 */;

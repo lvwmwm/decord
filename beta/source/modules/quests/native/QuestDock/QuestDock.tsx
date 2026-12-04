@@ -1,7 +1,7 @@
 // Module ID: 16844
 // Function ID: 16845
 // Name: QuestDock
-// Dependencies: [5, 32, 109, 19, 17, 1388, 16751, 6929, 16753, 1071, 1082, 21, 5101, 575, 1380, 16787, 16750, 16754, 16757, 16843, 16758, 5331, 1655, 8678, 9953, 1630, 16759, 5665, 16845, 5702, 16752, 5703, 6164, 16846, 1112, 16847, 16848, 16849, 5667, 9951, 6932, 16850, 5869, 5874, 6936, 8451, 504, 9952, 5162, 9967, 16851, 16747, 9962, 1257, 16852, 16853, 16863, 16864, 16867, 13908, 16872, 16877, 16878, 16880, 16881, 16882, 16884, 16885, 7367, 16887, 2]
+// Dependencies: [5, 32, 109, 19, 17, 1388, 16751, 6929, 16753, 1071, 1082, 21, 5101, 575, 1380, 16787, 16750, 16754, 16757, 16843, 16758, 5331, 1655, 8678, 9954, 1630, 16759, 5665, 16845, 5702, 16752, 5703, 6164, 16846, 1112, 16847, 16848, 16849, 5667, 9952, 6932, 16850, 5869, 5874, 6936, 8451, 504, 9953, 5162, 9968, 16851, 16747, 9963, 1257, 16852, 16853, 16863, 16864, 16867, 13909, 16872, 16877, 16878, 16880, 16881, 16882, 16884, 16885, 7367, 16887, 2]
 
 // Module 16844 (QuestDock)
 import get_initialized from "get initialized" /* 504 */;
@@ -15,10 +15,10 @@ import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
 import MetricEvents from "MetricEvents" /* 5874 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import AdCreativeType from "AdCreativeType" /* 6936 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9951 */;
-import QuestActionCreators from "QuestActionCreators" /* 9953 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9967 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13908 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9952 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9968 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13909 */;
 import QuestDockGestureContext from "QuestDockGestureContext" /* 16754 */;
 import QuestBarExpandRateV1Experiment from "QuestBarExpandRateV1Experiment" /* 16851 */;
 import QuestDockBountyHeaderDefault from "QuestDockBountyHeader" /* 16877 */;
@@ -957,7 +957,7 @@ function QuestDockQuestContentWithAssets(quest) {
     str2 = "generic";
   }
   const orbCount = quest.orbCount;
-  let obj = quest(9951);
+  let obj = quest(9952);
   const onImpression = obj.useQuestBarImpressionSurvey(quest);
   let obj2 = quest(16750);
   const questDockAppThemedBackgroundColor = obj2.useQuestDockAppThemedBackgroundColor();
@@ -976,8 +976,8 @@ function QuestDockQuestContentWithAssets(quest) {
   }
   let url = questGameLogotypeAssetUrl;
   if ("advertiser" === str) {
-    const tmpResult = quest(9962);
-    url = tmpResult.getQuestAsset(quest, tmp(9962).QuestAssetType.GAME_TILE, ThemeTypes.DARK).url;
+    const tmpResult = quest(9963);
+    url = tmpResult.getQuestAsset(quest, tmp(9963).QuestAssetType.GAME_TILE, ThemeTypes.DARK).url;
   }
   const obj5 = { quest, children: closure_24(tmp11, obj6) };
   obj6 = {

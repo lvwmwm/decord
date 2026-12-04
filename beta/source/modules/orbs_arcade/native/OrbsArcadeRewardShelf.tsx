@@ -1,7 +1,7 @@
 // Module ID: 16737
 // Function ID: 16738
 // Name: OrbsArcadeRewardShelf
-// Dependencies: [19, 17, 2190, 16701, 21, 575, 5101, 5705, 504, 11633, 9478, 5692, 1112, 16702, 16717, 16720, 16703, 11295, 9191, 16738, 16729, 16719, 671, 16711, 16712, 5656, 13391, 2]
+// Dependencies: [19, 17, 2190, 16701, 21, 575, 5101, 5705, 504, 11634, 9479, 5692, 1112, 16702, 16717, 16720, 16703, 11296, 9191, 16738, 16729, 16719, 671, 16711, 16712, 5656, 13392, 2]
 // Exports: default
 
 // Module 16737 (OrbsArcadeRewardShelf)
@@ -40,7 +40,7 @@ let obj4;
 let size;
 let tmp2;
 let unpackModuleId;
-const NitroCoinSpotIllustration = tmp2(11295);
+const NitroCoinSpotIllustration = tmp2(11296);
 function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   let intl;
   let items2;
@@ -59,7 +59,7 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   const obj2 = { children: items2 };
   const obj3 = {
     "aria-label": memo,
-    shape: rewards(9478).CutoutShape.Circle,
+    shape: rewards(9479).CutoutShape.Circle,
     size: v50,
     gap: 2,
     depthX: 0.28,
@@ -68,7 +68,7 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
       return closure_1_9(OrbsArcadePileReward, obj, reward.id);
     })
   };
-  const Pile = rewards(11633).Pile;
+  const Pile = rewards(11634).Pile;
   items2 = [closure_9(Pile, obj3), ];
   const obj4 = { style: tmp.rewardShelfCopy, children: items3 };
   const obj5 = { variant: "heading-xs/semibold", color: "text-default", children: intl.string(rewards(1112).t.DCCcdz) };

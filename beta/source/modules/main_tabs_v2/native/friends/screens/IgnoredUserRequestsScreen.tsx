@@ -1,7 +1,7 @@
 // Module ID: 19189
 // Function ID: 19190
 // Name: IgnoredUserRequestsScreen
-// Dependencies: [19, 5043, 1388, 9002, 1071, 21, 6437, 6438, 504, 19187, 6191, 11413, 2]
+// Dependencies: [19, 5043, 1388, 9002, 1071, 21, 6437, 6438, 504, 19187, 6191, 11414, 2]
 // Exports: default
 
 // Module 19189 (IgnoredUserRequestsScreen)

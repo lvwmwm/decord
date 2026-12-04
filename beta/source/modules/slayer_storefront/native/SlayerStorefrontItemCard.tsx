@@ -1,10 +1,10 @@
-// Module ID: 11231
-// Function ID: 11232
+// Module ID: 11232
+// Function ID: 11233
 // Name: SlayerStorefrontItemCard
-// Dependencies: [19, 17, 21, 5101, 575, 7646, 11232, 6379, 5788, 5656, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 7646, 11233, 6379, 5788, 5656, 2]
 // Exports: default
 
-// Module 11231 (SlayerStorefrontItemCard)
+// Module 11232 (SlayerStorefrontItemCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef6379 from "module_6379" /* 6379 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7646 */;

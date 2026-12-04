@@ -1,7 +1,7 @@
 // Module ID: 19790
 // Function ID: 19791
 // Name: ExplicitMediaManager
-// Dependencies: [8360, 502, 7010, 4950, 6449, 5004, 5134, 15253, 6846, 1071, 1081, 8995, 8869, 8872, 8874, 572, 10139, 5869, 5874, 19791, 19792, 11, 6451, 5981, 7533, 2]
+// Dependencies: [8360, 502, 7010, 4950, 6449, 5004, 5134, 15254, 6846, 1071, 1081, 8995, 8869, 8872, 8874, 572, 10140, 5869, 5874, 19791, 19792, 11, 6451, 5981, 7533, 2]
 
 // Module 19790 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -15,7 +15,7 @@ import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8869 */;
 import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8872 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8874 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8995 */;
-import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 10139 */;
+import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 10140 */;
 import uniqWithDefault from "uniqWith" /* 19792 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
@@ -23,7 +23,7 @@ import ChannelStore from "ChannelStore" /* 4950 */;
 import MessageStore from "MessageStore" /* 6449 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
-import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15253 */;
+import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15254 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
@@ -310,7 +310,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
       }
     }, 800 * Math.random());
   } else if (0 !== found1.length) {
-    let obj2 = found1(10139);
+    let obj2 = found1(10140);
     if (tmp) {
       let result = obj2.sendMultiChannelMessagesForScanning(found1);
     } else {

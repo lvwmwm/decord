@@ -1,10 +1,10 @@
-// Module ID: 10466
-// Function ID: 10467
+// Module ID: 10467
+// Function ID: 10468
 // Name: useGuildIdsToFetchSoundsFor
 // Dependencies: [19, 4972, 6981, 563, 2]
 // Exports: getGuildIdsToFetchSoundsFor, useGuildIdsToFetchSoundsFor
 
-// Module 10466 (useGuildIdsToFetchSoundsFor)
+// Module 10467 (useGuildIdsToFetchSoundsFor)
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import SoundboardStore from "SoundboardStore" /* 6981 */;

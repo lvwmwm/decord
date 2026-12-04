@@ -1,10 +1,10 @@
-// Module ID: 11430
-// Function ID: 11431
+// Module ID: 11431
+// Function ID: 11432
 // Name: ActivityStatusText
 // Dependencies: [19, 21, 5101, 5692, 2]
 // Exports: default
 
-// Module 11430 (ActivityStatusText)
+// Module 11431 (ActivityStatusText)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import react from "react" /* 19 */;

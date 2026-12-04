@@ -1,10 +1,10 @@
-// Module ID: 10383
-// Function ID: 10384
+// Module ID: 10384
+// Function ID: 10385
 // Name: useStageChannelGridParticipants
-// Dependencies: [32, 19, 6991, 6870, 504, 6920, 6913, 12, 6919, 10384, 2]
+// Dependencies: [32, 19, 6991, 6870, 504, 6920, 6913, 12, 6919, 10385, 2]
 // Exports: useStageChannelParticipantsList, useStageChannelParticipantsListThrottled, useThrottleDurationForChannel, useThrottledStageAudience
 
-// Module 10383 (useStageChannelGridParticipants)
+// Module 10384 (useStageChannelGridParticipants)
 import _mod12 from "module_12" /* 12 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6913 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6919 */;

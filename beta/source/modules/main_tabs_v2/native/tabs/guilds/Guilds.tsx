@@ -1,7 +1,7 @@
 // Module ID: 17812
 // Function ID: 17813
 // Name: guilds/Guilds
-// Dependencies: [32, 19, 5907, 9487, 1071, 21, 5280, 9, 5283, 5277, 5278, 572, 1107, 17813, 5273, 9952, 17814, 5162, 16757, 17815, 18222, 18265, 16844, 17797, 2]
+// Dependencies: [32, 19, 5907, 9488, 1071, 21, 5280, 9, 5283, 5277, 5278, 572, 1107, 17813, 5273, 9953, 17814, 5162, 16757, 17815, 18222, 18265, 16844, 17797, 2]
 
 // Module 17812 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
@@ -11,7 +11,7 @@ import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
 import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5283 */;
-import MainTabsConstants from "MainTabsConstants" /* 9487 */;
+import MainTabsConstants from "MainTabsConstants" /* 9488 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function GuildsOnly() {
   const trackTabPerformance = obj.useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
   const tmp4 = first;
   const tmp5 = first(5273)();
-  let obj2 = enabled(9952);
+  let obj2 = enabled(9953);
   const isEligibleForQuests = obj2.getIsEligibleForQuests();
   const GuildsRenderExperiment = enabled(17814).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;

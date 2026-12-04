@@ -1,9 +1,9 @@
-// Module ID: 13278
-// Function ID: 13279
+// Module ID: 13279
+// Function ID: 13280
 // Name: VoiceMessageButton
-// Dependencies: [5, 32, 19, 17, 5316, 8401, 4950, 8175, 13025, 13026, 1071, 5106, 7930, 21, 5277, 8508, 13279, 1655, 13029, 12049, 1496, 12598, 8183, 8185, 8303, 10123, 12281, 1107, 5783, 1112, 7021, 5278, 7931, 5782, 1708, 8623, 5361, 13281, 13259, 10718, 10563, 2]
+// Dependencies: [5, 32, 19, 17, 5316, 8401, 4950, 8175, 13026, 13027, 1071, 5106, 7930, 21, 5277, 8508, 13280, 1655, 13030, 12050, 1496, 12599, 8183, 8185, 8303, 10124, 12282, 1107, 5783, 1112, 7021, 5278, 7931, 5782, 1708, 8623, 5361, 13282, 13260, 10719, 10564, 2]
 
-// Module 13278 (VoiceMessageButton)
+// Module 13279 (VoiceMessageButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
@@ -13,7 +13,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import isChannelFocused from "isChannelFocused" /* 7021 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13279 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13280 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -21,8 +21,8 @@ import ActionSheetStore from "ActionSheetStore" /* 5316 */;
 import PendingReplyStore from "PendingReplyStore" /* 8401 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import DraftStore from "DraftStore" /* 8175 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13025 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13026 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13026 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13027 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -82,7 +82,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let c14;
   let tmp = disabled;
   let tmp2 = dependencyMap;
-  let obj = disabled(13029);
+  let obj = disabled(13030);
   const isMobileRTCV2Enabled = obj.useIsMobileRTCV2Enabled("VoiceMessageButton");
   let tmp4 = state((voiceMessageAnimationState) => voiceMessageAnimationState.voiceMessageAnimationState);
   dependencyMap = tmp4;
@@ -111,7 +111,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let closure_8 = react.useRef(AppState.currentState);
   let closure_9 = react.useRef(null);
   const tmp12 = channelId;
-  const tmp13 = channelId(12049)();
+  const tmp13 = channelId(12050)();
   const width = channelId(1496)().width;
   const tmp14 = sharedValue;
   const useCallback = react.useCallback;
@@ -805,15 +805,15 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
     VoiceMessageButtonTsx4.__initData = tmp20;
     return onFinalize(VoiceMessageButtonTsx4);
   }, items12);
-  const tooltipTargetRef = tmp12(13281)().tooltipTargetRef;
+  const tooltipTargetRef = tmp12(13282)().tooltipTargetRef;
   let obj6 = { gesture: memo, children: tmp35(tmp12Result2, obj7) };
   const GestureDetector = tmp(5361).GestureDetector;
   obj7 = { ref: tooltipTargetRef, IconComponent: MicrophoneIcon, active: false, accessibilityLabel: intl2.string(tmp(1112).t.lwy6aX), accessibilityActions, onAccessibilityAction, disabled };
-  tmp12Result2 = tmp12(13259);
+  tmp12Result2 = tmp12(13260);
   if (isMobileRTCV2Enabled) {
-    MicrophoneIcon = tmp(10718).WaveformIcon;
+    MicrophoneIcon = tmp(10719).WaveformIcon;
   } else {
-    MicrophoneIcon = tmp(10563).MicrophoneIcon;
+    MicrophoneIcon = tmp(10564).MicrophoneIcon;
   }
   intl2 = tmp(1112).intl;
   return jsx(GestureDetector, obj6);

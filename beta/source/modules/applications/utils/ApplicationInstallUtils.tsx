@@ -1,14 +1,14 @@
-// Module ID: 10158
-// Function ID: 10159
+// Module ID: 10159
+// Function ID: 10160
 // Name: ApplicationInstallUtils
-// Dependencies: [10106, 7131, 7003, 5716, 2]
+// Dependencies: [10107, 7131, 7003, 5716, 2]
 // Exports: canInstallApplication, hasInstallConfiguration, isAppUserInstallable, isKnownConjureApplication, shouldInstallApplicationOnDemand
 
-// Module 10158 (ApplicationInstallUtils)
+// Module 10159 (ApplicationInstallUtils)
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5716 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 7003 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10106 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10107 */;
 import size from "module_2" /* 2 */;
 
 const f97590 = (oauth2_install_params) => {

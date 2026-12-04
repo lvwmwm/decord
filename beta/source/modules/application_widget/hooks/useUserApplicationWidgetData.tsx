@@ -1,13 +1,13 @@
 // Module ID: 18522
 // Function ID: 18523
 // Name: useUserApplicationWidgetData
-// Dependencies: [32, 19, 2166, 14731, 6221, 11542, 14733, 504, 7573, 14732, 6367, 6232, 2]
+// Dependencies: [32, 19, 2166, 14732, 6221, 11543, 14734, 504, 7573, 14733, 6367, 6232, 2]
 // Exports: default
 
 // Module 18522 (useUserApplicationWidgetData)
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 11542 */;
-import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 14731 */;
-import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 14733 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 11543 */;
+import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 14732 */;
+import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 14734 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

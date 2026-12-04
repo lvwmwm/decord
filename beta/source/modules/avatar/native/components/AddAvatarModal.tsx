@@ -1,7 +1,7 @@
 // Module ID: 19876
 // Function ID: 19877
 // Name: AddAvatarModal
-// Dependencies: [5, 32, 19, 17, 6434, 1071, 21, 5101, 575, 5655, 6880, 1630, 504, 16100, 19877, 9560, 9570, 8195, 12013, 6433, 5692, 1112, 19886, 1187, 5699, 19874, 1265, 7809, 7249, 7413, 2]
+// Dependencies: [5, 32, 19, 17, 6434, 1071, 21, 5101, 575, 5655, 6880, 1630, 504, 16100, 19877, 9561, 9571, 8195, 12014, 6433, 5692, 1112, 19886, 1187, 5699, 19874, 1265, 7809, 7249, 7413, 2]
 
 // Module 19876 (AddAvatarModal)
 import react_native from "react-native" /* 17 */;
@@ -12,8 +12,8 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import Navigator from "Navigator" /* 7413 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9560 */;
-import VideoBackground from "VideoBackground" /* 9570 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9561 */;
+import VideoBackground from "VideoBackground" /* 9571 */;
 import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16100 */;
 import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19874 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -158,7 +158,7 @@ function AddAvatarScreen() {
     pendingImage = stateFromStores;
   }
   let imageUri;
-  const memoizedImageSource = tmp9(9570).memoizedImageSource;
+  const memoizedImageSource = tmp9(9571).memoizedImageSource;
   VideoBackground;
   if (pendingImage != null) {
     imageUri = pendingImage.imageUri;

@@ -1,7 +1,7 @@
 // Module ID: 6927
 // Function ID: 6928
 // Name: AutocompleteUtils
-// Dependencies: [32, 6928, 6941, 6981, 6984, 6985, 6989, 5035, 4954, 5008, 1407, 4950, 7043, 5031, 5013, 5007, 4972, 6449, 5033, 6072, 5043, 5004, 5134, 1388, 6418, 1071, 7044, 4957, 3, 7045, 4964, 5726, 7046, 2154, 5157, 7047, 6838, 12, 2162, 1256, 7048, 5038, 5717, 1112, 11, 9271, 4926, 7638, 12096, 14836, 4931, 10891, 10465, 7145, 14837, 2]
+// Dependencies: [32, 6928, 6941, 6981, 6984, 6985, 6989, 5035, 4954, 5008, 1407, 4950, 7043, 5031, 5013, 5007, 4972, 6449, 5033, 6072, 5043, 5004, 5134, 1388, 6418, 1071, 7044, 4957, 3, 7045, 4964, 5726, 7046, 2154, 5157, 7047, 6838, 12, 2162, 1256, 7048, 5038, 5717, 1112, 11, 9271, 4926, 7638, 12097, 14837, 4931, 10892, 10466, 7145, 14838, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
 // Module 6927 (AutocompleteUtils)
@@ -26,8 +26,8 @@ import sortByMatchScoreDefault from "sortByMatchScore" /* 7047 */;
 import GuildUtilsDefault from "GuildUtils" /* 7048 */;
 import isSoundValidDefault from "isSoundValid" /* 7145 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7638 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12096 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14836 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12097 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14837 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import InAppNavigationRecord from "InAppNavigationRecord" /* 6928 */;
 import EmojiStore from "EmojiStore" /* 6941 */;

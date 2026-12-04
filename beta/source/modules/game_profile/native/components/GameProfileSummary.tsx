@@ -1,13 +1,13 @@
-// Module ID: 14249
-// Function ID: 14250
+// Module ID: 14250
+// Function ID: 14251
 // Name: GameProfileSummary
-// Dependencies: [32, 19, 17, 21, 5101, 14250, 10009, 5707, 14251, 8812, 1112, 5692, 10037, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 14251, 10010, 5707, 14252, 8812, 1112, 5692, 10038, 2]
 // Exports: default
 
-// Module 14249 (GameProfileSummary)
+// Module 14250 (GameProfileSummary)
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 10009 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 14251 */;
+import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 10010 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 14252 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

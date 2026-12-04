@@ -1,7 +1,7 @@
 // Module ID: 18209
 // Function ID: 18210
 // Name: GuildsBarItemEmptyNUX
-// Dependencies: [19, 17, 5134, 18143, 1071, 9487, 21, 5101, 575, 8659, 5665, 504, 1655, 5702, 17822, 18156, 1112, 5788, 8859, 18155, 7113, 18167, 5692, 2]
+// Dependencies: [19, 17, 5134, 18143, 1071, 9488, 21, 5101, 575, 8659, 5665, 504, 1655, 5702, 17822, 18156, 1112, 5788, 8859, 18155, 7113, 18167, 5692, 2]
 
 // Module 18209 (GuildsBarItemEmptyNUX)
 import nativeDefault from "native" /* 575 */;
@@ -11,7 +11,7 @@ import FastImageDefault from "FastImage" /* 5788 */;
 import NativeViewDefault from "NativeView" /* 7113 */;
 import transitionToGuild from "transitionToGuild" /* 8659 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8859 */;
-import MainTabsConstants from "MainTabsConstants" /* 9487 */;
+import MainTabsConstants from "MainTabsConstants" /* 9488 */;
 import usePressabilityDefault from "usePressability" /* 18156 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

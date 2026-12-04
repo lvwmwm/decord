@@ -1,7 +1,7 @@
 // Module ID: 18638
 // Function ID: 18639
 // Name: ConjurePrivateLinkSection
-// Dependencies: [5, 32, 19, 17, 21, 5101, 575, 18639, 18640, 18641, 7725, 5783, 1112, 4284, 14143, 5315, 18642, 2121, 6106, 6110, 7596, 5782, 8749, 6198, 6202, 6213, 5810, 18643, 5797, 12938, 5692, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5101, 575, 18639, 18640, 18641, 7725, 5783, 1112, 4284, 14144, 5315, 18642, 2121, 6106, 6110, 7596, 5782, 8749, 6198, 6202, 6213, 5810, 18643, 5797, 12939, 5692, 2]
 // Exports: default
 
 // Module 18638 (ConjurePrivateLinkSection)
@@ -342,7 +342,7 @@ export default function ConjurePrivateLinkSection(project) {
     items7 = [tmp21(TableRow3, obj9), ];
     const obj11 = { icon: callback1(TableRowIcon4, obj12), label: intl6.string(tmp2(1112).t.RDE0Sc), onPress: callback5 };
     const TableRow4 = tmp2(6202).TableRow;
-    obj12 = { IconComponent: tmp2(12938).ShareIcon };
+    obj12 = { IconComponent: tmp2(12939).ShareIcon };
     TableRowIcon4 = tmp2(6213).TableRowIcon;
     intl6 = tmp2(1112).intl;
     items7[1] = callback1(TableRow4, obj11);
@@ -353,7 +353,7 @@ export default function ConjurePrivateLinkSection(project) {
   if (isOwner) {
     const obj13 = { icon: callback1(TableRowIcon5, obj14), variant: "danger", label: intl7.string(value(4284).oq0hBy), disabled: tmp9, onPress: callback3 };
     const TableRow5 = tmp2(6202).TableRow;
-    obj14 = { IconComponent: tmp2(14143).RefreshIcon, variant: "danger" };
+    obj14 = { IconComponent: tmp2(14144).RefreshIcon, variant: "danger" };
     TableRowIcon5 = tmp2(6213).TableRowIcon;
     intl7 = tmp2(1112).intl;
     tmp21Result = tmp21(TableRow5, obj13);

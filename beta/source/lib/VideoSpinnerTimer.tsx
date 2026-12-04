@@ -1,9 +1,9 @@
-// Module ID: 10204
-// Function ID: 10205
+// Module ID: 10205
+// Function ID: 10206
 // Name: VideoSpinnerTimer
 // Dependencies: [502, 4950, 6039, 5909, 5749, 1071, 3, 5885, 1257, 2]
 
-// Module 10204 (VideoSpinnerTimer)
+// Module 10205 (VideoSpinnerTimer)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;

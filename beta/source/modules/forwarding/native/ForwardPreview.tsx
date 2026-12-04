@@ -1,10 +1,10 @@
-// Module ID: 14176
-// Function ID: 14177
+// Module ID: 14177
+// Function ID: 14178
 // Name: ForwardPreview
-// Dependencies: [19, 17, 21, 5101, 575, 5310, 8896, 8282, 9138, 14177, 6477, 12, 14178, 1112, 13587, 10005, 7211, 9676, 5788, 1495, 9478, 5692, 14179, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5310, 8896, 8282, 9138, 14178, 6477, 12, 14179, 1112, 13588, 10006, 7211, 9677, 5788, 1495, 9479, 5692, 14180, 2]
 // Exports: ForwardPreview
 
-// Module 14176 (ForwardPreview)
+// Module 14177 (ForwardPreview)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,11 +16,11 @@ import FastImageDefault from "FastImage" /* 5788 */;
 import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6477 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8896 */;
 import ChatItemDefault from "ChatItem" /* 9138 */;
-import ClipView from "ClipView" /* 9478 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 10005 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14177 */;
-import MosaicMediaType from "MosaicMediaType" /* 14178 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14179 */;
+import ClipView from "ClipView" /* 9479 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 10006 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14178 */;
+import MosaicMediaType from "MosaicMediaType" /* 14179 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14180 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -149,7 +149,7 @@ export function ForwardPreview(message) {
         const intl4 = tmp2(1112).intl;
         const obj3 = { image_count: num, video_count: num2 };
         formatToPlainStringResult = intl4.formatToPlainString(tmp2(1112).t.Lr0Top, obj3);
-        AttachmentIcon = tmp2(13587).ImagesIcon;
+        AttachmentIcon = tmp2(13588).ImagesIcon;
       }
       if (num2 > 0) {
         if (attachments.length === num2) {
@@ -205,7 +205,7 @@ export function ForwardPreview(message) {
       const intl3 = tmp2(1112).intl;
       const obj12 = { count: num2 };
       formatToPlainStringResult = intl3.formatToPlainString(tmp2(1112).t.SJ6pPX, obj12);
-      AttachmentIcon = tmp2(10005).CirclePlayIcon;
+      AttachmentIcon = tmp2(10006).CirclePlayIcon;
     } else if (num > 0) {
       let ImagesIcon;
       const intl2 = tmp2(1112).intl;
@@ -214,7 +214,7 @@ export function ForwardPreview(message) {
       if (1 === num) {
         ImagesIcon = tmp2(7211).ImageIcon;
       } else {
-        ImagesIcon = tmp2(13587).ImagesIcon;
+        ImagesIcon = tmp2(13588).ImagesIcon;
       }
       AttachmentIcon = ImagesIcon;
       formatToPlainStringResult = formatToPlainStringResult1;
@@ -222,7 +222,7 @@ export function ForwardPreview(message) {
       const intl = tmp2(1112).intl;
       const obj14 = { count: attachments.length };
       formatToPlainStringResult = intl.formatToPlainString(tmp2(1112).t["89ihS8"], obj14);
-      AttachmentIcon = tmp2(9676).AttachmentIcon;
+      AttachmentIcon = tmp2(9677).AttachmentIcon;
     }
   } else {
     tmp6 = null;

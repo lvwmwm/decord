@@ -1,7 +1,7 @@
 // Module ID: 19037
 // Function ID: 19038
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8364, 4950, 13367, 9077, 19038, 9076, 1071, 4957, 13353, 13384, 1381, 5782, 1112, 7870, 5780, 1502, 13473, 19039, 13356, 9098, 9116, 1107, 6907, 8862, 7905, 6184, 8508, 2121, 6891, 14770, 7139, 7183, 7089, 1098, 13380, 2]
+// Dependencies: [5, 19, 8364, 4950, 13368, 9077, 19038, 9076, 1071, 4957, 13354, 13385, 1381, 5782, 1112, 7870, 5780, 1502, 13474, 19039, 13357, 9098, 9116, 1107, 6907, 8862, 7905, 6184, 8508, 2121, 6891, 14771, 7139, 7183, 7089, 1098, 13381, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
 // Module 19037 (useOnPressSearchItem)
@@ -12,15 +12,15 @@ import ToastUtils from "ToastUtils" /* 5782 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7870 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import TrackingConstants from "TrackingConstants" /* 9076 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13353 */;
-import TrackingDefault from "Tracking" /* 13380 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13384 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13354 */;
+import TrackingDefault from "Tracking" /* 13381 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
 import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19038 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import SearchQueryStore from "SearchQueryStore" /* 13367 */;
+import SearchQueryStore from "SearchQueryStore" /* 13368 */;
 import SearchConstants from "SearchConstants" /* 9077 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

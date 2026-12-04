@@ -1,7 +1,7 @@
 // Module ID: 9466
 // Function ID: 9467
 // Name: SocialLayerStorefrontActionCreators
-// Dependencies: [5, 9370, 7648, 1071, 1088, 572, 7646, 9371, 1286, 2154, 559, 2]
+// Dependencies: [5, 9370, 7648, 1071, 1088, 572, 7646, 9371, 9467, 1286, 2154, 559, 2]
 // Exports: fetchSocialLayerSKUPurchaseEligibility, fetchSocialLayerStorefront, fetchSocialLayerStorefrontAnnouncement, fetchSocialLayerStorefrontById, fetchSocialLayerStorefrontConfig, fetchSocialLayerStorefrontEntries, fetchSocialLayerStorefrontForApplication, fetchSocialLayerStorefrontLaunchAnnouncement, fetchSocialLayerStorefrontSku, fetchSocialLayerStorefrontSkuForApplication, setSocialLayerStorefrontState
 
 // Module 9466 (SocialLayerStorefrontActionCreators)
@@ -98,12 +98,15 @@ let obj = function _fetchSocialLayerStorefront2() {
             if (null != promotion_id_override) {
               query.promotion_id_override = promotion_id_override;
             }
+            if (true === closure_133_1(closure_133_2[8])().withGoogleSkuIds) {
+              query.with_google_sku_ids = true;
+            }
             result1 = "guild" === guildOrApplicationId.type && null == applicationId;
             if (result1) {
               const obj19 = closure_133_0(closure_133_2[7]);
               result1 = obj19.isAnyApplicationInTestMode();
             }
-            const HTTP = closure_133_0(closure_133_2[8]).HTTP;
+            const HTTP = closure_133_0(closure_133_2[9]).HTTP;
             const request = { url, query, rejectWithError: true, retries: 3 };
             c8 = 3;
             c9 = 1;
@@ -216,7 +219,7 @@ obj = function _fetchSocialLayerStorefrontSkuWithUrl2() {
       if (tmp41) {
         query.with_google_sku_ids = true;
       }
-      const obj10 = closure_132_0(closure_132_2[9]);
+      const obj10 = closure_132_0(closure_132_2[10]);
       if (!obj10.isNullOrEmpty(countryCode)) {
         query.country_code = countryCode;
       }
@@ -227,7 +230,7 @@ obj = function _fetchSocialLayerStorefrontSkuWithUrl2() {
       if (null != promotion_id_override) {
         query.promotion_id_override = promotion_id_override;
       }
-      const HTTP = closure_132_0(closure_132_2[8]).HTTP;
+      const HTTP = closure_132_0(closure_132_2[9]).HTTP;
       const request = { url, query, rejectWithError: true };
       await HTTP.get(request);
       if (2 === c7) {
@@ -721,7 +724,7 @@ obj = function _fetchSocialLayerStorefrontConfig() {
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            const HTTP = closure_130_0(closure_130_2[8]).HTTP;
+            const HTTP = closure_130_0(closure_130_2[9]).HTTP;
             const obj7 = { url: closure_130_6.SOCIAL_LAYER_STOREFRONT_CONFIG, rejectWithError: true, retries: 3 };
             c4 = 3;
             c5 = 1;

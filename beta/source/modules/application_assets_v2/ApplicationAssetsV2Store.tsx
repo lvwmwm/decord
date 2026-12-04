@@ -1,12 +1,12 @@
-// Module ID: 14730
-// Function ID: 14731
+// Module ID: 14731
+// Function ID: 14732
 // Name: ApplicationAssetsV2Store
-// Dependencies: [11542, 12, 504, 572, 2]
+// Dependencies: [11543, 12, 504, 572, 2]
 
-// Module 14730 (ApplicationAssetsV2Store)
+// Module 14731 (ApplicationAssetsV2Store)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11542 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11543 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

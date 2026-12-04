@@ -1,7 +1,7 @@
 // Module ID: 19462
 // Function ID: 19463
 // Name: ExternalPipViewVideo
-// Dependencies: [32, 19, 17, 4950, 1388, 21, 5101, 575, 5805, 5692, 1112, 504, 7002, 19463, 5656, 1187, 6026, 6010, 5665, 19464, 10210, 19465, 2]
+// Dependencies: [32, 19, 17, 4950, 1388, 21, 5101, 575, 5805, 5692, 1112, 504, 7002, 19463, 5656, 1187, 6026, 6010, 5665, 19464, 10211, 19465, 2]
 
 // Module 19462 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
@@ -180,7 +180,7 @@ function ExternalPipViewVideoStream(streamId) {
       obj.updateVideoSize(tmp, size, 1);
     }
   }, items4);
-  const children = [closure_11(first(10210), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
+  const children = [closure_11(first(10211), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
   let tmp16Result = null;
   const tmp14 = closure_12;
   const tmp15 = closure_13;

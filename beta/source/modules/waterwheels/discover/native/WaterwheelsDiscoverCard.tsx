@@ -1,7 +1,7 @@
 // Module ID: 18099
 // Function ID: 18100
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 2142, 4972, 1071, 21, 575, 5101, 4964, 504, 18100, 5707, 8990, 5788, 5692, 8793, 7616, 1112, 2675, 5699, 18089, 11504, 5656, 8856, 18101, 6217, 14369, 17819, 7814, 18088, 18087, 2]
+// Dependencies: [32, 19, 17, 2142, 4972, 1071, 21, 575, 5101, 4964, 504, 18100, 5707, 8990, 5788, 5692, 8793, 7616, 1112, 2675, 5699, 18089, 11505, 5656, 8856, 18101, 6217, 14370, 17819, 7814, 18088, 18087, 2]
 // Exports: default
 
 // Module 18099 (WaterwheelsDiscoverCard)
@@ -364,7 +364,7 @@ function ServerRowCard(server) {
     const obj7 = { icon: unpackModuleId(ServerIcon, obj8), text: intl3.string(_modDef2675["2iP+h2"]) };
     obj8 = { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false };
     const tmp17 = WaterwheelsSectionLabelDefault;
-    ServerIcon = tmp9(11504).ServerIcon;
+    ServerIcon = tmp9(11505).ServerIcon;
     intl3 = tmp9(1112).intl;
     tmp14 = unpackModuleId(tmp17, obj7);
   }
@@ -636,7 +636,7 @@ function GamePoster(game) {
   const tmp8 = closure_5;
   if (null != game.l30Rank) {
     const obj7 = { style: tmp.posterRank, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_11(Badge, obj8) };
-    obj8 = { type: obj9, variant: "inverted", icon: game(14369).FireIcon };
+    obj8 = { type: obj9, variant: "inverted", icon: game(14370).FireIcon };
     obj9 = { text: intl3.formatToPlainString(game(1112).t.UA6RoE, obj10) };
     Badge = tmp2(6217).Badge;
     intl3 = tmp2(1112).intl;

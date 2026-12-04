@@ -1,7 +1,7 @@
 // Module ID: 17575
 // Function ID: 17576
 // Name: HeroBlockOrbsArcadeHeader
-// Dependencies: [32, 19, 17, 5102, 9949, 1071, 21, 575, 9962, 17576, 5101, 9948, 6934, 8004, 5665, 671, 5098, 504, 16668, 1503, 5707, 8938, 5788, 17577, 5656, 5692, 1112, 5699, 5310, 5108, 5162, 2]
+// Dependencies: [32, 19, 17, 5102, 9950, 1071, 21, 575, 9963, 17576, 5101, 9949, 6934, 8004, 5665, 671, 5098, 504, 16668, 1503, 5707, 8938, 5788, 17577, 5656, 5692, 1112, 5699, 5310, 5108, 5162, 2]
 // Exports: default
 
 // Module 17575 (HeroBlockOrbsArcadeHeader)
@@ -13,8 +13,8 @@ import useThemeDefault from "useTheme" /* 5310 */;
 import useToken from "useToken" /* 5665 */;
 import QuestContent from "QuestContent" /* 6934 */;
 import inlineStyles from "inlineStyles" /* 8004 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9949 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9950 */;
 import _modDef17576 from "module_17576" /* 17576 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -22,7 +22,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import AssetUtils from "AssetUtils" /* 9962 */;
+import AssetUtils from "AssetUtils" /* 9963 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 

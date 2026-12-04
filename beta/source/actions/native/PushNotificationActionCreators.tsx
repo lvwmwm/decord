@@ -1,10 +1,10 @@
-// Module ID: 13451
-// Function ID: 13452
+// Module ID: 13452
+// Function ID: 13453
 // Name: PushNotificationActionCreators
-// Dependencies: [5, 13452, 502, 1071, 13453, 6900, 3, 1097, 1286, 1243, 13455, 510, 6193, 1380, 1265, 1256, 572, 2]
+// Dependencies: [5, 13453, 502, 1071, 13454, 6900, 3, 1097, 1286, 1243, 13456, 510, 6193, 1380, 1265, 1256, 572, 2]
 // Exports: setPushNotificationPermissionEligibleForPrompt, setPushPermissionReactivationSeen, setPushPermissionState, updateNotificationAuthorizationStatus
 
-// Module 13451 (PushNotificationActionCreators)
+// Module 13452 (PushNotificationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,9 +13,9 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
-import Constants2 from "Constants" /* 13453 */;
+import Constants2 from "Constants" /* 13454 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13452 */;
+import MultiAccountStore from "MultiAccountStore" /* 13453 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 6900 */;

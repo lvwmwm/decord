@@ -1,10 +1,10 @@
-// Module ID: 10568
-// Function ID: 10569
+// Module ID: 10569
+// Function ID: 10570
 // Name: coercePlatformTypeToConsoleType
 // Dependencies: [7825, 1071, 2]
 // Exports: coerceConsoleTypeToPlatformType, coercePlatformTypeToConsoleType
 
-// Module 10568 (coercePlatformTypeToConsoleType)
+// Module 10569 (coercePlatformTypeToConsoleType)
 import Constants from "Constants" /* 1071 */;
 import GameConsoleConstants from "GameConsoleConstants" /* 7825 */;
 import size from "module_2" /* 2 */;

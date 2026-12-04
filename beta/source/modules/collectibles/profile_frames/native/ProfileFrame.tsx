@@ -1,19 +1,19 @@
-// Module ID: 9563
-// Function ID: 9564
+// Module ID: 9564
+// Function ID: 9565
 // Name: ProfileFrame
-// Dependencies: [19, 17, 9550, 9564, 21, 1655, 5101, 9565, 5788, 5311, 9562, 9567, 2]
+// Dependencies: [19, 17, 9551, 9565, 21, 1655, 5101, 9566, 5788, 5311, 9563, 9568, 2]
 // Exports: default
 
-// Module 9563 (ProfileFrame)
+// Module 9564 (ProfileFrame)
 import Fragment from "Fragment" /* 21 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9550 */;
-import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9567 */;
+import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9551 */;
+import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9568 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 9564 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 9565 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -142,7 +142,7 @@ function LiveProfileFrame(frame) {
   c9 = undefined;
   c10 = undefined;
   const tmp = c10();
-  let obj = frame(9565);
+  let obj = frame(9566);
   const settled = obj.usePreloadLayerImages({ frame, containerWidth, profileThemeType, filterLayer }).settled;
   const items = [frame.layers, frameOrder, profileThemeType, filterLayer];
   const memo = profileThemeType.useMemo(() => {
@@ -177,11 +177,11 @@ function LiveProfileFrame(frame) {
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
       if (settled) {
-        ({ overflowTop: c8, overflowBottom: c9, overflowHorizontal: c10 } = containerWidth(9562)(frame, containerWidth));
+        ({ overflowTop: c8, overflowBottom: c9, overflowHorizontal: c10 } = containerWidth(9563)(frame, containerWidth));
         const items2 = [tmp.container, ];
         const obj4 = { opacity: sharedValue };
         items2[1] = obj4;
-        containerWidth(9562)(frame, containerWidth);
+        containerWidth(9563)(frame, containerWidth);
         const View = containerWidth(1655).View;
         return <View style={items2}>{memo.map((layer) => <ProfileFrameLayer key={arg0.id} skuId={frame.skuId} layer={arg0} overflowTop={c8} overflowBottom={c9} overflowHorizontal={c10} containerWidth={containerWidth} containerHeight={dependencyMap} />)}</View>;
       }

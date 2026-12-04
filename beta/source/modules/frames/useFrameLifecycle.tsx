@@ -1,7 +1,7 @@
 // Module ID: 18999
 // Function ID: 19000
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 6995, 10055, 19000, 19001, 7029, 2152, 5742, 2]
+// Dependencies: [32, 5, 19, 6995, 10056, 19000, 19001, 7029, 2152, 5742, 2]
 // Exports: default
 
 // Module 18999 (useFrameLifecycle)

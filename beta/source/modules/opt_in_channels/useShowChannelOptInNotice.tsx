@@ -1,10 +1,10 @@
-// Module ID: 11977
-// Function ID: 11978
+// Module ID: 11978
+// Function ID: 11979
 // Name: useShowChannelOptInNotice
 // Dependencies: [6225, 1071, 4957, 7033, 504, 7638, 2]
 // Exports: default
 
-// Module 11977 (useShowChannelOptInNotice)
+// Module 11978 (useShowChannelOptInNotice)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 4957 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;

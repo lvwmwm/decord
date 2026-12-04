@@ -1,7 +1,7 @@
 // Module ID: 18056
 // Function ID: 18057
 // Name: ChannelListLegendList
-// Dependencies: [19, 21, 18057, 1655, 1708, 7486, 11637, 2]
+// Dependencies: [19, 21, 18057, 1655, 1708, 7486, 11638, 2]
 
 // Module 18056 (ChannelListLegendList)
 import FastList from "FastList" /* 7486 */;

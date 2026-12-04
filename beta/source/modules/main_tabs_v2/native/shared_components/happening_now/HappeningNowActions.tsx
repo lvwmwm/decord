@@ -1,7 +1,7 @@
 // Module ID: 17892
 // Function ID: 17893
 // Name: HappeningNowActions
-// Dependencies: [19, 17, 5031, 4972, 5004, 16980, 1071, 21, 5101, 575, 1257, 8588, 17893, 1112, 8632, 17894, 10487, 17895, 13322, 13878, 16981, 5788, 5692, 2]
+// Dependencies: [19, 17, 5031, 4972, 5004, 16980, 1071, 21, 5101, 575, 1257, 8588, 17893, 1112, 8632, 17894, 10488, 17895, 13323, 13879, 16981, 5788, 5692, 2]
 // Exports: HappeningNowCardCreateChannel, HappeningNowCardCustomizeGuild, HappeningNowCardInvite, HappeningNowStudentHubAddServer
 
 // Module 17892 (HappeningNowActions)
@@ -12,9 +12,9 @@ import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 8588 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13322 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13878 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13323 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13879 */;
 import HappeningNowCardDefault from "HappeningNowCard" /* 16981 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 17893 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 17894 */;

@@ -1,7 +1,7 @@
 // Module ID: 16679
 // Function ID: 16680
 // Name: UserSettingsAppearanceThemeUtils
-// Dependencies: [1239, 1192, 1195, 1071, 1390, 1242, 1196, 16680, 13009, 6076, 1240, 5161, 16681, 1257, 2]
+// Dependencies: [1239, 1192, 1195, 1071, 1390, 1242, 1196, 16680, 13010, 6076, 1240, 5161, 16681, 1257, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme, getSyncedModeThemeIndex, getUserThemeIndex, handleSaveSyncedModeTheme, handleSaveTheme, trackClientThemeUpdated
 
 // Module 16679 (UserSettingsAppearanceThemeUtils)
@@ -13,7 +13,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5161 */;
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 6076 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13009 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13010 */;
 import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16680 */;
 import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 16681 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;

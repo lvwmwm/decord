@@ -1,10 +1,10 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13291
+// Function ID: 13292
 // Name: JumpToPresentButton
-// Dependencies: [19, 17, 9148, 5907, 6449, 21, 5101, 575, 1380, 5665, 504, 10329, 1112, 13291, 13292, 13293, 2]
+// Dependencies: [19, 17, 9148, 5907, 6449, 21, 5101, 575, 1380, 5665, 504, 10330, 1112, 13292, 13293, 13294, 2]
 // Exports: default
 
-// Module 13290 (JumpToPresentButton)
+// Module 13291 (JumpToPresentButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -75,9 +75,9 @@ export default function JumpToPresentButton(channelId) {
     }
     return tmp;
   });
-  const obj2 = channelId(10329);
+  const obj2 = channelId(10330);
   const isVoicePanelMounted = obj2.useIsVoicePanelMounted(channelId);
-  const obj3 = channelId(10329);
+  const obj3 = channelId(10330);
   const isVoicePanelOpen = obj3.useIsVoicePanelOpen(channelId);
   const items1 = [MessageStore];
   const obj4 = channelId(504);
@@ -101,11 +101,11 @@ export default function JumpToPresentButton(channelId) {
   }
   const items3 = [tmp.container, tmp10];
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13292), onPress: onJumpToPresent };
-    const tmp16 = screenIndex(13291);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13293), onPress: onJumpToPresent };
+    const tmp16 = screenIndex(13292);
     tmp12Result = tmp12(tmp16, obj6);
   } else {
-    tmp12Result = tmp12(tmp3(13293).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = tmp12(tmp3(13294).MemoedVoicePanelDismissChatButton, {});
   }
   return <tmp13 style={items3}>{tmp12Result}</tmp13>;
 };

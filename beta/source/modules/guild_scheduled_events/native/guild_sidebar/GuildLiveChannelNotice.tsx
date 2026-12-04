@@ -1,7 +1,7 @@
 // Module ID: 17982
 // Function ID: 17983
 // Name: GuildLiveChannelNotice
-// Dependencies: [19, 17, 6870, 4955, 6871, 5033, 5912, 4956, 1082, 21, 575, 1187, 7125, 10713, 7236, 6182, 1380, 5705, 5101, 5692, 13584, 10702, 6891, 2020, 8508, 7892, 5310, 9072, 5699, 5108, 5717, 504, 1112, 7154, 8667, 8539, 8563, 8672, 6919, 6913, 6869, 8522, 7221, 17981, 11465, 6203, 2]
+// Dependencies: [19, 17, 6870, 4955, 6871, 5033, 5912, 4956, 1082, 21, 575, 1187, 7125, 10714, 7236, 6182, 1380, 5705, 5101, 5692, 13585, 10703, 6891, 2020, 8508, 7892, 5310, 9072, 5699, 5108, 5717, 504, 1112, 7154, 8667, 8539, 8563, 8672, 6919, 6913, 6869, 8522, 7221, 17981, 11466, 6203, 2]
 // Exports: getScaledLiveChannelNoticeHeight
 
 // Module 17982 (GuildLiveChannelNotice)
@@ -21,8 +21,8 @@ import EntityUtils from "EntityUtils" /* 8539 */;
 import LocationIcon from "LocationIcon" /* 8563 */;
 import CalendarIcon from "CalendarIcon" /* 8667 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 8672 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10713 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10714 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
 import react from "react" /* 19 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6870 */;
 import StageInstanceStore from "StageInstanceStore" /* 4955 */;
@@ -123,8 +123,8 @@ function UserSummaryRow(arg0) {
       items2 = [, ];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       let obj4 = { size: "custom", style: obj5.makeSizeStyle(14) };
-      const HeadphonesIcon = max(13584).HeadphonesIcon;
-      obj5 = max(10702);
+      const HeadphonesIcon = max(13585).HeadphonesIcon;
+      obj5 = max(10703);
       items3 = [tmp8(HeadphonesIcon, obj4), ];
       let obj6 = { variant: "body-xs/semibold", style: { marginLeft: 4 }, maxFontSizeMultiplier: 1, children: audienceCount };
       items3[1] = closure_13(max(5692).Text, obj6);

@@ -1,10 +1,10 @@
 // Module ID: 16033
 // Function ID: 16034
 // Name: voiceSettingsEventHandlers
-// Dependencies: [16034, 10279, 2]
+// Dependencies: [16034, 10280, 2]
 
 // Module 16033 (voiceSettingsEventHandlers)
-import NativeRPCHelpers from "NativeRPCHelpers" /* 10279 */;
+import NativeRPCHelpers from "NativeRPCHelpers" /* 10280 */;
 import VoiceSettingsEventsFactory from "VoiceSettingsEventsFactory" /* 16034 */;
 import size from "module_2" /* 2 */;
 

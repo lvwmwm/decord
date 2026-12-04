@@ -1,9 +1,9 @@
-// Module ID: 13307
-// Function ID: 13308
+// Module ID: 13308
+// Function ID: 13309
 // Name: VocalChannelJoinButton
-// Dependencies: [19, 17, 5033, 5749, 1071, 21, 5101, 575, 1380, 9072, 5310, 5108, 10071, 563, 6919, 6913, 6869, 13308, 5692, 1112, 5699, 7221, 7225, 2]
+// Dependencies: [19, 17, 5033, 5749, 1071, 21, 5101, 575, 1380, 9072, 5310, 5108, 10072, 563, 6919, 6913, 6869, 13309, 5692, 1112, 5699, 7221, 7225, 2]
 
-// Module 13307 (VocalChannelJoinButton)
+// Module 13308 (VocalChannelJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -69,7 +69,7 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
   const tmp3 = voiceStates(5310)();
   const obj = channel(5108);
   const tmp5 = closure_11(tmp2, obj.isThemeLight(tmp3));
-  const obj2 = channel(10071);
+  const obj2 = channel(10072);
   const isConnectedToVoiceChannel = obj2.useIsConnectedToVoiceChannel(channel);
   const items = [PermissionStore];
   const obj3 = channel(563);
@@ -92,9 +92,9 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
     }
     return null != found;
   }, items2);
-  const tmp4Result3 = channel(13308);
+  const tmp4Result3 = channel(13309);
   const connectedUserLimit = tmp4Result3.useConnectedUserLimit({ channel, video: tmp14 });
-  const tmp4Result4 = channel(13308);
+  const tmp4Result4 = channel(13309);
   let connectedUserLimitFormatted = tmp4Result4.useConnectedUserLimitFormatted({ channel, video: tmp14, userCount: sum });
   let tmp19 = null;
   const tmp17 = !stateFromStores && !isConnectedToVoiceChannel && null != connectedUserLimitFormatted && sum > 0 && sum >= connectedUserLimit / 2 + 1;

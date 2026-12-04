@@ -1,10 +1,10 @@
-// Module ID: 11528
-// Function ID: 11529
+// Module ID: 11529
+// Function ID: 11530
 // Name: useConjurePublishAction
-// Dependencies: [5, 19, 2166, 6221, 4950, 5031, 4972, 5033, 6992, 7764, 1071, 6993, 7660, 7750, 11529, 7029, 7785, 7725, 11530, 1112, 4284, 11545, 11546, 11540, 572, 6192, 11536, 2121, 11551, 7772, 11538, 504, 11544, 11552, 2]
+// Dependencies: [5, 19, 2166, 6221, 4950, 5031, 4972, 5033, 6992, 7764, 1071, 6993, 7660, 7750, 11530, 7029, 7785, 7725, 11531, 1112, 4284, 11546, 11547, 11541, 572, 6192, 11537, 2121, 11552, 7772, 11539, 504, 11545, 11553, 2]
 // Exports: default, isConjureLiveNameOutdated, publishGuildId
 
-// Module 11528 (useConjurePublishAction)
+// Module 11529 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserActionCreators from "UserActionCreators" /* 6192 */;
@@ -12,8 +12,8 @@ import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7029 */;
 import ConjureUtils from "ConjureUtils" /* 7660 */;
 import conjureAppInServer from "conjureAppInServer" /* 7750 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11544 */;
-import conjurePublishAction2 from "conjurePublishAction" /* 11551 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11545 */;
+import conjurePublishAction2 from "conjurePublishAction" /* 11552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

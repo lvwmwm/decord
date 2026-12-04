@@ -1,7 +1,7 @@
 // Module ID: 2175
 // Function ID: 2176
 // Name: PremiumUtils
-// Dependencies: [32, 19, 2172, 1388, 2176, 2177, 2179, 2180, 1071, 1390, 2188, 1082, 3, 4914, 2186, 2110, 38, 1112, 2931, 3711, 2170, 4923, 5776, 6383, 2187, 13981, 1088, 504, 12004, 9750, 9880, 2]
+// Dependencies: [32, 19, 2172, 1388, 2176, 2177, 2179, 2180, 1071, 1390, 2188, 1082, 3, 4914, 2186, 2110, 38, 1112, 2931, 3711, 2170, 4923, 5776, 6383, 2187, 13982, 1088, 504, 12005, 9751, 9881, 2]
 // Exports: calculateYearlyPlanDollarSavingsAmount, calculateYearlyPlanMonthlyRateAmount, castPremiumSubscriptionAsSkuId, coerceExistingItemsToNewItemInterval, experimentalGetPrice, extendDateWithUnconsumedFractionalPremium, formatInterval, formatIntervalDuration, formatPriceString, formatSubscriptionPlanRate, formatTrialCtaIntervalDurationFromTrialOffer, formatTrialOfferIntervalDuration, getBillingInformationString, getBillingReviewSubheader, getCountryPrices, getDaysRemainingUntilSubscriptionCurrentPeriodEnds, getDaysSincePremium, getDiscountIntervalString, getDisplayNameFromSku, getExternalPlanDisplayName, getExternalSubscriptionMethodUrl, getFormattedPlanPriceFromInvoice, getFormattedRateForPlan, getFractionalPremiumUnitsHours, getFractionalPremiumUnitsHoursFromSkuIds, getGuildBoostPlanItem, getInterval, getIntervalForInvoice, getIntervalString, getIntervalStringAsNoun, getItemsFromNewAdditionalPlans, getItemsWithUpsertedPremiumGuildPlan, getItemsWithUpsertedPremiumPlanId, getItemsWithoutPremiumPlanItem, getOfferNoticeThreshold, getPlanDescriptionFromInvoice, getPlanIdForPremiumType, getPlanIdFromInvoice, getPremiumBranding, getPremiumGuildHeaderDescription, getPremiumPlanItem, getPremiumPlanOptions, getPremiumSkuIdForSubscription, getPremiumType, getPremiumTypeDisplayName, getPremiumTypeFromPlanId, getPremiumTypeFromSubscription, getSavingsPercent, getStatusFromInvoice, getSubscriptionWithNewPlansTotalServerPrice, getSwitchingPlansDisabledMessage, getTierDisplayNameByPlanId, getUnactivatedFractionalPremiumDurationString, hasPremiumSubscriptionToDisplay, isBaseSubscriptionCanceled, isBoostOnlySubscription, isDiscountOffer, isNewUser, isNitroLockedState, isPremiumBaseSubscriptionPlan, isPremiumEligible, isPremiumGroupSubscriptionPlan, isPremiumGuildSubscriptionPlan, isPremiumSubscriptionPlan, isPrepaidPaymentSource, isSubscriptionPrepaidPaymentSource, isSubscriptionStatusFailedPayment, isSwitchingPlansDisabled, isTrialOffer, subscriptionHasPremiumGuildPlan, useHasPremiumSubscriptionToDisplay, useHasTier2Premium, usePlanSelectPriceState, withContextPlanPrices
 
 // Module 2175 (PremiumUtils)
@@ -20,10 +20,10 @@ import _modDef3711 from "module_3711" /* 3711 */;
 import BillingUtils from "BillingUtils" /* 4914 */;
 import openURLDefault from "openURL" /* 5776 */;
 import PriceUtils from "PriceUtils" /* 6383 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9750 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 9880 */;
-import CheckoutError from "CheckoutError" /* 12004 */;
-import useFPDurationLeft from "useFPDurationLeft" /* 13981 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9751 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 9881 */;
+import CheckoutError from "CheckoutError" /* 12005 */;
+import useFPDurationLeft from "useFPDurationLeft" /* 13982 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;

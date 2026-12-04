@@ -1,10 +1,10 @@
-// Module ID: 10114
-// Function ID: 10115
+// Module ID: 10115
+// Function ID: 10116
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 4950, 5033, 1388, 7131, 1071, 10115, 5015, 5106, 5753, 1112, 10116, 2119, 4926, 10118, 9698, 7686, 10119, 1092, 10120, 8303, 8403, 7049, 5157, 1088, 10140, 2170, 7905, 38, 7663, 10141, 2]
+// Dependencies: [5, 4950, 5033, 1388, 7131, 1071, 10116, 5015, 5106, 5753, 1112, 10117, 2119, 4926, 10119, 9699, 7686, 10120, 1092, 10121, 8303, 8403, 7049, 5157, 1088, 10141, 2170, 7905, 38, 7663, 10142, 2]
 // Exports: getBuiltInCommands
 
-// Module 10114 (ApplicationCommandBuiltIns)
+// Module 10115 (ApplicationCommandBuiltIns)
 import Server from "Server" /* 2119 */;
 import UserSettings from "UserSettings" /* 4926 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5015 */;
@@ -14,14 +14,14 @@ import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */
 import DiceRollActionCreators from "DiceRollActionCreators" /* 7663 */;
 import ThreadHooks from "ThreadHooks" /* 7686 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10116 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10118 */;
+import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10117 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10119 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import DiceRollConstants from "DiceRollConstants" /* 10115 */;
+import DiceRollConstants from "DiceRollConstants" /* 10116 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 12270
-// Function ID: 12271
+// Module ID: 12271
+// Function ID: 12272
 // Name: LongPressMessageActionSheet
-// Dependencies: [32, 19, 8288, 12271, 11785, 5044, 502, 4972, 5033, 5106, 1071, 21, 6437, 6438, 6071, 12269, 12272, 12273, 504, 7686, 12274, 12275, 4926, 7684, 12276, 6453, 1406, 12277, 8886, 12278, 7606, 12279, 7604, 1627, 12321, 12322, 1112, 10744, 5801, 5808, 5797, 9682, 12326, 9058, 7197, 11801, 10816, 12328, 9762, 7218, 11556, 12330, 12332, 12334, 11793, 5810, 12336, 7195, 7214, 5803, 11140, 11979, 9849, 11721, 3033, 7205, 10830, 10832, 12338, 6461, 8869, 12297, 12227, 2]
+// Dependencies: [32, 19, 8288, 12272, 11786, 5044, 502, 4972, 5033, 5106, 1071, 21, 6437, 6438, 6071, 12270, 12273, 12274, 504, 7686, 12275, 12276, 4926, 7684, 12277, 6453, 1406, 12278, 8886, 12279, 7606, 12280, 7604, 1627, 12322, 12323, 1112, 10745, 5801, 5808, 5797, 9683, 12327, 9058, 7197, 11802, 10817, 12329, 9763, 7218, 11557, 12331, 12333, 12335, 11794, 5810, 12337, 7195, 7214, 5803, 11141, 11980, 9850, 11722, 3033, 7205, 10831, 10833, 12339, 6461, 8869, 12298, 12228, 2]
 // Exports: default
 
-// Module 12270 (LongPressMessageActionSheet)
+// Module 12271 (LongPressMessageActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
@@ -13,15 +13,15 @@ import MessageConstants from "MessageConstants" /* 5106 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 6437 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12269 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12279 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12321 */;
-import EmojiRowDefault from "EmojiRow" /* 12322 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12270 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12280 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12322 */;
+import EmojiRowDefault from "EmojiRow" /* 12323 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8288 */;
-import ReportToModStore from "ReportToModStore" /* 12271 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11785 */;
+import ReportToModStore from "ReportToModStore" /* 12272 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11786 */;
 import AuthenticationStore_mod from "AuthenticationStore" /* 502 */;
 import GuildStore_mod from "GuildStore" /* 4972 */;
 import PermissionStore from "PermissionStore" /* 5033 */;

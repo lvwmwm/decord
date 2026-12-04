@@ -1,7 +1,7 @@
 // Module ID: 15380
 // Function ID: 15381
 // Name: openGuildActionSheet
-// Dependencies: [1071, 4975, 1257, 9643, 5315, 15381, 2121, 15449, 15455, 2]
+// Dependencies: [1071, 4975, 1257, 9644, 5315, 15381, 2121, 15449, 15455, 2]
 // Exports: default
 
 // Module 15380 (openGuildActionSheet)
@@ -9,7 +9,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 9643 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 9644 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

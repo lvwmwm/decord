@@ -1,7 +1,7 @@
 // Module ID: 17041
 // Function ID: 17042
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 17042, 16292, 4934, 16291, 4931, 12029, 1112, 4286, 17043, 13031, 17045, 2]
+// Dependencies: [19, 1071, 21, 17042, 16292, 4934, 16291, 4931, 12030, 1112, 4286, 17043, 13032, 17045, 2]
 
 // Module 17041 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
@@ -10,13 +10,13 @@ import intl2 from "intl" /* 1112 */;
 import _modDef4286 from "module_4286" /* 4286 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
 import dismissible_content from "dismissible_content" /* 4934 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 13031 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 13032 */;
 import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16291 */;
 import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17042 */;
 import ChatDotsIcon from "ChatDotsIcon" /* 17043 */;
 import react from "react" /* 19 */;
 import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16292 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

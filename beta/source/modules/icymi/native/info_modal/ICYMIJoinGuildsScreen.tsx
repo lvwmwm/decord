@@ -1,7 +1,7 @@
 // Module ID: 18405
 // Function ID: 18406
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5102, 4972, 18404, 1071, 21, 18375, 575, 7110, 11504, 1655, 5311, 7469, 504, 1414, 9478, 5788, 6210, 5692, 5699, 7583, 1112, 1630, 15901, 8981, 5783, 6188, 18390, 7540, 2]
+// Dependencies: [5, 32, 19, 17, 5102, 4972, 18404, 1071, 21, 18375, 575, 7110, 11505, 1655, 5311, 7469, 504, 1414, 9479, 5788, 6210, 5692, 5699, 7583, 1112, 1630, 15901, 8981, 5783, 6188, 18390, 7540, 2]
 // Exports: default
 
 // Module 18405 (ICYMIJoinGuildsScreen)
@@ -10,8 +10,8 @@ import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import GuildIcon from "GuildIcon" /* 7110 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import ClipViewDefault from "ClipView" /* 9478 */;
-import ServerIcon2 from "ServerIcon" /* 11504 */;
+import ClipViewDefault from "ClipView" /* 9479 */;
+import ServerIcon2 from "ServerIcon" /* 11505 */;
 import ICYMIAnalytics2 from "ICYMIAnalytics" /* 15901 */;
 import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -182,7 +182,7 @@ function CutoutGuildBanner(guild) {
   }
   const obj3 = { style: tmp.bannerImage, children: items3 };
   const obj4 = { cutouts: items1, children: tmp11Result };
-  size = { shape: guild(9478).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(9479).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items1 = [size];
   const tmp13 = ClipViewDefault;
   const tmp9 = closure_13;

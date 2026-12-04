@@ -1,7 +1,7 @@
 // Module ID: 16566
 // Function ID: 16567
 // Name: QuestHomeSetting
-// Dependencies: [32, 19, 9949, 6929, 21, 5101, 575, 1502, 5016, 7405, 16567, 16586, 2]
+// Dependencies: [32, 19, 9950, 6929, 21, 5101, 575, 1502, 5016, 7405, 16567, 16586, 2]
 // Exports: default
 
 // Module 16566 (QuestHomeSetting)
@@ -13,7 +13,7 @@ import useQuestHomeHeaderDefault from "useQuestHomeHeader" /* 16567 */;
 import QuestHomeDefault from "QuestHome" /* 16586 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9949 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9950 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

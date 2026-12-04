@@ -1,7 +1,7 @@
 // Module ID: 19359
 // Function ID: 19360
 // Name: AppIconsCoachmark
-// Dependencies: [19, 17, 1388, 4947, 21, 5101, 575, 504, 2175, 5315, 5329, 5788, 19360, 1187, 9693, 5692, 1112, 5699, 13967, 2]
+// Dependencies: [19, 17, 1388, 4947, 21, 5101, 575, 504, 2175, 5315, 5329, 5788, 19360, 1187, 9694, 5692, 1112, 5699, 13968, 2]
 // Exports: default
 
 // Module 19359 (AppIconsCoachmark)
@@ -11,8 +11,8 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9693 */;
-import AppIconUtils from "AppIconUtils" /* 13967 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9694 */;
+import AppIconUtils from "AppIconUtils" /* 13968 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 19360 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;

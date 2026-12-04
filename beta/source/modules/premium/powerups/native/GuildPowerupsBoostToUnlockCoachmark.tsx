@@ -1,11 +1,11 @@
 // Module ID: 17963
 // Function ID: 17964
 // Name: GuildPowerupsBoostToUnlockCoachmark
-// Dependencies: [19, 13549, 17964, 2]
+// Dependencies: [19, 13550, 17964, 2]
 // Exports: default
 
 // Module 17963 (GuildPowerupsBoostToUnlockCoachmark)
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13549 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13550 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

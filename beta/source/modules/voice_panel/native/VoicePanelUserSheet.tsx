@@ -1,7 +1,7 @@
 // Module ID: 19576
 // Function ID: 19577
 // Name: VoicePanelUserSheet
-// Dependencies: [19, 17, 4950, 5043, 1388, 1071, 21, 5101, 575, 6437, 6438, 14933, 6439, 504, 12975, 4926, 14932, 6191, 1112, 14943, 7905, 1655, 9125, 7803, 6865, 15007, 19575, 11232, 5329, 1187, 5788, 5692, 14956, 15010, 2]
+// Dependencies: [19, 17, 4950, 5043, 1388, 1071, 21, 5101, 575, 6437, 6438, 14934, 6439, 504, 12976, 4926, 14933, 6191, 1112, 14944, 7905, 1655, 9125, 7803, 6865, 15008, 19575, 11233, 5329, 1187, 5788, 5692, 14957, 15011, 2]
 // Exports: default
 
 // Module 19576 (VoicePanelUserSheet)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import UserProfileActivity from "UserProfileActivity" /* 14956 */;
+import UserProfileActivity from "UserProfileActivity" /* 14957 */;
 import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -200,7 +200,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj5 = channelId(6865);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(15007)(userId).live;
+  const live = userId(15008)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores.useEffect(() => {
@@ -217,7 +217,7 @@ export default function VoicePanelUserSheet(userId) {
         let tmp11Result;
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const tmp2Result = channelId(11232);
+          const tmp2Result = channelId(11233);
           cachedSourceFromURI = tmp2Result.getCachedSourceFromURI(avatarURL);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
@@ -256,7 +256,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_10(userId(15010), obj12);
+        items6[2] = closure_10(userId(15011), obj12);
         return closure_10(BottomSheet, obj9);
       }
     }

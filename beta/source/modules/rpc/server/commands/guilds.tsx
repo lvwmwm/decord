@@ -1,7 +1,7 @@
 // Module ID: 15961
 // Function ID: 15962
 // Name: guilds
-// Dependencies: [4968, 5013, 5007, 4972, 5855, 1071, 15939, 5839, 7705, 7702, 10280, 2]
+// Dependencies: [4968, 5013, 5007, 4972, 5855, 1071, 15939, 5839, 7705, 7702, 10281, 2]
 
 // Module 15961 (guilds)
 import GuildRecord from "GuildRecord" /* 4968 */;
@@ -9,7 +9,7 @@ import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
 import Constants2 from "Constants" /* 5855 */;
 import RPCErrorDefault from "RPCError" /* 7702 */;
 import botScopedAccess from "botScopedAccess" /* 7705 */;
-import RPCHelpers from "RPCHelpers" /* 10280 */;
+import RPCHelpers from "RPCHelpers" /* 10281 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildRoleStore from "GuildRoleStore" /* 5007 */;
 import GuildStore from "GuildStore" /* 4972 */;

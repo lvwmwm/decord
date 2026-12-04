@@ -1,10 +1,10 @@
-// Module ID: 12056
-// Function ID: 12057
+// Module ID: 12057
+// Function ID: 12058
 // Name: socialLayerStorefrontEmbedPrice
 // Dependencies: [19, 502, 6418, 1071, 9162, 504, 2187, 9289, 2]
 // Exports: getSocialLayerStorefrontEmbedPrice, useFetchSocialLayerStorefrontEmbedPrices
 
-// Module 12056 (socialLayerStorefrontEmbedPrice)
+// Module 12057 (socialLayerStorefrontEmbedPrice)
 import Constants from "Constants" /* 1071 */;
 import IAPStoreDefault from "IAPStore" /* 9162 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 9289 */;

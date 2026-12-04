@@ -1,7 +1,7 @@
 // Module ID: 19983
 // Function ID: 19984
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 4944, 1071, 21, 5101, 575, 7601, 1112, 6897, 1630, 7255, 6168, 6192, 6174, 1265, 5692, 5699, 12605, 8684, 2]
+// Dependencies: [5, 32, 19, 17, 4944, 1071, 21, 5101, 575, 7601, 1112, 6897, 1630, 7255, 6168, 6192, 6174, 1265, 5692, 5699, 12606, 8684, 2]
 // Exports: default
 
 // Module 19983 (NewTermsModal)
@@ -12,7 +12,7 @@ import useTrackImpressionDefault from "useTrackImpression" /* 6174 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7601 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8684 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12605 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12606 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

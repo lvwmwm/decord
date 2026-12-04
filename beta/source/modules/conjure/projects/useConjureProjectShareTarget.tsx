@@ -1,10 +1,10 @@
-// Module ID: 14356
-// Function ID: 14357
+// Module ID: 14357
+// Function ID: 14358
 // Name: useConjureProjectShareTarget
 // Dependencies: [4972, 504, 1112, 4284, 2]
 // Exports: isConjureProjectWithoutServer, useConjureProjectShareTargetDetails
 
-// Module 14356 (useConjureProjectShareTarget)
+// Module 14357 (useConjureProjectShareTarget)
 import _modDef4284 from "module_4284" /* 4284 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;

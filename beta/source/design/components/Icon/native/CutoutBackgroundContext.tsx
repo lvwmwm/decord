@@ -1,10 +1,10 @@
-// Module ID: 9479
-// Function ID: 9480
+// Module ID: 9480
+// Function ID: 9481
 // Name: CutoutBackgroundContext
-// Dependencies: [19, 21, 671, 9480, 575, 5665, 2]
+// Dependencies: [19, 21, 671, 9481, 575, 5665, 2]
 // Exports: CutoutBackgroundProvider, useCutoutBackgroundColor
 
-// Module 9479 (CutoutBackgroundContext)
+// Module 9480 (CutoutBackgroundContext)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5665 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 let tmp3;
 let tmp6;
 const _modDef671 = tmp3(671);
-const shared_colors = tmp6(9480);
+const shared_colors = tmp6(9481);
 const jsx = Fragment.jsx;
 let context = react.createContext(undefined);
 const result = size.fileFinishedImporting("design/components/Icon/native/CutoutBackgroundContext.tsx");

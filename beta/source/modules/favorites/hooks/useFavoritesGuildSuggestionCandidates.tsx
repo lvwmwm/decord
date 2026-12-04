@@ -1,7 +1,7 @@
 // Module ID: 18136
 // Function ID: 18137
 // Name: useFavoritesGuildSuggestionCandidates
-// Dependencies: [19, 18137, 8381, 4950, 17996, 9019, 18139, 504, 10505, 11589, 11592, 9017, 9005, 2]
+// Dependencies: [19, 18137, 8381, 4950, 17996, 9019, 18139, 504, 10506, 11590, 11593, 9017, 9005, 2]
 // Exports: default
 
 // Module 18136 (useFavoritesGuildSuggestionCandidates)

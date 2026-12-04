@@ -1,12 +1,12 @@
 // Module ID: 18144
 // Function ID: 18145
 // Name: GuildsBar
-// Dependencies: [19, 21, 5101, 1380, 6010, 18145, 18153, 17974, 12070, 5361, 7113, 7486, 18219, 2]
+// Dependencies: [19, 21, 5101, 1380, 6010, 18145, 18153, 17974, 12071, 5361, 7113, 7486, 18219, 2]
 
 // Module 18144 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 7113 */;
 import FastListDefault from "FastList" /* 7486 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12070 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12071 */;
 import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 17974 */;
 import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18145 */;
 import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18153 */;
@@ -100,7 +100,7 @@ const memoResult = react.memo(function GuildsBar(enableHome) {
       }
     }
   }, items1);
-  let obj = { profile: fastListRef(12070).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
+  let obj = { profile: fastListRef(12071).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
   const tmp10 = StartupProfilerDefault;
   obj2 = { gesture, children: tmp11(tmp12, obj3) };
   GestureDetector = fastListRef(5361).GestureDetector;

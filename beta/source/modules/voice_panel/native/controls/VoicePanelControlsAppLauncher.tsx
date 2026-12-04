@@ -1,19 +1,19 @@
 // Module ID: 19685
 // Function ID: 19686
 // Name: VoicePanelControlsAppLauncher
-// Dependencies: [19, 4950, 11847, 1071, 21, 5101, 9071, 11848, 8678, 504, 38, 13294, 1107, 12211, 10148, 1655, 13111, 13295, 1112, 2]
+// Dependencies: [19, 4950, 11848, 1071, 21, 5101, 9071, 11849, 8678, 504, 38, 13295, 1107, 12212, 10149, 1655, 13112, 13296, 1112, 2]
 
 // Module 19685 (VoicePanelControlsAppLauncher)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8678 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13111 */;
-import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13295 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13112 */;
+import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13296 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
@@ -67,7 +67,7 @@ const memoResult = react.memo(function VoicePanelControlsAppLauncher(gestureSpec
   const stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(c1));
   _modDef38(null != stateFromStores, "channel should not be null");
   const items1 = [setControlsMode];
-  const obj3 = setControlsMode(13294);
+  const obj3 = setControlsMode(13295);
   const controlsDrawerOpenWidth = obj3.getControlsDrawerOpenWidth(tmp7.width, rect.left, rect.right);
   const callback = react.useCallback(() => {
     const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
@@ -75,10 +75,10 @@ const memoResult = react.memo(function VoicePanelControlsAppLauncher(gestureSpec
     const obj = { mode: hasOwnProperty.HIDDEN };
     setControlsMode(obj);
   }, items1);
-  const obj4 = setControlsMode(12211);
+  const obj4 = setControlsMode(12212);
   const appLauncherChatInputRefDummy = obj4.useAppLauncherChatInputRefDummy({ noop: true });
-  const VOICE = setControlsMode(10148).AppLauncherEntrypoint.VOICE;
-  const ref = react.useRef(setControlsMode(12211).AppLauncherKeyboardCloseReason.DISMISSED);
+  const VOICE = setControlsMode(10149).AppLauncherEntrypoint.VOICE;
+  const ref = react.useRef(setControlsMode(12212).AppLauncherKeyboardCloseReason.DISMISSED);
   const ref1 = react.useRef(undefined);
   const obj5 = setControlsMode(1655);
   const sharedValue = obj5.useSharedValue(0);

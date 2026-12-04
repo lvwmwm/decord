@@ -1,15 +1,15 @@
-// Module ID: 14487
-// Function ID: 14488
+// Module ID: 14488
+// Function ID: 14489
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5101, 575, 6926, 6177, 5692, 14488, 7236, 14489, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6926, 6177, 5692, 14489, 7236, 14490, 2]
 
-// Module 14487 (utils/ChangeLogUtils)
+// Module 14488 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import LegacyTokens from "LegacyTokens" /* 6926 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 14489 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 14490 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import CustomMarkup from "CustomMarkup" /* 6177 */;
@@ -103,12 +103,12 @@ function ChangeLogParagraph(state) {
     Paragraph = output(5692).Text;
   }
   let tmp6 = dependencyMap;
-  const obj = output(14488);
+  const obj = output(14489);
   const result = obj.splitParagraphAtImages(node.content);
   const tmp5 = output;
   if (true !== state.changelogImagesDisabled) {
     let tmp7;
-    const tmp5Result = tmp5(14488);
+    const tmp5Result = tmp5(14489);
     if (tmp5Result.hasImageSegment(result)) {
       tmp7 = <View key={state.key}>{result.map((type, index) => {
         let tmp6;

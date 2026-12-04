@@ -1,8 +1,8 @@
-// Module ID: 14246
-// Function ID: 14247
+// Module ID: 14247
+// Function ID: 14248
 // Dependencies: [2]
 
-// Module 14246
+// Module 14247
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-weak.png.js");

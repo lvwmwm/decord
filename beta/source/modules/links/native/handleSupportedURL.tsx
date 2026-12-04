@@ -1,7 +1,7 @@
 // Module ID: 5904
 // Function ID: 5905
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5905, 5833, 9173, 9426, 502, 5134, 1071, 4957, 6872, 7930, 10171, 8272, 5818, 15321, 9613, 13736, 6188, 5278, 15322, 6191, 8167, 9925, 9926, 14258, 12369, 2020, 11995, 1257, 11997, 7663, 12134, 11712, 9466, 15328, 6418, 6438, 12654, 15329, 13769, 7788, 2121, 10172, 10170, 15331, 15333, 1627, 7931, 15342, 5780, 15344, 4972, 8659, 8537, 8672, 11698, 8507, 10570, 5277, 5840, 1098, 572, 7590, 1381, 8632, 15347, 15362, 1380, 6105, 15371, 10487, 12649, 15379, 5864, 15380, 6368, 8743, 15467, 8441, 6934, 9948, 13900, 6935, 11172, 15468, 6922, 10056, 15469, 8812, 8807, 11521, 12439, 15547, 5812, 2]
+// Dependencies: [109, 5, 5905, 5833, 9173, 9426, 502, 5134, 1071, 4957, 6872, 7930, 10172, 8272, 5818, 15322, 9614, 13737, 6188, 5278, 15323, 6191, 8167, 9926, 9927, 14259, 12370, 2020, 11996, 1257, 11998, 7663, 12135, 11713, 9466, 9467, 6418, 6438, 12655, 15329, 13770, 7788, 2121, 10173, 10171, 15331, 15333, 1627, 7931, 15342, 5780, 15344, 4972, 8659, 8537, 8672, 11699, 8507, 10571, 5277, 5840, 1098, 572, 7590, 1381, 8632, 15347, 15362, 1380, 6105, 15371, 10488, 12650, 15379, 5864, 15380, 6368, 8743, 15467, 8441, 6934, 9949, 13901, 6935, 11173, 15468, 6922, 10057, 15469, 8812, 8807, 11522, 12440, 15547, 5812, 2]
 // Exports: default
 
 // Module 5904 (handleSupportedURL)
@@ -28,16 +28,16 @@ import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8743
 import GameProfileActionCreators from "GameProfileActionCreators" /* 8807 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9173 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 10056 */;
-import ApplicationUtils from "ApplicationUtils" /* 10170 */;
-import Constants3 from "Constants" /* 10171 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12369 */;
-import BountyActionCreators from "BountyActionCreators" /* 13900 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14258 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15321 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 10057 */;
+import ApplicationUtils from "ApplicationUtils" /* 10171 */;
+import Constants3 from "Constants" /* 10172 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12370 */;
+import BountyActionCreators from "BountyActionCreators" /* 13901 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14259 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15322 */;
 import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15329 */;
 import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15362 */;
 import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15467 */;
@@ -60,9 +60,9 @@ let closure_18;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(10172);
-const FamilyCenterNativeUtils = tmp3(12654);
-const CreateGuildModalActionCreatorsDefault = tmp(13769);
+const authorizeCallbackDefault = tmp(10173);
+const FamilyCenterNativeUtils = tmp3(12655);
+const CreateGuildModalActionCreatorsDefault = tmp(13770);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_9 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -415,7 +415,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(10170).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(10171).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);

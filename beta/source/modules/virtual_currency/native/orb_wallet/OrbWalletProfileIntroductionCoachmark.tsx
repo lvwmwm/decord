@@ -1,7 +1,7 @@
 // Module ID: 19217
 // Function ID: 19218
 // Name: OrbWalletProfileIntroductionCoachmark
-// Dependencies: [19, 4947, 1112, 19218, 9626, 2]
+// Dependencies: [19, 4947, 1112, 19218, 9627, 2]
 // Exports: default
 
 // Module 19217 (OrbWalletProfileIntroductionCoachmark)

@@ -1,7 +1,7 @@
 // Module ID: 19596
 // Function ID: 19597
 // Name: VoicePanelCardFloatingControls
-// Dependencies: [19, 17, 5102, 4949, 6871, 5909, 11849, 11847, 11852, 1071, 5751, 21, 1655, 1187, 5101, 575, 11848, 19556, 8842, 10638, 10640, 19554, 1112, 10460, 8708, 8707, 7113, 19597, 7336, 5702, 19552, 8478, 6874, 10059, 19502, 19599, 19600, 504, 19581, 19601, 5162, 8774, 8806, 7234, 8804, 8812, 8780, 19602, 5331, 6437, 6191, 8720, 6829, 8772, 5692, 14383, 19530, 2]
+// Dependencies: [19, 17, 5102, 4949, 6871, 5909, 11850, 11848, 11853, 1071, 5751, 21, 1655, 1187, 5101, 575, 11849, 19556, 8842, 10639, 10641, 19554, 1112, 10461, 8708, 8707, 7113, 19597, 7336, 5702, 19552, 8478, 6874, 10060, 19502, 19599, 19600, 504, 19581, 19601, 5162, 8774, 8806, 7234, 8804, 8812, 8780, 19602, 5331, 6437, 6191, 8720, 6829, 8772, 5692, 14384, 19530, 2]
 
 // Module 19596 (VoicePanelCardFloatingControls)
 import get_initialized from "get initialized" /* 504 */;
@@ -22,11 +22,11 @@ import usePlayingGameActivitiesDefault from "usePlayingGameActivities" /* 8774 *
 import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 8804 */;
 import useResolveGameDefault from "useResolveGame" /* 8806 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10059 */;
-import VoiceXIcon from "VoiceXIcon" /* 10460 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11852 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10060 */;
+import VoiceXIcon from "VoiceXIcon" /* 10461 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
 import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19502 */;
 import useStableParticipant from "useStableParticipant" /* 19552 */;
 import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19554 */;
@@ -38,7 +38,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import CallConstants from "CallConstants" /* 5751 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
@@ -103,9 +103,9 @@ function StreamIcon(voicePlatform) {
   if (voicePlatform === constants2.XBOX) {
     tmp2Result = tmp2(8842);
   } else if (voicePlatform === constants2.MOBILE) {
-    tmp2Result = tmp2(10638);
+    tmp2Result = tmp2(10639);
   } else if (voicePlatform === constants2.QUEST) {
-    tmp2Result = tmp2(10640);
+    tmp2Result = tmp2(10641);
   }
   const obj2 = { source: tmp2Result, style: items2 };
   items2 = [tmp.iconWithoutBackground, animatedStyle];
@@ -277,7 +277,7 @@ let closure_32 = react.memo(function CloseButton(participant) {
   participant = participant.participant;
   let guildId;
   ({ controlsHidden, isSelf, layout } = participant);
-  guildId = react.useContext(guildId(11848)).guildId;
+  guildId = react.useContext(guildId(11849)).guildId;
   const items = [guildId, participant];
   const tmp = closure_23();
   const tmp2 = useControlsHideStyles(controlsHidden, closure_27);
@@ -884,7 +884,7 @@ const memoResult = react.memo(function FloatingControls(arg0) {
   ({ isRinging, layout } = arg0);
   let guildId;
   let tmp = guildId;
-  const context = react.useContext(guildId(11848));
+  const context = react.useContext(guildId(11849));
   guildId = context.guildId;
   ({ channelId, controlsSpecs, focused, mode } = context);
   let obj = participant(504);

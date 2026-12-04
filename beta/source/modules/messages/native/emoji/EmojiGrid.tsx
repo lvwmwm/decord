@@ -1,10 +1,10 @@
-// Module ID: 9831
-// Function ID: 9832
+// Module ID: 9832
+// Function ID: 9833
 // Name: EmojiGrid
-// Dependencies: [19, 21, 5101, 575, 5051, 1414, 7546, 9816, 9832, 6173, 2]
+// Dependencies: [19, 21, 5101, 575, 5051, 1414, 7546, 9817, 9833, 6173, 2]
 // Exports: EmojiGrid
 
-// Module 9831 (EmojiGrid)
+// Module 9832 (EmojiGrid)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
@@ -57,7 +57,7 @@ export function EmojiGrid(numberToShow) {
     num2 = 5;
   }
   let obj = {};
-  const obj2 = doNotDisplayEmojiIds(9816);
+  const obj2 = doNotDisplayEmojiIds(9817);
   const merged = Object.assign(obj2.useSharedMessageEmojiStyles());
   const merged1 = Object.assign(closure_4());
   let emojis;
@@ -71,7 +71,7 @@ export function EmojiGrid(numberToShow) {
   const substr = emojis.slice(0, num + 1);
   const found = substr.filter((id) => !doNotDisplayEmojiIds.includes(id.id));
   const substr1 = found.slice(0, num);
-  const arr4 = obj(9832)(substr1, num2);
+  const arr4 = obj(9833)(substr1, num2);
   let Stack = tmp(6173).Stack;
   return <Stack spacing={8} align="center" style={obj.emojiGridContainer}>{arr4.map((arr, index) => {
     const f127654 = (guildEmoji) => {

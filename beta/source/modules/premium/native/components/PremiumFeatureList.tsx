@@ -1,10 +1,10 @@
-// Module ID: 9775
-// Function ID: 9776
+// Module ID: 9776
+// Function ID: 9777
 // Name: PremiumFeatureList
 // Dependencies: [19, 17, 1071, 21, 5101, 6880, 575, 8146, 2]
 // Exports: default
 
-// Module 9775 (PremiumFeatureList)
+// Module 9776 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

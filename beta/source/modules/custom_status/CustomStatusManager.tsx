@@ -1,7 +1,7 @@
 // Module ID: 19770
 // Function ID: 19771
 // Name: CustomStatusManager
-// Dependencies: [7712, 1071, 4945, 7533, 4926, 10677, 4931, 1227, 10676, 2]
+// Dependencies: [7712, 1071, 4945, 7533, 4926, 10678, 4931, 1227, 10677, 2]
 
 // Module 19770 (CustomStatusManager)
 import UserSettings from "UserSettings" /* 4926 */;

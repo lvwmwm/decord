@@ -1,10 +1,10 @@
-// Module ID: 11233
-// Function ID: 11234
+// Module ID: 11234
+// Function ID: 11235
 // Name: PremiumGiftCountdownBadge
 // Dependencies: [19, 17, 21, 5101, 575, 1380, 5692, 2]
 // Exports: default
 
-// Module 11233 (PremiumGiftCountdownBadge)
+// Module 11234 (PremiumGiftCountdownBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

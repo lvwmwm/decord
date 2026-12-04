@@ -1,7 +1,7 @@
 // Module ID: 17632
 // Function ID: 17633
 // Name: PinotMemberSetting
-// Dependencies: [17, 1071, 9613, 21, 5101, 575, 12029, 1112, 3583, 8611, 11950, 2189, 5692, 7999, 2]
+// Dependencies: [17, 1071, 9614, 21, 5101, 575, 12030, 1112, 3583, 8611, 11951, 2189, 5692, 7999, 2]
 // Exports: usePinotDataPrivacySections
 
 // Module 17632 (PinotMemberSetting)
@@ -13,11 +13,11 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import _modDef3583 from "module_3583" /* 3583 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import PinotExperiment from "PinotExperiment" /* 8611 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 11950 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 11951 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

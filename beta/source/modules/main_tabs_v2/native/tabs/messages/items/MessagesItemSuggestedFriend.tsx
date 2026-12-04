@@ -1,7 +1,7 @@
 // Module ID: 17841
 // Function ID: 17842
 // Name: MessagesItemSuggestedFriend
-// Dependencies: [32, 19, 17, 5043, 1071, 21, 5101, 575, 6182, 6191, 2121, 563, 1112, 5157, 17842, 17843, 1257, 6210, 1187, 5692, 5699, 5799, 7540, 11638, 2]
+// Dependencies: [32, 19, 17, 5043, 1071, 21, 5101, 575, 6182, 6191, 2121, 563, 1112, 5157, 17842, 17843, 1257, 6210, 1187, 5692, 5699, 5799, 7540, 11639, 2]
 // Exports: getMessagesItemSuggestedFriendHeight
 
 // Module 17841 (MessagesItemSuggestedFriend)
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2121 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7540 */;
-import LegendList from "LegendList" /* 11638 */;
+import LegendList from "LegendList" /* 11639 */;
 import FriendSuggestionUtils from "FriendSuggestionUtils" /* 17842 */;
 import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 17843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

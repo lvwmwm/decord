@@ -1,10 +1,10 @@
-// Module ID: 9535
-// Function ID: 9536
+// Module ID: 9536
+// Function ID: 9537
 // Name: useProfileEffect
 // Dependencies: [19, 6369, 6387, 6375, 504, 6368, 2]
 // Exports: default
 
-// Module 9535 (useProfileEffect)
+// Module 9536 (useProfileEffect)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
 import ProfileEffectRecord from "ProfileEffectRecord" /* 6375 */;
 import react from "react" /* 19 */;

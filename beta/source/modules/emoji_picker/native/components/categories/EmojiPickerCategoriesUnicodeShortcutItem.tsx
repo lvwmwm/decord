@@ -1,16 +1,16 @@
-// Module ID: 9853
-// Function ID: 9854
+// Module ID: 9854
+// Function ID: 9855
 // Name: EmojiPickerCategoriesUnicodeShortcutItem
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 1655, 9854, 1708, 6210, 1112, 9836, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5101, 1655, 9855, 1708, 6210, 1112, 9837, 2]
 // Exports: default
 
-// Module 9853 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 9854 (EmojiPickerCategoriesUnicodeShortcutItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9854 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9855 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

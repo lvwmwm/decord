@@ -1,15 +1,15 @@
 // Module ID: 17221
 // Function ID: 17222
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1388, 1071, 9716, 5126, 21, 5101, 504, 13967, 2110, 6437, 16125, 5783, 1112, 16126, 6932, 5127, 5129, 5131, 9159, 9753, 9644, 8146, 17222, 9694, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 1071, 9717, 5126, 21, 5101, 504, 13968, 2110, 6437, 16125, 5783, 1112, 16126, 6932, 5127, 5129, 5131, 9159, 9754, 9645, 8146, 17222, 9695, 2]
 
 // Module 17221 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import AppIconConstants from "AppIconConstants" /* 9716 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
+import AppIconConstants from "AppIconConstants" /* 9717 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
 import AppIconRowsDefault from "AppIconRows" /* 17222 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -28,7 +28,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp6;
-const NitroUpsellButtonDefault = tmp6(9694);
+const NitroUpsellButtonDefault = tmp6(9695);
 const View = react_native.View;
 ({ UpsellTypes: metroImportAll, AnalyticsPages: c9 } = Constants);
 const getIconById = AppIconConstants.getIconById;
@@ -320,7 +320,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   obj = stateFromStores(504);
   let items = [setPending];
   stateFromStores = obj.useStateFromStores(items, () => setPending.getCurrentUser());
-  let obj2 = stateFromStores(13967);
+  let obj2 = stateFromStores(13968);
   importDefault = obj2.useCurrentAppIcon();
   let obj3 = stateFromStores(2110);
   const isPremiumResult = obj3.isPremium(stateFromStores);

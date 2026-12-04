@@ -1,7 +1,7 @@
 // Module ID: 20023
 // Function ID: 20024
 // Name: GuildSettingsAutomodRule
-// Dependencies: [5, 32, 19, 20005, 20007, 12588, 21, 5101, 575, 1502, 18877, 4926, 20008, 6110, 1112, 7249, 7809, 8146, 6173, 5692, 7332, 7607, 20024, 20035, 20038, 6198, 6202, 12593, 5782, 5850, 7596, 5675, 2]
+// Dependencies: [5, 32, 19, 20005, 20007, 12589, 21, 5101, 575, 1502, 18877, 4926, 20008, 6110, 1112, 7249, 7809, 8146, 6173, 5692, 7332, 7607, 20024, 20035, 20038, 6198, 6202, 12594, 5782, 5850, 7596, 5675, 2]
 // Exports: default
 
 // Module 20023 (GuildSettingsAutomodRule)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5782 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 7249 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
-import Constants from "Constants" /* 12588 */;
+import Constants from "Constants" /* 12589 */;
 import AutomodStore from "AutomodStore" /* 20005 */;
 import AutomodRuleUtils from "AutomodRuleUtils" /* 20008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

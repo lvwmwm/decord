@@ -1,7 +1,7 @@
 // Module ID: 20370
 // Function ID: 20371
 // Name: GuildRoleSubscriptionBenefitModalHeader
-// Dependencies: [32, 19, 17, 21, 5101, 575, 16909, 7538, 12605, 5692, 1112, 7249, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 16909, 7538, 12606, 5692, 1112, 7249, 2]
 // Exports: default
 
 // Module 20370 (GuildRoleSubscriptionBenefitModalHeader)
@@ -11,7 +11,7 @@ import intl3 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12605 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12606 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

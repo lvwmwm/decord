@@ -1,7 +1,7 @@
 // Module ID: 19277
 // Function ID: 19278
 // Name: ChannelSettingsChangeCategory
-// Dependencies: [32, 717, 19, 4950, 7526, 4972, 5033, 5043, 1388, 1071, 21, 5101, 575, 5162, 7527, 11613, 5038, 7049, 6104, 1112, 5717, 6202, 6198, 8146, 6173, 5692, 504, 1502, 12185, 38, 2]
+// Dependencies: [32, 717, 19, 4950, 7526, 4972, 5033, 5043, 1388, 1071, 21, 5101, 575, 5162, 7527, 11614, 5038, 7049, 6104, 1112, 5717, 6202, 6198, 8146, 6173, 5692, 504, 1502, 12186, 38, 2]
 // Exports: default
 
 // Module 19277 (ChannelSettingsChangeCategory)
@@ -339,7 +339,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const channel = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(1502);
   navigation = obj2.useNavigation();
-  const obj3 = channelId(12185);
+  const obj3 = channelId(12186);
   const appChannelBotUserId = obj3.useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });

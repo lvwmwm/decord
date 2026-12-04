@@ -1,7 +1,7 @@
 // Module ID: 18096
 // Function ID: 18097
 // Name: InterestGuildProfileBanner
-// Dependencies: [19, 17, 4972, 1071, 21, 5101, 1414, 9570, 1496, 504, 4964, 8787, 5788, 2]
+// Dependencies: [19, 17, 4972, 1071, 21, 5101, 1414, 9571, 1496, 504, 4964, 8787, 5788, 2]
 // Exports: default
 
 // Module 18096 (InterestGuildProfileBanner)
@@ -13,7 +13,7 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 8787 */;
-import VideoBackground from "VideoBackground" /* 9570 */;
+import VideoBackground from "VideoBackground" /* 9571 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import createStyles from "createStyles" /* 5101 */;

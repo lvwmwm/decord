@@ -1,10 +1,10 @@
-// Module ID: 11877
-// Function ID: 11878
+// Module ID: 11878
+// Function ID: 11879
 // Name: useKeyboardActionSheetHeight
 // Dependencies: [5655, 1630, 1496, 5677, 2]
 // Exports: default, getKeyboardActionSheetHeight
 
-// Module 11877 (useKeyboardActionSheetHeight)
+// Module 11878 (useKeyboardActionSheetHeight)
 import useWindowDimensions from "useWindowDimensions" /* 1496 */;
 import useSafeAreaInsets from "useSafeAreaInsets" /* 1630 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;

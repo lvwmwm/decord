@@ -1,13 +1,13 @@
 // Module ID: 16224
 // Function ID: 16225
 // Name: UserProfileEditingAccessibilityUtils
-// Dependencies: [1112, 16152, 9870, 3323, 7404, 2]
+// Dependencies: [1112, 16152, 9871, 3323, 7404, 2]
 // Exports: getAvatarAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue
 
 // Module 16224 (UserProfileEditingAccessibilityUtils)
 import intl5 from "intl" /* 1112 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7404 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9870 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9871 */;
 import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16152 */;
 import size from "module_2" /* 2 */;
 

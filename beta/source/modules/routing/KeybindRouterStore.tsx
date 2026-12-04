@@ -1,9 +1,9 @@
-// Module ID: 13895
-// Function ID: 13896
+// Module ID: 13896
+// Function ID: 13897
 // Name: KeybindRouterStore
 // Dependencies: [1071, 5139, 5152, 1259, 1264, 2]
 
-// Module 13895 (KeybindRouterStore)
+// Module 13896 (KeybindRouterStore)
 import matchPathCompat from "matchPathCompat" /* 5139 */;
 import Constants from "Constants" /* 1071 */;
 import module_1259 from "module_1259" /* 1259 */;

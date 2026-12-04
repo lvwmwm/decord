@@ -1,14 +1,14 @@
-// Module ID: 10162
-// Function ID: 10163
+// Module ID: 10163
+// Function ID: 10164
 // Name: openFrame
-// Dependencies: [6994, 6995, 1071, 10055, 5745, 1098, 2]
+// Dependencies: [6994, 6995, 1071, 10056, 5745, 1098, 2]
 // Exports: default, shouldOpenAppChannel
 
-// Module 10162 (openFrame)
+// Module 10163 (openFrame)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
 import FramesStore from "FramesStore" /* 6994 */;
 import FramesConstants from "FramesConstants" /* 6995 */;
 import size from "module_2" /* 2 */;

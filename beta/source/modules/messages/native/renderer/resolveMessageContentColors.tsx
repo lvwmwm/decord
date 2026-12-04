@@ -1,10 +1,10 @@
-// Module ID: 14434
-// Function ID: 14435
+// Module ID: 14435
+// Function ID: 14436
 // Name: resolveMessageContentColors
 // Dependencies: [5101, 5108, 575, 2]
 // Exports: default
 
-// Module 14434 (resolveMessageContentColors)
+// Module 14435 (resolveMessageContentColors)
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5108 */;
 import createStyles_mod from "createStyles" /* 5101 */;

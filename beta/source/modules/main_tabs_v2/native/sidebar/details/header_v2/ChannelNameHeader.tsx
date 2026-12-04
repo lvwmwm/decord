@@ -1,7 +1,7 @@
 // Module ID: 19142
 // Function ID: 19143
 // Name: ChannelNameHeader
-// Dependencies: [19, 17, 4950, 4972, 5033, 6072, 1388, 1071, 21, 5101, 575, 504, 1187, 5717, 1502, 6184, 6210, 5692, 1112, 6859, 4220, 9674, 7154, 9867, 6437, 6191, 2]
+// Dependencies: [19, 17, 4950, 4972, 5033, 6072, 1388, 1071, 21, 5101, 575, 504, 1187, 5717, 1502, 6184, 6210, 5692, 1112, 6859, 4220, 9675, 7154, 9868, 6437, 6191, 2]
 
 // Module 19142 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
@@ -13,7 +13,7 @@ import transitionToChannel from "transitionToChannel" /* 6184 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
 import ChannelUtils from "ChannelUtils" /* 6859 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9674 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9675 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;

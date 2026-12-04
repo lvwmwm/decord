@@ -1,9 +1,9 @@
-// Module ID: 11467
-// Function ID: 11468
+// Module ID: 11468
+// Function ID: 11469
 // Name: ChannelSafetyWarningsStore
 // Dependencies: [4950, 1088, 504, 572, 2]
 
-// Module 11467 (ChannelSafetyWarningsStore)
+// Module 11468 (ChannelSafetyWarningsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

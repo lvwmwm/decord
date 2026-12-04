@@ -1,7 +1,7 @@
 // Module ID: 20100
 // Function ID: 20101
 // Name: GuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6985, 21, 504, 10890, 5783, 1112, 5329, 7565, 575, 6198, 6202, 9682, 20092, 5808, 2]
+// Dependencies: [5, 32, 19, 17, 6985, 21, 504, 10891, 5783, 1112, 5329, 7565, 575, 6198, 6202, 9683, 20092, 5808, 2]
 
 // Module 20100 (GuildSettingsModalStickerInfoActionSheet)
 import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20092 */;

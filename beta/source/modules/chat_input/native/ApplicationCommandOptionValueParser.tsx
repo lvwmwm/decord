@@ -1,10 +1,10 @@
-// Module ID: 12501
-// Function ID: 12502
+// Module ID: 12502
+// Function ID: 12503
 // Name: ApplicationCommandOptionValueParser
 // Dependencies: [32, 19, 6989, 4954, 5031, 5013, 5007, 5043, 1388, 7132, 12, 1256, 5717, 6927, 2119, 8403, 2]
 // Exports: getRoles, parseOptionValuesForSend, useApplicationCommandOptionValueParser
 
-// Module 12501 (ApplicationCommandOptionValueParser)
+// Module 12502 (ApplicationCommandOptionValueParser)
 import _modDef12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import Server from "Server" /* 2119 */;

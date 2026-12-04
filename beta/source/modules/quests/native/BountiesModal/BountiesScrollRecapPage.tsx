@@ -1,7 +1,7 @@
 // Module ID: 16638
 // Function ID: 16639
 // Name: BountiesScrollRecapPage
-// Dependencies: [19, 17, 5102, 21, 575, 5101, 1380, 5788, 16639, 8938, 16640, 1630, 504, 16641, 5692, 1112, 9523, 5699, 2]
+// Dependencies: [19, 17, 5102, 21, 575, 5101, 1380, 5788, 16639, 8938, 16640, 1630, 504, 16641, 5692, 1112, 9524, 5699, 2]
 // Exports: BountiesScrollRecapPage
 
 // Module 16638 (BountiesScrollRecapPage)
@@ -13,7 +13,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import OrbsIcon from "OrbsIcon" /* 9523 */;
+import OrbsIcon from "OrbsIcon" /* 9524 */;
 import _modDef16639 from "module_16639" /* 16639 */;
 import _modDef16640 from "module_16640" /* 16640 */;
 import _modDef16641 from "module_16641" /* 16641 */;

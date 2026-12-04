@@ -1,10 +1,10 @@
-// Module ID: 13828
-// Function ID: 13829
+// Module ID: 13829
+// Function ID: 13830
 // Name: HubEmailConnectionModal
-// Dependencies: [19, 13820, 21, 5101, 5655, 7249, 13829, 1265, 13832, 13839, 13841, 13842, 13843, 13846, 7538, 1502, 5680, 13848, 7413, 1112, 2]
+// Dependencies: [19, 13821, 21, 5101, 5655, 7249, 13830, 1265, 13833, 13840, 13842, 13843, 13844, 13847, 7538, 1502, 5680, 13849, 7413, 1112, 2]
 // Exports: HubEmailConnectionScreen, default
 
-// Module 13828 (HubEmailConnectionModal)
+// Module 13829 (HubEmailConnectionModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import useNavigation from "useNavigation" /* 1502 */;
@@ -13,8 +13,8 @@ import reactDefault from "react" /* 5680 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import Navigator2 from "Navigator" /* 7413 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
-import HubConstants from "HubConstants" /* 13820 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13848 */;
+import HubConstants from "HubConstants" /* 13821 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13849 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 12047
-// Function ID: 12048
+// Module ID: 12048
+// Function ID: 12049
 // Name: MessageImpressionAnalyticsHelpers
-// Dependencies: [19, 5820, 5912, 1071, 8411, 5834, 12048, 7684, 5823, 5832, 5821, 2]
+// Dependencies: [19, 5820, 5912, 1071, 8411, 5834, 12049, 7684, 5823, 5832, 5821, 2]
 // Exports: handleAnnouncementMessageViewTracking, handleOfficialMessageViewTracking, handleRichPresenceInviteEmbedViewTracking, handleVoiceInviteEmbedViewTracking, useShouldTrackAnnouncementMessageViews, useShouldTrackOfficialMessageViews, useShouldTrackRichPresenceInviteEmbedViews, useShouldTrackVoiceInviteEmbedViews
 
-// Module 12047 (MessageImpressionAnalyticsHelpers)
+// Module 12048 (MessageImpressionAnalyticsHelpers)
 import CodedLink from "CodedLink" /* 5823 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5832 */;
 import Constants2 from "Constants" /* 5834 */;
 import MessageEmbedConstants from "MessageEmbedConstants" /* 8411 */;
-import MessageViewTrackingManager from "MessageViewTrackingManager" /* 12048 */;
+import MessageViewTrackingManager from "MessageViewTrackingManager" /* 12049 */;
 import react from "react" /* 19 */;
 import InviteStore from "InviteStore" /* 5820 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5912 */;
@@ -281,7 +281,7 @@ export function handleVoiceInviteEmbedViewTracking(arr, shouldTrackVoiceInviteEm
                   let voiceStatesForChannelAlt = SortedVoiceStateStore.getVoiceStatesForChannelAlt(tmp11, tmp14);
                   someResult = voiceStatesForChannelAlt.some((voiceState) => voiceState.voiceState.selfStream);
                 }
-                let obj = { type: tmp7(12048).MessageViewTrackingType.VOICE_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp6.code, inviteGuildId: tmp14, inviteChannelId: tmp11, inviteInstanceId, hasActiveStream: tmp21 };
+                let obj = { type: tmp7(12049).MessageViewTrackingType.VOICE_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp6.code, inviteGuildId: tmp14, inviteChannelId: tmp11, inviteInstanceId, hasActiveStream: tmp21 };
                 tmp21 = someResult;
                 let push = items.push;
                 let tmp7Result = tmp7(5821);

@@ -1,7 +1,7 @@
 // Module ID: 17238
 // Function ID: 17239
 // Name: ChangeLogModal
-// Dependencies: [19, 17, 1071, 5003, 21, 5101, 575, 5162, 1257, 8862, 17239, 5788, 8938, 1112, 6210, 12605, 10901, 1187, 14484, 1496, 14485, 1503, 7249, 2170, 13489, 5692, 6188, 7413, 2]
+// Dependencies: [19, 17, 1071, 5003, 21, 5101, 575, 5162, 1257, 8862, 17239, 5788, 8938, 1112, 6210, 12606, 10902, 1187, 14485, 1496, 14486, 1503, 7249, 2170, 13490, 5692, 6188, 7413, 2]
 // Exports: default
 
 // Module 17238 (ChangeLogModal)
@@ -16,9 +16,9 @@ import NavigatorHeader2 from "NavigatorHeader" /* 7249 */;
 import Navigator from "Navigator" /* 7413 */;
 import openMediaModal2 from "openMediaModal" /* 8862 */;
 import common_VideoDefault from "common/Video" /* 8938 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10901 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12605 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 14484 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10902 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12606 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 14485 */;
 import _modDef17239 from "module_17239" /* 17239 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 16637
 // Function ID: 16638
 // Name: BountiesScrollRecapFooter
-// Dependencies: [19, 17, 5102, 21, 5101, 575, 1380, 1112, 5692, 9523, 504, 5228, 2]
+// Dependencies: [19, 17, 5102, 21, 5101, 575, 1380, 1112, 5692, 9524, 504, 5228, 2]
 // Exports: BountiesScrollRecapFooter, BountiesScrollRecapFooterGradient
 
 // Module 16637 (BountiesScrollRecapFooter)
@@ -12,7 +12,7 @@ import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import BountiesScrollGradientRive2 from "BountiesScrollGradientRive" /* 5228 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import OrbsIcon from "OrbsIcon" /* 9523 */;
+import OrbsIcon from "OrbsIcon" /* 9524 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;

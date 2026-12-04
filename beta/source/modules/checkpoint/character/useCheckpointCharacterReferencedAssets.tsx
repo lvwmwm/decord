@@ -1,13 +1,13 @@
-// Module ID: 12908
-// Function ID: 12909
+// Module ID: 12909
+// Function ID: 12910
 // Name: useCheckpointCharacterReferencedAssets
-// Dependencies: [19, 1360, 12740, 12739, 12906, 12909, 2]
+// Dependencies: [19, 1360, 12741, 12740, 12907, 12910, 2]
 // Exports: useCheckpointCharacterReferencedAssets
 
-// Module 12908 (useCheckpointCharacterReferencedAssets)
+// Module 12909 (useCheckpointCharacterReferencedAssets)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12739 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12740 */;
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12740 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12741 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

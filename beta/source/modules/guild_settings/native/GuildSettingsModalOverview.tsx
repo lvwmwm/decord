@@ -1,7 +1,7 @@
 // Module ID: 19996
 // Function ID: 19997
 // Name: GuildSettingsModalOverview
-// Dependencies: [19, 4968, 4950, 5031, 5722, 5033, 5043, 1388, 8633, 1071, 21, 5101, 575, 1112, 5162, 5782, 7249, 7809, 8632, 11829, 19997, 1406, 7601, 6105, 6176, 7332, 5717, 6198, 6202, 10667, 19765, 7645, 7607, 7309, 7311, 2189, 20000, 1414, 11865, 7498, 7071, 8146, 6173, 5675, 1502, 504, 2]
+// Dependencies: [19, 4968, 4950, 5031, 5722, 5033, 5043, 1388, 8633, 1071, 21, 5101, 575, 1112, 5162, 5782, 7249, 7809, 8632, 11830, 19997, 1406, 7601, 6105, 6176, 7332, 5717, 6198, 6202, 10668, 19765, 7645, 7607, 7309, 7311, 2189, 20000, 1414, 11866, 7498, 7071, 8146, 6173, 5675, 1502, 504, 2]
 // Exports: default
 
 // Module 19996 (GuildSettingsModalOverview)
@@ -30,8 +30,8 @@ import TableSwitchRow8 from "TableSwitchRow" /* 7607 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
 import _mod8146 from "module_8146" /* 8146 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11829 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11865 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11830 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11866 */;
 import AssetChooserDefault from "AssetChooser" /* 20000 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -465,7 +465,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const intl = intl13.intl;
       channelName = intl.string(intl13.t.ibUhoa);
     }
-    const tmpResult = tmp(10667);
+    const tmpResult = tmp(10668);
     const result = tmpResult.isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
     let hasFlagResult = result;
     if (!hasFlagResult) {

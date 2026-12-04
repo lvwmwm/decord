@@ -1,17 +1,17 @@
-// Module ID: 14325
-// Function ID: 14326
+// Module ID: 14326
+// Function ID: 14327
 // Name: GameProfileFloatingNav
-// Dependencies: [32, 19, 17, 21, 575, 1655, 5101, 14326, 14342, 8548, 5692, 1630, 14366, 5665, 671, 5311, 8844, 7814, 1112, 7213, 5656, 2]
+// Dependencies: [32, 19, 17, 21, 575, 1655, 5101, 14327, 14343, 8548, 5692, 1630, 14367, 5665, 671, 5311, 8844, 7814, 1112, 7213, 5656, 2]
 // Exports: default
 
-// Module 14325 (GameProfileFloatingNav)
+// Module 14326 (GameProfileFloatingNav)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import native from "native" /* 8548 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 14326 */;
-import YouScreenNavIconMeasurer2 from "YouScreenNavIconMeasurer" /* 14342 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 14327 */;
+import YouScreenNavIconMeasurer2 from "YouScreenNavIconMeasurer" /* 14343 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -83,7 +83,7 @@ function FloatingNav(navigation) {
   const onLayout = navigation.onLayout;
   const tmp3 = closure_14(selectTab(1630)().bottom);
   dependencyMap = tmp3;
-  let obj = selectedTab(14366);
+  let obj = selectedTab(14367);
   const isGameProfileCommunitiesMobileEnabled = obj.useIsGameProfileCommunitiesMobileEnabled({ location: "GameProfileFloatingNav" });
   let obj2 = selectedTab(5665);
   const token = obj2.useToken(selectTab(575).colors.BACKGROUND_BASE_LOWEST);
@@ -189,7 +189,7 @@ function FloatingNav(navigation) {
           return closure_1_7(NavItem, obj, tab);
         })
     };
-    const YouScreenNavIconMeasurer = tmp4(14342).YouScreenNavIconMeasurer;
+    const YouScreenNavIconMeasurer = tmp4(14343).YouScreenNavIconMeasurer;
     items7[1] = closure_7(YouScreenNavIconMeasurer, obj11);
     items5[1] = closure_8(closure_5, obj9);
     items4[1] = closure_8(closure_5, obj7);

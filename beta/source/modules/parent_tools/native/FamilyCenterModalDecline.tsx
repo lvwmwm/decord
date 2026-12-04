@@ -1,7 +1,7 @@
 // Module ID: 16502
 // Function ID: 16503
 // Name: FamilyCenterModalDecline
-// Dependencies: [19, 17, 21, 5101, 575, 8275, 6188, 5782, 1112, 12657, 38, 7946, 7948, 16498, 7810, 5692, 2867, 16465, 11682, 6921, 5699, 7249, 11685, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 8275, 6188, 5782, 1112, 12658, 38, 7946, 7948, 16498, 7810, 5692, 2867, 16465, 11683, 6921, 5699, 7249, 11686, 2]
 // Exports: default
 
 // Module 16502 (FamilyCenterModalDecline)
@@ -47,7 +47,7 @@ function FamilyCenterModalDeclineScreen(otherUser) {
     const intl = otherUser(dependencyMap[8]).intl;
     presentFailedToast(intl.string(otherUser(dependencyMap[8]).t.R0RpRX));
   }, []);
-  const obj = otherUser(12657);
+  const obj = otherUser(12658);
   const familyCenterActions = obj.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   declineLinkRequest = familyCenterActions.declineLinkRequest;
   const isDeclineLoading = familyCenterActions.isDeclineLoading;
@@ -82,7 +82,7 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   items2[1] = closure_6(View, obj7);
   items4 = [closure_6(ModalContent, obj3), ];
   const obj10 = { children: closure_6(ButtonGroup, obj11) };
-  const ModalFooter = otherUser(11682).ModalFooter;
+  const ModalFooter = otherUser(11683).ModalFooter;
   obj11 = { children: items5 };
   ButtonGroup = otherUser(6921).ButtonGroup;
   const obj12 = { variant: "destructive", disabled: isDeclineLoading, loading: isDeclineLoading, text: intl4.string(declineLinkRequest(2867).dKxFcn), onPress: callback2 };
@@ -132,7 +132,7 @@ export default function FamilyCenterModalDecline(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "DECLINE", screens: memo, headerBackTitle: intl.string(otherUser(1112).t["13/7kX"]) };
-  const Modal = otherUser(11685).Modal;
+  const Modal = otherUser(11686).Modal;
   intl = otherUser(1112).intl;
   return closure_5(Modal, obj);
 };

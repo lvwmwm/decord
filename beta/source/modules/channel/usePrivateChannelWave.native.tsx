@@ -1,7 +1,7 @@
 // Module ID: 17837
 // Function ID: 17838
 // Name: usePrivateChannelWave
-// Dependencies: [5, 32, 19, 1071, 5106, 13288, 1098, 8303, 5783, 1112, 17838, 2]
+// Dependencies: [5, 32, 19, 1071, 5106, 13289, 1098, 8303, 5783, 1112, 17838, 2]
 // Exports: default
 
 // Module 17837 (usePrivateChannelWave)

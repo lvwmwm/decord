@@ -1,10 +1,10 @@
-// Module ID: 9565
-// Function ID: 9566
+// Module ID: 9566
+// Function ID: 9567
 // Name: useProfileFrameLayerAsset
-// Dependencies: [5, 32, 19, 17, 7615, 2108, 2025, 9566, 9562, 2]
+// Dependencies: [5, 32, 19, 17, 7615, 2108, 2025, 9567, 9563, 2]
 // Exports: default, isProfileFrameLayerShown, usePreloadLayerImages
 
-// Module 9565 (useProfileFrameLayerAsset)
+// Module 9566 (useProfileFrameLayerAsset)
 import Constants from "Constants" /* 7615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

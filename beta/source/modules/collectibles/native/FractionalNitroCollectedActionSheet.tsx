@@ -1,18 +1,18 @@
-// Module ID: 11687
-// Function ID: 11688
+// Module ID: 11688
+// Function ID: 11689
 // Name: FractionalNitroCollectedActionSheet
-// Dependencies: [19, 17, 1071, 1390, 21, 5101, 575, 11294, 5788, 11688, 5310, 6414, 5108, 9306, 9307, 5692, 1112, 2189, 5780, 5329, 9183, 6210, 9520, 5699, 5315, 5664, 2]
+// Dependencies: [19, 17, 1071, 1390, 21, 5101, 575, 11295, 5788, 11689, 5310, 6414, 5108, 9306, 9307, 5692, 1112, 2189, 5780, 5329, 9183, 6210, 9521, 5699, 5315, 5664, 2]
 // Exports: default
 
-// Module 11687 (FractionalNitroCollectedActionSheet)
+// Module 11688 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import shared from "shared" /* 5108 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 11294 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11688 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 11295 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11689 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
@@ -178,7 +178,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const obj5 = { style: tmp.questionIconContainer, onPress: callback, children: tmp15(CircleQuestionIcon, obj6) };
   const PressableOpacity = tmp5(6210).PressableOpacity;
   obj6 = { style: tmp.questionIcon, color: tmp2(575).colors.WHITE };
-  CircleQuestionIcon = tmp5(9520).CircleQuestionIcon;
+  CircleQuestionIcon = tmp5(9521).CircleQuestionIcon;
   items2[1] = tmp15(PressableOpacity, obj5);
   const items3 = [tmp10(tmp11, obj4), , ];
   const obj7 = { style: tmp.body, children: tmp10Result };

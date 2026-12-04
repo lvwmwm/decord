@@ -1,11 +1,11 @@
 // Module ID: 15944
 // Function ID: 15945
 // Name: NativeRPCImplementation
-// Dependencies: [5102, 5125, 1239, 1192, 1232, 5158, 15945, 16003, 16004, 16005, 16007, 16008, 16009, 16011, 16012, 16024, 16025, 16026, 16028, 16030, 16031, 16032, 16033, 7697, 10271, 2]
+// Dependencies: [5102, 5125, 1239, 1192, 1232, 5158, 15945, 16003, 16004, 16005, 16007, 16008, 16009, 16011, 16012, 16024, 16025, 16026, 16028, 16030, 16031, 16032, 16033, 7697, 10272, 2]
 
 // Module 15944 (NativeRPCImplementation)
 import NativeRPCServerDefault from "NativeRPCServer" /* 7697 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10271 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10272 */;
 import crossPlatformRPCCommands from "crossPlatformRPCCommands" /* 15945 */;
 import commands_activitiesDefault from "commands/activities" /* 16003 */;
 import audioSessionDefault from "audioSession" /* 16004 */;

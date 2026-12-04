@@ -1,9 +1,9 @@
-// Module ID: 13871
-// Function ID: 13872
+// Module ID: 13872
+// Function ID: 13873
 // Name: ForumPlatformHooks
 // Dependencies: [19, 5278, 5277, 9091, 2]
 
-// Module 13871 (ForumPlatformHooks)
+// Module 13872 (ForumPlatformHooks)
 import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import ForumChannelSeenManagerDefault from "ForumChannelSeenManager" /* 9091 */;
 import react from "react" /* 19 */;

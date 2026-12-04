@@ -1,12 +1,12 @@
-// Module ID: 11608
-// Function ID: 11609
+// Module ID: 11609
+// Function ID: 11610
 // Name: useChannelMoveAction
-// Dependencies: [7526, 4972, 5033, 5043, 5134, 6225, 1388, 11609, 1071, 504, 4975, 11610, 11612, 11611, 5717, 1112, 2]
+// Dependencies: [7526, 4972, 5033, 5043, 5134, 6225, 1388, 11610, 1071, 504, 4975, 11611, 11613, 11612, 5717, 1112, 2]
 // Exports: default
 
-// Module 11608 (useChannelMoveAction)
+// Module 11609 (useChannelMoveAction)
 import Constants from "Constants" /* 1071 */;
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 11610 */;
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 11611 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7526 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
@@ -14,7 +14,7 @@ import RelationshipStore from "RelationshipStore" /* 5043 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import UserStore from "UserStore" /* 1388 */;
-import getChannelListRecord from "getChannelListRecord" /* 11609 */;
+import getChannelListRecord from "getChannelListRecord" /* 11610 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,7 +66,7 @@ export default function useChannelMoveAction(getGuildId) {
   ({ categories, listChannel, guild } = stateFromStoresObject);
   const isBlocked = stateFromStoresObject.isBlocked;
   let isCategoryResult = listChannel.isCategory();
-  const tmpResult4 = tmp(11612);
+  const tmpResult4 = tmp(11613);
   const categoryKey = tmpResult4.getCategoryKey(listChannel.parent_id, categories);
   const tmp7 = GuildStore;
   const tmp8 = PermissionStore;
@@ -74,7 +74,7 @@ export default function useChannelMoveAction(getGuildId) {
     let _categories = categories._categories;
     found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
   } else {
-    const tmpResult5 = tmp(11612);
+    const tmpResult5 = tmp(11613);
     found = tmpResult5.getSectionSiblings(listChannel, categories);
   }
   let tmp12 = null;

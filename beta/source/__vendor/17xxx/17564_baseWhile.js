@@ -1,10 +1,10 @@
 // Module ID: 17564
 // Function ID: 17565
 // Name: baseWhile
-// Dependencies: [9833]
+// Dependencies: [9834]
 
 // Module 17564 (baseWhile)
-import baseSlice from "baseSlice" /* 9833 */;
+import baseSlice from "baseSlice" /* 9834 */;
 
 
 export default function baseWhile(arg0, fn, arg2, arg3) {

@@ -1,7 +1,7 @@
 // Module ID: 16437
 // Function ID: 16438
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1071, 21, 16438, 16439, 8000, 575, 1112, 2867, 12029, 7213, 16442, 2]
+// Dependencies: [19, 1071, 21, 16438, 16439, 8000, 575, 1112, 2867, 12030, 7213, 16442, 2]
 
 // Module 16437 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
@@ -13,7 +13,7 @@ import GroupIcon from "GroupIcon" /* 7213 */;
 import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16438 */;
 import useParentalConsentWarning from "useParentalConsentWarning" /* 16439 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

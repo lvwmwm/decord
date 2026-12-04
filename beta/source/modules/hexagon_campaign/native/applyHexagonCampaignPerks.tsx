@@ -1,7 +1,7 @@
 // Module ID: 16676
 // Function ID: 16677
 // Name: applyHexagonCampaignPerks
-// Dependencies: [5, 1388, 15896, 5126, 1241, 13967, 16677, 5129, 16678, 16125, 16679, 5127, 16682, 16683, 2]
+// Dependencies: [5, 1388, 15896, 5126, 1241, 13968, 16677, 5129, 16678, 16125, 16679, 5127, 16682, 16683, 2]
 // Exports: applyHexagonCampaignPerks
 
 // Module 16676 (applyHexagonCampaignPerks)

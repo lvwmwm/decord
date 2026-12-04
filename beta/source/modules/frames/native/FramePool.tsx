@@ -1,7 +1,7 @@
 // Module ID: 19450
 // Function ID: 19451
 // Name: FramePool
-// Dependencies: [32, 19, 17, 6994, 6995, 21, 5101, 1496, 504, 16020, 10290, 10264, 10055, 19451, 2]
+// Dependencies: [32, 19, 17, 6994, 6995, 21, 5101, 1496, 504, 16020, 10291, 10265, 10056, 19451, 2]
 // Exports: default
 
 // Module 19450 (FramePool)
@@ -9,9 +9,9 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
-import makeIframeIdDefault from "makeIframeId" /* 10264 */;
-import WebViewContext from "WebViewContext" /* 10290 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
+import makeIframeIdDefault from "makeIframeId" /* 10265 */;
+import WebViewContext from "WebViewContext" /* 10291 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 16020 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ function PooledFrame(frame) {
   dependencyMap = tmp3;
   const tmp = iframeId(react.useState(f118522), 2);
   if (tmp2.proxyTicket !== proxyTicket) {
-    let obj2 = { iframeId: proxyTicket(10264)(), proxyTicket };
+    let obj2 = { iframeId: proxyTicket(10265)(), proxyTicket };
     tmp3(obj2);
   }
   iframeId = tmp2.iframeId;

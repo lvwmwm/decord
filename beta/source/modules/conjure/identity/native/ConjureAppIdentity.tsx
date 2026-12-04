@@ -1,7 +1,7 @@
 // Module ID: 18562
 // Function ID: 18563
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5101, 8186, 8196, 18563, 1112, 4284, 1493, 18544, 9760, 11554, 9125, 16120, 6203, 18564, 5788, 6173, 7332, 6993, 5692, 7498, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5101, 8186, 8196, 18563, 1112, 4284, 1493, 18544, 9761, 11555, 9125, 16120, 6203, 18564, 5788, 6173, 7332, 6993, 5692, 7498, 2]
 // Exports: ConjureAppIdentitySection
 
 // Module 18562 (ConjureAppIdentity)
@@ -12,8 +12,8 @@ import _modDef4284 from "module_4284" /* 4284 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import Card_Card from "Card/Card" /* 6203 */;
 import ImagePickerDefault from "ImagePicker" /* 8196 */;
-import UploadIcon from "UploadIcon" /* 9760 */;
-import MagicWandIcon from "MagicWandIcon" /* 11554 */;
+import UploadIcon from "UploadIcon" /* 9761 */;
+import MagicWandIcon from "MagicWandIcon" /* 11555 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

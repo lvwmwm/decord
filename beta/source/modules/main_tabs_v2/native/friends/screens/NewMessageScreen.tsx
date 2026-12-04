@@ -1,7 +1,7 @@
 // Module ID: 19165
 // Function ID: 19166
 // Name: NewMessageScreen
-// Dependencies: [5, 32, 19, 17, 4954, 4950, 5043, 7636, 9002, 1071, 21, 1655, 5692, 5101, 575, 1380, 7905, 7637, 572, 504, 1257, 19166, 5311, 19167, 9062, 1112, 11840, 18699, 6437, 6438, 5676, 5662, 12169, 12167, 12166, 9074, 1098, 12170, 5782, 10607, 10608, 5792, 5791, 11604, 5699, 13389, 19104, 2]
+// Dependencies: [5, 32, 19, 17, 4954, 4950, 5043, 7636, 9002, 1071, 21, 1655, 5692, 5101, 575, 1380, 7905, 7637, 572, 504, 1257, 19166, 5311, 19167, 9062, 1112, 11841, 18699, 6437, 6438, 5676, 5662, 12170, 12168, 12167, 9074, 1098, 12171, 5782, 10608, 10609, 5792, 5791, 11605, 5699, 13390, 19104, 2]
 // Exports: default
 
 // Module 19165 (NewMessageScreen)
@@ -24,10 +24,10 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import UserRowConstants from "UserRowConstants" /* 9002 */;
 import HeaderShared from "HeaderShared" /* 9062 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10607 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10608 */;
-import NoResultsDefault from "NoResults" /* 11604 */;
-import ChatViewDefault from "ChatView" /* 11840 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10608 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10609 */;
+import NoResultsDefault from "NoResults" /* 11605 */;
+import ChatViewDefault from "ChatView" /* 11841 */;
 import useOnMessageSendDefault from "useOnMessageSend" /* 19166 */;
 import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19167 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -57,9 +57,9 @@ let obj2;
 let obj3;
 let str;
 let tmp2;
-const getGroupDMRecipientLimitDefault = tmp2(12167);
-const GroupDMNitroCapExperimentDefault = tmp2(12169);
-const NewMessageUserListDefault = tmp2(13389);
+const getGroupDMRecipientLimitDefault = tmp2(12168);
+const GroupDMNitroCapExperimentDefault = tmp2(12170);
+const NewMessageUserListDefault = tmp2(13390);
 const GroupDMNitroUpsellBannerDefault = tmp2(19104);
 function isPrivateChannelMatch(arr, channel) {
   const recipients = channel.recipients;
@@ -523,9 +523,9 @@ export default function NewMessageScreen(navigation) {
         tmp82 = new tmp8(obj);
         dispatch(obj2);
         return () => {
-          const obj2 = { type: "CHANNEL_DELETE", channel: { id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" } };
+          const obj2 = { type: "CHANNEL_DELETE", channel: { id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "type" } };
           obj = FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID(closure_1_2[18]);
-          ({ id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" });
+          ({ id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "type" });
           obj.dispatch(obj2);
         };
       }
@@ -545,13 +545,13 @@ export default function NewMessageScreen(navigation) {
   const config = tmp2Result.useConfig({ location: "NewMessageScreen" });
   const tmp20 = getGroupDMRecipientLimitDefault({ useNitroCapExperiment: true });
   relationshipCount = tmp20;
-  let obj4 = navigation(12166);
+  let obj4 = navigation(12167);
   const result = obj4.shouldUseGroupDMParticipantLimitUI(config.enabled, tmp20);
   c10 = result;
-  navigation(12166);
+  navigation(12167);
   enabled = config.enabled;
   if (enabled) {
-    const tmp13Result = navigation(12166);
+    const tmp13Result = navigation(12167);
     enabled = tmp13Result.isGroupDMNitroUpsellAudience(tmp23);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];

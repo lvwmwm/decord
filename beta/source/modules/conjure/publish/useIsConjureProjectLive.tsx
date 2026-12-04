@@ -1,7 +1,7 @@
 // Module ID: 18568
 // Function ID: 18569
 // Name: useIsConjureProjectLive
-// Dependencies: [7764, 504, 11544, 2]
+// Dependencies: [7764, 504, 11545, 2]
 // Exports: default
 
 // Module 18568 (useIsConjureProjectLive)
@@ -36,7 +36,7 @@ export default function useIsConjureProjectLive(id) {
     return tmp2;
   }, items1);
   if (null != stateFromStores) {
-    const tmp2Result = tmp2(11544);
+    const tmp2Result = tmp2(11545);
     isConjureLiveResult = tmp2Result.isConjureLive(stateFromStores);
   } else {
     let num;

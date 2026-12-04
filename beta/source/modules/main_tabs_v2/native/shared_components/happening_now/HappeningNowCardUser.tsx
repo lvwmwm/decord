@@ -1,7 +1,7 @@
 // Module ID: 17891
 // Function ID: 17892
 // Name: HappeningNowCardUser
-// Dependencies: [19, 17, 6072, 1388, 16980, 1071, 21, 1187, 5101, 6437, 504, 1257, 6191, 2121, 5157, 8646, 16981, 9581, 2]
+// Dependencies: [19, 17, 6072, 1388, 16980, 1071, 21, 1187, 5101, 6437, 504, 1257, 6191, 2121, 5157, 8646, 16981, 9582, 2]
 
 // Module 17891 (HappeningNowCardUser)
 import react_native from "react-native" /* 17 */;

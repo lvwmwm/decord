@@ -1,10 +1,10 @@
-// Module ID: 13815
-// Function ID: 13816
+// Module ID: 13816
+// Function ID: 13817
 // Name: AcceptInviteContainer
-// Dependencies: [5, 19, 5013, 4972, 5820, 1071, 5019, 21, 5101, 575, 1502, 504, 7249, 1406, 7508, 2121, 5832, 8532, 13816, 7877, 12218, 13817, 7538, 5162, 2]
+// Dependencies: [5, 19, 5013, 4972, 5820, 1071, 5019, 21, 5101, 575, 1502, 504, 7249, 1406, 7508, 2121, 5832, 8532, 13817, 7877, 12219, 13818, 7538, 5162, 2]
 // Exports: default
 
-// Module 13815 (AcceptInviteContainer)
+// Module 13816 (AcceptInviteContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

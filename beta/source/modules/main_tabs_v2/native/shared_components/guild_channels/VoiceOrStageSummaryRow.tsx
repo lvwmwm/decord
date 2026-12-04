@@ -1,7 +1,7 @@
 // Module ID: 19051
 // Function ID: 19052
 // Name: guild_channels/VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5101, 575, 10702, 5692, 1187, 19052, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 10703, 5692, 1187, 19052, 2]
 
 // Module 19051 (guild_channels/VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;

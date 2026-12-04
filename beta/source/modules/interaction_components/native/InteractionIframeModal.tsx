@@ -1,7 +1,7 @@
 // Module ID: 19835
 // Function ID: 19836
 // Name: InteractionIframeModal
-// Dependencies: [32, 19, 17, 1365, 21, 5101, 575, 12486, 10264, 5676, 8968, 19836, 6168, 6210, 1112, 10820, 5692, 8691, 19453, 6996, 5783, 10308, 2]
+// Dependencies: [32, 19, 17, 1365, 21, 5101, 575, 12487, 10265, 5676, 8968, 19836, 6168, 6210, 1112, 10821, 5692, 8691, 19453, 6996, 5783, 10309, 2]
 // Exports: default
 
 // Module 19835 (InteractionIframeModal)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import ApplicationConstants from "ApplicationConstants" /* 1365 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import makeIframeIdDefault from "makeIframeId" /* 10264 */;
+import makeIframeIdDefault from "makeIframeId" /* 10265 */;
 import closeIFrameModalDefault from "closeIFrameModal" /* 19836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

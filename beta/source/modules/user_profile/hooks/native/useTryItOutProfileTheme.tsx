@@ -1,14 +1,14 @@
 // Module ID: 16220
 // Function ID: 16221
 // Name: useTryItOutProfileTheme
-// Dependencies: [6434, 6220, 504, 9543, 9560, 6427, 575, 2]
+// Dependencies: [6434, 6220, 504, 9544, 9561, 6427, 575, 2]
 // Exports: default
 
 // Module 16220 (useTryItOutProfileTheme)
 import get_initialized from "get initialized" /* 504 */;
 import useDisplayProfileDefault from "useDisplayProfile" /* 6220 */;
-import useProfileThemeDefault from "useProfileTheme" /* 9543 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9560 */;
+import useProfileThemeDefault from "useProfileTheme" /* 9544 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9561 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
 import size from "module_2" /* 2 */;
 

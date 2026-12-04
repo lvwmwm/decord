@@ -1,9 +1,9 @@
-// Module ID: 15260
-// Function ID: 15261
+// Module ID: 15261
+// Function ID: 15262
 // Name: FriendGroupsStore
 // Dependencies: [8381, 6899, 5043, 1388, 504, 572, 2]
 
-// Module 15260 (FriendGroupsStore)
+// Module 15261 (FriendGroupsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;

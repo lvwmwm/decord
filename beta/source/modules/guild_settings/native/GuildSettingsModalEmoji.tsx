@@ -1,7 +1,7 @@
 // Module ID: 20076
 // Function ID: 20077
 // Name: GuildSettingsModalEmoji
-// Dependencies: [32, 19, 17, 4972, 20077, 21, 12, 9820, 5101, 575, 1112, 5055, 10422, 504, 8530, 5692, 20079, 20083, 1187, 20084, 7105, 5675, 7540, 1502, 7249, 2]
+// Dependencies: [32, 19, 17, 4972, 20077, 21, 12, 9821, 5101, 575, 1112, 5055, 10423, 504, 8530, 5692, 20079, 20083, 1187, 20084, 7105, 5675, 7540, 1502, 7249, 2]
 // Exports: computeSectionItem, default
 
 // Module 20076 (GuildSettingsModalEmoji)
@@ -11,7 +11,7 @@ import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5055 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9820 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9821 */;
 import EmojiRow2 from "EmojiRow" /* 20079 */;
 import HeaderRow from "HeaderRow" /* 20083 */;
 import EmptyServerSettingsEmoji from "EmptyServerSettingsEmoji" /* 20084 */;

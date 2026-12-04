@@ -1,7 +1,7 @@
 // Module ID: 20540
 // Function ID: 20541
 // Name: DispatcherBridge
-// Dependencies: [5695, 6942, 6986, 15024, 502, 5007, 4972, 1071, 3, 4978, 4976, 1257, 572, 2120, 1243, 2]
+// Dependencies: [5695, 6942, 6986, 15025, 502, 5007, 4972, 1071, 3, 4978, 4976, 1257, 572, 2120, 1243, 2]
 
 // Module 20540 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
@@ -11,7 +11,7 @@ import libdiscoreExperiments from "libdiscoreExperiments" /* 4976 */;
 import DevSettingsStore from "DevSettingsStore" /* 5695 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6942 */;
 import GuildStickersStore from "GuildStickersStore" /* 6986 */;
-import NoteStore from "NoteStore" /* 15024 */;
+import NoteStore from "NoteStore" /* 15025 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildRoleStore from "GuildRoleStore" /* 5007 */;
 import GuildStore from "GuildStore" /* 4972 */;

@@ -1,7 +1,7 @@
 // Module ID: 17500
 // Function ID: 17501
 // Name: UserSettingsDesignSystemSegmentedControl
-// Dependencies: [32, 19, 17, 21, 5101, 575, 5692, 8545, 8675, 6173, 8676, 13681, 5699, 5110, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 5692, 8545, 8675, 6173, 8676, 13682, 5699, 5110, 2]
 // Exports: default
 
 // Module 17500 (UserSettingsDesignSystemSegmentedControl)
@@ -80,7 +80,7 @@ export default function UserSettingsDesignSystemSegmentedControl() {
   obj3 = { style: tmp5.container, ref, onLayout, children: closure_7(Stack, obj4) };
   obj4 = { spacing: 24, children: items1 };
   Stack = first(6173).Stack;
-  items1 = [closure_8(first(8676).SegmentedControl, { state: segmentedControlState }), closure_8(first(13681).SegmentedControlPages, { state: segmentedControlState }), ];
+  items1 = [closure_8(first(8676).SegmentedControl, { state: segmentedControlState }), closure_8(first(13682).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: items2 };
   const Stack2 = first(6173).Stack;
   items2 = [, ];

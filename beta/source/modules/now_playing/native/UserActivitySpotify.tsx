@@ -1,10 +1,10 @@
-// Module ID: 12340
-// Function ID: 12341
+// Module ID: 12341
+// Function ID: 12342
 // Name: UserActivitySpotify
-// Dependencies: [19, 17, 7690, 21, 1379, 1286, 5780, 12341, 5699, 8903, 1112, 1187, 2]
+// Dependencies: [19, 17, 7690, 21, 1379, 1286, 5780, 12342, 5699, 8903, 1112, 1187, 2]
 // Exports: SpotifyPlayButton, attributeInstall, canOpenSpotifyUrl, openAlbum, openArtist, openTrack, openUrl
 
-// Module 12340 (UserActivitySpotify)
+// Module 12341 (UserActivitySpotify)
 import native from "native" /* 1187 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import react_nativeAll from "react-native" /* 1379 */;

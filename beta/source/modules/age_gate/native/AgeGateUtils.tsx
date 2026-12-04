@@ -1,10 +1,10 @@
-// Module ID: 9643
-// Function ID: 9644
+// Module ID: 9644
+// Function ID: 9645
 // Name: age_gate/AgeGateUtils
 // Dependencies: [4972, 5033, 1388, 1071, 1380, 7628, 2]
 // Exports: shouldNSFWGateGuild
 
-// Module 9643 (age_gate/AgeGateUtils)
+// Module 9644 (age_gate/AgeGateUtils)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import PermissionStore from "PermissionStore" /* 5033 */;

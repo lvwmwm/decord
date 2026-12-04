@@ -1,12 +1,12 @@
 // Module ID: 19635
 // Function ID: 19636
 // Name: useConsoleConnectingInfo
-// Dependencies: [5910, 5911, 10328, 563, 19636, 14386, 19637, 19638, 2]
+// Dependencies: [5910, 5911, 10329, 563, 19636, 14387, 19637, 19638, 2]
 // Exports: default
 
 // Module 19635 (useConsoleConnectingInfo)
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 10328 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14386 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 10329 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14387 */;
 import useShouldDisplayCancelConsoleTransferDefault from "useShouldDisplayCancelConsoleTransfer" /* 19636 */;
 import getConsoleColorDefault from "getConsoleColor" /* 19638 */;
 import GameConsoleStore from "GameConsoleStore" /* 5910 */;

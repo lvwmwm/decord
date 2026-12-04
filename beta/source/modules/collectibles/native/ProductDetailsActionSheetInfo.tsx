@@ -1,19 +1,19 @@
-// Module ID: 11354
-// Function ID: 11355
+// Module ID: 11355
+// Function ID: 11356
 // Name: ProductDetailsActionSheetInfo
-// Dependencies: [17, 21, 5101, 575, 11355, 5692, 6381, 11290, 1112, 11356, 2114, 2]
+// Dependencies: [17, 21, 5101, 575, 11356, 5692, 6381, 11291, 1112, 11357, 2114, 2]
 // Exports: default
 
-// Module 11354 (ProductDetailsActionSheetInfo)
+// Module 11355 (ProductDetailsActionSheetInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11290 */;
-import useProductDescription from "useProductDescription" /* 11355 */;
-import InlinePriceTagDefault from "InlinePriceTag" /* 11356 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 11291 */;
+import useProductDescription from "useProductDescription" /* 11356 */;
+import InlinePriceTagDefault from "InlinePriceTag" /* 11357 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

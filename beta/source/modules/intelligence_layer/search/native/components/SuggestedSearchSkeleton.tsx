@@ -1,7 +1,7 @@
 // Module ID: 19097
 // Function ID: 19098
 // Name: SuggestedSearchSkeleton
-// Dependencies: [19, 17, 13355, 9077, 21, 5101, 575, 1655, 5311, 2]
+// Dependencies: [19, 17, 13356, 9077, 21, 5101, 575, 1655, 5311, 2]
 // Exports: default
 
 // Module 19097 (SuggestedSearchSkeleton)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import SearchConstants from "SearchConstants" /* 9077 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13355 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

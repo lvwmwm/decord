@@ -1,16 +1,16 @@
-// Module ID: 9880
-// Function ID: 9881
+// Module ID: 9881
+// Function ID: 9882
 // Name: PremiumPerkGates
-// Dependencies: [1390, 8187, 5856, 9881, 1401, 2110, 1394, 2]
+// Dependencies: [1390, 8187, 5856, 9882, 1401, 2110, 1394, 2]
 // Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts
 
-// Module 9880 (PremiumPerkGates)
+// Module 9881 (PremiumPerkGates)
 import PerksStateUtils from "PerksStateUtils" /* 1394 */;
 import user2 from "user" /* 1401 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
 import FileSizeUtils from "FileSizeUtils" /* 5856 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
-import ProductCatalog from "ProductCatalog" /* 9881 */;
+import ProductCatalog from "ProductCatalog" /* 9882 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 

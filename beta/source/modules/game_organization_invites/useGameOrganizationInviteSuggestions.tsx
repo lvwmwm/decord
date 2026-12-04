@@ -1,16 +1,16 @@
 // Module ID: 15440
 // Function ID: 15441
 // Name: useGameOrganizationInviteSuggestions
-// Dependencies: [5, 32, 19, 10502, 5043, 1388, 10489, 12155, 504, 10504, 2]
+// Dependencies: [5, 32, 19, 10503, 5043, 1388, 10490, 12156, 504, 10505, 2]
 // Exports: default
 
 // Module 15440 (useGameOrganizationInviteSuggestions)
-import InstantInviteUtils from "InstantInviteUtils" /* 10489 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10504 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10490 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10505 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10502 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10503 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;

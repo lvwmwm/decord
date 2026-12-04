@@ -1,10 +1,10 @@
-// Module ID: 10422
-// Function ID: 10423
+// Module ID: 10423
+// Function ID: 10424
 // Name: GuildBoostingUtils
-// Dependencies: [32, 4972, 1388, 10423, 2180, 1071, 1391, 1390, 2188, 10424, 1112, 1256, 5856, 2189, 12, 2170, 10425, 3711, 2175, 1243, 10428, 10432, 2]
+// Dependencies: [32, 4972, 1388, 10424, 2180, 1071, 1391, 1390, 2188, 10425, 1112, 1256, 5856, 2189, 12, 2170, 10426, 3711, 2175, 1243, 10429, 10433, 2]
 // Exports: appliedGuildBoostsRequiredForPerks, boostedGuildTierToAnalyticsObjectType, generateBlockGuildSubscriptionPurchasesNode, getAppliedGuildBoostMonths, getAvailableGuildBoostSlots, getAvailableSoundboardSoundCount, getAvailableSoundboardSoundSlotCount, getAvailableStickerSlotCount, getGracePeriodEndingDate, getGuildBoostingProgressBarFillFactor, getGuildSoundboardTier, getIncrementalSoundboardSoundCountForTier, getIncrementalStickerCountForTier, getMaxEmojiSlots, getMaxSoundboardSlots, getNextGuildTierFromGuild, getNextPremiumTierForSubscriberCount, getNextTier, getNumberOfAppliedBoostsNeededForTier, getShortenedTierName, getTheoreticalPremiumTierForSubscriberCount, getTierName, getTiers, getTotalStickerCountForTier, getUserLevel, isAppliedGuildBoostActive, isGuildBoostSlotCanceled, isGuildBoostedAtLeast, isInGracePeriod, isTierUnlocked
 
-// Module 10422 (GuildBoostingUtils)
+// Module 10423 (GuildBoostingUtils)
 import intl52 from "intl" /* 1112 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
@@ -13,13 +13,13 @@ import PremiumUtilsAll from "PremiumUtils" /* 2175 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2188 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import FileSizeUtils from "FileSizeUtils" /* 5856 */;
-import PremiumGuildOverrides from "PremiumGuildOverrides" /* 10424 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10425 */;
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 10428 */;
+import PremiumGuildOverrides from "PremiumGuildOverrides" /* 10425 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10426 */;
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 10429 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10423 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10424 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
@@ -872,7 +872,7 @@ export function getNextPremiumTierForSubscriberCount(arg0) {
 export const TierMarkerPositions = obj3;
 export function getGuildBoostingProgressBarFillFactor(guild) {
   let totalAvailableBoostsCount;
-  const obj = totalAvailableBoostsCount(10432);
+  const obj = totalAvailableBoostsCount(10433);
   totalAvailableBoostsCount = obj.getGuildPowerupBoostLevelProgress(guild.id);
   let NONE = reversed.find((item) => totalAvailableBoostsCount >= AppliedGuildBoostsRequiredForBoostedGuildTier[item]);
   if (NONE == null) {

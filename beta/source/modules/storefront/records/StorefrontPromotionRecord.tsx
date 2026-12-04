@@ -1,15 +1,15 @@
-// Module ID: 11186
-// Function ID: 11187
+// Module ID: 11187
+// Function ID: 11188
 // Name: StorefrontPromotionRecord
-// Dependencies: [1408, 11187, 11189, 11190, 11188, 11191, 11192, 11193, 2]
+// Dependencies: [1408, 11188, 11190, 11191, 11189, 11192, 11193, 11194, 2]
 // Exports: doesStorefrontPromotionCoverSku, getCollectiblesCollectAndClaim, getCollectiblesCollectionSale, getCollectiblesCollectionSequencedOffer, getCollectiblesTargetedOffer
 
-// Module 11186 (StorefrontPromotionRecord)
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 11187 */;
-import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 11188 */;
-import CollectiblesPromotionBlockTarget from "CollectiblesPromotionBlockTarget" /* 11189 */;
-import CollectiblesPromotionBlockStyle from "CollectiblesPromotionBlockStyle" /* 11190 */;
-import CollectiblesPromotionCountdownUnit from "CollectiblesPromotionCountdownUnit" /* 11191 */;
+// Module 11187 (StorefrontPromotionRecord)
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 11188 */;
+import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 11189 */;
+import CollectiblesPromotionBlockTarget from "CollectiblesPromotionBlockTarget" /* 11190 */;
+import CollectiblesPromotionBlockStyle from "CollectiblesPromotionBlockStyle" /* 11191 */;
+import CollectiblesPromotionCountdownUnit from "CollectiblesPromotionCountdownUnit" /* 11192 */;
 import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
@@ -306,8 +306,8 @@ class StorefrontPromotionRecord extends Record {
         let tmp22 = dependencyMap;
         if (StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM === type) {
           type = collectibles.subtype;
-          if (tmp21(11187).StorefrontPromotionCollectAndClaimSubtype.TAKEOVER === type) {
-            const obj6 = { type: tmp21(11187).StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM, subtype: tmp21(11187).StorefrontPromotionCollectAndClaimSubtype.TAKEOVER, collectionId: collectibles.collection_id, shopHome: obj7, indexPage: obj14, shared: parseCollectiblesShared(collectibles.shared) };
+          if (tmp21(11188).StorefrontPromotionCollectAndClaimSubtype.TAKEOVER === type) {
+            const obj6 = { type: tmp21(11188).StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM, subtype: tmp21(11188).StorefrontPromotionCollectAndClaimSubtype.TAKEOVER, collectionId: collectibles.collection_id, shopHome: obj7, indexPage: obj14, shared: parseCollectiblesShared(collectibles.shared) };
             const reward_states = collectibles.shop_home.reward_states;
             obj7 = { title: collectibles.shop_home.title, description: collectibles.shop_home.description, rewardStates: obj9, style: tmp34 };
             obj9 = { inProgress: obj10, earned: obj11, consumed: obj12 };
@@ -335,8 +335,8 @@ class StorefrontPromotionRecord extends Record {
             }
             tmp21 = parseCollectiblesShared;
             merged = obj6;
-          } else if (tmp21(11187).StorefrontPromotionCollectAndClaimSubtype.BASIC === type) {
-            const obj18 = { type: tmp21(11187).StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM, subtype: tmp21(11187).StorefrontPromotionCollectAndClaimSubtype.BASIC, collectionId: collectibles.collection_id, shopHome: obj19, indexPage: obj21, shared: type };
+          } else if (tmp21(11188).StorefrontPromotionCollectAndClaimSubtype.BASIC === type) {
+            const obj18 = { type: tmp21(11188).StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM, subtype: tmp21(11188).StorefrontPromotionCollectAndClaimSubtype.BASIC, collectionId: collectibles.collection_id, shopHome: obj19, indexPage: obj21, shared: type };
             obj19 = { title: collectibles.shop_home.title, description: collectibles.shop_home.description, style: tmp32 };
             tmp32 = undefined;
             if (null != collectibles.shop_home.style) {
@@ -353,7 +353,7 @@ class StorefrontPromotionRecord extends Record {
             type = parseCollectiblesShared(collectibles.shared);
             merged = obj18;
           }
-        } else if (tmp21(11187).StorefrontPromotionCollectiblesType.TARGETED_OFFER === type) {
+        } else if (tmp21(11188).StorefrontPromotionCollectiblesType.TARGETED_OFFER === type) {
           const reward = collectibles.reward;
           let nagbar;
           if (reward != null) {
@@ -392,14 +392,14 @@ class StorefrontPromotionRecord extends Record {
               if (null == progress_steps1) {
                 let obj22;
                 if (null == hero_url) {
-                  type = { type: tmp21(11187).StorefrontPromotionCollectiblesType.TARGETED_OFFER };
+                  type = { type: tmp21(11188).StorefrontPromotionCollectiblesType.TARGETED_OFFER };
                   obj22 = type;
                 }
                 merged = obj22;
               }
             }
           }
-          obj22 = { type: tmp21(11187).StorefrontPromotionCollectiblesType.TARGETED_OFFER, reward: type };
+          obj22 = { type: tmp21(11188).StorefrontPromotionCollectiblesType.TARGETED_OFFER, reward: type };
           let tmp29;
           if (null != nagbar) {
             const header_text = nagbar.header_text;
@@ -429,16 +429,16 @@ class StorefrontPromotionRecord extends Record {
             offer_notice = { overrideTitle: progress_steps1 };
             obj20 = offer_notice;
           }
-        } else if (tmp21(11187).StorefrontPromotionCollectiblesType.COLLECTION_SALE === type) {
+        } else if (tmp21(11188).StorefrontPromotionCollectiblesType.COLLECTION_SALE === type) {
           offer_notice = collectibles.navigation;
-          const obj27 = { type: tmp21(11187).StorefrontPromotionCollectiblesType.COLLECTION_SALE, collectionId: null, countdownStyle: null, showCountdownCta: show_countdown_cta, countdownPosition: RIGHT2, showUpsellBlocks: flag2, navigation: type };
+          const obj27 = { type: tmp21(11188).StorefrontPromotionCollectiblesType.COLLECTION_SALE, collectionId: null, countdownStyle: null, showCountdownCta: show_countdown_cta, countdownPosition: RIGHT2, showUpsellBlocks: flag2, navigation: type };
           ({ collection_id: obj8.collectionId, countdown_style: obj8.countdownStyle, show_countdown_cta } = collectibles);
           if (show_countdown_cta == null) {
             show_countdown_cta = true;
           }
           RIGHT2 = collectibles.countdown_position;
           if (RIGHT2 == null) {
-            RIGHT2 = tmp21(11192).CollectiblesPromotionCountdownPosition.RIGHT;
+            RIGHT2 = tmp21(11193).CollectiblesPromotionCountdownPosition.RIGHT;
           }
           flag2 = collectibles.show_upsell_blocks;
           if (flag2 == null) {
@@ -456,12 +456,12 @@ class StorefrontPromotionRecord extends Record {
             type = hero_url;
           }
           merged = obj27;
-        } else if (tmp21(11187).StorefrontPromotionCollectiblesType.COLLECTION_SEQUENCED_OFFER === type) {
+        } else if (tmp21(11188).StorefrontPromotionCollectiblesType.COLLECTION_SEQUENCED_OFFER === type) {
           offer_notice = collectibles.navigation;
-          const obj28 = { type: tmp21(11187).StorefrontPromotionCollectiblesType.COLLECTION_SEQUENCED_OFFER, collectionId: null, position: null, countdownStyle: countdown_style, showCountdownCta: flag, countdownPosition: RIGHT, navigation: type };
+          const obj28 = { type: tmp21(11188).StorefrontPromotionCollectiblesType.COLLECTION_SEQUENCED_OFFER, collectionId: null, position: null, countdownStyle: countdown_style, showCountdownCta: flag, countdownPosition: RIGHT, navigation: type };
           ({ collection_id: obj26.collectionId, position: obj26.position, countdown_style } = collectibles);
           if (countdown_style == null) {
-            countdown_style = tmp21(11193).CollectionPromotionCountdownStyle.DARK;
+            countdown_style = tmp21(11194).CollectionPromotionCountdownStyle.DARK;
           }
           flag = collectibles.show_countdown_cta;
           if (flag == null) {
@@ -469,7 +469,7 @@ class StorefrontPromotionRecord extends Record {
           }
           RIGHT = collectibles.countdown_position;
           if (RIGHT == null) {
-            RIGHT = tmp21(11192).CollectiblesPromotionCountdownPosition.RIGHT;
+            RIGHT = tmp21(11193).CollectiblesPromotionCountdownPosition.RIGHT;
           }
           let tab1;
           if (offer_notice != null) {

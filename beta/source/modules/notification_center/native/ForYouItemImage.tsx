@@ -1,7 +1,7 @@
 // Module ID: 18344
 // Function ID: 18345
 // Name: ForYouItemImage
-// Dependencies: [19, 17, 4968, 4972, 1388, 18345, 21, 5101, 575, 7007, 10542, 18346, 18347, 18348, 18349, 5788, 18350, 1187, 18351, 18352, 6437, 504, 6210, 6191, 9569, 18353, 5692, 2]
+// Dependencies: [19, 17, 4968, 4972, 1388, 18345, 21, 5101, 575, 7007, 10543, 18346, 18347, 18348, 18349, 5788, 18350, 1187, 18351, 18352, 6437, 504, 6210, 6191, 9570, 18353, 5692, 2]
 
 // Module 18344 (ForYouItemImage)
 import react_native from "react-native" /* 17 */;
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import GuildRecord from "GuildRecord" /* 4968 */;
 import Pressables from "Pressables" /* 6210 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9569 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9570 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;

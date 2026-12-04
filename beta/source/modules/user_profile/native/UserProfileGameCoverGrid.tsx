@@ -1,13 +1,13 @@
-// Module ID: 14669
-// Function ID: 14670
+// Module ID: 14670
+// Function ID: 14671
 // Name: UserProfileGameCoverGrid
-// Dependencies: [19, 17, 21, 5101, 14624, 14668, 2]
+// Dependencies: [19, 17, 21, 5101, 14625, 14669, 2]
 // Exports: default
 
-// Module 14669 (UserProfileGameCoverGrid)
+// Module 14670 (UserProfileGameCoverGrid)
 import react_native from "react-native" /* 17 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14624 */;
-import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14668 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14625 */;
+import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14669 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

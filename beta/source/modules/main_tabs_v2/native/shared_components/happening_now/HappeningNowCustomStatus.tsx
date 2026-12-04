@@ -1,7 +1,7 @@
 // Module ID: 17878
 // Function ID: 17879
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 6072, 16980, 1082, 21, 5101, 575, 563, 6829, 8772, 17879, 17880, 9586, 8646, 16981, 1380, 5788, 11440, 1187, 5692, 2]
+// Dependencies: [5, 32, 19, 17, 6072, 16980, 1082, 21, 5101, 575, 563, 6829, 8772, 17879, 17880, 9587, 8646, 16981, 1380, 5788, 11441, 1187, 5692, 2]
 // Exports: CustomStatusActivityCard
 
 // Module 17878 (HappeningNowCustomStatus)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import ActivityEmojiDefault from "ActivityEmoji" /* 11440 */;
+import ActivityEmojiDefault from "ActivityEmoji" /* 11441 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -227,7 +227,7 @@ export function CustomStatusActivityCard(user) {
   if (null != activity.emoji) {
     num = 1;
   }
-  const tmp6Result = user(9586);
+  const tmp6Result = user(9587);
   const gameMentionsAsPlainText = tmp6Result.useGameMentionsAsPlainText(activity.state);
   const items2 = [userTitle, , ];
   const tmp6Result3 = user(8646);
@@ -258,7 +258,7 @@ export function CustomStatusActivityCard(user) {
       tmp15Result3 = tmp15Result;
     } else {
       let obj9 = { emoji: activity.emoji, size: v32, style: tmp.largeEmoji, animate: false };
-      tmp15Result3 = tmp15(tmp9(11440), obj9);
+      tmp15Result3 = tmp15(tmp9(11441), obj9);
     }
     items4 = [tmp15Result3, ];
     items4[1] = items1.map((item, index) => {

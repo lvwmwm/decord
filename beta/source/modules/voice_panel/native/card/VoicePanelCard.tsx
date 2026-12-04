@@ -1,7 +1,7 @@
 // Module ID: 19572
 // Function ID: 19573
 // Name: VoicePanelCard
-// Dependencies: [32, 19, 17, 6981, 6871, 5909, 6910, 15013, 11849, 11847, 19467, 11852, 1071, 5751, 11850, 21, 1655, 5692, 5656, 1187, 5101, 575, 504, 8478, 6874, 7113, 1112, 5699, 11848, 1708, 10195, 5926, 15005, 10197, 10194, 19573, 10204, 19574, 19463, 14986, 5311, 5702, 11232, 19575, 5788, 5665, 19577, 11603, 9854, 5162, 6437, 11858, 19552, 19466, 19578, 19579, 6191, 5361, 6012, 19580, 11851, 19581, 19582, 19583, 19584, 19585, 19586, 19596, 2]
+// Dependencies: [32, 19, 17, 6981, 6871, 5909, 6910, 15014, 11850, 11848, 19467, 11853, 1071, 5751, 11851, 21, 1655, 5692, 5656, 1187, 5101, 575, 504, 8478, 6874, 7113, 1112, 5699, 11849, 1708, 10196, 5926, 15006, 10198, 10195, 19573, 10205, 19574, 19463, 14987, 5311, 5702, 11233, 19575, 5788, 5665, 19577, 11604, 9855, 5162, 6437, 11859, 19552, 19466, 19578, 19579, 6191, 5361, 6012, 19580, 11852, 19581, 19582, 19583, 19584, 19585, 19586, 19596, 2]
 
 // Module 19572 (VoicePanelCard)
 import get_initialized from "get initialized" /* 504 */;
@@ -19,10 +19,10 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 61
 import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
 import NativeViewDefault from "NativeView" /* 7113 */;
 import StreamActionCreators from "StreamActionCreators" /* 8478 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11850 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11852 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
 import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19467 */;
 import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19575 */;
 import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 19577 */;
@@ -33,8 +33,8 @@ import SoundboardStore from "SoundboardStore" /* 6981 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import SpeakingStore from "SpeakingStore" /* 6910 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15013 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15014 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
@@ -65,7 +65,7 @@ let tmp;
 let tmp15;
 let tmp16;
 let unpackModuleId;
-const roundToNearestPixelDefault = tmp(11603);
+const roundToNearestPixelDefault = tmp(11604);
 function SelfStreamCard(stream) {
   let intl3;
   let items4;
@@ -1786,7 +1786,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   let tmp = sharedValue2;
   let tmp2 = dependencyMap;
   cleanUp = cleanUp.cleanUp;
-  const context = react.useContext(sharedValue2(11848));
+  const context = react.useContext(sharedValue2(11849));
   ({ channelId, guildId, isCall, isDockEnabled, mountedCards } = context);
   const thawing = context.pipHandoff.cardThaw.thawing;
   const tmp4 = id2;
@@ -1814,7 +1814,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     }
   }
   let type1;
-  const tmpResult = tmp(10195);
+  const tmpResult = tmp(10196);
   if (tmp6 != null) {
     type1 = tmp6.type;
   }
@@ -1869,7 +1869,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
       const result1 = SoundboardStore.removeReactChangeListener(handleChange);
     };
   }, items1);
-  const tmp4Result11 = tmp4(11851);
+  const tmp4Result11 = tmp4(11852);
   const cardLayoutCoordsSubscription = tmp4Result11.useCardLayoutCoordsSubscription(id, layoutManager);
   const items2 = [closure_62, EDGE_GUTTER, cardLayoutCoordsSubscription, scrollPosition, windowDimensions];
   let c0;
@@ -1995,7 +1995,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
             if (streamId == null) {
               streamId = null;
             }
-            VideoSpinnerContext = tmp4(10204).VideoSpinnerContext;
+            VideoSpinnerContext = tmp4(10205).VideoSpinnerContext;
             if (isCall) {
               isCall = !isSelf;
             }

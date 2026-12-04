@@ -90,7 +90,7 @@ let obj = function _fetchUserOffer() {
               }
               obj6 = closure_2;
               if (closure_2 === undefined) {
-                obj6 = { offerId: "t", paymentGatewayOverride: "formatToPlainString" };
+                obj6 = { offerId: "hideActionSheet", paymentGatewayOverride: "fill" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;

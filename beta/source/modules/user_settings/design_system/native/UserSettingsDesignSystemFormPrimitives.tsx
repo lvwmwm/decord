@@ -1,7 +1,7 @@
 // Module ID: 17536
 // Function ID: 17537
 // Name: UserSettingsDesignSystemFormPrimitives
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 5692, 7309, 7311, 6198, 7607, 12540, 7239, 6202, 10457, 10460, 7225, 15011, 6173, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5101, 5692, 7309, 7311, 6198, 7607, 12541, 7239, 6202, 10458, 10461, 7225, 15012, 6173, 2]
 // Exports: default
 
 // Module 17536 (UserSettingsDesignSystemFormPrimitives)
@@ -16,10 +16,10 @@ import TableCheckboxRow from "TableCheckboxRow" /* 7239 */;
 import TableRadioGroup2 from "TableRadioGroup" /* 7309 */;
 import TableRadioRow from "TableRadioRow" /* 7311 */;
 import TableSwitchRow5 from "TableSwitchRow" /* 7607 */;
-import Slider2 from "Slider" /* 10457 */;
-import VoiceXIcon from "VoiceXIcon" /* 10460 */;
-import Checkbox from "Checkbox" /* 12540 */;
-import TableSliderRow from "TableSliderRow" /* 15011 */;
+import Slider2 from "Slider" /* 10458 */;
+import VoiceXIcon from "VoiceXIcon" /* 10461 */;
+import Checkbox from "Checkbox" /* 12541 */;
+import TableSliderRow from "TableSliderRow" /* 15012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

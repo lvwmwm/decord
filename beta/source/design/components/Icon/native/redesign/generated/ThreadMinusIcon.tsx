@@ -1,14 +1,14 @@
-// Module ID: 15020
-// Function ID: 15021
+// Module ID: 15021
+// Function ID: 15022
 // Name: ThreadMinusIcon
-// Dependencies: [19, 21, 575, 5787, 15021, 2]
+// Dependencies: [19, 21, 575, 5787, 15022, 2]
 // Exports: ThreadMinusIcon
 
-// Module 15020 (ThreadMinusIcon)
+// Module 15021 (ThreadMinusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 15021 */;
+import AssetRegistry from "AssetRegistry" /* 15022 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

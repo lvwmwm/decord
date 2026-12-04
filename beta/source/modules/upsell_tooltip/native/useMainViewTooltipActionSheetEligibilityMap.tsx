@@ -1,7 +1,7 @@
 // Module ID: 19404
 // Function ID: 19405
 // Name: useMainViewTooltipActionSheetEligibilityMap
-// Dependencies: [32, 1247, 9199, 19364, 9220, 1232, 4944, 7571, 1390, 1081, 1088, 504, 19405, 1627, 9217, 19406, 9428, 9194, 19407, 9457, 9224, 17419, 11210, 11215, 5133, 4934, 19408, 19409, 19362, 19410, 13031, 17042, 19411, 19398, 7574, 7573, 2]
+// Dependencies: [32, 1247, 9199, 19364, 9220, 1232, 4944, 7571, 1390, 1081, 1088, 504, 19405, 1627, 9217, 19406, 9428, 9194, 19407, 9457, 9224, 17419, 11211, 11216, 5133, 4934, 19408, 19409, 19362, 19410, 13032, 17042, 19411, 19398, 7574, 7573, 2]
 // Exports: useMainViewTooltipActionSheetMap
 
 // Module 19404 (useMainViewTooltipActionSheetEligibilityMap)
@@ -38,9 +38,9 @@ const hooks_usePremiumDiscountOffer = tmp(9217);
 const MarketingSurfaceType = tmp(9224);
 const useIsEligibleSenderForReferralProgram = tmp(9428);
 const usePromotionMarketingSurface = tmp(9457);
-const GiftPromotionReminderExperiment2 = tmp(11210);
-const GiftingBadgesUtils = tmp(11215);
-const CustomTypingIndicatorExperiment = tmp(13031);
+const GiftPromotionReminderExperiment2 = tmp(11211);
+const GiftingBadgesUtils = tmp(11216);
+const CustomTypingIndicatorExperiment = tmp(13032);
 const CustomTypingIndicatorNewPresetsExperiment = tmp(17042);
 const MobileBottomSheetCopy = tmp(17419);
 const RobloxConnectionCoachmark = tmp(19362);

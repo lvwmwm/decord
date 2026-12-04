@@ -1,7 +1,7 @@
 // Module ID: 17512
 // Function ID: 17513
 // Name: UserSettingsDesignSystemTooltip
-// Dependencies: [32, 19, 17, 21, 5101, 8968, 9627, 5699, 7607, 7309, 7311, 5692, 7538, 5679, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 8968, 9628, 5699, 7607, 7309, 7311, 5692, 7538, 5679, 2]
 // Exports: default, useCanRotate
 
 // Module 17512 (UserSettingsDesignSystemTooltip)
@@ -67,7 +67,7 @@ function Content() {
       return closure_1_1(false);
     }
   }), items1);
-  const obj2 = visible(9627);
+  const obj2 = visible(9628);
   const tooltip = obj2.useTooltip(ref, memo);
   const obj3 = { children: items2 };
   const obj4 = { style: tmp.container, children: closure_5(visible(5699).Button, obj5) };

@@ -1,10 +1,10 @@
-// Module ID: 12614
-// Function ID: 12615
+// Module ID: 12615
+// Function ID: 12616
 // Name: getAgeVerificationGetStartedSteps
 // Dependencies: [1071, 1112, 7928, 2189, 6886, 2]
 // Exports: getAgeVerificationGetStartedSteps
 
-// Module 12614 (getAgeVerificationGetStartedSteps)
+// Module 12615 (getAgeVerificationGetStartedSteps)
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;

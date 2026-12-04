@@ -1,16 +1,16 @@
 // Module ID: 18061
 // Function ID: 18062
 // Name: useGuildActionRows
-// Dependencies: [32, 7639, 8351, 1071, 13403, 7679, 7665, 7677, 7646, 7638, 563, 7660, 7641, 13302, 7680, 7643, 12096, 7033, 13567, 18018, 7684, 7683, 18062, 9619, 4934, 2]
+// Dependencies: [32, 7639, 8351, 1071, 13404, 7679, 7665, 7677, 7646, 7638, 563, 7660, 7641, 13303, 7680, 7643, 12097, 7033, 13568, 18018, 7684, 7683, 18062, 9620, 4934, 2]
 // Exports: default
 
 // Module 18061 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
 import useIsNewMemberDefault from "useIsNewMember" /* 7641 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 8351 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12096 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13403 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13567 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12097 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13404 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13568 */;
 import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7639 */;

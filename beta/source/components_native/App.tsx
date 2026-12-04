@@ -1,7 +1,7 @@
 // Module ID: 15894
 // Function ID: 15895
 // Name: App
-// Dependencies: [19, 15895, 502, 8696, 15242, 15254, 15896, 15273, 9220, 15556, 15897, 15898, 12487, 8366, 2180, 5102, 15899, 7364, 15900, 15902, 21, 15903, 6166, 15909, 15913, 15914, 10414, 15923, 14425, 15925, 15928, 9288, 16035, 16043, 16046, 8866, 16049, 16051, 16055, 16057, 16058, 16059, 16061, 8476, 16062, 1380, 8204, 13887, 504, 6897, 16064, 13450, 9, 12070, 16066, 17722, 2]
+// Dependencies: [19, 15895, 502, 8696, 15243, 15255, 15896, 15274, 9220, 15556, 15897, 15898, 12488, 8366, 2180, 5102, 15899, 7364, 15900, 15902, 21, 15903, 6166, 15909, 15913, 15914, 10415, 15923, 14426, 15925, 15928, 9288, 16035, 16043, 16046, 8866, 16049, 16051, 16055, 16057, 16058, 16059, 16061, 8476, 16062, 1380, 8204, 13888, 504, 6897, 16064, 13451, 9, 12071, 16066, 17722, 2]
 // Exports: default
 
 // Module 15894 (App)
@@ -13,9 +13,9 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import VoiceEngineStreamingManagerDefault from "VoiceEngineStreamingManager" /* 8476 */;
 import MediaPlayerMuteManagerDefault from "MediaPlayerMuteManager" /* 8866 */;
 import GPlayManagerDefault from "GPlayManager" /* 9288 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10414 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12070 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14425 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10415 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12071 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14426 */;
 import AccessibilityManagerDefault from "AccessibilityManager" /* 15903 */;
 import SystemTelecomManagerDefault from "SystemTelecomManager" /* 15909 */;
 import AccessibilityCallManagerDefault from "AccessibilityCallManager" /* 15913 */;
@@ -40,15 +40,15 @@ import react from "react" /* 19 */;
 import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 15895 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AudioManagerStore from "AudioManagerStore" /* 8696 */;
-import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15242 */;
-import RequestReviewStore from "RequestReviewStore" /* 15254 */;
+import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15243 */;
+import RequestReviewStore from "RequestReviewStore" /* 15255 */;
 import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15896 */;
-import LocalPushNotificationStore from "LocalPushNotificationStore" /* 15273 */;
+import LocalPushNotificationStore from "LocalPushNotificationStore" /* 15274 */;
 import PromotionsStore from "PromotionsStore" /* 9220 */;
 import BitRateStore from "BitRateStore" /* 15556 */;
 import ShareStore from "ShareStore" /* 15897 */;
 import PermissionVADStore from "PermissionVADStore" /* 15898 */;
-import InteractionModalStore from "InteractionModalStore" /* 12487 */;
+import InteractionModalStore from "InteractionModalStore" /* 12488 */;
 import MobileAppDatabaseManager from "MobileAppDatabaseManager" /* 8366 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
@@ -180,7 +180,7 @@ export default function App() {
         const obj3 = PlatformUtils;
         const tmp9 = require;
         if (obj3.isAndroid()) {
-          const tmp9Result = tmp9(13450);
+          const tmp9Result = tmp9(13451);
           const androidNotificationPermission = tmp9Result.requestAndroidNotificationPermission();
         }
         return () => {
@@ -201,5 +201,5 @@ export default function App() {
   StartupProfilerDefault;
   let obj3 = { appEntryKey: "main", children: null };
   AppContainerDefault;
-  return <tmp7 profile={stateFromStores(12070).Profiles.App}>{null}</tmp7>;
+  return <tmp7 profile={stateFromStores(12071).Profiles.App}>{null}</tmp7>;
 };

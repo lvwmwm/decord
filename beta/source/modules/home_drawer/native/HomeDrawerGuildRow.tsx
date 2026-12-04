@@ -1,7 +1,7 @@
 // Module ID: 18175
 // Function ID: 18176
 // Name: HomeDrawerGuildRow
-// Dependencies: [19, 17, 5035, 4954, 4950, 5031, 7034, 4972, 6990, 5043, 6225, 1388, 1071, 6226, 21, 5101, 504, 5283, 5280, 11803, 11564, 5692, 18176, 18177, 5717, 11, 18178, 18179, 12525, 18180, 18181, 18182, 18184, 18185, 18167, 2]
+// Dependencies: [19, 17, 5035, 4954, 4950, 5031, 7034, 4972, 6990, 5043, 6225, 1388, 1071, 6226, 21, 5101, 504, 5283, 5280, 11804, 11565, 5692, 18176, 18177, 5717, 11, 18178, 18179, 12526, 18180, 18181, 18182, 18184, 18185, 18167, 2]
 // Exports: default
 
 // Module 18175 (HomeDrawerGuildRow)
@@ -90,9 +90,9 @@ function GuildRowWrapper(guild) {
     if (memo.isMuted) {
       let BellSlashIcon;
       if (memo.isTemporary) {
-        BellSlashIcon = tmp3(11803).BellZIcon;
+        BellSlashIcon = tmp3(11804).BellZIcon;
       } else {
-        BellSlashIcon = tmp3(11564).BellSlashIcon;
+        BellSlashIcon = tmp3(11565).BellSlashIcon;
       }
       tmp2 = BellSlashIcon;
     } else {

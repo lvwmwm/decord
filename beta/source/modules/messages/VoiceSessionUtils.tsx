@@ -1,13 +1,13 @@
-// Module ID: 10681
-// Function ID: 10682
+// Module ID: 10682
+// Function ID: 10683
 // Name: VoiceSessionUtils
-// Dependencies: [19, 8381, 4950, 1388, 10682, 504, 10684, 6828, 1112, 12, 2]
+// Dependencies: [19, 8381, 4950, 1388, 10683, 504, 10685, 6828, 1112, 12, 2]
 // Exports: getSortedVoiceSessionParticipants, getVoiceSessionMessageContent, useSortedVoiceSessionParticipants
 
-// Module 10681 (VoiceSessionUtils)
+// Module 10682 (VoiceSessionUtils)
 import useMessageAuthor from "useMessageAuthor" /* 6828 */;
-import maybeSortByProbability from "maybeSortByProbability" /* 10682 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10684 */;
+import maybeSortByProbability from "maybeSortByProbability" /* 10683 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10685 */;
 import react from "react" /* 19 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -103,7 +103,7 @@ export function getVoiceSessionMessageContent(channel_id) {
     reduced = [];
   }
   const userAffinitiesMap = UserAffinitiesV2Store.getUserAffinitiesMap();
-  const tmp3Result = tmp3(10682);
+  const tmp3Result = tmp3(10683);
   const result = tmp3Result.maybeSortByProbability(reduced, userAffinitiesMap, "VoiceSessionUtils - participants");
   const mapped = result.map((user) => {
     let obj2;

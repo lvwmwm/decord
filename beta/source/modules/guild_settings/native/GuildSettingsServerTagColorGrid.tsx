@@ -1,7 +1,7 @@
 // Module ID: 20125
 // Function ID: 20126
 // Name: GuildSettingsServerTagColorGrid
-// Dependencies: [19, 17, 8638, 21, 575, 5101, 1112, 6173, 5692, 20123, 20126, 15390, 14143, 17036, 2]
+// Dependencies: [19, 17, 8638, 21, 575, 5101, 1112, 6173, 5692, 20123, 20126, 15390, 14144, 17036, 2]
 // Exports: default
 
 // Module 20125 (GuildSettingsServerTagColorGrid)

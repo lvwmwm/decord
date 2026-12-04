@@ -1,10 +1,10 @@
-// Module ID: 11173
-// Function ID: 11174
+// Module ID: 11174
+// Function ID: 11175
 // Name: PremiumGiftModal
-// Dependencies: [32, 19, 1388, 21, 9287, 5101, 575, 504, 11174, 1112, 7249, 11200, 11739, 11741, 11745, 2963, 11659, 11172, 6438, 6437, 5680, 1270, 6188, 2187, 11674, 11201, 11750, 7413, 2]
+// Dependencies: [32, 19, 1388, 21, 9287, 5101, 575, 504, 11175, 1112, 7249, 11201, 11740, 11742, 11746, 2963, 11660, 11173, 6438, 6437, 5680, 1270, 6188, 2187, 11675, 11202, 11751, 7413, 2]
 // Exports: default
 
-// Module 11173 (PremiumGiftModal)
+// Module 11174 (PremiumGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;

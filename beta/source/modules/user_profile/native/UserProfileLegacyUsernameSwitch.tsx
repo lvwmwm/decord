@@ -1,13 +1,13 @@
 // Module ID: 16194
 // Function ID: 16195
 // Name: UserProfileLegacyUsernameSwitch
-// Dependencies: [19, 21, 4926, 16155, 1112, 7396, 12013, 2]
+// Dependencies: [19, 21, 4926, 16155, 1112, 7396, 12014, 2]
 // Exports: default
 
 // Module 16194 (UserProfileLegacyUsernameSwitch)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7396 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12013 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12014 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

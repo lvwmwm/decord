@@ -1,9 +1,9 @@
-// Module ID: 10083
-// Function ID: 10084
+// Module ID: 10084
+// Function ID: 10085
 // Name: PictureInPicture
-// Dependencies: [32, 19, 17, 10067, 1071, 21, 5101, 1187, 10084, 1496, 5676, 10087, 1655, 5702, 10088, 10089, 5361, 1380, 2]
+// Dependencies: [32, 19, 17, 10068, 1071, 21, 5101, 1187, 10085, 1496, 5676, 10088, 1655, 5702, 10089, 10090, 5361, 1380, 2]
 
-// Module 10083 (PictureInPicture)
+// Module 10084 (PictureInPicture)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -11,11 +11,11 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
 import spring_spring from "spring/spring" /* 5702 */;
-import ChannelCallStore from "ChannelCallStore" /* 10067 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10084 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10087 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10088 */;
-import useDraggablePip2 from "useDraggablePip" /* 10089 */;
+import ChannelCallStore from "ChannelCallStore" /* 10068 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10085 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10088 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10089 */;
+import useDraggablePip2 from "useDraggablePip" /* 10090 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

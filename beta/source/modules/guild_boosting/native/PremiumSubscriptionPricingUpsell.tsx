@@ -1,10 +1,10 @@
-// Module ID: 14064
-// Function ID: 14065
+// Module ID: 14065
+// Function ID: 14066
 // Name: PremiumSubscriptionPricingUpsell
 // Dependencies: [32, 19, 17, 2190, 1388, 2179, 2180, 9162, 1071, 1390, 21, 5101, 504, 2175, 9434, 9169, 9171, 5692, 1380, 6384, 6383, 1112, 2027, 2]
 // Exports: default
 
-// Module 14064 (PremiumSubscriptionPricingUpsell)
+// Module 14065 (PremiumSubscriptionPricingUpsell)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;

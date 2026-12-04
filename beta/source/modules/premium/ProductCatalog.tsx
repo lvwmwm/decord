@@ -1,10 +1,10 @@
-// Module ID: 9881
-// Function ID: 9882
+// Module ID: 9882
+// Function ID: 9883
 // Name: ProductCatalog
 // Dependencies: [1389, 1390, 3, 1401, 1394, 2]
 // Exports: canUserUse
 
-// Module 9881 (ProductCatalog)
+// Module 9882 (ProductCatalog)
 import LoggerDefault from "Logger" /* 3 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import PerksStateUtils from "PerksStateUtils" /* 1394 */;

@@ -1,10 +1,10 @@
-// Module ID: 13352
-// Function ID: 13353
+// Module ID: 13353
+// Function ID: 13354
 // Name: SearchBarNav
 // Dependencies: [19, 17, 21, 5101, 5655, 575, 6210, 1112, 1380, 7253, 5692, 7464, 2]
 // Exports: default
 
-// Module 13352 (SearchBarNav)
+// Module 13353 (SearchBarNav)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

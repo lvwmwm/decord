@@ -1,7 +1,7 @@
 // Module ID: 16634
 // Function ID: 16635
 // Name: BountiesEndCardPressableCta
-// Dependencies: [19, 17, 16635, 21, 5101, 575, 9987, 16630, 9962, 9989, 6936, 6934, 8451, 5788, 5692, 2]
+// Dependencies: [19, 17, 16635, 21, 5101, 575, 9988, 16630, 9963, 9990, 6936, 6934, 8451, 5788, 5692, 2]
 // Exports: default
 
 // Module 16634 (BountiesEndCardPressableCta)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import QuestContent from "QuestContent" /* 6934 */;
 import AdCreativeType from "AdCreativeType" /* 6936 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
 import BountyConstants from "BountyConstants" /* 16635 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

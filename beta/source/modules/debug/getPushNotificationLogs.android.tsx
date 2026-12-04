@@ -1,11 +1,11 @@
-// Module ID: 10754
-// Function ID: 10755
+// Module ID: 10755
+// Function ID: 10756
 // Name: getPushNotificationLogs
-// Dependencies: [502, 10338, 2]
+// Dependencies: [502, 10339, 2]
 // Exports: default
 
-// Module 10754 (getPushNotificationLogs)
-import react_nativeDefault from "react-native" /* 10338 */;
+// Module 10755 (getPushNotificationLogs)
+import react_nativeDefault from "react-native" /* 10339 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

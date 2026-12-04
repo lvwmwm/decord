@@ -1,7 +1,7 @@
 // Module ID: 20321
 // Function ID: 20322
 // Name: CreatorHighlightSection
-// Dependencies: [19, 17, 21, 5101, 575, 5692, 1187, 9780, 1112, 20322, 5780, 20271, 5788, 16923, 5699, 7540, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 1187, 9781, 1112, 20322, 5780, 20271, 5788, 16923, 5699, 7540, 2]
 // Exports: default
 
 // Module 20321 (CreatorHighlightSection)
@@ -12,7 +12,7 @@ import native from "native" /* 1187 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import LinkingDefault from "Linking" /* 5780 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7540 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9780 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9781 */;
 import EmojiIconDefault from "EmojiIcon" /* 16923 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

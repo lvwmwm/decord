@@ -1,10 +1,10 @@
-// Module ID: 10413
-// Function ID: 10414
+// Module ID: 10414
+// Function ID: 10415
 // Name: useScreenshareUtils
-// Dependencies: [19, 17, 6871, 2133, 1071, 5913, 5058, 10414, 2135, 8695, 8478, 6874, 6054, 6093, 10417, 10409, 1627, 10438, 10439, 10440, 10441, 504, 10433, 6437, 1112, 2]
+// Dependencies: [19, 17, 6871, 2133, 1071, 5913, 5058, 10415, 2135, 8695, 8478, 6874, 6054, 6093, 10418, 10410, 1627, 10439, 10440, 10441, 10442, 504, 10434, 6437, 1112, 2]
 // Exports: default, getOSRequirement, getStreamPressHandler, handleCloseScreenshare, tryStartScreenShare
 
-// Module 10413 (useScreenshareUtils)
+// Module 10414 (useScreenshareUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
@@ -16,9 +16,9 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
 import StreamActionCreators from "StreamActionCreators" /* 8478 */;
 import CallsUtils from "CallsUtils" /* 8695 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 10409 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10414 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10433 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 10410 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10415 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10434 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
@@ -136,13 +136,13 @@ export default function useScreenshareUtils(arg0) {
       obj.onPress = fn;
       let obj2 = MetaQuestUtils;
       if (obj2.isMetaQuest()) {
-        tmp19Result = tmp19(tmp ? 10438 : 10439);
+        tmp19Result = tmp19(tmp ? 10439 : 10440);
       } else {
         let tmp20;
         if (showMobileGoLiveUpsell) {
-          tmp20 = 10440;
+          tmp20 = 10441;
         } else {
-          tmp20 = tmp ? 10441 : 10440;
+          tmp20 = tmp ? 10442 : 10441;
         }
         tmp19Result = tmp19(tmp20);
       }

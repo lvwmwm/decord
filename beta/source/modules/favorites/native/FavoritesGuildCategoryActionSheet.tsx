@@ -1,7 +1,7 @@
 // Module ID: 17910
 // Function ID: 17911
 // Name: FavoritesGuildCategoryActionSheet
-// Dependencies: [19, 4953, 21, 5717, 11586, 4926, 7604, 7565, 7606, 9689, 1112, 10513, 17911, 11140, 7596, 5782, 504, 2]
+// Dependencies: [19, 4953, 21, 5717, 11587, 4926, 7604, 7565, 7606, 9690, 1112, 10514, 17911, 11141, 7596, 5782, 504, 2]
 // Exports: default
 
 // Module 17910 (FavoritesGuildCategoryActionSheet)
@@ -37,7 +37,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
   const tmp2 = onClose(5717)(category, true);
-  const tmp3 = onClose(11586)(category);
+  const tmp3 = onClose(11587)(category);
   dependencyMap = tmp3;
   const DeveloperMode = category(4926).DeveloperMode;
   const setting = DeveloperMode.useSetting();
@@ -57,7 +57,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
         }
     };
     ActionSheetRow = tmp4(7606).ActionSheetRow;
-    obj4 = { IconComponent: category(9689).PlusLargeIcon };
+    obj4 = { IconComponent: category(9690).PlusLargeIcon };
     Icon = tmp4(7606).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group, obj2);
   }
@@ -74,7 +74,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   };
   ActionSheetRow2 = tmp4(7606).ActionSheetRow;
   intl = tmp4(1112).intl;
-  obj7 = { IconComponent: category(10513).SettingsIcon };
+  obj7 = { IconComponent: category(10514).SettingsIcon };
   Icon2 = tmp4(7606).ActionSheetRow.Icon;
   items[1] = closure_5(Group2, obj5);
   let tmp7Result2 = null;
@@ -94,7 +94,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
     };
     ActionSheetRow3 = tmp4(7606).ActionSheetRow;
     intl2 = tmp4(1112).intl;
-    obj10 = { IconComponent: category(11140).IdIcon };
+    obj10 = { IconComponent: category(11141).IdIcon };
     Icon3 = tmp4(7606).ActionSheetRow.Icon;
     tmp7Result2 = tmp7(Group3, obj8);
   }

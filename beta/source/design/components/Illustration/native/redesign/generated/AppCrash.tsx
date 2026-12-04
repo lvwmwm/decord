@@ -1,10 +1,10 @@
-// Module ID: 10507
-// Function ID: 10508
+// Module ID: 10508
+// Function ID: 10509
 // Name: AppCrash
-// Dependencies: [19, 21, 8625, 10508, 10509, 10510, 5108, 5788, 2]
+// Dependencies: [19, 21, 8625, 10509, 10510, 10511, 5108, 5788, 2]
 // Exports: AppCrash, getAppCrashSource, useAppCrashSource
 
-// Module 10507 (AppCrash)
+// Module 10508 (AppCrash)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5108 */;
 import FastImageDefault from "FastImage" /* 5788 */;

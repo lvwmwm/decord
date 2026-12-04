@@ -1,7 +1,7 @@
 // Module ID: 18147
 // Function ID: 18148
 // Name: getGuildsBarGuildMenuItems
-// Dependencies: [5, 4972, 1071, 7494, 1112, 15435, 2121, 8656, 7534, 10513, 15380, 2]
+// Dependencies: [5, 4972, 1071, 7494, 1112, 15435, 2121, 8656, 7534, 10514, 15380, 2]
 // Exports: default
 
 // Module 18147 (getGuildsBarGuildMenuItems)

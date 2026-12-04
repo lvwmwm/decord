@@ -1,10 +1,10 @@
-// Module ID: 15103
-// Function ID: 15104
+// Module ID: 15104
+// Function ID: 15105
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 1388, 6195, 9184, 4947, 21, 5101, 575, 15104, 6439, 504, 2175, 11134, 4934, 1187, 5692, 1112, 6210, 7305, 5699, 9695, 13169, 2]
+// Dependencies: [19, 17, 1388, 6195, 9184, 4947, 21, 5101, 575, 15105, 6439, 504, 2175, 11135, 4934, 1187, 5692, 1112, 6210, 7305, 5699, 9696, 13170, 2]
 // Exports: default
 
-// Module 15103 (UserProfileDismissibleUpsells)
+// Module 15104 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -14,8 +14,8 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */
 import Constants from "Constants" /* 6195 */;
 import XSmallIcon from "XSmallIcon" /* 7305 */;
 import ColorConstants from "ColorConstants" /* 9184 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 9695 */;
-import ShopIcon from "ShopIcon" /* 13169 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 9696 */;
+import ShopIcon from "ShopIcon" /* 13170 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;

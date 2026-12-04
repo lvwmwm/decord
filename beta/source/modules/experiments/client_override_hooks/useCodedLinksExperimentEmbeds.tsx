@@ -1,13 +1,13 @@
-// Module ID: 12042
-// Function ID: 12043
+// Module ID: 12043
+// Function ID: 12044
 // Name: useCodedLinksExperimentEmbeds
-// Dependencies: [32, 19, 1388, 5718, 1247, 504, 12043, 12044, 2]
+// Dependencies: [32, 19, 1388, 5718, 1247, 504, 12044, 12045, 2]
 // Exports: canSeeExperimentEmbeds, useCanSeeExperimentEmbeds, useCodedLinksExperimentEmbeds
 
-// Module 12042 (useCodedLinksExperimentEmbeds)
+// Module 12043 (useCodedLinksExperimentEmbeds)
 import get_initialized from "get initialized" /* 504 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 12043 */;
-import useApexExperiments from "useApexExperiments" /* 12044 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 12044 */;
+import useApexExperiments from "useApexExperiments" /* 12045 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;

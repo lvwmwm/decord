@@ -1,7 +1,7 @@
 // Module ID: 20212
 // Function ID: 20213
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10654, 7879, 4950, 4972, 8633, 1071, 21, 5101, 575, 1112, 2189, 7239, 5692, 6213, 14876, 13402, 504, 12, 10657, 10655, 5315, 12547, 2121, 5783, 11484, 7453, 1187, 20213, 7540, 5675, 2]
+// Dependencies: [32, 19, 17, 10655, 7879, 4950, 4972, 8633, 1071, 21, 5101, 575, 1112, 2189, 7239, 5692, 6213, 14877, 13403, 504, 12, 10658, 10656, 5315, 12548, 2121, 5783, 11485, 7453, 1187, 20213, 7540, 5675, 2]
 // Exports: default
 
 // Module 20212 (GuildSettingsModalInstantInvites)
@@ -12,14 +12,14 @@ import asyncRequire from "asyncRequire" /* 2121 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10655 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 10657 */;
-import InstantInvite from "InstantInvite" /* 11484 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14876 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10656 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 10658 */;
+import InstantInvite from "InstantInvite" /* 11485 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14877 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10654 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10655 */;
 import InviteRecord from "InviteRecord" /* 7879 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(12547, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(12548, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);

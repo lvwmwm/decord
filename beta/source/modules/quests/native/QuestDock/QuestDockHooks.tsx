@@ -1,7 +1,7 @@
 // Module ID: 16750
 // Function ID: 16751
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 16751, 6929, 16753, 504, 16754, 16757, 11875, 16755, 16759, 1655, 9854, 1708, 16752, 1088, 9987, 9916, 9920, 16761, 8451, 6932, 5315, 16762, 2121, 1496, 9962, 9071, 5665, 575, 2]
+// Dependencies: [32, 19, 16751, 6929, 16753, 504, 16754, 16757, 11876, 16755, 16759, 1655, 9855, 1708, 16752, 1088, 9988, 9917, 9921, 16761, 8451, 6932, 5315, 16762, 2121, 1496, 9963, 9071, 5665, 575, 2]
 // Exports: useActionSheetPressHandler, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
 // Module 16750 (QuestDockHooks)
@@ -15,10 +15,10 @@ import useToken from "useToken" /* 5665 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9071 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9916 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
-import AssetUtils from "AssetUtils" /* 9962 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11875 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import AssetUtils from "AssetUtils" /* 9963 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11876 */;
 import QuestDockGestureContext from "QuestDockGestureContext" /* 16754 */;
 import useYouBarMargins from "useYouBarMargins" /* 16755 */;
 import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 16757 */;
@@ -44,7 +44,7 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const _mod1708 = tmp(1708);
-const cheapWorkletShallowEqual = tmp(9854);
+const cheapWorkletShallowEqual = tmp(9855);
 const QuestDockUtils = tmp(16752);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode: metroImportDefault } = QuestConstants);
 ({ QUEST_DOCK_CLOSED_HEIGHT: metroImportAll, QUEST_DOCK_COLLAPSED_HEIGHT: c9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: c10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: unpackModuleId, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);

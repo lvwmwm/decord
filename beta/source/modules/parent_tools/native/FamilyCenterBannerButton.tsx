@@ -1,7 +1,7 @@
 // Module ID: 16449
 // Function ID: 16450
 // Name: FamilyCenterBannerButton
-// Dependencies: [19, 17, 1388, 8271, 8272, 1071, 7930, 21, 5101, 575, 8270, 5782, 1112, 12657, 563, 16450, 1257, 16451, 5315, 16452, 2121, 6173, 5699, 12938, 2867, 16455, 6188, 1381, 12654, 1627, 7931, 15342, 2]
+// Dependencies: [19, 17, 1388, 8271, 8272, 1071, 7930, 21, 5101, 575, 8270, 5782, 1112, 12658, 563, 16450, 1257, 16451, 5315, 16452, 2121, 6173, 5699, 12939, 2867, 16455, 6188, 1381, 12655, 1627, 7931, 15342, 2]
 // Exports: FamilyCenterParentQRCodeButton, FamilyCenterTeenQRCodeButton
 
 // Module 16449 (FamilyCenterBannerButton)

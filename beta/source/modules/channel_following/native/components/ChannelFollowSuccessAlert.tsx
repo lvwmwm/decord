@@ -1,21 +1,21 @@
-// Module ID: 11833
-// Function ID: 11834
+// Module ID: 11834
+// Function ID: 11835
 // Name: ChannelFollowSuccessAlert
-// Dependencies: [19, 21, 11834, 11835, 11836, 11837, 11838, 11839, 1112, 5101, 5310, 5108, 9282, 12, 6176, 5788, 5692, 2]
+// Dependencies: [19, 21, 11835, 11836, 11837, 11838, 11839, 11840, 1112, 5101, 5310, 5108, 9282, 12, 6176, 5788, 5692, 2]
 // Exports: default
 
-// Module 11833 (ChannelFollowSuccessAlert)
+// Module 11834 (ChannelFollowSuccessAlert)
 import _modDef12 from "module_12" /* 12 */;
 import intl3 from "intl" /* 1112 */;
 import useThemeDefault from "useTheme" /* 5310 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import AlertDefault from "Alert" /* 6176 */;
-import AssetRegistry from "AssetRegistry" /* 11834 */;
-import AssetRegistry2 from "AssetRegistry" /* 11835 */;
-import AssetRegistry3 from "AssetRegistry" /* 11836 */;
-import AssetRegistry4 from "AssetRegistry" /* 11837 */;
-import AssetRegistry5 from "AssetRegistry" /* 11838 */;
-import AssetRegistry6 from "AssetRegistry" /* 11839 */;
+import AssetRegistry from "AssetRegistry" /* 11835 */;
+import AssetRegistry2 from "AssetRegistry" /* 11836 */;
+import AssetRegistry3 from "AssetRegistry" /* 11837 */;
+import AssetRegistry4 from "AssetRegistry" /* 11838 */;
+import AssetRegistry5 from "AssetRegistry" /* 11839 */;
+import AssetRegistry6 from "AssetRegistry" /* 11840 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

@@ -1,7 +1,7 @@
 // Module ID: 16474
 // Function ID: 16475
 // Name: FamilyCenterActivityPurchaseRow
-// Dependencies: [19, 17, 21, 5101, 575, 14524, 16475, 6383, 16476, 5692, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 14525, 16475, 6383, 16476, 5692, 2]
 // Exports: default
 
 // Module 16474 (FamilyCenterActivityPurchaseRow)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import PriceUtils from "PriceUtils" /* 6383 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 14524 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 14525 */;
 import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16475 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

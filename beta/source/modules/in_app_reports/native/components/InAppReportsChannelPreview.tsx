@@ -1,10 +1,10 @@
-// Module ID: 14745
-// Function ID: 14746
+// Module ID: 14746
+// Function ID: 14747
 // Name: InAppReportsChannelPreview
 // Dependencies: [19, 17, 4972, 21, 5101, 575, 504, 5098, 5692, 1112, 7110, 2]
 // Exports: default
 
-// Module 14745 (InAppReportsChannelPreview)
+// Module 14746 (InAppReportsChannelPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;

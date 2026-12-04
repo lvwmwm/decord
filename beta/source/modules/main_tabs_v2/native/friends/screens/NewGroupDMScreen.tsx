@@ -1,7 +1,7 @@
 // Module ID: 19168
 // Function ID: 19169
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 4950, 15311, 5909, 1388, 9002, 1071, 21, 5101, 575, 7905, 8508, 7907, 12364, 5315, 504, 12167, 12169, 12166, 1257, 5783, 1112, 19167, 9062, 12170, 5782, 9072, 10515, 7877, 10498, 1187, 11408, 19104, 2]
+// Dependencies: [32, 5, 19, 17, 4950, 15312, 5909, 1388, 9002, 1071, 21, 5101, 575, 7905, 8508, 7907, 12365, 5315, 504, 12168, 12170, 12167, 1257, 5783, 1112, 19167, 9062, 12171, 5782, 9072, 10516, 7877, 10499, 1187, 11409, 19104, 2]
 // Exports: default
 
 // Module 19168 (NewGroupDMScreen)
@@ -12,14 +12,14 @@ import ToastUtils from "ToastUtils" /* 5782 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import UserRowConstants from "UserRowConstants" /* 9002 */;
 import HeaderShared from "HeaderShared" /* 9062 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12170 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12171 */;
 import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19167 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15311 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15312 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;

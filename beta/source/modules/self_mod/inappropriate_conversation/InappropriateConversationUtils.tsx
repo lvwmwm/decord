@@ -1,12 +1,12 @@
-// Module ID: 11925
-// Function ID: 11926
+// Module ID: 11926
+// Function ID: 11927
 // Name: InappropriateConversationUtils
-// Dependencies: [1232, 1388, 11467, 11893, 2]
+// Dependencies: [1232, 1388, 11468, 11894, 2]
 // Exports: getInappropriateConversationTakeoverForChannel, getSafetyAlertsSettingOrDefault, shouldShowInappropriateConversationTakeoverForChannelRecord, shouldShowTakeoverForWarnings
 
-// Module 11925 (InappropriateConversationUtils)
-import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 11467 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11893 */;
+// Module 11926 (InappropriateConversationUtils)
+import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 11468 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11894 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;

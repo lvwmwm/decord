@@ -1,13 +1,13 @@
-// Module ID: 9994
-// Function ID: 9995
+// Module ID: 9995
+// Function ID: 9996
 // Name: openAppStoreOverlayBottomSheet
-// Dependencies: [1071, 5315, 9995, 2121, 8441, 1107, 9990, 2]
+// Dependencies: [1071, 5315, 9996, 2121, 8441, 1107, 9991, 2]
 // Exports: openAppStoreOverlayBottomSheet
 
-// Module 9994 (openAppStoreOverlayBottomSheet)
+// Module 9995 (openAppStoreOverlayBottomSheet)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9990 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9991 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

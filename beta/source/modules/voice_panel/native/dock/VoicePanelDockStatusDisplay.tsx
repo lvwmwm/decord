@@ -1,7 +1,7 @@
 // Module ID: 18291
 // Function ID: 18292
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 6998, 4950, 5749, 18292, 11872, 21, 5692, 5101, 1655, 1112, 3451, 5311, 5702, 18293, 5162, 1708, 11848, 504, 2]
+// Dependencies: [32, 19, 17, 6998, 4950, 5749, 18292, 11873, 21, 5692, 5101, 1655, 1112, 3451, 5311, 5702, 18293, 5162, 1708, 11849, 504, 2]
 
 // Module 18291 (VoicePanelDockStatusDisplay)
 import _mod1655 from "module_1655" /* 1655 */;
@@ -15,7 +15,7 @@ import CallStore from "CallStore" /* 6998 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18292 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 12986
-// Function ID: 12987
+// Module ID: 12987
+// Function ID: 12988
 // Name: TraitOptionItem
-// Dependencies: [17, 6454, 21, 575, 6823, 5101, 6455, 9695, 8004, 6502, 5788, 5163, 2]
+// Dependencies: [17, 6454, 21, 575, 6823, 5101, 6455, 9696, 8004, 6502, 5788, 5163, 2]
 // Exports: default
 
-// Module 12986 (TraitOptionItem)
+// Module 12987 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5163 */;
 import FastImageDefault from "FastImage" /* 5788 */;
@@ -32,7 +32,7 @@ let metroImportDefault;
 let metroRequire;
 let obj4;
 let tmp2;
-const NitroWheelIcon = tmp2(9695);
+const NitroWheelIcon = tmp2(9696);
 function RarityIndicator(rarity) {
   let tmp4Result;
   rarity = rarity.rarity;

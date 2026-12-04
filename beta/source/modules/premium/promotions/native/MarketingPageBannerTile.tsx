@@ -1,7 +1,7 @@
 // Module ID: 9463
 // Function ID: 9464
 // Name: MarketingPageBannerTile
-// Dependencies: [19, 17, 21, 5101, 575, 6437, 9464, 6174, 1265, 13937, 5788, 5692, 5780, 9694, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6437, 9464, 6174, 1265, 13938, 5788, 5692, 5780, 9695, 2]
 // Exports: default
 
 // Module 9463 (MarketingPageBannerTile)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5780 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 6174 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9694 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9695 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -89,9 +89,9 @@ export default function MarketingPageBannerTile(bannerFields) {
   const buttonActionHandler = getButtonActionHandler(obj);
   const tmp2Result = useTrackImpressionDefault;
   tmp2Result(obj2);
-  const tmp4Result = helpArticleLinkProps(13937);
+  const tmp4Result = helpArticleLinkProps(13938);
   const formatStringWithCommonPremiumParams = tmp4Result.useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result2 = helpArticleLinkProps(13937);
+  const tmp4Result2 = helpArticleLinkProps(13938);
   helpArticleLinkProps = tmp4Result2.getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj3 = { style: items, children: closure_5(View, obj4) };
   items = [tmp.container, style];

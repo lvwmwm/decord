@@ -1,7 +1,7 @@
 // Module ID: 17604
 // Function ID: 17605
 // Name: ShelfBlock
-// Dependencies: [19, 17, 6369, 1073, 1071, 21, 5101, 575, 1502, 11324, 11273, 17578, 6437, 6438, 504, 17580, 16660, 1257, 6368, 11270, 5788, 5692, 5699, 1112, 5679, 7540, 2]
+// Dependencies: [19, 17, 6369, 1073, 1071, 21, 5101, 575, 1502, 11325, 11274, 17578, 6437, 6438, 504, 17580, 16660, 1257, 6368, 11271, 5788, 5692, 5699, 1112, 5679, 7540, 2]
 // Exports: default
 
 // Module 17604 (ShelfBlock)
@@ -11,8 +11,8 @@ import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 11270 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11273 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 11271 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11274 */;
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import Constants from "Constants" /* 1071 */;

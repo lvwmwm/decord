@@ -1,10 +1,10 @@
-// Module ID: 14141
-// Function ID: 14142
+// Module ID: 14142
+// Function ID: 14143
 // Name: openAppChannelReportModal
-// Dependencies: [5, 2166, 7029, 14142, 8250, 2]
+// Dependencies: [5, 2166, 7029, 14143, 8250, 2]
 // Exports: default
 
-// Module 14141 (openAppChannelReportModal)
+// Module 14142 (openAppChannelReportModal)
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7029 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

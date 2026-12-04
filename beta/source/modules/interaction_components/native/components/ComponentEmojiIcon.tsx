@@ -1,10 +1,10 @@
-// Module ID: 12470
-// Function ID: 12471
+// Module ID: 12471
+// Function ID: 12472
 // Name: ComponentEmojiIcon
 // Dependencies: [19, 21, 5101, 575, 7546, 2]
 // Exports: default
 
-// Module 12470 (ComponentEmojiIcon)
+// Module 12471 (ComponentEmojiIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiDefault from "Emoji" /* 7546 */;

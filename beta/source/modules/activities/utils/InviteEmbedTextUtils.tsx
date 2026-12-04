@@ -1,10 +1,10 @@
-// Module ID: 14600
-// Function ID: 14601
+// Module ID: 14601
+// Function ID: 14602
 // Name: InviteEmbedTextUtils
 // Dependencies: [1388, 1071, 1112, 3419, 6865, 2]
 // Exports: getDeadGameInviteText, getHeaderText, getPartyText, getRequestToStreamFormattedText, getRequestToStreamText, getRequestToStreamTextParts
 
-// Module 14600 (InviteEmbedTextUtils)
+// Module 14601 (InviteEmbedTextUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
 import _modDef3419 from "module_3419" /* 3419 */;

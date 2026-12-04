@@ -1,10 +1,10 @@
-// Module ID: 12178
-// Function ID: 12179
+// Module ID: 12179
+// Function ID: 12180
 // Name: ChatGDMUpsellActionSheet
-// Dependencies: [19, 17, 21, 5101, 575, 1630, 5133, 4934, 5315, 5329, 5788, 12179, 5699, 1112, 5333, 5692, 12180, 5797, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1630, 5133, 4934, 5315, 5329, 5788, 12180, 5699, 1112, 5333, 5692, 12181, 5797, 2]
 // Exports: default
 
-// Module 12178 (ChatGDMUpsellActionSheet)
+// Module 12179 (ChatGDMUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
@@ -12,7 +12,7 @@ import dismissible_content from "dismissible_content" /* 4934 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12179 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12180 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -109,7 +109,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj13 = { style: tmp.innerContainer, children: items4 };
   items4 = [, ];
   const obj12 = { style: tmp.noticeContainer, children: items5 };
-  const obj14 = { style: tmp.item, children: closure_5(onClick(12180).TimerIcon, { size: "sm" }) };
+  const obj14 = { style: tmp.item, children: closure_5(onClick(12181).TimerIcon, { size: "sm" }) };
   items4[0] = closure_5(View, obj14);
   const obj15 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: intl5.string(onClick(1112).t.Fq3DJb) };
   const Text3 = onClick(5692).Text;

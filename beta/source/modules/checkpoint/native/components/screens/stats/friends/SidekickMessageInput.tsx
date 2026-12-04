@@ -1,16 +1,16 @@
-// Module ID: 12974
-// Function ID: 12975
+// Module ID: 12975
+// Function ID: 12976
 // Name: SidekickMessageInput
-// Dependencies: [5, 17, 6454, 21, 575, 5101, 1496, 5281, 12975, 12694, 5782, 1112, 1187, 12684, 11172, 6438, 11366, 5799, 2]
+// Dependencies: [5, 17, 6454, 21, 575, 5101, 1496, 5281, 12976, 12695, 5782, 1112, 1187, 12685, 11173, 6438, 11367, 5799, 2]
 // Exports: default, useSidekickMessageInputKeyboardOffset
 
-// Module 12974 (SidekickMessageInput)
+// Module 12975 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5281 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11172 */;
-import Tracking from "Tracking" /* 12684 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 11173 */;
+import Tracking from "Tracking" /* 12685 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6454 */;

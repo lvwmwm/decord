@@ -1,9 +1,9 @@
-// Module ID: 9867
-// Function ID: 9868
+// Module ID: 9868
+// Function ID: 9869
 // Name: UsernameWithEffects
-// Dependencies: [19, 17, 1397, 21, 1399, 5101, 575, 1360, 9868, 6829, 6830, 8772, 5665, 9869, 1396, 5692, 5267, 9872, 1256, 2]
+// Dependencies: [19, 17, 1397, 21, 1399, 5101, 575, 1360, 9869, 6829, 6830, 8772, 5665, 9870, 1396, 5692, 5267, 9873, 1256, 2]
 
-// Module 9867 (UsernameWithEffects)
+// Module 9868 (UsernameWithEffects)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
@@ -120,7 +120,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(9868).EffectDisplayType.STATIC;
+    STATIC = userName(9869).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -155,7 +155,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const token = tmp8Result.useToken(tmp5(575).colors.BACKGROUND_BASE_LOW);
   const tmp8Result6 = userName(5665);
   const token1 = tmp8Result6.useToken(tmp5(575).colors.WHITE);
-  const tmp8Result7 = userName(9869);
+  const tmp8Result7 = userName(9870);
   const displayNameStylesAccessibleColors = tmp8Result7.useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp7, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
@@ -230,7 +230,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const tmp27Result = tmp27(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp7) {
-      if (STATIC !== userName(9868).EffectDisplayType.PLAIN) {
+      if (STATIC !== userName(9869).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           let layoutImpact;
           const items1 = [merged.style, tmp12];
@@ -239,7 +239,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
             layoutImpact = tmp27Result.layoutImpact;
           }
           if (effectId === userName(1399).DisplayNameEffect.GUMMY) {
-            const tmp5Result = num2(9872);
+            const tmp5Result = num2(9873);
             const tmp8Result10 = userName(5267);
             let str3 = tmp8Result10.getNodeText(userName);
             const tmp65 = closure_9;

@@ -1,14 +1,14 @@
 // Module ID: 19545
 // Function ID: 19546
 // Name: useVoicePanelDockStatus
-// Dependencies: [32, 19, 6991, 6981, 502, 5909, 6910, 1388, 5749, 18292, 5751, 6983, 11848, 504, 1088, 572, 2]
+// Dependencies: [32, 19, 6991, 6981, 502, 5909, 6910, 1388, 5749, 18292, 5751, 6983, 11849, 504, 1088, 572, 2]
 // Exports: default
 
 // Module 19545 (useVoicePanelDockStatus)
 import DurationsDefault from "Durations" /* 1088 */;
 import CallConstants from "CallConstants" /* 5751 */;
 import SoundboardConstants from "SoundboardConstants" /* 6983 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;

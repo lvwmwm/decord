@@ -1,7 +1,7 @@
 // Module ID: 9161
 // Function ID: 9162
 // Name: UserSettingsPremium
-// Dependencies: [32, 19, 17, 1388, 2179, 2180, 6417, 2120, 9162, 1071, 1390, 21, 5101, 9164, 1630, 6437, 6438, 7408, 5662, 1257, 504, 1502, 4967, 9165, 9167, 9169, 6421, 9289, 9194, 9216, 9193, 9372, 9373, 7405, 7409, 2175, 4914, 9375, 9418, 9422, 9425, 9753, 13985, 9321, 1380, 2]
+// Dependencies: [32, 19, 17, 1388, 2179, 2180, 6417, 2120, 9162, 1071, 1390, 21, 5101, 9164, 1630, 6437, 6438, 7408, 5662, 1257, 504, 1502, 4967, 9165, 9167, 9169, 6421, 9289, 9194, 9216, 9193, 9372, 9373, 7405, 7409, 2175, 4914, 9375, 9418, 9422, 9425, 9754, 13986, 9321, 1380, 2]
 // Exports: default
 
 // Module 9161 (UserSettingsPremium)
@@ -48,7 +48,7 @@ const PremiumSubscriptionDetailsDefault = tmp2(9375);
 const PremiumBillingInfoDefault = tmp2(9418);
 const PremiumAccountCreditDefault = tmp2(9422);
 const PremiumNitroHomeDefault = tmp2(9425);
-const PremiumMarketingPageDefault = tmp2(13985);
+const PremiumMarketingPageDefault = tmp2(13986);
 ({ ActivityIndicator: hasOwnProperty, View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ AnalyticEvents: closure_14, AppStates: closure_15, UserSettingsSections: closure_16, USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING } = Constants);
 ({ PremiumTypes: closure_17, PREMIUM_SUBSCRIPTION_APPLICATION: closure_18 } = PremiumConstants);
@@ -282,9 +282,9 @@ export default function UserSettingsPremium(applicationId) {
     let TIER_2_LEADING = premiumFeatureCardOrder;
     if (null == premiumFeatureCardOrder) {
       if (premiumTrialOfferPremiumType === TIER_0.TIER_0) {
-        premiumFeatureCardOrder = tmp6(9753).PremiumFeatureCardOrder.TIER_0_LEADING;
+        premiumFeatureCardOrder = tmp6(9754).PremiumFeatureCardOrder.TIER_0_LEADING;
       } else if (premiumTrialOfferPremiumType === tmp33.TIER_2) {
-        premiumFeatureCardOrder = tmp6(9753).PremiumFeatureCardOrder.TIER_2_LEADING;
+        premiumFeatureCardOrder = tmp6(9754).PremiumFeatureCardOrder.TIER_2_LEADING;
       }
       TIER_2_LEADING = premiumFeatureCardOrder;
     }
@@ -318,7 +318,7 @@ export default function UserSettingsPremium(applicationId) {
       stateFromStores3 = tmp30(PremiumAccountCreditDefault, obj24);
     }
     if (TIER_2_LEADING == null) {
-      TIER_2_LEADING = tmp6(9753).PremiumFeatureCardOrder.TIER_2_LEADING;
+      TIER_2_LEADING = tmp6(9754).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
     tmp30Result4 = tmp30(tmp2Result, obj21);
   }

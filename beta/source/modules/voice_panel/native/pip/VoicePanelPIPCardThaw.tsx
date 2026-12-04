@@ -1,10 +1,10 @@
-// Module ID: 11857
-// Function ID: 11858
+// Module ID: 11858
+// Function ID: 11859
 // Name: VoicePanelPIPCardThaw
-// Dependencies: [19, 1655, 11858, 1708, 2]
+// Dependencies: [19, 1655, 11859, 1708, 2]
 // Exports: usePIPCardThaw, usePIPCardThawRequested
 
-// Module 11857 (VoicePanelPIPCardThaw)
+// Module 11858 (VoicePanelPIPCardThaw)
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import react from "react" /* 19 */;

@@ -1,18 +1,18 @@
-// Module ID: 14120
-// Function ID: 14121
+// Module ID: 14121
+// Function ID: 14122
 // Name: UserSettingsGiftingBadgeProgress
-// Dependencies: [32, 19, 17, 6441, 21, 5101, 575, 6437, 6438, 504, 6196, 5692, 1112, 2963, 11215, 11217, 5699, 11366, 11172, 14121, 9875, 2]
+// Dependencies: [32, 19, 17, 6441, 21, 5101, 575, 6437, 6438, 504, 6196, 5692, 1112, 2963, 11216, 11218, 5699, 11367, 11173, 14122, 9876, 2]
 // Exports: default
 
-// Module 14120 (UserSettingsGiftingBadgeProgress)
+// Module 14121 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import _modDef2963 from "module_2963" /* 2963 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 6441 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11172 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 11215 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 11217 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 11173 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 11216 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 11218 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -216,11 +216,11 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let ChevronSmallDownIcon;
     let tmp19 = closure_8(currentTier);
     const tmp25 = closure_8(nextTier);
-    const tmp7Result = analyticsLocation(11215);
+    const tmp7Result = analyticsLocation(11216);
     const giftingBadgeProgressPercent = tmp7Result.getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier);
-    const tmp7Result3 = analyticsLocation(11215);
+    const tmp7Result3 = analyticsLocation(11216);
     let giftingBadgeTierIconUrl = tmp7Result3.getGiftingBadgeTierIconUrl(currentTier);
-    const tmp7Result4 = analyticsLocation(11215);
+    const tmp7Result4 = analyticsLocation(11216);
     const giftingBadgeTierIconUrl1 = tmp7Result4.getGiftingBadgeTierIconUrl(nextTier);
     if (null != nextTier) {
       const intl2 = tmp7(1112).intl;
@@ -255,7 +255,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj7 = { style: tmp.progressRow, children: items1 };
     if (tmp13) {
       const obj8 = { icon: giftingBadgeTierIconUrl, size: 36, style: { margin: 4 } };
-      tmp13 = closure_9(tmp4(11217), obj8);
+      tmp13 = closure_9(tmp4(11218), obj8);
     }
     items1 = [tmp13, , ];
     const obj9 = { style: tmp.progressTitleText, variant: "body-md/medium", color: "text-strong", children: formatToPlainString2Result };
@@ -263,7 +263,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let tmp15Result = null != giftingBadgeTierIconUrl1;
     if (tmp15Result) {
       const obj10 = { icon: giftingBadgeTierIconUrl1, size: 36, style: { margin: 4 } };
-      tmp15Result = tmp15(tmp4(11217), obj10);
+      tmp15Result = tmp15(tmp4(11218), obj10);
     }
     items1[2] = tmp15Result;
     items2 = [tmp11(tmp12, obj7), ];
@@ -305,7 +305,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     };
     const Button = tmp7(5699).Button;
     obj19 = { size: "sm", color: nativeDefault.unsafe_rawColors.WHITE };
-    GiftIcon = tmp7(11366).GiftIcon;
+    GiftIcon = tmp7(11367).GiftIcon;
     intl4 = tmp7(1112).intl;
     items5[1] = closure_9(Button, obj18);
     const obj20 = { style: tmp.divider };
@@ -323,9 +323,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     items6 = [closure_9(Text2, obj22), ];
     const tmp20 = closure_5;
     if (tmp11Result) {
-      ChevronSmallDownIcon = tmp7(14121).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp7(14122).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(9875).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(9876).ChevronSmallDownIcon;
     }
     const obj23 = { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);

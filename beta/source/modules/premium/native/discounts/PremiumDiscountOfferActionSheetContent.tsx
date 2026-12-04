@@ -1,7 +1,7 @@
 // Module ID: 19366
 // Function ID: 19367
 // Name: PremiumDiscountOfferActionSheetContent
-// Dependencies: [19, 17, 1390, 21, 5101, 575, 12475, 1112, 14789, 7198, 8187, 2175, 17394, 5692, 17398, 5699, 9695, 2]
+// Dependencies: [19, 17, 1390, 21, 5101, 575, 12476, 1112, 14790, 7198, 8187, 2175, 17394, 5692, 17398, 5699, 9696, 2]
 
 // Module 19366 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
@@ -13,9 +13,9 @@ import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import FolderIcon from "FolderIcon" /* 7198 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 9695 */;
-import UserIcon from "UserIcon" /* 12475 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14789 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 9696 */;
+import UserIcon from "UserIcon" /* 12476 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 14790 */;
 import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17394 */;
 import PremiumPerksListDefault from "PremiumPerksList" /* 17398 */;
 import react from "react" /* 19 */;

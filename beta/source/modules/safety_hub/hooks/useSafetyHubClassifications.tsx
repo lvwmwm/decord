@@ -1,14 +1,14 @@
-// Module ID: 12606
-// Function ID: 12607
+// Module ID: 12607
+// Function ID: 12608
 // Name: useSafetyHubClassifications
-// Dependencies: [19, 7970, 7944, 504, 11, 7943, 7945, 12607, 2]
+// Dependencies: [19, 7970, 7944, 504, 11, 7943, 7945, 12608, 2]
 // Exports: useActiveSafetyHubClassifications, useExpiredSafetyHubClassifications, useSafetyHubAppealSignal, useSafetyHubClassification, useSafetyHubClassifications
 
-// Module 12606 (useSafetyHubClassifications)
+// Module 12607 (useSafetyHubClassifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12607 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12608 */;
 import react from "react" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 7970 */;
 import size from "module_2" /* 2 */;

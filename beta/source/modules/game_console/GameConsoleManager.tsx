@@ -1,7 +1,7 @@
 // Module ID: 19814
 // Function ID: 19815
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2133, 5909, 5911, 5749, 5910, 7825, 5913, 3, 38, 6054, 10568, 7533, 4945, 10570, 1256, 6104, 1112, 19815, 10574, 2]
+// Dependencies: [5, 502, 2133, 5909, 5911, 5749, 5910, 7825, 5913, 3, 38, 6054, 10569, 7533, 4945, 10571, 1256, 6104, 1112, 19815, 10575, 2]
 
 // Module 19814 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -11,8 +11,8 @@ import GlobalUtils from "GlobalUtils" /* 1256 */;
 import Timers from "Timers" /* 4945 */;
 import Constants from "Constants" /* 5913 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10570 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10574 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10571 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10575 */;
 import _modDef19815 from "module_19815" /* 19815 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -282,7 +282,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               const obj4 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: type1 };
               ({ title: obj2.title, body: obj2.body, errorCodeMessage: obj2.errorCodeMessage } = tmp8Result);
               type1 = undefined;
-              const showSelfDismissableAlert = tmp6(10574).showSelfDismissableAlert;
+              const showSelfDismissableAlert = tmp6(10575).showSelfDismissableAlert;
               GameConsoleAlertUtilsDefault;
               if (tmp8Result.isAccountLinkError) {
                 type1 = awaitingRemoteSessionInfo.type;

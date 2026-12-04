@@ -1,7 +1,7 @@
 // Module ID: 15444
 // Function ID: 15445
 // Name: GameOrganizationInviteRow
-// Dependencies: [19, 5834, 21, 6202, 1187, 8690, 5157, 10557, 2]
+// Dependencies: [19, 5834, 21, 6202, 1187, 8690, 5157, 10558, 2]
 
 // Module 15444 (GameOrganizationInviteRow)
 import Fragment from "Fragment" /* 21 */;

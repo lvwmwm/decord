@@ -1,10 +1,10 @@
-// Module ID: 9953
-// Function ID: 9954
+// Module ID: 9954
+// Function ID: 9955
 // Name: QuestActionCreators
-// Dependencies: [5, 8421, 9918, 6223, 6039, 6222, 8433, 8435, 6929, 1071, 6932, 1286, 572, 5851, 1112, 8423, 1243, 6193, 1265, 9916, 9920, 6936, 9954, 8420, 7913, 7920, 9955, 6853, 8444, 5152, 9957, 9958, 9959, 8422, 9977, 1257, 8307, 9978, 9962, 1088, 9979, 7020, 9980, 2, 9983]
+// Dependencies: [5, 8421, 9919, 6223, 6039, 6222, 8433, 8435, 6929, 1071, 6932, 1286, 572, 5851, 1112, 8423, 1243, 6193, 1265, 9917, 9921, 6936, 9955, 8420, 7913, 7920, 9956, 6853, 8444, 5152, 9958, 9959, 9960, 8422, 9978, 1257, 8307, 9979, 9963, 1088, 9980, 7020, 9981, 2, 9984]
 // Exports: claimQuestReward, claimQuestSeriesReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
 
-// Module 9953 (QuestActionCreators)
+// Module 9954 (QuestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
@@ -17,13 +17,13 @@ import DiscordAppStateDefault from "DiscordAppState" /* 7020 */;
 import QuestDataUtils from "QuestDataUtils" /* 8420 */;
 import AdDecisionUtils from "AdDecisionUtils" /* 8422 */;
 import VideoQuestUIStore2 from "VideoQuestUIStore" /* 8435 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9916 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9918 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9954 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9978 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9979 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9983 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9917 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9919 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9955 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9979 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9980 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 8421 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6223 */;

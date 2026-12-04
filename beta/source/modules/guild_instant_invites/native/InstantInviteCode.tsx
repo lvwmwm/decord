@@ -1,10 +1,10 @@
-// Module ID: 11493
-// Function ID: 11494
+// Module ID: 11494
+// Function ID: 11495
 // Name: InstantInviteCode
-// Dependencies: [19, 17, 4954, 5043, 1388, 21, 5101, 575, 7154, 7204, 6173, 5692, 5717, 5810, 1112, 11482, 2]
+// Dependencies: [19, 17, 4954, 5043, 1388, 21, 5101, 575, 7154, 7204, 6173, 5692, 5717, 5810, 1112, 11483, 2]
 // Exports: default
 
-// Module 11493 (InstantInviteCode)
+// Module 11494 (InstantInviteCode)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -12,7 +12,7 @@ import ChannelRecord from "ChannelRecord" /* 4954 */;
 import useChannelName from "useChannelName" /* 5717 */;
 import ClockIcon from "ClockIcon" /* 5810 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import CountDownDefault from "CountDown" /* 11482 */;
+import CountDownDefault from "CountDown" /* 11483 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;

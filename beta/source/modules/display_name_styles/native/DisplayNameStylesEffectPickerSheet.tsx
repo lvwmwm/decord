@@ -1,7 +1,7 @@
 // Module ID: 17027
 // Function ID: 17028
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1397, 21, 5101, 575, 8782, 17022, 5317, 5315, 5329, 17025, 1112, 3323, 5699, 6173, 9870, 9867, 9868, 2]
+// Dependencies: [32, 19, 17, 1397, 21, 5101, 575, 8782, 17022, 5317, 5315, 5329, 17025, 1112, 3323, 5699, 6173, 9871, 9868, 9869, 2]
 // Exports: default
 
 // Module 17027 (DisplayNameStylesEffectPickerSheet)
@@ -11,9 +11,9 @@ import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
 import _modDef3323 from "module_3323" /* 3323 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import HapticUtils from "HapticUtils" /* 5317 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9867 */;
-import types from "types" /* 9868 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9870 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9868 */;
+import types from "types" /* 9869 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9871 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

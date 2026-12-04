@@ -1,14 +1,14 @@
-// Module ID: 9757
-// Function ID: 9758
+// Module ID: 9758
+// Function ID: 9759
 // Name: PremiumGroupUtils
-// Dependencies: [1388, 2188, 5157, 1112, 3711, 2, 9758]
+// Dependencies: [1388, 2188, 5157, 1112, 3711, 2, 9759]
 // Exports: getPremiumGroupInviteEmbedText, useCheckoutInstancePremiumGroupPurchaseEligibility, useIsEligibleForPremiumGroupMarketingMaterials, useIsEligibleForPremiumGroupNitroTabMarketingMaterials, useIsEligibleForPremiumGroupPurchase
 
-// Module 9757 (PremiumGroupUtils)
+// Module 9758 (PremiumGroupUtils)
 import intl7 from "intl" /* 1112 */;
 import _modDef3711 from "module_3711" /* 3711 */;
 import UserUtils from "UserUtils" /* 5157 */;
-import _mod9758 from "module_9758" /* 9758 */;
+import _mod9759 from "module_9759" /* 9759 */;
 import UserStore from "UserStore" /* 1388 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2188 */;
 import size from "module_2" /* 2 */;
@@ -17,8 +17,8 @@ let closure_4;
 let hasOwnProperty;
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const result = size.fileFinishedImporting("modules/premium/premium_group/PremiumGroupUtils.native.tsx");
-for (const key10025 in _mod9758) {
-  exports[key10025] = _mod9758[key10025];
+for (const key10025 in _mod9759) {
+  exports[key10025] = _mod9759[key10025];
   continue;
 }
 

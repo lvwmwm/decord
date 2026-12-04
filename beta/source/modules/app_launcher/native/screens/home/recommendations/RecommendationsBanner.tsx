@@ -1,15 +1,15 @@
-// Module ID: 13121
-// Function ID: 13122
+// Module ID: 13122
+// Function ID: 13123
 // Name: RecommendationsBanner
-// Dependencies: [19, 17, 1407, 1071, 21, 5101, 12211, 13113, 10310, 5788, 6220, 9568, 1414, 6427, 2]
+// Dependencies: [19, 17, 1407, 1071, 21, 5101, 12212, 13114, 10311, 5788, 6220, 9569, 1414, 6427, 2]
 
-// Module 13121 (RecommendationsBanner)
+// Module 13122 (RecommendationsBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import useDisplayProfileDefault from "useDisplayProfile" /* 6220 */;
 import useAvatarColorDefault from "useAvatarColor" /* 6427 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10310 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10311 */;
 import react from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import Constants from "Constants" /* 1071 */;
@@ -23,7 +23,7 @@ let metroRequire;
 let tmp;
 let tmp3;
 const FastImageDefault = tmp3(5788);
-const UserProfileBannerDefault = tmp(9568);
+const UserProfileBannerDefault = tmp(9569);
 const View = react_native.View;
 ({ BANNER_HEIGHT: metroRequire, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);
 const jsx = Fragment.jsx;
@@ -37,9 +37,9 @@ let closure_10 = react.memo(function RecommendationBannerEmbedded(applicationId)
   importDefault = undefined;
   applicationId = applicationId.applicationId;
   const tmp = dependencyMap;
-  let obj = heroMediaDimensions(12211);
+  let obj = heroMediaDimensions(12212);
   const width = obj.useRequiredAppLauncherContext().width;
-  let obj2 = heroMediaDimensions(13113);
+  let obj2 = heroMediaDimensions(13114);
   heroMediaDimensions = obj2.useHeroMediaDimensions({ width });
   let obj3 = { applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] };
   const tmp4 = useEmbeddedActivityBackgroundDefault(obj3);

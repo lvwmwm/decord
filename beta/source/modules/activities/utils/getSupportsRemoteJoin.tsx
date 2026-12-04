@@ -1,10 +1,10 @@
-// Module ID: 12354
-// Function ID: 12355
+// Module ID: 12355
+// Function ID: 12356
 // Name: getSupportsRemoteJoin
 // Dependencies: [1071, 8460, 2]
 // Exports: getSupportsRemoteJoin
 
-// Module 12354 (getSupportsRemoteJoin)
+// Module 12355 (getSupportsRemoteJoin)
 import Constants from "Constants" /* 1071 */;
 import hasFlagDefault from "hasFlag" /* 8460 */;
 import size from "module_2" /* 2 */;

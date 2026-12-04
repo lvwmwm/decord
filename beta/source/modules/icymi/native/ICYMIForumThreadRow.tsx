@@ -1,7 +1,7 @@
 // Module ID: 18441
 // Function ID: 18442
 // Name: ICYMIForumThreadRow
-// Dependencies: [19, 17, 4950, 4972, 21, 18375, 575, 504, 7049, 8981, 18414, 11465, 18406, 5717, 18416, 1112, 11, 6210, 5692, 7125, 18420, 18422, 2]
+// Dependencies: [19, 17, 4950, 4972, 21, 18375, 575, 504, 7049, 8981, 18414, 11466, 18406, 5717, 18416, 1112, 11, 6210, 5692, 7125, 18420, 18422, 2]
 // Exports: default
 
 // Module 18441 (ICYMIForumThreadRow)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
 import ICYMIShared from "ICYMIShared" /* 18414 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

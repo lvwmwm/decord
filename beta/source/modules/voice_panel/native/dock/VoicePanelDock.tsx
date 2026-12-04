@@ -1,7 +1,7 @@
 // Module ID: 18268
 // Function ID: 18269
 // Name: VoicePanelDock
-// Dependencies: [19, 17, 4950, 11849, 11872, 11873, 21, 5101, 575, 18269, 1655, 9125, 1112, 9126, 5317, 11848, 504, 1644, 1380, 13063, 1630, 11879, 1708, 6010, 11853, 5361, 5311, 18267, 18291, 18297, 2]
+// Dependencies: [19, 17, 4950, 11850, 11873, 11874, 21, 5101, 575, 18269, 1655, 9125, 1112, 9126, 5317, 11849, 504, 1644, 1380, 13064, 1630, 11880, 1708, 6010, 11854, 5361, 5311, 18267, 18291, 18297, 2]
 
 // Module 18268 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
@@ -12,16 +12,16 @@ import HapticUtils from "HapticUtils" /* 5317 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import ContextMenu from "ContextMenu" /* 9125 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 9126 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11853 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11879 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11880 */;
 import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18269 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
-import GestureConstants from "GestureConstants" /* 11873 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
+import GestureConstants from "GestureConstants" /* 11874 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

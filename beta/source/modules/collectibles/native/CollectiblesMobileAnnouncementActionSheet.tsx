@@ -1,7 +1,7 @@
 // Module ID: 19375
 // Function ID: 19376
 // Name: CollectiblesMobileAnnouncementActionSheet
-// Dependencies: [19, 17, 1073, 5330, 4947, 21, 5101, 575, 1496, 5333, 1630, 1655, 5788, 19376, 5692, 6368, 6438, 5329, 19377, 1112, 13792, 13780, 19378, 5699, 2]
+// Dependencies: [19, 17, 1073, 5330, 4947, 21, 5101, 575, 1496, 5333, 1630, 1655, 5788, 19376, 5692, 6368, 6438, 5329, 19377, 1112, 13793, 13781, 19378, 5699, 2]
 // Exports: default
 
 // Module 19375 (CollectiblesMobileAnnouncementActionSheet)
@@ -176,10 +176,10 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   intl = markAsDismissed(1112).intl;
   items3[1] = closure_8(Text, obj5);
   const obj6 = { style: tmp.featureRows, children: items4 };
-  const obj7 = { icon: closure_8(markAsDismissed(13792).PaintIllocon, { size: 32 }), text: intl2.string(markAsDismissed(1112).t["6ZWB0C"]) };
+  const obj7 = { icon: closure_8(markAsDismissed(13793).PaintIllocon, { size: 32 }), text: intl2.string(markAsDismissed(1112).t["6ZWB0C"]) };
   intl2 = markAsDismissed(1112).intl;
   items4 = [closure_8(FeatureRow, obj7), , ];
-  const obj8 = { icon: closure_8(markAsDismissed(13780).HeartIllocon, { size: 32 }), text: intl3.string(markAsDismissed(1112).t.MkVbBY) };
+  const obj8 = { icon: closure_8(markAsDismissed(13781).HeartIllocon, { size: 32 }), text: intl3.string(markAsDismissed(1112).t.MkVbBY) };
   intl3 = markAsDismissed(1112).intl;
   items4[1] = closure_8(FeatureRow, obj8);
   const obj9 = { icon: closure_8(markAsDismissed(19378).ShopIllocon, { size: 32 }), text: intl4.string(markAsDismissed(1112).t["/4bQuG"]) };

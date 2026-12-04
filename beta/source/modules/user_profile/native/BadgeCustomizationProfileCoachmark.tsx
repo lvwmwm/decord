@@ -1,7 +1,7 @@
 // Module ID: 19212
 // Function ID: 19213
 // Name: BadgeCustomizationProfileCoachmark
-// Dependencies: [19, 1388, 4947, 504, 2175, 5115, 19213, 1112, 5169, 9626, 2]
+// Dependencies: [19, 1388, 4947, 504, 2175, 5115, 19213, 1112, 5169, 9627, 2]
 // Exports: default
 
 // Module 19212 (BadgeCustomizationProfileCoachmark)

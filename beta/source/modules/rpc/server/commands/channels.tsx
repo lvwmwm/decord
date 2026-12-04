@@ -1,7 +1,7 @@
 // Module ID: 15952
 // Function ID: 15953
 // Name: channels
-// Dependencies: [32, 5, 4954, 4950, 4972, 5033, 5909, 5004, 6910, 5749, 5855, 1071, 15931, 5745, 7702, 11531, 15935, 10280, 15939, 5839, 7705, 12, 7696, 6997, 6855, 6859, 1098, 7877, 2]
+// Dependencies: [32, 5, 4954, 4950, 4972, 5033, 5909, 5004, 6910, 5749, 5855, 1071, 15931, 5745, 7702, 11532, 15935, 10281, 15939, 5839, 7705, 12, 7696, 6997, 6855, 6859, 1098, 7877, 2]
 
 // Module 15952 (channels)
 import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
@@ -10,7 +10,7 @@ import isPostMessageSocketDefault from "isPostMessageSocket" /* 7696 */;
 import RPCErrorDefault from "RPCError" /* 7702 */;
 import botScopedAccess from "botScopedAccess" /* 7705 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7877 */;
-import RPCHelpers from "RPCHelpers" /* 10280 */;
+import RPCHelpers from "RPCHelpers" /* 10281 */;
 import guildVoice from "guildVoice" /* 15935 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

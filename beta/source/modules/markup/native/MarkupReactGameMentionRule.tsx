@@ -1,10 +1,10 @@
-// Module ID: 10709
-// Function ID: 10710
+// Module ID: 10710
+// Function ID: 10711
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 6181, 21, 575, 5101, 5692, 6182, 7231, 10710, 5707, 2153, 1112, 10711, 6173, 2154, 8116, 5788, 8807, 8812, 8777, 2]
+// Dependencies: [19, 17, 6181, 21, 575, 5101, 5692, 6182, 7231, 10711, 5707, 2153, 1112, 10712, 6173, 2154, 8116, 5788, 8807, 8812, 8777, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 10709 (MarkupReactGameMentionRule)
+// Module 10710 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
 import useGame from "useGame" /* 8777 */;
@@ -42,7 +42,7 @@ class MarkupGameMention {
     const muted = state.muted;
     let obj = state(7231);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(10710);
+    let obj2 = state(10711);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
     const obj3 = state(5707);
@@ -96,7 +96,7 @@ class MarkupGameMention {
     if (mentionPillOffsetY == null) {
       let prop1;
       if (true === state.noStyleAndInteraction) {
-        prop1 = tmp(10711).MENTION_PILL_OFFSET_Y;
+        prop1 = tmp(10712).MENTION_PILL_OFFSET_Y;
       }
       mentionPillOffsetY = prop1;
     }

@@ -1,7 +1,7 @@
 // Module ID: 19158
 // Function ID: 19159
 // Name: FriendsNavigator
-// Dependencies: [19, 21, 9105, 5101, 575, 9065, 9062, 13658, 1112, 8308, 7413, 19159, 19165, 19168, 19169, 19170, 19181, 19182, 19183, 19185, 19188, 19189, 5273, 7367, 5058, 5162, 19190, 2]
+// Dependencies: [19, 21, 9105, 5101, 575, 9065, 9062, 13659, 1112, 8308, 7413, 19159, 19165, 19168, 19169, 19170, 19181, 19182, 19183, 19185, 19188, 19189, 5273, 7367, 5058, 5162, 19190, 2]
 // Exports: default
 
 // Module 19158 (FriendsNavigator)
@@ -13,7 +13,7 @@ import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5273 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
 import HeaderShared from "HeaderShared" /* 9062 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9065 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13658 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13659 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 9105 */;

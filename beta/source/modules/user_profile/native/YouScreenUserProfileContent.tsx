@@ -1,7 +1,7 @@
 // Module ID: 19206
 // Function ID: 19207
 // Name: YouScreenUserProfileContent
-// Dependencies: [32, 19, 17, 4942, 7712, 6221, 6195, 7615, 4947, 16143, 21, 14332, 18233, 1380, 9578, 9545, 15054, 15087, 5665, 575, 6439, 4934, 14954, 5699, 9682, 7105, 1112, 19207, 19212, 19203, 9921, 19214, 19215, 15034, 9922, 15035, 13031, 17404, 9619, 15037, 9866, 19216, 15038, 19217, 1503, 6220, 9546, 9561, 504, 9543, 9547, 5847, 19219, 14742, 15079, 15055, 15100, 8545, 9590, 19220, 15103, 15111, 14956, 13932, 15106, 19222, 15022, 15117, 15126, 15132, 8675, 1655, 5679, 9585, 8646, 13678, 2]
+// Dependencies: [32, 19, 17, 4942, 7712, 6221, 6195, 7615, 4947, 16143, 21, 14333, 18233, 1380, 9579, 9546, 15055, 15088, 5665, 575, 6439, 4934, 14955, 5699, 9683, 7105, 1112, 19207, 19212, 19203, 9922, 19214, 19215, 15035, 9923, 15036, 13032, 17404, 9620, 15038, 9867, 19216, 15039, 19217, 1503, 6220, 9547, 9562, 504, 9544, 9548, 5847, 19219, 14743, 15080, 15056, 15101, 8545, 9591, 19220, 15104, 15112, 14957, 13933, 15107, 19222, 15023, 15118, 15127, 15133, 8675, 1655, 5679, 9586, 8646, 13679, 2]
 // Exports: default
 
 // Module 19206 (YouScreenUserProfileContent)
@@ -13,27 +13,27 @@ import DismissibleContentShownStateStore from "DismissibleContentShownStateStore
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import Constants from "Constants" /* 6195 */;
 import Constants2 from "Constants" /* 7615 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9545 */;
-import UserProfileAvatarDefault from "UserProfileAvatar" /* 9578 */;
-import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 9590 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9619 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 9866 */;
-import BadgeManagementExperiment from "BadgeManagementExperiment" /* 9921 */;
-import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 9922 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 13031 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 13932 */;
-import Tracking from "Tracking" /* 14332 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 14956 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 15022 */;
-import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15034 */;
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15035 */;
-import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15037 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15054 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15087 */;
-import UserProfileConnections from "UserProfileConnections" /* 15106 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15111 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15117 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15126 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9546 */;
+import UserProfileAvatarDefault from "UserProfileAvatar" /* 9579 */;
+import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 9591 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9620 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 9867 */;
+import BadgeManagementExperiment from "BadgeManagementExperiment" /* 9922 */;
+import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 9923 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 13032 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 13933 */;
+import Tracking from "Tracking" /* 14333 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 14957 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 15023 */;
+import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15035 */;
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15036 */;
+import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15038 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15055 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15088 */;
+import UserProfileConnections from "UserProfileConnections" /* 15107 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15112 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15118 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15127 */;
 import UserProfileEditConstants from "UserProfileEditConstants" /* 16143 */;
 import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17404 */;
 import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18233 */;
@@ -258,7 +258,7 @@ function YouScreenPrimaryInfoSection(arg0) {
   const tmp33 = View;
   if (tmp34Result) {
     const obj9 = { targetRef: entryPointRef, userId: id, variantProps: badgeDirectoryNuxCoachmarkVariant.variantProps, visible: tmp30, markAsDismissed: tmp29 };
-    tmp34Result = tmp34(tmp(15038), obj9);
+    tmp34Result = tmp34(tmp(15039), obj9);
   }
   items2[2] = tmp34Result;
   items2[3] = map1(EditSection, { navigateToProfileCustomization, initialEditingTab, isProfileLoaded, visibleContent: tmp28, markAsDismissed: tmp29 });
@@ -471,7 +471,7 @@ export default function YouScreenUserProfileContent(user) {
     const tmp6 = navigateToPremium;
     if (tmp3Result) {
       const obj4 = { navigateToPremium: tmp6, navigateToShop, hasCustomProfileTheme };
-      tmp3Result = tmp3(tmp4(15103), obj4);
+      tmp3Result = tmp3(tmp4(15104), obj4);
     }
     items2[1] = tmp3Result;
     items2[2] = map1(CheckpointProfileEntrypointDefault, { source: "user_profile" });

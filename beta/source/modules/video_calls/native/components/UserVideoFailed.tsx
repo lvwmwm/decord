@@ -1,7 +1,7 @@
 // Module ID: 19585
 // Function ID: 19586
 // Name: UserVideoFailed
-// Dependencies: [17, 1071, 21, 5101, 575, 6093, 5692, 1112, 5699, 10206, 5926, 6054, 2]
+// Dependencies: [17, 1071, 21, 5101, 575, 6093, 5692, 1112, 5699, 10207, 5926, 6054, 2]
 // Exports: default
 
 // Module 19585 (UserVideoFailed)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5926 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
 import AVError from "AVError" /* 6093 */;
-import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 10206 */;
+import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 10207 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

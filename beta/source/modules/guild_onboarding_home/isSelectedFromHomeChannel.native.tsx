@@ -1,10 +1,10 @@
-// Module ID: 11861
-// Function ID: 11862
+// Module ID: 11862
+// Function ID: 11863
 // Name: isSelectedFromHomeChannel
 // Dependencies: [7010, 5004, 4957, 5278, 5277, 2]
 // Exports: default
 
-// Module 11861 (isSelectedFromHomeChannel)
+// Module 11862 (isSelectedFromHomeChannel)
 import ChannelConstants from "ChannelConstants" /* 4957 */;
 import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;

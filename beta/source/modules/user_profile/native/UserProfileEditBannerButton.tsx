@@ -1,7 +1,7 @@
 // Module ID: 16113
 // Function ID: 16114
 // Name: UserProfileEditBannerButton
-// Dependencies: [19, 17, 9495, 6195, 21, 5101, 575, 6437, 6439, 6440, 6191, 6210, 1112, 5692, 9682, 8545, 14915, 9568, 16114, 2]
+// Dependencies: [19, 17, 9496, 6195, 21, 5101, 575, 6437, 6439, 6440, 6191, 6210, 1112, 5692, 9683, 8545, 14916, 9569, 16114, 2]
 // Exports: default
 
 // Module 16113 (UserProfileEditBannerButton)
@@ -12,11 +12,11 @@ import Constants from "Constants" /* 6195 */;
 import Pressables from "Pressables" /* 6210 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8545 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 9568 */;
-import PencilIcon2 from "PencilIcon" /* 9682 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 14915 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 9569 */;
+import PencilIcon2 from "PencilIcon" /* 9683 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 14916 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9495 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9496 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

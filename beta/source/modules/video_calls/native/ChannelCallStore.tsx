@@ -1,22 +1,22 @@
-// Module ID: 10067
-// Function ID: 10068
+// Module ID: 10068
+// Function ID: 10069
 // Name: ChannelCallStore
-// Dependencies: [19, 4949, 10068, 5751, 4945, 8968, 560, 1264, 6187, 12, 10069, 10070, 10071, 504, 2147, 10072, 2]
+// Dependencies: [19, 4949, 10069, 5751, 4945, 8968, 560, 1264, 6187, 12, 10070, 10071, 10072, 504, 2147, 10073, 2]
 // Exports: clearFocusTimer, resetChannelCallStore, resetFocus, resetFocusTimer, setFocus, setVoiceChatDrawerState, toggleFocus, useChannelCallOrientationHandlers, useIsVoiceChatFocused
 
-// Module 10067 (ChannelCallStore)
+// Module 10068 (ChannelCallStore)
 import react_native from "react-native" /* 1264 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
 import Timers from "Timers" /* 4945 */;
 import CallConstants from "CallConstants" /* 5751 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
 import DeviceOrientation from "DeviceOrientation" /* 8968 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10069 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 10070 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10072 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10070 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 10071 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10073 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10068 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10069 */;
 import module_560 from "module_560" /* 560 */;
 import module_12 from "module_12" /* 12 */;
 import size_mod from "module_2" /* 2 */;
@@ -37,9 +37,9 @@ const ParticipantTypes = CallConstants.ParticipantTypes;
 const timeout = new Timers.Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: obj2 };
 obj2 = {};
-let size = { x: "t", y: "Symbol", width: "backgroundColor", height: "ref", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
+let size = { x: "t", y: "Symbol", width: "color", height: "floor", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "backgroundColor", height: "ref", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
+const size1 = { x: "t", y: "Symbol", width: "color", height: "floor", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let closure_8 = freeze(obj);
 let obj3 = module_560.create(() => closure_8);

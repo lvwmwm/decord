@@ -1,10 +1,10 @@
-// Module ID: 15100
-// Function ID: 15101
+// Module ID: 15101
+// Function ID: 15102
 // Name: useProfileSectionTabs
 // Dependencies: [32, 19, 6195, 2]
 // Exports: getProfileTabSectionIndex, useProfileSectionTabs, useProfileTabIndices
 
-// Module 15100 (useProfileSectionTabs)
+// Module 15101 (useProfileSectionTabs)
 import Constants from "Constants" /* 6195 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

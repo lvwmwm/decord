@@ -1,7 +1,7 @@
 // Module ID: 15547
 // Function ID: 15548
 // Name: openCheckpointFromLink
-// Dependencies: [5905, 6827, 12691, 2]
+// Dependencies: [5905, 6827, 12692, 2]
 // Exports: openCheckpointFromLink
 
 // Module 15547 (openCheckpointFromLink)

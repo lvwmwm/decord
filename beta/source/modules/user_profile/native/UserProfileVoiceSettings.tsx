@@ -1,10 +1,10 @@
-// Module ID: 15010
-// Function ID: 15011
+// Module ID: 15011
+// Function ID: 15012
 // Name: UserProfileVoiceSettings
-// Dependencies: [19, 17, 6981, 6871, 2133, 5033, 5909, 1071, 1082, 5913, 21, 5101, 6439, 504, 6861, 8766, 10593, 5926, 10450, 6054, 10456, 6198, 15011, 1112, 6062, 15012, 15014, 7614, 8716, 10563, 15015, 13582, 1257, 15017, 10698, 7336, 5692, 13684, 14383, 8146, 5315, 8743, 8739, 2]
+// Dependencies: [19, 17, 6981, 6871, 2133, 5033, 5909, 1071, 1082, 5913, 21, 5101, 6439, 504, 6861, 8766, 10594, 5926, 10451, 6054, 10457, 6198, 15012, 1112, 6062, 15013, 15015, 7614, 8716, 10564, 15016, 13583, 1257, 15018, 10699, 7336, 5692, 13685, 14384, 8146, 5315, 8743, 8739, 2]
 // Exports: default
 
-// Module 15010 (UserProfileVoiceSettings)
+// Module 15011 (UserProfileVoiceSettings)
 import react_native from "react-native" /* 17 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -13,8 +13,8 @@ import Constants3 from "Constants" /* 5913 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6062 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8743 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13684 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15014 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13685 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15015 */;
 import react from "react" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 6981 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
@@ -383,7 +383,7 @@ function CurrentUserVoiceSettings(channel) {
       if (stateFromStores) {
         MicrophoneIcon = tmp2(8716).MicrophoneSlashIcon;
       } else {
-        MicrophoneIcon = tmp2(10563).MicrophoneIcon;
+        MicrophoneIcon = tmp2(10564).MicrophoneIcon;
       }
       obj6 = { children: closure_13(UserProfileFormRow, obj5, "mute") };
       tmp9Result = tmp9(tmp6Result, obj4);

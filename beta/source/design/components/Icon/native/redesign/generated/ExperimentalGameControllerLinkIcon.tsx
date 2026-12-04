@@ -1,14 +1,14 @@
-// Module ID: 11730
-// Function ID: 11731
+// Module ID: 11731
+// Function ID: 11732
 // Name: ExperimentalGameControllerLinkIcon
-// Dependencies: [19, 21, 575, 5787, 11731, 2]
+// Dependencies: [19, 21, 575, 5787, 11732, 2]
 // Exports: ExperimentalGameControllerLinkIcon
 
-// Module 11730 (ExperimentalGameControllerLinkIcon)
+// Module 11731 (ExperimentalGameControllerLinkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 11731 */;
+import AssetRegistry from "AssetRegistry" /* 11732 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

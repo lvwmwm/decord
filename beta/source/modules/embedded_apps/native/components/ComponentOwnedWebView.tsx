@@ -1,7 +1,7 @@
 // Module ID: 19453
 // Function ID: 19454
 // Name: ComponentOwnedWebView
-// Dependencies: [19, 21, 10287, 10265, 10288, 2]
+// Dependencies: [19, 21, 10288, 10266, 10289, 2]
 // Exports: default
 
 // Module 19453 (ComponentOwnedWebView)

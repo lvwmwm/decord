@@ -1,7 +1,7 @@
 // Module ID: 18178
 // Function ID: 18179
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5031, 5043, 6225, 5912, 1071, 21, 5101, 575, 14996, 1187, 5692, 1112, 10636, 5788, 5656, 18177, 504, 12, 15268, 2]
+// Dependencies: [19, 17, 5031, 5043, 6225, 5912, 1071, 21, 5101, 575, 14997, 1187, 5692, 1112, 10637, 5788, 5656, 18177, 504, 12, 15269, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
 // Module 18178 (HomeDrawerGuildVoiceState)
@@ -15,8 +15,8 @@ import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
 import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10636 */;
-import AvatarPile2 from "AvatarPile" /* 14996 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10637 */;
+import AvatarPile2 from "AvatarPile" /* 14997 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;

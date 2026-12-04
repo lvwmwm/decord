@@ -1,7 +1,7 @@
 // Module ID: 20168
 // Function ID: 20169
 // Name: GuildSettingsModalRolesStore
-// Dependencies: [5007, 4972, 1071, 11613, 5108, 1112, 1083, 504, 572, 2]
+// Dependencies: [5007, 4972, 1071, 11614, 5108, 1112, 1083, 504, 572, 2]
 
 // Module 20168 (GuildSettingsModalRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -10,7 +10,7 @@ import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl3 from "intl" /* 1112 */;
 import shared from "shared" /* 5108 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 11613 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 11614 */;
 import GuildRoleStore from "GuildRoleStore" /* 5007 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;

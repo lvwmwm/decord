@@ -1,7 +1,7 @@
 // Module ID: 20094
 // Function ID: 20095
 // Name: GuildSettingsStickerCreate
-// Dependencies: [5, 32, 19, 17, 6941, 6985, 1071, 1391, 4929, 21, 5101, 575, 5676, 9858, 5680, 5047, 8195, 20095, 10890, 6837, 5692, 1112, 5856, 2189, 5699, 6173, 6210, 10740, 20096, 9595, 7546, 1414, 9762, 7332, 7498, 2]
+// Dependencies: [5, 32, 19, 17, 6941, 6985, 1071, 1391, 4929, 21, 5101, 575, 5676, 9859, 5680, 5047, 8195, 20095, 10891, 6837, 5692, 1112, 5856, 2189, 5699, 6173, 6210, 10741, 20096, 9596, 7546, 1414, 9763, 7332, 7498, 2]
 // Exports: default
 
 // Module 20094 (GuildSettingsStickerCreate)
@@ -13,9 +13,9 @@ import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
 import reactDefault from "react" /* 5680 */;
 import EmojiDefault from "Emoji" /* 7546 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9595 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 9858 */;
-import StickerDefault from "Sticker" /* 10740 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9596 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 9859 */;
+import StickerDefault from "Sticker" /* 10741 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -623,7 +623,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     }
     tmp35Result2 = tmp35(tmp15Result5, obj22);
   } else {
-    tmp35Result2 = tmp35(tmp34(9762).ReactionIcon, { size: "md", color: "text-subtle" });
+    tmp35Result2 = tmp35(tmp34(9763).ReactionIcon, { size: "md", color: "text-subtle" });
   }
   items5 = [tmp35Result2, ];
   const Text6 = tmp34(5692).Text;

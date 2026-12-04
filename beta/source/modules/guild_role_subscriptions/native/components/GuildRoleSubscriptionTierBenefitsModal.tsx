@@ -1,7 +1,7 @@
 // Module ID: 20359
 // Function ID: 20360
 // Name: GuildRoleSubscriptionTierBenefitsModal
-// Dependencies: [32, 19, 17, 16910, 20345, 16889, 21, 5101, 575, 6202, 13162, 1112, 5788, 1414, 20360, 16914, 38, 20341, 6198, 7607, 20361, 20362, 20356, 16896, 20337, 16909, 20364, 20365, 20373, 16913, 20374, 20348, 2]
+// Dependencies: [32, 19, 17, 16910, 20345, 16889, 21, 5101, 575, 6202, 13163, 1112, 5788, 1414, 20360, 16914, 38, 20341, 6198, 7607, 20361, 20362, 20356, 16896, 20337, 16909, 20364, 20365, 20373, 16913, 20374, 20348, 2]
 // Exports: GuildRoleSubscriptionTierChannelBenefitsModal, GuildRoleSubscriptionTierIntangibleBenefitsModal
 
 // Module 20359 (GuildRoleSubscriptionTierBenefitsModal)
@@ -12,7 +12,7 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import TableRowGroup2 from "TableRowGroup" /* 6198 */;
 import TableRow2 from "TableRow" /* 6202 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 13162 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 13163 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
 import GuildRoleSubscriptionEditStore from "GuildRoleSubscriptionEditStore" /* 16910 */;
 import useRoleSubscriptionFormatDefault from "useRoleSubscriptionFormat" /* 20337 */;

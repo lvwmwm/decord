@@ -1,10 +1,10 @@
-// Module ID: 12495
-// Function ID: 12496
+// Module ID: 12496
+// Function ID: 12497
 // Name: FileTypeFiltering
 // Dependencies: [32, 19, 2190, 1380, 1112, 504, 6104, 2]
 // Exports: getFileTypeFiltering, useFileTypeFiltering, useFileTypesFormattedString
 
-// Module 12495 (FileTypeFiltering)
+// Module 12496 (FileTypeFiltering)
 import intl4 from "intl" /* 1112 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

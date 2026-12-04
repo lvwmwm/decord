@@ -1,9 +1,9 @@
-// Module ID: 11495
-// Function ID: 11496
+// Module ID: 11496
+// Function ID: 11497
 // Name: DetailedGuildIdentityUserRow
 // Dependencies: [19, 17, 1388, 21, 5101, 575, 6865, 5157, 8690, 1187, 504, 8146, 6202, 2]
 
-// Module 11495 (DetailedGuildIdentityUserRow)
+// Module 11496 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

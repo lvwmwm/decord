@@ -1,7 +1,7 @@
 // Module ID: 16185
 // Function ID: 16186
 // Name: UserProfileNameplateEditButton
-// Dependencies: [19, 17, 5013, 7615, 1082, 21, 5101, 575, 504, 6433, 16186, 5315, 16187, 2121, 16155, 1112, 9537, 1187, 14534, 2]
+// Dependencies: [19, 17, 5013, 7615, 1082, 21, 5101, 575, 504, 6433, 16186, 5315, 16187, 2121, 16155, 1112, 9538, 1187, 14535, 2]
 // Exports: default
 
 // Module 16185 (UserProfileNameplateEditButton)
@@ -143,7 +143,7 @@ export default function UserProfileNameplateEditButton(user) {
         return <UserProfileEditFormButton {...obj5} />;
       }
     }
-    const obj9 = { source: guildId(14534), style: tmp.noneIcon };
+    const obj9 = { source: guildId(14535), style: tmp.noneIcon };
     const Icon = tmp3(1187).Icon;
     tmp17Result = tmp17(Icon, obj9);
   }

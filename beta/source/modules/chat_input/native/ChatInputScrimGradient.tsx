@@ -1,10 +1,10 @@
-// Module ID: 13285
-// Function ID: 13286
+// Module ID: 13286
+// Function ID: 13287
 // Name: ChatInputScrimGradient
 // Dependencies: [19, 17, 21, 5271, 5665, 575, 1089, 5656, 2]
 // Exports: ChatInputScrimGradient, useChatInputFloatingOverlayStyle
 
-// Module 13285 (ChatInputScrimGradient)
+// Module 13286 (ChatInputScrimGradient)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;

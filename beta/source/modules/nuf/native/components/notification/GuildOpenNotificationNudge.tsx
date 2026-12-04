@@ -1,7 +1,7 @@
 // Module ID: 18446
 // Function ID: 18447
 // Name: GuildOpenNotificationNudge
-// Dependencies: [32, 19, 5013, 4972, 5134, 6225, 13448, 13449, 1071, 21, 504, 18447, 1112, 17170, 13450, 7519, 5152, 9619, 4934, 13451, 5315, 18446, 2121, 2]
+// Dependencies: [32, 19, 5013, 4972, 5134, 6225, 13449, 13450, 1071, 21, 504, 18447, 1112, 17170, 13451, 7519, 5152, 9620, 4934, 13452, 5315, 18446, 2121, 2]
 // Exports: default, useGuildOpenNudge
 
 // Module 18446 (GuildOpenNotificationNudge)
@@ -9,8 +9,8 @@ import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7519 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13448 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13451 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13449 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13452 */;
 import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13449 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -83,7 +83,7 @@ export function useGuildOpenNudge() {
   });
   let obj2 = stateFromStores3(17170);
   const inHoldout = obj2.useConfig({ location: "useGuildOpenNudge" }).inHoldout;
-  let obj3 = stateFromStores(13450);
+  let obj3 = stateFromStores(13451);
   const canSeePushNotificationNudge = obj3.useCanSeePushNotificationNudge();
   const items1 = [UserGuildSettingsStore];
   const obj4 = stateFromStores(504);
@@ -170,8 +170,8 @@ export function useGuildOpenNudge() {
     tmp13 = stateFromStores4;
   }
   let prop = null;
-  const useSelectedTimeRecurringGuildDismissibleContent = tmp(9619).useSelectedTimeRecurringGuildDismissibleContent;
-  tmp(9619);
+  const useSelectedTimeRecurringGuildDismissibleContent = tmp(9620).useSelectedTimeRecurringGuildDismissibleContent;
+  tmp(9620);
   if (tmp13) {
     prop = tmp(4934).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
   }

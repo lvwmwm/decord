@@ -1,7 +1,7 @@
 // Module ID: 17591
 // Function ID: 17592
 // Name: WishlistButtonCoachmark
-// Dependencies: [32, 19, 4947, 11278, 4934, 9619, 17578, 1112, 9626, 2]
+// Dependencies: [32, 19, 4947, 11279, 4934, 9620, 17578, 1112, 9627, 2]
 // Exports: default
 
 // Module 17591 (WishlistButtonCoachmark)
@@ -25,7 +25,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   _slicedToArray = undefined;
   let registerDismiss;
   anchorRef = anchorRef.anchorRef;
-  let obj = hasNeverWishlisted(11278);
+  let obj = hasNeverWishlisted(11279);
   hasNeverWishlisted = obj.useHasNeverWishlisted();
   let items = [hasNeverWishlisted];
   const memo = registerDismiss.useMemo(() => {
@@ -39,7 +39,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
     }
     return items1;
   }, items);
-  const obj2 = hasNeverWishlisted(9619);
+  const obj2 = hasNeverWishlisted(9620);
   const tmp3 = _slicedToArray(obj2.useSelectedDismissibleContent(memo), 2);
   dependencyMap = tmp4;
   const tmp5 = tmp3[0] === hasNeverWishlisted(4934).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
@@ -69,7 +69,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
     intl2 = intl3.intl;
     return obj;
   }, items2);
-  const obj4 = hasNeverWishlisted(9626);
+  const obj4 = hasNeverWishlisted(9627);
   const coachmark = obj4.useCoachmark(anchorRef, memo1);
   return null;
 };

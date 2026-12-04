@@ -1,7 +1,7 @@
 // Module ID: 19696
 // Function ID: 19697
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 19697, 19699, 17, 19723, 2191, 5004, 2120, 6852, 19724, 1071, 9, 3, 20510, 1380, 8325, 20511, 10, 20513, 20514, 12385, 504, 1264, 1245, 20515, 2124, 20516, 16044, 572, 20517, 8308, 1243, 20518, 20519, 10336, 510, 1257, 15694, 4996, 9026, 10109, 2192, 1152, 20520, 2121, 8968, 20522, 15891, 8394, 20540, 20541, 20542, 9024, 8321, 8309, 5279, 1192, 5102, 15907, 19414, 19415, 1097, 15691, 6851, 15914, 15928, 7034, 20543, 5361, 6853, 8309, 2]
+// Dependencies: [32, 5, 19697, 19699, 17, 19723, 2191, 5004, 2120, 6852, 19724, 1071, 9, 3, 20510, 1380, 8325, 20511, 10, 20513, 20514, 12386, 504, 1264, 1245, 20515, 2124, 20516, 16044, 572, 20517, 8308, 1243, 20518, 20519, 10337, 510, 1257, 15694, 4996, 9026, 10110, 2192, 1152, 20520, 2121, 8968, 20522, 15891, 8394, 20540, 20541, 20542, 9024, 8321, 8309, 5279, 1192, 5102, 15907, 19414, 19415, 1097, 15691, 6851, 15914, 15928, 7034, 20543, 5361, 6853, 8309, 2]
 // Exports: init, initHeadlessTask
 
 // Module 19696 (NativeAppStartup)
@@ -16,7 +16,7 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 4996 */;
 import timeRequireDefault from "timeRequire" /* 8325 */;
-import Future from "Future" /* 10109 */;
+import Future from "Future" /* 10110 */;
 import react_nativeDefault from "react-native" /* 15694 */;
 import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20513 */;
 import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20514 */;

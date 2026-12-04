@@ -1,7 +1,7 @@
 // Module ID: 17857
 // Function ID: 17858
 // Name: MessagesLegendList
-// Dependencies: [19, 21, 17858, 17830, 17897, 17898, 17841, 17840, 17844, 17859, 17896, 17899, 11637, 2]
+// Dependencies: [19, 21, 17858, 17830, 17897, 17898, 17841, 17840, 17844, 17859, 17896, 17899, 11638, 2]
 
 // Module 17857 (MessagesLegendList)
 import Fragment from "Fragment" /* 21 */;

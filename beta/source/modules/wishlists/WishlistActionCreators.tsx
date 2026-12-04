@@ -1,13 +1,13 @@
-// Module ID: 11182
-// Function ID: 11183
+// Module ID: 11183
+// Function ID: 11184
 // Name: WishlistActionCreators
-// Dependencies: [5, 6221, 1388, 2176, 7647, 11176, 1071, 1360, 1256, 572, 7651, 1286, 11181, 1243, 5850, 1257, 6192, 2]
+// Dependencies: [5, 6221, 1388, 2176, 7647, 11177, 1071, 1360, 1256, 572, 7651, 1286, 11182, 1243, 5850, 1257, 6192, 2]
 
-// Module 11182 (WishlistActionCreators)
+// Module 11183 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import WishlistRecord2 from "WishlistRecord" /* 11176 */;
+import WishlistRecord2 from "WishlistRecord" /* 11177 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import UserProfileStore from "UserProfileStore" /* 6221 */;
 import UserStore from "UserStore" /* 1388 */;

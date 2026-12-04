@@ -1,7 +1,7 @@
 // Module ID: 17364
 // Function ID: 17365
 // Name: DevToolsQuickActionsScreen
-// Dependencies: [32, 5, 19, 17, 5102, 12686, 5907, 1389, 2190, 1192, 1194, 1388, 8442, 1071, 13766, 1390, 11886, 1195, 21, 5101, 575, 13851, 13765, 6076, 15906, 6188, 17365, 2121, 17381, 11930, 4931, 4934, 16324, 16326, 15256, 5783, 17258, 6827, 504, 7380, 1630, 4926, 17385, 6198, 7607, 17274, 1187, 16953, 5108, 17012, 17386, 9682, 1112, 6202, 14322, 6214, 12691, 12694, 5782, 15114, 17387, 7346, 1243, 1380, 1366, 572, 2]
+// Dependencies: [32, 5, 19, 17, 5102, 12687, 5907, 1389, 2190, 1192, 1194, 1388, 8442, 1071, 13767, 1390, 11887, 1195, 21, 5101, 575, 13852, 13766, 6076, 15906, 6188, 17365, 2121, 17381, 11931, 4931, 4934, 16324, 16326, 15257, 5783, 17258, 6827, 504, 7380, 1630, 4926, 17385, 6198, 7607, 17274, 1187, 16953, 5108, 17012, 17386, 9683, 1112, 6202, 14323, 6214, 12692, 12695, 5782, 15115, 17387, 7346, 1243, 1380, 1366, 572, 2]
 // Exports: default
 
 // Module 17364 (DevToolsQuickActionsScreen)
@@ -14,11 +14,11 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import dismissible_content from "dismissible_content" /* 4934 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6076 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import Constants2 from "Constants" /* 11886 */;
-import NUFActionCreators from "NUFActionCreators" /* 13765 */;
-import NUFConstants from "NUFConstants" /* 13766 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13851 */;
-import requestReviewModalDefault from "requestReviewModal" /* 15256 */;
+import Constants2 from "Constants" /* 11887 */;
+import NUFActionCreators from "NUFActionCreators" /* 13766 */;
+import NUFConstants from "NUFConstants" /* 13767 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13852 */;
+import requestReviewModalDefault from "requestReviewModal" /* 15257 */;
 import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15906 */;
 import DevToolsActionCreators from "DevToolsActionCreators" /* 17274 */;
 import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17386 */;
@@ -27,7 +27,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import CheckpointStore from "CheckpointStore" /* 12686 */;
+import CheckpointStore from "CheckpointStore" /* 12687 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
@@ -86,7 +86,7 @@ function showVibingWumpus() {
 
     }
   };
-  obj.pushLazy(asyncRequire(11930, dependencyMap.paths), obj2, VIBING_WUMPUS_MODAL_KEY);
+  obj.pushLazy(asyncRequire(11931, dependencyMap.paths), obj2, VIBING_WUMPUS_MODAL_KEY);
 }
 function handleResetDoubleTapState() {
   obj = UserSettingsProtoActionCreators;
@@ -359,7 +359,7 @@ export default function DevToolsQuickActionsScreen() {
     if ("en-US" === locale) {
       str2 = "Change to pt-BR";
     }
-    const obj15 = { label: str2, subLabel: "Toggle to a non-english locale for change log testing, etc.", onPress: tmp14, icon: tmp5(tmp2(14322).LanguageIcon, {}), trailing: tmp5(tmp2(6214).TableRowArrow, {}) };
+    const obj15 = { label: str2, subLabel: "Toggle to a non-english locale for change log testing, etc.", onPress: tmp14, icon: tmp5(tmp2(14323).LanguageIcon, {}), trailing: tmp5(tmp2(6214).TableRowArrow, {}) };
     items8 = [tmp5(TableRow, obj15), , , , , , , , , , , , , , , ];
     const obj16 = { label: "Reset Double Tap Emoji State", subLabel: "Clears double tap emoji and resets dismissible content.", onPress: handleResetDoubleTapState, icon: tmp5(tmp2(7380).KeyIcon, {}), trailing: tmp5(tmp2(6214).TableRowArrow, {}) };
     const TableRow2 = tmp2(6202).TableRow;

@@ -1,10 +1,10 @@
-// Module ID: 10603
-// Function ID: 10604
+// Module ID: 10604
+// Function ID: 10605
 // Name: StageActionHeader
-// Dependencies: [19, 17, 6991, 4950, 7034, 4972, 4955, 10354, 1071, 21, 575, 5101, 5098, 5655, 1257, 6071, 10077, 6188, 8508, 504, 10388, 10604, 1112, 6187, 1187, 6919, 6913, 4414, 8143, 5692, 10605, 1630, 5717, 5656, 8165, 10606, 7893, 8522, 10607, 10608, 10487, 10356, 10364, 10365, 10370, 10609, 10610, 2]
+// Dependencies: [19, 17, 6991, 4950, 7034, 4972, 4955, 10355, 1071, 21, 575, 5101, 5098, 5655, 1257, 6071, 10078, 6188, 8508, 504, 10389, 10605, 1112, 6187, 1187, 6919, 6913, 4414, 8143, 5692, 10606, 1630, 5717, 5656, 8165, 10607, 7893, 8522, 10608, 10609, 10488, 10357, 10365, 10366, 10371, 10610, 10611, 2]
 // Exports: closeStageModal
 
-// Module 10603 (StageActionHeader)
+// Module 10604 (StageActionHeader)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
@@ -24,15 +24,15 @@ import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /*
 import AssetRegistryDefault from "AssetRegistry" /* 8143 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8165 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import StatusBarDefault from "StatusBar" /* 10077 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 10370 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10388 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10604 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10605 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10606 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 10609 */;
-import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 10610 */;
+import StatusBarDefault from "StatusBar" /* 10078 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 10371 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10389 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10605 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10606 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10607 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 10610 */;
+import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 10611 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
@@ -40,7 +40,7 @@ import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import StageInstanceStore from "StageInstanceStore" /* 4955 */;
-import StageMusicStore from "StageMusicStore" /* 10354 */;
+import StageMusicStore from "StageMusicStore" /* 10355 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -290,7 +290,7 @@ class MusicMuteButton {
     items = [StageMusicStore];
     stateFromStores = obj.useStateFromStores(items, () => muted.isMuted());
     let tmp6Result = null;
-    const obj2 = stateFromStores(10356);
+    const obj2 = stateFromStores(10357);
     if (obj2.useShowStageMusicMuteButton(channelId)) {
       let stringResult;
       const tmp8 = ChannelCallNavigatorIconDefault;
@@ -307,7 +307,7 @@ class MusicMuteButton {
       const obj3 = {
         accessibilityLabel: stringResult,
         containerStyle: tmp.iconBackground,
-        source: tmp7(stateFromStores ? 10364 : 10365),
+        source: tmp7(stateFromStores ? 10365 : 10366),
         onPress() {
             const obj = StageMusicActionCreators;
             return obj.updateStageMusicMuted(!stateFromStores);

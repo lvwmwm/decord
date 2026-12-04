@@ -1,9 +1,9 @@
-// Module ID: 11133
-// Function ID: 11134
+// Module ID: 11134
+// Function ID: 11135
 // Name: HorizontalAutocomplete
 // Dependencies: [19, 17, 5102, 5007, 4972, 5043, 1388, 1071, 21, 5101, 6880, 575, 1655, 5662, 5311, 504, 1187, 5692, 5157, 7595, 7612, 8894, 7154, 5717, 5788, 2]
 
-// Module 11133 (HorizontalAutocomplete)
+// Module 11134 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;

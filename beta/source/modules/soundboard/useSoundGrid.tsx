@@ -1,7 +1,7 @@
 // Module ID: 18303
 // Function ID: 18304
 // Name: useSoundGrid
-// Dependencies: [32, 19, 4950, 4972, 5033, 5004, 1388, 6981, 6983, 1390, 7147, 10422, 18304, 504, 2175, 18305, 8530, 5662, 18306, 2]
+// Dependencies: [32, 19, 4950, 4972, 5033, 5004, 1388, 6981, 6983, 1390, 7147, 10423, 18304, 504, 2175, 18305, 8530, 5662, 18306, 2]
 // Exports: default, useSearchCategories
 
 // Module 18303 (useSoundGrid)
@@ -339,7 +339,7 @@ export default function useSoundGrid(guild_id) {
           return obj;
         });
         const length = value6.length;
-        const tmp10Result = tmp10(10422);
+        const tmp10Result = tmp10(10423);
         const tmp16 = !(length < tmp10Result.getMaxSoundboardSlots(stateFromStores1) && tmp44) && 0 !== mapped.length || tmp18;
         if (!tmp16) {
           let push = mapped.push;

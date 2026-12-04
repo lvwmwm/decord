@@ -1,13 +1,13 @@
 // Module ID: 7715
 // Function ID: 7716
 // Name: FirstPartyRichPresenceStore
-// Dependencies: [7716, 14827, 1345, 504, 572, 2]
+// Dependencies: [7716, 14828, 1345, 504, 572, 2]
 
 // Module 7715 (FirstPartyRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import StageChannelSelfRichPresenceStoreDefault from "StageChannelSelfRichPresenceStore" /* 14827 */;
+import StageChannelSelfRichPresenceStoreDefault from "StageChannelSelfRichPresenceStore" /* 14828 */;
 import ConjureRichPresenceStore from "ConjureRichPresenceStore" /* 7716 */;
 import size from "module_2" /* 2 */;
 

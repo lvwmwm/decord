@@ -1,10 +1,10 @@
-// Module ID: 14484
-// Function ID: 14485
+// Module ID: 14485
+// Function ID: 14486
 // Name: ChangeLogStandardTemplate
-// Dependencies: [19, 17, 2190, 1071, 21, 5101, 575, 1187, 563, 14485, 1257, 5780, 2070, 14486, 7125, 7538, 8002, 14299, 1112, 4913, 13376, 13374, 2]
+// Dependencies: [19, 17, 2190, 1071, 21, 5101, 575, 1187, 563, 14486, 1257, 5780, 2070, 14487, 7125, 7538, 8002, 14300, 1112, 4913, 13377, 13375, 2]
 // Exports: changelogRules, getRenderChangelog
 
-// Module 14484 (ChangeLogStandardTemplate)
+// Module 14485 (ChangeLogStandardTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -12,7 +12,7 @@ import _mod2070 from "module_2070" /* 2070 */;
 import getLocalizedLinkDefault from "getLocalizedLink" /* 4913 */;
 import LinkingDefault from "Linking" /* 5780 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
-import ChangeLogUtilsDefault from "ChangeLogUtils" /* 14486 */;
+import ChangeLogUtilsDefault from "ChangeLogUtils" /* 14487 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
@@ -92,7 +92,7 @@ function LinkInner(target) {
   let obj = target(563);
   const items = [LocaleStore];
   const stateFromStores = obj.useStateFromStores(items, () => locale.locale);
-  let obj2 = target(14485);
+  let obj2 = target(14486);
   const changelog = obj2.useChangelog(changelogId, stateFromStores).changelog;
   const obj3 = {
     accessibilityRole: "link",
@@ -210,7 +210,7 @@ const memoResult1 = react.memo((video) => {
     size: "sm",
     variant: "tertiary",
     accessibilityRole: "link",
-    icon: closure_10(onScroll(14299).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
+    icon: closure_10(onScroll(14300).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
     accessibilityLabel: intl.string(onScroll(1112).t["/lXfom"]),
     onPress() {
       const obj = LinkingDefault;
@@ -224,7 +224,7 @@ const memoResult1 = react.memo((video) => {
     size: "sm",
     variant: "tertiary",
     accessibilityRole: "link",
-    icon: closure_10(onScroll(13376).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
+    icon: closure_10(onScroll(13377).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
     accessibilityLabel: intl2.string(onScroll(1112).t["h0or/l"]),
     onPress() {
       const obj = LinkingDefault;
@@ -238,7 +238,7 @@ const memoResult1 = react.memo((video) => {
     size: "sm",
     variant: "tertiary",
     accessibilityRole: "link",
-    icon: closure_10(onScroll(13374).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
+    icon: closure_10(onScroll(13375).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
     accessibilityLabel: intl3.string(onScroll(1112).t["5uVPyf"]),
     onPress() {
       const obj = LinkingDefault;

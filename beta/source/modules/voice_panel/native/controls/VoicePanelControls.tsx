@@ -1,7 +1,7 @@
 // Module ID: 19632
 // Function ID: 19633
 // Name: VoicePanelControls
-// Dependencies: [32, 19, 17, 6991, 11849, 11852, 11847, 1071, 21, 5101, 575, 1627, 19633, 8548, 11848, 1655, 19542, 5665, 5361, 1708, 18275, 11854, 13294, 5317, 5331, 13063, 9854, 19634, 19523, 19635, 5162, 19639, 19641, 7112, 19644, 5702, 18320, 19668, 18309, 1264, 19669, 19670, 1107, 1630, 1496, 11603, 11879, 19640, 13132, 19671, 19611, 19643, 19672, 2]
+// Dependencies: [32, 19, 17, 6991, 11850, 11853, 11848, 1071, 21, 5101, 575, 1627, 19633, 8548, 11849, 1655, 19542, 5665, 5361, 1708, 18275, 11855, 13295, 5317, 5331, 13064, 9855, 19634, 19523, 19635, 5162, 19639, 19641, 7112, 19644, 5702, 18320, 19668, 18309, 1264, 19669, 19670, 1107, 1630, 1496, 11604, 11880, 19640, 13133, 19671, 19611, 19643, 19672, 2]
 
 // Module 19632 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
@@ -11,7 +11,7 @@ import native from "native" /* 5162 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import useRefValueDefault from "useRefValue" /* 7112 */;
 import native2 from "native" /* 8548 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18275 */;
 import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19523 */;
 import useControlsLockDefault from "useControlsLock" /* 19542 */;
@@ -24,9 +24,9 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11852 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

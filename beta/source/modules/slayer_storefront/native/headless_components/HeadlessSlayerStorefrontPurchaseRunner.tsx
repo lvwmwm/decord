@@ -1,10 +1,10 @@
-// Module ID: 11718
-// Function ID: 11719
+// Module ID: 11719
+// Function ID: 11720
 // Name: HeadlessSlayerStorefrontPurchaseRunner
-// Dependencies: [19, 9176, 1071, 1257, 11719, 1380, 2]
+// Dependencies: [19, 9176, 1071, 1257, 11720, 1380, 2]
 // Exports: HeadlessSlayerStorefrontPurchaseRunner
 
-// Module 11718 (HeadlessSlayerStorefrontPurchaseRunner)
+// Module 11719 (HeadlessSlayerStorefrontPurchaseRunner)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

@@ -1,10 +1,10 @@
-// Module ID: 10668
-// Function ID: 10669
+// Module ID: 10669
+// Function ID: 10670
 // Name: GuildRoleSubscriptionSystemMessageConstants
 // Dependencies: [1112, 6838, 2]
 // Exports: getJoinButtonLabels, getRenewButtonLabels
 
-// Module 10668 (GuildRoleSubscriptionSystemMessageConstants)
+// Module 10669 (GuildRoleSubscriptionSystemMessageConstants)
 import intl3 from "intl" /* 1112 */;
 import StickersTypes from "StickersTypes" /* 6838 */;
 import size from "module_2" /* 2 */;

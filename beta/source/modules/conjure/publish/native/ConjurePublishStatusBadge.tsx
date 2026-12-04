@@ -1,7 +1,7 @@
 // Module ID: 18687
 // Function ID: 18688
 // Name: ConjurePublishStatusBadge
-// Dependencies: [19, 17, 21, 5101, 18686, 575, 5665, 1655, 5311, 13651, 2]
+// Dependencies: [19, 17, 21, 5101, 18686, 575, 5665, 1655, 5311, 13652, 2]
 // Exports: conjurePublishBadgeSize, default
 
 // Module 18687 (ConjurePublishStatusBadge)

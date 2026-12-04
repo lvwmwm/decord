@@ -1,11 +1,11 @@
 // Module ID: 15996
 // Function ID: 15997
 // Name: commands/conjureDevicePermissions
-// Dependencies: [5, 5855, 1071, 15939, 15931, 11533, 11531, 2]
+// Dependencies: [5, 5855, 1071, 15939, 15931, 11534, 11532, 2]
 
 // Module 15996 (commands/conjureDevicePermissions)
 import Constants2 from "Constants" /* 1071 */;
-import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11531 */;
+import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11532 */;
 import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15931 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 5855 */;
@@ -34,7 +34,7 @@ const obj3 = {
         return obj.getConjureDevicePermissionStatus(frame.applicationId, item);
       })
     };
-    prop = frame(11533).CONJURE_DEVICE_PERMISSION_NAMES;
+    prop = frame(11534).CONJURE_DEVICE_PERMISSION_NAMES;
     return obj;
   }
 };

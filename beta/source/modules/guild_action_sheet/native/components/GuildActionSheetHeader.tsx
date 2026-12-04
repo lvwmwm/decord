@@ -1,7 +1,7 @@
 // Module ID: 15450
 // Function ID: 15451
 // Name: GuildActionSheetHeader
-// Dependencies: [19, 17, 15451, 4972, 7688, 1071, 21, 5101, 575, 1360, 8791, 1112, 11956, 6210, 5783, 8794, 1187, 8798, 5692, 7367, 504, 4964, 15452, 15453, 1496, 7110, 1414, 5788, 1449, 9071, 5665, 8793, 11962, 2]
+// Dependencies: [19, 17, 15451, 4972, 7688, 1071, 21, 5101, 575, 1360, 8791, 1112, 11957, 6210, 5783, 8794, 1187, 8798, 5692, 7367, 504, 4964, 15452, 15453, 1496, 7110, 1414, 5788, 1449, 9071, 5665, 8793, 11963, 2]
 // Exports: default
 
 // Module 15450 (GuildActionSheetHeader)
@@ -46,7 +46,7 @@ function CommunityPill(guildVisibility) {
   _require = string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(11956).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(11957).ExperimentalWebIcon;
   }
   let obj = {
     style: tmp.communityPill,

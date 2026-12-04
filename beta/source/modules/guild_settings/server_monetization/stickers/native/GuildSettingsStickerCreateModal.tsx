@@ -1,7 +1,7 @@
 // Module ID: 20093
 // Function ID: 20094
 // Name: GuildSettingsStickerCreateModal
-// Dependencies: [19, 21, 11473, 1503, 6168, 11476, 1112, 20094, 2]
+// Dependencies: [19, 21, 11474, 1503, 6168, 11477, 1112, 20094, 2]
 // Exports: default
 
 // Module 20093 (GuildSettingsStickerCreateModal)
@@ -28,15 +28,15 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ guildId: require, stickerId } = arg0);
   dependencyMap = undefined;
   c3 = undefined;
-  ({ onGoBack: c2, ref: c3 } = stickerId(11473)());
-  stickerId(11473)();
+  ({ onGoBack: c2, ref: c3 } = stickerId(11474)());
+  stickerId(11474)();
   const obj = Link;
   const isFocused = obj.useIsFocused();
   stickerId(6168)(() => {
     onFinish(true);
     return true;
   }, isFocused);
-  const tmp7 = stickerId(11476);
+  const tmp7 = stickerId(11477);
   const intl = intl2.intl;
   const string = intl.string;
   const tmp6 = c3;

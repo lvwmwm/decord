@@ -1,13 +1,13 @@
 // Module ID: 16305
 // Function ID: 16306
 // Name: useAccountStandingStatusLabel
-// Dependencies: [12608, 12650, 16306, 1112, 16307, 2]
+// Dependencies: [12609, 12651, 16306, 1112, 16307, 2]
 // Exports: useAccountStandingStatusLabel
 
 // Module 16305 (useAccountStandingStatusLabel)
 import intl2 from "intl" /* 1112 */;
-import useSafetyHubAccountStanding from "useSafetyHubAccountStanding" /* 12608 */;
-import useSafetyHubInitialized from "useSafetyHubInitialized" /* 12650 */;
+import useSafetyHubAccountStanding from "useSafetyHubAccountStanding" /* 12609 */;
+import useSafetyHubInitialized from "useSafetyHubInitialized" /* 12651 */;
 import useSafetyHubFetchError from "useSafetyHubFetchError" /* 16306 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 20404
 // Function ID: 20405
 // Name: NotificationSettingsModal
-// Dependencies: [109, 19, 17, 4954, 4950, 7526, 5722, 4972, 19974, 5043, 6225, 1388, 1071, 6226, 1081, 21, 5101, 575, 5162, 6071, 5315, 10728, 2121, 7534, 7529, 10727, 7309, 1112, 7311, 6198, 7607, 5692, 1187, 5780, 2189, 6202, 10732, 6213, 13858, 5036, 7154, 5717, 8146, 6173, 10733, 1502, 504, 7527, 5675, 7249, 20405, 10726, 7413, 2]
+// Dependencies: [109, 19, 17, 4954, 4950, 7526, 5722, 4972, 19974, 5043, 6225, 1388, 1071, 6226, 1081, 21, 5101, 575, 5162, 6071, 5315, 10729, 2121, 7534, 7529, 10728, 7309, 1112, 7311, 6198, 7607, 5692, 1187, 5780, 2189, 6202, 10733, 6213, 13859, 5036, 7154, 5717, 8146, 6173, 10734, 1502, 504, 7527, 5675, 7249, 20405, 10727, 7413, 2]
 // Exports: default
 
 // Module 20404 (NotificationSettingsModal)
@@ -30,10 +30,10 @@ import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7529 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7534 */;
 import TableSwitchRow6 from "TableSwitchRow" /* 7607 */;
 import _mod8146 from "module_8146" /* 8146 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10727 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 10732 */;
-import notifications_NotificationUtils from "notifications/NotificationUtils" /* 10733 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13858 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10728 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 10733 */;
+import notifications_NotificationUtils from "notifications/NotificationUtils" /* 10734 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13859 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
@@ -92,7 +92,7 @@ function ConnectedNotificationSettings(guildId) {
     const tmp = closure_1_8(type) || type === constants.GUILD_CATEGORY;
     return tmp;
   }), items1);
-  const obj3 = guildId(10733);
+  const obj3 = guildId(10734);
   shouldUseNewNotificationSystem = obj3.useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
   const items2 = [UserGuildSettingsStore];
   const items3 = [shouldUseNewNotificationSystem, memo, tmp3.channelOverrides];
@@ -165,7 +165,7 @@ class NotificationSettings extends PureComponent {
         const _HermesInternal = HermesInternal;
         ActionSheetActionCreatorsDefault;
         const obj = { guildId };
-        const tmp8 = asyncRequire(10728, dependencyMap.paths);
+        const tmp8 = asyncRequire(10729, dependencyMap.paths);
         openLazy(tmp8, "muteSettings" + guildId, obj);
       }
     };
@@ -457,7 +457,7 @@ class NotificationSettings extends PureComponent {
     let tmp11Result = null;
     const tmp11 = mostRecentSelectedTextChannelIds;
     if (muted) {
-      const obj5 = { muteConfig, type: tmp7(10732).MuteSettingType.SERVER };
+      const obj5 = { muteConfig, type: tmp7(10733).MuteSettingType.SERVER };
       const tmp14 = MutedUntilTextDefault;
       tmp11Result = tmp11(tmp14, obj5, "muted-until");
     }

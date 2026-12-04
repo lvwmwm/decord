@@ -1,9 +1,9 @@
-// Module ID: 11940
-// Function ID: 11941
+// Module ID: 11941
+// Function ID: 11942
 // Name: UnreadSettingNoticeStore2
-// Dependencies: [502, 4950, 4972, 5004, 6225, 1071, 6226, 1081, 1088, 11, 1406, 504, 11941, 572, 2]
+// Dependencies: [502, 4950, 4972, 5004, 6225, 1071, 6226, 1081, 1088, 11, 1406, 504, 11942, 572, 2]
 
-// Module 11940 (UnreadSettingNoticeStore2)
+// Module 11941 (UnreadSettingNoticeStore2)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import ReadStateConstants from "ReadStateConstants" /* 6226 */;
-import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 11941 */;
+import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 11942 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;

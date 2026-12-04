@@ -1,9 +1,9 @@
-// Module ID: 15252
-// Function ID: 15253
+// Module ID: 15253
+// Function ID: 15254
 // Name: MobileConnectionOpenTriggerPoint
 // Dependencies: [5719, 9318, 2]
 
-// Module 15252 (MobileConnectionOpenTriggerPoint)
+// Module 15253 (MobileConnectionOpenTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5719 */;
 import Helpers from "Helpers" /* 9318 */;
 import size from "module_2" /* 2 */;

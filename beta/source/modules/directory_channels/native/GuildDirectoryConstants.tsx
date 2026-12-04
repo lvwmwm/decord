@@ -1,9 +1,9 @@
-// Module ID: 13324
-// Function ID: 13325
+// Module ID: 13325
+// Function ID: 13326
 // Name: directory_channels/GuildDirectoryConstants
 // Dependencies: [2]
 
-// Module 13324 (directory_channels/GuildDirectoryConstants)
+// Module 13325 (directory_channels/GuildDirectoryConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/directory_channels/native/GuildDirectoryConstants.tsx");

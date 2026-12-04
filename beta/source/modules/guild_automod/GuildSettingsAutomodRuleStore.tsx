@@ -1,7 +1,7 @@
 // Module ID: 20007
 // Function ID: 20008
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1112, 1259, 12, 1256, 1264, 20008, 20013, 20009, 8289, 20006, 12593, 5850, 5016, 2]
+// Dependencies: [5, 1071, 1112, 1259, 12, 1256, 1264, 20008, 20013, 20009, 8289, 20006, 12594, 5850, 5016, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
 // Module 20007 (GuildSettingsAutomodRuleStore)

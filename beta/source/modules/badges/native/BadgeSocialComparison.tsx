@@ -1,10 +1,10 @@
-// Module ID: 13923
-// Function ID: 13924
+// Module ID: 13924
+// Function ID: 13925
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1388, 6441, 21, 5101, 575, 6196, 13924, 1112, 2154, 9915, 5692, 5788, 13925, 1655, 504, 9929, 2]
+// Dependencies: [19, 17, 1388, 6441, 21, 5101, 575, 6196, 13925, 1112, 2154, 9916, 5692, 5788, 13926, 1655, 504, 9930, 2]
 // Exports: default
 
-// Module 13923 (BadgeSocialComparison)
+// Module 13924 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
@@ -12,8 +12,8 @@ import StringUtils from "StringUtils" /* 2154 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import BadgeId from "BadgeId" /* 6196 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 9915 */;
-import BadgeUtils from "BadgeUtils" /* 9929 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 9916 */;
+import BadgeUtils from "BadgeUtils" /* 9930 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
@@ -33,9 +33,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(13924).BadgeUnit.GAMES;
+      let HOURS = tmp(13925).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(13924).BadgeUnit.HOURS;
+      HOURS = tmp(13925).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -81,7 +81,7 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(13925);
+  let obj = displayedUserId(13926);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;
@@ -172,7 +172,7 @@ let createStyles = createStyles_mod;
 let obj = { wrapper: obj2, comparison: obj3, card: obj4, label: { width: "100%", alignItems: "center" }, metric: { textAlign: "center" }, user: obj5, username: { flexShrink: 1, minWidth: 0 }, avatar: size };
 obj2 = { marginBottom: -nativeDefault.space.PX_12 };
 createStyles = createStyles.createStyles;
-obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_8 };
+obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
 obj4 = { flex: 1, minWidth: 0, alignItems: "center", gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj5 = { flexDirection: "row", alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_4, maxWidth: "100%", minWidth: 0 };
 size = { width: 16, height: 16, borderRadius: nativeDefault.radii.round };

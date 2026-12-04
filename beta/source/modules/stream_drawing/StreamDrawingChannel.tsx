@@ -1,10 +1,10 @@
-// Module ID: 15210
-// Function ID: 15211
+// Module ID: 15211
+// Function ID: 15212
 // Name: StreamDrawingChannel
 // Dependencies: [4950, 4972, 6874, 504, 2]
 // Exports: isStreamDrawingChannelSupported, supportsStreamDrawing, useIsStreamDrawingChannelSupported
 
-// Module 15210 (StreamDrawingChannel)
+// Module 15211 (StreamDrawingChannel)
 import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;

@@ -1,7 +1,7 @@
 // Module ID: 19654
 // Function ID: 19655
 // Name: VoicePanelChatButton
-// Dependencies: [19, 21, 5101, 575, 11848, 19646, 19570, 18275, 19647, 1112, 19655, 7113, 7195, 2]
+// Dependencies: [19, 21, 5101, 575, 11849, 19646, 19570, 18275, 19647, 1112, 19655, 7113, 7195, 2]
 // Exports: default
 
 // Module 19654 (VoicePanelChatButton)

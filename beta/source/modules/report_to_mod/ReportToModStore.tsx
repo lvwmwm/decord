@@ -1,9 +1,9 @@
-// Module ID: 12271
-// Function ID: 12272
+// Module ID: 12272
+// Function ID: 12273
 // Name: ReportToModStore
 // Dependencies: [5134, 504, 572, 2]
 
-// Module 12271 (ReportToModStore)
+// Module 12272 (ReportToModStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;

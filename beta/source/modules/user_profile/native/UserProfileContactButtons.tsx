@@ -1,10 +1,10 @@
-// Module ID: 15141
-// Function ID: 15142
+// Module ID: 15142
+// Function ID: 15143
 // Name: UserProfileContactButtons
-// Dependencies: [19, 17, 5043, 1071, 21, 5101, 575, 5699, 6437, 6439, 15033, 504, 5157, 15142, 5791, 1112, 13684, 7908, 12213, 5315, 6188, 7905, 15144, 8002, 7195, 9080, 14151, 2]
+// Dependencies: [19, 17, 5043, 1071, 21, 5101, 575, 5699, 6437, 6439, 15034, 504, 5157, 15143, 5791, 1112, 13685, 7908, 12214, 5315, 6188, 7905, 15145, 8002, 7195, 9080, 14152, 2]
 // Exports: default
 
-// Module 15141 (UserProfileContactButtons)
+// Module 15142 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,9 +13,9 @@ import components_Button_Button from "components/Button/Button" /* 5699 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12213 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13684 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14151 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12214 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13685 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14152 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ function FriendRequestButton(user) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(15033);
+  const tmp3Result = user(15034);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [userDisplayName];
   const tmp3Result2 = user(504);
@@ -90,7 +90,7 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(15142).UserClockIcon;
+          UserPlusIcon = tmp3(15143).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(5791).UserPlusIcon;
         }

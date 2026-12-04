@@ -1,7 +1,7 @@
 // Module ID: 17933
 // Function ID: 17934
 // Name: ChannelListStickyHeader
-// Dependencies: [19, 17, 1071, 21, 1655, 5101, 575, 17904, 4975, 1112, 17934, 15380, 17932, 8791, 6212, 5665, 9826, 5692, 8793, 1187, 7616, 17948, 13311, 17952, 17953, 2]
+// Dependencies: [19, 17, 1071, 21, 1655, 5101, 575, 17904, 4975, 1112, 17934, 15380, 17932, 8791, 6212, 5665, 9827, 5692, 8793, 1187, 7616, 17948, 13312, 17952, 17953, 2]
 // Exports: default
 
 // Module 17933 (ChannelListStickyHeader)
@@ -150,7 +150,7 @@ export default function ChannelListStickyHeader(guild) {
   const obj4 = { style: tmp.header, children: items2 };
   if (isFavoritesGuildIdResult) {
     const obj5 = { style: tmp.headerIcon, size: "sm", color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
-    const StarIcon = tmp6(9826).StarIcon;
+    const StarIcon = tmp6(9827).StarIcon;
     tmp23 = closure_6(StarIcon, obj5);
   }
   items2 = [tmp23, , , ];
@@ -208,7 +208,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result6 = null;
   if (flag) {
     const obj16 = { guild, useButtonComponent: true, useEventsButton: true };
-    tmp25Result6 = tmp25(tmp2(13311), obj16);
+    tmp25Result6 = tmp25(tmp2(13312), obj16);
   }
   items7[1] = tmp25Result6;
   if (tmp25Result7) {

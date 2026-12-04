@@ -1,7 +1,7 @@
 // Module ID: 20118
 // Function ID: 20119
 // Name: GuildSettingsServerTagUpsellCard
-// Dependencies: [19, 17, 8355, 1071, 21, 5101, 575, 504, 8359, 13574, 13542, 5162, 5656, 6173, 13577, 5692, 1112, 5699, 18014, 2]
+// Dependencies: [19, 17, 8355, 1071, 21, 5101, 575, 504, 8359, 13575, 13543, 5162, 5656, 6173, 13578, 5692, 1112, 5699, 18014, 2]
 // Exports: default
 
 // Module 20118 (GuildSettingsServerTagUpsellCard)
@@ -9,8 +9,8 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import Powerups from "Powerups" /* 8359 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13542 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13574 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13543 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
@@ -87,7 +87,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   tmp8Result = null != tmp6;
   if (tmp8Result) {
     const obj9 = { imageUrl: tmp6, style: tmp.powerupImage };
-    tmp8Result = tmp8(tmp5(13577), obj9);
+    tmp8Result = tmp8(tmp5(13578), obj9);
   }
   items5 = [closure_7(closure_4, obj8), , ];
   const obj10 = { spacing: nativeDefault.space.PX_8, style: tmp.textBlock, children: items6 };

@@ -1,7 +1,7 @@
 // Module ID: 20394
 // Function ID: 20395
 // Name: GuildSettingsRoleSubscriptionTierTemplateSelection
-// Dependencies: [32, 19, 17, 16916, 20345, 1071, 21, 575, 5101, 5692, 7540, 20395, 563, 16896, 16897, 13236, 20401, 1630, 1502, 1257, 6071, 20354, 9682, 1112, 7249, 6174, 1265, 20341, 1187, 2]
+// Dependencies: [32, 19, 17, 16916, 20345, 1071, 21, 575, 5101, 5692, 7540, 20395, 563, 16896, 16897, 13237, 20401, 1630, 1502, 1257, 6071, 20354, 9683, 1112, 7249, 6174, 1265, 20341, 1187, 2]
 // Exports: default
 
 // Module 20394 (GuildSettingsRoleSubscriptionTierTemplateSelection)

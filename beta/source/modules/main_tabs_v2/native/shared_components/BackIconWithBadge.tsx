@@ -1,7 +1,7 @@
 // Module ID: 16135
 // Function ID: 16136
 // Name: BackIconWithBadge
-// Dependencies: [19, 17, 7034, 21, 5101, 575, 504, 16136, 1187, 9478, 1360, 7253, 7305, 10820, 2]
+// Dependencies: [19, 17, 7034, 21, 5101, 575, 504, 16136, 1187, 9479, 1360, 7253, 7305, 10821, 2]
 // Exports: CloseIconWithBadgeOnSide, LeftBackIconWithBadge, SettingsLeftIconWithBadge
 
 // Module 16135 (BackIconWithBadge)
@@ -9,8 +9,8 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7253 */;
 import XSmallIcon from "XSmallIcon" /* 7305 */;
-import ClipView from "ClipView" /* 9478 */;
-import XLargeIcon from "XLargeIcon" /* 10820 */;
+import ClipView from "ClipView" /* 9479 */;
+import XLargeIcon from "XLargeIcon" /* 10821 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 16139
 // Function ID: 16140
 // Name: ProfileSelectorActionSheet
-// Dependencies: [32, 19, 17, 4972, 6222, 16138, 21, 5101, 575, 7311, 1112, 11721, 7110, 504, 6927, 5676, 6107, 5110, 5315, 5329, 7565, 7464, 5692, 7540, 2]
+// Dependencies: [32, 19, 17, 4972, 6222, 16138, 21, 5101, 575, 7311, 1112, 11722, 7110, 504, 6927, 5676, 6107, 5110, 5315, 5329, 7565, 7464, 5692, 7540, 2]
 // Exports: default
 
 // Module 16139 (ProfileSelectorActionSheet)
@@ -78,7 +78,7 @@ let closure_13 = react.memo(function ProfileOptionRow(option) {
   }
   if ("main" === option.type) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp2(11721).ClydeIcon;
+    const ClydeIcon = tmp2(11722).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj2);
   } else {
     const obj3 = { guild: option.guild, size: GuildIcon.GuildIconSizes.XSMALL };

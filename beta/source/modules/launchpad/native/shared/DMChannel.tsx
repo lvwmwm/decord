@@ -1,14 +1,14 @@
 // Module ID: 19440
 // Function ID: 19441
 // Name: shared/DMChannel
-// Dependencies: [19, 6226, 21, 6184, 11465, 5101, 575, 19057, 18200, 17002, 11, 5707, 19432, 6210, 19056, 19433, 10697, 5762, 5717, 2]
+// Dependencies: [19, 6226, 21, 6184, 11466, 5101, 575, 19057, 18200, 17002, 11, 5707, 19432, 6210, 19056, 19433, 10698, 5762, 5717, 2]
 
 // Module 19440 (shared/DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 6184 */;
 import ReadStateConstants from "ReadStateConstants" /* 6226 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
@@ -77,7 +77,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const tmp2Result4 = flag(19056);
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(5762).ChannelListLayoutTypes.COMPACT };
-    const ChannelRowPreview = tmp5(10697).ChannelRowPreview;
+    const ChannelRowPreview = tmp5(10698).ChannelRowPreview;
     tmp11Result = tmp11(ChannelRowPreview, obj6);
   }
   return tmp2Result3(<PressableHighlight style={items} underlayColor={tmp.pressableUnderlayColor.backgroundColor}>{tmp2Result4(obj4)}</PressableHighlight>);

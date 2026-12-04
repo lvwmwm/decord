@@ -1,7 +1,7 @@
 // Module ID: 19042
 // Function ID: 19043
 // Name: MediaGridPlaceholder
-// Dependencies: [19, 17, 9077, 21, 5101, 575, 19041, 1655, 19043, 12, 5692, 1112, 13353, 19044, 2]
+// Dependencies: [19, 17, 9077, 21, 5101, 575, 19041, 1655, 19043, 12, 5692, 1112, 13354, 19044, 2]
 // Exports: RecentsMediaGridPlaceholder, default
 
 // Module 19042 (MediaGridPlaceholder)
@@ -11,7 +11,7 @@ import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import _modDef1655 from "module_1655" /* 1655 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13353 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13354 */;
 import usePlaceholderStyles from "usePlaceholderStyles" /* 19041 */;
 import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19043 */;
 import react from "react" /* 19 */;

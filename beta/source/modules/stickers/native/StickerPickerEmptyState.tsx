@@ -1,18 +1,18 @@
-// Module ID: 10917
-// Function ID: 10918
+// Module ID: 10918
+// Function ID: 10919
 // Name: StickerPickerEmptyState
-// Dependencies: [32, 19, 17, 6985, 4929, 1071, 1390, 21, 5101, 10889, 10740, 6437, 6438, 504, 1257, 5692, 1112, 6210, 5317, 5318, 5699, 5788, 9751, 10911, 2]
+// Dependencies: [32, 19, 17, 6985, 4929, 1071, 1390, 21, 5101, 10890, 10741, 6437, 6438, 504, 1257, 5692, 1112, 6210, 5317, 5318, 5699, 5788, 9752, 10912, 2]
 // Exports: default
 
-// Module 10917 (StickerPickerEmptyState)
+// Module 10918 (StickerPickerEmptyState)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import StickersConstants from "StickersConstants" /* 4929 */;
 import HapticUtils from "HapticUtils" /* 5317 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5318 */;
-import StickerDefault from "Sticker" /* 10740 */;
-import StickersHooks from "StickersHooks" /* 10889 */;
+import StickerDefault from "Sticker" /* 10741 */;
+import StickersHooks from "StickersHooks" /* 10890 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6985 */;
@@ -129,7 +129,7 @@ export default function _default() {
     }
   };
   Button = require("components/Button/Button").Button;
-  obj9 = { source: analyticsLocations(9751), style: tmp.nitroWheel, resizeMode: "contain" };
+  obj9 = { source: analyticsLocations(9752), style: tmp.nitroWheel, resizeMode: "contain" };
   tmp6 = analyticsLocations(5788);
   intl3 = require("intl").intl;
   items2[3] = closure_11(View, obj7);

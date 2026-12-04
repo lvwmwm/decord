@@ -1,7 +1,7 @@
 // Module ID: 16043
 // Function ID: 16044
 // Name: EmbeddedActivitiesNativeManager
-// Dependencies: [17, 4950, 5909, 4949, 1071, 1380, 16044, 16045, 1107, 6099, 5022, 1257, 572, 15936, 15937, 10105, 5286, 6105, 1112, 5783, 1256, 10263, 2]
+// Dependencies: [17, 4950, 5909, 4949, 1071, 1380, 16044, 16045, 1107, 6099, 5022, 1257, 572, 15936, 15937, 10106, 5286, 6105, 1112, 5783, 1256, 10264, 2]
 
 // Module 16043 (EmbeddedActivitiesNativeManager)
 import react_native from "react-native" /* 17 */;
@@ -14,8 +14,8 @@ import ChatInputUtils from "ChatInputUtils" /* 5286 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
 import ThermalUtilsDefault from "ThermalUtils" /* 6099 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10105 */;
-import activityWebViewController from "activityWebViewController" /* 10263 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10106 */;
+import activityWebViewController from "activityWebViewController" /* 10264 */;
 import react_nativeDefault from "react-native" /* 16044 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;

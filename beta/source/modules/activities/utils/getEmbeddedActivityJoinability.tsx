@@ -1,13 +1,13 @@
-// Module ID: 10253
-// Function ID: 10254
+// Module ID: 10254
+// Function ID: 10255
 // Name: getEmbeddedActivityJoinability
-// Dependencies: [4950, 4972, 5033, 1388, 5749, 1071, 10254, 6859, 10096, 504, 6891, 2]
+// Dependencies: [4950, 4972, 5033, 1388, 5749, 1071, 10255, 6859, 10097, 504, 6891, 2]
 // Exports: useEmbeddedActivityJoinability
 
-// Module 10253 (getEmbeddedActivityJoinability)
+// Module 10254 (getEmbeddedActivityJoinability)
 import Constants from "Constants" /* 1071 */;
 import ChannelUtils from "ChannelUtils" /* 6859 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 10254 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 10255 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import PermissionStore from "PermissionStore" /* 5033 */;

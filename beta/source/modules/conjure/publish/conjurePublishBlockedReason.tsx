@@ -1,10 +1,10 @@
-// Module ID: 11538
-// Function ID: 11539
+// Module ID: 11539
+// Function ID: 11540
 // Name: conjurePublishBlockedReason
 // Dependencies: [1112, 4284, 2]
 // Exports: getConjurePublishBlockedCopy
 
-// Module 11538 (conjurePublishBlockedReason)
+// Module 11539 (conjurePublishBlockedReason)
 import intl13 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import size from "module_2" /* 2 */;

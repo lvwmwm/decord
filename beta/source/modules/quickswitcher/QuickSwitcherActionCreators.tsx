@@ -1,10 +1,10 @@
-// Module ID: 11593
-// Function ID: 11594
+// Module ID: 11594
+// Function ID: 11595
 // Name: QuickSwitcherActionCreators
-// Dependencies: [5, 32, 6928, 11594, 4954, 4950, 2164, 5004, 5134, 9004, 1071, 4957, 1073, 9005, 1257, 7875, 572, 11597, 6184, 8659, 6187, 6855, 7905, 11599, 8807, 8812, 7662, 11600, 6368, 6438, 11601, 11596, 11595, 7631, 7877, 2]
+// Dependencies: [5, 32, 6928, 11595, 4954, 4950, 2164, 5004, 5134, 9004, 1071, 4957, 1073, 9005, 1257, 7875, 572, 11598, 6184, 8659, 6187, 6855, 7905, 11600, 8807, 8812, 7662, 11601, 6368, 6438, 11602, 11597, 11596, 7631, 7877, 2]
 // Exports: hide, search, selectResult, switchToResultInNewTab, toggle, trackOpen
 
-// Module 11593 (QuickSwitcherActionCreators)
+// Module 11594 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -24,15 +24,15 @@ import transitionToGuild from "transitionToGuild" /* 8659 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import _mod9005 from "module_9005" /* 9005 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 11595 */;
-import TabsExperiment from "TabsExperiment" /* 11596 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11597 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11599 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11600 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11601 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 11596 */;
+import TabsExperiment from "TabsExperiment" /* 11597 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11598 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11600 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11601 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11602 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 11594 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 11595 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2164 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;

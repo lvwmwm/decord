@@ -1,7 +1,7 @@
 // Module ID: 18796
 // Function ID: 18797
 // Name: useConjurePatchNotesComposer
-// Dependencies: [5, 32, 19, 5031, 5106, 504, 7660, 9698, 18797, 11530, 8403, 8303, 2]
+// Dependencies: [5, 32, 19, 5031, 5106, 504, 7660, 9699, 18797, 11531, 8403, 8303, 2]
 // Exports: default
 
 // Module 18796 (useConjurePatchNotesComposer)

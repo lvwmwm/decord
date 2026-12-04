@@ -1,7 +1,7 @@
 // Module ID: 17735
 // Function ID: 17736
 // Name: AccountSwitcherListItem
-// Dependencies: [19, 17, 1407, 5158, 1388, 13452, 21, 5101, 504, 7583, 575, 5805, 5692, 1112, 6210, 5163, 1187, 5157, 2]
+// Dependencies: [19, 17, 1407, 5158, 1388, 13453, 21, 5101, 504, 7583, 575, 5805, 5692, 1112, 6210, 5163, 1187, 5157, 2]
 // Exports: default
 
 // Module 17735 (AccountSwitcherListItem)
@@ -11,7 +11,7 @@ import intl4 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import react_native from "react-native" /* 5163 */;
-import MultiAccountStore from "MultiAccountStore" /* 13452 */;
+import MultiAccountStore from "MultiAccountStore" /* 13453 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1407 */;

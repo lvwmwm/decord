@@ -1,10 +1,10 @@
-// Module ID: 9820
-// Function ID: 9821
+// Module ID: 9821
+// Function ID: 9822
 // Name: EmojiActionCreators
 // Dependencies: [5, 6941, 5052, 5907, 6224, 1071, 1081, 4931, 1227, 572, 1286, 7397, 5108, 1112, 5851, 5047, 1256, 6946, 12, 6104, 2]
 // Exports: deleteEmoji, favoriteEmoji, fetchEmoji, setDiversityColor, unfavoriteEmoji, updateEmoji, uploadEmoji
 
-// Module 9820 (EmojiActionCreators)
+// Module 9821 (EmojiActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

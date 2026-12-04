@@ -1,7 +1,7 @@
 // Module ID: 16013
 // Function ID: 16014
 // Name: conjureBackgroundFrames
-// Dependencies: [19, 6994, 4950, 6995, 16014, 16016, 10055, 15931, 5745, 7749, 7735, 6997, 2]
+// Dependencies: [19, 6994, 4950, 6995, 16014, 16016, 10056, 15931, 5745, 7749, 7735, 6997, 2]
 // Exports: default, returnToConjureFrameSurface
 
 // Module 16013 (conjureBackgroundFrames)
@@ -9,7 +9,7 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6997 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
 import leaveFrame from "leaveFrame" /* 7749 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
 import validateConjureAppFrame from "validateConjureAppFrame" /* 15931 */;
 import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16016 */;
 import react from "react" /* 19 */;

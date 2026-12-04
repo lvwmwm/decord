@@ -1,15 +1,15 @@
-// Module ID: 15056
-// Function ID: 15057
+// Module ID: 15057
+// Function ID: 15058
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 1388, 21, 5101, 575, 15057, 6173, 7110, 5692, 1112, 4284, 11629, 5699, 15065, 14674, 504, 2]
+// Dependencies: [19, 17, 1388, 21, 5101, 575, 15058, 6173, 7110, 5692, 1112, 4284, 11630, 5699, 15066, 14675, 504, 2]
 // Exports: default
 
-// Module 15056 (ConjureServerWidgetUpsell)
+// Module 15057 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15057 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15065 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15058 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15066 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ function ServerWidgetUpsellCard(cardStyle) {
   ({ guildId, onDismiss } = cardStyle);
   cardStyle = cardStyle.cardStyle;
   const tmp = closure_7();
-  const obj = widget(15057);
+  const obj = widget(15058);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
@@ -74,7 +74,7 @@ function ServerWidgetUpsellCard(cardStyle) {
     let tmp10Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp10Result = tmp10(tmp9(11629), obj10);
+      tmp10Result = tmp10(tmp9(11630), obj10);
     }
     items1[2] = tmp10Result;
     items[1] = closure_6(Stack3, obj5);
@@ -97,7 +97,7 @@ function ServerWidgetUpsellCard(cardStyle) {
     intl2 = tmp2(1112).intl;
     items3[1] = closure_5(Button2, obj13);
     items2[1] = closure_6(Stack, obj11);
-    const obj14 = { style: tmp.container, children: closure_5(onDismiss(14674), obj15) };
+    const obj14 = { style: tmp.container, children: closure_5(onDismiss(14675), obj15) };
     obj15 = { userId, widget, cardStyle, rendererProps, footer: closure_6(View, obj2) };
     closure_6(View, obj2);
     return closure_5(View, obj14);

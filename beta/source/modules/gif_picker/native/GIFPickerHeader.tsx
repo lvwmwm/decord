@@ -1,17 +1,17 @@
-// Module ID: 10875
-// Function ID: 10876
+// Module ID: 10876
+// Function ID: 10877
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 575, 10870, 7353, 1655, 5311, 5314, 8002, 7466, 1112, 7464, 10868, 6210, 10876, 5692, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5101, 575, 10871, 7353, 1655, 5311, 5314, 8002, 7466, 1112, 7464, 10869, 6210, 10877, 5692, 2]
 
-// Module 10875 (GIFPickerHeader)
+// Module 10876 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import InputTypes from "InputTypes" /* 7353 */;
-import GifProvider from "GifProvider" /* 10868 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10870 */;
+import GifProvider from "GifProvider" /* 10869 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10871 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -205,7 +205,7 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
     UTypEu = tmp2(1112).t.UTypEu;
     intl5 = tmp2(1112).intl;
     const obj6 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(10876).ChevronLargeLeftIcon;
+    const ChevronLargeLeftIcon = tmp2(10877).ChevronLargeLeftIcon;
     items = [metroImportDefault(ChevronLargeLeftIcon, obj6), ];
     const Text = tmp2(5692).Text;
     if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {

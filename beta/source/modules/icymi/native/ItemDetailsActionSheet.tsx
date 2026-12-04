@@ -1,7 +1,7 @@
 // Module ID: 18381
 // Function ID: 18382
 // Name: ItemDetailsActionSheet
-// Dependencies: [19, 17, 4950, 4972, 8971, 21, 5101, 575, 504, 5717, 7251, 7110, 1187, 8980, 7604, 11631, 18382, 6198, 6202, 2]
+// Dependencies: [19, 17, 4950, 4972, 8971, 21, 5101, 575, 504, 5717, 7251, 7110, 1187, 8980, 7604, 11632, 18382, 6198, 6202, 2]
 // Exports: default
 
 // Module 18381 (ItemDetailsActionSheet)
@@ -31,7 +31,7 @@ const GuildIcon = tmp(7110);
 const GuildIconDefault = tmp5(7110);
 const ActionSheet2 = tmp(7604);
 const ICYMIUtils = tmp(8980);
-const ActionSheetIconHeader2 = tmp(11631);
+const ActionSheetIconHeader2 = tmp(11632);
 const ICYMIContentSettingControl = tmp(18382);
 const View = react_native.View;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);

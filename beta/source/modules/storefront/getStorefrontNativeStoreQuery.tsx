@@ -1,14 +1,14 @@
-// Module ID: 11669
-// Function ID: 11670
+// Module ID: 11670
+// Function ID: 11671
 // Name: getStorefrontNativeStoreQuery
-// Dependencies: [11668, 1071, 1380, 504, 2]
+// Dependencies: [11669, 1071, 1380, 504, 2]
 // Exports: getStorefrontNativeStoreQuery, getStorefrontPricingKey, useStorefrontPricingKey
 
-// Module 11669 (getStorefrontNativeStoreQuery)
+// Module 11670 (getStorefrontNativeStoreQuery)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11668 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 11669 */;
 import size from "module_2" /* 2 */;
 
 const PaymentGateways = Constants.PaymentGateways;

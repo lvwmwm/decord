@@ -1,7 +1,7 @@
 // Module ID: 16747
 // Function ID: 16748
 // Name: QuestHooks
-// Dependencies: [5, 19, 5316, 2166, 8432, 8433, 16748, 6929, 5875, 1082, 16750, 16779, 6932, 7021, 5277, 504, 6936, 16761, 7367, 8420, 9951, 9952, 9962, 8448, 6437, 10144, 8446, 10254, 7029, 12357, 2]
+// Dependencies: [5, 19, 5316, 2166, 8432, 8433, 16748, 6929, 5875, 1082, 16750, 16779, 6932, 7021, 5277, 504, 6936, 16761, 7367, 8420, 9952, 9953, 9963, 8448, 6437, 10145, 8446, 10255, 7029, 12358, 2]
 // Exports: useHasWatchVideoOnMobileTasks, useIsMobileQuestDockRendered, useIsMobileQuestDockVisibleToUser, useMobileActivityQuest, useMobileQuestDock, useMobileQuestDockHeight, useQuestDockHeroAsset, useQuestGameLogotypeAssetUrl
 
 // Module 16747 (QuestHooks)
@@ -11,7 +11,7 @@ import QuestTypes from "QuestTypes" /* 6932 */;
 import AdCreativeType from "AdCreativeType" /* 6936 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7029 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
-import AssetUtils from "AssetUtils" /* 9962 */;
+import AssetUtils from "AssetUtils" /* 9963 */;
 import QuestDockHooks from "QuestDockHooks" /* 16750 */;
 import useQuestForPlacement from "useQuestForPlacement" /* 16779 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -57,9 +57,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       claimedAt = userStatus.claimedAt;
     }
   }
-  const tmpResult7 = tmp(9951);
+  const tmpResult7 = tmp(9952);
   const isQuestExpired = tmpResult7.useIsQuestExpired(questDockQuest);
-  const tmpResult8 = tmp(9952);
+  const tmpResult8 = tmp(9953);
   let isEligibleForQuests = tmpResult8.getIsEligibleForQuests();
   const tmpResult9 = tmp(16761);
   questDockAdCreativeId = tmpResult9.getQuestDockAdCreativeId(mobileQuestDock);
@@ -209,7 +209,7 @@ export function useQuestDockHeroAsset(quest) {
       videoAsset = tmpResult.resolveAsset(tmp3.id, tmp3.config.assets.questBarHeroVideo);
     }
     if (questAsset.isAnimated) {
-      staticUrl = str.replace(tmp(9962).EXTENSION_RE, ".png");
+      staticUrl = str.replace(tmp(9963).EXTENSION_RE, ".png");
     } else {
       staticUrl = str;
     }

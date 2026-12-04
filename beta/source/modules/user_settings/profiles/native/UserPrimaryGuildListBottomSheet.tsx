@@ -1,7 +1,7 @@
 // Module ID: 16193
 // Function ID: 16194
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8638, 21, 5101, 1380, 575, 8637, 5163, 6202, 5315, 1112, 7110, 8780, 7312, 14376, 12, 5110, 14379, 6438, 7604, 7565, 5699, 7464, 5329, 5692, 7540, 8146, 2]
+// Dependencies: [32, 19, 17, 8638, 21, 5101, 1380, 575, 8637, 5163, 6202, 5315, 1112, 7110, 8780, 7312, 14377, 12, 5110, 14380, 6438, 7604, 7565, 5699, 7464, 5329, 5692, 7540, 8146, 2]
 // Exports: default
 
 // Module 16193 (UserPrimaryGuildListBottomSheet)
@@ -15,7 +15,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;
 import _mod8146 from "module_8146" /* 8146 */;
 import GuildTagConstants from "GuildTagConstants" /* 8638 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14379 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14380 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

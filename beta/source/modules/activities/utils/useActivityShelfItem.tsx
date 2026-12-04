@@ -1,10 +1,10 @@
-// Module ID: 13087
-// Function ID: 13088
+// Module ID: 13088
+// Function ID: 13089
 // Name: useActivityShelfItem
-// Dependencies: [5, 4949, 2146, 1071, 5752, 1380, 10310, 13088, 13089, 2119, 7031, 10252, 10251, 7573, 5022, 6437, 12357, 10255, 10059, 2]
+// Dependencies: [5, 4949, 2146, 1071, 5752, 1380, 10311, 13089, 13090, 2119, 7031, 10253, 10252, 7573, 5022, 6437, 12358, 10256, 10060, 2]
 // Exports: default, getStaffReleasePhase
 
-// Module 13087 (useActivityShelfItem)
+// Module 13088 (useActivityShelfItem)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import Constants2 from "Constants" /* 2146 */;
@@ -13,11 +13,11 @@ import getPlatformDefault from "getPlatform" /* 5752 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7031 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7573 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10059 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 10251 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 10252 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10310 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13089 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10060 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 10252 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 10253 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10311 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13090 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import size from "module_2" /* 2 */;
@@ -316,7 +316,7 @@ export default function useActivityShelfItem(backgroundResolution) {
   const obj2 = { applicationId: application.id, size: num, names: assetNames, format: "webp" };
   const tmp8 = useEmbeddedActivityBackgroundDefault(obj2);
   if (null != activity.activity_preview_video_asset_id) {
-    tmp9 = tmp(13088)(application.id, activity.activity_preview_video_asset_id);
+    tmp9 = tmp(13089)(application.id, activity.activity_preview_video_asset_id);
   }
   let channel;
   const tmpResult = useEmbeddedAppsForChannelDefault;

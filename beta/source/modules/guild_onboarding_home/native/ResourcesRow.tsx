@@ -1,7 +1,7 @@
 // Module ID: 18487
 // Function ID: 18488
 // Name: ResourcesRow
-// Dependencies: [19, 17, 18488, 21, 5101, 575, 18489, 13299, 5315, 18490, 2121, 6210, 5692, 1112, 2]
+// Dependencies: [19, 17, 18488, 21, 5101, 575, 18489, 13300, 5315, 18490, 2121, 6210, 5692, 1112, 2]
 // Exports: default
 
 // Module 18487 (ResourcesRow)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13299 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13300 */;
 import OnboardingHomeConstants from "OnboardingHomeConstants" /* 18488 */;
 import useResourceChannelsDefault from "useResourceChannels" /* 18489 */;
 import react from "react" /* 19 */;

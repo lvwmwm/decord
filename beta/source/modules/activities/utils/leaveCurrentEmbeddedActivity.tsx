@@ -1,11 +1,11 @@
-// Module ID: 10058
-// Function ID: 10059
+// Module ID: 10059
+// Function ID: 10060
 // Name: leaveCurrentEmbeddedActivity
-// Dependencies: [4949, 10059, 2]
+// Dependencies: [4949, 10060, 2]
 // Exports: leaveCurrentEmbeddedActivity
 
-// Module 10058 (leaveCurrentEmbeddedActivity)
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10059 */;
+// Module 10059 (leaveCurrentEmbeddedActivity)
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10060 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import size from "module_2" /* 2 */;
 

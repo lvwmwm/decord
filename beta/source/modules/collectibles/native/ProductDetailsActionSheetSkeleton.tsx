@@ -1,10 +1,10 @@
-// Module ID: 11703
-// Function ID: 11704
+// Module ID: 11704
+// Function ID: 11705
 // Name: ProductDetailsActionSheetSkeleton
 // Dependencies: [19, 17, 21, 5101, 575, 5705, 1655, 5311, 2]
 // Exports: default
 
-// Module 11703 (ProductDetailsActionSheetSkeleton)
+// Module 11704 (ProductDetailsActionSheetSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;

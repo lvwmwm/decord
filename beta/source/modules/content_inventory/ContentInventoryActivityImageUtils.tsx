@@ -1,10 +1,10 @@
-// Module ID: 14959
-// Function ID: 14960
+// Module ID: 14960
+// Function ID: 14961
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2166, 1071, 2146, 8815, 7709, 1112, 14960, 8777, 14962, 11437, 1414, 14966, 6236, 14967, 7724, 7573, 504, 1257, 8818, 2]
+// Dependencies: [19, 2166, 1071, 2146, 8815, 7709, 1112, 14961, 8777, 14963, 11438, 1414, 14967, 6236, 14968, 7724, 7573, 504, 1257, 8818, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 14959 (ContentInventoryActivityImageUtils)
+// Module 14960 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -17,10 +17,10 @@ import conjurePresenceActivity from "conjurePresenceActivity" /* 7724 */;
 import useGame2 from "useGame" /* 8777 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8818 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11437 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 14960 */;
-import isOnXboxDefault from "isOnXbox" /* 14966 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 14967 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11438 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 14961 */;
+import isOnXboxDefault from "isOnXbox" /* 14967 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 14968 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "t", smallImage: "formatToPlainString" };
+    return { largeImage: "hideActionSheet", smallImage: "fill" };
   } else {
     let large_image;
     if (activity != null) {

@@ -1,7 +1,7 @@
 // Module ID: 16526
 // Function ID: 16527
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 6447, 1071, 21, 5101, 575, 7793, 8605, 14797, 5805, 504, 1503, 7575, 5692, 1112, 1502, 6202, 8596, 7405, 7409, 2]
+// Dependencies: [19, 17, 6447, 1071, 21, 5101, 575, 7793, 8605, 14798, 5805, 504, 1503, 7575, 5692, 1112, 1502, 6202, 8596, 7405, 7409, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
 // Module 16526 (UserSettingsAuthedApps)
@@ -15,7 +15,7 @@ import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
 import applications from "applications" /* 7793 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 8596 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 8605 */;
-import EmbedIcon from "EmbedIcon" /* 14797 */;
+import EmbedIcon from "EmbedIcon" /* 14798 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;

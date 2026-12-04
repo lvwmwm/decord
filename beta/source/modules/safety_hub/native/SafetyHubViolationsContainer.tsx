@@ -1,7 +1,7 @@
 // Module ID: 16316
 // Function ID: 16317
 // Name: SafetyHubViolationsContainer
-// Dependencies: [32, 19, 17, 7970, 7944, 1071, 21, 5101, 575, 12605, 8000, 5692, 1112, 14121, 9875, 7943, 11, 16317, 7945, 6188, 12603, 2121, 12608, 504, 1257, 12606, 2]
+// Dependencies: [32, 19, 17, 7970, 7944, 1071, 21, 5101, 575, 12606, 8000, 5692, 1112, 14122, 9876, 7943, 11, 16317, 7945, 6188, 12604, 2121, 12609, 504, 1257, 12607, 2]
 // Exports: ConnectedSafetyHubViolationsContainer
 
 // Module 16316 (SafetyHubViolationsContainer)
@@ -15,8 +15,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 7943 */;
 import SafetyHubModels from "SafetyHubModels" /* 7945 */;
 import WarningIcon2 from "WarningIcon" /* 8000 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12605 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12606 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12606 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12607 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -94,9 +94,9 @@ function SafetyHubViolationsHeader(count) {
   items1[1] = unpackModuleId(Text2, { variant: "footnote/normal", color: "text-muted", children: stringResult });
   items[1] = authStore2(metroRequire, obj4);
   if (opened) {
-    ChevronSmallDownIcon = tmp7(14121).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp7(14122).ChevronSmallUpIcon;
   } else {
-    ChevronSmallDownIcon = tmp7(9875).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp7(9876).ChevronSmallDownIcon;
   }
   const obj7 = { size: "md", style: tmp.chevron };
   items[2] = unpackModuleId(ChevronSmallDownIcon, obj7);
@@ -226,7 +226,7 @@ function ClassificationDetail(classification) {
     onPress() {
       const obj = ModalActionCreatorsDefault;
       const obj2 = { classificationId: id, source: metroImportAll.StandingTab };
-      obj.pushLazy(asyncRequire(12603, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(12604, dependencyMap.paths), obj2);
     },
     children: tmp12(closure_6, obj5)
   };
@@ -270,7 +270,7 @@ class SafetyHubViolationsContainer {
     const tmp4 = first1(react.useState(3), 2);
     first1 = tmp4[0];
     react = tmp4[1];
-    let obj = classifications(12608);
+    let obj = classifications(12609);
     const safetyHubAccountStanding = obj.useSafetyHubAccountStanding();
     const items = [memo];
     const obj2 = classifications(504);

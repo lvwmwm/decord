@@ -1,7 +1,7 @@
 // Module ID: 20073
 // Function ID: 20074
 // Name: GuildSettingsModalIntegrationsApps
-// Dependencies: [19, 20063, 21, 5101, 5665, 575, 504, 6198, 20074, 8596, 6202, 6173, 5692, 16891, 12336, 19138, 12209, 2]
+// Dependencies: [19, 20063, 21, 5101, 5665, 575, 504, 6198, 20074, 8596, 6202, 6173, 5692, 16891, 12337, 19138, 12210, 2]
 // Exports: default
 
 // Module 20073 (GuildSettingsModalIntegrationsApps)

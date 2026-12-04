@@ -1,7 +1,7 @@
 // Module ID: 7712
 // Function ID: 7713
 // Name: SelfPresenceStore
-// Dependencies: [4949, 7689, 1232, 4950, 2160, 6854, 2164, 7713, 6072, 5911, 1071, 6073, 6419, 4926, 14831, 11436, 1345, 12, 504, 572, 2]
+// Dependencies: [4949, 7689, 1232, 4950, 2160, 6854, 2164, 7713, 6072, 5911, 1071, 6073, 6419, 4926, 14832, 11437, 1345, 12, 504, 572, 2]
 
 // Module 7712 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,7 +11,7 @@ import UserSettings from "UserSettings" /* 4926 */;
 import PresenceStore2 from "PresenceStore" /* 6072 */;
 import ActivityTypes from "ActivityTypes" /* 6073 */;
 import LibraryApplicationUtils from "LibraryApplicationUtils" /* 6419 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14831 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14832 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import SpotifyStore from "SpotifyStore" /* 7689 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
@@ -29,7 +29,7 @@ const PresenceStore = PresenceStore2;
 let IDLE;
 let closure_18;
 let tmp;
-const isListeningOnSpotifyDefault = tmp(11436);
+const isListeningOnSpotifyDefault = tmp(11437);
 function filterPlayingActivities(arg0) {
   if (0 === arg0.length) {
     return arg0;

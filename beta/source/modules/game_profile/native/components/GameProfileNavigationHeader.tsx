@@ -1,10 +1,10 @@
-// Module ID: 14324
-// Function ID: 14325
+// Module ID: 14325
+// Function ID: 14326
 // Name: GameProfileNavigationHeader
 // Dependencies: [19, 17, 21, 5101, 575, 5665, 1655, 5311, 1414, 8548, 5788, 5692, 8856, 2]
 // Exports: default
 
-// Module 14324 (GameProfileNavigationHeader)
+// Module 14325 (GameProfileNavigationHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
 import timing_timing from "timing/timing" /* 5311 */;

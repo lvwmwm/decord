@@ -1,7 +1,7 @@
 // Module ID: 19175
 // Function ID: 19176
 // Name: ContactSuggestionRow
-// Dependencies: [19, 5102, 1071, 21, 5157, 1655, 1112, 563, 17843, 17842, 11415, 18361, 18362, 1257, 2]
+// Dependencies: [19, 5102, 1071, 21, 5157, 1655, 1112, 563, 17843, 17842, 11416, 18361, 18362, 1257, 2]
 // Exports: ContactSuggestionRow
 
 // Module 19175 (ContactSuggestionRow)

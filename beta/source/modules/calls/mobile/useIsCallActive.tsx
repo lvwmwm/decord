@@ -1,10 +1,10 @@
-// Module ID: 10680
-// Function ID: 10681
+// Module ID: 10681
+// Function ID: 10682
 // Name: useIsCallActive
 // Dependencies: [6998, 6991, 5751, 504, 2]
 // Exports: checkIsCallActive, default, useIsCallActiveNullable
 
-// Module 10680 (useIsCallActive)
+// Module 10681 (useIsCallActive)
 import CallConstants from "CallConstants" /* 5751 */;
 import CallStore from "CallStore" /* 6998 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;

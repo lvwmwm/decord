@@ -1,10 +1,10 @@
-// Module ID: 10456
-// Function ID: 10457
+// Module ID: 10457
+// Function ID: 10458
 // Name: VolumeSlider
-// Dependencies: [19, 17, 5913, 21, 10457, 6062, 10460, 7225, 1112, 2]
+// Dependencies: [19, 17, 5913, 21, 10458, 6062, 10461, 7225, 1112, 2]
 // Exports: default
 
-// Module 10456 (VolumeSlider)
+// Module 10457 (VolumeSlider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 5913 */;
@@ -40,7 +40,7 @@ export default function VolumeSlider(style) {
     flag = false;
   }
   let result = value;
-  const Slider = onChange(10457).Slider;
+  const Slider = onChange(10458).Slider;
   if (!flag) {
     const tmp3Result = onChange(6062);
     result = tmp3Result.amplitudeToPerceptual(value);
@@ -53,7 +53,7 @@ export default function VolumeSlider(style) {
   }
   let tmpResult = null;
   if (showIcons) {
-    tmpResult = tmp(tmp3(10460).VoiceXIcon, {});
+    tmpResult = tmp(tmp3(10461).VoiceXIcon, {});
   }
   let tmpResult2 = null;
   if (showIcons) {

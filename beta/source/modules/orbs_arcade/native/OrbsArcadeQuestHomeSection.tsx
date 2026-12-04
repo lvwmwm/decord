@@ -1,7 +1,7 @@
 // Module ID: 16700
 // Function ID: 16701
 // Name: OrbsArcadeQuestHomeSection
-// Dependencies: [19, 16701, 16705, 21, 5101, 575, 16706, 504, 6173, 7814, 5692, 1112, 16709, 16711, 14286, 2]
+// Dependencies: [19, 16701, 16705, 21, 5101, 575, 16706, 504, 6173, 7814, 5692, 1112, 16709, 16711, 14287, 2]
 // Exports: default
 
 // Module 16700 (OrbsArcadeQuestHomeSection)
@@ -86,7 +86,7 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
       });
     } else {
       const obj9 = { style: tmp.skeletonTile };
-      mapped = tmp9(tmp2(14286), obj9);
+      mapped = tmp9(tmp2(14287), obj9);
     }
     items4[1] = mapped;
     tmp8Result = tmp8(Stack, obj3);

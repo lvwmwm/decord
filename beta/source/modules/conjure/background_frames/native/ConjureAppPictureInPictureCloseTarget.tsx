@@ -1,7 +1,7 @@
 // Module ID: 19475
 // Function ID: 19476
 // Name: ConjureAppPictureInPictureCloseTarget
-// Dependencies: [19, 21, 5101, 19472, 575, 1655, 5311, 5702, 10372, 2]
+// Dependencies: [19, 21, 5101, 19472, 575, 1655, 5311, 5702, 10373, 2]
 // Exports: default
 
 // Module 19475 (ConjureAppPictureInPictureCloseTarget)
@@ -23,7 +23,7 @@ let closure_4;
 let rect;
 let size;
 let tmp2;
-const DoorExitIcon3 = tmp2(10372);
+const DoorExitIcon3 = tmp2(10373);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = { mass: 0.4, damping: 18, stiffness: 300 };
 let closure_6 = { duration: 150 };

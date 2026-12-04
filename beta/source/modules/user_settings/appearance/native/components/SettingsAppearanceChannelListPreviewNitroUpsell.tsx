@@ -1,7 +1,7 @@
 // Module ID: 16987
 // Function ID: 16988
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
-// Dependencies: [19, 17, 5102, 1071, 21, 1655, 5656, 5702, 5703, 5101, 575, 6437, 6438, 9159, 9753, 5699, 1112, 1187, 504, 9632, 2]
+// Dependencies: [19, 17, 5102, 1071, 21, 1655, 5656, 5702, 5703, 5101, 575, 6437, 6438, 9159, 9754, 5699, 1112, 1187, 504, 9633, 2]
 
 // Module 16987 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
@@ -12,8 +12,8 @@ import springPresets from "springPresets" /* 5703 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9632 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9633 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;

@@ -1,7 +1,7 @@
 // Module ID: 19224
 // Function ID: 19225
 // Name: ChannelSettingsModal
-// Dependencies: [19, 17, 1071, 9077, 21, 5101, 575, 19225, 1112, 10726, 19127, 19244, 19245, 19247, 19254, 19255, 19262, 19265, 19274, 19276, 19277, 19278, 19279, 19280, 2]
+// Dependencies: [19, 17, 1071, 9077, 21, 5101, 575, 19225, 1112, 10727, 19127, 19244, 19245, 19247, 19254, 19255, 19262, 19265, 19274, 19276, 19277, 19278, 19279, 19280, 2]
 // Exports: getChannelSettingsScreens
 
 // Module 19224 (ChannelSettingsModal)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import SearchConstants from "SearchConstants" /* 9077 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10726 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10727 */;
 import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 19225 */;
 import MessagePreviewDefault from "MessagePreview" /* 19244 */;
 import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 19247 */;

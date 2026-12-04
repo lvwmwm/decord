@@ -1,11 +1,11 @@
-// Module ID: 15076
-// Function ID: 15077
+// Module ID: 15077
+// Function ID: 15078
 // Name: WidgetEmptyStateSuggestionUtils
-// Dependencies: [15077, 6232, 6228, 2]
+// Dependencies: [15078, 6232, 6228, 2]
 // Exports: getWidgetEmptyStateSuggestions
 
-// Module 15076 (WidgetEmptyStateSuggestionUtils)
-import ApplicationWidgetConstants from "ApplicationWidgetConstants" /* 15077 */;
+// Module 15077 (WidgetEmptyStateSuggestionUtils)
+import ApplicationWidgetConstants from "ApplicationWidgetConstants" /* 15078 */;
 import size from "module_2" /* 2 */;
 
 let set;

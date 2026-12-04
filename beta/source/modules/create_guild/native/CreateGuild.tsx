@@ -1,10 +1,10 @@
-// Module ID: 13348
-// Function ID: 13349
+// Module ID: 13349
+// Function ID: 13350
 // Name: CreateGuild
-// Dependencies: [19, 17, 1388, 1071, 21, 5101, 575, 5331, 6167, 6173, 5692, 1112, 12375, 7332, 7607, 5699, 7362, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 5101, 575, 5331, 6167, 6173, 5692, 1112, 12376, 7332, 7607, 5699, 7362, 2]
 // Exports: default
 
-// Module 13348 (CreateGuild)
+// Module 13349 (CreateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -91,7 +91,7 @@ export default function CreateGuild(arg0) {
   }
   items1[1] = closure_7(Text2, obj4);
   const obj5 = { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon };
-  items1[2] = closure_7(ref(12375), obj5);
+  items1[2] = closure_7(ref(12376), obj5);
   const obj6 = { clearable: true, label: intl3.string(isScreenReaderEnabled(1112).t.dBih7e), errorMessage: firstFieldErrorMessage, value: guild.name, onChange: onNameChange, autoFocus, autoCorrect: false, returnKeyType: "done" };
   const TextInput = tmp4(7332).TextInput;
   intl3 = tmp4(1112).intl;

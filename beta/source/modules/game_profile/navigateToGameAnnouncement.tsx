@@ -1,10 +1,10 @@
-// Module ID: 14284
-// Function ID: 14285
+// Module ID: 14285
+// Function ID: 14286
 // Name: navigateToGameAnnouncement
 // Dependencies: [5, 4972, 1071, 38, 8993, 7877, 1098, 2]
 // Exports: default
 
-// Module 14284 (navigateToGameAnnouncement)
+// Module 14285 (navigateToGameAnnouncement)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;

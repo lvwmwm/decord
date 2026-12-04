@@ -1,9 +1,9 @@
-// Module ID: 10814
-// Function ID: 10815
+// Module ID: 10815
+// Function ID: 10816
 // Name: LazyLoadedThreadManager
 // Dependencies: [5907, 4954, 4950, 5004, 1071, 4957, 572, 7637, 5139, 5152, 1286, 2]
 
-// Module 10814 (LazyLoadedThreadManager)
+// Module 10815 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelConstants from "ChannelConstants" /* 4957 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;

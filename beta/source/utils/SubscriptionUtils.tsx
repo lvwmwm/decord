@@ -1,16 +1,16 @@
-// Module ID: 12003
-// Function ID: 12004
+// Module ID: 12004
+// Function ID: 12005
 // Name: SubscriptionUtils
-// Dependencies: [32, 19, 2179, 1071, 1390, 38, 12004, 2175, 7672, 504, 12006, 2170, 2]
+// Dependencies: [32, 19, 2179, 1071, 1390, 38, 12005, 2175, 7672, 504, 12007, 2170, 2]
 // Exports: didBeginPurchaseFlowOnFractionalPremium, getOrFetchSubscriptionPlan, getSubscriptionPauseDurations, getSubscriptionPlans, getSubscriptionSKUs, subscriptionCanDowngrade, subscriptionCanSwitchImmediately, useGetOrFetchSubscriptionPlan
 
-// Module 12003 (SubscriptionUtils)
+// Module 12004 (SubscriptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef2170 from "module_2170" /* 2170 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7672 */;
-import CheckoutError from "CheckoutError" /* 12004 */;
-import PauseDuration from "PauseDuration" /* 12006 */;
+import CheckoutError from "CheckoutError" /* 12005 */;
+import PauseDuration from "PauseDuration" /* 12007 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;

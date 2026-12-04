@@ -98,7 +98,7 @@ class CustomThemeMobileStore extends PersistedStore {
       obj = { theme, customTheme: prop };
       const obj2 = { theme, customTheme: prop };
     } else {
-      obj = { theme: "t", customTheme: "formatToPlainString" };
+      obj = { theme: "hideActionSheet", customTheme: "fill" };
     }
     return obj;
   }

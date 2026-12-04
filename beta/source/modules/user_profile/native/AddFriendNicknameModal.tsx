@@ -1,10 +1,10 @@
-// Module ID: 14942
-// Function ID: 14943
+// Module ID: 14943
+// Function ID: 14944
 // Name: AddFriendNicknameModal
-// Dependencies: [5, 32, 19, 17, 5043, 1388, 21, 5101, 575, 11479, 504, 1112, 6188, 7908, 7106, 6176, 5692, 7339, 5157, 2]
+// Dependencies: [5, 32, 19, 17, 5043, 1388, 21, 5101, 575, 11480, 504, 1112, 6188, 7908, 7106, 6176, 5692, 7339, 5157, 2]
 // Exports: default
 
-// Module 14942 (AddFriendNicknameModal)
+// Module 14943 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -171,7 +171,7 @@ export default function AddFriendNicknameModal(arg0) {
   const tmp3 = showUserProfile;
   const tmp4 = dependencyMap;
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  _slicedToArray = showUserProfile(11479)();
+  _slicedToArray = showUserProfile(11480)();
   let obj2 = get_initialized;
   const items = [obj];
   const stateFromStores = obj2.useStateFromStores(items, () => RelationshipStore.getNickname(require));

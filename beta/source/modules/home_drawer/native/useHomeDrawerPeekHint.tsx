@@ -1,7 +1,7 @@
 // Module ID: 17824
 // Function ID: 17825
 // Name: useHomeDrawerPeekHint
-// Dependencies: [32, 19, 5102, 17816, 1071, 4947, 1655, 4934, 1503, 17825, 504, 17818, 5133, 9619, 5311, 5702, 17822, 1708, 2]
+// Dependencies: [32, 19, 5102, 17816, 1071, 4947, 1655, 4934, 1503, 17825, 504, 17818, 5133, 9620, 5311, 5702, 17822, 1708, 2]
 // Exports: useHomeDrawerPeekHint
 
 // Module 17824 (useHomeDrawerPeekHint)

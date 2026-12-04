@@ -1,10 +1,10 @@
-// Module ID: 10153
-// Function ID: 10154
+// Module ID: 10154
+// Function ID: 10155
 // Name: PlaintextResolvers
 // Dependencies: [32, 6941, 6989, 4950, 5031, 5013, 5007, 4972, 5033, 5043, 1388, 1071, 1391, 8408, 5717, 11, 6927, 5047, 8406, 5051, 2]
 // Exports: resolveApplicationCommandOption
 
-// Module 10153 (PlaintextResolvers)
+// Module 10154 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;

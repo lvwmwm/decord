@@ -1,7 +1,7 @@
 // Module ID: 19300
 // Function ID: 19301
 // Name: MessageRequestList
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 1112, 5783, 6184, 6188, 13492, 1257, 6210, 19301, 1187, 14573, 16499, 8146, 1630, 19306, 19308, 13491, 19311, 7540, 1380, 5692, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1112, 5783, 6184, 6188, 13493, 1257, 6210, 19301, 1187, 14574, 16499, 8146, 1630, 19306, 19308, 13492, 19311, 7540, 1380, 5692, 2]
 // Exports: default
 
 // Module 19300 (MessageRequestList)
@@ -220,7 +220,7 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   data = data(19306)();
   let obj = goToMessageRequestPreview(19308);
   dependencyMap = obj.useListHasSingleMessageRequest();
-  const obj2 = goToMessageRequestPreview(13491);
+  const obj2 = goToMessageRequestPreview(13492);
   const isRestricted = obj2.useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: intl2.string(goToMessageRequestPreview(1112).t.SXrqTf) };

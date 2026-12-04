@@ -1,7 +1,7 @@
 // Module ID: 20557
 // Function ID: 20558
 // Name: GenerateInvite
-// Dependencies: [17, 20549, 7877, 10498, 2]
+// Dependencies: [17, 20549, 7877, 10499, 2]
 
 // Module 20557 (GenerateInvite)
 import react_native from "react-native" /* 17 */;

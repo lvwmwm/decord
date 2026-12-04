@@ -1,10 +1,10 @@
-// Module ID: 13560
-// Function ID: 13561
+// Module ID: 13561
+// Function ID: 13562
 // Name: useBoostToUnlockFeaturedPowerup
-// Dependencies: [32, 19, 4972, 8355, 8356, 1071, 8359, 504, 10428, 2]
+// Dependencies: [32, 19, 4972, 8355, 8356, 1071, 8359, 504, 10429, 2]
 // Exports: default
 
-// Module 13560 (useBoostToUnlockFeaturedPowerup)
+// Module 13561 (useBoostToUnlockFeaturedPowerup)
 import Constants from "Constants" /* 1071 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8356 */;
 import Powerups from "Powerups" /* 8359 */;

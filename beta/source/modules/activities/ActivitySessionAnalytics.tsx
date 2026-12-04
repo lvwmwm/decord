@@ -1,7 +1,7 @@
 // Module ID: 15948
 // Function ID: 15949
 // Name: ActivitySessionAnalytics
-// Dependencies: [5, 2166, 6991, 8433, 4950, 5909, 1388, 15949, 4949, 1071, 5752, 1380, 10164, 7031, 10051, 5869, 10165, 1270, 10177, 6099, 1257, 10111, 5874, 10060, 2]
+// Dependencies: [5, 2166, 6991, 8433, 4950, 5909, 1388, 15949, 4949, 1071, 5752, 1380, 10165, 7031, 10052, 5869, 10166, 1270, 10178, 6099, 1257, 10112, 5874, 10061, 2]
 // Exports: getActiveAnalyticsSessionIDs, getShelfItemTrackingProperties, trackFrameSessionEnd, trackFrameSessionStart, trackFrameSessionStartFailed
 
 // Module 15948 (ActivitySessionAnalytics)
@@ -12,10 +12,10 @@ import getPlatformDefault from "getPlatform" /* 5752 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
 import ThermalUtilsDefault from "ThermalUtils" /* 6099 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7031 */;
-import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 10060 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10111 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 10164 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 10177 */;
+import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 10061 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10112 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 10165 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 10178 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
@@ -33,7 +33,7 @@ let embedded_activity_location_kind, location_stack;
 let closure_12;
 let map1;
 let tmp2;
-const QuestMatchingUtils = tmp2(10051);
+const QuestMatchingUtils = tmp2(10052);
 const f109685 = (userStatus) => {
   userStatus = userStatus.userStatus;
   let enrolledAt;
@@ -312,9 +312,9 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         if (null != channel) {
           let PRIVATE_CHANNEL;
           if (null != guildId) {
-            PRIVATE_CHANNEL = tmp2(10165).EmbeddedActivityLocationKind.GUILD_CHANNEL;
+            PRIVATE_CHANNEL = tmp2(10166).EmbeddedActivityLocationKind.GUILD_CHANNEL;
           } else {
-            PRIVATE_CHANNEL = tmp2(10165).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
+            PRIVATE_CHANNEL = tmp2(10166).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
           }
           tmp17 = PRIVATE_CHANNEL;
         }

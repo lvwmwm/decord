@@ -1,10 +1,10 @@
-// Module ID: 12569
-// Function ID: 12570
+// Module ID: 12570
+// Function ID: 12571
 // Name: conjureServerAppRemoval
 // Dependencies: [5, 19, 2166, 5031, 5013, 4972, 5033, 5043, 1388, 1071, 7750, 5717, 504, 12, 7049, 7660, 7029, 2]
 // Exports: conjureDeleteAppChannelItems, loadConjureServerApp, useConjureServerApp
 
-// Module 12569 (conjureServerAppRemoval)
+// Module 12570 (conjureServerAppRemoval)
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7029 */;

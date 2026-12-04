@@ -1,7 +1,7 @@
 // Module ID: 16509
 // Function ID: 16510
 // Name: FamilyCenterParentalControlsScreenTime
-// Dependencies: [17, 1071, 21, 5101, 575, 10660, 6202, 5692, 1112, 2867, 16466, 1502, 6198, 2]
+// Dependencies: [17, 1071, 21, 5101, 575, 10661, 6202, 5692, 1112, 2867, 16466, 1502, 6198, 2]
 // Exports: default
 
 // Module 16509 (FamilyCenterParentalControlsScreenTime)
@@ -31,9 +31,9 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  let obj = rule(10660);
+  let obj = rule(10661);
   const scheduleRuleDateRange = obj.getScheduleRuleDateRange(rule);
-  let obj2 = rule(10660);
+  let obj2 = rule(10661);
   const obj3 = { label: scheduleRuleDateRange, subLabel: obj2.formatDays(rule.days), trailing: closure_5(Text, { variant: "body-sm/medium", color: "text-subtle", children: stringResult }), arrow: !readOnly, onPress: fn };
   const TableRow = rule(6202).TableRow;
   Text = rule(5692).Text;

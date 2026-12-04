@@ -1,7 +1,7 @@
 // Module ID: 17145
 // Function ID: 17146
 // Name: SettingsChatScreen
-// Dependencies: [19, 17, 1388, 2180, 9613, 1071, 21, 5101, 575, 1502, 563, 2175, 5692, 1112, 6203, 1187, 10902, 7405, 12029, 16256, 2]
+// Dependencies: [19, 17, 1388, 2180, 9614, 1071, 21, 5101, 575, 1502, 563, 2175, 5692, 1112, 6203, 1187, 10903, 7405, 12030, 16256, 2]
 // Exports: default
 
 // Module 17145 (SettingsChatScreen)
@@ -10,9 +10,9 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1112 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10902 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10903 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import SettingLayoutDefault from "SettingLayout" /* 16256 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;

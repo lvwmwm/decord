@@ -1,7 +1,7 @@
 // Module ID: 17715
 // Function ID: 17716
 // Name: DevWidget
-// Dependencies: [19, 8442, 573, 21, 5101, 575, 1655, 11875, 13063, 5361, 1708, 5702, 5703, 6210, 16089, 17275, 17716, 17274, 2]
+// Dependencies: [19, 8442, 573, 21, 5101, 575, 1655, 11876, 13064, 5361, 1708, 5702, 5703, 6210, 16089, 17275, 17716, 17274, 2]
 // Exports: default
 
 // Module 17715 (DevWidget)
@@ -13,8 +13,8 @@ import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import springPresets from "springPresets" /* 5703 */;
 import Pressables from "Pressables" /* 6210 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11875 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13063 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11876 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13064 */;
 import StaffBadgeIcon from "StaffBadgeIcon" /* 17275 */;
 import VEVOODefault from "VEVOO" /* 17716 */;
 import react from "react" /* 19 */;

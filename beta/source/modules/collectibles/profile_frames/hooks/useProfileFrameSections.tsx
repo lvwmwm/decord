@@ -1,7 +1,7 @@
 // Module ID: 16183
 // Function ID: 16184
 // Name: useProfileFrameSections
-// Dependencies: [32, 19, 6369, 6387, 563, 6381, 1112, 14527, 2]
+// Dependencies: [32, 19, 6369, 6387, 563, 6381, 1112, 14528, 2]
 // Exports: default
 
 // Module 16183 (useProfileFrameSections)
@@ -79,7 +79,7 @@ export default function useProfileFrameSections() {
     items1[2] = obj3;
     return items1.filter((items) => items.items.length > 0);
   }, items2);
-  return first(14527)(tmp5, obj.PREVIEW);
+  return first(14528)(tmp5, obj.PREVIEW);
 };
 export { Section };
 export const NONE_ITEM = obj2;

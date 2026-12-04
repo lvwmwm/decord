@@ -1,7 +1,7 @@
 // Module ID: 18145
 // Function ID: 18146
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 4972, 6222, 18146, 18143, 1655, 551, 5317, 5108, 12, 1243, 1112, 7486, 17822, 5665, 575, 5016, 11603, 1264, 7049, 6076, 9127, 1380, 1630, 5331, 18147, 18148, 9127, 16757, 5361, 1708, 2]
+// Dependencies: [5, 19, 17, 4972, 6222, 18146, 18143, 1655, 551, 5317, 5108, 12, 1243, 1112, 7486, 17822, 5665, 575, 5016, 11604, 1264, 7049, 6076, 9127, 1380, 1630, 5331, 18147, 18148, 9127, 16757, 5361, 1708, 2]
 // Exports: default
 
 // Module 18145 (useGuildsBarGesture)
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
+    setStateShallow({ dragSpecs: "hideActionSheet", overSpecs: "fill" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

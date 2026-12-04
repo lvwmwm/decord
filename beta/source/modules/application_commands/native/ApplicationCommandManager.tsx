@@ -1,9 +1,9 @@
-// Module ID: 13445
-// Function ID: 13446
+// Module ID: 13446
+// Function ID: 13447
 // Name: ApplicationCommandManager
-// Dependencies: [32, 8175, 8241, 1071, 7132, 1626, 12500, 12499, 8239, 8242, 10154, 5753, 10150, 2119, 10121, 5288, 1628, 13189, 12, 12536, 13057, 5726, 13191, 12501, 5317, 6071, 10848, 2]
+// Dependencies: [32, 8175, 8241, 1071, 7132, 1626, 12501, 12500, 8239, 8242, 10155, 5753, 10151, 2119, 10122, 5288, 1628, 13190, 12, 12537, 13058, 5726, 13192, 12502, 5317, 6071, 10849, 2]
 
-// Module 13445 (ApplicationCommandManager)
+// Module 13446 (ApplicationCommandManager)
 import _modDef12 from "module_12" /* 12 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
 import Server from "Server" /* 2119 */;
@@ -13,14 +13,14 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
 import DraftStore2 from "DraftStore" /* 8175 */;
 import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8239 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10121 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 10150 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10154 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10848 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12499 */;
-import ChatInputParser from "ChatInputParser" /* 12500 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12501 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13191 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10122 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 10151 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10155 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10849 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12500 */;
+import ChatInputParser from "ChatInputParser" /* 12501 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12502 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13192 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8241 */;
 import Constants from "Constants" /* 1071 */;
@@ -593,7 +593,7 @@ class ApplicationCommandManager {
               return null;
             } else {
               let obj3 = { channel, type: "channel" };
-              const tmp3Result = tmp3(12536);
+              const tmp3Result = tmp3(12537);
               const commandContext = tmp3Result.getCommandContext(obj3);
               let preferredCommandType;
               if (preferredCommand != null) {
@@ -616,7 +616,7 @@ class ApplicationCommandManager {
                   return tmp20;
                 }
               } else {
-                const tmp3Result2 = tmp3(13057);
+                const tmp3Result2 = tmp3(13058);
                 const draftCommand = tmp3Result2.resolveDraftCommand(channel, text, DraftStore.getDraftCommand(channel.id, DraftType.ChannelMessage));
                 if (null != draftCommand) {
                   const obj8 = { command: obj9, section: draftCommand.section };
@@ -1232,7 +1232,7 @@ class ApplicationCommandManager {
       }
       if (tmp92) {
         self.optionValues = self.getAllCommandOptionValues(activeCommand, editId.text);
-        const obj7 = obj11(13189);
+        const obj7 = obj11(13190);
         self.optionValidationResults = obj7.getValidationResults(activeCommand, self.optionValues, editId.channel.guild_id, editId.channel.id, false);
         const chatInputNodes = self.chatInputNodes;
         self.chatInputNodes = chatInputNodes.map((type) => {
@@ -1613,7 +1613,7 @@ class ApplicationCommandManager {
       let tmp28 = currentOption(tmp26, 2);
       let first = tmp28[0];
       let tmp30 = tmp28[1];
-      let obj3 = obj11(12499);
+      let obj3 = obj11(12500);
       let hasItem = 0 !== obj3.findGameMentionTokens(editId.text, tmp30.name, mapped).locations.length;
       if (!hasItem) {
         let text3 = editId.text;
@@ -1642,14 +1642,14 @@ class ApplicationCommandManager {
           const result = optionsToNodes.set(type.data.option.name, type);
         }
       }
-      let tmp5 = type.type === tmp(12500).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
+      let tmp5 = type.type === tmp(12501).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
       if (tmp5) {
         const data2 = type.data;
         let type1;
         if (data2 != null) {
           type1 = data2.type;
         }
-        tmp5 = type1 === tmp(12500).ChatInputParseResultDataType.COMMAND_OPTION;
+        tmp5 = type1 === tmp(12501).ChatInputParseResultDataType.COMMAND_OPTION;
       }
       if (tmp5) {
         const optionValueNodes = self.optionValueNodes;

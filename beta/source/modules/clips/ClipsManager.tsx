@@ -1,7 +1,7 @@
 // Module ID: 20415
 // Function ID: 20416
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5920, 1232, 502, 4950, 2133, 5909, 8462, 1388, 2140, 8189, 1071, 6872, 5913, 20416, 7533, 14423, 5926, 6874, 1257, 4926, 572, 20417, 20418, 14422, 2]
+// Dependencies: [32, 5, 5920, 1232, 502, 4950, 2133, 5909, 8462, 1388, 2140, 8189, 1071, 6872, 5913, 20416, 7533, 14424, 5926, 6874, 1257, 4926, 572, 20417, 20418, 14423, 2]
 
 // Module 20415 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5920 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5926 */;
 import Constants3 from "Constants" /* 6872 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
-import ClipsExperiment from "ClipsExperiment" /* 14423 */;
+import ClipsExperiment from "ClipsExperiment" /* 14424 */;
 import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20417 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -40,7 +40,7 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp;
-const isClipsEnabled = tmp(14422);
+const isClipsEnabled = tmp(14423);
 function getCodecSurvey() {
   return obj(...arguments);
 }

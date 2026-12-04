@@ -1,16 +1,16 @@
 // Module ID: 17991
 // Function ID: 17992
 // Name: GuildProgressButton
-// Dependencies: [19, 21, 13220, 575, 6182, 13525, 13528, 8148, 17992, 1112, 13650, 2]
+// Dependencies: [19, 21, 13221, 575, 6182, 13526, 13529, 8148, 17992, 1112, 13651, 2]
 // Exports: default, getScaledGuildProgressButtonHeight
 
 // Module 17991 (GuildProgressButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13220 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13525 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13528 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13221 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13526 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13529 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function GuildProgressButton(guild) {
   let percentComplete;
   let subtitle;
   guild = guild.guild;
-  let obj = guild(13525);
+  let obj = guild(13526);
   const guildProgressStep = obj.useGuildProgressStep(guild);
   const completed = guildProgressStep.completed;
   const items = [completed, guild.id];

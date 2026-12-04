@@ -1,14 +1,14 @@
 // Module ID: 18590
 // Function ID: 18591
 // Name: conjureSettingsSaved
-// Dependencies: [7717, 7751, 1112, 4284, 14817, 2]
+// Dependencies: [7717, 7751, 1112, 4284, 14818, 2]
 // Exports: settleProjectSettingsSave
 
 // Module 18590 (conjureSettingsSaved)
 import intl2 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 14817 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 14818 */;
 import ConjureChatStore from "ConjureChatStore" /* 7717 */;
 import size from "module_2" /* 2 */;
 

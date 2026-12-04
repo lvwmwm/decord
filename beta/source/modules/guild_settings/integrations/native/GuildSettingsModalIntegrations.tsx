@@ -1,13 +1,13 @@
 // Module ID: 20062
 // Function ID: 20063
 // Name: GuildSettingsModalIntegrations
-// Dependencies: [32, 19, 10106, 20063, 5033, 8633, 1071, 20064, 21, 5101, 575, 1502, 504, 5310, 20065, 20066, 1257, 20067, 19267, 15981, 19992, 8146, 6173, 6198, 6202, 1112, 19138, 19263, 14143, 6236, 5788, 1414, 5108, 7464, 6203, 20068, 5692, 20072, 20073, 20075, 5675, 2]
+// Dependencies: [32, 19, 10107, 20063, 5033, 8633, 1071, 20064, 21, 5101, 575, 1502, 504, 5310, 20065, 20066, 1257, 20067, 19267, 15981, 19992, 8146, 6173, 6198, 6202, 1112, 19138, 19263, 14144, 6236, 5788, 1414, 5108, 7464, 6203, 20068, 5692, 20072, 20073, 20075, 5675, 2]
 // Exports: default
 
 // Module 20062 (GuildSettingsModalIntegrations)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10106 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10107 */;
 import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 15981 */;
 import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19267 */;
 import ApplicationSubscriptionsStore2 from "ApplicationSubscriptionsStore" /* 20063 */;

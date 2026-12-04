@@ -1,10 +1,10 @@
-// Module ID: 12067
-// Function ID: 12068
+// Module ID: 12068
+// Function ID: 12069
 // Name: useAuthorWithProcessedColor
 // Dependencies: [17, 6828, 9137, 2]
 // Exports: getMessageAuthorWithProcessedColor, getUserAuthorWithProcessedColor
 
-// Module 12067 (useAuthorWithProcessedColor)
+// Module 12068 (useAuthorWithProcessedColor)
 import react_native from "react-native" /* 17 */;
 import useMessageAuthor from "useMessageAuthor" /* 6828 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 20525
 // Function ID: 20526
 // Name: native_required_assets_icons
-// Dependencies: [7162, 7159, 12327, 9060, 7254, 20526, 9677, 11804, 9424, 15151, 7245, 13517, 7550, 9876, 6215, 20527, 20528, 16742, 16544, 12578, 20529, 20530, 18264, 18262, 5804, 7349, 7347, 7815, 10883, 7160, 10402, 20053, 20531, 7178, 7179, 5798, 7192, 10823, 13019, 10379, 10564, 8717, 7804, 10369, 9103, 8916, 9683, 9081, 9083, 11557, 7857, 14293, 11150, 9763, 14144, 12337, 13424, 10138, 15149, 12210, 17883, 7163, 10701, 9618, 7156, 16892, 12266, 14504, 11470, 7164, 10461, 8001, 14170, 18559, 7306, 8842, 2]
+// Dependencies: [7162, 7159, 12328, 9060, 7254, 20526, 9678, 11805, 9424, 15152, 7245, 13518, 7550, 9877, 6215, 20527, 20528, 16742, 16544, 12579, 20529, 20530, 18264, 18262, 5804, 7349, 7347, 7815, 10884, 7160, 10403, 20053, 20531, 7178, 7179, 5798, 7192, 10824, 13020, 10380, 10565, 8717, 7804, 10370, 9103, 8916, 9684, 9081, 9083, 11558, 7857, 14294, 11151, 9764, 14145, 12338, 13425, 10139, 15150, 12211, 17883, 7163, 10702, 9619, 7156, 16892, 12267, 14505, 11471, 7164, 10462, 8001, 14171, 18559, 7306, 8842, 2]
 
 // Module 20525 (native_required_assets_icons)
 import AssetRegistryDefault from "AssetRegistry" /* 5798 */;
@@ -34,38 +34,38 @@ import AssetRegistryDefault27 from "AssetRegistry" /* 9081 */;
 import AssetRegistryDefault28 from "AssetRegistry" /* 9083 */;
 import AssetRegistryDefault29 from "AssetRegistry" /* 9103 */;
 import AssetRegistryDefault30 from "AssetRegistry" /* 9424 */;
-import AssetRegistryDefault31 from "AssetRegistry" /* 9618 */;
-import AssetRegistryDefault32 from "AssetRegistry" /* 9677 */;
-import AssetRegistryDefault33 from "AssetRegistry" /* 9683 */;
-import AssetRegistryDefault34 from "AssetRegistry" /* 9763 */;
-import AssetRegistryDefault35 from "AssetRegistry" /* 9876 */;
-import AssetRegistryDefault36 from "AssetRegistry" /* 10138 */;
-import AssetRegistryDefault37 from "AssetRegistry" /* 10369 */;
-import AssetRegistryDefault38 from "AssetRegistry" /* 10379 */;
-import AssetRegistryDefault39 from "AssetRegistry" /* 10402 */;
-import AssetRegistryDefault40 from "AssetRegistry" /* 10461 */;
-import AssetRegistryDefault41 from "AssetRegistry" /* 10564 */;
-import AssetRegistryDefault42 from "AssetRegistry" /* 10701 */;
-import AssetRegistryDefault43 from "AssetRegistry" /* 10823 */;
-import AssetRegistryDefault44 from "AssetRegistry" /* 10883 */;
-import AssetRegistryDefault45 from "AssetRegistry" /* 11150 */;
-import AssetRegistryDefault46 from "AssetRegistry" /* 11470 */;
-import AssetRegistryDefault47 from "AssetRegistry" /* 11557 */;
-import AssetRegistryDefault48 from "AssetRegistry" /* 11804 */;
-import AssetRegistryDefault49 from "AssetRegistry" /* 12210 */;
-import AssetRegistryDefault50 from "AssetRegistry" /* 12266 */;
-import AssetRegistryDefault51 from "AssetRegistry" /* 12327 */;
-import AssetRegistryDefault52 from "AssetRegistry" /* 12337 */;
-import AssetRegistryDefault53 from "AssetRegistry" /* 12578 */;
-import AssetRegistryDefault54 from "AssetRegistry" /* 13019 */;
-import AssetRegistryDefault55 from "AssetRegistry" /* 13424 */;
-import AssetRegistryDefault56 from "AssetRegistry" /* 13517 */;
-import AssetRegistryDefault57 from "AssetRegistry" /* 14144 */;
-import AssetRegistryDefault58 from "AssetRegistry" /* 14170 */;
-import AssetRegistryDefault59 from "AssetRegistry" /* 14293 */;
-import AssetRegistryDefault60 from "AssetRegistry" /* 14504 */;
-import AssetRegistryDefault61 from "AssetRegistry" /* 15149 */;
-import AssetRegistryDefault62 from "AssetRegistry" /* 15151 */;
+import AssetRegistryDefault31 from "AssetRegistry" /* 9619 */;
+import AssetRegistryDefault32 from "AssetRegistry" /* 9678 */;
+import AssetRegistryDefault33 from "AssetRegistry" /* 9684 */;
+import AssetRegistryDefault34 from "AssetRegistry" /* 9764 */;
+import AssetRegistryDefault35 from "AssetRegistry" /* 9877 */;
+import AssetRegistryDefault36 from "AssetRegistry" /* 10139 */;
+import AssetRegistryDefault37 from "AssetRegistry" /* 10370 */;
+import AssetRegistryDefault38 from "AssetRegistry" /* 10380 */;
+import AssetRegistryDefault39 from "AssetRegistry" /* 10403 */;
+import AssetRegistryDefault40 from "AssetRegistry" /* 10462 */;
+import AssetRegistryDefault41 from "AssetRegistry" /* 10565 */;
+import AssetRegistryDefault42 from "AssetRegistry" /* 10702 */;
+import AssetRegistryDefault43 from "AssetRegistry" /* 10824 */;
+import AssetRegistryDefault44 from "AssetRegistry" /* 10884 */;
+import AssetRegistryDefault45 from "AssetRegistry" /* 11151 */;
+import AssetRegistryDefault46 from "AssetRegistry" /* 11471 */;
+import AssetRegistryDefault47 from "AssetRegistry" /* 11558 */;
+import AssetRegistryDefault48 from "AssetRegistry" /* 11805 */;
+import AssetRegistryDefault49 from "AssetRegistry" /* 12211 */;
+import AssetRegistryDefault50 from "AssetRegistry" /* 12267 */;
+import AssetRegistryDefault51 from "AssetRegistry" /* 12328 */;
+import AssetRegistryDefault52 from "AssetRegistry" /* 12338 */;
+import AssetRegistryDefault53 from "AssetRegistry" /* 12579 */;
+import AssetRegistryDefault54 from "AssetRegistry" /* 13020 */;
+import AssetRegistryDefault55 from "AssetRegistry" /* 13425 */;
+import AssetRegistryDefault56 from "AssetRegistry" /* 13518 */;
+import AssetRegistryDefault57 from "AssetRegistry" /* 14145 */;
+import AssetRegistryDefault58 from "AssetRegistry" /* 14171 */;
+import AssetRegistryDefault59 from "AssetRegistry" /* 14294 */;
+import AssetRegistryDefault60 from "AssetRegistry" /* 14505 */;
+import AssetRegistryDefault61 from "AssetRegistry" /* 15150 */;
+import AssetRegistryDefault62 from "AssetRegistry" /* 15152 */;
 import AssetRegistryDefault63 from "AssetRegistry" /* 16544 */;
 import AssetRegistryDefault64 from "AssetRegistry" /* 16742 */;
 import AssetRegistryDefault65 from "AssetRegistry" /* 16892 */;

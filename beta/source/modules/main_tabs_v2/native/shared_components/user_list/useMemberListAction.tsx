@@ -1,14 +1,14 @@
-// Module ID: 12154
-// Function ID: 12155
+// Module ID: 12155
+// Function ID: 12156
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 4950, 5033, 5043, 1388, 10789, 1071, 21, 5101, 563, 12155, 12156, 8585, 12159, 12163, 7463, 12165, 12174, 12175, 1112, 10607, 10608, 5133, 4934, 12177, 12182, 10513, 12183, 2020, 10487, 6173, 8148, 12187, 12189, 2671, 2]
+// Dependencies: [32, 19, 17, 4950, 5033, 5043, 1388, 10790, 1071, 21, 5101, 563, 12156, 12157, 8585, 12160, 12164, 7463, 12166, 12175, 12176, 1112, 10608, 10609, 5133, 4934, 12178, 12183, 10514, 12184, 2020, 10488, 6173, 8148, 12188, 12190, 2671, 2]
 // Exports: default
 
-// Module 12154 (useMemberListAction)
+// Module 12155 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10789 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12155 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12165 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10790 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12156 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12166 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -33,7 +33,7 @@ const View = react_native.View;
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PADDING_BETWEEN_SECTIONS;
 ({ Permissions: unpackModuleId, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
 ({ jsx: closure_14, jsxs: closure_15 } = Fragment);
-let closure_16 = { listActionRenderer: "t", listActionHeight: "formatToPlainString" };
+let closure_16 = { listActionRenderer: "hideActionSheet", listActionHeight: "fill" };
 let closure_17 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_18 = createStyles.createStyles(obj);

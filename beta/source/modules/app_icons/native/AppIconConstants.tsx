@@ -1,41 +1,41 @@
-// Module ID: 9716
-// Function ID: 9717
+// Module ID: 9717
+// Function ID: 9718
 // Name: AppIconConstants
-// Dependencies: [5126, 5127, 9717, 1112, 9718, 9719, 9720, 9721, 9722, 9723, 9724, 9725, 9726, 9727, 9728, 9729, 9730, 9731, 9732, 9733, 9734, 9735, 9736, 9737, 9738, 9739, 9740, 9741, 5131, 9742, 5129, 4702, 2]
+// Dependencies: [5126, 5127, 9718, 1112, 9719, 9720, 9721, 9722, 9723, 9724, 9725, 9726, 9727, 9728, 9729, 9730, 9731, 9732, 9733, 9734, 9735, 9736, 9737, 9738, 9739, 9740, 9741, 9742, 5131, 9743, 5129, 4702, 2]
 // Exports: getDefaultIcon, getIconById, getIcons, getOfficialAlternateIcons, isIconExpired
 
-// Module 9716 (AppIconConstants)
+// Module 9717 (AppIconConstants)
 import intl25 from "intl" /* 1112 */;
 import _modDef4702 from "module_4702" /* 4702 */;
 import AppIconTypes from "AppIconTypes" /* 5127 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5129 */;
 import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5131 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9717 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9718 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9719 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9720 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9721 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9722 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 9723 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 9724 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 9725 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 9726 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 9727 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 9728 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 9729 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 9730 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 9731 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 9732 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 9733 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 9734 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 9735 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 9736 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 9737 */;
-import AssetRegistryDefault22 from "AssetRegistry" /* 9738 */;
-import AssetRegistryDefault23 from "AssetRegistry" /* 9739 */;
-import AssetRegistryDefault24 from "AssetRegistry" /* 9740 */;
-import AssetRegistryDefault25 from "AssetRegistry" /* 9741 */;
-import AssetRegistryDefault26 from "AssetRegistry" /* 9742 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9718 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9719 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9720 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 9721 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 9722 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 9723 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 9724 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 9725 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 9726 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 9727 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 9728 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 9729 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 9730 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 9731 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 9732 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 9733 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 9734 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 9735 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 9736 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 9737 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 9738 */;
+import AssetRegistryDefault22 from "AssetRegistry" /* 9739 */;
+import AssetRegistryDefault23 from "AssetRegistry" /* 9740 */;
+import AssetRegistryDefault24 from "AssetRegistry" /* 9741 */;
+import AssetRegistryDefault25 from "AssetRegistry" /* 9742 */;
+import AssetRegistryDefault26 from "AssetRegistry" /* 9743 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
 import size from "module_2" /* 2 */;
 

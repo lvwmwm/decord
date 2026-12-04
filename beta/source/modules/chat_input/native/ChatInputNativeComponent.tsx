@@ -1,9 +1,9 @@
-// Module ID: 13273
-// Function ID: 13274
+// Module ID: 13274
+// Function ID: 13275
 // Name: chat_input/ChatInputNativeComponent
-// Dependencies: [19, 5125, 21, 5101, 575, 1112, 5310, 5108, 5098, 1380, 13061, 13274, 13055, 2]
+// Dependencies: [19, 5125, 21, 5101, 575, 1112, 5310, 5108, 5098, 1380, 13062, 13275, 13056, 2]
 
-// Module 13273 (chat_input/ChatInputNativeComponent)
+// Module 13274 (chat_input/ChatInputNativeComponent)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -11,8 +11,8 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import ColorUtils from "ColorUtils" /* 5098 */;
 import shared from "shared" /* 5108 */;
 import useTheme from "useTheme" /* 5310 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 13055 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13274 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 13056 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13275 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -89,7 +89,7 @@ class ChatInputNativeComponent {
     if (isThemeDarkResult) {
       num2 = 1;
     }
-    const tmp14 = tmp10(13061)(onMaxHeightChanged);
+    const tmp14 = tmp10(13062)(onMaxHeightChanged);
     const tmp4Result6 = MobileMarkdownFormatMenuExperiment;
     const isMobileMarkdownFormatMenuEnabled = tmp4Result6.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
     const obj3 = { accessible, accessibilityLabel: tmp12, children: tmp13, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, keyboardAppearance: num2, keyboardType: "default", markAsSpoilerTitle, maxHeight, onBeginFocus, onEndBlur, onChangeContentSize, onSelectionOrTextChange, onTextFlushed, onPasteImage, onPasteCommand, onTapAction, onRequestSend, placeholder, placeholderColor: color2, ref, selectionColor: hexWithOpacityResult, setNoExtractUI, shouldShowCursor, style, textColor: color, verticalInset };

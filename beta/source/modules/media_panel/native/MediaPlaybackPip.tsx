@@ -1,7 +1,7 @@
 // Module ID: 19690
 // Function ID: 19691
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 4950, 6449, 5043, 1388, 1071, 19467, 21, 5101, 575, 5665, 504, 5717, 8875, 5692, 19691, 5656, 8303, 7662, 1655, 5311, 1112, 8548, 7253, 10820, 1257, 16049, 5018, 19688, 8915, 7856, 19692, 2]
+// Dependencies: [32, 19, 17, 4950, 6449, 5043, 1388, 1071, 19467, 21, 5101, 575, 5665, 504, 5717, 8875, 5692, 19691, 5656, 8303, 7662, 1655, 5311, 1112, 8548, 7253, 10821, 1257, 16049, 5018, 19688, 8915, 7856, 19692, 2]
 // Exports: default
 
 // Module 19690 (MediaPlaybackPip)
@@ -226,7 +226,7 @@ function PiPControls(message) {
   items5 = [, ];
   ({ pipButton: arr6[0], backButton: arr6[1] } = tmp);
   items4[1] = closure_15(closure_6, obj2);
-  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10820).XLargeIcon, { size: "sm" }) };
+  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10821).XLargeIcon, { size: "sm" }) };
   items6 = [, ];
   ({ pipButton: arr7[0], dismissButton: arr7[1] } = tmp);
   items4[2] = closure_15(closure_6, obj3);

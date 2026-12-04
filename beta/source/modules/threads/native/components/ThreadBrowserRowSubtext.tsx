@@ -1,7 +1,7 @@
 // Module ID: 19121
 // Function ID: 19122
 // Name: ThreadBrowserRowSubtext
-// Dependencies: [19, 17, 5102, 5013, 1388, 8181, 1071, 1082, 21, 5101, 575, 504, 8244, 7135, 7049, 5692, 1112, 5157, 12530, 6828, 11, 1187, 8876, 9137, 2]
+// Dependencies: [19, 17, 5102, 5013, 1388, 8181, 1071, 1082, 21, 5101, 575, 504, 8244, 7135, 7049, 5692, 1112, 5157, 12531, 6828, 11, 1187, 8876, 9137, 2]
 // Exports: ThreadSubtext
 
 // Module 19121 (ThreadBrowserRowSubtext)
@@ -52,7 +52,7 @@ function MessageContent(arg0) {
   c4 = undefined;
   let roleStyle;
   let tmp = closure_13();
-  let obj = message(12530);
+  let obj = message(12531);
   items = [message.author.id];
   const subscribeGuildMembers = obj.useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
   const items1 = [UserStore];

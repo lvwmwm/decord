@@ -1,10 +1,10 @@
-// Module ID: 9615
-// Function ID: 9616
+// Module ID: 9616
+// Function ID: 9617
 // Name: BurstReactionToggle
-// Dependencies: [19, 17, 5102, 4947, 21, 1655, 504, 5665, 575, 5311, 5702, 5101, 9616, 1112, 9617, 2]
+// Dependencies: [19, 17, 5102, 4947, 21, 1655, 504, 5665, 575, 5311, 5702, 5101, 9617, 1112, 9618, 2]
 // Exports: default
 
-// Module 9615 (BurstReactionToggle)
+// Module 9616 (BurstReactionToggle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -64,7 +64,7 @@ export default function BurstReactionToggle(arg0) {
   }
   obj = react;
   const ref = react.useRef(null);
-  importDefault = tmp7(9616)(ref);
+  importDefault = tmp7(9617)(ref);
   let num;
   let sharedValue;
   let sharedValue1;

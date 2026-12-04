@@ -1,10 +1,10 @@
-// Module ID: 9500
-// Function ID: 9501
+// Module ID: 9501
+// Function ID: 9502
 // Name: VirtualCurrencyActionCreators
 // Dependencies: [5, 6418, 1071, 3, 572, 1286, 5850, 9371, 1243, 2]
 // Exports: fetchVirtualCurrencyTotalRedeemed, redeemVirtualCurrencyForSKU, setBalancePillOverlay
 
-// Module 9500 (VirtualCurrencyActionCreators)
+// Module 9501 (VirtualCurrencyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

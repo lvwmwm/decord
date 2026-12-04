@@ -1,7 +1,7 @@
 // Module ID: 19951
 // Function ID: 19952
 // Name: BlockedUserInGdmActionSheet
-// Dependencies: [19, 17, 4950, 1388, 15292, 1071, 21, 5101, 575, 5692, 6865, 1112, 504, 1256, 1187, 12475, 9674, 7583, 5805, 1257, 7604, 5788, 11897, 6198, 6202, 5699, 5315, 19952, 7905, 2]
+// Dependencies: [19, 17, 4950, 1388, 15293, 1071, 21, 5101, 575, 5692, 6865, 1112, 504, 1256, 1187, 12476, 9675, 7583, 5805, 1257, 7604, 5788, 11898, 6198, 6202, 5699, 5315, 19952, 7905, 2]
 // Exports: default
 
 // Module 19951 (BlockedUserInGdmActionSheet)
@@ -19,7 +19,7 @@ import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import UserStore from "UserStore" /* 1388 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15292 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15293 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
@@ -146,12 +146,12 @@ function UserCalloutAvatars(userIds) {
       const Avatar = tmp(1187).Avatar;
       tmp8 = closure_10(Avatar, obj3);
     } else {
-      tmp8 = closure_10(tmp(12475).UserIcon, {});
+      tmp8 = closure_10(tmp(12476).UserIcon, {});
     }
     tmp5 = tmp8;
   } else {
     const obj4 = { users: found, size: userIds(1187).AvatarSizes.REFRESH_MEDIUM_32 };
-    const FacepileGroupDMAvatar = tmp(9674).FacepileGroupDMAvatar;
+    const FacepileGroupDMAvatar = tmp(9675).FacepileGroupDMAvatar;
     tmp5 = closure_10(FacepileGroupDMAvatar, obj4);
   }
   return tmp5;

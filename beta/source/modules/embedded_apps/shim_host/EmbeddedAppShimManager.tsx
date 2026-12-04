@@ -1,13 +1,13 @@
 // Module ID: 19781
 // Function ID: 19782
 // Name: EmbeddedAppShimManager
-// Dependencies: [6994, 1071, 19782, 19785, 10269, 19786, 19787, 7533, 1107, 2]
+// Dependencies: [6994, 1071, 19782, 19785, 10270, 19786, 19787, 7533, 1107, 2]
 // Exports: requestShimLaunchTimings
 
 // Module 19781 (EmbeddedAppShimManager)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 10269 */;
+import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 10270 */;
 import protocol from "protocol" /* 19782 */;
 import embeddedAppShimKeybindsDefault from "embeddedAppShimKeybinds" /* 19785 */;
 import parseLaunchTimingsDefault from "parseLaunchTimings" /* 19786 */;

@@ -1,7 +1,7 @@
 // Module ID: 18945
 // Function ID: 18946
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5101, 575, 7583, 5656, 8857, 5692, 9847, 12336, 1112, 4284, 5665, 5810, 10137, 671, 18946, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 7583, 5656, 8857, 5692, 9848, 12337, 1112, 4284, 5665, 5810, 10138, 671, 18946, 2]
 
 // Module 18945 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
@@ -11,8 +11,8 @@ import _modDef4284 from "module_4284" /* 4284 */;
 import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7583 */;
-import ShieldIcon2 from "ShieldIcon" /* 10137 */;
-import RobotIcon2 from "RobotIcon" /* 12336 */;
+import ShieldIcon2 from "ShieldIcon" /* 10138 */;
+import RobotIcon2 from "RobotIcon" /* 12337 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -203,13 +203,13 @@ let closure_14 = {
     items5 = [styles.pill, { right: nativeDefault.space.PX_6 }];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
     ({ right: nativeDefault.space.PX_6 });
-    const HeartIcon = styles(9847).HeartIcon;
+    const HeartIcon = styles(9848).HeartIcon;
     items6 = [closure_5(HeartIcon, obj10), , ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const HeartIcon2 = styles(9847).HeartIcon;
+    const HeartIcon2 = styles(9848).HeartIcon;
     items6[1] = closure_5(HeartIcon2, obj11);
     const obj12 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-    const HeartIcon3 = styles(9847).HeartIcon;
+    const HeartIcon3 = styles(9848).HeartIcon;
     items6[2] = closure_5(HeartIcon3, obj12);
     items1[5] = closure_6(closure_4, obj8);
     return closure_6(tmp, obj);

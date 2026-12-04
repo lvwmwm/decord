@@ -1,10 +1,10 @@
-// Module ID: 11278
-// Function ID: 11279
+// Module ID: 11279
+// Function ID: 11280
 // Name: useWishlistNUXActionSheet
-// Dependencies: [19, 6221, 502, 4947, 504, 5133, 4934, 4935, 5315, 11279, 2121, 2]
+// Dependencies: [19, 6221, 502, 4947, 504, 5133, 4934, 4935, 5315, 11280, 2121, 2]
 // Exports: default, useHasNeverWishlisted
 
-// Module 11278 (useWishlistNUXActionSheet)
+// Module 11279 (useWishlistNUXActionSheet)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import react from "react" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 6221 */;

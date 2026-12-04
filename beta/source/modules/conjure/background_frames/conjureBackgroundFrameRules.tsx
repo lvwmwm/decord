@@ -1,7 +1,7 @@
 // Module ID: 16014
 // Function ID: 16015
 // Name: conjureBackgroundFrameRules
-// Dependencies: [4949, 6994, 1194, 16015, 14806, 6995, 7748, 15931, 5745, 7735, 2]
+// Dependencies: [4949, 6994, 1194, 16015, 14807, 6995, 7748, 15931, 5745, 7735, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
 // Module 16014 (conjureBackgroundFrameRules)
@@ -14,7 +14,7 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import FramesStore from "FramesStore" /* 6994 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16015 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14806 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14807 */;
 import size from "module_2" /* 2 */;
 
 const FrameIntent = FramesConstants.FrameIntent;

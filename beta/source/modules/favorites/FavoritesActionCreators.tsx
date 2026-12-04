@@ -1,10 +1,10 @@
-// Module ID: 10800
-// Function ID: 10801
+// Module ID: 10801
+// Function ID: 10802
 // Name: FavoritesActionCreators
-// Dependencies: [5, 4942, 4954, 502, 4950, 4972, 5033, 5004, 5134, 4953, 4963, 1071, 1082, 4975, 1098, 1196, 1227, 12, 10801, 10803, 6104, 1112, 4931, 11, 10811, 10812, 10813, 1088, 5760, 4934, 2]
+// Dependencies: [5, 4942, 4954, 502, 4950, 4972, 5033, 5004, 5134, 4953, 4963, 1071, 1082, 4975, 1098, 1196, 1227, 12, 10802, 10804, 6104, 1112, 4931, 11, 10812, 10813, 10814, 1088, 5760, 4934, 2]
 // Exports: addFavoriteCategory, addFavoriteChannels, addFavoriteChannelsToCategory, autoAddJoinedThreadToFavorites, pruneInactiveFavoriteThreads, removeFavoriteCategory, resetFavoritesGuild, setFavoriteCategoriesCollapsed, setFavoriteChannelNickname, setFavoritesAutoAddJoinedThreads, setFavoritesGuildVisibility, setFavoritesGuildVisibilityFromSettings, setFavoritesPruneInactiveThreads, toggleFavoriteGuildMuted, updateFavoriteChannelParent, updateFavoriteChannels
 
-// Module 10800 (FavoritesActionCreators)
+// Module 10801 (FavoritesActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -17,9 +17,9 @@ import ChannelRecord from "ChannelRecord" /* 4954 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
 import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5760 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
-import FavoritesHooks from "FavoritesHooks" /* 10801 */;
-import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10803 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10811 */;
+import FavoritesHooks from "FavoritesHooks" /* 10802 */;
+import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10804 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10812 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

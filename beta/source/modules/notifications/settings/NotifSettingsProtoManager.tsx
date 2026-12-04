@@ -1,17 +1,17 @@
 // Module ID: 19915
 // Function ID: 19916
 // Name: NotifSettingsProtoManager
-// Dependencies: [15215, 15915, 17705, 15229, 17713, 15920, 572, 7533, 1452, 2]
+// Dependencies: [15216, 15915, 17705, 15230, 17713, 15920, 572, 7533, 1452, 2]
 
 // Module 19915 (NotifSettingsProtoManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15229 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15230 */;
 import NotificationSettingsConstants from "NotificationSettingsConstants" /* 15915 */;
 import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 15920 */;
 import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 17705 */;
 import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 17713 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15215 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15216 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 7876
 // Function ID: 7877
 // Name: getOnClick
-// Dependencies: [32, 5, 2166, 5833, 7648, 502, 5013, 4972, 5820, 6449, 5004, 5134, 6222, 1071, 1073, 7649, 572, 5821, 7877, 8537, 2121, 7049, 7662, 8672, 5819, 5823, 5843, 5776, 1257, 13005, 10145, 14560, 12357, 8413, 14778, 5844, 11712, 9952, 1381, 9948, 6934, 5847, 6368, 6071, 5724, 8897, 12138, 2]
+// Dependencies: [32, 5, 2166, 5833, 7648, 502, 5013, 4972, 5820, 6449, 5004, 5134, 6222, 1071, 1073, 7649, 572, 5821, 7877, 8537, 2121, 7049, 7662, 8672, 5819, 5823, 5843, 5776, 1257, 13006, 10146, 14561, 12358, 8413, 14779, 5844, 11713, 9953, 1381, 9949, 6934, 5847, 6368, 6071, 5724, 8897, 12139, 2]
 // Exports: default
 
 // Module 7876 (getOnClick)
@@ -18,9 +18,9 @@ import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7
 import safeTransitionToDefault from "safeTransitionTo" /* 7662 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7877 */;
 import activityBookmarkUtils from "activityBookmarkUtils" /* 8413 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12138 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12357 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12139 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12358 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
@@ -52,7 +52,7 @@ let map1;
 let tmp;
 let tmp11;
 const QuestContent = tmp11(6934);
-const SocialLayerStorefrontNativeActionCreators = tmp(11712);
+const SocialLayerStorefrontNativeActionCreators = tmp(11713);
 function openInviteModal() {
   return obj(...arguments);
 }
@@ -322,7 +322,7 @@ export default function getOnClick(assetURL) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "t", skuId: "formatToPlainString" };
+            result = { applicationId: "hideActionSheet", skuId: "fill" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -414,7 +414,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(14778, dependencyMap.paths);
+        const promise = asyncRequire(14779, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });
@@ -470,7 +470,7 @@ export default function getOnClick(assetURL) {
   }
   if (null != findCodedLinkResult) {
     if (findCodedLinkResult.type === tmp2(5823).CodedLinkType.QUESTS_EMBED) {
-      const tmp2Result = tmp2(9952);
+      const tmp2Result = tmp2(9953);
       if (tmp2Result.getIsEligibleForQuests()) {
         return function(preventDefault) {
           if (preventDefault != null) {

@@ -1,7 +1,7 @@
 // Module ID: 16118
 // Function ID: 16119
 // Name: ChangeAvatarActionSheet
-// Dependencies: [19, 17, 1388, 1071, 21, 5101, 575, 504, 2175, 16099, 1112, 7604, 7565, 9695, 6198, 6202, 8146, 16101, 6437, 16103, 16102, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 5101, 575, 504, 2175, 16099, 1112, 7604, 7565, 9696, 6198, 6202, 8146, 16101, 6437, 16103, 16102, 2]
 // Exports: default
 
 // Module 16118 (ChangeAvatarActionSheet)
@@ -36,7 +36,7 @@ const useAnalyticsLocations = tmp2(6437);
 const BottomSheetTitleHeader3 = tmp2(7565);
 const ActionSheet3 = tmp2(7604);
 const _mod8146 = tmp2(8146);
-const NitroWheelIcon = tmp2(9695);
+const NitroWheelIcon = tmp2(9696);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: metroRequire, jsxs: metroImportDefault, Fragment: metroImportAll } = Fragment);

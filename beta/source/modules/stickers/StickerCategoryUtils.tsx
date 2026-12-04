@@ -1,10 +1,10 @@
-// Module ID: 10894
-// Function ID: 10895
+// Module ID: 10895
+// Function ID: 10896
 // Name: StickerCategoryUtils
-// Dependencies: [10891, 6838, 2]
+// Dependencies: [10892, 6838, 2]
 // Exports: getStickerCategoriesWithNitroLockState, isStickerCategoryNitroLocked
 
-// Module 10894 (StickerCategoryUtils)
+// Module 10895 (StickerCategoryUtils)
 import StickersTypes from "StickersTypes" /* 6838 */;
 import size from "module_2" /* 2 */;
 

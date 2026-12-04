@@ -1,11 +1,11 @@
 // Module ID: 17477
 // Function ID: 17478
 // Name: useDesignSystemsSettingPredicate
-// Dependencies: [16415, 11600, 2]
+// Dependencies: [16415, 11601, 2]
 // Exports: useDesignSystemsSettingPredicate
 
 // Module 17477 (useDesignSystemsSettingPredicate)
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11600 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11601 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16415 */;
 import size from "module_2" /* 2 */;
 

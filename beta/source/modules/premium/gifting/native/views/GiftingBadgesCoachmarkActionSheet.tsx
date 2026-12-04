@@ -1,7 +1,7 @@
 // Module ID: 19373
 // Function ID: 19374
 // Name: GiftingBadgesCoachmarkActionSheet
-// Dependencies: [19, 17, 6441, 4947, 21, 5101, 575, 11215, 5315, 5278, 5329, 11217, 5692, 1112, 2963, 5699, 11172, 6438, 5788, 19374, 11366, 504, 6196, 2]
+// Dependencies: [19, 17, 6441, 4947, 21, 5101, 575, 11216, 5315, 5278, 5329, 11218, 5692, 1112, 2963, 5699, 11173, 6438, 5788, 19374, 11367, 504, 6196, 2]
 // Exports: default
 
 // Module 19373 (GiftingBadgesCoachmarkActionSheet)
@@ -15,8 +15,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import FastImageDefault from "FastImage" /* 5788 */;
 import BadgeId from "BadgeId" /* 6196 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11172 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 11217 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 11173 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 11218 */;
 import _modDef19374 from "module_19374" /* 19374 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
@@ -47,7 +47,7 @@ function HasBadgeCoachmark(markAsDismissed) {
   ({ currentTier, giftCount } = markAsDismissed);
   const variant = markAsDismissed.variant;
   const tmp = closure_9();
-  let obj = markAsDismissed(11215);
+  let obj = markAsDismissed(11216);
   const giftingBadgeTierIconUrl = obj.getGiftingBadgeTierIconUrl(currentTier);
   const items = [markAsDismissed];
   const items1 = [markAsDismissed];
@@ -165,7 +165,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   Button = markAsDismissed(5699).Button;
   intl3 = markAsDismissed(1112).intl;
   obj11 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = markAsDismissed(11366).GiftIcon;
+  GiftIcon = markAsDismissed(11367).GiftIcon;
   items2[2] = closure_7(View, obj9);
   return closure_7(BottomSheet, obj);
 }

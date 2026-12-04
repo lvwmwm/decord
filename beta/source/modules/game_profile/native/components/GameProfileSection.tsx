@@ -1,16 +1,16 @@
-// Module ID: 14253
-// Function ID: 14254
+// Module ID: 14254
+// Function ID: 14255
 // Name: GameProfileSection
-// Dependencies: [19, 17, 21, 5101, 575, 14254, 5692, 5699, 1112, 7616, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 14255, 5692, 5699, 1112, 7616, 2]
 // Exports: GameProfileSectionSkeleton, default
 
-// Module 14253 (GameProfileSection)
+// Module 14254 (GameProfileSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7616 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14254 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14255 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;

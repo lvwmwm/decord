@@ -1,7 +1,7 @@
 // Module ID: 17860
 // Function ID: 17861
 // Name: HappeningNow
-// Dependencies: [32, 19, 17, 16980, 1071, 21, 7487, 5101, 575, 5361, 7386, 17861, 1257, 5662, 1503, 17862, 6437, 6438, 17869, 17870, 1655, 11853, 12, 7540, 1112, 17871, 17872, 17889, 17890, 17891, 17875, 17888, 17892, 17887, 17874, 1256, 2]
+// Dependencies: [32, 19, 17, 16980, 1071, 21, 7487, 5101, 575, 5361, 7386, 17861, 1257, 5662, 1503, 17862, 6437, 6438, 17869, 17870, 1655, 11854, 12, 7540, 1112, 17871, 17872, 17889, 17890, 17891, 17875, 17888, 17892, 17887, 17874, 1256, 2]
 
 // Module 17860 (HappeningNow)
 import _mod12 from "module_12" /* 12 */;
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11853 */;
+import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11854 */;
 import happeningNowRankingUtils from "happeningNowRankingUtils" /* 17869 */;
 import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 17871 */;
 import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 17872 */;

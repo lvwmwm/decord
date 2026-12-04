@@ -1,10 +1,10 @@
-// Module ID: 14291
-// Function ID: 14292
+// Module ID: 14292
+// Function ID: 14293
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8819, 21, 8816, 13423, 7382, 8841, 14292, 14294, 8831, 5101, 575, 5780, 14296, 14297, 8852, 1112, 2119, 4923, 14298, 5692, 2]
+// Dependencies: [19, 17, 8819, 21, 8816, 13424, 7382, 8841, 14293, 14295, 8831, 5101, 575, 5780, 14297, 14298, 8852, 1112, 2119, 4923, 14299, 5692, 2]
 // Exports: default
 
-// Module 14291 (GameProfileDetails)
+// Module 14292 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1112 */;
 import Server from "Server" /* 2119 */;
@@ -17,9 +17,9 @@ import ContentInventoryConstants from "ContentInventoryConstants" /* 8819 */;
 import RobloxNeutralIcon from "RobloxNeutralIcon" /* 8831 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 8841 */;
 import SKUUtils from "SKUUtils" /* 8852 */;
-import ScreenIcon from "ScreenIcon" /* 13423 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14292 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 14294 */;
+import ScreenIcon from "ScreenIcon" /* 13424 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14293 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 14295 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

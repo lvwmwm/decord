@@ -1,7 +1,7 @@
 // Module ID: 8694
 // Function ID: 8695
 // Name: EndEventActionSheet
-// Dependencies: [19, 17, 4956, 1071, 21, 5101, 575, 8522, 5315, 8695, 14387, 1187, 1112, 5692, 5699, 8537, 2]
+// Dependencies: [19, 17, 4956, 1071, 21, 5101, 575, 8522, 5315, 8695, 14388, 1187, 1112, 5692, 5699, 8537, 2]
 // Exports: default
 
 // Module 8694 (EndEventActionSheet)
@@ -55,7 +55,7 @@ export default function EndEventActionSheet(channel) {
     }
     let obj2 = { children: closure_6(View, obj3) };
     obj3 = { style: tmp.container, children: items };
-    const tmp7 = activeEvent(14387);
+    const tmp7 = activeEvent(14388);
     const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(channel(1112).t["4Ao8LC"]) };
     const LegacyText = tmp2(1187).LegacyText;
     intl = tmp2(1112).intl;

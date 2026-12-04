@@ -1,11 +1,11 @@
 // Module ID: 19760
 // Function ID: 19761
 // Name: ChannelSafetyWarningsManager
-// Dependencies: [4950, 5004, 11579, 11925, 19761, 7533, 2]
+// Dependencies: [4950, 5004, 11580, 11926, 19761, 7533, 2]
 
 // Module 19760 (ChannelSafetyWarningsManager)
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11579 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11925 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11580 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11926 */;
 import showTakeoverModal2 from "showTakeoverModal" /* 19761 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;

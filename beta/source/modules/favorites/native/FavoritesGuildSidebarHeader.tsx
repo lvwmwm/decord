@@ -1,7 +1,7 @@
 // Module ID: 18140
 // Function ID: 18141
 // Name: FavoritesGuildSidebarHeader
-// Dependencies: [19, 17, 17996, 21, 5101, 575, 11587, 5692, 1112, 3877, 7204, 7225, 7195, 6173, 2]
+// Dependencies: [19, 17, 17996, 21, 5101, 575, 11588, 5692, 1112, 3877, 7204, 7225, 7195, 6173, 2]
 // Exports: default
 
 // Module 18140 (FavoritesGuildSidebarHeader)
@@ -14,7 +14,7 @@ import Stack_Stack from "Stack/Stack" /* 6173 */;
 import ChatIcon2 from "ChatIcon" /* 7195 */;
 import TextIcon2 from "TextIcon" /* 7204 */;
 import VoiceNormalIcon2 from "VoiceNormalIcon" /* 7225 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 11587 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 11588 */;
 import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17996 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,17 +1,17 @@
-// Module ID: 11955
-// Function ID: 11956
+// Module ID: 11956
+// Function ID: 11957
 // Name: useAttachPinotMemberCoachmark
-// Dependencies: [19, 1071, 4947, 21, 11956, 575, 11948, 11958, 1112, 3583, 5692, 8167, 5780, 2189, 9626, 2]
+// Dependencies: [19, 1071, 4947, 21, 11957, 575, 11949, 11959, 1112, 3583, 5692, 8167, 5780, 2189, 9627, 2]
 // Exports: useAttachPinotMemberCoachmark
 
-// Module 11955 (useAttachPinotMemberCoachmark)
+// Module 11956 (useAttachPinotMemberCoachmark)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import _modDef3583 from "module_3583" /* 3583 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import ExperimentalWebIcon2 from "ExperimentalWebIcon" /* 11956 */;
-import PinotAnalytics from "PinotAnalytics" /* 11958 */;
+import ExperimentalWebIcon2 from "ExperimentalWebIcon" /* 11957 */;
+import PinotAnalytics from "PinotAnalytics" /* 11959 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

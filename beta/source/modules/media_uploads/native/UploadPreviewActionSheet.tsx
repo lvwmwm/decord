@@ -1,10 +1,10 @@
-// Module ID: 11145
-// Function ID: 11146
+// Module ID: 11146
+// Function ID: 11147
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 8175, 1071, 5330, 21, 5101, 575, 38, 8185, 1496, 1630, 5662, 5315, 8196, 11146, 1257, 5783, 8195, 11752, 11753, 5329, 5333, 6173, 5692, 1380, 8938, 11162, 6198, 6202, 11754, 11756, 1112, 7239, 11759, 10121, 7211, 11761, 5699, 5808, 2]
+// Dependencies: [32, 19, 17, 8175, 1071, 5330, 21, 5101, 575, 38, 8185, 1496, 1630, 5662, 5315, 8196, 11147, 1257, 5783, 8195, 11753, 11754, 5329, 5333, 6173, 5692, 1380, 8938, 11163, 6198, 6202, 11755, 11757, 1112, 7239, 11760, 10122, 7211, 11762, 5699, 5808, 2]
 // Exports: default
 
-// Module 11145 (UploadPreviewActionSheet)
+// Module 11146 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -12,9 +12,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
 import DraftStore from "DraftStore" /* 8175 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 8195 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10121 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11146 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11756 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10122 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11147 */;
+import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11757 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

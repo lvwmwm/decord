@@ -1,7 +1,7 @@
 // Module ID: 19656
 // Function ID: 19657
 // Name: VoicePanelDisconnectCancelButton
-// Dependencies: [32, 19, 4949, 6871, 4950, 7023, 11849, 21, 5101, 575, 11848, 7000, 1655, 1708, 10059, 6187, 8478, 10374, 7893, 6855, 10372, 19657, 9082, 19647, 1112, 2]
+// Dependencies: [32, 19, 4949, 6871, 4950, 7023, 11850, 21, 5101, 575, 11849, 7000, 1655, 1708, 10060, 6187, 8478, 10375, 7893, 6855, 10373, 19657, 9082, 19647, 1112, 2]
 // Exports: default
 
 // Module 19656 (VoicePanelDisconnectCancelButton)
@@ -12,9 +12,9 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 7000 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7893 */;
 import StreamActionCreators from "StreamActionCreators" /* 8478 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10059 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 10374 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10060 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 10375 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;

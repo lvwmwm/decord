@@ -1,10 +1,10 @@
-// Module ID: 12040
-// Function ID: 12041
+// Module ID: 12041
+// Function ID: 12042
 // Name: UserProfileEmbedCard
 // Dependencies: [5043, 1388, 6221, 4926, 6220, 6865, 8879, 2]
 // Exports: userProfileEmbedCardKey
 
-// Module 12040 (UserProfileEmbedCard)
+// Module 12041 (UserProfileEmbedCard)
 import useDisplayProfile from "useDisplayProfile" /* 6220 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;

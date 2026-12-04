@@ -1,7 +1,7 @@
 // Module ID: 19443
 // Function ID: 19444
 // Name: LaunchPadSearchResultUser
-// Dependencies: [19, 5102, 2190, 4950, 6072, 11598, 6225, 1071, 6226, 21, 5101, 575, 19057, 7905, 5707, 504, 11, 7008, 19432, 6210, 19058, 19433, 1187, 9581, 19060, 5157, 10697, 5762, 19434, 18200, 17002, 2]
+// Dependencies: [19, 5102, 2190, 4950, 6072, 11599, 6225, 1071, 6226, 21, 5101, 575, 19057, 7905, 5707, 504, 11, 7008, 19432, 6210, 19058, 19433, 1187, 9582, 19060, 5157, 10698, 5762, 19434, 18200, 17002, 2]
 
 // Module 19443 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,7 +11,7 @@ import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import ReadStateConstants from "ReadStateConstants" /* 6226 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import isStreamingDefault from "isStreaming" /* 9581 */;
+import isStreamingDefault from "isStreaming" /* 9582 */;
 import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18200 */;
 import getLayoutStylesDefault from "getLayoutStyles" /* 19057 */;
 import renderChannelWrapperDefault from "renderChannelWrapper" /* 19058 */;
@@ -24,7 +24,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import PresenceStore from "PresenceStore" /* 6072 */;
-import TypingStore from "TypingStore" /* 11598 */;
+import TypingStore from "TypingStore" /* 11599 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
@@ -147,7 +147,7 @@ function UserResult(user) {
   if (null != lastMessage) {
     if (null != channel) {
       const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(5762).ChannelListLayoutTypes.COMPACT };
-      const ChannelRowPreview = tmp6(10697).ChannelRowPreview;
+      const ChannelRowPreview = tmp6(10698).ChannelRowPreview;
       tmp14Result = tmp14(ChannelRowPreview, obj9);
     }
   }

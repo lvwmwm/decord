@@ -1,7 +1,7 @@
 // Module ID: 17004
 // Function ID: 17005
 // Name: MessagePreviewManager
-// Dependencies: [32, 5, 5907, 4954, 502, 4950, 15274, 1071, 3, 7533, 12, 4979, 572, 1286, 17005, 2]
+// Dependencies: [32, 5, 5907, 4954, 502, 4950, 15275, 1071, 3, 7533, 12, 4979, 572, 1286, 17005, 2]
 
 // Module 17004 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -14,7 +14,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15274 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15275 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

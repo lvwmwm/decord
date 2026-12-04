@@ -1,9 +1,9 @@
-// Module ID: 9977
-// Function ID: 9978
+// Module ID: 9978
+// Function ID: 9979
 // Name: QuestBarRenderDelayTracker
 // Dependencies: [1071, 5869, 5874, 6936, 1257, 7020, 2]
 
-// Module 9977 (QuestBarRenderDelayTracker)
+// Module 9978 (QuestBarRenderDelayTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;

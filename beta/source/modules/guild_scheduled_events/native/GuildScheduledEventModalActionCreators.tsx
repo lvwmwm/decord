@@ -1,7 +1,7 @@
 // Module ID: 8532
 // Function ID: 8533
 // Name: GuildScheduledEventModalActionCreators
-// Dependencies: [5, 19, 4950, 5031, 4972, 5033, 5833, 4956, 8533, 1071, 21, 6188, 38, 8534, 2121, 5315, 8573, 8670, 14391, 14399, 6106, 8537, 5783, 1112, 8667, 8542, 14400, 8652, 7596, 5782, 10487, 7877, 8672, 8529, 8525, 14401, 8250, 4926, 1496, 8661, 7601, 2]
+// Dependencies: [5, 19, 4950, 5031, 4972, 5033, 5833, 4956, 8533, 1071, 21, 6188, 38, 8534, 2121, 5315, 8573, 8670, 14392, 14400, 6106, 8537, 5783, 1112, 8667, 8542, 14401, 8652, 7596, 5782, 10488, 7877, 8672, 8529, 8525, 14402, 8250, 4926, 1496, 8661, 7601, 2]
 // Exports: closeGuildEventListActionSheet, handleGuildScheduledEventRsvp, openDeleteGuildEventActionSheet, openGuildEventListActionSheet, openShareEvent, openStartGuildEventModal, showGuildEventModeratorActionSheet, transitionToEventDetailsFromInvite, updateRsvp
 
 // Module 8532 (GuildScheduledEventModalActionCreators)
@@ -20,8 +20,8 @@ import ReportModals from "ReportModals" /* 8250 */;
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 8537 */;
 import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 8542 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 8652 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
-import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14401 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14402 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -155,7 +155,7 @@ export function openStartGuildEventModal(event, nextRecurrenceIdInEvent, onClose
   obj.hideAllActionSheets();
   const obj2 = ModalActionCreatorsDefault;
   const obj3 = { event, recurrenceId: nextRecurrenceIdInEvent, onCloseActionSheet };
-  obj2.pushLazy(asyncRequire(14391, dependencyMap.paths), obj3, closure_15);
+  obj2.pushLazy(asyncRequire(14392, dependencyMap.paths), obj3, closure_15);
 }
 export function openDeleteGuildEventActionSheet(eventId, guildId, recurrenceId) {
   react.lazy(f94066);
@@ -394,7 +394,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                           obj.hideAllActionSheets();
                           const obj2 = ModalActionCreatorsDefault;
                           const obj3 = { event, recurrenceId, onCloseActionSheet: "t" };
-                          obj2.pushLazy(asyncRequire(14391, dependencyMap.paths), obj3, closure_15);
+                          obj2.pushLazy(asyncRequire(14392, dependencyMap.paths), obj3, closure_15);
                         }
             };
             const push = items.push;

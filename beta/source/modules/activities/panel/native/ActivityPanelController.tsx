@@ -1,7 +1,7 @@
 // Module ID: 19479
 // Function ID: 19480
 // Name: ActivityPanelController
-// Dependencies: [32, 19, 2166, 8929, 10316, 4950, 4949, 2146, 5727, 21, 2162, 2147, 19478, 1655, 1708, 8968, 19480, 1630, 1496, 19469, 19481, 10072, 10257, 10329, 19482, 7255, 10260, 5286, 504, 5022, 5748, 6855, 6184, 19483, 10105, 2]
+// Dependencies: [32, 19, 2166, 8929, 10317, 4950, 4949, 2146, 5727, 21, 2162, 2147, 19478, 1655, 1708, 8968, 19480, 1630, 1496, 19469, 19481, 10073, 10258, 10330, 19482, 7255, 10261, 5286, 504, 5022, 5748, 6855, 6184, 19483, 10106, 2]
 // Exports: default
 
 // Module 19479 (ActivityPanelController)
@@ -12,13 +12,13 @@ import ChatInputUtils from "ChatInputUtils" /* 5286 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
 import transitionToChannel from "transitionToChannel" /* 6184 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10105 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10260 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10106 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10261 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import AppFreezeStore from "AppFreezeStore" /* 8929 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10316 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10317 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import FunctionUtils from "FunctionUtils" /* 2162 */;

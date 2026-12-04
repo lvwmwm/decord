@@ -1,10 +1,10 @@
-// Module ID: 11333
-// Function ID: 11334
+// Module ID: 11334
+// Function ID: 11335
 // Name: useTrackPdpClick
-// Dependencies: [19, 1071, 11273, 9473, 6381, 1257, 2]
+// Dependencies: [19, 1071, 11274, 9474, 6381, 1257, 2]
 // Exports: useTrackPdpClick
 
-// Module 11333 (useTrackPdpClick)
+// Module 11334 (useTrackPdpClick)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;

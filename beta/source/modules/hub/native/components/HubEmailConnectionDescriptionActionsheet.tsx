@@ -1,10 +1,10 @@
-// Module ID: 13833
-// Function ID: 13834
+// Module ID: 13834
+// Function ID: 13835
 // Name: HubEmailConnectionDescriptionActionsheet
 // Dependencies: [19, 17, 21, 5101, 575, 5329, 7565, 1112, 5692, 2]
 // Exports: default
 
-// Module 13833 (HubEmailConnectionDescriptionActionsheet)
+// Module 13834 (HubEmailConnectionDescriptionActionsheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;

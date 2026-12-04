@@ -1,7 +1,7 @@
 // Module ID: 17257
 // Function ID: 17258
 // Name: ViewDebugLogsSetting
-// Dependencies: [19, 17, 21, 5315, 7606, 6188, 11476, 7604, 7565, 1112, 17258, 17260, 5810, 17263, 1380, 11566, 17264, 12029, 15150, 4926, 2]
+// Dependencies: [19, 17, 21, 5315, 7606, 6188, 11477, 7604, 7565, 1112, 17258, 17260, 5810, 17263, 1380, 11567, 17264, 12030, 15151, 4926, 2]
 
 // Module 17257 (ViewDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
@@ -15,15 +15,15 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
 import ActionSheetRow from "ActionSheetRow" /* 7606 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11476 */;
-import ChannelNotificationIcon from "ChannelNotificationIcon" /* 11566 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15150 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11477 */;
+import ChannelNotificationIcon from "ChannelNotificationIcon" /* 11567 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15151 */;
 import WrenchIcon from "WrenchIcon" /* 17258 */;
 import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17260 */;
 import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17263 */;
 import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17264 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

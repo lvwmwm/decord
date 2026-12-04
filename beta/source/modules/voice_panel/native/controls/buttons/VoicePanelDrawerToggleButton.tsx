@@ -1,7 +1,7 @@
 // Module ID: 19663
 // Function ID: 19664
 // Name: VoicePanelDrawerToggleButton
-// Dependencies: [19, 21, 5101, 575, 19646, 19633, 19647, 7113, 9875, 14121, 2]
+// Dependencies: [19, 21, 5101, 575, 19646, 19633, 19647, 7113, 9876, 14122, 2]
 // Exports: default
 
 // Module 19663 (VoicePanelDrawerToggleButton)
@@ -53,9 +53,9 @@ export default function VoicePanelDrawerToggleButton(arg0) {
   const tmp6 = React3;
   const tmp9 = NativeViewDefault;
   if (isDrawerOpen) {
-    ChevronSmallUpIcon = tmp2(9875).ChevronSmallDownIcon;
+    ChevronSmallUpIcon = tmp2(9876).ChevronSmallDownIcon;
   } else {
-    ChevronSmallUpIcon = tmp2(14121).ChevronSmallUpIcon;
+    ChevronSmallUpIcon = tmp2(14122).ChevronSmallUpIcon;
   }
   items1[1] = _false(tmp9, obj3);
   return tmp6(tmp7, element);

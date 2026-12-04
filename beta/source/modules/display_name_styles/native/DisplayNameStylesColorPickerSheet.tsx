@@ -1,7 +1,7 @@
 // Module ID: 17040
 // Function ID: 17041
 // Name: DisplayNameStylesColorPickerSheet
-// Dependencies: [32, 19, 17, 17029, 1071, 21, 5101, 575, 8782, 9871, 17030, 1112, 1089, 5317, 5315, 16104, 1257, 5329, 17025, 3323, 5699, 17034, 2]
+// Dependencies: [32, 19, 17, 17029, 1071, 21, 5101, 575, 8782, 9872, 17030, 1112, 1089, 5317, 5315, 16104, 1257, 5329, 17025, 3323, 5699, 17034, 2]
 // Exports: default
 
 // Module 17040 (DisplayNameStylesColorPickerSheet)
@@ -11,7 +11,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import _modDef3323 from "module_3323" /* 3323 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import HapticUtils from "HapticUtils" /* 5317 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 9871 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 9872 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16104 */;
 import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17025 */;
 import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17029 */;

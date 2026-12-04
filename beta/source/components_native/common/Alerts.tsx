@@ -1,7 +1,7 @@
 // Module ID: 19346
 // Function ID: 19347
 // Name: Alerts
-// Dependencies: [19, 17, 5102, 15309, 15898, 12090, 21, 19347, 19348, 19352, 5101, 575, 504, 1655, 5162, 5311, 1708, 5702, 5703, 6105, 6168, 6163, 7106, 6111, 558, 19353, 2]
+// Dependencies: [19, 17, 5102, 15310, 15898, 12091, 21, 19347, 19348, 19352, 5101, 575, 504, 1655, 5162, 5311, 1708, 5702, 5703, 6105, 6168, 6163, 7106, 6111, 558, 19353, 2]
 
 // Module 19346 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -13,9 +13,9 @@ import ModalRegistryDefault from "ModalRegistry" /* 19347 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15309 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15310 */;
 import PermissionVADStore from "PermissionVADStore" /* 15898 */;
-import AlertStore from "AlertStore" /* 12090 */;
+import AlertStore from "AlertStore" /* 12091 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

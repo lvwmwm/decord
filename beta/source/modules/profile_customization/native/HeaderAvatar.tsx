@@ -1,10 +1,10 @@
-// Module ID: 9579
-// Function ID: 9580
+// Module ID: 9580
+// Function ID: 9581
 // Name: HeaderAvatar
-// Dependencies: [19, 17, 5102, 5013, 6072, 21, 5101, 575, 1187, 504, 6073, 9580, 6433, 9581, 9569, 6210, 2]
+// Dependencies: [19, 17, 5102, 5013, 6072, 21, 5101, 575, 1187, 504, 6073, 9581, 6433, 9582, 9570, 6210, 2]
 // Exports: default
 
-// Module 9579 (HeaderAvatar)
+// Module 9580 (HeaderAvatar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -84,7 +84,7 @@ export default function HeaderAvatar(animate) {
   });
   const obj4 = { pendingValue: pendingAvatarDecoration, userValue: avatarDecoration, guildValue: avatarDecoration1, guildId };
   avatarDecoration = undefined;
-  const tmp11 = id(9580);
+  const tmp11 = id(9581);
   const getProfilePreviewValue = guildId(6433).getProfilePreviewValue;
   guildId(6433);
   const tmp10 = id;
@@ -95,7 +95,7 @@ export default function HeaderAvatar(animate) {
   if (stateFromStores1 != null) {
     avatarDecoration1 = stateFromStores1.avatarDecoration;
   }
-  const obj5 = { isMobileOnline, isVROnline, size, status: tmp16, statusStyle: items4, streaming: tmp10(9581)(activities), animate: flag, avatarDecoration: tmp11Result };
+  const obj5 = { isMobileOnline, isVROnline, size, status: tmp16, statusStyle: items4, streaming: tmp10(9582)(activities), animate: flag, avatarDecoration: tmp11Result };
   tmp16 = null;
   tmp11Result = tmp11(getProfilePreviewValue(obj4));
   if (!disableStatus) {
@@ -112,7 +112,7 @@ export default function HeaderAvatar(animate) {
     const Avatar = tmp5(1187).Avatar;
     if (undefined !== pendingAvatarSrc) {
       const obj7 = { source: tmp5Result.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores) };
-      tmp5Result = guildId(9569);
+      tmp5Result = guildId(9570);
       const merged2 = Object.assign(obj5);
       obj8 = obj7;
     } else {
@@ -127,7 +127,7 @@ export default function HeaderAvatar(animate) {
     const tmp45 = View;
     if (undefined !== pendingAvatarSrc) {
       const obj10 = { source: tmp5Result2.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores) };
-      tmp5Result2 = guildId(9569);
+      tmp5Result2 = guildId(9570);
       const merged5 = Object.assign(obj5);
       obj11 = obj10;
     } else {

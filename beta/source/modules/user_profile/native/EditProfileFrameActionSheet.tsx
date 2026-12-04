@@ -1,7 +1,7 @@
 // Module ID: 16182
 // Function ID: 16183
 // Name: EditProfileFrameActionSheet
-// Dependencies: [32, 19, 17, 6387, 6376, 1071, 21, 5101, 575, 6220, 8782, 6437, 6438, 1257, 12013, 9489, 5329, 7565, 1112, 14523, 11208, 504, 16183, 14530, 6433, 6367, 16184, 14536, 14537, 14524, 11346, 5656, 2]
+// Dependencies: [32, 19, 17, 6387, 6376, 1071, 21, 5101, 575, 6220, 8782, 6437, 6438, 1257, 12014, 9490, 5329, 7565, 1112, 14524, 11209, 504, 16183, 14531, 6433, 6367, 16184, 14537, 14538, 14525, 11347, 5656, 2]
 // Exports: default
 
 // Module 16182 (EditProfileFrameActionSheet)
@@ -11,8 +11,8 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
 import ProfileFrameRecord from "ProfileFrameRecord" /* 6376 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import useShopProductItems from "useShopProductItems" /* 9489 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12013 */;
+import useShopProductItems from "useShopProductItems" /* 9490 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12014 */;
 import EditProfileFrameSection from "EditProfileFrameSection" /* 16184 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -135,7 +135,7 @@ function ProfileFrameSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(14524)(previewSkuId);
+  const tmp2 = purchase(14525)(previewSkuId);
   const product = tmp2.product;
   let c0 = product;
   purchase = tmp2.purchase;
@@ -159,7 +159,7 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(11346), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  items1 = [closure_9(purchase(11347), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
   const tmp4 = purchase(5656);

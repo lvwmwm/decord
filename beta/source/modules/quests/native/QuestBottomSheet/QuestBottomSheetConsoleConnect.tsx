@@ -1,7 +1,7 @@
 // Module ID: 16827
 // Function ID: 16828
 // Name: QuestBottomSheetConsoleConnect
-// Dependencies: [19, 17, 1071, 21, 575, 5101, 9951, 9987, 9989, 5315, 8167, 16785, 2121, 9916, 9920, 6936, 8451, 6932, 7805, 6198, 6202, 14292, 1112, 8841, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5101, 9952, 9988, 9990, 5315, 8167, 16785, 2121, 9917, 9921, 6936, 8451, 6932, 7805, 6198, 6202, 14293, 1112, 8841, 2]
 // Exports: default
 
 // Module 16827 (QuestBottomSheetConsoleConnect)
@@ -18,10 +18,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7805 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 8841 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9916 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14292 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14293 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -120,9 +120,9 @@ export default function QuestBottomSheetConsoleConnect(quest) {
     const obj2 = { questId: quest.id, initialStep: importDefault, sourceQuestContent: dependencyMap };
     obj.openLazy(asyncRequire(16785, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
-  let obj = quest(9951);
+  let obj = quest(9952);
   const xboxAndPlaystationAccounts = obj.useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj2 = quest(9987);
+  let obj2 = quest(9988);
   let closure_4 = obj2.useGetQuestImpressionId();
   const items = [quest, xboxAndPlaystationAccounts];
   let obj3 = {

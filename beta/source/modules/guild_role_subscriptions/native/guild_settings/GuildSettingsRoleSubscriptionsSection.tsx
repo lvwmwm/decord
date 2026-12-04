@@ -1,7 +1,7 @@
 // Module ID: 19993
 // Function ID: 19994
 // Name: GuildSettingsRoleSubscriptionsSection
-// Dependencies: [19, 4968, 1388, 1071, 21, 504, 6198, 1112, 6202, 5805, 11768, 19994, 17067, 7675, 2]
+// Dependencies: [19, 4968, 1388, 1071, 21, 504, 6198, 1112, 6202, 5805, 11769, 19994, 17067, 7675, 2]
 // Exports: default
 
 // Module 19993 (GuildSettingsRoleSubscriptionsSection)
@@ -12,7 +12,7 @@ import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
 import TableRowGroup2 from "TableRowGroup" /* 6198 */;
 import TableRow5 from "TableRow" /* 6202 */;
 import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7675 */;
-import TagsIcon from "TagsIcon" /* 11768 */;
+import TagsIcon from "TagsIcon" /* 11769 */;
 import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17067 */;
 import WalletIcon from "WalletIcon" /* 19994 */;
 import react from "react" /* 19 */;

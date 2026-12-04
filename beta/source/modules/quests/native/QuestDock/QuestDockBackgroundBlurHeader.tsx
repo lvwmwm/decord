@@ -1,7 +1,7 @@
 // Module ID: 16859
 // Function ID: 16860
 // Name: QuestDockBackgroundBlurHeader
-// Dependencies: [32, 19, 17, 6929, 16753, 21, 5101, 575, 5702, 16754, 1360, 5665, 16845, 1655, 6210, 5692, 1112, 9520, 16860, 16825, 16862, 7803, 2]
+// Dependencies: [32, 19, 17, 6929, 16753, 21, 5101, 575, 5702, 16754, 1360, 5665, 16845, 1655, 6210, 5692, 1112, 9521, 16860, 16825, 16862, 7803, 2]
 
 // Module 16859 (QuestDockBackgroundBlurHeader)
 import nativeDefault from "native" /* 575 */;
@@ -445,7 +445,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
     intl2 = tmp(1112).intl;
     items17 = [closure_12(Text2, obj4), ];
     const obj5 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, style: tmp72.actionDisclosuresIcon };
-    const CircleQuestionIcon = tmp(9520).CircleQuestionIcon;
+    const CircleQuestionIcon = tmp(9521).CircleQuestionIcon;
     items17[1] = closure_12(CircleQuestionIcon, obj5);
     tmp73Result = tmp73(PressableOpacity, obj2);
     tmp76 = tmp73;

@@ -1,13 +1,13 @@
 // Module ID: 19664
 // Function ID: 19665
 // Name: VoicePanelRaiseHandButton
-// Dependencies: [19, 4950, 21, 19646, 10393, 10399, 10401, 19647, 1112, 11848, 504, 2]
+// Dependencies: [19, 4950, 21, 19646, 10394, 10400, 10402, 19647, 1112, 11849, 504, 2]
 // Exports: default
 
 // Module 19664 (VoicePanelRaiseHandButton)
 import Fragment from "Fragment" /* 21 */;
-import useRaiseHandControlDefault from "useRaiseHandControl" /* 10393 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import useRaiseHandControlDefault from "useRaiseHandControl" /* 10394 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import VoicePanelStyles from "VoicePanelStyles" /* 19646 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -29,9 +29,9 @@ function RaiseHandButtonInner(arg0) {
   const tmp5 = useRaiseHandControlDefault(channel);
   ({ hasRequestedToSpeak, disabled, handlePress } = tmp5);
   if (tmp5.shouldAgeVerifyToSpeak) {
-    let HandRequestSpeakIcon = tmp(10399).HandRequestDenyIcon;
+    let HandRequestSpeakIcon = tmp(10400).HandRequestDenyIcon;
   } else {
-    HandRequestSpeakIcon = tmp(10401).HandRequestSpeakIcon;
+    HandRequestSpeakIcon = tmp(10402).HandRequestSpeakIcon;
   }
   let color = voicePanelButtonStyles.iconFill.color;
   if (disabled) {

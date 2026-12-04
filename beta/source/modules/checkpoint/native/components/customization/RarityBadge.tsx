@@ -1,10 +1,10 @@
-// Module ID: 12989
-// Function ID: 12990
+// Module ID: 12990
+// Function ID: 12991
 // Name: RarityBadge
-// Dependencies: [32, 19, 17, 6454, 21, 5101, 575, 6455, 8004, 6823, 5692, 1112, 9695, 2]
+// Dependencies: [32, 19, 17, 6454, 21, 5101, 575, 6455, 8004, 6823, 5692, 1112, 9696, 2]
 // Exports: default
 
-// Module 12989 (RarityBadge)
+// Module 12990 (RarityBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6455 */;
@@ -104,7 +104,7 @@ export default function RarityBadge(rarity) {
   const tmp13 = metroImportAll;
   if (tmp13Result) {
     const obj6 = { size: "xxs", color: nativeDefault.colors.BLACK };
-    const NitroWheelIcon = tmp3(9695).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(9696).NitroWheelIcon;
     tmp13Result = tmp13(NitroWheelIcon, obj6);
   }
   items2[1] = tmp13Result;

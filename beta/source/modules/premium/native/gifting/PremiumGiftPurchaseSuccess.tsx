@@ -1,10 +1,10 @@
-// Module ID: 11747
-// Function ID: 11748
+// Module ID: 11748
+// Function ID: 11749
 // Name: PremiumGiftPurchaseSuccess
-// Dependencies: [19, 17, 6418, 1390, 1071, 21, 5101, 575, 11201, 1502, 5848, 11173, 8749, 5699, 1112, 2175, 7596, 5782, 11377, 5692, 8548, 5802, 2]
+// Dependencies: [19, 17, 6418, 1390, 1071, 21, 5101, 575, 11202, 1502, 5848, 11174, 8749, 5699, 1112, 2175, 7596, 5782, 11378, 5692, 8548, 5802, 2]
 // Exports: PremiumGiftSuccessActions, default
 
-// Module 11747 (PremiumGiftPurchaseSuccess)
+// Module 11748 (PremiumGiftPurchaseSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import ToastUtils from "ToastUtils" /* 5782 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5848 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import showShareActionSheet from "showShareActionSheet" /* 8749 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 11173 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 11174 */;
 import react from "react" /* 19 */;
 import SKUStore from "SKUStore" /* 6418 */;
 import Fragment from "Fragment" /* 21 */;
@@ -58,7 +58,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   let subscriptionPlanId;
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   let tmp = closure_11();
-  let obj = giftCodeRecord(11201);
+  let obj = giftCodeRecord(11202);
   const nativeGiftContext = obj.useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
   let obj2 = giftCodeRecord(5848);
@@ -78,7 +78,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   const obj5 = giftCodeURL(2175);
   const intervalType = obj5.getInterval(subscriptionPlanId).intervalType;
   const YEAR = SubscriptionIntervalTypes.YEAR;
-  let obj3 = { children: closure_8(giftCodeURL(11377), { giftStyle }) };
+  let obj3 = { children: closure_8(giftCodeURL(11378), { giftStyle }) };
   const callback = react.useCallback(() => {
     const value = SKUStore.get(giftCodeRecord.skuId);
     const tmp = giftCodeRecord;

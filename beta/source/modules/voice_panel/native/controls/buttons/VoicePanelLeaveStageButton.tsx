@@ -1,7 +1,7 @@
 // Module ID: 19667
 // Function ID: 19668
 // Name: VoicePanelLeaveStageButton
-// Dependencies: [19, 4950, 21, 11848, 504, 19646, 19647, 7897, 1112, 10376, 2]
+// Dependencies: [19, 4950, 21, 11849, 504, 19646, 19647, 7897, 1112, 10377, 2]
 // Exports: default
 
 // Module 19667 (VoicePanelLeaveStageButton)
@@ -19,7 +19,7 @@ export default function LeaveStageButton(arg0) {
   let wrapperSpecs;
   let stateFromStores;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = react.useContext(stateFromStores(11848)).channelId;
+  const channelId = react.useContext(stateFromStores(11849)).channelId;
   let obj = channelId(504);
   const items = [ChannelStore];
   const items1 = [channelId];

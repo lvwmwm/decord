@@ -1,7 +1,7 @@
 // Module ID: 19747
 // Function ID: 19748
 // Name: AudioSettingsManager
-// Dependencies: [32, 5910, 6981, 502, 2133, 5913, 6061, 11, 1196, 510, 4931, 6060, 12, 15625, 10570, 7533, 2]
+// Dependencies: [32, 5910, 6981, 502, 2133, 5913, 6061, 11, 1196, 510, 4931, 6060, 12, 15625, 10571, 7533, 2]
 
 // Module 19747 (AudioSettingsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -10,7 +10,7 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import Constants from "Constants" /* 5913 */;
 import AudioSettingsUtils from "AudioSettingsUtils" /* 6060 */;
 import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 6061 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10570 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10571 */;
 import AudioSettingsPending from "AudioSettingsPending" /* 15625 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GameConsoleStore from "GameConsoleStore" /* 5910 */;

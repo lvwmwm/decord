@@ -1,7 +1,7 @@
 // Module ID: 16866
 // Function ID: 16867
 // Name: QuestDockInsetHeaderBody
-// Dependencies: [19, 17, 16753, 21, 575, 5101, 13902, 13901, 16750, 1630, 16828, 16825, 5692, 5699, 1187, 2]
+// Dependencies: [19, 17, 16753, 21, 575, 5101, 13903, 13902, 16750, 1630, 16828, 16825, 5692, 5699, 1187, 2]
 // Exports: QuestDockBodyQuestRewardTile, QuestDockBodyRewardTile
 
 // Module 16866 (QuestDockInsetHeaderBody)
@@ -9,8 +9,8 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 13901 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13902 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 13902 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13903 */;
 import QuestDockHooks from "QuestDockHooks" /* 16750 */;
 import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16825 */;
 import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16828 */;

@@ -1,16 +1,16 @@
 // Module ID: 18445
 // Function ID: 18446
 // Name: useNotificationPermissionPrompt
-// Dependencies: [19, 4943, 5907, 4944, 13448, 504, 4946, 13456, 18446, 18448, 2]
+// Dependencies: [19, 4943, 5907, 4944, 13449, 504, 4946, 13457, 18446, 18448, 2]
 // Exports: default
 
 // Module 18445 (useNotificationPermissionPrompt)
-import NotificationUtilsDefault from "NotificationUtils" /* 13456 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13457 */;
 import react from "react" /* 19 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 4943 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 4944 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13448 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13449 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/native/useNotificationPermissionPrompt.tsx");

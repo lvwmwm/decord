@@ -1,11 +1,11 @@
 // Module ID: 19194
 // Function ID: 19195
 // Name: YouSettingsCoachmark
-// Dependencies: [19195, 19200, 9626, 2]
+// Dependencies: [19195, 19200, 9627, 2]
 // Exports: default, useYouSettingsCoachmark
 
 // Module 19194 (YouSettingsCoachmark)
-import useCoachmark from "useCoachmark" /* 9626 */;
+import useCoachmark from "useCoachmark" /* 9627 */;
 import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 19195 */;
 import useReferralProgramCoachmark from "useReferralProgramCoachmark" /* 19200 */;
 import size from "module_2" /* 2 */;

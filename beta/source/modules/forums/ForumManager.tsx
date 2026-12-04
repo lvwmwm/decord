@@ -1,11 +1,11 @@
 // Module ID: 19812
 // Function ID: 19813
 // Name: ForumManager
-// Dependencies: [4950, 4957, 7533, 11772, 2]
+// Dependencies: [4950, 4957, 7533, 11773, 2]
 
 // Module 19812 (ForumManager)
 import ChannelConstants from "ChannelConstants" /* 4957 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11772 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11773 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;

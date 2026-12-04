@@ -1,7 +1,7 @@
 // Module ID: 15940
 // Function ID: 15941
 // Name: definitions
-// Dependencies: [1082, 10250, 7826, 10276, 1092, 5745, 2174, 5839, 2147, 15941, 15937, 15942, 5835, 6073, 11434, 15943, 2]
+// Dependencies: [1082, 10251, 7826, 10277, 1092, 5745, 2174, 5839, 2147, 15941, 15937, 15942, 5835, 6073, 11435, 15943, 2]
 
 // Module 15940 (definitions)
 import Constants2 from "Constants" /* 1082 */;
@@ -13,13 +13,13 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5835 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
 import ActivityTypes from "ActivityTypes" /* 6073 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7826 */;
-import ActivityPlatform from "ActivityPlatform" /* 10276 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 11434 */;
+import ActivityPlatform from "ActivityPlatform" /* 10277 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 11435 */;
 import ThermalStates from "ThermalStates" /* 15937 */;
 import SKUTypes from "SKUTypes" /* 15941 */;
 import discord_common_helpers from "discord_common/helpers" /* 15942 */;
 import contextMenuIcons from "contextMenuIcons" /* 15943 */;
-import Constants from "Constants" /* 10250 */;
+import Constants from "Constants" /* 10251 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;

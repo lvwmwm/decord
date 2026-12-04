@@ -1,7 +1,7 @@
 // Module ID: 18483
 // Function ID: 18484
 // Name: GuildFeedBanner
-// Dependencies: [19, 17, 15451, 4972, 18484, 1071, 21, 5101, 575, 1655, 1496, 5310, 15452, 1380, 1414, 7114, 504, 7367, 12051, 5788, 5108, 18485, 18486, 5311, 5314, 7110, 5692, 1187, 6210, 5783, 1112, 11956, 8794, 2]
+// Dependencies: [19, 17, 15451, 4972, 18484, 1071, 21, 5101, 575, 1655, 1496, 5310, 15452, 1380, 1414, 7114, 504, 7367, 12052, 5788, 5108, 18485, 18486, 5311, 5314, 7110, 5692, 1187, 6210, 5783, 1112, 11957, 8794, 2]
 
 // Module 18483 (GuildFeedBanner)
 import react_native from "react-native" /* 17 */;
@@ -132,7 +132,7 @@ function GuildFeedBanner(guild) {
   size = tmp8(1496)();
   width = size.width;
   height = size.height;
-  const tmp2Result5 = tmp2(12051);
+  const tmp2Result5 = tmp2(12052);
   drawerWidth = tmp2Result5.useDrawerWidth();
   const items6 = [width, height, tmp14, drawerWidth];
   let obj4 = { style: tmp.container, children: items8 };

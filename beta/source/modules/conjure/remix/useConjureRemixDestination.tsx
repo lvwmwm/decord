@@ -1,10 +1,10 @@
-// Module ID: 11510
-// Function ID: 11511
+// Module ID: 11511
+// Function ID: 11512
 // Name: useConjureRemixDestination
-// Dependencies: [32, 19, 4972, 5033, 6222, 504, 1452, 7660, 11511, 2]
+// Dependencies: [32, 19, 4972, 5033, 6222, 504, 1452, 7660, 11512, 2]
 // Exports: default
 
-// Module 11510 (useConjureRemixDestination)
+// Module 11511 (useConjureRemixDestination)
 import ConjureUtils from "ConjureUtils" /* 7660 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -90,7 +90,7 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
   if (id == null) {
     tmp13 = tmp10;
   }
-  tmp4Result = tmp4(11511);
+  tmp4Result = tmp4(11512);
   return obj;
 };
 export const CONJURE_REMIX_LIBRARY = "library";

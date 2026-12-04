@@ -1,10 +1,10 @@
-// Module ID: 15109
-// Function ID: 15110
+// Module ID: 15110
+// Function ID: 15111
 // Name: useUserProfileConnections
 // Dependencies: [19, 6221, 8335, 504, 6236, 2]
 // Exports: default
 
-// Module 15109 (useUserProfileConnections)
+// Module 15110 (useUserProfileConnections)
 import react from "react" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 6221 */;
 import size from "module_2" /* 2 */;

@@ -1,17 +1,17 @@
-// Module ID: 9607
-// Function ID: 9608
+// Module ID: 9608
+// Function ID: 9609
 // Name: DoubleTapToReactUtils
-// Dependencies: [19, 4942, 6941, 9608, 4947, 1391, 21, 5047, 4926, 9609, 5045, 5317, 9149, 9611, 5051, 9612, 2121, 6106, 5133, 4934, 2]
+// Dependencies: [19, 4942, 6941, 9609, 4947, 1391, 21, 5047, 4926, 9610, 5045, 5317, 9149, 9612, 5051, 9613, 2121, 6106, 5133, 4934, 2]
 // Exports: areEmojisEqual, disambiguatedEmojiFromSettingsValue, getFallbackDoubleTapDisambiguatedEmoji, handleAddDefaultDoubleTapReaction, reactionEmojiFromSettingsValue
 
-// Module 9607 (DoubleTapToReactUtils)
+// Module 9608 (DoubleTapToReactUtils)
 import Fragment from "Fragment" /* 21 */;
 import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4942 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import ReactionUtils from "ReactionUtils" /* 5045 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
-import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 9608 */;
+import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 9609 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6941 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
@@ -105,7 +105,7 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
     disableDoubleTap = setting.disableDoubleTap;
   }
   if (true !== disableDoubleTap) {
-    const tmpResult = tmp(9609);
+    const tmpResult = tmp(9610);
     if (tmpResult.canReactToMessage(message, channel)) {
       let flag;
       let tmp8;
@@ -217,7 +217,7 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
               tmpResult12.openAlert(NITRO_UPSELL_ALERT_KEY, <lazyResult emojiName={customEmojiById.name} />);
             } else if (null != emojiUnavailableReason) {
               const obj13 = { emojiName: customEmojiById.name, reason: emojiUnavailableReason };
-              const tmpResult13 = tmp(9611);
+              const tmpResult13 = tmp(9612);
               const result3 = tmpResult13.showDoubleTapErrorToast(obj13);
             }
           }
@@ -237,8 +237,8 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
           }
         } else if (!flag) {
           let emojiName1;
-          const showDoubleTapErrorToast = tmp(9611).showDoubleTapErrorToast;
-          tmp(9611);
+          const showDoubleTapErrorToast = tmp(9612).showDoubleTapErrorToast;
+          tmp(9612);
           if (setting != null) {
             emojiName1 = setting.emojiName;
           }

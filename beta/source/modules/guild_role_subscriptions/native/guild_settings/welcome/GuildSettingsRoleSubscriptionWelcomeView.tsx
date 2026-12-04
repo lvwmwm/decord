@@ -1,7 +1,7 @@
 // Module ID: 20272
 // Function ID: 20273
 // Name: GuildSettingsRoleSubscriptionWelcomeView
-// Dependencies: [32, 19, 17, 16889, 1071, 20273, 21, 5101, 575, 13242, 1112, 20274, 5692, 20275, 1502, 5315, 20277, 2121, 20277, 8146, 5699, 1187, 7336, 20283, 20296, 20321, 20324, 20329, 20330, 1503, 6174, 1265, 5655, 20271, 5782, 7538, 20331, 2]
+// Dependencies: [32, 19, 17, 16889, 1071, 20273, 21, 5101, 575, 13243, 1112, 20274, 5692, 20275, 1502, 5315, 20277, 2121, 20277, 8146, 5699, 1187, 7336, 20283, 20296, 20321, 20324, 20329, 20330, 1503, 6174, 1265, 5655, 20271, 5782, 7538, 20331, 2]
 // Exports: default
 
 // Module 20272 (GuildSettingsRoleSubscriptionWelcomeView)
@@ -12,7 +12,7 @@ import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import NavigatorConstants from "NavigatorConstants" /* 5655 */;
 import Text_Text from "Text/Text" /* 5692 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13242 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13243 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16889 */;
 import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20273 */;
 import WarningNoticeDefault from "WarningNotice" /* 20274 */;

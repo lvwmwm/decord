@@ -1,19 +1,19 @@
 // Module ID: 19573
 // Function ID: 19574
 // Name: VoicePanelVideoRenderer
-// Dependencies: [32, 19, 17, 11849, 11847, 19467, 11850, 21, 1655, 10210, 5101, 11848, 5702, 9854, 1708, 5317, 5361, 6026, 11858, 10205, 10203, 19531, 11853, 19464, 6010, 5665, 575, 5311, 10207, 2]
+// Dependencies: [32, 19, 17, 11850, 11848, 19467, 11851, 21, 1655, 10211, 5101, 11849, 5702, 9855, 1708, 5317, 5361, 6026, 11859, 10206, 10204, 19531, 11854, 19464, 6010, 5665, 575, 5311, 10208, 2]
 
 // Module 19573 (VoicePanelVideoRenderer)
 import react_native from "react-native" /* 17 */;
-import DCDVideoRendererDefault from "DCDVideoRenderer" /* 10210 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11850 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11853 */;
+import DCDVideoRendererDefault from "DCDVideoRenderer" /* 10211 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
 import VideoActionCreators from "VideoActionCreators" /* 19464 */;
 import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19467 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1655 from "module_1655" /* 1655 */;
 import createStyles from "createStyles" /* 5101 */;

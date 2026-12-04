@@ -1,21 +1,21 @@
-// Module ID: 14623
-// Function ID: 14624
+// Module ID: 14624
+// Function ID: 14625
 // Name: UserProfileWidgetsBoard
-// Dependencies: [19, 17, 6195, 6230, 21, 5101, 575, 14624, 6439, 8002, 11327, 1112, 14629, 14641, 14636, 14642, 6167, 14644, 14665, 14666, 6228, 14667, 14649, 14669, 14651, 14670, 14673, 6232, 14674, 14742, 2]
+// Dependencies: [19, 17, 6195, 6230, 21, 5101, 575, 14625, 6439, 8002, 11328, 1112, 14630, 14642, 14637, 14643, 6167, 14645, 14666, 14667, 6228, 14668, 14650, 14670, 14652, 14671, 14674, 6232, 14675, 14743, 2]
 // Exports: default
 
-// Module 14623 (UserProfileWidgetsBoard)
+// Module 14624 (UserProfileWidgetsBoard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 6167 */;
 import Constants from "Constants" /* 6195 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6232 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14624 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14629 */;
-import WidgetUtils from "WidgetUtils" /* 14636 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14649 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14651 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14674 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14625 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14630 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14650 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14652 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14675 */;
 import react from "react" /* 19 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6230 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,7 +52,7 @@ function AddGameButton(ref) {
   };
   const IconButton = ref(8002).IconButton;
   obj2 = { size: "sm", color: widgetType(575).colors.ICON_DEFAULT };
-  PlusSmallIcon = ref(11327).PlusSmallIcon;
+  PlusSmallIcon = ref(11328).PlusSmallIcon;
   intl = ref(1112).intl;
   return closure_8(IconButton, obj);
 }

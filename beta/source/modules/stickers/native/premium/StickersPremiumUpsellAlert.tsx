@@ -1,19 +1,19 @@
-// Module ID: 10912
-// Function ID: 10913
+// Module ID: 10913
+// Function ID: 10914
 // Name: StickersPremiumUpsellAlert
-// Dependencies: [19, 17, 9162, 1071, 1390, 21, 10913, 1112, 575, 10914, 10915, 5101, 1187, 5692, 9169, 9755, 1496, 6437, 6176, 1257, 9159, 6210, 7810, 5788, 10916, 2]
+// Dependencies: [19, 17, 9162, 1071, 1390, 21, 10914, 1112, 575, 10915, 10916, 5101, 1187, 5692, 9169, 9756, 1496, 6437, 6176, 1257, 9159, 6210, 7810, 5788, 10917, 2]
 // Exports: default
 
-// Module 10912 (StickersPremiumUpsellAlert)
+// Module 10913 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10913 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10914 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10915 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10914 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10915 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10916 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import IAPStore from "IAPStore" /* 9162 */;
@@ -119,7 +119,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const products = obj.loadProducts();
     }
   }, []);
-  const tmp5 = analyticsLocations(9755)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(9756)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
@@ -169,7 +169,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
     },
     children: items2
   };
-  const obj6 = { source: analyticsLocations(10916), style: tmp.imageHeader };
+  const obj6 = { source: analyticsLocations(10917), style: tmp.imageHeader };
   const tmp3Result2 = analyticsLocations(5788);
   items2 = [closure_13(tmp3Result2, obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: format(TBsJfQ, { monthlyPrice: priceString }) };

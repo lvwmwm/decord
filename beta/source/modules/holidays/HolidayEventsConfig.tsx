@@ -1,12 +1,12 @@
 // Module ID: 19825
 // Function ID: 19826
 // Name: HolidayEventsConfig
-// Dependencies: [10359, 19826, 1112, 4934, 2]
+// Dependencies: [10360, 19826, 1112, 4934, 2]
 
 // Module 19825 (HolidayEventsConfig)
 import intl from "intl" /* 1112 */;
 import dismissible_content from "dismissible_content" /* 4934 */;
-import Constants from "Constants" /* 10359 */;
+import Constants from "Constants" /* 10360 */;
 import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 19826 */;
 import size from "module_2" /* 2 */;
 

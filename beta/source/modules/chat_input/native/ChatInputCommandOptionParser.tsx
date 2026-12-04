@@ -1,10 +1,10 @@
-// Module ID: 12499
-// Function ID: 12500
+// Module ID: 12500
+// Function ID: 12501
 // Name: ChatInputCommandOptionParser
-// Dependencies: [32, 17, 5102, 6941, 5007, 5033, 1071, 7132, 1391, 12500, 5051, 12501, 2153, 2154, 8117, 7149, 10848, 4926, 575, 5717, 2]
+// Dependencies: [32, 17, 5102, 6941, 5007, 5033, 1071, 7132, 1391, 12501, 5051, 12502, 2153, 2154, 8117, 7149, 10849, 4926, 575, 5717, 2]
 // Exports: formatTimestampPillText, getChannelHighlightNodes, getCommandOptionValueEnd, getEmojiHighlightNodes, getGameHighlightNodes, getGameMentionInputNodes, getMatchedOptionsWithValue, getRoleHighlightNodes, getSilentHighlightNodes, getTextBeforeFirstOption, getTimestampHighlightNodes, getTimestampMentionInputNodes, getUsernameHighlightNodes, serializeComposerGameMentions, serializeComposerTimestampMentions, uniqueTimestampPillText
 
-// Module 12499 (ChatInputCommandOptionParser)
+// Module 12500 (ChatInputCommandOptionParser)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
@@ -12,8 +12,8 @@ import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2153 */;
 import StringUtils from "StringUtils" /* 2154 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
 import useChannelName from "useChannelName" /* 5717 */;
-import ChatInputParser from "ChatInputParser" /* 12500 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12501 */;
+import ChatInputParser from "ChatInputParser" /* 12501 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12502 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import EmojiStore from "EmojiStore" /* 6941 */;

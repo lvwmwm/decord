@@ -1,7 +1,7 @@
 // Module ID: 17262
 // Function ID: 17263
 // Name: ShareLogsButton
-// Dependencies: [19, 21, 6210, 1112, 8749, 7, 12938, 2]
+// Dependencies: [19, 21, 6210, 1112, 8749, 7, 12939, 2]
 
 // Module 17262 (ShareLogsButton)
 import LogAggregator from "LogAggregator" /* 7 */;

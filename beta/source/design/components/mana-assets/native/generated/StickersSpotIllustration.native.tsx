@@ -1,26 +1,26 @@
-// Module ID: 9660
-// Function ID: 9661
+// Module ID: 9661
+// Function ID: 9662
 // Name: StickersSpotIllustration
-// Dependencies: [19, 21, 9661, 9662, 9663, 7319, 5788, 2]
+// Dependencies: [19, 21, 9662, 9663, 9664, 7319, 5788, 2]
 // Exports: StickersSpotIllustration
 
-// Module 9660 (StickersSpotIllustration)
+// Module 9661 (StickersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7319 */;
-import _modDef9661 from "module_9661" /* 9661 */;
 import _modDef9662 from "module_9662" /* 9662 */;
 import _modDef9663 from "module_9663" /* 9663 */;
+import _modDef9664 from "module_9664" /* 9664 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9661 };
+let obj2 = { uri: _modDef9662 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9662 };
+let obj3 = { uri: _modDef9663 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9663 };
-({ uri: _modDef9663 });
+obj[3] = { uri: _modDef9664 };
+({ uri: _modDef9664 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StickersSpotIllustration.native.tsx");
 

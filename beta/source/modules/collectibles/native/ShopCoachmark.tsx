@@ -1,7 +1,7 @@
 // Module ID: 19202
 // Function ID: 19203
 // Name: ShopCoachmark
-// Dependencies: [19, 4947, 21, 5101, 1187, 575, 1112, 9626, 2]
+// Dependencies: [19, 4947, 21, 5101, 1187, 575, 1112, 9627, 2]
 // Exports: default
 
 // Module 19202 (ShopCoachmark)

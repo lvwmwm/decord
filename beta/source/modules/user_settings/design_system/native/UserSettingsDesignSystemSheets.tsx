@@ -1,7 +1,7 @@
 // Module ID: 17533
 // Function ID: 17534
 // Name: UserSettingsDesignSystemSheets
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 7604, 7565, 8566, 7605, 6173, 7332, 7606, 5315, 5699, 1112, 10806, 17534, 6203, 5692, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5101, 7604, 7565, 8566, 7605, 6173, 7332, 7606, 5315, 5699, 1112, 10807, 17534, 6203, 5692, 2]
 // Exports: default
 
 // Module 17533 (UserSettingsDesignSystemSheets)
@@ -17,7 +17,7 @@ import TextInput_TextInput from "TextInput/TextInput" /* 7332 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
 import ActionSheetRow from "ActionSheetRow" /* 7606 */;
-import PromoSheet2 from "PromoSheet" /* 10806 */;
+import PromoSheet2 from "PromoSheet" /* 10807 */;
 import _modDef17534 from "module_17534" /* 17534 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

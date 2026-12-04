@@ -1,7 +1,7 @@
 // Module ID: 17028
 // Function ID: 17029
 // Name: DisplayNameStylesGummyColorPickerSheet
-// Dependencies: [32, 19, 17, 1397, 17029, 1071, 21, 1396, 5101, 575, 9870, 1399, 17030, 558, 5317, 17031, 1257, 5315, 5329, 17025, 5699, 1112, 17034, 16154, 2]
+// Dependencies: [32, 19, 17, 1397, 17029, 1071, 21, 1396, 5101, 575, 9871, 1399, 17030, 558, 5317, 17031, 1257, 5315, 5329, 17025, 5699, 1112, 17034, 16154, 2]
 // Exports: default
 
 // Module 17028 (DisplayNameStylesGummyColorPickerSheet)
@@ -13,7 +13,7 @@ import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import HapticUtils from "HapticUtils" /* 5317 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9870 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9871 */;
 import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17029 */;
 import showGummyCustomColorSheetDefault from "showGummyCustomColorSheet" /* 17031 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

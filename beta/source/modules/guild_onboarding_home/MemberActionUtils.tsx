@@ -1,10 +1,10 @@
-// Module ID: 13302
-// Function ID: 13303
+// Module ID: 13303
+// Function ID: 13304
 // Name: MemberActionUtils
 // Dependencies: [5013, 7639, 8232, 5019, 7641, 563, 1406, 2]
 // Exports: useAllActionsCompleted, useMemberActionsForChannel, useNextMemberAction
 
-// Module 13302 (MemberActionUtils)
+// Module 13303 (MemberActionUtils)
 import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
 import useIsNewMemberDefault from "useIsNewMember" /* 7641 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;

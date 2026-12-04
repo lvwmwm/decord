@@ -1,10 +1,10 @@
-// Module ID: 13030
-// Function ID: 13031
+// Module ID: 13031
+// Function ID: 13032
 // Name: TypingIndicator
-// Dependencies: [19, 17, 9148, 5695, 6942, 8409, 11598, 1388, 1071, 21, 12522, 504, 5101, 575, 13031, 12525, 13032, 6865, 1257, 6437, 6438, 13033, 13034, 1655, 5665, 5162, 5702, 5703, 13044, 1187, 5692, 13048, 2]
+// Dependencies: [19, 17, 9148, 5695, 6942, 8409, 11599, 1388, 1071, 21, 12523, 504, 5101, 575, 13032, 12526, 13033, 6865, 1257, 6437, 6438, 13034, 13035, 1655, 5665, 5162, 5702, 5703, 13045, 1187, 5692, 13049, 2]
 // Exports: hasTypingIndicatorContent, useTypingUserIdsForDisplay
 
-// Module 13030 (TypingIndicator)
+// Module 13031 (TypingIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,13 +13,13 @@ import native from "native" /* 5162 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
 import SlowmodeStore from "SlowmodeStore" /* 8409 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9148 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13032 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13033 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13034 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13033 */;
+import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13034 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13035 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5695 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6942 */;
-import TypingStore from "TypingStore" /* 11598 */;
+import TypingStore from "TypingStore" /* 11599 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

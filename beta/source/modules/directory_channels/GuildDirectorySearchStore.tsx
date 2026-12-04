@@ -1,12 +1,12 @@
-// Module ID: 13317
-// Function ID: 13318
+// Module ID: 13318
+// Function ID: 13319
 // Name: GuildDirectorySearchStore
-// Dependencies: [13318, 504, 572, 2]
+// Dependencies: [13319, 504, 572, 2]
 
-// Module 13317 (GuildDirectorySearchStore)
+// Module 13318 (GuildDirectorySearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13318 */;
+import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13319 */;
 import size from "module_2" /* 2 */;
 
 let results;
@@ -74,7 +74,7 @@ let obj = {
     const obj3 = { results: obj4.orderByTotalMemberCount(items), lastSearchedAt: Date.now() };
     obj2[query] = obj3;
     closure_4[channelId] = obj2;
-    obj4 = items(13318);
+    obj4 = items(13319);
   },
   GUILD_DIRECTORY_SEARCH_FAILURE: function handleSearchFailure(channelId) {
     channelId = channelId.channelId;

@@ -1,7 +1,7 @@
 // Module ID: 18584
 // Function ID: 18585
 // Name: useConjureAppSettingsForm
-// Dependencies: [5, 32, 19, 17, 5031, 4972, 5043, 1388, 7768, 21, 5101, 575, 504, 18585, 14818, 18587, 18588, 1112, 4284, 18589, 14817, 18590, 5784, 6198, 18591, 7239, 7309, 7311, 18603, 18607, 7498, 7332, 18608, 5692, 5699, 18609, 7660, 6202, 6216, 5717, 5315, 11830, 18586, 18610, 2]
+// Dependencies: [5, 32, 19, 17, 5031, 4972, 5043, 1388, 7768, 21, 5101, 575, 504, 18585, 14819, 18587, 18588, 1112, 4284, 18589, 14818, 18590, 5784, 6198, 18591, 7239, 7309, 7311, 18603, 18607, 7498, 7332, 18608, 5692, 5699, 18609, 7660, 6202, 6216, 5717, 5315, 11831, 18586, 18610, 2]
 // Exports: default
 
 // Module 18584 (useConjureAppSettingsForm)
@@ -10,8 +10,8 @@ import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11830 */;
-import conjureSettingValues from "conjureSettingValues" /* 14818 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11831 */;
+import conjureSettingValues from "conjureSettingValues" /* 14819 */;
 import conjureSetupForm from "conjureSetupForm" /* 18589 */;
 import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18610 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

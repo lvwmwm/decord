@@ -1,10 +1,10 @@
-// Module ID: 11596
-// Function ID: 11597
+// Module ID: 11597
+// Function ID: 11598
 // Name: TabsExperiment
 // Dependencies: [1452, 1360, 2]
 // Exports: getTabsExperimentEnabled, useTabsExperimentEnabled
 
-// Module 11596 (TabsExperiment)
+// Module 11597 (TabsExperiment)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;

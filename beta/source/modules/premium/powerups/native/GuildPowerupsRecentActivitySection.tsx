@@ -1,10 +1,10 @@
-// Module ID: 13636
-// Function ID: 13637
+// Module ID: 13637
+// Function ID: 13638
 // Name: GuildPowerupsRecentActivitySection
-// Dependencies: [17, 5102, 21, 5101, 575, 13637, 4923, 504, 9137, 9423, 13639, 13641, 1187, 5692, 13643, 1112, 2]
+// Dependencies: [17, 5102, 21, 5101, 575, 13638, 4923, 504, 9137, 9423, 13640, 13642, 1187, 5692, 13644, 1112, 2]
 // Exports: default
 
-// Module 13636 (GuildPowerupsRecentActivitySection)
+// Module 13637 (GuildPowerupsRecentActivitySection)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import intl2 from "intl" /* 1112 */;
 import DateUtils from "DateUtils" /* 4923 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9137 */;
-import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13637 */;
-import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13643 */;
+import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13638 */;
+import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13644 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -60,9 +60,9 @@ function GuildPowerupsRecentActivityRow(row) {
     if ("gave" === phase) {
       BoostGemSlashIcon = tmp2(9423).BoostGemIcon;
     } else if ("expiring" === phase) {
-      BoostGemSlashIcon = tmp2(13639).BoostTier1Icon;
+      BoostGemSlashIcon = tmp2(13640).BoostTier1Icon;
     } else {
-      BoostGemSlashIcon = tmp2(13641).BoostGemSlashIcon;
+      BoostGemSlashIcon = tmp2(13642).BoostGemSlashIcon;
     }
     const obj4 = { style: tmp.boostRowContainer, children: items1 };
     if ("gave" === phase) {

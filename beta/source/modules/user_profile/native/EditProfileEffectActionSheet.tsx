@@ -1,7 +1,7 @@
 // Module ID: 16178
 // Function ID: 16179
 // Name: EditProfileEffectActionSheet
-// Dependencies: [32, 19, 17, 6387, 6375, 1071, 21, 5101, 575, 6220, 8782, 6437, 6438, 1257, 9489, 9492, 12013, 5329, 7565, 1112, 14523, 11208, 504, 16179, 14530, 6433, 6367, 16180, 14536, 14537, 14524, 9541, 5656, 2]
+// Dependencies: [32, 19, 17, 6387, 6375, 1071, 21, 5101, 575, 6220, 8782, 6437, 6438, 1257, 9490, 9493, 12014, 5329, 7565, 1112, 14524, 11209, 504, 16179, 14531, 6433, 6367, 16180, 14537, 14538, 14525, 9542, 5656, 2]
 // Exports: default
 
 // Module 16178 (EditProfileEffectActionSheet)
@@ -11,9 +11,9 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
 import ProfileEffectRecord from "ProfileEffectRecord" /* 6375 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import useShopProductItems from "useShopProductItems" /* 9489 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 9492 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12013 */;
+import useShopProductItems from "useShopProductItems" /* 9490 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 9493 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12014 */;
 import EditProfileEffectSection from "EditProfileEffectSection" /* 16180 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -139,7 +139,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(14524)(previewSkuId);
+  const tmp2 = purchase(14525)(previewSkuId);
   const product = tmp2.product;
   let c0 = product;
   purchase = tmp2.purchase;
@@ -163,7 +163,7 @@ function ProfileEffectSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(9541), { user, guildId, profileEffect: memo, maxWidth: 250 }), ];
+  items1 = [closure_9(purchase(9542), { user, guildId, profileEffect: memo, maxWidth: 250 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
   const tmp4 = purchase(5656);
@@ -274,7 +274,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   const obj6 = { user, currentSkuId: skuId, selectedSkuId: skuId1, isTryItOut, onApply: callback1, analyticsLocations, analyticsSource: isTryItOut(6438).EDIT_PROFILE_EFFECT_SHEET };
   skuId = undefined;
   tmp14 = closure_10;
-  const tmp2Result2 = isTryItOut(14523);
+  const tmp2Result2 = isTryItOut(14524);
   if (currentProfileEffect != null) {
     skuId = currentProfileEffect.skuId;
   }

@@ -1,11 +1,11 @@
-// Module ID: 9470
-// Function ID: 9471
+// Module ID: 9471
+// Function ID: 9472
 // Name: useCollectiblesShopStyles
-// Dependencies: [6379, 575, 9471, 2]
+// Dependencies: [6379, 575, 9472, 2]
 
-// Module 9470 (useCollectiblesShopStyles)
+// Module 9471 (useCollectiblesShopStyles)
 import nativeDefault from "native" /* 575 */;
-import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 9471 */;
+import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 9472 */;
 import module_6379_mod from "module_6379" /* 6379 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
 // Module ID: 19566
 // Function ID: 19567
 // Name: VoiceChannelAppHeaderButtons
-// Dependencies: [19, 21, 19567, 19502, 17505, 7159, 1112, 4382, 11576, 10373, 2]
+// Dependencies: [19, 21, 19567, 19502, 17505, 7159, 1112, 4382, 11577, 10374, 2]
 // Exports: default
 
 // Module 19566 (VoiceChannelAppHeaderButtons)
 import _modDef4382 from "module_4382" /* 4382 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10373 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 11576 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10374 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 11577 */;
 import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19502 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

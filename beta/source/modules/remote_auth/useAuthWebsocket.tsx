@@ -1,7 +1,7 @@
 // Module ID: 17774
 // Function ID: 17775
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 17773, 559, 7386, 15174, 17775, 1107, 1286, 6897, 17777, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 17773, 559, 7386, 15175, 17775, 1107, 1286, 6897, 17777, 2]
 // Exports: useAuthWebsocket
 
 // Module 17774 (useAuthWebsocket)

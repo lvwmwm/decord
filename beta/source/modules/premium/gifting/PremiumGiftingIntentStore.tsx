@@ -1,16 +1,16 @@
-// Module ID: 12086
-// Function ID: 12087
+// Module ID: 12087
+// Function ID: 12088
 // Name: PremiumGiftingIntentStore
-// Dependencies: [5718, 1247, 8381, 1232, 6899, 5043, 1071, 12087, 4926, 12088, 12, 504, 572, 2]
+// Dependencies: [5718, 1247, 8381, 1232, 6899, 5043, 1071, 12088, 4926, 12089, 12, 504, 572, 2]
 
-// Module 12086 (PremiumGiftingIntentStore)
+// Module 12087 (PremiumGiftingIntentStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettings from "UserSettings" /* 4926 */;
-import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 12087 */;
-import FriendAnniversaryGate from "FriendAnniversaryGate" /* 12088 */;
+import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 12088 */;
+import FriendAnniversaryGate from "FriendAnniversaryGate" /* 12089 */;
 import ExperimentStore from "ExperimentStore" /* 5718 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
@@ -105,7 +105,7 @@ function generateFriendAnniversaries(c15) {
   new Set();
   new Set();
   closure_14 = {};
-  const obj2 = set2(12088);
+  const obj2 = set2(12089);
   if (obj2.getFriendAnniversaryGateConfig({ location: "PremiumGiftingIntentStore generateFriendAnniversaries" }).enabled) {
     const EnableFriendAnniversaryNotifications = tmp3(4926).EnableFriendAnniversaryNotifications;
     if (EnableFriendAnniversaryNotifications.getSetting()) {
@@ -136,7 +136,7 @@ function generateFriendAnniversaries(c15) {
             }
           });
           const sorted = obj.sort((arg0, arg1) => UserAffinitiesV2Store.compareByDmProbability(arg0, arg1));
-          const tmp3Result = set2(12087);
+          const tmp3Result = set2(12088);
           const result = tmp3Result.categorizeFriendAnniversariesByAffinity(obj, f101969, true);
           ({ highestAffinity: set, highAffinity: set1 } = result);
         }

@@ -1,7 +1,7 @@
 // Module ID: 18709
 // Function ID: 18710
 // Name: useConjureIncompleteAppNotice
-// Dependencies: [32, 19, 4972, 11528, 504, 1112, 4284, 2]
+// Dependencies: [32, 19, 4972, 11529, 504, 1112, 4284, 2]
 // Exports: default
 
 // Module 18709 (useConjureIncompleteAppNotice)
@@ -24,7 +24,7 @@ export default function useConjureIncompleteAppNotice(arg0) {
   _require = arg0;
   const tmp = guildId;
   let tmp2 = dependencyMap;
-  const tmp3 = guildId(11528)(arg0);
+  const tmp3 = guildId(11529)(arg0);
   guildId = undefined;
   if (tmp3 != null) {
     guildId = tmp3.guildId;

@@ -1,7 +1,7 @@
 // Module ID: 18342
 // Function ID: 18343
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 19, 17, 4950, 1388, 1071, 21, 5101, 1107, 1655, 5311, 6173, 5699, 1112, 5692, 563, 12272, 17843, 5816, 5904, 11417, 7007, 7905, 7908, 5783, 12281, 1257, 2]
+// Dependencies: [5, 19, 17, 4950, 1388, 1071, 21, 5101, 1107, 1655, 5311, 6173, 5699, 1112, 5692, 563, 12273, 17843, 5816, 5904, 11418, 7007, 7905, 7908, 5783, 12282, 1257, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
 // Module 18342 (ForYouItemActionButtons)
@@ -15,7 +15,7 @@ import handleSupportedURLDefault from "handleSupportedURL" /* 5904 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 7007 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 11417 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 11418 */;
 import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 17843 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;

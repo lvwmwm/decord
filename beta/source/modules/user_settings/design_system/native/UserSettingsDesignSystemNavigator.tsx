@@ -1,7 +1,7 @@
 // Module ID: 17523
 // Function ID: 17524
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5101, 575, 7948, 5692, 7946, 6198, 6202, 7256, 11682, 15545, 6921, 5699, 7413, 7249, 6188, 17524, 7809, 6173, 7309, 7311, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 7948, 5692, 7946, 6198, 6202, 7256, 11683, 15545, 6921, 5699, 7413, 7249, 6188, 17524, 7809, 6173, 7309, 7311, 2]
 // Exports: default
 
 // Module 17523 (UserSettingsDesignSystemNavigator)
@@ -17,7 +17,7 @@ import _mod7256 from "module_7256" /* 7256 */;
 import Navigator from "Navigator" /* 7413 */;
 import ModalScreen2 from "ModalScreen" /* 7946 */;
 import ModalContent2 from "ModalContent" /* 7948 */;
-import ModalFooter2 from "ModalFooter" /* 11682 */;
+import ModalFooter2 from "ModalFooter" /* 11683 */;
 import ModalDisclaimer from "ModalDisclaimer" /* 15545 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

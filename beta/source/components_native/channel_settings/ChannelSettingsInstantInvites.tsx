@@ -1,7 +1,7 @@
 // Module ID: 19245
 // Function ID: 19246
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8171, 4950, 1071, 21, 5101, 575, 1630, 504, 8170, 11484, 1187, 11502, 11503, 1112, 7453, 19246, 7469, 2]
+// Dependencies: [32, 19, 17, 8171, 4950, 1071, 21, 5101, 575, 1630, 504, 8170, 11485, 1187, 11503, 11504, 1112, 7453, 19246, 7469, 2]
 // Exports: default
 
 // Module 19245 (ChannelSettingsInstantInvites)
@@ -10,9 +10,9 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import FastestListDefault from "FastestList" /* 7469 */;
-import InstantInvite from "InstantInvite" /* 11484 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11502 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11503 */;
+import InstantInvite from "InstantInvite" /* 11485 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11503 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11504 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelSettingsStore from "ChannelSettingsStore" /* 8171 */;

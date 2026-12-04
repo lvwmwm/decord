@@ -1,12 +1,12 @@
-// Module ID: 11208
-// Function ID: 11209
+// Module ID: 11209
+// Function ID: 11210
 // Name: useFetchCollectiblesCategoriesAndPurchases
-// Dependencies: [32, 19, 5718, 6387, 563, 6368, 9483, 2]
+// Dependencies: [32, 19, 5718, 6387, 563, 6368, 9484, 2]
 // Exports: useGetOrFetchCollectiblesCategoriesAndPurchases, useGetOrFetchPurchase, useGetOrFetchPurchases
 
-// Module 11208 (useFetchCollectiblesCategoriesAndPurchases)
+// Module 11209 (useFetchCollectiblesCategoriesAndPurchases)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 9483 */;
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 9484 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5718 */;

@@ -1,10 +1,10 @@
-// Module ID: 9770
-// Function ID: 9771
+// Module ID: 9771
+// Function ID: 9772
 // Name: PremiumFeaturesWumpus
-// Dependencies: [19, 1390, 21, 5101, 7367, 9205, 9771, 9772, 9773, 9774, 9207, 5788, 2]
+// Dependencies: [19, 1390, 21, 5101, 7367, 9205, 9772, 9773, 9774, 9775, 9207, 5788, 2]
 // Exports: default
 
-// Module 9770 (PremiumFeaturesWumpus)
+// Module 9771 (PremiumFeaturesWumpus)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9205 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9207 */;
@@ -41,14 +41,14 @@ export default function PremiumFeaturesWumpus(premiumType) {
     let obj;
     let tmpResult;
     if (premiumType === PremiumTypes.TIER_0) {
-      obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 9771 : 9772) };
-      const obj2 = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 9771 : 9772) };
+      obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 9772 : 9773) };
+      const obj2 = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 9772 : 9773) };
     } else {
       let tmp4;
       if (closure_1) {
-        tmp4 = 9773;
-      } else {
         tmp4 = 9774;
+      } else {
+        tmp4 = 9775;
       }
       obj = { wumpusImageSource: AssetRegistryDefault2, cloudsImageSource: tmpResult };
       tmpResult = importDefault(tmp4);

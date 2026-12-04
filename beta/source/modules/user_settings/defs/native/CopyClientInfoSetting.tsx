@@ -1,7 +1,7 @@
 // Module ID: 17253
 // Function ID: 17254
 // Name: CopyClientInfoSetting
-// Dependencies: [11981, 21, 1379, 5315, 12383, 7596, 5782, 1112, 8397, 7606, 7604, 7565, 1380, 5801, 5058, 12029, 7060, 4926, 2]
+// Dependencies: [11982, 21, 1379, 5315, 12384, 7596, 5782, 1112, 8397, 7606, 7604, 7565, 1380, 5801, 5058, 12030, 7060, 4926, 2]
 // Exports: getClientInfoString
 
 // Module 17253 (CopyClientInfoSetting)
@@ -18,11 +18,11 @@ import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
 import ActionSheetRow7 from "ActionSheetRow" /* 7606 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 8397 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12383 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11981 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12384 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11982 */;
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1379 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

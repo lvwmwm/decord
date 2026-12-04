@@ -43,6 +43,10 @@ function addSku(sku) {
     if (tmp7) {
       fromServer.eligibleOffers = value.eligibleOffers;
     }
+    const tmp8 = null == fromServer.googleSkuIds && null != value.googleSkuIds;
+    if (tmp8) {
+      fromServer.googleSkuIds = value.googleSkuIds;
+    }
   }
   let result = map1.set(sku.id, fromServer);
   set.delete(sku.id);

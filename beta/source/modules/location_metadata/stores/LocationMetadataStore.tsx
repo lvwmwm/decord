@@ -1,9 +1,9 @@
-// Module ID: 10061
-// Function ID: 10062
+// Module ID: 10062
+// Function ID: 10063
 // Name: LocationMetadataStore
 // Dependencies: [5765, 504, 572, 2]
 
-// Module 10061 (LocationMetadataStore)
+// Module 10062 (LocationMetadataStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CountryCodeUtils from "CountryCodeUtils" /* 5765 */;

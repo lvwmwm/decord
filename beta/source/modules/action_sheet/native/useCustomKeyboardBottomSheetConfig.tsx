@@ -1,10 +1,10 @@
-// Module ID: 13109
-// Function ID: 13110
+// Module ID: 13110
+// Function ID: 13111
 // Name: useCustomKeyboardBottomSheetConfig
-// Dependencies: [19, 5102, 1380, 2023, 5288, 1628, 1496, 11877, 5680, 11876, 2]
+// Dependencies: [19, 5102, 1380, 2023, 5288, 1628, 1496, 11878, 5680, 11877, 2]
 // Exports: default
 
-// Module 13109 (useCustomKeyboardBottomSheetConfig)
+// Module 13110 (useCustomKeyboardBottomSheetConfig)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import KeyboardTypes from "KeyboardTypes" /* 1628 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2023 */;

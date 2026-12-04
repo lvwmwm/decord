@@ -1,10 +1,10 @@
-// Module ID: 12525
-// Function ID: 12526
+// Module ID: 12526
+// Function ID: 12527
 // Name: useTypingText
 // Dependencies: [32, 1388, 504, 6865, 1112, 2]
 // Exports: default
 
-// Module 12525 (useTypingText)
+// Module 12526 (useTypingText)
 import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;

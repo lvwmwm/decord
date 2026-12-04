@@ -1,10 +1,10 @@
-// Module ID: 13108
-// Function ID: 13109
+// Module ID: 13109
+// Function ID: 13110
 // Name: PortalKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 10333, 21, 1380, 5101, 575, 8548, 5331, 1655, 13109, 5162, 5661, 13110, 504, 5333, 5317, 7021, 1708, 2020, 5662, 5665, 1630, 1496, 5293, 5273, 6164, 9637, 5675, 2]
+// Dependencies: [32, 19, 17, 10334, 21, 1380, 5101, 575, 8548, 5331, 1655, 13110, 5162, 5661, 13111, 504, 5333, 5317, 7021, 1708, 2020, 5662, 5665, 1630, 1496, 5293, 5273, 6164, 9638, 5675, 2]
 // Exports: default
 
-// Module 13108 (PortalKeyboardBottomSheet)
+// Module 13109 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
 import HapticUtils from "HapticUtils" /* 5317 */;
@@ -15,7 +15,7 @@ import native from "native" /* 8548 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import NativeMenuStore from "NativeMenuStore" /* 10333 */;
+import NativeMenuStore from "NativeMenuStore" /* 10334 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import createStyles_mod from "createStyles" /* 5101 */;

@@ -1,7 +1,7 @@
 // Module ID: 19159
 // Function ID: 19160
 // Name: FriendsScreen
-// Dependencies: [19, 17, 8380, 5043, 21, 5101, 575, 1502, 6437, 6438, 1630, 504, 19160, 2020, 6191, 19161, 19164, 18363, 5799, 1112, 6202, 11604, 16775, 5699, 11408, 12637, 2]
+// Dependencies: [19, 17, 8380, 5043, 21, 5101, 575, 1502, 6437, 6438, 1630, 504, 19160, 2020, 6191, 19161, 19164, 18363, 5799, 1112, 6202, 11605, 16775, 5699, 11409, 12638, 2]
 // Exports: default
 
 // Module 19159 (FriendsScreen)
@@ -13,7 +13,7 @@ import components_Button_Button from "components/Button/Button" /* 5699 */;
 import SendMessageIcon from "SendMessageIcon" /* 5799 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
 import TableRow2 from "TableRow" /* 6202 */;
-import NoResultsDefault from "NoResults" /* 11604 */;
+import NoResultsDefault from "NoResults" /* 11605 */;
 import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 16775 */;
 import AssetRegistryDefault from "AssetRegistry" /* 18363 */;
 import react from "react" /* 19 */;

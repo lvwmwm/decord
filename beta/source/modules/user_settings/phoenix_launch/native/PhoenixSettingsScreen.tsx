@@ -1,7 +1,7 @@
 // Module ID: 17456
 // Function ID: 17457
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1388, 1071, 1390, 21, 5101, 575, 9159, 6438, 9753, 1112, 4787, 1380, 5699, 14369, 9696, 1630, 17451, 504, 2110, 17453, 17457, 6173, 5692, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 1071, 1390, 21, 5101, 575, 9159, 6438, 9754, 1112, 4787, 1380, 5699, 14370, 9697, 1630, 17451, 504, 2110, 17453, 17457, 6173, 5692, 2]
 // Exports: default
 
 // Module 17456 (PhoenixSettingsScreen)
@@ -11,7 +11,7 @@ import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
 import switchToPhoenix from "switchToPhoenix" /* 17457 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -194,7 +194,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: tmp21(FireIcon, obj9), text: intl5.string(tmp2(4787).vVxb4Y), loading: tmp10, onPress: callback1 };
       obj9 = { size: "sm", color: bottom(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      FireIcon = tmp5(14369).FireIcon;
+      FireIcon = tmp5(14370).FireIcon;
       intl5 = tmp5(1112).intl;
     }
     obj6.action = closure_10(Button2, obj8);
@@ -205,7 +205,7 @@ export default function PhoenixSettingsScreen() {
     const intl2 = tmp5(1112).intl;
     obj6.body = intl2.string(bottom(4787)["4AA4MK"]);
     tmp16 = closure_10;
-    const obj10 = { variant: "expressive", icon: bottom(9696), text: intl3.string(bottom(4787).SdwcaZ), onPress: openNitroUpgrade };
+    const obj10 = { variant: "expressive", icon: bottom(9697), text: intl3.string(bottom(4787).SdwcaZ), onPress: openNitroUpgrade };
     const Button = tmp5(5699).Button;
     intl3 = tmp5(1112).intl;
     obj6.action = closure_10(Button, obj10);

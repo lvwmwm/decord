@@ -1,7 +1,7 @@
 // Module ID: 17838
 // Function ID: 17839
 // Name: usePrivateChannelWaveEligible
-// Dependencies: [6449, 5043, 4957, 1071, 504, 11, 4923, 2170, 11887, 2]
+// Dependencies: [6449, 5043, 4957, 1071, 504, 11, 4923, 2170, 11888, 2]
 // Exports: usePrivateChannelWaveEligible
 
 // Module 17838 (usePrivateChannelWaveEligible)

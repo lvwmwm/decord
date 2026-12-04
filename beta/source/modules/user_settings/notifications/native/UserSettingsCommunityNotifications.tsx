@@ -1,7 +1,7 @@
 // Module ID: 17194
 // Function ID: 17195
 // Name: UserSettingsCommunityNotifications
-// Dependencies: [19, 10654, 21, 5101, 575, 504, 11, 8146, 6173, 6198, 7607, 1112, 4931, 2]
+// Dependencies: [19, 10655, 21, 5101, 575, 504, 11, 8146, 6173, 6198, 7607, 1112, 4931, 2]
 // Exports: default
 
 // Module 17194 (UserSettingsCommunityNotifications)
@@ -11,7 +11,7 @@ import intl3 from "intl" /* 1112 */;
 import TableRowGroup2 from "TableRowGroup" /* 6198 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7607 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10654 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10655 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

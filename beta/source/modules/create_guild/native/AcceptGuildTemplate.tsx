@@ -1,10 +1,10 @@
-// Module ID: 12372
-// Function ID: 12373
+// Module ID: 12373
+// Function ID: 12374
 // Name: AcceptGuildTemplate
-// Dependencies: [19, 17, 4954, 5008, 1071, 7925, 21, 5101, 575, 6880, 7105, 1187, 12373, 1112, 38, 1630, 5009, 5692, 12375, 7332, 5699, 8152, 12, 8561, 12380, 12381, 11500, 1089, 2]
+// Dependencies: [19, 17, 4954, 5008, 1071, 7925, 21, 5101, 575, 6880, 7105, 1187, 12374, 1112, 38, 1630, 5009, 5692, 12376, 7332, 5699, 8152, 12, 8561, 12381, 12382, 11501, 1089, 2]
 // Exports: default
 
-// Module 12372 (AcceptGuildTemplate)
+// Module 12373 (AcceptGuildTemplate)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
 import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5009 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7105 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7925 */;
-import RolePillDefault from "RolePill" /* 11500 */;
-import InvalidLink from "InvalidLink" /* 12373 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12375 */;
+import RolePillDefault from "RolePill" /* 11501 */;
+import InvalidLink from "InvalidLink" /* 12374 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12376 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -192,9 +192,9 @@ function Channels(channels) {
     if (isGuildVocalChannelType(type)) {
       tmp10Result = tmp10(8561);
     } else if (type === tmp.GUILD_CATEGORY) {
-      tmp10Result = tmp10(12380);
-    } else {
       tmp10Result = tmp10(12381);
+    } else {
+      tmp10Result = tmp10(12382);
     }
     items1 = [unpackModuleId(Icon, obj2), ];
     const items2 = [closure_0.channelName, ];

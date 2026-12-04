@@ -1,7 +1,7 @@
 // Module ID: 18334
 // Function ID: 18335
 // Name: useNotificationCenterItemsLoader
-// Dependencies: [5, 32, 19, 7035, 7006, 18333, 6226, 504, 18335, 7525, 9571, 2]
+// Dependencies: [5, 32, 19, 7035, 7006, 18333, 6226, 504, 18335, 7525, 9572, 2]
 // Exports: useNotificationCenterItemsLoader
 
 // Module 18334 (useNotificationCenterItemsLoader)

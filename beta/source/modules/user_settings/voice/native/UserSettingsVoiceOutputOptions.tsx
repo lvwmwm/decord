@@ -1,15 +1,15 @@
-// Module ID: 10455
-// Function ID: 10456
+// Module ID: 10456
+// Function ID: 10457
 // Name: UserSettingsVoiceOutputOptions
-// Dependencies: [19, 17, 6871, 502, 2133, 5913, 21, 5101, 504, 38, 6054, 10447, 1112, 6202, 10456, 2]
+// Dependencies: [19, 17, 6871, 502, 2133, 5913, 21, 5101, 504, 38, 6054, 10448, 1112, 6202, 10457, 2]
 // Exports: default
 
-// Module 10455 (UserSettingsVoiceOutputOptions)
+// Module 10456 (UserSettingsVoiceOutputOptions)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 5913 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
-import VolumeSliderDefault from "VolumeSlider" /* 10456 */;
+import VolumeSliderDefault from "VolumeSlider" /* 10457 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -78,7 +78,7 @@ export default function UserSettingsVoiceOutputOptions() {
     obj.setLocalVolume(stateFromStores1.ownerId, arg0, MediaEngineContextTypes.STREAM);
   }, items3);
   const obj4 = { title: intl.string(stateFromStores1(1112).t.UXxPGB), hasIcons: false, children: items4 };
-  const UserSettingsTableRowGroup = stateFromStores1(10447).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = stateFromStores1(10448).UserSettingsTableRowGroup;
   intl = stateFromStores1(1112).intl;
   const obj5 = { label: intl2.string(stateFromStores1(1112).t.xPHVBs), subLabel: closure_9(View, obj6) };
   const TableRow = stateFromStores1(6202).TableRow;

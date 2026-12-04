@@ -1,11 +1,11 @@
 // Module ID: 19945
 // Function ID: 19946
 // Name: SearchTokensManager
-// Dependencies: [2191, 7533, 13360, 2]
+// Dependencies: [2191, 7533, 13361, 2]
 
 // Module 19945 (SearchTokensManager)
 import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
-import SearchUtils from "SearchUtils" /* 13360 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 

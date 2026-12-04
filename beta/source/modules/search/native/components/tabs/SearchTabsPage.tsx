@@ -1,7 +1,7 @@
 // Module ID: 19034
 // Function ID: 19035
 // Name: SearchTabsPage
-// Dependencies: [32, 19, 17, 4950, 9077, 1071, 21, 5101, 504, 6907, 6891, 11844, 11846, 19035, 19098, 19100, 19106, 19107, 19115, 19117, 19118, 19124, 19127, 38, 8678, 2]
+// Dependencies: [32, 19, 17, 4950, 9077, 1071, 21, 5101, 504, 6907, 6891, 11845, 11847, 19035, 19098, 19100, 19106, 19107, 19115, 19117, 19118, 19124, 19127, 38, 8678, 2]
 // Exports: default
 
 // Module 19034 (SearchTabsPage)
@@ -11,8 +11,8 @@ import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8678 */;
 import SearchConstants from "SearchConstants" /* 9077 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11844 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11846 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11845 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11847 */;
 import RecentScreenDefault from "RecentScreen" /* 19035 */;
 import PeopleScreenDefault from "PeopleScreen" /* 19098 */;
 import MembersScreenDefault from "MembersScreen" /* 19100 */;

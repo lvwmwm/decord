@@ -1,7 +1,7 @@
 // Module ID: 20387
 // Function ID: 20388
 // Name: GuildSettingsRoleSubscriptionTierEdit
-// Dependencies: [32, 19, 17, 5026, 20345, 16889, 1071, 4947, 21, 5101, 575, 1502, 20356, 20352, 7668, 6198, 5692, 5699, 5808, 7538, 20383, 20381, 20359, 16896, 20341, 13242, 20388, 1112, 16909, 5782, 7249, 7809, 8675, 4934, 20389, 2121, 11134, 11135, 8676, 2]
+// Dependencies: [32, 19, 17, 5026, 20345, 16889, 1071, 4947, 21, 5101, 575, 1502, 20356, 20352, 7668, 6198, 5692, 5699, 5808, 7538, 20383, 20381, 20359, 16896, 20341, 13243, 20388, 1112, 16909, 5782, 7249, 7809, 8675, 4934, 20389, 2121, 11135, 11136, 8676, 2]
 // Exports: default
 
 // Module 20387 (GuildSettingsRoleSubscriptionTierEdit)
@@ -19,7 +19,7 @@ import TrashIcon2 from "TrashIcon" /* 5808 */;
 import TableRowGroup from "TableRowGroup" /* 6198 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
 import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7668 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13242 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13243 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16889 */;
 import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16896 */;
 import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20341 */;
@@ -49,7 +49,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp;
-const DismissibleActionSheet = tmp(11135);
+const DismissibleActionSheet = tmp(11136);
 function ArchiveOrDeleteTierSection() {
   let TrashIcon;
   let archiving;

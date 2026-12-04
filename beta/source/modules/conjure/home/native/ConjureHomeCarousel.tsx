@@ -1,7 +1,7 @@
 // Module ID: 18927
 // Function ID: 18928
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5102, 2120, 1071, 21, 575, 7814, 7230, 18928, 13423, 10137, 12336, 5101, 1655, 18930, 5788, 1414, 5692, 16580, 18931, 18939, 504, 1503, 8545, 1112, 4284, 2]
+// Dependencies: [19, 17, 5102, 2120, 1071, 21, 575, 7814, 7230, 18928, 13424, 10138, 12337, 5101, 1655, 18930, 5788, 1414, 5692, 16580, 18931, 18939, 504, 1503, 8545, 1112, 4284, 2]
 
 // Module 18927 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
@@ -11,9 +11,9 @@ import _mod1655 from "module_1655" /* 1655 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import AppsIcon from "AppsIcon" /* 7230 */;
 import GameControllerIcon from "GameControllerIcon" /* 7814 */;
-import ShieldIcon from "ShieldIcon" /* 10137 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
-import ScreenIcon from "ScreenIcon" /* 13423 */;
+import ShieldIcon from "ShieldIcon" /* 10138 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
+import ScreenIcon from "ScreenIcon" /* 13424 */;
 import LocalSvgDefault from "LocalSvg" /* 16580 */;
 import WidgetsIcon from "WidgetsIcon" /* 18928 */;
 import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18930 */;

@@ -1,7 +1,7 @@
 // Module ID: 6176
 // Function ID: 6177
 // Name: Alert
-// Dependencies: [19, 17, 21, 5101, 575, 1187, 5162, 6177, 4945, 6167, 5692, 1112, 5699, 6210, 10650, 1496, 10101, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1187, 5162, 6177, 4945, 6167, 5692, 1112, 5699, 6210, 10651, 1496, 10102, 2]
 // Exports: getAlertButtonVariant
 
 // Module 6176 (Alert)
@@ -15,8 +15,8 @@ import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import CustomMarkupAll from "CustomMarkup" /* 6177 */;
 import Pressables from "Pressables" /* 6210 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10101 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10102 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

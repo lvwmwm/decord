@@ -1,10 +1,10 @@
-// Module ID: 9809
-// Function ID: 9810
+// Module ID: 9810
+// Function ID: 9811
 // Name: PremiumFeatureUpsell
-// Dependencies: [19, 17, 5909, 1390, 1071, 9184, 21, 9655, 2175, 1112, 5101, 575, 9644, 9710, 1257, 9652, 9691, 1187, 9810, 9693, 5692, 9695, 5656, 1091, 5702, 5703, 6437, 9811, 8678, 1655, 9632, 2]
+// Dependencies: [19, 17, 5909, 1390, 1071, 9184, 21, 9656, 2175, 1112, 5101, 575, 9645, 9711, 1257, 9653, 9692, 1187, 9811, 9694, 5692, 9696, 5656, 1091, 5702, 5703, 6437, 9812, 8678, 1655, 9633, 2]
 // Exports: default
 
-// Module 9809 (PremiumFeatureUpsell)
+// Module 9810 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -14,8 +14,8 @@ import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import spring_spring from "spring/spring" /* 5702 */;
 import springPresets from "springPresets" /* 5703 */;
 import ColorConstants from "ColorConstants" /* 9184 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9652 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9655 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9653 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9656 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
@@ -147,7 +147,7 @@ function PremiumFeatureUpsellPill(featureName) {
       let tmpResult;
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: items };
-        const NitroWheelIcon = tmp2(9695).NitroWheelIcon;
+        const NitroWheelIcon = tmp2(9696).NitroWheelIcon;
         items = [closure_3.nitroWheelIcon, loading && closure_3.nitroWheelDisabled];
         tmpResult = tmp(NitroWheelIcon, obj2);
       } else {

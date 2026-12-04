@@ -1,14 +1,14 @@
-// Module ID: 13021
-// Function ID: 13022
+// Module ID: 13022
+// Function ID: 13023
 // Name: MessagesUtils
-// Dependencies: [1071, 11984, 7925, 5823, 5825, 6862, 2]
+// Dependencies: [1071, 11985, 7925, 5823, 5825, 6862, 2]
 
-// Module 13021 (MessagesUtils)
+// Module 13022 (MessagesUtils)
 import CodedLink from "CodedLink" /* 5823 */;
 import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5825 */;
 import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6862 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7925 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11984 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11985 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

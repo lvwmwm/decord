@@ -1,10 +1,10 @@
-// Module ID: 9872
-// Function ID: 9873
+// Module ID: 9873
+// Function ID: 9874
 // Name: PerLetterEffect
-// Dependencies: [19, 17, 21, 5101, 9873, 9874, 5692, 2]
+// Dependencies: [19, 17, 21, 5101, 9874, 9875, 5692, 2]
 // Exports: default
 
-// Module 9872 (PerLetterEffect)
+// Module 9873 (PerLetterEffect)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

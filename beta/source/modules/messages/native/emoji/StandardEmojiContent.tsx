@@ -1,16 +1,16 @@
-// Module ID: 9815
-// Function ID: 9816
+// Module ID: 9816
+// Function ID: 9817
 // Name: StandardEmojiContent
-// Dependencies: [19, 17, 5134, 21, 5101, 575, 9816, 5051, 5788, 5692, 9817, 5047, 9599, 9818, 1112, 8146, 5699, 9820, 2]
+// Dependencies: [19, 17, 5134, 21, 5101, 575, 9817, 5051, 5788, 5692, 9818, 5047, 9600, 9819, 1112, 8146, 5699, 9821, 2]
 // Exports: default
 
-// Module 9815 (StandardEmojiContent)
+// Module 9816 (StandardEmojiContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
-import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 9816 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9820 */;
+import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 9817 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9821 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 19737
 // Function ID: 19738
 // Name: AgeVerificationManager
-// Dependencies: [7010, 4950, 6449, 5004, 1388, 1071, 3, 1093, 12653, 8141, 8303, 11772, 7533, 6883, 6840, 2]
+// Dependencies: [7010, 4950, 6449, 5004, 1388, 1071, 3, 1093, 12654, 8141, 8303, 11773, 7533, 6883, 6840, 2]
 
 // Module 19737 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -11,7 +11,7 @@ import ChannelMessagesDefault from "ChannelMessages" /* 6840 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6883 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8141 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12653 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12654 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import MessageStore from "MessageStore" /* 6449 */;

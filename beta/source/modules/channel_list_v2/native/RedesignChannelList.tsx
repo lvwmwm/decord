@@ -1,13 +1,13 @@
 // Module ID: 17903
 // Function ID: 17904
 // Name: RedesignChannelList
-// Dependencies: [32, 19, 17, 5102, 8343, 17816, 4972, 5004, 5912, 1071, 8351, 21, 1505, 5277, 12214, 17904, 17905, 17930, 17973, 17974, 16757, 17822, 17975, 17931, 17977, 8353, 504, 7033, 17978, 17982, 8345, 17983, 11603, 17800, 16759, 12070, 5679, 17850, 18041, 18053, 18056, 18058, 18060, 17814, 18061, 11522, 18063, 18067, 18080, 18127, 4975, 18132, 9643, 18141, 12637, 2]
+// Dependencies: [32, 19, 17, 5102, 8343, 17816, 4972, 5004, 5912, 1071, 8351, 21, 1505, 5277, 12215, 17904, 17905, 17930, 17973, 17974, 16757, 17822, 17975, 17931, 17977, 8353, 504, 7033, 17978, 17982, 8345, 17983, 11604, 17800, 16759, 12071, 5679, 17850, 18041, 18053, 18056, 18058, 18060, 17814, 18061, 11523, 18063, 18067, 18080, 18127, 4975, 18132, 9644, 18141, 12638, 2]
 
 // Module 17903 (RedesignChannelList)
 import react_native from "react-native" /* 17 */;
 import ChannelListState from "ChannelListState" /* 8345 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 8351 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11603 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
 import GuildsRenderExperiment2 from "GuildsRenderExperiment" /* 17814 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17822 */;
 import RedesignGuildHeaderDefault from "RedesignGuildHeader" /* 17931 */;
@@ -40,7 +40,7 @@ let closure_17;
 let closure_18;
 let map1;
 let tmp;
-const TTIFirstContentfulPaint = tmp(12637);
+const TTIFirstContentfulPaint = tmp(12638);
 function GuildChannels(arg0) {
   let tmp2;
   const obj = useShouldRenderChannelList;
@@ -69,7 +69,7 @@ function GuildChannelsList(shouldRender) {
   const arr = found1(18061)(merged.guild);
   const found = arr.filter(merged(17983).isMobileGuildActionRow);
   const hasItem = found.includes(ChannelListGuildActionRow.GUILD_CONJURE);
-  merged(11522);
+  merged(11523);
   found1 = found;
   const tmp4 = merged;
   if (hasItem) {
@@ -122,7 +122,7 @@ function ChannelsWrapper(selectedGuildId) {
           return closure_16(_default, obj5);
         } else {
           let tmp6Result;
-          const tmp2Result2 = selectedGuildId(9643);
+          const tmp2Result2 = selectedGuildId(9644);
           if (tmp2Result2.shouldNSFWGateGuild(selectedGuildId)) {
             const obj6 = { style: merged.style, guildId: selectedGuildId };
             tmp6Result = tmp6(NsfwGateGuildSidebarDefault, obj6);

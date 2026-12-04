@@ -1,7 +1,7 @@
 // Module ID: 18508
 // Function ID: 18509
 // Name: GuildSettingsModalMemberApplications
-// Dependencies: [19, 17, 7064, 21, 5101, 575, 5157, 5692, 18509, 1414, 6202, 1187, 1630, 18514, 5137, 18515, 504, 1112, 7540, 11663, 5675, 2]
+// Dependencies: [19, 17, 7064, 21, 5101, 575, 5157, 5692, 18509, 1414, 6202, 1187, 1630, 18514, 5137, 18515, 504, 1112, 7540, 11664, 5675, 2]
 
 // Module 18508 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
@@ -168,7 +168,7 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
     const FlashList = tmp4(7540).FlashList;
     tmp13Result = tmp13(FlashList, obj8);
   } else {
-    const obj10 = { Illustration: guildId(11663).NoResults, body: stringResult };
+    const obj10 = { Illustration: guildId(11664).NoResults, body: stringResult };
     const EmptyState = tmp4(1187).EmptyState;
     tmp13Result = tmp13(EmptyState, obj10);
   }

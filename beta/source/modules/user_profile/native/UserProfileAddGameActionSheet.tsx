@@ -1,10 +1,10 @@
-// Module ID: 14630
-// Function ID: 14631
+// Module ID: 14631
+// Function ID: 14632
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 14631, 6195, 21, 5101, 575, 6202, 2153, 2154, 8116, 5788, 13421, 5676, 7463, 13420, 504, 14632, 6229, 14633, 10930, 14639, 14634, 14635, 14636, 5110, 1112, 6167, 6440, 9271, 5315, 14629, 5329, 7565, 7464, 7105, 5692, 7469, 2]
+// Dependencies: [32, 19, 17, 502, 14632, 6195, 21, 5101, 575, 6202, 2153, 2154, 8116, 5788, 13422, 5676, 7463, 13421, 504, 14633, 6229, 14634, 10931, 14640, 14635, 14636, 14637, 5110, 1112, 6167, 6440, 9271, 5315, 14630, 5329, 7565, 7464, 7105, 5692, 7469, 2]
 // Exports: default
 
-// Module 14630 (UserProfileAddGameActionSheet)
+// Module 14631 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -17,13 +17,13 @@ import TableRow2 from "TableRow" /* 6202 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6229 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
 import _extends from "_extends" /* 9271 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13421 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14629 */;
-import WidgetUtils from "WidgetUtils" /* 14636 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13422 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14630 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 14631 */;
+import WidgetStore from "WidgetStore" /* 14632 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

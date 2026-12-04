@@ -1,7 +1,7 @@
 // Module ID: 16724
 // Function ID: 16725
 // Name: OrbsArcadeRewardsCollectedModal
-// Dependencies: [32, 19, 17, 5102, 1071, 1390, 21, 5101, 575, 9474, 8545, 5692, 9473, 504, 11678, 9489, 9475, 16717, 1112, 9486, 5699, 6414, 11294, 16723, 8167, 5665, 5656, 1091, 7538, 8002, 10821, 16703, 6921, 2]
+// Dependencies: [32, 19, 17, 5102, 1071, 1390, 21, 5101, 575, 9475, 8545, 5692, 9474, 504, 11679, 9490, 9476, 16717, 1112, 9487, 5699, 6414, 11295, 16723, 8167, 5665, 5656, 1091, 7538, 8002, 10822, 16703, 6921, 2]
 // Exports: default
 
 // Module 16724 (OrbsArcadeRewardsCollectedModal)
@@ -16,14 +16,14 @@ import components_Button_Button from "components/Button/Button" /* 5699 */;
 import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 6414 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8545 */;
-import useCurrentUser from "useCurrentUser" /* 9473 */;
-import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 9474 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9475 */;
-import useHandleUseNow from "useHandleUseNow" /* 9486 */;
-import useShopProductItems from "useShopProductItems" /* 9489 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10821 */;
-import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 11294 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11678 */;
+import useCurrentUser from "useCurrentUser" /* 9474 */;
+import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 9475 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9476 */;
+import useHandleUseNow from "useHandleUseNow" /* 9487 */;
+import useShopProductItems from "useShopProductItems" /* 9490 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10822 */;
+import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 11295 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11679 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16703 */;
 import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 16717 */;
 import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 16723 */;

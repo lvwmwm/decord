@@ -1,15 +1,15 @@
-// Module ID: 12489
-// Function ID: 12490
+// Module ID: 12490
+// Function ID: 12491
 // Name: TextDisplayComponent
-// Dependencies: [32, 19, 5102, 4950, 5004, 8881, 21, 8882, 38, 7125, 8876, 504, 4926, 8911, 12490, 12224, 12135, 2]
+// Dependencies: [32, 19, 5102, 4950, 5004, 8881, 21, 8882, 38, 7125, 8876, 504, 4926, 8911, 12491, 12225, 12136, 2]
 // Exports: default
 
-// Module 12489 (TextDisplayComponent)
+// Module 12490 (TextDisplayComponent)
 import Fragment from "Fragment" /* 21 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
 import renderMessageMarkup from "renderMessageMarkup" /* 8876 */;
 import InteractionComponentConstants from "InteractionComponentConstants" /* 8881 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12224 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12225 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;

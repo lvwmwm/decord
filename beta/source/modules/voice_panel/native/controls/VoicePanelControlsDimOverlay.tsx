@@ -1,15 +1,15 @@
 // Module ID: 19671
 // Function ID: 19672
 // Name: VoicePanelControlsDimOverlay
-// Dependencies: [19, 15471, 11849, 11847, 21, 11848, 1655, 19634, 5702, 15905, 5667, 2]
+// Dependencies: [19, 15471, 11850, 11848, 21, 11849, 1655, 19634, 5702, 15905, 5667, 2]
 
 // Module 19671 (VoicePanelControlsDimOverlay)
 import Fragment from "Fragment" /* 21 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import BackdropConstants from "BackdropConstants" /* 15471 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

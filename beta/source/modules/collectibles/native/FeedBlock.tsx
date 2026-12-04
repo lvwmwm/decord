@@ -1,7 +1,7 @@
 // Module ID: 17598
 // Function ID: 17599
 // Name: FeedBlock
-// Dependencies: [19, 17, 5102, 1192, 1073, 1071, 21, 5101, 575, 504, 5108, 11324, 17580, 17561, 11667, 17581, 6368, 11304, 9327, 16660, 6438, 6437, 11273, 1112, 5692, 6210, 5315, 17599, 2121, 5805, 5699, 1257, 17593, 5788, 17600, 17601, 17602, 17603, 2]
+// Dependencies: [19, 17, 5102, 1192, 1073, 1071, 21, 5101, 575, 504, 5108, 11325, 17580, 17561, 11668, 17581, 6368, 11305, 9327, 16660, 6438, 6437, 11274, 1112, 5692, 6210, 5315, 17599, 2121, 5805, 5699, 1257, 17593, 5788, 17600, 17601, 17602, 17603, 2]
 // Exports: default
 
 // Module 17598 (FeedBlock)
@@ -13,7 +13,7 @@ import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11304 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11305 */;
 import uniqByDefault from "uniqBy" /* 17581 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
@@ -81,7 +81,7 @@ export default function _default(screen) {
     const obj = screen(closure_2[10]);
     return obj.isThemeDark(memo.theme);
   });
-  let obj2 = screen(11324);
+  let obj2 = screen(11325);
   const isInImprovedMobileShopLoading = obj2.useIsInImprovedMobileShopLoading();
   let tmp7 = isInImprovedMobileShopLoading(17580)();
   dependencyMap = tmp7;
@@ -91,7 +91,7 @@ export default function _default(screen) {
   if (!isInImprovedMobileShopLoading) {
     resolvedSkuIds = closure_11;
   }
-  const tmp2Result = screen(11667);
+  const tmp2Result = screen(11668);
   collectiblesShopProducts = tmp2Result.useCollectiblesShopProducts(resolvedSkuIds);
   const items1 = [isInImprovedMobileShopLoading, tmp7, shownSkuIds, resolvedSkuIds, collectiblesShopProducts];
   memo = shownSkuIds.useMemo(() => {
@@ -158,7 +158,7 @@ export default function _default(screen) {
   const stateFromStores1 = tmp2Result5.useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
   const tmp6Result4 = isInImprovedMobileShopLoading(6437);
   analyticsLocations = tmp6Result4(tmp6(6438).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
-  const tmp2Result6 = screen(11273);
+  const tmp2Result6 = screen(11274);
   closure_9 = tmp2Result6.useCollectiblesAnalyticsContext();
   const intl = tmp2(1112).intl;
   const string = intl.string;

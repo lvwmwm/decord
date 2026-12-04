@@ -1,7 +1,7 @@
 // Module ID: 7664
 // Function ID: 7665
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 7509, 4950, 5007, 4972, 1071, 4957, 7660, 7665, 7674, 7646, 7677, 7679, 7638, 7680, 7682, 7683, 7684, 7643, 1256, 10814, 7905, 5723, 2]
+// Dependencies: [5, 7509, 4950, 5007, 4972, 1071, 4957, 7660, 7665, 7674, 7646, 7677, 7679, 7638, 7680, 7682, 7683, 7684, 7643, 1256, 10815, 7905, 5723, 2]
 // Exports: default
 
 // Module 7664 (isAccessibleChannelOrThreadPath)

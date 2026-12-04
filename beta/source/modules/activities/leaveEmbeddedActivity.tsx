@@ -1,10 +1,10 @@
-// Module ID: 10059
-// Function ID: 10060
+// Module ID: 10060
+// Function ID: 10061
 // Name: leaveEmbeddedActivity
 // Dependencies: [572, 2]
 // Exports: leaveEmbeddedActivity
 
-// Module 10059 (leaveEmbeddedActivity)
+// Module 10060 (leaveEmbeddedActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

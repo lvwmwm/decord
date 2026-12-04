@@ -1,7 +1,7 @@
 // Module ID: 17047
 // Function ID: 17048
 // Name: CustomTypingIndicatorAnimationPickerSheet
-// Dependencies: [32, 19, 17, 21, 5101, 575, 6203, 5692, 1401, 1112, 4286, 7604, 13045, 6173, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 6203, 5692, 1401, 1112, 4286, 7604, 13046, 6173, 2]
 // Exports: default
 
 // Module 17047 (CustomTypingIndicatorAnimationPickerSheet)
@@ -95,7 +95,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   const obj6 = { style: tmp.previewRow, children: closure_6(tmp4, obj7) };
   obj7 = { config: obj8, size: 54 };
   obj8 = { emojis, animation, typingSuggestion: onChange(1401).TypingSuggestion.UNSPECIFIED };
-  tmp4 = animation(13045);
+  tmp4 = animation(13046);
   items1 = [closure_6(View, obj6), ];
   const obj9 = {
     spacing: 8,

@@ -1,7 +1,7 @@
 // Module ID: 20225
 // Function ID: 20226
 // Name: GuildSettingsModalCommunityIntro
-// Dependencies: [19, 17, 4972, 5033, 8633, 1071, 21, 5101, 575, 10886, 1112, 5692, 9837, 5805, 1502, 504, 8632, 20226, 5788, 2189, 5699, 20230, 5782, 5675, 2]
+// Dependencies: [19, 17, 4972, 5033, 8633, 1071, 21, 5101, 575, 10887, 1112, 5692, 9838, 5805, 1502, 504, 8632, 20226, 5788, 2189, 5699, 20230, 5782, 5675, 2]
 // Exports: default
 
 // Module 20225 (GuildSettingsModalCommunityIntro)

@@ -1,7 +1,7 @@
 // Module ID: 16506
 // Function ID: 16507
 // Name: UserSettingsFamilyCenterParentalControls
-// Dependencies: [19, 17, 1071, 8272, 21, 5101, 575, 1502, 6437, 6438, 8545, 7408, 16466, 16485, 1112, 2867, 9062, 16507, 16508, 8675, 8273, 7538, 16509, 8676, 13681, 2]
+// Dependencies: [19, 17, 1071, 8272, 21, 5101, 575, 1502, 6437, 6438, 8545, 7408, 16466, 16485, 1112, 2867, 9062, 16507, 16508, 8675, 8273, 7538, 16509, 8676, 13682, 2]
 // Exports: default
 
 // Module 16506 (UserSettingsFamilyCenterParentalControls)
@@ -134,7 +134,7 @@ export default function FamilyCenterParentalControlsSettings() {
         setOptions(obj);
       }
     }
-    stackNavigation.setOptions({ title: "t", headerRight: "formatToPlainString" });
+    stackNavigation.setOptions({ title: "hideActionSheet", headerRight: "fill" });
   }, items1);
   const SCREEN_TIME_CONTROLS = FamilyCenterSubPages.SCREEN_TIME_CONTROLS;
   const obj2 = { label: intl.string(stackNavigation(1112).t["+o1pDZ"]), id: FamilyCenterSubPages.CONTENT_AND_SOCIAL, page: closure_8(selectedSubPage(16507), {}) };
@@ -171,7 +171,7 @@ export default function FamilyCenterParentalControlsSettings() {
     items3 = [closure_8(closure_4, obj11), ];
     const obj13 = { style: tmp.container, children: closure_8(ref, obj14) };
     obj14 = { children: closure_8(SafeAreaPaddingView2, obj15) };
-    obj15 = { bottom: true, style: tmp.content, children: closure_8(stackNavigation(13681).SegmentedControlPages, obj16) };
+    obj15 = { bottom: true, style: tmp.content, children: closure_8(stackNavigation(13682).SegmentedControlPages, obj16) };
     SafeAreaPaddingView2 = tmp2(7538).SafeAreaPaddingView;
     obj16 = { state: segmentedControlState };
     items3[1] = closure_8(closure_4, obj13);

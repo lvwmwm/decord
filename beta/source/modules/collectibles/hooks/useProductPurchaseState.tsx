@@ -1,12 +1,12 @@
-// Module ID: 11290
-// Function ID: 11291
+// Module ID: 11291
+// Function ID: 11292
 // Name: useProductPurchaseState
-// Dependencies: [6387, 11291, 2114, 504, 2]
+// Dependencies: [6387, 11292, 2114, 504, 2]
 // Exports: useProductPurchaseState
 
-// Module 11290 (useProductPurchaseState)
+// Module 11291 (useProductPurchaseState)
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import compactDefault from "compact" /* 11291 */;
+import compactDefault from "compact" /* 11292 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6387 */;
 import size from "module_2" /* 2 */;
 

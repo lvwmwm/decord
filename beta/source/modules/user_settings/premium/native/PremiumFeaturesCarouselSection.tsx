@@ -1,10 +1,10 @@
-// Module ID: 13998
-// Function ID: 13999
+// Module ID: 13999
+// Function ID: 14000
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 9184, 1390, 21, 575, 5101, 5656, 1091, 5692, 5788, 1112, 13999, 14000, 14001, 14002, 5331, 1627, 11235, 1187, 6437, 8545, 1496, 1257, 2]
+// Dependencies: [32, 19, 17, 1071, 9184, 1390, 21, 575, 5101, 5656, 1091, 5692, 5788, 1112, 14000, 14001, 14002, 14003, 5331, 1627, 11236, 1187, 6437, 8545, 1496, 1257, 2]
 // Exports: default
 
-// Module 13998 (PremiumFeaturesCarouselSection)
+// Module 13999 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -162,7 +162,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp5[1]
       };
-      tmp19 = closure_10(currentIndex(11235), obj3);
+      tmp19 = closure_10(currentIndex(11236), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };

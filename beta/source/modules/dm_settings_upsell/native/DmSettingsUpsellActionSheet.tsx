@@ -1,7 +1,7 @@
 // Module ID: 19778
 // Function ID: 19779
 // Name: DmSettingsUpsellActionSheet
-// Dependencies: [19, 17, 4972, 21, 5101, 575, 504, 19775, 19779, 7604, 5788, 11897, 5692, 1112, 7110, 5699, 7409, 4926, 5783, 5315, 15380, 2]
+// Dependencies: [19, 17, 4972, 21, 5101, 575, 504, 19775, 19779, 7604, 5788, 11898, 5692, 1112, 7110, 5699, 7409, 4926, 5783, 5315, 15380, 2]
 // Exports: default
 
 // Module 19778 (DmSettingsUpsellActionSheet)
@@ -67,7 +67,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     let obj2 = { startExpanded: true, children: closure_7(View, obj3) };
     obj3 = { style: tmp.container, children: items2 };
     const ActionSheet = tmp2(7604).ActionSheet;
-    let obj4 = { source: stateFromStores(11897), style: tmp.headerImage };
+    let obj4 = { source: stateFromStores(11898), style: tmp.headerImage };
     const tmp11 = stateFromStores(5788);
     items2 = [closure_6(tmp11, obj4), , , , , , ];
     const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(guildId(1112).t.w2BvnL) };

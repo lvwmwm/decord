@@ -1,10 +1,10 @@
-// Module ID: 9611
-// Function ID: 9612
+// Module ID: 9612
+// Function ID: 9613
 // Name: DoubleTapErrorToast
 // Dependencies: [1391, 1112, 5783, 2]
 // Exports: showDoubleTapErrorToast
 
-// Module 9611 (DoubleTapErrorToast)
+// Module 9612 (DoubleTapErrorToast)
 import intl4 from "intl" /* 1112 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;

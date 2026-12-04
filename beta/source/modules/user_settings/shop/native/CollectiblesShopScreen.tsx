@@ -1,7 +1,7 @@
 // Module ID: 17554
 // Function ID: 17555
 // Name: CollectiblesShopScreen
-// Dependencies: [19, 1073, 21, 7408, 17555, 13971, 17556, 6438, 2]
+// Dependencies: [19, 1073, 21, 7408, 17555, 13972, 17556, 6438, 2]
 // Exports: default
 
 // Module 17554 (CollectiblesShopScreen)
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7408 */;
-import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 13971 */;
+import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 13972 */;
 import useShopOrientationLock from "useShopOrientationLock" /* 17555 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

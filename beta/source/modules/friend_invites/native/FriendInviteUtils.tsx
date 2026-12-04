@@ -1,7 +1,7 @@
 // Module ID: 19727
 // Function ID: 19728
 // Name: FriendInviteUtils
-// Dependencies: [4950, 5043, 7877, 5783, 1112, 572, 12213, 2]
+// Dependencies: [4950, 5043, 7877, 5783, 1112, 572, 12214, 2]
 // Exports: acceptFriendInvite, revokeAllFriendInvites
 
 // Module 19727 (FriendInviteUtils)

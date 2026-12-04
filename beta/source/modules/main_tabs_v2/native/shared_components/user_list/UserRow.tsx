@@ -1,9 +1,9 @@
-// Module ID: 11415
-// Function ID: 11416
+// Module ID: 11416
+// Function ID: 11417
 // Name: UserRow
-// Dependencies: [19, 17, 5102, 2166, 8384, 4950, 6072, 5043, 9002, 1071, 21, 1360, 5101, 575, 7905, 38, 11416, 11417, 5782, 11418, 7908, 8385, 504, 1187, 5692, 5157, 11422, 6437, 7002, 1112, 11441, 10820, 7244, 5699, 2155, 9080, 7195, 6191, 2121, 11442, 11443, 9423, 7135, 9137, 6829, 8772, 9867, 8691, 11445, 8780, 11446, 7239, 11349, 6202, 2]
+// Dependencies: [19, 17, 5102, 2166, 8384, 4950, 6072, 5043, 9002, 1071, 21, 1360, 5101, 575, 7905, 38, 11417, 11418, 5782, 11419, 7908, 8385, 504, 1187, 5692, 5157, 11423, 6437, 7002, 1112, 11442, 10821, 7244, 5699, 2155, 9080, 7195, 6191, 2121, 11443, 11444, 9423, 7135, 9137, 6829, 8772, 9868, 8691, 11446, 8780, 11447, 7239, 11350, 6202, 2]
 
-// Module 11415 (UserRow)
+// Module 11416 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,12 +22,12 @@ import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreator
 import UserRowConstants from "UserRowConstants" /* 9002 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9080 */;
 import BoostGemIcon2 from "BoostGemIcon" /* 9423 */;
-import XLargeIcon from "XLargeIcon" /* 10820 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 11417 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11418 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11422 */;
-import ActionButtonDefault from "ActionButton" /* 11441 */;
-import CrownIcon2 from "CrownIcon" /* 11443 */;
+import XLargeIcon from "XLargeIcon" /* 10821 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 11418 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11419 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11423 */;
+import ActionButtonDefault from "ActionButton" /* 11442 */;
+import CrownIcon2 from "CrownIcon" /* 11444 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

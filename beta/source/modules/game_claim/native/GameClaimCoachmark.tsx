@@ -1,7 +1,7 @@
 // Module ID: 17984
 // Function ID: 17985
 // Name: GameClaimCoachmark
-// Dependencies: [5, 19, 17, 1071, 4947, 21, 575, 17985, 6182, 5705, 5101, 17986, 14650, 1112, 6203, 6210, 7305, 5692, 5699, 12542, 11698, 11702, 2]
+// Dependencies: [5, 19, 17, 1071, 4947, 21, 575, 17985, 6182, 5705, 5101, 17986, 14651, 1112, 6203, 6210, 7305, 5692, 5699, 12543, 11699, 11703, 2]
 // Exports: getScaledGameClaimNoticeHeight
 
 // Module 17984 (GameClaimCoachmark)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import ButtonConstants from "ButtonConstants" /* 5705 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14650 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14651 */;
 import GameClaimCardStack from "GameClaimCardStack" /* 17985 */;
 import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 17986 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -39,7 +39,7 @@ const components_Button_Button = tmp2(5699);
 const Card_Card = tmp2(6203);
 const Pressables = tmp2(6210);
 const XSmallIcon = tmp2(7305);
-const LinkExternalSmallIcon = tmp2(12542);
+const LinkExternalSmallIcon = tmp2(12543);
 const GameClaimCardStackDefault = tmp5(17985);
 const View = react_native.View;
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: metroRequire } = Constants);

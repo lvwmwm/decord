@@ -1,7 +1,7 @@
 // Module ID: 20025
 // Function ID: 20026
 // Name: MentionSpamTriggerFields
-// Dependencies: [32, 19, 17, 12588, 21, 5101, 18877, 1112, 6198, 5692, 6202, 7339, 20008, 7239, 2]
+// Dependencies: [32, 19, 17, 12589, 21, 5101, 18877, 1112, 6198, 5692, 6202, 7339, 20008, 7239, 2]
 // Exports: default
 
 // Module 20025 (MentionSpamTriggerFields)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import AutomodRuleUtils from "AutomodRuleUtils" /* 20008 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import Constants from "Constants" /* 12588 */;
+import Constants from "Constants" /* 12589 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

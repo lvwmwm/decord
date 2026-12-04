@@ -1,19 +1,19 @@
-// Module ID: 9967
-// Function ID: 9968
+// Module ID: 9968
+// Function ID: 9969
 // Name: QuestRewardUtils
-// Dependencies: [9968, 8430, 8420, 2170, 1112, 9969, 9970, 9971, 9972, 9973, 6932, 2]
+// Dependencies: [9969, 8430, 8420, 2170, 1112, 9970, 9971, 9972, 9973, 9974, 6932, 2]
 // Exports: getCollectibleQuestRewardDuration, getCollectibleQuestRewardExtendableExpirationDate, getCollectiblesQuestReward, getDefaultPlatform, getDefaultRewardName, getDefaultRewardNameWithArticle, getInGameQuestReward, getQuestOrbMultiplier, getQuestOrbRewardQuantityForUser, getQuestPrimaryReward, getRewardCodeQuestReward, getVirtualCurrencyRewardOrbQuantity, hasCollectiblesQuestReward, hasFractionalPremiumQuestReward, hasInGameQuestReward, hasPremiumOrbQuantity, hasQuestRewardCode, hasVirtualCurrencyReward, isCollectibleQuestRewardPermanentWithPremiumSubscription, isCollectibleQuestRewardPremiumExtendable, isTieredRewardCodeQuest
 
-// Module 9967 (QuestRewardUtils)
+// Module 9968 (QuestRewardUtils)
 import intl5 from "intl" /* 1112 */;
 import _modDef2170 from "module_2170" /* 2170 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import QuestRewardTypes from "QuestRewardTypes" /* 8430 */;
-import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9968 */;
-import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9969 */;
-import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9971 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9972 */;
-import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9973 */;
+import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9969 */;
+import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9970 */;
+import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9972 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9973 */;
+import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9974 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
@@ -51,7 +51,7 @@ function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {
           const tmp8 = null != premiumOrbQuantity && premiumOrbQuantity > 0;
           if (tmp8) {
             let orbQuantity;
-            const tmp15Result = tmp15(9970);
+            const tmp15Result = tmp15(9971);
             if (tmp15Result.shouldReceiveQuestOrbMultiplier(questOrbMultiplierEligibilityForUser)) {
               let orbQuantity2 = found.premiumOrbQuantity;
               if (orbQuantity2 == null) {
@@ -293,7 +293,7 @@ export function isCollectibleQuestRewardPermanentWithPremiumSubscription(config)
     if (tmp11 != null) {
       expirationMode1 = tmp11.expirationMode;
     }
-    hasItem = expirationMode1 === tmp3(9968).QuestRewardExpirationMode.PREMIUM_PERMANENT;
+    hasItem = expirationMode1 === tmp3(9969).QuestRewardExpirationMode.PREMIUM_PERMANENT;
   }
   return hasItem;
 }
@@ -359,7 +359,7 @@ export function getQuestOrbRewardQuantityForUser(config, stateFromStores) {
     const tmp3 = null != premiumOrbQuantity && premiumOrbQuantity > 0;
     if (tmp3) {
       let orbQuantity;
-      const tmp5Result = tmp5(9970);
+      const tmp5Result = tmp5(9971);
       if (tmp5Result.shouldReceiveQuestOrbMultiplier(questOrbMultiplierEligibilityForUser)) {
         let orbQuantity2 = found.premiumOrbQuantity;
         if (orbQuantity2 == null) {

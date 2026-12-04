@@ -1,7 +1,7 @@
 // Module ID: 16945
 // Function ID: 16946
 // Name: AppearanceSetting
-// Dependencies: [5125, 1195, 1071, 5310, 504, 1240, 9073, 1112, 3131, 12029, 16946, 16948, 2]
+// Dependencies: [5125, 1195, 1071, 5310, 504, 1240, 9073, 1112, 3131, 12030, 16946, 16948, 2]
 // Exports: useAppearanceSettingTrailing
 
 // Module 16945 (AppearanceSetting)
@@ -14,7 +14,7 @@ import useThemeDefault from "useTheme" /* 5310 */;
 import useActiveTheme from "useActiveTheme" /* 9073 */;
 import PaintPaletteIcon from "PaintPaletteIcon" /* 16946 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

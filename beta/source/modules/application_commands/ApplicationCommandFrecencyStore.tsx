@@ -1,10 +1,10 @@
-// Module ID: 10108
-// Function ID: 10109
+// Module ID: 10109
+// Function ID: 10110
 // Name: ApplicationCommandFrecencyStore
 // Dependencies: [1232, 7131, 1365, 1081, 5917, 12, 504, 572, 2]
 // Exports: getFilteredTopCommands, getTopRealCommands
 
-// Module 10108 (ApplicationCommandFrecencyStore)
+// Module 10109 (ApplicationCommandFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

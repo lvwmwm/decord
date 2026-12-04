@@ -1,7 +1,7 @@
 // Module ID: 18000
 // Function ID: 18001
 // Name: GuildRoleSubscriptionsChannelLongPressActionSheet
-// Dependencies: [19, 17, 4957, 21, 5101, 575, 7604, 7565, 1187, 13884, 1112, 8146, 17900, 11558, 2]
+// Dependencies: [19, 17, 4957, 21, 5101, 575, 7604, 7565, 1187, 13885, 1112, 8146, 17900, 11559, 2]
 // Exports: default
 
 // Module 18000 (GuildRoleSubscriptionsChannelLongPressActionSheet)
@@ -13,8 +13,8 @@ import ChannelConstants from "ChannelConstants" /* 4957 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
 import ActionSheet2 from "ActionSheet" /* 7604 */;
 import _mod8146 from "module_8146" /* 8146 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11558 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13884 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11559 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13885 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 17900 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

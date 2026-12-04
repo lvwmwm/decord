@@ -1,7 +1,7 @@
 // Module ID: 16516
 // Function ID: 16517
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5101, 16517, 1112, 1187, 5692, 10582, 6104, 16524, 6176, 1414, 5701, 14732, 8002, 8769, 6201, 6202, 7607, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5101, 16517, 1112, 1187, 5692, 10583, 6104, 16524, 6176, 1414, 5701, 14733, 8002, 8769, 6201, 6202, 7607, 2]
 // Exports: default
 
 // Module 16516 (ConnectedApplicationIdentity)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import Icon from "Icon" /* 5701 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import AlertDefault from "Alert" /* 6176 */;
-import InfoBoxDefault from "InfoBox" /* 10582 */;
+import InfoBoxDefault from "InfoBox" /* 10583 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

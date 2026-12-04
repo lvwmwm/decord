@@ -1,7 +1,7 @@
 // Module ID: 16762
 // Function ID: 16763
 // Name: QuestDockContextMenuActionSheet
-// Dependencies: [5, 19, 6929, 1071, 21, 16761, 13899, 6936, 9972, 1112, 6932, 8451, 9916, 9920, 7606, 14761, 8146, 9989, 5315, 7604, 8446, 16763, 9948, 7305, 9953, 16765, 13900, 9951, 8857, 16766, 16768, 16770, 7348, 8167, 5801, 7596, 9520, 16772, 2]
+// Dependencies: [5, 19, 6929, 1071, 21, 16761, 13900, 6936, 9973, 1112, 6932, 8451, 9917, 9921, 7606, 14762, 8146, 9990, 5315, 7604, 8446, 16763, 9949, 7305, 9954, 16765, 13901, 9952, 8857, 16766, 16768, 16770, 7348, 8167, 5801, 7596, 9521, 16772, 2]
 // Exports: default
 
 // Module 16762 (QuestDockContextMenuActionSheet)
@@ -13,12 +13,12 @@ import AdCreativeType from "AdCreativeType" /* 6936 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import openUserSettings from "openUserSettings" /* 8167 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9916 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
-import QuestUtils from "QuestUtils" /* 9948 */;
-import QuestActionCreators from "QuestActionCreators" /* 9953 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9972 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9973 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
 import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16772 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ function QuestDockPreviewTools(quest) {
   dependencyMap = undefined;
   c3 = undefined;
   c4 = undefined;
-  let obj = quest(9951);
+  let obj = quest(9952);
   const questPreviewActions = obj.useQuestPreviewActions(quest.id);
   ({ handleComplete: c1, handleProgress: c2, handleResetDismissibilityClick: c3, handleResetStatusClick: c4 } = questPreviewActions);
   let obj2 = { title: intl.string(quest(1112).t["Ape+mm"]), hasIcons: true, children: items };
@@ -254,7 +254,7 @@ function QuestDockDisclosureRow(creative) {
     }
   };
   const ActionSheetRow = creative(7606).ActionSheetRow;
-  obj2 = { IconComponent: creative(9520).CircleQuestionIcon };
+  obj2 = { IconComponent: creative(9521).CircleQuestionIcon };
   Icon = creative(7606).ActionSheetRow.Icon;
   obj3 = { text: intl.string(creative(1112).t.GcsZKJ) };
   FormLabel = creative(8146).FormLabel;

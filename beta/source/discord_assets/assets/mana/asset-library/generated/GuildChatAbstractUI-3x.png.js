@@ -1,8 +1,8 @@
-// Module ID: 12426
-// Function ID: 12427
+// Module ID: 12427
+// Function ID: 12428
 // Dependencies: [2]
 
-// Module 12426
+// Module 12427
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-3x.png.js");

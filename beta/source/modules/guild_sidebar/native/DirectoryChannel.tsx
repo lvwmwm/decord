@@ -1,7 +1,7 @@
 // Module ID: 18003
 // Function ID: 18004
 // Name: DirectoryChannel
-// Dependencies: [19, 4950, 5031, 6181, 6226, 21, 5101, 575, 563, 1098, 11465, 17916, 8646, 2]
+// Dependencies: [19, 4950, 5031, 6181, 6226, 21, 5101, 575, 563, 1098, 11466, 17916, 8646, 2]
 
 // Module 18003 (DirectoryChannel)
 import Fragment from "Fragment" /* 21 */;
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
 import ReadStateConstants from "ReadStateConstants" /* 6226 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11465 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildChannelStore from "GuildChannelStore" /* 5031 */;

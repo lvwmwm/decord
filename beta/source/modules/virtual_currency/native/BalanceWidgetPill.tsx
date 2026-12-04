@@ -1,16 +1,16 @@
-// Module ID: 9502
-// Function ID: 9503
+// Module ID: 9503
+// Function ID: 9504
 // Name: virtual_currency/BalanceWidgetPill
-// Dependencies: [19, 17, 21, 5101, 5705, 575, 1380, 9503, 1112, 9504, 9510, 9511, 2]
+// Dependencies: [19, 17, 21, 5101, 5705, 575, 1380, 9504, 1112, 9505, 9511, 9512, 2]
 
-// Module 9502 (virtual_currency/BalanceWidgetPill)
+// Module 9503 (virtual_currency/BalanceWidgetPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import ButtonConstants from "ButtonConstants" /* 5705 */;
-import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 9503 */;
-import OrbLottieAnimation from "OrbLottieAnimation" /* 9504 */;
-import AnimationUtils from "AnimationUtils" /* 9511 */;
+import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 9504 */;
+import OrbLottieAnimation from "OrbLottieAnimation" /* 9505 */;
+import AnimationUtils from "AnimationUtils" /* 9512 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -73,7 +73,7 @@ class BalanceWidgetPill {
     const obj4 = { style: tmp6.orbsLottieContainer, children: _false(OrbLottieAnimation.OrbLottieAnimation, { ref: lottieRef, animationType: currentAnimationType }) };
     items1[0] = _false(View, obj4);
     const obj5 = { style: tmp6.balanceCounterContainer, children: _false(BalanceCounter, obj6) };
-    BalanceCounter = tmp3(9510).BalanceCounter;
+    BalanceCounter = tmp3(9511).BalanceCounter;
     if (showInitialRenderedBalance) {
       balance = prop;
     }

@@ -1,27 +1,27 @@
-// Module ID: 13796
-// Function ID: 13797
+// Module ID: 13797
+// Function ID: 13798
 // Name: LeafIllocon
-// Dependencies: [19, 21, 13797, 13798, 13799, 7319, 5788, 2]
+// Dependencies: [19, 21, 13798, 13799, 13800, 7319, 5788, 2]
 // Exports: LeafIllocon
 
-// Module 13796 (LeafIllocon)
+// Module 13797 (LeafIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5788 */;
 import react_native from "react-native" /* 7319 */;
-import _modDef13797 from "module_13797" /* 13797 */;
 import _modDef13798 from "module_13798" /* 13798 */;
 import _modDef13799 from "module_13799" /* 13799 */;
+import _modDef13800 from "module_13800" /* 13800 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13797 };
+let obj2 = { uri: _modDef13798 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13798 };
-({ uri: _modDef13798 });
-obj[3] = { uri: _modDef13799 };
+obj[2] = { uri: _modDef13799 };
 ({ uri: _modDef13799 });
+obj[3] = { uri: _modDef13800 };
+({ uri: _modDef13800 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LeafIllocon.native.tsx");
 

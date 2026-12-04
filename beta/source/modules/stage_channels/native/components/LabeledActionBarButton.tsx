@@ -1,10 +1,10 @@
-// Module ID: 10586
-// Function ID: 10587
+// Module ID: 10587
+// Function ID: 10588
 // Name: LabeledActionBarButton
 // Dependencies: [19, 17, 1082, 21, 5101, 6926, 575, 6210, 5788, 1187, 2]
 // Exports: LabeledActionButton
 
-// Module 10586 (LabeledActionBarButton)
+// Module 10587 (LabeledActionBarButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

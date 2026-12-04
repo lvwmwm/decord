@@ -1,7 +1,7 @@
 // Module ID: 16492
 // Function ID: 16493
 // Name: FamilyCenterAcceptedLinks
-// Dependencies: [19, 17, 8272, 21, 5101, 575, 8275, 8270, 12660, 1112, 2867, 5692, 16493, 16494, 6210, 6188, 16497, 2121, 1187, 16499, 2]
+// Dependencies: [19, 17, 8272, 21, 5101, 575, 8275, 8270, 12661, 1112, 2867, 5692, 16493, 16494, 6210, 6188, 16497, 2121, 1187, 16499, 2]
 // Exports: default
 
 // Module 16492 (FamilyCenterAcceptedLinks)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import useUserLinks from "useUserLinks" /* 8270 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8275 */;
-import useAgeSpecificText2 from "useAgeSpecificText" /* 12660 */;
+import useAgeSpecificText2 from "useAgeSpecificText" /* 12661 */;
 import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16493 */;
 import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16494 */;
 import react from "react" /* 19 */;

@@ -1,7 +1,7 @@
 // Module ID: 16567
 // Function ID: 16568
 // Name: useQuestHomeHeader
-// Dependencies: [19, 17, 6929, 1071, 1073, 21, 5101, 575, 14362, 5692, 1112, 9498, 16568, 1257, 6438, 5315, 6368, 9501, 16583, 2121, 6206, 16584, 1502, 5847, 2]
+// Dependencies: [19, 17, 6929, 1071, 1073, 21, 5101, 575, 14363, 5692, 1112, 9499, 16568, 1257, 6438, 5315, 6368, 9502, 16583, 2121, 6206, 16584, 1502, 5847, 2]
 // Exports: default
 
 // Module 16567 (useQuestHomeHeader)
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import Text_Text from "Text/Text" /* 5692 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
-import QuestsIcon from "QuestsIcon" /* 14362 */;
+import QuestsIcon from "QuestsIcon" /* 14363 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -49,7 +49,7 @@ function QuestHomeHeaderRight(isVirtualCurrencyEnabled) {
   let balance;
   const tmp3 = balance;
   const tmp2 = closure_11();
-  let obj = balance(9498);
+  let obj = balance(9499);
   balance = obj.useFetchVirtualCurrencyBalance().balance;
   let obj2 = balance(16568);
   const orbBalanceEntrypoint = obj2.useOrbBalanceEntrypoint({ location: "MobileQuestHomeHeader" });
@@ -61,7 +61,7 @@ function QuestHomeHeaderRight(isVirtualCurrencyEnabled) {
   const tmp8 = View;
   if (isVirtualCurrencyEnabled) {
     let obj4 = { balance, onPress: tmp6, showNotificationBadge: hasUnreadUpdate };
-    isVirtualCurrencyEnabled = closure_9(tmp3(9501).BalanceWidgetPillButton, obj4);
+    isVirtualCurrencyEnabled = closure_9(tmp3(9502).BalanceWidgetPillButton, obj4);
   }
   items1 = [isVirtualCurrencyEnabled, ];
   const obj5 = {};

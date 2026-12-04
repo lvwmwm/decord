@@ -1,10 +1,10 @@
-// Module ID: 13887
-// Function ID: 13888
+// Module ID: 13888
+// Function ID: 13889
 // Name: RouteManagerUtils
-// Dependencies: [109, 10067, 4954, 4950, 5138, 5031, 5004, 1071, 10068, 3, 5152, 13888, 6855, 1098, 13893, 6188, 8508, 7049, 7025, 9079, 10330, 5277, 572, 6187, 6842, 13894, 13897, 2]
+// Dependencies: [109, 10068, 4954, 4950, 5138, 5031, 5004, 1071, 10069, 3, 5152, 13889, 6855, 1098, 13894, 6188, 8508, 7049, 7025, 9079, 10331, 5277, 572, 6187, 6842, 13895, 13898, 2]
 // Exports: cleanupRouteManager, extractParamsFromVoiceModalRoute, initializeRouteManagerIfNeeded, popVoiceRoute, transitionToVoiceRoute
 
-// Module 13887 (RouteManagerUtils)
+// Module 13888 (RouteManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
@@ -16,12 +16,12 @@ import flow_Client from "flow/Client" /* 6842 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import ChannelCallStore from "ChannelCallStore" /* 10067 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10068 */;
-import _mod13888 from "module_13888" /* 13888 */;
-import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 13893 */;
-import RouteManagerDefault from "RouteManager" /* 13894 */;
-import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 13897 */;
+import ChannelCallStore from "ChannelCallStore" /* 10068 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10069 */;
+import _mod13889 from "module_13889" /* 13889 */;
+import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 13894 */;
+import RouteManagerDefault from "RouteManager" /* 13895 */;
+import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 13898 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5138 */;
@@ -40,7 +40,7 @@ function voiceRouteRewriter(location) {
   let state;
   const obj = { match: obj2.matchPath(pathname, obj3), location };
   ({ state, pathname } = location);
-  obj2 = _mod13888;
+  obj2 = _mod13889;
   obj3 = { path: items, strict: false, exact: false };
   const tmp = extractParams(obj);
   ({ channelId, guildId } = tmp);
@@ -95,7 +95,7 @@ function saveLastRouteListener(pathname) {
 }
 function saveLastNonVoiceRouteListener(pathname) {
   pathname = pathname.pathname;
-  const obj = _mod13888;
+  const obj = _mod13889;
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let channelId;
@@ -140,7 +140,7 @@ function updateSelectedChannelListener(location, arg1) {
   let voiceMessageId;
   let voiceMessageId2;
   const pathname = location.pathname;
-  let obj = channel1(13888);
+  let obj = channel1(13889);
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let params;
@@ -243,7 +243,7 @@ function updateSelectedChannelListener(location, arg1) {
   }
   let isGuildStageVoiceResult1 = channel1.isGuildStageVoice() && SelectedChannelStore.getVoiceChannelId() === channel1.id;
   if (isGuildStageVoiceResult1) {
-    const tmpResult7 = channel1(10330);
+    const tmpResult7 = channel1(10331);
     isGuildStageVoiceResult1 = !tmpResult7.isStageUnifiedCall(channel1, "RouteManagerUtils");
   }
   if (isGuildStageVoiceResult1) {
@@ -346,7 +346,7 @@ export function extractParamsFromVoiceModalRoute(location) {
   let voiceGuildId;
   let voiceMessageId;
   const pathname = location.pathname;
-  const obj = _mod13888;
+  const obj = _mod13889;
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let params;
@@ -401,7 +401,7 @@ export function popVoiceRoute(guildId) {
 }
 export function transitionToVoiceRoute(arg0, arg1) {
   const defaultRoute = DefaultRouteStore.defaultRoute;
-  const obj = _mod13888;
+  const obj = _mod13889;
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(defaultRoute, obj2);
   let params;

@@ -1,13 +1,13 @@
 // Module ID: 20470
 // Function ID: 20471
 // Name: NativeIntentsManager
-// Dependencies: [32, 4950, 4972, 5033, 5043, 5004, 1388, 1071, 20471, 20472, 5717, 14570, 1414, 1256, 5157, 7533, 2]
+// Dependencies: [32, 4950, 4972, 5033, 5043, 5004, 1388, 1071, 20471, 20472, 5717, 14571, 1414, 1256, 5157, 7533, 2]
 
 // Module 20470 (NativeIntentsManager)
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import useChannelName from "useChannelName" /* 5717 */;
-import getChannelIcon from "getChannelIcon" /* 14570 */;
+import getChannelIcon from "getChannelIcon" /* 14571 */;
 import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20471 */;
 import IntentsBindingsDefault from "IntentsBindings" /* 20472 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

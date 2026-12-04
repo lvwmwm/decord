@@ -1,7 +1,7 @@
 // Module ID: 17923
 // Function ID: 17924
 // Name: VoiceUserItem
-// Dependencies: [19, 17, 1071, 21, 1187, 6182, 5101, 575, 10702, 8774, 8776, 1257, 1414, 17924, 8714, 8716, 8710, 8712, 10698, 7159, 14386, 8779, 2]
+// Dependencies: [19, 17, 1071, 21, 1187, 6182, 5101, 575, 10703, 8774, 8776, 1257, 1414, 17924, 8714, 8716, 8710, 8712, 10699, 7159, 14387, 8779, 2]
 // Exports: getVoiceUserHeight
 
 // Module 17923 (VoiceUserItem)
@@ -15,7 +15,7 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
-import ChannelListLayout from "ChannelListLayout" /* 10702 */;
+import ChannelListLayout from "ChannelListLayout" /* 10703 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

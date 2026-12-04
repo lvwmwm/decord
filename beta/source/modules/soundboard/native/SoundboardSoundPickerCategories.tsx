@@ -1,7 +1,7 @@
 // Module ID: 18317
 // Function ID: 18318
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 18301, 1388, 1071, 21, 5101, 575, 7147, 7110, 1112, 10895, 5810, 18315, 8857, 6210, 1187, 7219, 5361, 5317, 5318, 504, 2175, 9710, 1630, 5293, 10540, 7540, 2]
+// Dependencies: [19, 17, 18301, 1388, 1071, 21, 5101, 575, 7147, 7110, 1112, 10896, 5810, 18315, 8857, 6210, 1187, 7219, 5361, 5317, 5318, 504, 2175, 9711, 1630, 5293, 10541, 7540, 2]
 
 // Module 18317 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
@@ -11,8 +11,8 @@ import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;
 import SoundboardTypes from "SoundboardTypes" /* 7147 */;
 import LockIcon from "LockIcon" /* 7219 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9710 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10895 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9711 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10896 */;
 import ExpressionPickerStore from "ExpressionPickerStore" /* 18301 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 18315 */;
 import react_mod from "react" /* 19 */;

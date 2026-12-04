@@ -1,7 +1,7 @@
 // Module ID: 17961
 // Function ID: 17962
 // Name: useIsCurrentUserEligibleForPowerupUpsells
-// Dependencies: [5013, 6222, 1388, 10423, 1390, 2110, 504, 2]
+// Dependencies: [5013, 6222, 1388, 10424, 1390, 2110, 504, 2]
 // Exports: default, getIsCurrentUserEligibleForPowerupUpsells
 
 // Module 17961 (useIsCurrentUserEligibleForPowerupUpsells)
@@ -9,7 +9,7 @@ import PremiumConstants from "PremiumConstants" /* 1390 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import SortedGuildStore from "SortedGuildStore" /* 6222 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10423 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10424 */;
 import size from "module_2" /* 2 */;
 
 const f114032 = (premiumGuildSubscription) => null != premiumGuildSubscription.premiumGuildSubscription;

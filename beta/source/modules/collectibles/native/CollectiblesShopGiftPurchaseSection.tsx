@@ -1,10 +1,10 @@
-// Module ID: 11642
-// Function ID: 11643
+// Module ID: 11643
+// Function ID: 11644
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 6441, 9176, 1071, 1390, 21, 5101, 575, 5676, 504, 6196, 6437, 11643, 1257, 11644, 572, 6188, 6105, 11646, 2121, 1380, 11234, 11215, 5692, 1112, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 6441, 9176, 1071, 1390, 21, 5101, 575, 5676, 504, 6196, 6437, 11644, 1257, 11645, 572, 6188, 6105, 11647, 2121, 1380, 11235, 11216, 5692, 1112, 5699, 2]
 // Exports: default
 
-// Module 11642 (CollectiblesShopGiftPurchaseSection)
+// Module 11643 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;

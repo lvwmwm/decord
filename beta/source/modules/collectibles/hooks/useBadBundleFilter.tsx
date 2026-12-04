@@ -1,7 +1,7 @@
 // Module ID: 16661
 // Function ID: 16662
 // Name: useBadBundleFilter
-// Dependencies: [19, 1388, 6387, 563, 2175, 11290, 6381, 6380, 2]
+// Dependencies: [19, 1388, 6387, 563, 2175, 11291, 6381, 6380, 2]
 // Exports: useBadBundleFilter
 
 // Module 16661 (useBadBundleFilter)
@@ -10,7 +10,7 @@ import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6380 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11290 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 11291 */;
 import UserStore from "UserStore" /* 1388 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6387 */;
 import size from "module_2" /* 2 */;

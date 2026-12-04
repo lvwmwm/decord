@@ -1,11 +1,11 @@
 // Module ID: 19454
 // Function ID: 19455
 // Name: getFrameIFrameQueryParams
-// Dependencies: [10261, 19455, 19456, 19457, 2]
+// Dependencies: [10262, 19455, 19456, 19457, 2]
 // Exports: default, useFrameIFrameQueryParams
 
 // Module 19454 (getFrameIFrameQueryParams)
-import DiscordEnvironment from "DiscordEnvironment" /* 10261 */;
+import DiscordEnvironment from "DiscordEnvironment" /* 10262 */;
 import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 19455 */;
 import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 19456 */;
 import react from "react" /* 19457 */;

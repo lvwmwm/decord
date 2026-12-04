@@ -1,7 +1,7 @@
 // Module ID: 19105
 // Function ID: 19106
 // Name: GroupDMNitroCapBanner
-// Dependencies: [19, 17, 21, 5101, 575, 5665, 9456, 5656, 9695, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5665, 9456, 5656, 9696, 2]
 // Exports: default
 
 // Module 19105 (GroupDMNitroCapBanner)
@@ -25,7 +25,7 @@ let obj4;
 let obj5;
 let obj6;
 let tmp2;
-const NitroWheelIcon2 = tmp2(9695);
+const NitroWheelIcon2 = tmp2(9696);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const locations = [0.0065, 0.5046, 0.9196];

@@ -1,10 +1,10 @@
-// Module ID: 9559
-// Function ID: 9560
+// Module ID: 9560
+// Function ID: 9561
 // Name: useProfileFrame
 // Dependencies: [6369, 6387, 6376, 504, 2]
 // Exports: default
 
-// Module 9559 (useProfileFrame)
+// Module 9560 (useProfileFrame)
 import ProfileFrameRecord from "ProfileFrameRecord" /* 6376 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6387 */;

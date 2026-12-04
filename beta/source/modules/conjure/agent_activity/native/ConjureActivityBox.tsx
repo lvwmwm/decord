@@ -1,7 +1,7 @@
 // Module ID: 18802
 // Function ID: 18803
 // Name: ConjureActivityBox
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 18764, 575, 18803, 18718, 11553, 1112, 4284, 18755, 18849, 5692, 18563, 8000, 18850, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5101, 18764, 575, 18803, 18718, 11554, 1112, 4284, 18755, 18849, 5692, 18563, 8000, 18850, 2]
 // Exports: default, stretchOf
 
 // Module 18802 (ConjureActivityBox)
@@ -262,7 +262,7 @@ function TimelineRow(inGutter) {
   if (null != node.durationMs) {
     let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: tmp8Result.describeDuration(node.durationMs) };
     let Text = tmp8(5692).Text;
-    tmp8Result = tmp8(11553);
+    tmp8Result = tmp8(11554);
     tmp4Result = tmp4(Text, obj3);
   }
   const children = [tmp4(tmp7, obj), , ];

@@ -1,10 +1,10 @@
-// Module ID: 12156
-// Function ID: 12157
+// Module ID: 12157
+// Function ID: 12158
 // Name: useCanInviteGuildIds
-// Dependencies: [19, 5013, 5007, 4972, 5033, 12157, 504, 12158, 2]
+// Dependencies: [19, 5013, 5007, 4972, 5033, 12158, 504, 12159, 2]
 // Exports: default
 
-// Module 12156 (useCanInviteGuildIds)
+// Module 12157 (useCanInviteGuildIds)
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5013 */;
 import GuildRoleStore from "GuildRoleStore" /* 5007 */;

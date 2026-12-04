@@ -1,7 +1,7 @@
 // Module ID: 17596
 // Function ID: 17597
 // Name: FeaturedBlock
-// Dependencies: [19, 17, 21, 575, 5101, 11273, 17597, 6437, 6438, 2]
+// Dependencies: [19, 17, 21, 575, 5101, 11274, 17597, 6437, 6438, 2]
 // Exports: default
 
 // Module 17596 (FeaturedBlock)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 6437 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11273 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11274 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

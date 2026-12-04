@@ -1,12 +1,12 @@
 // Module ID: 19968
 // Function ID: 19969
 // Name: FavoriteManager
-// Dependencies: [502, 17996, 1071, 10800, 4975, 7533, 2]
+// Dependencies: [502, 17996, 1071, 10801, 4975, 7533, 2]
 
 // Module 19968 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10800 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10801 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17996 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;

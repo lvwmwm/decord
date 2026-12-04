@@ -1,7 +1,7 @@
 // Module ID: 17149
 // Function ID: 17150
 // Name: UserSettingsText
-// Dependencies: [19, 17, 1388, 2180, 1193, 1194, 1071, 21, 5101, 575, 1257, 4926, 6076, 5665, 504, 2175, 1502, 7405, 1187, 10902, 5692, 1112, 8146, 6173, 6198, 7607, 7309, 7311, 2]
+// Dependencies: [19, 17, 1388, 2180, 1193, 1194, 1071, 21, 5101, 575, 1257, 4926, 6076, 5665, 504, 2175, 1502, 7405, 1187, 10903, 5692, 1112, 8146, 6173, 6198, 7607, 7309, 7311, 2]
 // Exports: default, setDataSavingMode, setImageDescriptions, setLowQualityImageMode, setStickerAutocomplete, setVideoUploadQuality
 
 // Module 17149 (UserSettingsText)

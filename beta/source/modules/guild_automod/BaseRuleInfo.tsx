@@ -1,11 +1,11 @@
 // Module ID: 20021
 // Function ID: 20022
 // Name: BaseRuleInfo
-// Dependencies: [12588, 20009, 20008, 1112, 2]
+// Dependencies: [12589, 20009, 20008, 1112, 2]
 // Exports: getBaseRuleInfo
 
 // Module 20021 (BaseRuleInfo)
-import Constants from "Constants" /* 12588 */;
+import Constants from "Constants" /* 12589 */;
 import AutomodRuleUtils from "AutomodRuleUtils" /* 20008 */;
 import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20009 */;
 import size from "module_2" /* 2 */;

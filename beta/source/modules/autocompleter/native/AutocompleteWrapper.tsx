@@ -1,9 +1,9 @@
-// Module ID: 13417
-// Function ID: 13418
+// Module ID: 13418
+// Function ID: 13419
 // Name: AutocompleteWrapper
-// Dependencies: [32, 19, 17, 8241, 6941, 5907, 6985, 1071, 7131, 10849, 7132, 10929, 1391, 21, 7233, 7452, 10931, 5101, 1380, 575, 13418, 1496, 5676, 5655, 504, 5665, 6182, 13427, 13428, 4926, 7310, 10928, 13429, 10848, 7045, 9596, 13430, 8242, 12499, 2119, 8404, 1628, 11130, 6071, 9013, 10930, 9014, 13431, 13432, 9644, 7149, 13251, 1655, 13433, 5753, 13440, 5692, 1112, 7540, 8152, 13441, 13442, 2]
+// Dependencies: [32, 19, 17, 8241, 6941, 5907, 6985, 1071, 7131, 10850, 7132, 10930, 1391, 21, 7233, 7452, 10932, 5101, 1380, 575, 13419, 1496, 5676, 5655, 504, 5665, 6182, 13428, 13429, 4926, 7310, 10929, 13430, 10849, 7045, 9597, 13431, 8242, 12500, 2119, 8404, 1628, 11131, 6071, 9013, 10931, 9014, 13432, 13433, 9645, 7149, 13252, 1655, 13434, 5753, 13441, 5692, 1112, 7540, 8152, 13442, 13443, 2]
 
-// Module 13417 (AutocompleteWrapper)
+// Module 13418 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
@@ -16,13 +16,13 @@ import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7233 */;
 import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7452 */;
 import GameSearchSession from "GameSearchSession" /* 9013 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10848 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 10928 */;
-import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 10929 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 10931 */;
-import Autocomplete from "Autocomplete" /* 13418 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13431 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10849 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 10929 */;
+import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 10930 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 10932 */;
+import Autocomplete from "Autocomplete" /* 13419 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13432 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -31,7 +31,7 @@ import EmojiStore from "EmojiStore" /* 6941 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import StickersStore from "StickersStore" /* 6985 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10849 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10850 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7132 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
@@ -58,7 +58,7 @@ let map1;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const application_commands_ApplicationCommandUtils = tmp(13251);
+const application_commands_ApplicationCommandUtils = tmp(13252);
 function getItemKey(type, arg1) {
   type = type.type;
   if (unpackModuleId.USER === type) {
@@ -1084,7 +1084,7 @@ class ACWrapper {
         if (type.type === unpackModuleId.GAME_MENTION) {
           const getGameSearchSession = GameSearchSession.getGameSearchSession;
           GameSearchSession;
-          const gameSearchSession = getGameSearchSession(tmp2(10930).GameSearchSurface.CHAT_MENTION, tmp2(9014).GameSearchFilterGroup.DEFAULT);
+          const gameSearchSession = getGameSearchSession(tmp2(10931).GameSearchSurface.CHAT_MENTION, tmp2(9014).GameSearchFilterGroup.DEFAULT);
           gameSearchSession.select(type.game.id);
         }
         let num = autocompleteSelectionStart;

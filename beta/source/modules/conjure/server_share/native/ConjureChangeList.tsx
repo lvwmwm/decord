@@ -1,7 +1,7 @@
 // Module ID: 18908
 // Function ID: 18909
 // Name: ConjureChangeList
-// Dependencies: [19, 17, 21, 12336, 7230, 17281, 7983, 7814, 10137, 7213, 12475, 11554, 11504, 10513, 5101, 575, 6173, 5692, 1112, 4284, 2]
+// Dependencies: [19, 17, 21, 12337, 7230, 17281, 7983, 7814, 10138, 7213, 12476, 11555, 11505, 10514, 5101, 575, 6173, 5692, 1112, 4284, 2]
 // Exports: default
 
 // Module 18908 (ConjureChangeList)
@@ -14,12 +14,12 @@ import GroupIcon from "GroupIcon" /* 7213 */;
 import AppsIcon from "AppsIcon" /* 7230 */;
 import GameControllerIcon from "GameControllerIcon" /* 7814 */;
 import IdCardIcon from "IdCardIcon" /* 7983 */;
-import ShieldIcon from "ShieldIcon" /* 10137 */;
-import SettingsIcon from "SettingsIcon" /* 10513 */;
-import ServerIcon from "ServerIcon" /* 11504 */;
-import MagicWandIcon from "MagicWandIcon" /* 11554 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
-import UserIcon from "UserIcon" /* 12475 */;
+import ShieldIcon from "ShieldIcon" /* 10138 */;
+import SettingsIcon from "SettingsIcon" /* 10514 */;
+import ServerIcon from "ServerIcon" /* 11505 */;
+import MagicWandIcon from "MagicWandIcon" /* 11555 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
+import UserIcon from "UserIcon" /* 12476 */;
 import BeakerIcon from "BeakerIcon" /* 17281 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

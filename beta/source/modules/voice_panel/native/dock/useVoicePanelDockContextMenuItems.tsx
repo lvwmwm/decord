@@ -1,7 +1,7 @@
 // Module ID: 18269
 // Function ID: 18270
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [19, 1071, 11848, 18270, 10403, 18271, 18272, 18273, 10100, 6869, 1107, 18275, 1112, 5791, 18276, 18278, 3451, 15017, 10698, 18280, 7195, 10513, 18282, 2]
+// Dependencies: [19, 1071, 11849, 18270, 10404, 18271, 18272, 18273, 10101, 6869, 1107, 18275, 1112, 5791, 18276, 18278, 3451, 15018, 10699, 18280, 7195, 10514, 18282, 2]
 // Exports: default
 
 // Module 18269 (useVoicePanelDockContextMenuItems)
@@ -11,7 +11,7 @@ import intl6 from "intl" /* 1112 */;
 import _modDef3451 from "module_3451" /* 3451 */;
 import UserPlusIcon from "UserPlusIcon" /* 5791 */;
 import ChatIcon from "ChatIcon" /* 7195 */;
-import SettingsIcon from "SettingsIcon" /* 10513 */;
+import SettingsIcon from "SettingsIcon" /* 10514 */;
 import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18275 */;
 import ActivitiesIcon from "ActivitiesIcon" /* 18280 */;
 import react from "react" /* 19 */;
@@ -116,9 +116,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       }
       const obj3 = { label: stringResult, IconComponent: VideoIcon, action: closure_7.onPress };
       if (closure_7.isVideoEnabled) {
-        VideoIcon = tmp28(15017).VideoSlashIcon;
+        VideoIcon = tmp28(15018).VideoSlashIcon;
       } else {
-        VideoIcon = tmp28(10698).VideoIcon;
+        VideoIcon = tmp28(10699).VideoIcon;
       }
       push3(obj3);
     }

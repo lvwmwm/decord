@@ -1,11 +1,11 @@
-// Module ID: 11871
-// Function ID: 11872
+// Module ID: 11872
+// Function ID: 11873
 // Name: VoicePanelDockLayout
-// Dependencies: [19, 5909, 7023, 11872, 504, 1630, 11874, 2]
+// Dependencies: [19, 5909, 7023, 11873, 504, 1630, 11875, 2]
 // Exports: useChannelDockHeight, useChatDockHeight, useVoicePanelDockHeight
 
-// Module 11871 (VoicePanelDockLayout)
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
+// Module 11872 (VoicePanelDockLayout)
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
 import react from "react" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import VoicePanelStore from "VoicePanelStore" /* 7023 */;
@@ -15,7 +15,7 @@ const require = globalThis.__r;
 let _require;
 
 let tmp5;
-const MainTabsNavigatorPanelContextDefault = tmp5(11874);
+const MainTabsNavigatorPanelContextDefault = tmp5(11875);
 const f101343 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
 const f101344 = () => {
   const tmp = closure_0 && null != RTCConnectionStore.getChannelId();

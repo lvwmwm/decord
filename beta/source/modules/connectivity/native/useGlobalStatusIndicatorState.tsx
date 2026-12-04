@@ -1,14 +1,14 @@
-// Module ID: 10326
-// Function ID: 10327
+// Module ID: 10327
+// Function ID: 10328
 // Name: useGlobalStatusIndicatorState
-// Dependencies: [4950, 5909, 10327, 1071, 10085, 10328, 504, 10325, 10323, 5277, 8508, 10329, 10331, 2]
+// Dependencies: [4950, 5909, 10328, 1071, 10086, 10329, 504, 10326, 10324, 5277, 8508, 10330, 10332, 2]
 // Exports: useGlobalStatusIndicatorState
 
-// Module 10326 (useGlobalStatusIndicatorState)
+// Module 10327 (useGlobalStatusIndicatorState)
 import Constants from "Constants" /* 1071 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 10325 */;
-import ConnectivityConstants from "ConnectivityConstants" /* 10327 */;
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 10328 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 10326 */;
+import ConnectivityConstants from "ConnectivityConstants" /* 10328 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 10329 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let importDefault;
 
 let tmp4;
-const useMyCurrentStageChannelDefault = tmp4(10331);
+const useMyCurrentStageChannelDefault = tmp4(10332);
 const RTC_PANEL_HEIGHT = ConnectivityConstants.RTC_PANEL_HEIGHT;
 const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;
 const result = size.fileFinishedImporting("modules/connectivity/native/useGlobalStatusIndicatorState.tsx");
@@ -28,7 +28,7 @@ export function useGlobalStatusIndicatorState(flag) {
   }
   let stateFromStores;
   importDefault = undefined;
-  const obj = stateFromStores(10085);
+  const obj = stateFromStores(10086);
   let hasPipParticipant = obj.useHasPipParticipant({ isActivityViewFocused: false });
   const tmp5 = useVoiceStateForRemoteSessionDefault();
   const items = [RTCConnectionStore];
@@ -50,7 +50,7 @@ export function useGlobalStatusIndicatorState(flag) {
     }
     return isGuildStageVoiceResult;
   }, items2);
-  const obj4 = stateFromStores(10323);
+  const obj4 = stateFromStores(10324);
   let num = obj4.useGetStageRTCPanelHeight(stateFromStores);
   stateFromStores(5277);
   let tmp12 = null != tmp5;
@@ -63,7 +63,7 @@ export function useGlobalStatusIndicatorState(flag) {
     }
     tmp12 = getVoiceChannelKey(channelId) !== tmp11;
   }
-  const tmpResult2 = stateFromStores(10329);
+  const tmpResult2 = stateFromStores(10330);
   let isVoicePanelShowing = tmpResult2.useIsVoicePanelShowing();
   const tmp15 = null != useMyCurrentStageChannelDefault();
   if (!isVoicePanelShowing) {

@@ -1,12 +1,12 @@
 // Module ID: 18216
 // Function ID: 18217
 // Name: useGuildsBarCreatePendingFolderNode
-// Dependencies: [19, 5135, 6223, 504, 12436, 18217, 7063, 6227, 1112, 2]
+// Dependencies: [19, 5135, 6223, 504, 12437, 18217, 7063, 6227, 1112, 2]
 // Exports: default
 
 // Module 18216 (useGuildsBarCreatePendingFolderNode)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7063 */;
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12436 */;
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12437 */;
 import react from "react" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6223 */;

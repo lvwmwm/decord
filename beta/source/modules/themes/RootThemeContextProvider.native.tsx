@@ -1,7 +1,7 @@
 // Module ID: 16080
 // Function ID: 16081
 // Name: RootThemeContextProvider
-// Dependencies: [19, 5102, 1192, 1082, 21, 504, 5273, 16081, 5162, 10648, 5696, 2]
+// Dependencies: [19, 5102, 1192, 1082, 21, 504, 5273, 16081, 5162, 10649, 5696, 2]
 // Exports: RootThemeContextProvider
 
 // Module 16080 (RootThemeContextProvider)
@@ -62,6 +62,6 @@ export function RootThemeContextProvider(children) {
     }
     setThemeFlagResult2 = setThemeFlag(setThemeFlagResult1, REDUCED_CONTRAST_ENABLED);
   }
-  const RootThemeContextProvider = tmp(10648).RootThemeContextProvider;
+  const RootThemeContextProvider = tmp(10649).RootThemeContextProvider;
   return <RootThemeContextProvider theme={theme} flags={setThemeFlagResult2} saturation={saturation} contrast={contrast} enabledExperiments={enabledExperiments}>{null}</RootThemeContextProvider>;
 }

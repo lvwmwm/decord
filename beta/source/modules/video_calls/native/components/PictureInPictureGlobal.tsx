@@ -1,7 +1,7 @@
 // Module ID: 19340
 // Function ID: 19341
 // Name: PictureInPictureGlobal
-// Dependencies: [32, 19, 17, 4949, 6991, 9148, 502, 2133, 1071, 5751, 21, 5101, 1187, 575, 10085, 504, 7000, 10076, 8508, 10084, 10101, 10087, 8968, 10190, 10194, 10202, 10216, 10249, 10066, 10191, 10083, 7021, 1655, 5311, 5655, 19341, 1630, 2]
+// Dependencies: [32, 19, 17, 4949, 6991, 9148, 502, 2133, 1071, 5751, 21, 5101, 1187, 575, 10086, 504, 7000, 10077, 8508, 10085, 10102, 10088, 8968, 10191, 10195, 10203, 10217, 10250, 10067, 10192, 10084, 7021, 1655, 5311, 5655, 19341, 1630, 2]
 // Exports: default
 
 // Module 19340 (PictureInPictureGlobal)
@@ -16,8 +16,8 @@ import ChannelRTCParticipants from "ChannelRTCParticipants" /* 7000 */;
 import isChannelFocused from "isChannelFocused" /* 7021 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9148 */;
-import transitionToActivityDefault from "transitionToActivity" /* 10066 */;
-import PictureInPictureDefault from "PictureInPicture" /* 10083 */;
+import transitionToActivityDefault from "transitionToActivity" /* 10067 */;
+import PictureInPictureDefault from "PictureInPicture" /* 10084 */;
 import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19341 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

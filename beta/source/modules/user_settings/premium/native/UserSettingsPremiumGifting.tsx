@@ -1,10 +1,10 @@
-// Module ID: 14085
-// Function ID: 14086
+// Module ID: 14086
+// Function ID: 14087
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 6441, 2180, 6417, 1071, 1390, 21, 5101, 575, 6198, 9164, 1502, 1630, 504, 14086, 12, 5848, 9167, 14088, 6196, 14089, 14090, 9434, 6421, 9169, 6446, 7405, 7409, 9753, 5788, 14091, 5692, 1112, 14092, 14098, 2931, 14102, 14114, 14117, 14119, 9321, 7411, 2963, 14120, 7105, 2]
+// Dependencies: [32, 19, 17, 6441, 2180, 6417, 1071, 1390, 21, 5101, 575, 6198, 9164, 1502, 1630, 504, 14087, 12, 5848, 9167, 14089, 6196, 14090, 14091, 9434, 6421, 9169, 6446, 7405, 7409, 9754, 5788, 14092, 5692, 1112, 14093, 14099, 2931, 14103, 14115, 14118, 14120, 9321, 7411, 2963, 14121, 7105, 2]
 // Exports: default
 
-// Module 14085 (UserSettingsPremiumGifting)
+// Module 14086 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5848 */;
@@ -13,10 +13,10 @@ import EntitlementActionCreators from "EntitlementActionCreators" /* 6421 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 9169 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14086 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14092 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14102 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14087 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14093 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14103 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

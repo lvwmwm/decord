@@ -1,12 +1,12 @@
 // Module ID: 16754
 // Function ID: 16755
 // Name: QuestDockGestureContext
-// Dependencies: [19, 16751, 6929, 16753, 21, 7487, 1496, 1655, 16755, 1630, 16752, 13064, 2]
+// Dependencies: [19, 16751, 6929, 16753, 21, 7487, 1496, 1655, 16755, 1630, 16752, 13065, 2]
 
 // Module 16754 (QuestDockGestureContext)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13064 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13065 */;
 import QuestDockConstants from "QuestDockConstants" /* 16753 */;
 import react from "react" /* 19 */;
 import QuestDockStore from "QuestDockStore" /* 16751 */;

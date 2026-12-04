@@ -1,7 +1,7 @@
 // Module ID: 16909
 // Function ID: 16910
 // Name: GuildRoleSubscriptionListingEditStateUtils
-// Dependencies: [5, 32, 19, 6941, 5026, 16910, 16889, 1071, 1390, 504, 5680, 5861, 16911, 16912, 1089, 5024, 16913, 16896, 16914, 1264, 38, 7049, 7670, 12, 9820, 16915, 1270, 2]
+// Dependencies: [5, 32, 19, 6941, 5026, 16910, 16889, 1071, 1390, 504, 5680, 5861, 16911, 16912, 1089, 5024, 16913, 16896, 16914, 1264, 38, 7049, 7670, 12, 9821, 16915, 1270, 2]
 // Exports: useApplicationId, useChannelAccessFormat, useChannelBenefits, useClearEditStateOnUnmount, useCreateOrUpdateListingFromEditState, useDescription, useEditStateIds, useHasChanges, useHasChangesForEditStateIds, useImage, useIntangibleBenefits, useListingEditState, useName, usePriceTier, useRole, useRoleColor, useRoleIcon, useSubscriptionPlan, useTierEmojiIds, useTrialInterval, useTrialLimit
 
 // Module 16909 (GuildRoleSubscriptionListingEditStateUtils)

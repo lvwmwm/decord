@@ -1,10 +1,10 @@
-// Module ID: 10795
-// Function ID: 10796
+// Module ID: 10796
+// Function ID: 10797
 // Name: useNativeForumPostHandlers
-// Dependencies: [19, 5316, 4950, 5043, 1388, 8177, 10796, 1071, 1111, 5683, 38, 5717, 7154, 1381, 8987, 9055, 8862, 1380, 5317, 5318, 8174, 6184, 5286, 10797, 9150, 9147, 2]
+// Dependencies: [19, 5316, 4950, 5043, 1388, 8177, 10797, 1071, 1111, 5683, 38, 5717, 7154, 1381, 8987, 9055, 8862, 1380, 5317, 5318, 8174, 6184, 5286, 10798, 9150, 9147, 2]
 // Exports: default
 
-// Module 10795 (useNativeForumPostHandlers)
+// Module 10796 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -25,7 +25,7 @@ import ChannelStore from "ChannelStore" /* 4950 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8177 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10796 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10797 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const showLongPressForumPostActionSheetDefault = tmp2(10797);
+const showLongPressForumPostActionSheetDefault = tmp2(10798);
 ({ AnalyticsObjectTypes: unpackModuleId, AnalyticsPages: closure_12, AnalyticsSections: map1, EMPTY_STRING_SNOWFLAKE_ID: closure_14 } = Constants);
 let closure_15 = ThreadConstants.OpenThreadAnalyticsLocations;
 let size = size_mod;

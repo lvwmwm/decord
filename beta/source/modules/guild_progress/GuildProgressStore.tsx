@@ -1,13 +1,13 @@
-// Module ID: 13526
-// Function ID: 13527
+// Module ID: 13527
+// Function ID: 13528
 // Name: GuildProgressStore
-// Dependencies: [502, 4950, 4972, 13520, 11, 504, 572, 2]
+// Dependencies: [502, 4950, 4972, 13521, 11, 504, 572, 2]
 
-// Module 13526 (GuildProgressStore)
+// Module 13527 (GuildProgressStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildProgressConstants from "GuildProgressConstants" /* 13520 */;
+import GuildProgressConstants from "GuildProgressConstants" /* 13521 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;

@@ -1,10 +1,10 @@
-// Module ID: 12465
-// Function ID: 12466
+// Module ID: 12466
+// Function ID: 12467
 // Name: MessageGameIconActionSheet
 // Dependencies: [19, 17, 2166, 1071, 21, 5101, 1380, 575, 504, 5329, 1187, 5692, 1112, 2189, 2]
 // Exports: default
 
-// Module 12465 (MessageGameIconActionSheet)
+// Module 12466 (MessageGameIconActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

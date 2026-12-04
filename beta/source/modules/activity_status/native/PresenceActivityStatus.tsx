@@ -1,15 +1,15 @@
-// Module ID: 11432
-// Function ID: 11433
+// Module ID: 11433
+// Function ID: 11434
 // Name: PresenceActivityStatus
-// Dependencies: [19, 21, 8459, 7724, 7814, 7230, 6073, 10368, 11428, 11433, 11427, 11430, 2]
+// Dependencies: [19, 21, 8459, 7724, 7814, 7230, 6073, 10369, 11429, 11434, 11428, 11431, 2]
 // Exports: default
 
-// Module 11432 (PresenceActivityStatus)
+// Module 11433 (PresenceActivityStatus)
 import ActivityTypes from "ActivityTypes" /* 6073 */;
 import AppsIcon from "AppsIcon" /* 7230 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 7724 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8459 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 11433 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 11434 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export default function PresenceActivityStatus(hideText) {
       if (activity.type === ActivityTypes.ActivityTypes.PLAYING) {
         GameControllerIcon = tmp3(7814).GameControllerIcon;
       } else if (activity.type === ActivityTypes.ActivityTypes.LISTENING) {
-        GameControllerIcon = tmp3(10368).MusicIcon;
+        GameControllerIcon = tmp3(10369).MusicIcon;
       } else {
         if (activity.type !== ActivityTypes.ActivityTypes.WATCHING) {
           if (activity.type !== ActivityTypes.ActivityTypes.STREAMING) {
@@ -58,7 +58,7 @@ export default function PresenceActivityStatus(hideText) {
             }
           }
         }
-        GameControllerIcon = tmp3(11428).TvIcon;
+        GameControllerIcon = tmp3(11429).TvIcon;
       }
     }
     let tmp7 = !hideIcon;
@@ -69,13 +69,13 @@ export default function PresenceActivityStatus(hideText) {
     }
     if (tmp7) {
       const obj2 = { icon: GameControllerIcon, style: iconStyle };
-      tmp7 = _false(tmp(11427), obj2);
+      tmp7 = _false(tmp(11428), obj2);
     }
     const items = [tmp7, ];
     let tmp10 = !flag;
     if (tmp10) {
       const obj3 = { style: textStyle, maxFontSizeMultiplier, children: text };
-      tmp10 = _false(tmp(11430), obj3);
+      tmp10 = _false(tmp(11431), obj3);
     }
     const obj4 = { children: items };
     items[1] = tmp10;

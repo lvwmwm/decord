@@ -1,7 +1,7 @@
 // Module ID: 17988
 // Function ID: 17989
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1388, 4947, 21, 575, 7577, 6182, 5705, 5101, 563, 6437, 6438, 6203, 6210, 7305, 1187, 5692, 1112, 5699, 11730, 2]
+// Dependencies: [19, 17, 1388, 4947, 21, 575, 7577, 6182, 5705, 5101, 563, 6437, 6438, 6203, 6210, 7305, 1187, 5692, 1112, 5699, 11731, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
 // Module 17988 (AccountLinkBanner)

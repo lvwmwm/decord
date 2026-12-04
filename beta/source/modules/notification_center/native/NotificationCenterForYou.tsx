@@ -1,7 +1,7 @@
 // Module ID: 18332
 // Function ID: 18333
 // Name: NotificationCenterForYou
-// Dependencies: [32, 19, 17, 7034, 6990, 1388, 7006, 18333, 1071, 9487, 6226, 21, 7007, 1503, 5277, 4926, 1496, 5762, 18334, 504, 18336, 17845, 6882, 11, 7008, 5816, 1091, 6891, 12, 1257, 18335, 18337, 6174, 1265, 18338, 18339, 2]
+// Dependencies: [32, 19, 17, 7034, 6990, 1388, 7006, 18333, 1071, 9488, 6226, 21, 7007, 1503, 5277, 4926, 1496, 5762, 18334, 504, 18336, 17845, 6882, 11, 7008, 5816, 1091, 6891, 12, 1257, 18335, 18337, 6174, 1265, 18338, 18339, 2]
 // Exports: NotificationCenterForYou
 
 // Module 18332 (NotificationCenterForYou)
@@ -24,7 +24,7 @@ import ReadStateStore from "ReadStateStore" /* 6990 */;
 import UserStore from "UserStore" /* 1388 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 7006 */;
 import NotificationCenterStore from "NotificationCenterStore" /* 18333 */;
-import MainTabsConstants from "MainTabsConstants" /* 9487 */;
+import MainTabsConstants from "MainTabsConstants" /* 9488 */;
 import size from "module_2" /* 2 */;
 
 let set2;

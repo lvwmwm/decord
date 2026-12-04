@@ -1,10 +1,10 @@
-// Module ID: 9560
-// Function ID: 9561
+// Module ID: 9561
+// Function ID: 9562
 // Name: RecentAvatarUtils
 // Dependencies: [1071, 1414, 1449, 1490, 1112, 7404, 1256, 2]
 // Exports: generateAvatarDescription, generateRecentAvatarFileDetails, getImageFormat, getPendingAvatarSrc
 
-// Module 9560 (RecentAvatarUtils)
+// Module 9561 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;

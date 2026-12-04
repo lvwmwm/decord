@@ -1,7 +1,7 @@
 // Module ID: 18689
 // Function ID: 18690
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 6994, 502, 4950, 6990, 2120, 18676, 6992, 1071, 6995, 21, 5101, 575, 6203, 5692, 18690, 14803, 504, 7735, 14130, 7785, 7029, 2152, 7725, 7749, 10055, 5676, 18691, 18692, 18693, 18695, 16022, 18697, 1112, 4284, 5699, 9545, 5310, 9547, 6232, 14729, 14674, 7783, 7905, 7525, 11840, 1380, 18699, 6173, 2]
+// Dependencies: [5, 32, 19, 17, 6994, 502, 4950, 6990, 2120, 18676, 6992, 1071, 6995, 21, 5101, 575, 6203, 5692, 18690, 14804, 504, 7735, 14131, 7785, 7029, 2152, 7725, 7749, 10056, 5676, 18691, 18692, 18693, 18695, 16022, 18697, 1112, 4284, 5699, 9546, 5310, 9548, 6232, 14730, 14675, 7783, 7905, 7525, 11841, 1380, 18699, 6173, 2]
 // Exports: default
 
 // Module 18689 (ConjureNativePreview)
@@ -19,9 +19,9 @@ import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
 import leaveFrame from "leaveFrame" /* 7749 */;
 import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7785 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9545 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14674 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9546 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14675 */;
 import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 18690 */;
 import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 18691 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -376,7 +376,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_25();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  let obj = applicationId(9547);
+  let obj = applicationId(9548);
   const containerBackground = obj.useUserProfileColors({ theme: tmp5, primaryColor: null, secondaryColor: null }).containerBackground;
   const items = [AuthenticationStore];
   const obj2 = applicationId(504);
@@ -532,7 +532,7 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: items8 };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true };
-    items8 = [closure_23(previewApplicationId(11840), obj7, stateFromStores.id), ];
+    items8 = [closure_23(previewApplicationId(11841), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     const tmp28 = closure_24;
     const tmp29 = stateFromStores1;

@@ -1,7 +1,7 @@
 // Module ID: 19410
 // Function ID: 19411
 // Name: useLaunchAccountLinkingCampaign
-// Dependencies: [32, 19, 2166, 15270, 6447, 6899, 19389, 1071, 504, 1380, 7573, 2119, 7572, 7574, 2]
+// Dependencies: [32, 19, 2166, 15271, 6447, 6899, 19389, 1071, 504, 1380, 7573, 2119, 7572, 7574, 2]
 // Exports: default
 
 // Module 19410 (useLaunchAccountLinkingCampaign)
@@ -11,7 +11,7 @@ import useAuthorizationApp from "useAuthorizationApp" /* 7572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15270 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15271 */;
 import ConsentStore from "ConsentStore" /* 6899 */;
 import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19389 */;
 import size from "module_2" /* 2 */;

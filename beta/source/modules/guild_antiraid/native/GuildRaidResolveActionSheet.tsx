@@ -1,10 +1,10 @@
-// Module ID: 12586
-// Function ID: 12587
+// Module ID: 12587
+// Function ID: 12588
 // Name: GuildRaidResolveActionSheet
-// Dependencies: [5, 32, 19, 17, 1071, 7898, 21, 5101, 575, 1112, 8300, 5315, 6071, 12549, 7903, 7604, 7106, 5692, 8146, 1187, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 7898, 21, 5101, 575, 1112, 8300, 5315, 6071, 12550, 7903, 7604, 7106, 5692, 8146, 1187, 5699, 2]
 // Exports: default
 
-// Module 12586 (GuildRaidResolveActionSheet)
+// Module 12587 (GuildRaidResolveActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,7 +1,7 @@
 // Module ID: 19647
 // Function ID: 19648
 // Name: VoicePanelAnimatedButtonWrapper
-// Dependencies: [19, 17, 11849, 21, 5101, 575, 1655, 19542, 1380, 5702, 5311, 2]
+// Dependencies: [19, 17, 11850, 21, 5101, 575, 1655, 19542, 1380, 5702, 5311, 2]
 // Exports: default
 
 // Module 19647 (VoicePanelAnimatedButtonWrapper)
@@ -11,7 +11,7 @@ import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import spring_spring from "spring/spring" /* 5702 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import module_1655 from "module_1655" /* 1655 */;

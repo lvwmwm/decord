@@ -1,7 +1,7 @@
 // Module ID: 18201
 // Function ID: 18202
 // Name: CheckpointGuildsBarEntrypoint
-// Dependencies: [19, 17, 18146, 6454, 4947, 18143, 21, 1655, 1708, 5101, 575, 18167, 5692, 1112, 3515, 5665, 18155, 12691, 12695, 5277, 18202, 9626, 5656, 14184, 2]
+// Dependencies: [19, 17, 18146, 6454, 4947, 18143, 21, 1655, 1708, 5101, 575, 18167, 5692, 1112, 3515, 5665, 18155, 12692, 12696, 5277, 18202, 9627, 5656, 14185, 2]
 
 // Module 18201 (CheckpointGuildsBarEntrypoint)
 import nativeDefault from "native" /* 575 */;

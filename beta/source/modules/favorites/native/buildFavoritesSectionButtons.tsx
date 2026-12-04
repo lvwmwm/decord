@@ -1,10 +1,10 @@
-// Module ID: 10799
-// Function ID: 10800
+// Module ID: 10800
+// Function ID: 10801
 // Name: buildFavoritesSectionButtons
-// Dependencies: [5, 10800, 2121, 1112, 3877, 9826, 9824, 2]
+// Dependencies: [5, 10801, 2121, 1112, 3877, 9827, 9825, 2]
 // Exports: default
 
-// Module 10799 (buildFavoritesSectionButtons)
+// Module 10800 (buildFavoritesSectionButtons)
 import _modDef3877 from "module_3877" /* 3877 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -135,7 +135,7 @@ export default function buildFavoritesSectionButtons(channelId) {
     if (channelId.isChannelInFavorites) {
       const obj2 = {
         label: intl2.string(_modDef3877.TN4nAX),
-        IconComponent: channelId(9826).StarIcon,
+        IconComponent: channelId(9827).StarIcon,
         isDestructive: true,
         onPress() {
               function removeChannelFromFavorites() {
@@ -151,7 +151,7 @@ export default function buildFavoritesSectionButtons(channelId) {
       if (!tmp) {
         obj = {
           label: intl.string(_modDef3877.G9fGlP),
-          IconComponent: channelId(9824).StarOutlineIcon,
+          IconComponent: channelId(9825).StarOutlineIcon,
           onPress() {
                   function addChannelToFavorites() {
                     return closure_1_4(...arguments);

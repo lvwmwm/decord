@@ -1,10 +1,10 @@
-// Module ID: 11201
-// Function ID: 11202
+// Module ID: 11202
+// Function ID: 11203
 // Name: NativeGiftContext
-// Dependencies: [5, 32, 19, 6441, 9220, 11202, 1388, 1071, 9163, 1390, 1082, 21, 3, 9180, 11203, 9181, 4914, 11204, 1112, 11205, 2175, 9171, 9211, 11206, 504, 11207, 6446, 6196, 6105, 1257, 6438, 11211, 572, 1380, 9287, 9290, 2]
+// Dependencies: [5, 32, 19, 6441, 9220, 11203, 1388, 1071, 9163, 1390, 1082, 21, 3, 9180, 11204, 9181, 4914, 11205, 1112, 11206, 2175, 9171, 9211, 11207, 504, 11208, 6446, 6196, 6105, 1257, 6438, 11212, 572, 1380, 9287, 9290, 2]
 // Exports: NativeGiftContextProvider
 
-// Module 11201 (NativeGiftContext)
+// Module 11202 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -17,13 +17,13 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import Constants3 from "Constants" /* 9163 */;
 import ContextUtilsDefault from "ContextUtils" /* 9180 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9287 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11211 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11212 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
 import PromotionsStore from "PromotionsStore" /* 9220 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 11202 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 11203 */;
 import UserStore from "UserStore" /* 1388 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
@@ -307,7 +307,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     let closure_10 = tmp5;
     setCustomGiftMessage = tmp9;
     let closure_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "man_mechanic_tone4" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "nl-SR" };
     obj7 = { premiumType, planInterval: first1 };
     constants = obj.useRef(obj6);
     let closure_14 = obj.useRef(false);

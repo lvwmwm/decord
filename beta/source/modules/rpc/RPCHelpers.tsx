@@ -1,10 +1,10 @@
-// Module ID: 10280
-// Function ID: 10281
+// Module ID: 10281
+// Function ID: 10282
 // Name: RPCHelpers
-// Dependencies: [5, 2166, 2144, 4954, 4972, 2133, 6449, 6072, 1388, 5749, 5855, 1071, 1381, 5726, 1088, 12, 7701, 8303, 10281, 6865, 7700, 1383, 5839, 1286, 7702, 5742, 10283, 2]
+// Dependencies: [5, 2166, 2144, 4954, 4972, 2133, 6449, 6072, 1388, 5749, 5855, 1071, 1381, 5726, 1088, 12, 7701, 8303, 10282, 6865, 7700, 1383, 5839, 1286, 7702, 5742, 10284, 2]
 // Exports: containsSameValues, getDeprecatedVoiceSettingsWithShortcut, getVoiceConnectionState, getVoiceSettingsWithShortcut, hasMessageReadPermission, isMatchingOrigin, processSocketThrottlers, transformApplicationRelationship, transformBaseRelationship, transformBigFlag, transformChannel, transformGuildMember, transformRole, transformVoiceState, validateActivityInvite, validateApplication, validateOriginAndUpdateSocket, validatePostMessageTransport, validateSocketApplication
 
-// Module 10280 (RPCHelpers)
+// Module 10281 (RPCHelpers)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
@@ -17,8 +17,8 @@ import transformUserDefault from "transformUser" /* 7700 */;
 import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7701 */;
 import RPCErrorDefault from "RPCError" /* 7702 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import transformMessage from "transformMessage" /* 10281 */;
-import LeakyBucketDefault from "LeakyBucket" /* 10283 */;
+import transformMessage from "transformMessage" /* 10282 */;
+import LeakyBucketDefault from "LeakyBucket" /* 10284 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import ApplicationRecord from "ApplicationRecord" /* 2144 */;

@@ -1,15 +1,15 @@
 // Module ID: 19047
 // Function ID: 19048
 // Name: GroupDMRow
-// Dependencies: [19, 21, 5717, 9674, 1187, 11463, 5692, 19031, 2]
+// Dependencies: [19, 21, 5717, 9675, 1187, 11464, 5692, 19031, 2]
 // Exports: default
 
 // Module 19047 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1187 */;
 import useChannelNameDefault from "useChannelName" /* 5717 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9674 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 11463 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9675 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 11464 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

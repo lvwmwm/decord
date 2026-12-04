@@ -1,7 +1,7 @@
 // Module ID: 16018
 // Function ID: 16019
 // Name: conjureAppPictureInPictureFrames
-// Dependencies: [2166, 6994, 1194, 14806, 6992, 6995, 16017, 7735, 16014, 16019, 7748, 504, 11574, 5783, 1112, 4284, 10055, 2]
+// Dependencies: [2166, 6994, 1194, 14807, 6992, 6995, 16017, 7735, 16014, 16019, 7748, 504, 11575, 5783, 1112, 4284, 10056, 2]
 // Exports: enterConjureAppPictureInPicture, exitConjureAppPictureInPicture, getFloatableFrames, getStrandedFloatingFrames, isConjureAppPictureInPictureInteractive, useConjureAppPictureInPictureFrameIds
 
 // Module 16018 (conjureAppPictureInPictureFrames)
@@ -10,14 +10,14 @@ import intl2 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
-import closeFrameDefault from "closeFrame" /* 11574 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
+import closeFrameDefault from "closeFrame" /* 11575 */;
 import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16014 */;
 import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16017 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import FramesStore from "FramesStore" /* 6994 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14806 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14807 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import FramesConstants from "FramesConstants" /* 6995 */;
 import size from "module_2" /* 2 */;

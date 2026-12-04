@@ -1,7 +1,7 @@
 // Module ID: 17172
 // Function ID: 17173
 // Name: NotificationPermissionSettingsHeader
-// Dependencies: [19, 17, 1071, 13449, 21, 5101, 575, 13450, 1257, 6203, 11564, 5692, 1112, 5699, 2]
+// Dependencies: [19, 17, 1071, 13450, 21, 5101, 575, 13451, 1257, 6203, 11565, 5692, 1112, 5699, 2]
 // Exports: default
 
 // Module 17172 (NotificationPermissionSettingsHeader)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13449 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
@@ -56,7 +56,7 @@ export default function NotificationPermissionSettingsHeader() {
   let obj4;
   let obj6;
   let tmp = closure_13();
-  let obj = canSeePushNotificationNudge(13450);
+  let obj = canSeePushNotificationNudge(13451);
   canSeePushNotificationNudge = obj.useCanSeePushNotificationNudge();
   const items = [canSeePushNotificationNudge];
   const effect = react.useEffect(() => {
@@ -75,7 +75,7 @@ export default function NotificationPermissionSettingsHeader() {
     const obj5 = { style: tmp.iconCircle, children: closure_11(BellSlashIcon, obj6) };
     Card = tmp2(6203).Card;
     obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    BellSlashIcon = tmp2(11564).BellSlashIcon;
+    BellSlashIcon = tmp2(11565).BellSlashIcon;
     items1 = [closure_11(View, obj5), , , ];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: intl.string(canSeePushNotificationNudge(1112).t.MUwOvc) };
     const Text = tmp2(5692).Text;

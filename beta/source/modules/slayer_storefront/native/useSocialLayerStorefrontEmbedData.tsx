@@ -1,10 +1,10 @@
-// Module ID: 12054
-// Function ID: 12055
+// Module ID: 12055
+// Function ID: 12056
 // Name: useSocialLayerStorefrontEmbedData
-// Dependencies: [32, 5, 19, 6418, 7648, 12055, 5823, 5844, 12057, 12058, 504, 1256, 558, 7029, 12059, 12056, 2]
+// Dependencies: [32, 5, 19, 6418, 7648, 12056, 5823, 5844, 12058, 12059, 504, 1256, 558, 7029, 12060, 12057, 2]
 // Exports: collectSocialLayerStorefrontEmbedLinks, shouldRefreshSocialLayerStorefrontEmbed, useSocialLayerStorefrontEmbedData
 
-// Module 12054 (useSocialLayerStorefrontEmbedData)
+// Module 12055 (useSocialLayerStorefrontEmbedData)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import CodedLink from "CodedLink" /* 5823 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,7 +12,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SKUStore from "SKUStore" /* 6418 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7648 */;
-import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 12055 */;
+import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 12056 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 14672
-// Function ID: 14673
+// Module ID: 14673
+// Function ID: 14674
 // Name: showReportModalForUserWidget
 // Dependencies: [2166, 6232, 8250, 7029, 2]
 // Exports: showReportModalForUserWidget
 
-// Module 14672 (showReportModalForUserWidget)
+// Module 14673 (showReportModalForUserWidget)
 import ReportModals from "ReportModals" /* 8250 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;

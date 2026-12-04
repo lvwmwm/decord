@@ -1,17 +1,17 @@
-// Module ID: 11310
-// Function ID: 11311
+// Module ID: 11311
+// Function ID: 11312
 // Name: CollectiblesPromoPriceUtils
-// Dependencies: [32, 19, 7652, 11185, 11186, 1071, 1088, 7653, 11311, 504, 2]
+// Dependencies: [32, 19, 7652, 11186, 11187, 1071, 1088, 7653, 11312, 504, 2]
 // Exports: areStorefrontPricingPromotionsActive, getCollectiblesPremiumPromoPrice, getCollectiblesPromoPrice, isCollectiblesPromotionPricingFresh, isStorefrontPromotionActive, useCollectiblesStorefrontPrices
 
-// Module 11310 (CollectiblesPromoPriceUtils)
+// Module 11311 (CollectiblesPromoPriceUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import StorefrontTypes from "StorefrontTypes" /* 7653 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11186 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11187 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SKUPricesStore from "SKUPricesStore" /* 7652 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 11185 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 11186 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

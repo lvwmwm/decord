@@ -1,10 +1,10 @@
-// Module ID: 14188
-// Function ID: 14189
+// Module ID: 14189
+// Function ID: 14190
 // Name: DestinationFailedAlertModal
-// Dependencies: [19, 17, 4950, 4972, 6072, 5043, 1388, 1082, 21, 5101, 575, 5717, 9674, 1187, 5692, 504, 5157, 11632, 6110, 6110, 1112, 2]
+// Dependencies: [19, 17, 4950, 4972, 6072, 5043, 1388, 1082, 21, 5101, 575, 5717, 9675, 1187, 5692, 504, 5157, 11633, 6110, 6110, 1112, 2]
 // Exports: default
 
-// Module 14188 (DestinationFailedAlertModal)
+// Module 14189 (DestinationFailedAlertModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,7 +14,7 @@ import UserUtilsDefault from "UserUtils" /* 5157 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import useChannelNameDefault from "useChannelName" /* 5717 */;
 import AlertModal2 from "AlertModal" /* 6110 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9674 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9675 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildStore from "GuildStore" /* 4972 */;
@@ -96,9 +96,9 @@ function FailedChannelRow(channel) {
     return getGuild(guild_id);
   });
   const obj2 = { style: tmp.row, children: items1 };
-  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(11632).GuildIconWithChannelTypeSizes.SMALL_32 };
+  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(11633).GuildIconWithChannelTypeSizes.SMALL_32 };
   const tmp3 = useChannelNameDefault(channel);
-  const GuildIconWithChannelType = channel(11632).GuildIconWithChannelType;
+  const GuildIconWithChannelType = channel(11633).GuildIconWithChannelType;
   items1 = [closure_10(GuildIconWithChannelType, obj3), ];
   const obj4 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 };
   items1[1] = closure_10(channel(5692).Text, obj4);

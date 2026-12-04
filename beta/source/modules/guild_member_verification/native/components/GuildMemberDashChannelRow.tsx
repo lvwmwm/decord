@@ -1,7 +1,7 @@
 // Module ID: 18008
 // Function ID: 18009
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 4957, 6181, 21, 5101, 575, 18009, 7063, 5137, 1098, 13410, 1112, 7213, 1187, 2]
+// Dependencies: [19, 1071, 4957, 6181, 21, 5101, 575, 18009, 7063, 5137, 1098, 13411, 1112, 7213, 1187, 2]
 // Exports: default
 
 // Module 18008 (GuildMemberDashChannelRow)
@@ -65,15 +65,15 @@ export default function GuildMemberDashChannelRow(arg0) {
     const obj = router_utils;
     obj.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13410).ChannelModes;
+  const ChannelModes = tmp2(13411).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
-  hasItem(13410);
+  hasItem(13411);
   const intl = tmp2(1112).intl;
   ({ name: intl2.string(id(1112).t["9Oq93m"]), mode: tmp7 });
-  const BaseChannelName = tmp2(13410).BaseChannelName;
+  const BaseChannelName = tmp2(13411).BaseChannelName;
   intl2 = tmp2(1112).intl;
   ({ mode: tmp7, IconComponent: id(7213).GroupIcon });
-  const BaseChannelIcon = tmp2(13410).BaseChannelIcon;
+  const BaseChannelIcon = tmp2(13411).BaseChannelIcon;
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: num };

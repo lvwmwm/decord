@@ -1,7 +1,7 @@
 // Module ID: 7686
 // Function ID: 7687
 // Name: ThreadHooks
-// Dependencies: [32, 19, 5898, 4954, 502, 4950, 5033, 6989, 7687, 1071, 504, 1083, 7036, 11, 12, 12152, 12153, 10099, 12529, 6882, 6891, 2]
+// Dependencies: [32, 19, 5898, 4954, 502, 4950, 5033, 6989, 7687, 1071, 504, 1083, 7036, 11, 12, 12153, 12154, 10100, 12530, 6882, 6891, 2]
 // Exports: computeCanStartPrivateThread, computeCanStartPublicThread, computeIsReadOnlyThread, getIsActiveChannelOrUnarchivableThread, isNonModInLockedThread, isThreadModerator, useCanJoinThreadVoice, useCanManageThread, useCanRemoveThreadMember, useCanStartPublicThread, useCanStartThread, useCanViewThreadForMessage, useHasActiveThreads, useHasPermissionToJoinThreadVoice, useIsActiveChannelOrUnarchivableThread, useIsNonModInLockedThread, useIsThreadMember, useIsThreadModerator
 
 // Module 7686 (ThreadHooks)
@@ -10,9 +10,9 @@ import _modDef12 from "module_12" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import isSystemMessageDefault from "isSystemMessage" /* 7036 */;
-import useIsRemoteDefault from "useIsRemote" /* 10099 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12152 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12153 */;
+import useIsRemoteDefault from "useIsRemote" /* 10100 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12153 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12154 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createExperiment from "createExperiment" /* 5898 */;

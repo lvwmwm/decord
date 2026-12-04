@@ -1,10 +1,10 @@
-// Module ID: 11975
-// Function ID: 11976
+// Module ID: 11976
+// Function ID: 11977
 // Name: ChatBanner
-// Dependencies: [19, 17, 5907, 6990, 11976, 1071, 21, 5101, 575, 11977, 11978, 504, 11, 1257, 6071, 7528, 5692, 1112, 5699, 7686, 8172, 6210, 7525, 11979, 2]
+// Dependencies: [19, 17, 5907, 6990, 11977, 1071, 21, 5101, 575, 11978, 11979, 504, 11, 1257, 6071, 7528, 5692, 1112, 5699, 7686, 8172, 6210, 7525, 11980, 2]
 // Exports: default
 
-// Module 11975 (ChatBanner)
+// Module 11976 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -12,9 +12,9 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7525 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7528 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;
-import ChatOverlayConstants from "ChatOverlayConstants" /* 11976 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11977 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11978 */;
+import ChatOverlayConstants from "ChatOverlayConstants" /* 11977 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11978 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11979 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
@@ -268,7 +268,7 @@ function NewMessagesChatBar(channel) {
       const PressableOpacity2 = tmp2(6210).PressableOpacity;
       intl2 = tmp2(1112).intl;
       obj7 = { size: "sm", color: nativeDefault.colors.WHITE };
-      XSmallBoldIcon = tmp2(11979).XSmallBoldIcon;
+      XSmallBoldIcon = tmp2(11980).XSmallBoldIcon;
       items1[1] = closure_12(PressableOpacity2, obj6);
       tmp5 = closure_13(closure_4, obj2);
     }

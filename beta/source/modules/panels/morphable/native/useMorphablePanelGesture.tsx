@@ -1,14 +1,14 @@
 // Module ID: 19488
 // Function ID: 19489
 // Name: useMorphablePanelGesture
-// Dependencies: [19, 11850, 1496, 1630, 1655, 5361, 11853, 19486, 1708, 19489, 5317, 2]
+// Dependencies: [19, 11851, 1496, 1630, 1655, 5361, 11854, 19486, 1708, 19489, 5317, 2]
 // Exports: default
 
 // Module 19488 (useMorphablePanelGesture)
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11853 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
 import react from "react" /* 19 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11850 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;

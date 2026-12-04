@@ -1,13 +1,13 @@
 // Module ID: 19126
 // Function ID: 19127
 // Name: smartSearchViewabilityConfig
-// Dependencies: [13355, 9077, 13383, 13381, 2]
+// Dependencies: [13356, 9077, 13384, 13382, 2]
 
 // Module 19126 (smartSearchViewabilityConfig)
 import SearchConstants from "SearchConstants" /* 9077 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13355 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13381 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13383 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13382 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13384 */;
 import size from "module_2" /* 2 */;
 
 const SMART_SEARCH_VIEWABILITY_THRESHOLD_PERCENT = SmartSearchConstants.SMART_SEARCH_VIEWABILITY_THRESHOLD_PERCENT;

@@ -1,14 +1,14 @@
 // Module ID: 19887
 // Function ID: 19888
 // Name: RedesignNewUserManager
-// Dependencies: [5, 13737, 502, 4944, 5906, 19888, 5278, 5277, 19891, 7533, 10487, 19892, 6188, 19893, 2121, 1380, 2]
+// Dependencies: [5, 13738, 502, 4944, 5906, 19888, 5278, 5277, 19891, 7533, 10488, 19892, 6188, 19893, 2121, 1380, 2]
 
 // Module 19887 (RedesignNewUserManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
 import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 19888 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13737 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13738 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 4944 */;
 import NewUserStore from "NewUserStore" /* 5906 */;

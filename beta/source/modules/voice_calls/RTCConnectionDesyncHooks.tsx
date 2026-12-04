@@ -1,7 +1,7 @@
 // Module ID: 18034
 // Function ID: 18035
 // Name: RTCConnectionDesyncHooks
-// Dependencies: [32, 19, 502, 15312, 5909, 5749, 1071, 12, 504, 7000, 18035, 2]
+// Dependencies: [32, 19, 502, 15313, 5909, 5749, 1071, 12, 504, 7000, 18035, 2]
 // Exports: useDesyncedChannelParticipants, useEnsureSyncedChannelParticipants, useEnsureSyncedChannelVoiceStates, useIsRTCDisconnectedUIVisible, useIsSelfDisconnectedUIVisible
 
 // Module 18034 (RTCConnectionDesyncHooks)
@@ -10,7 +10,7 @@ import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperimen
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15312 */;
+import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15313 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 18049
 // Function ID: 18050
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5102, 1071, 4947, 21, 5101, 575, 10101, 563, 5329, 1112, 8938, 5692, 6173, 5699, 8632, 5315, 2]
+// Dependencies: [32, 19, 17, 5102, 1071, 4947, 21, 5101, 575, 10102, 563, 5329, 1112, 8938, 5692, 6173, 5699, 8632, 5315, 2]
 // Exports: default
 
 // Module 18049 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
@@ -15,7 +15,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import components_Button_Button from "components/Button/Button" /* 5699 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10101 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10102 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;

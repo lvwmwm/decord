@@ -1,7 +1,7 @@
 // Module ID: 18199
 // Function ID: 18200
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 4954, 5043, 6225, 1388, 1082, 21, 5101, 504, 5717, 18200, 17002, 11803, 11564, 5692, 10697, 5762, 18167, 5283, 5280, 2]
+// Dependencies: [19, 17, 4954, 5043, 6225, 1388, 1082, 21, 5101, 504, 5717, 18200, 17002, 11804, 11565, 5692, 10698, 5762, 18167, 5283, 5280, 2]
 // Exports: default
 
 // Module 18199 (HomeDrawerDM)
@@ -12,7 +12,7 @@ import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5283 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import useChannelName from "useChannelName" /* 5717 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5762 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 10697 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 10698 */;
 import useMessagePreviewsDefault from "useMessagePreviews" /* 17002 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
@@ -97,9 +97,9 @@ function HomeDrawerDMExpandedChildren(channel) {
         isTemporary = tmp.isTemporary;
       }
       if (isTemporary) {
-        BellSlashIcon = tmp5(11803).BellZIcon;
+        BellSlashIcon = tmp5(11804).BellZIcon;
       } else {
-        BellSlashIcon = tmp5(11564).BellSlashIcon;
+        BellSlashIcon = tmp5(11565).BellSlashIcon;
       }
       tmp3 = BellSlashIcon;
     } else {

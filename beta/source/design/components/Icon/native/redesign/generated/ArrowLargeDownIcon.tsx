@@ -1,14 +1,14 @@
 // Module ID: 20268
 // Function ID: 20269
 // Name: ArrowLargeDownIcon
-// Dependencies: [19, 21, 575, 5787, 13292, 2]
+// Dependencies: [19, 21, 575, 5787, 13293, 2]
 // Exports: ArrowLargeDownIcon
 
 // Module 20268 (ArrowLargeDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 13292 */;
+import AssetRegistry from "AssetRegistry" /* 13293 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

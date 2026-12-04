@@ -1,7 +1,7 @@
 // Module ID: 18339
 // Function ID: 18340
 // Name: ForYouItems
-// Dependencies: [5, 32, 19, 17, 5102, 2166, 4950, 4972, 1388, 18333, 1071, 6900, 21, 5101, 5692, 575, 6177, 18338, 1112, 1406, 14490, 12297, 11763, 10925, 8143, 504, 8876, 1187, 13693, 18340, 1502, 5816, 5904, 7007, 1257, 14550, 9837, 12231, 5783, 12254, 2121, 5315, 18341, 5808, 18335, 7601, 18342, 18343, 11, 6210, 18344, 7008, 15137, 1503, 4926, 5762, 18354, 18355, 18356, 18357, 18358, 18364, 674, 18365, 18366, 1256, 18337, 8545, 11871, 7540, 18367, 2]
+// Dependencies: [5, 32, 19, 17, 5102, 2166, 4950, 4972, 1388, 18333, 1071, 6900, 21, 5101, 5692, 575, 6177, 18338, 1112, 1406, 14491, 12298, 11764, 10926, 8143, 504, 8876, 1187, 13694, 18340, 1502, 5816, 5904, 7007, 1257, 14551, 9838, 12232, 5783, 12255, 2121, 5315, 18341, 5808, 18335, 7601, 18342, 18343, 11, 6210, 18344, 7008, 15138, 1503, 4926, 5762, 18354, 18355, 18356, 18357, 18358, 18364, 674, 18365, 18366, 1256, 18337, 8545, 11872, 7540, 18367, 2]
 
 // Module 18339 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import handleSupportedURLDefault from "handleSupportedURL" /* 5904 */;
 import CustomMarkupAll from "CustomMarkup" /* 6177 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 6900 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 7007 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13693 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13694 */;
 import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18337 */;
 import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18338 */;
 import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18354 */;
@@ -177,10 +177,10 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp19 = guild_id(14490)(first);
+    const tmp19 = guild_id(14491)(first);
     result = stringResult;
     if (null != tmp19) {
-      const tmp4Result = item(12297);
+      const tmp4Result = item(12298);
       result = tmp4Result.formatPollResultNotificationCenterText(tmp19);
     }
   } else if (length2 > 0) {
@@ -296,9 +296,9 @@ function ForYouMessagePreviewV2(item) {
     const obj6 = { style: tmp.messagePreviewIconV2Container, children: closure_21(Icon, obj7) };
     Icon = tmp4(1187).Icon;
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      tmp33 = guild_id(11763);
+      tmp33 = guild_id(11764);
     } else if (constants4.STICKER === ATTACHMENT) {
-      tmp33 = guild_id(10925);
+      tmp33 = guild_id(10926);
     } else {
       tmp33 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {

@@ -1,7 +1,7 @@
 // Module ID: 18499
 // Function ID: 18500
 // Name: GuildSettingsModalMembersWithTabs
-// Dependencies: [19, 17, 4972, 5033, 1388, 21, 5101, 575, 8545, 18009, 504, 7680, 1112, 18500, 18501, 18508, 5137, 1502, 9125, 18503, 7809, 8684, 8675, 13678, 13681, 2]
+// Dependencies: [19, 17, 4972, 5033, 1388, 21, 5101, 575, 8545, 18009, 504, 7680, 1112, 18500, 18501, 18508, 5137, 1502, 9125, 18503, 7809, 8684, 8675, 13679, 13682, 2]
 
 // Module 18499 (GuildSettingsModalMembersWithTabs)
 import react_native from "react-native" /* 17 */;

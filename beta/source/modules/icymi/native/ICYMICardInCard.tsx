@@ -1,7 +1,7 @@
 // Module ID: 18416
 // Function ID: 18417
 // Name: ICYMICardInCard
-// Dependencies: [19, 17, 4950, 5013, 4972, 1071, 21, 18375, 575, 9478, 7110, 1187, 5707, 504, 6829, 8772, 6865, 5692, 5717, 18417, 1112, 7204, 18415, 6210, 7008, 7803, 2]
+// Dependencies: [19, 17, 4950, 5013, 4972, 1071, 21, 18375, 575, 9479, 7110, 1187, 5707, 504, 6829, 8772, 6865, 5692, 5717, 18417, 1112, 7204, 18415, 6210, 7008, 7803, 2]
 // Exports: default
 
 // Module 18416 (ICYMICardInCard)
@@ -13,7 +13,7 @@ import native from "native" /* 1187 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import GuildIcon from "GuildIcon" /* 7110 */;
 import TextIcon2 from "TextIcon" /* 7204 */;
-import ClipView from "ClipView" /* 9478 */;
+import ClipView from "ClipView" /* 9479 */;
 import openDetailsActionSheet from "openDetailsActionSheet" /* 18415 */;
 import getIconForChannel from "getIconForChannel" /* 18417 */;
 import react from "react" /* 19 */;

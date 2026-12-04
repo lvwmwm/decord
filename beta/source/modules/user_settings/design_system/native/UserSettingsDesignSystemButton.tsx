@@ -1,7 +1,7 @@
 // Module ID: 17481
 // Function ID: 17482
 // Name: UserSettingsDesignSystemButton
-// Dependencies: [32, 19, 17, 1071, 1241, 21, 17482, 5699, 17483, 8002, 10514, 10551, 15520, 8657, 15522, 11565, 15521, 8717, 5101, 575, 1502, 5315, 17484, 2121, 6173, 5692, 11163, 10541, 10547, 10549, 10548, 10546, 10545, 6921, 5162, 1089, 5656, 6203, 10650, 8555, 2]
+// Dependencies: [32, 19, 17, 1071, 1241, 21, 17482, 5699, 17483, 8002, 10515, 10552, 15520, 8657, 15522, 11566, 15521, 8717, 5101, 575, 1502, 5315, 17484, 2121, 6173, 5692, 11164, 10542, 10548, 10550, 10549, 10547, 10546, 6921, 5162, 1089, 5656, 6203, 10651, 8555, 2]
 // Exports: default
 
 // Module 17481 (UserSettingsDesignSystemButton)
@@ -12,15 +12,15 @@ import components_Button_Button from "components/Button/Button" /* 5699 */;
 import IconButton4 from "IconButton" /* 8002 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8657 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8717 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10541 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10545 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10546 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10547 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10548 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10549 */;
-import ImageButton2 from "ImageButton" /* 10551 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 11163 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 11565 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10542 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10546 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10547 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10548 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10549 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10550 */;
+import ImageButton2 from "ImageButton" /* 10552 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 11164 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 11566 */;
 import ToggleButton2 from "ToggleButton" /* 15520 */;
 import useToggleButtonProps from "useToggleButtonProps" /* 15521 */;
 import ToggleIconButton2 from "ToggleIconButton" /* 15522 */;
@@ -48,7 +48,7 @@ let obj4;
 let obj5;
 let tmp;
 let unpackModuleId;
-const AssetRegistryDefault3 = tmp(10514);
+const AssetRegistryDefault3 = tmp(10515);
 const AssetRegistryDefault12 = tmp(17483);
 function ExampleButton(arg0) {
   let buttonScale;

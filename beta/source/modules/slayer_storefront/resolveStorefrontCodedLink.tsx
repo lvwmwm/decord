@@ -1,7 +1,7 @@
 // Module ID: 19863
 // Function ID: 19864
 // Name: resolveStorefrontCodedLink
-// Dependencies: [32, 5, 6418, 19853, 5844, 5823, 12057, 12058, 9466, 572, 15328, 2]
+// Dependencies: [32, 5, 6418, 19853, 5844, 5823, 12058, 12059, 9466, 572, 9467, 2]
 // Exports: default
 
 // Module 19863 (resolveStorefrontCodedLink)
@@ -93,9 +93,9 @@ export default function resolveStorefrontCodedLink(arg0, code) {
       obj3 = { type: "guild", guildId: result.scopeId };
     }
     if (result.skuIds.length > 1) {
-      const tmpResult = tmp(12057);
+      const tmpResult = tmp(12058);
       if (tmpResult.getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "resolveStorefrontCodedLink" })) {
-        const tmpResult5 = tmp(12058);
+        const tmpResult5 = tmp(12059);
         if (tmpResult5.getIsEligibleForSocialLayerStorefrontMobileMultiSkuEmbed({ location: "resolveStorefrontCodedLink" })) {
           const _HermesInternal = HermesInternal;
           const combined = "" + arg0 + ":" + result.scopeId;

@@ -1,10 +1,10 @@
-// Module ID: 10117
-// Function ID: 10118
+// Module ID: 10118
+// Function ID: 10119
 // Name: LeaveGroupDMConfirmationAlert
 // Dependencies: [32, 19, 21, 6110, 6198, 7239, 1112, 5315, 6106, 2]
 // Exports: openLeaveGroupDMConfirmationAlert
 
-// Module 10117 (LeaveGroupDMConfirmationAlert)
+// Module 10118 (LeaveGroupDMConfirmationAlert)
 import intl2 from "intl" /* 1112 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import useAlertStore from "useAlertStore" /* 6106 */;

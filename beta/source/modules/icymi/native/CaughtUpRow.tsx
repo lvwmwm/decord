@@ -1,7 +1,7 @@
 // Module ID: 18436
 // Function ID: 18437
 // Name: CaughtUpRow
-// Dependencies: [5, 32, 19, 17, 21, 1655, 5692, 18375, 575, 8981, 18392, 18388, 5278, 5311, 5665, 14975, 1112, 5699, 18414, 5656, 1091, 671, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1655, 5692, 18375, 575, 8981, 18392, 18388, 5278, 5311, 5665, 14976, 1112, 5699, 18414, 5656, 1091, 671, 2]
 // Exports: default
 
 // Module 18436 (CaughtUpRow)
@@ -268,7 +268,7 @@ export default function ExploreServersRow(visible) {
   let obj2 = { children: items13 };
   let obj3 = { style: tmp.container, children: items11 };
   let obj4 = { style: tmp.textContainer, children: items8 };
-  let obj5 = { style: items7, children: closure_7(tmp2(14975).FlashIcon, obj6) };
+  let obj5 = { style: items7, children: closure_7(tmp2(14976).FlashIcon, obj6) };
   items7 = [tmp.iconWrapper, animatedStyle];
   View = sharedValue(1655).View;
   obj6 = { size: "custom", style: tmp.icon, color: "background-brand" };

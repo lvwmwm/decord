@@ -1,12 +1,12 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15306
+// Function ID: 15307
 // Name: NowPlayingStore
-// Dependencies: [8381, 6072, 1388, 6073, 15306, 504, 572, 2]
+// Dependencies: [8381, 6072, 1388, 6073, 15307, 504, 572, 2]
 
-// Module 15305 (NowPlayingStore)
+// Module 15306 (NowPlayingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15306 */;
+import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15307 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
 import PresenceStore from "PresenceStore" /* 6072 */;
 import UserStore from "UserStore" /* 1388 */;

@@ -1,10 +1,10 @@
-// Module ID: 12607
-// Function ID: 12608
+// Module ID: 12608
+// Function ID: 12609
 // Name: SafetyHubActionCreators
 // Dependencies: [5, 502, 7970, 7944, 1071, 572, 1286, 6461, 7943, 2]
 // Exports: getSafetyHubDataForClassification, requestReview, requestSuspendedUserAgeVerification, resetAgeCheckStatus
 
-// Module 12607 (SafetyHubActionCreators)
+// Module 12608 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

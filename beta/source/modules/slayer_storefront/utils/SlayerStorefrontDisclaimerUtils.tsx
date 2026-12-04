@@ -1,14 +1,14 @@
-// Module ID: 11723
-// Function ID: 11724
+// Module ID: 11724
+// Function ID: 11725
 // Name: SlayerStorefrontDisclaimerUtils
-// Dependencies: [2190, 7648, 1071, 11724, 1112, 4165, 2]
+// Dependencies: [2190, 7648, 1071, 11725, 1112, 4165, 2]
 // Exports: getCheckoutDisclaimerMessageForApplication, getFinePrintMessageForApplication, getGiftLinkAccountDescriptionForApplication, getMobileFinePrintMessageForApplication, getNotSupportedSentence, getRedeemPurchaseDescriptionForApplication
 
-// Module 11723 (SlayerStorefrontDisclaimerUtils)
+// Module 11724 (SlayerStorefrontDisclaimerUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import _modDef4165 from "module_4165" /* 4165 */;
-import StorefrontPlatform from "StorefrontPlatform" /* 11724 */;
+import StorefrontPlatform from "StorefrontPlatform" /* 11725 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7648 */;
 import size from "module_2" /* 2 */;

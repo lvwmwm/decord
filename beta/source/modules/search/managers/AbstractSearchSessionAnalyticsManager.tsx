@@ -1,10 +1,10 @@
-// Module ID: 13382
-// Function ID: 13383
+// Module ID: 13383
+// Function ID: 13384
 // Name: AbstractSearchSessionAnalyticsManager
-// Dependencies: [1270, 13360, 2]
+// Dependencies: [1270, 13361, 2]
 
-// Module 13382 (AbstractSearchSessionAnalyticsManager)
-import SearchUtils from "SearchUtils" /* 13360 */;
+// Module 13383 (AbstractSearchSessionAnalyticsManager)
+import SearchUtils from "SearchUtils" /* 13361 */;
 import size from "module_2" /* 2 */;
 
 let set;

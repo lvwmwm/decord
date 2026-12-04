@@ -1,7 +1,7 @@
 // Module ID: 19813
 // Function ID: 19814
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 10108, 10107, 6941, 6981, 6984, 7043, 1232, 1081, 1365, 1088, 7533, 4931, 1233, 1234, 12, 2]
+// Dependencies: [5, 10109, 10108, 6941, 6981, 6984, 7043, 1232, 1081, 1365, 1088, 7533, 4931, 1233, 1234, 12, 2]
 
 // Module 19813 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -12,8 +12,8 @@ import ApplicationConstants from "ApplicationConstants" /* 1365 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
 import FrecencyStore2 from "FrecencyStore" /* 7043 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10108 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10107 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10109 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10108 */;
 import EmojiStore from "EmojiStore" /* 6941 */;
 import SoundboardStore from "SoundboardStore" /* 6981 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6984 */;

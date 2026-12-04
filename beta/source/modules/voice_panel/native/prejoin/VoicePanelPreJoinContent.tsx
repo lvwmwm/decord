@@ -1,7 +1,7 @@
 // Module ID: 19603
 // Function ID: 19604
 // Name: VoicePanelPreJoinContent
-// Dependencies: [5, 32, 19, 17, 4949, 5910, 15288, 6871, 502, 4950, 2133, 5033, 5911, 1388, 5749, 5912, 11849, 11852, 1071, 15292, 5913, 21, 5101, 11854, 575, 11848, 504, 6891, 7892, 6855, 8478, 6874, 7113, 5692, 1112, 15005, 7573, 5022, 19593, 1496, 1655, 1708, 10253, 10258, 10310, 6210, 19591, 5699, 6174, 1265, 7336, 8706, 6865, 6202, 11603, 11977, 6437, 6438, 1257, 19542, 18288, 19604, 5702, 5162, 5703, 18320, 19606, 2]
+// Dependencies: [5, 32, 19, 17, 4949, 5910, 15289, 6871, 502, 4950, 2133, 5033, 5911, 1388, 5749, 5912, 11850, 11853, 1071, 15293, 5913, 21, 5101, 11855, 575, 11849, 504, 6891, 7892, 6855, 8478, 6874, 7113, 5692, 1112, 15006, 7573, 5022, 19593, 1496, 1655, 1708, 10254, 10259, 10311, 6210, 19591, 5699, 6174, 1265, 7336, 8706, 6865, 6202, 11604, 11978, 6437, 6438, 1257, 19542, 18288, 19604, 5702, 5162, 5703, 18320, 19606, 2]
 
 // Module 19603 (VoicePanelPreJoinContent)
 import react_native from "react-native" /* 17 */;
@@ -19,18 +19,18 @@ import CircleErrorIcon from "CircleErrorIcon" /* 7336 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7892 */;
 import StreamActionCreators from "StreamActionCreators" /* 8478 */;
 import FormComponents from "FormComponents" /* 8706 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11603 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11852 */;
-import calculateVoicePanelHeaderSpecs from "calculateVoicePanelHeaderSpecs" /* 11854 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15292 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
+import calculateVoicePanelHeaderSpecs from "calculateVoicePanelHeaderSpecs" /* 11855 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15293 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import GameConsoleStore from "GameConsoleStore" /* 5910 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15288 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15289 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -826,7 +826,7 @@ let closure_40 = { code: "(function VoicePanelPreJoinContentTsx4(){let[windowDim
 const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
   let closure_2;
   let guildId;
-  const context = react.useContext(guildId(11848));
+  const context = react.useContext(guildId(11849));
   const channelId = context.channelId;
   guildId = context.guildId;
   const tmp2 = guildId(18320)(channelId);

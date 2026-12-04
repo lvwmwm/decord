@@ -1,7 +1,7 @@
 // Module ID: 16190
 // Function ID: 16191
 // Name: UserProfileTypingIndicatorEditButton
-// Dependencies: [32, 19, 1071, 4947, 21, 1502, 13032, 9619, 4934, 6437, 6438, 1112, 16155, 4286, 13045, 2]
+// Dependencies: [32, 19, 1071, 4947, 21, 1502, 13033, 9620, 4934, 6437, 6438, 1112, 16155, 4286, 13046, 2]
 // Exports: default
 
 // Module 16190 (UserProfileTypingIndicatorEditButton)
@@ -26,11 +26,11 @@ export default function UserProfileTypingIndicatorEditButton(isTryItOut) {
   let analyticsLocations;
   let obj = isTryItOut(1502);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  const obj2 = isTryItOut(13032);
+  const obj2 = isTryItOut(13033);
   const currentCustomTypingIndicatorConfig = obj2.useCurrentCustomTypingIndicatorConfig(isTryItOut);
-  const useSelectedDismissibleContent = isTryItOut(9619).useSelectedDismissibleContent;
+  const useSelectedDismissibleContent = isTryItOut(9620).useSelectedDismissibleContent;
   const items = [];
-  isTryItOut(9619);
+  isTryItOut(9620);
   items[0] = isTryItOut(4934).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE;
   const tmp6 = analyticsLocations(useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp8;
@@ -52,7 +52,7 @@ export default function UserProfileTypingIndicatorEditButton(isTryItOut) {
   }, items1);
   const intl = tmp(1112).intl;
   const string = intl.string;
-  const tmpResult = isTryItOut(13032);
+  const tmpResult = isTryItOut(13033);
   const stringResult = string(tmpResult.getCustomTypingIndicatorSuggestionMessage(currentCustomTypingIndicatorConfig.typingSuggestion));
   const UserProfileEditFormButton = tmp(16155).UserProfileEditFormButton;
   const intl2 = tmp(1112).intl;

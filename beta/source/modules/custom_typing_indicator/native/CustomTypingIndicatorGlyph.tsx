@@ -1,13 +1,13 @@
-// Module ID: 13045
-// Function ID: 13046
+// Module ID: 13046
+// Function ID: 13047
 // Name: CustomTypingIndicatorGlyph
-// Dependencies: [19, 17, 21, 5101, 1410, 1187, 575, 13046, 2]
+// Dependencies: [19, 17, 21, 5101, 1410, 1187, 575, 13047, 2]
 // Exports: default
 
-// Module 13045 (CustomTypingIndicatorGlyph)
+// Module 13046 (CustomTypingIndicatorGlyph)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 13046 */;
+import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 13047 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;

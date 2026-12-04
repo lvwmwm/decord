@@ -1,7 +1,7 @@
 // Module ID: 20120
 // Function ID: 20121
 // Name: GuildSettingsServerTagColorPickerActionSheet
-// Dependencies: [32, 19, 17, 8638, 21, 575, 5101, 16107, 5098, 1496, 1655, 10384, 1112, 8675, 5315, 5329, 7565, 6173, 8780, 15390, 5692, 8676, 16108, 8620, 5699, 2]
+// Dependencies: [32, 19, 17, 8638, 21, 575, 5101, 16107, 5098, 1496, 1655, 10385, 1112, 8675, 5315, 5329, 7565, 6173, 8780, 15390, 5692, 8676, 16108, 8620, 5699, 2]
 // Exports: default
 
 // Module 20120 (GuildSettingsServerTagColorPickerActionSheet)

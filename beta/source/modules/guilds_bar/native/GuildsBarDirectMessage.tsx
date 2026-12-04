@@ -1,7 +1,7 @@
 // Module ID: 18198
 // Function ID: 18199
 // Name: GuildsBarDirectMessage
-// Dependencies: [19, 502, 6998, 4950, 7034, 5043, 1388, 1071, 21, 5101, 575, 18155, 504, 8646, 1112, 18158, 6184, 11465, 18199, 9674, 1187, 5788, 2]
+// Dependencies: [19, 502, 6998, 4950, 7034, 5043, 1388, 1071, 21, 5101, 575, 18155, 504, 8646, 1112, 18158, 6184, 11466, 18199, 9675, 1187, 5788, 2]
 
 // Module 18198 (GuildsBarDirectMessage)
 import Fragment from "Fragment" /* 21 */;

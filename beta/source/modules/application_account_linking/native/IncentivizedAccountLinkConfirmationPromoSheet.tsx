@@ -1,7 +1,7 @@
 // Module ID: 19393
 // Function ID: 19394
 // Name: IncentivizedAccountLinkConfirmationPromoSheet
-// Dependencies: [19, 5102, 21, 5101, 504, 5788, 17600, 17601, 10806, 5315, 2]
+// Dependencies: [19, 5102, 21, 5101, 504, 5788, 17600, 17601, 10807, 5315, 2]
 // Exports: default
 
 // Module 19393 (IncentivizedAccountLinkConfirmationPromoSheet)
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import FastImageDefault from "FastImage" /* 5788 */;
-import PromoSheet from "PromoSheet" /* 10806 */;
+import PromoSheet from "PromoSheet" /* 10807 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import createStyles from "createStyles" /* 5101 */;

@@ -1,10 +1,10 @@
-// Module ID: 10801
-// Function ID: 10802
+// Module ID: 10802
+// Function ID: 10803
 // Name: FavoritesHooks
-// Dependencies: [5134, 1388, 4953, 4963, 1390, 10802, 504, 2110, 11, 1196, 4975, 2]
+// Dependencies: [5134, 1388, 4953, 4963, 1390, 10803, 504, 2110, 11, 1196, 4975, 2]
 // Exports: getFavoritesCategories, getFavoritesLimits, useFavorite, useFavoritedChannelIds, useFavorites, useFavoritesAwareChannel, useFavoritesLimitUpsell, useIsFavoritesGuildSelected
 
-// Module 10801 (FavoritesHooks)
+// Module 10802 (FavoritesHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
@@ -12,7 +12,7 @@ import PremiumConstants from "PremiumConstants" /* 1390 */;
 import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2110 */;
 import FavoritesConstants from "FavoritesConstants" /* 4963 */;
 import FavoritesUtils from "FavoritesUtils" /* 4975 */;
-import FavoritesLimits from "FavoritesLimits" /* 10802 */;
+import FavoritesLimits from "FavoritesLimits" /* 10803 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import UserStore from "UserStore" /* 1388 */;
 import FavoriteStore from "FavoriteStore" /* 4953 */;
@@ -50,7 +50,7 @@ export function useFavoritesLimitUpsell() {
   if (isPremiumExactlyResult) {
     FREE_FAVORITE_LIMIT = MAX_FAVORITE_CHANNELS;
   } else {
-    FREE_FAVORITE_LIMIT = tmp(10802).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = tmp(10803).FREE_FAVORITE_LIMIT;
   }
   let flag = !isPremiumExactlyResult;
   const items1 = [FavoriteStore];

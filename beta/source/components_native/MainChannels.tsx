@@ -1,12 +1,12 @@
 // Module ID: 17815
 // Function ID: 17816
 // Name: MainChannels
-// Dependencies: [32, 19, 17, 17816, 1071, 17805, 21, 17818, 7112, 5101, 575, 17793, 5280, 1630, 17819, 17820, 17821, 17903, 5679, 18142, 1655, 17822, 17802, 17807, 17804, 18221, 5283, 12070, 2]
+// Dependencies: [32, 19, 17, 17816, 1071, 17805, 21, 17818, 7112, 5101, 575, 17793, 5280, 1630, 17819, 17820, 17821, 17903, 5679, 18142, 1655, 17822, 17802, 17807, 17804, 18221, 5283, 12071, 2]
 
 // Module 17815 (MainChannels)
 import nativeDefault from "native" /* 575 */;
 import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5283 */;
-import StartupProfiler from "StartupProfiler" /* 12070 */;
+import StartupProfiler from "StartupProfiler" /* 12071 */;
 import useAppFrameDefault from "useAppFrame" /* 17793 */;
 import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 17802 */;
 import getJankScreenName from "getJankScreenName" /* 17804 */;

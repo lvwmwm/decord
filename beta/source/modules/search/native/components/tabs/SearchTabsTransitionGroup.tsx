@@ -1,7 +1,7 @@
 // Module ID: 19129
 // Function ID: 19130
 // Name: SearchTabsTransitionGroup
-// Dependencies: [19, 21, 4926, 13678, 1655, 5162, 5702, 5703, 1708, 13473, 2]
+// Dependencies: [19, 21, 4926, 13679, 1655, 5162, 5702, 5703, 1708, 13474, 2]
 // Exports: default
 
 // Module 19129 (SearchTabsTransitionGroup)
@@ -145,7 +145,7 @@ function AnimatedTabs(cleanUp) {
     const obj2 = transitionState(dependencyMap[3]);
     combined = "(" + obj2.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = react.useContext(tmp(13473).SwipeForMemberListContext);
+  const context = react.useContext(tmp(13474).SwipeForMemberListContext);
   const items4 = [closure_8, context];
   c0 = undefined;
   [tmp21, tmp22] = items4;
@@ -198,7 +198,7 @@ function AnimatedTabs(cleanUp) {
   const View = sharedValue(1655).View;
   let obj2 = { state, grow: false, formatCount: callback, simultaneousHandlers: gesture, onEndDrag: tmp31 };
   gesture = undefined;
-  const Tabs = tmp(13678).Tabs;
+  const Tabs = tmp(13679).Tabs;
   if (context != null) {
     gesture = context.gesture;
   }

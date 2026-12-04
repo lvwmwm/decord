@@ -1,7 +1,7 @@
 // Module ID: 20057
 // Function ID: 20058
 // Name: AuditLog
-// Dependencies: [19, 17, 1192, 1407, 5043, 1388, 1071, 21, 5101, 575, 1417, 1414, 6236, 5108, 7573, 5692, 1380, 5162, 20045, 5157, 1187, 1112, 4964, 5717, 6859, 2170, 1256, 1089, 11138, 7546, 6203, 20049, 6210, 5315, 6191, 16111, 504, 2]
+// Dependencies: [19, 17, 1192, 1407, 5043, 1388, 1071, 21, 5101, 575, 1417, 1414, 6236, 5108, 7573, 5692, 1380, 5162, 20045, 5157, 1187, 1112, 4964, 5717, 6859, 2170, 1256, 1089, 11139, 7546, 6203, 20049, 6210, 5315, 6191, 16111, 504, 2]
 
 // Module 20057 (AuditLog)
 import react_native from "react-native" /* 17 */;
@@ -18,7 +18,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import PlatformsDefault from "Platforms" /* 6236 */;
 import EmojiDefault from "Emoji" /* 7546 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7573 */;
-import AppliedForumTag from "AppliedForumTag" /* 11138 */;
+import AppliedForumTag from "AppliedForumTag" /* 11139 */;
 import AuditLogUtilsAll from "AuditLogUtils" /* 20045 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;

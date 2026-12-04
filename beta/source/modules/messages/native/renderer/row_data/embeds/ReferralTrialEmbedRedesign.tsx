@@ -1,10 +1,10 @@
-// Module ID: 14498
-// Function ID: 14499
+// Module ID: 14499
+// Function ID: 14500
 // Name: ReferralTrialEmbedRedesign
-// Dependencies: [4950, 1388, 2180, 9197, 9162, 1071, 1390, 5101, 575, 9171, 14499, 1112, 5157, 2189, 2175, 9196, 13982, 1627, 8879, 9696, 2]
+// Dependencies: [4950, 1388, 2180, 9197, 9162, 1071, 1390, 5101, 575, 9171, 14500, 1112, 5157, 2189, 2175, 9196, 13983, 1627, 8879, 9697, 2]
 // Exports: createReferralTrialEmbedRedesign
 
-// Module 14498 (ReferralTrialEmbedRedesign)
+// Module 14499 (ReferralTrialEmbedRedesign)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1112 */;
@@ -16,9 +16,9 @@ import createStyles from "createStyles" /* 5101 */;
 import UserUtilsDefault from "UserUtils" /* 5157 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
 import useTrialOffer from "useTrialOffer" /* 9196 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9696 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13982 */;
-import _modDef14499 from "module_14499" /* 14499 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9697 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 13983 */;
+import _modDef14500 from "module_14500" /* 14500 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import UserStore from "UserStore" /* 1388 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;
@@ -98,7 +98,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             obj4 = { action: "bindOpenUrl", url: tmp44Result9.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM), linkColor: linkTextColor };
             const yisueA2 = tmp41(1112).t.yisueA;
             tmp44Result9 = HelpdeskUtilsDefault;
-            const obj5 = { titleText: formatToPlainString2Result, titleColor, headerImageUrl: _modDef14499, headerText: intl12.string(intl13.t.HtTvXA), headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, learnMoreLink: formatToParts4Result };
+            const obj5 = { titleText: formatToPlainString2Result, titleColor, headerImageUrl: _modDef14500, headerText: intl12.string(intl13.t.HtTvXA), headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, learnMoreLink: formatToParts4Result };
             formatToParts4Result = formatToParts4(yisueA2, obj3);
             intl12 = tmp41(1112).intl;
             if (null == relevantUserTrialOffer) {
@@ -232,7 +232,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             }
           }
         }
-        const obj18 = { titleText: "", titleColor, headerImageUrl: _modDef14499, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: intl9.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
+        const obj18 = { titleText: "", titleColor, headerImageUrl: _modDef14500, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: intl9.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
         intl9 = tmp41(1112).intl;
         return obj18;
       }

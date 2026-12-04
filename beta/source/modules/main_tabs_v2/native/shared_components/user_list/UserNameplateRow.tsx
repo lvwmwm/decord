@@ -1,10 +1,10 @@
-// Module ID: 11349
-// Function ID: 11350
+// Module ID: 11350
+// Function ID: 11351
 // Name: UserNameplateRow
-// Dependencies: [32, 19, 21, 5101, 575, 6201, 5665, 6203, 9537, 6202, 6199, 2]
+// Dependencies: [32, 19, 21, 5101, 575, 6201, 5665, 6203, 9538, 6202, 6199, 2]
 // Exports: UserNameplateRow
 
-// Module 11349 (UserNameplateRow)
+// Module 11350 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5665 */;
 import TableRowDivider from "TableRowDivider" /* 6199 */;
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp11;
-const NameplateDefault = tmp11(9537);
+const NameplateDefault = tmp11(9538);
 ({ jsx: hasOwnProperty, jsxs: metroRequire, Fragment: metroImportDefault } = Fragment);
 const obj = { card: obj2 };
 obj2 = { padding: 0, paddingRight: nativeDefault.space.PX_40, overflow: "hidden" };

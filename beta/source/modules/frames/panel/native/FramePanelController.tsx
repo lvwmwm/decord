@@ -1,14 +1,14 @@
 // Module ID: 19505
 // Function ID: 19506
 // Name: FramePanelController
-// Dependencies: [19, 2166, 6994, 6995, 5727, 21, 504, 16013, 10055, 19479, 19506, 2]
+// Dependencies: [19, 2166, 6994, 6995, 5727, 21, 504, 16013, 10056, 19479, 19506, 2]
 // Exports: default
 
 // Module 19505 (FramePanelController)
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
 import FramesConstants from "FramesConstants" /* 6995 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
 import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16013 */;
 import FramePanelStateContextDefault from "FramePanelStateContext" /* 19506 */;
 import react from "react" /* 19 */;

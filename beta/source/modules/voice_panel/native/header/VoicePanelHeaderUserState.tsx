@@ -1,14 +1,14 @@
 // Module ID: 19553
 // Function ID: 19554
 // Name: VoicePanelHeaderUserState
-// Dependencies: [19, 6991, 21, 1655, 8548, 5101, 575, 19554, 19552, 8707, 7113, 11848, 504, 5311, 2]
+// Dependencies: [19, 6991, 21, 1655, 8548, 5101, 575, 19554, 19552, 8707, 7113, 11849, 504, 5311, 2]
 
 // Module 19553 (VoicePanelHeaderUserState)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 7113 */;
 import native from "native" /* 8548 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
 import useStableParticipant from "useStableParticipant" /* 19552 */;
 import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19554 */;
 import react from "react" /* 19 */;

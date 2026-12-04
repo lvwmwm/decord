@@ -1,10 +1,10 @@
-// Module ID: 15000
-// Function ID: 15001
+// Module ID: 15001
+// Function ID: 15002
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 4949, 4950, 7520, 5722, 4972, 7713, 5033, 5043, 5004, 7712, 5749, 1071, 7690, 21, 5101, 575, 6437, 5022, 563, 15001, 6891, 15002, 8459, 5699, 1112, 7230, 5315, 6188, 12357, 11436, 1187, 8903, 12340, 5780, 15003, 9581, 5278, 7892, 8508, 6236, 1414, 7805, 8167, 8818, 12342, 1381, 7870, 2]
+// Dependencies: [5, 19, 4949, 4950, 7520, 5722, 4972, 7713, 5033, 5043, 5004, 7712, 5749, 1071, 7690, 21, 5101, 575, 6437, 5022, 563, 15002, 6891, 15003, 8459, 5699, 1112, 7230, 5315, 6188, 12358, 11437, 1187, 8903, 12341, 5780, 15004, 9582, 5278, 7892, 8508, 6236, 1414, 7805, 8167, 8818, 12343, 1381, 7870, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 15000 (UserProfileActivityButtons)
+// Module 15001 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,11 +20,11 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 7805 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7892 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import isStreamingDefault from "isStreaming" /* 9581 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12357 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 15001 */;
-import getActivityJoinability from "getActivityJoinability" /* 15002 */;
-import getStreamURLDefault from "getStreamURL" /* 15003 */;
+import isStreamingDefault from "isStreaming" /* 9582 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12358 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 15002 */;
+import getActivityJoinability from "getActivityJoinability" /* 15003 */;
+import getStreamURLDefault from "getStreamURL" /* 15004 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
@@ -210,7 +210,7 @@ export function PlayOnSpotifyButton(arg0) {
   const tmp = closure_20();
   let tmp4 = null;
   const tmp2 = sync_id;
-  if (sync_id(11436)(activity)) {
+  if (sync_id(11437)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       const Button = components_Button_Button.Button;

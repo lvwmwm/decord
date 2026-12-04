@@ -1,7 +1,7 @@
 // Module ID: 17998
 // Function ID: 17999
 // Name: handleFavoritesGuildAddSuggestedChannel
-// Dependencies: [5, 9003, 10800, 1112, 2]
+// Dependencies: [5, 9003, 10801, 1112, 2]
 // Exports: default
 
 // Module 17998 (handleFavoritesGuildAddSuggestedChannel)

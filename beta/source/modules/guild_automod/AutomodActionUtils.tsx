@@ -1,12 +1,12 @@
 // Module ID: 20012
 // Function ID: 20013
 // Name: AutomodActionUtils
-// Dependencies: [12588, 20009, 1256, 2]
+// Dependencies: [12589, 20009, 1256, 2]
 // Exports: getDefaultActions, getRuleActionsInOrder, getRuleDefaultActionsFromConfig, isActionBlockMessage, isActionFlagToChannel, isActionQuarantineUser, isActionUserCommunicationDisabled, setRuleAction
 
 // Module 20012 (AutomodActionUtils)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import Constants from "Constants" /* 12588 */;
+import Constants from "Constants" /* 12589 */;
 import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20009 */;
 import size from "module_2" /* 2 */;
 

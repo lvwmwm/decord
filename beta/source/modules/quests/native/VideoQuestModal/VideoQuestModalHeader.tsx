@@ -1,7 +1,7 @@
 // Module ID: 16817
 // Function ID: 16818
 // Name: VideoQuestModalHeader
-// Dependencies: [19, 17, 8435, 21, 5101, 575, 16792, 9951, 8448, 5016, 10048, 5692, 1112, 16813, 2]
+// Dependencies: [19, 17, 8435, 21, 5101, 575, 16792, 9952, 8448, 5016, 10049, 5692, 1112, 16813, 2]
 // Exports: default
 
 // Module 16817 (VideoQuestModalHeader)
@@ -52,7 +52,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const tmp2 = closure_7();
   let obj = quest(16792);
   quest = obj.useVideoQuestModalContext().quest;
-  let obj2 = quest(9951);
+  let obj2 = quest(9952);
   const questTaskDetails = obj2.useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
@@ -72,7 +72,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     completedAt = userStatus.completedAt;
   }
   if (null == completedAt) {
-    const tmp3Result = quest(10048);
+    const tmp3Result = quest(10049);
     videoQuestProgressRemainingAccessibilityLabel = tmp3Result.getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetails, tmp8);
   }
   let obj3 = { style: items, children: items2 };

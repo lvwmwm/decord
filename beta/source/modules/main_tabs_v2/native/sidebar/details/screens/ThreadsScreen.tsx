@@ -1,7 +1,7 @@
 // Module ID: 19118
 // Function ID: 19119
 // Name: ThreadsScreen
-// Dependencies: [19, 17, 4950, 1071, 1111, 21, 5101, 575, 7686, 5676, 11751, 6184, 19119, 563, 1503, 2]
+// Dependencies: [19, 17, 4950, 1071, 1111, 21, 5101, 575, 7686, 5676, 11752, 6184, 19119, 563, 1503, 2]
 
 // Module 19118 (ThreadsScreen)
 import react_native from "react-native" /* 17 */;
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11751 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11752 */;
 import ThreadListDefault from "ThreadList" /* 19119 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;

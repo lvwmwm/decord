@@ -1,10 +1,10 @@
-// Module ID: 13523
-// Function ID: 13524
+// Module ID: 13524
+// Function ID: 13525
 // Name: GuildProgressHooks
-// Dependencies: [19, 502, 4950, 5031, 5722, 4972, 13524, 6449, 5033, 1071, 504, 8653, 11, 12, 7036, 2]
+// Dependencies: [19, 502, 4950, 5031, 5722, 4972, 13525, 6449, 5033, 1071, 504, 8653, 11, 12, 7036, 2]
 // Exports: useChannelsMessaged, useCompletedStates, useGuildChannelCreated, useGuildMessaged, useGuildPersonalized, useGuildPopulated, usePermissions
 
-// Module 13523 (GuildProgressHooks)
+// Module 13524 (GuildProgressHooks)
 import canViewInviteModal from "canViewInviteModal" /* 8653 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -12,7 +12,7 @@ import ChannelStore from "ChannelStore" /* 4950 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5722 */;
 import GuildStore from "GuildStore" /* 4972 */;
-import LayerStore from "LayerStore" /* 13524 */;
+import LayerStore from "LayerStore" /* 13525 */;
 import MessageStore from "MessageStore" /* 6449 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;

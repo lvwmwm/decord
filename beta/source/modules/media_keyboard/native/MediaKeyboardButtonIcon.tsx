@@ -1,10 +1,10 @@
-// Module ID: 13260
-// Function ID: 13261
+// Module ID: 13261
+// Function ID: 13262
 // Name: MediaKeyboardButtonIcon
-// Dependencies: [19, 21, 5288, 1655, 1628, 5311, 5314, 9689, 2]
+// Dependencies: [19, 21, 5288, 1655, 1628, 5311, 5314, 9690, 2]
 // Exports: MediaKeyboardButtonIcon
 
-// Module 13260 (MediaKeyboardButtonIcon)
+// Module 13261 (MediaKeyboardButtonIcon)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1628 */;
 import _mod1655 from "module_1655" /* 1655 */;
@@ -68,7 +68,7 @@ export function MediaKeyboardButtonIcon(arg0) {
     const animatedStyle = useAnimatedStyle(MediaKeyboardButtonIconTsx1);
     const View = tmp13(1655).View;
     const obj2 = {};
-    const PlusLargeIcon = tmp16(9689).PlusLargeIcon;
+    const PlusLargeIcon = tmp16(9690).PlusLargeIcon;
     const merged1 = Object.assign(merged);
     return <View style={animatedStyle}>{null}</View>;
   }

@@ -1,16 +1,16 @@
-// Module ID: 13610
-// Function ID: 13611
+// Module ID: 13611
+// Function ID: 13612
 // Name: GuildPowerupsBoostInfo
-// Dependencies: [17, 8356, 21, 5101, 575, 13611, 9423, 5692, 2]
+// Dependencies: [17, 8356, 21, 5101, 575, 13612, 9423, 5692, 2]
 // Exports: default
 
-// Module 13610 (GuildPowerupsBoostInfo)
+// Module 13611 (GuildPowerupsBoostInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8356 */;
 import BoostGemIcon2 from "BoostGemIcon" /* 9423 */;
-import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 13611 */;
+import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 13612 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

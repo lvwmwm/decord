@@ -1,7 +1,7 @@
 // Module ID: 17938
 // Function ID: 17939
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 4963, 21, 5101, 575, 6188, 1630, 17939, 6173, 7309, 1112, 3877, 7311, 5692, 5699, 7249, 11685, 2]
+// Dependencies: [19, 17, 4963, 21, 5101, 575, 6188, 1630, 17939, 6173, 7309, 1112, 3877, 7311, 5692, 5699, 7249, 11686, 2]
 // Exports: default
 
 // Module 17938 (FavoritesGuildCleanupModal)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import _modDef3877 from "module_3877" /* 3877 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import TableRadioRow7 from "TableRadioRow" /* 7311 */;
-import Modal from "Modal" /* 11685 */;
+import Modal from "Modal" /* 11686 */;
 import react from "react" /* 19 */;
 import FavoritesConstants from "FavoritesConstants" /* 4963 */;
 import Fragment from "Fragment" /* 21 */;

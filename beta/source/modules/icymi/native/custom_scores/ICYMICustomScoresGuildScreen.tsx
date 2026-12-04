@@ -1,7 +1,7 @@
 // Module ID: 18380
 // Function ID: 18381
 // Name: ICYMICustomScoresGuildScreen
-// Dependencies: [32, 19, 17, 8343, 4950, 4972, 6225, 8971, 21, 5101, 575, 504, 5717, 8980, 1112, 5315, 18381, 2121, 7154, 6202, 1187, 10731, 5692, 8345, 1630, 18382, 9875, 7540, 2]
+// Dependencies: [32, 19, 17, 8343, 4950, 4972, 6225, 8971, 21, 5101, 575, 504, 5717, 8980, 1112, 5315, 18381, 2121, 7154, 6202, 1187, 10732, 5692, 8345, 1630, 18382, 9876, 7540, 2]
 // Exports: default
 
 // Module 18380 (ICYMICustomScoresGuildScreen)
@@ -13,7 +13,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import Text_Text from "Text/Text" /* 5692 */;
 import ChannelListState from "ChannelListState" /* 8345 */;
 import ICYMIUtils from "ICYMIUtils" /* 8980 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 9875 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 9876 */;
 import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18382 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

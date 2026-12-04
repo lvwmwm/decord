@@ -1,7 +1,7 @@
 // Module ID: 20267
 // Function ID: 20268
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5101, 575, 5783, 6203, 5692, 5805, 1112, 11970, 20268, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5783, 6203, 5692, 5805, 1112, 11971, 20268, 2]
 // Exports: default
 
 // Module 20267 (GuildSettingsAnalyticsCard)
@@ -86,7 +86,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     const obj6 = { style: tmp.line, children: items3 };
     if (isTrendingUp) {
       const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: intl2.string(metricKey(1112).t["8mcccd"]) };
-      const ArrowLargeUpIcon = tmp4(11970).ArrowLargeUpIcon;
+      const ArrowLargeUpIcon = tmp4(11971).ArrowLargeUpIcon;
       intl2 = tmp4(1112).intl;
       tmp7Result3 = tmp7(ArrowLargeUpIcon, obj7);
     }

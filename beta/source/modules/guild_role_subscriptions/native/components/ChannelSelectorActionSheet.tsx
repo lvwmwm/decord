@@ -1,7 +1,7 @@
 // Module ID: 20369
 // Function ID: 20370
 // Name: ChannelSelectorActionSheet
-// Dependencies: [32, 19, 17, 4950, 7526, 4972, 5033, 5043, 1388, 1071, 21, 5101, 575, 5717, 16926, 5315, 7311, 6202, 1630, 504, 1112, 5329, 7565, 7464, 7540, 13858, 6188, 8580, 2121, 8583, 8588, 5692, 2]
+// Dependencies: [32, 19, 17, 4950, 7526, 4972, 5033, 5043, 1388, 1071, 21, 5101, 575, 5717, 16926, 5315, 7311, 6202, 1630, 504, 1112, 5329, 7565, 7464, 7540, 13859, 6188, 8580, 2121, 8583, 8588, 5692, 2]
 // Exports: default
 
 // Module 20369 (ChannelSelectorActionSheet)
@@ -204,7 +204,7 @@ export default function ChannelSelectorActionSheet(guildId) {
         }
     };
     TableRow = tmp7(6202).TableRow;
-    obj9 = { IconComponent: tmp7(13858).PlusMediumIcon };
+    obj9 = { IconComponent: tmp7(13859).PlusMediumIcon };
     Icon = tmp7(6202).TableRow.Icon;
     intl3 = tmp7(1112).intl;
     tmp10Result = tmp10(tmp11, obj7);

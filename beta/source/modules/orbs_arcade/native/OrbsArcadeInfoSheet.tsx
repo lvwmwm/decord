@@ -1,7 +1,7 @@
 // Module ID: 16730
 // Function ID: 16731
 // Name: OrbsArcadeInfoSheet
-// Dependencies: [19, 16701, 21, 504, 10806, 16731, 1112, 16721, 16711, 2]
+// Dependencies: [19, 16701, 21, 504, 10807, 16731, 1112, 16721, 16711, 2]
 // Exports: default
 
 // Module 16730 (OrbsArcadeInfoSheet)
@@ -26,7 +26,7 @@ export default function OrbsArcadeInfoSheet(gameId) {
   const stateFromStores = obj.useStateFromStores(items, () => OrbsArcadeStore.getGame(gameId), items1);
   let tmp5Result2 = null;
   if (null != stateFromStores) {
-    const PromoSheet = tmp(10806).PromoSheet;
+    const PromoSheet = tmp(10807).PromoSheet;
     let tmp5Result;
     const tmpResult = gameId(16731);
     if (tmpResult.hasOrbsArcadeGameGraphic(stateFromStores)) {

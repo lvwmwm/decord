@@ -1,14 +1,14 @@
 // Module ID: 16838
 // Function ID: 16839
 // Name: QuestEmbedPreview
-// Dependencies: [19, 5044, 1388, 1071, 21, 8282, 504, 5823, 9972, 16837, 1112, 9138, 2]
+// Dependencies: [19, 5044, 1388, 1071, 21, 8282, 504, 5823, 9973, 16837, 1112, 9138, 2]
 // Exports: QuestEmbedPreview
 
 // Module 16838 (QuestEmbedPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import CodedLink from "CodedLink" /* 5823 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9972 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9973 */;
 import react from "react" /* 19 */;
 import MessageRecord from "MessageRecord" /* 5044 */;
 import UserStore from "UserStore" /* 1388 */;

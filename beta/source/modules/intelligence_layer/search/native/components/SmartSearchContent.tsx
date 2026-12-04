@@ -1,12 +1,12 @@
 // Module ID: 19082
 // Function ID: 19083
 // Name: SmartSearchContent
-// Dependencies: [19, 21, 13358, 19083, 19084, 19027, 2]
+// Dependencies: [19, 21, 13359, 19083, 19084, 19027, 2]
 // Exports: SmartSearchContent
 
 // Module 19082 (SmartSearchContent)
 import Fragment from "Fragment" /* 21 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13358 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13359 */;
 import SuggestedSearchListDefault from "SuggestedSearchList" /* 19027 */;
 import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 19083 */;
 import SmartSearchResults from "SmartSearchResults" /* 19084 */;
@@ -32,7 +32,7 @@ export function SmartSearchContent(arg0) {
     return jsx(SmartSearchResults.SmartSearchResults, { smartSearchQuery, hasKeywordResults, entry });
   } else {
     if (SmartSearchTypes.SmartSearchStatus.ERROR !== status) {
-      const EMPTY = tmp(13358).SmartSearchStatus.EMPTY;
+      const EMPTY = tmp(13359).SmartSearchStatus.EMPTY;
     }
     return jsx(SuggestedSearchListDefault, { smartSearchQuery, source: "smart_search_row" });
   }

@@ -1,10 +1,10 @@
-// Module ID: 10885
-// Function ID: 10886
+// Module ID: 10886
+// Function ID: 10887
 // Name: GIFPickerCategoryView
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 1112, 8623, 5788, 10886, 9826, 5692, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1112, 8623, 5788, 10887, 9827, 5692, 2]
 // Exports: default
 
-// Module 10885 (GIFPickerCategoryView)
+// Module 10886 (GIFPickerCategoryView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
@@ -69,13 +69,13 @@ export default function GIFPickerCategoryView(onSelectCategory) {
   const tmp8 = hasOwnProperty;
   if (item.type === GIFPickerResultTypes.TRENDING_GIFS) {
     const obj6 = { size: "sm", style: tmp.categoryNameIcon, color: nativeDefault.colors.WHITE };
-    const AnalyticsIcon = tmp3(10886).AnalyticsIcon;
+    const AnalyticsIcon = tmp3(10887).AnalyticsIcon;
     tmp10Result = tmp10(AnalyticsIcon, obj6);
   } else {
     tmp10Result = null;
     if (item.type === tmp12.FAVORITES) {
       const obj7 = { size: "sm", style: tmp.categoryNameIcon, color: nativeDefault.colors.WHITE };
-      const StarIcon = tmp3(9826).StarIcon;
+      const StarIcon = tmp3(9827).StarIcon;
       tmp10Result = tmp10(StarIcon, obj7);
     }
   }

@@ -1,7 +1,7 @@
 // Module ID: 20406
 // Function ID: 20407
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 4950, 10488, 4972, 5033, 1071, 21, 5101, 575, 1502, 504, 38, 12, 20407, 10494, 6104, 1112, 5662, 7809, 8146, 20408, 10489, 1265, 7249, 7413, 2]
+// Dependencies: [32, 19, 4950, 10489, 4972, 5033, 1071, 21, 5101, 575, 1502, 504, 38, 12, 20407, 10495, 6104, 1112, 5662, 7809, 8146, 20408, 10490, 1265, 7249, 7413, 2]
 // Exports: default
 
 // Module 20406 (InviteSettingsModal)
@@ -12,12 +12,12 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import Navigator from "Navigator" /* 7413 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10494 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10495 */;
 import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20407 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10488 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10489 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;
@@ -163,7 +163,7 @@ function AdvancedInstantInviteScreen() {
     obj.updateSettings(obj2);
   }, []);
   const Form = tmp2(8146).Form;
-  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10489).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
+  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10490).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
   channel(20408);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;

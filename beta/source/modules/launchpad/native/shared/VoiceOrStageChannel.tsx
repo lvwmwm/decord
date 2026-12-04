@@ -1,7 +1,7 @@
 // Module ID: 19441
 // Function ID: 19442
 // Name: VoiceOrStageChannel
-// Dependencies: [5, 19, 17, 6870, 4955, 2190, 6225, 5912, 1071, 1191, 4957, 21, 1112, 8508, 2121, 7139, 7183, 7089, 1098, 8659, 11571, 11465, 5101, 5310, 9072, 5108, 19057, 10071, 18200, 504, 6919, 6913, 13089, 19056, 5717, 19436, 5707, 10707, 19432, 6210, 19438, 19434, 18031, 13305, 19442, 18037, 2]
+// Dependencies: [5, 19, 17, 6870, 4955, 2190, 6225, 5912, 1071, 1191, 4957, 21, 1112, 8508, 2121, 7139, 7183, 7089, 1098, 8659, 11572, 11466, 5101, 5310, 9072, 5108, 19057, 10072, 18200, 504, 6919, 6913, 13090, 19056, 5717, 19436, 5707, 10708, 19432, 6210, 19438, 19434, 18031, 13306, 19442, 18037, 2]
 
 // Module 19441 (VoiceOrStageChannel)
 import react_native from "react-native" /* 17 */;
@@ -9,7 +9,7 @@ import Constants from "Constants" /* 1071 */;
 import FormConstants from "FormConstants" /* 1191 */;
 import ChannelConstants from "ChannelConstants" /* 4957 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6913 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10707 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10708 */;
 import useStageChannelSpeakerVoiceStates from "useStageChannelSpeakerVoiceStates" /* 18037 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -125,7 +125,7 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   obj = channel(5108);
   const tmp6 = closure_18(tmp4, obj.isThemeLight(tmp3));
   const tmp7 = subtitle(19057)();
-  const obj2 = channel(10071);
+  const obj2 = channel(10072);
   const isConnectedToVoiceChannel = obj2.useIsConnectedToVoiceChannel(channel);
   const obj3 = channel(18200);
   const baseChannelUnreadBadgeState = obj3.useBaseChannelUnreadBadgeState(channel, !isConnectedToVoiceChannel);
@@ -225,7 +225,7 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   };
   items1 = [channel, callback];
   items2 = [channel.id];
-  const arr5 = subtitle(13089)(channel);
+  const arr5 = subtitle(13090)(channel);
   let obj8 = channel(19056);
   const obj9 = { channel, unread, mentionCount, voiceStates, embeddedActivitiesCount: arr5.length };
   let channelAccessibilityProps = obj8.getChannelAccessibilityProps(obj9);
@@ -311,7 +311,7 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   } else {
     tmp32 = closure_14;
     const obj18 = { channel, voiceStates };
-    tmp33 = closure_14(tmp5(13305).VocalChannelJoinButton, obj18);
+    tmp33 = closure_14(tmp5(13306).VocalChannelJoinButton, obj18);
   }
   items8 = [tmpResult2(obj16), ];
   let tmp32Result = null;

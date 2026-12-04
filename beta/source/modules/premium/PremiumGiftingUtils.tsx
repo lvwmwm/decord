@@ -1,10 +1,10 @@
-// Module ID: 11378
-// Function ID: 11379
+// Module ID: 11379
+// Function ID: 11380
 // Name: PremiumGiftingUtils
 // Dependencies: [5, 4950, 5106, 7905, 38, 5848, 8303, 8403, 2]
 // Exports: sendGiftMessage, unhandledGiftIntent
 
-// Module 11378 (PremiumGiftingUtils)
+// Module 11379 (PremiumGiftingUtils)
 import MessageConstants from "MessageConstants" /* 5106 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

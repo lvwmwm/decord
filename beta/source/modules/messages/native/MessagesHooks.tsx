@@ -1,10 +1,10 @@
-// Module ID: 12035
-// Function ID: 12036
+// Module ID: 12036
+// Function ID: 12037
 // Name: MessagesHooks
-// Dependencies: [32, 19, 17, 11982, 9148, 6224, 4972, 6072, 504, 12, 558, 7029, 1256, 5832, 12036, 9147, 12037, 2]
+// Dependencies: [32, 19, 17, 11983, 9148, 6224, 4972, 6072, 504, 12, 558, 7029, 1256, 5832, 12037, 9147, 12038, 2]
 // Exports: useChatUpdatesQueue, useFetchMessageApplications, useFetchVoiceChannelInviteStartTimes, useMessageAuthorActivities, useMessagesLifecycle, useMessagesState, useScrollState
 
-// Module 12035 (MessagesHooks)
+// Module 12036 (MessagesHooks)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import shallowEqual from "shallowEqual" /* 558 */;
@@ -12,10 +12,10 @@ import InviteTypeUtils from "InviteTypeUtils" /* 5832 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7029 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9147 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9148 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12037 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12038 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11982 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11983 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6224 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import PresenceStore from "PresenceStore" /* 6072 */;
@@ -128,7 +128,7 @@ export function useFetchVoiceChannelInviteStartTimes(stateFromStores4) {
             result = VoiceChannelStartTimeStore.hasRequestedStartTimes(tmp8);
           }
           if (!result) {
-            let tmp4Result = tmp4(12036);
+            let tmp4Result = tmp4(12037);
             let channelInfo = tmp4Result.fetchChannelInfo(tmp8);
           }
         }

@@ -1,7 +1,7 @@
 // Module ID: 19644
 // Function ID: 19645
 // Name: useControlsButtons
-// Dependencies: [19, 4950, 2133, 11847, 1071, 21, 19645, 19648, 19654, 19656, 19658, 19659, 19660, 19663, 19664, 19665, 19667, 19550, 1627, 11848, 19668, 504, 10330, 10100, 6869, 1655, 13294, 8678, 2]
+// Dependencies: [19, 4950, 2133, 11848, 1071, 21, 19645, 19648, 19654, 19656, 19658, 19659, 19660, 19663, 19664, 19665, 19667, 19550, 1627, 11849, 19668, 504, 10331, 10101, 6869, 1655, 13295, 8678, 2]
 // Exports: default
 
 // Module 19644 (useControlsButtons)
@@ -23,7 +23,7 @@ import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

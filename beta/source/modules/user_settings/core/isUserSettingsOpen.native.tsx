@@ -1,10 +1,10 @@
-// Module ID: 15318
-// Function ID: 15319
+// Module ID: 15319
+// Function ID: 15320
 // Name: isUserSettingsOpen
 // Dependencies: [32, 19, 5278, 2]
 // Exports: useIsUserSettingsOpen
 
-// Module 15318 (isUserSettingsOpen)
+// Module 15319 (isUserSettingsOpen)
 import RootNavigationRef from "RootNavigationRef" /* 5278 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

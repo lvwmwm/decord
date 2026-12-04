@@ -1,7 +1,7 @@
 // Module ID: 20049
 // Function ID: 20050
 // Name: AuditLogActionIcon
-// Dependencies: [19, 17, 20044, 1071, 21, 5101, 575, 20050, 19986, 9762, 5805, 19242, 5797, 9849, 7213, 19138, 7221, 8667, 7197, 10700, 12209, 13582, 20052, 9520, 7195, 12336, 20054, 20055, 20056, 1187, 2]
+// Dependencies: [19, 17, 20044, 1071, 21, 5101, 575, 20050, 19986, 9763, 5805, 19242, 5797, 9850, 7213, 19138, 7221, 8667, 7197, 10701, 12210, 13583, 20052, 9521, 7195, 12337, 20054, 20055, 20056, 1187, 2]
 // Exports: default
 
 // Module 20049 (AuditLogActionIcon)
@@ -15,13 +15,13 @@ import ThreadIcon from "ThreadIcon" /* 7197 */;
 import GroupIcon from "GroupIcon" /* 7213 */;
 import StageIcon from "StageIcon" /* 7221 */;
 import CalendarIcon from "CalendarIcon" /* 8667 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 9520 */;
-import ReactionIcon from "ReactionIcon" /* 9762 */;
-import FlagIcon from "FlagIcon" /* 9849 */;
-import StickerIcon from "StickerIcon" /* 10700 */;
-import SlashBoxIcon from "SlashBoxIcon" /* 12209 */;
-import RobotIcon2 from "RobotIcon" /* 12336 */;
-import SoundboardIcon from "SoundboardIcon" /* 13582 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 9521 */;
+import ReactionIcon from "ReactionIcon" /* 9763 */;
+import FlagIcon from "FlagIcon" /* 9850 */;
+import StickerIcon from "StickerIcon" /* 10701 */;
+import SlashBoxIcon from "SlashBoxIcon" /* 12210 */;
+import RobotIcon2 from "RobotIcon" /* 12337 */;
+import SoundboardIcon from "SoundboardIcon" /* 13583 */;
 import WebhookIcon from "WebhookIcon" /* 19138 */;
 import PuzzlePieceIcon from "PuzzlePieceIcon" /* 19242 */;
 import ChannelListIcon from "ChannelListIcon" /* 19986 */;

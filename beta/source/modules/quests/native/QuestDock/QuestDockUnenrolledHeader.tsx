@@ -1,7 +1,7 @@
 // Module ID: 16853
 // Function ID: 16854
 // Name: QuestDockUnenrolledHeader
-// Dependencies: [19, 17, 6929, 16753, 1082, 21, 575, 5101, 16787, 16750, 16772, 6932, 8451, 5310, 5108, 16747, 16854, 5692, 1112, 16815, 9962, 5788, 16857, 16858, 16859, 16754, 1655, 5702, 13901, 2]
+// Dependencies: [19, 17, 6929, 16753, 1082, 21, 575, 5101, 16787, 16750, 16772, 6932, 8451, 5310, 5108, 16747, 16854, 5692, 1112, 16815, 9963, 5788, 16857, 16858, 16859, 16754, 1655, 5702, 13902, 2]
 
 // Module 16853 (QuestDockUnenrolledHeader)
 import react_native from "react-native" /* 17 */;
@@ -16,7 +16,7 @@ import FastImageDefault from "FastImage" /* 5788 */;
 import QuestConstants from "QuestConstants" /* 6929 */;
 import QuestTypes from "QuestTypes" /* 6932 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 13901 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 13902 */;
 import QuestDockGestureContext from "QuestDockGestureContext" /* 16754 */;
 import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16772 */;
 import QuestDockCreativeContext from "QuestDockCreativeContext" /* 16787 */;
@@ -234,8 +234,8 @@ const memoResult = react.memo(function QuestDockUnenrolledHeader(squareAsset) {
   const obj7 = { assetUrl: questGameLogotypeAssetUrl, height: 36, maxWidth: 120, style: tmp11.logo };
   const tmp15Result = tmp15(QuestGameLogotypeDefault, obj7);
   if ("advertiser" === str) {
-    const obj8 = { assetUrl: tmpResult2.getQuestAsset(questDockQuest, questCreative(9962).QuestAssetType.GAME_TILE, LIGHT).url };
-    tmpResult2 = questCreative(9962);
+    const obj8 = { assetUrl: tmpResult2.getQuestAsset(questDockQuest, questCreative(9963).QuestAssetType.GAME_TILE, LIGHT).url };
+    tmpResult2 = questCreative(9963);
     tmp15Result3 = tmp15(QuestDockAdvertiserAsset, obj8);
     const obj9 = { style: tmp11.advertiserName, children: tmp15(questCreative(5692).Text, obj10) };
     obj10 = { variant: "body-sm/semibold", color: "text-strong", lineClamp: 2, style: tmp11.advertiserNameText, children: questDockQuest.config.messages.gamePublisher };

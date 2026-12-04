@@ -1,9 +1,9 @@
-// Module ID: 10286
-// Function ID: 10287
+// Module ID: 10287
+// Function ID: 10288
 // Name: BaseSocket
 // Dependencies: [1071, 12, 7702, 2]
 
-// Module 10286 (BaseSocket)
+// Module 10287 (BaseSocket)
 import _modDef12 from "module_12" /* 12 */;
 import RPCErrorDefault from "RPCError" /* 7702 */;
 import Constants from "Constants" /* 1071 */;

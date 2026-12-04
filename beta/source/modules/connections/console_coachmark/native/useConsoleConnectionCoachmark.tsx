@@ -1,7 +1,7 @@
 // Module ID: 19195
 // Function ID: 19196
 // Name: useConsoleConnectionCoachmark
-// Dependencies: [32, 19, 4947, 19196, 9619, 4934, 1112, 575, 5315, 19197, 2121, 19199, 2]
+// Dependencies: [32, 19, 4947, 19196, 9620, 4934, 1112, 575, 5315, 19197, 2121, 19199, 2]
 // Exports: useConsoleConnectionCoachmark
 
 // Module 19195 (useConsoleConnectionCoachmark)

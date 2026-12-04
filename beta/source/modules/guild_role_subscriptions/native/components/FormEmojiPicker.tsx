@@ -1,13 +1,13 @@
 // Module ID: 20371
 // Function ID: 20372
 // Name: FormEmojiPicker
-// Dependencies: [19, 1391, 21, 5047, 16924, 5051, 1112, 16923, 6202, 9762, 5692, 9595, 2]
+// Dependencies: [19, 1391, 21, 5047, 16924, 5051, 1112, 16923, 6202, 9763, 5692, 9596, 2]
 // Exports: default
 
 // Module 20371 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9595 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9596 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ export default function FormEmojiPicker(emoji) {
   } else {
     tmp9 = jsx;
     const Icon = tmp4(6202).TableRow.Icon;
-    tmp10 = <Icon IconComponent={guildId(9762).ReactionIcon} />;
+    tmp10 = <Icon IconComponent={guildId(9763).ReactionIcon} />;
   }
   const obj4 = {
     icon: tmp10,

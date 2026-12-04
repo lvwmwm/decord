@@ -1,13 +1,13 @@
 // Module ID: 15382
 // Function ID: 15383
 // Name: useMessageRequestPrivacyOption
-// Dependencies: [19, 21, 4926, 7409, 7606, 1112, 13495, 2]
+// Dependencies: [19, 21, 4926, 7409, 7606, 1112, 13496, 2]
 // Exports: useMessageRequestPrivacyOption
 
 // Module 15382 (useMessageRequestPrivacyOption)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13495 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13496 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

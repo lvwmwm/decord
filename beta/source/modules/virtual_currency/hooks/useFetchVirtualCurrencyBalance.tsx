@@ -1,13 +1,13 @@
-// Module ID: 9498
-// Function ID: 9499
+// Module ID: 9499
+// Function ID: 9500
 // Name: useFetchVirtualCurrencyBalance
-// Dependencies: [19, 9499, 504, 9500, 2]
+// Dependencies: [19, 9500, 504, 9501, 2]
 // Exports: useFetchVirtualCurrencyBalance
 
-// Module 9498 (useFetchVirtualCurrencyBalance)
+// Module 9499 (useFetchVirtualCurrencyBalance)
 import react from "react" /* 19 */;
-import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9500 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9499 */;
+import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9501 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9500 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

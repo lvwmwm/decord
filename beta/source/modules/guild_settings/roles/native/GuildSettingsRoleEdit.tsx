@@ -1,7 +1,7 @@
 // Module ID: 20187
 // Function ID: 20188
 // Name: GuildSettingsRoleEdit
-// Dependencies: [109, 5, 19, 17, 5008, 502, 5013, 5007, 4972, 8633, 20174, 20169, 1071, 20176, 21, 5101, 575, 5162, 7249, 7809, 1112, 6071, 20178, 12, 1257, 8585, 20188, 5783, 7049, 12121, 6104, 1187, 6198, 6202, 7999, 20189, 20198, 20200, 20201, 6173, 8146, 1502, 504, 5038, 5675, 2]
+// Dependencies: [109, 5, 19, 17, 5008, 502, 5013, 5007, 4972, 8633, 20174, 20169, 1071, 20176, 21, 5101, 575, 5162, 7249, 7809, 1112, 6071, 20178, 12, 1257, 8585, 20188, 5783, 7049, 12122, 6104, 1187, 6198, 6202, 7999, 20189, 20198, 20200, 20201, 6173, 8146, 1502, 504, 5038, 5675, 2]
 // Exports: default
 
 // Module 20187 (GuildSettingsRoleEdit)
@@ -24,7 +24,7 @@ import NavigatorHeader2 from "NavigatorHeader" /* 7249 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
 import InlineNotice2 from "InlineNotice" /* 7999 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8585 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12121 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12122 */;
 import GuildSettingsConstants from "GuildSettingsConstants" /* 20169 */;
 import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20174 */;
 import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20176 */;

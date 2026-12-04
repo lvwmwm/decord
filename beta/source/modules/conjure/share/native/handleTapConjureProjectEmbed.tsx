@@ -1,22 +1,22 @@
-// Module ID: 12437
-// Function ID: 12438
+// Module ID: 12438
+// Function ID: 12439
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 6992, 12061, 12064, 10162, 12438, 5782, 1112, 4284, 11522, 12439, 12448, 2121, 2]
+// Dependencies: [5, 6992, 12062, 12065, 10163, 12439, 5782, 1112, 4284, 11523, 12440, 12449, 2121, 2]
 // Exports: default
 
-// Module 12437 (handleTapConjureProjectEmbed)
+// Module 12438 (handleTapConjureProjectEmbed)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12064 */;
-import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12438 */;
+import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12065 */;
+import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12439 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12061 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12062 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let closure_4, project, status;
 
 let tmp;
-const openFrameDefault = tmp(10162);
+const openFrameDefault = tmp(10163);
 function runConjureSharedProjectCoverAction(applicationId, arg1, channelId) {
   function launchOrReport() {
     return obj(...arguments);

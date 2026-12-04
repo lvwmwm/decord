@@ -1,7 +1,7 @@
 // Module ID: 17835
 // Function ID: 17836
 // Name: MessagesItemChannelContent
-// Dependencies: [19, 17, 6990, 6226, 21, 5101, 575, 1187, 9135, 7347, 10731, 11557, 5123, 5310, 504, 17002, 2170, 7041, 17836, 11, 5717, 17837, 5665, 9867, 9868, 5692, 8780, 8691, 10697, 5762, 11422, 1112, 17839, 2]
+// Dependencies: [19, 17, 6990, 6226, 21, 5101, 575, 1187, 9135, 7347, 10732, 11558, 5123, 5310, 504, 17002, 2170, 7041, 17836, 11, 5717, 17837, 5665, 9868, 9869, 5692, 8780, 8691, 10698, 5762, 11423, 1112, 17839, 2]
 
 // Module 17835 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -16,10 +16,10 @@ import isChangelogChannelDefault from "isChangelogChannel" /* 7041 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7347 */;
 import BotTagDefault from "BotTag" /* 8691 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9135 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9867 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10731 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11422 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11557 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9868 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10732 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11423 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11558 */;
 import useMessagePreviewsDefault from "useMessagePreviews" /* 17002 */;
 import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17837 */;
 import react from "react" /* 19 */;
@@ -200,7 +200,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       if (channel.recipients.length > 0) {
         const obj8 = { userId: channel.recipients[0], userName: tmp18, effectDisplayType: channelSelected ? EffectDisplayType.STATIC : EffectDisplayType.PLAIN };
         const tmp3Result4 = UsernameWithEffectsDefault;
-        EffectDisplayType = tmp(9868).EffectDisplayType;
+        EffectDisplayType = tmp(9869).EffectDisplayType;
         const merged = Object.assign(obj4);
         tmp25Result = tmp25(tmp3Result4, obj8);
         tmp22 = tmp25;
@@ -286,7 +286,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
         let str6 = "text-muted";
         const obj20 = { message: tmp11, channel, color: str7, layout: channel(5762).ChannelListLayoutTypes.COZY_DRAWER_SMOL, muted };
         str7 = "text-muted";
-        const ChannelRowPreview = tmp(10697).ChannelRowPreview;
+        const ChannelRowPreview = tmp(10698).ChannelRowPreview;
         if (!((muted || ignored || blocked) && !channelSelected)) {
           if (channelSelected) {
             str6 = "mobile-text-heading-primary";

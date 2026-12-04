@@ -1,10 +1,10 @@
-// Module ID: 11221
-// Function ID: 11222
+// Module ID: 11222
+// Function ID: 11223
 // Name: MarketingComponentHooks
 // Dependencies: [5102, 5310, 504, 5123, 2]
 // Exports: getThemeAndReducedMotionAwareAssetUrl, useThemeAndReducedMotionAwareAssetUrl
 
-// Module 11221 (MarketingComponentHooks)
+// Module 11222 (MarketingComponentHooks)
 import get_initialized from "get initialized" /* 504 */;
 import themes from "themes" /* 5123 */;
 import useThemeDefault from "useTheme" /* 5310 */;

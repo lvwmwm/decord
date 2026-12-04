@@ -1,16 +1,16 @@
 // Module ID: 17571
 // Function ID: 17572
 // Name: HeroBlock
-// Dependencies: [19, 17, 6369, 1073, 21, 5101, 575, 14286, 11270, 16707, 17572, 17575, 17578, 504, 9952, 17579, 17580, 16660, 6437, 6438, 11273, 17590, 17592, 5679, 17593, 1112, 7540, 2]
+// Dependencies: [19, 17, 6369, 1073, 21, 5101, 575, 14287, 11271, 16707, 17572, 17575, 17578, 504, 9953, 17579, 17580, 16660, 6437, 6438, 11274, 17590, 17592, 5679, 17593, 1112, 7540, 2]
 // Exports: default
 
 // Module 17571 (HeroBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11270 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11273 */;
-import SkeletonCardDefault from "SkeletonCard" /* 14286 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11271 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11274 */;
+import SkeletonCardDefault from "SkeletonCard" /* 14287 */;
 import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16707 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;

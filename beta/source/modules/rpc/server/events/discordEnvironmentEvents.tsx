@@ -1,7 +1,7 @@
 // Module ID: 16030
 // Function ID: 16031
 // Name: discordEnvironmentEvents
-// Dependencies: [109, 5102, 5855, 1071, 10261, 12, 2]
+// Dependencies: [109, 5102, 5855, 1071, 10262, 12, 2]
 // Exports: createDiscordEnvironmentEvents
 
 // Module 16030 (discordEnvironmentEvents)

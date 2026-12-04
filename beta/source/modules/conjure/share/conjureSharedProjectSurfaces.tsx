@@ -1,10 +1,10 @@
-// Module ID: 12063
-// Function ID: 12064
+// Module ID: 12064
+// Function ID: 12065
 // Name: conjureSharedProjectSurfaces
 // Dependencies: [6993, 4284, 1112, 2]
 // Exports: conjureSharedProjectPrimaryType, conjureSharedProjectSurfaceLabels, conjureSharedProjectTypeLabel, conjureSharedProjectTypes
 
-// Module 12063 (conjureSharedProjectSurfaces)
+// Module 12064 (conjureSharedProjectSurfaces)
 import intl2 from "intl" /* 1112 */;
 import _modDef4284 from "module_4284" /* 4284 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;

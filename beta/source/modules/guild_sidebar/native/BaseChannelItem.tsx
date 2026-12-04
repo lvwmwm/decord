@@ -1,10 +1,10 @@
-// Module ID: 13410
-// Function ID: 13411
+// Module ID: 13411
+// Function ID: 13412
 // Name: BaseChannelItem
-// Dependencies: [19, 17, 6181, 6226, 21, 5101, 575, 5692, 1360, 1187, 13411, 8548, 13412, 2]
+// Dependencies: [19, 17, 6181, 6226, 21, 5101, 575, 5692, 1360, 1187, 13412, 8548, 13413, 2]
 // Exports: BaseChannelIcon, BaseChannelName, default, getChannelSubtitleTextProps, useChannelNameTextProps
 
-// Module 13410 (BaseChannelItem)
+// Module 13411 (BaseChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
@@ -120,7 +120,7 @@ export default function BaseChannelItem(mode) {
   if (!hideIcon) {
     const obj2 = { style: tmp2.unreadIndicator, unread, resolvedUnreadSetting: ALL_MESSAGES };
     const tmp6 = closure_8;
-    const tmp9 = hideIcon(13411);
+    const tmp9 = hideIcon(13412);
     if (mode === obj.UNREAD_LESS_IMPORTANT) {
       ALL_MESSAGES = UnreadSetting.ONLY_MENTIONS;
     } else {
@@ -131,7 +131,7 @@ export default function BaseChannelItem(mode) {
   items1 = [tmp6Result, !hideIcon && icon, name, channelInfo];
   const tmp3Result = closure_9(tmp4, obj);
   if (flag) {
-    AnimatedPressableHighlight = hideIcon(13412);
+    AnimatedPressableHighlight = hideIcon(13413);
   } else {
     AnimatedPressableHighlight = mode(8548).AnimatedPressableHighlight;
   }

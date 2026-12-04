@@ -1,13 +1,13 @@
-// Module ID: 12517
-// Function ID: 12518
+// Module ID: 12518
+// Function ID: 12519
 // Name: ForumPostAppliedTags
-// Dependencies: [19, 17, 21, 5101, 575, 11138, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 11139, 2]
 // Exports: ForumPostAppliedTagPills, ForumPostAppliedTags
 
-// Module 12517 (ForumPostAppliedTags)
+// Module 12518 (ForumPostAppliedTags)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AppliedForumTag2 from "AppliedForumTag" /* 11138 */;
+import AppliedForumTag2 from "AppliedForumTag" /* 11139 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -62,7 +62,7 @@ export function ForumPostAppliedTagPills(additionalTagsCount) {
     const obj2 = { tag: obj3, containerStyle: tmp.tag, hasUnreads };
     const _HermesInternal = HermesInternal;
     obj3 = { id: "-1", name: "+" + num };
-    const AppliedForumTagPill = hasUnreads(11138).AppliedForumTagPill;
+    const AppliedForumTagPill = hasUnreads(11139).AppliedForumTagPill;
     tmp4 = closure_3(AppliedForumTagPill, obj2);
   }
   items1[1] = tmp4;

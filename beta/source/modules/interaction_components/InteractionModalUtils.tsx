@@ -1,10 +1,10 @@
-// Module ID: 12486
-// Function ID: 12487
+// Module ID: 12487
+// Function ID: 12488
 // Name: InteractionModalUtils
-// Dependencies: [5, 32, 19, 502, 4950, 8175, 5013, 5134, 8182, 12487, 8883, 1071, 8882, 2119, 1414, 5742, 7669, 504, 5680, 11, 572, 10121, 1112, 38, 6453, 10156, 8887, 6458, 8186, 1286, 1088, 2]
+// Dependencies: [5, 32, 19, 502, 4950, 8175, 5013, 5134, 8182, 12488, 8883, 1071, 8882, 2119, 1414, 5742, 7669, 504, 5680, 11, 572, 10122, 1112, 38, 6453, 10157, 8887, 6458, 8186, 1286, 1088, 2]
 // Exports: useIframeModalState, useIsFirstTextInputInModal, useModalState
 
-// Module 12486 (InteractionModalUtils)
+// Module 12487 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import Server from "Server" /* 2119 */;
 import DraftStore from "DraftStore" /* 8175 */;
 import ComponentStateContext from "ComponentStateContext" /* 8882 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10121 */;
-import InteractionModalStore2 from "InteractionModalStore" /* 12487 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10122 */;
+import InteractionModalStore2 from "InteractionModalStore" /* 12488 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,14 +1,14 @@
-// Module ID: 13025
-// Function ID: 13026
+// Module ID: 13026
+// Function ID: 13027
 // Name: VoiceMessagesUIStore
-// Dependencies: [13026, 560, 1655, 1264, 5702, 5703, 2]
+// Dependencies: [13027, 560, 1655, 1264, 5702, 5703, 2]
 // Exports: addVoiceMessageWave, hideVoiceMessagesTooltip, resetVoiceMessageState, setIsUsingHoldGesture, setIsVoiceMessageButtonMounted, setSavedVoiceMessageUploadData, setShowRecordingOverlay, setVoiceMessageAnimationState, setVoiceMessageRecordingId, setVoiceMessageRecordingState, setVoiceMessageStartTimeMillis, showVoiceMessagesTooltip
 
-// Module 13025 (VoiceMessagesUIStore)
+// Module 13026 (VoiceMessagesUIStore)
 import react_native from "react-native" /* 1264 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import spring_spring from "spring/spring" /* 5702 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13026 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13027 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

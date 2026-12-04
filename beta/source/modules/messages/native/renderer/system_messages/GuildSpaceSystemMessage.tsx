@@ -1,16 +1,16 @@
-// Module ID: 14510
-// Function ID: 14511
+// Module ID: 14511
+// Function ID: 14512
 // Name: GuildSpaceSystemMessage
-// Dependencies: [32, 4950, 1388, 1256, 1112, 2739, 12067, 14438, 14439, 14511, 14512, 2]
+// Dependencies: [32, 4950, 1388, 1256, 1112, 2739, 12068, 14439, 14440, 14512, 14513, 2]
 // Exports: createGuildSpaceSystemMessage
 
-// Module 14510 (GuildSpaceSystemMessage)
+// Module 14511 (GuildSpaceSystemMessage)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import _modDef2739 from "module_2739" /* 2739 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12067 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14438 */;
-import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 14511 */;
-import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 14512 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
+import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 14512 */;
+import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 14513 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -58,12 +58,12 @@ export function createGuildSpaceSystemMessage(message) {
         obj4 = { userId: tmp22.id, message, author: userAuthorWithProcessedColor, roleStyle };
         if (null != tmp23) {
           const obj5 = { userId: tmp23.id, message, author: userAuthorWithProcessedColor1, roleStyle };
-          tmp12 = tmp15(14438)(obj5);
+          tmp12 = tmp15(14439)(obj5);
         }
         formatToPartsResult = formatToParts(zUiZPF, obj3);
       }
       const obj6 = { content: formatToPartsResult };
-      const merged = Object.assign(tmp15(14439)(message));
+      const merged = Object.assign(tmp15(14440)(message));
       guildSpaceLeaderboardSystemMessage = obj6;
     }
     const intl = tmp9(1112).intl;

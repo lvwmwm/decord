@@ -1,7 +1,7 @@
 // Module ID: 17653
 // Function ID: 17654
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [4972, 17643, 9613, 12030, 17654, 16389, 4926, 6104, 1112, 6176, 17655, 7928, 6886, 7409, 17646, 12029, 2]
+// Dependencies: [4972, 17643, 9614, 12031, 17654, 16389, 4926, 6104, 1112, 6176, 17655, 7928, 6886, 7409, 17646, 12030, 2]
 
 // Module 17653 (SafetyGuildSettingMessageRequests)
 import intl5 from "intl" /* 1112 */;
@@ -10,15 +10,15 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import AlertDefault from "Alert" /* 6176 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
-import SettingsConstants from "SettingsConstants" /* 9613 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12030 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12031 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16389 */;
 import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17646 */;
 import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 17654 */;
 import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17655 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17643 */;
-import SettingBuilders from "SettingBuilders" /* 12029 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

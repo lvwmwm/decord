@@ -1,7 +1,7 @@
 // Module ID: 18675
 // Function ID: 18676
 // Name: ConjureChatMoreSheet
-// Dependencies: [19, 18676, 21, 5315, 7607, 6213, 6202, 7728, 14803, 18678, 7604, 1112, 4284, 6198, 2]
+// Dependencies: [19, 18676, 21, 5315, 7607, 6213, 6202, 7728, 14804, 18678, 7604, 1112, 4284, 6198, 2]
 // Exports: default
 
 // Module 18675 (ConjureChatMoreSheet)
@@ -67,7 +67,7 @@ export default function ConjureChatMoreSheet(canAnnotate) {
   let obj = id(7728);
   const isConjureProjectMuted = obj.useIsConjureProjectMuted(id);
   const active = closure_5(id).active;
-  const obj2 = id(14803);
+  const obj2 = id(14804);
   const conjureControlActive = obj2.useConjureControlActive(id);
   const obj3 = { muted: isConjureProjectMuted, annotate: tmp };
   const conjureChatMoreSections = id(18678).conjureChatMoreSections;

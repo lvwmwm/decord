@@ -1,10 +1,10 @@
-// Module ID: 14416
-// Function ID: 14417
+// Module ID: 14417
+// Function ID: 14418
 // Name: CallStateHooks
-// Dependencies: [6991, 502, 6998, 5909, 1071, 5751, 504, 10328, 2]
+// Dependencies: [6991, 502, 6998, 5909, 1071, 5751, 504, 10329, 2]
 // Exports: default
 
-// Module 14416 (CallStateHooks)
+// Module 14417 (CallStateHooks)
 import CallConstants from "CallConstants" /* 5751 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -64,7 +64,7 @@ export default function _default() {
   }, items1);
   const participants = stateFromStores.getParticipants(tmp);
   let found = participants.filter((type) => type.type !== ParticipantTypes.ACTIVITY && type.user.id !== id);
-  const tmp3 = id(10328)();
+  const tmp3 = id(10329)();
   dependencyMap = tmp3;
   obj2 = require("get initialized");
   const items2 = [RTCConnectionStore];

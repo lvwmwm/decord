@@ -1,7 +1,7 @@
 // Module ID: 17821
 // Function ID: 17822
 // Name: messages/Messages
-// Dependencies: [19, 5907, 21, 6437, 6438, 1655, 16759, 17822, 17826, 17844, 1380, 17846, 17847, 17848, 13969, 17849, 8308, 9, 16757, 1112, 17850, 9479, 575, 17827, 17852, 17857, 17901, 17902, 12637, 2]
+// Dependencies: [19, 5907, 21, 6437, 6438, 1655, 16759, 17822, 17826, 17844, 1380, 17846, 17847, 17848, 13970, 17849, 8308, 9, 16757, 1112, 17850, 9480, 575, 17827, 17852, 17857, 17901, 17902, 12638, 2]
 
 // Module 17821 (messages/Messages)
 import TTITrackerDefault from "TTITracker" /* 9 */;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function Messages(style) {
   ({ list, recycleItems } = config);
   useMessagesScrollToTopDefault({ listRef: ref, listRefHappeningNow: ref1 });
   useMessagesReconnectToCallsEffectDefault();
-  const tmp4Result = sections(13969);
+  const tmp4Result = sections(13970);
   const commonTriggerPoint = tmp4Result.useCommonTriggerPoint(tmp4(17849).DmGdmListRenderTriggerPoint);
   const layoutEffect = obj5.useLayoutEffect(() => {
     const obj = TTIAnalyticsUtils;
@@ -111,7 +111,7 @@ const memoResult = react.memo(function Messages(style) {
   obj9 = { style, children: tmp26(CutoutBackgroundProvider, obj10) };
   obj10 = { backgroundColor: nativeDefault.colors.PANEL_BG, children: items2 };
   tmpResult = ChannelListPanelBackdropDefault;
-  CutoutBackgroundProvider = tmp4(9479).CutoutBackgroundProvider;
+  CutoutBackgroundProvider = tmp4(9480).CutoutBackgroundProvider;
   items2 = [closure_5(MessagesHeaderDefault, { height: headerSize, scrollPosition: sharedValue }), , ];
   tmp26 = closure_6;
   if (showFullscreenEmptyState) {
@@ -131,7 +131,7 @@ const memoResult = react.memo(function Messages(style) {
   items2[1] = tmp24Result;
   let tmp24Result2 = null;
   if (!doesLandOnHomeDrawer) {
-    tmp24Result2 = tmp24(tmp4(12637).TTIFirstContentfulPaint, { label: "messages_tabs" });
+    tmp24Result2 = tmp24(tmp4(12638).TTIFirstContentfulPaint, { label: "messages_tabs" });
   }
   items2[2] = tmp24Result2;
   return closure_5(AnalyticsLocationProvider, obj8);

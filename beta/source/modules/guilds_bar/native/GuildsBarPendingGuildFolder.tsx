@@ -1,12 +1,12 @@
 // Module ID: 18168
 // Function ID: 18169
 // Name: GuildsBarPendingGuildFolder
-// Dependencies: [19, 5134, 1071, 21, 18155, 12436, 504, 18148, 1655, 5317, 7049, 1112, 18154, 14740, 2]
+// Dependencies: [19, 5134, 1071, 21, 18155, 12437, 504, 18148, 1655, 5317, 7049, 1112, 18154, 14741, 2]
 
 // Module 18168 (GuildsBarPendingGuildFolder)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12436 */;
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12437 */;
 import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18148 */;
 import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18155 */;
 import react from "react" /* 19 */;

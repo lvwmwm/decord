@@ -1,12 +1,12 @@
-// Module ID: 14220
-// Function ID: 14221
+// Module ID: 14221
+// Function ID: 14222
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1380, 1655, 14221, 14222, 8678, 5361, 7486, 6437, 6438, 8932, 14227, 14228, 14205, 6168, 5311, 1708, 8865, 8968, 10077, 14229, 10079, 2]
+// Dependencies: [32, 19, 17, 21, 1380, 1655, 14222, 14223, 8678, 5361, 7486, 6437, 6438, 8932, 14228, 14229, 14206, 6168, 5311, 1708, 8865, 8968, 10078, 14230, 10080, 2]
 
-// Module 14220 (MediaViewer)
+// Module 14221 (MediaViewer)
 import useVideoControls from "useVideoControls" /* 8865 */;
 import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8932 */;
-import MediaViewerItem2 from "MediaViewerItem" /* 14222 */;
+import MediaViewerItem2 from "MediaViewerItem" /* 14223 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

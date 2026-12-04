@@ -1,7 +1,7 @@
 // Module ID: 16170
 // Function ID: 16171
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7615, 9184, 21, 5101, 575, 1187, 9695, 5692, 5656, 1091, 2]
+// Dependencies: [19, 17, 7615, 9184, 21, 5101, 575, 1187, 9696, 5692, 5656, 1091, 2]
 // Exports: default
 
 // Module 16170 (UserProfileUpsellCard)
@@ -73,7 +73,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: items3 };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const NitroWheelIcon = tmp3(9695).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(9696).NitroWheelIcon;
     items3 = [closure_6(NitroWheelIcon, obj4), ];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(require("Text/Text").Text, obj5);

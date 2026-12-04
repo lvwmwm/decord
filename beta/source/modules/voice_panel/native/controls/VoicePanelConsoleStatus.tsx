@@ -1,15 +1,15 @@
 // Module ID: 19641
 // Function ID: 19642
 // Name: VoicePanelConsoleStatus
-// Dependencies: [19, 11849, 11852, 11847, 21, 5101, 575, 11848, 19635, 1655, 5162, 19642, 19640, 5702, 1708, 7113, 1187, 5692, 6210, 10570, 1112, 19643, 2]
+// Dependencies: [19, 11850, 11853, 11848, 21, 5101, 575, 11849, 19635, 1655, 5162, 19642, 19640, 5702, 1708, 7113, 1187, 5692, 6210, 10571, 1112, 19643, 2]
 // Exports: renderVoicePanelConsoleStatus
 
 // Module 19641 (VoicePanelConsoleStatus)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5162 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11852 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5101 */;
@@ -66,7 +66,7 @@ class VoicePanelConsoleStatus {
     ({ accessoryHeights, cleanUp } = arg0);
     let tmp = closure_8();
     let tmp2 = sharedValue;
-    const context = react.useContext(sharedValue(11848));
+    const context = react.useContext(sharedValue(11849));
     ({ windowDimensions, mode, channelId } = context);
     const tmp5 = sharedValue(19635)(channelId);
     const tmp6 = state;
@@ -179,7 +179,7 @@ class VoicePanelConsoleStatus {
     items6[1] = closure_6(tmp6(5692).Text, obj7);
     let tmp31Result = null;
     if (displayCancel) {
-      const obj8 = { hitSlop: 4, onPress: tmp6(10570).disconnectRemote, children: closure_6(Text, obj9) };
+      const obj8 = { hitSlop: 4, onPress: tmp6(10571).disconnectRemote, children: closure_6(Text, obj9) };
       const PressableOpacity = tmp6(6210).PressableOpacity;
       obj9 = { variant: "body-sm/medium", color: "text-overlay-light", children: intl.string(tmp6(1112).t["ETE/oC"]) };
       Text = tmp6(5692).Text;

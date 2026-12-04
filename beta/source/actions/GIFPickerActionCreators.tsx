@@ -1,10 +1,10 @@
-// Module ID: 10867
-// Function ID: 10868
+// Module ID: 10868
+// Function ID: 10869
 // Name: GIFPickerActionCreators
-// Dependencies: [2190, 10866, 1071, 1081, 6071, 10868, 10869, 1286, 572, 12, 1270, 1381, 9055, 4931, 1233, 6104, 1112, 1257, 2]
+// Dependencies: [2190, 10867, 1071, 1081, 6071, 10869, 10870, 1286, 572, 12, 1270, 1381, 9055, 4931, 1233, 6104, 1112, 1257, 2]
 // Exports: addFavoriteGIF, fetchSuggestions, fetchTrending, fetchTrendingGIFs, fetchTrendingSearchTerms, gifUrlKey, initializeSearch, removeFavoriteGIF, resetSearch, search, trackSearchResultViewed, trackSearchStart, trackSelectGIF
 
-// Module 10867 (GIFPickerActionCreators)
+// Module 10868 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1112 */;
 import frecency_user_settings from "frecency_user_settings" /* 1233 */;
@@ -14,10 +14,10 @@ import URLUtilsDefault from "URLUtils" /* 1381 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9055 */;
-import GifProvider from "GifProvider" /* 10868 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 10869 */;
+import GifProvider from "GifProvider" /* 10869 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 10870 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 10866 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 10867 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import module_12 from "module_12" /* 12 */;

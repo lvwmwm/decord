@@ -1,12 +1,12 @@
-// Module ID: 14289
-// Function ID: 14290
+// Module ID: 14290
+// Function ID: 14291
 // Name: useSimilarGames
-// Dependencies: [2142, 1388, 14283, 14290, 8855, 14282, 8777, 504, 2]
+// Dependencies: [2142, 1388, 14284, 14291, 8855, 14283, 8777, 504, 2]
 // Exports: default, isShowableSimilarGame
 
-// Module 14289 (useSimilarGames)
-import SimilarGamesConstants from "SimilarGamesConstants" /* 14283 */;
-import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 14290 */;
+// Module 14290 (useSimilarGames)
+import SimilarGamesConstants from "SimilarGamesConstants" /* 14284 */;
+import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 14291 */;
 import GameStore from "GameStore" /* 2142 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ export default function useSimilarGames(arg0) {
     let tmp2 = set;
     tmp = !set.has(arg0);
   }
-  let obj = data(14282);
+  let obj = data(14283);
   const similarGameIds = obj.useSimilarGameIds(arg0, tmp);
   ({ data, isLoading, error } = similarGameIds);
   if (!tmp) {

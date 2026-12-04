@@ -1,7 +1,7 @@
 // Module ID: 19678
 // Function ID: 19679
 // Name: ChannelCallUtils
-// Dependencies: [19, 8462, 1071, 21, 1112, 19679, 8167, 5315, 6187, 6105, 19676, 2121, 19680, 6874, 19681, 10487, 12165, 10559, 8248, 7, 5783, 8749, 2]
+// Dependencies: [19, 8462, 1071, 21, 1112, 19679, 8167, 5315, 6187, 6105, 19676, 2121, 19680, 6874, 19681, 10488, 12166, 10560, 8248, 7, 5783, 8749, 2]
 // Exports: invite, openHideSelfStreamAndVideoConfirmDialog, reportStreamIssue, rtcDebugPanel, selfVideoHidden, shareActivityLogs, videoParticipantsHidden, voiceSettings
 
 // Module 19678 (ChannelCallUtils)
@@ -13,9 +13,9 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8248 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10559 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12165 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10560 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12166 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 19679 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 19680 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 10247
-// Function ID: 10248
+// Module ID: 10248
+// Function ID: 10249
 // Name: mediaEngineContextFromParticipantType
 // Dependencies: [5751, 5913, 2]
 // Exports: default
 
-// Module 10247 (mediaEngineContextFromParticipantType)
+// Module 10248 (mediaEngineContextFromParticipantType)
 import CallConstants from "CallConstants" /* 5751 */;
 import Constants from "Constants" /* 5913 */;
 import size from "module_2" /* 2 */;

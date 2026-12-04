@@ -1,17 +1,17 @@
-// Module ID: 11530
-// Function ID: 11531
+// Module ID: 11531
+// Function ID: 11532
 // Name: conjurePublishConnection
-// Dependencies: [5, 2166, 6992, 7764, 572, 11531, 7731, 11535, 11536, 2121, 11533, 11539, 7765, 11540, 11544, 2]
+// Dependencies: [5, 2166, 6992, 7764, 572, 11532, 7731, 11536, 11537, 2121, 11534, 11540, 7765, 11541, 11545, 2]
 // Exports: draftPatchNotes, failPendingSafetyRecheck, forgetClearedSafetyRecheck, parseSafetyRecheck, preparePublish, publishProject, publishStateFromFrame, recordPatchNotesSent, rejectPendingPublish, requestConjureSafetyRecheck, requestPublishOptions
 
-// Module 11530 (conjurePublishConnection)
+// Module 11531 (conjurePublishConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
 import conjureViewsStatus from "conjureViewsStatus" /* 7765 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 11533 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11539 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11540 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11544 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 11534 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11540 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11541 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11545 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
@@ -22,7 +22,7 @@ const require = globalThis.__r;
 let _require, paths;
 
 let tmp;
-const requestConjureDevicePermissionsDefault = tmp(11531);
+const requestConjureDevicePermissionsDefault = tmp(11532);
 const f100496 = () => {
   const safetyRecheck = ConjurePublishStatusStore.getSafetyRecheck(projectId);
   let status;

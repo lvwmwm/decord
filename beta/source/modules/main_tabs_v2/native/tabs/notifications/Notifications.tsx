@@ -1,7 +1,7 @@
 // Module ID: 18324
 // Function ID: 18325
 // Name: Notifications
-// Dependencies: [19, 17, 9487, 4947, 21, 5101, 575, 5278, 7367, 18325, 7538, 6210, 1112, 16135, 5692, 18326, 11781, 18327, 17793, 6437, 6438, 8308, 7255, 5679, 18331, 18332, 13863, 12637, 5273, 1630, 17813, 10650, 5162, 2]
+// Dependencies: [19, 17, 9488, 4947, 21, 5101, 575, 5278, 7367, 18325, 7538, 6210, 1112, 16135, 5692, 18326, 11782, 18327, 17793, 6437, 6438, 8308, 7255, 5679, 18331, 18332, 13864, 12638, 5273, 1630, 17813, 10651, 5162, 2]
 // Exports: ThemedNotificationsModal
 
 // Module 18324 (Notifications)
@@ -17,10 +17,10 @@ import useAnalyticsLocations from "useAnalyticsLocations" /* 6437 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
 import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7255 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
-import MainTabsConstants from "MainTabsConstants" /* 9487 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10650 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12637 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13863 */;
+import MainTabsConstants from "MainTabsConstants" /* 9488 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12638 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13864 */;
 import useAppFrameDefault from "useAppFrame" /* 17793 */;
 import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17813 */;
 import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18325 */;

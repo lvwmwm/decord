@@ -1,14 +1,14 @@
-// Module ID: 11338
-// Function ID: 11339
+// Module ID: 11339
+// Function ID: 11340
 // Name: CollectiblesCollectAndClaimPromotionUtils
-// Dependencies: [11339, 11186, 6369, 1073, 6381, 2]
+// Dependencies: [11340, 11187, 6369, 1073, 6381, 2]
 // Exports: getBundleChildSkuIds, getCollectAndClaimPromotionForCollectiblesProduct, getCollectiblesPromotionSurface
 
-// Module 11338 (CollectiblesCollectAndClaimPromotionUtils)
+// Module 11339 (CollectiblesCollectAndClaimPromotionUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11186 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11339 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11187 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11340 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import size from "module_2" /* 2 */;
 

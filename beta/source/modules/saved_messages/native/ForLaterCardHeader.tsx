@@ -1,16 +1,16 @@
-// Module ID: 9673
-// Function ID: 9674
+// Module ID: 9674
+// Function ID: 9675
 // Name: ForLaterCardHeader
-// Dependencies: [17, 4972, 21, 5101, 575, 7616, 504, 7110, 9674, 1187, 7195, 5717, 7154, 1112, 5692, 2]
+// Dependencies: [17, 4972, 21, 5101, 575, 7616, 504, 7110, 9675, 1187, 7195, 5717, 7154, 1112, 5692, 2]
 // Exports: ForLaterCardHeader
 
-// Module 9673 (ForLaterCardHeader)
+// Module 9674 (ForLaterCardHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useChannelNameDefault from "useChannelName" /* 5717 */;
 import GuildIconDefault from "GuildIcon" /* 7110 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7616 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9674 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9675 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;

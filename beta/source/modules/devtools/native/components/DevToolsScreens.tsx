@@ -1,7 +1,7 @@
 // Module ID: 17278
 // Function ID: 17279
 // Name: DevToolsScreens
-// Dependencies: [19, 21, 7060, 17279, 14143, 17280, 17281, 12456, 9102, 17283, 17284, 12475, 17285, 12493, 17311, 16946, 17312, 17313, 17317, 14322, 17320, 5803, 17355, 12180, 17358, 8857, 17363, 11554, 17364, 12663, 17391, 17415, 9682, 17421, 17036, 17423, 12336, 17425, 13169, 17426, 17427, 17429, 17291, 17430, 5797, 17437, 10434, 17438, 17439, 17440, 2]
+// Dependencies: [19, 21, 7060, 17279, 14144, 17280, 17281, 12457, 9102, 17283, 17284, 12476, 17285, 12494, 17311, 16946, 17312, 17313, 17317, 14323, 17320, 5803, 17355, 12181, 17358, 8857, 17363, 11555, 17364, 12664, 17391, 17415, 9683, 17421, 17036, 17423, 12337, 17425, 13170, 17426, 17427, 17429, 17291, 17430, 5797, 17437, 10435, 17438, 17439, 17440, 2]
 
 // Module 17278 (DevToolsScreens)
 import Fragment from "Fragment" /* 21 */;
@@ -10,18 +10,18 @@ import DownloadIcon from "DownloadIcon" /* 5803 */;
 import ClipboardListIcon from "ClipboardListIcon" /* 7060 */;
 import TrophyIcon from "TrophyIcon" /* 8857 */;
 import PaperIcon from "PaperIcon" /* 9102 */;
-import PencilIcon from "PencilIcon" /* 9682 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10434 */;
-import MagicWandIcon from "MagicWandIcon" /* 11554 */;
-import TimerIcon from "TimerIcon" /* 12180 */;
-import RobotIcon from "RobotIcon" /* 12336 */;
-import DevToolsExperimentsScreen from "DevToolsExperimentsScreen" /* 12456 */;
-import UserIcon from "UserIcon" /* 12475 */;
-import FileUpIcon from "FileUpIcon" /* 12493 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12663 */;
-import ShopIcon from "ShopIcon" /* 13169 */;
-import RefreshIcon from "RefreshIcon" /* 14143 */;
-import LanguageIcon from "LanguageIcon" /* 14322 */;
+import PencilIcon from "PencilIcon" /* 9683 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 10435 */;
+import MagicWandIcon from "MagicWandIcon" /* 11555 */;
+import TimerIcon from "TimerIcon" /* 12181 */;
+import RobotIcon from "RobotIcon" /* 12337 */;
+import DevToolsExperimentsScreen from "DevToolsExperimentsScreen" /* 12457 */;
+import UserIcon from "UserIcon" /* 12476 */;
+import FileUpIcon from "FileUpIcon" /* 12494 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12664 */;
+import ShopIcon from "ShopIcon" /* 13170 */;
+import RefreshIcon from "RefreshIcon" /* 14144 */;
+import LanguageIcon from "LanguageIcon" /* 14323 */;
 import PaintPaletteIcon from "PaintPaletteIcon" /* 16946 */;
 import EyeDropperIcon from "EyeDropperIcon" /* 17036 */;
 import DevToolsAnalyticsScreen from "DevToolsAnalyticsScreen" /* 17279 */;

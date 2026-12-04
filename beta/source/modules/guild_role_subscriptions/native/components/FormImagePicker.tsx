@@ -1,7 +1,7 @@
 // Module ID: 20347
 // Function ID: 20348
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5101, 575, 8195, 1449, 12605, 1112, 5788, 18564, 9682, 5692, 5699, 2]
+// Dependencies: [5, 19, 17, 21, 5101, 575, 8195, 1449, 12606, 1112, 5788, 18564, 9683, 5692, 5699, 2]
 // Exports: default
 
 // Module 20347 (FormImagePicker)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 8195 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12605 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12606 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -179,7 +179,7 @@ class ImagePickerIcon {
         standalone = tmp.standaloneIcon;
       }
       items4[1] = standalone;
-      const obj4 = { style: items4, children: tmp10(image(9682).PencilIcon, { color: "#292b30", size: "sm" }) };
+      const obj4 = { style: items4, children: tmp10(image(9683).PencilIcon, { color: "#292b30", size: "sm" }) };
       tmp10Result = tmp10(tmp15, obj4);
     }
     items3[1] = tmp10Result;

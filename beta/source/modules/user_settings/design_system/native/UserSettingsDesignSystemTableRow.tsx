@@ -1,7 +1,7 @@
 // Module ID: 17494
 // Function ID: 17495
 // Name: UserSettingsDesignSystemTableRow
-// Dependencies: [32, 19, 17, 5134, 1388, 1071, 21, 6202, 10513, 504, 1630, 6173, 6198, 5692, 5788, 1414, 1187, 7607, 7239, 7309, 7311, 6213, 15666, 15663, 15664, 15665, 8148, 5656, 2]
+// Dependencies: [32, 19, 17, 5134, 1388, 1071, 21, 6202, 10514, 504, 1630, 6173, 6198, 5692, 5788, 1414, 1187, 7607, 7239, 7309, 7311, 6213, 15666, 15663, 15664, 15665, 8148, 5656, 2]
 // Exports: default
 
 // Module 17494 (UserSettingsDesignSystemTableRow)
@@ -21,7 +21,7 @@ import TableRadioGroup3 from "TableRadioGroup" /* 7309 */;
 import TableRadioRow5 from "TableRadioRow" /* 7311 */;
 import TableSwitchRow4 from "TableSwitchRow" /* 7607 */;
 import RowButton3 from "RowButton" /* 8148 */;
-import SettingsIcon from "SettingsIcon" /* 10513 */;
+import SettingsIcon from "SettingsIcon" /* 10514 */;
 import AssetRegistryDefault from "AssetRegistry" /* 15663 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 15664 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 15665 */;

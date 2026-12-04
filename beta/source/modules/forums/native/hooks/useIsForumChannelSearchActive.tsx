@@ -1,10 +1,10 @@
-// Module ID: 11966
-// Function ID: 11967
+// Module ID: 11967
+// Function ID: 11968
 // Name: useIsForumChannelSearchActive
-// Dependencies: [8178, 11967, 504, 2]
+// Dependencies: [8178, 11968, 504, 2]
 // Exports: useIsForumChannelSearchActive
 
-// Module 11966 (useIsForumChannelSearchActive)
+// Module 11967 (useIsForumChannelSearchActive)
 import ForumSearchStore from "ForumSearchStore" /* 8178 */;
 import size from "module_2" /* 2 */;
 

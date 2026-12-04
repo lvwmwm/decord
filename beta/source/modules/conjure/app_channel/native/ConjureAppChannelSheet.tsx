@@ -1,9 +1,9 @@
-// Module ID: 14166
-// Function ID: 14167
+// Module ID: 14167
+// Function ID: 14168
 // Name: ConjureAppChannelSheet
-// Dependencies: [19, 14163, 4950, 5033, 1071, 21, 5101, 575, 5717, 7661, 6173, 5692, 14164, 14134, 11617, 11522, 11614, 504, 5315, 11509, 11521, 8170, 10487, 6198, 6202, 6213, 14143, 1112, 10372, 11507, 4284, 11554, 6214, 5805, 10513, 11566, 10137, 7213, 10608, 9849, 5329, 5333, 7538, 2]
+// Dependencies: [19, 14164, 4950, 5033, 1071, 21, 5101, 575, 5717, 7661, 6173, 5692, 14165, 14135, 11618, 11523, 11615, 504, 5315, 11510, 11522, 8170, 10488, 6198, 6202, 6213, 14144, 1112, 10373, 11508, 4284, 11555, 6214, 5805, 10514, 11567, 10138, 7213, 10609, 9850, 5329, 5333, 7538, 2]
 
-// Module 14166 (ConjureAppChannelSheet)
+// Module 14167 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
 import Text_Text from "Text/Text" /* 5692 */;
@@ -11,12 +11,12 @@ import useChannelNameDefault from "useChannelName" /* 5717 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
 import useAppChannelApplication from "useAppChannelApplication" /* 7661 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8170 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11509 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11521 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14164 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11510 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11522 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14165 */;
 import react_mod from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14163 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14164 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
 import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;

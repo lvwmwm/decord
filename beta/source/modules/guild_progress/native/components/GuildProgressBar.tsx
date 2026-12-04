@@ -1,7 +1,7 @@
 // Module ID: 15463
 // Function ID: 15464
 // Name: GuildProgressBar
-// Dependencies: [19, 17, 21, 5101, 13525, 575, 1655, 5311, 5314, 2]
+// Dependencies: [19, 17, 21, 5101, 13526, 575, 1655, 5311, 5314, 2]
 // Exports: default
 
 // Module 15463 (GuildProgressBar)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import timingPresets from "timingPresets" /* 5314 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13525 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13526 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;

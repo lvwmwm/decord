@@ -1,10 +1,10 @@
-// Module ID: 12041
-// Function ID: 12042
+// Module ID: 12042
+// Function ID: 12043
 // Name: UserProfileEmbedRenderingMobileExperiment
 // Dependencies: [1452, 2]
 // Exports: getIsUserProfileEmbedRenderingMobileEnabled
 
-// Module 12041 (UserProfileEmbedRenderingMobileExperiment)
+// Module 12042 (UserProfileEmbedRenderingMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

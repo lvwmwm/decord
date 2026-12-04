@@ -1,17 +1,17 @@
-// Module ID: 14202
-// Function ID: 14203
+// Module ID: 14203
+// Function ID: 14204
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5101, 575, 1655, 12074, 5311, 1187, 14203, 5361, 1708, 7538, 5664, 14204, 14194, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 1655, 12075, 5311, 1187, 14204, 5361, 1708, 7538, 5664, 14205, 14195, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14202 (MediaModalOverlayFooter)
+// Module 14203 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import timing_timing from "timing/timing" /* 5311 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12074 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12075 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 16487
 // Function ID: 16488
 // Name: FamilyCenterLinkingBanner
-// Dependencies: [19, 17, 21, 5101, 575, 8275, 12660, 1112, 2867, 16488, 5692, 16449, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 8275, 12661, 1112, 2867, 16488, 5692, 16449, 2]
 // Exports: default
 
 // Module 16487 (FamilyCenterLinkingBanner)
@@ -11,7 +11,7 @@ import intl7 from "intl" /* 1112 */;
 import _modDef2867 from "module_2867" /* 2867 */;
 import Text_Text from "Text/Text" /* 5692 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8275 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12660 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12661 */;
 import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16449 */;
 import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 16488 */;
 import react from "react" /* 19 */;

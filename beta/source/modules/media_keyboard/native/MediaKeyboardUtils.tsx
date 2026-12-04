@@ -1,10 +1,10 @@
-// Module ID: 11146
-// Function ID: 11147
+// Module ID: 11147
+// Function ID: 11148
 // Name: MediaKeyboardUtils
-// Dependencies: [5, 1194, 4950, 8175, 5004, 8182, 1626, 1071, 7930, 8184, 10121, 8193, 8195, 7931, 1257, 8196, 8185, 1380, 5058, 11147, 1107, 11172, 6167, 11751, 10760, 12, 2]
+// Dependencies: [5, 1194, 4950, 8175, 5004, 8182, 1626, 1071, 7930, 8184, 10122, 8193, 8195, 7931, 1257, 8196, 8185, 1380, 5058, 11148, 1107, 11173, 6167, 11752, 10761, 12, 2]
 // Exports: addAttachmentForCommand, addImagesFromPicker, animatedIndexThreshold, cropResultToUploadItem, getMediaKeyboardDraftType, handleCameraDialog, handleSelectGift, handleSelectThread, handleViewAllDialog, mediaNodeToUploadItem
 
-// Module 11146 (MediaKeyboardUtils)
+// Module 11147 (MediaKeyboardUtils)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -16,8 +16,8 @@ import Upload from "Upload" /* 8184 */;
 import UploadPlatform from "UploadPlatform" /* 8185 */;
 import uploader_UploadUtils from "uploader/UploadUtils" /* 8193 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 8195 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10121 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11147 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10122 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11148 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -1068,7 +1068,7 @@ export function handleSelectGift(analyticsLocations, chatInput, current2) {
   }
   track(CHAT_INPUT_COMPONENT_VIEWED, obj2);
   let recipientId;
-  const openGiftModal = tmp3(11172).openGiftModal;
+  const openGiftModal = tmp3(11173).openGiftModal;
   require("utils/openGiftModal");
   if (null != channel) {
     if (channel.isDM()) {
@@ -1110,7 +1110,7 @@ export function handleSelectThread(channel, chatInput) {
       const current2 = chatInput.current;
       current2.blur();
     }
-    const tmp7Result = tmp7(11751);
+    const tmp7Result = tmp7(11752);
     const result = tmp7Result.navigateToThreadCreation(channel, "Plus Button");
   }
 }

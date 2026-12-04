@@ -1,7 +1,7 @@
 // Module ID: 16836
 // Function ID: 16837
 // Name: QuestCardPreview
-// Dependencies: [21, 13908, 6932, 16837, 1112, 16746, 575, 2]
+// Dependencies: [21, 13909, 6932, 16837, 1112, 16746, 575, 2]
 // Exports: QuestCardPreview
 
 // Module 16836 (QuestCardPreview)
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/user_settings/quests/native/Q
 
 export function QuestCardPreview(quest) {
   quest = quest.quest;
-  const QuestContentImpressionTrackerNative = quest(13908).QuestContentImpressionTrackerNative;
+  const QuestContentImpressionTrackerNative = quest(13909).QuestContentImpressionTrackerNative;
   return <QuestContentImpressionTrackerNative questOrQuests={quest} questContent={quest(6932).QuestContent.INTERNAL_PREVIEW_TOOL} sourceQuestContent={quest(6932).QuestContent.INTERNAL_PREVIEW_TOOL} trackGuildAndChannelMetadata={false}>{function children() {
     MobileQuestPreviewContainerDefault;
     const intl = intl2.intl;

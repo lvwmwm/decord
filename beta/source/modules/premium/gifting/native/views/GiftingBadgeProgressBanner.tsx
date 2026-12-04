@@ -1,10 +1,10 @@
-// Module ID: 11234
-// Function ID: 11235
+// Module ID: 11235
+// Function ID: 11236
 // Name: GiftingBadgeProgressBanner
-// Dependencies: [19, 17, 21, 575, 5101, 6437, 6174, 1265, 11217, 5692, 1112, 2963, 2]
+// Dependencies: [19, 17, 21, 575, 5101, 6437, 6174, 1265, 11218, 5692, 1112, 2963, 2]
 // Exports: default
 
-// Module 11234 (GiftingBadgeProgressBanner)
+// Module 11235 (GiftingBadgeProgressBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
@@ -61,7 +61,7 @@ export default function GiftingBadgeProgressBanner(arg0) {
   const tmp8 = hasOwnProperty;
   if (tmp10Result) {
     const obj4 = { icon: nextTierIcon, size: PX_40 };
-    tmp10Result = tmp10(tmp2(11217), obj4);
+    tmp10Result = tmp10(tmp2(11218), obj4);
   }
   items2 = [React3(View, obj3), ];
   const obj5 = { variant: "body-md/semibold", children: intl.formatToPlainString(_modDef2963["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName }) };

@@ -1,10 +1,10 @@
-// Module ID: 13679
-// Function ID: 13680
+// Module ID: 13680
+// Function ID: 13681
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1655, 5101, 575, 5702, 5692, 1708, 13680, 1380, 1112, 9514, 2]
+// Dependencies: [19, 17, 21, 1655, 5101, 575, 5702, 5692, 1708, 13681, 1380, 1112, 9515, 2]
 // Exports: TabItem
 
-// Module 13679 (TabItem)
+// Module 13680 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
@@ -220,7 +220,7 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(13680);
+  tmp3Result = index(13681);
   const tmp3Result2 = index(1380);
   if (tmp3Result2.isAndroid()) {
     const intl = tmp3(1112).intl;
@@ -238,7 +238,7 @@ export function TabItem(arg0) {
   if (null != indicatorDot) {
     let str = "primary";
     const obj5 = { style: tmp2.indicatorDot, children: closure_5(IndicatorDot, obj6) };
-    IndicatorDot = tmp3(9514).IndicatorDot;
+    IndicatorDot = tmp3(9515).IndicatorDot;
     const tmp18 = closure_4;
     if ("overlay" === variant) {
       str = "neutral";

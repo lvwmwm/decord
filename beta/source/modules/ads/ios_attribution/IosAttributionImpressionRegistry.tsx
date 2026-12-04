@@ -1,14 +1,14 @@
-// Module ID: 10044
-// Function ID: 10045
+// Module ID: 10045
+// Function ID: 10046
 // Name: IosAttributionImpressionRegistry
-// Dependencies: [5, 10045, 3, 10042, 10046, 10047, 2]
+// Dependencies: [5, 10046, 3, 10043, 10047, 10048, 2]
 // Exports: endImpression, getStoreKitCredential, registerViewThroughImpression
 
-// Module 10044 (IosAttributionImpressionRegistry)
+// Module 10045 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 10042 */;
-import IosAttributionFramework from "IosAttributionFramework" /* 10045 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 10046 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 10043 */;
+import IosAttributionFramework from "IosAttributionFramework" /* 10046 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 10047 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 19348
 // Function ID: 19349
 // Name: Suppressed
-// Dependencies: [19, 15309, 21, 19349, 1112, 19350, 19351, 6176, 2]
+// Dependencies: [19, 15310, 21, 19349, 1112, 19350, 19351, 6176, 2]
 
 // Module 19348 (Suppressed)
 import Fragment from "Fragment" /* 21 */;
@@ -10,7 +10,7 @@ import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19349 
 import AssetRegistryDefault from "AssetRegistry" /* 19350 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 19351 */;
 import react from "react" /* 19 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15309 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15310 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,14 +1,14 @@
-// Module ID: 13474
-// Function ID: 13475
+// Module ID: 13475
+// Function ID: 13476
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1388, 1071, 1390, 21, 5101, 575, 504, 2175, 9698, 9644, 5783, 1112, 6210, 5692, 9695, 2]
+// Dependencies: [32, 19, 1388, 1071, 1390, 21, 5101, 575, 504, 2175, 9699, 9645, 5783, 1112, 6210, 5692, 9696, 2]
 
-// Module 13474 (ChatInputCharCounter)
+// Module 13475 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -59,7 +59,7 @@ class ChatCounter {
       const obj = stateFromStores(maxLength[9]);
       return obj.canUseIncreasedMessageLength(currentUser.getCurrentUser());
     });
-    const tmp5 = stateFromStores(9698)();
+    const tmp5 = stateFromStores(9699)();
     dependencyMap = tmp5;
     let result = tmp5 / 10;
     _slicedToArray = result;
@@ -113,7 +113,7 @@ class ChatCounter {
       let tmp20Result = null;
       const tmp20 = closure_9;
       if (!stateFromStores) {
-        tmp20Result = tmp20(tmp2(9695).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp20Result = tmp20(tmp2(9696).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items3[1] = tmp20Result;
       tmp16Result = tmp19(PressableOpacity3, obj2);
@@ -127,14 +127,14 @@ class ChatCounter {
       const tmp16 = closure_10;
       const tmp17 = closure_9;
       if (tmp11) {
-        tmp17Result = tmp17(tmp2(9695).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp17Result = tmp17(tmp2(9696).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items5[1] = tmp17Result;
       tmp16Result = tmp16(PressableOpacity2, obj4);
     } else {
       tmp16Result = null;
       if (tmp11) {
-        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(9695).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
+        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(9696).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
         items6 = [tmp.container, style];
         const PressableOpacity = tmp2(6210).PressableOpacity;
         tmp16Result = closure_9(PressableOpacity, obj6);

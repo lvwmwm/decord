@@ -1,7 +1,7 @@
 // Module ID: 15914
 // Function ID: 15915
 // Name: NotificationTokenManager
-// Dependencies: [17, 1247, 13452, 15170, 502, 15915, 1071, 2123, 1380, 15918, 572, 10336, 15921, 1243, 1112, 3227, 15922, 1257, 13451, 2]
+// Dependencies: [17, 1247, 13453, 15171, 502, 15915, 1071, 2123, 1380, 15918, 572, 10337, 15921, 1243, 1112, 3227, 15922, 1257, 13452, 2]
 
 // Module 15914 (NotificationTokenManager)
 import react_native from "react-native" /* 17 */;
@@ -12,14 +12,14 @@ import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _modDef3227 from "module_3227" /* 3227 */;
-import PushNotificationDefault from "PushNotification" /* 10336 */;
-import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13451 */;
+import PushNotificationDefault from "PushNotification" /* 10337 */;
+import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13452 */;
 import NotificationSettingsConstants from "NotificationSettingsConstants" /* 15915 */;
 import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 15921 */;
 import react_nativeDefault from "react-native" /* 15922 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
-import MultiAccountStore from "MultiAccountStore" /* 13452 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15170 */;
+import MultiAccountStore from "MultiAccountStore" /* 13453 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15171 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;

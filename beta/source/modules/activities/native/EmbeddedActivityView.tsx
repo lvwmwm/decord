@@ -1,17 +1,17 @@
-// Module ID: 10259
-// Function ID: 10260
+// Module ID: 10260
+// Function ID: 10261
 // Name: EmbeddedActivityView
-// Dependencies: [109, 32, 19, 17, 4949, 2146, 1365, 10250, 21, 5101, 10257, 1496, 572, 10260, 10261, 10263, 10288, 10251, 504, 10305, 10059, 10306, 6187, 10308, 2]
+// Dependencies: [109, 32, 19, 17, 4949, 2146, 1365, 10251, 21, 5101, 10258, 1496, 572, 10261, 10262, 10264, 10289, 10252, 504, 10306, 10060, 10307, 6187, 10309, 2]
 
-// Module 10259 (EmbeddedActivityView)
+// Module 10260 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationConstants from "ApplicationConstants" /* 1365 */;
 import Constants from "Constants" /* 2146 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10059 */;
-import Constants2 from "Constants" /* 10250 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10260 */;
-import activityWebViewController from "activityWebViewController" /* 10263 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10060 */;
+import Constants2 from "Constants" /* 10251 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10261 */;
+import activityWebViewController from "activityWebViewController" /* 10264 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -124,7 +124,7 @@ function EmbeddedActivityWebView(applicationId) {
     return obj.getOrCreateActivityWebViewController(applicationId);
   }), 1)[0]);
   let obj = { iframeId, shellBridgeSecret, deepLinkQueryParams, applicationId };
-  const BaseEmbeddedAppWebView = applicationId(10288).BaseEmbeddedAppWebView;
+  const BaseEmbeddedAppWebView = applicationId(10289).BaseEmbeddedAppWebView;
   const merged1 = Object.assign(merged);
   return closure_13(BaseEmbeddedAppWebView, obj);
 }

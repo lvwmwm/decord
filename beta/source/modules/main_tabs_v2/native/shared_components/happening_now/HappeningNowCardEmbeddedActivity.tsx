@@ -1,7 +1,7 @@
 // Module ID: 17887
 // Function ID: 17888
 // Name: HappeningNowCardEmbeddedActivity
-// Dependencies: [32, 19, 17, 1388, 16980, 1071, 21, 5101, 575, 563, 17888, 7573, 1257, 6438, 12364, 2121, 17860, 1655, 1708, 6174, 1265, 17871, 16981, 7230, 5788, 17884, 2]
+// Dependencies: [32, 19, 17, 1388, 16980, 1071, 21, 5101, 575, 563, 17888, 7573, 1257, 6438, 12365, 2121, 17860, 1655, 1708, 6174, 1265, 17871, 16981, 7230, 5788, 17884, 2]
 // Exports: default
 
 // Module 17887 (HappeningNowCardEmbeddedActivity)
@@ -137,7 +137,7 @@ export default function HappeningNowCardEmbeddedActivity(guildId) {
     }
     items1 = [userId];
     track(ACTIVITY_CARD_CLICKED, obj);
-    const promise = asyncRequire(12364, tmp.paths);
+    const promise = asyncRequire(12365, tmp.paths);
     promise.then((result) => {
       if (null != channelId) {
         tmp(tmp2, true);

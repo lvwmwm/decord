@@ -1,7 +1,7 @@
 // Module ID: 20194
 // Function ID: 20195
 // Name: EnhancedRoleColorsSelectStyleModal
-// Dependencies: [17, 20174, 20176, 20173, 1082, 21, 5101, 575, 5310, 7135, 20195, 1112, 8282, 5329, 7565, 5315, 9138, 5010, 9137, 11815, 5692, 2899, 2]
+// Dependencies: [17, 20174, 20176, 20173, 1082, 21, 5101, 575, 5310, 7135, 20195, 1112, 8282, 5329, 7565, 5315, 9138, 5010, 9137, 11816, 5692, 2899, 2]
 // Exports: default
 
 // Module 20194 (EnhancedRoleColorsSelectStyleModal)
@@ -16,7 +16,7 @@ import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 7135 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
 import RowGeneratorDefault from "RowGenerator" /* 8282 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9137 */;
-import _modDef11815 from "module_11815" /* 11815 */;
+import _modDef11816 from "module_11816" /* 11816 */;
 import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20173 */;
 import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20174 */;
 import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20176 */;
@@ -147,7 +147,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
           const obj2 = enhanced_role_colors_EnhancedRoleColorUtils;
           message.roleColors = obj2.processColorStrings(result);
           message.message.shouldShowRoleOnName = true;
-          message.message.avatarURL = _modDef11815;
+          message.message.avatarURL = _modDef11816;
         }
       };
       items1 = [closure_1_9(require("ChatItem"), obj2), ];

@@ -1,7 +1,7 @@
 // Module ID: 18966
 // Function ID: 18967
 // Name: ConjurePerfTraceModal
-// Dependencies: [19, 17, 7752, 21, 5101, 575, 18967, 7616, 9875, 5692, 8000, 18968, 18970, 1630, 18971, 7775, 5699, 504, 7249, 6188, 11685, 2]
+// Dependencies: [19, 17, 7752, 21, 5101, 575, 18967, 7616, 9876, 5692, 8000, 18968, 18970, 1630, 18971, 7775, 5699, 504, 7249, 6188, 11686, 2]
 // Exports: default
 
 // Module 18966 (ConjurePerfTraceModal)
@@ -81,7 +81,7 @@ function WaterfallRow(node) {
   if (collapsed) {
     ChevronSmallDownIcon = tmp2(7616).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(9875).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(9876).ChevronSmallDownIcon;
   }
   if (node.failed) {
     running = tmp.failed;

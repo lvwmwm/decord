@@ -1,15 +1,15 @@
-// Module ID: 10467
-// Function ID: 10468
+// Module ID: 10468
+// Function ID: 10469
 // Name: VoiceChannelEffectsActionCreators
-// Dependencies: [6941, 5004, 10468, 10219, 1071, 6983, 12, 10218, 1286, 10469, 6438, 7147, 2]
+// Dependencies: [6941, 5004, 10469, 10220, 1071, 6983, 12, 10219, 1286, 10470, 6438, 7147, 2]
 // Exports: sendVoiceChannelCustomCallSoundEffect, sendVoiceChannelSoundboardEcho, sendVoiceChannelSoundboardEffect
 
-// Module 10467 (VoiceChannelEffectsActionCreators)
+// Module 10468 (VoiceChannelEffectsActionCreators)
 import SoundboardConstants from "SoundboardConstants" /* 6983 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10219 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10220 */;
 import EmojiStore from "EmojiStore" /* 6941 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 10468 */;
+import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 10469 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ export function sendVoiceChannelCustomCallSoundEffect(id, sound, arg2) {
 
   });
   const items = [];
-  const tmp7 = abortController(10469);
+  const tmp7 = abortController(10470);
   items[0] = abortController(6438).CHANNEL_CALL;
   tmp7(items, arg2, sound, require("SoundboardTypes").AnalyticsSoundType.ENTRY);
 }
@@ -85,7 +85,7 @@ export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4
   postResult.then(closure_8, () => {
 
   });
-  const tmp9 = abortController(10469);
+  const tmp9 = abortController(10470);
   if (arg3 == null) {
     items = [];
   }
@@ -110,7 +110,7 @@ export function sendVoiceChannelSoundboardEcho(arg0, soundId, arg2, arg3) {
 
   });
   const tmp2 = _require;
-  const tmp6 = abortController(10469);
+  const tmp6 = abortController(10470);
   if (arg3 == null) {
     items = [];
   }

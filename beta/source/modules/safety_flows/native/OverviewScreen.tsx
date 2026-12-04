@@ -1,7 +1,7 @@
 // Module ID: 20480
 // Function ID: 20481
 // Name: OverviewScreen
-// Dependencies: [19, 21, 5101, 20481, 1502, 20482, 7946, 7948, 6173, 575, 5692, 1112, 3195, 6198, 11904, 20476, 11682, 20483, 11606, 2]
+// Dependencies: [19, 21, 5101, 20481, 1502, 20482, 7946, 7948, 6173, 575, 5692, 1112, 3195, 6198, 11905, 20476, 11683, 20483, 11607, 2]
 // Exports: default
 
 // Module 20480 (OverviewScreen)
@@ -80,10 +80,10 @@ export default function OverviewScreen() {
   items1[2] = closure_5(Stack2, obj6);
   items3 = [closure_4(ModalContent, obj8), ];
   const obj10 = { children: items4 };
-  const ModalFooter = tmp2(11682).ModalFooter;
+  const ModalFooter = tmp2(11683).ModalFooter;
   items4 = [closure_4(navigation(20483), {}), ];
   const obj11 = { variant: "primary", text: intl4.string(navigation(3195).Ks6opt), onPress: callback };
-  const ModalActionButton = tmp2(11606).ModalActionButton;
+  const ModalActionButton = tmp2(11607).ModalActionButton;
   intl4 = tmp2(1112).intl;
   items4[1] = closure_4(ModalActionButton, obj11);
   items3[1] = closure_5(ModalFooter, obj10);

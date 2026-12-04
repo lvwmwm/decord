@@ -1,7 +1,7 @@
 // Module ID: 16066
 // Function ID: 16067
 // Name: AppContainer
-// Dependencies: [32, 19, 17, 7022, 4950, 5004, 5134, 1071, 4957, 21, 5101, 575, 1655, 10101, 16067, 6190, 1107, 1244, 5278, 6112, 7450, 16069, 7024, 5277, 1098, 5310, 6171, 1257, 5279, 16070, 7455, 1503, 1256, 16071, 1708, 1380, 12070, 16072, 16080, 5218, 16082, 1499, 10290, 13888, 13894, 16083, 5293, 16084, 16086, 16087, 16088, 17721, 1243, 2]
+// Dependencies: [32, 19, 17, 7022, 4950, 5004, 5134, 1071, 4957, 21, 5101, 575, 1655, 10102, 16067, 6190, 1107, 1244, 5278, 6112, 7450, 16069, 7024, 5277, 1098, 5310, 6171, 1257, 5279, 16070, 7455, 1503, 1256, 16071, 1708, 1380, 12071, 16072, 16080, 5218, 16082, 1499, 10291, 13889, 13895, 16083, 5293, 16084, 16086, 16087, 16088, 17721, 1243, 2]
 
 // Module 16066 (AppContainer)
 import react_native from "react-native" /* 17 */;
@@ -26,11 +26,11 @@ import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 6190 */;
 import NavigationHistoryStore from "NavigationHistoryStore" /* 7022 */;
 import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 7024 */;
 import useNavigationTheme from "useNavigationTheme" /* 7455 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10101 */;
-import WebViewContext from "WebViewContext" /* 10290 */;
-import StartupProfiler from "StartupProfiler" /* 12070 */;
-import _mod13888 from "module_13888" /* 13888 */;
-import RouteManagerDefault from "RouteManager" /* 13894 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10102 */;
+import WebViewContext from "WebViewContext" /* 10291 */;
+import StartupProfiler from "StartupProfiler" /* 12071 */;
+import _mod13889 from "module_13889" /* 13889 */;
+import RouteManagerDefault from "RouteManager" /* 13895 */;
 import DiscordGestureHandlerRootViewDefault from "DiscordGestureHandlerRootView" /* 16067 */;
 import useTrackNavigatorScreenImpression from "useTrackNavigatorScreenImpression" /* 16069 */;
 import MainNavigationLoggerDefault from "MainNavigationLogger" /* 16070 */;
@@ -347,7 +347,7 @@ const result1 = SentryUtils.profiledRootComponent(function AppContainer(children
     obj8 = { children: closure_15(Router, obj9) };
     WebViewContextProvider = WebViewContext.WebViewContextProvider;
     obj9 = { history: obj10.getHistory(), children: closure_15(GestureWrapper, obj11) };
-    Router = _mod13888.Router;
+    Router = _mod13889.Router;
     obj10 = RouteManagerDefault;
     obj11 = { children: closure_15(tmp3, obj12) };
     obj12 = { children: closure_15(PortalProvider, obj13) };

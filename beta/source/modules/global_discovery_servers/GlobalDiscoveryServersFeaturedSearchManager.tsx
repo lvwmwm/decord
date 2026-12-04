@@ -1,12 +1,12 @@
 // Module ID: 20439
 // Function ID: 20440
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15264, 8634, 1071, 7533, 20440, 572, 1286, 1490, 20441, 8993, 2]
+// Dependencies: [5, 15265, 8634, 1071, 7533, 20440, 572, 1286, 1490, 20441, 8993, 2]
 
 // Module 20439 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 8634 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15264 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;

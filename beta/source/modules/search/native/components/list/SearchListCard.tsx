@@ -1,7 +1,7 @@
 // Module ID: 19066
 // Function ID: 19067
 // Name: SearchListCard
-// Dependencies: [19, 17, 21, 5101, 575, 1187, 5692, 5157, 5717, 9674, 7212, 1112, 7154, 6203, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1187, 5692, 5157, 5717, 9675, 7212, 1112, 7154, 6203, 2]
 // Exports: SearchListCardContainer, SearchListCardContent, SearchListCardFooter, SearchListCardThumbnail
 
 // Module 19066 (SearchListCard)
@@ -26,7 +26,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const GroupDMAvatarDefault = tmp2(9674);
+const GroupDMAvatarDefault = tmp2(9675);
 class SearchListContentAuthor {
   constructor(author) {
     let items;

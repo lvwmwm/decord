@@ -1,7 +1,7 @@
 // Module ID: 20499
 // Function ID: 20500
 // Name: AppStoreParentalRevocationScreen
-// Dependencies: [19, 17, 21, 5101, 575, 5780, 7946, 7948, 6173, 5692, 1112, 3195, 11682, 20483, 11606, 12542, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5780, 7946, 7948, 6173, 5692, 1112, 3195, 11683, 20483, 11607, 12543, 2]
 // Exports: default
 
 // Module 20499 (AppStoreParentalRevocationScreen)
@@ -14,9 +14,9 @@ import LinkingDefault from "Linking" /* 5780 */;
 import Stack_Stack from "Stack/Stack" /* 6173 */;
 import ModalScreen2 from "ModalScreen" /* 7946 */;
 import ModalContent2 from "ModalContent" /* 7948 */;
-import ModalActionButton2 from "ModalActionButton" /* 11606 */;
-import ModalFooter2 from "ModalFooter" /* 11682 */;
-import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12542 */;
+import ModalActionButton2 from "ModalActionButton" /* 11607 */;
+import ModalFooter2 from "ModalFooter" /* 11683 */;
+import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12543 */;
 import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 20483 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

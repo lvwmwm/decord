@@ -1,10 +1,10 @@
-// Module ID: 11918
-// Function ID: 11919
+// Module ID: 11919
+// Function ID: 11920
 // Name: useLastChannelMessage
 // Dependencies: [6449, 504, 2]
 // Exports: useLastChannelMessage
 
-// Module 11918 (useLastChannelMessage)
+// Module 11919 (useLastChannelMessage)
 import MessageStore from "MessageStore" /* 6449 */;
 import size from "module_2" /* 2 */;
 

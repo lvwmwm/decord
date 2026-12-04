@@ -1,10 +1,10 @@
-// Module ID: 10111
-// Function ID: 10112
+// Module ID: 10112
+// Function ID: 10113
 // Name: CommandPermissionContext
 // Dependencies: [19, 5006, 4954, 4968, 502, 4950, 5013, 4972, 5033, 1388, 1071, 7628, 504, 1083, 2119, 2]
 // Exports: buildPermissionContext, computeCommandContextType, getContextGuildId, usePermissionContext
 
-// Module 10111 (CommandPermissionContext)
+// Module 10112 (CommandPermissionContext)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2119 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;

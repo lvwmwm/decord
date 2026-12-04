@@ -1,7 +1,7 @@
 // Module ID: 16098
 // Function ID: 16099
 // Name: ChangeBannerActionSheet
-// Dependencies: [5, 19, 17, 6434, 1071, 21, 5101, 575, 6437, 2175, 1112, 16099, 5315, 8195, 16100, 7404, 7604, 7565, 9695, 6198, 6202, 8146, 16101, 16102, 16103, 504, 9560, 6220, 9570, 1089, 12013, 16104, 16106, 5692, 1187, 16111, 2]
+// Dependencies: [5, 19, 17, 6434, 1071, 21, 5101, 575, 6437, 2175, 1112, 16099, 5315, 8195, 16100, 7404, 7604, 7565, 9696, 6198, 6202, 8146, 16101, 16102, 16103, 504, 9561, 6220, 9571, 1089, 12014, 16104, 16106, 5692, 1187, 16111, 2]
 // Exports: default
 
 // Module 16098 (ChangeBannerActionSheet)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1112 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12013 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12014 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16104 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -40,7 +40,7 @@ const useAnalyticsLocations = tmp4(6437);
 const BottomSheetTitleHeader3 = tmp4(7565);
 const ActionSheet3 = tmp4(7604);
 const _mod8146 = tmp4(8146);
-const NitroWheelIcon = tmp4(9695);
+const NitroWheelIcon = tmp4(9696);
 const ProfileEditSheetNitroUpdatesExperiment = tmp4(16099);
 function ChangeBannerColorRow(arg0) {
   let FormLabel;

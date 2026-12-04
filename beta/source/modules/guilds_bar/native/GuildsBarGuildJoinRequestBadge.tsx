@@ -1,7 +1,7 @@
 // Module ID: 18160
 // Function ID: 18161
 // Name: GuildsBarGuildJoinRequestBadge
-// Dependencies: [19, 17, 21, 5101, 575, 6926, 5137, 18161, 18162, 18163, 13303, 5788, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6926, 5137, 18161, 18162, 18163, 13304, 5788, 2]
 // Exports: default
 
 // Module 18160 (GuildsBarGuildJoinRequestBadge)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5137 */;
 import LegacyTokens from "LegacyTokens" /* 6926 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13303 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13304 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 18161 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 18162 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 18163 */;

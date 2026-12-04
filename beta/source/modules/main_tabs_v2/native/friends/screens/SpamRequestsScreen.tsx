@@ -1,7 +1,7 @@
 // Module ID: 19188
 // Function ID: 19189
 // Name: SpamRequestsScreen
-// Dependencies: [19, 5043, 1388, 9002, 1071, 21, 6437, 6438, 504, 19187, 6174, 1265, 6191, 11413, 2]
+// Dependencies: [19, 5043, 1388, 9002, 1071, 21, 6437, 6438, 504, 19187, 6174, 1265, 6191, 11414, 2]
 // Exports: default
 
 // Module 19188 (SpamRequestsScreen)

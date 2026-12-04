@@ -1,10 +1,10 @@
-// Module ID: 9755
-// Function ID: 9756
+// Module ID: 9756
+// Function ID: 9757
 // Name: usePremiumPlanPrice
-// Dependencies: [19, 2179, 9162, 1071, 1082, 9325, 9327, 504, 9756, 9171, 1380, 5680, 559, 7672, 6383, 2]
+// Dependencies: [19, 2179, 9162, 1071, 1082, 9325, 9327, 504, 9757, 9171, 1380, 5680, 559, 7672, 6383, 2]
 // Exports: default
 
-// Module 9755 (usePremiumPlanPrice)
+// Module 9756 (usePremiumPlanPrice)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7672 */;

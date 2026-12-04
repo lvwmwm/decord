@@ -1,7 +1,7 @@
 // Module ID: 9074
 // Function ID: 9075
 // Name: ChannelActions
-// Dependencies: [19, 17, 7009, 4954, 4950, 5749, 9075, 1071, 9076, 21, 5101, 9078, 7195, 9079, 1112, 9080, 575, 9082, 7225, 9084, 9085, 9093, 504, 7686, 9094, 9095, 12529, 14129, 14132, 8508, 14145, 7465, 13314, 9089, 1380, 5286, 13313, 13380, 12027, 1107, 5278, 12268, 7197, 11568, 14146, 14133, 6891, 14147, 14148, 2]
+// Dependencies: [19, 17, 7009, 4954, 4950, 5749, 9075, 1071, 9076, 21, 5101, 9078, 7195, 9079, 1112, 9080, 575, 9082, 7225, 9084, 9085, 9093, 504, 7686, 9094, 9095, 12530, 14130, 14133, 8508, 14146, 7465, 13315, 9089, 1380, 5286, 13314, 13381, 12028, 1107, 5278, 12269, 7197, 11569, 14147, 14134, 6891, 14148, 14149, 2]
 // Exports: default
 
 // Module 9074 (ChannelActions)
@@ -18,14 +18,14 @@ import TrackingConstants from "TrackingConstants" /* 9076 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9080 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9082 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9089 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11568 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12027 */;
-import useSearchContext from "useSearchContext" /* 13313 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13314 */;
-import TrackingDefault from "Tracking" /* 13380 */;
-import IconActionButtonDefault from "IconActionButton" /* 14133 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14146 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14148 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11569 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12028 */;
+import useSearchContext from "useSearchContext" /* 13314 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13315 */;
+import TrackingDefault from "Tracking" /* 13381 */;
+import IconActionButtonDefault from "IconActionButton" /* 14134 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14147 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14149 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 7009 */;
 import ChannelRecord from "ChannelRecord" /* 4954 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
@@ -435,7 +435,7 @@ export default function ChannelActions(channelId) {
   const tmp5 = View;
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    tmp4Result = tmp4(tmp(14147).ForumChannelCloseSearchButton, obj4);
+    tmp4Result = tmp4(tmp(14148).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

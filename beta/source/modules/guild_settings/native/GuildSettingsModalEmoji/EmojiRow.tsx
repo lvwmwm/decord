@@ -1,14 +1,14 @@
 // Module ID: 20079
 // Function ID: 20080
 // Name: EmojiRow
-// Dependencies: [32, 19, 17, 4972, 1388, 21, 5101, 575, 1380, 7540, 504, 8530, 9820, 5051, 20080, 5331, 5692, 1187, 6202, 5783, 1112, 5788, 1414, 6865, 5157, 6210, 20082, 2]
+// Dependencies: [32, 19, 17, 4972, 1388, 21, 5101, 575, 1380, 7540, 504, 8530, 9821, 5051, 20080, 5331, 5692, 1187, 6202, 5783, 1112, 5788, 1414, 6865, 5157, 6210, 20082, 2]
 // Exports: EmojiRow
 
 // Module 20079 (EmojiRow)
 import nativeDefault from "native" /* 575 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5331 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9820 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9821 */;
 import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20080 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

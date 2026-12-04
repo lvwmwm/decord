@@ -1,7 +1,7 @@
 // Module ID: 19247
 // Function ID: 19248
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19248, 4950, 5013, 5007, 4972, 5033, 5043, 1388, 7900, 1071, 21, 5101, 575, 1502, 12185, 504, 8585, 8586, 8587, 1112, 5717, 6104, 8614, 5038, 6173, 6198, 7607, 7999, 6202, 13162, 12183, 7255, 6071, 8675, 8676, 19249, 19251, 2]
+// Dependencies: [32, 5, 19, 17, 19248, 4950, 5013, 5007, 4972, 5033, 5043, 1388, 7900, 1071, 21, 5101, 575, 1502, 12186, 504, 8585, 8586, 8587, 1112, 5717, 6104, 8614, 5038, 6173, 6198, 7607, 7999, 6202, 13163, 12184, 7255, 6071, 8675, 8676, 19249, 19251, 2]
 // Exports: default
 
 // Module 19247 (EasyChannelPermissionSettings)
@@ -12,7 +12,7 @@ import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7900 */
 import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 8585 */;
 import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 8586 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 8614 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12183 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12184 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

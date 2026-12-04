@@ -1,7 +1,7 @@
 // Module ID: 18451
 // Function ID: 18452
 // Name: MainTabsChannelScreenStack
-// Dependencies: [32, 19, 17, 18452, 9063, 1071, 1082, 21, 5101, 1655, 1708, 18453, 18455, 5662, 5310, 5280, 5282, 18456, 5162, 6135, 18457, 12050, 18458, 1503, 17798, 5286, 11874, 5361, 5273, 17795, 19147, 17797, 572, 5287, 2]
+// Dependencies: [32, 19, 17, 18452, 9063, 1071, 1082, 21, 5101, 1655, 1708, 18453, 18455, 5662, 5310, 5280, 5282, 18456, 5162, 6135, 18457, 12051, 18458, 1503, 17798, 5286, 11875, 5361, 5273, 17795, 19147, 17797, 572, 5287, 2]
 
 // Module 18451 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,8 +14,8 @@ import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions"
 import ChatInputUtils from "ChatInputUtils" /* 5286 */;
 import useThemeDefault from "useTheme" /* 5310 */;
 import react_native from "react-native" /* 9063 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11874 */;
-import reactDefault from "react" /* 12050 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11875 */;
+import reactDefault from "react" /* 12051 */;
 import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17795 */;
 import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 17797 */;
 import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 17798 */;
@@ -51,7 +51,7 @@ let unpackModuleId;
 const _mod1708 = tmp4(1708);
 const LegacyBaseButton = tmp5(5361);
 const react2 = tmp6(6135);
-const MainTabsNavigatorPanelContext = tmp5(11874);
+const MainTabsNavigatorPanelContext = tmp5(11875);
 const ChannelScreenFrameContainer = tmp5(18457);
 const ChannelScreenFrameContainerDefault = tmp(18457);
 function EnabledChannelScreenNavigationTTIVisibility(children) {

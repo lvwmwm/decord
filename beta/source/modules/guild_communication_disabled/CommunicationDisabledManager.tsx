@@ -1,9 +1,9 @@
-// Module ID: 13514
-// Function ID: 13515
+// Module ID: 13515
+// Function ID: 13516
 // Name: CommunicationDisabledManager
 // Dependencies: [5013, 1388, 5020, 572, 7533, 2]
 
-// Module 13514 (CommunicationDisabledManager)
+// Module 13515 (CommunicationDisabledManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5020 */;
 import GuildMemberStore_mod from "GuildMemberStore" /* 5013 */;

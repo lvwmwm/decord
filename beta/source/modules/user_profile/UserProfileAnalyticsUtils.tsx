@@ -1,7 +1,7 @@
 // Module ID: 6440
 // Function ID: 6441
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [6441, 6447, 8381, 6871, 5013, 6072, 5043, 1388, 6221, 6195, 1071, 1082, 1414, 6073, 6220, 1257, 6071, 14909, 2]
+// Dependencies: [6441, 6447, 8381, 6871, 5013, 6072, 5043, 1388, 6221, 6195, 1071, 1082, 1414, 6073, 6220, 1257, 6071, 14910, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
 // Module 6440 (UserProfileAnalyticsUtils)
@@ -14,7 +14,7 @@ import ActivityTypes from "ActivityTypes" /* 6073 */;
 import Constants3 from "Constants" /* 6195 */;
 import useDisplayProfile from "useDisplayProfile" /* 6220 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6447 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 14909 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 14910 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;

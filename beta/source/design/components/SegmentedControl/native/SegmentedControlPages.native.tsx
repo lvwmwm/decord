@@ -1,10 +1,10 @@
-// Module ID: 13681
-// Function ID: 13682
+// Module ID: 13682
+// Function ID: 13683
 // Name: SegmentedControlPages
-// Dependencies: [32, 19, 17, 21, 1655, 1708, 13682, 1380, 5361, 6167, 6135, 2]
+// Dependencies: [32, 19, 17, 21, 1655, 1708, 13683, 1380, 5361, 6167, 6135, 2]
 // Exports: SegmentedControlPages
 
-// Module 13681 (SegmentedControlPages)
+// Module 13682 (SegmentedControlPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

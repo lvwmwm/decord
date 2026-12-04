@@ -1,7 +1,7 @@
 // Module ID: 19339
 // Function ID: 19340
 // Name: MainShared
-// Dependencies: [19, 4950, 5909, 21, 504, 10085, 5277, 10329, 19340, 1380, 6169, 1112, 19342, 15903, 2, 19343, 19344, 19345, 19346, 19354, 19358, 19412]
+// Dependencies: [19, 4950, 5909, 21, 504, 10086, 5277, 10330, 19340, 1380, 6169, 1112, 19342, 15903, 2, 19343, 19344, 19345, 19346, 19354, 19358, 19412]
 // Exports: PictureInPictureGlobalContainer, useAppKeyCommands, useScreenReaderEnabled
 
 // Module 19339 (MainShared)
@@ -11,8 +11,8 @@ import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
 import KeyCommands from "KeyCommands" /* 6169 */;
-import usePipVideoOrStream from "usePipVideoOrStream" /* 10085 */;
-import VoicePanelUtils from "VoicePanelUtils" /* 10329 */;
+import usePipVideoOrStream from "usePipVideoOrStream" /* 10086 */;
+import VoicePanelUtils from "VoicePanelUtils" /* 10330 */;
 import AccessibilityManagerDefault from "AccessibilityManager" /* 15903 */;
 import PictureInPictureGlobalDefault from "PictureInPictureGlobal" /* 19340 */;
 import BurstReactionAnimationContainerDefault from "BurstReactionAnimationContainer" /* 19343 */;

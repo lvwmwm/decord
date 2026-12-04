@@ -1,10 +1,10 @@
-// Module ID: 10662
-// Function ID: 10663
+// Module ID: 10663
+// Function ID: 10664
 // Name: NotificationTextUtils
-// Dependencies: [4949, 5034, 7004, 5035, 7023, 4954, 4950, 4972, 5909, 5043, 5004, 5134, 7712, 6225, 4944, 1388, 10663, 1071, 5727, 1111, 6891, 4926, 1406, 10664, 7040, 6833, 5278, 7021, 8407, 5717, 1112, 8875, 6865, 7036, 10665, 3, 5715, 5157, 2119, 8403, 10676, 504, 2]
+// Dependencies: [4949, 5034, 7004, 5035, 7023, 4954, 4950, 4972, 5909, 5043, 5004, 5134, 7712, 6225, 4944, 1388, 10664, 1071, 5727, 1111, 6891, 4926, 1406, 10665, 7040, 6833, 5278, 7021, 8407, 5717, 1112, 8875, 6865, 7036, 10666, 3, 5715, 5157, 2119, 8403, 10677, 504, 2]
 // Exports: allowInAppNotifications, makeTextChatNotification, shouldIncludeSelectedChannel, shouldNotify, shouldNotifyForForumThreadCreation, shouldNotifyForReaction, shouldNotifyForSelectedChannel, useAllowInAppNotifications
 
-// Module 10662 (NotificationTextUtils)
+// Module 10663 (NotificationTextUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;
@@ -25,9 +25,9 @@ import ThreadNotificationSettings from "ThreadNotificationSettings" /* 7040 */;
 import MessageParserDefault from "MessageParser" /* 8403 */;
 import IsolateString from "IsolateString" /* 8407 */;
 import getDisplayFilenameDefault from "getDisplayFilename" /* 8875 */;
-import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 10664 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 10665 */;
-import FocusModeUtils from "FocusModeUtils" /* 10676 */;
+import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 10665 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 10666 */;
+import FocusModeUtils from "FocusModeUtils" /* 10677 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import LurkingStore from "LurkingStore" /* 5034 */;
 import MessageRequestStore from "MessageRequestStore" /* 7004 */;
@@ -44,7 +44,7 @@ import SelfPresenceStore from "SelfPresenceStore" /* 7712 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 4944 */;
 import UserStore from "UserStore" /* 1388 */;
-import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 10663 */;
+import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 10664 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

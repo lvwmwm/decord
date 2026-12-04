@@ -1,19 +1,19 @@
 // Module ID: 19534
 // Function ID: 19535
 // Name: useControllerPIPState
-// Dependencies: [32, 19, 4949, 6994, 4950, 15299, 11849, 5727, 6995, 18320, 504, 5022, 10167, 9854, 1655, 19535, 19536, 19466, 19537, 19538, 2]
+// Dependencies: [32, 19, 4949, 6994, 4950, 15300, 11850, 5727, 6995, 18320, 504, 5022, 10168, 9855, 1655, 19535, 19536, 19466, 19537, 19538, 2]
 // Exports: useControllerPIPState
 
 // Module 19534 (useControllerPIPState)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
 import FramesConstants from "FramesConstants" /* 6995 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import FramesStore from "FramesStore" /* 6994 */;
 import ChannelStore from "ChannelStore" /* 4950 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15299 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15300 */;
 import size from "module_2" /* 2 */;
 
 let channel, connectedActivityLocation, targetDimensions;

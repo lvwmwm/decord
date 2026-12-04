@@ -1,10 +1,10 @@
-// Module ID: 11139
-// Function ID: 11140
+// Module ID: 11140
+// Function ID: 11141
 // Name: ForumTagContextMenu
-// Dependencies: [21, 4926, 1112, 11140, 7596, 5782, 9125, 2]
+// Dependencies: [21, 4926, 1112, 11141, 7596, 5782, 9125, 2]
 // Exports: default
 
-// Module 11139 (ForumTagContextMenu)
+// Module 11140 (ForumTagContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 5782 */;
 import ClipboardUtils from "ClipboardUtils" /* 7596 */;
@@ -20,7 +20,7 @@ export default function ForumTagContextMenu(tagId) {
   const DeveloperMode = tagId(4926).DeveloperMode;
   let obj = {
     label: intl.string(tagId(1112).t["8VG6IY"]),
-    IconComponent: tagId(11140).IdIcon,
+    IconComponent: tagId(11141).IdIcon,
     action() {
       const obj = ClipboardUtils;
       obj.copy(tagId);

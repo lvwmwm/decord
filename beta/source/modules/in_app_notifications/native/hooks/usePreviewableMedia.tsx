@@ -1,17 +1,17 @@
-// Module ID: 10717
-// Function ID: 10718
+// Module ID: 10718
+// Function ID: 10719
 // Name: usePreviewableMedia
-// Dependencies: [19, 17, 1071, 21, 5101, 5665, 575, 8004, 10005, 10718, 6461, 10720, 5715, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 5665, 575, 8004, 10006, 10719, 6461, 10721, 5715, 2]
 // Exports: usePreviewableMedia
 
-// Module 10717 (usePreviewableMedia)
+// Module 10718 (usePreviewableMedia)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5665 */;
 import isForwardMessageDefault from "isForwardMessage" /* 5715 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6461 */;
 import inlineStyles from "inlineStyles" /* 8004 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 10005 */;
-import WaveformIcon from "WaveformIcon" /* 10718 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 10006 */;
+import WaveformIcon from "WaveformIcon" /* 10719 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -109,7 +109,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.id = "" + id + "-" + tmp13.AUDIO;
               obj5.type = tmp13.AUDIO;
               obj5.media = tmp6;
-              obj5.icon = metroImportDefault(tmp8(10005).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
+              obj5.icon = metroImportDefault(tmp8(10006).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
               let str5 = null;
               if (isForward) {
                 str5 = "forward";
@@ -122,7 +122,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.type = tmp13.FILE;
               obj5.media = tmp6;
               let obj6 = { size: "lg", color: nativeDefault.colors.ICON_SUBTLE };
-              let FileIcon = tmp8(10720).FileIcon;
+              let FileIcon = tmp8(10721).FileIcon;
               obj5.icon = metroImportDefault(FileIcon, obj6);
               let str4 = null;
               if (isForward) {

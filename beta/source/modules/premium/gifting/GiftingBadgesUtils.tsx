@@ -1,10 +1,10 @@
-// Module ID: 11215
-// Function ID: 11216
+// Module ID: 11216
+// Function ID: 11217
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 6441, 1388, 1112, 2963, 11216, 504, 5133, 4934, 6196, 6446, 2]
+// Dependencies: [19, 6441, 1388, 1112, 2963, 11217, 504, 5133, 4934, 6196, 6446, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useGiftingBadgeCoachmarkVariant
 
-// Module 11215 (GiftingBadgesUtils)
+// Module 11216 (GiftingBadgesUtils)
 import intl2 from "intl" /* 1112 */;
 import _modDef2963 from "module_2963" /* 2963 */;
 import BadgeId from "BadgeId" /* 6196 */;

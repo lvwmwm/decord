@@ -1,10 +1,10 @@
-// Module ID: 14773
-// Function ID: 14774
+// Module ID: 14774
+// Function ID: 14775
 // Name: GuildVerificationUtils
 // Dependencies: [5135, 1071, 5137, 7054, 7089, 2]
 // Exports: inviteGuildHasPendingMemberDisabledVerification, openVerificationModalOrTransitionToApplication
 
-// Module 14773 (GuildVerificationUtils)
+// Module 14774 (GuildVerificationUtils)
 import Constants from "Constants" /* 1071 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5137 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7089 */;

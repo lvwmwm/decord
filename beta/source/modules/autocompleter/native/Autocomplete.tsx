@@ -1,9 +1,9 @@
-// Module ID: 13418
-// Function ID: 13419
+// Module ID: 13419
+// Function ID: 13420
 // Name: Autocomplete
-// Dependencies: [19, 17, 4972, 5043, 1388, 1071, 10849, 21, 5101, 575, 8146, 504, 5157, 1187, 8690, 6202, 6216, 1112, 8894, 7154, 5717, 5692, 5788, 13419, 10889, 6210, 10740, 12, 7149, 13420, 2153, 2154, 8116, 13421, 2]
+// Dependencies: [19, 17, 4972, 5043, 1388, 1071, 10850, 21, 5101, 575, 8146, 504, 5157, 1187, 8690, 6202, 6216, 1112, 8894, 7154, 5717, 5692, 5788, 13420, 10890, 6210, 10741, 12, 7149, 13421, 2153, 2154, 8116, 13422, 2]
 
-// Module 13418 (Autocomplete)
+// Module 13419 (Autocomplete)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,11 +19,11 @@ import TimestampUtils from "TimestampUtils" /* 7149 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
 import _mod8146 from "module_8146" /* 8146 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8894 */;
-import StickerDefault from "Sticker" /* 10740 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10849 */;
-import StickersHooks from "StickersHooks" /* 10889 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13419 */;
-import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13420 */;
+import StickerDefault from "Sticker" /* 10741 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10850 */;
+import StickersHooks from "StickersHooks" /* 10890 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13420 */;
+import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13421 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4972 */;
 import RelationshipStore from "RelationshipStore" /* 5043 */;
@@ -314,7 +314,7 @@ const obj10 = {
     tmp9Result = undefined;
     if (extraChromeEnabled) {
       const obj8 = { platforms: game.platformAvailability };
-      tmp9Result = tmp9(tmp2(13421), obj8);
+      tmp9Result = tmp9(tmp2(13422), obj8);
     }
     return tmp9(FormRow, obj6);
   },

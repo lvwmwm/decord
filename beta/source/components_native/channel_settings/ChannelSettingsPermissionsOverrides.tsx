@@ -1,7 +1,7 @@
 // Module ID: 19255
 // Function ID: 19256
 // Name: ChannelSettingsPermissionsOverrides
-// Dependencies: [32, 5, 19, 17, 19256, 4968, 4950, 5007, 4972, 5033, 5043, 1388, 1071, 21, 5101, 575, 504, 19258, 1502, 1630, 7661, 12185, 19257, 19261, 5038, 8587, 1083, 2119, 5157, 6104, 1112, 5780, 2189, 4958, 18874, 9062, 5692, 5717, 11495, 6202, 7999, 6198, 18878, 1380, 2]
+// Dependencies: [32, 5, 19, 17, 19256, 4968, 4950, 5007, 4972, 5033, 5043, 1388, 1071, 21, 5101, 575, 504, 19258, 1502, 1630, 7661, 12186, 19257, 19261, 5038, 8587, 1083, 2119, 5157, 6104, 1112, 5780, 2189, 4958, 18874, 9062, 5692, 5717, 11496, 6202, 7999, 6198, 18878, 1380, 2]
 // Exports: default
 
 // Module 19255 (ChannelSettingsPermissionsOverrides)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 4958 */;
 import GuildRecord from "GuildRecord" /* 4968 */;
 import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12185 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12186 */;
 import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 18874 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -119,7 +119,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   const stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let obj3 = channelId(7661);
   const appChannelApplication = obj3.useAppChannelApplication(stateFromStores);
-  let obj4 = channelId(12185);
+  let obj4 = channelId(12186);
   const appChannelBotUserId = obj4.useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
@@ -340,7 +340,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   const tmp12 = closure_20(Text, obj5);
   if (type === constants.MEMBER) {
     let obj6 = { userId: id, guildId: stateFromStores.guild_id, start: true, end: true, trailing: tmp12 };
-    tmp11Result = tmp11(tmp5(11495), obj6);
+    tmp11Result = tmp11(tmp5(11496), obj6);
   } else {
     let tmp13 = GuildRoleStore;
     let TableRow = tmp2(6202).TableRow;

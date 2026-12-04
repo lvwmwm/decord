@@ -1,6 +1,6 @@
 // Module ID: 19693
 // Function ID: 19694
-// Dependencies: [41, 42, 93, 95, 98, 19, 17, 21, 8004, 10535]
+// Dependencies: [41, 42, 93, 95, 98, 19, 17, 21, 8004, 10536]
 
 // Module 19693
 import inlineStyles from "inlineStyles" /* 8004 */;
@@ -12,14 +12,14 @@ import _inherits from "_inherits" /* 98 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import module_10535_mod from "module_10535" /* 10535 */;
+import module_10536_mod from "module_10536" /* 10536 */;
 
 let Animated;
 let hasOwnProperty;
 let items1;
 let metroImportDefault;
 let metroRequire;
-let module_10535;
+let module_10536;
 let oneOfType;
 function _isNativeReflectConstruct() {
   try {
@@ -198,12 +198,12 @@ let items = [
   }
 ];
 const importDefaultResultResult = _createClass(CircularProgress, items);
-let obj = { style: module_10535.object, size: oneOfType(items1).isRequired, fill: module_10535.number.isRequired, width: module_10535.number.isRequired, backgroundWidth: module_10535.number, tintColor: module_10535.string, tintTransparency: module_10535.bool, backgroundColor: module_10535.string, rotation: module_10535.number, lineCap: module_10535.string, arcSweepAngle: module_10535.number, children: module_10535.func, childrenContainerStyle: module_10535.object, padding: module_10535.number, renderCap: module_10535.func, dashedBackground: module_10535.object, dashedTint: module_10535.object };
-module_10535 = module_10535_mod;
-oneOfType = module_10535.oneOfType;
-items1 = [module_10535.number, ];
-module_10535 = module_10535_mod;
-items1[1] = module_10535.instanceOf(Animated.Value);
+let obj = { style: module_10536.object, size: oneOfType(items1).isRequired, fill: module_10536.number.isRequired, width: module_10536.number.isRequired, backgroundWidth: module_10536.number, tintColor: module_10536.string, tintTransparency: module_10536.bool, backgroundColor: module_10536.string, rotation: module_10536.number, lineCap: module_10536.string, arcSweepAngle: module_10536.number, children: module_10536.func, childrenContainerStyle: module_10536.object, padding: module_10536.number, renderCap: module_10536.func, dashedBackground: module_10536.object, dashedTint: module_10536.object };
+module_10536 = module_10536_mod;
+oneOfType = module_10536.oneOfType;
+items1 = [module_10536.number, ];
+module_10536 = module_10536_mod;
+items1[1] = module_10536.instanceOf(Animated.Value);
 importDefaultResultResult.propTypes = obj;
 importDefaultResultResult.defaultProps = { tintColor: "black", tintTransparency: true, rotation: 90, lineCap: "butt", arcSweepAngle: 360, padding: 0, dashedBackground: { width: 0, gap: 0 }, dashedTint: { width: 0, gap: 0 } };
 

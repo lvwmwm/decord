@@ -1,7 +1,7 @@
 // Module ID: 15464
 // Function ID: 15465
 // Name: GuildActionSheetEmojiSection
-// Dependencies: [32, 19, 17, 6941, 1192, 1388, 1071, 21, 5101, 575, 504, 1496, 5665, 2175, 6437, 6438, 5315, 9644, 5108, 15465, 1112, 6210, 1187, 15466, 5317, 5318, 5782, 5788, 7547, 7548, 1414, 2]
+// Dependencies: [32, 19, 17, 6941, 1192, 1388, 1071, 21, 5101, 575, 504, 1496, 5665, 2175, 6437, 6438, 5315, 9645, 5108, 15465, 1112, 6210, 1187, 15466, 5317, 5318, 5782, 5788, 7547, 7548, 1414, 2]
 // Exports: default
 
 // Module 15464 (GuildActionSheetEmojiSection)
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315
 import HapticUtils from "HapticUtils" /* 5317 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5318 */;
 import ToastUtils from "ToastUtils" /* 5782 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6941 */;

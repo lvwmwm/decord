@@ -1,7 +1,7 @@
 // Module ID: 20202
 // Function ID: 20203
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 6429, 21, 5101, 575, 5310, 12110, 1187, 1414, 5108, 6202, 1112, 6210, 7305, 7607, 20203, 1380, 5692, 6236, 6198, 2]
+// Dependencies: [32, 19, 17, 1071, 6429, 21, 5101, 575, 5310, 12111, 1187, 1414, 5108, 6202, 1112, 6210, 7305, 7607, 20203, 1380, 5692, 6236, 6198, 2]
 // Exports: default
 
 // Module 20202 (GuildSettingsRoleEditConnectionConfiguration)
@@ -17,7 +17,7 @@ import Text_Text from "Text/Text" /* 5692 */;
 import TableRowGroup3 from "TableRowGroup" /* 6198 */;
 import PlatformsDefault from "Platforms" /* 6236 */;
 import XSmallIcon from "XSmallIcon" /* 7305 */;
-import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12110 */;
+import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12111 */;
 import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20203 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

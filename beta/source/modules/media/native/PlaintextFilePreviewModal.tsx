@@ -1,10 +1,10 @@
-// Module ID: 12137
-// Function ID: 12138
+// Module ID: 12138
+// Function ID: 12139
 // Name: PlaintextFilePreviewModal
-// Dependencies: [32, 19, 17, 1082, 21, 5101, 575, 6188, 12136, 8897, 12138, 5780, 12140, 5692, 1112, 7105, 12141, 12149, 7549, 7249, 9125, 7809, 7803, 11685, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5101, 575, 6188, 12137, 8897, 12139, 5780, 12141, 5692, 1112, 7105, 12142, 12150, 7549, 7249, 9125, 7809, 7803, 11686, 2]
 // Exports: default
 
-// Module 12137 (PlaintextFilePreviewModal)
+// Module 12138 (PlaintextFilePreviewModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,8 +14,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7105 */;
 import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7549 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12136 */;
-import useDownloadedFile from "useDownloadedFile" /* 12140 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12137 */;
+import useDownloadedFile from "useDownloadedFile" /* 12141 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -103,7 +103,7 @@ export default function PlaintextFilePreviewModal(url) {
   let tmp2 = first(react.useState(true), 2);
   first = tmp2[0];
   react = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(12149).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12150).MARKDOWN_LANGUAGES;
   const has = MARKDOWN_LANGUAGES.has;
   const parts = str.split(".");
   const hasItem = has(parts.slice(-1)[0]);
@@ -214,5 +214,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj3 = NavigatorHeader;
     return obj;
   }, items1);
-  return jsx(url(11685).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return jsx(url(11686).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

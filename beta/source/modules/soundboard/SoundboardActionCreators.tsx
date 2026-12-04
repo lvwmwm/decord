@@ -1,10 +1,10 @@
-// Module ID: 10465
-// Function ID: 10466
+// Module ID: 10466
+// Function ID: 10467
 // Name: SoundboardActionCreators
-// Dependencies: [5, 6981, 6983, 1071, 1081, 1286, 7147, 572, 6423, 5851, 10466, 1257, 4931, 12, 6104, 1112, 8993, 2]
+// Dependencies: [5, 6981, 6983, 1071, 1081, 1286, 7147, 572, 6423, 5851, 10467, 1257, 4931, 12, 6104, 1112, 8993, 2]
 // Exports: addFavoriteSound, deleteSound, fetchSoundGuildData, maybeFetchSoundboardSounds, playSoundLocally, removeFavoriteSound, reportSoundFinishedPlaying, reportSoundStartedPlaying, stopSoundLocally, updateSound, updateUserSoundboardVolume, uploadSound
 
-// Module 10465 (SoundboardActionCreators)
+// Module 10466 (SoundboardActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1112 */;
