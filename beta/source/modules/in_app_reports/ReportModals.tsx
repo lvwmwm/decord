@@ -35,7 +35,7 @@ let obj = function _submitHamReportForFirstDM() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -76,7 +76,7 @@ let obj = function _submitHamReportForFirstDM() {
               c4 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           if (0 === c4) {
@@ -108,7 +108,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -153,7 +153,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
               c5 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           if (0 === c5) {
@@ -190,7 +190,7 @@ export function showReportModalForGuildDirectoryEntry(entry, onSubmit) {
   const GUILD_DIRECTORY_ENTRY = MenuTypes.ReportNames.GUILD_DIRECTORY_ENTRY;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: GUILD_DIRECTORY_ENTRY, location: "isArray" };
+  const obj2 = { report_type: GUILD_DIRECTORY_ENTRY, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -204,7 +204,7 @@ export function showReportModalForMessage(message, mobile_media_message_preview_
   const MESSAGE = MenuTypes.ReportNames.MESSAGE;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: MESSAGE, location: "isArray" };
+  const obj2 = { report_type: MESSAGE, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -218,7 +218,7 @@ export function showStaffTestReportModalForMessage(id, arg1, onSubmit) {
   const MESSAGE = MenuTypes.ReportNames.MESSAGE;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: MESSAGE, location: "isArray" };
+  const obj2 = { report_type: MESSAGE, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -232,7 +232,7 @@ export function showStaffTestReportModalForGuild(guild_id, arg1, onSubmit) {
   const GUILD = MenuTypes.ReportNames.GUILD;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: GUILD, location: "isArray" };
+  const obj2 = { report_type: GUILD, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -247,7 +247,7 @@ export function showReportModalForStageChannel(channel, onSubmit) {
     obj = { stage_instance_id: null, channel_id: null, guild_id: null };
     ({ id: obj.stage_instance_id, channel_id: obj.channel_id, guild_id: obj.guild_id } = stageInstanceByChannel);
     const STAGE_CHANNEL = MenuTypes.ReportNames.STAGE_CHANNEL;
-    const obj2 = { report_type: STAGE_CHANNEL, location: "isArray" };
+    const obj2 = { report_type: STAGE_CHANNEL, location: "t" };
     const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
     const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
     AppAnalyticsUtilsDefault;
@@ -267,7 +267,7 @@ export function showReportModalForGuildScheduledEvent(guild_scheduled_event_id, 
   const GUILD_SCHEDULED_EVENT = MenuTypes.ReportNames.GUILD_SCHEDULED_EVENT;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: GUILD_SCHEDULED_EVENT, location: "isArray" };
+  const obj2 = { report_type: GUILD_SCHEDULED_EVENT, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -281,7 +281,7 @@ export function showReportModalForFirstDM(id, onSubmit) {
   const FIRST_DM = MenuTypes.ReportNames.FIRST_DM;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: FIRST_DM, location: "isArray" };
+  const obj2 = { report_type: FIRST_DM, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -298,7 +298,7 @@ export function showReportModalForUser(user, contextualGuildId, onSubmit, appCon
   const USER = MenuTypes.ReportNames.USER;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: USER, location: "isArray" };
+  const obj2 = { report_type: USER, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -312,7 +312,7 @@ export function showStaffTestReportModalForUser(id, contextualGuildId, onSubmit,
   const USER = MenuTypes.ReportNames.USER;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: USER, location: "isArray" };
+  const obj2 = { report_type: USER, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -327,7 +327,7 @@ export function showUnauthenticatedReportModalForUser(emailToken, onClose) {
   const USER = MenuTypes.UnauthenticatedReportNames.USER;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: USER, location: "isArray" };
+  const obj2 = { report_type: USER, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -343,7 +343,7 @@ export function showUnauthenticatedReportModalForGuild(emailToken, onClose) {
   const GUILD = MenuTypes.UnauthenticatedReportNames.GUILD;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj3 = { report_type: GUILD, location: "isArray" };
+  const obj3 = { report_type: GUILD, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj2);
   trackWithMetadata(IAR_MODAL_OPEN, obj3);
@@ -356,7 +356,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
   const MEDIA_TAKEDOWN = MenuTypes.UnauthenticatedReportNames.MEDIA_TAKEDOWN;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  obj = { report_type: MEDIA_TAKEDOWN, location: "isArray" };
+  obj = { report_type: MEDIA_TAKEDOWN, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign({});
   trackWithMetadata(IAR_MODAL_OPEN, obj);
@@ -370,9 +370,9 @@ export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const MESSAGE = MenuTypes.UnauthenticatedReportNames.MESSAGE;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  obj = { report_type: MESSAGE, location: "isArray" };
+  obj = { report_type: MESSAGE, location: "t" };
   AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "hideActionSheet", channel_id: "fill" });
+  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
   trackWithMetadata(IAR_MODAL_OPEN, obj);
   const obj2 = showReportModal2;
   const obj3 = { name: MenuTypes.UnauthenticatedReportNames.MESSAGE, record: tmp };
@@ -387,7 +387,7 @@ export function showReportModalForInappropriateConversationSafetyAlert(lastChann
   const MESSAGE = MenuTypes.ReportNames.MESSAGE;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj2 = { report_type: MESSAGE, location: "isArray" };
+  const obj2 = { report_type: MESSAGE, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj);
   trackWithMetadata(IAR_MODAL_OPEN, obj2);
@@ -424,7 +424,7 @@ export function showReportModalForApp(arg0) {
   const APPLICATION = MenuTypes.ReportNames.APPLICATION;
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
-  const obj4 = { report_type: APPLICATION, location: "isArray" };
+  const obj4 = { report_type: APPLICATION, location: "t" };
   AppAnalyticsUtilsDefault;
   const merged = Object.assign(obj3);
   trackWithMetadata(IAR_MODAL_OPEN, obj4);

@@ -168,7 +168,7 @@ function nativeFramesIntegration() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp65;
@@ -301,7 +301,7 @@ function nativeFramesIntegration() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp65) {
           if (0 === c3) {
             c5 = 3;
@@ -343,7 +343,7 @@ function nativeFramesIntegration() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -555,7 +555,7 @@ export const createNativeFramesIntegrations = function(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let tmp65;
@@ -688,7 +688,7 @@ export const createNativeFramesIntegrations = function(arg0) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp65) {
             if (0 === c3) {
               c5 = 3;
@@ -730,7 +730,7 @@ export const createNativeFramesIntegrations = function(arg0) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {

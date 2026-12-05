@@ -43,7 +43,7 @@ function ConjureMakePersonalAlert(project) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -86,7 +86,7 @@ function ConjureMakePersonalAlert(project) {
               const obj2 = tmp4(c2[5]);
               obj2.open("CONJURE_MADE_PERSONAL", obj7);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp16) {

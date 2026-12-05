@@ -2927,21 +2927,21 @@ export function transformLogs(arr, arg1) {
             }
             return { added, removed };
           }
-          const f143701 = (value) => value.value === oldValue;
-          const f143703 = (type) => type.type;
-          const f143704 = (item) => "'" + item + "'";
-          const f143705 = (item) => "'" + item + "'";
-          const f143706 = (item) => null != item;
-          const f143707 = (item) => {
+          const f143703 = (value) => value.value === oldValue;
+          const f143705 = (type) => type.type;
+          const f143706 = (item) => "'" + item + "'";
+          const f143707 = (item) => "'" + item + "'";
+          const f143708 = (item) => null != item;
+          const f143709 = (item) => {
             obj = result3(closure_1_3[24]);
             return obj.computeChannelName(item, user, closure_1_12, true);
           };
-          const f143708 = (item) => role.getRole(user.id, item);
-          const f143709 = (item) => null != item;
-          const f143710 = (name) => name.name;
-          const f143711 = (item) => role.getRole(user.id, item);
-          const f143712 = (item) => null != item;
-          const f143713 = (id) => ({ id: id.id, name: id.name });
+          const f143710 = (item) => role.getRole(user.id, item);
+          const f143711 = (item) => null != item;
+          const f143712 = (name) => name.name;
+          const f143713 = (item) => role.getRole(user.id, item);
+          const f143714 = (item) => null != item;
+          const f143715 = (id) => ({ id: id.id, name: id.name });
           if (result3.action === AuditLogActions.APPLICATION_COMMAND_PERMISSION_UPDATE) {
             const type = tmp243.type;
             if (constants2.ROLE === type) {
@@ -3187,7 +3187,7 @@ export function transformLogs(arr, arg1) {
                                   newValue = newValue.newValue;
                                   const obj10 = intl71;
                                   const availableLocales = obj10.getAvailableLocales();
-                                  const found = availableLocales.find(f143701);
+                                  const found = availableLocales.find(f143703);
                                   let name1 = null;
                                   if (null != found) {
                                     name1 = found.name;
@@ -3198,7 +3198,7 @@ export function transformLogs(arr, arg1) {
                                   oldValue = newValue.oldValue;
                                   const obj11 = intl71;
                                   const availableLocales1 = obj11.getAvailableLocales();
-                                  const found1 = availableLocales1.find(f143701);
+                                  const found1 = availableLocales1.find(f143703);
                                   let name2 = null;
                                   if (null != found1) {
                                     name2 = found1.name;
@@ -3271,7 +3271,7 @@ export function transformLogs(arr, arg1) {
                                   ({ newValue: newValue10, oldValue: oldValue10 } = newValue);
                                   if (null != newValue.newValue) {
                                     const newValue1 = newValue.newValue;
-                                    const mapped = newValue1.map(f143703);
+                                    const mapped = newValue1.map(f143705);
                                     let joined = mapped;
                                     if (null != mapped) {
                                       const mapped1 = mapped.map(AutomodRuleUtils.actionTypeToName);
@@ -3281,7 +3281,7 @@ export function transformLogs(arr, arg1) {
                                   }
                                   if (null != newValue.oldValue) {
                                     const oldValue1 = newValue.oldValue;
-                                    const mapped2 = oldValue1.map(f143703);
+                                    const mapped2 = oldValue1.map(f143705);
                                     let joined1 = mapped2;
                                     if (null != mapped2) {
                                       const mapped3 = mapped2.map(AutomodRuleUtils.actionTypeToName);
@@ -3366,7 +3366,7 @@ export function transformLogs(arr, arg1) {
                                             let obj2 = { newValue: mapped4.join(", ") };
                                             const keyword_filter = newValue22.keyword_filter;
                                             const y91UXV = intl71.t.y91UXV;
-                                            mapped4 = keyword_filter.map(f143704);
+                                            mapped4 = keyword_filter.map(f143706);
                                             result = formatToMarkdownString(y91UXV, obj2);
                                           }
                                           tmp81 = result;
@@ -3392,7 +3392,7 @@ export function transformLogs(arr, arg1) {
                                             let obj3 = { newValue: mapped5.join(", ") };
                                             const keyword_filter1 = oldValue22.keyword_filter;
                                             const y91UXV2 = intl71.t.y91UXV;
-                                            mapped5 = keyword_filter1.map(f143704);
+                                            mapped5 = keyword_filter1.map(f143706);
                                             result1 = formatToMarkdownString2(y91UXV2, obj3);
                                           }
                                           tmp87 = result1;
@@ -3429,8 +3429,8 @@ export function transformLogs(arr, arg1) {
                                                 if (null != newValue.newValue) {
                                                   const newValue23 = newValue.newValue;
                                                   const mapped6 = newValue23.map(ChannelStore.getChannel);
-                                                  const found2 = mapped6.filter(f143706);
-                                                  const mapped7 = found2.map(f143707);
+                                                  const found2 = mapped6.filter(f143708);
+                                                  const mapped7 = found2.map(f143709);
                                                   let tmp53 = mapped7;
                                                   if (null != mapped7) {
                                                     if (null != mapped7) {
@@ -3448,8 +3448,8 @@ export function transformLogs(arr, arg1) {
                                                 if (null != newValue.oldValue) {
                                                   const oldValue23 = newValue.oldValue;
                                                   const mapped8 = oldValue23.map(ChannelStore.getChannel);
-                                                  const found3 = mapped8.filter(f143706);
-                                                  const mapped9 = found3.map(f143707);
+                                                  const found3 = mapped8.filter(f143708);
+                                                  const mapped9 = found3.map(f143709);
                                                   let tmp57 = mapped9;
                                                   if (null != mapped9) {
                                                     if (null != mapped9) {
@@ -3482,9 +3482,9 @@ export function transformLogs(arr, arg1) {
                                                 ({ newValue: newValue4, oldValue: oldValue4 } = newValue);
                                                 if (null != newValue.newValue) {
                                                   const newValue24 = newValue.newValue;
-                                                  const mapped10 = newValue24.map(f143708);
-                                                  const found4 = mapped10.filter(f143709);
-                                                  const mapped11 = found4.map(f143710);
+                                                  const mapped10 = newValue24.map(f143710);
+                                                  const found4 = mapped10.filter(f143711);
+                                                  const mapped11 = found4.map(f143712);
                                                   let tmp39 = mapped11;
                                                   if (null != mapped11) {
                                                     if (null != mapped11) {
@@ -3502,9 +3502,9 @@ export function transformLogs(arr, arg1) {
                                                 }
                                                 if (null != newValue.oldValue) {
                                                   const oldValue24 = newValue.oldValue;
-                                                  const mapped12 = oldValue24.map(f143708);
-                                                  const found5 = mapped12.filter(f143709);
-                                                  const mapped13 = found5.map(f143710);
+                                                  const mapped12 = oldValue24.map(f143710);
+                                                  const found5 = mapped12.filter(f143711);
+                                                  const mapped13 = found5.map(f143712);
                                                   let tmp43 = mapped13;
                                                   if (null != mapped13) {
                                                     if (null != mapped13) {
@@ -3538,15 +3538,15 @@ export function transformLogs(arr, arg1) {
                                                 ({ newValue: newValue3, oldValue: oldValue3 } = newValue);
                                                 if (null != newValue.newValue) {
                                                   const newValue25 = newValue.newValue;
-                                                  const mapped14 = newValue25.map(f143711);
-                                                  const found6 = mapped14.filter(f143712);
-                                                  newValue3 = found6.map(f143713);
+                                                  const mapped14 = newValue25.map(f143713);
+                                                  const found6 = mapped14.filter(f143714);
+                                                  newValue3 = found6.map(f143715);
                                                 }
                                                 if (null != newValue.oldValue) {
                                                   const oldValue25 = newValue.oldValue;
-                                                  const mapped15 = oldValue25.map(f143711);
-                                                  const found7 = mapped15.filter(f143712);
-                                                  oldValue3 = found7.map(f143713);
+                                                  const mapped15 = oldValue25.map(f143713);
+                                                  const found7 = mapped15.filter(f143714);
+                                                  oldValue3 = found7.map(f143715);
                                                 }
                                                 const tmp30 = AuditLogChange;
                                                 if (!oldValue3) {
@@ -3623,7 +3623,7 @@ export function transformLogs(arr, arg1) {
                                       let joined6;
                                       const _Array = Array;
                                       if (Array.isArray(newValue26)) {
-                                        const mapped16 = newValue26.map(f143705);
+                                        const mapped16 = newValue26.map(f143707);
                                         joined6 = mapped16.join(", ");
                                       }
                                       newValue6 = joined6;
@@ -3637,7 +3637,7 @@ export function transformLogs(arr, arg1) {
                                       let joined7;
                                       const _Array2 = Array;
                                       if (Array.isArray(oldValue26)) {
-                                        const mapped17 = oldValue26.map(f143705);
+                                        const mapped17 = oldValue26.map(f143707);
                                         joined7 = mapped17.join(", ");
                                       }
                                       oldValue6 = joined7;

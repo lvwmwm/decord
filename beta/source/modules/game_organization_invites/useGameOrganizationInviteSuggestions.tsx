@@ -85,7 +85,7 @@ export default function useGameOrganizationInviteSuggestions() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -121,7 +121,7 @@ export default function useGameOrganizationInviteSuggestions() {
               c3 = 0;
               tmp(false);
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -140,7 +140,7 @@ export default function useGameOrganizationInviteSuggestions() {
                 const result = obj.searchInviteSuggestions(ref.current);
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp26) {
             ref = tmp26;

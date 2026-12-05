@@ -140,7 +140,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
     return obj3;
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "type" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "AnalyticEvents" };
     let tmp4 = constants;
     first = obj3;
   } else {

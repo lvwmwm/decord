@@ -181,7 +181,7 @@ export function useControllerPIPState(channelId) {
   const animatedReaction = useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
   const items7 = [focusedId, layoutManager, tmp12];
   const effect1 = obj2.useEffect(() => {
-    const f141197 = (safeAreaState) => {
+    const f141199 = (safeAreaState) => {
       targetDimensions = targetDimensions.getTargetDimensions(closure_1_1);
       const obj = channelId(layoutManager[13]);
       if (obj.cheapWorkletShallowEqual(safeAreaState, targetDimensions)) {
@@ -189,9 +189,9 @@ export function useControllerPIPState(channelId) {
       }
       return targetDimensions;
     };
-    _undefined(f141197);
+    _undefined(f141199);
     return layoutManager.subscribeFromItem(function updateParticipantDimensions() {
-      _undefined(f141197);
+      _undefined(f141199);
     });
   }, items7);
   tmp7(layoutManager[19])(channelId, layoutManager, pIPMode);

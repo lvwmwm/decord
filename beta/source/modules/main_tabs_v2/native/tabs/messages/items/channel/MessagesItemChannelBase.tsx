@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "hideActionSheet", activities: "fill" };
+      obj3 = { status: "t", activities: "formatToPlainString" };
     }
     return obj3;
   });

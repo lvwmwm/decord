@@ -211,7 +211,7 @@ export default function ConjureRemixSheet(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -286,7 +286,7 @@ export default function ConjureRemixSheet(project) {
                 if (null != _var) {
                   if (onRemixed.ok) {
                     c4 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } else {
                     const obj8 = _var(shareTicket[19]);
                     obj8.presentError(onRemixed.message);
@@ -355,7 +355,7 @@ export default function ConjureRemixSheet(project) {
           closure_130_1(projectId, guildId);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp75) {
         c4 = 3;
         throw tmp75;

@@ -243,12 +243,12 @@ export function createFetchStore(ApplicationStore, arg1) {
                   let closure_6 = HermesBuiltin.apply(closure_131_2, items1, undefined);
                   if (closure_6 === closure_1_8) {
                     c7 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } else {
                     if (null != closure_6) {
                       if (!isCachedDataStale(useStoreState, closure_131_9)) {
                         c7 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     }
                     const failureLockedUntil = useStoreState.getState().failureLockedUntil;
@@ -256,7 +256,7 @@ export function createFetchStore(ApplicationStore, arg1) {
                       const _Date2 = Date;
                       if (Date.now() < failureLockedUntil) {
                         c7 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     }
                   }

@@ -520,7 +520,7 @@ let fn = function t(exports, React) {
       });
       const items1 = [memo, value, options];
       const effect = stripe.useEffect(() => {
-        const f142239 = (stripe) => {
+        const f142241 = (stripe) => {
           let tmp = stripe;
           if (!stripe.stripe) {
             tmp = { stripe, elements: stripe.elements(closure_2_1) };
@@ -537,7 +537,7 @@ let fn = function t(exports, React) {
               let tmp = result && c0;
               if (tmp) {
                 let closure_0 = result;
-                closure_4(f142239);
+                closure_4(f142241);
               }
             });
           }
@@ -548,7 +548,7 @@ let fn = function t(exports, React) {
         stripe = "sync" !== tmp.tag || first.stripe;
         if (!stripe) {
           const stripe2 = tmp.stripe;
-          closure_4(f142239);
+          closure_4(f142241);
         }
       }, items1);
       if (typeof usePrevious === "function") {
@@ -1528,7 +1528,7 @@ let fn = function t(exports, React) {
     let closure_6 = tmp3[1];
     const items1 = [memo, options, value, ref];
     const effect = stripe.useEffect(() => {
-      const f142242 = (embeddedCheckout) => {
+      const f142244 = (embeddedCheckout) => {
         const obj = { embeddedCheckout };
         closure_1_6(obj);
       };
@@ -1551,7 +1551,7 @@ let fn = function t(exports, React) {
                       ref.current = current;
                       current2 = tmp3.current;
                       const embeddedCheckout = current2.initEmbeddedCheckout(options);
-                      ref.current = embeddedCheckout.then(f142242);
+                      ref.current = embeddedCheckout.then(f142244);
                     }
                   } else {
                     throw new TypeError("Trying to call a non-function");
@@ -1575,7 +1575,7 @@ let fn = function t(exports, React) {
               tmp.current = stripe;
               current2 = tmp.current;
               let embeddedCheckout = current2.initEmbeddedCheckout(options);
-              ref.current = embeddedCheckout.then(f142242);
+              ref.current = embeddedCheckout.then(f142244);
             }
           }
         }

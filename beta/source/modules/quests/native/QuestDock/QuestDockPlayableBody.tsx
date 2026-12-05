@@ -58,7 +58,7 @@ const memoResult = react.memo(function QuestDockPlayableBody() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -114,7 +114,7 @@ const memoResult = react.memo(function QuestDockPlayableBody() {
             constants = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         tmp16 = constants;

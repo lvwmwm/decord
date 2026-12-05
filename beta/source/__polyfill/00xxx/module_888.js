@@ -165,7 +165,7 @@ function y$1(span, arg1, formTitle) {
       }
     }
   }
-  const element = { type: span, props: obj, key: tmp5, ref: tmp4, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: sum, __i: "onCompleteFirstLayout", __u: 0.0000000000000000000000000000000000000000000000000000000000000000000000015609540053971312 };
+  const element = { type: span, props: obj, key: tmp5, ref: tmp4, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: sum, __i: "defaultAsset", __u: null };
   sum = sum + 1;
   const obj3 = obj;
   if (null != obj.vnode) {
@@ -542,7 +542,7 @@ function P$1(insertBefore, arg1, __k, __k2, arg4, arg5, arg6, arg7, __d, arg9, a
                   if (tmp3.constructor != String) {
                     if (isArray(tmp3)) {
                       obj = { children: tmp3 };
-                      let element = { type: g$1, props: obj, key: null, ref: null, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: sum, __i: "onCompleteFirstLayout", __u: 0.0000000000000000000000000000000000000000000000000000000000000000000000015609540053971312 };
+                      let element = { type: g$1, props: obj, key: null, ref: null, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: sum, __i: "defaultAsset", __u: null };
                       sum = sum + 1;
                       let obj4 = obj;
                       tmp8 = element;
@@ -561,7 +561,7 @@ function P$1(insertBefore, arg1, __k, __k2, arg4, arg5, arg6, arg7, __d, arg9, a
                             ref1 = tmp3.ref;
                           }
                           let __v = tmp3.__v;
-                          let element1 = { type: type2, props, key: key2, ref: ref1, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: tmp10, __i: "onCompleteFirstLayout", __u: 0.0000000000000000000000000000000000000000000000000000000000000000000000015609540053971312 };
+                          let element1 = { type: type2, props, key: key2, ref: ref1, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: tmp10, __i: "defaultAsset", __u: null };
                           tmp10 = __v;
                           if (null == __v) {
                             let sum1 = sum + 1;
@@ -585,7 +585,7 @@ function P$1(insertBefore, arg1, __k, __k2, arg4, arg5, arg6, arg7, __d, arg9, a
                 }
               }
             }
-            let element2 = { type: null, props: tmp3, key: null, ref: null, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: tmp21, __i: "onCompleteFirstLayout", __u: 0.0000000000000000000000000000000000000000000000000000000000000000000000015609540053971312 };
+            let element2 = { type: null, props: tmp3, key: null, ref: null, __k: null, __: null, __b: 0, __e: null, __d: "t", __c: "t", constructor: -1, __v: tmp21, __i: "defaultAsset", __u: null };
             tmp21 = tmp3;
             if (null == tmp3) {
               let sum2 = sum + 1;
@@ -2249,7 +2249,7 @@ function Form(onSubmitError) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let closure_3;
@@ -2296,7 +2296,7 @@ function Form(onSubmitError) {
               tags = 0;
               closure_1_10(false);
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
         } else if (1 === c5) {
@@ -2337,7 +2337,7 @@ function Form(onSubmitError) {
               tags = 0;
               closure_1_10(false);
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
         } else {
@@ -2371,7 +2371,7 @@ function Form(onSubmitError) {
           tags = 0;
           closure_1_10(false);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp60) {
         closure_3 = tmp60;
@@ -3333,7 +3333,7 @@ export const buildFeedbackIntegration = (arg0) => {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -3583,7 +3583,7 @@ export const buildFeedbackIntegration = (arg0) => {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -3631,7 +3631,7 @@ export const buildFeedbackIntegration = (arg0) => {
               c2.appendToDom();
               c2.open();
               c2 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp14) {
               c2 = 3;
               throw tmp14;
@@ -3970,7 +3970,7 @@ export const buildFeedbackIntegration = (arg0) => {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -4369,7 +4369,7 @@ export const feedbackScreenshotIntegration = () => {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -4437,7 +4437,7 @@ export const feedbackScreenshotIntegration = () => {
                     } else {
                       c2();
                       c3 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp14) {
                     c3 = 3;
@@ -4780,7 +4780,7 @@ export const feedbackScreenshotIntegration = () => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -4827,7 +4827,7 @@ export const feedbackScreenshotIntegration = () => {
                   return obj6;
                 } else {
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               }
             } else if (arg0 === 1) {

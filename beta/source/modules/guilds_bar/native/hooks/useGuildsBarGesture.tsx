@@ -594,7 +594,7 @@ export default function useGuildsBarGesture() {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           let c3;
@@ -631,7 +631,7 @@ export default function useGuildsBarGesture() {
                                 c3 = 0;
                               }
                               c0 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "JSON", done: null };
                             }
                           } catch (tmp8) {
                             closure_2 = tmp8;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "hideActionSheet", overSpecs: "fill" });
+    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

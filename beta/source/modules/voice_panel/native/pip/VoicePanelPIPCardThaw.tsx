@@ -139,7 +139,7 @@ export function usePIPCardThaw(cardThaw, arg1) {
       class VoicePanelPIPCardThawTsx1 {
         constructor() {
           closure_0 = 0;
-          waitForCards = function waitForCards() { /* body not rendered: F142719 */ };
+          waitForCards = function waitForCards() { /* body not rendered: F142721 */ };
           animationFrame = requestAnimationFrame(waitForCards);
           return;
         }

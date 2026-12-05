@@ -69,7 +69,7 @@ export default function ConjureCustomWidgetSheet() {
   const callback1 = memo.useCallback(_asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let closure_2;
-    let obj4;
+    let obj5;
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -77,10 +77,10 @@ export default function ConjureCustomWidgetSheet() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -94,8 +94,8 @@ export default function ConjureCustomWidgetSheet() {
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             value = tmp4;
             tmp = undefined;
@@ -110,8 +110,8 @@ export default function ConjureCustomWidgetSheet() {
                   c3 = 2;
                   c4 = 3;
                   c5 = 1;
-                  const obj6 = { value: obj4.createProject({}), done: false };
-                  obj4 = value(dependencyMap[11]);
+                  const obj6 = { value: obj5.createProject({}), done: false };
+                  obj5 = value(dependencyMap[11]);
                   return obj6;
                 }
               }
@@ -137,8 +137,8 @@ export default function ConjureCustomWidgetSheet() {
               const obj7 = { value: undefined, done: true };
               return obj7;
             } else {
-              const obj2 = value(dependencyMap[14]);
-              closure_129_2(obj2.getConjureCreateErrorMessage(dependencyMap));
+              const obj3 = value(dependencyMap[14]);
+              closure_129_2(obj3.getConjureCreateErrorMessage(dependencyMap));
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -148,13 +148,13 @@ export default function ConjureCustomWidgetSheet() {
             closure_129_4.current = false;
             closure_129_3(false);
             c5 = 3;
-            const obj = { value, done: true };
-            return obj;
+            const obj8 = { value, done: true };
+            return obj8;
           } else {
             tmp = value;
             closure_1_7(tmp);
-            const obj8 = value(dependencyMap[12]);
-            closure_1_8(tmp, obj8.composeConjureCustomWidgetPrompt(trimmed));
+            const obj = value(dependencyMap[12]);
+            closure_1_8(tmp, obj.composeConjureCustomWidgetPrompt(trimmed));
             tmp(dependencyMap[13])(tmp, { entryPoint: "create" });
             c3 = 1;
           }
@@ -163,13 +163,13 @@ export default function ConjureCustomWidgetSheet() {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
-      } catch (tmp55) {
-        dependencyMap = tmp55;
+        return { value: "JSON", done: null };
+      } catch (tmp70) {
+        dependencyMap = tmp70;
         if (0 === c3) {
           c5 = 3;
-          throw tmp55;
-        } else if (1 === tmp57) {
+          throw tmp70;
+        } else if (1 === tmp72) {
           c4 = 1;
         } else {
           c4 = 2;

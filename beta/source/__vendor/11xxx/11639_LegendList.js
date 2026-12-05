@@ -6915,7 +6915,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num17 = bound;
                 } while (num15 < tmp14);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
               const length = data.length;
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp141);
@@ -8541,7 +8541,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num17 = bound;
                 } while (num15 < tmp14);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
               const length = data.length;
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp141);
@@ -11049,7 +11049,7 @@ function doInitialAllocateContainers(context) {
                           num17 = bound;
                         } while (num15 < tmp14);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
                       const length = data.length;
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp141);
@@ -12667,7 +12667,7 @@ function doInitialAllocateContainers(context) {
                         num17 = bound;
                       } while (num15 < tmp14);
                     }
-                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
                     const length = data.length;
                     let _Math4 = Math;
                     const bound1 = Math.max(0, tmp141);
@@ -14128,7 +14128,7 @@ let closure_121 = memo(function Container2(id) {
     current = ref1.current;
     let closure_0 = id;
     let closure_1 = context;
-    let f139396;
+    let f139398;
     const itemKey = current.itemKey;
     current.didLayout = true;
     size = arg0;
@@ -14147,7 +14147,7 @@ let closure_121 = memo(function Container2(id) {
     }
     const sizesKnown = state.sizesKnown;
     const value = sizesKnown.get(itemKey);
-    f139396 = () => {
+    f139398 = () => {
 
     };
     const tmp7 = closure_2_27;
@@ -14161,7 +14161,7 @@ let closure_121 = memo(function Container2(id) {
         if (null != measure) {
           measure.call(current2, (arg0, arg1, width, height) => {
             size = { height, width };
-            if (typeof f139396 === "function") {
+            if (typeof f139398 === "function") {
               current.lastSize = size;
               const items = [{ containerId, itemKey, size }];
               const obj = { containerId, itemKey, size };
@@ -16363,7 +16363,7 @@ let items = [
                     num17 = bound;
                   } while (num15 < tmp14);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
                 const length = data.length;
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp141);
@@ -17687,7 +17687,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         const _Map = Map;
         let self = this;
         let self2 = this;
-        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "fileFinishedImporting", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileFinishedImporting", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1096876032, positions: [], props: {}, queuedCalculateItemsInView: 25600, queuedFullDrawDistancePrewarm: 1464926464, refScroller: { current: null }, scroll: 76414976, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: -928300663, scrollHistory: [], scrollLength: tmp88, scrollPending: 16777216, scrollPrev: 1928943185, scrollPrevTime: 6, scrollProcessingEnabled: 1167, scrollTime: 1099546961, sizes: map3, sizesKnown: map4, startBuffered: 25600, startNoBuffer: 676397312, startReachedSnapshot: 422642, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 1912603081, timeouts: set2, totalSize: 50, viewabilityConfigCallbackPairs: -232173311 };
+        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "fileFinishedImporting", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileFinishedImporting", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1096876032, positions: [], props: {}, queuedCalculateItemsInView: 25600, queuedFullDrawDistancePrewarm: 1464926464, refScroller: { current: null }, scroll: 76414976, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: -928300663, scrollHistory: [], scrollLength: tmp88, scrollPending: 16777216, scrollPrev: 1928943185, scrollPrevTime: 6, scrollProcessingEnabled: 1167, scrollTime: 1099545169, sizes: map3, sizesKnown: map4, startBuffered: 25600, startNoBuffer: 676397312, startReachedSnapshot: 422642, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 1912603081, timeouts: set2, totalSize: 50, viewabilityConfigCallbackPairs: -232173311 };
         map = new Map();
         const _Map2 = Map;
         let self3 = this;
@@ -18848,7 +18848,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                       num17 = bound;
                     } while (num15 < tmp14);
                   }
-                  let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+                  let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
                   const length = data.length;
                   let _Math4 = Math;
                   const bound1 = Math.max(0, tmp141);
@@ -19656,7 +19656,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
       stylePaddingLeft: tmp37,
       stylePaddingRight: tmp38,
       stylePaddingTop: tmp35,
-      useWindowScroll: "lotion_bottle"
+      useWindowScroll: "Grenada"
     };
     items3 = [getFixedItemSize];
     items4 = [getItemType];
@@ -21719,7 +21719,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                           num17 = bound;
                         } while (num15 < tmp14);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
                       const length = data.length;
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp141);
@@ -23627,7 +23627,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                     num17 = bound;
                   } while (num15 < tmp14);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "t" };
                 const length = data.length;
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp141);

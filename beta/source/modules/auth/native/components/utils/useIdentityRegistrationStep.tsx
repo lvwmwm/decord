@@ -83,7 +83,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             found = closure_5;
             if (closure_5 instanceof sourceState(navigation[10]).CaptchaCancelError) {
               c7 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               let obj3 = sourceState(navigation[11]);
               tmp = obj3.getAuthenticationErrorsFromAPIError(closure_5);
@@ -194,7 +194,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             obj13 = { phone };
             push(VERIFY_PHONE, obj12);
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp51) {
           closure_4 = tmp51;
@@ -213,7 +213,12 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
     return closure_0(...arguments);
   }, items1);
   if (inputMode === require("PhoneOrEmailUtils").PhoneOrEmailSelectorForceMode.PHONE) {
-    tmp14 = require("getError")("phone", tmp10);
+    let tmp16 = require("getError")("phone", tmp10);
+    const tmp15 = importDefault;
+    if (tmp16 == null) {
+      tmp16 = tmp15(tmp[17])("phone_token", tmp10);
+    }
+    tmp14 = tmp16;
   } else {
     let str = "email";
     tmp14 = require("getError")("email", tmp10);

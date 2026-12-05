@@ -69,10 +69,10 @@ function useComputedImagesForActivity(activity, activityApplication) {
         tmp17 = { src: guildIconURL };
         const obj3 = { src: guildIconURL };
       }
-      obj14 = { largeImage: tmp17, smallImage: "isArray" };
-      const obj4 = { largeImage: tmp17, smallImage: "isArray" };
+      obj14 = { largeImage: tmp17, smallImage: "t" };
+      const obj4 = { largeImage: tmp17, smallImage: "t" };
     } else if (isOnXboxDefault(activity)) {
-      const obj5 = { largeImage: obj6, smallImage: "isArray" };
+      const obj5 = { largeImage: obj6, smallImage: "t" };
       obj6 = { src: tmp2Result3.get(metroRequire.XBOX).icon.customPNG, alt: intl4.string(intl5.t.Nfvo72) };
       tmp2Result3 = PlatformsDefault;
       intl4 = tmp18(1112).intl;
@@ -80,7 +80,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
     } else {
       if (null == smallImage) {
         if (isOnPlayStationDefault(activity)) {
-          const obj7 = { largeImage: obj8, smallImage: "isArray" };
+          const obj7 = { largeImage: obj8, smallImage: "t" };
           obj8 = { src: tmp2Result4.get(metroRequire.PLAYSTATION).icon.lightPNG, alt: intl3.string(intl5.t.fFl4jo) };
           tmp2Result4 = PlatformsDefault;
           intl3 = tmp18(1112).intl;
@@ -94,8 +94,8 @@ function useComputedImagesForActivity(activity, activityApplication) {
         if (activity != null) {
           name1 = activity.name;
         }
-        obj14 = { largeImage: obj9, smallImage: "isArray" };
-        const obj10 = { largeImage: obj9, smallImage: "isArray" };
+        obj14 = { largeImage: obj9, smallImage: "t" };
+        const obj10 = { largeImage: obj9, smallImage: "t" };
       } else {
         let name;
         let iconURL;
@@ -122,7 +122,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
           obj14 = { largeImage: tmp7, smallImage };
           const obj13 = { largeImage: tmp7, smallImage };
         } else {
-          obj14 = { largeImage: smallImage, smallImage: "isArray" };
+          obj14 = { largeImage: smallImage, smallImage: "t" };
         }
       }
     }
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "hideActionSheet", smallImage: "fill" };
+    return { largeImage: "t", smallImage: "formatToPlainString" };
   } else {
     let large_image;
     if (activity != null) {
@@ -416,17 +416,17 @@ export function useImageForContentEntry(trackingSource) {
       obj8 = { largeImage, smallImage };
       const obj4 = { largeImage, smallImage };
     } else if (null != tmp7) {
-      obj8 = { largeImage: tmp7, smallImage: "isArray" };
-      const obj5 = { largeImage: tmp7, smallImage: "isArray" };
+      obj8 = { largeImage: tmp7, smallImage: "t" };
+      const obj5 = { largeImage: tmp7, smallImage: "t" };
     } else {
       if (null != coverURL) {
         if (showCoverImage) {
-          const obj6 = { largeImage: obj7, smallImage: "isArray" };
+          const obj6 = { largeImage: obj7, smallImage: "t" };
           obj8 = obj6;
           obj7 = { src: coverURL };
         }
       }
-      obj8 = { largeImage: largeImage2, smallImage: "isArray" };
+      obj8 = { largeImage: largeImage2, smallImage: "t" };
     }
     const obj9 = { activity, application: fallbackApplication, largeImageSrc: src, trackingSource };
     const tmp9 = useTrackActivityDefaultIcon;

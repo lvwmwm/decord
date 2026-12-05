@@ -52,7 +52,7 @@ export default function connectStores(items, arg1, arg2) {
             memoizedFunction.getCachedResult = function getCachedResult() { /* body not rendered: F79878 */ };
             memoizedFunction.clear = function clear() { /* body not rendered: F79880 */ };
             applyArgumentsResult.memoizedGetStateFromStores = memoizedFunction;
-            batchedStoreListener = new closure_0(closure_3_2[3]).BatchedStoreListener(closure_0, function() { /* body not rendered: F141786 */ });
+            batchedStoreListener = new closure_0(closure_3_2[3]).BatchedStoreListener(closure_0, function() { /* body not rendered: F141788 */ });
             applyArgumentsResult.listener = batchedStoreListener;
             return applyArgumentsResult;
           }
@@ -108,7 +108,7 @@ export default function connectStores(items, arg1, arg2) {
         memoizedFunction.getCachedResult = function getCachedResult() { /* body not rendered: F79878 */ };
         memoizedFunction.clear = function clear() { /* body not rendered: F79880 */ };
         applyArgumentsResult.memoizedGetStateFromStores = memoizedFunction;
-        batchedStoreListener = new closure_0(closure_2[3]).BatchedStoreListener(closure_0, function() { /* body not rendered: F141787 */ });
+        batchedStoreListener = new closure_0(closure_2[3]).BatchedStoreListener(closure_0, function() { /* body not rendered: F141789 */ });
         applyArgumentsResult.listener = batchedStoreListener;
         return applyArgumentsResult;
       }

@@ -200,7 +200,7 @@ export function sendXMLHttpRequest(request, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -282,7 +282,7 @@ export function sendXMLHttpRequest(request, arg1) {
               if (tmp89) {
                 c3 = 0;
                 c6 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 const tmp26 = c6;
                 if (!tmp26) {
@@ -291,7 +291,7 @@ export function sendXMLHttpRequest(request, arg1) {
                   if (tmp33) {
                     c3 = 0;
                     c6 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 }
                 const tmp35 = closure_1_13;
@@ -299,7 +299,7 @@ export function sendXMLHttpRequest(request, arg1) {
                   tmp70("");
                   c3 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else if (fail(Uint8Array.responseType)) {
                   flushProgress();
                   _Uint8Array = Uint8Array;
@@ -334,7 +334,7 @@ export function sendXMLHttpRequest(request, arg1) {
                 if (tmp86) {
                   c3 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   closure_1.onChunk(closure_1, closure_1.byteLength);
                 }
@@ -353,7 +353,7 @@ export function sendXMLHttpRequest(request, arg1) {
               if (tmp79) {
                 c3 = 0;
                 c6 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 let substr;
                 const onText = closure_1.onText;
@@ -367,7 +367,7 @@ export function sendXMLHttpRequest(request, arg1) {
                 if (tmp13) {
                   c3 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   flushProgress();
                 }
@@ -377,7 +377,7 @@ export function sendXMLHttpRequest(request, arg1) {
             c3 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp70) {
         if (0 === c3) {

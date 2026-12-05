@@ -40,7 +40,7 @@ export function createLangChainCallbackHandler() {
     lc_namespace: ["langchain_core", "callbacks", "sentry"],
     lc_secrets: "isArray",
     lc_attributes: "backgroundColor",
-    lc_aliases: "icon",
+    lc_aliases: "hasDiversityParent",
     lc_serializable_keys: "fileBytes",
     lc_id: ["langchain_core", "callbacks", "sentry"],
     lc_kwargs: {},

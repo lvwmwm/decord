@@ -474,7 +474,7 @@ export function useImageBinding(outfit01Image, instance, outfit01Image2, outfit0
               const obj = { value, done: true };
               return obj;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -584,7 +584,7 @@ export function useImageBinding(outfit01Image, instance, outfit01Image2, outfit0
                   }
                 }
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp68) {
               closure_2 = tmp68;

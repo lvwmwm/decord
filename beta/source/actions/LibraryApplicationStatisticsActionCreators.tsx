@@ -27,7 +27,7 @@ let obj = function _fetchActivityStatistics() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -83,7 +83,7 @@ let obj = function _fetchActivityStatistics() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp23) {
         closure_2 = tmp23;
         if (0 === c3) {

@@ -198,7 +198,7 @@ export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
   let obj = require("react-native");
   obj.batchUpdates(() => {
-    const obj = { showEmojiPacks, showSelectedEmojiPackId: "isArray" };
+    const obj = { showEmojiPacks, showSelectedEmojiPackId: "t" };
     return withEqualityFnResult.setState(obj);
   });
 }

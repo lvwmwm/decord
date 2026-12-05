@@ -81,7 +81,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
     }
     return items1;
   };
-  const f140848 = (suggestedSurfaces) => {
+  const f140850 = (suggestedSurfaces) => {
     suggestedSurfaces = suggestedSurfaces.suggestedSurfaces;
     return suggestedSurfaces.includes(app_channel);
   };
@@ -109,7 +109,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
         if (views.some((suggestedSurfaces) => suggestedSurfaces.suggestedSurfaces.length > 0)) {
           let str = "activity";
           activity = "activity";
-          const first1 = views.filter(f140848)[0];
+          const first1 = views.filter(f140850)[0];
           let id;
           if (first1 != null) {
             id = first1.id;
@@ -119,7 +119,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
           }
           let obj = { activity: id, voiceChannel: id1, appChannels: flatMapResult.slice(0, set(7766).CONJURE_MAX_VIEW_APP_CHANNELS) };
           const voice_channel = "voice_channel";
-          const first2 = views.filter(f140848)[0];
+          const first2 = views.filter(f140850)[0];
           id1 = undefined;
           if (first2 != null) {
             id1 = first2.id;
@@ -128,7 +128,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
             id1 = null;
           }
           const app_channel = "app_channel";
-          let found = views.filter(f140848);
+          let found = views.filter(f140850);
           const _Set = Set;
           const self = this;
           const self2 = this;

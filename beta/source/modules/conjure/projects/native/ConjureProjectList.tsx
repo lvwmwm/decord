@@ -257,7 +257,7 @@ export default function ConjureProjectList(guildId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -367,7 +367,7 @@ export default function ConjureProjectList(guildId) {
             }
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp36) {
           closure_3 = tmp36;
           if (0 === c4) {

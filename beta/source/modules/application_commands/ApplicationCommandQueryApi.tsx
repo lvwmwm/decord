@@ -79,7 +79,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "t", command: "color", section: "IconComponent" };
+    return { application: "t", command: "color", section: "LengthDelimited" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -130,7 +130,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "t", command: "color", section: "IconComponent" };
+    return { application: "t", command: "color", section: "LengthDelimited" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -448,7 +448,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "hideActionSheet", application: "fill" };
+    return { command: "t", application: "formatToPlainString" };
   }, items);
 }
 export function useCommandsForApplication(arg0, arg1, arg2) {

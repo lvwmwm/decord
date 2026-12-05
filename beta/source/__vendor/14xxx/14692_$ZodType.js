@@ -1550,7 +1550,7 @@ export const $ZodType = $constructor("$ZodType", (arg0, def) => {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -1585,7 +1585,7 @@ export const $ZodType = $constructor("$ZodType", (arg0, def) => {
                     }
                   }
                   c2 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp15) {
                 c2 = 3;

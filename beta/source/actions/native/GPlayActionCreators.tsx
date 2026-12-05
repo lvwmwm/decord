@@ -52,7 +52,7 @@ const f96099 = async () => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ const f96099 = async () => {
             throw closure_2;
           } else {
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -183,7 +183,7 @@ let obj = function _fetchDesktopSubscriptionSkus() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -485,7 +485,7 @@ obj = function _resumeInAppSkuRetry() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -522,7 +522,7 @@ obj = function _resumeInAppSkuRetry() {
           }
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         c2 = 3;
         throw tmp15;
@@ -702,7 +702,7 @@ obj = function _loadUserCountry() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -737,7 +737,7 @@ obj = function _loadUserCountry() {
           obj = closure_129_1(closure_129_2[14]);
           obj.dispatch(obj6);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         c3 = 3;
@@ -768,7 +768,7 @@ obj = function _subscribe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -824,7 +824,7 @@ obj = function _subscribe() {
               c9 = 0;
             }
             c11 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp37) {
           closure_8 = tmp37;
@@ -857,7 +857,7 @@ obj = function _verifyPurchase() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -1096,7 +1096,7 @@ _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     let c4;
@@ -1243,7 +1243,7 @@ _asyncToGenerator(async () => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1360,7 +1360,7 @@ _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1389,7 +1389,7 @@ _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp7) {
       c0 = 3;
@@ -1433,7 +1433,7 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1486,7 +1486,7 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
         } else {
           v0 = 0;
           c9 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         closure_6 = tmp32;
@@ -1512,7 +1512,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     let c3;
@@ -1657,7 +1657,7 @@ export function ensureSkusLoaded(items) {
         }
         if (isOnlineResult) {
           const tmp13 = (async (arg0, value) => {
-            const f138985 = (item) => null != product.getProduct(item);
+            const f138987 = (item) => null != product.getProduct(item);
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -1668,7 +1668,7 @@ export function ensureSkusLoaded(items) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               let c3;
@@ -1695,7 +1695,7 @@ export function ensureSkusLoaded(items) {
                   c3 = 0;
                   c31 = null;
                   const tmp19 = closure_2;
-                  if (closure_129_0.every(f138985)) {
+                  if (closure_129_0.every(f138987)) {
                     closure_1_29.succeed();
                     let closure_30 = 0;
                   } else {
@@ -1710,7 +1710,7 @@ export function ensureSkusLoaded(items) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f138985)) {
+                  if (closure_129_0.every(f138987)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1724,7 +1724,7 @@ export function ensureSkusLoaded(items) {
                 } else {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f138985)) {
+                  if (closure_129_0.every(f138987)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1733,7 +1733,7 @@ export function ensureSkusLoaded(items) {
                     closure_30 = timestamp2 + closure_1_29.fail();
                   }
                   c5 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp28) {
                 closure_2 = tmp28;
@@ -1914,7 +1914,7 @@ export function retainInAppSkus(c0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1978,7 +1978,7 @@ export function retainInAppSkus(c0) {
             }
           });
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c3 = 3;

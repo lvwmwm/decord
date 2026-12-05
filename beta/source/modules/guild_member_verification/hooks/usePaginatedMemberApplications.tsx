@@ -78,7 +78,7 @@ export function usePaginatedMemberApplications(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -166,7 +166,7 @@ export function usePaginatedMemberApplications(guildId) {
             current2.delete(guildId);
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp69) {
           if (0 === ref) {
             c7 = 3;

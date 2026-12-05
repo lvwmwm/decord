@@ -158,7 +158,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -205,7 +205,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp12) {
               closure_2 = tmp12;

@@ -1692,13 +1692,13 @@ let fn = function t() {
       let closure_0 = arg0;
       function nestedOutput(arr, arg1) {
         let joined;
-        const f137209 = (arr) => {
+        const f137211 = (arr) => {
           let joined;
           if (!obj) {
             obj = {};
           }
           if (Array.isArray(arr)) {
-            const mapped = arr.map(f137209);
+            const mapped = arr.map(f137211);
             joined = mapped.join("");
           } else {
             joined = closure_0(arr, nestedOutput, obj);
@@ -1707,7 +1707,7 @@ let fn = function t() {
         };
         obj = arg1 || {};
         if (Array.isArray(arr)) {
-          let mapped = arr.map(f137209);
+          let mapped = arr.map(f137211);
           joined = mapped.join("");
         } else {
           joined = obj(arr, nestedOutput, obj);

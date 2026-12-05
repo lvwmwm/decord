@@ -36,7 +36,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ class SoundboardRecordingSession {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp4) {
           c0 = 3;
           throw tmp4;
@@ -148,7 +148,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -184,7 +184,7 @@ class SoundboardRecordingSession {
             c2 = 0;
             if (c1 !== closure_129_0.takeId) {
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               closure_129_0.setStatus("idle");
               const listener3 = closure_129_0.listener;
@@ -232,7 +232,7 @@ class SoundboardRecordingSession {
               closure_129_0.startQueuedTake();
               if (c1 !== closure_129_0.takeId) {
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 closure_129_0.setStatus("idle");
                 const listener2 = closure_129_0.listener;
@@ -272,7 +272,7 @@ class SoundboardRecordingSession {
               return obj;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp65) {
           if (0 === c2) {
@@ -300,7 +300,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -348,7 +348,7 @@ class SoundboardRecordingSession {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp19) {
           c3 = 3;
           throw tmp19;

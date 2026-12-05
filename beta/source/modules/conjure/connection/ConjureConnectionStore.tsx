@@ -420,7 +420,7 @@ let obj = function _openWithFreshTicket() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -474,7 +474,7 @@ let obj = function _openWithFreshTicket() {
             c7 = 0;
             if (closure_1.disposed) {
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               open = tmp79;
               let status;
@@ -537,7 +537,7 @@ let obj = function _openWithFreshTicket() {
             if (closure_1.disposed) {
               c7 = 0;
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               const ws = closure_1.ws;
               open = ws.open;
@@ -571,7 +571,7 @@ let obj = function _openWithFreshTicket() {
             }
           }
           c9 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp79) {
         if (0 === c7) {

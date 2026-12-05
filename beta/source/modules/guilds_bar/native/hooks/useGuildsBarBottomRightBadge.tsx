@@ -78,7 +78,7 @@ export default function useGuildsBarBottomRightBadge(mentionCount) {
         items2 = [tmp5];
         return obj8;
       } else {
-        return { badge: null, cutout: "t", cutouts: "type" };
+        return { badge: null, cutout: "t", cutouts: "AnalyticEvents" };
       }
     }
   }, items1);

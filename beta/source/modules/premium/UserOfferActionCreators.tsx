@@ -58,7 +58,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c11;
@@ -90,7 +90,7 @@ let obj = function _fetchUserOffer() {
               }
               obj6 = closure_2;
               if (closure_2 === undefined) {
-                obj6 = { offerId: "hideActionSheet", paymentGatewayOverride: "fill" };
+                obj6 = { offerId: "t", paymentGatewayOverride: "formatToPlainString" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;

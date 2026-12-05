@@ -11,8 +11,8 @@ const f124962 = (item) => {
   };
 };
 function enqueue(arg0, arg1) {
-  const f142244 = (arg0, fn) => {
-    const f137850 = (result) => {
+  const f142246 = (arg0, fn) => {
+    const f137852 = (result) => {
       const tmp2 = closure_1_10(closure_2_0.next, closure_2_0, result);
       const tmp = closure_1;
       if ("throw" !== tmp2.type) {
@@ -22,7 +22,7 @@ function enqueue(arg0, arg1) {
           if (typeof value === "object") {
             if (closure_0.call(value, "__await")) {
               const resolved = Promise.resolve(value.__await);
-              resolved.then(f137850, f137851);
+              resolved.then(f137852, f137853);
             }
           }
         }
@@ -30,12 +30,12 @@ function enqueue(arg0, arg1) {
         resolved1.then((value) => {
           iter.value = value;
           closure_0(iter);
-        }, f137853);
+        }, f137855);
       } else {
         tmp(tmp2.arg);
       }
     };
-    const f137851 = (arg0) => {
+    const f137853 = (arg0) => {
       const tmp2 = closure_1_10(closure_2_0.throw, closure_2_0, arg0);
       const tmp = closure_1;
       if ("throw" !== tmp2.type) {
@@ -45,7 +45,7 @@ function enqueue(arg0, arg1) {
           if (typeof value === "object") {
             if (closure_0.call(value, "__await")) {
               const resolved = Promise.resolve(value.__await);
-              resolved.then(f137850, f137851);
+              resolved.then(f137852, f137853);
             }
           }
         }
@@ -53,12 +53,12 @@ function enqueue(arg0, arg1) {
         resolved1.then((value) => {
           iter.value = value;
           closure_0(iter);
-        }, f137853);
+        }, f137855);
       } else {
         tmp(tmp2.arg);
       }
     };
-    const f137853 = (arg0) => {
+    const f137855 = (arg0) => {
       let tmp4;
       const tmp2 = closure_1_10(closure_2_0.throw, closure_2_0, arg0);
       const tmp = closure_1;
@@ -69,7 +69,7 @@ function enqueue(arg0, arg1) {
           if (typeof value === "object") {
             if (closure_0.call(value, "__await")) {
               const resolved = Promise.resolve(value.__await);
-              nextPromise = resolved.then(f137850, f137851);
+              nextPromise = resolved.then(f137852, f137853);
             }
             tmp4 = nextPromise;
           }
@@ -78,7 +78,7 @@ function enqueue(arg0, arg1) {
         nextPromise = resolved1.then((value) => {
           iter.value = value;
           closure_0(iter);
-        }, f137853);
+        }, f137855);
       } else {
         tmp(tmp2.arg);
       }
@@ -94,7 +94,7 @@ function enqueue(arg0, arg1) {
         if (typeof value === "object") {
           if (closure_1_0.call(value, "__await")) {
             let resolved = Promise.resolve(value.__await);
-            nextPromise = resolved.then(f137850, f137851);
+            nextPromise = resolved.then(f137852, f137853);
           }
         }
       }
@@ -102,7 +102,7 @@ function enqueue(arg0, arg1) {
       resolved1.then((value) => {
         iter.value = value;
         closure_0(iter);
-      }, f137853);
+      }, f137855);
     } else {
       let tmp2 = fn(tmp.arg);
     }
@@ -112,7 +112,7 @@ function enqueue(arg0, arg1) {
   let promise = nextPromise;
   if (promise) {
     function callInvokeWithMethodAndArg() {
-      const promise = new Promise(f142244);
+      const promise = new Promise(f142246);
       return promise;
     }
     nextPromise = promise.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg);
@@ -121,7 +121,7 @@ function enqueue(arg0, arg1) {
     const _Promise = Promise;
     const self = this;
     const self2 = this;
-    nextPromise = new Promise(f142244);
+    nextPromise = new Promise(f142246);
   }
   return nextPromise;
 }
@@ -243,7 +243,7 @@ class Context {
   }
 }
 function doneResult() {
-  return { value: "JSON", done: "JSON" };
+  return { value: "JSON", done: null };
 }
 const hasOwnProperty = prototype.hasOwnProperty;
 let tmp2 = typeof Symbol === "function" ? Symbol : {};
@@ -289,7 +289,7 @@ if (regeneratorRuntime) {
         if ("throw" === method) {
           throw arg;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         obj.method = method;
@@ -558,7 +558,7 @@ if (regeneratorRuntime) {
         if ("throw" === method) {
           throw arg;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         obj.method = method;

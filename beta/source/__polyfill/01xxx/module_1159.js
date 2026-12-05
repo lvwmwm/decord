@@ -1041,7 +1041,7 @@ let fn = (fn) => {
   function m(next) {
     let fn2;
     let fn3;
-    const f136991 = function(arg0) {
+    const f136993 = function(arg0) {
       let obj;
       closure_1 = !closure_1;
       if (closure_1) {
@@ -1085,7 +1085,7 @@ let fn = (fn) => {
     next = "next";
     next = undefined;
     if (next.next) {
-      next = f136991;
+      next = f136993;
     }
     let obj = { next, throw: fn2, return: fn3 };
     fn2 = (arg0) => {
@@ -1093,13 +1093,13 @@ let fn = (fn) => {
     };
     const _throw = "throw";
     if (next.throw) {
-      fn2 = f136991;
+      fn2 = f136993;
     }
     const _return = "return";
     let c1;
     fn3 = undefined;
     if (next.return) {
-      fn3 = f136991;
+      fn3 = f136993;
     }
     obj[Symbol.iterator] = function() {
       return this;
@@ -1108,7 +1108,7 @@ let fn = (fn) => {
   }
   function j(arg0) {
     let tmp8;
-    const f136992 = (arg0) => {
+    const f136994 = (arg0) => {
       let iter = arg0;
       const promise = new Promise((arg0, arg1) => {
         iter = closure_3_0[return_str](iter);
@@ -1177,11 +1177,11 @@ let fn = (fn) => {
             throw _TypeError21;
           }
           const next_str = "next";
-          callResult = { next: tmp8, throw: callResult1.throw && f136992, return: callResult1.return && f136992 };
+          callResult = { next: tmp8, throw: callResult1.throw && f136994, return: callResult1.return && f136994 };
           const throw_str = "throw";
           const return_str = "return";
           const _Symbol3 = Symbol;
-          tmp8 = callResult1.next && f136992;
+          tmp8 = callResult1.next && f136994;
           callResult[Symbol.asyncIterator] = function() {
             return this;
           };
