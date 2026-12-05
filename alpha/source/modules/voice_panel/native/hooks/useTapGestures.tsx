@@ -1,15 +1,15 @@
-// Module ID: 20136
-// Function ID: 20137
+// Module ID: 19904
+// Function ID: 19905
 // Name: useTapGestures
-// Dependencies: [19, 11495, 6993, 1711, 5762, 5747, 5647, 2]
+// Dependencies: [19, 11547, 6966, 1711, 5733, 5718, 5618, 2]
 // Exports: default
 
-// Module 20136 (useTapGestures)
+// Module 19904 (useTapGestures)
 import _mod1711 from "module_1711" /* 1711 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export default function useTapGestures(onSingleTap) {
   let closure_3;
   let isFocusedVideoZoomed;
   let current = onSingleTap;
-  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11495)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11547)).isFocusedVideoZoomed;
   dependencyMap = react.useRef(onSingleTap);
   const tmp = null != onSingleTap.onSingleTap;
   react = tmp;
@@ -125,7 +125,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx2.__workletHash = 11156632838205;
     useTapGesturesTsx2.__initData = tmp9;
     const onStartResult = onStart(useTapGesturesTsx2);
-    const Gesture3 = tmp(6993).Gesture;
+    const Gesture3 = tmp(6966).Gesture;
     let tmp14 = tmp4;
     const enabled2 = Gesture3.Tap().enabled;
     Gesture3.Tap();
@@ -149,7 +149,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx3.__workletHash = 9691651382035;
     useTapGesturesTsx3.__initData = tmp16;
     const onStart2Result = onStart2(useTapGesturesTsx3);
-    const Gesture4 = tmp(6993).Gesture;
+    const Gesture4 = tmp(6966).Gesture;
     const enabled3 = Gesture4.LongPress().enabled;
     Gesture4.LongPress();
     if (tmp4) {

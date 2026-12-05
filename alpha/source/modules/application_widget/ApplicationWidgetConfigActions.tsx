@@ -1,15 +1,15 @@
-// Module ID: 10694
-// Function ID: 10695
+// Module ID: 10744
+// Function ID: 10745
 // Name: ApplicationWidgetConfigActions
-// Dependencies: [5, 10695, 1071, 5338, 559, 1088, 572, 1287, 1244, 2]
+// Dependencies: [5, 10745, 1071, 5306, 559, 1088, 572, 1287, 1244, 2]
 // Exports: fetchDeveloperWidgetConfigs, fetchFeaturedWidgetConfigs, fetchWidgetConfigs
 
-// Module 10694 (ApplicationWidgetConfigActions)
+// Module 10744 (ApplicationWidgetConfigActions)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5338 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10695 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5306 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10745 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -46,7 +46,7 @@ let obj = function _fetchFeaturedWidgetConfigsFromApi() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -107,7 +107,7 @@ let obj = function _fetchFeaturedWidgetConfigsFromApi() {
           closure_129_9.succeed();
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -137,7 +137,7 @@ obj = function _fetchDeveloperWidgetConfigsFromApi() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -189,7 +189,7 @@ obj = function _fetchDeveloperWidgetConfigsFromApi() {
           obj.dispatch(obj10);
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -219,7 +219,7 @@ obj = function _fetchWidgetConfigsFromApi() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -272,7 +272,7 @@ obj = function _fetchWidgetConfigsFromApi() {
             dispatch(obj);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp28) {
           closure_3 = tmp28;

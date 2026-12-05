@@ -1,9 +1,9 @@
-// Module ID: 15443
-// Function ID: 15444
+// Module ID: 15512
+// Function ID: 15513
 // Name: DataHarvestStore
 // Dependencies: [504, 572, 2]
 
-// Module 15443 (DataHarvestStore)
+// Module 15512 (DataHarvestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

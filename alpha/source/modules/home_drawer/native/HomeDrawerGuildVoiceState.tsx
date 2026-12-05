@@ -1,28 +1,28 @@
-// Module ID: 18739
-// Function ID: 18740
+// Module ID: 18505
+// Function ID: 18506
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5148, 5160, 6072, 5429, 1071, 21, 5218, 575, 15318, 1188, 5736, 1113, 14352, 5930, 5763, 18738, 504, 12, 15442, 2]
+// Dependencies: [19, 17, 5116, 5128, 6045, 5397, 1071, 21, 5186, 575, 15387, 1188, 5707, 1113, 14416, 5903, 5734, 18504, 504, 12, 15511, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
-// Module 18739 (HomeDrawerGuildVoiceState)
+// Module 18505 (HomeDrawerGuildVoiceState)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5148 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14352 */;
-import AvatarPile2 from "AvatarPile" /* 15318 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14416 */;
+import AvatarPile2 from "AvatarPile" /* 15387 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

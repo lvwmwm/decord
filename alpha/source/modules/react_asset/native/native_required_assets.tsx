@@ -1,11 +1,11 @@
-// Module ID: 21094
-// Function ID: 21095
+// Module ID: 20856
+// Function ID: 20857
 // Name: native_required_assets
-// Dependencies: [21095, 21102, 2]
+// Dependencies: [20857, 20864, 2]
 
-// Module 21094 (native_required_assets)
-import native_required_assets_icons from "native_required_assets_icons" /* 21095 */;
-import native_required_assets_misc from "native_required_assets_misc" /* 21102 */;
+// Module 20856 (native_required_assets)
+import native_required_assets_icons from "native_required_assets_icons" /* 20857 */;
+import native_required_assets_misc from "native_required_assets_misc" /* 20864 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

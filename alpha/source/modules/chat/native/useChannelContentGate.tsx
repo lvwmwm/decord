@@ -1,21 +1,21 @@
-// Module ID: 11488
-// Function ID: 11489
+// Module ID: 11538
+// Function ID: 11539
 // Name: useChannelContentGate
-// Dependencies: [19, 21, 5878, 5905, 10939, 11489, 11491, 11493, 2]
+// Dependencies: [19, 21, 5849, 5878, 10989, 11539, 11541, 11545, 2]
 // Exports: renderChannelContentGate, useChannelContentGate
 
-// Module 11488 (useChannelContentGate)
+// Module 11538 (useChannelContentGate)
 import Fragment from "Fragment" /* 21 */;
-import AgeGateUtils from "AgeGateUtils" /* 5878 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5905 */;
-import NsfwGateChatDefault from "NsfwGateChat" /* 11489 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11491 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11493 */;
+import AgeGateUtils from "AgeGateUtils" /* 5849 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5878 */;
+import NsfwGateChatDefault from "NsfwGateChat" /* 11539 */;
+import ChannelGuildNSFWDefault from "ChannelGuildNSFW" /* 11541 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11545 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const age_gate_AgeGateUtils = tmp(10939);
+const age_gate_AgeGateUtils = tmp(10989);
 const jsx = Fragment.jsx;
 const constants = { IOS_GUILD_NSFW: "NsfwGateChat", CHANNEL_NSFW: "GuildNSFW", CHANNEL_SPOILER: "ChannelSpoiler" };
 const result = size.fileFinishedImporting("modules/chat/native/useChannelContentGate.tsx");
@@ -37,8 +37,8 @@ export function useChannelContentGate(guildId, channel) {
       if (null != channel) {
         let tmp7;
         if (isChannelContentGated) {
-          tmp7 = { kind: constants.CHANNEL_NSFW, guildId, channelId: channel.id };
-          const obj4 = { kind: constants.CHANNEL_NSFW, guildId, channelId: channel.id };
+          tmp7 = { kind: constants.CHANNEL_NSFW, guildId, channel };
+          const obj4 = { kind: constants.CHANNEL_NSFW, guildId, channel };
         } else {
           tmp7 = null;
           if (null != getSpoilerGatingChannelId) {
@@ -58,8 +58,8 @@ export function renderChannelContentGate(channelContentGate) {
   if (constants.IOS_GUILD_NSFW === kind) {
     return jsx(NsfwGateChatDefault, {});
   } else if (constants.CHANNEL_NSFW === kind) {
-    ({ guildId: obj2.guildId, channelId: obj2.channelId } = channelContentGate);
-    return jsx(GuildNSFWDefault, { guildId: null, channelId: null });
+    ({ guildId: obj2.guildId, channel: obj2.channel } = channelContentGate);
+    return jsx(ChannelGuildNSFWDefault, { guildId: null, channel: null });
   } else if (constants.CHANNEL_SPOILER === kind) {
     const obj = { guildId: null, channelId: null };
     ({ guildId: obj.guildId, spoilerGatingChannelId: obj.channelId } = channelContentGate);

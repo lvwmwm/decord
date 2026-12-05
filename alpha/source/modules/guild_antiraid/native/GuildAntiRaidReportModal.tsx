@@ -1,24 +1,24 @@
-// Module ID: 15220
-// Function ID: 15221
+// Module ID: 15289
+// Function ID: 15290
 // Name: GuildAntiRaidReportModal
-// Dependencies: [5, 32, 19, 17, 15221, 21, 5218, 575, 1633, 5736, 5922, 1113, 6917, 6825, 5750, 6854, 10544, 7314, 12299, 7338, 2]
+// Dependencies: [5, 32, 19, 17, 15290, 21, 5186, 575, 1633, 5707, 5895, 1113, 6890, 6798, 5721, 6827, 10594, 7287, 12351, 7311, 2]
 // Exports: default
 
-// Module 15220 (GuildAntiRaidReportModal)
+// Module 15289 (GuildAntiRaidReportModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import NavigatorHeader from "NavigatorHeader" /* 6854 */;
-import TableRowGroup2 from "TableRowGroup" /* 6917 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import TableRowGroup2 from "TableRowGroup" /* 6890 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildReportRaidModalConstants from "GuildReportRaidModalConstants" /* 15221 */;
+import GuildReportRaidModalConstants from "GuildReportRaidModalConstants" /* 15290 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c1, dependencyMap;
@@ -133,7 +133,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
           closure_128_0();
         }
         first = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp15) {
         first = 3;
         throw tmp15;

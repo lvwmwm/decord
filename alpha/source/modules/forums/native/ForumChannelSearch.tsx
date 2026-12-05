@@ -1,17 +1,17 @@
-// Module ID: 14511
-// Function ID: 14512
+// Module ID: 14575
+// Function ID: 14576
 // Name: ForumChannelSearch
-// Dependencies: [19, 17, 5067, 8245, 21, 5218, 1506, 11630, 9040, 5750, 1113, 9074, 504, 7390, 8241, 2]
+// Dependencies: [19, 17, 5035, 8214, 21, 5186, 1506, 11682, 9012, 5721, 1113, 9046, 504, 7363, 8210, 2]
 
-// Module 14511 (ForumChannelSearch)
+// Module 14575 (ForumChannelSearch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Tracking from "Tracking" /* 8241 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9074 */;
+import Tracking from "Tracking" /* 8210 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9046 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import ForumSearchStore from "ForumSearchStore" /* 8245 */;
-import createStyles from "createStyles" /* 5218 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ForumSearchStore from "ForumSearchStore" /* 8214 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -65,7 +65,7 @@ const memoResult1 = react.memo(function SearchInput(channelId) {
   ({ guildId: importDefault, placeholder } = channelId);
   let tmp2 = channelId;
   let tmp = closure_8();
-  let obj = channelId(11630);
+  let obj = channelId(11682);
   const canSearchForumPostsByChannelId = obj.useCanSearchForumPostsByChannelId(channelId);
   let obj2 = channelId(504);
   const items = [ForumSearchStore];
@@ -114,7 +114,7 @@ const memoResult1 = react.memo(function SearchInput(channelId) {
             },
         grow: false
       };
-      SearchBar = tmp2(7390).SearchBar;
+      SearchBar = tmp2(7363).SearchBar;
       const tmp9 = View;
       if (null == placeholder) {
         const intl = tmp2(1113).intl;

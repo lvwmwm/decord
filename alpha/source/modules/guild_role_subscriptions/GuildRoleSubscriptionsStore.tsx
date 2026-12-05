@@ -1,14 +1,14 @@
-// Module ID: 5143
-// Function ID: 5144
+// Module ID: 5111
+// Function ID: 5112
 // Name: GuildRoleSubscriptionsStore
-// Dependencies: [5144, 5145, 504, 38, 572, 2]
+// Dependencies: [5112, 5113, 504, 38, 572, 2]
 
-// Module 5143 (GuildRoleSubscriptionsStore)
+// Module 5111 (GuildRoleSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 5144 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5145 */;
+import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 5112 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5113 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_11, closure_12, closure_7, closure_9;

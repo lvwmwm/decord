@@ -1,10 +1,10 @@
-// Module ID: 14465
-// Function ID: 14466
+// Module ID: 14529
+// Function ID: 14530
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5072, 6049, 1071, 5073, 21, 5218, 575, 5783, 6835, 1113, 1188, 7428, 9247, 6677, 504, 7692, 8213, 5736, 12356, 14466, 14467, 5745, 1258, 2023, 7975, 7695, 5889, 13005, 14468, 8004, 5750, 7594, 6672, 2]
+// Dependencies: [5, 32, 19, 17, 5040, 6022, 1071, 5041, 21, 5186, 575, 5754, 6808, 1113, 1188, 7401, 9219, 6650, 504, 7665, 8182, 5707, 12408, 14530, 14531, 5716, 1258, 2023, 7944, 7668, 5860, 13064, 14532, 7973, 5721, 7567, 6645, 2]
 // Exports: default
 
-// Module 14465 (StartStageChannelModal)
+// Module 14529 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,22 +12,22 @@ import intl9 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import GuildIcon from "GuildIcon" /* 6677 */;
-import Pressables from "Pressables" /* 6835 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7428 */;
-import HotspotStore2 from "HotspotStore" /* 7692 */;
-import _mod8213 from "module_8213" /* 8213 */;
-import StageSparkleDefault from "StageSparkle" /* 9247 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import GuildIcon from "GuildIcon" /* 6650 */;
+import Pressables from "Pressables" /* 6808 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7401 */;
+import HotspotStore2 from "HotspotStore" /* 7665 */;
+import _mod8182 from "module_8182" /* 8182 */;
+import StageSparkleDefault from "StageSparkle" /* 9219 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5072 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6049 */;
+import StageInstanceStore from "StageInstanceStore" /* 5040 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6022 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,9 +108,9 @@ class NotificationToggle {
     });
     const obj = { DEPRECATED_style: tmp.notificationToggle, label: tmp7(metroImportDefault, obj2), onPress: onToggle, trailing: gesture(native.Checkbox, { selected: sendStartNotification }) };
     obj2 = { style: tmp.label, children: items1 };
-    const FormRow = _mod8213.FormRow;
+    const FormRow = _mod8182.FormRow;
     const obj3 = { text: intl.string(intl9.t.BYJgew) };
-    const FormLabel = _mod8213.FormLabel;
+    const FormLabel = _mod8182.FormLabel;
     intl = intl9.intl;
     items1 = [gesture(FormLabel, obj3), ];
     let tmp6Result = null;
@@ -118,7 +118,7 @@ class NotificationToggle {
     if (stateFromStores) {
       const obj4 = { style: tmp.pill, children: gesture(Text, obj5) };
       obj5 = { style: tmp.pillLabel, variant: "footnote/semibold", color: "text-overlay-light", children: intl2.string(intl9.t.y2b7CA) };
-      Text = tmp2(5736).Text;
+      Text = tmp2(5707).Text;
       intl2 = tmp2(1113).intl;
       tmp6Result = tmp6(tmp8, obj4);
     }
@@ -201,7 +201,7 @@ export default function StartStageChannelModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -291,7 +291,7 @@ export default function StartStageChannelModal(arg0) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp61) {
           if (0 === c3) {
             c5 = 3;

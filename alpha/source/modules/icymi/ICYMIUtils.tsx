@@ -1,24 +1,24 @@
-// Module ID: 8949
-// Function ID: 8950
+// Module ID: 8920
+// Function ID: 8921
 // Name: ICYMIUtils
-// Dependencies: [5, 5846, 5071, 5067, 5089, 8944, 1071, 8943, 8950, 8956, 6142, 8957, 8654, 8958, 1113, 2]
+// Dependencies: [5, 5817, 5039, 5035, 5057, 8915, 1071, 8914, 8921, 8928, 6115, 8929, 8625, 8930, 1113, 2]
 // Exports: compareGravityUnreadIds, contentTypeToText, createGravityMessageFromServer, customScoreToNumber, customStatusToContentInventoryEntry, determineContentType, hydrateItems, isChannelCustomScoreEligible, isGuildItem, isItemNSFW, itemToType, numberToCustomScore
 
-// Module 8949 (ICYMIUtils)
+// Module 8920 (ICYMIUtils)
 import intl11 from "intl" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8654 */;
-import ICYMITypes from "ICYMITypes" /* 8943 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8950 */;
-import generateHydrationId from "generateHydrationId" /* 8956 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 8957 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8958 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8625 */;
+import ICYMITypes from "ICYMITypes" /* 8914 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8921 */;
+import generateHydrationId from "generateHydrationId" /* 8928 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 8929 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8930 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8944 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8915 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ let obj = function _hydrateItems() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -125,7 +125,7 @@ let obj = function _hydrateItems() {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         c4 = 3;
         throw tmp19;
@@ -391,11 +391,11 @@ export function determineContentType(channel, message) {
       let IMAGE;
       obj = ForumPostMediaUtils;
       if (obj.isValidImageAttachment(message.attachments[0])) {
-        IMAGE = tmp6(8943).ContentType.IMAGE;
+        IMAGE = tmp6(8914).ContentType.IMAGE;
       } else {
         const tmp6Result = ForumPostMediaUtils;
         const result = tmp6Result.isValidVideoAttachment(message.attachments[0]);
-        const ContentType = tmp6(8943).ContentType;
+        const ContentType = tmp6(8914).ContentType;
         IMAGE = result ? ContentType.VIDEO : ContentType.FILE;
       }
       INTERESTING = IMAGE;

@@ -1,11 +1,11 @@
-// Module ID: 5117
-// Function ID: 5118
+// Module ID: 5085
+// Function ID: 5086
 // Name: ChannelReader
-// Dependencies: [5, 3, 5096, 2]
+// Dependencies: [5, 3, 5064, 2]
 
-// Module 5117 (ChannelReader)
+// Module 5085 (ChannelReader)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ class ChannelReader {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ class ChannelReader {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;

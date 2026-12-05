@@ -1,7 +1,7 @@
 // Module ID: 1240
 // Function ID: 1241
 // Name: CustomThemeMobileStore
-// Dependencies: [1194, 1193, 1195, 1233, 1081, 1241, 5277, 1197, 572, 504, 2]
+// Dependencies: [1194, 1193, 1195, 1233, 1081, 1241, 5245, 1197, 572, 504, 2]
 
 // Module 1240 (CustomThemeMobileStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -9,7 +9,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5277 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5245 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -98,7 +98,7 @@ class CustomThemeMobileStore extends PersistedStore {
       obj = { theme, customTheme: prop };
       const obj2 = { theme, customTheme: prop };
     } else {
-      obj = { theme: "getGuild", customTheme: "defineProperty" };
+      obj = { theme: "JSON", customTheme: "String" };
     }
     return obj;
   }

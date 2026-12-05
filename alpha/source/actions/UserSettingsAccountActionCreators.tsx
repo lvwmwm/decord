@@ -1,19 +1,19 @@
-// Module ID: 7325
-// Function ID: 7326
+// Module ID: 7298
+// Function ID: 7299
 // Name: UserSettingsAccountActionCreators
-// Dependencies: [5, 1071, 5887, 572, 1287, 5884, 1099, 1411, 510, 6585, 7326, 7328, 7330, 2]
+// Dependencies: [5, 1071, 5858, 572, 1287, 5855, 1099, 1411, 510, 6558, 7299, 7301, 7303, 2]
 // Exports: accountDetailsClose, accountDetailsInit, clearErrors, disableAccount, getHarvestStatus, requestHarvest, resetAccount, resetAllPending, resetAllTryItOut, resetAndCloseUserProfileForm, resetPendingAccountChanges, resetPendingLegacyUsernameDisabled, resetPendingPrimaryGuildChanges, saveAccountChanges, saveProfileAndAccountChanges, updateAccount
 
-// Module 7325 (UserSettingsAccountActionCreators)
+// Module 7298 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7328 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7301 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5887 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5858 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -43,7 +43,7 @@ let body = function _saveProfileAndAccountRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -248,8 +248,8 @@ export function saveProfileAndAccountChanges(avatar) {
     user.push_voip_provider = tmp15;
     user.push_voip_token = value2;
   }
-  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7326).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
-  tmpResult = tmp(6585);
+  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7299).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
+  tmpResult = tmp(6558);
   const promise = saveProfileAndAccountRequest(user, obj4);
   return promise.then((result) => {
     const obj = DispatcherDefault;

@@ -1,9 +1,9 @@
-// Module ID: 2185
-// Function ID: 2186
+// Module ID: 2187
+// Function ID: 2188
 // Name: GooglePlayPriceChangeRecord
 // Dependencies: [1409, 2]
 
-// Module 2185 (GooglePlayPriceChangeRecord)
+// Module 2187 (GooglePlayPriceChangeRecord)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

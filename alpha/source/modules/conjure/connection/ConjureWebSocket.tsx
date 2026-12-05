@@ -1,9 +1,9 @@
-// Module ID: 10672
-// Function ID: 10673
+// Module ID: 10722
+// Function ID: 10723
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10672 (ConjureWebSocket)
+// Module 10722 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");

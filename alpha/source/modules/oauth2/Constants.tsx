@@ -1,9 +1,9 @@
-// Module ID: 7866
-// Function ID: 7867
+// Module ID: 7835
+// Function ID: 7836
 // Name: Constants
 // Dependencies: [2]
 
-// Module 7866 (Constants)
+// Module 7835 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/oauth2/Constants.tsx");

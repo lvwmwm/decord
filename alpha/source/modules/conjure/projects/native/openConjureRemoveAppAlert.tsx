@@ -1,18 +1,18 @@
-// Module ID: 19232
-// Function ID: 19233
+// Module ID: 19000
+// Function ID: 19001
 // Name: openConjureRemoveAppAlert
-// Dependencies: [32, 5, 19, 21, 5218, 12324, 1113, 4370, 5925, 5662, 12322, 5735, 5736, 12320, 12325, 7785, 5658, 2]
+// Dependencies: [32, 5, 19, 21, 5186, 12376, 1113, 4338, 5898, 5633, 12374, 5706, 5707, 12372, 12377, 7755, 5629, 2]
 // Exports: ConjureRemoveBotAlert, default
 
-// Module 19232 (openConjureRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5658 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12324 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12325 */;
+// Module 19000 (openConjureRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5629 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12376 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12377 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ function ConjureRemoveFromServerAlert(target) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ function ConjureRemoveFromServerAlert(target) {
               obj = tmp4(c2[8]);
               obj.open("CONJURE_APP_REMOVED", obj6);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp20) {
@@ -104,21 +104,21 @@ function ConjureRemoveFromServerAlert(target) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(12324)(target);
+  const tmp3 = obj(12376)(target);
   ({ optionalItems, notes, error, submit: c0 } = tmp3);
   const body = tmp3.body;
   const tmp4 = closure_9();
   obj = { title: obj3.conjureTitleWithAppTag(closure_6(require("Text/Text").Text, obj4)), content: body, extraContent: tmp8(Stack, { spacing: 12, children: items }), actions: tmp8(closure_8, obj7) };
   const AlertModal = require("AlertModal").AlertModal;
   let obj2 = require("ConjureRemovedItems");
-  const formatWithAppTagResult = obj2.formatWithAppTag(obj(4370).x6FvsZ, target.appName);
+  const formatWithAppTagResult = obj2.formatWithAppTag(obj(4338).x6FvsZ, target.appName);
   obj3 = require("conjureRemoveApp");
   obj4 = { variant: "heading-lg/semibold", color: "none", style: tmp4.title, children: formatWithAppTagResult };
   let tmp5Result = null;
   Stack = require("Stack/Stack").Stack;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = tmp5(tmp(12322), obj5);
+    tmp5Result = tmp5(tmp(12374), obj5);
   }
   items = [
     tmp5Result,
@@ -131,22 +131,22 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/medium", color: "text-feedback-critical", children: error };
-    tmp5Result2 = tmp5(tmp6(5736).Text, obj6);
+    tmp5Result2 = tmp5(tmp6(5707).Text, obj6);
   }
   items[2] = tmp5Result2;
   obj7 = { children: items1 };
   const obj8 = {
     variant: "destructive",
-    text: intl.string(tmp(4370).BGF8VT),
+    text: intl.string(tmp(4338).BGF8VT),
     onPress: function remove() {
       return obj(...arguments);
     }
   };
-  const AlertActionButton = tmp6(5662).AlertActionButton;
+  const AlertActionButton = tmp6(5633).AlertActionButton;
   intl = tmp6(1113).intl;
   items1 = [tmp5(AlertActionButton, obj8), ];
   const obj9 = { variant: "secondary", text: intl2.string(require("intl").t["ETE/oC"]) };
-  const AlertActionButton2 = tmp6(5662).AlertActionButton;
+  const AlertActionButton2 = tmp6(5633).AlertActionButton;
   intl2 = tmp6(1113).intl;
   items1[1] = closure_6(AlertActionButton2, obj9);
   return closure_6(AlertModal, obj);
@@ -181,7 +181,7 @@ function ConjureRemoveTestBotAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -226,7 +226,7 @@ function ConjureRemoveTestBotAlert(arg0) {
           } else {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           if (0 === c2) {
@@ -244,10 +244,10 @@ function ConjureRemoveTestBotAlert(arg0) {
   [tmp3, c1] = _slicedToArray(react.useState(null), 2);
   const tmp4 = closure_6;
   const tmp2 = _slicedToArray(react.useState(null), 2);
-  obj = { title: obj3.conjureTitleWithAppTag(closure_6(require("Text/Text").Text, obj4)), content: intl.formatToPlainString(require("module_4370").f22PGK, obj5), extraContent: tmp4Result, actions: closure_7(closure_8, obj7) };
+  obj = { title: obj3.conjureTitleWithAppTag(closure_6(require("Text/Text").Text, obj4)), content: intl.formatToPlainString(require("module_4338").f22PGK, obj5), extraContent: tmp4Result, actions: closure_7(closure_8, obj7) };
   const AlertModal = require("AlertModal").AlertModal;
   let obj2 = require("ConjureRemovedItems");
-  const formatWithAppTagResult = obj2.formatWithAppTag(require("module_4370").x6FvsZ, app.targetAppName);
+  const formatWithAppTagResult = obj2.formatWithAppTag(require("module_4338").x6FvsZ, app.targetAppName);
   obj3 = require("conjureRemoveApp");
   obj4 = { variant: "heading-lg/semibold", color: "none", style: tmp.title, children: formatWithAppTagResult };
   intl = require("intl").intl;
@@ -309,7 +309,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -359,7 +359,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
               throw error;
             } else {
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp20) {
@@ -382,7 +382,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
   const AlertModal = require("AlertModal").AlertModal;
   let intl = require("intl").intl;
   let obj4 = { name: target.projectName };
-  const formatToPlainStringResult = intl.formatToPlainString(require("module_4370").CJBhb2, obj4);
+  const formatToPlainStringResult = intl.formatToPlainString(require("module_4338").CJBhb2, obj4);
   obj5 = require("conjureRemoveApp");
   obj6 = { variant: "heading-lg/semibold", color: "none", style: tmp.title, children: formatToPlainStringResult };
   obj7 = require("conjureRemoveApp");
@@ -449,7 +449,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  let obj = conjureServerApp(12320);
+  let obj = conjureServerApp(12372);
   conjureServerApp = obj.useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;

@@ -1,11 +1,11 @@
-// Module ID: 5613
-// Function ID: 5614
+// Module ID: 5584
+// Function ID: 5585
 // Name: isVideoBackgroundSupported
-// Dependencies: [2136, 5430, 2]
+// Dependencies: [2136, 5398, 2]
 // Exports: default
 
-// Module 5613 (isVideoBackgroundSupported)
-import Constants from "Constants" /* 5430 */;
+// Module 5584 (isVideoBackgroundSupported)
+import Constants from "Constants" /* 5398 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import size from "module_2" /* 2 */;
 

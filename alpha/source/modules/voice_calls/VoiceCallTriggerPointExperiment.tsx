@@ -1,11 +1,11 @@
-// Module ID: 20331
-// Function ID: 20332
+// Module ID: 20099
+// Function ID: 20100
 // Name: VoiceCallTriggerPointExperiment
-// Dependencies: [5635, 5632, 2]
+// Dependencies: [5606, 5603, 2]
 
-// Module 20331 (VoiceCallTriggerPointExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5635 */;
-import createExperiment from "module_5632" /* 5632 */;
+// Module 20099 (VoiceCallTriggerPointExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5606 */;
+import createExperiment from "module_5603" /* 5603 */;
 import size from "module_2" /* 2 */;
 
 let items;

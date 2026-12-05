@@ -1,16 +1,16 @@
-// Module ID: 20200
-// Function ID: 20201
+// Module ID: 19968
+// Function ID: 19969
 // Name: VoicePanelVisualEffectView
-// Dependencies: [19, 17, 1193, 21, 5218, 575, 5727, 504, 5225, 1381, 9119, 2]
+// Dependencies: [19, 17, 1193, 21, 5186, 575, 5698, 504, 5193, 1381, 9091, 2]
 
-// Module 20200 (VoicePanelVisualEffectView)
+// Module 19968 (VoicePanelVisualEffectView)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

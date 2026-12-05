@@ -1,72 +1,18 @@
 // Module ID: 5653
 // Function ID: 5654
-// Dependencies: [19, 5650, 5654]
-// Exports: useHaptics
+// Dependencies: [17, 26, 106, 65]
 
 // Module 5653
-import react from "react" /* 19 */;
-import _modDef5650 from "module_5650" /* 5650 */;
+import react_native from "react-native" /* 17 */;
+import _mod26 from "module_26" /* 26 */;
+import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-const useMemo = react.useMemo;
+let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSScreen", directEventTypes: { topAppear: { registrationName: "onAppear" }, topDisappear: { registrationName: "onDisappear" }, topDismissed: { registrationName: "onDismissed" }, topNativeDismissCancelled: { registrationName: "onNativeDismissCancelled" }, topWillAppear: { registrationName: "onWillAppear" }, topWillDisappear: { registrationName: "onWillDisappear" }, topHeaderHeightChange: { registrationName: "onHeaderHeightChange" }, topTransitionProgress: { registrationName: "onTransitionProgress" }, topGestureCancel: { registrationName: "onGestureCancel" }, topHeaderBackButtonClicked: { registrationName: "onHeaderBackButtonClicked" }, topSheetDetentChanged: { registrationName: "onSheetDetentChanged" } }, validAttributes: obj2 };
+obj2 = { screenId: true, sheetAllowedDetents: true, sheetLargestUndimmedDetent: true, sheetGrabberVisible: true, sheetCornerRadius: true, sheetExpandsWhenScrolledToEdge: true, sheetInitialDetent: true, sheetElevation: true, sheetShouldOverflowTopInset: true, sheetDefaultResizeAnimationEnabled: true, customAnimationOnSwipe: true, fullScreenSwipeEnabled: true, fullScreenSwipeShadowEnabled: true, homeIndicatorHidden: true, preventNativeDismiss: true, gestureEnabled: true, statusBarColor: _mod26.colorAttribute, statusBarHidden: true, screenOrientation: true, statusBarAnimation: true, statusBarStyle: true, statusBarTranslucent: true, gestureResponseDistance: true, stackPresentation: true, stackAnimation: true, transitionDuration: true, replaceAnimation: true, swipeDirection: true, hideKeyboardOnSwipe: true, activityState: true, navigationBarColor: _mod26.colorAttribute, navigationBarTranslucent: true, navigationBarHidden: true, nativeBackButtonDismissalEnabled: true, bottomScrollEdgeEffect: true, leftScrollEdgeEffect: true, rightScrollEdgeEffect: true, topScrollEdgeEffect: true, synchronousShadowStateUpdatesEnabled: true, androidResetScreenShadowStateOnOrientationChangeEnabled: true, iosOrientationInheritanceFixEnabled: true };
+const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onAppear: true, onDisappear: true, onDismissed: true, onNativeDismissCancelled: true, onWillAppear: true, onWillDisappear: true, onHeaderHeightChange: true, onTransitionProgress: true, onGestureCancel: true, onHeaderBackButtonClicked: true, onSheetDetentChanged: true }));
 
-export function useHaptics(enableVibrateFallback) {
-  let closure_0 = enableVibrateFallback;
-  let prop;
-  if (enableVibrateFallback != null) {
-    prop = enableVibrateFallback.enableVibrateFallback;
-  }
-  let prop1;
-  if (enableVibrateFallback != null) {
-    prop1 = enableVibrateFallback.ignoreAndroidSystemSettings;
-  }
-  const items = [prop, prop1];
-  return useMemo(() => {
-    let obj = {
-      trigger(arg0, arg1) {
-        const trigger = _modDef5650.trigger;
-        const obj = {};
-        _modDef5650;
-        const merged = Object.assign(enableVibrateFallback);
-        const merged1 = Object.assign(arg1);
-        trigger(arg0, obj);
-      },
-      triggerPattern(arg0, arg1) {
-        const triggerPattern = _modDef5650.triggerPattern;
-        const obj = {};
-        _modDef5650;
-        const merged = Object.assign(enableVibrateFallback);
-        const merged1 = Object.assign(arg1);
-        triggerPattern(arg0, obj);
-      },
-      stop() {
-        const obj = closure_1_1(closure_1_2[1]);
-        obj.stop();
-      },
-      isSupported() {
-        const obj = closure_1_1(closure_1_2[1]);
-        return obj.isSupported();
-      },
-      playHaptic(arg0, arg1, arg2) {
-        const playHaptic = closure_0(dependencyMap[2]).playHaptic;
-        const obj = {};
-        closure_0(dependencyMap[2]);
-        const merged = Object.assign(closure_1_0);
-        const merged1 = Object.assign(arg2);
-        return playHaptic(arg0, arg1, obj);
-      },
-      impact(arg0, arg1, arg2) {
-        const impact = _modDef5650.impact;
-        const obj = {};
-        _modDef5650;
-        const merged = Object.assign(enableVibrateFallback);
-        const merged1 = Object.assign(arg2);
-        impact(arg0, arg1, obj);
-      },
-      setEnabled: _modDef5650.setEnabled,
-      isEnabled: _modDef5650.isEnabled,
-      getSystemHapticStatus: _modDef5650.getSystemHapticStatus,
-      playAHAP: _modDef5650.playAHAP
-    };
-    return obj;
-  }, items);
-}
+export default module_65.get("RNSScreen", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

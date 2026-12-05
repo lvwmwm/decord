@@ -1,20 +1,20 @@
-// Module ID: 17516
-// Function ID: 17517
+// Module ID: 17594
+// Function ID: 17595
 // Name: DevToolsLocalMessageCache
-// Dependencies: [17, 5067, 21, 5218, 575, 6826, 5735, 6917, 9725, 5736, 2]
+// Dependencies: [17, 5035, 21, 5186, 575, 6799, 5706, 6890, 9696, 5707, 2]
 // Exports: default
 
-// Module 17516 (DevToolsLocalMessageCache)
+// Module 17594 (DevToolsLocalMessageCache)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import TableRow5 from "TableRow" /* 6826 */;
-import TableRowGroup3 from "TableRowGroup" /* 6917 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9725 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import TableRow5 from "TableRow" /* 6799 */;
+import TableRowGroup3 from "TableRowGroup" /* 6890 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9696 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

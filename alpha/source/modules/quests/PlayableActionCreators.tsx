@@ -1,13 +1,13 @@
-// Module ID: 17116
-// Function ID: 17117
+// Module ID: 17194
+// Function ID: 17195
 // Name: PlayableActionCreators
-// Dependencies: [5, 1071, 6044, 9697, 9699, 1287, 572, 5890, 2]
+// Dependencies: [5, 1071, 6017, 9668, 9670, 1287, 572, 5861, 2]
 // Exports: claimPlayableReward, completePlayableLaunch, recordPlayableLaunch
 
-// Module 17116 (PlayableActionCreators)
+// Module 17194 (PlayableActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6044 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6017 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _claimPlayableReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ let obj = function _claimPlayableReward() {
             obj.dispatch(obj10);
             c7 = 0;
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp31) {
           closure_6 = tmp31;

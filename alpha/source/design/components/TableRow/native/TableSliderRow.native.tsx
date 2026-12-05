@@ -1,19 +1,19 @@
-// Module ID: 15296
-// Function ID: 15297
+// Module ID: 15365
+// Function ID: 15366
 // Name: TableSliderRow
-// Dependencies: [32, 19, 17, 21, 5218, 6827, 14256, 6828, 5736, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 6800, 14320, 6801, 5707, 2]
 // Exports: TableSliderRow
 
-// Module 15296 (TableSliderRow)
+// Module 15365 (TableSliderRow)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import react2 from "react" /* 6827 */;
-import Card_Card from "Card/Card" /* 6828 */;
-import Slider2 from "Slider" /* 14256 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import react2 from "react" /* 6800 */;
+import Card_Card from "Card/Card" /* 6801 */;
+import Slider2 from "Slider" /* 14320 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -69,7 +69,7 @@ export function TableSliderRow(end) {
   let tmp11Result = null;
   if (null != formatValue) {
     const obj5 = { variant: "body-md/medium", color: "text-muted", children: formatValue(first) };
-    const Text = tmp3(5736).Text;
+    const Text = tmp3(5707).Text;
     tmp11Result = tmp11(Text, obj5);
   }
   items[1] = tmp11Result;
@@ -88,7 +88,7 @@ export function TableSliderRow(end) {
     },
     accessibilityLabel: label
   };
-  Slider = tmp3(14256).Slider;
+  Slider = tmp3(14320).Slider;
   const merged1 = Object.assign(merged);
   items1[1] = hasOwnProperty(View, obj6);
   return metroRequire(Card, obj2);

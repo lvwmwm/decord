@@ -1,11 +1,11 @@
-// Module ID: 6695
-// Function ID: 6696
+// Module ID: 6668
+// Function ID: 6669
 // Name: MarkupParser
-// Dependencies: [6696, 2073, 2]
+// Dependencies: [6669, 2073, 2]
 
-// Module 6695 (MarkupParser)
+// Module 6668 (MarkupParser)
 import _modDef2073 from "module_2073" /* 2073 */;
-import MarkupASTUtils from "MarkupASTUtils" /* 6696 */;
+import MarkupASTUtils from "MarkupASTUtils" /* 6669 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

@@ -245,15 +245,14 @@ let keyboardContexts = module_560.create(() => {
 const KeyboardEvents = KeyboardChatScrollView.KeyboardEvents;
 KeyboardEvents.addListener(str, (height) => {
   let c1;
-  let closure_0;
   height = height.height;
   const duration = height.duration;
   const obj = KeyboardStateDebuggingDefault;
   const result = obj.reactNativeKeyboardDidShow(height, "KeyboardUIStore");
-  _require = { keyboardHeight: height, keyboardDuration: duration, systemKeyboardOpen: true };
+  const obj2 = { keyboardHeight: height, keyboardDuration: duration, systemKeyboardOpen: height > 0 };
   importDefault = undefined;
-  const obj2 = require("react-native");
-  obj2.batchUpdates(() => state.setState((byAppEntry) => {
+  const obj3 = obj2(1265);
+  obj3.batchUpdates(() => state.setState((byAppEntry) => {
     let APP_ENTRY_KEYS;
     if (null != DEFAULT_APP_ENTRY_KEY) {
       const items = [tmp];
@@ -283,8 +282,8 @@ KeyboardEvents.addListener(str, (height) => {
     }
     return tmp4;
   }));
-  const obj3 = require("KeyboardManagerUtils");
-  obj3.onKeyboardChanged(true);
+  const obj4 = obj2(2023);
+  obj4.onKeyboardChanged(true);
   const item = set1.forEach((fn) => fn(false));
 });
 const KeyboardEvents2 = KeyboardChatScrollView.KeyboardEvents;

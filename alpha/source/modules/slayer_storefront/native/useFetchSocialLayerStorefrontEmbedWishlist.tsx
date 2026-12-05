@@ -1,16 +1,16 @@
-// Module ID: 11718
-// Function ID: 11719
+// Module ID: 11770
+// Function ID: 11771
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7817, 8749, 502, 1389, 504, 8758, 8756, 8755, 2]
+// Dependencies: [19, 7786, 8720, 502, 1389, 504, 8729, 8727, 8726, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 11718 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8755 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8756 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+// Module 11770 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8726 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8727 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
-import WishlistStore from "WishlistStore" /* 8749 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
+import WishlistStore from "WishlistStore" /* 8720 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "nl-SR", updatedAt: "nl", storedUpdatedAt: false, fetching: null, error: null };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "onFinishTransitioning", updatedAt: "M10 10h2v1H8v-2h1v-1h1v2ZM13 10h-1v-1h1v1Z", storedUpdatedAt: null, fetching: "secondary", error: null };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

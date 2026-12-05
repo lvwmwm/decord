@@ -1,24 +1,24 @@
-// Module ID: 20172
-// Function ID: 20173
+// Module ID: 19940
+// Function ID: 19941
 // Name: VoicePanelDockPIPWatchPrompt
-// Dependencies: [19, 17, 5796, 1389, 1071, 21, 5218, 575, 11495, 7636, 7663, 11818, 1258, 20173, 504, 5831, 5279, 1658, 5762, 1711, 6680, 6842, 1113, 5736, 3526, 5750, 8069, 6910, 2]
+// Dependencies: [19, 17, 5767, 1389, 1071, 21, 5186, 575, 11547, 7609, 7636, 11870, 1258, 19941, 504, 5802, 5247, 1658, 5733, 1711, 6653, 6815, 1113, 5707, 3494, 5721, 8038, 6883, 2]
 // Exports: useVoicePanelDockWatchPromptActions
 
-// Module 20172 (VoicePanelDockPIPWatchPrompt)
+// Module 19940 (VoicePanelDockPIPWatchPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import native from "native" /* 5279 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import native from "native" /* 5247 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, streamForUser;
@@ -60,20 +60,20 @@ function WatchPrompt(ownerId) {
   let tmp = closure_10();
   const tmp2 = cleanUp;
   let tmp3 = dependencyMap;
-  const context = sharedValue.useContext(cleanUp(11495));
+  const context = sharedValue.useContext(cleanUp(11547));
   const tmp5 = ownerId;
   ({ channelId, guildId } = context);
   let obj = ownerId(504);
   let items = [UserStore];
   let items1 = [ownerId];
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(ownerId), items1);
-  let obj2 = cleanUp(5831);
+  let obj2 = cleanUp(5802);
   const name = obj2.useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11495));
+  const context1 = sharedValue.useContext(cleanUp(11547));
   const channelId2 = context1.channelId;
   const guildId2 = context1.guildId;
-  const tmp9 = cleanUp(7636);
-  const analyticsLocations = tmp9(cleanUp(7663).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
+  const tmp9 = cleanUp(7609);
+  const analyticsLocations = tmp9(cleanUp(7636).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
   const items2 = [ownerId, guildId2, isConnecting, analyticsLocations];
   const items3 = [guildId2, channelId2, isConnecting, streamKey, analyticsLocations];
   const callback = sharedValue.useCallback(() => {
@@ -101,7 +101,7 @@ function WatchPrompt(ownerId) {
     const obj4 = ownerId(isConnecting[13]);
     const result = obj4.dismissVoicePanelDockWatchPrompt();
   }, items3);
-  const tmp12 = transitionState !== ownerId(5279).TransitionStates.YEETED;
+  const tmp12 = transitionState !== ownerId(5247).TransitionStates.YEETED;
   dependencyMap = tmp12;
   let obj3 = ownerId(1658);
   sharedValue = obj3.useSharedValue(1);
@@ -165,10 +165,10 @@ function WatchPrompt(ownerId) {
   }
   items8 = [, , ];
   const obj6 = { style: tmp.border, pointerEvents: "none" };
-  items8[0] = closure_7(tmp2(6680), obj6);
+  items8[0] = closure_7(tmp2(6653), obj6);
   const items9 = [tmp.content, ];
   let hidden = null;
-  const tmp2Result = tmp2(6680);
+  const tmp2Result = tmp2(6653);
   if (tmp18) {
     hidden = tmp.hidden;
   }
@@ -176,33 +176,33 @@ function WatchPrompt(ownerId) {
   items9[1] = hidden;
   const obj8 = { type: obj9, variant: "critical" };
   obj9 = { text: intl.string(tmp5(1113).t.dI3q4h) };
-  const Badge = tmp5(6842).Badge;
+  const Badge = tmp5(6815).Badge;
   intl = tmp5(1113).intl;
   items10 = [closure_7(Badge, obj8), , ];
   let tmp20Result = null != stateFromStores;
   if (tmp20Result) {
-    const obj10 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: intl2.formatToPlainString(tmp2(3526)["g9x8/M"], obj11) };
-    const Text = tmp5(5736).Text;
+    const obj10 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: intl2.formatToPlainString(tmp2(3494)["g9x8/M"], obj11) };
+    const Text = tmp5(5707).Text;
     intl2 = tmp5(1113).intl;
     obj11 = { username: name };
     tmp20Result = tmp20(Text, obj10);
   }
   items10[1] = tmp20Result;
   const obj12 = { size: "sm", variant: "primary-overlay", text: intl3.string(tmp5(1113).t.I6JG46), onPress: callback, loading: isConnecting };
-  const Button = tmp5(5750).Button;
+  const Button = tmp5(5721).Button;
   intl3 = tmp5(1113).intl;
   items10[2] = closure_7(Button, obj12);
   items8[1] = closure_8(tmp2Result, obj7);
   const items11 = [tmp.dismissButton, ];
   let hidden1 = null;
-  const tmp2Result2 = tmp2(6680);
+  const tmp2Result2 = tmp2(6653);
   if (tmp18) {
     hidden1 = tmp.hidden;
   }
   items11[1] = hidden1;
   const obj13 = { style: items11, children: closure_7(IconButton, obj14) };
-  obj14 = { size: "sm", variant: "tertiary", icon: closure_7(tmp5(6910).XSmallIcon, { size: "sm" }), onPress: callback1, accessibilityLabel: intl4.string(tmp5(1113).t.WAI6xu) };
-  IconButton = tmp5(8069).IconButton;
+  obj14 = { size: "sm", variant: "tertiary", icon: closure_7(tmp5(6883).XSmallIcon, { size: "sm" }), onPress: callback1, accessibilityLabel: intl4.string(tmp5(1113).t.WAI6xu) };
+  IconButton = tmp5(8038).IconButton;
   intl4 = tmp5(1113).intl;
   items8[2] = closure_7(tmp2Result2, obj13);
   return closure_8(View, obj5);

@@ -1,9 +1,9 @@
-// Module ID: 6092
-// Function ID: 6093
+// Module ID: 6065
+// Function ID: 6066
 // Name: TopEmojiStore
 // Dependencies: [504, 572, 2]
 
-// Module 6092 (TopEmojiStore)
+// Module 6065 (TopEmojiStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

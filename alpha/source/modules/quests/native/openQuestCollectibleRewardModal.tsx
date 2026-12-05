@@ -1,22 +1,22 @@
-// Module ID: 14400
-// Function ID: 14401
+// Module ID: 14464
+// Function ID: 14465
 // Name: openQuestCollectibleRewardModal
-// Dependencies: [1389, 6078, 21, 5218, 575, 504, 9809, 9687, 5736, 1113, 9662, 10269, 2]
+// Dependencies: [1389, 6051, 21, 5186, 575, 504, 9780, 9658, 5707, 1113, 9633, 10319, 2]
 // Exports: openQuestCollectibleRewardModal
 
-// Module 14400 (openQuestCollectibleRewardModal)
+// Module 14464 (openQuestCollectibleRewardModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import QuestConstants from "QuestConstants" /* 6078 */;
-import getQuestLogger from "getQuestLogger" /* 9662 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9687 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9809 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10269 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import QuestConstants from "QuestConstants" /* 6051 */;
+import getQuestLogger from "getQuestLogger" /* 9633 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9658 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9780 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10319 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -38,9 +38,9 @@ function QuestCollectibleRewardModalMessages(quest) {
   const obj3 = hooks_QuestHooks;
   const claimedCollectibleRewardMessage = obj3.useClaimedCollectibleRewardMessage(quest.config);
   const obj5 = { variant: "heading-xl/semibold", style: tmp.title, children: intl.format(intl2.t.YNaxMp, { itemName: defaultRewardNameWithArticle }) };
-  const Text = Text_Text.Text;
+  const Heading = Text_Text.Heading;
   intl = intl2.intl;
-  items1 = [hasOwnProperty(Text, obj5), ];
+  items1 = [hasOwnProperty(Heading, obj5), ];
   const obj6 = { variant: "body-md/medium", style: tmp.title, children: claimedCollectibleRewardMessage };
   items1[1] = hasOwnProperty(Text_Text.Text, obj6);
   return metroImportDefault(metroRequire, obj4);

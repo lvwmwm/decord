@@ -1,14 +1,14 @@
-// Module ID: 18889
-// Function ID: 18890
+// Module ID: 18657
+// Function ID: 18658
 // Name: useForLaterCoachmark
-// Dependencies: [32, 19, 5064, 21, 5051, 9672, 1113, 11451, 11371, 2]
+// Dependencies: [32, 19, 5032, 21, 5019, 9643, 1113, 11501, 11421, 2]
 // Exports: default
 
-// Module 18889 (useForLaterCoachmark)
+// Module 18657 (useForLaterCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ const result = size.fileFinishedImporting("modules/saved_messages/native/useForL
 export default function useForLaterCoachmark(targetRef) {
   let closure_1;
   let first;
-  let obj = first(9672);
+  let obj = first(9643);
   const items = [closure_6];
   const tmp = _slicedToArray(obj.useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   first = tmp[0];
@@ -48,7 +48,7 @@ export default function useForLaterCoachmark(targetRef) {
     intl2 = intl3.intl;
     return obj;
   }, items1);
-  const obj2 = first(11371);
+  const obj2 = first(11421);
   const coachmark = obj2.useCoachmark(targetRef, memo);
   return tmp[1];
 };

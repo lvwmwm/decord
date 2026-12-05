@@ -1,22 +1,22 @@
-// Module ID: 9871
-// Function ID: 9872
+// Module ID: 9842
+// Function ID: 9843
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 9872, 5419, 1071, 21, 1113, 7808, 5043, 9873, 6148, 8639, 5884, 2192, 9874, 2]
+// Dependencies: [5, 19, 9843, 5387, 1071, 21, 1113, 7777, 5011, 9844, 6121, 8610, 5855, 2194, 9845, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 9871 (activityLaunchErrorUtils)
+// Module 9842 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5419 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6148 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7808 */;
-import InteractionUtils from "InteractionUtils" /* 8639 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9873 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5387 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6121 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7777 */;
+import InteractionUtils from "InteractionUtils" /* 8610 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9844 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9872 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9843 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -43,7 +43,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

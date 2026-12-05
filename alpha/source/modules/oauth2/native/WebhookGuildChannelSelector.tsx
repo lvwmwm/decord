@@ -1,23 +1,23 @@
-// Module ID: 14947
-// Function ID: 14948
+// Module ID: 15016
+// Function ID: 15017
 // Name: WebhookGuildChannelSelector
-// Dependencies: [5, 32, 19, 17, 5071, 5160, 1389, 21, 5218, 575, 5645, 9129, 2124, 1113, 5832, 7873, 5736, 1188, 8213, 2]
+// Dependencies: [5, 32, 19, 17, 5039, 5128, 1389, 21, 5186, 575, 5616, 9101, 2124, 1113, 5803, 7842, 5707, 1188, 8182, 2]
 // Exports: default
 
-// Module 14947 (WebhookGuildChannelSelector)
+// Module 15016 (WebhookGuildChannelSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, v3;
@@ -85,7 +85,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
         hasIcons: false
       };
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(9129, dependencyMap.paths);
+      const tmp8 = asyncRequire(9101, dependencyMap.paths);
       intl = intl4.intl;
       channels = tmp.channels;
       openLazy(tmp8, WebhookGuildChannelSelector_str, obj);
@@ -111,7 +111,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -150,7 +150,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
                   closure_1_5.current = true;
                 }
                 v3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp19) {
               v3 = 3;

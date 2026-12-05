@@ -1,13 +1,13 @@
-// Module ID: 10267
-// Function ID: 10268
+// Module ID: 10317
+// Function ID: 10318
 // Name: getStorefrontSkuFetchOptions
-// Dependencies: [9533, 1071, 1361, 2]
+// Dependencies: [9504, 1071, 1361, 2]
 // Exports: default
 
-// Module 10267 (getStorefrontSkuFetchOptions)
+// Module 10317 (getStorefrontSkuFetchOptions)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import GenericIAPStore from "GenericIAPStore" /* 9533 */;
+import GenericIAPStore from "GenericIAPStore" /* 9504 */;
 import size from "module_2" /* 2 */;
 
 const PaymentGateways = Constants.PaymentGateways;

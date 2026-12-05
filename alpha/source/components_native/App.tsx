@@ -1,65 +1,65 @@
-// Module ID: 16107
-// Function ID: 16108
+// Module ID: 16178
+// Function ID: 16179
 // Name: App
-// Dependencies: [19, 16108, 502, 9257, 15415, 15428, 16109, 15447, 9587, 15770, 16110, 16111, 12236, 9760, 2183, 5219, 16112, 7293, 16113, 16115, 21, 16116, 5718, 16122, 16126, 16127, 10894, 16136, 15073, 16138, 16141, 10332, 16248, 16256, 16259, 8870, 16262, 16264, 16268, 16270, 16271, 16272, 16274, 15326, 16275, 1381, 6575, 14366, 504, 5884, 16277, 13207, 9, 11726, 16279, 17954, 2]
+// Dependencies: [19, 16179, 502, 9229, 15484, 15497, 16180, 15516, 9558, 15841, 16181, 16182, 12288, 9731, 2184, 5187, 16183, 7266, 16184, 16186, 21, 16187, 5689, 16193, 16197, 16198, 10944, 16207, 15142, 16209, 16212, 10382, 16319, 16327, 16330, 8841, 16333, 16335, 16339, 16341, 16342, 16343, 16345, 15395, 16346, 1381, 6548, 14430, 504, 5855, 16348, 13266, 9, 11779, 16350, 18037, 2]
 // Exports: default
 
-// Module 16107 (App)
+// Module 16178 (App)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5718 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
-import MediaPlayerMuteManagerDefault from "MediaPlayerMuteManager" /* 8870 */;
-import GPlayManagerDefault from "GPlayManager" /* 10332 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10894 */;
-import StartupProfilerDefault from "StartupProfiler" /* 11726 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15073 */;
-import VoiceEngineStreamingManagerDefault from "VoiceEngineStreamingManager" /* 15326 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16116 */;
-import SystemTelecomManagerDefault from "SystemTelecomManager" /* 16122 */;
-import AccessibilityCallManagerDefault from "AccessibilityCallManager" /* 16126 */;
-import NotificationTokenManagerDefault from "NotificationTokenManager" /* 16127 */;
-import VoiceNotificationManagerDefault from "VoiceNotificationManager" /* 16136 */;
-import UserSettingsProtoManagerDefault from "UserSettingsProtoManager" /* 16138 */;
-import NativeRPCServerManagerDefault from "NativeRPCServerManager" /* 16141 */;
-import MobileVoiceOverlayLifecycleManagerDefault from "MobileVoiceOverlayLifecycleManager" /* 16248 */;
-import EmbeddedActivitiesNativeManagerDefault from "EmbeddedActivitiesNativeManager" /* 16256 */;
-import FramesNativeManagerDefault from "FramesNativeManager" /* 16259 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16262 */;
-import SoundboardManagerDefault from "SoundboardManager" /* 16264 */;
-import VoiceMessagesPlaybackManagerDefault from "VoiceMessagesPlaybackManager" /* 16268 */;
-import ICYMIManagerDefault from "ICYMIManager" /* 16270 */;
-import GameRelationshipManagerDefault from "GameRelationshipManager" /* 16271 */;
-import CollectiblesMarketingManagerDefault from "CollectiblesMarketingManager" /* 16272 */;
-import SessionAdManagerDefault from "SessionAdManager" /* 16274 */;
-import TouchEventAnalyticsManagerDefault from "TouchEventAnalyticsManager" /* 16275 */;
-import LocalMessageCacheManagerDefault from "LocalMessageCacheManager" /* 16277 */;
-import AppContainerDefault from "AppContainer" /* 16279 */;
+import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5689 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
+import MediaPlayerMuteManagerDefault from "MediaPlayerMuteManager" /* 8841 */;
+import GPlayManagerDefault from "GPlayManager" /* 10382 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10944 */;
+import StartupProfilerDefault from "StartupProfiler" /* 11779 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15142 */;
+import VoiceEngineStreamingManagerDefault from "VoiceEngineStreamingManager" /* 15395 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16187 */;
+import SystemTelecomManagerDefault from "SystemTelecomManager" /* 16193 */;
+import AccessibilityCallManagerDefault from "AccessibilityCallManager" /* 16197 */;
+import NotificationTokenManagerDefault from "NotificationTokenManager" /* 16198 */;
+import VoiceNotificationManagerDefault from "VoiceNotificationManager" /* 16207 */;
+import UserSettingsProtoManagerDefault from "UserSettingsProtoManager" /* 16209 */;
+import NativeRPCServerManagerDefault from "NativeRPCServerManager" /* 16212 */;
+import MobileVoiceOverlayLifecycleManagerDefault from "MobileVoiceOverlayLifecycleManager" /* 16319 */;
+import EmbeddedActivitiesNativeManagerDefault from "EmbeddedActivitiesNativeManager" /* 16327 */;
+import FramesNativeManagerDefault from "FramesNativeManager" /* 16330 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16333 */;
+import SoundboardManagerDefault from "SoundboardManager" /* 16335 */;
+import VoiceMessagesPlaybackManagerDefault from "VoiceMessagesPlaybackManager" /* 16339 */;
+import ICYMIManagerDefault from "ICYMIManager" /* 16341 */;
+import GameRelationshipManagerDefault from "GameRelationshipManager" /* 16342 */;
+import CollectiblesMarketingManagerDefault from "CollectiblesMarketingManager" /* 16343 */;
+import SessionAdManagerDefault from "SessionAdManager" /* 16345 */;
+import TouchEventAnalyticsManagerDefault from "TouchEventAnalyticsManager" /* 16346 */;
+import LocalMessageCacheManagerDefault from "LocalMessageCacheManager" /* 16348 */;
+import AppContainerDefault from "AppContainer" /* 16350 */;
 import react from "react" /* 19 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16108 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16179 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AudioManagerStore from "AudioManagerStore" /* 9257 */;
-import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15415 */;
-import RequestReviewStore from "RequestReviewStore" /* 15428 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16109 */;
-import LocalPushNotificationStore from "LocalPushNotificationStore" /* 15447 */;
-import PromotionsStore from "PromotionsStore" /* 9587 */;
-import BitRateStore from "BitRateStore" /* 15770 */;
-import ShareStore from "ShareStore" /* 16110 */;
-import PermissionVADStore from "PermissionVADStore" /* 16111 */;
-import InteractionModalStore from "InteractionModalStore" /* 12236 */;
-import MobileAppDatabaseManager from "MobileAppDatabaseManager" /* 9760 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import AnalyticsLogStore from "AnalyticsLogStore" /* 16112 */;
-import PhoneStore from "PhoneStore" /* 7293 */;
-import ICYMISessionStore from "ICYMISessionStore" /* 16113 */;
-import MemoryExperiment from "MemoryExperiment" /* 16115 */;
+import AudioManagerStore from "AudioManagerStore" /* 9229 */;
+import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15484 */;
+import RequestReviewStore from "RequestReviewStore" /* 15497 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16180 */;
+import LocalPushNotificationStore from "LocalPushNotificationStore" /* 15516 */;
+import PromotionsStore from "PromotionsStore" /* 9558 */;
+import BitRateStore from "BitRateStore" /* 15841 */;
+import ShareStore from "ShareStore" /* 16181 */;
+import PermissionVADStore from "PermissionVADStore" /* 16182 */;
+import InteractionModalStore from "InteractionModalStore" /* 12288 */;
+import MobileAppDatabaseManager from "MobileAppDatabaseManager" /* 9731 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AnalyticsLogStore from "AnalyticsLogStore" /* 16183 */;
+import PhoneStore from "PhoneStore" /* 7266 */;
+import ICYMISessionStore from "ICYMISessionStore" /* 16184 */;
+import MemoryExperiment from "MemoryExperiment" /* 16186 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const IosImageTypesManagerDefault = tmp(6575);
+const IosImageTypesManagerDefault = tmp(6548);
 const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("components_native/App.tsx");
 
@@ -180,7 +180,7 @@ export default function App() {
         const obj3 = PlatformUtils;
         const tmp9 = require;
         if (obj3.isAndroid()) {
-          const tmp9Result = tmp9(13207);
+          const tmp9Result = tmp9(13266);
           const androidNotificationPermission = tmp9Result.requestAndroidNotificationPermission();
         }
         return () => {
@@ -201,5 +201,5 @@ export default function App() {
   StartupProfilerDefault;
   let obj3 = { appEntryKey: "main", children: null };
   AppContainerDefault;
-  return <tmp7 profile={stateFromStores(11726).Profiles.App}>{null}</tmp7>;
+  return <tmp7 profile={stateFromStores(11779).Profiles.App}>{null}</tmp7>;
 };

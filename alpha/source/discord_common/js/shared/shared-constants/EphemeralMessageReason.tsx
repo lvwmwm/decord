@@ -1,9 +1,9 @@
-// Module ID: 8611
-// Function ID: 8612
+// Module ID: 8582
+// Function ID: 8583
 // Name: EphemeralMessageReason
 // Dependencies: [2]
 
-// Module 8611 (EphemeralMessageReason)
+// Module 8582 (EphemeralMessageReason)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EphemeralMessageReason.tsx");

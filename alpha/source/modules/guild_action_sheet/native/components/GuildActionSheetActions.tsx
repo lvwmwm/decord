@@ -1,61 +1,61 @@
-// Module ID: 15153
-// Function ID: 15154
+// Module ID: 15222
+// Function ID: 15223
 // Name: GuildActionSheetActions
-// Dependencies: [19, 17, 15154, 9753, 1233, 5085, 9043, 5124, 5411, 6072, 1389, 1071, 11401, 7435, 8403, 6073, 21, 5218, 575, 504, 7679, 1113, 10735, 11746, 5250, 5051, 9749, 5645, 5783, 11745, 2124, 13062, 5831, 7636, 7663, 10283, 1188, 9251, 15155, 1197, 5048, 9205, 15159, 8673, 9333, 5736, 5043, 7334, 7590, 15208, 15209, 9233, 7660, 9159, 9104, 11767, 11963, 15210, 11409, 2708, 11969, 15212, 15218, 5658, 38, 15152, 10764, 10763, 9049, 11752, 15219, 8283, 8500, 12296, 7669, 5924, 1416, 2]
+// Dependencies: [19, 17, 15223, 9724, 1233, 5053, 9015, 5092, 5379, 6045, 1389, 1071, 11451, 7408, 8374, 6046, 21, 5186, 575, 504, 7652, 1113, 10785, 11799, 5218, 5019, 9720, 5616, 5754, 11798, 2124, 13121, 5802, 7609, 7636, 10333, 1188, 9223, 15224, 1197, 5016, 9177, 15228, 8644, 9305, 5707, 5011, 7307, 7563, 15277, 15278, 9205, 7633, 9131, 9076, 11820, 12015, 15279, 11459, 2678, 12021, 15281, 15287, 5629, 38, 15221, 10814, 10813, 9021, 11805, 15288, 8252, 8471, 12348, 7642, 5897, 1416, 2]
 // Exports: GuildActionSheetDirectoryActions, GuildActionSheetGameOrganizationActions, GuildActionSheetPrimaryActions, GuildActionSheetSecondaryActions, GuildDeveloperOptionAction, GuildUnreadAction, handleLeaveServer
 
-// Module 15153 (GuildActionSheetActions)
+// Module 15222 (GuildActionSheetActions)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useAlertStore from "useAlertStore" /* 5658 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7435 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7590 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7660 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import ReportModals from "ReportModals" /* 8283 */;
-import GuildTagConstants from "GuildTagConstants" /* 8403 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8500 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9104 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9159 */;
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9233 */;
-import ChannelListState from "ChannelListState" /* 9749 */;
-import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10283 */;
-import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 10735 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11409 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11746 */;
-import OptInOnboardingUtils from "OptInOnboardingUtils" /* 11752 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11767 */;
-import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 11963 */;
-import useIsServerThemeAvailableForGuildDefault from "useIsServerThemeAvailableForGuild" /* 15155 */;
-import markGuildsAsReadDefault from "markGuildsAsRead" /* 15208 */;
-import GuildAntiRaidModalActionCreators from "GuildAntiRaidModalActionCreators" /* 15219 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import useAlertStore from "useAlertStore" /* 5629 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7408 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7563 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7633 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import ReportModals from "ReportModals" /* 8252 */;
+import GuildTagConstants from "GuildTagConstants" /* 8374 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8471 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9076 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9131 */;
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9205 */;
+import ChannelListState from "ChannelListState" /* 9720 */;
+import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10333 */;
+import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 10785 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11451 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11459 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11799 */;
+import OptInOnboardingUtils from "OptInOnboardingUtils" /* 11805 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11820 */;
+import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 12015 */;
+import useIsServerThemeAvailableForGuildDefault from "useIsServerThemeAvailableForGuild" /* 15224 */;
+import markGuildsAsReadDefault from "markGuildsAsRead" /* 15277 */;
+import GuildAntiRaidModalActionCreators from "GuildAntiRaidModalActionCreators" /* 15288 */;
 import react from "react" /* 19 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15154 */;
-import NewChannelsStore from "NewChannelsStore" /* 9753 */;
+import GameOrganizationStore from "GameOrganizationStore" /* 15223 */;
+import NewChannelsStore from "NewChannelsStore" /* 9724 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildRecord from "GuildRecord" /* 5085 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9043 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9015 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,8 +74,8 @@ let obj2;
 let obj3;
 let tmp;
 let tmp2;
-const UserSettings = tmp(5043);
-const DiscordTagDefault = tmp2(9251);
+const UserSettings = tmp(5011);
+const DiscordTagDefault = tmp2(9223);
 function HideMutedChannelsOption(guild) {
   let intl;
   guild = guild.guild;
@@ -90,7 +90,7 @@ function HideMutedChannelsOption(guild) {
       return obj.toggleCollapseGuild(guild.id);
     }
   };
-  const ActionSheetSwitchRow = guild(7679).ActionSheetSwitchRow;
+  const ActionSheetSwitchRow = guild(7652).ActionSheetSwitchRow;
   intl = guild(1113).intl;
   return closure_23(ActionSheetSwitchRow, obj2);
 }
@@ -98,8 +98,8 @@ function BrowseChannelsOption(guild) {
   let stringResult;
   guild = guild.guild;
   const tmp2 = useGuildOnboardingAvailableDefault(guild);
-  let obj = guild(5250);
-  const result = obj.useIsDismissibleContentDismissed_UNSAFE(guild(5051).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
+  let obj = guild(5218);
+  const result = obj.useIsDismissibleContentDismissed_UNSAFE(guild(5019).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
   let obj2 = guild(504);
   const items = [ReadStateStore];
   const stateFromStores = obj2.useStateFromStores(items, () => ReadStateStore.hasUnread(guild.id, ReadStateTypes.GUILD_ONBOARDING_QUESTION));
@@ -113,7 +113,7 @@ function BrowseChannelsOption(guild) {
     obj.hideActionSheet();
     const obj2 = ModalActionCreatorsDefault;
     const obj3 = { guildId: guild.id };
-    obj2.pushLazy(asyncRequire(11745, dependencyMap.paths), obj3, closure_20);
+    obj2.pushLazy(asyncRequire(11798, dependencyMap.paths), obj3, closure_20);
   }, items2);
   let tmp9Result = null;
   if (features.has(constants2.COMMUNITY)) {
@@ -133,7 +133,7 @@ function BrowseChannelsOption(guild) {
       }
       tmp9Result = tmp9(tmp10, obj4);
     }
-    tmp9Result2 = tmp9(tmp3(13062).NewBadge, {});
+    tmp9Result2 = tmp9(tmp3(13121).NewBadge, {});
   }
   return tmp9Result;
 }
@@ -193,7 +193,7 @@ function GuildThemePreferenceOption(guild) {
   let tmp6 = null;
   if (tmp2) {
     const obj2 = { label: intl.string(guild(1113).t.CFzDOG), value: stateFromStores === guild(1197).GuildThemeSourcePreference.GUILD, onValueChange: tmp5 };
-    const ActionSheetSwitchRow = tmp3(7679).ActionSheetSwitchRow;
+    const ActionSheetSwitchRow = tmp3(7652).ActionSheetSwitchRow;
     intl = tmp3(1113).intl;
     tmp6 = closure_23(ActionSheetSwitchRow, obj2);
   }
@@ -207,24 +207,24 @@ function ServerTagOption(guild) {
   const tmp2 = guild;
   let tmp3 = dependencyMap;
   const tmp = closure_25();
-  let obj = guild(9205);
+  let obj = guild(9177);
   [][0] = guild.id;
   const result = obj.canViewMobileServerTag(guild.id);
   if (result) {
     const profile = guild.profile;
     let badge;
-    const getGuildTagBadgeUrl = tmp2(8673).getGuildTagBadgeUrl;
+    const getGuildTagBadgeUrl = tmp2(8644).getGuildTagBadgeUrl;
     const id = guild.id;
-    tmp2(8673);
+    tmp2(8644);
     if (profile != null) {
       badge = profile.badge;
     }
     const guildTagBadgeUrl = getGuildTagBadgeUrl(id, badge, GuildTagBadgeSize.SIZE_16);
     let obj2 = { style: tmp.serverTagLabel, children: items };
-    const ActionSheetRow = tmp2(7679).ActionSheetRow;
+    const ActionSheetRow = tmp2(7652).ActionSheetRow;
     const profile2 = guild.profile;
     let tag;
-    const BaseGuildTagChiplet = tmp2(9333).BaseGuildTagChiplet;
+    const BaseGuildTagChiplet = tmp2(9305).BaseGuildTagChiplet;
     const tmp10 = GuildTagBadgeSize;
     const tmp13 = closure_24;
     if (profile2 != null) {
@@ -235,7 +235,7 @@ function ServerTagOption(guild) {
     obj5 = { guildTag: tag, guildBadge: guildTagBadgeUrl, badgeSize: tmp10.SIZE_16 };
     items = [closure_23(View, obj4), ];
     const obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp2(1113).t["2QmKZ2"]) };
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     intl = tmp2(1113).intl;
     items[1] = closure_23(Text, obj6);
     return closure_23(ActionSheetRow, obj3);
@@ -248,7 +248,7 @@ class RestrictedGuildPrivacyOption {
     let intl;
     let stringResult;
     guild = guild.guild;
-    let RestrictedGuildIds = guild(5043).RestrictedGuildIds;
+    let RestrictedGuildIds = guild(5011).RestrictedGuildIds;
     const setting = RestrictedGuildIds.useSetting();
     const hasItem = setting.includes(guild.id);
     let obj = {
@@ -268,7 +268,7 @@ class RestrictedGuildPrivacyOption {
         RestrictedGuildIds.updateSetting(Array.from(sanitizedRestrictedGuilds));
       }
     };
-    const ActionSheetSwitchRow = guild(7679).ActionSheetSwitchRow;
+    const ActionSheetSwitchRow = guild(7652).ActionSheetSwitchRow;
     intl = guild(1113).intl;
     const features = guild.features;
     const hasItem1 = features.has(constants2.HUB);
@@ -297,7 +297,7 @@ class NotificationAction {
         obj2.open(guild.id);
       }
     };
-    const ActionSheetRow = guild(7679).ActionSheetRow;
+    const ActionSheetRow = guild(7652).ActionSheetRow;
     intl = guild(1113).intl;
     return closure_23(ActionSheetRow, obj);
   }
@@ -327,7 +327,7 @@ export function GuildUnreadAction(guild) {
   let items = [GuildReadStateStore];
   const items1 = [guild];
   const stateFromStores = obj.useStateFromStores(items, () => GuildReadStateStore.getGuildHasUnreadIgnoreMuted(guild.id), items1);
-  const Group = guild(7679).ActionSheetRow.Group;
+  const Group = guild(7652).ActionSheetRow.Group;
   const obj2 = {
     label: intl.string(guild(1113).t.e6RscS),
     onPress() {
@@ -338,7 +338,7 @@ export function GuildUnreadAction(guild) {
     },
     disabled: !stateFromStores
   };
-  const ActionSheetRow = guild(7679).ActionSheetRow;
+  const ActionSheetRow = guild(7652).ActionSheetRow;
   intl = guild(1113).intl;
   const children = [closure_23(ActionSheetRow, obj2), ];
   const features = guild.features;
@@ -358,7 +358,7 @@ export function GuildActionSheetPrimaryActions(guild) {
   let intl3;
   let intl4;
   guild = guild.guild;
-  let obj = guild(15209);
+  let obj = guild(15278);
   const canManageChannels = obj.useGuildActionSheetPermissions(guild).canManageChannels;
   const tmp3 = useCanCreateAnEventDefault(guild.id);
   let obj2 = guild(504);
@@ -379,7 +379,7 @@ export function GuildActionSheetPrimaryActions(guild) {
           obj2.open(null, guild.id, null, null);
         }
     };
-    const ActionSheetRow = tmp(7679).ActionSheetRow;
+    const ActionSheetRow = tmp(7652).ActionSheetRow;
     intl = tmp(1113).intl;
     push(closure_23(ActionSheetRow, obj3));
     const push2 = items1.push;
@@ -392,7 +392,7 @@ export function GuildActionSheetPrimaryActions(guild) {
           obj2.open(constants.GUILD_CATEGORY, guild.id, null, null);
         }
     };
-    const ActionSheetRow2 = tmp(7679).ActionSheetRow;
+    const ActionSheetRow2 = tmp(7652).ActionSheetRow;
     intl2 = tmp(1113).intl;
     push2(closure_23(ActionSheetRow2, obj4));
   }
@@ -407,7 +407,7 @@ export function GuildActionSheetPrimaryActions(guild) {
           const result = obj2.openCreateOrEditGuildEventModal(guild, {});
         }
     };
-    const ActionSheetRow3 = tmp(7679).ActionSheetRow;
+    const ActionSheetRow3 = tmp(7652).ActionSheetRow;
     intl3 = tmp(1113).intl;
     push3(closure_23(ActionSheetRow3, obj5));
   }
@@ -428,7 +428,7 @@ export function GuildActionSheetPrimaryActions(guild) {
           const result = obj2.openGuildRoleConnectionsModal(obj3);
         }
     };
-    const ActionSheetRow4 = tmp(7679).ActionSheetRow;
+    const ActionSheetRow4 = tmp(7652).ActionSheetRow;
     intl4 = tmp(1113).intl;
     push4(closure_23(ActionSheetRow4, obj6));
   }
@@ -441,7 +441,7 @@ export function GuildActionSheetPrimaryActions(guild) {
           return closure_1_23(React.Fragment, obj, index);
         })
     };
-    const Group = tmp(7679).ActionSheetRow.Group;
+    const Group = tmp(7652).ActionSheetRow.Group;
     tmp12 = closure_23(Group, obj7);
   }
   return tmp12;
@@ -452,8 +452,8 @@ export function GuildActionSheetGameOrganizationActions(guild) {
   guild = guild.guild;
   const tmp3 = useCanInviteToLinkedGameOrganizationDefault(guild, "guild_action_sheet");
   let id = null;
-  const useLinkedGameOrganization = guild(15210).useLinkedGameOrganization;
-  guild(15210);
+  const useLinkedGameOrganization = guild(15279).useLinkedGameOrganization;
+  guild(15279);
   if (tmp3) {
     id = guild.id;
   }
@@ -464,12 +464,12 @@ export function GuildActionSheetGameOrganizationActions(guild) {
   const stateFromStores = tmp4Result.useStateFromStores(items, () => GameOrganizationStore.getDisplayNounByGuildId(guild.id), items1);
   if (tmp3) {
     const tmp8 = null != data && isGameOrganizationFullDefault(data);
-    const Group = tmp4(7679).ActionSheetRow.Group;
-    const ActionSheetRow = tmp4(7679).ActionSheetRow;
+    const Group = tmp4(7652).ActionSheetRow.Group;
+    const ActionSheetRow = tmp4(7652).ActionSheetRow;
     const intl = tmp4(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     let str = stateFromStores;
-    const EnTIIr = tmp(2708).EnTIIr;
+    const EnTIIr = tmp(2678).EnTIIr;
     if (stateFromStores == null) {
       str = "other";
     }
@@ -482,13 +482,13 @@ export function GuildActionSheetGameOrganizationActions(guild) {
           obj.hideActionSheet();
           const obj2 = ActionSheetActionCreatorsDefault;
           const obj3 = { guildId: guild.id, source: constants.GUILD_ACTION_SHEET };
-          obj2.openLazy(asyncRequire(15212, dependencyMap.paths), "GameOrganizationInviteActionSheet", obj3);
+          obj2.openLazy(asyncRequire(15281, dependencyMap.paths), "GameOrganizationInviteActionSheet", obj3);
         }
     };
     obj2 = { displayNoun: str };
     gameOrganizationFullSubLabel = undefined;
     if (tmp8) {
-      const tmp4Result2 = guild(11969);
+      const tmp4Result2 = guild(12021);
       gameOrganizationFullSubLabel = tmp4Result2.getGameOrganizationFullSubLabel(data, stateFromStores);
     }
     let obj3 = { hasIcons: false, children: closure_23(ActionSheetRow, obj) };
@@ -514,7 +514,7 @@ export function GuildActionSheetDirectoryActions(guild) {
   items.push(closure_23(NotificationAction, { guild }));
   items.push(closure_23(ChangeIdentityOption, { guild, user: currentUser }));
   items.push(closure_23(RestrictedGuildPrivacyOption, { guild }));
-  let obj = guild(15152);
+  let obj = guild(15221);
   const messageRequestPrivacyOption = obj.useMessageRequestPrivacyOption({ guild });
   if (null != messageRequestPrivacyOption) {
     items.push(messageRequestPrivacyOption);
@@ -523,7 +523,7 @@ export function GuildActionSheetDirectoryActions(guild) {
     let stringResult;
     const push = items.push;
     const features = guild.features;
-    const ActionSheetRow = tmp9(7679).ActionSheetRow;
+    const ActionSheetRow = tmp9(7652).ActionSheetRow;
     const hasItem = features.has(constants2.HUB);
     const intl = tmp9(1113).intl;
     const string = intl.string;
@@ -556,7 +556,7 @@ export function GuildActionSheetDirectoryActions(guild) {
           return closure_1_23(React.Fragment, obj, index);
         })
     };
-    const Group = tmp9(7679).ActionSheetRow.Group;
+    const Group = tmp9(7652).ActionSheetRow.Group;
     tmp5Result = tmp5(Group, obj3);
   }
   return tmp5Result;
@@ -570,13 +570,13 @@ export function GuildActionSheetSecondaryActions(guild) {
   guild = guild.guild;
   const currentUser = UserStore.getCurrentUser();
   const tmp2 = closure_8(guild, currentUser);
-  let obj = guild(10764);
+  let obj = guild(10814);
   const canReportRaid = obj.useCanReportRaid(guild);
-  let obj2 = guild(10763);
+  let obj2 = guild(10813);
   const guildIncidentsState = obj2.useGuildIncidentsState(guild.id);
   const items = [];
   ({ shouldShowIncidentActions, isUnderLockdown } = guildIncidentsState);
-  let obj3 = guild(9049);
+  let obj3 = guild(9021);
   const optInEnabledForGuild = obj3.useOptInEnabledForGuild(guild.id);
   items.push(closure_23(ChangeIdentityOption, { guild, user: currentUser }));
   items.push(closure_23(GuildThemePreferenceOption, { guild }));
@@ -593,13 +593,13 @@ export function GuildActionSheetSecondaryActions(guild) {
           return obj.toggleShowAllChannels(guild.id);
         }
     };
-    const ActionSheetSwitchRow = tmp3(7679).ActionSheetSwitchRow;
+    const ActionSheetSwitchRow = tmp3(7652).ActionSheetSwitchRow;
     intl = tmp3(1113).intl;
     push(closure_23(ActionSheetSwitchRow, obj4));
   }
   items.push(closure_23(HideMutedChannelsOption, { guild }));
   items.push(closure_23(RestrictedGuildPrivacyOption, { guild }));
-  const tmp3Result = guild(15152);
+  const tmp3Result = guild(15221);
   const messageRequestPrivacyOption = tmp3Result.useMessageRequestPrivacyOption({ guild });
   if (null != messageRequestPrivacyOption) {
     items.push(messageRequestPrivacyOption);
@@ -615,7 +615,7 @@ export function GuildActionSheetSecondaryActions(guild) {
           obj2.openReportRaidModal(guild.id);
         }
     };
-    const ActionSheetRow = tmp3(7679).ActionSheetRow;
+    const ActionSheetRow = tmp3(7652).ActionSheetRow;
     intl2 = tmp3(1113).intl;
     push2(closure_23(ActionSheetRow, obj5));
   }
@@ -630,14 +630,14 @@ export function GuildActionSheetSecondaryActions(guild) {
           const result = obj2.showReportModalForGuild(guild);
         }
     };
-    const ActionSheetRow2 = tmp3(7679).ActionSheetRow;
+    const ActionSheetRow2 = tmp3(7652).ActionSheetRow;
     intl3 = tmp3(1113).intl;
     push3(closure_23(ActionSheetRow2, obj6));
   }
   if (shouldShowIncidentActions) {
     let stringResult;
     const push4 = items.push;
-    const ActionSheetRow3 = tmp3(7679).ActionSheetRow;
+    const ActionSheetRow3 = tmp3(7652).ActionSheetRow;
     const intl4 = tmp3(1113).intl;
     const string = intl4.string;
     const t = tmp3(1113).t;
@@ -655,7 +655,7 @@ export function GuildActionSheetSecondaryActions(guild) {
           const obj2 = { source: GuildAntiRaidTypes.GuildIncidentActionSources.GUILD_PROFILE };
           const obj3 = ActionSheetActionCreatorsDefault;
           const obj4 = { guild, analyticsData: obj2 };
-          obj3.openLazy(asyncRequire(12296, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+          obj3.openLazy(asyncRequire(12348, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         }
     };
     push4(closure_23(ActionSheetRow3, obj7));
@@ -664,7 +664,7 @@ export function GuildActionSheetSecondaryActions(guild) {
     let string2Result;
     const push5 = items.push;
     const features2 = guild.features;
-    const ActionSheetRow4 = tmp3(7679).ActionSheetRow;
+    const ActionSheetRow4 = tmp3(7652).ActionSheetRow;
     const hasItem = features2.has(tmp12.HUB);
     const intl5 = tmp3(1113).intl;
     const string2 = intl5.string;
@@ -698,7 +698,7 @@ export function GuildActionSheetSecondaryActions(guild) {
           return closure_1_23(React.Fragment, obj, index);
         })
     };
-    const Group = tmp3(7679).ActionSheetRow.Group;
+    const Group = tmp3(7652).ActionSheetRow.Group;
     tmp8Result = tmp8(Group, obj9);
   }
   return tmp8Result;
@@ -710,7 +710,7 @@ export function GuildDeveloperOptionAction(guild) {
   let intl4;
   guild = guild.guild;
   let tmp = guild;
-  const DeveloperMode = guild(5043).DeveloperMode;
+  const DeveloperMode = guild(5011).DeveloperMode;
   if (DeveloperMode.useSetting()) {
     const items = [];
     const push = items.push;
@@ -723,7 +723,7 @@ export function GuildDeveloperOptionAction(guild) {
           obj2.presentIdCopied();
         }
     };
-    const ActionSheetRow = tmp(7679).ActionSheetRow;
+    const ActionSheetRow = tmp(7652).ActionSheetRow;
     intl = tmp(1113).intl;
     push(closure_23(ActionSheetRow, obj));
     if (null != guild.icon) {
@@ -740,7 +740,7 @@ export function GuildDeveloperOptionAction(guild) {
               }
             }
       };
-      const ActionSheetRow2 = tmp(7679).ActionSheetRow;
+      const ActionSheetRow2 = tmp(7652).ActionSheetRow;
       intl2 = tmp(1113).intl;
       push2(closure_23(ActionSheetRow2, obj2));
     }
@@ -760,7 +760,7 @@ export function GuildDeveloperOptionAction(guild) {
               }
             }
       };
-      const ActionSheetRow3 = tmp(7679).ActionSheetRow;
+      const ActionSheetRow3 = tmp(7652).ActionSheetRow;
       intl3 = tmp(1113).intl;
       push3(closure_23(ActionSheetRow3, obj3));
     }
@@ -772,7 +772,7 @@ export function GuildDeveloperOptionAction(guild) {
           return closure_1_23(React.Fragment, obj, index);
         })
     };
-    const Group = tmp(7679).ActionSheetRow.Group;
+    const Group = tmp(7652).ActionSheetRow.Group;
     intl4 = tmp(1113).intl;
     return closure_23(Group, obj4);
   } else {

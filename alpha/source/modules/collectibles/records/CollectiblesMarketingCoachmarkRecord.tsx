@@ -1,10 +1,10 @@
-// Module ID: 8335
-// Function ID: 8336
+// Module ID: 8306
+// Function ID: 8307
 // Name: CollectiblesMarketingCoachmarkRecord
-// Dependencies: [8333, 2]
+// Dependencies: [8304, 2]
 
-// Module 8335 (CollectiblesMarketingCoachmarkRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8333 */;
+// Module 8306 (CollectiblesMarketingCoachmarkRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8304 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesMarketingCoachmarkRecord {

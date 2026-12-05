@@ -1,11 +1,11 @@
-// Module ID: 18139
-// Function ID: 18140
+// Module ID: 18221
+// Function ID: 18222
 // Name: openFavoritesGuildCategoryActionSheet
-// Dependencies: [5645, 18140, 2124, 2]
+// Dependencies: [5616, 18222, 2124, 2]
 // Exports: default
 
-// Module 18139 (openFavoritesGuildCategoryActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+// Module 18221 (openFavoritesGuildCategoryActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/native/openFavoritesGuildCategoryActionSheet.tsx");
@@ -20,5 +20,5 @@ export default function openFavoritesGuildCategoryActionSheet(categoryId) {
       obj.hideActionSheet(combined);
     }
   };
-  obj.openLazy(combined(2124)(18140, dependencyMap.paths), combined, obj2);
+  obj.openLazy(combined(2124)(18222, dependencyMap.paths), combined, obj2);
 };

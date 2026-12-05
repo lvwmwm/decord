@@ -1,14 +1,14 @@
-// Module ID: 6028
-// Function ID: 6029
+// Module ID: 6001
+// Function ID: 6002
 // Name: useTrialOffer
-// Dependencies: [32, 19, 1389, 6029, 504, 2178, 5062, 2]
+// Dependencies: [32, 19, 1389, 6002, 504, 2179, 5030, 2]
 // Exports: useTrialOffer
 
-// Module 6028 (useTrialOffer)
+// Module 6001 (useTrialOffer)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6029 */;
+import UserOfferStore from "UserOfferStore" /* 6002 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ export function useTrialOffer(arg0) {
   }
   const items2 = [first, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f140700 = () => {
+    const f139498 = () => {
       const tmp = first;
       if (!tmp) {
         if (stateFromStores.hasExpired) {
@@ -71,7 +71,7 @@ export function useTrialOffer(arg0) {
         }
         const obj = timeout;
         if (timeout != null) {
-          obj.start(num, f140700);
+          obj.start(num, f139498);
         }
       }
     };
@@ -89,7 +89,7 @@ export function useTrialOffer(arg0) {
             let time = expiresAt.getTime();
             num = time - Date.now();
           }
-          timeout.start(num, f140700);
+          timeout.start(num, f139498);
         }
         return () => timeout.stop();
       }

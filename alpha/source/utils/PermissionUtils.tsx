@@ -1,27 +1,27 @@
-// Module ID: 5155
-// Function ID: 5156
+// Module ID: 5123
+// Function ID: 5124
 // Name: PermissionUtils
-// Dependencies: [5123, 5151, 5152, 5071, 5085, 5125, 502, 5067, 5130, 5124, 5089, 1389, 1071, 5136, 1083, 12, 5156, 5137, 11, 2122, 5157, 5128, 2]
+// Dependencies: [5091, 5119, 5120, 5039, 5053, 5093, 502, 5035, 5098, 5092, 5057, 1389, 1071, 5104, 1083, 12, 5124, 5105, 11, 2122, 5125, 5096, 2]
 // Exports: areChannelsLocked, can, canEveryone, canEveryoneRole, canManageACategory, getGuildVisualOwnerId, getHighestHoistedRole, getHighestRole, isRoleHigher, makeEveryoneOverwrite
 
-// Module 5155 (PermissionUtils)
+// Module 5123 (PermissionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Server from "Server" /* 2122 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5128 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5156 */;
-import AppChannelPermissions from "AppChannelPermissions" /* 5157 */;
-import ImpersonateStore from "ImpersonateStore" /* 5123 */;
-import LurkingStore from "LurkingStore" /* 5151 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import GuildRecord from "GuildRecord" /* 5085 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5096 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5124 */;
+import AppChannelPermissions from "AppChannelPermissions" /* 5125 */;
+import ImpersonateStore from "ImpersonateStore" /* 5091 */;
+import LurkingStore from "LurkingStore" /* 5119 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
@@ -92,7 +92,7 @@ function applyOverwrites(id, member, deserializeResult, overwrites) {
       found = tmp19Result7.filter(addResult4, closure_29);
     }
     found1 = found;
-    const tmp28Result = tmp28(5137);
+    const tmp28Result = tmp28(5105);
     const tmp34 = tmp28Result.isMemberCommunicationDisabled(member) && !hasItem;
     if (tmp34) {
       const tmp19Result8 = BigFlagUtils;

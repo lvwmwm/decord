@@ -1,37 +1,37 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18294
+// Function ID: 18295
 // Name: GuildLiveChannelNotice
-// Dependencies: [19, 17, 6052, 5072, 5796, 5150, 5429, 5073, 1082, 21, 575, 1188, 6693, 10795, 6819, 5774, 1381, 5755, 5218, 5736, 13341, 10785, 5878, 2023, 9080, 7969, 6022, 9057, 5750, 5225, 5832, 504, 1113, 6724, 9229, 9111, 9134, 9234, 6062, 6056, 6051, 9094, 6791, 18211, 10520, 6828, 2]
+// Dependencies: [19, 17, 6025, 5040, 5767, 5118, 5397, 5041, 1082, 21, 575, 1188, 6666, 10845, 6792, 5745, 1381, 5726, 5186, 5707, 13400, 10835, 5849, 2023, 9052, 7938, 5995, 9029, 5721, 5193, 5803, 504, 1113, 6697, 9201, 9083, 9106, 9206, 6035, 6029, 6024, 9066, 6764, 18293, 10570, 6801, 2]
 // Exports: getScaledLiveChannelNoticeHeight
 
-// Module 18212 (GuildLiveChannelNotice)
+// Module 18294 (GuildLiveChannelNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import useChannelNameDefault from "useChannelName" /* 5832 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6056 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6819 */;
-import EntityUtils from "EntityUtils" /* 9111 */;
-import LocationIcon from "LocationIcon" /* 9134 */;
-import CalendarIcon from "CalendarIcon" /* 9229 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9234 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10520 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10795 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
+import useChannelNameDefault from "useChannelName" /* 5803 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6029 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6792 */;
+import EntityUtils from "EntityUtils" /* 9083 */;
+import LocationIcon from "LocationIcon" /* 9106 */;
+import CalendarIcon from "CalendarIcon" /* 9201 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9206 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10845 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
-import StageInstanceStore from "StageInstanceStore" /* 5072 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6025 */;
+import StageInstanceStore from "StageInstanceStore" /* 5040 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import MarkupUtils_mod from "MarkupUtils" /* 6693 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import MarkupUtils_mod from "MarkupUtils" /* 6666 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -123,11 +123,11 @@ function UserSummaryRow(arg0) {
       items2 = [, ];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       let obj4 = { size: "custom", style: obj5.makeSizeStyle(14) };
-      const HeadphonesIcon = max(13341).HeadphonesIcon;
-      obj5 = max(10785);
+      const HeadphonesIcon = max(13400).HeadphonesIcon;
+      obj5 = max(10835);
       items3 = [tmp8(HeadphonesIcon, obj4), ];
       let obj6 = { variant: "body-xs/semibold", style: { marginLeft: 4 }, maxFontSizeMultiplier: 1, children: audienceCount };
-      items3[1] = closure_13(max(5736).Text, obj6);
+      items3[1] = closure_13(max(5707).Text, obj6);
       tmp8Result = tmp8(tmp5, obj2);
     }
     items[1] = tmp8Result;
@@ -160,10 +160,10 @@ function JoinChannelButton(label) {
     disabled = false;
   }
   const tmp = closure_29();
-  const tmp2 = isChannelContentGated(6022)();
+  const tmp2 = isChannelContentGated(5995)();
   isChannelContentGated = undefined;
-  const tmp3 = isChannelContentGated(9057)();
-  const obj = channel(5878);
+  const tmp3 = isChannelContentGated(9029)();
+  const obj = channel(5849);
   isChannelContentGated = obj.useIsChannelContentGated(channel);
   const items = [channel, isChannelContentGated];
   const obj2 = { style: tmp.button, children: closure_13(Button, obj3) };
@@ -183,9 +183,9 @@ function JoinChannelButton(label) {
     }
   }, items);
   obj3 = { onPress: callback, variant: str, size: "sm", disabled, text: label };
-  Button = channel(5750).Button;
+  Button = channel(5721).Button;
   str = "tertiary";
-  const obj4 = channel(5225);
+  const obj4 = channel(5193);
   const tmp7 = View;
   if (obj4.isThemeLight(tmp2)) {
     str = "tertiary";
@@ -214,12 +214,12 @@ function GuildVoiceEventNotice(channel) {
   const obj2 = channel(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => PermissionStore.can(Permissions.CONNECT, channel));
   const items2 = [ApplicationStreamingStore];
-  const obj4 = { heading: intl.string(channel(1113).t["X2K3/4"]), topic: guildEvent.name, location: tmp2, LocationIcon: obj5.getChannelIconComponent(channel), LiveIcon: channel(9229).CalendarIcon, voiceUsers: closure_13(UserSummaryRow, obj6), joinButton: tmp7Result };
+  const obj4 = { heading: intl.string(channel(1113).t["X2K3/4"]), topic: guildEvent.name, location: tmp2, LocationIcon: obj5.getChannelIconComponent(channel), LiveIcon: channel(9201).CalendarIcon, voiceUsers: closure_13(UserSummaryRow, obj6), joinButton: tmp7Result };
   const obj3 = channel(504);
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ApplicationStreamingStore.getAllApplicationStreamsForChannel(channel.id).length > 0);
   intl = channel(1113).intl;
   tmp7Result = undefined;
-  obj5 = channel(6724);
+  obj5 = channel(6697);
   obj6 = { guildId: channel.guild_id, users: stateFromStoresArray, isLiveStreaming: stateFromStores1 };
   const tmp8 = closure_31;
   if (stateFromStores) {
@@ -258,7 +258,7 @@ function SeeDetailButton(guildEvent) {
     const result = obj.openGuildEventDetails(obj2);
   }, items);
   obj2 = { onPress: callback, variant: "active", size: "sm", text: intl.string(guildEvent(1113).t.z4FcDs) };
-  Button = guildEvent(5750).Button;
+  Button = guildEvent(5721).Button;
   intl = guildEvent(1113).intl;
   return closure_13(View, obj);
 }
@@ -272,8 +272,8 @@ function GuildLiveStageNotice(channel) {
   channel = channel.channel;
   const stageInstance = channel.stageInstance;
   const tmp2 = useChannelNameDefault(channel);
-  const obj = channel(6062);
-  const stageParticipants = obj.useStageParticipants(channel.id, channel(6056).StageChannelParticipantNamedIndex.SPEAKER);
+  const obj = channel(6035);
+  const stageParticipants = obj.useStageParticipants(channel.id, channel(6029).StageChannelParticipantNamedIndex.SPEAKER);
   const found = stageParticipants.filter((type) => type.type === channel(dependencyMap[39]).StageChannelParticipantTypes.VOICE);
   const mapped = found.map((user) => user.user);
   const items = [StageChannelParticipantStore];
@@ -283,22 +283,22 @@ function GuildLiveStageNotice(channel) {
   const items2 = [PermissionStore];
   const obj3 = channel(504);
   const stateFromStores1 = obj3.useStateFromStores(items2, () => PermissionStore.can(Permissions.CONNECT, channel));
-  const obj4 = channel(6051);
+  const obj4 = channel(6024);
   const stageHasStream = obj4.useStageHasStream(channel.id);
-  const obj5 = channel(9094);
+  const obj5 = channel(9066);
   const guildActiveEvent = obj5.useGuildActiveEvent(channel.guild_id);
   const obj6 = { heading: intl.string(channel(1113).t["X2K3/4"]), location: tmp2, LocationIcon: channelIconComponent, LiveIcon: StageIcon, topic: stageInstance.topic, voiceUsers: closure_13(UserSummaryRow, obj7), joinButton: tmp9Result };
   intl = channel(1113).intl;
   channelIconComponent = undefined;
   const tmp10 = closure_31;
   if (null != guildActiveEvent) {
-    const tmp3Result = channel(6724);
+    const tmp3Result = channel(6697);
     channelIconComponent = tmp3Result.getChannelIconComponent(channel);
   }
   if (null != guildActiveEvent) {
-    StageIcon = tmp3(9229).CalendarIcon;
+    StageIcon = tmp3(9201).CalendarIcon;
   } else {
-    StageIcon = tmp3(6791).StageIcon;
+    StageIcon = tmp3(6764).StageIcon;
   }
   tmp9Result = undefined;
   obj7 = { guildId: channel.guild_id, users: mapped, isLiveStreaming: stageHasStream, audienceCount: stateFromStores };
@@ -424,7 +424,7 @@ let closure_31 = react.memo(function GuildNoticeBody(arg0) {
     }
     const items4 = [tmp4Result, ];
     const obj8 = { lineClamp: 1, variant: variant2, color: "redesign-channel-name-muted-text", style: obj10, children: _location };
-    const Text2 = tmp7(5736).Text;
+    const Text2 = tmp7(5707).Text;
     let num = 0;
     const tmp7Result = PlatformUtils;
     if (tmp7Result.isAndroid()) {
@@ -448,9 +448,9 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
   const style = guild.style;
   const tmp2 = activeEventOrStageInstanceChannel;
   const tmp = closure_29();
-  let obj = activeEventOrStageInstanceChannel(18211);
+  let obj = activeEventOrStageInstanceChannel(18293);
   activeEventOrStageInstanceChannel = obj.useActiveEventOrStageInstanceChannel(guild.id);
-  let obj2 = activeEventOrStageInstanceChannel(9094);
+  let obj2 = activeEventOrStageInstanceChannel(9066);
   const guildActiveEvent = obj2.useGuildActiveEvent(guild.id);
   let obj3 = activeEventOrStageInstanceChannel(504);
   const items = [StageInstanceStore];
@@ -463,7 +463,7 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
     }
     return getStageInstanceByChannel(id);
   }, items1);
-  let obj4 = activeEventOrStageInstanceChannel(5878);
+  let obj4 = activeEventOrStageInstanceChannel(5849);
   const isChannelContentGated = obj4.useIsChannelContentGated(activeEventOrStageInstanceChannel);
   const items2 = [activeEventOrStageInstanceChannel, isChannelContentGated];
   let id;
@@ -528,7 +528,7 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
   if (null != tmp14) {
     const obj8 = { variant: "secondary", style: items4, onPress: callback, onLongPress: callback1, children: tmp14 };
     items4 = [tmp.card, style];
-    tmp21 = closure_13(tmp2(6828).Card, obj8);
+    tmp21 = closure_13(tmp2(6801).Card, obj8);
   }
   return tmp21;
 });
@@ -564,7 +564,7 @@ export function getScaledLiveChannelNoticeHeight(fontScale, guildLiveChannelNoti
     const tmpResult4 = useScaledTextLineHeight;
     const sum2 = sum1 + tmpResult4.scaleTextLineHeight(c23, fontScale);
     if (hasButton) {
-      num3 = tmp5 + tmp(5755).SMALL_BUTTON_HEIGHT;
+      num3 = tmp5 + tmp(5726).SMALL_BUTTON_HEIGHT;
     }
     return PX_8 + PX_122 + tmp4 + num + sum + sum2 + num3 + PX_122 + PX_12;
   }

@@ -1,10 +1,10 @@
-// Module ID: 6562
-// Function ID: 6563
+// Module ID: 6535
+// Function ID: 6536
 // Name: nativePermissionDesktopNullUtils
-// Dependencies: [6563, 2]
+// Dependencies: [6536, 2]
 
-// Module 6562 (nativePermissionDesktopNullUtils)
-import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6563 */;
+// Module 6535 (nativePermissionDesktopNullUtils)
+import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6536 */;
 import size from "module_2" /* 2 */;
 
 const NativePermissionBaseUtils = NativePermissionBaseUtils2.NativePermissionBaseUtils;

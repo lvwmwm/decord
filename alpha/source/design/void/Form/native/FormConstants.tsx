@@ -1,18 +1,18 @@
 // Module ID: 1192
 // Function ID: 1193
 // Name: FormConstants
-// Dependencies: [1193, 1381, 575, 5175, 5225, 2]
+// Dependencies: [1193, 1381, 575, 5143, 5193, 2]
 // Exports: getThemedRippleConfig
 
 // Module 1192 (FormConstants)
 import nativeDefault from "native" /* 575 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5175 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const shared = tmp(5225);
+const shared = tmp(5193);
 let num = 24;
 if (PlatformUtils.isAndroid()) {
   num = 32;

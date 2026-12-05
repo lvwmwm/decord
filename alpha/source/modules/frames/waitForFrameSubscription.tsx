@@ -1,11 +1,11 @@
-// Module ID: 7753
-// Function ID: 7754
+// Module ID: 7724
+// Function ID: 7725
 // Name: waitForFrameSubscription
-// Dependencies: [7754, 2]
+// Dependencies: [7725, 2]
 // Exports: default
 
-// Module 7753 (waitForFrameSubscription)
-import getSocketFrameDefault from "getSocketFrame" /* 7754 */;
+// Module 7724 (waitForFrameSubscription)
+import getSocketFrameDefault from "getSocketFrame" /* 7725 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/waitForFrameSubscription.tsx");

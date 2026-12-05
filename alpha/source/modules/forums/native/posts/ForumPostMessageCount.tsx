@@ -1,18 +1,18 @@
-// Module ID: 12273
-// Function ID: 12274
+// Module ID: 12325
+// Function ID: 12326
 // Name: ForumPostMessageCount
-// Dependencies: [19, 17, 21, 5218, 575, 1381, 9071, 1113, 6765, 5736, 11417, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1381, 9043, 1113, 6738, 5707, 11467, 2]
 // Exports: default
 
-// Module 12273 (ForumPostMessageCount)
+// Module 12325 (ForumPostMessageCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import ForumHooks from "ForumHooks" /* 9071 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11417 */;
+import ForumHooks from "ForumHooks" /* 9043 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11467 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   intl = tmp2(1113).intl;
   const obj3 = { size: "xs", style: hasUnreads ? tmp.iconUnread : tmp.iconRead, color: str2 };
   str2 = "icon-muted";
-  const ChatIcon = tmp2(6765).ChatIcon;
+  const ChatIcon = tmp2(6738).ChatIcon;
   const tmp6 = View;
   if (hasUnreads) {
     str2 = "interactive-text-default";
@@ -78,7 +78,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   items1 = [React3(ChatIcon, obj3), , ];
   if (isMaxMessageCount) {
     const obj4 = { variant: "body-sm/semibold", color: str, children: messageCountText };
-    tmp7Result = tmp7(tmp2(5736).Text, obj4);
+    tmp7Result = tmp7(tmp2(5707).Text, obj4);
   } else {
     const obj5 = { count: messageCount, textVariant: "body-sm/semibold", textColor: str, animate: false };
     tmp7Result = tmp7(AnimatedCounterDefault, obj5);
@@ -87,7 +87,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   let tmp5Result = null != unreadCount;
   if (tmp5Result) {
     const obj6 = { variant: "body-sm/semibold", color: "text-brand", style: tmp.messageUnreadCount, children: items2 };
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     const intl2 = tmp2(1113).intl;
     const obj7 = { count: unreadCount };
     items2 = ["(", intl2.format(intl3.t.z3PEth, obj7), ")"];

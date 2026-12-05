@@ -1,10 +1,10 @@
-// Module ID: 14163
-// Function ID: 14164
+// Module ID: 14227
+// Function ID: 14228
 // Name: useDispatchOpenActivity
 // Dependencies: [19, 572, 2]
 // Exports: default
 
-// Module 14163 (useDispatchOpenActivity)
+// Module 14227 (useDispatchOpenActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

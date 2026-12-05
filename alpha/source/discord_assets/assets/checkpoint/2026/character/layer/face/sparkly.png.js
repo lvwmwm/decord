@@ -1,8 +1,8 @@
-// Module ID: 6409
-// Function ID: 6410
+// Module ID: 6382
+// Function ID: 6383
 // Dependencies: [2]
 
-// Module 6409
+// Module 6382
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/face/sparkly.png.js");

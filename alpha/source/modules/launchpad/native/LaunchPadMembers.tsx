@@ -1,17 +1,17 @@
-// Module ID: 20006
-// Function ID: 20007
+// Module ID: 19774
+// Function ID: 19775
 // Name: LaunchPadMembers
-// Dependencies: [19, 17, 5067, 5121, 21, 5218, 563, 12975, 19655, 11957, 5736, 1113, 2]
+// Dependencies: [19, 17, 5035, 5089, 21, 5186, 563, 13034, 19423, 12009, 5707, 1113, 2]
 
-// Module 20006 (LaunchPadMembers)
+// Module 19774 (LaunchPadMembers)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import createStyles from "createStyles" /* 5218 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let channel, currentlySelectedChannelId;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "code", type: 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005755632081350194 };
+    return { channelId: "color", type: -1370422365 };
   });
   if ("private" === stateFromStoresObject.type) {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
   } else {
     ({ style: tmp.emptyText, variant: "body-md/semibold", children: intl.string(intl2.t["+7wtJq"]) });
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     intl = tmp2(1113).intl;
     tmp8 = <View style={tmp.emptyWrapper}>{null}</View>;
   }

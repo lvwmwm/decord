@@ -1,17 +1,17 @@
-// Module ID: 12808
-// Function ID: 12809
+// Module ID: 12860
+// Function ID: 12861
 // Name: ChatInputContentCallbacks
-// Dependencies: [32, 19, 7771, 11958, 11959, 9937, 12, 2]
+// Dependencies: [32, 19, 7742, 12010, 12011, 9908, 12, 2]
 // Exports: tryUpdateSubscriptionForHereMention, useHereMentionCallback
 
-// Module 12808 (ChatInputContentCallbacks)
+// Module 12860 (ChatInputContentCallbacks)
 import _modDef12 from "module_12" /* 12 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9937 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 11958 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11959 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9908 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12010 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12011 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7771 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7742 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;

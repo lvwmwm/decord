@@ -1,13 +1,13 @@
-// Module ID: 15134
-// Function ID: 15135
+// Module ID: 15203
+// Function ID: 15204
 // Name: useFilteredGuilds
-// Dependencies: [19, 5089, 6069, 1389, 504, 38, 2]
+// Dependencies: [19, 5057, 6042, 1389, 504, 38, 2]
 // Exports: default
 
-// Module 15134 (useFilteredGuilds)
+// Module 15203 (useFilteredGuilds)
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

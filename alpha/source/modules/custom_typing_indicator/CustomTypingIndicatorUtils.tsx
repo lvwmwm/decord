@@ -1,24 +1,24 @@
-// Module ID: 12782
-// Function ID: 12783
+// Module ID: 12834
+// Function ID: 12835
 // Name: CustomTypingIndicatorUtils
-// Dependencies: [5739, 6090, 8668, 5067, 6069, 1389, 1071, 1392, 1402, 4372, 5164, 5168, 1411, 1083, 5155, 504, 2]
+// Dependencies: [5710, 6063, 8639, 5035, 6042, 1389, 1071, 1392, 1402, 4340, 5132, 5136, 1411, 1083, 5123, 504, 2]
 // Exports: getCustomTypingIndicatorSuggestionMessage, getCustomTypingIndicatorSuggestionPresets, getCustomTypingIndicatorSuggestionWithNameMessage, getRandomCustomTypingIndicatorAnimation, getRandomCustomTypingIndicatorSuggestion, getSurpriseMeEmojiPool, getViewableCustomTypingIndicatorConfig, pickRandomCustomTypingIndicatorEmojis, useCurrentCustomTypingIndicatorConfig, useIsPreviewingOwnTypingIndicator
 
-// Module 12782 (CustomTypingIndicatorUtils)
+// Module 12834 (CustomTypingIndicatorUtils)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import user2 from "user" /* 1402 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
-import _modDef4372 from "module_4372" /* 4372 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import DevSettingsStore from "DevSettingsStore" /* 5739 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 import UserStore from "UserStore" /* 1389 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -28,33 +28,33 @@ let _require, set, usableGuildEmoji;
 const Permissions = Constants.Permissions;
 const EmojiIntention = EmojiConstants.EmojiIntention;
 let obj = {};
-obj[user2.TypingSuggestion.UNSPECIFIED] = _modDef4372["6Cdy4a"];
-obj[user2.TypingSuggestion.YAPPING] = _modDef4372.E5VRaj;
-obj[user2.TypingSuggestion.VENTING] = _modDef4372.xmxdPC;
-obj[user2.TypingSuggestion.OVERSHARING] = _modDef4372["qGaH/9"];
-obj[user2.TypingSuggestion.BARKING] = _modDef4372.M282uk;
-obj[user2.TypingSuggestion.BABBLING] = _modDef4372.myNZDT;
-obj[user2.TypingSuggestion.DAYDREAMING] = _modDef4372.F7RLTP;
-obj[user2.TypingSuggestion.MEOWING] = _modDef4372.EfxyQI;
-obj[user2.TypingSuggestion.PURRING] = _modDef4372.PXYYXj;
-obj[user2.TypingSuggestion.CHIRPING] = _modDef4372.mnCAqf;
-obj[user2.TypingSuggestion.KEYSMASHING] = _modDef4372["123+VB"];
-obj[user2.TypingSuggestion.THINKING] = _modDef4372["/wXIQV"];
-obj[user2.TypingSuggestion.SQUEAKING] = _modDef4372.khnYc8;
+obj[user2.TypingSuggestion.UNSPECIFIED] = _modDef4340["6Cdy4a"];
+obj[user2.TypingSuggestion.YAPPING] = _modDef4340.E5VRaj;
+obj[user2.TypingSuggestion.VENTING] = _modDef4340.xmxdPC;
+obj[user2.TypingSuggestion.OVERSHARING] = _modDef4340["qGaH/9"];
+obj[user2.TypingSuggestion.BARKING] = _modDef4340.M282uk;
+obj[user2.TypingSuggestion.BABBLING] = _modDef4340.myNZDT;
+obj[user2.TypingSuggestion.DAYDREAMING] = _modDef4340.F7RLTP;
+obj[user2.TypingSuggestion.MEOWING] = _modDef4340.EfxyQI;
+obj[user2.TypingSuggestion.PURRING] = _modDef4340.PXYYXj;
+obj[user2.TypingSuggestion.CHIRPING] = _modDef4340.mnCAqf;
+obj[user2.TypingSuggestion.KEYSMASHING] = _modDef4340["123+VB"];
+obj[user2.TypingSuggestion.THINKING] = _modDef4340["/wXIQV"];
+obj[user2.TypingSuggestion.SQUEAKING] = _modDef4340.khnYc8;
 let obj2 = {};
-obj2[user2.TypingSuggestion.UNSPECIFIED] = _modDef4372.kh4K4F;
-obj2[user2.TypingSuggestion.YAPPING] = _modDef4372.m9AeqG;
-obj2[user2.TypingSuggestion.VENTING] = _modDef4372["SZ0/Qu"];
-obj2[user2.TypingSuggestion.OVERSHARING] = _modDef4372.N8cWE8;
-obj2[user2.TypingSuggestion.BARKING] = _modDef4372.L5aWEN;
-obj2[user2.TypingSuggestion.BABBLING] = _modDef4372.AoBaEw;
-obj2[user2.TypingSuggestion.DAYDREAMING] = _modDef4372["3hOLod"];
-obj2[user2.TypingSuggestion.MEOWING] = _modDef4372["0Z9/o9"];
-obj2[user2.TypingSuggestion.PURRING] = _modDef4372.oK1MLW;
-obj2[user2.TypingSuggestion.CHIRPING] = _modDef4372.JPVvqj;
-obj2[user2.TypingSuggestion.KEYSMASHING] = _modDef4372.JfieQ4;
-obj2[user2.TypingSuggestion.THINKING] = _modDef4372.kz3mf0;
-obj2[user2.TypingSuggestion.SQUEAKING] = _modDef4372.HyvucT;
+obj2[user2.TypingSuggestion.UNSPECIFIED] = _modDef4340.kh4K4F;
+obj2[user2.TypingSuggestion.YAPPING] = _modDef4340.m9AeqG;
+obj2[user2.TypingSuggestion.VENTING] = _modDef4340["SZ0/Qu"];
+obj2[user2.TypingSuggestion.OVERSHARING] = _modDef4340.N8cWE8;
+obj2[user2.TypingSuggestion.BARKING] = _modDef4340.L5aWEN;
+obj2[user2.TypingSuggestion.BABBLING] = _modDef4340.AoBaEw;
+obj2[user2.TypingSuggestion.DAYDREAMING] = _modDef4340["3hOLod"];
+obj2[user2.TypingSuggestion.MEOWING] = _modDef4340["0Z9/o9"];
+obj2[user2.TypingSuggestion.PURRING] = _modDef4340.oK1MLW;
+obj2[user2.TypingSuggestion.CHIRPING] = _modDef4340.JPVvqj;
+obj2[user2.TypingSuggestion.KEYSMASHING] = _modDef4340.JfieQ4;
+obj2[user2.TypingSuggestion.THINKING] = _modDef4340.kz3mf0;
+obj2[user2.TypingSuggestion.SQUEAKING] = _modDef4340.HyvucT;
 let items = [user2.TypingSuggestion.UNSPECIFIED, user2.TypingSuggestion.YAPPING, user2.TypingSuggestion.VENTING, user2.TypingSuggestion.OVERSHARING, user2.TypingSuggestion.BARKING, user2.TypingSuggestion.BABBLING, user2.TypingSuggestion.DAYDREAMING, user2.TypingSuggestion.MEOWING];
 let items1 = [user2.TypingSuggestion.PURRING, user2.TypingSuggestion.CHIRPING, user2.TypingSuggestion.KEYSMASHING, user2.TypingSuggestion.THINKING, user2.TypingSuggestion.SQUEAKING];
 const items2 = [...items1];

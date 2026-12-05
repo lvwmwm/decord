@@ -1,15 +1,15 @@
-// Module ID: 20733
-// Function ID: 20734
+// Module ID: 20495
+// Function ID: 20496
 // Name: openGuildSettingsRemoveAppAlert
-// Dependencies: [5, 32, 19, 2169, 21, 504, 7637, 12320, 9202, 1113, 19232, 5662, 5736, 5658, 2]
+// Dependencies: [5, 32, 19, 2170, 21, 504, 7610, 12372, 9174, 1113, 19000, 5633, 5707, 5629, 2]
 // Exports: default
 
-// Module 20733 (openGuildSettingsRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5658 */;
+// Module 20495 (openGuildSettingsRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5629 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ function RemoveAppAlert(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -93,7 +93,7 @@ function RemoveAppAlert(guildId) {
             c3 = 0;
             closure_128_6.current = null;
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           closure_2 = tmp17;
@@ -129,7 +129,7 @@ function RemoveAppAlert(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -175,7 +175,7 @@ function RemoveAppAlert(guildId) {
           } else {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           if (0 === c2) {
@@ -214,7 +214,7 @@ function RemoveAppAlert(guildId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -252,7 +252,7 @@ function RemoveAppAlert(guildId) {
                 id = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp11) {
             if (0 === id) {

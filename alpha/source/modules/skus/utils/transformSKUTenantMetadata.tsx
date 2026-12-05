@@ -1,10 +1,10 @@
-// Module ID: 2176
-// Function ID: 2177
+// Module ID: 2177
+// Function ID: 2178
 // Name: transformSKUTenantMetadata
 // Dependencies: [2117, 2]
 // Exports: default
 
-// Module 2176 (transformSKUTenantMetadata)
+// Module 2177 (transformSKUTenantMetadata)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import size_mod from "module_2" /* 2 */;
 

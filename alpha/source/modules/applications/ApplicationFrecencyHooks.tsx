@@ -1,14 +1,14 @@
-// Module ID: 12902
-// Function ID: 12903
+// Module ID: 12961
+// Function ID: 12962
 // Name: ApplicationFrecencyHooks
-// Dependencies: [19, 9925, 1081, 5048, 504, 11, 8274, 2]
+// Dependencies: [19, 9896, 1081, 5016, 504, 11, 8243, 2]
 // Exports: useSortApplicationsViaFrecency
 
-// Module 12902 (ApplicationFrecencyHooks)
+// Module 12961 (ApplicationFrecencyHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import react from "react" /* 19 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9925 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9896 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

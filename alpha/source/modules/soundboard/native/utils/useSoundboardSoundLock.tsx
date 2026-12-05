@@ -1,17 +1,17 @@
-// Module ID: 18876
-// Function ID: 18877
+// Module ID: 18644
+// Function ID: 18645
 // Name: useSoundboardSoundLock
-// Dependencies: [19, 1389, 6714, 504, 14260, 2178, 9956, 9959, 5925, 1113, 10077, 2]
+// Dependencies: [19, 1389, 6687, 504, 14324, 2179, 9953, 9956, 5898, 1113, 10067, 2]
 // Exports: useSoundboardSoundLock
 
-// Module 18876 (useSoundboardSoundLock)
+// Module 18644 (useSoundboardSoundLock)
 import intl3 from "intl" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import SoundboardConstants from "SoundboardConstants" /* 6714 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9956 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
-import BoostGemIcon from "BoostGemIcon" /* 10077 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import SoundboardConstants from "SoundboardConstants" /* 6687 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9953 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9956 */;
+import BoostGemIcon from "BoostGemIcon" /* 10067 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

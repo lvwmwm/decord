@@ -1,17 +1,17 @@
-// Module ID: 19143
-// Function ID: 19144
+// Module ID: 18911
+// Function ID: 18912
 // Name: conjureGuildPickerSources
-// Dependencies: [19, 5130, 5124, 1389, 504, 1257, 5274, 6605, 6606, 2]
+// Dependencies: [19, 5098, 5092, 1389, 504, 1257, 5242, 6578, 6579, 2]
 // Exports: conjureMemberUsername, useConjureGuildMemberUsers, useConjureGuildRoles, useConjureMemberRequests
 
-// Module 19143 (conjureGuildPickerSources)
+// Module 18911 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import UserUtils from "UserUtils" /* 5274 */;
-import GuildUtilsDefault from "GuildUtils" /* 6605 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import UserUtils from "UserUtils" /* 5242 */;
+import GuildUtilsDefault from "GuildUtils" /* 6578 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

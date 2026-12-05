@@ -1,11 +1,11 @@
-// Module ID: 15511
-// Function ID: 15512
+// Module ID: 15581
+// Function ID: 15582
 // Name: useConjureBotApplication
-// Dependencies: [2169, 7706, 504, 7637, 2]
+// Dependencies: [2170, 5573, 504, 7610, 2]
 // Exports: default
 
-// Module 15511 (useConjureBotApplication)
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+// Module 15581 (useConjureBotApplication)
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

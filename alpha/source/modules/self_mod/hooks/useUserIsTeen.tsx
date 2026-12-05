@@ -1,10 +1,10 @@
-// Module ID: 8303
-// Function ID: 8304
+// Module ID: 8274
+// Function ID: 8275
 // Name: useUserIsTeen
 // Dependencies: [1389, 504, 2]
 // Exports: useUserIsTeen
 
-// Module 8303 (useUserIsTeen)
+// Module 8274 (useUserIsTeen)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

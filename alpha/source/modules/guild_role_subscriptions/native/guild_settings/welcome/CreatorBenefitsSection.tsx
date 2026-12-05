@@ -1,26 +1,26 @@
-// Module ID: 20867
-// Function ID: 20868
+// Module ID: 20629
+// Function ID: 20630
 // Name: CreatorBenefitsSection
-// Dependencies: [19, 17, 17121, 21, 5218, 575, 5225, 6022, 5736, 1113, 20868, 20872, 20876, 20880, 20884, 20888, 2]
+// Dependencies: [19, 17, 17199, 21, 5186, 575, 5193, 5995, 5707, 1113, 20630, 20634, 20638, 20642, 20646, 20650, 2]
 // Exports: default
 
-// Module 20867 (CreatorBenefitsSection)
+// Module 20629 (CreatorBenefitsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5225 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useThemeDefault from "useTheme" /* 6022 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17121 */;
-import AvatarRoseExample from "AvatarRoseExample" /* 20868 */;
-import AvatarLokyExample from "AvatarLokyExample" /* 20872 */;
-import AvatarGraggleExample from "AvatarGraggleExample" /* 20876 */;
-import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 20880 */;
-import StarKeySpotIllustration from "StarKeySpotIllustration" /* 20884 */;
-import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 20888 */;
+import shared from "shared" /* 5193 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useThemeDefault from "useTheme" /* 5995 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17199 */;
+import AvatarRoseExample from "AvatarRoseExample" /* 20630 */;
+import AvatarLokyExample from "AvatarLokyExample" /* 20634 */;
+import AvatarGraggleExample from "AvatarGraggleExample" /* 20638 */;
+import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 20642 */;
+import StarKeySpotIllustration from "StarKeySpotIllustration" /* 20646 */;
+import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 20650 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -48,10 +48,10 @@ function EarningPreview() {
   const tmp6Result = shared;
   items1[2] = tmp6Result.isThemeDark(tmp2) ? tmp3.earningMetricsDarkMode : tmp3.earningMetricsLightMode;
   const obj4 = { variant: "body-sm/normal", color: "mobile-text-heading-primary", children: intl.string(intl3.t.TXPK7B) };
-  const Text = tmp6(5736).Text;
+  const Text = tmp6(5707).Text;
   intl = tmp6(1113).intl;
   const items2 = [hasOwnProperty(Text, obj4), ];
-  const Text2 = tmp6(5736).Text;
+  const Text2 = tmp6(5707).Text;
   const obj5 = { children: items2 };
   const tmp6Result2 = shared;
   const obj6 = { style: tmp6Result2.isThemeDark(tmp2) ? tmp3.greenTextDarkMode : tmp3.greenTextLightMode, variant: "heading-lg/semibold", children: intl2.string(intl3.t.LdjJG5) };
@@ -113,7 +113,7 @@ function RevenueShareBenefit() {
   items1[1] = obj2.isThemeDark(tmp2) ? tmp3.greenTextDarkMode : tmp3.greenTextLightMode;
   items2 = [hasOwnProperty(Text, obj3), , ];
   const obj4 = { style: tmp3.revenueShareDescription, variant: "heading-sm/medium", color: "text-default", children: intl.string(intl3.t.AewsXD) };
-  const Text2 = tmp7(5736).Text;
+  const Text2 = tmp7(5707).Text;
   intl = tmp7(1113).intl;
   items2[1] = hasOwnProperty(Text2, obj4);
   const obj5 = { style: tmp3.revenueShareIllo, children: hasOwnProperty(StarCoinsSpotIllustration.StarCoinsSpotIllustration, { width: 128 }) };

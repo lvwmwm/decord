@@ -1,18 +1,18 @@
-// Module ID: 12370
-// Function ID: 12371
+// Module ID: 12422
+// Function ID: 12423
 // Name: AgeVerificationMethodsContainer
-// Dependencies: [19, 5871, 8011, 21, 5218, 575, 8010, 5970, 5975, 5735, 8066, 1113, 6917, 5736, 3594, 6064, 5750, 8009, 6826, 8005, 2]
+// Dependencies: [19, 5842, 7980, 21, 5186, 575, 7979, 5943, 5948, 5706, 8035, 1113, 6890, 5707, 3562, 6037, 5721, 7978, 6799, 7974, 2]
 // Exports: AgeVerificationMethodsContainer
 
-// Module 12370 (AgeVerificationMethodsContainer)
+// Module 12422 (AgeVerificationMethodsContainer)
 import nativeDefault from "native" /* 575 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5871 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
-import MetricEvents from "MetricEvents" /* 5975 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8011 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5842 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5943 */;
+import MetricEvents from "MetricEvents" /* 5948 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7980 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -44,7 +44,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   const prop = ageVerificationMethods.ageVerificationMethods;
   const modalSessionId = ageVerificationMethods.modalSessionId;
   const tmp = closure_8();
-  let obj = prop(8010);
+  let obj = prop(7979);
   const isSuspendedUser = obj.useIsSuspendedUser();
   const items = [prop];
   const effect = react.useEffect(() => {
@@ -60,11 +60,11 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
       increment(obj2);
     }
   }, items);
-  const Stack = prop(5735).Stack;
+  const Stack = prop(5706).Stack;
   let obj2 = { spacing: 16, style: tmp.content, children: null };
-  const Stack2 = prop(5735).Stack;
+  const Stack2 = prop(5706).Stack;
   const obj3 = { type: "info", message: intl.string(prop(1113).t.El4aXl), role: "none" };
-  const InlineNotice = prop(8066).InlineNotice;
+  const InlineNotice = prop(8035).InlineNotice;
   intl = prop(1113).intl;
   const items1 = [closure_6(InlineNotice, obj3), ];
   if (null != prop) {
@@ -88,8 +88,8 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
     const items2 = [closure_7(Stack2, obj2), ];
     let tmp7Result = isSuspendedUser;
     if (tmp7Result) {
-      const obj5 = { variant: "body-xs/medium", children: intl4.format(modalSessionId(3594).htWh1G, obj6) };
-      const Text2 = tmp2(5736).Text;
+      const obj5 = { variant: "body-xs/medium", children: intl4.format(modalSessionId(3562).htWh1G, obj6) };
+      const Text2 = tmp2(5707).Text;
       intl4 = tmp2(1113).intl;
       obj6 = {
         handleOnHelpUrlHook() {
@@ -104,15 +104,15 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
     return closure_7(Stack, obj7);
   }
   const obj8 = { direction: "vertical", align: "center", spacing: 16, style: tmp.errorContainer, children: items3 };
-  const Stack3 = tmp2(5735).Stack;
-  const obj9 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.noMethodsText, children: intl2.string(modalSessionId(3594).cR6336) };
-  const Text = tmp2(5736).Text;
+  const Stack3 = tmp2(5706).Stack;
+  const obj9 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.noMethodsText, children: intl2.string(modalSessionId(3562).cR6336) };
+  const Text = tmp2(5707).Text;
   intl2 = tmp2(1113).intl;
   items3 = [closure_6(Text, obj9), ];
   const obj10 = { style: tmp.buttonGroup, children: closure_6(Button, obj11) };
-  const ButtonGroup = tmp2(6064).ButtonGroup;
-  obj11 = { variant: "primary", size: "lg", text: intl3.string(modalSessionId(3594).hDvmYP), onPress: prop(8009).getAgeVerificationMethods };
-  Button = tmp2(5750).Button;
+  const ButtonGroup = tmp2(6037).ButtonGroup;
+  obj11 = { variant: "primary", size: "lg", text: intl3.string(modalSessionId(3562).hDvmYP), onPress: prop(7978).getAgeVerificationMethods };
+  Button = tmp2(5721).Button;
   intl3 = tmp2(1113).intl;
   items3[1] = closure_6(ButtonGroup, obj10);
   mapped = tmp6(Stack3, obj8);

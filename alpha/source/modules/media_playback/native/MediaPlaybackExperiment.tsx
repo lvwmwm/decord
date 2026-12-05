@@ -1,11 +1,11 @@
-// Module ID: 8907
-// Function ID: 8908
+// Module ID: 8878
+// Function ID: 8879
 // Name: MediaPlaybackExperiment
-// Dependencies: [1454, 8908, 2]
+// Dependencies: [1454, 8879, 2]
 // Exports: initializeMediaPlaybackExperiment, isNativeMediaPlaybackEnabled
 
-// Module 8907 (MediaPlaybackExperiment)
-import react_nativeDefault from "react-native" /* 8908 */;
+// Module 8878 (MediaPlaybackExperiment)
+import react_nativeDefault from "react-native" /* 8879 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

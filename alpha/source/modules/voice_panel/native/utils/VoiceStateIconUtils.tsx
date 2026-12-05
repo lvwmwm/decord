@@ -1,20 +1,20 @@
-// Module ID: 9269
-// Function ID: 9270
+// Module ID: 9241
+// Function ID: 9242
 // Name: VoiceStateIconUtils
-// Dependencies: [2136, 5424, 558, 504, 9270, 2]
+// Dependencies: [2136, 5392, 558, 504, 9242, 2]
 // Exports: useMuteDeafenIconState, useStableVideoState, useStableVoiceParticipant, useVideoIconState
 
-// Module 9269 (VoiceStateIconUtils)
+// Module 9241 (VoiceStateIconUtils)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import useLocalSelfMuteDeaf from "useLocalSelfMuteDeaf" /* 9270 */;
+import useLocalSelfMuteDeaf from "useLocalSelfMuteDeaf" /* 9242 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f97288 = () => {
+const f96424 = () => {
   if (null != id) {
     const withLocalSelfMuteDeaf = useLocalSelfMuteDeaf.withLocalSelfMuteDeaf;
     useLocalSelfMuteDeaf;
@@ -28,7 +28,7 @@ const f97288 = () => {
     }
   }
 };
-const f97289 = () => {
+const f96425 = () => {
   let tmp5;
   let voiceState;
   if (null != id) {
@@ -72,7 +72,7 @@ export function useStableVoiceParticipant(arg0, arg1) {
   const items = [VoiceStateStore, MediaEngineStore];
   const items1 = [arg0, arg1];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f97288, items1, isStableVoiceStateEqual);
+  return obj.useStateFromStores(items, f96424, items1, isStableVoiceStateEqual);
 }
 export function useMuteDeafenIconState(id, guildId) {
   _require = id;
@@ -80,7 +80,7 @@ export function useMuteDeafenIconState(id, guildId) {
   let obj = require("get initialized");
   const items = [VoiceStateStore, MediaEngineStore];
   const items1 = [id, guildId];
-  const stateFromStores = obj.useStateFromStores(items, f97288, items1, isStableVoiceStateEqual);
+  const stateFromStores = obj.useStateFromStores(items, f96424, items1, isStableVoiceStateEqual);
   let tmp2 = null;
   if (null != stateFromStores) {
     let DEAFENED_SERVER;
@@ -109,7 +109,7 @@ export function useStableVideoState(arg0, arg1) {
   const items = [MediaEngineStore, VoiceStateStore];
   const items1 = [arg1, arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStoresObject(items, f97289, items1);
+  return obj.useStateFromStoresObject(items, f96425, items1);
 }
 export function useVideoIconState(id, guildId) {
   _require = id;
@@ -117,7 +117,7 @@ export function useVideoIconState(id, guildId) {
   let obj = require("get initialized");
   const items = [MediaEngineStore, VoiceStateStore];
   const items1 = [guildId, id];
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f97289, items1);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f96425, items1);
   let tmp2 = null;
   if (null != stateFromStoresObject) {
     let tmp3 = null;

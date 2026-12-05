@@ -1,25 +1,25 @@
-// Module ID: 20453
-// Function ID: 20454
+// Module ID: 20215
+// Function ID: 20216
 // Name: RedesignNewUserManager
-// Dependencies: [5, 13500, 502, 5061, 5789, 20454, 5395, 5394, 20457, 7589, 10566, 20458, 5783, 20459, 2124, 1381, 2]
+// Dependencies: [5, 13559, 502, 5029, 5760, 20216, 5363, 5362, 20219, 7562, 10616, 20220, 5754, 20221, 2124, 1381, 2]
 
-// Module 20453 (RedesignNewUserManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20454 */;
+// Module 20215 (RedesignNewUserManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20216 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13500 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13559 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
-import NewUserStore from "NewUserStore" /* 5789 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
+import NewUserStore from "NewUserStore" /* 5760 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
 
 let closure_4;
 let hasOwnProperty;
-const f122242 = (item) => {
+const f121064 = (item) => {
   const obj = closure_1_0(closure_1_2[7]);
   const coerceModalRouteResult = obj.coerceModalRoute(item);
   let key;
@@ -47,7 +47,7 @@ function isNewUserModalInStack() {
   null == rootNavigationRef || !rootNavigationRef.isReady();
   if (someResult) {
     const routes = rootNavigationRef.getRootState().routes;
-    someResult = routes.some(f122242);
+    someResult = routes.some(f121064);
   }
   return someResult;
 }
@@ -86,7 +86,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
         const tmp5 = null == rootNavigationRef || !rootNavigationRef.isReady();
         if (someResult) {
           const routes = rootNavigationRef.getRootState().routes;
-          someResult = routes.some(f122242);
+          someResult = routes.some(f121064);
         }
         if (!someResult) {
           let str = "nuf-verification-gate";
@@ -108,7 +108,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 let c3;
@@ -175,7 +175,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
                             c3 = 0;
                             closure_0._isStartingOnboarding = false;
                             c5 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "JSON" };
                           } else {
                             const obj2 = closure_0(paths[11]);
                             initialRouteName = obj2.getKeyForOnboardingStep(onboardingStepIndex);
@@ -201,7 +201,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
                           c3 = 0;
                           closure_0._isStartingOnboarding = false;
                           c5 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "JSON" };
                         }
                       }
                     } else if (arg0 === 1) {
@@ -217,7 +217,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
                     c3 = 0;
                     closure_0._isStartingOnboarding = false;
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp55) {
                   initialRouteName = tmp55;
@@ -263,7 +263,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
           null == rootNavigationRef || !rootNavigationRef.isReady();
           if (someResult) {
             const routes = rootNavigationRef.getRootState().routes;
-            someResult = routes.some(f122242);
+            someResult = routes.some(f121064);
           }
           if (!someResult) {
             require.startOnboarding();

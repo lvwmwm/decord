@@ -1,17 +1,17 @@
-// Module ID: 15640
-// Function ID: 15641
+// Module ID: 15710
+// Function ID: 15711
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 19, 5089, 15641, 510, 15642, 15648, 504, 7642, 11724, 14877, 2]
+// Dependencies: [32, 19, 5057, 15711, 510, 15712, 15718, 504, 7615, 5573, 11777, 14941, 2]
 // Exports: useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffer
 
-// Module 15640 (useConjureServerWidgetUpsell)
+// Module 15710 (useConjureServerWidgetUpsell)
 import Storage3 from "Storage" /* 510 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15642 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15648 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15712 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15641 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15711 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,7 +64,7 @@ export function useConjureServerWidgetUpsellOffer(userId) {
 }
 export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   let closure_2;
-  let tmp8;
+  let tmp11;
   _require = guildId;
   const applicationId = widget.applicationId;
   let obj = require("get initialized");
@@ -83,22 +83,29 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
     }
     return owner_user_id;
   }, items2);
-  const obj4 = require("conjureMessageAuthors");
-  const messageAuthorUser = obj4.useMessageAuthorUser(stateFromStores1);
-  const tmp5 = applicationId(14877)(userId, applicationId);
-  dependencyMap = tmp5;
-  [][0] = tmp5;
-  let tmp7 = null;
+  let tmp6;
+  const obj4 = require("ConjureGuildExperiment");
+  const obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
+  const tmp = _require;
+  if (obj4.useIsConjureGuildEnabled(obj5)) {
+    tmp6 = stateFromStores1;
+  }
+  const tmpResult = tmp(11777);
+  const messageAuthorUser = tmpResult.useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(14941)(userId, applicationId);
+  dependencyMap = tmp8;
+  [][0] = tmp8;
+  let tmp10 = null;
   if (null != stateFromStores) {
-    tmp7 = null;
+    tmp10 = null;
     if (null != getOrFetchApplication) {
-      const obj5 = { guild: stateFromStores, application: getOrFetchApplication, creator: tmp8, rendererProps: tmp6 };
-      tmp8 = null;
-      if (null != stateFromStores1) {
-        tmp8 = messageAuthorUser;
+      const obj6 = { guild: stateFromStores, application: getOrFetchApplication, creator: tmp11, rendererProps: tmp9 };
+      tmp11 = null;
+      if (null != tmp6) {
+        tmp11 = messageAuthorUser;
       }
-      tmp7 = obj5;
+      tmp10 = obj6;
     }
   }
-  return tmp7;
+  return tmp10;
 }

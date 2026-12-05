@@ -7,7 +7,7 @@
 // Module 64 (sizesDiffer)
 let size;
 
-let closure_0 = { width: "getGuild", height: "defineProperty" };
+let closure_0 = { width: "JSON", height: "String" };
 
 export default function sizesDiffer(arg0, arg1) {
   size = arg0 || closure_0;

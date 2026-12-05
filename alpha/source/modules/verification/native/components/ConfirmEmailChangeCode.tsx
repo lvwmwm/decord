@@ -1,13 +1,13 @@
-// Module ID: 6936
-// Function ID: 6937
+// Module ID: 6909
+// Function ID: 6910
 // Name: ConfirmEmailChangeCode
-// Dependencies: [5, 19, 6853, 21, 1505, 1091, 6937, 6934, 1113, 2]
+// Dependencies: [5, 19, 6826, 21, 1505, 1091, 6910, 6907, 1113, 2]
 // Exports: default
 
-// Module 6936 (ConfirmEmailChangeCode)
+// Module 6909 (ConfirmEmailChangeCode)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6853 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6826 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
       push(VerificationModalScenes.ENTER_EMAIL);
     }
   }, items);
-  navigation(6937);
+  navigation(6910);
   isChangeEmail = _asyncToGenerator(async (arg0) => {
     let c1;
     closure_0 = arg0;
@@ -62,7 +62,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
           return obj;
         } else {
           isChangeEmail = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         isChangeEmail = 3;

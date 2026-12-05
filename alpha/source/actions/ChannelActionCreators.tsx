@@ -1,25 +1,25 @@
-// Module ID: 7983
-// Function ID: 7984
+// Module ID: 7952
+// Function ID: 7953
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 7984, 5071, 5067, 5411, 1071, 7985, 1287, 7991, 7998, 6608, 5395, 5776, 6046, 572, 7950, 1258, 1099, 5225, 1113, 8001, 5778, 5964, 2]
+// Dependencies: [32, 5, 7953, 5039, 5035, 5379, 1071, 7954, 1287, 7960, 7967, 6581, 5363, 5747, 6019, 572, 7919, 1258, 1099, 5193, 1113, 7970, 5749, 5937, 2]
 
-// Module 7983 (ChannelActionCreators)
+// Module 7952 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import shared from "shared" /* 5225 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import preloadChannelDefault from "preloadChannel" /* 5778 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7950 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7991 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import shared from "shared" /* 5193 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import preloadChannelDefault from "preloadChannel" /* 5749 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7919 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7960 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7984 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
+import ChangelogStore from "ChangelogStore" /* 7953 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let map1;
 let tmp;
 let tmp5;
 let unpackModuleId;
-const transitionToChannel = tmp5(5776);
-const SurveyActionTypes = tmp(7998);
+const transitionToChannel = tmp5(5747);
+const SurveyActionTypes = tmp(7967);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -76,7 +76,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -316,7 +316,7 @@ let obj = {
         const tmp6 = require;
         if (null != obj2.getRootNavigationRef()) {
           const obj4 = { navigationReplace: flag2 };
-          const tmp6Result = tmp6(5776);
+          const tmp6Result = tmp6(5747);
           tmp6Result.transitionToChannel(channel.id, obj4);
           tmp3 = channel;
         } else {
@@ -371,7 +371,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -492,7 +492,7 @@ let obj = {
     if (flag3 == null) {
       flag3 = false;
     }
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "state" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     tmpResult2.dispatch(obj2);
     if (flag) {
@@ -680,7 +680,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -827,7 +827,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

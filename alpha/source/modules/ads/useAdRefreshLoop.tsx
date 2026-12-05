@@ -1,23 +1,23 @@
-// Module ID: 14381
-// Function ID: 14382
+// Module ID: 14445
+// Function ID: 14446
 // Name: useAdRefreshLoop
-// Dependencies: [19, 9688, 6078, 9679, 9671, 9820, 9825, 14382, 6081, 504, 2]
+// Dependencies: [19, 9659, 6051, 9650, 9642, 9791, 9796, 14446, 6054, 504, 2]
 // Exports: useAdRefreshLoop
 
-// Module 14381 (useAdRefreshLoop)
+// Module 14445 (useAdRefreshLoop)
 import react from "react" /* 19 */;
-import QuestConstants from "QuestConstants" /* 6078 */;
-import QuestsEligibility from "QuestsEligibility" /* 9679 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9820 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9825 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9688 */;
+import QuestConstants from "QuestConstants" /* 6051 */;
+import QuestsEligibility from "QuestsEligibility" /* 9650 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9791 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9796 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9659 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus) {
-  const f108040 = (item) => {
+  const f107233 = (item) => {
     const obj = require("AdDecisionUtils");
     return obj.isAdDecisionValid(item);
   };
@@ -25,8 +25,8 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
   const isEligibleForQuests = obj.getIsEligibleForQuests();
   let tmp5 = !isEligibleForQuests;
   if (isEligibleForQuests) {
-    tmp5 = arr.length > 0 && arr.every(f108040);
-    arr.length > 0 && arr.every(f108040);
+    tmp5 = arr.length > 0 && arr.every(f107233);
+    arr.length > 0 && arr.every(f107233);
   }
   if (!tmp5) {
     const obj2 = DiscordAppStateDefault;
@@ -38,7 +38,7 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
       }
     } else if (arr.length > 0) {
       const _Math = Math;
-      const clearQuestAdDecision = tmp2(9825).clearQuestAdDecision;
+      const clearQuestAdDecision = tmp2(9796).clearQuestAdDecision;
       const items = [];
       AdDeliveryActionCreators;
       HermesBuiltin.arraySpread(items, arr.map((ttlMillis) => ttlMillis.ttlMillis), 0);

@@ -1,12 +1,12 @@
-// Module ID: 15186
-// Function ID: 15187
+// Module ID: 15255
+// Function ID: 15256
 // Name: GuildBadgeWind
-// Dependencies: [19, 21, 15165, 8071, 2]
+// Dependencies: [19, 21, 15234, 8040, 2]
 // Exports: GuildBadgeWind
 
-// Module 15186 (GuildBadgeWind)
-import inlineStyles from "inlineStyles" /* 8071 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15165 */;
+// Module 15255 (GuildBadgeWind)
+import inlineStyles from "inlineStyles" /* 8040 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15234 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

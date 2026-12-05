@@ -1,10 +1,10 @@
 // Module ID: 16061
 // Function ID: 16062
-// Dependencies: []
+// Dependencies: [16062, 16063]
 
 // Module 16061
-const tmp = Math.trunc || (function trunc(arg0) {
-  return 0 < +arg0 ? floor : ceil(+arg0);
-});
+const require = globalThis.__r;
 
-export default tmp;
+
+export const shouldPolyfill = require("module_16062").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

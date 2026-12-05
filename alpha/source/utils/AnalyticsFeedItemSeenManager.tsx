@@ -1,9 +1,9 @@
-// Module ID: 9077
-// Function ID: 9078
+// Module ID: 9049
+// Function ID: 9050
 // Name: AnalyticsFeedItemSeenManager
-// Dependencies: [5, 38, 572, 5434, 2]
+// Dependencies: [5, 38, 572, 5402, 2]
 
-// Module 9077 (AnalyticsFeedItemSeenManager)
+// Module 9049 (AnalyticsFeedItemSeenManager)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -267,7 +267,7 @@ class AnalyticsFeedItemSeenManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -343,7 +343,7 @@ class AnalyticsFeedItemSeenManager {
             return obj;
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp16) {
           c2 = 3;
           throw tmp16;

@@ -1,11 +1,11 @@
-// Module ID: 16540
-// Function ID: 16541
+// Module ID: 16613
+// Function ID: 16614
 // Name: useAvailableAgeVerificationMethods
-// Dependencies: [32, 19, 8042, 8043, 2]
+// Dependencies: [32, 19, 8011, 8012, 2]
 // Exports: useAvailableAgeVerificationMethods
 
-// Module 16540 (useAvailableAgeVerificationMethods)
-import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8042 */;
+// Module 16613 (useAvailableAgeVerificationMethods)
+import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8011 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

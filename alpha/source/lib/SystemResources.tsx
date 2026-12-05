@@ -1,12 +1,12 @@
-// Module ID: 5566
-// Function ID: 5567
+// Module ID: 5534
+// Function ID: 5535
 // Name: SystemResources
-// Dependencies: [5, 5558, 1375, 5567, 2]
+// Dependencies: [5, 5526, 1375, 5535, 2]
 
-// Module 5566 (SystemResources)
+// Module 5534 (SystemResources)
 import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import Histogram from "Histogram" /* 5558 */;
-import DeviceState from "DeviceState" /* 5567 */;
+import Histogram from "Histogram" /* 5526 */;
+import DeviceState from "DeviceState" /* 5535 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -93,7 +93,7 @@ class SystemResources {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -158,7 +158,7 @@ class SystemResources {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -189,7 +189,7 @@ class SystemResources {
           } else {
             closure_0.lastBattery = value;
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp6) {
           c2 = 3;
@@ -211,7 +211,7 @@ class SystemResources {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

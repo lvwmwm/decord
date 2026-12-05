@@ -1,22 +1,22 @@
-// Module ID: 6657
-// Function ID: 6658
+// Module ID: 6630
+// Function ID: 6631
 // Name: MemberVerificationModal
-// Dependencies: [19, 17, 5130, 6658, 6659, 21, 1658, 1188, 5218, 575, 1633, 6022, 5225, 6660, 6662, 504, 5254, 6612, 6663, 6671, 6672, 6676, 6686, 6687, 6835, 1113, 7428, 2]
+// Dependencies: [19, 17, 5098, 6631, 6632, 21, 1658, 1188, 5186, 575, 1633, 5995, 5193, 6633, 6635, 504, 5222, 6585, 6636, 6644, 6645, 6649, 6659, 6660, 6808, 1113, 7401, 2]
 // Exports: default
 
-// Module 6657 (MemberVerificationModal)
+// Module 6630 (MemberVerificationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6612 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6658 */;
-import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6659 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6631 */;
+import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6632 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let SHEET_RADIUS;

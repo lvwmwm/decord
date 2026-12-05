@@ -1,13 +1,13 @@
-// Module ID: 11054
-// Function ID: 11055
+// Module ID: 11104
+// Function ID: 11105
 // Name: StickerPackBanner
-// Dependencies: [19, 17, 21, 6527, 5930, 2]
+// Dependencies: [19, 17, 21, 6500, 5903, 2]
 // Exports: default
 
-// Module 11054 (StickerPackBanner)
+// Module 11104 (StickerPackBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import StickersUtils from "StickersUtils" /* 6527 */;
+import StickersUtils from "StickersUtils" /* 6500 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

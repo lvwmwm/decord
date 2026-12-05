@@ -1,20 +1,20 @@
-// Module ID: 13160
-// Function ID: 13161
+// Module ID: 13219
+// Function ID: 13220
 // Name: useEventsButtonProps
-// Dependencies: [19, 5411, 6072, 6073, 504, 9094, 6753, 6654, 9104, 5645, 13161, 2124, 1113, 13165, 2]
+// Dependencies: [19, 5379, 6045, 6046, 504, 9066, 6726, 6627, 9076, 5616, 13220, 2124, 1113, 13224, 2]
 // Exports: default
 
-// Module 13160 (useEventsButtonProps)
+// Module 13219 (useEventsButtonProps)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6753 */;
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9094 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9104 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6726 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9066 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9076 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,7 +61,7 @@ export default function useEventsButtonProps(id) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { guildId: user.id };
-    const tmp2 = asyncRequire(13161, dependencyMap.paths);
+    const tmp2 = asyncRequire(13220, dependencyMap.paths);
     openLazy(tmp2, "UpcomingEventsLongPress-" + user.id, obj);
   }, items4);
   if (arr4.length > 0) {
@@ -72,10 +72,10 @@ export default function useEventsButtonProps(id) {
     const intl = tmp(1113).intl;
     name = intl.string(tmp(1113).t.tlopTM);
   }
-  let mode = tmp(13165).ChannelModes.DEFAULT;
+  let mode = tmp(13224).ChannelModes.DEFAULT;
   const tmp8 = hasUnread && !eventsMuted;
   if (tmp8) {
-    mode = tmp(13165).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13224).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 };

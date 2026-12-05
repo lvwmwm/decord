@@ -1,24 +1,24 @@
-// Module ID: 9232
-// Function ID: 9233
+// Module ID: 9204
+// Function ID: 9205
 // Name: GuildEventsListActionSheet
-// Dependencies: [19, 17, 5411, 5073, 1071, 6073, 21, 5218, 9233, 7621, 1113, 9137, 9104, 9094, 9225, 9234, 5745, 1258, 7581, 7622, 14458, 6679, 2]
+// Dependencies: [19, 17, 5379, 5041, 1071, 6046, 21, 5186, 9205, 7594, 1113, 9109, 9076, 9066, 9197, 9206, 5716, 1258, 7554, 7595, 14522, 6652, 2]
 // Exports: default
 
-// Module 9232 (GuildEventsListActionSheet)
+// Module 9204 (GuildEventsListActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9104 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9225 */;
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9233 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9234 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9076 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9197 */;
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9205 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9206 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
-import createStyles from "createStyles" /* 5218 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -34,7 +34,7 @@ function GuildEventsListHeader(arg0) {
   let tmp = dependencyMap;
   let tmp3Result = useCanCreateAnEventDefault(guild.id);
   importDefault = tmp3Result;
-  const BottomSheetTitleHeader = guild(7621).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = guild(7594).BottomSheetTitleHeader;
   if (eventCount > 0) {
     const intl2 = tmp4(1113).intl;
     let obj = { count: eventCount };
@@ -64,7 +64,7 @@ function GuildEventsListHeader(arg0) {
           }
         }
     };
-    const ActionSheetHeaderPressableText = tmp4(9137).ActionSheetHeaderPressableText;
+    const ActionSheetHeaderPressableText = tmp4(9109).ActionSheetHeaderPressableText;
     intl3 = tmp4(1113).intl;
     intl4 = tmp4(1113).intl;
     tmp3Result = tmp3(ActionSheetHeaderPressableText, obj3);
@@ -83,7 +83,7 @@ export default function GuildEventsListActionSheet(guild) {
   let type;
   guild = guild.guild;
   let events;
-  events = events(9094)(guild.id);
+  events = events(9066)(guild.id);
   const tmp = closure_10();
   const items = [events, guild.id];
   const ref = react.useRef(ReadStateStore.ackMessageId(guild.id, ReadStateTypes.GUILD_EVENT));
@@ -114,7 +114,7 @@ export default function GuildEventsListActionSheet(guild) {
     };
     let result = obj.openGuildEventDetails(obj2);
   }, items1);
-  events(5745)(() => {
+  events(5716)(() => {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { type, guild_id: guild.id, guild_events_count: arr.length };
     obj.track(AnalyticEvents.OPEN_MODAL, obj2);
@@ -126,10 +126,10 @@ export default function GuildEventsListActionSheet(guild) {
       obj.ackGuildFeature(tmp.id, ReadStateTypes.GUILD_EVENT);
     }
   }, items2);
-  const BottomSheet = guild(7622).BottomSheet;
+  const BottomSheet = guild(7595).BottomSheet;
   const intl = guild(1113).intl;
   let obj2 = { eventCount: events.length, guild };
-  ({ inActionSheet: true, events, onPressEvent: callback1, onCloseAction: callback, guild, lastAckedId: events(6679)(ref) });
-  events(14458);
+  ({ inActionSheet: true, events, onPressEvent: callback1, onCloseAction: callback, guild, lastAckedId: events(6652)(ref) });
+  events(14522);
   return <BottomSheet showGradient scrollable={events.length > 0} startExpanded dismissAccessibilityLabel={intl.string(guild(1113).t.VSlyAn)} header={null}>{null}</BottomSheet>;
 };

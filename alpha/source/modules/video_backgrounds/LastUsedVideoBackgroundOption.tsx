@@ -1,12 +1,12 @@
-// Module ID: 5597
-// Function ID: 5598
+// Module ID: 5565
+// Function ID: 5566
 // Name: LastUsedVideoBackgroundOption
-// Dependencies: [19, 1195, 1233, 1389, 5598, 2178, 504, 2]
+// Dependencies: [19, 1195, 1233, 1389, 5566, 2179, 504, 2]
 // Exports: getLastUsedVideoBackgroundOption, useLastUsedVideoBackgroundOption
 
-// Module 5597 (LastUsedVideoBackgroundOption)
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5598 */;
+// Module 5565 (LastUsedVideoBackgroundOption)
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5566 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
@@ -66,7 +66,7 @@ export function useLastUsedVideoBackgroundOption() {
           tmp8 = tmp3;
         } else {
           tmp8 = null;
-          tmp4(5598);
+          tmp4(5566);
         }
         tmp7 = tmp8;
       } else {

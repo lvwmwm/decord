@@ -1,21 +1,21 @@
-// Module ID: 7697
-// Function ID: 7698
+// Module ID: 7670
+// Function ID: 7671
 // Name: NsfwGateGuild
-// Dependencies: [19, 17, 5130, 1389, 7698, 1071, 21, 5218, 575, 1113, 2192, 1258, 7699, 6666, 5930, 7701, 5736, 5750, 2]
+// Dependencies: [19, 17, 5098, 1389, 7671, 1071, 21, 5186, 575, 1113, 2194, 1258, 7672, 6639, 5903, 7674, 5707, 5721, 2]
 // Exports: default
 
-// Module 7697 (NsfwGateGuild)
+// Module 7670 (NsfwGateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 7698 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
+import Constants2 from "Constants" /* 7671 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7672 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -48,7 +48,7 @@ export default function NsfwGateGuild(guildId) {
   const format = intl3.format;
   let obj = { helpURL: obj2.getArticleURL(constants2.NSFW_GUILD_GUIDELINES) };
   const Z12LNW = guildId(1113).t.Z12LNW;
-  obj2 = currentUser(2192);
+  obj2 = currentUser(2194);
   const formatResult = format(Z12LNW, obj);
   currentUser = UserStore.getCurrentUser();
   const items = [guildId, currentUser];
@@ -83,18 +83,18 @@ export default function NsfwGateGuild(guildId) {
     track(GUILD_NSFW_GATE_VIEWED, obj);
   }, items);
   const obj3 = { style: tmp.container, children: items1 };
-  items1 = [closure_10(currentUser(6666), {}), , , , , ];
-  const obj4 = { source: currentUser(7701), style: tmp.image };
-  const tmp7 = currentUser(5930);
+  items1 = [closure_10(currentUser(6639), {}), , , , , ];
+  const obj4 = { source: currentUser(7674), style: tmp.image };
+  const tmp7 = currentUser(5903);
   items1[1] = closure_10(tmp7, obj4);
   const obj5 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  items1[2] = closure_10(guildId(5736).Heading, obj5);
+  items1[2] = closure_10(guildId(5707).Heading, obj5);
   const obj6 = { style: tmp.description, variant: "body-md/normal", color: "text-default", children: stringResult1 };
-  items1[3] = closure_10(guildId(5736).Text, obj6);
+  items1[3] = closure_10(guildId(5707).Text, obj6);
   const obj7 = { style: tmp.description, variant: "body-md/normal", color: "text-default", children: formatResult };
-  items1[4] = closure_10(guildId(5736).Text, obj7);
+  items1[4] = closure_10(guildId(5707).Text, obj7);
   const obj8 = { onPress: onClose, size: "md", text: intl4.string(guildId(1113).t.gRqiWV) };
-  const Button = guildId(5750).Button;
+  const Button = guildId(5721).Button;
   intl4 = guildId(1113).intl;
   items1[5] = closure_10(Button, obj8);
   return closure_11(View, obj3);

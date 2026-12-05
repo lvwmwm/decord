@@ -1,15 +1,15 @@
-// Module ID: 11792
-// Function ID: 11793
+// Module ID: 11845
+// Function ID: 11846
 // Name: ConversationNavigatorUtils
-// Dependencies: [5395, 5776, 2]
+// Dependencies: [5363, 5747, 2]
 // Exports: closeConversationsAndJumpToMessage
 
-// Module 11792 (ConversationNavigatorUtils)
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+// Module 11845 (ConversationNavigatorUtils)
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const transitionToChannel = tmp(5776);
+const transitionToChannel = tmp(5747);
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigatorUtils.tsx");
 
 export function closeConversationsAndJumpToMessage(channelId, id2) {

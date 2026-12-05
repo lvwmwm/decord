@@ -1,32 +1,32 @@
-// Module ID: 14014
-// Function ID: 14015
+// Module ID: 14077
+// Function ID: 14078
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 8858, 2183, 8358, 1071, 1391, 21, 5218, 575, 6917, 10099, 1505, 1633, 504, 14015, 12, 5962, 10102, 9586, 8743, 14017, 14018, 10236, 8361, 10104, 8863, 7330, 7334, 10065, 5930, 14019, 5736, 1113, 14020, 14026, 2968, 14030, 14042, 14045, 14047, 10133, 7336, 3000, 14048, 6671, 2]
+// Dependencies: [32, 19, 17, 8829, 2184, 8329, 1071, 1391, 21, 5186, 575, 6890, 10177, 1505, 1633, 504, 14078, 12, 5935, 10180, 9557, 8714, 14080, 14081, 10286, 8332, 10182, 8834, 7303, 7307, 10055, 5903, 14082, 5707, 1113, 14083, 14089, 2938, 14093, 14105, 14108, 14110, 10211, 7309, 2970, 14111, 6644, 2]
 // Exports: default
 
-// Module 14014 (UserSettingsPremiumGifting)
+// Module 14077 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5962 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8361 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10065 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10104 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14015 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14020 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14030 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5935 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8332 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10055 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10182 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14078 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14083 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14093 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import EntitlementStore from "EntitlementStore" /* 8358 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import EntitlementStore from "EntitlementStore" /* 8329 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

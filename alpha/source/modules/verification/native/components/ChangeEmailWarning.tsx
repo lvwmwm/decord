@@ -1,20 +1,20 @@
-// Module ID: 6921
-// Function ID: 6922
+// Module ID: 6894
+// Function ID: 6895
 // Name: ChangeEmailWarning
-// Dependencies: [19, 17, 1389, 6914, 1071, 21, 5218, 575, 1505, 504, 1258, 1091, 6922, 5736, 1113, 5750, 6851, 2]
+// Dependencies: [19, 17, 1389, 6887, 1071, 21, 5186, 575, 1505, 504, 1258, 1091, 6895, 5707, 1113, 5721, 6824, 2]
 // Exports: default
 
-// Module 6921 (ChangeEmailWarning)
+// Module 6894 (ChangeEmailWarning)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import VerificationConstants from "VerificationConstants" /* 6914 */;
+import VerificationConstants from "VerificationConstants" /* 6887 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -62,13 +62,13 @@ export default function ChangeEmailWarning(changeEmailReason) {
   if (null != stateFromStores) {
     const obj3 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_4, obj4) };
     obj4 = { style: tmp.container, children: items2 };
-    items2 = [closure_9(changeEmailReason(6922).TrafficConeSpotIllustration, {}), , , ];
+    items2 = [closure_9(changeEmailReason(6895).TrafficConeSpotIllustration, {}), , , ];
     const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(changeEmailReason(1113).t.hhR7gX) };
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     intl = tmp2(1113).intl;
     items2[1] = closure_9(Text, obj5);
     const obj6 = { style: tmp.body, accessibilityRole: "header", variant: "body-md/normal", color: "mobile-text-heading-primary", children: items3 };
-    const Text2 = tmp2(5736).Text;
+    const Text2 = tmp2(5707).Text;
     const intl2 = tmp2(1113).intl;
     const obj7 = { hcArticle };
     items3 = [intl2.format(changeEmailReason(1113).t.rqWXUf, obj7), "\n\n", ];
@@ -77,7 +77,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
     items2[2] = closure_10(Text2, obj6);
     const obj8 = { style: tmp.buttonContainer, children: items4 };
     const obj9 = { size: "md", variant: "tertiary", text: intl4.string(changeEmailReason(1113).t.rwTBFs), onPress: tmp6, shrink: true };
-    const Button = tmp2(5750).Button;
+    const Button = tmp2(5721).Button;
     intl4 = tmp2(1113).intl;
     items4 = [closure_9(Button, obj9), ];
     const obj10 = {
@@ -90,7 +90,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
         },
       shrink: true
     };
-    const Button2 = tmp2(5750).Button;
+    const Button2 = tmp2(5721).Button;
     intl5 = tmp2(1113).intl;
     items4[1] = closure_9(Button2, obj10);
     items2[3] = closure_10(closure_4, obj8);

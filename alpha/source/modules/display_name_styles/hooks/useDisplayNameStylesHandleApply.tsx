@@ -1,16 +1,16 @@
-// Module ID: 17252
-// Function ID: 17253
+// Module ID: 17330
+// Function ID: 17331
 // Name: useDisplayNameStylesHandleApply
-// Dependencies: [5, 32, 19, 1389, 1071, 5243, 1397, 16340, 5246, 7325, 16341, 6081, 8675, 8672, 1258, 1399, 1400, 2]
+// Dependencies: [5, 32, 19, 1389, 1071, 5211, 1397, 16411, 5214, 7298, 16412, 6054, 8646, 8643, 1258, 1399, 1400, 2]
 // Exports: useDisplayNameStylesHandleApply
 
-// Module 17252 (useDisplayNameStylesHandleApply)
+// Module 17330 (useDisplayNameStylesHandleApply)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c5, closure_0, colors, displayNameStyles;
@@ -61,7 +61,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -99,7 +99,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -225,7 +225,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                           closure_1_8();
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp74) {
                         closure_2 = tmp74;
                         if (0 === c3) {
@@ -323,7 +323,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
               return obj;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp34) {
             if (0 === selectedFontId) {
               c4 = 3;

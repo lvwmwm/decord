@@ -1,12 +1,12 @@
-// Module ID: 14699
-// Function ID: 14700
+// Module ID: 14763
+// Function ID: 14764
 // Name: CustomActivityLinksStore
-// Dependencies: [14700, 504, 572, 2]
+// Dependencies: [14764, 504, 572, 2]
 
-// Module 14699 (CustomActivityLinksStore)
+// Module 14763 (CustomActivityLinksStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CustomActivityLinkRecord from "CustomActivityLinkRecord" /* 14700 */;
+import CustomActivityLinkRecord from "CustomActivityLinkRecord" /* 14764 */;
 import size from "module_2" /* 2 */;
 
 let closure_1;

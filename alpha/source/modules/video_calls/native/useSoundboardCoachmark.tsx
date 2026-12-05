@@ -1,17 +1,17 @@
-// Module ID: 20217
-// Function ID: 20218
+// Module ID: 19985
+// Function ID: 19986
 // Name: useSoundboardCoachmark
-// Dependencies: [32, 19, 5067, 2136, 5428, 5429, 18862, 504, 14266, 20080, 8874, 5051, 9672, 20099, 2]
+// Dependencies: [32, 19, 5035, 2136, 5396, 5397, 18630, 504, 14330, 19848, 8845, 5019, 9643, 19867, 2]
 // Exports: default
 
-// Module 20217 (useSoundboardCoachmark)
-import useControlsLockDefault from "useControlsLock" /* 20099 */;
+// Module 19985 (useSoundboardCoachmark)
+import useControlsLockDefault from "useControlsLock" /* 19867 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,11 +67,11 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
   const items4 = [tmp5];
   const tmpResult = tmp(504);
   const stateFromStores4 = tmpResult.useStateFromStores(items4, () => ChannelStore.getChannel(closure_0));
-  const tmpResult5 = tmp(20080);
+  const tmpResult5 = tmp(19848);
   const stageCTAProps = tmpResult5.useStageCTAProps(stateFromStores4);
-  const tmpResult6 = tmp(20080);
+  const tmpResult6 = tmp(19848);
   const floatingCTAProps = tmpResult6.useFloatingCTAProps(stateFromStores4);
-  const tmpResult7 = tmp(8874);
+  const tmpResult7 = tmp(8845);
   if (enabled) {
     enabled = tmpResult7.useDerivedStateFromSharedValue(activeIndex, (hidden) => !hidden.hidden && !hidden.drawerMode);
   }
@@ -90,10 +90,10 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
     }
     return items1;
   }, items5);
-  const tmpResult8 = tmp(9672);
+  const tmpResult8 = tmp(9643);
   [tmp16, tmp17] = tmpResult8.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true, deduplicateImpressions: true });
   _slicedToArray(tmpResult8.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true, deduplicateImpressions: true }), 2);
-  const tmp18 = tmp16 === tmp(5051).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX;
+  const tmp18 = tmp16 === tmp(5019).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX;
   let closure_1 = tmp18;
   const tmp19 = useControlsLockDefault();
   let closure_2 = tmp19;

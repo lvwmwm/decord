@@ -1,23 +1,23 @@
-// Module ID: 21060
-// Function ID: 21061
+// Module ID: 20822
+// Function ID: 20823
 // Name: ParentalConsentConnectionHeader
-// Dependencies: [19, 17, 1389, 21, 5218, 6912, 575, 1633, 504, 5736, 5884, 1113, 3270, 2]
+// Dependencies: [19, 17, 1389, 21, 5186, 6885, 575, 1633, 504, 5707, 5855, 1113, 3238, 2]
 // Exports: ParentalConsentConnectionNavbar
 
-// Module 21060 (ParentalConsentConnectionHeader)
+// Module 20822 (ParentalConsentConnectionHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef3270 from "module_3270" /* 3270 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
-import NavigatorConstants from "NavigatorConstants" /* 6912 */;
+import _modDef3238 from "module_3238" /* 3238 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
+import NavigatorConstants from "NavigatorConstants" /* 6885 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -64,7 +64,7 @@ export function ParentalConsentConnectionNavbar() {
       const obj = AuthenticationActionCreatorsDefault;
       return obj.logout("safety_flows_parental_consent_connection");
     },
-    children: intl.string(_modDef3270["3HuGuY"])
+    children: intl.string(_modDef3238["3HuGuY"])
   };
   const Text = Text_Text.Text;
   intl = intl2.intl;

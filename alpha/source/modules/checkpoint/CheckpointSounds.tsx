@@ -1,22 +1,22 @@
-// Module ID: 12468
-// Function ID: 12469
+// Module ID: 12520
+// Function ID: 12521
 // Name: CheckpointSounds
-// Dependencies: [12469, 12470, 12471, 12472, 12473, 12474, 6515, 2]
+// Dependencies: [12521, 12522, 12523, 12524, 12525, 12526, 6488, 2]
 // Exports: getCheckpointRouteSounds, scheduleCheckpointRouteSounds
 
-// Module 12468 (CheckpointSounds)
-import CheckpointNavigation from "CheckpointNavigation" /* 6515 */;
-import _modDef12469 from "module_12469" /* 12469 */;
-import _modDef12470 from "module_12470" /* 12470 */;
-import _modDef12471 from "module_12471" /* 12471 */;
-import _modDef12472 from "module_12472" /* 12472 */;
-import _modDef12473 from "module_12473" /* 12473 */;
-import _modDef12474 from "module_12474" /* 12474 */;
+// Module 12520 (CheckpointSounds)
+import CheckpointNavigation from "CheckpointNavigation" /* 6488 */;
+import _modDef12521 from "module_12521" /* 12521 */;
+import _modDef12522 from "module_12522" /* 12522 */;
+import _modDef12523 from "module_12523" /* 12523 */;
+import _modDef12524 from "module_12524" /* 12524 */;
+import _modDef12525 from "module_12525" /* 12525 */;
+import _modDef12526 from "module_12526" /* 12526 */;
 import size from "module_2" /* 2 */;
 
 let source;
 
-let items = [_modDef12469, _modDef12470, _modDef12471, _modDef12472, _modDef12473, _modDef12474];
+let items = [_modDef12521, _modDef12522, _modDef12523, _modDef12524, _modDef12525, _modDef12526];
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointSounds.tsx");
 
 export const CHECKPOINT_ROUTE_SOUNDS = items;
@@ -31,21 +31,21 @@ export function getCheckpointRouteSounds(arg0) {
   }
   if (previousRoute === CheckpointNavigation.CheckpointRoute.FINALIZE_CHARACTER) {
     if (route === CheckpointNavigation.CheckpointRoute.SUMMARY) {
-      const items = [{ source: _modDef12471, delayMs: 0 }];
-      const obj = { source: _modDef12471, delayMs: 0 };
+      const items = [{ source: _modDef12523, delayMs: 0 }];
+      const obj = { source: _modDef12523, delayMs: 0 };
       return items;
     }
   }
   const items1 = [];
   if (route === CheckpointNavigation.CheckpointRoute.INTRODUCTION) {
     const push3 = items1.push;
-    const obj2 = { source: _modDef12469, delayMs: 0 };
+    const obj2 = { source: _modDef12521, delayMs: 0 };
     push3(obj2);
     const push4 = items1.push;
-    const obj3 = { source: _modDef12470, delayMs: 2800 };
+    const obj3 = { source: _modDef12522, delayMs: 2800 };
     push4(obj3);
   } else {
-    let tmp4 = previousRoute !== tmp(6515).CheckpointRoute.HOME;
+    let tmp4 = previousRoute !== tmp(6488).CheckpointRoute.HOME;
     if (tmp4) {
       const tmpResult = CheckpointNavigation;
       tmp4 = null == tmpResult.getCheckpointRoutePresentation(previousRoute).statsScreen;
@@ -54,14 +54,14 @@ export function getCheckpointRouteSounds(arg0) {
       const tmpResult4 = CheckpointNavigation;
       if (null != tmpResult4.getCheckpointRoutePresentation(route).statsScreen) {
         const push2 = items1.push;
-        const obj4 = { source: _modDef12472, delayMs: 0 };
+        const obj4 = { source: _modDef12524, delayMs: 0 };
         push2(obj4);
       }
     }
     const tmpResult5 = CheckpointNavigation;
     let tmp7 = null != tmpResult5.getCheckpointRoutePresentation(previousRoute).statsScreen;
     if (tmp7) {
-      let tmp8 = route !== tmp(6515).CheckpointRoute.HOME;
+      let tmp8 = route !== tmp(6488).CheckpointRoute.HOME;
       if (tmp8) {
         const tmpResult6 = CheckpointNavigation;
         tmp8 = null == tmpResult6.getCheckpointRoutePresentation(route).statsScreen;
@@ -70,7 +70,7 @@ export function getCheckpointRouteSounds(arg0) {
     }
     if (tmp7) {
       const push = items1.push;
-      const obj5 = { source: _modDef12473, delayMs: 0 };
+      const obj5 = { source: _modDef12525, delayMs: 0 };
       push(obj5);
     }
   }

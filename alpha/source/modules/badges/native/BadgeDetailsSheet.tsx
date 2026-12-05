@@ -1,33 +1,33 @@
-// Module ID: 13826
-// Function ID: 13827
+// Module ID: 13889
+// Function ID: 13890
 // Name: BadgeDetailsSheet
-// Dependencies: [5, 32, 19, 17, 5219, 1389, 13827, 8858, 1071, 7623, 21, 5218, 575, 5947, 5736, 1658, 13828, 504, 13829, 13830, 13831, 1711, 13832, 2157, 1393, 13833, 13842, 13843, 5645, 13825, 13844, 8234, 1113, 6842, 13850, 13848, 13855, 13858, 5750, 13859, 8863, 5762, 1633, 13849, 13755, 8678, 7625, 7622, 6965, 7627, 2]
+// Dependencies: [5, 32, 19, 17, 5187, 1389, 13890, 8829, 1071, 7596, 21, 5186, 575, 5920, 5707, 1658, 13891, 504, 13892, 13893, 13894, 1711, 13895, 2158, 1393, 13896, 13905, 13906, 5616, 13888, 13907, 8203, 1113, 6815, 13913, 13911, 13918, 13921, 5721, 13922, 8834, 5733, 1633, 13912, 13817, 8649, 7598, 7595, 6938, 7600, 2]
 // Exports: default
 
-// Module 13826 (BadgeDetailsSheet)
+// Module 13889 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5947 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7623 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8863 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13825 */;
-import BadgeUtils from "BadgeUtils" /* 13828 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13843 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 13849 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 5920 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7596 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8834 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13888 */;
+import BadgeUtils from "BadgeUtils" /* 13891 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13906 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 13912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13827 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13890 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;
@@ -117,7 +117,7 @@ function BadgeUnlockLabel(unlock) {
   items2 = [tmp.unlockLabel, animatedStyle];
   const View = _modDef1658.View;
   obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.centeredText, children: tmp2Result.getBadgeUnlockLabel(unlock.badge, unlock.previousTierKey) };
-  Text = tmp2(5736).Text;
+  Text = tmp2(5707).Text;
   tmp2Result = BadgeUtils;
   return map1(View, obj2);
 }
@@ -875,7 +875,7 @@ export default function BadgeDetailsSheet(badgeId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -906,7 +906,7 @@ export default function BadgeDetailsSheet(badgeId) {
             } else {
               closure_1_6(true);
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp10) {
             c2 = 3;

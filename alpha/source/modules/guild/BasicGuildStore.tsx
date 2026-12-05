@@ -1,9 +1,9 @@
-// Module ID: 8426
-// Function ID: 8427
+// Module ID: 8397
+// Function ID: 8398
 // Name: BasicGuildStore
 // Dependencies: [504, 572, 2]
 
-// Module 8426 (BasicGuildStore)
+// Module 8397 (BasicGuildStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

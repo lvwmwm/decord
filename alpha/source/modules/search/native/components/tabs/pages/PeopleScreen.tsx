@@ -1,18 +1,18 @@
-// Module ID: 19651
-// Function ID: 19652
+// Module ID: 19419
+// Function ID: 19420
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 13143, 13125, 9062, 9061, 21, 13118, 504, 19594, 19590, 7983, 13132, 19652, 19585, 19598, 2]
+// Dependencies: [5, 32, 19, 13202, 13184, 9034, 9033, 21, 13177, 504, 19362, 19358, 7952, 13191, 19420, 19353, 19366, 2]
 
-// Module 19651 (PeopleScreen)
+// Module 19419 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
-import TrackingConstants from "TrackingConstants" /* 9061 */;
-import TrackingDefault from "Tracking" /* 13132 */;
+import TrackingConstants from "TrackingConstants" /* 9033 */;
+import TrackingDefault from "Tracking" /* 13191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13143 */;
-import SearchQueryStore from "SearchQueryStore" /* 13125 */;
-import SearchConstants from "SearchConstants" /* 9062 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13202 */;
+import SearchQueryStore from "SearchQueryStore" /* 13184 */;
+import SearchConstants from "SearchConstants" /* 9034 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
             const result = obj6.trackSearchResultClicked(obj7);
             closure_1_6(userId, channelId);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c5 = 3;

@@ -1,16 +1,17 @@
-// Module ID: 2184
-// Function ID: 2185
+// Module ID: 2185
+// Function ID: 2186
 // Name: SubscriptionRecord
-// Dependencies: [1409, 2185, 2186, 1071, 2188, 1391, 2189, 38, 1381, 2190, 2113, 2]
+// Dependencies: [1409, 2186, 2187, 2188, 1071, 2190, 1391, 2191, 38, 1381, 2192, 2113, 2]
 
-// Module 2184 (SubscriptionRecord)
+// Module 2185 (SubscriptionRecord)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import PremiumSubscription from "PremiumSubscription" /* 2189 */;
+import PremiumSubscription from "PremiumSubscription" /* 2191 */;
 import Record from "Record" /* 1409 */;
-import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2185 */;
-import InvoiceRecord from "InvoiceRecord" /* 2186 */;
+import SubscriptionActiveDiscountRecord from "SubscriptionActiveDiscountRecord" /* 2186 */;
+import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2187 */;
+import InvoiceRecord from "InvoiceRecord" /* 2188 */;
 import Constants from "Constants" /* 1071 */;
-import BillingConstants from "BillingConstants" /* 2188 */;
+import BillingConstants from "BillingConstants" /* 2190 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +20,7 @@ const require = globalThis.__r;
 let c10;
 let c9;
 let closure_12;
-let hasOwnProperty;
+let closure_14;
 let map1;
 let metroImportAll;
 let metroImportDefault;
@@ -28,55 +29,61 @@ let unpackModuleId;
 function createSubscriptionItemFromServer(id) {
   return { id: id.id, planId: id.plan_id, quantity: id.quantity };
 }
-({ PaymentGateways: hasOwnProperty, SubscriptionStatusTypes: metroRequire, SubscriptionStatusTypesSets: metroImportDefault, SubscriptionTypes: metroImportAll } = Constants);
-({ SubscriptionPauseReason: c9, SubscriptionPauseReasonSets: c10 } = BillingConstants);
-({ PREMIUM_PLANS: unpackModuleId, SubscriptionPlanInfo: closure_12, SubscriptionPlans: map1 } = PremiumConstants);
+({ PaymentGateways: metroRequire, SubscriptionStatusTypes: metroImportDefault, SubscriptionStatusTypesSets: metroImportAll, SubscriptionTypes: c9 } = Constants);
+({ SubscriptionPauseReason: c10, SubscriptionPauseReasonSets: unpackModuleId } = BillingConstants);
+({ PREMIUM_PLANS: closure_12, SubscriptionPlanInfo: map1, SubscriptionPlans: closure_14 } = PremiumConstants);
 class SubscriptionRecord extends Record {
   constructor(type) {
+    let activeDiscount;
     let interval;
     let intervalCount;
-    let tmp10;
+    let tmp8;
     let tmp9;
-    const tmp7 = new SubscriptionRecord(tmp6, tmp5, tmp4, tmp3, tmp2, tmp);
-    ({ id: tmp7.id, type: tmp7.type, items: tmp7.items, createdAt: tmp7.createdAt, canceledAt: tmp7.canceledAt, currentPeriodStart: tmp7.currentPeriodStart, currentPeriodEnd: tmp7.currentPeriodEnd, status: tmp7.status, paymentSourceId: tmp7.paymentSourceId, paymentGateway: tmp7.paymentGateway, paymentGatewayPlanId: tmp7.paymentGatewayPlanId, paymentGatewaySubscriptionId: tmp7.paymentGatewaySubscriptionId, trialId: tmp7.trialId, trialEndsAt: tmp7.trialEndsAt, renewalMutations: tmp7.renewalMutations, currency: tmp7.currency, pauseEndsAt: tmp7.pauseEndsAt, pauseReason: tmp7.pauseReason, metadata: tmp7.metadata, latestInvoice: tmp7.latestInvoice, useStorekitResubscribe: tmp7.useStorekitResubscribe, price: tmp7.price, userId: tmp7.userId, streakStartedAt: tmp7.streakStartedAt, eligiblePaymentGateways: tmp7.eligiblePaymentGateways, priceChange: tmp7.priceChange, giftSubscription: tmp7.giftSubscription } = type);
-    const renewalMutations = tmp7.renewalMutations;
+    const tmp6 = new SubscriptionRecord(tmp5, tmp4, tmp3, tmp2, tmp);
+    ({ id: tmp6.id, type: tmp6.type, items: tmp6.items, createdAt: tmp6.createdAt, canceledAt: tmp6.canceledAt, currentPeriodStart: tmp6.currentPeriodStart, currentPeriodEnd: tmp6.currentPeriodEnd, status: tmp6.status, paymentSourceId: tmp6.paymentSourceId, paymentGateway: tmp6.paymentGateway, paymentGatewayPlanId: tmp6.paymentGatewayPlanId, paymentGatewaySubscriptionId: tmp6.paymentGatewaySubscriptionId, trialId: tmp6.trialId, trialEndsAt: tmp6.trialEndsAt, renewalMutations: tmp6.renewalMutations, currency: tmp6.currency, pauseEndsAt: tmp6.pauseEndsAt, pauseReason: tmp6.pauseReason, metadata: tmp6.metadata, activeDiscount } = type);
+    if (activeDiscount == null) {
+      activeDiscount = null;
+    }
+    tmp6.activeDiscount = activeDiscount;
+    ({ latestInvoice: tmp6.latestInvoice, useStorekitResubscribe: tmp6.useStorekitResubscribe, price: tmp6.price, userId: tmp6.userId, streakStartedAt: tmp6.streakStartedAt, eligiblePaymentGateways: tmp6.eligiblePaymentGateways, priceChange: tmp6.priceChange, giftSubscription: tmp6.giftSubscription } = type);
+    const renewalMutations = tmp6.renewalMutations;
     let planId = type.items[0].planId;
     let planId2 = null;
-    if (type.type === metroImportAll.PREMIUM) {
-      ({ interval, intervalCount } = authStore2[type.items[0].planId]);
+    if (type.type === constants4.PREMIUM) {
+      ({ interval, intervalCount } = map1[type.items[0].planId]);
       const obj = PremiumSubscription;
       const basePlanIdForSubscriptionItems = obj.getBasePlanIdForSubscriptionItems(type.items, interval, intervalCount);
       planId = basePlanIdForSubscriptionItems;
-      tmp9 = null;
-      tmp10 = basePlanIdForSubscriptionItems;
-      const tmp12 = require;
+      tmp8 = null;
+      tmp9 = basePlanIdForSubscriptionItems;
+      const tmp11 = require;
       if (null != renewalMutations) {
-        const tmp12Result = tmp12(2189);
-        const basePlanIdForSubscriptionItems1 = tmp12Result.getBasePlanIdForSubscriptionItems(renewalMutations.items, interval, intervalCount);
+        const tmp11Result = tmp11(2191);
+        const basePlanIdForSubscriptionItems1 = tmp11Result.getBasePlanIdForSubscriptionItems(renewalMutations.items, interval, intervalCount);
         planId2 = basePlanIdForSubscriptionItems1;
-        tmp9 = basePlanIdForSubscriptionItems1;
-        tmp10 = basePlanIdForSubscriptionItems;
+        tmp8 = basePlanIdForSubscriptionItems1;
+        tmp9 = basePlanIdForSubscriptionItems;
       }
     } else {
-      tmp9 = null;
-      tmp10 = planId;
-      const tmp8 = null != renewalMutations && renewalMutations.items.length > 0;
-      if (tmp8) {
+      tmp8 = null;
+      tmp9 = planId;
+      const tmp7 = null != renewalMutations && renewalMutations.items.length > 0;
+      if (tmp7) {
         planId2 = renewalMutations.items[0].planId;
-        tmp9 = planId2;
-        tmp10 = planId;
+        tmp8 = planId2;
+        tmp9 = planId;
       }
     }
-    tmp7.planId = tmp10;
+    tmp6.planId = tmp9;
     const items = type.items;
-    tmp7.additionalPlans = items.filter((planId) => planId.planId !== planId);
-    const tmp16 = null != renewalMutations && null != tmp9;
-    if (tmp16) {
-      renewalMutations.planId = tmp9;
+    tmp6.additionalPlans = items.filter((planId) => planId.planId !== planId);
+    const tmp15 = null != renewalMutations && null != tmp8;
+    if (tmp15) {
+      renewalMutations.planId = tmp8;
       const items1 = renewalMutations.items;
       renewalMutations.additionalPlans = items1.filter((planId) => planId.planId !== planId2);
     }
-    return tmp7;
+    return tmp6;
   }
   static createFromServer(id) {
     let date1;
@@ -85,13 +92,14 @@ class SubscriptionRecord extends Record {
     let date6;
     let date7;
     let fromServer;
+    let fromServer1;
     let items;
     let items1;
     let obj4;
     let prop;
-    let tmp16;
+    let tmp18;
     let tmp8;
-    const obj = { id: id.id, type: id.type, createdAt: new Date(id.created_at), canceledAt: date1, currentPeriodStart: new Date(id.current_period_start), currentPeriodEnd: new Date(id.current_period_end), status: null, paymentSourceId: null, paymentGateway: null, paymentGatewayPlanId: null, paymentGatewaySubscriptionId: null, trialId: null, trialEndsAt: date4, items: items.map(createSubscriptionItemFromServer), renewalMutations: tmp8, streakStartedAt: date5, currency: id.currency, pauseEndsAt: date6, pauseReason: null, metadata: null, useStorekitResubscribe: null, price: null, userId: null, eligiblePaymentGateways: prop, priceChange: fromServer, giftSubscription: tmp16 };
+    const obj = { id: id.id, type: id.type, createdAt: new Date(id.created_at), canceledAt: date1, currentPeriodStart: new Date(id.current_period_start), currentPeriodEnd: new Date(id.current_period_end), status: null, paymentSourceId: null, paymentGateway: null, paymentGatewayPlanId: null, paymentGatewaySubscriptionId: null, trialId: null, trialEndsAt: date4, items: items.map(createSubscriptionItemFromServer), renewalMutations: tmp8, streakStartedAt: date5, currency: id.currency, pauseEndsAt: date6, pauseReason: null, metadata: null, activeDiscount: fromServer, useStorekitResubscribe: null, price: null, userId: null, eligiblePaymentGateways: prop, priceChange: fromServer1, giftSubscription: tmp18 };
     date1 = null;
     new Date(id.created_at);
     const tmp = SubscriptionRecord;
@@ -133,7 +141,12 @@ class SubscriptionRecord extends Record {
       const self8 = this;
       date6 = new Date(id.pause_ends_at);
     }
-    ({ pause_reason: obj.pauseReason, metadata: obj.metadata, use_storekit_resubscribe: obj.useStorekitResubscribe, price: obj.price, user_id: obj.userId } = id);
+    ({ pause_reason: obj.pauseReason, metadata: obj.metadata } = id);
+    fromServer = null;
+    if (null != id.active_discount) {
+      fromServer = SubscriptionActiveDiscountRecord.createFromServer(id.active_discount);
+    }
+    ({ use_storekit_resubscribe: obj.useStorekitResubscribe, price: obj.price, user_id: obj.userId } = id);
     if (null != id.latest_invoice) {
       obj4 = { latestInvoice: InvoiceRecord.createInvoiceFromServer(id.latest_invoice) };
       const obj3 = { latestInvoice: InvoiceRecord.createInvoiceFromServer(id.latest_invoice) };
@@ -145,12 +158,12 @@ class SubscriptionRecord extends Record {
     if (prop == null) {
       prop = null;
     }
-    fromServer = null;
+    fromServer1 = null;
     if (null != id.price_change) {
-      fromServer = GooglePlayPriceChangeRecord.createFromServer(id.price_change);
+      fromServer1 = GooglePlayPriceChangeRecord.createFromServer(id.price_change);
     }
     const gift_subscription = id.gift_subscription;
-    tmp16 = gift_subscription;
+    tmp18 = gift_subscription;
     if (null != gift_subscription) {
       const obj9 = { id: null, status: null, recipientUserId: null, acceptanceExpiresAt: date7, initialGiftCode: null, initialEntitlementId: null };
       ({ id: obj5.id, status: obj5.status, recipient_user_id: obj5.recipientUserId } = gift_subscription);
@@ -158,7 +171,7 @@ class SubscriptionRecord extends Record {
       const self9 = this;
       const self10 = this;
       ({ initial_gift_code: obj5.initialGiftCode, initial_entitlement_id: obj5.initialEntitlementId } = gift_subscription);
-      tmp16 = obj9;
+      tmp18 = obj9;
       date7 = new Date(gift_subscription.acceptance_expires_at);
     }
     return new tmp(obj);
@@ -178,7 +191,7 @@ class SubscriptionRecord extends Record {
     if (someResult) {
       const items = this.items;
       someResult = items.some((item) => {
-        const tmp = authStore2[item.planId];
+        const tmp = map1[item.planId];
         const obj = PremiumTypeUtils;
         return obj.isPremiumAtLeast(tmp.premiumType, TIER_2);
       });
@@ -189,13 +202,13 @@ class SubscriptionRecord extends Record {
 const prototype = SubscriptionRecord.prototype;
 Object.defineProperty(prototype, "isPremium", {
   get: function isPremium() {
-    return this.type === metroImportAll.PREMIUM;
+    return this.type === constants4.PREMIUM;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isACOM", {
   get: function isACOM() {
-    return this.paymentGateway === hasOwnProperty.APPLE_ADVANCED_COMMERCE;
+    return this.paymentGateway === metroRequire.APPLE_ADVANCED_COMMERCE;
   },
   set: undefined
 });
@@ -220,13 +233,13 @@ Object.defineProperty(prototype, "planIdForCurrencies", {
 });
 Object.defineProperty(prototype, "planIdFromItems", {
   get: function planIdFromItems() {
-    return this.getCurrentSubscriptionPlanIdForGroup(Object.values(map1));
+    return this.getCurrentSubscriptionPlanIdForGroup(Object.values(gesture));
   },
   set: undefined
 });
 Object.defineProperty(prototype, "premiumPlanIdFromItems", {
   get: function premiumPlanIdFromItems() {
-    const items = [...closure_1_11];
+    const items = [...closure_1_12];
     return this.getCurrentSubscriptionPlanIdForGroup(items);
   },
   set: undefined
@@ -239,19 +252,19 @@ Object.defineProperty(prototype, "isPurchasedViaDesktop", {
 });
 Object.defineProperty(prototype, "isPurchasedViaAppleGeneric", {
   get: function isPurchasedViaAppleGeneric() {
-    return this.paymentGateway === hasOwnProperty.APPLE_PARTNER || this.isACOM;
+    return this.paymentGateway === metroRequire.APPLE_PARTNER || this.isACOM;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isPurchasedViaApple", {
   get: function isPurchasedViaApple() {
-    return this.paymentGateway === hasOwnProperty.APPLE || this.isACOM;
+    return this.paymentGateway === metroRequire.APPLE || this.isACOM;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isPurchasedViaGoogle", {
   get: function isPurchasedViaGoogle() {
-    return this.paymentGateway === hasOwnProperty.GOOGLE;
+    return this.paymentGateway === metroRequire.GOOGLE;
   },
   set: undefined
 });
@@ -301,7 +314,7 @@ Object.defineProperty(prototype, "isBoostOnly", {
     let items = this.items;
     return items.every((planId) => {
       const items = [, ];
-      ({ PREMIUM_MONTH_GUILD: arr[0], PREMIUM_YEAR_GUILD: arr[1] } = closure_1_13);
+      ({ PREMIUM_MONTH_GUILD: arr[0], PREMIUM_YEAR_GUILD: arr[1] } = closure_1_14);
       return items.includes(planId.planId);
     });
   },
@@ -309,28 +322,28 @@ Object.defineProperty(prototype, "isBoostOnly", {
 });
 Object.defineProperty(prototype, "isPausedOrPausePending", {
   get: function isPausedOrPausePending() {
-    const ALL_PAUSE = metroImportDefault.ALL_PAUSE;
+    const ALL_PAUSE = metroImportAll.ALL_PAUSE;
     return ALL_PAUSE.has(this.status);
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isPaused", {
   get: function isPaused() {
-    return this.status === metroRequire.PAUSED;
+    return this.status === metroImportDefault.PAUSED;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isPausedForFractionalPremium", {
   get: function isPausedForFractionalPremium() {
-    return this.status === metroRequire.PAUSED && this.pauseReason === constants5.FRACTIONAL_PREMIUM;
+    return this.status === metroImportDefault.PAUSED && this.pauseReason === constants5.FRACTIONAL_PREMIUM;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isPausedAllowsUpdatesButNotResume", {
   get: function isPausedAllowsUpdatesButNotResume() {
-    let hasItem = this.status === metroRequire.PAUSED;
+    let hasItem = this.status === metroImportDefault.PAUSED;
     if (hasItem) {
-      const CAN_MAKE_SUBSCRIPTION_UPDATES = constants6.CAN_MAKE_SUBSCRIPTION_UPDATES;
+      const CAN_MAKE_SUBSCRIPTION_UPDATES = unpackModuleId.CAN_MAKE_SUBSCRIPTION_UPDATES;
       hasItem = CAN_MAKE_SUBSCRIPTION_UPDATES.has(tmp.pauseReason);
     }
     return hasItem;
@@ -340,11 +353,11 @@ Object.defineProperty(prototype, "isPausedAllowsUpdatesButNotResume", {
 Object.defineProperty(prototype, "isPausedAllowsResumeButNotUpdates", {
   get: function isPausedAllowsResumeButNotUpdates() {
     const self = this;
-    let tmp = this.status === metroRequire.PAUSED;
+    let tmp = this.status === metroImportDefault.PAUSED;
     if (tmp) {
       let tmp3 = null === self.pauseReason;
       if (!tmp3) {
-        const CAN_MAKE_SUBSCRIPTION_UPDATES = constants6.CAN_MAKE_SUBSCRIPTION_UPDATES;
+        const CAN_MAKE_SUBSCRIPTION_UPDATES = unpackModuleId.CAN_MAKE_SUBSCRIPTION_UPDATES;
         tmp3 = !CAN_MAKE_SUBSCRIPTION_UPDATES.has(self.pauseReason);
       }
       tmp = tmp3;
@@ -355,7 +368,7 @@ Object.defineProperty(prototype, "isPausedAllowsResumeButNotUpdates", {
 });
 Object.defineProperty(prototype, "isEnded", {
   get: function isEnded() {
-    return this.status === metroRequire.ENDED;
+    return this.status === metroImportDefault.ENDED;
   },
   set: undefined
 });
@@ -363,7 +376,7 @@ Object.defineProperty(prototype, "endedAt", {
   get: function endedAt() {
     const self = this;
     let tmp = null;
-    if (this.status === metroRequire.ENDED) {
+    if (this.status === metroImportDefault.ENDED) {
       let currentPeriodEnd;
       const metadata = self.metadata;
       let ended_at;
@@ -386,13 +399,13 @@ Object.defineProperty(prototype, "endedAt", {
 });
 Object.defineProperty(prototype, "isActive", {
   get: function isActive() {
-    return this.status === metroRequire.ACTIVE;
+    return this.status === metroImportDefault.ACTIVE;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "statusAllowsPerks", {
   get: function statusAllowsPerks() {
-    const ALLOW_PERKS = metroImportDefault.ALLOW_PERKS;
+    const ALLOW_PERKS = metroImportAll.ALLOW_PERKS;
     return ALLOW_PERKS.has(this.status);
   },
   set: undefined

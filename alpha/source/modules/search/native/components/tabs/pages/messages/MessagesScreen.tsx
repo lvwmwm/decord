@@ -1,15 +1,15 @@
-// Module ID: 19677
-// Function ID: 19678
+// Module ID: 19445
+// Function ID: 19446
 // Name: MessagesScreen
-// Dependencies: [19, 13125, 9062, 21, 19661, 504, 19590, 19663, 19640, 19662, 19678, 19667, 19654, 19597, 19679, 2]
+// Dependencies: [19, 13184, 9034, 21, 19429, 504, 19358, 19431, 19408, 19430, 19446, 19435, 19422, 19365, 19447, 2]
 
-// Module 19677 (MessagesScreen)
+// Module 19445 (MessagesScreen)
 import Fragment from "Fragment" /* 21 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19640 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19663 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19408 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19431 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13125 */;
-import SearchConstants from "SearchConstants" /* 9062 */;
+import SearchQueryStore from "SearchQueryStore" /* 13184 */;
+import SearchConstants from "SearchConstants" /* 9034 */;
 import size from "module_2" /* 2 */;
 
 let Pins;

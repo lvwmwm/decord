@@ -1,9 +1,9 @@
-// Module ID: 5886
-// Function ID: 5887
+// Module ID: 5857
+// Function ID: 5858
 // Name: ConsentStore
 // Dependencies: [504, 572, 2]
 
-// Module 5886 (ConsentStore)
+// Module 5857 (ConsentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

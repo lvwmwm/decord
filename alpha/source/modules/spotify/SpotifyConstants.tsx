@@ -1,12 +1,12 @@
-// Module ID: 7749
-// Function ID: 7750
+// Module ID: 7720
+// Function ID: 7721
 // Name: SpotifyConstants
-// Dependencies: [1071, 7447, 1381, 2]
+// Dependencies: [1071, 7420, 1381, 2]
 // Exports: getSpotifyResourceType, isSpotifyParty
 
-// Module 7749 (SpotifyConstants)
+// Module 7720 (SpotifyConstants)
 import Constants from "Constants" /* 1071 */;
-import Platforms from "Platforms" /* 7447 */;
+import Platforms from "Platforms" /* 7420 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -23,13 +23,13 @@ const obj2 = {
   PLAYER_PLAY: "" + "https://api.spotify.com/v1" + "/me/player/play",
   PLAYER_PAUSE: "" + "https://api.spotify.com/v1" + "/me/player/pause",
   PLAYER_REPEAT: "" + "https://api.spotify.com/v1" + "/me/player/repeat",
-  WEB_OPEN(ALBUM, album_id, mobile) {
+  WEB_OPEN(arg0, arg1, mobile) {
     let str = mobile;
     if (mobile === undefined) {
       str = "desktop";
     }
-    const encodeURIComponentResult = encodeURIComponent(ALBUM);
-    const encodeURIComponentResult1 = encodeURIComponent(album_id);
+    const encodeURIComponentResult = encodeURIComponent(arg0);
+    const encodeURIComponentResult1 = encodeURIComponent(arg1);
     return "https://open.spotify.com/" + encodeURIComponentResult + "/" + encodeURIComponentResult1 + "?utm_source=discord&utm_medium=" + str;
   },
   IMAGE(arg0) {

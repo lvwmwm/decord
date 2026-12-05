@@ -1,18 +1,15 @@
-// Module ID: 13671
-// Function ID: 13672
+// Module ID: 13730
+// Function ID: 13731
 // Name: TabsExperiment
 // Dependencies: [1454, 1361, 2]
 // Exports: getTabsExperimentEnabled, useTabsExperimentEnabled
 
-// Module 13671 (TabsExperiment)
+// Module 13730 (TabsExperiment)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
-let obj2;
-let obj = { name: "2026-07-desktop-channel-tabs", kind: "user", defaultConfig: { enabled: false, newTabExperience: "popout" }, variations: obj2 };
-obj2 = { 1: null, 2: { enabled: true, newTabExperience: "popout" } };
-obj2[2] = { enabled: true, newTabExperience: "friends" };
+let obj = { name: "2026-12-desktop-channel-tabs", kind: "user", defaultConfig: { enabled: false, newTabExperience: "popout" }, variations: { 0: { enabled: false, newTabExperience: "popout" }, 1: { enabled: true, newTabExperience: "popout" }, 2: { enabled: true, newTabExperience: "friends" } } };
 const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/tabs/TabsExperiment.tsx");
 

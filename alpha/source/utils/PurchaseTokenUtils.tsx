@@ -1,10 +1,10 @@
-// Module ID: 5984
-// Function ID: 5985
+// Module ID: 5957
+// Function ID: 5958
 // Name: PurchaseTokenUtils
 // Dependencies: [5, 1088, 510, 1271, 2]
 // Exports: getPurchaseTokenHash
 
-// Module 5984 (PurchaseTokenUtils)
+// Module 5957 (PurchaseTokenUtils)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import v1 from "v1" /* 1271 */;

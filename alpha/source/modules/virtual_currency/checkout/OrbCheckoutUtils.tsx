@@ -1,15 +1,14 @@
-// Module ID: 7730
-// Function ID: 7731
+// Module ID: 7701
+// Function ID: 7702
 // Name: OrbCheckoutUtils
-// Dependencies: [1071, 1073, 1113, 6006, 5891, 6009, 2]
-// Exports: getOrbCheckoutDisclaimerMessage, getOrbConstraintMessage, getOrbPriceFromPrices, resolveOrbCheckoutErrorMessage
+// Dependencies: [1071, 1073, 1113, 5862, 5982, 2]
+// Exports: getOrbCheckoutDisclaimerMessage, getOrbPriceFromPrices, resolveOrbCheckoutErrorMessage
 
-// Module 7730 (OrbCheckoutUtils)
+// Module 7701 (OrbCheckoutUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import intl7 from "intl" /* 1113 */;
-import BillingError from "BillingError" /* 5891 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 6006 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6009 */;
+import intl6 from "intl" /* 1113 */;
+import BillingError from "BillingError" /* 5862 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5982 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -47,15 +46,15 @@ export function getOrbPriceFromPrices(prices, isPremiumResult) {
 }
 export function getOrbCheckoutDisclaimerMessage(skuId) {
   let intl2;
-  const intl = intl7.intl;
+  const intl = intl6.intl;
   const format = intl.format;
-  const obj = { buyButtonLabel: intl2.string(intl7.t["zLch/S"]), paidServiceTermURL: null, virtualGoodsURL: null };
-  const v5qdUrO = intl7.t["5qdUrO"];
-  intl2 = intl7.intl;
+  const obj = { buyButtonLabel: intl2.string(intl6.t["zLch/S"]), paidServiceTermURL: null, virtualGoodsURL: null };
+  const v5qdUrO = intl6.t["5qdUrO"];
+  intl2 = intl6.intl;
   ({ PAID_TERMS: obj.paidServiceTermURL, PAID_TERMS_VIRTUAL_GOODS: obj.virtualGoodsURL } = _false);
   const formatResult = format(v5qdUrO, obj);
-  const intl3 = intl7.intl;
-  let stringResult = intl3.string(intl7.t["Sxed/G"]);
+  const intl3 = intl6.intl;
+  let stringResult = intl3.string(intl6.t["Sxed/G"]);
   if (skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const intl5 = tmp(1113).intl;
     stringResult = intl5.string(tmp(1113).t.APcKRo);
@@ -66,12 +65,6 @@ export function getOrbCheckoutDisclaimerMessage(skuId) {
   const items = [formatResult, " ", stringResult];
   return items;
 }
-export function getOrbConstraintMessage(reason_code) {
-  const getOrderConstraintMessage = OrderConstraintUtils.getOrderConstraintMessage;
-  OrderConstraintUtils;
-  const intl = intl7.intl;
-  return getOrderConstraintMessage(reason_code, intl.string(intl7.t.fqJZ11));
-}
 export function resolveOrbCheckoutErrorMessage(orbRedemptionError, reason_code) {
   if (null == orbRedemptionError) {
     return null;
@@ -80,45 +73,26 @@ export function resolveOrbCheckoutErrorMessage(orbRedemptionError, reason_code) 
   } else {
     let stringResult;
     if (orbRedemptionError instanceof payments_OrderActionCreators.OrderSigningFailedWithConstraintsError) {
-      let tmp = reason_code;
-      if (reason_code == null) {
-        let prop = orbRedemptionError.order.unsatisfied_constraints;
-        if (prop == null) {
-          prop = [];
-        }
-        const found = prop.find((reason_code) => {
-          reason_code = reason_code.reason_code;
-          const obj = OrderConstraintUtils;
-          return !obj.isOrderDriftReasonCode(reason_code);
-        });
-        reason_code = null;
-        if (null != found) {
-          reason_code = found.reason_code;
-        }
-        tmp = reason_code;
-      }
-      if (null != tmp) {
-        const getOrderConstraintMessage = OrderConstraintUtils.getOrderConstraintMessage;
-        OrderConstraintUtils;
-        const intl6 = tmp6(1113).intl;
-        return getOrderConstraintMessage(tmp, intl6.string(intl7.t.fqJZ11));
+      const orbCheckoutErrorMessage = orbRedemptionError.getOrbCheckoutErrorMessage(reason_code);
+      if (null != orbCheckoutErrorMessage) {
+        return orbCheckoutErrorMessage;
       }
     }
     if (orbRedemptionError instanceof payments_OrderActionCreators.OrderProcessingPendingError) {
-      const intl5 = tmp6(1113).intl;
-      stringResult = intl5.string(tmp6(1113).t["2BmwgV"]);
+      const intl5 = tmp4(1113).intl;
+      stringResult = intl5.string(tmp4(1113).t["ZF+8W4"]);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.VIRTUAL_CURRENCY_INSUFFICIENT_BALANCE) {
-      const intl4 = tmp6(1113).intl;
-      stringResult = intl4.string(tmp6(1113).t.keFvXM);
+      const intl4 = tmp4(1113).intl;
+      stringResult = intl4.string(tmp4(1113).t.keFvXM);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.ALREADY_PURCHASED) {
-      const intl3 = tmp6(1113).intl;
-      stringResult = intl3.string(tmp6(1113).t.m371Mx);
+      const intl3 = tmp4(1113).intl;
+      stringResult = intl3.string(tmp4(1113).t.m371Mx);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_ORDER_NOT_SIGNABLE) {
-      const intl2 = tmp6(1113).intl;
-      stringResult = intl2.string(tmp6(1113).t.ZHgEG7);
+      const intl2 = tmp4(1113).intl;
+      stringResult = intl2.string(tmp4(1113).t.ZHgEG7);
     } else {
-      const intl = tmp6(1113).intl;
-      stringResult = intl.string(tmp6(1113).t.fqJZ11);
+      const intl = tmp4(1113).intl;
+      stringResult = intl.string(tmp4(1113).t.fqJZ11);
     }
     return stringResult;
   }

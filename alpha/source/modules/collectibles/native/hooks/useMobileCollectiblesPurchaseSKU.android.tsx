@@ -1,13 +1,13 @@
-// Module ID: 13738
-// Function ID: 13739
+// Module ID: 13800
+// Function ID: 13801
 // Name: useMobileCollectiblesPurchaseSKU
-// Dependencies: [1389, 504, 9503, 10405, 2]
+// Dependencies: [1389, 504, 9475, 10455, 2]
 // Exports: default
 
-// Module 13738 (useMobileCollectiblesPurchaseSKU)
+// Module 13800 (useMobileCollectiblesPurchaseSKU)
 import get_initialized from "get initialized" /* 504 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9503 */;
-import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10405 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9475 */;
+import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10455 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 11698
-// Function ID: 11699
+// Module ID: 11750
+// Function ID: 11751
 // Name: UserProfileEmbedCard
-// Dependencies: [5160, 1389, 7817, 1089, 575, 5043, 8761, 5831, 8407, 8632, 2]
+// Dependencies: [5128, 1389, 7786, 1089, 575, 5011, 8732, 5802, 8378, 8603, 2]
 // Exports: userProfileEmbedCardKey
 
-// Module 11698 (UserProfileEmbedCard)
+// Module 11750 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8407 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8632 */;
-import useDisplayProfile from "useDisplayProfile" /* 8761 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8603 */;
+import useDisplayProfile from "useDisplayProfile" /* 8732 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
         }
         tmp8 = str;
       } else {
-        const IgnoreProfileSpeedbumpDisabled = tmp14(5043).IgnoreProfileSpeedbumpDisabled;
+        const IgnoreProfileSpeedbumpDisabled = tmp14(5011).IgnoreProfileSpeedbumpDisabled;
         tmp8 = null;
       }
     } else {

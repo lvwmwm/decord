@@ -1,9 +1,9 @@
-// Module ID: 19153
-// Function ID: 19154
+// Module ID: 18921
+// Function ID: 18922
 // Name: ConjureStoredAttachmentStore
 // Dependencies: [504, 572, 2]
 
-// Module 19153 (ConjureStoredAttachmentStore)
+// Module 18921 (ConjureStoredAttachmentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

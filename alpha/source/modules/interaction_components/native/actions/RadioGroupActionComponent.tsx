@@ -1,9 +1,9 @@
-// Module ID: 12288
-// Function ID: 12289
+// Module ID: 12340
+// Function ID: 12341
 // Name: RadioGroupActionComponent
-// Dependencies: [19, 21, 8636, 1658, 5747, 5753, 6915, 6918, 6826, 6910, 1113, 2]
+// Dependencies: [19, 21, 8607, 1658, 5718, 5724, 6888, 6891, 6799, 6883, 1113, 2]
 
-// Module 12288 (RadioGroupActionComponent)
+// Module 12340 (RadioGroupActionComponent)
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

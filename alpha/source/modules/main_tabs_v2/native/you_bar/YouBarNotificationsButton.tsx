@@ -1,17 +1,17 @@
-// Module ID: 18819
-// Function ID: 18820
+// Module ID: 18586
+// Function ID: 18587
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11425, 16989, 21, 5218, 575, 16351, 1658, 5747, 504, 5647, 11420, 11421, 1113, 9220, 18816, 8069, 1188, 5395, 2]
+// Dependencies: [19, 17, 11475, 17067, 21, 5186, 575, 16422, 1658, 5718, 504, 5618, 11470, 11471, 1113, 9192, 18583, 8038, 1188, 5363, 2]
 
-// Module 18819 (YouBarNotificationsButton)
+// Module 18586 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16351 */;
+import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16422 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11425 */;
-import YouBarConstants from "YouBarConstants" /* 16989 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11475 */;
+import YouBarConstants from "YouBarConstants" /* 17067 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let YOU_BAR_BUTTON_ICON_SIZE;
@@ -47,7 +47,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   let items = [closure_11, , , , ];
   const useAnimatedStyle = onLongPress(1658).useAnimatedStyle;
   onLongPress(1658);
-  items[1] = onLongPress(5747).withSpring;
+  items[1] = onLongPress(5718).withSpring;
   items[2] = value;
   items[3] = closure_6;
   items[4] = nativeDefault;
@@ -108,7 +108,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   }, items3);
   let obj = { size: "custom", style: tmp.icon, color: str };
   str = undefined;
-  const BellIcon = tmp4(9220).BellIcon;
+  const BellIcon = tmp4(9192).BellIcon;
   if (hasNameplate) {
     str = "white";
   }
@@ -122,7 +122,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     const _HermesInternal = HermesInternal;
     combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1113).t.yBmFPA, obj2);
   }
-  const YouBarButtonContainer = tmp4(18816).YouBarButtonContainer;
+  const YouBarButtonContainer = tmp4(18583).YouBarButtonContainer;
   const obj3 = {
     accessibilityLabel: combined,
     accessibilityActions: memo,
@@ -141,7 +141,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     hitSlop
   };
   str4 = "secondary-overlay";
-  const IconButton = tmp4(8069).IconButton;
+  const IconButton = tmp4(8038).IconButton;
   if (!hasNameplate) {
     let str5 = "tertiary";
     if (value > 0) {
@@ -153,7 +153,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   items4 = [, ];
   const obj4 = { children: closure_8(IconButton, obj3) };
   const obj6 = { icon: tmp17Result, hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
-  items4[0] = closure_8(onLongPress(18816).YouBarButtonIcon, obj6);
+  items4[0] = closure_8(onLongPress(18583).YouBarButtonIcon, obj6);
   const obj7 = { style: animatedStyle, children: closure_8(onLongPress(1188).Badge, { value }) };
   View = _modDef1658.View;
   items4[1] = closure_8(View, obj7);

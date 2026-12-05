@@ -1,21 +1,21 @@
-// Module ID: 19789
-// Function ID: 19790
+// Module ID: 19557
+// Function ID: 19558
 // Name: useVoiceChannelAppOptions
-// Dependencies: [32, 19, 5402, 1416, 7705, 2155, 5415, 7785, 504, 7642, 7637, 19790, 2]
+// Dependencies: [32, 19, 5370, 1416, 7678, 2156, 5383, 7755, 504, 7615, 7610, 19558, 2]
 // Exports: useVoiceChannelAppSettingOptions, voiceChannelAppIdsToFetch, voiceChannelAppRows
 
-// Module 19789 (useVoiceChannelAppOptions)
+// Module 19557 (useVoiceChannelAppOptions)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ConjureUtils from "ConjureUtils" /* 7705 */;
+import ConjureUtils from "ConjureUtils" /* 7678 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, map, name, set;
 
-const f120459 = (application_id) => application_id.application_id;
+const f119324 = (application_id) => application_id.application_id;
 function voiceChannelAppCandidates(arg0, arg1, arg2) {
   map = new Map();
   const items = [...arg1];
@@ -52,7 +52,7 @@ export function voiceChannelAppIdsToFetch(arr, arg1) {
     const obj = closure_2_0(stateFromStoresArray1[5]);
     return !obj.supportsEmbeddedSurface(tmp, closure_2_0(stateFromStoresArray1[6]).EmbeddedSurfaceType.VOICE_CHANNEL);
   });
-  return found.map(f120459);
+  return found.map(f119324);
 }
 export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   let closure_129_6;
@@ -82,7 +82,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   const memo = getOrFetchApplication.useMemo(() => voiceChannelAppCandidates(stateFromStoresArray, stateFromStoresArray1, closure_0), items4);
   const items5 = [memo];
   const memo1 = getOrFetchApplication.useMemo(() => memo.map((application_id) => application_id.application_id), items5);
-  const tmp9 = memo5(7642)(memo1, false);
+  const tmp9 = memo5(7615)(memo1, false);
   let closure_4 = tmp9;
   const useRef = getOrFetchApplication.useRef;
   set = new Set();
@@ -100,7 +100,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
       const obj = closure_2_0(stateFromStoresArray1[5]);
       return !obj.supportsEmbeddedSurface(tmp, closure_2_0(stateFromStoresArray1[6]).EmbeddedSurfaceType.VOICE_CHANNEL);
     });
-    return found.map(f120459);
+    return found.map(f119324);
   }, items6);
   const items7 = [memo2];
   const effect1 = getOrFetchApplication.useEffect(() => {
@@ -153,8 +153,8 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   }
   let obj5 = { hasRows: memo3.length > 0, loadFailed: tmp20, fetchPhase: str };
   tmp20 = "error" === stateFromStores;
-  const voiceChannelAppListState = tmp2(19790).voiceChannelAppListState;
-  tmp2(19790);
+  const voiceChannelAppListState = tmp2(19558).voiceChannelAppListState;
+  tmp2(19558);
   if (!tmp20) {
     tmp20 = first;
   }
@@ -167,7 +167,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
     }
     return application_id;
   }), items11);
-  const tmp23 = tmp8(7642)(memo4);
+  const tmp23 = tmp8(7615)(memo4);
   let closure_11 = tmp23;
   const items12 = [memo3, tmp23];
   memo5 = obj.useMemo(() => memo3.map((application_id, index) => {
@@ -206,7 +206,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
     }
   }
   _slicedToArray = tmp24;
-  const tmp2Result2 = tmp2(7642);
+  const tmp2Result2 = tmp2(7615);
   getOrFetchApplication = tmp2Result2.useGetOrFetchApplication(tmp24);
   const items13 = [memo5, result, tmp24, getOrFetchApplication];
   return obj.useMemo(() => {

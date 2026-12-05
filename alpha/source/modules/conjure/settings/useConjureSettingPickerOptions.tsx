@@ -1,20 +1,20 @@
-// Module ID: 19142
-// Function ID: 19143
+// Module ID: 18910
+// Function ID: 18911
 // Name: useConjureSettingPickerOptions
-// Dependencies: [32, 19, 5148, 5089, 5160, 5275, 1389, 5402, 504, 7705, 5403, 1113, 4370, 12, 19143, 5832, 5831, 2]
+// Dependencies: [32, 19, 5116, 5057, 5128, 5243, 1389, 5370, 504, 7678, 5371, 1113, 4338, 12, 18911, 5803, 5802, 2]
 // Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, useConjureSettingsServers, withPickCap, withSavedPicks
 
-// Module 19142 (useConjureSettingPickerOptions)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
-import ConjureUtils from "ConjureUtils" /* 7705 */;
+// Module 18910 (useConjureSettingPickerOptions)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
+import ConjureUtils from "ConjureUtils" /* 7678 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
-import StreamerModeStore from "StreamerModeStore" /* 5275 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import StreamerModeStore from "StreamerModeStore" /* 5243 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

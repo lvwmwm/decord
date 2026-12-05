@@ -1,10 +1,10 @@
-// Module ID: 15779
-// Function ID: 15780
+// Module ID: 15850
+// Function ID: 15851
 // Name: GlobalFramePoolLockExperiment
 // Dependencies: [1455, 2]
 // Exports: getGlobalFramePoolLockExperimentConfig
 
-// Module 15779 (GlobalFramePoolLockExperiment)
+// Module 15850 (GlobalFramePoolLockExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

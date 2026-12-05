@@ -1,21 +1,21 @@
-// Module ID: 6054
-// Function ID: 6055
+// Module ID: 6027
+// Function ID: 6028
 // Name: StageChannelRoleStore
-// Dependencies: [5067, 5130, 5124, 5089, 1389, 5424, 5825, 5155, 5075, 12, 504, 6055, 572, 2]
+// Dependencies: [5035, 5098, 5092, 5057, 1389, 5392, 5796, 5123, 5043, 12, 504, 6028, 572, 2]
 
-// Module 6054 (StageChannelRoleStore)
+// Module 6027 (StageChannelRoleStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6055 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6028 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 let closure_11;
@@ -50,7 +50,7 @@ function buildStageChannelUserRoles(user, id1, flag) {
         const MODERATOR = obj.MODERATOR;
         const tmp8 = require;
         if (flag) {
-          obj2 = { permission: tmp8(5075).MODERATE_STAGE_CHANNEL_PERMISSIONS, user, context: guild, overwrites: channel.permissionOverwrites, roles: GuildRoleStore.getUnsafeMutableRoles(guild.id) };
+          obj2 = { permission: tmp8(5043).MODERATE_STAGE_CHANNEL_PERMISSIONS, user, context: guild, overwrites: channel.permissionOverwrites, roles: GuildRoleStore.getUnsafeMutableRoles(guild.id) };
           const can = PermissionUtilsAll.can;
           PermissionUtilsAll;
           canResult = can(obj2);

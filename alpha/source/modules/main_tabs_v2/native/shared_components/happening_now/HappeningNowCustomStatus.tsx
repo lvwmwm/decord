@@ -1,23 +1,23 @@
-// Module ID: 18108
-// Function ID: 18109
+// Module ID: 18190
+// Function ID: 18191
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 5601, 17212, 1082, 21, 5218, 575, 563, 6519, 9322, 18109, 18110, 10473, 9213, 17213, 1381, 5930, 10489, 1188, 5736, 2]
+// Dependencies: [5, 32, 19, 17, 5569, 17290, 1082, 21, 5186, 575, 563, 6492, 9294, 18191, 18192, 10523, 9185, 17291, 1381, 5903, 10539, 1188, 5707, 2]
 // Exports: CustomStatusActivityCard
 
-// Module 18108 (HappeningNowCustomStatus)
+// Module 18190 (HappeningNowCustomStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import ActivityEmojiDefault from "ActivityEmoji" /* 10489 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import ActivityEmojiDefault from "ActivityEmoji" /* 10539 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17212 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17290 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, closure_2, dependencyMap;
@@ -127,8 +127,8 @@ export function CustomStatusActivityCard(user) {
   });
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   let obj2 = { userId: user.id, guildId };
-  let tmp10 = activity(6519)(obj2);
-  let obj3 = user(9322);
+  let tmp10 = activity(6492)(obj2);
+  let obj3 = user(9294);
   const displayNameStylesFont = obj3.useDisplayNameStylesFont({ displayNameStyles: tmp10 });
   items1 = [activity.emoji];
   const effect = react.useEffect(() => {
@@ -150,7 +150,7 @@ export function CustomStatusActivityCard(user) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -213,7 +213,7 @@ export function CustomStatusActivityCard(user) {
               closure_1_5(emojiSource);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp27) {
             c3 = 3;
             throw tmp27;
@@ -227,16 +227,16 @@ export function CustomStatusActivityCard(user) {
   if (null != activity.emoji) {
     num = 1;
   }
-  const tmp6Result = user(10473);
+  const tmp6Result = user(10523);
   const gameMentionsAsPlainText = tmp6Result.useGameMentionsAsPlainText(activity.state);
   const items2 = [userTitle, , ];
-  const tmp6Result3 = user(9213);
+  const tmp6Result3 = user(9185);
   items2[1] = tmp6Result3.getStatusLabel(status);
   items2[2] = gameMentionsAsPlainText;
   const joined = items2.join(", ");
   let obj4 = { onPress, width: str, style: tmp.cardContainer, accessibilityLabel: joined, panelVariant, children: tmp15(tmp17, obj5) };
   str = "stretchy";
-  const tmp9Result = activity(17213);
+  const tmp9Result = activity(17291);
   if (fullwidth) {
     str = "full";
   }
@@ -253,12 +253,12 @@ export function CustomStatusActivityCard(user) {
       let tmp15Result = null != source;
       if (tmp15Result) {
         let obj8 = { source, style: tmp.largeEmoji };
-        tmp15Result = tmp15(tmp9(5930), obj8);
+        tmp15Result = tmp15(tmp9(5903), obj8);
       }
       tmp15Result3 = tmp15Result;
     } else {
       let obj9 = { emoji: activity.emoji, size: v32, style: tmp.largeEmoji, animate: false };
-      tmp15Result3 = tmp15(tmp9(10489), obj9);
+      tmp15Result3 = tmp15(tmp9(10539), obj9);
     }
     items4 = [tmp15Result3, ];
     items4[1] = items1.map((item, index) => {
@@ -286,7 +286,7 @@ export function CustomStatusActivityCard(user) {
     const Avatar = tmp6(1188).Avatar;
     items6 = [tmp15(Avatar, obj11), , ];
     const obj12 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items6[1] = closure_11(user(17213).HappeningNowCardHeader, obj12);
+    items6[1] = closure_11(user(17291).HappeningNowCardHeader, obj12);
     const state = activity.state;
     let num2;
     if (state != null) {
@@ -298,7 +298,7 @@ export function CustomStatusActivityCard(user) {
     let tmp15Result4 = num2 > 0;
     if (tmp15Result4) {
       const obj13 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
-      tmp15Result4 = tmp15(tmp6(5736).Text, obj13);
+      tmp15Result4 = tmp15(tmp6(5707).Text, obj13);
     }
     const obj14 = { children: items5 };
     items6[2] = tmp15Result4;
@@ -312,9 +312,9 @@ export function CustomStatusActivityCard(user) {
     items7 = [tmp15(Avatar2, obj16), ];
     const obj17 = { style: tmp.customStatusContextContainer, children: items8 };
     const obj18 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items8 = [tmp15(tmp6(17213).HappeningNowCardHeader, obj18), ];
+    items8 = [tmp15(tmp6(17291).HappeningNowCardHeader, obj18), ];
     const obj19 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
-    items8[1] = closure_11(user(5736).Text, obj19);
+    items8[1] = closure_11(user(5707).Text, obj19);
     items7[1] = closure_12(View, obj17);
     tmp18Result = closure_12(closure_13, obj15);
   }

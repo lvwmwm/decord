@@ -1,11 +1,11 @@
-// Module ID: 7763
-// Function ID: 7764
+// Module ID: 7734
+// Function ID: 7735
 // Name: validateScope
-// Dependencies: [5894, 2]
+// Dependencies: [5865, 2]
 // Exports: default
 
-// Module 7763 (validateScope)
-import Constants from "Constants" /* 5894 */;
+// Module 7734 (validateScope)
+import Constants from "Constants" /* 5865 */;
 import size from "module_2" /* 2 */;
 
 const RPC_SCOPE_CONFIG = Constants.RPC_SCOPE_CONFIG;

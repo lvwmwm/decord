@@ -1,16 +1,16 @@
-// Module ID: 13107
-// Function ID: 13108
+// Module ID: 13166
+// Function ID: 13167
 // Name: GuildDirectoryPlaceholderRow
-// Dependencies: [19, 17, 21, 5218, 575, 6075, 13108, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 6048, 13167, 2]
 
-// Module 13107 (GuildDirectoryPlaceholderRow)
+// Module 13166 (GuildDirectoryPlaceholderRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyTokens from "LegacyTokens" /* 6075 */;
-import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13108 */;
+import LegacyTokens from "LegacyTokens" /* 6048 */;
+import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13167 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

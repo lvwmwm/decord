@@ -1,17 +1,17 @@
-// Module ID: 9395
-// Function ID: 9396
+// Module ID: 9367
+// Function ID: 9368
 // Name: useGameProfileInvite
-// Dependencies: [5, 19, 2145, 5069, 5834, 1071, 9367, 504, 1088, 7954, 9330, 2]
+// Dependencies: [5, 19, 2145, 5037, 5805, 1071, 9339, 504, 1088, 7923, 9302, 2]
 // Exports: default, hasGameProfileDiscordWebsite, preloadGameProfileInvite
 
-// Module 9395 (useGameProfileInvite)
+// Module 9367 (useGameProfileInvite)
 import DurationsDefault from "Durations" /* 1088 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7954 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5069 */;
-import InviteStore from "InviteStore" /* 5834 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5037 */;
+import InviteStore from "InviteStore" /* 5805 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let _require, c3, c4, current;
 
 let QueryIds;
 let metroImportDefault;
-const f97463 = (category) => category.category === closure_1_0(closure_1_2[6]).ThirdPartyGameApplicationWebsiteCategory.DISCORD;
+const f96599 = (category) => category.category === closure_1_0(closure_1_2[6]).ThirdPartyGameApplicationWebsiteCategory.DISCORD;
 function isUsableGameProfileInvite(state) {
   let tmp = null != state && state.state !== metroImportDefault.RESOLVING;
   if (tmp) {
@@ -96,7 +96,7 @@ let closure_9 = _asyncToGenerator(async function(arg0, value) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -136,7 +136,7 @@ let closure_9 = _asyncToGenerator(async function(arg0, value) {
         throw error;
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp19) {
       c4 = 3;
       throw tmp19;
@@ -159,7 +159,7 @@ export default function useGameProfileInvite(websites, set) {
   if (websites != null) {
     websites = websites.websites;
     if (websites != null) {
-      found = websites.find(f97463);
+      found = websites.find(f96599);
     }
   }
   let arr;
@@ -247,7 +247,7 @@ export function preloadGameProfileInvite(arg0) {
     if (game != null) {
       const websites = game.websites;
       if (websites != null) {
-        found = websites.find(f97463);
+        found = websites.find(f96599);
       }
     }
     let arr;

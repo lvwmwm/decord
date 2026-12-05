@@ -1,13 +1,13 @@
-// Module ID: 19261
-// Function ID: 19262
+// Module ID: 19029
+// Function ID: 19030
 // Name: useConjureSpendLimitNotice
-// Dependencies: [7844, 504, 2192, 1113, 4370, 2]
+// Dependencies: [7813, 504, 2194, 1113, 4338, 2]
 // Exports: default
 
-// Module 19261 (useConjureSpendLimitNotice)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7844 */;
+// Module 19029 (useConjureSpendLimitNotice)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7813 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,11 +38,11 @@ export default function useConjureSpendLimitNotice(arg0) {
       if (null == formatResult) {
         const intl2 = tmp(1113).intl;
         const obj3 = { helpdeskURL: submitRequestURL };
-        formatResult1 = intl2.format(tmp6(4370)["bw/n4C"], obj3);
+        formatResult1 = intl2.format(tmp6(4338)["bw/n4C"], obj3);
       } else {
         const intl = tmp(1113).intl;
         const obj4 = { limit: formatResult, helpdeskURL: submitRequestURL };
-        formatResult1 = intl.format(tmp6(4370).GYqJXH, obj4);
+        formatResult1 = intl.format(tmp6(4338).GYqJXH, obj4);
       }
       return { blocked: true, message: formatResult1 };
     } else {
@@ -51,7 +51,7 @@ export default function useConjureSpendLimitNotice(arg0) {
           if (stateFromStores.limitUsd > 0) {
             const _Math = Math;
             const _Math2 = Math;
-            const obj6 = { blocked: false, message: intl3.formatToPlainString(_modDef4370.GHgG2B, obj7) };
+            const obj6 = { blocked: false, message: intl3.formatToPlainString(_modDef4338.GHgG2B, obj7) };
             const bound = Math.min(99, Math.floor(stateFromStores.spentUsd / stateFromStores.limitUsd * 100));
             intl3 = tmp(1113).intl;
             return obj6;

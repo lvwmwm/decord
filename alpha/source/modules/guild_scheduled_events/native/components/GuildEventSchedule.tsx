@@ -1,11 +1,11 @@
-// Module ID: 9117
-// Function ID: 9118
+// Module ID: 9089
+// Function ID: 9090
 // Name: GuildEventSchedule
-// Dependencies: [19, 21, 2173, 9097, 9118, 1113, 2]
+// Dependencies: [19, 21, 2174, 9069, 9090, 1113, 2]
 // Exports: default
 
-// Module 9117 (GuildEventSchedule)
-import _modDef2173 from "module_2173" /* 2173 */;
+// Module 9089 (GuildEventSchedule)
+import _modDef2174 from "module_2174" /* 2174 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -26,19 +26,19 @@ export default function GuildEventSchedule(schedule) {
   schedule = schedule.schedule;
   const onChange = schedule.onChange;
   ({ guildEvent, recurrenceId } = schedule);
-  const tmp2 = onChange(2173)();
-  let obj = onChange(2173)();
-  const addResult = obj.add(schedule(9097).MAX_DAYS_AHEAD_AN_EVENT_CAN_START, "days");
+  const tmp2 = onChange(2174)();
+  let obj = onChange(2174)();
+  const addResult = obj.add(schedule(9069).MAX_DAYS_AHEAD_AN_EVENT_CAN_START, "days");
   const items = [schedule.startDate];
   const memo = react.useMemo(() => {
-    const obj = _modDef2173(schedule.startDate);
+    const obj = _modDef2174(schedule.startDate);
     return obj.add(15, "minutes");
   }, items);
-  const obj3 = onChange(2173)();
-  const addResult1 = obj3.add(schedule(9097).MAX_DAYS_AHEAD_AN_EVENT_CAN_END, "days");
+  const obj3 = onChange(2174)();
+  const addResult1 = obj3.add(schedule(9069).MAX_DAYS_AHEAD_AN_EVENT_CAN_END, "days");
   if (null != recurrenceId) {
-    addResult.add(schedule(9097).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
-    addResult1.add(schedule(9097).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
+    addResult.add(schedule(9069).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
+    addResult1.add(schedule(9069).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
   }
   const obj2 = {
     date: schedule.startDate,
@@ -52,7 +52,7 @@ export default function GuildEventSchedule(schedule) {
     dateLabel: intl.string(schedule(1113).t.kKOIwJ),
     timeLabel: intl2.string(schedule(1113).t["6dGmCD"])
   };
-  const GuildEventDatetime = tmp3(9118).GuildEventDatetime;
+  const GuildEventDatetime = tmp3(9090).GuildEventDatetime;
   intl = tmp3(1113).intl;
   intl2 = tmp3(1113).intl;
   const children = [closure_4(GuildEventDatetime, obj2), ];
@@ -73,7 +73,7 @@ export default function GuildEventSchedule(schedule) {
       dateLabel: intl3.string(schedule(1113).t.CTLgZJ),
       timeLabel: intl4.string(schedule(1113).t.j2RuXF)
     };
-    const GuildEventDatetime2 = tmp3(9118).GuildEventDatetime;
+    const GuildEventDatetime2 = tmp3(9090).GuildEventDatetime;
     intl3 = tmp3(1113).intl;
     intl4 = tmp3(1113).intl;
     tmp9Result = tmp9(GuildEventDatetime2, obj4);

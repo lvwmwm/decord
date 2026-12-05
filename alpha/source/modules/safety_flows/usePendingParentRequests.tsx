@@ -1,16 +1,16 @@
-// Module ID: 21062
-// Function ID: 21063
+// Module ID: 20824
+// Function ID: 20825
 // Name: usePendingParentRequests
-// Dependencies: [32, 19, 8305, 1389, 8306, 504, 8304, 12400, 2]
+// Dependencies: [32, 19, 8276, 1389, 8277, 504, 8275, 12452, 2]
 // Exports: useDerivedPendingRequests, usePendingRequestListController, usePendingRequestResolution
 
-// Module 21062 (usePendingParentRequests)
-import useUserLinks from "useUserLinks" /* 8304 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
-import useFamilyCenterActions from "useFamilyCenterActions" /* 12400 */;
+// Module 20824 (usePendingParentRequests)
+import useUserLinks from "useUserLinks" /* 8275 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8277 */;
+import useFamilyCenterActions from "useFamilyCenterActions" /* 12452 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -118,7 +118,7 @@ export function usePendingRequestListController(pendingRequests) {
   let tmp15;
   let tmp16;
   let tmp4;
-  const f123889 = () => {
+  const f122712 = () => {
     set = new Set();
     return set;
   };
@@ -147,8 +147,8 @@ export function usePendingRequestListController(pendingRequests) {
   const declineLinkRequest = familyCenterActions.declineLinkRequest;
   ({ isAcceptLoading, isDeclineLoading } = familyCenterActions);
   let closure_5 = tmp6;
-  [c6, c7] = tmp2(react.useState(f123889), 2);
-  tmp2(react.useState(f123889), 2);
+  [c6, c7] = tmp2(react.useState(f122712), 2);
+  tmp2(react.useState(f122712), 2);
   const callback = obj2.useCallback((arg0) => {
     let closure_0 = arg0;
     let tmp = _undefined3(function(has) {
@@ -231,7 +231,7 @@ export function usePendingRequestResolution(parent_id) {
   let stateFromStores;
   let tmp3;
   let tmp4;
-  const f123896 = () => {
+  const f122719 = () => {
     let str = "connected";
     if (stateFromStores !== UserLinkStatus.ACTIVE) {
       let str2;
@@ -255,8 +255,8 @@ export function usePendingRequestResolution(parent_id) {
     }
     return link_status;
   });
-  [tmp3, tmp4] = _slicedToArray(react.useState(f123896), 2);
-  const tmp2 = _slicedToArray(react.useState(f123896), 2);
+  [tmp3, tmp4] = _slicedToArray(react.useState(f122719), 2);
+  const tmp2 = _slicedToArray(react.useState(f122719), 2);
   const tmp5 = _slicedToArray(react.useState(stateFromStores), 2);
   const first = tmp5[0];
   if (stateFromStores !== first) {

@@ -1,9 +1,9 @@
-// Module ID: 8389
-// Function ID: 8390
+// Module ID: 8360
+// Function ID: 8361
 // Name: AutomodQuarantineUserMessageEmbedKeys
 // Dependencies: [2]
 
-// Module 8389 (AutomodQuarantineUserMessageEmbedKeys)
+// Module 8360 (AutomodQuarantineUserMessageEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodQuarantineUserMessageEmbedKeys.tsx");

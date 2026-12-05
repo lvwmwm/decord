@@ -1,16 +1,16 @@
-// Module ID: 15707
-// Function ID: 15708
+// Module ID: 15778
+// Function ID: 15779
 // Name: useProfileWishlistReadState
-// Dependencies: [32, 19, 8749, 7817, 15680, 504, 7826, 15708, 2]
+// Dependencies: [32, 19, 8720, 7786, 15750, 504, 7795, 15779, 2]
 // Exports: default
 
-// Module 15707 (useProfileWishlistReadState)
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7826 */;
-import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 15708 */;
+// Module 15778 (useProfileWishlistReadState)
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7795 */;
+import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 15779 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WishlistStore from "WishlistStore" /* 8749 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import WishlistStore from "WishlistStore" /* 8720 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_profile/hooks/useProfileWishlistReadState.tsx");

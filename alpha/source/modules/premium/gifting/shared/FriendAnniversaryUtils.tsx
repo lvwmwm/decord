@@ -1,11 +1,11 @@
-// Module ID: 8599
-// Function ID: 8600
+// Module ID: 8570
+// Function ID: 8571
 // Name: FriendAnniversaryUtils
-// Dependencies: [2173, 2]
+// Dependencies: [2174, 2]
 // Exports: categorizeFriendAnniversariesByAffinity, isFriendAnniversary, pruneTimestampMap, yearsSince
 
-// Module 8599 (FriendAnniversaryUtils)
-import _modDef2173 from "module_2173" /* 2173 */;
+// Module 8570 (FriendAnniversaryUtils)
+import _modDef2174 from "module_2174" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/shared/FriendAnniversaryUtils.tsx");
@@ -24,10 +24,10 @@ export function isFriendAnniversary(date) {
     let tmp5 = date1;
     let setFullYearResult = date1.setFullYear(fullYear + tmp2);
     let tmp7 = importDefault;
-    let obj4 = _modDef2173(date1);
+    let obj4 = _modDef2174(date1);
     if (!obj4.isSame(date, "day")) {
       let _Math = Math;
-      let obj5 = tmp7(2173)(date);
+      let obj5 = tmp7(2174)(date);
       if (abs(obj5.diff(tmp5, "days")) <= 7) {
         obj2.return();
         let flag = true;
@@ -39,7 +39,7 @@ export function isFriendAnniversary(date) {
   return false;
 }
 export function yearsSince(friendsSince) {
-  const obj = _modDef2173();
+  const obj = _modDef2174();
   return round(obj.diff(friendsSince, "months") / 12);
 }
 export function categorizeFriendAnniversariesByAffinity(arr, fn, flag) {

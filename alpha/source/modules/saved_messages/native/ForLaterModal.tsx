@@ -1,22 +1,22 @@
-// Module ID: 11423
-// Function ID: 11424
+// Module ID: 11473
+// Function ID: 11474
 // Name: ForLaterModal
-// Dependencies: [19, 17, 21, 5218, 575, 1633, 1113, 11421, 6861, 9040, 1381, 6854, 5783, 11424, 5390, 10459, 5279, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1633, 1113, 11471, 6834, 9012, 1381, 6827, 5754, 11474, 5358, 10509, 5247, 2]
 // Exports: default
 
-// Module 11423 (ForLaterModal)
+// Module 11473 (ForLaterModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import native from "native" /* 5279 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import HeaderShared from "HeaderShared" /* 9040 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
-import ForLaterScreenDefault from "ForLaterScreen" /* 11424 */;
+import native from "native" /* 5247 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5358 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import HeaderShared from "HeaderShared" /* 9012 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
+import ForLaterScreenDefault from "ForLaterScreen" /* 11474 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,7 +61,7 @@ function ForLaterModalContent(type) {
     headerStyle: null,
     headerShadowVisible: false
   };
-  const Header = tmp4(6861).Header;
+  const Header = tmp4(6834).Header;
   num = 0;
   const tmp4Result = require("PlatformUtils");
   const tmp7 = closure_5;

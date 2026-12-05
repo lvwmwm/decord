@@ -1,10 +1,10 @@
-// Module ID: 9734
-// Function ID: 9735
+// Module ID: 9705
+// Function ID: 9706
 // Name: MemberSafetyElasticSearchQueryTypes
 // Dependencies: [1088, 2]
 // Exports: createMemberSearchCursor
 
-// Module 9734 (MemberSafetyElasticSearchQueryTypes)
+// Module 9705 (MemberSafetyElasticSearchQueryTypes)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

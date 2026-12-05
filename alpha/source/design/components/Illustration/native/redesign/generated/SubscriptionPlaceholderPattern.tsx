@@ -1,14 +1,14 @@
-// Module ID: 13958
-// Function ID: 13959
+// Module ID: 14021
+// Function ID: 14022
 // Name: SubscriptionPlaceholderPattern
-// Dependencies: [19, 21, 9195, 13959, 13960, 13961, 5225, 5930, 2]
+// Dependencies: [19, 21, 9167, 14022, 14023, 14024, 5193, 5903, 2]
 // Exports: SubscriptionPlaceholderPattern, getSubscriptionPlaceholderPatternSource, useSubscriptionPlaceholderPatternSource
 
-// Module 13958 (SubscriptionPlaceholderPattern)
+// Module 14021 (SubscriptionPlaceholderPattern)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5225 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import _mod9195 from "module_9195" /* 9195 */;
+import shared from "shared" /* 5193 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import _mod9167 from "module_9167" /* 9167 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/SubscriptionPlaceholderPattern.tsx");
 
 export function getSubscriptionPlaceholderPatternSource(theme) {
-  const obj = _mod9195;
+  const obj = _mod9167;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useSubscriptionPlaceholderPatternSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9195;
+  const obj2 = _mod9167;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function SubscriptionPlaceholderPattern(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9195;
+  const obj2 = _mod9167;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

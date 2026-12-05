@@ -1,16 +1,16 @@
-// Module ID: 20418
-// Function ID: 20419
+// Module ID: 20186
+// Function ID: 20187
 // Name: MessageCodedLinkManager
-// Dependencies: [5, 6038, 5834, 1082, 5833, 5837, 20419, 7954, 8002, 20426, 11406, 20428, 12186, 20429, 12853, 7589, 20430, 2]
+// Dependencies: [5, 6011, 5805, 1082, 5804, 5808, 12910, 7923, 7971, 20187, 11456, 20189, 12238, 20190, 20191, 7562, 20192, 2]
 
-// Module 20418 (MessageCodedLinkManager)
+// Module 20186 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5833 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20430 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5804 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20192 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6038 */;
-import InviteStore from "InviteStore" /* 5834 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
+import InviteStore from "InviteStore" /* 5805 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -49,7 +49,7 @@ function resolveMessageCodedLinks(content) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -81,7 +81,7 @@ function resolveMessageCodedLinks(content) {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp9) {
               c0 = 3;
               throw tmp9;
@@ -89,8 +89,9 @@ function resolveMessageCodedLinks(content) {
           }
         }));
       } else if (content(tmp2[5]).CodedLinkType.TEMPLATE === type) {
-        const tmpResult5 = content(tmp2[6]);
-        const result1 = tmpResult5.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+        const tmp13 = closure_2_3;
+        const tmpResult4 = content(tmp2[6]);
+        const result1 = tmpResult4.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
           let v1;
           if (c0 === 2) {
             c0 = 3;
@@ -102,7 +103,7 @@ function resolveMessageCodedLinks(content) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -134,7 +135,7 @@ function resolveMessageCodedLinks(content) {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp9) {
               c0 = 3;
               throw tmp9;
@@ -160,13 +161,12 @@ function resolveMessageCodedLinks(content) {
                                       if (content(tmp2[5]).CodedLinkType.CONJURE_PROJECT !== type) {
                                         if (content(tmp2[5]).CodedLinkType.USER_WISHLIST !== type) {
                                           if (content(tmp2[5]).CodedLinkType.USER_PROFILE === type) {
-                                            const tmp9 = closure_2_1;
                                             closure_2_1(tmp2[9])(code, channel_id);
                                           } else if (content(tmp2[5]).CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
-                                            const tmpResult6 = content(tmp2[10]);
-                                            if (tmpResult6.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
-                                              const tmpResult7 = content(tmp2[6]);
-                                              const result2 = tmpResult7.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+                                            const tmpResult5 = content(tmp2[10]);
+                                            if (tmpResult5.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
+                                              const tmpResult6 = content(tmp2[6]);
+                                              const result2 = tmpResult6.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
                                                 let closure_0;
                                                 let v1;
                                                 if (c2 === 2) {
@@ -179,7 +179,7 @@ function resolveMessageCodedLinks(content) {
                                                     const obj2 = { value, done: true };
                                                     return obj2;
                                                   } else {
-                                                    return { value: "JSON", done: null };
+                                                    return { value: "JSON", done: "JSON" };
                                                   }
                                                 } else {
                                                   try {
@@ -211,7 +211,7 @@ function resolveMessageCodedLinks(content) {
                                                       const promise = c1(c2[12])(closure_128_0);
                                                       promise.catch(closure_1_6);
                                                       c2 = 3;
-                                                      return { value: "JSON", done: null };
+                                                      return { value: "JSON", done: "JSON" };
                                                     }
                                                   } catch (tmp13) {
                                                     c2 = 3;
@@ -224,8 +224,7 @@ function resolveMessageCodedLinks(content) {
                                             if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT !== type) {
                                               if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP !== type) {
                                                 if (content(tmp2[5]).CodedLinkType.APP_DIRECTORY_PROFILE === type) {
-                                                  const tmpResult8 = content(tmp2[14]);
-                                                  const embedApplication = tmpResult8.getEmbedApplication(code);
+                                                  let tmp5 = closure_2_1(tmp2[14])(code);
                                                 } else {
                                                   const tmp3 = globalThis;
                                                   const _Error = Error;
@@ -234,7 +233,6 @@ function resolveMessageCodedLinks(content) {
                                                 }
                                               }
                                             }
-                                            let tmp5 = closure_2_1;
                                             closure_2_1(tmp2[13])(type, code);
                                           }
                                         }
@@ -286,7 +284,7 @@ function resolveMessageCodedLinks(content) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -318,7 +316,7 @@ function resolveMessageCodedLinks(content) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } catch (tmp9) {
                   c0 = 3;
                   throw tmp9;
@@ -326,8 +324,9 @@ function resolveMessageCodedLinks(content) {
               }
             }));
           } else if (content(tmp2[5]).CodedLinkType.TEMPLATE === type) {
-            const tmpResult5 = content(tmp2[6]);
-            const result1 = tmpResult5.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+            const tmp13 = closure_2_3;
+            const tmpResult4 = content(tmp2[6]);
+            const result1 = tmpResult4.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
               let v1;
               if (c0 === 2) {
                 c0 = 3;
@@ -339,7 +338,7 @@ function resolveMessageCodedLinks(content) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -371,7 +370,7 @@ function resolveMessageCodedLinks(content) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } catch (tmp9) {
                   c0 = 3;
                   throw tmp9;
@@ -397,13 +396,12 @@ function resolveMessageCodedLinks(content) {
                                           if (content(tmp2[5]).CodedLinkType.CONJURE_PROJECT !== type) {
                                             if (content(tmp2[5]).CodedLinkType.USER_WISHLIST !== type) {
                                               if (content(tmp2[5]).CodedLinkType.USER_PROFILE === type) {
-                                                const tmp9 = closure_2_1;
                                                 closure_2_1(tmp2[9])(code, channel_id);
                                               } else if (content(tmp2[5]).CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
-                                                const tmpResult6 = content(tmp2[10]);
-                                                if (tmpResult6.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
-                                                  const tmpResult7 = content(tmp2[6]);
-                                                  const result2 = tmpResult7.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+                                                const tmpResult5 = content(tmp2[10]);
+                                                if (tmpResult5.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
+                                                  const tmpResult6 = content(tmp2[6]);
+                                                  const result2 = tmpResult6.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
                                                     let closure_0;
                                                     let v1;
                                                     if (c2 === 2) {
@@ -416,7 +414,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj2 = { value, done: true };
                                                         return obj2;
                                                       } else {
-                                                        return { value: "JSON", done: null };
+                                                        return { value: "JSON", done: "JSON" };
                                                       }
                                                     } else {
                                                       try {
@@ -448,7 +446,7 @@ function resolveMessageCodedLinks(content) {
                                                           const promise = c1(c2[12])(closure_128_0);
                                                           promise.catch(closure_1_6);
                                                           c2 = 3;
-                                                          return { value: "JSON", done: null };
+                                                          return { value: "JSON", done: "JSON" };
                                                         }
                                                       } catch (tmp13) {
                                                         c2 = 3;
@@ -461,8 +459,7 @@ function resolveMessageCodedLinks(content) {
                                                 if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT !== type) {
                                                   if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP !== type) {
                                                     if (content(tmp2[5]).CodedLinkType.APP_DIRECTORY_PROFILE === type) {
-                                                      const tmpResult8 = content(tmp2[14]);
-                                                      const embedApplication = tmpResult8.getEmbedApplication(code);
+                                                      let tmp5 = closure_2_1(tmp2[14])(code);
                                                     } else {
                                                       const tmp3 = globalThis;
                                                       const _Error = Error;
@@ -471,7 +468,6 @@ function resolveMessageCodedLinks(content) {
                                                     }
                                                   }
                                                 }
-                                                let tmp5 = closure_2_1;
                                                 closure_2_1(tmp2[13])(type, code);
                                               }
                                             }
@@ -506,7 +502,7 @@ class MessageCodedLinkManager extends AutomaticLifecycleManager {
   }
 }
 let tmp5 = new tmp(tmp4, tmp3, tmp2, Object, defineProperty, MessageCodedLinkManager, importDefault);
-setupLoadFromMessageManagerHandlersDefault(tmp5, resolveMessageCodedLinks);
+const tmp8 = setupLoadFromMessageManagerHandlersDefault(tmp5, resolveMessageCodedLinks);
 let result = size.fileFinishedImporting("modules/coded_links/MessageCodedLinkManager.tsx");
 
 export default tmp5;

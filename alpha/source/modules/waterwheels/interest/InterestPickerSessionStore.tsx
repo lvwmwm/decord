@@ -1,9 +1,9 @@
-// Module ID: 8951
-// Function ID: 8952
+// Module ID: 8922
+// Function ID: 8923
 // Name: InterestPickerSessionStore
 // Dependencies: [504, 572, 2]
 
-// Module 8951 (InterestPickerSessionStore)
+// Module 8922 (InterestPickerSessionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -60,9 +60,6 @@ class InterestPickerSessionStore extends PersistedStore {
   getPicks() {
     const items = [...closure_0];
     return items;
-  }
-  hasSeenPicker() {
-    return c1 || picks.length > 0;
   }
   isPickerOpen() {
     return c2;

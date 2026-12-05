@@ -1,13 +1,13 @@
-// Module ID: 18709
-// Function ID: 18710
+// Module ID: 18475
+// Function ID: 18476
 // Name: GuildsBarFolderMenuItems
-// Dependencies: [5, 6069, 1071, 7420, 1113, 15208, 2124, 10588, 18710, 2]
+// Dependencies: [5, 6042, 1071, 7393, 1113, 15277, 2124, 10638, 18476, 2]
 // Exports: getGuildFolderMenuItems
 
-// Module 18709 (GuildsBarFolderMenuItems)
+// Module 18475 (GuildsBarFolderMenuItems)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ export function getGuildFolderMenuItems(id) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -71,7 +71,7 @@ export function getGuildFolderMenuItems(id) {
               value.default(guildFolderById.guildIds, constants.GUILD_LIST);
             }
             guildFolderById = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp13) {
             guildFolderById = 3;
             throw tmp13;
@@ -98,7 +98,7 @@ export function getGuildFolderMenuItems(id) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -127,7 +127,7 @@ export function getGuildFolderMenuItems(id) {
             } else {
               const result = value.showGuildsBarFolderModal(closure_128_0);
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp9) {
             c2 = 3;

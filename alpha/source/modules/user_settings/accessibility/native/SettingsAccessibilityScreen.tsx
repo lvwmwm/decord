@@ -1,20 +1,20 @@
-// Module ID: 17246
-// Function ID: 17247
+// Module ID: 17324
+// Function ID: 17325
 // Name: SettingsAccessibilityScreen
-// Dependencies: [19, 5219, 5044, 8445, 1071, 21, 1113, 2192, 3398, 8234, 7377, 17247, 1505, 563, 11687, 16486, 2]
+// Dependencies: [19, 5187, 5012, 8416, 1071, 21, 1113, 2194, 3366, 8203, 7350, 17325, 1505, 563, 11739, 16558, 2]
 // Exports: default
 
-// Module 17246 (SettingsAccessibilityScreen)
+// Module 17324 (SettingsAccessibilityScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl15 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import _modDef3398 from "module_3398" /* 3398 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
-import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 17247 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import _modDef3366 from "module_3366" /* 3366 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
+import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 17325 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5012 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -96,7 +96,7 @@ export default function SettingsAccessibilityScreen() {
     items2 = [MobileUserSettings.OFFICIAL_MESSAGE_STYLE];
     intl2 = intl15.intl;
     items1[1] = obj4;
-    const obj5 = { settings: items3, subLabel: intl3.format(_modDef3398.L8U56h, obj6) };
+    const obj5 = { settings: items3, subLabel: intl3.format(_modDef3366.L8U56h, obj6) };
     items3 = [MobileUserSettings.DISPLAY_NAME_STYLES_ACCESSIBILITY];
     intl3 = intl15.intl;
     obj6 = {

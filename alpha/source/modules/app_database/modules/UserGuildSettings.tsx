@@ -1,14 +1,14 @@
-// Module ID: 9728
-// Function ID: 9729
+// Module ID: 9699
+// Function ID: 9700
 // Name: UserGuildSettings
-// Dependencies: [5, 6072, 3, 5096, 12, 2]
+// Dependencies: [5, 6045, 3, 5064, 12, 2]
 
-// Module 9728 (UserGuildSettings)
+// Module 9699 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -45,7 +45,7 @@ class UserGuildSettings {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

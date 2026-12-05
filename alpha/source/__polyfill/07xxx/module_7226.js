@@ -1,43 +1,73 @@
 // Module ID: 7226
 // Function ID: 7227
-// Dependencies: [7206, 19, 7227, 7247]
-// Exports: useRecyclerViewManager
+// Dependencies: [7179, 19, 7224]
+// Exports: useOnListLoad
 
 // Module 7226
-import RecyclerViewManager from "RecyclerViewManager" /* 7227 */;
-import _slicedToArray from "_slicedToArray" /* 7206 */;
+import _slicedToArray2 from "_slicedToArray" /* 7224 */;
+import _slicedToArray from "_slicedToArray" /* 7179 */;
 import react from "react" /* 19 */;
+
+let isFirstLayoutComplete;
 
 let c3;
 let closure_4;
 let hasOwnProperty;
-({ useEffect: c3, useMemo: closure_4, useState: hasOwnProperty } = react);
+let metroRequire;
+({ useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty, useState: metroRequire } = react);
+function useOnLoad(arg0, arg1) {
+  let closure_0 = arg0;
+  let closure_1 = arg1;
+  let closure_2 = hasOwnProperty(false);
+  _false(() => {
+    isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
+    if (isFirstLayoutComplete) {
+      ref.current = true;
+      f92189();
+    }
+  });
+}
 
-export const useRecyclerViewManager = (data) => {
-  let velocityTracker;
-  let recyclerViewManager = velocityTracker(closure_5(() => {
-    recyclerViewManager = new RecyclerViewManager.RecyclerViewManager(data);
-    return recyclerViewManager;
-  }), 1)[0];
-  velocityTracker = velocityTracker(closure_5(() => {
-    velocityTracker = new data(recyclerViewManager[3]).VelocityTracker();
-    return velocityTracker;
-  }), 1)[0];
-  const items = [data];
-  data = data.data;
-  closure_4(() => {
-    recyclerViewManager.updateProps(data);
+export const useOnListLoad = (getDataLength, arg1) => {
+  let closure_129_3;
+  let tmp3;
+  let closure_0 = getDataLength;
+  let closure_1 = arg1;
+  let tmp = hasOwnProperty;
+  let closure_2 = hasOwnProperty(Date.now());
+  [tmp3, closure_129_3] = _slicedToArray(metroRequire(false), 2);
+  const tmp2 = _slicedToArray(metroRequire(false), 2);
+  const dataLength = getDataLength.getDataLength();
+  let obj = _slicedToArray2;
+  const requestAnimationFrame = obj.useUnmountAwareAnimationFrame().requestAnimationFrame;
+  const items = [dataLength];
+  React3(() => {
+    closure_2.current = Date.now();
   }, items);
-  const items1 = [data];
-  closure_4(() => {
-    recyclerViewManager.processDataUpdate();
-  }, items1);
-  closure_3(() => {
-    recyclerViewManager.restoreIfNeeded();
-    return () => {
-      recyclerViewManager.dispose();
-      velocityTracker.cleanUp();
+  if (typeof useOnLoad === "function") {
+    closure_0 = getDataLength;
+    const f92189 = () => {
+      const elapsedTimeInMs = Date.now() - ref.current;
+      const tmp = closure_4(() => {
+        elapsedTimeInMs.isFirstPaintOnUiComplete = true;
+        if (f92189 != null) {
+          const obj = { elapsedTimeInMs };
+          tmp(obj);
+        }
+        closure_2_3(true);
+      });
     };
-  }, []);
-  return { recyclerViewManager, velocityTracker };
+    closure_2 = tmp(false);
+    _false(() => {
+      isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
+      if (isFirstLayoutComplete) {
+        ref.current = true;
+        f92189();
+      }
+    });
+    return { isLoaded: tmp3 };
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
 };
+export { useOnLoad };

@@ -1,22 +1,22 @@
-// Module ID: 16321
-// Function ID: 16322
+// Module ID: 16392
+// Function ID: 16393
 // Name: HSVColorPicker
-// Dependencies: [19, 17, 21, 5218, 1658, 16322, 16323, 2]
+// Dependencies: [19, 17, 21, 5186, 1658, 16393, 16394, 2]
 // Exports: default
 
-// Module 16321 (HSVColorPicker)
+// Module 16392 (HSVColorPicker)
 import react_native from "react-native" /* 17 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 16322 */;
+import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 16393 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp9;
-const HuePickerDefault = tmp9(16323);
+const HuePickerDefault = tmp9(16394);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ hsvColorPicker: { alignItems: "center" } });

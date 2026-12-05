@@ -1,18 +1,18 @@
-// Module ID: 9903
-// Function ID: 9904
+// Module ID: 9874
+// Function ID: 9875
 // Name: VideoSpeakerStore
-// Dependencies: [5796, 502, 2136, 6053, 5412, 5426, 5797, 12, 504, 572, 2]
+// Dependencies: [5767, 502, 2136, 6026, 5380, 5394, 5768, 12, 504, 572, 2]
 
-// Module 9903 (VideoSpeakerStore)
+// Module 9874 (VideoSpeakerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CallConstants from "CallConstants" /* 5426 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import CallConstants from "CallConstants" /* 5394 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpeakingStore from "SpeakingStore" /* 6053 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import SpeakingStore from "SpeakingStore" /* 6026 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

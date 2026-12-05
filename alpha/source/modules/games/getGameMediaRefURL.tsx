@@ -1,13 +1,13 @@
-// Module ID: 2156
-// Function ID: 2157
+// Module ID: 2157
+// Function ID: 2158
 // Name: getGameMediaRefURL
-// Dependencies: [2157, 1416, 2161, 2]
+// Dependencies: [2158, 1416, 2162, 2]
 // Exports: default, hasGameMediaRef
 
-// Module 2156 (getGameMediaRefURL)
+// Module 2157 (getGameMediaRefURL)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2161 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

@@ -1,11 +1,11 @@
-// Module ID: 5991
-// Function ID: 5992
+// Module ID: 5964
+// Function ID: 5965
 // Name: SecureFramesDeeplinkExperiment
-// Dependencies: [5633, 2]
+// Dependencies: [5604, 2]
 // Exports: getSecureFramesDeeplinkExperiment, useSecureFramesDeeplinkExperiment
 
-// Module 5991 (SecureFramesDeeplinkExperiment)
-import createExperimentDefault from "createExperiment" /* 5633 */;
+// Module 5964 (SecureFramesDeeplinkExperiment)
+import createExperimentDefault from "createExperiment" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 let items;

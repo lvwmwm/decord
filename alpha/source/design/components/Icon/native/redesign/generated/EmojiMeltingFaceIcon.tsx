@@ -1,14 +1,14 @@
-// Module ID: 17297
-// Function ID: 17298
+// Module ID: 17375
+// Function ID: 17376
 // Name: EmojiMeltingFaceIcon
-// Dependencies: [19, 21, 575, 5929, 17298, 2]
+// Dependencies: [19, 21, 575, 5902, 17376, 2]
 // Exports: EmojiMeltingFaceIcon
 
-// Module 17297 (EmojiMeltingFaceIcon)
+// Module 17375 (EmojiMeltingFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 17298 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 17376 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

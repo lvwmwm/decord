@@ -1,35 +1,21 @@
-// Module ID: 11816
-// Function ID: 11817
+// Module ID: 16586
+// Function ID: 16587
 // Name: useAgeGroupPresentation
-// Dependencies: [1071, 5862, 8005, 2192, 5872, 1113, 2]
-// Exports: handleOpenAgeGatedContentArticle, handleShowAgeVerification, useAgeGroupState, useAgeGroupValueLabel
+// Dependencies: [1071, 7974, 2194, 5843, 5876, 1113, 2]
+// Exports: handleOpenAgeGatedContentArticle, handleShowAgeVerification, useAgeGroupValueLabel
 
-// Module 11816 (useAgeGroupPresentation)
+// Module 16586 (useAgeGroupPresentation)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import AgeGroup from "AgeGroup" /* 5876 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
-const AgeGroupState = { ADULT: "adult", TEEN: "teen", UNVERIFIED: "unverified" };
 let result = size.fileFinishedImporting("modules/age_assurance/useAgeGroupPresentation.tsx");
 
-export { AgeGroupState };
-export function useAgeGroupState() {
-  let TEEN;
-  const obj = AgeVerificationUtils;
-  const isAgeVerified = obj.useIsAgeVerified();
-  const obj2 = AgeVerificationUtils;
-  if (obj2.useIsVerifiedTeen()) {
-    TEEN = tmp2.TEEN;
-  } else {
-    TEEN = isAgeVerified ? tmp2.ADULT : tmp2.UNVERIFIED;
-  }
-  return TEEN;
-}
 export function handleOpenAgeGatedContentArticle() {
   const openUrl = AgeVerificationActionCreatorsDefault.openUrl;
   AgeVerificationActionCreatorsDefault;
@@ -42,28 +28,15 @@ export function handleShowAgeVerification() {
   const result = obj.showAgeVerificationGetStartedModal(obj2);
 }
 export function useAgeGroupValueLabel() {
-  let UNVERIFIED;
-  let tmp5;
-  const obj = AgeVerificationUtils;
-  const isAgeVerified = obj.useIsAgeVerified();
-  const obj2 = AgeVerificationUtils;
-  if (obj2.useIsVerifiedTeen()) {
-    UNVERIFIED = tmp4.TEEN;
-    tmp5 = tmp4;
-  } else if (isAgeVerified) {
-    UNVERIFIED = tmp4.ADULT;
-    tmp5 = tmp4;
-  } else {
-    UNVERIFIED = tmp4.UNVERIFIED;
-    tmp5 = tmp4;
-  }
-  if (tmp5.ADULT === UNVERIFIED) {
+  const obj = AgeGroup;
+  const ageGroup = obj.useAgeGroup();
+  if (AgeGroup.AgeGroup.ADULT === ageGroup) {
     const intl3 = tmp(1113).intl;
     return intl3.string(intl4.t.XxRj7f);
-  } else if (tmp5.TEEN === UNVERIFIED) {
+  } else if (AgeGroup.AgeGroup.TEEN === ageGroup) {
     const intl2 = tmp(1113).intl;
     return intl2.string(intl4.t.sK0dmH);
-  } else if (tmp5.UNVERIFIED === UNVERIFIED) {
+  } else if (AgeGroup.AgeGroup.UNVERIFIED === ageGroup) {
     const intl = tmp(1113).intl;
     return intl.string(intl4.t.lKDPGA);
   }

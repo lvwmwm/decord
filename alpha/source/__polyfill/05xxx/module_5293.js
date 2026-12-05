@@ -1,63 +1,39 @@
 // Module ID: 5293
 // Function ID: 5294
-// Dependencies: [17, 5294, 5295]
-// Exports: isRuntimeAlive
+// Dependencies: [32, 5278, 5291]
+// Exports: useRiveString
 
 // Module 5293
-import react_native from "react-native" /* 17 */;
-import _mod5294 from "module_5294" /* 5294 */;
-import ModuleNotFoundError from "ModuleNotFoundError" /* 5295 */;
+import react from "react" /* 5278 */;
+import _mod5291 from "module_5291" /* 5291 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
-let installedNitro1;
-function getInstalledNitro() {
-  return global.NitroModulesProxy;
+function getStringProperty(stringProperty, arg1) {
+  return stringProperty.stringProperty(arg1);
 }
-const TurboModuleRegistry = react_native.TurboModuleRegistry;
-const installedNitro = getInstalledNitro();
-if (null != installedNitro) {
-  installedNitro1 = installedNitro;
-  if (installedNitro.version !== _mod5294.version) {
-    const _Error2 = Error;
-    const version = installedNitro.version;
-    const _HermesInternal2 = HermesInternal;
-    const self5 = this;
-    const self6 = this;
-    const error = new Error("Nitro was installed twice: once with native version " + version + " and once with JS version " + _mod5294.version + ". This usually means react-native-nitro-modules exists multiple times in node_modules (e.g. in monorepos or double-linked setups).");
-    throw error;
-  }
-} else {
-  try {
-    const enforcing = TurboModuleRegistry.getEnforcing("NitroModules");
-    const installResult = enforcing.install();
-    if (null != installResult) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const self = this;
-      const self2 = this;
-      const error1 = new Error("Failed to install Nitro: " + installResult);
-      throw error1;
-    } else {
-      installedNitro1 = getInstalledNitro();
-      if (null == installedNitro1) {
-        const _Error3 = Error;
-        const self7 = this;
-        const self8 = this;
-        const error2 = new Error("NitroModules was installed, but `global.NitroModulesProxy` was null!");
-        const self9 = this;
-        const self10 = this;
-        const moduleNotFoundError = new ModuleNotFoundError.ModuleNotFoundError(error2);
-        throw moduleNotFoundError;
+
+export function useRiveString(LVL, instance) {
+  let tmp3;
+  let tmp4;
+  let tmp5;
+  const obj = react;
+  const cResult = obj.c(4);
+  const obj2 = _mod5291;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, LVL, getStringProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, LVL, getStringProperty), 3);
+  if (cResult[0] === tmp5) {
+    if (cResult[1] === tmp4) {
+      let tmp6;
+      if (cResult[2] === tmp3) {
+        tmp6 = cResult[3];
       }
+      return tmp6;
     }
-  } catch (tmp8) {
-    const self3 = this;
-    const self4 = this;
-    const moduleNotFoundError1 = new ModuleNotFoundError.ModuleNotFoundError(tmp8);
-    throw moduleNotFoundError1;
   }
-}
-
-export const NitroModules = installedNitro1;
-export function isRuntimeAlive() {
-  return null != globalThis.__nitroJsiCache && null != globalThis.__nitroDispatcher;
+  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
+  cResult[0] = tmp5;
+  cResult[1] = tmp4;
+  cResult[2] = tmp3;
+  cResult[3] = obj3;
+  tmp6 = obj3;
 }

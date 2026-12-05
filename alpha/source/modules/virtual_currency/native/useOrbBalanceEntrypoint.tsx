@@ -1,16 +1,16 @@
-// Module ID: 16802
-// Function ID: 16803
+// Module ID: 16875
+// Function ID: 16876
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 16803, 16804, 7663, 5645, 16805, 2124, 10299, 5961, 16816, 16807, 2]
+// Dependencies: [5, 19, 16876, 16877, 7636, 5616, 16878, 2124, 10349, 5934, 16896, 16880, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
-// Module 16802 (useOrbBalanceEntrypoint)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5961 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import OrbWalletConstants from "OrbWalletConstants" /* 16803 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16804 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16816 */;
+// Module 16875 (useOrbBalanceEntrypoint)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5934 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import OrbWalletConstants from "OrbWalletConstants" /* 16876 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16877 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16896 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ export function openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, analy
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -130,7 +130,7 @@ export function useOrbBalanceEntrypoint(location) {
   let obj2 = require("OrbchievementsExperiment");
   let tmp3 = obj2.useIsOrbchievementsMobileEnabled({ location: _location }) && enabled;
   _require = tmp3;
-  const tmpResult = tmp(16807);
+  const tmpResult = tmp(16880);
   const orbChallengeUnreadState = tmpResult.useOrbChallengeUnreadState({ enabled: tmp3 });
   const items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);
@@ -161,7 +161,7 @@ export function useOrbBalanceEntrypoint(location) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

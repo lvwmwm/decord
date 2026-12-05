@@ -1,21 +1,21 @@
-// Module ID: 16630
-// Function ID: 16631
+// Module ID: 16703
+// Function ID: 16704
 // Name: ExplicitMediaRedactionNativeUtils
-// Dependencies: [1389, 6535, 9062, 1197, 1113, 8625, 8005, 5872, 5645, 16631, 2124, 8619, 8624, 2]
+// Dependencies: [1389, 6508, 9034, 1197, 1113, 8596, 7974, 5843, 5616, 16704, 2124, 8590, 8595, 2]
 // Exports: handleSensitiveMediaFilterPress, shouldAgeVerifyForSearchMedia
 
-// Module 16630 (ExplicitMediaRedactionNativeUtils)
+// Module 16703 (ExplicitMediaRedactionNativeUtils)
 import intl4 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6535 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8619 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8624 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8625 */;
-import SearchConstants from "SearchConstants" /* 9062 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6508 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8590 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8595 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8596 */;
+import SearchConstants from "SearchConstants" /* 9034 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -99,7 +99,7 @@ export function handleSensitiveMediaFilterPress(arg0) {
     push3(obj3);
   }
   const obj4 = ActionSheetActionCreatorsDefault;
-  obj4.openLazy(asyncRequire(16631, dependencyMap.paths), closure_4, { title, subtitle, options: items, currentValue });
+  obj4.openLazy(asyncRequire(16704, dependencyMap.paths), closure_4, { title, subtitle, options: items, currentValue });
 }
 export function shouldAgeVerifyForSearchMedia(media, found) {
   if (null == found) {

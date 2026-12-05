@@ -1,22 +1,22 @@
-// Module ID: 14998
-// Function ID: 14999
+// Module ID: 15067
+// Function ID: 15068
 // Name: GuildPowerupsMarketingHeader
-// Dependencies: [19, 17, 8484, 21, 5218, 575, 671, 5736, 14999, 13301, 13322, 1113, 2936, 15000, 2]
+// Dependencies: [19, 17, 8455, 21, 5186, 575, 671, 5707, 15068, 13360, 13381, 1113, 2906, 15069, 2]
 // Exports: default
 
-// Module 14998 (GuildPowerupsMarketingHeader)
+// Module 15067 (GuildPowerupsMarketingHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13301 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13322 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 14999 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15000 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13360 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13381 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15068 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15069 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8484 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let alphaResult;
@@ -64,11 +64,11 @@ export default function GuildPowerupsMarketingHeader(guild) {
     }
     if (0 !== num) {
       ({ style: tmp.text, variant: "body-sm/semibold", children: format(v7lwpzR, obj7) });
-      const Text = guild(5736).Text;
+      const Text = guild(5707).Text;
       const intl = guild(1113).intl;
       format = intl.format;
       let str2 = "";
-      v7lwpzR = tmp2(2936)["7lwpzR"];
+      v7lwpzR = tmp2(2906)["7lwpzR"];
       const tmp8 = guild;
       if (null != arr) {
         str2 = "";
@@ -81,7 +81,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
             const intl2 = tmp8(1113).intl;
             const format2 = intl2.format;
             const obj4 = { perk1: null, perk2: null };
-            const MNO3sG = tmp2(2936).MNO3sG;
+            const MNO3sG = tmp2(2906).MNO3sG;
             format2Result = format2(MNO3sG, obj4);
           }
         }

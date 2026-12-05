@@ -1,15 +1,15 @@
-// Module ID: 19647
-// Function ID: 19648
+// Module ID: 19415
+// Function ID: 19416
 // Name: SmartSearchBottomFade
-// Dependencies: [19, 1071, 21, 5218, 19648, 671, 5763, 2]
+// Dependencies: [19, 1071, 21, 5186, 19416, 671, 5734, 2]
 
-// Module 19647 (SmartSearchBottomFade)
+// Module 19415 (SmartSearchBottomFade)
 import Fragment from "Fragment" /* 21 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const VerticalGradient = Constants.VerticalGradient;
@@ -24,7 +24,7 @@ let closure_7 = createStyles.createStyles((height) => {
 const memoResult = react.memo(function SmartSearchBottomFade(height) {
   let searchHostSurfaceColor;
   const tmp = closure_7(height.height);
-  let obj = searchHostSurfaceColor(19648);
+  let obj = searchHostSurfaceColor(19416);
   searchHostSurfaceColor = obj.useSearchHostSurfaceColor();
   let items = [searchHostSurfaceColor];
   const memo = react.useMemo(() => {

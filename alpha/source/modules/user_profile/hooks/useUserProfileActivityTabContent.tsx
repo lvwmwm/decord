@@ -1,20 +1,20 @@
-// Module ID: 15674
-// Function ID: 15675
+// Module ID: 15744
+// Function ID: 15745
 // Name: useUserProfileActivityTabContent
-// Dependencies: [19, 8764, 5601, 7772, 5424, 7817, 1071, 3, 15675, 15593, 15595, 8766, 504, 2]
+// Dependencies: [19, 8735, 5569, 7743, 5392, 7786, 1071, 3, 15745, 15663, 15665, 8737, 504, 2]
 // Exports: default
 
-// Module 15674 (useUserProfileActivityTabContent)
+// Module 15744 (useUserProfileActivityTabContent)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8766 */;
-import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 15675 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8737 */;
+import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 15745 */;
 import react from "react" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8764 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8735 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;

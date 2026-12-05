@@ -1,14 +1,14 @@
-// Module ID: 7420
-// Function ID: 7421
+// Module ID: 7393
+// Function ID: 7394
 // Name: EnvelopeIcon
-// Dependencies: [19, 21, 575, 5929, 7421, 2]
+// Dependencies: [19, 21, 575, 5902, 7394, 2]
 // Exports: EnvelopeIcon
 
-// Module 7420 (EnvelopeIcon)
+// Module 7393 (EnvelopeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 7421 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 7394 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

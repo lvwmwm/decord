@@ -1,9 +1,9 @@
-// Module ID: 5044
-// Function ID: 5045
+// Module ID: 5012
+// Function ID: 5013
 // Name: UserSettingsOverridesStore
 // Dependencies: [1233, 504, 510, 572, 2]
 
-// Module 5044 (UserSettingsOverridesStore)
+// Module 5012 (UserSettingsOverridesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

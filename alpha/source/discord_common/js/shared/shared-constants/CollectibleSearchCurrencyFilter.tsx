@@ -1,9 +1,9 @@
-// Module ID: 16893
-// Function ID: 16894
+// Module ID: 16973
+// Function ID: 16974
 // Name: CollectibleSearchCurrencyFilter
 // Dependencies: [2]
 
-// Module 16893 (CollectibleSearchCurrencyFilter)
+// Module 16973 (CollectibleSearchCurrencyFilter)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectibleSearchCurrencyFilter.tsx");

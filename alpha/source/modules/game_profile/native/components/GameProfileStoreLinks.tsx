@@ -1,20 +1,20 @@
-// Module ID: 9411
-// Function ID: 9412
+// Module ID: 9383
+// Function ID: 9384
 // Name: GameProfileStoreLinks
-// Dependencies: [19, 17, 21, 5218, 575, 9362, 5922, 5750, 1113, 5645, 9390, 9364, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 9334, 5895, 5721, 1113, 5616, 9362, 9336, 2]
 // Exports: default
 
-// Module 9411 (GameProfileStoreLinks)
+// Module 9383 (GameProfileStoreLinks)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9362 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9390 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import LinkingDefault from "Linking" /* 5895 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9334 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9362 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const GameProfileStoreLinksActionSheetDefault = GameProfileStoreLinksActionSheet;

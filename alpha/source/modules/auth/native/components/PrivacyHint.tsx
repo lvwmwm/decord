@@ -1,21 +1,21 @@
-// Module ID: 17997
-// Function ID: 17998
+// Module ID: 18080
+// Function ID: 18081
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5885, 17960, 1071, 21, 5218, 5736, 1113, 5280, 6845, 8213, 17998, 2]
+// Dependencies: [19, 17, 5856, 18043, 1071, 21, 5186, 5707, 1113, 5248, 6818, 8182, 18081, 2]
 // Exports: default
 
-// Module 17997 (PrivacyHint)
+// Module 18080 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import react_native from "react-native" /* 5280 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5885 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 17998 */;
+import react_native from "react-native" /* 5248 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5856 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18043 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18081 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -54,16 +54,16 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
   const tmp6 = React3;
   if (asCheckbox) {
     const obj3 = { checked: consent };
-    tmp7Result = tmp7(tmp2(6845).FormCheckbox, obj3);
+    tmp7Result = tmp7(tmp2(6818).FormCheckbox, obj3);
     tmp9 = tmp7;
   } else {
     const obj4 = { selected: consent };
-    tmp7Result = tmp7(tmp2(8213).FormRow.Radio, obj4);
+    tmp7Result = tmp7(tmp2(8182).FormRow.Radio, obj4);
     tmp9 = tmp7;
   }
   items = [tmp7Result, ];
   const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.checkboxLabel, children: intl2.format(intl3.t.qMDAP0, obj6) };
-  const Text = tmp2(5736).Text;
+  const Text = tmp2(5707).Text;
   intl2 = tmp2(1113).intl;
   obj6 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
   items[1] = tmp9(Text, obj5);

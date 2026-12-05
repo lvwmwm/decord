@@ -1,27 +1,27 @@
-// Module ID: 19609
-// Function ID: 19610
+// Module ID: 19377
+// Function ID: 19378
 // Name: renderChannelItem
-// Dependencies: [19, 17, 5089, 5160, 1389, 6073, 21, 9213, 1113, 5218, 575, 19610, 504, 6677, 12980, 9048, 19611, 9978, 19613, 5832, 2]
+// Dependencies: [19, 17, 5057, 5128, 1389, 6046, 21, 9185, 1113, 5186, 575, 19378, 504, 6650, 13039, 9020, 19379, 9975, 19381, 5803, 2]
 // Exports: default, getChannelAccessibilityProps
 
-// Module 19609 (renderChannelItem)
+// Module 19377 (renderChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import useChannelName from "useChannelName" /* 5832 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import GuildIconDefault from "GuildIcon" /* 6677 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9048 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9213 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19610 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19611 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19613 */;
+import useChannelName from "useChannelName" /* 5803 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import GuildIconDefault from "GuildIcon" /* 6650 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9020 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9185 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19378 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19379 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19381 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -39,7 +39,7 @@ function LaunchpadChannelIcon(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj4 = { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize };
-  items1 = [closure_8(View, obj3), closure_8(channel(12980).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  items1 = [closure_8(View, obj3), closure_8(channel(13039).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   return closure_10(closure_9, obj2);
 }
 const View = react_native.View;
@@ -116,7 +116,7 @@ export default function renderChannelItem(unread) {
   const tmp9 = authStore;
   if (channel.isGroupDM()) {
     const obj3 = { channel, size: tmp7.icon.avatarSize };
-    tmp11Result = tmp11(tmp5(9978), obj3);
+    tmp11Result = tmp11(tmp5(9975), obj3);
   } else {
     const obj4 = { channel };
     tmp11Result = tmp11(LaunchpadChannelIcon, obj4);

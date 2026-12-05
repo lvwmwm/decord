@@ -58,7 +58,7 @@ let obj = function _loadDeliveredJsonAsset() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -152,7 +152,7 @@ obj = function _loadJsonAsset() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -405,7 +405,7 @@ export function waitForLottieJson(source, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -447,7 +447,7 @@ export function waitForLottieJson(source, arg1) {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           if (0 === c2) {

@@ -1,12 +1,12 @@
-// Module ID: 7778
-// Function ID: 7779
+// Module ID: 7749
+// Function ID: 7750
 // Name: conjureChatTurns
-// Dependencies: [7779, 7780, 2]
+// Dependencies: [7750, 7751, 2]
 // Exports: findTurnSegment, hasOpenTurn, hasShownMessages, isCopyMarker, isOutsideTurn, isSegmentOfTurn, isStrandedSegment, replaceAt, resolveTurnIndex, stoppable, turnSettled
 
-// Module 7778 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7779 */;
-import conjureChatHistory from "conjureChatHistory" /* 7780 */;
+// Module 7749 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7750 */;
+import conjureChatHistory from "conjureChatHistory" /* 7751 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {

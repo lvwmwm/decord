@@ -1,18 +1,18 @@
-// Module ID: 13363
-// Function ID: 13364
+// Module ID: 13422
+// Function ID: 13423
 // Name: usePowerupGroupConfig
-// Dependencies: [19, 5089, 504, 8673, 1113, 2936, 13364, 13365, 1257, 2]
+// Dependencies: [19, 5057, 504, 8644, 1113, 2906, 13423, 13424, 1257, 2]
 // Exports: default
 
-// Module 13363 (usePowerupGroupConfig)
+// Module 13422 (usePowerupGroupConfig)
 import intl4 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import _modDef2936 from "module_2936" /* 2936 */;
-import GuildTagUtils from "GuildTagUtils" /* 8673 */;
-import _modDef13364 from "module_13364" /* 13364 */;
-import _modDef13365 from "module_13365" /* 13365 */;
+import _modDef2906 from "module_2906" /* 2906 */;
+import GuildTagUtils from "GuildTagUtils" /* 8644 */;
+import _modDef13423 from "module_13423" /* 13423 */;
+import _modDef13424 from "module_13424" /* 13424 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,15 +43,15 @@ export default function usePowerupGroupConfig(arg0, arg1) {
     let obj3;
     let stringResult;
     if ("guildTagsBadgePacks" === group.group) {
-      const obj2 = { title: intl.string(_modDef2936.KC9HRW), description: intl2.string(_modDef2936.GJiSmP), image: obj3, disabledReason: stringResult, badge: "JSON", forceStaticImages: "JSON" };
+      const obj2 = { title: intl.string(_modDef2906.KC9HRW), description: intl2.string(_modDef2906.GJiSmP), image: obj3, disabledReason: stringResult, badge: "JSON", forceStaticImages: "no-hide-descendants" };
       intl = intl4.intl;
       intl2 = intl4.intl;
       stringResult = undefined;
-      obj3 = { staticUrl: _modDef13364, animatedUrl: _modDef13365 };
+      obj3 = { staticUrl: _modDef13423, animatedUrl: _modDef13424 };
       const tmp7 = importDefault;
       if (!stateFromStores) {
         const intl3 = intl4.intl;
-        stringResult = intl3.string(tmp7(2936).lvk1Gc);
+        stringResult = intl3.string(tmp7(2906).lvk1Gc);
       }
       return obj2;
     } else {

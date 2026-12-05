@@ -1,12 +1,12 @@
-// Module ID: 6065
-// Function ID: 6066
+// Module ID: 6038
+// Function ID: 6039
 // Name: BoostingActionCreators
-// Dependencies: [5783, 6066, 2124, 2]
+// Dependencies: [5754, 6039, 2124, 2]
 // Exports: closeApplyBoostModal, openApplyBoostModal, openTransferModal
 
-// Module 6065 (BoostingActionCreators)
+// Module 6038 (BoostingActionCreators)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import size from "module_2" /* 2 */;
 
 const PREMIUM_GUILD_SUBSCRIBE_MODAL_KEY = "PREMIUM_GUILD_SUBSCRIBE_MODAL_KEY";
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("actions/native/BoostingActionCreators
 export function openApplyBoostModal(guildId) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { guildId };
-  obj.pushLazy(asyncRequire(6066, dependencyMap.paths), obj2, PREMIUM_GUILD_SUBSCRIBE_MODAL_KEY);
+  obj.pushLazy(asyncRequire(6039, dependencyMap.paths), obj2, PREMIUM_GUILD_SUBSCRIBE_MODAL_KEY);
 }
 export function openTransferModal(arg0) {
   let guildBoostSlots;
@@ -24,7 +24,7 @@ export function openTransferModal(arg0) {
   let onResult;
   ({ guildBoostSlots, guildId, intent, onResult } = arg0);
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(6066, dependencyMap.paths), { guildId, guildBoostSlots, intent, onResult }, PREMIUM_GUILD_SUBSCRIBE_MODAL_KEY);
+  obj.pushLazy(asyncRequire(6039, dependencyMap.paths), { guildId, guildBoostSlots, intent, onResult }, PREMIUM_GUILD_SUBSCRIBE_MODAL_KEY);
 }
 export function closeApplyBoostModal() {
   const obj = ModalActionCreatorsDefault;

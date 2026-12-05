@@ -1,14 +1,14 @@
-// Module ID: 5093
-// Function ID: 5094
+// Module ID: 5061
+// Function ID: 5062
 // Name: libdiscoreExperiments
-// Dependencies: [5094, 3, 1367, 38, 2]
+// Dependencies: [5062, 3, 1367, 38, 2]
 // Exports: clearLibdiscoreExperimentCache, isExperimentSyncDisabled
 
-// Module 5093 (libdiscoreExperiments)
+// Module 5061 (libdiscoreExperiments)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import shim from "shim" /* 1367 */;
-import BridgedStore from "BridgedStore" /* 5094 */;
+import BridgedStore from "BridgedStore" /* 5062 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

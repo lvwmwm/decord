@@ -1,24 +1,24 @@
-// Module ID: 18685
-// Function ID: 18686
+// Module ID: 18450
+// Function ID: 18451
 // Name: InterestGameTray
-// Dependencies: [32, 19, 17, 18337, 21, 575, 5218, 1658, 5747, 5753, 5762, 18358, 1113, 2712, 6993, 1711, 5736, 2]
+// Dependencies: [32, 19, 17, 18419, 21, 575, 5186, 1658, 5733, 18440, 1113, 2682, 6966, 1711, 5707, 2]
 // Exports: default
 
-// Module 18685 (InterestGameTray)
+// Module 18450 (InterestGameTray)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18337 */;
+import react_mod from "react" /* 19 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18419 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
-let max, set, set2, set3;
+let max, set, set2, set3, set4;
 
 let INTEREST_GAME_TRAY_HEIGHT;
 let c10;
@@ -35,197 +35,250 @@ let obj4;
 let obj5;
 let unpackModuleId;
 function TrayCover(game) {
+  let c4;
+  let centered;
   let count;
   let firstRun;
   let index;
   let items3;
   let num8;
-  let obj4;
+  let num9;
+  let obj6;
   let onExit;
   let reduceMotion;
   let str;
-  let tmp23;
-  let tmp24;
-  let tmp25;
-  let tmp26;
+  let sum;
   let tmp27;
-  let tmp7;
+  let tmp28;
+  let tmp29;
+  let tmp30;
+  let tmp31;
+  let tmp32;
+  let tmp8;
   let tmp9;
+  let width;
   game = game.game;
-  ({ index, count, reduceMotion } = game);
-  ({ firstRun, onExit } = game);
-  let num6;
+  ({ index, count, width, reduceMotion } = game);
+  ({ firstRun, centered, onExit } = game);
+  let num7;
+  react = undefined;
   let sum1;
-  let sum2;
   let first;
   let sharedValue;
   let sharedValue1;
   let sharedValue2;
+  let sharedValue3;
   let sharedValue21;
-  let closure_11;
-  const width = game.width;
-  const tmp = closure_18();
+  let closure_12;
+  let num10;
+  let ref;
+  let tmp = closure_18();
   let num = 56;
   if (count > 3) {
-    let num2 = 5;
     num = 156;
     if (count <= 5) {
       num = 93;
     }
   }
-  const bound = Math.min(num, Math.max(0, width - 66 - 2 * PX_8));
+  let num3 = 1;
+  if (centered) {
+    num3 = 1.2;
+  }
+  const bound = Math.min(num * num3, Math.max(0, width - c16 - 2 * PX_8));
   if (count <= 1) {
-    const _Math = Math;
-    const sum = tmp2 + Math.min(reduceMotion(onExit[5]).space.PX_16, bound);
-    PX_12 = reduceMotion(onExit[5]).space.PX_12;
-    sum2 = PX_12;
-    sum1 = sum;
-    num6 = 0;
-    tmp7 = onExit;
-    tmp9 = reduceMotion;
+    let result;
+    num7 = 0;
+    if (centered) {
+      result = (width - tmp2) / 2;
+    } else {
+      const _Math = Math;
+      result = tmp3 + Math.min(reduceMotion(onExit[5]).space.PX_16, bound);
+    }
+    react = result;
+    const PX_12 = reduceMotion(onExit[5]).space.PX_12;
+    sum = result;
+    sum1 = PX_12;
+    num7 = 0;
+    tmp9 = onExit;
+    tmp8 = reduceMotion;
   } else {
     const _Math2 = Math;
-    let result = Math.max(0, index) / (count - 1);
-    let num5 = 6;
+    let result1 = Math.max(0, index) / (count - 1);
+    let num6 = 6;
     if (count > 3) {
-      num5 = 7 + (count - 5) / 5 * 3;
+      num6 = 7 + (count - 5) / 5 * 3;
     }
-    const diff = 2 * result - 1;
-    num6 = diff * num5;
-    sum1 = tmp2 + bound * result;
-    tmp7 = onExit;
-    sum2 = reduceMotion(onExit[5]).space.PX_12 + (1 - diff * diff) * -reduceMotion(onExit[5]).space.PX_4;
-    tmp9 = reduceMotion;
+    const diff = 2 * result1 - 1;
+    num7 = diff * num6 * num3;
+    let result2 = tmp3;
+    if (centered) {
+      result2 = (width - tmp2 - bound) / 2;
+    }
+    sum = result2 + bound * result1;
+    react = sum;
+    tmp8 = reduceMotion;
+    tmp9 = onExit;
+    sum1 = reduceMotion(onExit[5]).space.PX_12 + (1 - diff * diff) * -reduceMotion(onExit[5]).space.PX_4;
   }
-  let obj = sum1;
-  const useState = sum1.useState;
+  let obj = react;
+  const useState = react.useState;
   if (firstRun) {
     firstRun = 1 === count;
   }
-  first = num6(useState(firstRun), 1)[0];
-  let obj2 = game(tmp7[7]);
-  sharedValue = obj2.useSharedValue(sum1);
-  let num7 = 0;
-  const useSharedValue = game(tmp7[7]).useSharedValue;
-  const tmp16 = game(tmp7[7]);
-  if (!reduceMotion) {
-    num7 = 0;
-    if (!first) {
-      num7 = PX_12;
-    }
-  }
-  sharedValue1 = useSharedValue(sum2 + num7);
-  const tmp14Result = game(tmp7[7]);
-  sharedValue2 = tmp14Result.useSharedValue(num6);
-  const useSharedValue2 = tmp14(tmp7[7]).useSharedValue;
-  game(tmp7[7]);
+  first = num7(useState(firstRun), 1)[0];
+  let obj2 = game(tmp9[7]);
+  sharedValue = obj2.useSharedValue(sum);
+  let obj3 = game(tmp9[7]);
+  sharedValue1 = obj3.useSharedValue(sum1);
+  let obj4 = game(tmp9[7]);
+  sharedValue2 = obj4.useSharedValue(num7);
+  const useSharedValue = game(tmp9[7]).useSharedValue;
+  const tmp21 = game(tmp9[7]);
   if (reduceMotion) {
-    num8 = 1;
-  } else {
     num8 = 0;
+  } else {
+    num8 = 30;
   }
-  sharedValue21 = useSharedValue2(num8);
-  closure_11 = tmp21;
-  let items = [num6, first, tmp21, game.id, onExit, sharedValue21, reduceMotion, sharedValue2, sum1, sum2, sharedValue, sharedValue1];
+  sharedValue3 = useSharedValue(num8);
+  const useSharedValue2 = tmp17(tmp9[7]).useSharedValue;
+  game(tmp9[7]);
+  if (reduceMotion) {
+    num9 = 1;
+  } else {
+    num9 = 0;
+  }
+  sharedValue21 = useSharedValue2(num9);
+  let tmp25 = index < 0;
+  closure_12 = tmp25;
+  num10 = 45;
+  if (count <= 1) {
+    num10 = 170;
+  }
+  ref = obj.useRef(true);
+  let items = [num7, first, tmp25, game.id, sharedValue3, onExit, sharedValue21, reduceMotion, sharedValue2, num10, sum, sum1, sharedValue, sharedValue1];
   const effect = obj.useEffect(() => {
-    let withTimingResult1;
-    if (!closure_11) {
-      let withSpringResult;
-      let withSpringResult1;
+    const tmp = closure_12;
+    if (tmp) {
+      ref.current = true;
+      let num6 = 0;
+      const set6 = sharedValue3.set;
+      if (!reduceMotion) {
+        const obj6 = game(onExit[8]);
+        num6 = obj6.withTiming(35, { duration: 160 });
+      }
+      set6(num6);
+      let num8 = 0;
+      const set7 = sharedValue21.set;
+      if (!reduceMotion) {
+        const obj7 = game(onExit[8]);
+        num8 = obj7.withTiming(0, { duration: 160 });
+      }
+      set7(num8);
+      let num9 = 180;
+      const _setTimeout = setTimeout;
+      if (reduceMotion) {
+        num9 = 0;
+      }
+      const id = _setTimeout(() => onExit(id.id), num9);
+      return () => clearTimeout(id);
+    } else {
       let withTimingResult;
+      let withTimingResult1;
+      let withDelayResult;
       set = sharedValue.set;
       if (reduceMotion) {
-        withSpringResult = sum1;
+        withTimingResult = c4;
       } else {
         const obj = game(onExit[8]);
-        withSpringResult = obj.withSpring(sum1, game(onExit[9]).springStandard);
+        withTimingResult = obj.withTiming(c4, { duration: 300 });
       }
-      const result = set(withSpringResult);
+      const result = set(withTimingResult);
       set2 = sharedValue1.set;
       if (reduceMotion) {
-        withSpringResult1 = sum2;
+        withTimingResult1 = sum1;
       } else {
         const obj2 = game(onExit[8]);
-        withSpringResult1 = obj2.withSpring(sum2, game(onExit[9]).springStandard);
+        withTimingResult1 = obj2.withTiming(sum1, { duration: 300 });
       }
-      set2(withSpringResult1);
+      set2(withTimingResult1);
       set3 = sharedValue2.set;
       if (reduceMotion) {
-        withTimingResult = num6;
+        withDelayResult = num7;
       } else {
-        const obj3 = game(onExit[10]);
-        withTimingResult = obj3.withTiming(num6, { duration: 120 });
+        const withDelay = game(onExit[7]).withDelay;
+        game(onExit[7]);
+        const obj3 = game(onExit[8]);
+        withDelayResult = withDelay(num10, obj3.withTiming(num7, { duration: 300 }));
       }
-      set3(withTimingResult);
-    }
-    if (!reduceMotion) {
-      const tmp28 = first;
-      if (tmp28) {
-        tmp26(withTimingResult1);
-        if (closure_11) {
-          let num2 = 120;
-          const _setTimeout = setTimeout;
-          if (tmp27) {
-            num2 = 0;
+      set3(withDelayResult);
+      if (!reduceMotion) {
+        const tmp25 = first;
+        if (!tmp25) {
+          if (ref.current) {
+            tmp26.current = false;
+            set4 = sharedValue3.set;
+            const withDelay2 = game(onExit[7]).withDelay;
+            game(onExit[7]);
+            const obj4 = game(onExit[8]);
+            set4(withDelay2(num10, obj4.withTiming(0, { duration: 260 })));
+            const set5 = sharedValue21.set;
+            const obj5 = game(onExit[8]);
+            set5(obj5.withTiming(1, { duration: 160 }));
           }
-          const id = _setTimeout(() => onExit(id.id), num2);
-          return () => clearTimeout(id);
         }
       }
-      let num = 1;
-      const withTiming = game(onExit[10]).withTiming;
-      game(onExit[10]);
-      if (closure_11) {
-        num = 0;
-      }
-      withTimingResult1 = withTiming(num, { duration: 120 });
+      const result1 = sharedValue3.set(0);
+      const result2 = sharedValue21.set(1);
     }
-    withTimingResult1 = Number(!tmp);
   }, items);
-  const items1 = [closure_19, sharedValue21, sharedValue, sharedValue1, sharedValue2];
+  const items1 = [closure_19, sharedValue21, sharedValue, sharedValue1, sharedValue3, sharedValue2];
   let c0;
   let c1;
   let c2;
   let c3;
-  [tmp23, tmp24, tmp25, tmp26, tmp27] = items1;
-  const tmp14Result4 = game(tmp7[7]);
+  react = undefined;
+  [tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items1;
+  const tmp17Result2 = game(tmp9[7]);
   class InterestGameTrayTsx1 {
     constructor() {
       let items;
+      let value;
       const obj = { opacity: _undefined.get(), transform: items };
       items = [{ translateX: _undefined2.get() }, , ];
+      const obj3 = { translateY: value + _undefined4.get() };
       ({ translateX: _undefined2.get() });
-      items[1] = { translateY: _undefined3.get() };
-      ({ translateY: _undefined3.get() });
-      items[2] = { rotateZ: "" + _undefined4.get() + "deg" };
-      ({ rotateZ: "" + _undefined4.get() + "deg" });
+      value = _undefined3.get();
+      items[1] = obj3;
+      items[2] = { rotateZ: "" + _undefined5.get() + "deg" };
+      ({ rotateZ: "" + _undefined5.get() + "deg" });
       return obj;
     }
   }
-  const items2 = [tmp24, tmp25, tmp26, tmp27];
+  const items2 = [tmp28, tmp29, tmp30, tmp31, tmp32];
   InterestGameTrayTsx1.__closure = items2;
-  InterestGameTrayTsx1.__workletHash = 3577041238824;
-  InterestGameTrayTsx1.__initData = tmp23;
-  const animatedStyle = tmp14Result4.useAnimatedStyle(InterestGameTrayTsx1);
-  let obj3 = { style: items3, pointerEvents: str, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp29(sum2, obj4) };
+  InterestGameTrayTsx1.__workletHash = 6530134456950;
+  InterestGameTrayTsx1.__initData = tmp27;
+  const animatedStyle = tmp17Result2.useAnimatedStyle(InterestGameTrayTsx1);
+  let obj5 = { style: items3, pointerEvents: str, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: ref(sum1, obj6) };
   items3 = [tmp.item, , ];
-  size = { width: 66, height: sharedValue, zIndex: count - index };
+  size = { width: tmp2, height: sharedValue, zIndex: count - index };
   items3[1] = size;
   items3[2] = animatedStyle;
   str = "auto";
-  View = tmp9(tmp7[7]).View;
-  if (index < 0) {
+  View = tmp8(tmp9[7]).View;
+  if (tmp25) {
     str = "none";
   }
-  obj4 = { style: tmp.art, children: tmp29(tmp9(tmp7[11]), { game, width: 66, imageWidth: 66, compact: true }) };
-  return closure_14(View, obj3);
+  obj6 = { style: tmp.art, children: tmp34(tmp8(tmp9[9]), { game, width: tmp2, imageWidth: tmp2, compact: true }) };
+  return ref(View, obj5);
 }
+let react = react_mod;
 let View = react_native.View;
 ({ MAX_SELECTIONS: metroRequire, INTEREST_GAME_TRAY_CARD_HEIGHT: metroImportDefault, INTEREST_GAME_TRAY_HEIGHT } = InterestGamePickerConstants);
 ({ TRAY_ENTER_MS: c9, TRAY_HELPER_ENTER: c10, TRAY_HELPER_ENTER_DELAY_MS: unpackModuleId, TRAY_HELPER_ENTER_SCALE: closure_12, TRAY_HELPER_EXIT_MS: map1 } = InterestGamePickerConstants);
 ({ jsx: closure_14, jsxs: closure_15 } = Fragment);
+let c16 = 66;
 const PX_8 = nativeDefault.space.PX_8;
-let PX_12 = nativeDefault.space.PX_12;
 let createStyles = createStyles_mod;
 let obj = { tray: obj2, viewportContainer: { flex: 1 }, viewport: { flex: 1 }, editViewport: { position: "absolute", bottom: 0, left: 0, right: 0, height: INTEREST_GAME_TRAY_HEIGHT }, item: obj3, art: obj4, helper: obj5 };
 obj2 = { flex: 1, minWidth: 66 + 2 * PX_8 };
@@ -236,7 +289,7 @@ obj4 = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.md, back
 obj5 = { position: "absolute", alignSelf: "center", bottom: 0, maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST };
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 let closure_18 = createStyles(obj);
-let closure_19 = { code: "(function InterestGameTrayTsx1(){let[opacity,x,y,rotation]=this.__closure;return{opacity:opacity.get(),transform:[{translateX:x.get()},{translateY:y.get()},{rotateZ:rotation.get()+\"deg\"}]};})" };
+let closure_19 = { code: "(function InterestGameTrayTsx1(){let[opacity,x,y,landing,rotation]=this.__closure;return{opacity:opacity.get(),transform:[{translateX:x.get()},{translateY:y.get()+landing.get()},{rotateZ:rotation.get()+\"deg\"}]};})" };
 let closure_21 = { code: "(function InterestGameTrayTsx2(_event,success){let[scheduleOnRN,onOpenSheet]=this.__closure;if(success){scheduleOnRN(onOpenSheet);}})" };
 let closure_22 = { code: "(function InterestGameTrayTsx3(){let[trayHeight]=this.__closure;return{height:trayHeight.get()};})" };
 let closure_23 = { code: "(function InterestGameTrayTsx4(){let[trayHeight,INTEREST_GAME_TRAY_HEIGHT]=this.__closure;return{overflow:trayHeight.get()<INTEREST_GAME_TRAY_HEIGHT?'hidden':'visible'};})" };
@@ -265,8 +318,8 @@ export default function InterestGameTray(games) {
   let reduceMotion;
   let reversed;
   let selectionCount;
-  let str2;
   let str3;
+  let str4;
   let tmp22;
   let tmp23;
   let tmp25;
@@ -284,27 +337,30 @@ export default function InterestGameTray(games) {
   games = games.games;
   ({ selectionCount, reduceMotion } = games);
   const firstRun = games.firstRun;
+  let flag = games.centered;
+  if (flag === undefined) {
+    flag = false;
+  }
   const onOpenSheet = games.onOpenSheet;
-  let width;
-  max = undefined;
+  let closure_7;
   let sharedValue;
   let sharedValue1;
   let sharedValue2;
-  let closure_10;
-  let c11;
+  let closure_11;
+  let c12;
   let onExit;
   let tmp = closure_18();
-  let obj = width;
-  let tmp2 = onOpenSheet;
-  let tmp3 = onOpenSheet(width.useState(0), 2);
-  width = tmp3[0];
-  let closure_5 = tmp3[1];
+  let obj = onOpenSheet;
+  let tmp2 = flag;
+  let tmp3 = flag(onOpenSheet.useState(0), 2);
+  const width = tmp3[0];
+  max = tmp3[1];
   let tmp5 = games.length > 0;
   if (tmp5) {
     let num = 7;
     tmp5 = selectionCount >= 7;
   }
-  max = tmp5;
+  closure_7 = tmp5;
   const tmp7 = firstRun;
   let obj2 = games(firstRun[7]);
   sharedValue = obj2.useSharedValue(0);
@@ -313,36 +369,44 @@ export default function InterestGameTray(games) {
   const tmp10 = games(firstRun[7]);
   const useSharedValue = tmp10.useSharedValue;
   if (firstRun) {
-    num2 = sharedValue1;
+    num2 = sharedValue;
   } else {
     num2 = 0;
   }
   sharedValue2 = useSharedValue(num2);
-  closure_10 = tmp12;
-  const intl = tmp6(tmp7[12]).intl;
-  const stringResult = intl.string(reduceMotion(tmp7[13]).OiGO6k);
-  const intl2 = tmp6(tmp7[12]).intl;
+  closure_11 = tmp12;
+  let str = "none";
+  if (games.length > 0) {
+    let str2 = "auto";
+    if (flag) {
+      str2 = "box-none";
+    }
+    str = str2;
+  }
+  const intl = tmp6(tmp7[10]).intl;
+  const stringResult = intl.string(reduceMotion(tmp7[11]).OiGO6k);
+  const intl2 = tmp6(tmp7[10]).intl;
   const formatToPlainString = intl2.formatToPlainString;
   const obj4 = { games: format(reversed.map((name) => name.name)) };
-  const prop = reduceMotion(tmp7[13])["V/fzLc"];
+  const prop = reduceMotion(tmp7[11])["V/fzLc"];
   const self = this;
-  const listFormat = new Intl.ListFormat(tmp6(tmp7[12]).intl.currentLocale, { type: "conjunction" });
+  const listFormat = new Intl.ListFormat(tmp6(tmp7[10]).intl.currentLocale, { type: "conjunction" });
   let items = [...games];
   format = listFormat.format;
   reversed = items.reverse();
   const formatToPlainStringResult = formatToPlainString(prop, obj4);
-  const intl3 = tmp6(tmp7[12]).intl;
+  const intl3 = tmp6(tmp7[10]).intl;
   let obj5 = { count: selectionCount, max };
   let items1 = [tmp12, onOpenSheet];
   const items2 = [firstRun, tmp12, reduceMotion, sharedValue2];
-  const formatToPlainStringResult1 = intl3.formatToPlainString(reduceMotion(tmp7[13]).v9v0uY, obj5);
+  const formatToPlainStringResult1 = intl3.formatToPlainString(reduceMotion(tmp7[11]).v9v0uY, obj5);
   const memo = obj.useMemo(() => {
     let tmp2;
     let tmp3;
     let tmp4;
     const Gesture = LegacyBaseButton.Gesture;
     const TapResult = Gesture.Tap();
-    const enabledResult = TapResult.enabled(closure_10);
+    const enabledResult = TapResult.enabled(closure_11);
     const items = [closure_21, , ];
     const onEnd = enabledResult.maxDistance(10).onEnd;
     enabledResult.maxDistance(10);
@@ -379,10 +443,10 @@ export default function InterestGameTray(games) {
     let withTimingResult = num;
     set = sharedValue2.set;
     if (!reduceMotion) {
-      let num2 = 120;
+      let num2 = 180;
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      if (closure_10) {
+      if (closure_11) {
         num2 = React4;
       }
       const obj = { duration: num2 };
@@ -405,7 +469,7 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx3.__workletHash = 11524508386358;
   InterestGameTrayTsx3.__initData = tmp22;
   const animatedStyle = tmp6Result.useAnimatedStyle(InterestGameTrayTsx3);
-  const items5 = [closure_23, sharedValue2, sharedValue1];
+  const items5 = [closure_23, sharedValue2, sharedValue];
   c0 = undefined;
   let c1;
   [tmp25, tmp26, tmp27] = items5;
@@ -437,10 +501,10 @@ export default function InterestGameTray(games) {
     const tmp5 = reduceMotion;
     if (tmp5) {
       const _Number = Number;
-      let result = obj2.set(Number(closure_6));
+      let result = obj2.set(Number(closure_7));
       const _Number2 = Number;
-      const result1 = obj4.set(Number(closure_6));
-    } else if (closure_6) {
+      const result1 = obj4.set(Number(closure_7));
+    } else if (closure_7) {
       const result2 = set(0);
       const result3 = obj4.set(0);
       set2 = obj2.set;
@@ -481,7 +545,7 @@ export default function InterestGameTray(games) {
   const useAnimatedStyle = tmp6(tmp7[7]).useAnimatedStyle;
   games(tmp7[7]);
   items8[3] = reduceMotion(tmp7[5]);
-  items8[4] = onExit;
+  items8[4] = c12;
   c0 = undefined;
   c1 = undefined;
   let c2;
@@ -506,7 +570,7 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx6.__initData = tmp31;
   const animatedStyle2 = useAnimatedStyle(InterestGameTrayTsx6);
   [tmp38, tmp39] = tmp2(obj.useState({ games, displayed: games }), 2);
-  c11 = tmp39;
+  c12 = tmp39;
   tmp2(obj.useState({ games, displayed: games }), 2);
   if (tmp38.games !== games) {
     let displayed = tmp38.displayed;
@@ -534,11 +598,12 @@ export default function InterestGameTray(games) {
     });
   }, []);
   const obj7 = { gesture: memo, children: tmp46(View, obj8) };
-  const GestureDetector = tmp6(tmp7[14]).GestureDetector;
+  const GestureDetector = tmp6(tmp7[12]).GestureDetector;
   obj8 = {
     style: items11,
+    pointerEvents: str3,
     onLayout(nativeEvent) {
-      return closure_5(nativeEvent.nativeEvent.layout.width);
+      return closure_6(nativeEvent.nativeEvent.layout.width);
     },
     accessible: games.length > 0,
     accessibilityRole: "button",
@@ -552,33 +617,29 @@ export default function InterestGameTray(games) {
     children: items15
   };
   items11 = [tmp.tray, animatedStyle];
+  str3 = "auto";
   View = tmp13(tmp7[7]).View;
+  tmp46 = closure_15;
+  if (flag) {
+    str3 = "box-none";
+  }
   items12 = [{ name: "activate", label: stringResult }];
   const items13 = [tmp.viewportContainer, ];
   let tmp47 = !firstRun;
   const View2 = tmp13(tmp7[7]).View;
-  tmp46 = closure_15;
   if (!firstRun) {
     tmp47 = animatedStyle1;
   }
   items13[1] = tmp47;
-  let str = "none";
-  const obj9 = { style: items13, pointerEvents: str2, children: closure_14(tmp48, obj10) };
-  str2 = "none";
-  if (games.length > 0) {
-    str2 = "auto";
-  }
   const items14 = [tmp.viewport, ];
   let editViewport = !firstRun;
-  tmp48 = closure_5;
+  const obj9 = { style: items13, pointerEvents: str, children: closure_14(tmp48, obj10) };
+  tmp48 = width;
   if (!firstRun) {
     editViewport = tmp.editViewport;
   }
   obj10 = { style: items14, pointerEvents: str, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: mapped };
   items14[1] = editViewport;
-  if (games.length > 0) {
-    str = "auto";
-  }
   mapped = width > 0;
   if (mapped) {
     const displayed1 = tmp38.displayed;
@@ -586,7 +647,7 @@ export default function InterestGameTray(games) {
       let num;
       let closure_0 = game;
       const findIndexResult = games.findIndex((id) => id.id === id.id);
-      const obj = { game, index: num, count: games.length, width, reduceMotion, firstRun, onExit };
+      const obj = { game, index: num, count: games.length, width, reduceMotion, firstRun, centered: flag, onExit };
       num = -1;
       const tmp2 = gesture;
       const tmp3 = TrayCover;
@@ -597,17 +658,17 @@ export default function InterestGameTray(games) {
     });
   }
   items15 = [closure_14(View2, obj9), ];
-  const obj11 = { pointerEvents: "none", style: items16, accessibilityElementsHidden: !tmp5, importantForAccessibility: str3, children: closure_14(Text, obj12) };
+  const obj11 = { pointerEvents: "none", style: items16, accessibilityElementsHidden: !tmp5, importantForAccessibility: str4, children: closure_14(Text, obj12) };
   items16 = [tmp.helper, animatedStyle2];
-  str3 = "no-hide-descendants";
+  str4 = "no-hide-descendants";
   const View3 = tmp13(tmp7[7]).View;
   if (tmp5) {
-    str3 = "auto";
+    str4 = "auto";
   }
-  obj12 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: intl4.formatToPlainString(reduceMotion(tmp7[13]).v9v0uY, { count: selectionCount, max }), children: intl5.format(reduceMotion(tmp7[13])["8g6QdR"], { count: selectionCount, max }) };
-  Text = tmp6(tmp7[16]).Text;
-  intl4 = tmp6(tmp7[12]).intl;
-  intl5 = tmp6(tmp7[12]).intl;
+  obj12 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: intl4.formatToPlainString(reduceMotion(tmp7[11]).v9v0uY, { count: selectionCount, max }), children: intl5.format(reduceMotion(tmp7[11])["8g6QdR"], { count: selectionCount, max }) };
+  Text = tmp6(tmp7[14]).Text;
+  intl4 = tmp6(tmp7[10]).intl;
+  intl5 = tmp6(tmp7[10]).intl;
   items15[1] = closure_14(View3, obj11);
   return closure_14(GestureDetector, obj7);
 };

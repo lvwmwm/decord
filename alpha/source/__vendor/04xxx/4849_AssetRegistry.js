@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/quests/native", scales: [1], hash: "6f8e7486b07d40b61929e585dbdc5c0a", name: "PlayableReward.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/user_settings/phoenix_launch", scales: [1], hash: "acadc7ae3c0e91a077f91ca23b4f541b", name: "PhoenixSettings.compiled.messages", type: "jsona" });

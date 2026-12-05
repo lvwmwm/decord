@@ -1,13 +1,13 @@
-// Module ID: 13370
-// Function ID: 13371
+// Module ID: 13429
+// Function ID: 13430
 // Name: useGuildPowerupTier3OverrideConfig
-// Dependencies: [5089, 1071, 504, 1113, 2936, 2]
+// Dependencies: [5057, 1071, 504, 1113, 2906, 2]
 // Exports: default
 
-// Module 13370 (useGuildPowerupTier3OverrideConfig)
+// Module 13429 (useGuildPowerupTier3OverrideConfig)
 import Constants from "Constants" /* 1071 */;
-import _modDef2936 from "module_2936" /* 2936 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import _modDef2906 from "module_2906" /* 2906 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ export default function useGuildPowerupTier3OverrideConfig(arg0) {
     }
     return true === hasItem;
   })) {
-    const obj2 = { shouldShow: true, text: intl.string(_modDef2936.l9n4QZ) };
+    const obj2 = { shouldShow: true, text: intl.string(_modDef2906.l9n4QZ) };
     intl = tmp(1113).intl;
     obj3 = obj2;
   } else {

@@ -1,12 +1,12 @@
-// Module ID: 15078
-// Function ID: 15079
+// Module ID: 15147
+// Function ID: 15148
 // Name: uploadMessageAttachments
-// Dependencies: [5, 8402, 10891, 6142, 572, 2]
+// Dependencies: [5, 8373, 10941, 6115, 572, 2]
 // Exports: uploadMessageAttachments
 
-// Module 15078 (uploadMessageAttachments)
+// Module 15147 (uploadMessageAttachments)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UploadStore from "UploadStore" /* 8402 */;
+import UploadStore from "UploadStore" /* 8373 */;
 import size from "module_2" /* 2 */;
 
 let c5, id;
@@ -29,7 +29,7 @@ let obj = function _uploadMessageAttachments() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let obj = function _uploadMessageAttachments() {
             return obj4;
           } else if (closure_131_5.has(c2)) {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const self = this;
             const self2 = this;

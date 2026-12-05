@@ -1,12 +1,12 @@
-// Module ID: 15342
-// Function ID: 15343
+// Module ID: 15411
+// Function ID: 15412
 // Name: InputGuest
-// Dependencies: [5, 3, 15338, 572, 2]
+// Dependencies: [5, 3, 15407, 572, 2]
 
-// Module 15342 (InputGuest)
+// Module 15411 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InputEvent from "InputEvent" /* 15338 */;
+import InputEvent from "InputEvent" /* 15407 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -127,7 +127,7 @@ class InputGuest {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -200,7 +200,7 @@ class InputGuest {
               closure_128_0.isMouseCaptured = true;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           let closure_2 = tmp21;

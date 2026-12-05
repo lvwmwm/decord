@@ -1,10 +1,10 @@
-// Module ID: 8362
-// Function ID: 8363
+// Module ID: 8333
+// Function ID: 8334
 // Name: CollectiblesPerfLogging
 // Dependencies: [1071, 1258, 2]
 // Exports: trackShopPerf
 
-// Module 8362 (CollectiblesPerfLogging)
+// Module 8333 (CollectiblesPerfLogging)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

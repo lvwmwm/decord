@@ -1,8 +1,8 @@
-// Module ID: 6498
-// Function ID: 6499
+// Module ID: 6471
+// Function ID: 6472
 // Dependencies: [2]
 
-// Module 6498
+// Module 6471
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/spooky.png.js");

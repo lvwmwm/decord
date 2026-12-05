@@ -1,9 +1,9 @@
-// Module ID: 8797
-// Function ID: 8798
+// Module ID: 8768
+// Function ID: 8769
 // Name: ClipViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 8797 (ClipViewNativeComponent)
+// Module 8768 (ClipViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

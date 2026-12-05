@@ -1,10 +1,10 @@
-// Module ID: 6007
-// Function ID: 6008
+// Module ID: 5980
+// Function ID: 5981
 // Name: ContextUtils
 // Dependencies: [19, 21, 2]
 // Exports: default
 
-// Module 6007 (ContextUtils)
+// Module 5980 (ContextUtils)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

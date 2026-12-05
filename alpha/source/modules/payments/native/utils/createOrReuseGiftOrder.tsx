@@ -1,14 +1,14 @@
-// Module ID: 10334
-// Function ID: 10335
+// Module ID: 10384
+// Function ID: 10385
 // Name: createOrReuseGiftOrder
-// Dependencies: [5, 19, 5960, 1391, 1082, 3, 1381, 8687, 10068, 6008, 2173, 5030, 2]
+// Dependencies: [5, 19, 5933, 1391, 1082, 3, 1381, 8658, 10058, 5981, 2174, 4998, 2]
 // Exports: useCreateOrReuseGiftOrder
 
-// Module 10334 (createOrReuseGiftOrder)
+// Module 10384 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PaymentConstants from "PaymentConstants" /* 5960 */;
+import PaymentConstants from "PaymentConstants" /* 5933 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let result = size.fileFinishedImporting("modules/payments/native/utils/createOrR
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
   let mobileStoreFront;
-  let obj = mobileStoreFront(10068);
+  let obj = mobileStoreFront(10058);
   mobileStoreFront = obj.useMobileStoreFront();
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async function(arg0, value) {
@@ -61,7 +61,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

@@ -1,14 +1,14 @@
-// Module ID: 5082
-// Function ID: 5083
+// Module ID: 5050
+// Function ID: 5051
 // Name: PlainRecord
-// Dependencies: [5083, 38, 5084, 558, 2]
+// Dependencies: [5051, 38, 5052, 558, 2]
 // Exports: constructInPlace, copyConstruct, merge, objectIsPlainRecordOfType, set, tryReuseExistingInPlacePlainRecord
 
-// Module 5082 (PlainRecord)
+// Module 5050 (PlainRecord)
 import _modDef38 from "module_38" /* 38 */;
 import shallowEqual from "shallowEqual" /* 558 */;
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5083 */;
-import SetUtils from "SetUtils" /* 5084 */;
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5051 */;
+import SetUtils from "SetUtils" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 const shallowEqualDefault = shallowEqual;

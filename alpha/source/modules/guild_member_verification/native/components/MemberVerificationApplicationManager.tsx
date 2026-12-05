@@ -1,14 +1,14 @@
-// Module ID: 20388
-// Function ID: 20389
+// Module ID: 20156
+// Function ID: 20157
 // Name: MemberVerificationApplicationManager
-// Dependencies: [5251, 5252, 7589, 5644, 5254, 6612, 6626, 2]
+// Dependencies: [5219, 5220, 7562, 5615, 5222, 6585, 6599, 2]
 
-// Module 20388 (MemberVerificationApplicationManager)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+// Module 20156 (MemberVerificationApplicationManager)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 class MemberVerificationApplicationManager extends AutomaticLifecycleManager {
@@ -63,7 +63,7 @@ class MemberVerificationApplicationManager extends AutomaticLifecycleManager {
             tmp6 = null !== lastSeen1;
           }
           if (!tmp6) {
-            const tmp3Result = tmp3(6612);
+            const tmp3Result = tmp3(6585);
             let result = tmp3Result.openMemberVerificationSuccessAlert(guildId, () => {
               const obj = closure_2_1(closure_2_2[6]);
               const result = obj.ackUserGuildJoinRequest(guildId, request.joinRequestId);

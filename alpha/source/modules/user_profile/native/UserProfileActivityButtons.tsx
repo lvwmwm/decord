@@ -1,48 +1,49 @@
-// Module ID: 15586
-// Function ID: 15587
+// Module ID: 15656
+// Function ID: 15657
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 5066, 5067, 7445, 5600, 5089, 7773, 5150, 5160, 5121, 7772, 5424, 1071, 7749, 21, 5218, 575, 7636, 5139, 563, 15587, 5878, 15588, 9325, 5750, 1113, 6800, 5645, 5783, 12068, 10485, 1188, 8661, 12044, 5922, 15589, 8855, 5395, 7969, 9080, 7447, 1416, 7881, 8234, 8769, 12046, 1382, 7946, 2]
+// Dependencies: [5, 19, 5034, 5035, 7418, 5568, 5057, 7744, 5118, 5128, 5089, 7743, 5392, 1071, 7720, 21, 5186, 575, 7609, 5107, 563, 15657, 5849, 15658, 9297, 5721, 1113, 6773, 5616, 5754, 12120, 10535, 1188, 8632, 12096, 5895, 15659, 8826, 5363, 7938, 9052, 7420, 1416, 7850, 8203, 8740, 12098, 1382, 7915, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 15586 (UserProfileActivityButtons)
+// Module 15656 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7881 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7969 */;
-import isStreamingDefault from "isStreaming" /* 8855 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9080 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12068 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 15587 */;
-import getActivityJoinability from "getActivityJoinability" /* 15588 */;
-import getStreamURLDefault from "getStreamURL" /* 15589 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import LinkingDefault from "Linking" /* 5895 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7850 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7938 */;
+import isStreamingDefault from "isStreaming" /* 8826 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9052 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12120 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 15657 */;
+import getActivityJoinability from "getActivityJoinability" /* 15658 */;
+import getStreamURLDefault from "getStreamURL" /* 15659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import LocalActivityStore from "LocalActivityStore" /* 7773 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import LocalActivityStore from "LocalActivityStore" /* 7744 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import Constants from "Constants" /* 1071 */;
-import SpotifyConstants from "SpotifyConstants" /* 7749 */;
-import createStyles from "createStyles" /* 5218 */;
+import SpotifyConstants from "SpotifyConstants" /* 7720 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
 const getActivityJoinabilityDefault = getActivityJoinability;
 let c4, c5, importDefault;
 
@@ -173,7 +174,7 @@ export function JoinGameActivityButton(onAction) {
     tmp6Result = null;
     if (stateFromStores !== getActivityJoinability.ActivityJoinability.CANNOT_JOIN) {
       let stringResult;
-      const Button = tmp2(5750).Button;
+      const Button = tmp2(5721).Button;
       const tmp6 = jsx;
       if (stateFromStores === getActivityJoinability.ActivityJoinability.JOINED) {
         const intl2 = tmp2(1113).intl;
@@ -206,94 +207,31 @@ export function PlayOnSpotifyButton(arg0) {
   let activity;
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
-  const tmp3 = dependencyMap;
-  const tmp = closure_20();
-  let tmp4 = null;
   const tmp2 = sync_id;
-  if (sync_id(10485)(activity)) {
+  let tmp4 = null;
+  const tmp = closure_20();
+  if (sync_id(10535)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       const Button = components_Button_Button.Button;
       const intl = intl5.intl;
       let obj2 = { platform: activity.name };
-      let obj3 = { size: native.Icon.Sizes.SMALL, source: tmp2(8661), disableColor: true, style: tmp.icon };
+      let obj3 = { size: native.Icon.Sizes.SMALL, source: tmp2(8632), disableColor: true, style: tmp.icon };
       const Icon = native.Icon;
-      tmp4 = <Button text={intl.formatToPlainString(intl5.t.LEgD7t, obj2)} icon={null} variant="secondary" onPress={_asyncToGenerator(async (arg0, value) => {
-        let closure_0;
-        let closure_1;
-        let obj4;
-        if (c5 === 2) {
-          c5 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp3 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            const obj2 = { value, done: true };
-            return obj2;
-          } else {
-            return { value: "JSON", done: null };
-          }
-        } else {
-          let c3;
-          try {
-            c5 = 2;
-            if (0 === c4) {
-              if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 3;
-                const obj3 = { value, done: true };
-                return obj3;
-              } else {
-                require = undefined;
-                require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
-                c3 = 1;
-                c4 = 2;
-                c5 = 1;
-                const obj5 = { value: obj4.canOpenSpotifyUrl(), done: false };
-                obj4 = require("UserActivitySpotify");
-                return obj5;
-              }
-            } else if (1 === c4) {
-              c3 = 0;
-              c5 = 3;
-              return { value: "JSON", done: null };
-            } else if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 0;
-              c5 = 3;
-              const obj6 = { value, done: true };
-              return obj6;
-            } else {
-              let openUrlResult;
-              require = value;
-              const obj8 = require("UserActivitySpotify");
-              if (require) {
-                openUrlResult = obj8.openUrl(require, constants2.TRACK, closure_129_1);
-              } else {
-                obj8.attributeInstall();
-                const obj = tmp(closure_2[35]);
-                openUrlResult = obj.openURL(constants.APP_STORE);
-              }
-              c3 = 0;
-              c5 = 3;
-              const obj7 = { value: openUrlResult, done: true };
-              return obj7;
-            }
-          } catch (tmp18) {
-            closure_2 = tmp18;
-            if (0 === c3) {
-              c5 = 3;
-              throw tmp18;
-            } else {
-              c4 = 1;
-            }
-          }
-        }
+      tmp4 = <Button text={intl.formatToPlainString(intl5.t.LEgD7t, obj2)} icon={null} variant="secondary" onPress={_asyncToGenerator(async () => {
+        let c1;
+        let c3;
+        let v3;
+        require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
+        const obj3 = c0(closure_2[34]);
+        await obj3.openUrl(constants.TRACK, sync_id, () => {
+          const obj = v3(closure_1_2[34]);
+          obj.attributeInstall();
+          const obj2 = closure_1_1(closure_1_2[35]);
+          obj2.openURL(constants.APP_STORE);
+        });
+        await "JSON";
+        return arg1;
       })} />;
     }
   }
@@ -491,7 +429,7 @@ export function CustomActivityButton(index) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 let tmp17;
@@ -537,13 +475,13 @@ export function CustomActivityButton(index) {
                       if (id.button_urls.length <= closure_129_2) {
                         c3 = 0;
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } else {
                         tmp = id.button_urls[closure_129_2];
                         if (typeof tmp !== "string") {
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "JSON" };
                         } else {
                           const obj8 = tmp(tmp17[47]);
                           tmp17 = obj8.safeParseWithQuery(tmp);
@@ -574,12 +512,12 @@ export function CustomActivityButton(index) {
                           }
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "JSON" };
                         }
                       }
                     }
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp17) {
                   if (0 === c3) {

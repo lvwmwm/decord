@@ -1,20 +1,20 @@
-// Module ID: 8690
-// Function ID: 8691
+// Module ID: 8661
+// Function ID: 8662
 // Name: StorefrontActionCreators
-// Dependencies: [5, 2179, 7727, 8691, 8692, 8693, 1071, 1088, 572, 1287, 5890, 7726, 2]
+// Dependencies: [5, 2180, 7698, 8662, 8663, 8664, 1071, 1088, 572, 1287, 5861, 7697, 2]
 // Exports: claimStorefrontPromotion, fetchStorefrontPricesForApplicationId, fetchStorefrontPricesForSkuIds, maybeFetchStorefrontPromotions, setStorefrontPromotionIdOverride
 
-// Module 8690 (StorefrontActionCreators)
+// Module 8661 (StorefrontActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BillingInfoStore from "BillingInfoStore" /* 2179 */;
-import SKUPricesStore from "SKUPricesStore" /* 7727 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8691 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8692 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8693 */;
+import BillingInfoStore from "BillingInfoStore" /* 2180 */;
+import SKUPricesStore from "SKUPricesStore" /* 7698 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8662 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8663 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8664 */;
 import size from "module_2" /* 2 */;
 
 let apiError, c1, closure_4, promotions;
@@ -50,7 +50,7 @@ let obj = function _maybeFetchStorefrontPromotions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -81,7 +81,7 @@ let obj = function _maybeFetchStorefrontPromotions() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp7) {
         c1 = 3;
         throw tmp7;
@@ -109,7 +109,7 @@ obj = function _fetchStorefrontPromotions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -169,7 +169,7 @@ obj = function _fetchStorefrontPromotions() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp29) {
           if (0 === c3) {
             c5 = 3;
@@ -199,7 +199,7 @@ obj = function _claimStorefrontPromotion() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -334,7 +334,7 @@ obj = function _fetchStorefrontPrices() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -379,7 +379,7 @@ obj = function _fetchStorefrontPrices() {
           c2 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp21) {
         if (0 === c2) {
           c4 = 3;

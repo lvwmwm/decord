@@ -1,12 +1,12 @@
-// Module ID: 15196
-// Function ID: 15197
+// Module ID: 15265
+// Function ID: 15266
 // Name: GuildBadgeDollarSign
-// Dependencies: [19, 21, 15165, 8071, 2]
+// Dependencies: [19, 21, 15234, 8040, 2]
 // Exports: GuildBadgeDollarSign
 
-// Module 15196 (GuildBadgeDollarSign)
-import inlineStyles from "inlineStyles" /* 8071 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15165 */;
+// Module 15265 (GuildBadgeDollarSign)
+import inlineStyles from "inlineStyles" /* 8040 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15234 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

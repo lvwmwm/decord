@@ -1,17 +1,17 @@
-// Module ID: 9307
-// Function ID: 9308
+// Module ID: 9279
+// Function ID: 9280
 // Name: SecureFramesBoundPairwiseFingerprint
-// Dependencies: [5, 502, 2136, 5428, 9301, 5430, 9285, 206, 2]
+// Dependencies: [5, 502, 2136, 5396, 9273, 5398, 9257, 206, 2]
 // Exports: computeBoundPairwiseFingerprint
 
-// Module 9307 (SecureFramesBoundPairwiseFingerprint)
+// Module 9279 (SecureFramesBoundPairwiseFingerprint)
 import byteLengthDefault from "byteLength" /* 206 */;
-import Constants from "Constants" /* 5430 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9301 */;
+import Constants from "Constants" /* 5398 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9273 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, id;
@@ -46,8 +46,8 @@ function memoizedPairwiseFingerprint(arg0, arg1, arg2, arg3) {
       const _Uint8Array = Uint8Array;
       const self = this;
       const self2 = this;
-      const generatePairwiseFingerprint = joined(9285).generatePairwiseFingerprint;
-      const tmp10 = joined(9285);
+      const generatePairwiseFingerprint = joined(9257).generatePairwiseFingerprint;
+      const tmp10 = joined(9257);
       const uint8Array2 = new Uint8Array(arg1);
       const _Uint8Array2 = Uint8Array;
       const self3 = this;
@@ -84,7 +84,7 @@ let obj = function _computeBoundPairwiseFingerprint() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

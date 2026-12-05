@@ -1,21 +1,21 @@
-// Module ID: 19129
-// Function ID: 19130
+// Module ID: 18897
+// Function ID: 18898
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7830, 7839, 5402, 21, 4370, 5218, 575, 5645, 8829, 504, 19130, 19141, 19168, 19170, 5750, 1113, 7677, 7621, 19146, 7678, 5736, 7594, 5735, 19171, 19174, 19181, 19182, 6671, 9237, 13436, 9238, 2]
+// Dependencies: [5, 32, 19, 17, 7799, 7808, 5370, 21, 4338, 5186, 575, 5616, 8800, 504, 18898, 18909, 18936, 18938, 5721, 1113, 7650, 7594, 18914, 7651, 5707, 7567, 5706, 18939, 18942, 18949, 18950, 6644, 9209, 13495, 9210, 2]
 
-// Module 19129 (ConjureSettingsSheet)
+// Module 18897 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7839 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5402 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5370 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -221,7 +221,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -314,7 +314,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;
@@ -561,7 +561,7 @@ let ConjureProjectStore = ConjureProjectStore_mod;
 ConjureProjectStore = ConjureProjectStore_mod;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 const ConjureSettingsSheet_str = "ConjureSettingsSheet";
-let obj = { project: _modDef4370.W0eQfN, app: _modDef4370.lFaJYF, secrets: _modDef4370.vDpCPU, permissions: _modDef4370.mfJiDj, model: _modDef4370.Rs3qc9, linked: _modDef4370.fBEHdq, experimental: _modDef4370["0Pe9uw"] };
+let obj = { project: _modDef4338.W0eQfN, app: _modDef4338.lFaJYF, secrets: _modDef4338.vDpCPU, permissions: _modDef4338.mfJiDj, model: _modDef4338.Rs3qc9, linked: _modDef4338.fBEHdq, experimental: _modDef4338["0Pe9uw"] };
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 } };
   ({ gap: nativeDefault.space.PX_16, paddingBottom });

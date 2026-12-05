@@ -1,17 +1,25 @@
 // Module ID: 16041
 // Function ID: 16042
-// Dependencies: [16022, 16042]
+// Dependencies: [1160]
+// Exports: isMissingLocaleDataError
 
 // Module 16041
-import _mod16022 from "module_16022" /* 16022 */;
+import module_1160 from "module_1160" /* 1160 */;
 
-let tmp2;
-const _mod16042 = tmp2(16042);
-
-export default (arg0, arg1) => {
-  let tmp4;
-  if (!_mod16022(arg0[arg1])) {
-    tmp4 = _mod16042(tmp);
+module_1160.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let applyResult = null !== Error;
+  const obj = Error;
+  if (applyResult) {
+    applyResult = obj(...arguments);
   }
-  return tmp4;
-};
+  if (!applyResult) {
+    applyResult = self;
+  }
+  applyResult.type = "MISSING_LOCALE_DATA";
+  return applyResult;
+}, Error);
+
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

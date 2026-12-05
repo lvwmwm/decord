@@ -1,13 +1,13 @@
-// Module ID: 15261
-// Function ID: 15262
+// Module ID: 15330
+// Function ID: 15331
 // Name: createWaveTransition
-// Dependencies: [15259, 5762, 1658, 1711, 2]
+// Dependencies: [15328, 5733, 1658, 1711, 2]
 // Exports: createWaveTransition
 
-// Module 15261 (createWaveTransition)
+// Module 15330 (createWaveTransition)
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import waveTransition from "waveTransition" /* 15259 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import waveTransition from "waveTransition" /* 15328 */;
 import size from "module_2" /* 2 */;
 
 let c1, c7, closure_1, dependencyMap, set, set2;
@@ -45,7 +45,7 @@ export function createWaveTransition(duration) {
   let DEFAULT_PASS_DURATION = duration.duration;
   if (DEFAULT_PASS_DURATION == null) {
     let tmp = obj;
-    DEFAULT_PASS_DURATION = obj(15259).DEFAULT_PASS_DURATION;
+    DEFAULT_PASS_DURATION = obj(15328).DEFAULT_PASS_DURATION;
   }
   obj = { duration: DEFAULT_PASS_DURATION, random, reducedMotion: null, respectReducedMotion, animationProgress: null, crossFadeOpacity: null, glyphCount: null, onPass: null, onStart: null, onComplete: null };
   random = duration.rng;
@@ -78,7 +78,7 @@ export function createWaveTransition(duration) {
   if (0 < glyphCountResult) {
     do {
       let tmp6 = obj;
-      let str3 = obj(15259).GLYPH_PEAK;
+      let str3 = obj(15328).GLYPH_PEAK;
       let charAt = str3.charAt;
       let tmp5Result = tmp5();
       str = `${charAt(tmp8 * obj(c1[0]).GLYPH_PEAK.length | 0)}`;

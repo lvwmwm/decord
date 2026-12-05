@@ -1,20 +1,20 @@
-// Module ID: 17456
-// Function ID: 17457
+// Module ID: 17534
+// Function ID: 17535
 // Name: HexagonCampaignAppIconSection
-// Dependencies: [19, 17, 5243, 21, 5218, 575, 5248, 16341, 6081, 5244, 5280, 1113, 4754, 5727, 5736, 16437, 5279, 16430, 16431, 16917, 6671, 6919, 16433, 2]
+// Dependencies: [19, 17, 5211, 21, 5186, 575, 5216, 16412, 6054, 5212, 5248, 1113, 4722, 5698, 5707, 16508, 5247, 16501, 16502, 16997, 6644, 6892, 16504, 2]
 // Exports: default
 
-// Module 17456 (HexagonCampaignAppIconSection)
+// Module 17534 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
-import _modDef4754 from "module_4754" /* 4754 */;
-import AppIconTypes from "AppIconTypes" /* 5244 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16431 */;
-import AppIconDefault from "AppIcon" /* 16917 */;
+import _modDef4722 from "module_4722" /* 4722 */;
+import AppIconTypes from "AppIconTypes" /* 5212 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16502 */;
+import AppIconDefault from "AppIcon" /* 16997 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -64,34 +64,34 @@ export default function HexagonCampaignAppIconSection(isPending) {
   }
   const onSelect = isPending.onSelect;
   const tmp = closure_11();
-  let obj = onSelect(5248);
+  let obj = onSelect(5216);
   const hexagonCampaignPerkAvailability = obj.useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
-  const useTrackHexagonCampaignContentViewed = onSelect(16341).useTrackHexagonCampaignContentViewed;
-  onSelect(16341);
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(onSelect(6081).QuestContent.APP_ICON_SETTINGS, onSelect(16341).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
-  const tmp8 = currentAppIcon === onSelect(5244).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(5280);
+  const useTrackHexagonCampaignContentViewed = onSelect(16412).useTrackHexagonCampaignContentViewed;
+  onSelect(16412);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(onSelect(6054).QuestContent.APP_ICON_SETTINGS, onSelect(16412).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
+  const tmp8 = currentAppIcon === onSelect(5212).LimitedTimeAppIconIds.HEXAGON;
+  const obj2 = onSelect(5248);
   const radioA11yNative = obj2.useRadioA11yNative({ selected: tmp8, busy: flag });
   const intl = onSelect(1113).intl;
-  const stringResult = intl.string(_modDef4754.JC4Pii);
+  const stringResult = intl.string(_modDef4722.JC4Pii);
   const obj4 = { style: tmp.section, children: items1 };
   const obj5 = { style: tmp.header, children: items };
-  const obj3 = onSelect(5727);
+  const obj3 = onSelect(5698);
   const token = obj3.useToken(nativeDefault.colors.WHITE);
-  const obj6 = { variant: "body-sm/semibold", color: "text-subtle", children: intl2.string(_modDef4754["2UCcmW"]) };
-  let Text = onSelect(5736).Text;
+  const obj6 = { variant: "body-sm/semibold", color: "text-subtle", children: intl2.string(_modDef4722["2UCcmW"]) };
+  let Text = onSelect(5707).Text;
   intl2 = onSelect(1113).intl;
   items = [closure_9(Text, obj6), ];
   let tmp15Result = hexagonCampaignPerkAvailability !== constants2.LOCKED;
   const tmp4 = constants;
   if (tmp15Result) {
     const obj7 = { perk: tmp4.APP_ICON };
-    tmp15Result = tmp15(tmp10(16437), obj7);
+    tmp15Result = tmp15(tmp10(16508), obj7);
   }
   items[1] = tmp15Result;
   items1 = [closure_10(closure_4, obj5), ];
-  const obj8 = { theme: onSelect(16430).ThemeTypes.DARK, children: closure_10(tmp17, obj9) };
-  const ThemeContextProvider = tmp2(5279).ThemeContextProvider;
+  const obj8 = { theme: onSelect(16501).ThemeTypes.DARK, children: closure_10(tmp17, obj9) };
+  const ThemeContextProvider = tmp2(5247).ThemeContextProvider;
   obj9 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -102,25 +102,25 @@ export default function HexagonCampaignAppIconSection(isPending) {
   };
   const merged = Object.assign(radioA11yNative);
   items2 = [closure_9(HexagonCampaignPromoGradientDefault, { angle: 164 }), , , ];
-  const obj10 = { id: onSelect(5244).LimitedTimeAppIconIds.HEXAGON, size: 48, style: tmp.icon };
+  const obj10 = { id: onSelect(5212).LimitedTimeAppIconIds.HEXAGON, size: 48, style: tmp.icon };
   const tmp10Result = AppIconDefault;
   items2[1] = closure_9(tmp10Result, obj10);
   const obj11 = { variant: "body-md/semibold", color: "text-strong", style: tmp.label, children: stringResult };
-  items2[2] = closure_9(onSelect(5736).Text, obj11);
+  items2[2] = closure_9(onSelect(5707).Text, obj11);
   tmp17 = closure_3;
   if (flag) {
     const obj12 = { size: "small", color: token };
-    tmp15Result2 = tmp15(tmp2(6671).ActivityIndicator, obj12);
+    tmp15Result2 = tmp15(tmp2(6644).ActivityIndicator, obj12);
   } else {
     const obj13 = { selected: tmp8 };
-    tmp15Result2 = tmp15(tmp2(6919).FormRadio, obj13);
+    tmp15Result2 = tmp15(tmp2(6892).FormRadio, obj13);
   }
   const obj14 = { children: items3 };
   items2[3] = tmp15Result2;
   items3 = [closure_9(ThemeContextProvider, obj8), ];
   const obj15 = { style: tmp.legal, children: closure_9(Text2, obj16) };
-  obj16 = { variant: "body-xs/medium", color: "text-muted", children: intl3.format(_modDef4754.y2YmJv, obj17) };
-  Text2 = tmp2(5736).Text;
+  obj16 = { variant: "body-xs/medium", color: "text-muted", children: intl3.format(_modDef4722.y2YmJv, obj17) };
+  Text2 = tmp2(5707).Text;
   intl3 = tmp2(1113).intl;
   obj17 = {
     nonPremiumEndDate,

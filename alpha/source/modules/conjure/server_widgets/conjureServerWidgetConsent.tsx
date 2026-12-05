@@ -1,15 +1,15 @@
-// Module ID: 15652
-// Function ID: 15653
+// Module ID: 15722
+// Function ID: 15723
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 14768, 15641, 15653, 7821, 14773, 14776, 1113, 4370, 14775, 1244, 14884, 5852, 7862, 1382, 2]
+// Dependencies: [5, 14832, 15711, 15723, 7790, 14837, 14840, 1113, 4338, 14839, 1244, 14948, 5823, 7831, 1382, 2]
 // Exports: getConjureServerWidgetConsentRequest, isTurningOnConjureServerWidget
 
-// Module 15652 (conjureServerWidgetConsent)
+// Module 15722 (conjureServerWidgetConsent)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14776 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14840 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14768 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15641 */;
+import WidgetStore from "WidgetStore" /* 14832 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15711 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ let obj = function _exchangeConsentCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ let obj = function _exchangeConsentCode() {
             project_id = value;
             if (project_id.ok) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -103,7 +103,7 @@ obj = function _addConjureWidgetToProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -207,7 +207,7 @@ obj = function _exchangeAndAdd() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -299,7 +299,7 @@ obj = function _exchangeAndAdd() {
                 PnKwcR = closure_133_0(closure_133_2[7]).t.PnKwcR;
                 c4(obj13);
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           } else if (5 === c8) {
@@ -354,7 +354,7 @@ obj = function _finishTurnOn() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -399,7 +399,7 @@ obj = function _finishTurnOn() {
           closure_133_7.delete(closure_0);
         }
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp28) {
         closure_6 = tmp28;
         if (0 === c7) {

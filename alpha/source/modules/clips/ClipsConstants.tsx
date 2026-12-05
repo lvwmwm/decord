@@ -1,10 +1,10 @@
-// Module ID: 6546
-// Function ID: 6547
+// Module ID: 6519
+// Function ID: 6520
 // Name: ClipsConstants
 // Dependencies: [1088, 3, 2]
 // Exports: CLIP_NAME_TEMPLATE, getClipCropAspectRatio, getClipCropBounds, getDefaultImageTrackWidthFraction, snapTrackRotationDeg
 
-// Module 6546 (ClipsConstants)
+// Module 6519 (ClipsConstants)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;

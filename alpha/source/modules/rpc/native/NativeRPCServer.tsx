@@ -1,14 +1,14 @@
-// Module ID: 7756
-// Function ID: 7757
+// Module ID: 7727
+// Function ID: 7728
 // Name: NativeRPCServer
-// Dependencies: [7757, 7758, 2]
+// Dependencies: [7728, 7729, 2]
 
-// Module 7756 (NativeRPCServer)
-import _mod7757 from "module_7757" /* 7757 */;
-import RPCServerDefault from "RPCServer" /* 7758 */;
+// Module 7727 (NativeRPCServer)
+import _mod7728 from "module_7728" /* 7728 */;
+import RPCServerDefault from "RPCServer" /* 7729 */;
 import size from "module_2" /* 2 */;
 
-const tmp2 = new RPCServerDefault(() => Promise.resolve(_mod7757));
+const tmp2 = new RPCServerDefault(() => Promise.resolve(_mod7728));
 const result = size.fileFinishedImporting("modules/rpc/native/NativeRPCServer.tsx");
 
 export default tmp2;

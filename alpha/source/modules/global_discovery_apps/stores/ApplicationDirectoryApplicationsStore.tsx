@@ -1,9 +1,9 @@
-// Module ID: 7638
-// Function ID: 7639
+// Module ID: 7611
+// Function ID: 7612
 // Name: ApplicationDirectoryApplicationsStore
 // Dependencies: [2147, 504, 572, 2]
 
-// Module 7638 (ApplicationDirectoryApplicationsStore)
+// Module 7611 (ApplicationDirectoryApplicationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
@@ -31,23 +31,23 @@ class ApplicationDirectoryApplicationsStore extends Store {
   getApplications() {
     return obj;
   }
-  getApplicationFetchState(arg0) {
-    if (null != arg0) {
-      return obj[arg0];
+  getApplicationFetchState(applicationId) {
+    if (null != applicationId) {
+      return obj[applicationId];
     }
   }
   getApplicationFetchStates() {
     return obj;
   }
-  isInvalidApplication(arg0) {
-    const hasItem = null != arg0 && set.has(arg0);
+  isInvalidApplication(applicationId) {
+    const hasItem = null != applicationId && set.has(applicationId);
     return hasItem;
   }
   getInvalidApplicationIds() {
     return set;
   }
-  isFetching(arg0) {
-    return this.getApplicationFetchState(arg0) === obj.FETCHING;
+  isFetching(applicationId) {
+    return this.getApplicationFetchState(applicationId) === obj.FETCHING;
   }
   getApplicationLastFetchTime(arg0) {
     if (null != arg0) {
@@ -58,6 +58,9 @@ class ApplicationDirectoryApplicationsStore extends Store {
 const prototype = ApplicationDirectoryApplicationsStore.prototype;
 ApplicationDirectoryApplicationsStore.displayName = "ApplicationDirectoryApplicationsStore";
 let obj2 = {
+  LOGOUT: function handleLogout() {
+    new Set();
+  },
   APPLICATION_DIRECTORY_FETCH_APPLICATION: function handleFetchAppDirectoryApplication(applicationId) {
     obj = {};
     applicationId = applicationId.applicationId;

@@ -1,12 +1,12 @@
-// Module ID: 20705
-// Function ID: 20706
+// Module ID: 20467
+// Function ID: 20468
 // Name: useCanRemoveIntegrationApp
-// Dependencies: [5150, 1071, 504, 2]
+// Dependencies: [5118, 1071, 504, 2]
 // Exports: default
 
-// Module 20705 (useCanRemoveIntegrationApp)
+// Module 20467 (useCanRemoveIntegrationApp)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
-// Module ID: 7423
-// Function ID: 7424
+// Module ID: 7396
+// Function ID: 7397
 // Name: ParagraphField
-// Dependencies: [19, 17, 6656, 21, 5218, 7424, 5736, 1113, 2]
+// Dependencies: [19, 17, 6629, 21, 5186, 7397, 5707, 1113, 2]
 // Exports: default
 
-// Module 7423 (ParagraphField)
+// Module 7396 (ParagraphField)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import MemberVerificationConstants from "MemberVerificationConstants" /* 6656 */;
-import TextArea2 from "TextArea" /* 7424 */;
+import MemberVerificationConstants from "MemberVerificationConstants" /* 6629 */;
+import TextArea2 from "TextArea" /* 7397 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

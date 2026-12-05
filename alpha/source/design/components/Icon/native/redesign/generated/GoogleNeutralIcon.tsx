@@ -1,14 +1,14 @@
-// Module ID: 8052
-// Function ID: 8053
+// Module ID: 8021
+// Function ID: 8022
 // Name: GoogleNeutralIcon
-// Dependencies: [19, 21, 575, 5929, 8053, 2]
+// Dependencies: [19, 21, 575, 5902, 8022, 2]
 // Exports: GoogleNeutralIcon
 
-// Module 8052 (GoogleNeutralIcon)
+// Module 8021 (GoogleNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 8053 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 8022 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

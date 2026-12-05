@@ -1,9 +1,9 @@
-// Module ID: 18795
-// Function ID: 18796
+// Module ID: 18562
+// Function ID: 18563
 // Name: YouConstants
 // Dependencies: [1188, 575, 2]
 
-// Module 18795 (YouConstants)
+// Module 18562 (YouConstants)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;

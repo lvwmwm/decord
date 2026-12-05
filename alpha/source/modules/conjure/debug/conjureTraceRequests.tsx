@@ -1,10 +1,10 @@
-// Module ID: 19087
-// Function ID: 19088
+// Module ID: 18855
+// Function ID: 18856
 // Name: conjureTraceRequests
 // Dependencies: [19, 2]
 // Exports: hasConjureTraceRequest, requestConjureTrace, takeConjureTraceRequest, useConjureTraceRequests
 
-// Module 19087 (conjureTraceRequests)
+// Module 18855 (conjureTraceRequests)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

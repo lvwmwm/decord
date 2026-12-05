@@ -1,27 +1,27 @@
-// Module ID: 14172
-// Function ID: 14173
+// Module ID: 14236
+// Function ID: 14237
 // Name: StageChannelCallNavigator
-// Dependencies: [32, 19, 17, 1082, 21, 14173, 1658, 5747, 575, 14174, 14235, 14176, 9882, 9881, 9002, 11501, 5779, 14236, 14308, 5279, 9886, 14316, 14317, 14179, 14322, 14330, 14332, 14362, 14363, 5218, 14364, 14196, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 14237, 1658, 5718, 575, 14238, 14299, 14240, 9853, 9852, 8974, 11553, 5750, 14300, 14372, 5247, 9857, 14380, 14381, 14243, 14386, 14394, 14396, 14426, 14427, 5186, 14428, 14260, 2]
 // Exports: default
 
-// Module 14172 (StageChannelCallNavigator)
+// Module 14236 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import MessageManagerDefault from "MessageManager" /* 9002 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11501 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 14173 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14174 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14196 */;
-import JoinStageViewDefault from "JoinStageView" /* 14235 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14364 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import MessageManagerDefault from "MessageManager" /* 8974 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11553 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14237 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14238 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14260 */;
+import JoinStageViewDefault from "JoinStageView" /* 14299 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14428 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

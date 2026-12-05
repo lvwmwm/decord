@@ -1,22 +1,22 @@
-// Module ID: 16649
-// Function ID: 16650
+// Module ID: 16722
+// Function ID: 16723
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 13501, 21, 5783, 5218, 575, 6912, 13503, 13507, 5925, 1113, 13521, 6854, 7338, 2]
+// Dependencies: [5, 32, 19, 17, 13560, 21, 5754, 5186, 575, 6885, 13562, 13566, 5898, 1113, 13580, 6827, 7311, 2]
 // Exports: default
 
-// Module 16649 (ContactSyncNameUpdateModal)
+// Module 16722 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import NavigatorConstants from "NavigatorConstants" /* 6912 */;
-import Navigator from "Navigator" /* 7338 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13501 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import NavigatorConstants from "NavigatorConstants" /* 6885 */;
+import Navigator from "Navigator" /* 7311 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13560 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
-import NavigatorHeader_mod from "NavigatorHeader" /* 6854 */;
+import createStyles from "createStyles" /* 5186 */;
+import NavigatorHeader_mod from "NavigatorHeader" /* 6827 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function ContactSyncNameInputScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ function ContactSyncNameInputScreen() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           if (0 === c3) {

@@ -1,9 +1,9 @@
-// Module ID: 15660
-// Function ID: 15661
+// Module ID: 15730
+// Function ID: 15731
 // Name: LibraryApplicationStatisticsStore
 // Dependencies: [1071, 504, 572, 2]
 
-// Module 15660 (LibraryApplicationStatisticsStore)
+// Module 15730 (LibraryApplicationStatisticsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

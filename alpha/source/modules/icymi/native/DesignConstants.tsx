@@ -1,9 +1,9 @@
-// Module ID: 18977
-// Function ID: 18978
+// Module ID: 18745
+// Function ID: 18746
 // Name: DesignConstants
 // Dependencies: [575, 2]
 
-// Module 18977 (DesignConstants)
+// Module 18745 (DesignConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

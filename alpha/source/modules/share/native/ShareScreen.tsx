@@ -1,31 +1,31 @@
-// Module ID: 15137
-// Function ID: 15138
+// Module ID: 15206
+// Function ID: 15207
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13209, 15138, 5071, 5067, 5150, 1389, 1071, 8978, 8979, 21, 5218, 575, 1113, 504, 15139, 15140, 8980, 15141, 15142, 1258, 9002, 5776, 1381, 8966, 9943, 14552, 2124, 5658, 15143, 15144, 6861, 9039, 6835, 15145, 1188, 1630, 13666, 7378, 15148, 2]
+// Dependencies: [5, 32, 19, 17, 13268, 15207, 5039, 5035, 5118, 1389, 1071, 8950, 8951, 21, 5186, 575, 1113, 504, 15208, 15209, 8952, 15210, 15211, 1258, 8974, 5747, 1381, 8938, 9914, 14616, 2124, 5629, 15212, 15213, 6834, 9011, 6808, 15214, 1188, 1630, 13725, 7351, 15217, 2]
 // Exports: default
 
-// Module 15137 (ShareScreen)
+// Module 15206 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6835 */;
-import ForwardConstants from "ForwardConstants" /* 8978 */;
-import UserRowConstants from "UserRowConstants" /* 8979 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15143 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15144 */;
+import Pressables from "Pressables" /* 6808 */;
+import ForwardConstants from "ForwardConstants" /* 8950 */;
+import UserRowConstants from "UserRowConstants" /* 8951 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15212 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13209 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15138 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import MultiAccountStore from "MultiAccountStore" /* 13268 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15207 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;
@@ -201,7 +201,7 @@ export default function ShareScreen(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -307,7 +307,7 @@ export default function ShareScreen(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -441,7 +441,7 @@ export default function ShareScreen(appEntryKey) {
                 closure_129_9(false);
                 closure_129_10.current = false;
                 stateFromStores = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             ref = stateFromStores.lazy(() => closure_1_0(paths[30])(paths[29], paths.paths));
@@ -483,7 +483,7 @@ export default function ShareScreen(appEntryKey) {
           return obj20;
         }
         stateFromStores = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {

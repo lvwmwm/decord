@@ -1,14 +1,14 @@
-// Module ID: 19251
-// Function ID: 19252
+// Module ID: 19019
+// Function ID: 19020
 // Name: PortalKeyboardRendererComponent
-// Dependencies: [19, 5067, 21, 5279, 5730, 8419, 1631, 12815, 12030, 19252, 19258, 2]
+// Dependencies: [19, 5035, 21, 5247, 5701, 8390, 1631, 12867, 12082, 19020, 19026, 2]
 
-// Module 19251 (PortalKeyboardRendererComponent)
+// Module 19019 (PortalKeyboardRendererComponent)
 import Fragment from "Fragment" /* 21 */;
-import useBackPressHandler from "useBackPressHandler" /* 5730 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8419 */;
+import useBackPressHandler from "useBackPressHandler" /* 5701 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8390 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -28,7 +28,7 @@ const memoResult = react.memo(function PortalKeyboardRendererComponent(item) {
   let memo;
   let tmp = channelId;
   let tmp2 = dependencyMap;
-  const tmp3 = state === channelId(5279).TransitionStates.YEETED;
+  const tmp3 = state === channelId(5247).TransitionStates.YEETED;
   dependencyMap = tmp3;
   const items = [chatInputRef, tmp3];
   const layoutEffect = channel.useLayoutEffect(() => {
@@ -65,12 +65,12 @@ const memoResult = react.memo(function PortalKeyboardRendererComponent(item) {
   if (null != memo) {
     if (undefined !== memo1) {
       if (tmp(1631).KeyboardTypes.APP_LAUNCHER === type) {
-        chatInputRef(12815);
-        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(12030).AppLauncherEntrypoint.TEXT} />;
+        chatInputRef(12867);
+        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(12082).AppLauncherEntrypoint.TEXT} />;
       } else if (tmp(1631).KeyboardTypes.MEDIA === type) {
-        return jsx(chatInputRef(19252), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19020), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1631).KeyboardTypes.EXPRESSION === type) {
-        return jsx(chatInputRef(19258), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19026), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

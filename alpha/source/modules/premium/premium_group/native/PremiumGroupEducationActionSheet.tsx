@@ -1,20 +1,20 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 14034
+// Function ID: 14035
 // Name: PremiumGroupEducationActionSheet
-// Dependencies: [17, 2191, 21, 5218, 575, 7622, 6943, 5736, 1113, 3786, 2]
+// Dependencies: [17, 2193, 21, 5186, 575, 7595, 6916, 5707, 1113, 3754, 2]
 // Exports: default
 
-// Module 13971 (PremiumGroupEducationActionSheet)
+// Module 14034 (PremiumGroupEducationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2191 */;
-import _modDef3786 from "module_3786" /* 3786 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2193 */;
+import _modDef3754 from "module_3754" /* 3754 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -46,7 +46,7 @@ export default function PremiumGroupEducationActionSheet(aboutText) {
   const obj5 = { style: tmp.aboutTextContainer, children: hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-overlay-light", children: aboutText }) };
   items[1] = hasOwnProperty(View, obj5);
   items1 = [metroRequire(View, obj3), ];
-  const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: intl.format(_modDef3786.ah1Ecm, obj7) };
+  const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: intl.format(_modDef3754.ah1Ecm, obj7) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   obj7 = { helpCenterLink: HELP_CENTER_LINK };

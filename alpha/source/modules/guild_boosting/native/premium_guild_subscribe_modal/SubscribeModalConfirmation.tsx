@@ -1,33 +1,33 @@
-// Module ID: 15030
-// Function ID: 15031
+// Module ID: 15099
+// Function ID: 15100
 // Name: SubscribeModalConfirmation
-// Dependencies: [5, 19, 17, 13376, 5089, 8475, 2183, 1071, 6015, 21, 5218, 5215, 575, 504, 8474, 5930, 15031, 5736, 1113, 15032, 15033, 5750, 15042, 5763, 1091, 1258, 13403, 38, 8477, 5644, 15046, 2124, 2]
+// Dependencies: [5, 19, 17, 13435, 5057, 8446, 2184, 1071, 5988, 21, 5186, 5183, 575, 504, 8445, 5903, 15100, 5707, 1113, 15101, 15102, 5721, 15111, 5734, 1091, 1258, 13462, 38, 8448, 5615, 15115, 2124, 2]
 // Exports: default
 
-// Module 15030 (SubscribeModalConfirmation)
+// Module 15099 (SubscribeModalConfirmation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import ColorConstants from "ColorConstants" /* 6015 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15031 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15032 */;
-import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15033 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import ColorConstants from "ColorConstants" /* 5988 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8445 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15100 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15101 */;
+import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15102 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13376 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8475 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13435 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8446 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
-import ColorUtils_mod from "ColorUtils" /* 5215 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import ColorUtils_mod from "ColorUtils" /* 5183 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -70,7 +70,7 @@ function PendingCancellationWarning(slots) {
       const tmp10 = FastImageDefault;
       items1 = [authStore4(tmp10, obj3), ];
       const obj4 = { style: tmp.pendingCancellationMessage, variant: "body-sm/medium", children: intl.format(intl6.t.SFpsCH, obj5) };
-      const Text = tmp2(5736).Text;
+      const Text = tmp2(5707).Text;
       intl = tmp2(1113).intl;
       obj5 = { date: stateFromStores.currentPeriodEnd, canceledCount: found.length };
       items1[1] = authStore4(Text, obj4);
@@ -151,7 +151,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   const onPremiumGuildSubscribe = previousGuildSubscriptionSlots.onPremiumGuildSubscribe;
   ({ guild, isModifyingSubscription } = previousGuildSubscriptionSlots);
   const tmp = closure_20();
-  const obj = prop(15042);
+  const obj = prop(15111);
   const guildSubscriptionRemovalSource = obj.useGuildSubscriptionRemovalSource();
   const items = [GuildStore];
   const obj2 = prop(504);
@@ -172,33 +172,33 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   } else {
     const obj4 = { children: items1 };
     const obj5 = { style: tmp.transferImage, source: guildSubscriptionRemovalSource };
-    items1 = [closure_17(onPremiumGuildSubscribe(5930), obj5), , , , , ];
+    items1 = [closure_17(onPremiumGuildSubscribe(5903), obj5), , , , , ];
     const obj6 = { style: tmp.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(prop(1113).t.h92jfS) };
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     intl = tmp2(1113).intl;
     items1[1] = closure_17(Text, obj6);
     const obj7 = { style: tmp.blurb, variant: "body-sm/medium", children: intl2.format(prop(1113).t.SSA2lu, obj8) };
-    const Text2 = tmp2(5736).Text;
+    const Text2 = tmp2(5707).Text;
     intl2 = tmp2(1113).intl;
     obj8 = { slotCount: prop.length, guildCount: 1 };
     items1[2] = closure_17(Text2, obj7);
     const obj9 = { style: tmp.transferPreviews, children: items2 };
     const obj10 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: intl3.format(prop(1113).t["5zQYEz"], { guildCount: 1 }) };
-    const Text3 = tmp2(5736).Text;
+    const Text3 = tmp2(5707).Text;
     intl3 = tmp2(1113).intl;
     items2 = [closure_17(Text3, obj10), , , ];
     const obj11 = { style: tmp.guildPreview, guild: stateFromStores };
-    items2[1] = closure_17(onPremiumGuildSubscribe(15033), obj11);
+    items2[1] = closure_17(onPremiumGuildSubscribe(15102), obj11);
     const obj12 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: intl4.format(prop(1113).t.ct6oxD, obj13) };
-    const Text4 = tmp2(5736).Text;
+    const Text4 = tmp2(5707).Text;
     intl4 = tmp2(1113).intl;
     obj13 = { slotCount: prop.length };
     items2[2] = closure_17(Text4, obj12);
-    const obj14 = { style: items3, start: prop(1091).HorizontalGradient.START, end: prop(1091).HorizontalGradient.END, colors: Gradients.PREMIUM_GUILD, children: closure_17(onPremiumGuildSubscribe(15033), obj15) };
+    const obj14 = { style: items3, start: prop(1091).HorizontalGradient.START, end: prop(1091).HorizontalGradient.END, colors: Gradients.PREMIUM_GUILD, children: closure_17(onPremiumGuildSubscribe(15102), obj15) };
     items3 = [, ];
     ({ guildPreview: arr5[0], activeTransferGuildCardBorder: arr5[1] } = tmp);
     obj15 = { guild };
-    const tmp14 = onPremiumGuildSubscribe(5763);
+    const tmp14 = onPremiumGuildSubscribe(5734);
     items2[3] = closure_17(tmp14, obj14);
     items1[3] = closure_18(closure_6, obj9);
     const obj16 = { slots: prop };
@@ -212,7 +212,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
         },
       loading: isModifyingSubscription
     };
-    Button = tmp2(5750).Button;
+    Button = tmp2(5721).Button;
     intl5 = tmp2(1113).intl;
     obj19 = { slotCount: prop.length };
     items1[5] = closure_17(closure_6, obj17);
@@ -258,7 +258,7 @@ export default function SubscribeModalConfirmation(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -374,7 +374,7 @@ export default function SubscribeModalConfirmation(arg0) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const obj12 = { disablePowerupAutoApply: null != closure_130_3 };
           c5 = 3;

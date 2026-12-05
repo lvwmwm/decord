@@ -1,14 +1,14 @@
-// Module ID: 6152
-// Function ID: 6153
+// Module ID: 6125
+// Function ID: 6126
 // Name: MediaTypes
-// Dependencies: [1071, 1407, 2122, 5828, 1382, 2]
+// Dependencies: [1071, 1407, 2122, 5799, 1382, 2]
 // Exports: embedMediaToMediaItem, getMediaItemDisplayUrl, getUnfurledMediaItemType, isVisualUnfurledMediaItem, messageAttachmentToMediaItem, toContentScanMetadata, toUnfurledMediaItem
 
-// Module 6152 (MediaTypes)
+// Module 6125 (MediaTypes)
 import Constants from "Constants" /* 1071 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5828 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5799 */;
 import size_mod from "module_2" /* 2 */;
 
 function messageAttachmentToUnfurledMediaItem(flags) {

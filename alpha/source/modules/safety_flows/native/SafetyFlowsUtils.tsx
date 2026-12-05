@@ -1,17 +1,17 @@
-// Module ID: 21052
-// Function ID: 21053
+// Module ID: 20814
+// Function ID: 20815
 // Name: SafetyFlowsUtils
-// Dependencies: [5, 19, 1389, 21047, 21048, 5783, 20544, 5925, 1113, 3270, 1505, 21051, 2]
+// Dependencies: [5, 19, 1389, 20809, 20810, 5754, 20306, 5898, 1113, 3238, 1505, 20813, 2]
 // Exports: getScreensForTaskType, useOnTaskComplete
 
-// Module 21052 (SafetyFlowsUtils)
+// Module 20814 (SafetyFlowsUtils)
 import intl2 from "intl" /* 1113 */;
-import _modDef3270 from "module_3270" /* 3270 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import constants from "constants" /* 20544 */;
-import types from "types" /* 21047 */;
-import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21048 */;
+import _modDef3238 from "module_3238" /* 3238 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import constants from "constants" /* 20306 */;
+import types from "types" /* 20809 */;
+import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 20810 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -36,7 +36,7 @@ let obj = function _fetchAndUpdateTask() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ function navigateToScreenForTask(arr, task_type) {
   if (null == task_type) {
     obj = ModalActionCreatorsDefault;
     obj.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
-    const obj2 = { text: intl.string(_modDef3270["/fHz9S"]), variant: "success" };
+    const obj2 = { text: intl.string(_modDef3238["/fHz9S"]), variant: "success" };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl2.intl;
@@ -165,7 +165,7 @@ export function useOnTaskComplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ export function useOnTaskComplete() {
             data = value;
             closure_2_8(data, data);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c4 = 3;

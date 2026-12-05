@@ -1,12 +1,12 @@
-// Module ID: 10903
-// Function ID: 10904
+// Module ID: 10953
+// Function ID: 10954
 // Name: ChatRestrictions
-// Dependencies: [1071, 10904, 1113, 2]
+// Dependencies: [1071, 10954, 1113, 2]
 
-// Module 10903 (ChatRestrictions)
+// Module 10953 (ChatRestrictions)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import MentionGuardUtilsDefault from "MentionGuardUtils" /* 10904 */;
+import MentionGuardUtilsDefault from "MentionGuardUtils" /* 10954 */;
 import size from "module_2" /* 2 */;
 
 const TOKEN_REGEX = Constants.TOKEN_REGEX;
@@ -58,7 +58,7 @@ let obj = {
     }
   },
   analyticsType: "@Everyone Warning",
-  animation: "color"
+  animation: "colors"
 };
 const items = [
   obj,

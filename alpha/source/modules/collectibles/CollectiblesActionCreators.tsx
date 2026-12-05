@@ -1,37 +1,37 @@
-// Module ID: 8309
-// Function ID: 8310
+// Module ID: 8280
+// Function ID: 8281
 // Name: CollectiblesActionCreators
-// Dependencies: [5, 5739, 2193, 1389, 8310, 8324, 8325, 8326, 8327, 8331, 8312, 8337, 8338, 1073, 1071, 8352, 8353, 5395, 572, 8354, 8355, 8362, 1287, 5889, 8363, 8356, 8322, 8364, 8365, 1088, 8366, 2]
+// Dependencies: [5, 5710, 2195, 1389, 8281, 8295, 8296, 8297, 8298, 8302, 8283, 8308, 8309, 1073, 1071, 8323, 8324, 5363, 572, 8325, 8326, 8333, 1287, 5860, 8334, 8327, 8293, 8335, 8336, 1088, 8337, 2]
 // Exports: areRequestOptionsEqual, claimPremiumCollectiblesProduct, closeCollectiblesShop, dispatchOpenCollectiblesShop, fetchCollectiblesCategories, fetchCollectiblesMarketings, fetchCollectiblesPurchases, fetchCollectiblesSequencedOffers, fetchCollectiblesShopHome, isCollectiblesShopOpen, maybeFetchCollectiblesProduct, openCollectiblesShop, productDetailsOpened, restoreCollectiblesMarketingsFromCache, revealCollectiblesSequencedOffer, seedCollectiblesProductFromStandaloneLoad, setShopHomeConfigOverride, setSkipNumCategories, validateCollectiblesRecipient, validateCollectiblesRecipientsBatch
 
-// Module 8309 (CollectiblesActionCreators)
+// Module 8280 (CollectiblesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8322 */;
-import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8324 */;
-import CollectiblesCategoriesRecord from "CollectiblesCategoriesRecord" /* 8327 */;
-import CollectiblesShopHomeRecord from "CollectiblesShopHomeRecord" /* 8338 */;
-import LayerActionCreators from "LayerActionCreators" /* 8354 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8355 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8356 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8362 */;
-import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8364 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
+import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8295 */;
+import CollectiblesCategoriesRecord from "CollectiblesCategoriesRecord" /* 8298 */;
+import CollectiblesShopHomeRecord from "CollectiblesShopHomeRecord" /* 8309 */;
+import LayerActionCreators from "LayerActionCreators" /* 8325 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8326 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8327 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8333 */;
+import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8335 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5739 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8325 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8326 */;
-import CollectiblesMarketingRecord from "CollectiblesMarketingRecord" /* 8331 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8312 */;
-import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8337 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8296 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8297 */;
+import CollectiblesMarketingRecord from "CollectiblesMarketingRecord" /* 8302 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8283 */;
+import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8308 */;
 import Constants from "Constants" /* 1071 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8352 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 8353 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8323 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 8324 */;
 import size from "module_2" /* 2 */;
 
 let c2, closure_4, closure_5, closure_6, options, recipient_id;
@@ -113,7 +113,7 @@ let obj = function _fetchCollectiblesCategories() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -250,7 +250,7 @@ let obj = function _fetchCollectiblesCategories() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp76) {
           closure_6 = tmp76;
@@ -284,7 +284,7 @@ obj = function _fetchCollectiblesPurchases() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -373,7 +373,7 @@ obj = function _fetchCollectiblesPurchases() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp51) {
         closure_2 = tmp51;
         if (0 === c3) {
@@ -407,7 +407,7 @@ obj = function _fetchCollectiblesProduct() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -494,7 +494,7 @@ obj = function _fetchCollectiblesProduct() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp40) {
           closure_4 = tmp40;
@@ -525,7 +525,7 @@ obj = function _maybeFetchCollectiblesProduct() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -561,7 +561,7 @@ obj = function _maybeFetchCollectiblesProduct() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp8) {
         c2 = 3;
         throw tmp8;
@@ -588,7 +588,7 @@ obj = function _claimPremiumCollectiblesProduct() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -650,7 +650,7 @@ obj = function _claimPremiumCollectiblesProduct() {
           dispatch(obj10);
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp24) {
         closure_3 = tmp24;
@@ -681,7 +681,7 @@ obj = function _validateCollectiblesRecipient() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -758,7 +758,7 @@ obj = function _validateCollectiblesRecipientsBatch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -886,7 +886,7 @@ obj = function _fetchCollectiblesSequencedOffers() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -944,7 +944,7 @@ obj = function _fetchCollectiblesSequencedOffers() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp30) {
         closure_2 = tmp30;
@@ -981,7 +981,7 @@ obj = function _fetchCollectiblesShopHome() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1098,7 +1098,7 @@ obj = function _fetchCollectiblesShopHome() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp68) {
           closure_6 = tmp68;
@@ -1128,7 +1128,7 @@ export { openCollectiblesShop };
 export { openCollectiblesShopMobile };
 export function isCollectiblesShopOpen() {
   let isCollectiblesShopRoute;
-  obj = isCollectiblesShopRoute(5395);
+  obj = isCollectiblesShopRoute(5363);
   const rootNavigationRef = obj.getRootNavigationRef();
   let tmp2 = !(null == rootNavigationRef || !rootNavigationRef.isReady());
   const tmp = null == rootNavigationRef || !rootNavigationRef.isReady();

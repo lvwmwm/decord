@@ -1,12 +1,12 @@
-// Module ID: 12297
-// Function ID: 12298
+// Module ID: 12349
+// Function ID: 12350
 // Name: GuildIncidentsActionSheetStore
-// Dependencies: [8499, 560, 1265, 2]
+// Dependencies: [8470, 560, 1265, 2]
 // Exports: resetGuildIncidentsActionSheetStore, setInitialTime, setPauseDms, setPauseInvites, setTime
 
-// Module 12297 (GuildIncidentsActionSheetStore)
+// Module 12349 (GuildIncidentsActionSheetStore)
 import react_native from "react-native" /* 1265 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8499 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8470 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

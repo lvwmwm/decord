@@ -1,14 +1,14 @@
-// Module ID: 9324
-// Function ID: 9325
+// Module ID: 9296
+// Function ID: 9297
 // Name: StreamerApplicationSelectors
-// Dependencies: [5601, 5602, 9325, 558, 504, 2]
+// Dependencies: [5569, 5570, 9297, 558, 504, 2]
 // Exports: getStreamerActivity, getStreamerActivityByUserId, getStreamerApplication, useGetStreamApplication
 
-// Module 9324 (StreamerApplicationSelectors)
+// Module 9296 (StreamerApplicationSelectors)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import ActivityTypes from "ActivityTypes" /* 5602 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9325 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9297 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

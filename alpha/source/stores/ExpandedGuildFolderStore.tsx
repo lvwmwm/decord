@@ -1,9 +1,9 @@
-// Module ID: 6070
-// Function ID: 6071
+// Module ID: 6043
+// Function ID: 6044
 // Name: ExpandedGuildFolderStore
 // Dependencies: [1233, 504, 572, 2]
 
-// Module 6070 (ExpandedGuildFolderStore)
+// Module 6043 (ExpandedGuildFolderStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;

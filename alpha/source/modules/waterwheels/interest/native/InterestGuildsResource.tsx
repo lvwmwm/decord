@@ -1,11 +1,11 @@
-// Module ID: 20467
-// Function ID: 20468
+// Module ID: 20229
+// Function ID: 20230
 // Name: InterestGuildsResource
-// Dependencies: [5, 18337, 2]
+// Dependencies: [5, 18419, 2]
 // Exports: interestGuildsKey
 
-// Module 20467 (InterestGuildsResource)
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18337 */;
+// Module 20229 (InterestGuildsResource)
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18419 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -132,7 +132,7 @@ class InterestGuildsResource {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -185,7 +185,7 @@ class InterestGuildsResource {
               closure_129_3.publish(obj);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp29) {
           if (0 === guilds) {

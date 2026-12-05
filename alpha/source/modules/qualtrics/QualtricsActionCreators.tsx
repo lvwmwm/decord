@@ -1,18 +1,18 @@
-// Module ID: 7991
-// Function ID: 7992
+// Module ID: 7960
+// Function ID: 7961
 // Name: QualtricsActionCreators
-// Dependencies: [32, 5, 7992, 7994, 7995, 7996, 1071, 1287, 572, 1244, 7997, 2]
+// Dependencies: [32, 5, 7961, 7963, 7964, 7965, 1071, 1287, 572, 1244, 7966, 2]
 // Exports: fetchSurveyDetails, fireSurveyAction, submitSurveyResponse
 
-// Module 7991 (QualtricsActionCreators)
+// Module 7960 (QualtricsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import QualtricsResponseStore from "QualtricsResponseStore" /* 7994 */;
+import QualtricsResponseStore from "QualtricsResponseStore" /* 7963 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SurveyStore from "SurveyStore" /* 7992 */;
-import QualtricsStore from "QualtricsStore" /* 7995 */;
-import QualtricsConstants from "QualtricsConstants" /* 7996 */;
+import SurveyStore from "SurveyStore" /* 7961 */;
+import QualtricsStore from "QualtricsStore" /* 7964 */;
+import QualtricsConstants from "QualtricsConstants" /* 7965 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3, closure_4, closure_5, force_survey_id, state;
@@ -37,7 +37,7 @@ let obj = function _fetchSurveyDetails() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -213,7 +213,7 @@ obj = function _submitSurveyResponse() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -354,7 +354,7 @@ obj = function _fireSurveyAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -413,7 +413,7 @@ obj = function _fireSurveyAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp15) {
           if (0 === c5) {
             c7 = 3;

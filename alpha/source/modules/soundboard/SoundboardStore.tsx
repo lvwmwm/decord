@@ -1,9 +1,9 @@
-// Module ID: 5427
-// Function ID: 5428
+// Module ID: 5395
+// Function ID: 5396
 // Name: SoundboardStore
-// Dependencies: [32, 1233, 5428, 1389, 15742, 6714, 1071, 1081, 1088, 559, 5442, 2173, 12, 5043, 1258, 5590, 11, 504, 572, 2]
+// Dependencies: [32, 1233, 5396, 1389, 15813, 6687, 1071, 1081, 1088, 559, 5410, 2174, 12, 5011, 1258, 5558, 11, 504, 572, 2]
 
-// Module 5427 (SoundboardStore)
+// Module 5395 (SoundboardStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -12,16 +12,16 @@ import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import FrecencyDefault from "Frecency" /* 5442 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5590 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import FrecencyDefault from "Frecency" /* 5410 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5558 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import UserStore from "UserStore" /* 1389 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15742 */;
-import SoundboardConstants from "SoundboardConstants" /* 6714 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15813 */;
+import SoundboardConstants from "SoundboardConstants" /* 6687 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -117,7 +117,7 @@ let obj2 = {
     return 100;
   },
   computeWeight(arg0) {
-    const obj = _modDef2173();
+    const obj = _modDef2174();
     if (arg0 > obj.diff(closure_25, "days")) {
       return 0;
     } else {
@@ -526,7 +526,7 @@ const obj3 = {
     const guildId = topSoundsMetadata.guildId;
     const obj = { soundIds: topSoundsMetadata.map((soundId) => soundId.soundId), topSoundsTTL: addResult.valueOf() };
     set = map1.set;
-    const obj2 = _modDef2173();
+    const obj2 = _modDef2174();
     addResult = obj2.add(1, "days");
     const result = set(guildId, obj);
   }

@@ -1,19 +1,19 @@
-// Module ID: 19188
-// Function ID: 19189
+// Module ID: 18956
+// Function ID: 18957
 // Name: showConjureMoveProjectSheet
-// Dependencies: [5, 19, 17, 21, 5218, 575, 19189, 1113, 4370, 5645, 5925, 6838, 12224, 6677, 7677, 7621, 5736, 6917, 6826, 10677, 5750, 2]
+// Dependencies: [5, 19, 17, 21, 5186, 575, 18957, 1113, 4338, 5616, 5898, 6811, 12276, 6650, 7650, 7594, 5707, 6890, 6799, 10727, 5721, 2]
 // Exports: default
 
-// Module 19188 (showConjureMoveProjectSheet)
+// Module 18956 (showConjureMoveProjectSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10677 */;
-import UserIcon from "UserIcon" /* 12224 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10727 */;
+import UserIcon from "UserIcon" /* 12276 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
               const timerId = setTimeout(tmp.open, 300);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c3 = 3;
@@ -125,10 +125,10 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   ({ error, pickDestination: c6 } = tmp4);
   let tmp5 = onMakeCopy;
   const intl = onMakeCopy(fromServer[7]).intl;
-  const stringResult = intl.string(require("module_4370").wcTYHC);
+  const stringResult = intl.string(require("module_4338").wcTYHC);
   let c7 = stringResult;
   const intl2 = onMakeCopy(fromServer[7]).intl;
-  let stringResult1 = intl2.string(require("module_4370")["4GZfkV"]);
+  let stringResult1 = intl2.string(require("module_4338")["4GZfkV"]);
   const tmp8 = destination === onMakeCopy(fromServer[6]).CONJURE_MOVE_PERSONAL;
   selected = tmp8;
   let found = guilds.find((id) => id.id === destination);
@@ -158,7 +158,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   const Text = tmp5(tmp3[16]).Text;
   const intl4 = tmp5(tmp3[7]).intl;
   const format = intl4.format;
-  const tmp2Result2 = require("module_4370");
+  const tmp2Result2 = require("module_4338");
   let obj6 = { variant: "body-md/normal", color: "text-default", children: format(fromServer ? tmp2Result2.CYYB01 : tmp2Result2.Tm08Vx, obj7) };
   obj7 = {
     onMakeCopy: function makeCopy() {
@@ -222,7 +222,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
             }
         };
         obj4 = { IconComponent: UserIcon.UserIcon };
-        TableRowIcon = tmp(6838).TableRowIcon;
+        TableRowIcon = tmp(6811).TableRowIcon;
         tmp7 = obj3;
       }
       showActionSheet(obj);
@@ -249,7 +249,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   items[2] = tmp15Result;
   const obj11 = {
     variant: "primary",
-    text: intl7.string(require("module_4370").J9OF2X),
+    text: intl7.string(require("module_4338").J9OF2X),
     loading: pending,
     disabled: null == destination,
     onPress: function confirm() {

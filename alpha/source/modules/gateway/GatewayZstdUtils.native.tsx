@@ -1,11 +1,11 @@
-// Module ID: 15358
-// Function ID: 15359
+// Module ID: 15427
+// Function ID: 15428
 // Name: react-native
-// Dependencies: [15359, 2]
+// Dependencies: [15428, 2]
 // Exports: createZstdContextWeb, supportsZstd
 
-// Module 15358 (react-native)
-import react_nativeDefault from "react-native" /* 15359 */;
+// Module 15427 (react-native)
+import react_nativeDefault from "react-native" /* 15428 */;
 import size from "module_2" /* 2 */;
 
 let constants;

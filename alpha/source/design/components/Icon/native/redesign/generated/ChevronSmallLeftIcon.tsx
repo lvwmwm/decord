@@ -1,14 +1,14 @@
-// Module ID: 19179
-// Function ID: 19180
+// Module ID: 18947
+// Function ID: 18948
 // Name: ChevronSmallLeftIcon
-// Dependencies: [19, 21, 575, 5929, 19180, 2]
+// Dependencies: [19, 21, 575, 5902, 18948, 2]
 // Exports: ChevronSmallLeftIcon
 
-// Module 19179 (ChevronSmallLeftIcon)
+// Module 18947 (ChevronSmallLeftIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 19180 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 18948 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

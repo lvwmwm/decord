@@ -1,10 +1,10 @@
-// Module ID: 14826
-// Function ID: 14827
+// Module ID: 14890
+// Function ID: 14891
 // Name: createCompactNumberFormat
 // Dependencies: [2]
 // Exports: createCompactNumberFormat
 
-// Module 14826 (createCompactNumberFormat)
+// Module 14890 (createCompactNumberFormat)
 import size from "module_2" /* 2 */;
 
 let map1, set;

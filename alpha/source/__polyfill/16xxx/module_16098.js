@@ -1,0 +1,24 @@
+// Module ID: 16098
+// Function ID: 16099
+// Dependencies: [16082, 16083, 16099]
+
+// Module 16098
+import _mod16082 from "module_16082" /* 16082 */;
+import _mod16083 from "module_16083" /* 16083 */;
+import _mod16099 from "module_16099" /* 16099 */;
+
+const prop = _mod16082["__core-js_shared__"] || _mod16083("__core-js_shared__", {});
+let versions = prop.versions;
+if (!versions) {
+  const items = [];
+  prop.versions = items;
+  versions = items;
+}
+const push = versions.push;
+let str2 = "global";
+if (_mod16099) {
+  str2 = "pure";
+}
+push({ version: "3.41.0", mode: str2, copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)", license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE", source: "https://github.com/zloirock/core-js" });
+
+export default prop;

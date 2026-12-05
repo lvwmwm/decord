@@ -1,23 +1,23 @@
-// Module ID: 5792
-// Function ID: 5793
+// Module ID: 5763
+// Function ID: 5764
 // Name: StreamRTCConnectionStore
-// Dependencies: [2144, 502, 2136, 5601, 5428, 1071, 5793, 38, 5795, 12, 5797, 9324, 572, 5451, 1381, 504, 5907, 2]
+// Dependencies: [2144, 502, 2136, 5569, 5396, 1071, 5764, 38, 5766, 12, 5768, 9296, 572, 5419, 1381, 504, 5880, 2]
 
-// Module 5792 (StreamRTCConnectionStore)
+// Module 5763 (StreamRTCConnectionStore)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Constants2 from "Constants" /* 5793 */;
-import StreamRTCConnectionDefault from "StreamRTCConnection" /* 5795 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import canSpectateDefault from "canSpectate" /* 5907 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9324 */;
+import Constants2 from "Constants" /* 5764 */;
+import StreamRTCConnectionDefault from "StreamRTCConnection" /* 5766 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import canSpectateDefault from "canSpectate" /* 5880 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9296 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import Constants from "Constants" /* 1071 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -26,8 +26,8 @@ let StreamLayouts;
 let c9;
 let obj2;
 let tmp;
-const BaseConnectionEvent = tmp(5451);
-const f90825 = (destroy, arg1) => {
+const BaseConnectionEvent = tmp(5419);
+const f89954 = (destroy, arg1) => {
   let str = "receiver-disconnect";
   destroy = destroy.destroy;
   if (destroy.isOwner) {
@@ -206,12 +206,12 @@ if (MediaEngineStore.isSupported()) {
     CONNECTION_OPEN: function handleConnectionOpen(sessionId) {
         sessionId = sessionId.sessionId;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f90825);
+        const item = arr.forEach(closure_18, f89954);
       },
     CONNECTION_CLOSED: function handleConnectionClosed() {
         let c3 = null;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f90825);
+        const item = arr.forEach(closure_18, f89954);
       },
     RTC_CONNECTION_STATE: handleRtcAction,
     RTC_CONNECTION_PING: handleRtcAction,
@@ -314,7 +314,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
         const arr = _modDef12;
         const item = arr.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;
@@ -374,7 +374,7 @@ if (MediaEngineStore.isSupported()) {
           }
           const obj3 = { streamRegion: region, streamApplication: closure_12[streamKey], streamSourceType: str2, actionContext: appContext, numViewers: num, goLiveModalDurationMs: closure_15[streamKey], analyticsLocations };
           str2 = "unknown";
-          const StreamRTCAnalyticsContext = tmp2(5795).StreamRTCAnalyticsContext;
+          const StreamRTCAnalyticsContext = tmp2(5766).StreamRTCAnalyticsContext;
           if (null != closure_14[streamKey]) {
             if (!PlatformUtils.isPlatformEmbedded) {
               let name;

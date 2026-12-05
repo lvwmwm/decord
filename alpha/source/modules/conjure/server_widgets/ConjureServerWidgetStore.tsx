@@ -1,12 +1,12 @@
-// Module ID: 15641
-// Function ID: 15642
+// Module ID: 15711
+// Function ID: 15712
 // Name: ConjureServerWidgetStore
-// Dependencies: [5403, 504, 572, 2]
+// Dependencies: [5371, 504, 572, 2]
 
-// Module 15641 (ConjureServerWidgetStore)
+// Module 15711 (ConjureServerWidgetStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
 
 function offersServerWidget(install_scope) {

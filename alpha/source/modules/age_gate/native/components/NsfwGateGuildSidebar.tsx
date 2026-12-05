@@ -1,22 +1,22 @@
-// Module ID: 18703
-// Function ID: 18704
+// Module ID: 18468
+// Function ID: 18469
 // Name: NsfwGateGuildSidebar
-// Dependencies: [19, 17, 5130, 5089, 1389, 7698, 1071, 21, 5218, 575, 504, 1258, 7699, 18163, 1188, 5820, 1113, 2192, 2]
+// Dependencies: [19, 17, 5098, 5057, 1389, 7671, 1071, 21, 5186, 575, 504, 1258, 7672, 18245, 1188, 5791, 1113, 2194, 2]
 // Exports: default
 
-// Module 18703 (NsfwGateGuildSidebar)
+// Module 18468 (NsfwGateGuildSidebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 7698 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
+import Constants2 from "Constants" /* 7671 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7672 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;

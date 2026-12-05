@@ -1,31 +1,31 @@
-// Module ID: 16185
-// Function ID: 16186
+// Module ID: 16256
+// Function ID: 16257
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5067, 1389, 5066, 8979, 5223, 21, 5218, 575, 504, 8980, 12914, 16184, 7642, 1257, 16186, 6035, 8602, 5925, 1113, 7669, 5924, 1499, 1381, 9039, 7885, 5939, 10459, 13666, 13676, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 1389, 5034, 8951, 5191, 21, 5186, 575, 504, 8952, 12973, 16255, 7615, 1257, 16257, 6008, 8573, 5898, 1113, 7642, 5897, 1499, 1381, 9011, 7854, 5912, 10509, 13725, 13735, 2]
 // Exports: default
 
-// Module 16185 (ActivityShareLinkModal)
+// Module 16256 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5223 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import LinkIcon from "LinkIcon" /* 5939 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7885 */;
-import UserRowConstants from "UserRowConstants" /* 8979 */;
-import formatResults from "formatResults" /* 8980 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 12914 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16184 */;
+import MessageConstants from "MessageConstants" /* 5191 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import LinkIcon from "LinkIcon" /* 5912 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7854 */;
+import UserRowConstants from "UserRowConstants" /* 8951 */;
+import formatResults from "formatResults" /* 8952 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 12973 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16255 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;
@@ -132,7 +132,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -185,7 +185,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -220,7 +220,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } catch (tmp12) {
                     c1 = 3;
                     throw tmp12;
@@ -242,7 +242,7 @@ export default function ActivityShareLinkModal(applicationId) {
             const result = obj8.closeActivityShareLinkModal();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp10) {
           c3 = 3;
           throw tmp10;

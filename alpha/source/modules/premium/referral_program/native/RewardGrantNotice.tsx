@@ -1,21 +1,21 @@
-// Module ID: 13886
-// Function ID: 13887
+// Module ID: 13949
+// Function ID: 13950
 // Name: RewardGrantNotice
-// Dependencies: [19, 17, 13865, 21, 5218, 575, 13867, 10287, 5736, 1113, 7605, 2]
+// Dependencies: [19, 17, 13928, 21, 5186, 575, 13930, 10337, 5707, 1113, 7578, 2]
 // Exports: default
 
-// Module 13886 (RewardGrantNotice)
+// Module 13949 (RewardGrantNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7605 */;
-import BalanceWidgetPill from "BalanceWidgetPill" /* 10287 */;
-import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13867 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7578 */;
+import BalanceWidgetPill from "BalanceWidgetPill" /* 10337 */;
+import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13930 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 13865 */;
+import Constants from "Constants" /* 13928 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -84,7 +84,7 @@ export default function RewardGrantNotice(arg0) {
       tmp4 = metroRequire(OrbsGrantNotice, obj2);
     } else {
       tmp4 = null;
-      if (referralRewardType === tmp2(13867).ReferralRewardType.DISCOUNT) {
+      if (referralRewardType === tmp2(13930).ReferralRewardType.DISCOUNT) {
         const obj = { nRewardsGranted };
         tmp4 = metroRequire(DiscountGrantNotice, obj);
       }

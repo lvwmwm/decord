@@ -1,19 +1,19 @@
-// Module ID: 5123
-// Function ID: 5124
+// Module ID: 5091
+// Function ID: 5092
 // Name: ImpersonateStore
-// Dependencies: [5124, 5089, 1071, 1081, 11, 5129, 1407, 504, 2165, 572, 2]
+// Dependencies: [5092, 5057, 1071, 1081, 11, 5097, 1407, 504, 2166, 572, 2]
 
-// Module 5123 (ImpersonateStore)
+// Module 5091 (ImpersonateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import FunctionUtils from "FunctionUtils" /* 2165 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5129 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import FunctionUtils from "FunctionUtils" /* 2166 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5097 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsSections = Constants.GuildSettingsSections;
@@ -182,7 +182,7 @@ let obj = {
     if (null != guildId) {
       if (null != closure_8[guildId]) {
         if (null != closure_8[guildId]) {
-          if (closure_8[guildId].type === overrides(5129).ImpersonateType.NEW_MEMBER) {
+          if (closure_8[guildId].type === overrides(5097).ImpersonateType.NEW_MEMBER) {
             optInChannels = tmp4.optInChannels;
             if (optInChannels == null) {
               let tmp = globalThis;
@@ -270,7 +270,7 @@ let obj = {
           }, {});
         }
         flag = true;
-        const tmp3 = null != flags && tmp2.type === guildId(5129).ImpersonateType.NEW_MEMBER;
+        const tmp3 = null != flags && tmp2.type === guildId(5097).ImpersonateType.NEW_MEMBER;
         if (tmp3) {
           closure_8[guildId].memberOptions.flags = flags;
           flag = true;

@@ -1,9 +1,9 @@
-// Module ID: 5577
-// Function ID: 5578
+// Module ID: 5545
+// Function ID: 5546
 // Name: AV1BitrateTuningExperiment
 // Dependencies: [1454, 2]
 
-// Module 5577 (AV1BitrateTuningExperiment)
+// Module 5545 (AV1BitrateTuningExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

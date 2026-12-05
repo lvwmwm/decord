@@ -1,14 +1,14 @@
-// Module ID: 8429
-// Function ID: 8430
+// Module ID: 8400
+// Function ID: 8401
 // Name: UnlinkedGamePlayersSystemMessage
-// Dependencies: [32, 1071, 8430, 8431, 8433, 1113, 8435, 2]
+// Dependencies: [32, 1071, 8401, 8402, 8404, 1113, 8406, 2]
 // Exports: createUnlinkedGamePlayersSystemMessage
 
-// Module 8429 (UnlinkedGamePlayersSystemMessage)
+// Module 8400 (UnlinkedGamePlayersSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
   let tmp4;
   let tmp5;
   roleStyle = roleStyle.roleStyle;
-  let obj = roleStyle(8430);
+  let obj = roleStyle(8401);
   const firstMessagePerAuthor = obj.getFirstMessagePerAuthor(unlinkedGamePlayerPlaceholders);
   const mapped = firstMessagePerAuthor.map((message) => {
     const obj = useAuthorWithProcessedColor;
@@ -45,7 +45,7 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
       onClick = tmp4.onClick;
     }
     formatToPartsResult = formatToParts(DbQxMP, obj3);
-  } else if (mapped.length <= roleStyle(8430).MAX_NAMED_PLAYERS) {
+  } else if (mapped.length <= roleStyle(8401).MAX_NAMED_PLAYERS) {
     const intl = tmp(1113).intl;
     const obj4 = { a: null, aOnClick: null, b: null, bOnClick: null };
     ({ name: obj2.a, onClick: obj2.aOnClick } = tmp4);
@@ -56,7 +56,7 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
     const formatToParts2 = intl3.formatToParts;
     ({ name: obj5.a, onClick: obj5.aOnClick } = tmp4);
     ({ name: obj5.b, onClick: obj5.bOnClick } = tmp5);
-    const obj9 = { a: null, aOnClick: null, b: null, bOnClick: null, count: mapped.length - roleStyle(8430).MAX_NAMED_PLAYERS };
+    const obj9 = { a: null, aOnClick: null, b: null, bOnClick: null, count: mapped.length - roleStyle(8401).MAX_NAMED_PLAYERS };
     const Mb0AX6 = tmp(1113).t.Mb0AX6;
     formatToPartsResult = formatToParts2(Mb0AX6, obj9);
   }

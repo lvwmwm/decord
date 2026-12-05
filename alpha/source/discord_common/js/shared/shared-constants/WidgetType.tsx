@@ -1,9 +1,9 @@
-// Module ID: 7818
-// Function ID: 7819
+// Module ID: 7787
+// Function ID: 7788
 // Name: WidgetType
 // Dependencies: [2]
 
-// Module 7818 (WidgetType)
+// Module 7787 (WidgetType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/WidgetType.tsx");

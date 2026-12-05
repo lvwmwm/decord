@@ -1,28 +1,28 @@
-// Module ID: 9813
-// Function ID: 9814
+// Module ID: 9784
+// Function ID: 9785
 // Name: FractionalPremiumUtils
-// Dependencies: [9659, 2178, 1113, 5040, 1088, 2]
+// Dependencies: [9630, 2179, 1113, 5008, 1088, 2]
 // Exports: getFractionalPremiumQuestRewardName, getFractionalPremiumQuestRewards
 
-// Module 9813 (FractionalPremiumUtils)
+// Module 9784 (FractionalPremiumUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl2 from "intl" /* 1113 */;
-import PremiumUtils from "PremiumUtils" /* 2178 */;
-import DateUtils from "DateUtils" /* 5040 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9659 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import DateUtils from "DateUtils" /* 5008 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9630 */;
 import size from "module_2" /* 2 */;
 
-const f98725 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.FRACTIONAL_PREMIUM;
+const f97861 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.FRACTIONAL_PREMIUM;
 const result = size.fileFinishedImporting("modules/quests/lib/FractionalPremiumUtils.tsx");
 
 export function getFractionalPremiumQuestRewards(rewardsConfig) {
   const rewards = rewardsConfig.rewardsConfig.rewards;
-  return rewards.filter(f98725);
+  return rewards.filter(f97861);
 }
 export function getFractionalPremiumQuestRewardName(rewardsConfig) {
   let obj6;
   const rewards = rewardsConfig.rewardsConfig.rewards;
-  const found = rewards.filter(f98725);
+  const found = rewards.filter(f97861);
   const flatMapResult = found.flatMap((quantity) => {
     const ArrayResult = Array(quantity.quantity);
     return ArrayResult.fill(quantity.skuId);

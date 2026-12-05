@@ -1,28 +1,28 @@
-// Module ID: 8458
-// Function ID: 8459
+// Module ID: 8429
+// Function ID: 8430
 // Name: SystemMessageUtils
-// Dependencies: [32, 5161, 502, 5067, 5089, 5160, 1389, 1071, 1113, 11, 6820, 8459, 5831, 5832, 8460, 8462, 6518, 6142, 8463, 8464, 8390, 8420, 2]
+// Dependencies: [32, 5129, 502, 5035, 5057, 5128, 1389, 1071, 1113, 11, 6793, 8430, 5802, 5803, 8431, 8433, 6491, 6115, 8434, 8435, 8361, 8391, 2]
 
-// Module 8458 (SystemMessageUtils)
+// Module 8429 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import useChannelName from "useChannelName" /* 5832 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import useMessageAuthor from "useMessageAuthor" /* 6518 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6820 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8420 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8459 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8460 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8462 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8463 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8464 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import useChannelName from "useChannelName" /* 5803 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
+import useMessageAuthor from "useMessageAuthor" /* 6491 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6793 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8391 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8430 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8431 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8433 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8434 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8435 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5161 */;
+import MessageRecord from "MessageRecord" /* 5129 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

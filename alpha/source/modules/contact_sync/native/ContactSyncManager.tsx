@@ -1,19 +1,19 @@
-// Module ID: 13504
-// Function ID: 13505
+// Module ID: 13563
+// Function ID: 13564
 // Name: ContactSyncManager
-// Dependencies: [5, 7445, 1389, 13502, 13501, 1071, 510, 13503, 7589, 7377, 2]
+// Dependencies: [5, 7418, 1389, 13561, 13560, 1071, 510, 13562, 7562, 7350, 2]
 // Exports: removeLastUserContactsUpload
 
-// Module 13504 (ContactSyncManager)
+// Module 13563 (ContactSyncManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13501 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13503 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13560 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13562 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
 import UserStore from "UserStore" /* 1389 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13561 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, localAccount, set;
@@ -34,7 +34,7 @@ let obj = function _requestAndSyncContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -75,7 +75,7 @@ let obj = function _requestAndSyncContacts() {
               if (null == phone) {
                 c4 = 0;
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 set = ContactSyncUtils;
                 c5 = 2;
@@ -128,7 +128,7 @@ let obj = function _requestAndSyncContacts() {
           const result = set(closure_130_10, timestamp);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp29) {
         let closure_3 = tmp29;
         if (0 === c4) {

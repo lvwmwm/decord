@@ -1,17 +1,17 @@
-// Module ID: 13844
-// Function ID: 13845
+// Module ID: 13907
+// Function ID: 13908
 // Name: openBadgeDirectoryScreen
-// Dependencies: [1381, 7295, 5783, 13845, 2124, 2]
+// Dependencies: [1381, 7268, 5754, 13908, 2124, 2]
 // Exports: closeBadgeDirectoryScreen, isBadgeDirectoryIOSPageSheet, openBadgeDirectoryScreen
 
-// Module 13844 (openBadgeDirectoryScreen)
+// Module 13907 (openBadgeDirectoryScreen)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useIsWindowLarge = tmp(7295);
+const useIsWindowLarge = tmp(7268);
 let c3 = "badge-directory";
 const result = size.fileFinishedImporting("modules/badges/native/openBadgeDirectoryScreen.tsx");
 
@@ -35,7 +35,7 @@ export function openBadgeDirectoryScreen(arg0) {
   const pushLazy = ModalActionCreatorsDefault.pushLazy;
   ModalActionCreatorsDefault;
   const obj2 = { targetUserId };
-  const tmp4 = asyncRequire(13845, dependencyMap.paths);
+  const tmp4 = asyncRequire(13908, dependencyMap.paths);
   const obj3 = PlatformUtils;
   const tmp5 = c3;
   if (!obj3.isIOS()) {

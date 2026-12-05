@@ -1,12 +1,12 @@
-// Module ID: 7855
-// Function ID: 7856
+// Module ID: 7824
+// Function ID: 7825
 // Name: conjureManagedCopyConnection
-// Dependencies: [572, 7791, 2]
+// Dependencies: [572, 7760, 2]
 // Exports: setConjureDownstreamUpdates
 
-// Module 7855 (conjureManagedCopyConnection)
+// Module 7824 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

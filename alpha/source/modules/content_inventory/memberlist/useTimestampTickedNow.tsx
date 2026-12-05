@@ -1,14 +1,14 @@
-// Module ID: 15560
-// Function ID: 15561
+// Module ID: 15630
+// Function ID: 15631
 // Name: useTimestampTickedNow
-// Dependencies: [32, 19, 5219, 1088, 504, 5062, 2]
+// Dependencies: [32, 19, 5187, 1088, 504, 5030, 2]
 // Exports: useTimestampTickedNow
 
-// Module 15560 (useTimestampTickedNow)
+// Module 15630 (useTimestampTickedNow)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

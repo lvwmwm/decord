@@ -1,9 +1,9 @@
-// Module ID: 7728
-// Function ID: 7729
+// Module ID: 7699
+// Function ID: 7700
 // Name: StorefrontTypes
 // Dependencies: [2]
 
-// Module 7728 (StorefrontTypes)
+// Module 7699 (StorefrontTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/storefront/StorefrontTypes.tsx");

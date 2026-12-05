@@ -1,28 +1,28 @@
-// Module ID: 16720
-// Function ID: 16721
+// Module ID: 16793
+// Function ID: 16794
 // Name: FamilyCenterRequestsPage
-// Dependencies: [19, 17, 8306, 11535, 21, 5218, 575, 8304, 12404, 12403, 1113, 2904, 5736, 11579, 7594, 16678, 16721, 16726, 16734, 2]
+// Dependencies: [19, 17, 8277, 11587, 21, 5186, 575, 8275, 12456, 12455, 1113, 2874, 5707, 11631, 7567, 16751, 16794, 16799, 16807, 2]
 // Exports: default
 
-// Module 16720 (FamilyCenterRequestsPage)
+// Module 16793 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
-import _modDef2904 from "module_2904" /* 2904 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
-import useUserLinks from "useUserLinks" /* 8304 */;
-import Constants from "Constants" /* 11535 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 11579 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12403 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12404 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16678 */;
-import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16721 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16726 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16734 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
+import useUserLinks from "useUserLinks" /* 8275 */;
+import Constants from "Constants" /* 11587 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 11631 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12455 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12456 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16751 */;
+import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16794 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16799 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16807 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8277 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -42,7 +42,7 @@ function FamilyCenterMaxConnectionsBlurb() {
   const tmp6 = useIsParentExperienceDefault() ? hasOwnProperty : metroRequire;
   useAgeSpecificText;
   const intl = tmp2(1113).intl;
-  intl.formatToPlainString(_modDef2904["1/PzIj"], { maxConnections: tmp6 });
+  intl.formatToPlainString(_modDef2874["1/PzIj"], { maxConnections: tmp6 });
   const intl2 = tmp2(1113).intl;
   let tmp10 = null;
   if (hasMaxConnections) {
@@ -64,13 +64,13 @@ function FamilyCenterHelpLineInfo() {
   const tmp7 = useIsParentExperienceDefault();
   if (shouldShowHelplineLink) {
     const intl2 = tmp2(1113).intl;
-    formatResult = intl2.format(tmp6(2904)["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
+    formatResult = intl2.format(tmp6(2874)["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
   } else {
     formatResult = null;
     if (shouldShowThroughlineLink) {
       const intl = tmp2(1113).intl;
       const obj3 = { helpLink: THROUGHLINE_URL };
-      formatResult = intl.format(tmp6(2904)["6tsC8u"], obj3);
+      formatResult = intl.format(tmp6(2874)["6tsC8u"], obj3);
     }
   }
   let tmp10 = null;
@@ -78,8 +78,8 @@ function FamilyCenterHelpLineInfo() {
     tmp10 = null;
     if (null != formatResult) {
       const obj4 = { style: tmp.container, children: items };
-      const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2904["7/tVhv"]) };
-      const Text = tmp2(5736).Text;
+      const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2874["7/tVhv"]) };
+      const Text = tmp2(5707).Text;
       intl3 = tmp2(1113).intl;
       items = [metroImportAll(Text, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };

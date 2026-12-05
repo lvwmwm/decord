@@ -1,20 +1,20 @@
-// Module ID: 18358
-// Function ID: 18359
+// Module ID: 18440
+// Function ID: 18441
 // Name: GameCover
-// Dependencies: [32, 19, 17, 18337, 21, 575, 5737, 5218, 18335, 5930, 18359, 18351, 2]
+// Dependencies: [32, 19, 17, 18419, 21, 575, 5708, 5186, 18417, 5903, 18441, 18433, 2]
 // Exports: GameCoverFromURLs, default
 
-// Module 18358 (GameCover)
+// Module 18440 (GameCover)
 import nativeDefault from "native" /* 575 */;
-import TextVariants from "TextVariants" /* 5737 */;
-import useCoverColor from "useCoverColor" /* 18335 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18337 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18351 */;
+import TextVariants from "TextVariants" /* 5708 */;
+import useCoverColor from "useCoverColor" /* 18417 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18419 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_7;
@@ -84,13 +84,12 @@ function NoCover(arg0) {
   if (iconURL1 == null) {
     iconURL1 = null;
   }
-  let obj = react;
   const tmp10 = _slicedToArray(react.useState(null), 2);
   closure_2 = tmp10[1];
   let tmp11 = null != iconURL && iconURL !== tmp10[0];
   closure_3 = tmp11;
   const items = [tmp11, onReady];
-  const effect = obj.useEffect(() => {
+  const effect = react.useEffect(() => {
     const tmp = closure_3;
     if (!tmp) {
       if (onReady != null) {
@@ -98,7 +97,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18335)(gameId, iconURL1);
+  const tmp13 = tmp4(18417)(gameId, iconURL1);
   const tmp15 = closure_12(width, minResult, Math.max(width / aspectRatio - width, c10), tmp13);
   const items1 = [tmp6.fallback, , ];
   let titleOnly = tmp18;
@@ -117,12 +116,12 @@ function NoCover(arg0) {
   if (tmp20) {
     const obj3 = { accessible: false, source: obj4, style: tmp6.texture, blurRadius: 32, resizeMode: "cover", fadeDuration: 0 };
     obj4 = { uri: iconURL };
-    tmp20 = metroImportAll(tmp4(5930), obj3);
+    tmp20 = metroImportAll(tmp4(5903), obj3);
   }
   items2 = [tmp20, , , ];
   let tmp22 = tmp14;
   if (tmp22) {
-    const obj5 = { style: items3, children: metroImportAll(tmp4(5930), obj6) };
+    const obj5 = { style: items3, children: metroImportAll(tmp4(5903), obj6) };
     items3 = [tmp6.art, tmp15.art];
     obj6 = {
       source: obj7,
@@ -153,7 +152,7 @@ function NoCover(arg0) {
     };
     items4 = [tmp6.icon, tmp15.icon];
     obj9 = { uri: iconURL };
-    tmp11 = metroImportAll(tmp4(5930), obj8);
+    tmp11 = metroImportAll(tmp4(5903), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;
@@ -171,7 +170,7 @@ function NoCover(arg0) {
     const _Math3 = Math;
     obj11 = { name, width: Math.max(0, width - tmp4(575).space.PX_16), maxLines: num3 };
     num3 = undefined;
-    tmp4Result = tmp4(18359);
+    tmp4Result = tmp4(18441);
     if (!compact && tmp11) {
       num3 = 2;
     }

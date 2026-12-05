@@ -1,21 +1,21 @@
-// Module ID: 9234
-// Function ID: 9235
+// Module ID: 9206
+// Function ID: 9207
 // Name: guild_scheduled_events/GuildScheduledEventModalActionCreators
-// Dependencies: [5, 5073, 9105, 5645, 9235, 2124, 9097, 9255, 2]
+// Dependencies: [5, 5041, 9077, 5616, 9207, 2124, 9069, 9227, 2]
 // Exports: openEndEventModal, transitionToEventDetailsFromInvite
 
-// Module 9234 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
+// Module 9206 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9105 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;
 
 let tmp3;
-const ScheduleUtils = tmp3(9097);
+const ScheduleUtils = tmp3(9069);
 function openGuildEventDetails(arg0) {
   let event;
   let eventId;
@@ -26,7 +26,7 @@ function openGuildEventDetails(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   obj = { eventId, event, onCloseActionSheet: onClose, recurrenceId };
-  const tmp4 = asyncRequire(9235, dependencyMap.paths);
+  const tmp4 = asyncRequire(9207, dependencyMap.paths);
   const tmp5 = closure_5;
   if (recurrenceId == null) {
     const tmp3Result = ScheduleUtils;
@@ -49,7 +49,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -84,7 +84,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
             }
             tmp7(obj);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c5 = 3;
@@ -106,5 +106,5 @@ export function transitionToEventDetailsFromInvite() {
 export function openEndEventModal(channel) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(9255, dependencyMap.paths), closure_4, obj2);
+  obj.openLazy(asyncRequire(9227, dependencyMap.paths), closure_4, obj2);
 }

@@ -1,10 +1,10 @@
-// Module ID: 6582
-// Function ID: 6583
+// Module ID: 6555
+// Function ID: 6556
 // Name: IosJpegliExperiment
 // Dependencies: [1454, 2]
 // Exports: getIosJpegliConfig
 
-// Module 6582 (IosJpegliExperiment)
+// Module 6555 (IosJpegliExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

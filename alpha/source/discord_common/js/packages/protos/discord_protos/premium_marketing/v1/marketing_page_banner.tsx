@@ -1,13 +1,13 @@
-// Module ID: 9600
-// Function ID: 9601
+// Module ID: 9571
+// Function ID: 9572
 // Name: marketing_page_banner
-// Dependencies: [32, 1198, 9596, 9595, 9594, 2]
+// Dependencies: [32, 1198, 9567, 9566, 9565, 2]
 
-// Module 9600 (marketing_page_banner)
+// Module 9571 (marketing_page_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9594 */;
-import help_article from "help_article" /* 9595 */;
-import cta_button from "cta_button" /* 9596 */;
+import localized_string from "localized_string" /* 9565 */;
+import help_article from "help_article" /* 9566 */;
+import cta_button from "cta_button" /* 9567 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

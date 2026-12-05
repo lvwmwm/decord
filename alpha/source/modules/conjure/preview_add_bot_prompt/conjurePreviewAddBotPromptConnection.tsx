@@ -1,15 +1,15 @@
-// Module ID: 14967
-// Function ID: 14968
+// Module ID: 15036
+// Function ID: 15037
 // Name: conjurePreviewAddBotPromptConnection
-// Dependencies: [5, 5402, 7828, 572, 7785, 7791, 2]
+// Dependencies: [5, 5370, 7797, 572, 7755, 7760, 2]
 
-// Module 14967 (conjurePreviewAddBotPromptConnection)
+// Module 15036 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3, set;
@@ -26,7 +26,7 @@ function conjurePreviewBotAdded(arg0) {
     const obj = conjureBotPermissions;
     const tmp4 = require;
     if (obj.approvesConjureProjectPermissions(integrationStatus)) {
-      const tmp4Result = tmp4(7828);
+      const tmp4Result = tmp4(7797);
       tmp6 = null == tmp4Result.conjurePendingBotPermissions(integrationStatus);
     } else {
       tmp6 = true !== integrationStatus.bot_permissions_changed;
@@ -51,7 +51,7 @@ let previewAddBotPromptFrameHandlers = function _answerIfBotReady() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -101,7 +101,7 @@ let previewAddBotPromptFrameHandlers = function _answerIfBotReady() {
               obj2.dispatch(obj7);
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp31) {
           if (0 === c4) {
@@ -162,7 +162,7 @@ previewAddBotPromptFrameHandlers = {
         const obj = conjureBotPermissions;
         const tmp8 = require;
         if (obj.approvesConjureProjectPermissions(integrationStatus)) {
-          const tmp8Result = tmp8(7828);
+          const tmp8Result = tmp8(7797);
           tmp10 = null == tmp8Result.conjurePendingBotPermissions(integrationStatus);
         } else {
           tmp10 = true !== integrationStatus.bot_permissions_changed;

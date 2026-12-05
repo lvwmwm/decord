@@ -1,9 +1,9 @@
-// Module ID: 5627
-// Function ID: 5628
+// Module ID: 5598
+// Function ID: 5599
 // Name: shared/PlatformUtils
 // Dependencies: [1357, 2]
 
-// Module 5627 (shared/PlatformUtils)
+// Module 5598 (shared/PlatformUtils)
 import module_1357_mod from "module_1357" /* 1357 */;
 import size from "module_2" /* 2 */;
 

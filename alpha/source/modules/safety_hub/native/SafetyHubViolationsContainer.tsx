@@ -1,29 +1,29 @@
-// Module ID: 16546
-// Function ID: 16547
+// Module ID: 16619
+// Function ID: 16620
 // Name: SafetyHubViolationsContainer
-// Dependencies: [32, 19, 17, 8037, 8011, 1071, 21, 5218, 575, 12356, 8067, 5736, 1113, 13776, 12746, 8010, 11, 16547, 8012, 5783, 12354, 2124, 12359, 504, 1258, 12357, 2]
+// Dependencies: [32, 19, 17, 8006, 7980, 1071, 21, 5186, 575, 12408, 8036, 5707, 1113, 13839, 12798, 7979, 11, 16620, 7981, 5754, 12406, 2124, 12411, 504, 1258, 12409, 2]
 // Exports: ConnectedSafetyHubViolationsContainer
 
-// Module 16546 (SafetyHubViolationsContainer)
+// Module 16619 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
-import SafetyHubModels from "SafetyHubModels" /* 8012 */;
-import WarningIcon2 from "WarningIcon" /* 8067 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12356 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12357 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7979 */;
+import SafetyHubModels from "SafetyHubModels" /* 7981 */;
+import WarningIcon2 from "WarningIcon" /* 8036 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12408 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12409 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8011 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7980 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -70,7 +70,7 @@ function SafetyHubViolationsHeader(arg0) {
   obj3 = { color: "active" === status ? colors.INTERACTIVE_TEXT_DEFAULT : colors.ICON_MUTED, size: "xs" };
   items = [unpackModuleId(metroRequire, obj2), , ];
   const obj4 = { style: tmp.headerTextContainer, children: items1 };
-  const Text = tmp7(5736).Text;
+  const Text = tmp7(5707).Text;
   const intl = tmp7(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   const t = tmp7(1113).t;
@@ -84,7 +84,7 @@ function SafetyHubViolationsHeader(arg0) {
     formatToPlainStringResult = formatToPlainString(fZAHBT, obj6);
   }
   items1 = [unpackModuleId(Text, { variant: "heading-xs/semibold", children: formatToPlainStringResult }), ];
-  const Text2 = tmp7(5736).Text;
+  const Text2 = tmp7(5707).Text;
   const intl2 = tmp7(1113).intl;
   const string = intl2.string;
   const t2 = tmp7(1113).t;
@@ -96,9 +96,9 @@ function SafetyHubViolationsHeader(arg0) {
   items1[1] = unpackModuleId(Text2, { variant: "footnote/normal", color: "text-muted", children: stringResult });
   items[1] = authStore2(metroRequire, obj4);
   if (opened) {
-    ChevronSmallDownIcon = tmp7(13776).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp7(13839).ChevronSmallUpIcon;
   } else {
-    ChevronSmallDownIcon = tmp7(12746).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp7(12798).ChevronSmallDownIcon;
   }
   const obj7 = { size: "md", style: tmp.chevron };
   items[2] = unpackModuleId(ChevronSmallDownIcon, obj7);
@@ -229,7 +229,7 @@ function ClassificationDetail(classification) {
     onPress() {
       const obj = ModalActionCreatorsDefault;
       const obj2 = { classificationId: id, source: metroImportAll.StandingTab };
-      obj.pushLazy(asyncRequire(12354, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(12406, dependencyMap.paths), obj2);
     },
     children: tmp12(closure_6, obj5)
   };
@@ -258,7 +258,7 @@ class SafetyHubViolationsContainer {
     let obj11;
     let obj9;
     let status;
-    const f112558 = (classification) => {
+    const f111768 = (classification) => {
       const obj = { classification };
       return closure_1_11(ClassificationDetail, obj, classification.id);
     };
@@ -273,7 +273,7 @@ class SafetyHubViolationsContainer {
     const tmp4 = first1(react.useState(3), 2);
     first1 = tmp4[0];
     react = tmp4[1];
-    let obj = classifications(12359);
+    let obj = classifications(12411);
     const safetyHubAccountStanding = obj.useSafetyHubAccountStanding();
     const items = [memo];
     const obj2 = classifications(504);
@@ -308,9 +308,9 @@ class SafetyHubViolationsContainer {
     items3[0] = closure_11(SafetyHubViolationsHeader, obj4);
     if (opened) {
       const obj5 = { style: tmp.separator };
-      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f112558), , , ];
+      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f111768), , , ];
       let tmp11Result = memo.length < classifications.length;
-      memo.length > 0 && memo.map(f112558);
+      memo.length > 0 && memo.map(f111768);
       if (tmp11Result) {
         const obj6 = { children: items5 };
         const obj7 = { style: tmp.separator };
@@ -325,7 +325,7 @@ class SafetyHubViolationsContainer {
           children: closure_11(Text, obj10)
         };
         obj10 = { variant: "heading-xs/semibold", children: intl.format(classifications(1113).t["9Ml56H"], obj11) };
-        Text = tmp6(5736).Text;
+        Text = tmp6(5707).Text;
         intl = tmp6(1113).intl;
         obj11 = { nextPageSize: num };
         items5[1] = closure_11(stateFromStores, obj8);

@@ -1,17 +1,17 @@
-// Module ID: 16259
-// Function ID: 16260
+// Module ID: 16330
+// Function ID: 16331
 // Name: FramesNativeManager
-// Dependencies: [17, 5413, 1361, 16257, 16260, 7815, 5644, 1113, 2]
+// Dependencies: [17, 5381, 1361, 16328, 16331, 7784, 5615, 1113, 2]
 
-// Module 16259 (FramesNativeManager)
+// Module 16330 (FramesNativeManager)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import leaveFrame from "leaveFrame" /* 7815 */;
-import react_nativeDefault from "react-native" /* 16257 */;
-import FramesStore from "FramesStore" /* 5413 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
+import leaveFrame from "leaveFrame" /* 7784 */;
+import react_nativeDefault from "react-native" /* 16328 */;
+import FramesStore from "FramesStore" /* 5381 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import FramesManager from "FramesManager" /* 16260 */;
+import FramesManager from "FramesManager" /* 16331 */;
 import size from "module_2" /* 2 */;
 
 let allFrames;

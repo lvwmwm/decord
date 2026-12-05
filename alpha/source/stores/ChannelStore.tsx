@@ -1,9 +1,9 @@
-// Module ID: 5067
-// Function ID: 5068
+// Module ID: 5035
+// Function ID: 5036
 // Name: ChannelStore
-// Dependencies: [32, 5, 5068, 5070, 5071, 502, 5089, 1389, 1071, 5074, 3, 1257, 5096, 5116, 5117, 572, 5118, 10, 11, 5119, 12, 504, 2]
+// Dependencies: [32, 5, 5036, 5038, 5039, 502, 5057, 1389, 1071, 5042, 3, 1257, 5064, 5084, 5085, 572, 5086, 10, 11, 5087, 12, 504, 2]
 
-// Module 5067 (ChannelStore)
+// Module 5035 (ChannelStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,18 +11,18 @@ import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
-import ChannelReaderDefault from "ChannelReader" /* 5117 */;
-import deserializeChannels from "deserializeChannels" /* 5118 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5119 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
+import ChannelReaderDefault from "ChannelReader" /* 5085 */;
+import deserializeChannels from "deserializeChannels" /* 5086 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5087 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5068 */;
-import FavoriteStore from "FavoriteStore" /* 5070 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5036 */;
+import FavoriteStore from "FavoriteStore" /* 5038 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_12;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f89470 = (item) => isChangelogUserDefault(item);
+const f88596 = (item) => isChangelogUserDefault(item);
 function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   let arr;
   let tmp41;
@@ -198,7 +198,7 @@ function setChannel(isPrivate) {
     } else {
       delete closure_33[id3];
       const recipients = isPrivate.recipients;
-      if (null == recipients.find(f89470)) {
+      if (null == recipients.find(f88596)) {
         closure_22[isPrivate.id] = isPrivate;
         if (isPrivate.type === ChannelTypes.DM) {
           closure_26[isPrivate.getRecipientId()] = isPrivate.id;
@@ -255,7 +255,7 @@ function setChannel(isPrivate) {
 }
 function setPrivateChannel(recipients) {
   recipients = recipients.recipients;
-  if (null != recipients.find(f89470)) {
+  if (null != recipients.find(f88596)) {
     return false;
   } else {
     closure_22[recipients.id] = recipients;
@@ -603,7 +603,7 @@ class ChannelLoader {
         dependencyMap = closure_32;
         let tmp7 = _asyncToGenerator;
         let str = "loadChannels";
-        const tmpResult = tmp(5116);
+        const tmpResult = tmp(5084);
         return tmpResult.tryLoadOrResetCacheGatewayAsync("loadChannels", _asyncToGenerator(async (arg0, value) => {
           let closure_1;
           if (c7 === 2) {
@@ -619,7 +619,7 @@ class ChannelLoader {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               while (true) {

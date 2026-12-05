@@ -1,9 +1,9 @@
-// Module ID: 6013
-// Function ID: 6014
+// Module ID: 5986
+// Function ID: 5987
 // Name: Constants
 // Dependencies: [2]
 
-// Module 6013 (Constants)
+// Module 5986 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gplay/native/Constants.tsx");

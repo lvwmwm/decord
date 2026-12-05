@@ -1,9 +1,9 @@
-// Module ID: 15249
-// Function ID: 15250
+// Module ID: 15318
+// Function ID: 15319
 // Name: PassthroughTouchNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 15249 (PassthroughTouchNativeComponent)
+// Module 15318 (PassthroughTouchNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

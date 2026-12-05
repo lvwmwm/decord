@@ -1,11 +1,11 @@
-// Module ID: 20283
-// Function ID: 20284
+// Module ID: 20051
+// Function ID: 20052
 // Name: RestrictedHoursActionCreators
-// Dependencies: [5, 5783, 20284, 2124, 2]
+// Dependencies: [5, 5754, 20052, 2124, 2]
 // Exports: openRestrictedHoursModal
 
-// Module 20283 (RestrictedHoursActionCreators)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+// Module 20051 (RestrictedHoursActionCreators)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

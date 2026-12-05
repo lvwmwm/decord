@@ -1,12 +1,12 @@
-// Module ID: 19453
-// Function ID: 19454
+// Module ID: 19221
+// Function ID: 19222
 // Name: useConjurePublishScheduleProposal
-// Dependencies: [5, 32, 19, 5402, 504, 14968, 14969, 1113, 4370, 19173, 2]
+// Dependencies: [5, 32, 19, 5370, 504, 15037, 15038, 1113, 4338, 18941, 2]
 // Exports: default
 
-// Module 19453 (useConjurePublishScheduleProposal)
-import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5402 */;
+// Module 19221 (useConjurePublishScheduleProposal)
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -108,7 +108,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp35) {
         dependencyMap = tmp35;
@@ -126,13 +126,13 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
     let intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { time: tmpResult.formatPublishScheduleTime(trigger.next_run_at) };
-    const orZDqY = _modDef4370.orZDqY;
-    tmpResult = tmp(19173);
+    const orZDqY = _modDef4338.orZDqY;
+    tmpResult = tmp(18941);
     formatToPlainStringResult = formatToPlainString(orZDqY, obj2);
   }
   let obj3 = { summary: tmpResult2.publishScheduleSummary(trigger.trigger), firstPublish: formatToPlainStringResult, status: tmp5, error: first, onTurnOn: tmp11 };
   tmp11 = undefined;
-  tmpResult2 = tmp(19173);
+  tmpResult2 = tmp(18941);
   if (stateFromStores) {
     let tmp12 = arg2;
     if (tmp12) {

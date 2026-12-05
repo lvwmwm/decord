@@ -1,9 +1,9 @@
-// Module ID: 8624
-// Function ID: 8625
+// Module ID: 8595
+// Function ID: 8596
 // Name: ExplicitMediaRedactionModels
 // Dependencies: [2]
 
-// Module 8624 (ExplicitMediaRedactionModels)
+// Module 8595 (ExplicitMediaRedactionModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaRedactionModels.tsx");

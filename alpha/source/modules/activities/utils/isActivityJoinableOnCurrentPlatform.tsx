@@ -1,15 +1,15 @@
-// Module ID: 14738
-// Function ID: 14739
+// Module ID: 14802
+// Function ID: 14803
 // Name: isActivityJoinableOnCurrentPlatform
-// Dependencies: [1071, 1361, 7902, 1630, 9326, 5602, 2]
+// Dependencies: [1071, 1361, 7871, 1630, 9298, 5570, 2]
 // Exports: default, getCurrentActivityGamePlatform, isActivityJoinable
 
-// Module 14738 (isActivityJoinableOnCurrentPlatform)
+// Module 14802 (isActivityJoinableOnCurrentPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import ActivityTypes from "ActivityTypes" /* 5602 */;
-import hasFlagDefault from "hasFlag" /* 9326 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import hasFlagDefault from "hasFlag" /* 9298 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;
@@ -22,7 +22,7 @@ export default function isActivityJoinableOnCurrentPlatform(type) {
     let DESKTOP;
     const obj = utils_PlatformUtils;
     if (obj.isIOS()) {
-      META_QUEST = tmp7(7902).ActivityGamePlatforms.IOS;
+      META_QUEST = tmp7(7871).ActivityGamePlatforms.IOS;
     } else {
       const tmp7Result = MetaQuestUtils;
       if (!tmp7Result.isMetaQuest()) {
@@ -30,11 +30,11 @@ export default function isActivityJoinableOnCurrentPlatform(type) {
         if (!tmp7Result3.isOculusWeb()) {
           const tmp7Result4 = utils_PlatformUtils;
           const isAndroidResult = tmp7Result4.isAndroid();
-          const ActivityGamePlatforms = tmp7(7902).ActivityGamePlatforms;
+          const ActivityGamePlatforms = tmp7(7871).ActivityGamePlatforms;
           META_QUEST = isAndroidResult ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.DESKTOP;
         }
       }
-      META_QUEST = tmp7(7902).ActivityGamePlatforms.META_QUEST;
+      META_QUEST = tmp7(7871).ActivityGamePlatforms.META_QUEST;
     }
     let platform;
     if (type != null) {
@@ -43,7 +43,7 @@ export default function isActivityJoinableOnCurrentPlatform(type) {
     if (null != platform) {
       DESKTOP = type.platform;
     } else {
-      DESKTOP = tmp7(7902).ActivityGamePlatforms.DESKTOP;
+      DESKTOP = tmp7(7871).ActivityGamePlatforms.DESKTOP;
     }
     if (DESKTOP === META_QUEST) {
       return true;
@@ -63,7 +63,7 @@ export function getCurrentActivityGamePlatform() {
   let META_QUEST;
   const obj = utils_PlatformUtils;
   if (obj.isIOS()) {
-    META_QUEST = tmp(7902).ActivityGamePlatforms.IOS;
+    META_QUEST = tmp(7871).ActivityGamePlatforms.IOS;
   } else {
     const tmpResult = MetaQuestUtils;
     if (!tmpResult.isMetaQuest()) {
@@ -71,11 +71,11 @@ export function getCurrentActivityGamePlatform() {
       if (!tmpResult3.isOculusWeb()) {
         const tmpResult4 = utils_PlatformUtils;
         const isAndroidResult = tmpResult4.isAndroid();
-        const ActivityGamePlatforms = tmp(7902).ActivityGamePlatforms;
+        const ActivityGamePlatforms = tmp(7871).ActivityGamePlatforms;
         META_QUEST = isAndroidResult ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.DESKTOP;
       }
     }
-    META_QUEST = tmp(7902).ActivityGamePlatforms.META_QUEST;
+    META_QUEST = tmp(7871).ActivityGamePlatforms.META_QUEST;
   }
   return META_QUEST;
 }

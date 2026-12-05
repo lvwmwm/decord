@@ -1,10 +1,10 @@
-// Module ID: 5430
-// Function ID: 5431
+// Module ID: 5398
+// Function ID: 5399
 // Name: Constants
-// Dependencies: [2, 5431]
+// Dependencies: [2, 5399]
 
-// Module 5430 (Constants)
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5431 */;
+// Module 5398 (Constants)
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5399 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/Constants.tsx");

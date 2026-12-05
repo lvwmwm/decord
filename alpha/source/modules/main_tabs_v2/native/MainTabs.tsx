@@ -1,63 +1,58 @@
-// Module ID: 18022
-// Function ID: 18023
+// Module ID: 18105
+// Function ID: 18106
 // Name: MainTabs
-// Dependencies: [19, 17, 18023, 21, 5218, 575, 5390, 9058, 11791, 5727, 5279, 10459, 18024, 19703, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5358, 9030, 11844, 5698, 5247, 10509, 18106, 19471, 2]
 
-// Module 18022 (MainTabs)
+// Module 18105 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5279 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
-import useToken from "useToken" /* 5727 */;
-import useActiveTheme from "useActiveTheme" /* 9058 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
-import useAppFrameDefault from "useAppFrame" /* 11791 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18023 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18024 */;
+import native from "native" /* 5247 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5358 */;
+import useToken from "useToken" /* 5698 */;
+import useActiveTheme from "useActiveTheme" /* 9030 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
+import useAppFrameDefault from "useAppFrame" /* 11844 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18106 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
-let metroImportDefault;
+let hasOwnProperty;
 let metroRequire;
 ({ StyleSheet: c3, View: closure_4 } = react_native);
-const GUILD_LIST_WIDTH = GuildsBarConstants.GUILD_LIST_WIDTH;
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let closure_8 = createStyles.createStyles((paddingLeft, paddingRight, top, marginTop) => {
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+let closure_7 = createStyles.createStyles((paddingLeft, paddingRight, top) => {
   let obj3;
-  let rect;
-  const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight }, content: { flex: 1 }, edgeToEdgeContent: { marginTop: -marginTop, paddingTop: marginTop }, gradient: { top: marginTop }, gapCover: rect, frameBorderClip: obj3, frameBorderOffset: { top: -top } };
+  const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight }, content: { flex: 1 }, frameBorderClip: obj3, frameBorderOffset: { top: -top } };
+  obj3 = { top, left: undefined, width: nativeDefault.radii.md, overflow: "hidden" };
   ({ flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight });
-  rect = { position: "absolute", top: 0, left: GUILD_LIST_WIDTH, right: -marginTop, height: nativeDefault.radii.md + marginTop, borderTopWidth: marginTop, borderRightWidth: marginTop, borderTopRightRadius: nativeDefault.radii.md + marginTop, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
-  obj3 = { top: marginTop + top, left: undefined, width: nativeDefault.radii.md, overflow: "hidden" };
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
   return obj;
 });
 const memoResult = react.memo(function MainTabs() {
   let items;
   let items1;
+  let items2;
   let items3;
   let items4;
   let items5;
   let items6;
   let left;
-  let obj11;
-  let obj8;
+  let obj7;
+  let obj9;
   let right;
-  let styles;
   let tmp10;
-  let topGap;
   const tmp3 = useColorThemeBackgroundDefault();
   const obj = useActiveTheme;
   const isCustomThemeActive = obj.useIsCustomThemeActive();
   const tmp5 = useAppFrameDefault();
   ({ left, right } = tmp5.insets);
-  ({ topGap, styles } = tmp5);
+  const styles = tmp5.styles;
   const obj2 = useToken;
-  const tmp6 = closure_8(left, right, obj2.useToken(nativeDefault.modules.mobile.CHANNEL_DRAWER_DIVIDER_WIDTH), topGap);
+  const tmp6 = closure_7(left, right, obj2.useToken(nativeDefault.modules.mobile.CHANNEL_DRAWER_DIVIDER_WIDTH));
   const obj3 = { style: items, children: items6 };
   items = [tmp6.container, styles.container];
   const obj4 = { gradient: tmp3, children: items1 };
@@ -65,48 +60,35 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = metroRequire(tmp(10459), { absolute: true, mix: true });
+      tmp10 = hasOwnProperty(tmp(10509), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
   }
   items1 = [tmp10, ];
-  const items2 = [tmp6.content, styles.content, ];
-  let edgeToEdgeContent;
-  if (topGap > 0) {
-    edgeToEdgeContent = tmp6.edgeToEdgeContent;
-  }
   const obj5 = { style: items2, children: items3 };
-  items2[2] = edgeToEdgeContent;
-  items3 = [, , , ];
-  const obj6 = { absolute: true, mix: isCustomThemeActive, componentStyles: tmp6.gradient };
-  items3[0] = metroRequire(ThemedGradientDefault, obj6);
-  const obj7 = { style: items4, children: metroRequire(MainTabsNavigatorPanelDefault, obj8) };
+  items2 = [tmp6.content, styles.content];
+  items3 = [hasOwnProperty(ThemedGradientDefault, { absolute: true, mix: isCustomThemeActive }), , ];
+  const obj6 = { style: items4, children: hasOwnProperty(MainTabsNavigatorPanelDefault, obj7) };
   items4 = [tmp6.content, styles.body];
-  obj8 = { showHeaderGradient: null == styles.container };
-  items3[1] = metroRequire(React3, obj7);
-  let tmp13Result = null;
-  if (topGap > 0) {
-    const obj9 = { style: tmp6.gapCover, pointerEvents: "none" };
-    tmp13Result = tmp13(tmp9, obj9);
-  }
-  items3[2] = tmp13Result;
-  let tmp13Result3 = null;
+  obj7 = { showHeaderGradient: null == styles.container };
+  items3[1] = hasOwnProperty(React3, obj6);
+  let tmp12Result = null;
   if (null != styles.container) {
-    const obj10 = { style: tmp6.frameBorderClip, pointerEvents: "none", children: metroRequire(React3, obj11) };
-    obj11 = { style: items5 };
+    const obj8 = { style: tmp6.frameBorderClip, pointerEvents: "none", children: hasOwnProperty(React3, obj9) };
+    obj9 = { style: items5 };
     items5 = [styles.border, tmp6.frameBorderOffset];
-    tmp13Result3 = tmp13(tmp9, obj10);
+    tmp12Result = tmp12(tmp9, obj8);
   }
-  items3[3] = tmp13Result3;
-  items1[1] = metroImportDefault(React3, obj5);
-  items6 = [metroImportDefault(ThemeContextProvider, obj4), ];
-  let tmp13Result4 = null;
+  items3[2] = tmp12Result;
+  items1[1] = metroRequire(React3, obj5);
+  items6 = [metroRequire(ThemeContextProvider, obj4), ];
+  let tmp12Result2 = null;
   if (null != styles.container) {
-    tmp13Result4 = tmp13(tmp(19703), {});
+    tmp12Result2 = tmp12(tmp(19471), {});
   }
-  items6[1] = tmp13Result4;
-  return metroImportDefault(React3, obj3);
+  items6[1] = tmp12Result2;
+  return metroRequire(React3, obj3);
 });
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/MainTabs.tsx");
 

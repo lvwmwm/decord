@@ -1,14 +1,14 @@
-// Module ID: 5131
-// Function ID: 5132
+// Module ID: 5099
+// Function ID: 5100
 // Name: useCommunicationDisabledNoticeStore
-// Dependencies: [32, 5132, 510, 561, 1265, 1260, 5133, 2]
+// Dependencies: [32, 5100, 510, 561, 1265, 1260, 5101, 2]
 // Exports: clearCommunicationDisabledNotice, useCommunicationDisabledNoticeStore
 
-// Module 5131 (useCommunicationDisabledNoticeStore)
+// Module 5099 (useCommunicationDisabledNoticeStore)
 import Storage2 from "Storage" /* 510 */;
 import _mod1260 from "module_1260" /* 1260 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5132 */;
-import _slicedToArray2 from "_slicedToArray" /* 5133 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5100 */;
+import _slicedToArray2 from "_slicedToArray" /* 5101 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import module_561 from "module_561" /* 561 */;
 import size from "module_2" /* 2 */;

@@ -1,25 +1,25 @@
-// Module ID: 9713
-// Function ID: 9714
+// Module ID: 9684
+// Function ID: 9685
 // Name: CacheStore
-// Dependencies: [32, 5, 5790, 502, 5121, 5251, 1071, 3, 510, 5118, 9714, 9725, 9, 10, 5117, 9726, 9727, 9728, 9729, 9730, 9760, 9779, 504, 572, 5116, 9766, 9772, 9770, 9764, 9780, 1381, 9782, 9783, 5113, 2]
+// Dependencies: [32, 5, 5761, 502, 5089, 5219, 1071, 3, 510, 5086, 9685, 9696, 9, 10, 5085, 9697, 9698, 9699, 9700, 9701, 9731, 9750, 504, 572, 5084, 9737, 9743, 9741, 9735, 9751, 1381, 9753, 9754, 5081, 2]
 
-// Module 9713 (CacheStore)
+// Module 9684 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TryLoad from "TryLoad" /* 5116 */;
-import modules_MessagesDefault from "modules/Messages" /* 9714 */;
-import timeRequireDefault from "timeRequire" /* 9729 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9772 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9782 */;
+import TryLoad from "TryLoad" /* 5084 */;
+import modules_MessagesDefault from "modules/Messages" /* 9685 */;
+import timeRequireDefault from "timeRequire" /* 9700 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9743 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9753 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ let obj = function _loadChannelHistory() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -360,7 +360,7 @@ obj = function _loadInitialGuilds() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -508,7 +508,7 @@ obj = function _loadInitialGuildChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -615,7 +615,7 @@ obj = function _loadLateLazyCache() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -890,7 +890,7 @@ obj = function _loadLateLazyCache() {
             }
           });
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         c7 = 3;
@@ -911,7 +911,7 @@ function resumeFluxAndSocket(arg0) {
     let dispatcher;
     let obj3;
     try {
-      f145494();
+      f144311();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         let c2 = true;
@@ -1004,7 +1004,7 @@ class CacheStoreClass extends Store {
       }
       function dontLoadLateLazyCache() {
         let _true;
-        const f145494 = () => {
+        const f144311 = () => {
           obj = closure_1(c2[23]);
           return obj.dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
         };
@@ -1015,7 +1015,7 @@ class CacheStoreClass extends Store {
           let dispatcher;
           let obj3;
           try {
-            f145494();
+            f144311();
             dispatcher = dispatcher.dispatcher;
             if (dispatcher.hasStuffToDispatchNow()) {
               let c2 = true;
@@ -1071,7 +1071,7 @@ class CacheStoreClass extends Store {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -1221,7 +1221,7 @@ class CacheStoreClass extends Store {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp34) {
             closure_2 = tmp34;

@@ -1,10 +1,10 @@
-// Module ID: 11416
-// Function ID: 11417
+// Module ID: 11466
+// Function ID: 11467
 // Name: parseReactionPermissions
 // Dependencies: [2]
 // Exports: default
 
-// Module 11416 (parseReactionPermissions)
+// Module 11466 (parseReactionPermissions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/parseReactionPermissions.tsx");

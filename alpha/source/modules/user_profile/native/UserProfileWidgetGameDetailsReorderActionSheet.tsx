@@ -1,18 +1,18 @@
-// Module ID: 14785
-// Function ID: 14786
+// Module ID: 14849
+// Function ID: 14850
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 14779, 14786, 1113, 1658, 14799, 14773, 14802, 14803, 14804, 575, 14805, 14806, 504, 14769, 7819, 14810, 2]
+// Dependencies: [32, 19, 17, 502, 21, 14843, 14850, 1113, 1658, 14863, 14837, 14866, 14867, 14868, 575, 14869, 14870, 504, 14833, 7788, 14874, 2]
 // Exports: default
 
-// Module 14785 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14849 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import WidgetUtils from "WidgetUtils" /* 14773 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14779 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14799 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14802 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 14805 */;
+import WidgetUtils from "WidgetUtils" /* 14837 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14843 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14863 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14866 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 14869 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -23,7 +23,7 @@ const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(14786);
+const UserProfileGameDetailsRowDefault = tmp(14850);
 function getGameMovedAnnouncement(from, to) {
   const intl = intl2.intl;
   const obj = { from, to };
@@ -83,7 +83,7 @@ function ManaDragAndDropGameDetailsReorderActionSheet(widgetType) {
     let tmp2 = null;
     if (null != found) {
       const UserProfileWidgetDraggableCardBase = UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase;
-      tmp2 = <UserProfileWidgetDraggableCardBase>{null}</UserProfileWidgetDraggableCardBase>;
+      tmp2 = <UserProfileWidgetDraggableCardBase isPreview>{null}</UserProfileWidgetDraggableCardBase>;
     }
     return tmp2;
   }, items);

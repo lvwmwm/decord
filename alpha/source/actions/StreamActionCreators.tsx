@@ -1,33 +1,33 @@
-// Module ID: 11818
-// Function ID: 11819
+// Module ID: 11870
+// Function ID: 11871
 // Name: StreamActionCreators
-// Dependencies: [5, 5422, 11819, 11820, 5616, 5796, 502, 5067, 5089, 5121, 5424, 1071, 5793, 572, 5797, 38, 5823, 11821, 5779, 11847, 1287, 1088, 5888, 1266, 5615, 6046, 7983, 7985, 2]
+// Dependencies: [5, 5390, 11871, 11872, 5587, 5767, 502, 5035, 5057, 5089, 5392, 1071, 5764, 572, 5768, 38, 5794, 11873, 5750, 11899, 1287, 1088, 5859, 1266, 5586, 6019, 7952, 7954, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 11818 (StreamActionCreators)
+// Module 11870 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5615 */;
-import Constants2 from "Constants" /* 5793 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import ChannelUtils from "ChannelUtils" /* 5823 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7985 */;
-import transitionToStreamDefault from "transitionToStream" /* 11847 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5586 */;
+import Constants2 from "Constants" /* 5764 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import ChannelUtils from "ChannelUtils" /* 5794 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7954 */;
+import transitionToStreamDefault from "transitionToStream" /* 11899 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameConsoleStore from "GameConsoleStore" /* 5422 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11819 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11820 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import GameConsoleStore from "GameConsoleStore" /* 5390 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11871 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11872 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ function watchStream(stream, forceMultiple) {
       }
       dispatch(obj3);
       if (null != guildId) {
-        const tmp12Result = tmp12(11821);
+        const tmp12Result = tmp12(11873);
         const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
       }
       let forceFocus;
@@ -85,7 +85,7 @@ function watchStream(stream, forceMultiple) {
         tmp24 = forceMultiple;
       }
       if (!tmp24) {
-        const tmp18Result = tmp18(5779);
+        const tmp18Result = tmp18(5750);
         const participant = tmp18Result.selectParticipant(stream.channelId, encodeStreamKeyResult);
       }
     } else {
@@ -120,7 +120,7 @@ let obj = function _fetchStreamPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -193,7 +193,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp40) {
           closure_5 = tmp40;
           if (0 === c6) {
@@ -222,7 +222,7 @@ obj = function _notifyStreamStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -261,7 +261,7 @@ obj = function _notifyStreamStart() {
             c4 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp5) {
         let closure_3 = tmp5;

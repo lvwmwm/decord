@@ -1,10 +1,10 @@
-// Module ID: 8948
-// Function ID: 8949
+// Module ID: 8919
+// Function ID: 8920
 // Name: WaterwheelsDiscoverExperiment
 // Dependencies: [1248, 502, 1389, 1454, 504, 2]
 // Exports: getWaterwheelsDiscoverEnabled, useWaterwheelsDiscoverEnabled
 
-// Module 8948 (WaterwheelsDiscoverExperiment)
+// Module 8919 (WaterwheelsDiscoverExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;

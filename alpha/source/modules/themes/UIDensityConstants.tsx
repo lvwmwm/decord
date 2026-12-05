@@ -1,10 +1,10 @@
-// Module ID: 14122
-// Function ID: 14123
+// Module ID: 14186
+// Function ID: 14187
 // Name: UIDensityConstants
 // Dependencies: [1197, 2]
 // Exports: resolveUIDensity
 
-// Module 14122 (UIDensityConstants)
+// Module 14186 (UIDensityConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 

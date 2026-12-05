@@ -1,13 +1,13 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15374
+// Function ID: 15375
 // Name: useManaTextMigrationHighlightRestartNotice
-// Dependencies: [19, 5739, 504, 5644, 2]
+// Dependencies: [19, 5710, 504, 5615, 2]
 // Exports: useManaTextMigrationHighlightRestartNotice
 
-// Module 15305 (useManaTextMigrationHighlightRestartNotice)
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+// Module 15374 (useManaTextMigrationHighlightRestartNotice)
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5739 */;
+import DevSettingsStore from "DevSettingsStore" /* 5710 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

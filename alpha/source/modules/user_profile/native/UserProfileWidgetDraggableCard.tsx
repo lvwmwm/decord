@@ -1,19 +1,19 @@
-// Module ID: 14799
-// Function ID: 14800
+// Module ID: 14863
+// Function ID: 14864
 // Name: UserProfileWidgetDraggableCard
-// Dependencies: [19, 17, 21, 5218, 575, 6828, 6993, 6830, 14800, 1658, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 6801, 6966, 6803, 14864, 1658, 2]
 
-// Module 14799 (UserProfileWidgetDraggableCard)
+// Module 14863 (UserProfileWidgetDraggableCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Card_Card from "Card/Card" /* 6828 */;
-import DragHandle from "DragHandle" /* 6830 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import useSortable from "useSortable" /* 14800 */;
+import Card_Card from "Card/Card" /* 6801 */;
+import DragHandle from "DragHandle" /* 6803 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import useSortable from "useSortable" /* 14864 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -24,8 +24,31 @@ let View = react_native.View;
 let obj = { handleCard: { flexDirection: "row", alignItems: "stretch", overflow: "hidden" }, dragHandleWrapper: { flexDirection: "row", alignItems: "stretch", flexGrow: 0, flexShrink: 1 }, dragHandle: { minWidth: 40, height: "100%" }, handleCardContent: obj2 };
 obj2 = { flexGrow: 0, flexShrink: 1, flexBasis: "100%", padding: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_4 };
 let closure_6 = createStyles.createStyles(obj);
-const memoResult = react.memo(function UserProfileWidgetDraggableCardBase(children) {
-  return React3(Card_Card.Card, { radius: 12, draggable: true, children: children.children });
+const memoResult = react.memo(function UserProfileWidgetDraggableCardBase(isPreview) {
+  let obj2;
+  let str;
+  let str2;
+  let flag = isPreview.isPreview;
+  const children = isPreview.children;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const obj = { onLayout: isPreview.onLayout, draggable: true, radius: 12, variant: str, shadow: str2, style: obj2, children };
+  str = "primary";
+  const Card = Card_Card.Card;
+  const tmp = React3;
+  if (flag) {
+    str = "surface-highest";
+  }
+  str2 = undefined;
+  if (flag) {
+    str2 = "high";
+  }
+  obj2 = undefined;
+  if (flag) {
+    obj2 = { minHeight: 170 };
+  }
+  return tmp(Card, obj);
 });
 const metroImportDefault = memoResult;
 const memoResult1 = react.memo(function UserProfileWidgetHandleDraggableCard(arg0) {
@@ -47,15 +70,24 @@ const memoResult1 = react.memo(function UserProfileWidgetHandleDraggableCard(arg
   items[1] = React3(View, obj5);
   return hasOwnProperty(Card, obj);
 });
-const memoResult2 = react.memo(function UserProfileWidgetDraggableCard(arg0) {
+const memoResult2 = react.memo(function UserProfileWidgetDraggableCard(isPreview) {
   let children;
   let id;
-  ({ id, children } = arg0);
+  let obj3;
+  let flag = isPreview.isPreview;
+  ({ id, children } = isPreview);
+  if (flag === undefined) {
+    flag = false;
+  }
   const obj = useSortable;
-  const obj2 = { children: React3(metroImportDefault, { children }) };
-  const animatedWrapperProps = obj.useSortable(id).animatedWrapperProps;
+  const sortable = obj.useSortable(id);
+  const itemProps = sortable.itemProps;
+  const animatedWrapperProps = sortable.animatedWrapperProps;
+  const obj2 = { children: React3(metroImportDefault, obj3) };
   View = _modDef1658.View;
   const merged = Object.assign(animatedWrapperProps);
+  obj3 = { isPreview: flag, children };
+  const merged1 = Object.assign(itemProps);
   return React3(View, obj2);
 });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetDraggableCard.tsx");

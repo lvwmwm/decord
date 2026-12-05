@@ -1,21 +1,21 @@
-// Module ID: 12074
-// Function ID: 12075
+// Module ID: 12126
+// Function ID: 12127
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2169, 5067, 5121, 1389, 5066, 2149, 12075, 5139, 9877, 12076, 12079, 11642, 12086, 12087, 12088, 9923, 2]
+// Dependencies: [5, 2170, 5035, 5089, 1389, 5034, 2149, 12127, 5107, 9848, 12128, 12131, 11694, 12138, 12139, 12140, 9894, 2]
 // Exports: default
 
-// Module 12074 (handleJoinEmbeddedActivity)
+// Module 12126 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2149 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, analyticsLocations, application, applicationId, channel, channelId, componentId, currentEmbeddedApplication, customId, inviterUserId, locationObject, referrerId, sectionName, source, user;
+let _require, analyticsLocations, applicationId, channel, channelId, componentId, currentEmbeddedApplication, customId, inviterUserId, locationObject, referrerId, sectionName, source, user;
 
 let obj = function _handleJoinEmbeddedActivityInternal() {
   obj = _asyncToGenerator(async (applicationId) => {
@@ -43,12 +43,13 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
           let guildId;
           let currentEmbeddedActivity;
+          let launchApplication;
           let closure_16;
           componentId = 2;
           if (0 === analyticsLocations) {
@@ -75,7 +76,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               user = undefined;
               currentEmbeddedActivity = undefined;
               currentEmbeddedApplication = undefined;
-              application = undefined;
+              launchApplication = undefined;
               closure_16 = undefined;
               let closure_17;
               analyticsLocations = 1;
@@ -150,10 +151,10 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               componentId = 3;
               return { value, done: true };
             } else {
-              application = value;
+              launchApplication = value;
               analyticsLocations = 3;
               componentId = 1;
-              const obj13 = { applicationId, application, channel, currentEmbeddedApplication, user };
+              const obj13 = { applicationId, application: launchApplication, channel, currentEmbeddedApplication, user };
               const obj14 = { value: obj12.confirmActivityLaunchChecks(obj13), done: false };
               obj12 = closure_130_0(closure_130_2[11]);
               return obj14;
@@ -217,16 +218,16 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               const obj5 = closure_130_0(closure_130_2[16]);
               const result = obj5.maybeDisconnectFromCurrentActivity(currentEmbeddedActivity.location);
             }
-            const obj21 = { channelId, applicationId, isStart: false, analyticsLocations, locationObject, componentId, sectionName, source, inviterUserId, customId, referrerId };
+            const obj21 = { channelId, applicationId, isStart: false, analyticsLocations, locationObject, componentId, sectionName, source, inviterUserId, customId, referrerId, launchApplication };
             analyticsLocations = 5;
             componentId = 1;
             const obj22 = { value: obj6.runPrimaryAppCommandOrJoinEmbeddedActivity(obj21), done: false };
             obj6 = closure_130_0(closure_130_2[16]);
             return obj22;
           }
-        } catch (tmp117) {
+        } catch (tmp118) {
           componentId = 3;
-          throw tmp117;
+          throw tmp118;
         }
       }
     })();

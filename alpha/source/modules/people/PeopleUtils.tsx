@@ -1,17 +1,17 @@
-// Module ID: 10464
-// Function ID: 10465
+// Module ID: 10514
+// Function ID: 10515
 // Name: PeopleUtils
-// Dependencies: [5, 5160, 1071, 10465, 7986, 10466, 572, 5274, 2]
+// Dependencies: [5, 5128, 1071, 10515, 7955, 10516, 572, 5242, 2]
 
-// Module 10464 (PeopleUtils)
+// Module 10514 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7986 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10465 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10466 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10515 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10516 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, closure_3, onCancel;
@@ -55,7 +55,7 @@ let obj = function _acceptConfirmedFriendRequest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -94,7 +94,7 @@ let obj = function _acceptConfirmedFriendRequest() {
             onConfirm3();
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -118,7 +118,7 @@ let obj = function _acceptConfirmedFriendRequest() {
             onSuccess();
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         closure_3 = tmp21;

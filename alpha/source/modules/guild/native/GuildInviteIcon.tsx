@@ -1,19 +1,19 @@
-// Module ID: 13488
-// Function ID: 13489
+// Module ID: 13547
+// Function ID: 13548
 // Name: GuildInviteIcon
-// Dependencies: [19, 17, 21, 5218, 575, 5279, 1113, 1416, 5930, 2157, 1188, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5247, 1113, 1416, 5903, 2158, 1188, 2]
 
-// Module 13488 (GuildInviteIcon)
+// Module 13547 (GuildInviteIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import native from "native" /* 5279 */;
-import FastImageDefault from "FastImage" /* 5930 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import native from "native" /* 5247 */;
+import FastImageDefault from "FastImage" /* 5903 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj3;

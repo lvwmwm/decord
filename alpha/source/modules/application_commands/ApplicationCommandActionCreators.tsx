@@ -1,20 +1,20 @@
-// Module ID: 8266
-// Function ID: 8267
+// Module ID: 8235
+// Function ID: 8236
 // Name: ApplicationCommandActionCreators
-// Dependencies: [502, 8267, 1071, 38, 8276, 572, 1287, 8274, 11, 6149, 2]
-// Exports: fetchCommand, fetchCommands, fetchCommandsForApplication, performAutocomplete, setActiveCommand, setAppLauncherActiveCommand, setPreferredCommandId, updateApplicationGuildCommandPermissions, updateChannelState, updateOptionStates, updateOptionValidationStates, updateRegistry
+// Dependencies: [502, 8236, 1071, 38, 8245, 572, 1287, 8243, 11, 6122, 2]
+// Exports: fetchCommand, fetchCommands, fetchCommandsForApplication, performAutocomplete, setActiveCommand, setAppLauncherActiveCommand, setMentionInputErrorLocations, setPreferredCommandId, updateApplicationGuildCommandPermissions, updateChannelState, updateOptionStates, updateOptionValidationStates, updateRegistry
 
-// Module 8266 (ApplicationCommandActionCreators)
+// Module 8235 (ApplicationCommandActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import InteractionTypes from "InteractionTypes" /* 6149 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import InteractionTypes from "InteractionTypes" /* 6122 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8267 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8236 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;
@@ -74,6 +74,11 @@ export function updateChannelState(arg0) {
   ({ channelId, command, section, preferredCommandId, location: _location, changedOptionStates } = arg0);
   const obj = DispatcherDefault;
   obj.dispatch({ type: "APPLICATION_COMMAND_UPDATE_CHANNEL_STATE", channelId, command, section, preferredCommandId, location: _location, changedOptionStates });
+}
+export function setMentionInputErrorLocations(id, locations) {
+  const obj = DispatcherDefault;
+  const obj2 = { type: "APPLICATION_COMMAND_SET_MENTION_INPUT_ERROR", channelId: id, locations };
+  obj.dispatch(obj2);
 }
 export function updateApplicationGuildCommandPermissions(c0, c4, c1, permissions) {
   let obj;

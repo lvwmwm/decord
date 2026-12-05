@@ -1,26 +1,26 @@
-// Module ID: 19036
-// Function ID: 19037
+// Module ID: 18804
+// Function ID: 18805
 // Name: Elements
-// Dependencies: [32, 19, 17, 2182, 1071, 21, 5218, 575, 5736, 1113, 6835, 1188, 19037, 10068, 17141, 563, 10071, 6002, 2]
+// Dependencies: [32, 19, 17, 2183, 1071, 21, 5186, 575, 5707, 1113, 6808, 1188, 18805, 10058, 17219, 563, 10061, 5975, 2]
 // Exports: ArrowButton, TruncatedText, useFormattedSubscriptionPlan
 
-// Module 19036 (Elements)
+// Module 18804 (Elements)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6835 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10068 */;
-import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10071 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17141 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19037 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Pressables from "Pressables" /* 6808 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10058 */;
+import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10061 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18805 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2182 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -151,7 +151,7 @@ export function useFormattedSubscriptionPlan(listingId) {
   const tmp3 = _require;
   if (null != price) {
     const _HermesInternal = HermesInternal;
-    const tmp3Result = tmp3(6002);
+    const tmp3Result = tmp3(5975);
     str = "" + tmp3Result.formatPrice(price.amount, price.currency) + "/mo.";
   }
   return str;

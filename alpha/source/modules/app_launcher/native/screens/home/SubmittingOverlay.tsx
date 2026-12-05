@@ -1,23 +1,23 @@
-// Module ID: 12843
-// Function ID: 12844
+// Module ID: 12895
+// Function ID: 12896
 // Name: SubmittingOverlay
-// Dependencies: [21, 5218, 575, 1658, 5747, 5753, 5767, 2]
+// Dependencies: [21, 5186, 575, 1658, 5718, 5724, 5738, 2]
 // Exports: SubmittingOverlay
 
-// Module 12843 (SubmittingOverlay)
+// Module 12895 (SubmittingOverlay)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import springPresets from "springPresets" /* 5753 */;
-import createStyles from "createStyles" /* 5218 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import springPresets from "springPresets" /* 5724 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;
 let num;
 
 let tmp2;
-const ButtonEllipsis = tmp2(5767);
+const ButtonEllipsis = tmp2(5738);
 const jsx = Fragment.jsx;
 let obj = { ellipsis: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, justifyContent: "center", alignItems: "center" } };
 ({ backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, justifyContent: "center", alignItems: "center" });

@@ -1,18 +1,18 @@
-// Module ID: 17925
-// Function ID: 17926
+// Module ID: 18008
+// Function ID: 18009
 // Name: VideoBackgroundSetting
-// Dependencies: [8445, 1071, 5597, 14278, 5592, 5595, 11687, 1113, 14250, 2]
+// Dependencies: [8416, 1071, 5565, 14342, 5560, 5563, 11739, 1113, 14314, 2]
 
-// Module 17925 (VideoBackgroundSetting)
+// Module 18008 (VideoBackgroundSetting)
 import intl2 from "intl" /* 1113 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5592 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5595 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5597 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14250 */;
-import VideoBackgroundOptions from "VideoBackgroundOptions" /* 14278 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5560 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5563 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5565 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14314 */;
+import VideoBackgroundOptions from "VideoBackgroundOptions" /* 14342 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 let c3;

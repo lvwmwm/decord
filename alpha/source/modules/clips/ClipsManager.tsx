@@ -1,32 +1,32 @@
-// Module ID: 20986
-// Function ID: 20987
+// Module ID: 20748
+// Function ID: 20749
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5445, 1233, 502, 5067, 2136, 5428, 5792, 1389, 2143, 6546, 1071, 5793, 5430, 20987, 7589, 15329, 5451, 5797, 1258, 5043, 572, 20988, 20989, 15328, 2]
+// Dependencies: [32, 5, 5413, 1233, 502, 5035, 2136, 5396, 5763, 1389, 2143, 6519, 1071, 5764, 5398, 20749, 7562, 15398, 5419, 5768, 1258, 5011, 572, 20750, 20751, 15397, 2]
 
-// Module 20986 (clips/ClipsManager)
+// Module 20748 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import Constants2 from "Constants" /* 5430 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5445 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
-import Constants3 from "Constants" /* 5793 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import ClipsExperiment from "ClipsExperiment" /* 15329 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20988 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import Constants2 from "Constants" /* 5398 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5413 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
+import Constants3 from "Constants" /* 5764 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import ClipsExperiment from "ClipsExperiment" /* 15398 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20750 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
 import UserStore from "UserStore" /* 1389 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
-import ClipsConstants from "ClipsConstants" /* 6546 */;
+import ClipsConstants from "ClipsConstants" /* 6519 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 const StreamKeyUtilsAll = StreamKeyUtils;
@@ -40,7 +40,7 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp;
-const isClipsEnabled = tmp(15328);
+const isClipsEnabled = tmp(15397);
 function getCodecSurvey() {
   return obj(...arguments);
 }
@@ -57,7 +57,7 @@ let obj = function _getCodecSurvey() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -369,7 +369,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -435,7 +435,7 @@ class ClipsManager extends AutomaticLifecycleManager {
               track(CLIPS_DEFAULT_SETTINGS_APPLIED, obj);
             }
             was_hardware_classified = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp42) {
           was_hardware_classified = 3;
@@ -458,7 +458,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -489,7 +489,7 @@ class ClipsManager extends AutomaticLifecycleManager {
             obj = c1(dependencyMap[22]);
             obj.dispatch({ type: "CLIPS_ALLOW_VOICE_RECORDING_UPDATE" });
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c2 = 3;
@@ -520,7 +520,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           let tmp7 = tmp6 && classification === tmp.MEETS_AUTO_ENABLE;
           let allowDefaultOn = null;
           if (true === nsfwAllowed) {
-            const tmp2Result = tmp2(20989);
+            const tmp2Result = tmp2(20751);
             allowDefaultOn = tmp2Result.getConfig({ location: "getClipsDefaultSettingsDecision" }).allowDefaultOn;
           }
           const obj2 = { clipsEnabled: tmp7, enableAutoclipping: tmp7, allowVoiceRecording: true === allowDefaultOn, nsfwAllowed, geoAllowed: allowDefaultOn };
@@ -579,7 +579,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -648,7 +648,7 @@ class ClipsManager extends AutomaticLifecycleManager {
             const obj2 = tmp(c3[22]);
             obj2.dispatch({ type: "CLIPS_APPLY_DEFAULT_SETTINGS_COMPLETE" });
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp33) {
           closure_2 = tmp33;
@@ -675,7 +675,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -716,7 +716,7 @@ class ClipsManager extends AutomaticLifecycleManager {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           closure_2 = tmp13;
@@ -747,7 +747,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -817,7 +817,7 @@ class ClipsManager extends AutomaticLifecycleManager {
               return obj;
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp34) {
           c3 = 3;

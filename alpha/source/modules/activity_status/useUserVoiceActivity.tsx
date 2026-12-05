@@ -1,14 +1,14 @@
-// Module ID: 10472
-// Function ID: 10473
+// Module ID: 10522
+// Function ID: 10523
 // Name: useUserVoiceActivity
-// Dependencies: [5067, 5150, 5424, 1082, 504, 2]
+// Dependencies: [5035, 5118, 5392, 1082, 504, 2]
 // Exports: canViewUserVoiceChannel, default, getUserVoiceState
 
-// Module 10472 (useUserVoiceActivity)
+// Module 10522 (useUserVoiceActivity)
 import Constants from "Constants" /* 1082 */;
-import ChannelStore_mod from "ChannelStore" /* 5067 */;
-import PermissionStore_mod from "PermissionStore" /* 5150 */;
-import VoiceStateStore_mod from "VoiceStateStore" /* 5424 */;
+import ChannelStore_mod from "ChannelStore" /* 5035 */;
+import PermissionStore_mod from "PermissionStore" /* 5118 */;
+import VoiceStateStore_mod from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 function getVisibleUserVoiceActivity(arg0, arg1) {
@@ -92,7 +92,7 @@ let PermissionStore = PermissionStore_mod;
 let VoiceStateStore = VoiceStateStore_mod;
 const Permissions = Constants.Permissions;
 let closure_6 = { ChannelStore, PermissionStore, VoiceStateStore };
-let closure_7 = Object.freeze({ voiceState: "getGuild", voiceChannel: "defineProperty" });
+let closure_7 = Object.freeze({ voiceState: "JSON", voiceChannel: "String" });
 const result = size.fileFinishedImporting("modules/activity_status/useUserVoiceActivity.tsx");
 
 export default function useUserVoiceActivity(userId) {

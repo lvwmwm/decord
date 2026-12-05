@@ -1,11 +1,11 @@
-// Module ID: 15571
-// Function ID: 15572
+// Module ID: 15641
+// Function ID: 15642
 // Name: isOnMetaQuest
-// Dependencies: [7902, 2]
+// Dependencies: [7871, 2]
 // Exports: default
 
-// Module 15571 (isOnMetaQuest)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7902 */;
+// Module 15641 (isOnMetaQuest)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7871 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isOnMetaQuest.tsx");

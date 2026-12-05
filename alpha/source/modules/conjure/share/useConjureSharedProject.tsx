@@ -1,16 +1,16 @@
-// Module ID: 14930
-// Function ID: 14931
+// Module ID: 14999
+// Function ID: 15000
 // Name: useConjureSharedProject
-// Dependencies: [19, 2169, 1389, 5402, 11720, 504, 11723, 2]
+// Dependencies: [19, 2170, 1389, 5370, 11772, 504, 5573, 11775, 2]
 // Exports: default
 
-// Module 14930 (useConjureSharedProject)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5402 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11723 */;
+// Module 14999 (useConjureSharedProject)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11775 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11720 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11772 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,6 @@ export default function useConjureSharedProject(arg0) {
   let stateFromStores3;
   let closure_7;
   let tmp2 = _require;
-  const tmp3 = stateFromStores;
   let obj = require("get initialized");
   const items = [ConjureSharedProjectStore];
   const items1 = [arg0, tmp];
@@ -59,7 +58,7 @@ export default function useConjureSharedProject(arg0) {
   }
   const items4 = [stateFromStores3];
   const items5 = [projectId];
-  const tmp2Result = tmp2(tmp3[5]);
+  const tmp2Result = tmp2(stateFromStores[5]);
   stateFromStores2 = tmp2Result.useStateFromStores(items4, () => {
     let tmp2 = null;
     if (null != projectId) {
@@ -72,8 +71,8 @@ export default function useConjureSharedProject(arg0) {
     return tmp2;
   }, items5);
   const items6 = [stateFromStores2];
-  const tmp2Result2 = tmp2(tmp3[5]);
-  stateFromStores3 = tmp2Result2.useStateFromStores(items6, () => {
+  const tmp2Result3 = tmp2(stateFromStores[5]);
+  stateFromStores3 = tmp2Result3.useStateFromStores(items6, () => {
     const currentUser = stateFromStores2.getCurrentUser();
     let id;
     if (currentUser != null) {
@@ -84,12 +83,17 @@ export default function useConjureSharedProject(arg0) {
     }
     return id;
   });
-  let tmp10 = null == stateFromStores;
-  if (!tmp10) {
-    tmp10 = null != projectId && null == stateFromStores2;
+  let tmp11 = null == stateFromStores;
+  const tmp2Result4 = tmp2(stateFromStores[6]);
+  const hasConjureGuild = tmp2Result4.useHasConjureGuild("useConjureSharedProject", { autoTrackExposure: false });
+  if (!tmp11) {
+    tmp11 = null != projectId && null == stateFromStores2;
   }
-  closure_7 = tmp10;
-  const items7 = [arg0, tmp, tmp10, stateFromStores3];
+  if (!tmp11) {
+    tmp11 = "info_only" === stateFromStores.type && hasConjureGuild;
+  }
+  closure_7 = tmp11;
+  const items7 = [arg0, tmp, tmp11, stateFromStores3];
   const effect = stateFromStores1.useEffect(() => {
     const tmp = closure_7 && null != stateFromStores3;
     if (tmp) {
@@ -114,7 +118,7 @@ export default function useConjureSharedProject(arg0) {
                 obj = { type: "loading" };
               } else {
                 obj = { type: "ready", application: stateFromStores1, project: stateFromStores2, canRemix: ticketValid };
-                ticketValid = tmp.ticketValid || canRemixProject(tmp3);
+                ticketValid = tmp.ticketValid || canRemixProject(tmp2);
               }
             }
           }

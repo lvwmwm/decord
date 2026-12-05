@@ -1,16 +1,16 @@
-// Module ID: 14463
-// Function ID: 14464
+// Module ID: 14527
+// Function ID: 14528
 // Name: StartEventUtils
-// Dependencies: [5, 5071, 5067, 5089, 5073, 1071, 9155, 38, 8003, 9109, 2]
+// Dependencies: [5, 5039, 5035, 5057, 5041, 1071, 9127, 38, 7972, 9081, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14463 (StartEventUtils)
+// Module 14527 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
 import size from "module_2" /* 2 */;
 
 let permissionOverwrites;
@@ -37,7 +37,7 @@ let obj = function _createStageChannelForEvent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -148,7 +148,7 @@ obj = function _preStartEventActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ obj = function _preStartEventActions() {
             closure_131_1(closure_131_2[7])(null != entity_type, "could not find or create channel");
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp16) {
           c5 = 3;
           throw tmp16;

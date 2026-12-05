@@ -1,14 +1,14 @@
-// Module ID: 5574
-// Function ID: 5575
+// Module ID: 5542
+// Function ID: 5543
 // Name: getFrontierTuningConfigIfEligible
-// Dependencies: [5089, 1071, 2113, 2178, 5575, 2]
+// Dependencies: [5057, 1071, 2113, 2179, 5543, 2]
 // Exports: default
 
-// Module 5574 (getFrontierTuningConfigIfEligible)
+// Module 5542 (getFrontierTuningConfigIfEligible)
 import Constants from "Constants" /* 1071 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const BoostedGuildTiers = Constants.BoostedGuildTiers;
@@ -28,7 +28,7 @@ export default function getFrontierTuningConfigIfEligible(location, currentUser,
         const tmp3 = importDefault;
         if (!obj.canStreamQuality(PremiumUtilsDefault.StreamQuality.MID, currentUser)) {
           const obj2 = { location, guildId };
-          const tmp3Result = tmp3(5575);
+          const tmp3Result = tmp3(5543);
           const config = tmp3Result.getConfig(obj2);
           let tmp6 = null;
           if (null != config.maxBitrate) {

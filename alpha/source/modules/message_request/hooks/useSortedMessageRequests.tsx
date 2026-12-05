@@ -1,14 +1,14 @@
-// Module ID: 19858
-// Function ID: 19859
+// Module ID: 19626
+// Function ID: 19627
 // Name: useSortedMessageRequests
-// Dependencies: [19, 5067, 1389, 5409, 504, 19859, 2]
+// Dependencies: [19, 5035, 1389, 5377, 504, 19627, 2]
 // Exports: default
 
-// Module 19858 (useSortedMessageRequests)
+// Module 19626 (useSortedMessageRequests)
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
-import MessageRequestStore from "MessageRequestStore" /* 5409 */;
+import MessageRequestStore from "MessageRequestStore" /* 5377 */;
 import size from "module_2" /* 2 */;
 
 let user;

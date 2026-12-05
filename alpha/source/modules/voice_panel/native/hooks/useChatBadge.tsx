@@ -1,11 +1,11 @@
-// Module ID: 20127
-// Function ID: 20128
+// Module ID: 19895
+// Function ID: 19896
 // Name: useChatBadge
-// Dependencies: [5411, 504, 2]
+// Dependencies: [5379, 504, 2]
 // Exports: default
 
-// Module 20127 (useChatBadge)
-import ReadStateStore from "ReadStateStore" /* 5411 */;
+// Module 19895 (useChatBadge)
+import ReadStateStore from "ReadStateStore" /* 5379 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

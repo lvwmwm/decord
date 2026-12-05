@@ -1,15 +1,15 @@
-// Module ID: 9340
-// Function ID: 9341
+// Module ID: 9312
+// Function ID: 9313
 // Name: guild_profile/GuildProfileUtils
-// Dependencies: [32, 5219, 1416, 8655, 8320, 2]
+// Dependencies: [32, 5187, 1416, 8626, 8291, 2]
 // Exports: getProfilePrimaryColor, useProfilePrimaryColor
 
-// Module 9340 (guild_profile/GuildProfileUtils)
+// Module 9312 (guild_profile/GuildProfileUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef8320 from "module_8320" /* 8320 */;
-import useAvatarColor from "useAvatarColor" /* 8655 */;
+import _modDef8291 from "module_8291" /* 8291 */;
+import useAvatarColor from "useAvatarColor" /* 8626 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import size from "module_2" /* 2 */;
 
 const useAvatarColorDefault = useAvatarColor;
@@ -68,7 +68,7 @@ export function getProfilePrimaryColor(guildProfileFromInvite) {
         [tmp4, tmp5, tmp6] = first;
         const obj = { r: tmp4, g: tmp5, b: tmp6 };
         _slicedToArray(first, 3);
-        const obj2 = _modDef8320(obj);
+        const obj2 = _modDef8291(obj);
         let num2 = 1;
         ({ h, s, l } = obj2.toHsl());
         obj2.toHsl();
@@ -76,7 +76,7 @@ export function getProfilePrimaryColor(guildProfileFromInvite) {
           num2 = AccessibilityStore.saturation;
         }
         const obj9 = { h, s: s * num2, l };
-        const obj4 = _modDef8320(obj9);
+        const obj4 = _modDef8291(obj9);
         return obj4.toHexString();
       } else {
         return null;

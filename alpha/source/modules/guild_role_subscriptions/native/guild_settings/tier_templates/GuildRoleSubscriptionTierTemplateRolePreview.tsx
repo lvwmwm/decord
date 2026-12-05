@@ -1,24 +1,24 @@
-// Module ID: 20969
-// Function ID: 20970
+// Module ID: 20731
+// Function ID: 20732
 // Name: GuildRoleSubscriptionTierTemplateRolePreview
-// Dependencies: [19, 17, 1389, 21, 5218, 575, 1113, 563, 5831, 5930, 5736, 1089, 1188, 7685, 2]
+// Dependencies: [19, 17, 1389, 21, 5186, 575, 1113, 563, 5802, 5903, 5707, 1089, 1188, 7658, 2]
 // Exports: GuildRoleSubscriptionRolePreview
 
-// Module 20969 (GuildRoleSubscriptionTierTemplateRolePreview)
+// Module 20731 (GuildRoleSubscriptionTierTemplateRolePreview)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import RoleIconDefault from "RoleIcon" /* 7685 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import RoleIconDefault from "RoleIcon" /* 7658 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

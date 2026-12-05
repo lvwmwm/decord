@@ -1,9 +1,9 @@
-// Module ID: 14181
-// Function ID: 14182
+// Module ID: 14245
+// Function ID: 14246
 // Name: ConnectivityConstants
 // Dependencies: [2]
 
-// Module 14181 (ConnectivityConstants)
+// Module 14245 (ConnectivityConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connectivity/native/ConnectivityConstants.tsx");

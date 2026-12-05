@@ -1,12 +1,12 @@
-// Module ID: 7854
-// Function ID: 7855
+// Module ID: 7823
+// Function ID: 7824
 // Name: conjureLiveReloadConnection
-// Dependencies: [572, 7791, 2]
+// Dependencies: [572, 7760, 2]
 // Exports: sendLiveReload
 
-// Module 7854 (conjureLiveReloadConnection)
+// Module 7823 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

@@ -1,50 +1,52 @@
-// Module ID: 5994
-// Function ID: 5995
+// Module ID: 5967
+// Function ID: 5968
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5788, 5846, 5995, 10233, 502, 1071, 5074, 5793, 6553, 12203, 8306, 5960, 15087, 8445, 13499, 5783, 5395, 15088, 5787, 8234, 13843, 13844, 9469, 12119, 2023, 11654, 1258, 11656, 7703, 11881, 10393, 10266, 10267, 6600, 7663, 12397, 15094, 13532, 7864, 2124, 12204, 12202, 15096, 15098, 1630, 6560, 15107, 5922, 15109, 5089, 8963, 9109, 9234, 9565, 11847, 14290, 5394, 5853, 1099, 572, 7659, 1382, 9202, 15112, 15127, 1381, 5644, 15136, 10566, 12389, 15149, 5965, 15150, 8309, 9304, 15240, 9694, 6083, 9684, 14380, 6084, 10316, 15241, 6065, 9867, 15242, 9364, 9359, 10675, 14927, 15323, 5954, 2]
+// Dependencies: [109, 5, 5759, 5817, 5968, 10283, 502, 1071, 5042, 5764, 6526, 12255, 8277, 5933, 15156, 8416, 13558, 5754, 5363, 15157, 5758, 8203, 13906, 13907, 9441, 12171, 2023, 11706, 1258, 11708, 7676, 11933, 10443, 10316, 10317, 6573, 7636, 12449, 15163, 13591, 7833, 2124, 12256, 12254, 15165, 15167, 1630, 6533, 15176, 5895, 15178, 5057, 8935, 9081, 9206, 9536, 11899, 14354, 5362, 5824, 1099, 572, 7632, 1382, 9174, 15181, 15196, 1381, 5615, 15205, 10616, 12441, 15218, 5938, 15219, 8280, 9276, 15309, 9665, 6056, 9655, 14444, 6057, 10366, 15310, 6038, 9838, 15311, 9336, 9331, 10725, 5573, 14996, 15392, 5927, 2]
 // Exports: default
 
-// Module 5994 (handleSupportedURL)
+// Module 5967 (handleSupportedURL)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5788 */;
-import Constants2 from "Constants" /* 5793 */;
-import PaymentConstants from "PaymentConstants" /* 5960 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 5995 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6065 */;
-import QuestContent from "QuestContent" /* 6083 */;
-import AdPlacement from "AdPlacement" /* 6084 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6553 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import openUserSettings from "openUserSettings" /* 8234 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9304 */;
-import GameProfileActionCreators from "GameProfileActionCreators" /* 9359 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9469 */;
-import QuestUtils from "QuestUtils" /* 9684 */;
-import AnalyticsActions from "AnalyticsActions" /* 9694 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9867 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10566 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12119 */;
-import ApplicationUtils from "ApplicationUtils" /* 12202 */;
-import Constants3 from "Constants" /* 12203 */;
-import BountyActionCreators from "BountyActionCreators" /* 14380 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15087 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15094 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15127 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15240 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5759 */;
+import Constants2 from "Constants" /* 5764 */;
+import PaymentConstants from "PaymentConstants" /* 5933 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 5968 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6038 */;
+import QuestContent from "QuestContent" /* 6056 */;
+import AdPlacement from "AdPlacement" /* 6057 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6526 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import openUserSettings from "openUserSettings" /* 8203 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8277 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9276 */;
+import GameProfileActionCreators from "GameProfileActionCreators" /* 9331 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9441 */;
+import QuestUtils from "QuestUtils" /* 9655 */;
+import AnalyticsActions from "AnalyticsActions" /* 9665 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 9838 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10616 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12171 */;
+import ApplicationUtils from "ApplicationUtils" /* 12254 */;
+import Constants3 from "Constants" /* 12255 */;
+import BountyActionCreators from "BountyActionCreators" /* 14444 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 14996 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15156 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15163 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15196 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15309 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
-import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10233 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10283 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -59,9 +61,9 @@ let closure_17;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(12204);
-const FamilyCenterNativeUtils = tmp3(12397);
-const CreateGuildModalActionCreatorsDefault = tmp(13532);
+const authorizeCallbackDefault = tmp(12256);
+const FamilyCenterNativeUtils = tmp3(12449);
+const CreateGuildModalActionCreatorsDefault = tmp(13591);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_9 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -77,7 +79,6 @@ const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
 export default function handleSupportedURL(payload) {
-  let OAUTH2_AUTHORIZE;
   let channelId;
   let channelId2;
   let conversationId;
@@ -90,10 +91,10 @@ export default function handleSupportedURL(payload) {
   let messageId;
   let navigationReplace;
   let nonce;
-  let obj15;
-  let obj29;
-  let obj41;
-  let obj47;
+  let obj16;
+  let obj30;
+  let obj42;
+  let obj48;
   let regex;
   let safe;
   let skipMessageFetch;
@@ -113,49 +114,51 @@ export default function handleSupportedURL(payload) {
   let deepLinkAction;
   let gameId;
   let rootNavigationRef3;
+  let applicationId;
+  let ticket;
   const type = payload.type;
-  let tmp = constants2;
-  if (constants2.CONTACT_SYNC === type) {
-    const obj53 = payload(inviteCode[16]);
-    let result = obj53.openContactSyncModalDeeplink();
+  let tmp = ticket;
+  if (ticket.CONTACT_SYNC === type) {
+    const obj54 = payload(inviteCode[16]);
+    let result = obj54.openContactSyncModalDeeplink();
     flag = true;
   } else if (tmp.COMPOSE_MESSAGE === type) {
-    const obj49 = rootNavigationRef1(inviteCode[17]);
-    const popAllResult = obj49.popAll();
-    const obj50 = payload(inviteCode[18]);
-    const rootNavigationRef = obj50.getRootNavigationRef();
+    const obj50 = rootNavigationRef1(inviteCode[17]);
+    const popAllResult = obj50.popAll();
+    const obj51 = payload(inviteCode[18]);
+    const rootNavigationRef = obj51.getRootNavigationRef();
     flag = true;
     if (null != rootNavigationRef) {
-      let obj5 = { screen: "new-message", params: { sourcePage: "Deeplink" } };
-      rootNavigationRef.navigate("friends", obj5);
+      let obj6 = { screen: "new-message", params: { sourcePage: "Deeplink" } };
+      rootNavigationRef.navigate("friends", obj6);
       flag = true;
     }
   } else if (tmp.ADD_FRIENDS === type) {
-    const obj44 = rootNavigationRef1(inviteCode[17]);
-    obj44.popAll();
-    const obj45 = payload(inviteCode[18]);
-    const tmp175 = rootNavigationRef1;
-    rootNavigationRef1 = obj45.getRootNavigationRef();
-    const tmp176 = inviteCode;
+    const obj45 = rootNavigationRef1(inviteCode[17]);
+    obj45.popAll();
+    const obj46 = payload(inviteCode[18]);
+    const tmp178 = rootNavigationRef1;
+    rootNavigationRef1 = obj46.getRootNavigationRef();
+    const tmp179 = inviteCode;
     if (null == rootNavigationRef1) {
-      const tmp175Result = tmp175(tmp176[19]);
-      let result1 = tmp175Result.openAddFriendModalDeeplink();
+      const tmp178Result = tmp178(tmp179[19]);
+      let result1 = tmp178Result.openAddFriendModalDeeplink();
       flag = true;
     } else if (rootNavigationRef1.isReady()) {
-      const obj14 = { screen: "add-friends", params: { sourcePage: "Deeplink" } };
-      rootNavigationRef1.navigate("friends", obj14);
+      const obj15 = { screen: "add-friends", params: { sourcePage: "Deeplink" } };
+      rootNavigationRef1.navigate("friends", obj15);
       flag = true;
     } else {
       pathname(() => rootNavigationRef1.navigate("friends", { screen: "add-friends", params: { sourcePage: "Deeplink" } }));
       flag = true;
     }
   } else if (tmp.FRIENDS === type) {
-    const obj39 = rootNavigationRef1(inviteCode[17]);
-    obj39.popAll();
-    const obj40 = payload(inviteCode[18]);
-    rootNavigationRef2 = obj40.getRootNavigationRef();
-    const tmp167 = inviteCode;
-    const tmp169 = payload;
+    const obj40 = rootNavigationRef1(inviteCode[17]);
+    obj40.popAll();
+    const obj41 = payload(inviteCode[18]);
+    rootNavigationRef2 = obj41.getRootNavigationRef();
+    const tmp170 = inviteCode;
+    const tmp172 = payload;
     if (null != rootNavigationRef2) {
       if (rootNavigationRef2.isReady()) {
         rootNavigationRef2.navigate("friends");
@@ -167,9 +170,9 @@ export default function handleSupportedURL(payload) {
     }
     flag = true;
     if (null != payload.userId) {
-      const obj19 = { userId: payload.userId, navigationReplace: userProfileNavigationReplace };
-      const tmp169Result = tmp169(tmp167[20]);
-      const result2 = tmp169Result.showUserProfileActionSheetPostConnection(obj19);
+      const obj20 = { userId: payload.userId, navigationReplace: userProfileNavigationReplace };
+      const tmp172Result = tmp172(tmp170[20]);
+      const result2 = tmp172Result.showUserProfileActionSheetPostConnection(obj20);
       flag = true;
     }
   } else if (tmp.EDIT_PROFILE === type) {
@@ -177,7 +180,7 @@ export default function handleSupportedURL(payload) {
       const obj = rootNavigationRef1(inviteCode[17]);
       obj.popAll();
       const obj2 = payload(inviteCode[21]);
-      const obj3 = { screen: constants3.PROFILE_CUSTOMIZATION };
+      const obj3 = { screen: constants2.PROFILE_CUSTOMIZATION };
       obj2.openUserSettings(obj3);
     });
     flag = true;
@@ -197,9 +200,9 @@ export default function handleSupportedURL(payload) {
     deeplinkAttemptId = payload.deeplinkAttemptId;
     if (!rootNavigationRef3.isAuthenticated()) {
       if (null != inviteCode) {
-        const obj22 = { deeplinkAttemptId, location: "Deep Link" };
-        const obj37 = payload(inviteCode[24]);
-        obj37.showInvite(inviteCode, username, obj22);
+        const obj23 = { deeplinkAttemptId, location: "Deep Link" };
+        const obj38 = payload(inviteCode[24]);
+        obj38.showInvite(inviteCode, username, obj23);
         flag = true;
       }
     }
@@ -230,39 +233,39 @@ export default function handleSupportedURL(payload) {
     flag = true;
   } else if (tmp.GIFT_CODE === type) {
     let giftCode = payload.giftCode;
-    let flag3 = null != giftCode;
-    if (flag3) {
-      const obj36 = payload(inviteCode[27]);
-      const giftCode1 = obj36.resolveGiftCode(giftCode, { withGiftSubscriptionAgreement: true });
+    let flag5 = null != giftCode;
+    if (flag5) {
+      const obj37 = payload(inviteCode[27]);
+      const giftCode1 = obj37.resolveGiftCode(giftCode, { withGiftSubscriptionAgreement: true });
       let nextPromise = giftCode1.then((giftCode) => {
         giftCode = giftCode.giftCode;
         const obj = rootNavigationRef1(inviteCode[28]);
-        obj.track(constants.OPEN_MODAL, { type: "gift_accept", location: null });
+        obj.track(applicationId.OPEN_MODAL, { type: "gift_accept", location: null });
         const obj2 = payload(inviteCode[29]);
         const result = obj2.openGiftCodeRedeemModal(giftCode.code);
       });
       nextPromise.catch(() => {
 
       });
-      flag3 = true;
+      flag5 = true;
     }
-    flag = flag3;
+    flag = flag5;
   } else if (tmp.ROLL_DICE === type) {
     ({ guildId: guildId2, channelId: channelId2 } = payload);
-    let flag2 = null != guildId2;
+    let flag4 = null != guildId2;
     ({ diceCount, diceSides } = payload);
-    if (flag2) {
-      flag2 = null != channelId2;
+    if (flag4) {
+      flag4 = null != channelId2;
     }
-    if (flag2) {
-      const obj33 = payload(inviteCode[30]);
-      obj33.startDiceRoll(channelId2, diceCount, diceSides);
-      const obj24 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: obj29 };
-      obj29 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
-      rootNavigationRef1(inviteCode[31])(obj24);
-      flag2 = true;
+    if (flag4) {
+      const obj34 = payload(inviteCode[30]);
+      obj34.startDiceRoll(channelId2, diceCount, diceSides);
+      const obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: obj30 };
+      obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
+      rootNavigationRef1(inviteCode[31])(obj25);
+      flag4 = true;
     }
-    flag = flag2;
+    flag = flag4;
   } else if (tmp.SOCIAL_LAYER_STOREFRONT === type) {
     pathname(guildTemplateCode(function*(arg0, value) {
       let c3;
@@ -280,7 +283,7 @@ export default function handleSupportedURL(payload) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -337,7 +340,7 @@ export default function handleSupportedURL(payload) {
             return obj6;
           }
           inviteCode = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp22) {
           inviteCode = 3;
           throw tmp22;
@@ -353,26 +356,26 @@ export default function handleSupportedURL(payload) {
             const obj = rootNavigationRef1(inviteCode[17]);
             obj.popAll();
             const obj2 = payload(inviteCode[21]);
-            const obj3 = { screen: constants3.SESSIONS };
+            const obj3 = { screen: constants2.SESSIONS };
             obj2.openUserSettings(obj3);
           });
           flag = true;
         } else if (tmp.FAMILY_CENTER === type) {
-          let obj30 = payload;
+          let obj31 = payload;
           if (payload == null) {
-            obj30 = {};
+            obj31 = {};
           }
-          pathname = obj30.pathname;
-          let tmp130 = null;
+          pathname = obj31.pathname;
+          let tmp133 = null;
           if (undefined !== pathname) {
-            tmp130 = pathname;
+            tmp133 = pathname;
           }
-          pathname = tmp130;
+          pathname = tmp133;
           pathname(() => {
             const obj = ModalActionCreatorsDefault;
             obj.popAll();
             const obj2 = openUserSettings;
-            const obj3 = { screen: constants2.FAMILY_CENTER };
+            const obj3 = { screen: constants.FAMILY_CENTER };
             obj2.openUserSettings(obj3);
             let isMatch = null != pathname;
             if (isMatch) {
@@ -394,7 +397,7 @@ export default function handleSupportedURL(payload) {
             if (obj2.isMidjourneyOnboardingFlow()) {
               const tmpResult = CreateGuildModalActionCreatorsDefault;
               tmpResult.openCreateGuildModal(function openOAuth2Modal(guildId) {
-                if (type.type === OAUTH2_AUTHORIZE.OAUTH2_AUTHORIZE) {
+                if (type.type === ticket.OAUTH2_AUTHORIZE) {
                   let obj = rootNavigationRef1(inviteCode[17]);
                   obj.popAll();
                   const pushLazy = rootNavigationRef1(inviteCode[17]).pushLazy;
@@ -414,7 +417,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(12202).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(12254).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -422,18 +425,18 @@ export default function handleSupportedURL(payload) {
           });
           flag = true;
         } else if (tmp.ONE_TIME_LOGIN === type) {
-          const obj27 = rootNavigationRef1(inviteCode[17]);
-          obj27.popAll();
-          const obj31 = { token: payload.token };
           const obj28 = rootNavigationRef1(inviteCode[17]);
-          obj28.pushLazy(payload(inviteCode[41])(inviteCode[44], inviteCode.paths), obj31, "ONE_TIME_LOGIN_MODAL");
+          obj28.popAll();
+          const obj32 = { token: payload.token };
+          const obj29 = rootNavigationRef1(inviteCode[17]);
+          obj29.pushLazy(payload(inviteCode[41])(inviteCode[44], inviteCode.paths), obj32, "ONE_TIME_LOGIN_MODAL");
           flag = true;
         } else if (tmp.REMOTE_AUTH === type) {
           remoteAuthFingerprint = payload.remoteAuthFingerprint;
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15098, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15167, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -454,28 +457,28 @@ export default function handleSupportedURL(payload) {
           }));
           flag = true;
         } else if (tmp.PROMOTIONS === type) {
-          const obj26 = rootNavigationRef1(inviteCode[49]);
-          obj26.performURLNavigation(payload.url);
+          const obj27 = rootNavigationRef1(inviteCode[49]);
+          obj27.performURLNavigation(payload.url);
           flag = true;
         } else if (tmp.FEATURE_PROMO_URL === type) {
-          const obj25 = rootNavigationRef1(inviteCode[49]);
-          obj25.openURLExternally(payload.promoUrl);
+          const obj26 = rootNavigationRef1(inviteCode[49]);
+          obj26.openURLExternally(payload.promoUrl);
           flag = true;
         } else if (tmp.USER_PROFILE === type) {
           flag = true;
           if (null != payload.userId) {
-            const obj32 = { userId: payload.userId, navigationReplace: userProfileNavigationReplace };
-            const obj23 = payload(inviteCode[20]);
-            const result3 = obj23.showUserProfileActionSheetPostConnection(obj32);
+            const obj33 = { userId: payload.userId, navigationReplace: userProfileNavigationReplace };
+            const obj24 = payload(inviteCode[20]);
+            const result3 = obj24.showUserProfileActionSheetPostConnection(obj33);
             flag = true;
           }
         } else if (tmp.BUILD_OVERRIDE === type) {
           const overrideUrl = payload.overrideUrl;
-          const obj20 = rootNavigationRef1(inviteCode[17]);
-          obj20.popAll();
-          const obj34 = { overrideUrl };
           const obj21 = rootNavigationRef1(inviteCode[17]);
-          obj21.pushLazy(payload(inviteCode[41])(inviteCode[50], inviteCode.paths), obj34);
+          obj21.popAll();
+          const obj35 = { overrideUrl };
+          const obj22 = rootNavigationRef1(inviteCode[17]);
+          obj22.pushLazy(payload(inviteCode[41])(inviteCode[50], inviteCode.paths), obj35);
           flag = true;
         } else if (tmp.GUILD_EVENT_DETAILS === type) {
           pathname(guildTemplateCode(function*(arg0, value) {
@@ -494,7 +497,7 @@ export default function handleSupportedURL(payload) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -562,7 +565,7 @@ export default function handleSupportedURL(payload) {
                     const result = obj3.openGuildEventDetails(obj10);
                   }
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp34) {
                 c4 = 3;
@@ -575,9 +578,9 @@ export default function handleSupportedURL(payload) {
           const redirectUrl = payload.redirectUrl;
           ({ nonce, fingerprint } = payload);
           const _HermesInternal = HermesInternal;
-          const obj35 = { nonce, fingerprint, skipLoginRedirect: true };
-          const obj18 = rootNavigationRef1(inviteCode[55]);
-          const result4 = obj18.redirectWithHandoffToken("" + redirectUrl.pathname + redirectUrl.search, obj35);
+          const obj36 = { nonce, fingerprint, skipLoginRedirect: true };
+          const obj19 = rootNavigationRef1(inviteCode[55]);
+          const result4 = obj19.redirectWithHandoffToken("" + redirectUrl.pathname + redirectUrl.search, obj36);
           flag = true;
         } else if (tmp.VOICE_CHANNEL === type) {
           pathname(guildTemplateCode(function*(arg0, value) {
@@ -593,7 +596,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -639,7 +642,7 @@ export default function handleSupportedURL(payload) {
                   obj4.disconnectRemote();
                 }
                 c2 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp36) {
                 c2 = 3;
                 throw tmp36;
@@ -656,18 +659,18 @@ export default function handleSupportedURL(payload) {
         } else if (tmp.GUILD_HOME === type) {
           flag = true;
           if (null != payload.guildId) {
-            let tmp85;
+            let tmp88;
             if (null != payload.highlightChannelId) {
               if (null != payload.highlightMessageId) {
-                const obj38 = { search: obj15.stringify(obj41) };
-                obj41 = { highlight_channel_id: null, highlight_message_id: null };
-                ({ highlightChannelId: obj16.highlight_channel_id, highlightMessageId: obj16.highlight_message_id } = payload);
-                tmp85 = obj38;
-                obj15 = payload(inviteCode[59]);
+                const obj39 = { search: obj16.stringify(obj42) };
+                obj42 = { highlight_channel_id: null, highlight_message_id: null };
+                ({ highlightChannelId: obj17.highlight_channel_id, highlightMessageId: obj17.highlight_message_id } = payload);
+                tmp88 = obj39;
+                obj16 = payload(inviteCode[59]);
               }
             }
-            const obj17 = payload(inviteCode[60]);
-            obj17.transitionTo(closure_14.CHANNEL(payload.guildId, StaticChannelRoute.GUILD_HOME), tmp85);
+            const obj18 = payload(inviteCode[60]);
+            obj18.transitionTo(closure_14.CHANNEL(payload.guildId, StaticChannelRoute.GUILD_HOME), tmp88);
             flag = true;
           }
         } else if (tmp.USER_CONNECTIONS_LINK_CALLBACK === type) {
@@ -704,7 +707,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -803,7 +806,7 @@ export default function handleSupportedURL(payload) {
                   }
                 }
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp29) {
                 c8 = 3;
                 throw tmp29;
@@ -816,7 +819,7 @@ export default function handleSupportedURL(payload) {
             const obj = rootNavigationRef1(inviteCode[17]);
             obj.popAll();
             const obj2 = payload(inviteCode[21]);
-            const obj3 = { screen: constants3.CONNECTIONS };
+            const obj3 = { screen: constants2.CONNECTIONS };
             obj2.openUserSettings(obj3);
           });
           flag = true;
@@ -829,8 +832,8 @@ export default function handleSupportedURL(payload) {
           });
           flag = true;
         } else if (tmp.ACTIVATE_DEVICE === type) {
-          const obj13 = rootNavigationRef1(inviteCode[65]);
-          obj13.showModal(payload.userCode);
+          const obj14 = rootNavigationRef1(inviteCode[65]);
+          obj14.showModal(payload.userCode);
           flag = true;
         } else if (tmp.GUILD_SETTINGS_PICKER === type) {
           pathname(() => {
@@ -840,26 +843,25 @@ export default function handleSupportedURL(payload) {
           });
           flag = true;
         } else if (tmp.SHARE === type) {
-          let obj8 = payload(inviteCode[67]);
+          let obj9 = payload(inviteCode[67]);
           flag = true;
-          const tmp61 = payload;
-          if (obj8.isIOS()) {
-            let obj9 = rootNavigationRef1(tmp62[17]);
-            obj9.popAll();
-            let obj10 = rootNavigationRef1(tmp62[68]);
-            obj10.closeAll();
-            let obj11 = rootNavigationRef1(tmp62[17]);
-            const obj42 = { text: null, channelId: null, shareId: null, attachmentManifest: null };
-            ({ text: obj12.text, channelId: obj12.channelId, shareId: obj12.shareId, attachmentManifest: obj12.attachmentManifest } = payload);
-            obj11.pushLazy(tmp61(inviteCode[41])(inviteCode[69], inviteCode.paths), obj42, SHARE_SCREEN_MODAL_KEY, { presentation: "modal" });
+          const tmp64 = payload;
+          if (obj9.isIOS()) {
+            let obj10 = rootNavigationRef1(tmp65[17]);
+            obj10.popAll();
+            let obj11 = rootNavigationRef1(tmp65[68]);
+            obj11.closeAll();
+            let obj12 = rootNavigationRef1(tmp65[17]);
+            const obj43 = { text: null, channelId: null, shareId: null, attachmentManifest: null };
+            ({ text: obj13.text, channelId: obj13.channelId, shareId: obj13.shareId, attachmentManifest: obj13.attachmentManifest } = payload);
+            obj12.pushLazy(tmp64(inviteCode[41])(inviteCode[69], inviteCode.paths), obj43, SHARE_SCREEN_MODAL_KEY, { presentation: "modal" });
             flag = true;
           }
         } else {
           if (tmp.CREATE_VOICE_INVITE !== type) {
             if (tmp.SEND_VOICE_HANGOUT_WAVE !== type) {
               if (tmp.ACCOUNT_STANDING === type) {
-                let tmp57 = pathname;
-                let tmp58 = pathname(() => {
+                pathname(() => {
                   const obj = rootNavigationRef1(inviteCode[17]);
                   obj.popAll();
                   const obj2 = payload(inviteCode[71]);
@@ -867,13 +869,15 @@ export default function handleSupportedURL(payload) {
                 });
                 flag = true;
               } else if (tmp.MOBILE_NATIVE_UPDATE === type) {
-                let tmp55 = inviteCode;
-                let obj7 = rootNavigationRef2(inviteCode[72]);
-                const result5 = obj7.openBuildInstallerUrl(payload.url);
+                let tmp57 = rootNavigationRef2;
+                let tmp58 = inviteCode;
+                let obj8 = rootNavigationRef2(inviteCode[72]);
+                const result5 = obj8.openBuildInstallerUrl(payload.url);
                 flag = true;
               } else if (tmp.MOBILE_WEB_REDIRECT_CHECKOUT === type) {
                 deepLinkAction = payload.deepLinkAction;
-                pathname(guildTemplateCode(function*(arg0, value) {
+                let tmp55 = guildTemplateCode;
+                let tmp56 = pathname(guildTemplateCode(function*(arg0, value) {
                   let closure_0;
                   let closure_1;
                   let paths;
@@ -887,7 +891,7 @@ export default function handleSupportedURL(payload) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {
@@ -936,7 +940,7 @@ export default function handleSupportedURL(payload) {
                         }
                       }
                       inviteCode = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     } catch (tmp15) {
                       inviteCode = 3;
                       throw tmp15;
@@ -945,7 +949,6 @@ export default function handleSupportedURL(payload) {
                 }));
                 flag = true;
               } else if (tmp.SHOP === type) {
-                let tmp49 = pathname;
                 pathname(() => {
                   let items;
                   const obj = { analyticsLocations: items, analyticsSource: AnalyticsLocationDefault.DEEPLINK, screen: null, initialProductSkuId: null };
@@ -962,12 +965,12 @@ export default function handleSupportedURL(payload) {
                   const obj = rootNavigationRef1(inviteCode[17]);
                   obj.popAll();
                   const obj2 = payload(inviteCode[21]);
-                  const obj3 = { screen: constants3.AUTHORIZED_APPS };
+                  const obj3 = { screen: constants2.AUTHORIZED_APPS };
                   obj2.openUserSettings(obj3);
                 });
                 flag = true;
               } else if (tmp.DAVE_PROTOCOL_VERIFICATION === type) {
-                pathname(() => {
+                let tmp49 = pathname(() => {
                   let fingerprint;
                   const obj = { userId: payload.userId, fingerprint: fingerprint.replaceAll(" ", "+") };
                   fingerprint = payload.fingerprint;
@@ -989,7 +992,7 @@ export default function handleSupportedURL(payload) {
                   let tmp11;
                   let tmp12;
                   if (null != payload.questId) {
-                    const obj = { questId: payload.questId, event: constants.QUEST_SHARE_LINK_DEEP_LINKED_INTO_MOBILE_CLIENT, sourceQuestContent: QuestContent.QuestContent.QUEST_EMBED_MOBILE, properties: obj2 };
+                    const obj = { questId: payload.questId, event: applicationId.QUEST_SHARE_LINK_DEEP_LINKED_INTO_MOBILE_CLIENT, sourceQuestContent: QuestContent.QuestContent.QUEST_EMBED_MOBILE, properties: obj2 };
                     const trackQuestEvent = AnalyticsActions.trackQuestEvent;
                     AnalyticsActions;
                     obj2 = { referrer_id: payload.referrerId };
@@ -1024,17 +1027,17 @@ export default function handleSupportedURL(payload) {
                 });
                 flag = true;
               } else if (tmp.QUEST_HOME_PREVIEW === type) {
-                let tmp40 = pathname(() => {
+                pathname(() => {
                   let obj3;
-                  const obj2 = { screen: constants2.QUESTS, params: obj3 };
+                  const obj2 = { screen: constants.QUESTS, params: obj3 };
                   obj3 = { previewAdCreativeIds: payload.adCreativeIds };
                   const obj = openUserSettings;
                   obj.openUserSettings(obj2);
                 });
                 flag = true;
               } else if (tmp.QUEST_BAR_PREVIEW === type) {
-                let tmp37 = pathname;
-                const tmp38 = pathname(() => {
+                let tmp40 = pathname;
+                pathname(() => {
                   const obj = ModalActionCreatorsDefault;
                   obj.popAll();
                   const obj2 = NavigationRouteUtils;
@@ -1045,7 +1048,8 @@ export default function handleSupportedURL(payload) {
                 });
                 flag = true;
               } else if (tmp.GIFT === type) {
-                const tmp36 = pathname(() => {
+                const tmp38 = pathname;
+                pathname(() => {
                   let items;
                   const obj = { analyticsLocations: items };
                   const openGiftModal = payload(inviteCode[83]).openGiftModal;
@@ -1056,32 +1060,35 @@ export default function handleSupportedURL(payload) {
                 });
                 flag = true;
               } else if (tmp.NITRO_HOME === type) {
-                const tmp34 = pathname(() => {
+                const tmp36 = pathname;
+                let tmp37 = pathname(() => {
                   const section = payload.section;
                   const setState = PremiumNitroNavigationStore.setState;
                   setState({ scrollToSectionId: section });
                   const obj = openUserSettings;
-                  const obj2 = { screen: constants2.PREMIUM };
+                  const obj2 = { screen: constants.PREMIUM };
                   obj.openUserSettings(obj2);
                 });
                 flag = true;
               } else if (tmp.ACTIVITY === type) {
-                const obj43 = { applicationId: null, referrerId: null, customId: null, linkId: null, channelId: null, isDeepLink: null };
-                ({ applicationId: obj6.applicationId, referrerId: obj6.referrerId, customId: obj6.customId, linkId: obj6.linkId, channelId: obj6.channelId, isDeepLink: obj6.isDeepLink } = payload);
-                rootNavigationRef1(inviteCode[84])(obj43);
+                const tmp34 = inviteCode;
+                const obj44 = { applicationId: null, referrerId: null, customId: null, linkId: null, channelId: null, isDeepLink: null };
+                ({ applicationId: obj7.applicationId, referrerId: obj7.referrerId, customId: obj7.customId, linkId: obj7.linkId, channelId: obj7.channelId, isDeepLink: obj7.isDeepLink } = payload);
+                rootNavigationRef1(inviteCode[84])(obj44);
                 flag = true;
               } else if (tmp.CONNECTED_GAMES === type) {
-                const tmp29 = pathname(() => {
+                pathname(() => {
                   let obj4;
                   const obj = rootNavigationRef1(inviteCode[17]);
                   obj.popAll();
-                  const obj3 = { screen: constants3.CONTENT_AND_SOCIAL, params: obj4 };
-                  obj4 = { tab: constants2.CONNECTED_GAMES };
+                  const obj3 = { screen: constants2.CONTENT_AND_SOCIAL, params: obj4 };
+                  obj4 = { tab: constants.CONNECTED_GAMES };
                   const obj2 = payload(inviteCode[21]);
                   obj2.openUserSettings(obj3);
                 });
                 flag = true;
               } else if (tmp.BOOST_MARKETING === type) {
+                const tmp29 = pathname;
                 pathname(() => {
                   const obj = BoostingActionCreators;
                   obj.openApplyBoostModal(payload.guildId);
@@ -1092,12 +1099,11 @@ export default function handleSupportedURL(payload) {
                   const obj = rootNavigationRef1(inviteCode[17]);
                   obj.popAll();
                   const obj2 = payload(inviteCode[21]);
-                  const obj3 = { screen: constants3.GUILD_BOOSTING };
+                  const obj3 = { screen: constants2.GUILD_BOOSTING };
                   obj2.openUserSettings(obj3);
                 });
                 flag = true;
               } else if (tmp.QUEST_PREVIEW_TOOL === type) {
-                let tmp22 = pathname;
                 pathname(() => {
                   let questId;
                   let obj = ModalActionCreatorsDefault;
@@ -1105,7 +1111,7 @@ export default function handleSupportedURL(payload) {
                   closeVoicePanelsDefault();
                   const timerId = setTimeout(() => {
                     let obj3;
-                    const obj2 = { screen: constants3.QUEST_PREVIEW_TOOL_2, params: obj3 };
+                    const obj2 = { screen: constants2.QUEST_PREVIEW_TOOL_2, params: obj3 };
                     obj3 = { questId: questId.questId };
                     const obj = payload(inviteCode[21]);
                     obj.openUserSettings(obj2);
@@ -1122,8 +1128,7 @@ export default function handleSupportedURL(payload) {
                 flag = true;
               } else if (tmp.GAME_PROFILE === type) {
                 gameId = payload.gameId;
-                let tmp18 = pathname;
-                let tmp19 = pathname(() => {
+                let tmp22 = pathname(() => {
                   const obj = ModalActionCreatorsDefault;
                   obj.popAll();
                   const GameProfileSources = GameProfileAnalyticUtils.GameProfileSources;
@@ -1133,52 +1138,70 @@ export default function handleSupportedURL(payload) {
                 });
                 flag = true;
               } else if (tmp.MESSAGE_REQUESTS === type) {
-                const tmp10 = rootNavigationRef1;
-                let tmp11 = inviteCode;
-                let obj3 = rootNavigationRef1(inviteCode[17]);
-                obj3.popAll();
-                const tmp13 = payload;
-                let obj4 = payload(inviteCode[18]);
-                rootNavigationRef3 = obj4.getRootNavigationRef();
-                const tmp14 = null;
+                const tmp13 = rootNavigationRef1;
+                const tmp14 = inviteCode;
+                let obj4 = rootNavigationRef1(inviteCode[17]);
+                obj4.popAll();
+                const tmp16 = payload;
+                let obj5 = payload(inviteCode[18]);
+                rootNavigationRef3 = obj5.getRootNavigationRef();
                 flag = true;
                 if (null != rootNavigationRef3) {
                   if (rootNavigationRef3.isReady()) {
                     rootNavigationRef3.navigate("message-requests");
                     flag = true;
                   } else {
-                    const tmp15 = pathname;
-                    const tmp16 = pathname(() => {
+                    let tmp18 = pathname;
+                    let tmp19 = pathname(() => {
                       rootNavigationRef3.navigate("message-requests");
                     });
                     flag = true;
                   }
                 }
               } else if (tmp.CONJURE === type) {
-                const tmp5 = rootNavigationRef1;
-                let tmp6 = inviteCode;
-                let obj = rootNavigationRef1(inviteCode[17]);
-                obj.popAll();
-                let tmp8 = payload;
-                let obj2 = payload(inviteCode[90]);
-                const result6 = obj2.openConjureHomeScreenWhenReady(payload.projectId);
+                let tmp8 = rootNavigationRef1;
+                let tmp9 = inviteCode;
+                let obj2 = rootNavigationRef1(inviteCode[17]);
+                obj2.popAll();
+                let tmp11 = payload;
+                let obj3 = payload(inviteCode[90]);
+                const result6 = obj3.openConjureHomeScreenWhenReady(payload.projectId);
                 flag = true;
               } else if (tmp.CONJURE_PROJECT_LINK === type) {
-                const tmp2 = rootNavigationRef1;
-                let tmp3 = inviteCode;
-                const tmp4 = rootNavigationRef1(inviteCode[91])(payload.applicationId, payload.ticket);
-                flag = true;
+                let flag3;
+                applicationId = payload.applicationId;
+                ticket = payload.ticket;
+                if (true === isAppStartupNavigation) {
+                  let tmp6 = pathname;
+                  const tmp7 = pathname(() => {
+                    const obj = ConjureGuildExperiment;
+                    if (obj.hasConjureGuildWithoutExposure("handleSupportedURL")) {
+                      openConjureProjectLinkSheetDefault(applicationId, ticket);
+                    }
+                  });
+                  flag3 = true;
+                } else {
+                  const tmp2 = payload;
+                  let tmp3 = inviteCode;
+                  let obj = payload(inviteCode[91]);
+                  flag3 = obj.hasConjureGuildWithoutExposure("handleSupportedURL");
+                  if (flag3) {
+                    const tmp4 = rootNavigationRef1;
+                    const tmp5 = rootNavigationRef1(tmp3[92])(applicationId, ticket);
+                    flag3 = true;
+                  }
+                }
+                flag = flag3;
               } else {
                 flag = false;
                 if (tmp.CHECKPOINT === type) {
-                  const obj55 = payload(inviteCode[92]);
-                  const result7 = obj55.openCheckpointFromLink();
+                  const obj56 = payload(inviteCode[93]);
+                  const result7 = obj56.openCheckpointFromLink();
                   flag = true;
                 }
               }
             }
           }
-          let tmp59 = pathname;
           pathname(() => {
             const obj = instant_invite_InstantInviteUtils;
             const result = obj.showInstantInviteActionSheetForChannel(payload.channelId);
@@ -1193,17 +1216,17 @@ export default function handleSupportedURL(payload) {
       ({ messageId, summaryId, conversationId } = payload);
     }
     flag = true;
-    const tmp136 = null != guildId && null != channelId;
-    if (tmp136) {
-      const obj46 = { guildId, channelId, messageId, navigationSettings: obj47, summaryId, conversationId };
-      obj47 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
-      rootNavigationRef1(inviteCode[31])(obj46);
+    const tmp139 = null != guildId && null != channelId;
+    if (tmp139) {
+      const obj47 = { guildId, channelId, messageId, navigationSettings: obj48, summaryId, conversationId };
+      obj48 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
+      rootNavigationRef1(inviteCode[31])(obj47);
       flag = true;
     }
   }
   if (flag) {
-    const obj54 = payload(inviteCode[93]);
-    const result8 = obj54.browserManagerCloseBrowser();
+    const obj55 = payload(inviteCode[94]);
+    const result8 = obj55.browserManagerCloseBrowser();
   }
   return flag;
 };

@@ -1,11 +1,11 @@
-// Module ID: 16201
-// Function ID: 16202
+// Module ID: 16272
+// Function ID: 16273
 // Name: subscriptions
-// Dependencies: [5, 1071, 12, 7761, 7763, 1258, 16202, 2]
+// Dependencies: [5, 1071, 12, 7732, 7734, 1258, 16273, 2]
 
-// Module 16201 (subscriptions)
+// Module 16272 (subscriptions)
 import _modDef12 from "module_12" /* 12 */;
-import RPCErrorDefault from "RPCError" /* 7761 */;
+import RPCErrorDefault from "RPCError" /* 7732 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -63,7 +63,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp45;

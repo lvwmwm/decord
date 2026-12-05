@@ -1,22 +1,22 @@
-// Module ID: 7800
-// Function ID: 7801
+// Module ID: 7769
+// Function ID: 7770
 // Name: frameLaunchSteps
-// Dependencies: [5, 2169, 5413, 5414, 7801, 7809, 7810, 7811, 5421, 7812, 7637, 2]
+// Dependencies: [5, 2170, 5381, 5382, 7770, 7778, 7779, 7780, 5389, 7781, 7610, 2]
 // Exports: loadLaunchCSP, prefetchFrameLaunch
 
-// Module 7800 (frameLaunchSteps)
-import FramesConstants from "FramesConstants" /* 5414 */;
-import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7801 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7809 */;
+// Module 7769 (frameLaunchSteps)
+import FramesConstants from "FramesConstants" /* 5382 */;
+import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7770 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7778 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import FramesStore from "FramesStore" /* 5413 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import FramesStore from "FramesStore" /* 5381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c2, closure_0, closure_2, type;
 
-const f128678 = function() {
+const f127504 = function() {
   return closure_0(...arguments);
 };
 const makeFrameId = FramesConstants.makeFrameId;
@@ -45,7 +45,7 @@ export function loadLaunchCSP(span, c0) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ export function loadLaunchCSP(span, c0) {
             closure_1 = value;
             status.setStatus(closure_2_7[closure_1]);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c4 = 3;
@@ -84,7 +84,7 @@ export function loadLaunchCSP(span, c0) {
       }
     })();
   });
-  return span(CSP, f128678);
+  return span(CSP, f127504);
 }
 export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, conjurePreviewSurface) {
   let NOOP_FRAME_LAUNCH_TIMING;
@@ -110,7 +110,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
     NOOP_FRAME_LAUNCH_TIMING = obj.startLaunchTiming(CONJURE_PREVIEW_PREFETCH, tmp, applicationId, conjurePreviewSurface);
   }
   const span = NOOP_FRAME_LAUNCH_TIMING.span;
-  const PROXY_TICKET = tmp13(7809).LaunchStep.PROXY_TICKET;
+  const PROXY_TICKET = tmp13(7778).LaunchStep.PROXY_TICKET;
   _asyncToGenerator(async (arg0) => {
     const status = arg0;
     let c3 = 0;
@@ -126,7 +126,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -159,7 +159,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
               status.setStatus(status(closure_2_2[5]).StepStatus.PREFETCHED);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c4 = 3;
@@ -172,7 +172,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
   const spanResult = span(PROXY_TICKET, function() {
     return closure_0(...arguments);
   });
-  const CSP = tmp11(7809).LaunchStep.CSP;
+  const CSP = tmp11(7778).LaunchStep.CSP;
   _asyncToGenerator(async (arg0) => {
     const status = arg0;
     let c3 = 0;
@@ -187,7 +187,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -217,7 +217,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
             closure_1 = value;
             status.setStatus(closure_2_7[closure_1]);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c4 = 3;
@@ -227,8 +227,8 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
     })();
   });
   const span3 = NOOP_FRAME_LAUNCH_TIMING.span;
-  const span2Result = span2(CSP, f128678);
-  const APPLICATION = tmp13(7809).LaunchStep.APPLICATION;
+  const span2Result = span2(CSP, f127504);
+  const APPLICATION = tmp13(7778).LaunchStep.APPLICATION;
   _require = _asyncToGenerator(async (arg0, value) => {
     closure_0 = arg0;
     if (c1 === 2) {
@@ -241,7 +241,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -276,7 +276,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c1 = 3;

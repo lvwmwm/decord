@@ -1,23 +1,23 @@
-// Module ID: 19317
-// Function ID: 19318
+// Module ID: 19085
+// Function ID: 19086
 // Name: ConjureMessageAuthor
-// Dependencies: [19, 17, 21, 5218, 575, 19307, 19318, 5736, 6835, 1113, 11724, 5274, 19319, 4370, 1188, 5930, 19322, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19075, 19086, 5707, 6808, 1113, 11777, 5242, 19087, 4338, 1188, 5903, 19090, 2]
 // Exports: ConjureAvatar, ConjureHeader, ConjureUserAvatar, ConjureUserHeader
 
-// Module 19317 (ConjureMessageAuthor)
+// Module 19085 (ConjureMessageAuthor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19307 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19318 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19319 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19322 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19075 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19086 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19087 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19090 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -46,7 +46,7 @@ class ConjureMessageHeader {
     const tmp8 = View;
     if (null != onPressName) {
       const obj4 = { style: tmp.name, onPress: onPressName, onLongPress: onPressName, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(intl2.t.uCenkh, obj5), children: tmp6 };
-      const PressableOpacity = tmp2(6835).PressableOpacity;
+      const PressableOpacity = tmp2(6808).PressableOpacity;
       intl = tmp2(1113).intl;
       obj5 = { username: name };
       tmp5Result = tmp5(PressableOpacity, obj4);
@@ -55,7 +55,7 @@ class ConjureMessageHeader {
     let tmp5Result2 = null;
     if (null != describeMessageTimeResult) {
       const obj6 = { variant: "body-xs/medium", color: "text-muted", style: tmp.time, children: describeMessageTimeResult };
-      tmp5Result2 = tmp5(tmp2(5736).Text, obj6);
+      tmp5Result2 = tmp5(tmp2(5707).Text, obj6);
     }
     items[1] = tmp5Result2;
     return tmp7(tmp8, obj3);
@@ -78,9 +78,9 @@ export function ConjureUserHeader(arg0) {
   let userId;
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  let obj = messageAuthorUser(11724);
+  let obj = messageAuthorUser(11777);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
-  const obj2 = messageAuthorUser(5274);
+  const obj2 = messageAuthorUser(5242);
   const name = obj2.useName(messageAuthorUser);
   [][0] = messageAuthorUser;
   let tmp4 = null;
@@ -96,7 +96,7 @@ export function ConjureUserHeader(arg0) {
 export function ConjureHeader(arg0) {
   let at;
   let intl;
-  const obj = { name: intl.string(_modDef4370.uk6jhJ), color: "text-brand", at };
+  const obj = { name: intl.string(_modDef4338.uk6jhJ), color: "text-brand", at };
   at = arg0.at;
   intl = intl2.intl;
   return hasOwnProperty(ConjureMessageHeader, obj);
@@ -112,7 +112,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1188).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  let obj = messageAuthorUser(11724);
+  let obj = messageAuthorUser(11777);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
   const items = [messageAuthorUser];
   const callback = react.useCallback(() => {
@@ -124,7 +124,7 @@ export function ConjureUserAvatar(size) {
   let tmp7 = null;
   if (null != messageAuthorUser) {
     const obj2 = { onPress: callback, onLongPress: callback, accessibilityRole: "button", accessibilityLabel: intl.string(messageAuthorUser(1113).t.iXAna6), children: closure_5(messageAuthorUser(1188).Avatar, obj3) };
-    const PressableOpacity = tmp3(6835).PressableOpacity;
+    const PressableOpacity = tmp3(6808).PressableOpacity;
     intl = tmp3(1113).intl;
     obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
     tmp7 = closure_5(PressableOpacity, obj2);

@@ -1,11 +1,11 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 18847
+// Function ID: 18848
 // Name: usePaginatedMemberApplications
-// Dependencies: [5, 32, 19, 5254, 11, 6626, 5889, 2]
+// Dependencies: [5, 32, 19, 5222, 11, 6599, 5860, 2]
 // Exports: usePaginatedMemberApplications
 
-// Module 19079 (usePaginatedMemberApplications)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
+// Module 18847 (usePaginatedMemberApplications)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -78,7 +78,7 @@ export function usePaginatedMemberApplications(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -166,7 +166,7 @@ export function usePaginatedMemberApplications(guildId) {
             current2.delete(guildId);
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp69) {
           if (0 === ref) {
             c7 = 3;

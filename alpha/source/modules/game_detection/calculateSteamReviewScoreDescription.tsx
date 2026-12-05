@@ -1,11 +1,11 @@
-// Module ID: 9415
-// Function ID: 9416
+// Module ID: 9387
+// Function ID: 9388
 // Name: calculateSteamReviewScoreDescription
-// Dependencies: [2166, 2]
+// Dependencies: [2167, 2]
 // Exports: calculateSteamReviewScoreDescription
 
-// Module 9415 (calculateSteamReviewScoreDescription)
-import GameDetectionTypes from "GameDetectionTypes" /* 2166 */;
+// Module 9387 (calculateSteamReviewScoreDescription)
+import GameDetectionTypes from "GameDetectionTypes" /* 2167 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_detection/calculateSteamReviewScoreDescription.tsx");

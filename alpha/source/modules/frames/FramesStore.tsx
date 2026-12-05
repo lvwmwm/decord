@@ -1,17 +1,17 @@
-// Module ID: 5413
-// Function ID: 5414
+// Module ID: 5381
+// Function ID: 5382
 // Name: FramesStore
-// Dependencies: [5414, 5416, 1082, 5417, 1382, 504, 5420, 5421, 572, 2]
+// Dependencies: [5382, 5384, 1082, 5385, 1382, 504, 5388, 5389, 572, 2]
 
-// Module 5413 (FramesStore)
+// Module 5381 (FramesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5420 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5421 */;
-import FramesConstants from "FramesConstants" /* 5414 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5388 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
+import FramesConstants from "FramesConstants" /* 5382 */;
 import size from "module_2" /* 2 */;
 
 let set;

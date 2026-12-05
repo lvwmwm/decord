@@ -1,24 +1,24 @@
-// Module ID: 11908
-// Function ID: 11909
+// Module ID: 11960
+// Function ID: 11961
 // Name: PollsActionCreators
-// Dependencies: [5, 5151, 8397, 502, 5067, 8242, 6048, 6140, 8249, 11649, 1071, 38, 5643, 1113, 6606, 6610, 11909, 11911, 5599, 12, 504, 572, 8417, 11920, 5225, 11914, 6035, 9943, 5889, 2]
+// Dependencies: [5, 5119, 8368, 502, 5035, 8211, 6021, 6113, 8218, 11701, 1071, 38, 5614, 1113, 6579, 6583, 11961, 11963, 5567, 12, 504, 572, 8388, 11972, 5193, 11966, 6008, 9914, 5860, 2]
 
-// Module 11908 (PollsActionCreators)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6610 */;
-import DraftStore from "DraftStore" /* 8242 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 11909 */;
+// Module 11960 (PollsActionCreators)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6583 */;
+import DraftStore from "DraftStore" /* 8211 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 11961 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5151 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8397 */;
+import LurkingStore from "LurkingStore" /* 5119 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8368 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
-import MessageStore from "MessageStore" /* 6140 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11649 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+import MessageStore from "MessageStore" /* 6113 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11701 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -426,7 +426,7 @@ obj = function _handleClearPollVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -485,7 +485,7 @@ obj = function _handleClearPollVote() {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -653,7 +653,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -786,7 +786,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp33) {
             closure_3 = tmp33;

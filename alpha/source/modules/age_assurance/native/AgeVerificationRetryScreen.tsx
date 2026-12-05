@@ -1,20 +1,20 @@
-// Module ID: 12366
-// Function ID: 12367
+// Module ID: 12418
+// Function ID: 12419
 // Name: AgeVerificationRetryScreen
-// Dependencies: [5, 19, 17, 1071, 21, 5218, 575, 8060, 5872, 1113, 1381, 8016, 5736, 6917, 6826, 8005, 2192, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5186, 575, 8029, 5843, 1113, 1381, 7985, 5707, 6890, 6799, 7974, 2194, 2]
 // Exports: default
 
-// Module 12366 (AgeVerificationRetryScreen)
+// Module 12418 (AgeVerificationRetryScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -90,7 +90,7 @@ export default function GetStartedScreen(modalSessionId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ export default function GetStartedScreen(modalSessionId) {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp4) {
           c0 = 3;

@@ -1,22 +1,22 @@
-// Module ID: 9282
-// Function ID: 9283
+// Module ID: 9254
+// Function ID: 9255
 // Name: SecureFramesVerifiedStore
-// Dependencies: [502, 5428, 5792, 9283, 9284, 1071, 9300, 5797, 5451, 504, 572, 2]
+// Dependencies: [502, 5396, 5763, 9255, 9256, 1071, 9272, 5768, 5419, 504, 572, 2]
 
-// Module 9282 (SecureFramesVerifiedStore)
+// Module 9254 (SecureFramesVerifiedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9300 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9272 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
-import TransientKeyStore from "TransientKeyStore" /* 9283 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9284 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
+import TransientKeyStore from "TransientKeyStore" /* 9255 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9256 */;
 import size from "module_2" /* 2 */;
 
-const f97293 = (acc, item) => {
+const f96429 = (acc, item) => {
   const obj = closure_0(dependencyMap[7]);
   const tmp = true === map.get(obj.decodeStreamKey(item).ownerId);
   const value = map1.get(item);
@@ -68,7 +68,7 @@ function handleUserUpdate(userId) {
       const result = map.set(userId, isKeyVerifiedResult);
     }
     const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-    const reduced = allActiveStreamKeys.reduce(f97293, false);
+    const reduced = allActiveStreamKeys.reduce(f96429, false);
     const tmp16 = computeCallVerification();
     if (!flag) {
       flag = reduced;
@@ -132,7 +132,7 @@ let obj = {
           tmp6 = computeCallVerification();
         }
         return tmp6;
-      } else if (tmp10(5451).MediaEngineContextTypes.DEFAULT === context) {
+      } else if (tmp10(5419).MediaEngineContextTypes.DEFAULT === context) {
         map.clear();
         map1.clear();
         c10 = false;
@@ -153,7 +153,7 @@ let obj = {
       return tmp;
     }, false);
     const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-    const reduced1 = allActiveStreamKeys.reduce(f97293, false);
+    const reduced1 = allActiveStreamKeys.reduce(f96429, false);
     const tmp3 = computeCallVerification();
     if (!reduced) {
       reduced = reduced1;

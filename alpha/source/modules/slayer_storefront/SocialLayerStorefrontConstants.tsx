@@ -1,13 +1,13 @@
-// Module ID: 7724
-// Function ID: 7725
+// Module ID: 7695
+// Function ID: 7696
 // Name: SocialLayerStorefrontConstants
-// Dependencies: [1071, 1406, 2192, 2]
+// Dependencies: [1071, 1406, 2194, 2]
 // Exports: getChannelsGameShopPrefix, getGameShopTermsUrl, isGameShopPath
 
-// Module 7724 (SocialLayerStorefrontConstants)
+// Module 7695 (SocialLayerStorefrontConstants)
 import Constants from "Constants" /* 1071 */;
 import UserStoreConstants from "UserStoreConstants" /* 1406 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

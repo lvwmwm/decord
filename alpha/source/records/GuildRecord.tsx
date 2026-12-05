@@ -1,15 +1,15 @@
-// Module ID: 5085
-// Function ID: 5086
+// Module ID: 5053
+// Function ID: 5054
 // Name: GuildRecord
-// Dependencies: [5082, 1071, 1416, 2157, 11, 5086, 2]
-// Exports: getGuildAcronym, getGuildEveryoneRoleId, getGuildIconSource, getGuildIconURL, isGuildLurker, isGuildNSFW, isGuildOwner, isGuildOwnerWithRequiredMfaLevel, updateGameApplications, updateJoinedAt
+// Dependencies: [5050, 1071, 1416, 2158, 11, 5054, 2]
+// Exports: getGuildAcronym, getGuildEveryoneRoleId, getGuildIconSource, getGuildIconURL, isGuildAgeRestrictedByDiscord, isGuildLurker, isGuildNSFW, isGuildOwner, isGuildOwnerWithRequiredMfaLevel, updateGameApplications, updateJoinedAt
 
-// Module 5085 (GuildRecord)
+// Module 5053 (GuildRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import ServerNSFWLevelExperiment from "ServerNSFWLevelExperiment" /* 5086 */;
-import PlainRecord from "PlainRecord" /* 5082 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import ServerNSFWLevelExperiment from "ServerNSFWLevelExperiment" /* 5054 */;
+import PlainRecord from "PlainRecord" /* 5050 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ const set = new Set(items);
 let obj = { mfaLevel: MFALevels.NONE, preferredLocale: "en-US", afkTimeout: 0, defaultMessageNotifications: UserNotificationSettings.ALL_MESSAGES, verificationLevel: VerificationLevels.NONE, explicitContentFilter: GuildExplicitContentFilterTypes.DISABLED, premiumProgressBarEnabled: false, premiumProgressBarEnabledUserUpdatedAt: null, systemChannelFlags: 0, maxStageVideoChannelUsers: -1, maxVideoChannelUsers: -1, maxMembers: -1, premiumTier: BoostedGuildTiers.NONE, nsfwLevel: GuildNSFWContentLevel.DEFAULT, premiumSubscriberCount: 0, features: new Set(), description: null, icon: null, ownerId: null, systemChannelId: null, joinedAt: null, discoverySplash: null, splash: null, banner: null, homeHeader: null, afkChannelId: null, application_id: null, vanityURLCode: null, rulesChannelId: null, safetyAlertsChannelId: null, publicUpdatesChannelId: null, ownerConfiguredContentLevel: null, hubType: null, latestOnboardingQuestionId: null, profile: null, guildTheme: null, premiumFeatures: null, moderatorReporting: null, guildSpaceSettings: null, verificationRoleId: null, gameApplicationIds: null, officialMessageColor: null, incidentsData: null, linkedGameOrganization: null };
 new Set();
 const freezeResult = freeze(obj);
-const result = size.fileFinishedImporting("records/GuildRecord.tsx");
+let result = size.fileFinishedImporting("records/GuildRecord.tsx");
 
 export const GuildRecordTypeTag = "Guild";
 export const RESTRICTED_CONTENT_LEVELS = set;
@@ -96,9 +96,9 @@ export function isGuildOwnerWithRequiredMfaLevel(mfaLevel, mfaEnabled) {
 export function isGuildLurker(guild) {
   return null == guild.joinedAt;
 }
-export function getGuildEveryoneRoleId(id) {
+export function getGuildEveryoneRoleId(guild) {
   const obj = SnowflakeUtilsDefault;
-  return obj.castGuildIdAsEveryoneGuildRoleId(id.id);
+  return obj.castGuildIdAsEveryoneGuildRoleId(guild.id);
 }
 export function updateJoinedAt(guild, joinedAt) {
   let date = joinedAt;
@@ -130,6 +130,18 @@ export function isGuildNSFW(guild) {
       hasItem = has(DEFAULT);
     }
     tmp = hasItem;
+  }
+  return tmp;
+}
+export function isGuildAgeRestrictedByDiscord(nsfwLevel) {
+  let tmp = null != nsfwLevel;
+  if (tmp) {
+    let result = nsfwLevel.nsfwLevel === GuildNSFWContentLevel.AGE_RESTRICTED && nsfwLevel.ownerConfiguredContentLevel !== tmp2.AGE_RESTRICTED;
+    if (result) {
+      const obj = ServerNSFWLevelExperiment;
+      result = obj.isServerNSFWLevelEnabled("guild_record");
+    }
+    tmp = result;
   }
   return tmp;
 }

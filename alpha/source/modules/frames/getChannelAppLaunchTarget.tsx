@@ -1,15 +1,15 @@
-// Module ID: 18252
-// Function ID: 18253
+// Module ID: 18334
+// Function ID: 18335
 // Name: getChannelAppLaunchTarget
-// Dependencies: [5067, 5150, 5414, 1071, 5878, 5905, 5417, 2]
+// Dependencies: [5035, 5118, 5382, 1071, 5849, 5878, 5385, 2]
 // Exports: default
 
-// Module 18252 (getChannelAppLaunchTarget)
-import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
-import AgeGateUtils from "AgeGateUtils" /* 5878 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import FramesConstants from "FramesConstants" /* 5414 */;
+// Module 18334 (getChannelAppLaunchTarget)
+import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
+import AgeGateUtils from "AgeGateUtils" /* 5849 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import FramesConstants from "FramesConstants" /* 5382 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export default function getChannelAppLaunchTarget(arg0) {
           const tmp6 = require;
           if (!obj.isChannelContentGated(channel)) {
             tmp8 = null;
-            const tmp6Result = tmp6(5905);
+            const tmp6Result = tmp6(5878);
             if (!tmp6Result.isChannelSpoilerGated(channel)) {
               tmp8 = null;
               if (null != getURLForApplicationDefault(application_id)) {

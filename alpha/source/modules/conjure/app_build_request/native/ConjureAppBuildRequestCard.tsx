@@ -1,22 +1,22 @@
-// Module ID: 19446
-// Function ID: 19447
+// Module ID: 19214
+// Function ID: 19215
 // Name: ConjureAppBuildRequestCard
-// Dependencies: [19, 17, 21, 5218, 575, 19282, 1113, 4370, 19139, 5736, 8069, 6910, 6917, 6826, 5645, 19447, 7424, 5750, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19050, 1113, 4338, 18907, 5707, 8038, 6883, 6890, 6799, 5616, 19215, 7397, 5721, 2]
 // Exports: default
 
-// Module 19446 (ConjureAppBuildRequestCard)
+// Module 19214 (ConjureAppBuildRequestCard)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import XSmallIcon from "XSmallIcon" /* 6910 */;
-import IconButton2 from "IconButton" /* 8069 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19282 */;
-import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19447 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import XSmallIcon from "XSmallIcon" /* 6883 */;
+import IconButton2 from "IconButton" /* 8038 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19050 */;
+import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19215 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -28,10 +28,10 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const components_Button_Button = tmp2(5750);
-const TableRow2 = tmp2(6826);
-const TableRowGroup2 = tmp2(6917);
-const TextArea2 = tmp2(7424);
+const components_Button_Button = tmp2(5721);
+const TableRow2 = tmp2(6799);
+const TableRowGroup2 = tmp2(6890);
+const TextArea2 = tmp2(7397);
 ({ Keyboard: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
@@ -76,15 +76,15 @@ export default function ConjureAppBuildRequestCard(arg0) {
     return targetIds.includes(projectId.projectId);
   });
   const intl = intl8.intl;
-  const stringResult = intl.string(conjureAppBuildRequestForm(4370)["29gr8j"]);
+  const stringResult = intl.string(conjureAppBuildRequestForm(4338)["29gr8j"]);
   dependencyMap = stringResult;
   let obj2 = { style: tmp.card, holdsKeyboard: true, children: items1 };
   const obj3 = { style: tmp.header, children: items };
   const obj4 = { style: tmp.heading, children: closure_5(Text_Text.Text, obj5) };
   obj5 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", children: request.summary };
-  const tmp8 = conjureAppBuildRequestForm(19139);
+  const tmp8 = conjureAppBuildRequestForm(18907);
   items = [closure_5(closure_4, obj4), ];
-  const obj6 = { variant: "tertiary", size: "sm", icon: closure_5(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: conjureAppBuildRequestForm.dismiss, accessibilityLabel: intl2.string(conjureAppBuildRequestForm(4370).KQUuAZ) };
+  const obj6 = { variant: "tertiary", size: "sm", icon: closure_5(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: conjureAppBuildRequestForm.dismiss, accessibilityLabel: intl2.string(conjureAppBuildRequestForm(4338).KQUuAZ) };
   const IconButton = IconButton2.IconButton;
   intl2 = intl8.intl;
   items[1] = closure_5(IconButton, obj6);
@@ -92,7 +92,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
   const tmp7 = closure_6;
   const tmp9 = closure_4;
   if (0 === conjureAppBuildRequestForm.projects.length) {
-    const obj7 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(conjureAppBuildRequestForm(4370).TbbzW5) };
+    const obj7 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(conjureAppBuildRequestForm(4338).TbbzW5) };
     const Text = Text_Text.Text;
     intl4 = intl8.intl;
     tmp10Result = tmp10(Text, obj7);
@@ -103,7 +103,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
     TableRow = TableRow2.TableRow;
     if (0 === found.length) {
       const intl3 = intl8.intl;
-      stringResult1 = intl3.string(tmp5(4370).twlOb6);
+      stringResult1 = intl3.string(tmp5(4338).twlOb6);
     } else {
       const mapped = found.map((name) => name.name);
       stringResult1 = mapped.join(", ");
@@ -134,7 +134,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
   }
   items1[1] = tmp10Result;
   const obj11 = {
-    label: intl5.string(conjureAppBuildRequestForm(4370).XZNsDA),
+    label: intl5.string(conjureAppBuildRequestForm(4338).XZNsDA),
     value: null,
     onChange: null,
     maxLength: ConjureAppBuildRequest.CONJURE_APP_BUILD_PROMPT_MAX_LENGTH,
@@ -161,11 +161,11 @@ export default function ConjureAppBuildRequestCard(arg0) {
   stringResult2 = undefined;
   if (conjureAppBuildRequestForm.failed) {
     const intl6 = intl8.intl;
-    stringResult2 = intl6.string(tmp5(4370).kMZz8G);
+    stringResult2 = intl6.string(tmp5(4338).kMZz8G);
   }
   items1[2] = closure_5(TextArea, obj11);
   const obj13 = { style: tmp.footer, children: closure_5(Button, obj24) };
-  obj24 = { variant: "primary", size: "sm", text: intl7.string(conjureAppBuildRequestForm(4370).gG4j6o), disabled: !conjureAppBuildRequestForm.canSubmit, loading: null, onPress: null };
+  obj24 = { variant: "primary", size: "sm", text: intl7.string(conjureAppBuildRequestForm(4338).gG4j6o), disabled: !conjureAppBuildRequestForm.canSubmit, loading: null, onPress: null };
   Button = components_Button_Button.Button;
   intl7 = intl8.intl;
   ({ sending: obj12.loading, submit: obj12.onPress } = conjureAppBuildRequestForm);

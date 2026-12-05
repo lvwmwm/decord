@@ -1,10 +1,10 @@
-// Module ID: 5112
-// Function ID: 5113
+// Module ID: 5080
+// Function ID: 5081
 // Name: api/Stats
-// Dependencies: [5105, 2]
+// Dependencies: [5073, 2]
 
-// Module 5112 (api/Stats)
-import Host2 from "Host" /* 5105 */;
+// Module 5080 (api/Stats)
+import Host2 from "Host" /* 5073 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/api/Stats.tsx");

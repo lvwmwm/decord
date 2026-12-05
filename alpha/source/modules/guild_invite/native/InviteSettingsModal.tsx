@@ -1,27 +1,27 @@
-// Module ID: 20977
-// Function ID: 20978
+// Module ID: 20739
+// Function ID: 20740
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 5067, 10567, 5089, 5150, 1071, 21, 5218, 575, 1505, 504, 38, 12, 20978, 10572, 5643, 1113, 5745, 7885, 8213, 20979, 10568, 1266, 6854, 7338, 2]
+// Dependencies: [32, 19, 5035, 10617, 5057, 5118, 1071, 21, 5186, 575, 1505, 504, 38, 12, 20740, 10622, 5614, 1113, 5716, 7854, 8182, 20741, 10618, 1266, 6827, 7311, 2]
 // Exports: default
 
-// Module 20977 (InviteSettingsModal)
+// Module 20739 (InviteSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import NavigatorHeader from "NavigatorHeader" /* 6854 */;
-import Navigator from "Navigator" /* 7338 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10572 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20978 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import Navigator from "Navigator" /* 7311 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10622 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20740 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10567 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10617 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, getGuild, navigation;
@@ -97,7 +97,7 @@ function AdvancedInstantInviteScreen() {
       }
     }
   }, items1);
-  const tmp2Result2 = navigation(5745);
+  const tmp2Result2 = navigation(5716);
   const unmountEffect = tmp2Result2.useUnmountEffect(() => {
     const obj = channel(closure_2[15]);
     obj.resetSettings();
@@ -162,9 +162,9 @@ function AdvancedInstantInviteScreen() {
     const obj2 = { roleIds };
     obj.updateSettings(obj2);
   }, []);
-  const Form = tmp2(8213).Form;
-  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10568).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
-  channel(20979);
+  const Form = tmp2(8182).Form;
+  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10618).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
+  channel(20741);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;
 }

@@ -1,9 +1,9 @@
-// Module ID: 9483
-// Function ID: 9484
+// Module ID: 9455
+// Function ID: 9456
 // Name: SimilarGamesConstants
 // Dependencies: [2]
 
-// Module 9483 (SimilarGamesConstants)
+// Module 9455 (SimilarGamesConstants)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["700136079562375258", "1402418693958275202", "1402418696126992445", "1417993715611467826"]);

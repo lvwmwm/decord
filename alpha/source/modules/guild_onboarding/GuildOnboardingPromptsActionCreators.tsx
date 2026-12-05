@@ -1,20 +1,20 @@
-// Module ID: 7437
-// Function ID: 7438
+// Module ID: 7410
+// Function ID: 7411
 // Name: GuildOnboardingPromptsActionCreators
-// Dependencies: [5, 502, 5130, 5089, 7438, 7439, 1071, 5136, 1258, 5599, 572, 1287, 1407, 2]
+// Dependencies: [5, 502, 5098, 5057, 7411, 7412, 1071, 5104, 1258, 5567, 572, 1287, 1407, 2]
 // Exports: loadOnboardingPrompts, maybeFetchOnboardingPrompts
 
-// Module 7437 (GuildOnboardingPromptsActionCreators)
+// Module 7410 (GuildOnboardingPromptsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7439 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7412 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7438 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7411 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -63,7 +63,7 @@ let obj = function _maybeFetchOnboardingPrompts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

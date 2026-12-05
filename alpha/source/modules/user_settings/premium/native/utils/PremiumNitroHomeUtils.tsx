@@ -1,10 +1,10 @@
-// Module ID: 10262
-// Function ID: 10263
+// Module ID: 10312
+// Function ID: 10313
 // Name: PremiumNitroHomeUtils
 // Dependencies: [1071, 1258, 2]
 // Exports: trackIfScrolledToBottom
 
-// Module 10262 (PremiumNitroHomeUtils)
+// Module 10312 (PremiumNitroHomeUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

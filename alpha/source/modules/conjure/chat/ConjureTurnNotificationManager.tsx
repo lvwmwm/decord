@@ -1,26 +1,26 @@
-// Module ID: 20335
-// Function ID: 20336
+// Module ID: 20103
+// Function ID: 20104
 // Name: ConjureTurnNotificationManager
-// Dependencies: [8305, 1233, 10743, 5121, 5251, 7772, 7783, 5402, 1071, 5074, 7589, 7860, 5043, 7788, 10768, 7705, 19316, 2]
+// Dependencies: [8276, 1233, 10793, 5089, 5219, 7743, 7754, 5370, 1071, 5042, 7562, 7829, 5011, 7758, 10818, 7678, 19084, 2]
 
-// Module 20335 (ConjureTurnNotificationManager)
-import UserSettings from "UserSettings" /* 5043 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import ConjureUtils from "ConjureUtils" /* 7705 */;
-import conjureProjectMute from "conjureProjectMute" /* 7788 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7860 */;
-import SoundUtils from "SoundUtils" /* 10768 */;
-import conjureMentions from "conjureMentions" /* 19316 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
+// Module 20103 (ConjureTurnNotificationManager)
+import UserSettings from "UserSettings" /* 5011 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import ConjureUtils from "ConjureUtils" /* 7678 */;
+import conjureProjectMute from "conjureProjectMute" /* 7758 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7829 */;
+import SoundUtils from "SoundUtils" /* 10818 */;
+import conjureMentions from "conjureMentions" /* 19084 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10743 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7783 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10793 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7754 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

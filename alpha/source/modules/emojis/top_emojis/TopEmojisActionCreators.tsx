@@ -1,10 +1,10 @@
-// Module ID: 10925
-// Function ID: 10926
+// Module ID: 10975
+// Function ID: 10976
 // Name: TopEmojisActionCreators
-// Dependencies: [1071, 5269, 572, 1287, 2]
+// Dependencies: [1071, 5237, 572, 1287, 2]
 // Exports: fetchTopEmojis, updateNewlyAddedEmojiSeenAcknowledged, updateNewlyAddedLastSeen
 
-// Module 10925 (TopEmojisActionCreators)
+// Module 10975 (TopEmojisActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

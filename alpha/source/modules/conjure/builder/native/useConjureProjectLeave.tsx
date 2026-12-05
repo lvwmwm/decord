@@ -1,11 +1,11 @@
-// Module ID: 19219
-// Function ID: 19220
+// Module ID: 18987
+// Function ID: 18988
 // Name: useConjureProjectLeave
-// Dependencies: [19, 10709, 5395, 2]
+// Dependencies: [19, 10759, 5363, 2]
 // Exports: default
 
-// Module 19219 (useConjureProjectLeave)
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+// Module 18987 (useConjureProjectLeave)
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

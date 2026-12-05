@@ -1,11 +1,11 @@
-// Module ID: 5621
-// Function ID: 5622
+// Module ID: 5592
+// Function ID: 5593
 // Name: classifyOutputDevice
-// Dependencies: [5430, 2]
+// Dependencies: [5398, 2]
 // Exports: default
 
-// Module 5621 (classifyOutputDevice)
-import Constants from "Constants" /* 5430 */;
+// Module 5592 (classifyOutputDevice)
+import Constants from "Constants" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_DEVICE_ID = Constants.DEFAULT_DEVICE_ID;

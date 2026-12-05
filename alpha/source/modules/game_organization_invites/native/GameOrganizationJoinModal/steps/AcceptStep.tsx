@@ -1,19 +1,19 @@
-// Module ID: 12156
-// Function ID: 12157
+// Module ID: 12208
+// Function ID: 12209
 // Name: AcceptStep
-// Dependencies: [5, 32, 19, 17, 11401, 12150, 21, 5218, 575, 12147, 12148, 1266, 1505, 6854, 11967, 12157, 12165, 5925, 1113, 8013, 8015, 5735, 12152, 5736, 2708, 12167, 2710, 12168, 12155, 6064, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 11451, 12202, 21, 5186, 575, 12199, 12200, 1266, 1505, 6827, 12019, 12209, 12217, 5898, 1113, 7982, 7984, 5706, 12204, 5707, 2678, 12219, 2680, 12220, 12207, 6037, 5721, 2]
 // Exports: AcceptStep
 
-// Module 12156 (AcceptStep)
+// Module 12208 (AcceptStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12150 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12202 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11451 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, id, navigation;
@@ -72,7 +72,7 @@ export function AcceptStep(code) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -166,7 +166,7 @@ export function AcceptStep(code) {
             c4 = 0;
             closure_130_5(false);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp57) {
           closure_3 = tmp57;
@@ -246,7 +246,7 @@ export function AcceptStep(code) {
     const Stack = tmp6(tmp3[21]).Stack;
     let obj8 = { spacing: tmp2(tmp3[8]).space.PX_24, children: items3 };
     const Stack2 = tmp6(tmp3[21]).Stack;
-    const obj9 = { variant: "heading-lg/semibold", style: tmp.text, children: formatToPlainString(WmxMAI, obj10) };
+    const obj9 = { variant: "body-md/normal", color: "text-subtle", style: tmp.text, children: formatToPlainString(WmxMAI, obj10) };
     const Text = tmp6(tmp3[23]).Text;
     let intl = tmp6(tmp3[18]).intl;
     formatToPlainString = intl.formatToPlainString;

@@ -1,18 +1,18 @@
-// Module ID: 16336
-// Function ID: 16337
+// Module ID: 16407
+// Function ID: 16408
 // Name: UserProfileEditorV2RouteContext
-// Dependencies: [32, 19, 10284, 1081, 8742, 21, 6007, 14810, 7333, 16337, 2]
+// Dependencies: [32, 19, 10334, 1081, 8713, 21, 5980, 14874, 7306, 16408, 2]
 // Exports: UserProfileEditorV2RouteProvider
 
-// Module 16336 (UserProfileEditorV2RouteContext)
+// Module 16407 (UserProfileEditorV2RouteContext)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ContextUtilsDefault from "ContextUtils" /* 6007 */;
-import Constants from "Constants" /* 8742 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16337 */;
+import ContextUtilsDefault from "ContextUtils" /* 5980 */;
+import Constants from "Constants" /* 8713 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16408 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -37,9 +37,9 @@ export function UserProfileEditorV2RouteProvider(defaultSection) {
   const children = defaultSection.children;
   const tmp = memo.useField("subsection") === route.GUILD;
   dependencyMap = tmp;
-  let obj = defaultSection(14810);
+  let obj = defaultSection(14874);
   const isMobileWidgetEditingEnabled = obj.useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
-  let obj2 = defaultSection(7333);
+  let obj2 = defaultSection(7306);
   const params = obj2.useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {

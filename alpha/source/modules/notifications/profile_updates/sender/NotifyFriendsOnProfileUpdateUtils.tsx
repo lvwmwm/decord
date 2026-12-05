@@ -1,14 +1,14 @@
-// Module ID: 17922
-// Function ID: 17923
+// Module ID: 18005
+// Function ID: 18006
 // Name: NotifyFriendsOnProfileUpdateUtils
-// Dependencies: [5163, 1071, 5043, 1258, 2]
+// Dependencies: [5131, 1071, 5011, 1258, 2]
 // Exports: onNotifyFriendsOnProfileUpdateSettingsChanged
 
-// Module 17922 (NotifyFriendsOnProfileUpdateUtils)
+// Module 18005 (NotifyFriendsOnProfileUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import NotificationConstants from "NotificationConstants" /* 5163 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import NotificationConstants from "NotificationConstants" /* 5131 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

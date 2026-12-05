@@ -1,8 +1,8 @@
-// Module ID: 13823
-// Function ID: 13824
+// Module ID: 13886
+// Function ID: 13887
 // Dependencies: [2]
 
-// Module 13823
+// Module 13886
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_opal_badge_medium.png.js");

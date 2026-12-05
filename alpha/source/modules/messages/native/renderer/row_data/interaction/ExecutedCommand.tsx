@@ -1,24 +1,24 @@
-// Module ID: 14688
-// Function ID: 14689
+// Module ID: 14752
+// Function ID: 14753
 // Name: ExecutedCommand
-// Dependencies: [17, 1408, 5067, 1389, 1071, 1419, 1416, 6518, 11850, 575, 8274, 6149, 8432, 8434, 12087, 1113, 12059, 2]
+// Dependencies: [17, 1408, 5035, 1389, 1071, 1419, 1416, 6491, 11902, 575, 8243, 6122, 8403, 8405, 12139, 1113, 12111, 2]
 // Exports: createExecutedCommand
 
-// Module 14688 (ExecutedCommand)
+// Module 14752 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import InteractionTypes from "InteractionTypes" /* 6149 */;
-import useMessageAuthor from "useMessageAuthor" /* 6518 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8434 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11850 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12059 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12087 */;
+import InteractionTypes from "InteractionTypes" /* 6122 */;
+import useMessageAuthor from "useMessageAuthor" /* 6491 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8403 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8405 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11902 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12111 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12139 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

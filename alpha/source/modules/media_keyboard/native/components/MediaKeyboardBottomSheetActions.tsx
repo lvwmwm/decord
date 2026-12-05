@@ -1,19 +1,19 @@
-// Module ID: 11312
-// Function ID: 11313
+// Module ID: 11362
+// Function ID: 11363
 // Name: MediaKeyboardBottomSheetActions
-// Dependencies: [19, 17, 21, 5218, 575, 1381, 5388, 671, 1633, 5727, 5763, 6835, 5736, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1381, 5356, 671, 1633, 5698, 5734, 6808, 5707, 2]
 
-// Module 11312 (MediaKeyboardBottomSheetActions)
+// Module 11362 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import Pressables from "Pressables" /* 6835 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import Pressables from "Pressables" /* 6808 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -23,7 +23,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const Text_Text = tmp2(5736);
+const Text_Text = tmp2(5707);
 let react = react_mod;
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -67,8 +67,8 @@ const memoResult = react.memo(function MediaKeyboardBottomSheetActions(onHeightC
   let variant;
   let tmp = onHeightChange;
   let tmp2 = dependencyMap;
-  let obj = onHeightChange(5388);
-  const gradientValue = obj.useGradientValue(onHeightChange(5388).GradientPercentage.END);
+  let obj = onHeightChange(5356);
+  const gradientValue = obj.useGradientValue(onHeightChange(5356).GradientPercentage.END);
   let hexResult = null;
   if (null != gradientValue) {
     let obj2 = _modDef671(gradientValue);
@@ -76,14 +76,14 @@ const memoResult = react.memo(function MediaKeyboardBottomSheetActions(onHeightC
     hexResult = alphaResult.hex();
   }
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const tmpResult = tmp(5727);
+  const tmpResult = tmp(5698);
   const tmp6 = closure_8(bottom, tmpResult.useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
   importDefault = tmp6;
-  const tmpResult4 = tmp(5727);
+  const tmpResult4 = tmp(5698);
   dependencyMap = tmpResult4.useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_ICON_COLOR_ACTIVE);
-  const tmpResult5 = tmp(5727);
+  const tmpResult5 = tmp(5698);
   react = tmpResult5.useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_COLOR_ACTIVE);
-  const tmpResult6 = tmp(5727);
+  const tmpResult6 = tmp(5698);
   variant = tmpResult6.useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_VARIANT);
   let items = [tmp6.gradient.color];
   const memo = react.useMemo(() => {

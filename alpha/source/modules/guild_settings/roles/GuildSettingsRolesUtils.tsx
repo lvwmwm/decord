@@ -1,18 +1,18 @@
-// Module ID: 20749
-// Function ID: 20750
+// Module ID: 20511
+// Function ID: 20512
 // Name: GuildSettingsRolesUtils
-// Dependencies: [19, 5130, 1389, 20740, 1071, 504, 5274, 7601, 6605, 1258, 6603, 1257, 2]
+// Dependencies: [19, 5098, 1389, 20502, 1071, 504, 5242, 7574, 6578, 1258, 6576, 1257, 2]
 // Exports: filterFullMembersByQuery, filterRole, getSectionAnalyticsName, useGuildMembers, useGuildRoleMembers, useQueryGuildMembers
 
-// Module 20749 (GuildSettingsRolesUtils)
+// Module 20511 (GuildSettingsRolesUtils)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6603 */;
-import GuildUtilsDefault from "GuildUtils" /* 6605 */;
-import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7601 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20740 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6576 */;
+import GuildUtilsDefault from "GuildUtils" /* 6578 */;
+import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7574 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20502 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

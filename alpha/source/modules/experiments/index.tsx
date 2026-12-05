@@ -1,9 +1,9 @@
-// Module ID: 5632
-// Function ID: 5633
-// Dependencies: [5633, 2]
+// Module ID: 5603
+// Function ID: 5604
+// Dependencies: [5604, 2]
 
-// Module 5632
-import createExperiment from "createExperiment" /* 5633 */;
+// Module 5603
+import createExperiment from "createExperiment" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/experiments/index.tsx");

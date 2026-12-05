@@ -1,19 +1,19 @@
-// Module ID: 15723
-// Function ID: 15724
+// Module ID: 15794
+// Function ID: 15795
 // Name: FriendRequestNote
-// Dependencies: [32, 19, 17, 5160, 1071, 21, 5218, 575, 15724, 504, 15725, 5736, 5750, 6955, 1113, 2]
+// Dependencies: [32, 19, 17, 5128, 1071, 21, 5186, 575, 15795, 504, 15796, 5707, 5721, 6928, 1113, 2]
 // Exports: default
 
-// Module 15723 (FriendRequestNote)
+// Module 15794 (FriendRequestNote)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PeopleListTracking from "PeopleListTracking" /* 15725 */;
+import PeopleListTracking from "PeopleListTracking" /* 15796 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

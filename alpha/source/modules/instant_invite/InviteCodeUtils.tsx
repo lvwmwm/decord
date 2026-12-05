@@ -1,13 +1,13 @@
-// Module ID: 5835
-// Function ID: 5836
+// Module ID: 5806
+// Function ID: 5807
 // Name: InviteCodeUtils
-// Dependencies: [32, 11, 1492, 5836, 2]
+// Dependencies: [32, 11, 1492, 5807, 2]
 // Exports: generateInviteKeyFromUrlParams, getInviteInstanceId, getInviteKeySearchSuffix, parseExtraDataFromInviteKey, parseInviteCodeFromInviteKey
 
-// Module 5835 (InviteCodeUtils)
+// Module 5806 (InviteCodeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef1492 from "module_1492" /* 1492 */;
-import QueryStringUtils from "QueryStringUtils" /* 5836 */;
+import QueryStringUtils from "QueryStringUtils" /* 5807 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -74,7 +74,7 @@ export function generateInviteKeyFromUrlParams(match2, search) {
       const tmp5 = require;
       const tmp9 = readSnowflake;
       if (null != tmp11) {
-        const tmp5Result = tmp5(5836);
+        const tmp5Result = tmp5(5807);
         tmp9Result = tmp9(tmp5Result.getFirstQueryStringValue(parsed[message]));
       }
       return tmp12(obj4);
@@ -110,7 +110,7 @@ export function parseExtraDataFromInviteKey(inviteKey) {
     const obj = { baseCode: tmp2, guildScheduledEventId: firstQueryStringValue, targetChannelId: tmp4, targetMessageId: tmp5 };
     tmp5 = undefined;
     if (null != tmp4) {
-      const tmp12Result = tmp12(5836);
+      const tmp12Result = tmp12(5807);
       const firstQueryStringValue2 = tmp12Result.getFirstQueryStringValue(parsed[message]);
       let tmp8;
       if (typeof firstQueryStringValue2 === "string") {

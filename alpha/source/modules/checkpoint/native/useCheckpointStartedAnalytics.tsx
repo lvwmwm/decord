@@ -1,14 +1,14 @@
-// Module ID: 12459
-// Function ID: 12460
+// Module ID: 12511
+// Function ID: 12512
 // Name: useCheckpointStartedAnalytics
-// Dependencies: [2123, 1071, 5745, 12429, 12428, 2]
+// Dependencies: [2123, 1071, 5716, 12481, 12480, 2]
 // Exports: default
 
-// Module 12459 (useCheckpointStartedAnalytics)
+// Module 12511 (useCheckpointStartedAnalytics)
 import Constants from "Constants" /* 1071 */;
-import useMountEffectDefault from "useMountEffect" /* 5745 */;
-import Tracking from "Tracking" /* 12428 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12429 */;
+import useMountEffectDefault from "useMountEffect" /* 5716 */;
+import Tracking from "Tracking" /* 12480 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12481 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 import size from "module_2" /* 2 */;
 

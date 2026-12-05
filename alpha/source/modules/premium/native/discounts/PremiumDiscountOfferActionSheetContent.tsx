@@ -1,26 +1,26 @@
-// Module ID: 19928
-// Function ID: 19929
+// Module ID: 19696
+// Function ID: 19697
 // Name: PremiumDiscountOfferActionSheetContent
-// Dependencies: [19, 17, 1391, 21, 5218, 575, 12224, 1113, 14942, 6768, 6544, 2178, 17626, 5736, 17630, 5750, 8716, 2]
+// Dependencies: [19, 17, 1391, 21, 5186, 575, 12276, 1113, 15011, 6741, 6517, 2179, 17704, 5707, 17708, 5721, 8687, 2]
 
-// Module 19928 (PremiumDiscountOfferActionSheetContent)
+// Module 19696 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumUtils from "PremiumUtils" /* 2178 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6544 */;
-import FolderIcon from "FolderIcon" /* 6768 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8716 */;
-import UserIcon from "UserIcon" /* 12224 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14942 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17626 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17630 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6517 */;
+import FolderIcon from "FolderIcon" /* 6741 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8687 */;
+import UserIcon from "UserIcon" /* 12276 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15011 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17704 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17708 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

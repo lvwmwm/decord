@@ -1,19 +1,19 @@
-// Module ID: 14806
-// Function ID: 14807
+// Module ID: 14870
+// Function ID: 14871
 // Name: UserProfileReorderActionSheet
-// Dependencies: [19, 21, 5218, 575, 1633, 5729, 7677, 14807, 6965, 5736, 1113, 2]
+// Dependencies: [19, 21, 5186, 575, 1633, 5700, 7650, 14871, 6938, 5707, 1113, 2]
 // Exports: default
 
-// Module 14806 (UserProfileReorderActionSheet)
+// Module 14870 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import BottomSheetModal from "BottomSheetModal" /* 6965 */;
-import ActionSheet2 from "ActionSheet" /* 7677 */;
-import SortableGestureDetector from "SortableGestureDetector" /* 14807 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import BottomSheetModal from "BottomSheetModal" /* 6938 */;
+import ActionSheet2 from "ActionSheet" /* 7650 */;
+import SortableGestureDetector from "SortableGestureDetector" /* 14871 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,14 +22,18 @@ let dependencyMap;
 let closure_4;
 let hasOwnProperty;
 let obj2;
+let obj3;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-let obj = { content: obj2 };
-obj2 = { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 };
-let closure_6 = createStyles.createStyles(obj);
+let createStyles = createStyles_mod;
+let obj = { content: obj2, description: obj3 };
+obj2 = { paddingTop: nativeDefault.space.PX_8 };
+createStyles = createStyles.createStyles;
+obj3 = { marginBottom: nativeDefault.space.PX_12 };
+let closure_6 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileReorderActionSheet.tsx");
 
 export default function UserProfileReorderActionSheet(arg0) {
-  let content;
+  let closure_2;
   let dismissAccessibilityLabel;
   let obj2;
   let onDragEnd;
@@ -39,6 +43,8 @@ export default function UserProfileReorderActionSheet(arg0) {
   ({ dismissAccessibilityLabel, renderDragPreview, onDragEnd } = arg0);
   dependencyMap = closure_6();
   const bottom = returnFocusRef(1633)().bottom;
+  const ref = bottom.useRef(undefined);
+  const ref1 = bottom.useRef(undefined);
   let items = [returnFocusRef];
   const effect = bottom.useEffect(() => {
     let ref;
@@ -48,9 +54,13 @@ export default function UserProfileReorderActionSheet(arg0) {
       return obj.setAccessibilityFocus(obj2);
     };
   }, items);
-  let obj = { scrollable: true, startExpanded: true, dismissAccessibilityLabel, children: closure_4(SortableGestureDetector.SortableGestureDetector, obj2) };
+  let obj = { scrollable: true, startExpanded: true, dismissAccessibilityLabel, simultaneousHandlers: ref, waitFor: ref1, children: closure_4(SortableGestureDetector.SortableGestureDetector, obj2) };
   const ActionSheet = ActionSheet2.ActionSheet;
   obj2 = {
+    longPressGestureRef: ref,
+    panGestureRef: ref1,
+    gap: 16,
+    listInsets: { top: 32, bottom: 64 },
     renderDragPreview,
     onDragEnd,
     children(arg0) {
@@ -61,11 +71,11 @@ export default function UserProfileReorderActionSheet(arg0) {
       let scrollerRef;
       ({ scrollerRef, onScroll } = arg0);
       const obj = { ref: scrollerRef, onScroll, contentContainerStyle: items, children: items1 };
-      items = [content.content, ];
+      items = [closure_2.content, ];
       const obj2 = { paddingBottom: bottom };
       items[1] = obj2;
       const BottomSheetScrollView = BottomSheetModal.BottomSheetScrollView;
-      const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: intl.string(intl2.t["S7X7/T"]) };
+      const obj3 = { variant: "body-sm/medium", color: "text-subtle", style: closure_2.description, children: intl.string(intl2.t["S7X7/T"]) };
       const Text = Text_Text.Text;
       intl = intl2.intl;
       items1 = [React3(Text, obj3), require];

@@ -1,17 +1,17 @@
-// Module ID: 8069
-// Function ID: 8070
+// Module ID: 8038
+// Function ID: 8039
 // Name: IconButton
-// Dependencies: [19, 21, 5218, 575, 5758, 6831, 5736, 2]
+// Dependencies: [19, 21, 5186, 575, 5729, 6804, 5707, 2]
 // Exports: IconButton
 
-// Module 8069 (IconButton)
+// Module 8038 (IconButton)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Button_BaseButton from "Button/BaseButton" /* 5758 */;
-import BaseIconButton3 from "BaseIconButton" /* 6831 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Button_BaseButton from "Button/BaseButton" /* 5729 */;
+import BaseIconButton3 from "BaseIconButton" /* 6804 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,7 +44,7 @@ export function IconButton(grow) {
     const obj2 = { style: tmp2.labelPressable, variant: "none", accessibilityLabel, accessibilityHint, children: items };
     const BaseButton = Button_BaseButton.BaseButton;
     const merged1 = Object.assign(merged);
-    const obj3 = { ref, accessibilityRole: "none", accessibilityLabel: "", size: "lg", maxFontSizeMultiplier };
+    const obj3 = { ref, accessibilityRole: "none", accessibilityLabel: "", importantForAccessibility: "no-hide-descendants", size: "lg", maxFontSizeMultiplier };
     const BaseIconButton2 = BaseIconButton3.BaseIconButton;
     const merged2 = Object.assign(merged);
     items = [_false(BaseIconButton2, obj3), ];

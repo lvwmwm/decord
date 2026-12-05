@@ -1,15 +1,15 @@
-// Module ID: 10740
-// Function ID: 10741
+// Module ID: 10790
+// Function ID: 10791
 // Name: Notifications
-// Dependencies: [19, 10741, 21, 504, 10775, 2]
+// Dependencies: [19, 10791, 21, 504, 10825, 2]
 // Exports: default
 
-// Module 10740 (Notifications)
+// Module 10790 (Notifications)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import InAppNotificationContainerDefault from "InAppNotificationContainer" /* 10775 */;
+import InAppNotificationContainerDefault from "InAppNotificationContainer" /* 10825 */;
 import react from "react" /* 19 */;
-import InAppNotificationStore from "InAppNotificationStore" /* 10741 */;
+import InAppNotificationStore from "InAppNotificationStore" /* 10791 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

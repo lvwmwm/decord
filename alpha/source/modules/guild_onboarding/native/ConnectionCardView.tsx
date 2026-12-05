@@ -1,18 +1,18 @@
-// Module ID: 7651
-// Function ID: 7652
+// Module ID: 7624
+// Function ID: 7625
 // Name: ConnectionCardView
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 7652, 5750, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5707, 1113, 7625, 5721, 2]
 // Exports: default
 
-// Module 7651 (ConnectionCardView)
+// Module 7624 (ConnectionCardView)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7652 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7625 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2;
@@ -63,7 +63,7 @@ export default function ConnectionCardView(description) {
   let tmp4Result = null != description && description.length > 0;
   if (tmp4Result) {
     const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: description };
-    tmp4Result = tmp4(tmp5(5736).Text, obj5);
+    tmp4Result = tmp4(tmp5(5707).Text, obj5);
   }
   items1[1] = tmp4Result;
   items[1] = hasOwnProperty(React2, obj4);
@@ -73,13 +73,13 @@ export default function ConnectionCardView(description) {
   } else if (isConnected) {
     const obj6 = { style: tmp.connectedStatus, children: items3 };
     const obj7 = { variant: "body-sm/medium", color: "text-feedback-positive", children: intl2.string(intl3.t["LV+CXH"]) };
-    const Text = tmp5(5736).Text;
+    const Text = tmp5(5707).Text;
     intl2 = tmp5(1113).intl;
     items3 = [React3(Text, obj7), React3(CircleCheckIcon.CircleCheckIcon, { size: "sm", color: "status-positive" })];
     tmp4Result2 = tmp2(tmp3, obj6);
   } else {
     const obj8 = { variant: "primary", size: "sm", onPress: onConnect, text: intl.string(intl3.t.S0W8Z5), disabled: !canConnect };
-    const Button = tmp5(5750).Button;
+    const Button = tmp5(5721).Button;
     intl = tmp5(1113).intl;
     tmp4Result2 = tmp4(Button, obj8);
   }

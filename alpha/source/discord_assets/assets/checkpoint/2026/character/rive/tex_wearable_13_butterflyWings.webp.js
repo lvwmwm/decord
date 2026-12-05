@@ -1,8 +1,8 @@
-// Module ID: 12648
-// Function ID: 12649
+// Module ID: 12700
+// Function ID: 12701
 // Dependencies: [2]
 
-// Module 12648
+// Module 12700
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_13_butterflyWings.webp.js");

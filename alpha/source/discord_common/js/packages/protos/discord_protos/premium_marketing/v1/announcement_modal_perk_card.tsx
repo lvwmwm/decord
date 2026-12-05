@@ -1,12 +1,12 @@
-// Module ID: 9632
-// Function ID: 9633
+// Module ID: 9603
+// Function ID: 9604
 // Name: announcement_modal_perk_card
-// Dependencies: [32, 1198, 9598, 9594, 2]
+// Dependencies: [32, 1198, 9569, 9565, 2]
 
-// Module 9632 (announcement_modal_perk_card)
+// Module 9603 (announcement_modal_perk_card)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9594 */;
-import theme_aware_asset from "theme_aware_asset" /* 9598 */;
+import localized_string from "localized_string" /* 9565 */;
+import theme_aware_asset from "theme_aware_asset" /* 9569 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

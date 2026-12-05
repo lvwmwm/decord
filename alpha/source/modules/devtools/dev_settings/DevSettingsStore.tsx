@@ -1,9 +1,9 @@
-// Module ID: 5739
-// Function ID: 5740
+// Module ID: 5710
+// Function ID: 5711
 // Name: DevSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 5739 (DevSettingsStore)
+// Module 5710 (DevSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

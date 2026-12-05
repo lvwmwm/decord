@@ -1,11 +1,11 @@
-// Module ID: 19318
-// Function ID: 19319
+// Module ID: 19086
+// Function ID: 19087
 // Name: ConjureMessageTime
-// Dependencies: [5040, 2]
+// Dependencies: [5008, 2]
 // Exports: describeMessageTime
 
-// Module 19318 (ConjureMessageTime)
-import DateUtils from "DateUtils" /* 5040 */;
+// Module 19086 (ConjureMessageTime)
+import DateUtils from "DateUtils" /* 5008 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureMessageTime.tsx");

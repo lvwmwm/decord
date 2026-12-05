@@ -1,13 +1,13 @@
-// Module ID: 13890
-// Function ID: 13891
+// Module ID: 13953
+// Function ID: 13954
 // Name: useCommonTriggerPoint
-// Dependencies: [32, 19, 5634, 504, 2]
+// Dependencies: [32, 19, 5605, 504, 2]
 // Exports: useCommonTriggerPoint
 
-// Module 13890 (useCommonTriggerPoint)
+// Module 13953 (useCommonTriggerPoint)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExperimentStore from "ExperimentStore" /* 5634 */;
+import ExperimentStore from "ExperimentStore" /* 5605 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ let _require;
 const result = size.fileFinishedImporting("modules/experiments/trigger_points/useCommonTriggerPoint.tsx");
 
 export function useCommonTriggerPoint(OpenNitroTriggerPoint) {
-  const f107292 = () => {
+  const f106485 = () => {
     const items = [authStore.getAllUserExperimentDescriptors(), authStore.getGuildExperiments()];
     return items;
   };
@@ -24,8 +24,8 @@ export function useCommonTriggerPoint(OpenNitroTriggerPoint) {
   let items = [ExperimentStore];
   const obj = require("get initialized");
   const items1 = [OpenNitroTriggerPoint, , ];
-  [arr2[1], arr2[2]] = obj.useStateFromStoresArray(items, f107292);
-  _slicedToArray(obj.useStateFromStoresArray(items, f107292), 2);
+  [arr2[1], arr2[2]] = obj.useStateFromStoresArray(items, f106485);
+  _slicedToArray(obj.useStateFromStoresArray(items, f106485), 2);
   const effect = react.useEffect(() => {
     OpenNitroTriggerPoint.trigger();
   }, items1);

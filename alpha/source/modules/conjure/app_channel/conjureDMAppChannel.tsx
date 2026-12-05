@@ -1,13 +1,13 @@
-// Module ID: 10755
-// Function ID: 10756
+// Module ID: 10805
+// Function ID: 10806
 // Name: conjureDMAppChannel
-// Dependencies: [2169, 5089, 1389, 1071, 504, 7706, 7637, 7872, 2]
+// Dependencies: [2170, 5057, 1389, 1071, 504, 5573, 7610, 7841, 2]
 // Exports: isDMAppChannel, useDMAppChannelApplicationId
 
-// Module 10755 (conjureDMAppChannel)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7706 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import GuildStore from "GuildStore" /* 5089 */;
+// Module 10805 (conjureDMAppChannel)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +61,7 @@ export function useDMAppChannelApplicationId(stateFromStores) {
   let id = null;
   if (null != data) {
     id = null;
-    const tmpResult = tmp(7872);
+    const tmpResult = tmp(7841);
     if (tmpResult.hasApplicationFlag(data, constants.DM_OPENS_ACTIVITY)) {
       id = data.id;
     }
@@ -87,7 +87,7 @@ export function isDMAppChannel(channel) {
             id = user.id;
           }
           const application = getApplication(id);
-          const tmp8Result = tmp8(7872);
+          const tmp8Result = tmp8(7841);
           return tmp8Result.hasApplicationFlag(application, hasOwnProperty.DM_OPENS_ACTIVITY);
         }
       }

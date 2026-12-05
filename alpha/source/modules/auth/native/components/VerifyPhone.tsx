@@ -1,18 +1,18 @@
-// Module ID: 17987
-// Function ID: 17988
+// Module ID: 18070
+// Function ID: 18071
 // Name: VerifyPhone
-// Dependencies: [5, 32, 19, 17960, 17961, 1071, 21, 17957, 17976, 5745, 7385, 1113, 7418, 17988, 7419, 2]
+// Dependencies: [5, 32, 19, 18043, 18044, 1071, 21, 18040, 18059, 5716, 7358, 1113, 7391, 18071, 7392, 2]
 // Exports: default
 
-// Module 17987 (VerifyPhone)
+// Module 18070 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
-import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 17988 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18043 */;
+import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationConstants from "RegistrationConstants" /* 17961 */;
+import RegistrationConstants from "RegistrationConstants" /* 18044 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4, closure_3;
@@ -53,8 +53,8 @@ export default function VerifyPhone(phone) {
   [tmp6, c6] = _slicedToArray(react.useState(false), 2);
   const tmp5 = _slicedToArray(react.useState(false), 2);
   let closure_7 = react.useRef(false);
-  const context = react.useContext(phone(17957).TrackRegistrationContext);
-  const tmp8 = onPhoneTokenReceived(17976);
+  const context = react.useContext(phone(18040).TrackRegistrationContext);
+  const tmp8 = onPhoneTokenReceived(18059);
   tmp8(closure_7(sourceState));
   const items = [context];
   const effect = react.useEffect(() => {
@@ -63,7 +63,7 @@ export default function VerifyPhone(phone) {
       context(obj);
     }
   }, items);
-  const tmp11 = onPhoneTokenReceived(5745)(() => {
+  const tmp11 = onPhoneTokenReceived(5716)(() => {
     let ref;
     return () => {
       let tmpResult;
@@ -88,7 +88,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export default function VerifyPhone(phone) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp41) {
         closure_3 = tmp41;
@@ -186,7 +186,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -217,7 +217,7 @@ export default function VerifyPhone(phone) {
         } else {
           _undefined(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -229,7 +229,7 @@ export default function VerifyPhone(phone) {
   const callback2 = useCallback2(function() {
     return closure_0(...arguments);
   }, items2);
-  onPhoneTokenReceived(7418)(callback2);
+  onPhoneTokenReceived(7391)(callback2);
   const items3 = [onBail];
   const memo = react.useMemo(() => {
     let tmp2 = null;
@@ -238,6 +238,6 @@ export default function VerifyPhone(phone) {
     }
     return tmp2;
   }, items3);
-  onPhoneTokenReceived(7419);
-  return <tmp16 title={title} description={description} error={tmp4} onCodeEntered={onCodeEntered} codeType={phone(7419).CodeType.NUMERIC} footer={memo} disabled={tmp6} loading={first} disableKeyboardAvoidingView />;
+  onPhoneTokenReceived(7392);
+  return <tmp16 title={title} description={description} error={tmp4} onCodeEntered={onCodeEntered} codeType={phone(7392).CodeType.NUMERIC} footer={memo} disabled={tmp6} loading={first} disableKeyboardAvoidingView />;
 };

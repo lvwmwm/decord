@@ -153,7 +153,7 @@ export function isImageLoaded(arg0) {
 }
 export function loadImage(url, bind) {
   let image;
-  const f125514 = async (arg0, value) => {
+  const f124337 = async (arg0, value) => {
     let c2;
     let closure_1;
     let tmp;
@@ -177,7 +177,7 @@ export function loadImage(url, bind) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -226,7 +226,7 @@ export function loadImage(url, bind) {
                 let tmp12 = backoff;
                 let tmp13 = tmp;
                 let tmp14 = closure_129_2;
-                let failResult = closure_129_2.fail(f144811);
+                let failResult = closure_129_2.fail(f143620);
               } else {
                 let tmp7 = tmp;
                 let tmp8 = closure_1_9;
@@ -237,7 +237,7 @@ export function loadImage(url, bind) {
               }
               let num4 = 3;
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp18) {
@@ -294,7 +294,7 @@ export function loadImage(url, bind) {
       obj3.backoff = tmp4;
     }
     backoff = obj3.backoff;
-    image.onerror = _asyncToGenerator(f125514);
+    image.onerror = _asyncToGenerator(f124337);
     image.onload = () => {
       let callbacks;
       let url;

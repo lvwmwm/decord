@@ -1,34 +1,34 @@
-// Module ID: 18311
-// Function ID: 18312
+// Module ID: 18393
+// Function ID: 18394
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2145, 5252, 502, 5089, 13201, 1071, 6553, 5925, 8953, 1113, 2712, 7946, 18312, 572, 9356, 9331, 9359, 9364, 7881, 6610, 6568, 13214, 5254, 8954, 1287, 8962, 6611, 18313, 6606, 6753, 18314, 5647, 2]
+// Dependencies: [5, 19, 2145, 5220, 502, 5057, 13260, 1071, 6526, 5898, 8924, 1113, 2682, 7915, 18394, 572, 9328, 9303, 9331, 9336, 7850, 6583, 6541, 13273, 5222, 8925, 1287, 8934, 6584, 18395, 6579, 6726, 18396, 8921, 5618, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18311 (useWaterwheelsActions)
+// Module 18393 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6553 */;
-import react_nativeDefault from "react-native" /* 6568 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8953 */;
-import _asyncToGenerator2 from "_asyncToGenerator" /* 8954 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8962 */;
-import GameActionCreators from "GameActionCreators" /* 9331 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13214 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18312 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 18313 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6526 */;
+import react_nativeDefault from "react-native" /* 6541 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8925 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8934 */;
+import GameActionCreators from "GameActionCreators" /* 9303 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13273 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18394 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 18395 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13201 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13260 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let application_status, assert, c0, c1, cause, closure_4, disposeResult, game, joinGuildResult, request, shouldOpenGameProfile, type, v23, value2, value3;
+let application_status, assert, c0, c1, cause, closure_4, disposeResult, game, joinGuildResult, request, shouldOpenGameProfile, type, v23, value2;
 
 let AbortCodes;
 let PlatformTypes;
@@ -68,7 +68,7 @@ let obj = function _openWaterwheelsGame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ let obj = function _openWaterwheelsGame() {
                 c5 = 0;
                 assert.dispose();
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           } else if (1 === c6) {
@@ -183,7 +183,7 @@ let obj = function _openWaterwheelsGame() {
           c5 = 0;
           assert.dispose();
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp96) {
           shouldOpenGameProfile = tmp96;
           if (0 === c5) {
@@ -225,7 +225,7 @@ obj = function _requestNotifications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -256,7 +256,7 @@ obj = function _requestNotifications() {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c0 = 3;
         throw tmp9;
@@ -284,7 +284,7 @@ obj = function _fetchJoinRequest() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -376,7 +376,7 @@ obj = function _fetchJoinRequest() {
                       }),
               done: false
             };
-            obj6 = _asyncToGenerator2;
+            obj6 = DiscoverRequestDeadline;
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -417,7 +417,7 @@ obj = function _openWaterwheelsGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -509,11 +509,11 @@ obj = function _openWaterwheelsGuild() {
               c4 = 0;
               disposeResult.dispose();
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp40) {
           closure_3 = tmp40;
           if (0 === c4) {
@@ -542,7 +542,14 @@ obj = function _joinWaterwheelsGuild() {
     let c14 = 0;
     let c11 = 0;
     return (async (arg0, value, arg2, arg3) => {
-      let obj56;
+      let intl10;
+      let intl11;
+      let intl13;
+      let intl14;
+      let intl4;
+      let intl5;
+      let intl9;
+      let obj54;
       const report2 = function report() {
         return obj(...arguments);
       };
@@ -558,7 +565,7 @@ obj = function _joinWaterwheelsGuild() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c2;
@@ -574,11 +581,11 @@ obj = function _joinWaterwheelsGuild() {
                   return obj3;
                 } else {
                   c2 = 1;
-                  const isValidResult = null != obj40 && assert.isValid();
+                  const isValidResult = null != obj39 && assert.isValid();
                   if (isValidResult) {
                     let tmp7Result;
                     if (closure_2_2 != null) {
-                      tmp7Result = tmp7(obj40);
+                      tmp7Result = tmp7(obj39);
                     }
                     c1 = 2;
                     c0 = 1;
@@ -600,7 +607,7 @@ obj = function _joinWaterwheelsGuild() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp10) {
               if (0 === c2) {
                 c0 = 3;
@@ -635,15 +642,15 @@ obj = function _joinWaterwheelsGuild() {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          let obj2 = { value, done: true };
-          return obj2;
+          let obj3 = { value, done: true };
+          return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c11;
         try {
-          let obj40;
+          let obj39;
           let id2;
           let application_status2;
           let hasJoinedGuild;
@@ -658,11 +665,10 @@ obj = function _joinWaterwheelsGuild() {
                 throw value;
               } else if (arg0 === 2) {
                 c14 = 3;
-                let obj4 = { value, done: true };
-                return obj4;
+                return { value, done: true };
               } else {
                 closure_4 = undefined;
-                obj40 = undefined;
+                obj39 = undefined;
                 application_status = undefined;
                 value2 = undefined;
                 id2 = undefined;
@@ -670,8 +676,7 @@ obj = function _joinWaterwheelsGuild() {
                 joinGuildResult = undefined;
                 v23 = undefined;
                 application_status2 = undefined;
-                text = undefined;
-                value3 = undefined;
+                set = undefined;
                 hasJoinedGuild = function hasJoinedGuild() {
                   const guild = closure_2_8.getGuild(closure_1_1);
                   let joinedAt;
@@ -694,9 +699,9 @@ obj = function _joinWaterwheelsGuild() {
                 };
                 let source;
                 if (closure_3 != null) {
-                  source = tmp718.source;
+                  source = tmp611.source;
                 }
-                closure_4 = tmp598;
+                closure_4 = tmp559;
                 if (!hasJoinedGuild()) {
                   if (!set.has(guildId)) {
                     if (source === constants.WATERWHEELS_DISCOVER) {
@@ -704,174 +709,173 @@ obj = function _joinWaterwheelsGuild() {
                     }
                     set.add(guildId);
                     if (source === constants.WATERWHEELS_DISCOVER) {
-                      const obj68 = DiscoverJoiningState;
-                      const result = obj68.setDiscoverGuildJoining(tmp716, true);
+                      const obj66 = DiscoverJoiningState;
+                      const result = obj66.setDiscoverGuildJoining(tmp609, true);
                     }
                     value2 = false;
                     id2 = id.getId();
-                    const obj69 = WaterwheelsDiscoverJoinAttribution;
-                    assert = obj69.captureDiscoverJoinAttribution(id, () => {
+                    const obj67 = WaterwheelsDiscoverJoinAttribution;
+                    assert = obj67.captureDiscoverJoinAttribution(id, () => {
 
                     }, DispatcherDefault);
-                    c11 = 3;
-                    const obj6 = { autoNavigate: false };
+                    c11 = 2;
+                    const obj7 = { autoNavigate: false };
                     const joinGuild = GuildActionCreatorsDefault.joinGuild;
                     GuildActionCreatorsDefault;
-                    const merged = Object.assign(tmp718);
-                    joinGuildResult = joinGuild(tmp716, obj6);
-                    c13 = 4;
+                    const merged = Object.assign(tmp611);
+                    joinGuildResult = joinGuild(tmp609, obj7);
+                    c13 = 3;
                     c14 = 1;
                     return { value: joinGuildResult, done: false };
                   }
                 }
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
               break;
             }
             case 1:
             {
               id2 = closure_12;
+              c11 = 0;
               report = report2;
               obj = _report;
-              c11 = 2;
-              joinGuildResult = closure_4;
-              if (joinGuildResult) {
-                joinGuildResult = assert;
-                if (assert.isValid()) {
-                  if (null != obj40) {
-                    if ("failed" !== obj40.outcome) {
-                      if ("succeeded" === obj40.outcome) {
-                        const obj63 = closure_137_0(closure_137_2[33]);
-                        const result1 = obj63.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                      }
-                      const intl20 = closure_137_0(closure_137_2[11]).intl;
-                      joinGuildResult = intl20.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                      text = joinGuildResult;
-                      if ("succeeded" === obj40.outcome) {
-                        const intl21 = closure_137_0(closure_137_2[11]).intl;
-                        text = intl21.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                      } else if ("pending" === obj40.outcome) {
-                        const intl29 = closure_137_0(closure_137_2[11]).intl;
-                        text = intl29.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                      }
-                      joinGuildResult = closure_137_1(closure_137_2[9]).open;
-                      const obj9 = { text };
-                      closure_137_1(closure_137_2[9]);
-                      joinGuildResult("waterwheels-join-confirmation", obj9);
-                    }
-                  }
+              let isValidResult = closure_4 && assert.isValid();
+              if (isValidResult) {
+                joinGuildResult = undefined;
+                if (obj39 != null) {
+                  joinGuildResult = obj39.outcome;
                 }
+                isValidResult = "succeeded" === joinGuildResult;
               }
-              value3 = report();
+              if (isValidResult) {
+                joinGuildResult = closure_137_1(closure_137_2[33]);
+                joinGuildResult.recordDiscoverJoin();
+              }
+              c11 = 22;
+              let isValidResult1 = closure_4 && assert.isValid();
+              if (isValidResult1) {
+                joinGuildResult = undefined;
+                if (obj39 != null) {
+                  joinGuildResult = obj39.outcome;
+                }
+                isValidResult1 = "succeeded" === joinGuildResult;
+              }
+              if (isValidResult1) {
+                const obj61 = closure_137_0(closure_137_2[34]);
+                const result1 = obj61.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                const obj11 = { text: intl14.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                closure_137_1(closure_137_2[9]);
+                intl14 = closure_137_0(closure_137_2[11]).intl;
+                joinGuildResult("waterwheels-join-confirmation", obj11);
+              }
+              set = report();
               c11 = 24;
-              let tmp587 = canOpenVerification();
-              if (tmp587) {
+              let tmp548 = canOpenVerification();
+              if (tmp548) {
                 joinGuildResult = application_status;
-                tmp587 = null != application_status;
+                tmp548 = null != application_status;
               }
-              if (tmp587) {
+              if (tmp548) {
                 const obj13 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                const obj65 = closure_137_1(closure_137_2[15]);
-                obj65.dispatch(obj13);
+                const obj63 = closure_137_1(closure_137_2[15]);
+                obj63.dispatch(obj13);
               }
               c11 = 0;
               joinGuildResult = set.delete(guildId);
-              const tmp627 = closure_4;
-              if (tmp627) {
-                const obj73 = closure_137_0(closure_137_2[29]);
-                const result2 = obj73.setDiscoverGuildJoining(guildId, false);
+              const tmp588 = closure_4;
+              if (tmp588) {
+                const obj71 = closure_137_0(closure_137_2[29]);
+                const result2 = obj71.setDiscoverGuildJoining(guildId, false);
               }
               assert.dispose();
-              joinGuildResult = value3;
+              joinGuildResult = set;
               c13 = 32;
               c14 = 1;
               return { value: joinGuildResult, done: false };
             }
             case 2:
             {
-              c11 = 0;
-              break;
-            }
-            case 3:
-            {
               c11 = 1;
               cause = closure_12;
               joinGuildResult = cause;
-              const tmp479 = cause instanceof closure_137_0(closure_137_2[21]).JoinGuildRefusedError && null == cause.cause;
-              if (!tmp479) {
-                const obj17 = { outcome: "failed", reason: obj56.classifyWaterwheelsJoinFailure(cause) };
-                obj40 = obj17;
-                obj56 = closure_137_0(closure_137_2[32]);
+              const tmp452 = cause instanceof closure_137_0(closure_137_2[21]).JoinGuildRefusedError && null == cause.cause;
+              if (!tmp452) {
+                const obj17 = { outcome: "failed", reason: obj54.classifyWaterwheelsJoinFailure(cause) };
+                obj39 = obj17;
+                obj54 = closure_137_0(closure_137_2[32]);
               }
               joinGuildResult = assert;
-              let isValidResult = assert.isValid();
-              if (isValidResult) {
+              let isValidResult2 = assert.isValid();
+              if (isValidResult2) {
                 joinGuildResult = isJoinFailureAlreadyShown(cause);
-                isValidResult = !joinGuildResult;
+                isValidResult2 = !joinGuildResult;
               }
-              if (isValidResult) {
+              if (isValidResult2) {
                 joinGuildResult = closure_137_16;
-                const intl17 = closure_137_0(closure_137_2[11]).intl;
-                closure_137_16(intl17.string(closure_137_1(closure_137_2[12]).grYfmA));
+                const intl12 = closure_137_0(closure_137_2[11]).intl;
+                closure_137_16(intl12.string(closure_137_1(closure_137_2[12]).grYfmA));
               }
+              c11 = 0;
               report = report2;
               obj = _report;
-              c11 = 20;
-              joinGuildResult = closure_4;
-              if (joinGuildResult) {
-                joinGuildResult = assert;
-                if (assert.isValid()) {
-                  if (null != obj40) {
-                    if ("failed" !== obj40.outcome) {
-                      if ("succeeded" === obj40.outcome) {
-                        const obj57 = closure_137_0(closure_137_2[33]);
-                        const result3 = obj57.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                      }
-                      const intl18 = closure_137_0(closure_137_2[11]).intl;
-                      joinGuildResult = intl18.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                      text = joinGuildResult;
-                      if ("succeeded" === obj40.outcome) {
-                        const intl19 = closure_137_0(closure_137_2[11]).intl;
-                        text = intl19.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                      } else if ("pending" === obj40.outcome) {
-                        const intl28 = closure_137_0(closure_137_2[11]).intl;
-                        text = intl28.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                      }
-                      joinGuildResult = closure_137_1(closure_137_2[9]).open;
-                      const obj19 = { text };
-                      closure_137_1(closure_137_2[9]);
-                      joinGuildResult("waterwheels-join-confirmation", obj19);
-                    }
-                  }
+              let isValidResult3 = closure_4 && assert.isValid();
+              if (isValidResult3) {
+                joinGuildResult = undefined;
+                if (obj39 != null) {
+                  joinGuildResult = obj39.outcome;
                 }
+                isValidResult3 = "succeeded" === joinGuildResult;
               }
-              value3 = report();
-              c11 = 22;
-              let tmp529 = canOpenVerification();
-              if (tmp529) {
+              if (isValidResult3) {
+                joinGuildResult = closure_137_1(closure_137_2[33]);
+                joinGuildResult.recordDiscoverJoin();
+              }
+              c11 = 19;
+              let isValidResult4 = closure_4 && assert.isValid();
+              if (isValidResult4) {
+                joinGuildResult = undefined;
+                if (obj39 != null) {
+                  joinGuildResult = obj39.outcome;
+                }
+                isValidResult4 = "succeeded" === joinGuildResult;
+              }
+              if (isValidResult4) {
+                const obj55 = closure_137_0(closure_137_2[34]);
+                const result3 = obj55.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                const obj19 = { text: intl13.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                closure_137_1(closure_137_2[9]);
+                intl13 = closure_137_0(closure_137_2[11]).intl;
+                joinGuildResult("waterwheels-join-confirmation", obj19);
+              }
+              set = report();
+              c11 = 21;
+              let tmp496 = canOpenVerification();
+              if (tmp496) {
                 joinGuildResult = application_status;
-                tmp529 = null != application_status;
+                tmp496 = null != application_status;
               }
-              if (tmp529) {
+              if (tmp496) {
                 const obj21 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                const obj59 = closure_137_1(closure_137_2[15]);
-                obj59.dispatch(obj21);
+                const obj57 = closure_137_1(closure_137_2[15]);
+                obj57.dispatch(obj21);
               }
               c11 = 0;
               joinGuildResult = set.delete(guildId);
-              const tmp541 = closure_4;
-              if (tmp541) {
-                const obj61 = closure_137_0(closure_137_2[29]);
-                const result4 = obj61.setDiscoverGuildJoining(guildId, false);
+              const tmp508 = closure_4;
+              if (tmp508) {
+                const obj59 = closure_137_0(closure_137_2[29]);
+                const result4 = obj59.setDiscoverGuildJoining(guildId, false);
               }
               assert.dispose();
-              joinGuildResult = value3;
-              c13 = 29;
+              joinGuildResult = set;
+              c13 = 28;
               c14 = 1;
               return { value: joinGuildResult, done: false };
             }
-            case 4:
+            case 3:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -879,64 +883,66 @@ obj = function _joinWaterwheelsGuild() {
               } else {
                 application_status = value;
                 if (arg0 === 2) {
+                  c11 = 0;
                   report = report2;
                   obj = _report;
-                  c11 = 4;
-                  joinGuildResult = closure_4;
-                  if (joinGuildResult) {
-                    joinGuildResult = assert;
-                    if (assert.isValid()) {
-                      if (null != obj40) {
-                        if ("failed" !== obj40.outcome) {
-                          if ("succeeded" === obj40.outcome) {
-                            const obj49 = closure_137_0(closure_137_2[33]);
-                            const result5 = obj49.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                          }
-                          const intl15 = closure_137_0(closure_137_2[11]).intl;
-                          joinGuildResult = intl15.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                          text = joinGuildResult;
-                          if ("succeeded" === obj40.outcome) {
-                            const intl16 = closure_137_0(closure_137_2[11]).intl;
-                            text = intl16.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                          } else if ("pending" === obj40.outcome) {
-                            const intl27 = closure_137_0(closure_137_2[11]).intl;
-                            text = intl27.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                          }
-                          joinGuildResult = closure_137_1(closure_137_2[9]).open;
-                          const obj24 = { text };
-                          closure_137_1(closure_137_2[9]);
-                          joinGuildResult("waterwheels-join-confirmation", obj24);
-                        }
-                      }
+                  let isValidResult5 = closure_4 && assert.isValid();
+                  if (isValidResult5) {
+                    joinGuildResult = undefined;
+                    if (obj39 != null) {
+                      joinGuildResult = obj39.outcome;
                     }
+                    isValidResult5 = "succeeded" === joinGuildResult;
                   }
-                  value3 = report();
-                  c11 = 6;
-                  let tmp450 = canOpenVerification();
-                  if (tmp450) {
+                  if (isValidResult5) {
+                    joinGuildResult = closure_137_1(closure_137_2[33]);
+                    joinGuildResult.recordDiscoverJoin();
+                  }
+                  c11 = 3;
+                  let isValidResult6 = closure_4 && assert.isValid();
+                  if (isValidResult6) {
+                    joinGuildResult = undefined;
+                    if (obj39 != null) {
+                      joinGuildResult = obj39.outcome;
+                    }
+                    isValidResult6 = "succeeded" === joinGuildResult;
+                  }
+                  if (isValidResult6) {
+                    const obj47 = closure_137_0(closure_137_2[34]);
+                    const result5 = obj47.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                    joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                    const obj23 = { text: intl11.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                    closure_137_1(closure_137_2[9]);
+                    intl11 = closure_137_0(closure_137_2[11]).intl;
+                    joinGuildResult("waterwheels-join-confirmation", obj23);
+                  }
+                  set = report();
+                  c11 = 5;
+                  let tmp423 = canOpenVerification();
+                  if (tmp423) {
                     joinGuildResult = application_status;
-                    tmp450 = null != application_status;
+                    tmp423 = null != application_status;
                   }
-                  if (tmp450) {
+                  if (tmp423) {
                     const obj25 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                    const obj51 = closure_137_1(closure_137_2[15]);
-                    obj51.dispatch(obj25);
+                    const obj49 = closure_137_1(closure_137_2[15]);
+                    obj49.dispatch(obj25);
                   }
                   c11 = 0;
                   joinGuildResult = set.delete(guildId);
-                  const tmp462 = closure_4;
-                  if (tmp462) {
-                    const obj53 = closure_137_0(closure_137_2[29]);
-                    const result6 = obj53.setDiscoverGuildJoining(guildId, false);
+                  const tmp435 = closure_4;
+                  if (tmp435) {
+                    const obj51 = closure_137_0(closure_137_2[29]);
+                    const result6 = obj51.setDiscoverGuildJoining(guildId, false);
                   }
                   assert.dispose();
-                  joinGuildResult = value3;
-                  c13 = 7;
+                  joinGuildResult = set;
+                  c13 = 6;
                   c14 = 1;
                   return { value: joinGuildResult, done: false };
                 } else {
-                  joinGuildResult = assert.isValid();
-                  if (joinGuildResult) {
+                  joinGuildResult = assert;
+                  if (assert.isValid()) {
                     let body = joinGuildResult.body;
                     closure_4 = body;
                     if (body == null) {
@@ -945,79 +951,82 @@ obj = function _joinWaterwheelsGuild() {
                     joinGuildResult = closure_4;
                     v23 = closure_4;
                     if (v23.show_verification_form) {
-                      const obj29 = { type: "DISCOVER_GUILD_VERIFICATION_REQUIRED", guildId };
-                      const obj39 = closure_137_1(closure_137_2[15]);
-                      obj39.dispatch(obj29);
+                      const obj28 = { type: "DISCOVER_GUILD_VERIFICATION_REQUIRED", guildId };
+                      const obj36 = closure_137_1(closure_137_2[15]);
+                      obj36.dispatch(obj28);
                     }
                     joinGuildResult = hasJoinedGuild();
                     if (joinGuildResult) {
                       if (v23.show_verification_form) {
+                        let obj31;
                         joinGuildResult = closure_137_0(closure_137_2[31]).shouldShowMembershipVerificationGate;
                         closure_137_0(closure_137_2[31]);
                         if (joinGuildResult(guildId)) {
-                          joinGuildResult = { outcome: "verification_required" };
+                          obj31 = { outcome: "verification_required" };
                         }
-                        obj40 = joinGuildResult;
+                        obj39 = obj31;
                         value2 = undefined;
+                        c11 = 0;
                         report = report2;
                         obj = _report;
-                        c11 = 10;
-                        joinGuildResult = closure_4;
-                        if (joinGuildResult) {
-                          joinGuildResult = assert;
-                          if (assert.isValid()) {
-                            if (null != obj40) {
-                              if ("failed" !== obj40.outcome) {
-                                if ("succeeded" === obj40.outcome) {
-                                  const obj43 = closure_137_0(closure_137_2[33]);
-                                  const result7 = obj43.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                                }
-                                const intl13 = closure_137_0(closure_137_2[11]).intl;
-                                joinGuildResult = intl13.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                                text = joinGuildResult;
-                                if ("succeeded" === obj40.outcome) {
-                                  const intl14 = closure_137_0(closure_137_2[11]).intl;
-                                  text = intl14.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                                } else if ("pending" === obj40.outcome) {
-                                  const intl26 = closure_137_0(closure_137_2[11]).intl;
-                                  text = intl26.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                                }
-                                joinGuildResult = closure_137_1(closure_137_2[9]).open;
-                                const obj30 = { text };
-                                closure_137_1(closure_137_2[9]);
-                                joinGuildResult("waterwheels-join-confirmation", obj30);
-                              }
-                            }
+                        let isValidResult7 = closure_4 && assert.isValid();
+                        if (isValidResult7) {
+                          joinGuildResult = undefined;
+                          if (obj39 != null) {
+                            joinGuildResult = obj39.outcome;
                           }
+                          isValidResult7 = "succeeded" === joinGuildResult;
                         }
-                        value3 = report();
-                        c11 = 12;
-                        let tmp394 = canOpenVerification();
-                        if (tmp394) {
+                        if (isValidResult7) {
+                          joinGuildResult = closure_137_1(closure_137_2[33]);
+                          joinGuildResult.recordDiscoverJoin();
+                        }
+                        c11 = 9;
+                        let isValidResult8 = closure_4 && assert.isValid();
+                        if (isValidResult8) {
+                          joinGuildResult = undefined;
+                          if (obj39 != null) {
+                            joinGuildResult = obj39.outcome;
+                          }
+                          isValidResult8 = "succeeded" === joinGuildResult;
+                        }
+                        if (isValidResult8) {
+                          const obj41 = closure_137_0(closure_137_2[34]);
+                          const result7 = obj41.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                          joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                          const obj33 = { text: intl10.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                          closure_137_1(closure_137_2[9]);
+                          intl10 = closure_137_0(closure_137_2[11]).intl;
+                          joinGuildResult("waterwheels-join-confirmation", obj33);
+                        }
+                        set = report();
+                        c11 = 11;
+                        let tmp373 = canOpenVerification();
+                        if (tmp373) {
                           joinGuildResult = application_status;
-                          tmp394 = null != application_status;
+                          tmp373 = null != application_status;
                         }
-                        if (tmp394) {
-                          const obj34 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                          const obj45 = closure_137_1(closure_137_2[15]);
-                          obj45.dispatch(obj34);
+                        if (tmp373) {
+                          const obj35 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
+                          const obj43 = closure_137_1(closure_137_2[15]);
+                          obj43.dispatch(obj35);
                         }
                         c11 = 0;
                         joinGuildResult = set.delete(guildId);
-                        const tmp406 = closure_4;
-                        if (tmp406) {
-                          const obj47 = closure_137_0(closure_137_2[29]);
-                          const result8 = obj47.setDiscoverGuildJoining(guildId, false);
+                        const tmp385 = closure_4;
+                        if (tmp385) {
+                          const obj45 = closure_137_0(closure_137_2[29]);
+                          const result8 = obj45.setDiscoverGuildJoining(guildId, false);
                         }
                         assert.dispose();
-                        joinGuildResult = value3;
-                        c13 = 15;
+                        joinGuildResult = set;
+                        c13 = 14;
                         c14 = 1;
                         return { value: joinGuildResult, done: false };
                       }
-                      joinGuildResult = { outcome: "succeeded" };
+                      obj31 = { outcome: "succeeded" };
                     } else {
-                      joinGuildResult = tmp329.join_request;
+                      joinGuildResult = tmp314.join_request;
                       application_status = undefined;
                       if (joinGuildResult != null) {
                         application_status = joinGuildResult.application_status;
@@ -1027,9 +1036,9 @@ obj = function _joinWaterwheelsGuild() {
                       if (joinGuildResult) {
                         joinGuildResult = assert.isValid();
                         if (joinGuildResult) {
-                          c11 = 13;
+                          c11 = 12;
                           joinGuildResult = id2;
-                          c13 = 18;
+                          c13 = 17;
                           c14 = 1;
                           const obj38 = { value: closure_137_22(guildId, id2), done: false };
                           return obj38;
@@ -1037,27 +1046,27 @@ obj = function _joinWaterwheelsGuild() {
                       }
                       joinGuildResult = hasJoinedGuild();
                       if (joinGuildResult) {
-                        obj40 = { outcome: "succeeded" };
+                        obj39 = { outcome: "succeeded" };
                       } else {
                         joinGuildResult = value2;
                         if (joinGuildResult) {
-                          obj40 = { outcome: "verification_required" };
+                          obj39 = { outcome: "verification_required" };
                         } else {
                           joinGuildResult = closure_137_0(closure_137_2[24]).GuildJoinRequestApplicationStatuses.APPROVED;
                           if (application_status2 === joinGuildResult) {
-                            obj40 = { outcome: "succeeded" };
+                            obj39 = { outcome: "succeeded" };
                           } else {
                             joinGuildResult = closure_137_0(closure_137_2[24]).GuildJoinRequestApplicationStatuses.SUBMITTED;
                             if (application_status2 === joinGuildResult) {
-                              obj40 = { outcome: "pending" };
+                              obj39 = { outcome: "pending" };
                             } else {
                               joinGuildResult = v23.show_verification_form;
                               if (!joinGuildResult) {
                                 if (null == v23.join_request) {
-                                  obj40 = { outcome: "succeeded" };
+                                  obj39 = { outcome: "succeeded" };
                                 }
                               }
-                              obj40 = { outcome: "verification_required" };
+                              obj39 = { outcome: "verification_required" };
                             }
                           }
                         }
@@ -1065,87 +1074,87 @@ obj = function _joinWaterwheelsGuild() {
                       c11 = 1;
                     }
                   } else {
+                    c11 = 0;
                     report = report2;
                     obj = _report;
-                    c11 = 7;
-                    joinGuildResult = closure_4;
-                    if (joinGuildResult) {
-                      joinGuildResult = assert.isValid();
-                      if (joinGuildResult) {
-                        joinGuildResult = obj40;
-                        if (null != obj40) {
-                          joinGuildResult = obj40.outcome;
-                          if ("failed" !== joinGuildResult) {
-                            joinGuildResult = obj40.outcome;
-                            if ("succeeded" === joinGuildResult) {
-                              const obj32 = closure_137_0(closure_137_2[33]);
-                              joinGuildResult = obj32.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                            }
-                            const intl11 = closure_137_0(closure_137_2[11]).intl;
-                            text = intl11.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                            joinGuildResult = obj40.outcome;
-                            if ("succeeded" === joinGuildResult) {
-                              const intl12 = closure_137_0(closure_137_2[11]).intl;
-                              joinGuildResult = intl12.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                              text = joinGuildResult;
-                            } else {
-                              joinGuildResult = obj40.outcome;
-                              if ("pending" === joinGuildResult) {
-                                const intl25 = closure_137_0(closure_137_2[11]).intl;
-                                joinGuildResult = intl25.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                                text = joinGuildResult;
-                              }
-                            }
-                            const obj41 = { text };
-                            const obj33 = closure_137_1(closure_137_2[9]);
-                            joinGuildResult = obj33.open("waterwheels-join-confirmation", obj41);
-                          }
-                        }
+                    let isValidResult9 = closure_4 && assert.isValid();
+                    if (isValidResult9) {
+                      joinGuildResult = undefined;
+                      if (obj39 != null) {
+                        joinGuildResult = obj39.outcome;
                       }
+                      isValidResult9 = "succeeded" === joinGuildResult;
                     }
-                    value3 = report();
-                    c11 = 9;
-                    joinGuildResult = canOpenVerification() && null != application_status;
-                    if (joinGuildResult) {
+                    if (isValidResult9) {
+                      joinGuildResult = closure_137_1(closure_137_2[33]);
+                      joinGuildResult.recordDiscoverJoin();
+                    }
+                    c11 = 6;
+                    let isValidResult10 = closure_4 && assert.isValid();
+                    if (isValidResult10) {
+                      joinGuildResult = undefined;
+                      if (obj39 != null) {
+                        joinGuildResult = obj39.outcome;
+                      }
+                      isValidResult10 = "succeeded" === joinGuildResult;
+                    }
+                    if (isValidResult10) {
+                      const obj30 = closure_137_0(closure_137_2[34]);
+                      const result9 = obj30.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                      joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                      const obj40 = { text: intl9.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                      closure_137_1(closure_137_2[9]);
+                      intl9 = closure_137_0(closure_137_2[11]).intl;
+                      joinGuildResult("waterwheels-join-confirmation", obj40);
+                    }
+                    set = report();
+                    c11 = 8;
+                    let tmp278 = canOpenVerification();
+                    if (tmp278) {
+                      joinGuildResult = application_status;
+                      tmp278 = null != application_status;
+                    }
+                    if (tmp278) {
                       const obj42 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                      const obj35 = closure_137_1(closure_137_2[15]);
-                      joinGuildResult = obj35.dispatch(obj42);
+                      const obj32 = closure_137_1(closure_137_2[15]);
+                      obj32.dispatch(obj42);
                     }
                     c11 = 0;
-                    set.delete(guildId);
-                    joinGuildResult = closure_4;
-                    if (joinGuildResult) {
-                      const obj37 = closure_137_0(closure_137_2[29]);
-                      joinGuildResult = obj37.setDiscoverGuildJoining(guildId, false);
+                    joinGuildResult = set.delete(guildId);
+                    const tmp290 = closure_4;
+                    if (tmp290) {
+                      const obj34 = closure_137_0(closure_137_2[29]);
+                      const result10 = obj34.setDiscoverGuildJoining(guildId, false);
                     }
                     assert.dispose();
-                    c13 = 11;
+                    joinGuildResult = set;
+                    c13 = 10;
                     c14 = 1;
-                    return { value: value3, done: false };
+                    return { value: joinGuildResult, done: false };
                   }
                 }
               }
               break;
             }
-            case 5:
+            case 4:
             {
               c11 = 0;
               break;
             }
-            case 6:
+            case 5:
             {
               c11 = 0;
               set.delete(guildId);
               joinGuildResult = closure_4;
-              const tmp254 = closure_12;
+              const tmp239 = closure_12;
               if (joinGuildResult) {
-                const obj31 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj31.setDiscoverGuildJoining(guildId, false);
+                const obj29 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj29.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
-              throw tmp254;
+              throw tmp239;
             }
-            case 7:
+            case 6:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -1159,35 +1168,35 @@ obj = function _joinWaterwheelsGuild() {
               }
               break;
             }
-            case 8:
+            case 7:
             {
-              c11 = 5;
+              c11 = 4;
               if (canOpenVerification()) {
                 joinGuildResult = closure_137_16;
-                const intl10 = closure_137_0(closure_137_2[11]).intl;
-                closure_137_16(intl10.string(closure_137_1(closure_137_2[12]).grYfmA));
+                const intl8 = closure_137_0(closure_137_2[11]).intl;
+                closure_137_16(intl8.string(closure_137_1(closure_137_2[12]).grYfmA));
               }
+              break;
+            }
+            case 8:
+            {
+              c11 = 0;
               break;
             }
             case 9:
             {
               c11 = 0;
-              break;
-            }
-            case 10:
-            {
-              c11 = 0;
               set.delete(guildId);
               joinGuildResult = closure_4;
-              const tmp232 = closure_12;
+              const tmp217 = closure_12;
               if (joinGuildResult) {
-                const obj28 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj28.setDiscoverGuildJoining(guildId, false);
+                const obj26 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj26.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
-              throw tmp232;
+              throw tmp217;
             }
-            case 11:
+            case 10:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -1197,39 +1206,39 @@ obj = function _joinWaterwheelsGuild() {
                 return { value, done: true };
               } else {
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
+              }
+              break;
+            }
+            case 11:
+            {
+              c11 = 7;
+              if (canOpenVerification()) {
+                joinGuildResult = closure_137_16;
+                const intl7 = closure_137_0(closure_137_2[11]).intl;
+                closure_137_16(intl7.string(closure_137_1(closure_137_2[12]).grYfmA));
               }
               break;
             }
             case 12:
             {
-              c11 = 8;
-              if (canOpenVerification()) {
-                joinGuildResult = closure_137_16;
-                const intl9 = closure_137_0(closure_137_2[11]).intl;
-                closure_137_16(intl9.string(closure_137_1(closure_137_2[12]).grYfmA));
-              }
+              c11 = 0;
               break;
             }
             case 13:
             {
               c11 = 0;
-              break;
-            }
-            case 14:
-            {
-              c11 = 0;
               set.delete(guildId);
               joinGuildResult = closure_4;
-              const tmp211 = closure_12;
+              const tmp196 = closure_12;
               if (joinGuildResult) {
-                const obj26 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj26.setDiscoverGuildJoining(guildId, false);
+                const obj24 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj24.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
-              throw tmp211;
+              throw tmp196;
             }
-            case 15:
+            case 14:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -1243,159 +1252,172 @@ obj = function _joinWaterwheelsGuild() {
               }
               break;
             }
-            case 16:
+            case 15:
             {
-              c11 = 11;
+              c11 = 10;
               if (canOpenVerification()) {
                 joinGuildResult = closure_137_16;
-                const intl8 = closure_137_0(closure_137_2[11]).intl;
-                closure_137_16(intl8.string(closure_137_1(closure_137_2[12]).grYfmA));
+                const intl6 = closure_137_0(closure_137_2[11]).intl;
+                closure_137_16(intl6.string(closure_137_1(closure_137_2[12]).grYfmA));
               }
               break;
             }
-            case 17:
+            case 16:
             {
-              c11 = 3;
+              c11 = 2;
               value2 = true;
               break;
             }
-            case 18:
+            case 17:
             {
               if (arg0 === 1) {
                 c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
+                c11 = 0;
                 report = report2;
                 obj = _report;
-                c11 = 14;
-                joinGuildResult = closure_4;
-                if (joinGuildResult) {
-                  joinGuildResult = assert;
-                  if (assert.isValid()) {
-                    if (null != obj40) {
-                      if ("failed" !== obj40.outcome) {
-                        if ("succeeded" === obj40.outcome) {
-                          const obj18 = closure_137_0(closure_137_2[33]);
-                          const result9 = obj18.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                        }
-                        const intl6 = closure_137_0(closure_137_2[11]).intl;
-                        joinGuildResult = intl6.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                        text = joinGuildResult;
-                        if ("succeeded" === obj40.outcome) {
-                          const intl7 = closure_137_0(closure_137_2[11]).intl;
-                          text = intl7.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                        } else if ("pending" === obj40.outcome) {
-                          const intl24 = closure_137_0(closure_137_2[11]).intl;
-                          text = intl24.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                        }
-                        joinGuildResult = closure_137_1(closure_137_2[9]).open;
-                        const obj55 = { text };
-                        closure_137_1(closure_137_2[9]);
-                        joinGuildResult("waterwheels-join-confirmation", obj55);
-                      }
-                    }
+                let isValidResult11 = closure_4 && assert.isValid();
+                if (isValidResult11) {
+                  joinGuildResult = undefined;
+                  if (obj39 != null) {
+                    joinGuildResult = obj39.outcome;
                   }
+                  isValidResult11 = "succeeded" === joinGuildResult;
                 }
-                value3 = report();
-                c11 = 16;
-                let tmp177 = canOpenVerification();
-                if (tmp177) {
+                if (isValidResult11) {
+                  joinGuildResult = closure_137_1(closure_137_2[33]);
+                  joinGuildResult.recordDiscoverJoin();
+                }
+                c11 = 13;
+                let isValidResult12 = closure_4 && assert.isValid();
+                if (isValidResult12) {
+                  joinGuildResult = undefined;
+                  if (obj39 != null) {
+                    joinGuildResult = obj39.outcome;
+                  }
+                  isValidResult12 = "succeeded" === joinGuildResult;
+                }
+                if (isValidResult12) {
+                  const obj16 = closure_137_0(closure_137_2[34]);
+                  const result11 = obj16.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                  joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                  const obj56 = { text: intl5.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                  closure_137_1(closure_137_2[9]);
+                  intl5 = closure_137_0(closure_137_2[11]).intl;
+                  joinGuildResult("waterwheels-join-confirmation", obj56);
+                }
+                set = report();
+                c11 = 15;
+                let tmp162 = canOpenVerification();
+                if (tmp162) {
                   joinGuildResult = application_status;
-                  tmp177 = null != application_status;
+                  tmp162 = null != application_status;
                 }
-                if (tmp177) {
+                if (tmp162) {
                   const obj58 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                  const obj20 = closure_137_1(closure_137_2[15]);
-                  obj20.dispatch(obj58);
+                  const obj18 = closure_137_1(closure_137_2[15]);
+                  obj18.dispatch(obj58);
                 }
                 c11 = 0;
                 joinGuildResult = set.delete(guildId);
-                const tmp189 = closure_4;
-                if (tmp189) {
-                  const obj22 = closure_137_0(closure_137_2[29]);
-                  const result10 = obj22.setDiscoverGuildJoining(guildId, false);
+                const tmp174 = closure_4;
+                if (tmp174) {
+                  const obj20 = closure_137_0(closure_137_2[29]);
+                  const result12 = obj20.setDiscoverGuildJoining(guildId, false);
                 }
                 assert.dispose();
-                joinGuildResult = value3;
-                c13 = 21;
+                joinGuildResult = set;
+                c13 = 20;
                 c14 = 1;
                 return { value: joinGuildResult, done: false };
               } else {
                 application_status = value;
+                joinGuildResult = assert;
                 if (assert.isValid()) {
                   application_status2 = application_status.application_status;
-                  c11 = 3;
+                  c11 = 2;
                 } else {
+                  c11 = 0;
                   report = report2;
                   obj = _report;
-                  c11 = 17;
-                  const tmp83 = closure_4;
-                  if (tmp83) {
-                    if (assert.isValid()) {
-                      if (null != obj40) {
-                        if ("failed" !== obj40.outcome) {
-                          if ("succeeded" === obj40.outcome) {
-                            const obj11 = closure_137_0(closure_137_2[33]);
-                            const result11 = obj11.triggerHapticFeedback(closure_137_0(closure_137_2[33]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
-                          }
-                          const intl4 = closure_137_0(closure_137_2[11]).intl;
-                          text = intl4.string(closure_137_1(closure_137_2[12]).o0lCHT);
-                          if ("succeeded" === obj40.outcome) {
-                            const intl5 = closure_137_0(closure_137_2[11]).intl;
-                            text = intl5.string(closure_137_0(closure_137_2[11]).t.cEnaWx);
-                          } else if ("pending" === obj40.outcome) {
-                            const intl23 = closure_137_0(closure_137_2[11]).intl;
-                            text = intl23.string(closure_137_0(closure_137_2[11]).t["9KFC98"]);
-                          }
-                          const obj62 = { text };
-                          const obj12 = closure_137_1(closure_137_2[9]);
-                          obj12.open("waterwheels-join-confirmation", obj62);
-                        }
-                      }
+                  let isValidResult13 = closure_4 && assert.isValid();
+                  if (isValidResult13) {
+                    joinGuildResult = undefined;
+                    if (obj39 != null) {
+                      joinGuildResult = obj39.outcome;
                     }
+                    isValidResult13 = "succeeded" === joinGuildResult;
                   }
-                  value3 = report();
-                  c11 = 19;
-                  const tmp118 = canOpenVerification() && null != application_status;
-                  if (tmp118) {
+                  if (isValidResult13) {
+                    joinGuildResult = closure_137_1(closure_137_2[33]);
+                    joinGuildResult.recordDiscoverJoin();
+                  }
+                  c11 = 16;
+                  let isValidResult14 = closure_4 && assert.isValid();
+                  if (isValidResult14) {
+                    joinGuildResult = undefined;
+                    if (obj39 != null) {
+                      joinGuildResult = obj39.outcome;
+                    }
+                    isValidResult14 = "succeeded" === joinGuildResult;
+                  }
+                  if (isValidResult14) {
+                    const obj10 = closure_137_0(closure_137_2[34]);
+                    const result13 = obj10.triggerHapticFeedback(closure_137_0(closure_137_2[34]).HapticFeedbackTypes.NOTIFICATION_SUCCESS);
+                    joinGuildResult = closure_137_1(closure_137_2[9]).open;
+                    const obj62 = { text: intl4.string(closure_137_0(closure_137_2[11]).t.cEnaWx), variant: "success" };
+                    closure_137_1(closure_137_2[9]);
+                    intl4 = closure_137_0(closure_137_2[11]).intl;
+                    joinGuildResult("waterwheels-join-confirmation", obj62);
+                  }
+                  set = report();
+                  c11 = 18;
+                  let tmp111 = canOpenVerification();
+                  if (tmp111) {
+                    joinGuildResult = application_status;
+                    tmp111 = null != application_status;
+                  }
+                  if (tmp111) {
                     const obj64 = { type: "USER_GUILD_JOIN_REQUEST_UPDATE", guildId, request: application_status };
-                    const obj14 = closure_137_1(closure_137_2[15]);
-                    obj14.dispatch(obj64);
+                    const obj12 = closure_137_1(closure_137_2[15]);
+                    obj12.dispatch(obj64);
                   }
                   c11 = 0;
-                  set.delete(guildId);
-                  const tmp132 = closure_4;
-                  if (tmp132) {
-                    const obj16 = closure_137_0(closure_137_2[29]);
-                    const result12 = obj16.setDiscoverGuildJoining(guildId, false);
+                  joinGuildResult = set.delete(guildId);
+                  const tmp123 = closure_4;
+                  if (tmp123) {
+                    const obj14 = closure_137_0(closure_137_2[29]);
+                    const result14 = obj14.setDiscoverGuildJoining(guildId, false);
                   }
                   assert.dispose();
-                  c13 = 25;
+                  joinGuildResult = set;
+                  c13 = 24;
                   c14 = 1;
-                  return { value: value3, done: false };
+                  return { value: joinGuildResult, done: false };
                 }
               }
+              break;
+            }
+            case 18:
+            {
+              c11 = 0;
               break;
             }
             case 19:
             {
               c11 = 0;
-              break;
-            }
-            case 20:
-            {
-              c11 = 0;
               set.delete(guildId);
               joinGuildResult = closure_4;
-              const tmp71 = closure_12;
+              const tmp72 = closure_12;
               if (joinGuildResult) {
-                const obj10 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj10.setDiscoverGuildJoining(guildId, false);
+                const obj9 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj9.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
-              throw tmp71;
+              throw tmp72;
             }
-            case 21:
+            case 20:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -1409,9 +1431,9 @@ obj = function _joinWaterwheelsGuild() {
               }
               break;
             }
-            case 22:
+            case 21:
             {
-              c11 = 15;
+              c11 = 14;
               if (canOpenVerification()) {
                 joinGuildResult = closure_137_16;
                 const intl3 = closure_137_0(closure_137_2[11]).intl;
@@ -1419,25 +1441,25 @@ obj = function _joinWaterwheelsGuild() {
               }
               break;
             }
-            case 23:
+            case 22:
             {
               c11 = 0;
               break;
             }
-            case 24:
+            case 23:
             {
               c11 = 0;
               set.delete(guildId);
               joinGuildResult = closure_4;
-              const tmp49 = closure_12;
+              const tmp50 = closure_12;
               if (joinGuildResult) {
-                const obj7 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj7.setDiscoverGuildJoining(guildId, false);
+                const obj6 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj6.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
-              throw tmp49;
+              throw tmp50;
             }
-            case 25:
+            case 24:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -1447,13 +1469,13 @@ obj = function _joinWaterwheelsGuild() {
                 return { value, done: true };
               } else {
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
               break;
             }
-            case 26:
+            case 25:
             {
-              c11 = 18;
+              c11 = 17;
               if (canOpenVerification()) {
                 joinGuildResult = closure_137_16;
                 const intl2 = closure_137_0(closure_137_2[11]).intl;
@@ -1461,25 +1483,25 @@ obj = function _joinWaterwheelsGuild() {
               }
               break;
             }
-            case 27:
+            case 26:
             {
               c11 = 0;
               break;
             }
-            case 28:
+            case 27:
             {
               c11 = 0;
               set.delete(guildId);
               joinGuildResult = closure_4;
-              const tmp28 = closure_12;
+              const tmp29 = closure_12;
               if (joinGuildResult) {
-                const obj5 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj5.setDiscoverGuildJoining(guildId, false);
+                let obj4 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj4.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
-              throw tmp28;
+              throw tmp29;
             }
-            case 29:
+            case 28:
             {
               if (arg0 === 1) {
                 c14 = 3;
@@ -1490,14 +1512,19 @@ obj = function _joinWaterwheelsGuild() {
               }
               break;
             }
-            case 30:
+            case 29:
             {
-              c11 = 21;
+              c11 = 20;
               if (canOpenVerification()) {
                 joinGuildResult = closure_137_16;
                 const intl = closure_137_0(closure_137_2[11]).intl;
                 closure_137_16(intl.string(closure_137_1(closure_137_2[12]).grYfmA));
               }
+              break;
+            }
+            case 30:
+            {
+              c11 = 0;
               break;
             }
             case 31:
@@ -1508,8 +1535,8 @@ obj = function _joinWaterwheelsGuild() {
               set.delete(guildId);
               joinGuildResult = closure_4;
               if (joinGuildResult) {
-                let obj3 = closure_137_0(closure_137_2[29]);
-                joinGuildResult = obj3.setDiscoverGuildJoining(guildId, false);
+                let obj2 = closure_137_0(closure_137_2[29]);
+                joinGuildResult = obj2.setDiscoverGuildJoining(guildId, false);
               }
               joinGuildResult = assert.dispose();
               throw tmp7;
@@ -1533,19 +1560,19 @@ obj = function _joinWaterwheelsGuild() {
               c11 = 23;
               if (canOpenVerification()) {
                 joinGuildResult = closure_137_16;
-                const intl22 = closure_137_0(closure_137_2[11]).intl;
-                closure_137_16(intl22.string(closure_137_1(closure_137_2[12]).grYfmA));
+                const intl15 = closure_137_0(closure_137_2[11]).intl;
+                closure_137_16(intl15.string(closure_137_1(closure_137_2[12]).grYfmA));
               }
               break;
             }
           }
-        } catch (tmp638) {
-          closure_12 = tmp638;
+        } catch (tmp599) {
+          closure_12 = tmp599;
           switch (c11) {
             case 0:
             {
               c14 = 3;
-              throw tmp639;
+              throw tmp600;
             }
             case 1:
             {
@@ -1559,7 +1586,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 3:
             {
-              c13 = 3;
+              c13 = 4;
               break;
             }
             case 4:
@@ -1569,7 +1596,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 5:
             {
-              c13 = 6;
+              c13 = 7;
               break;
             }
             case 6:
@@ -1584,7 +1611,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 8:
             {
-              c13 = 10;
+              c13 = 11;
               break;
             }
             case 9:
@@ -1599,7 +1626,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 11:
             {
-              c13 = 14;
+              c13 = 15;
               break;
             }
             case 12:
@@ -1609,7 +1636,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 13:
             {
-              c13 = 17;
+              c13 = 18;
               break;
             }
             case 14:
@@ -1619,7 +1646,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 15:
             {
-              c13 = 20;
+              c13 = 21;
               break;
             }
             case 16:
@@ -1634,7 +1661,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 18:
             {
-              c13 = 24;
+              c13 = 25;
               break;
             }
             case 19:
@@ -1649,7 +1676,7 @@ obj = function _joinWaterwheelsGuild() {
             }
             case 21:
             {
-              c13 = 28;
+              c13 = 29;
               break;
             }
             case 22:
@@ -1691,7 +1718,7 @@ obj = function _runGuarded() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -1731,7 +1758,7 @@ obj = function _runGuarded() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         if (0 === c4) {

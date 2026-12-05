@@ -1,13 +1,13 @@
-// Module ID: 12032
-// Function ID: 12033
+// Module ID: 12084
+// Function ID: 12085
 // Name: navigateToLastChannel
-// Dependencies: [5394, 12033, 5776, 2]
+// Dependencies: [5362, 12085, 5747, 2]
 // Exports: default
 
-// Module 12032 (navigateToLastChannel)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import transitionToChannel2 from "transitionToChannel" /* 5776 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12033 */;
+// Module 12084 (navigateToLastChannel)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import transitionToChannel2 from "transitionToChannel" /* 5747 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12085 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/navigateToLastChannel.tsx");
@@ -27,7 +27,7 @@ export default function navigateToLastChannel() {
   if (tmp4) {
     const params2 = coerceGuildsRouteResult.params;
     let channelId1;
-    const transitionToChannel = tmp(5776).transitionToChannel;
+    const transitionToChannel = tmp(5747).transitionToChannel;
     transitionToChannel2;
     if (params2 != null) {
       channelId1 = params2.channelId;

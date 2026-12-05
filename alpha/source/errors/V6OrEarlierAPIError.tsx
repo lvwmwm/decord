@@ -1,9 +1,9 @@
-// Module ID: 5039
-// Function ID: 5040
+// Module ID: 5007
+// Function ID: 5008
 // Name: errors/V6OrEarlierAPIError
 // Dependencies: [1071, 1287, 1113, 2]
 
-// Module 5039 (errors/V6OrEarlierAPIError)
+// Module 5007 (errors/V6OrEarlierAPIError)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

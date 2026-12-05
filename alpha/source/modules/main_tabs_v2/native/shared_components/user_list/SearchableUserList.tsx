@@ -1,22 +1,22 @@
-// Module ID: 10449
-// Function ID: 10450
+// Module ID: 10499
+// Function ID: 10500
 // Name: SearchableUserList
-// Dependencies: [32, 19, 17, 1389, 8979, 21, 5218, 575, 10450, 1257, 10453, 5225, 1113, 10454, 10456, 13145, 10459, 9189, 2]
+// Dependencies: [32, 19, 17, 1389, 8951, 21, 5186, 575, 10500, 1257, 10503, 5193, 1113, 10504, 10506, 13204, 10509, 9161, 2]
 // Exports: default
 
-// Module 10449 (SearchableUserList)
+// Module 10499 (SearchableUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import shared from "shared" /* 5225 */;
-import UserRowConstants from "UserRowConstants" /* 8979 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10453 */;
+import shared from "shared" /* 5193 */;
+import UserRowConstants from "UserRowConstants" /* 8951 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10503 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -29,7 +29,7 @@ const View = react_native.View;
 const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: metroImportAll, Fragment: c9, jsxs: c10 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { searchBarContainer: obj2, searchBar: { height: "fileBytes", minHeight: false }, searchBarRowContainer: obj3, noResults: obj4 };
+let obj = { searchBarContainer: obj2, searchBar: { height: "fileFinishedImporting", minHeight: false }, searchBarRowContainer: obj3, noResults: obj4 };
 obj2 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 createStyles = createStyles.createStyles;
 obj3 = { paddingTop: nativeDefault.space.PX_8 };

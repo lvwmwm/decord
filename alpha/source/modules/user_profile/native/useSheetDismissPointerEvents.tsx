@@ -1,13 +1,13 @@
-// Module ID: 15521
-// Function ID: 15522
+// Module ID: 15591
+// Function ID: 15592
 // Name: useSheetDismissPointerEvents
-// Dependencies: [6965, 1658, 6993, 2]
+// Dependencies: [6938, 1658, 6966, 2]
 // Exports: default
 
-// Module 15521 (useSheetDismissPointerEvents)
+// Module 15591 (useSheetDismissPointerEvents)
 import _mod1658 from "module_1658" /* 1658 */;
-import BottomSheetModal from "BottomSheetModal" /* 6965 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import BottomSheetModal from "BottomSheetModal" /* 6938 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,State,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===State.ACTIVE||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===State.ACTIVE;return{pointerEvents:isDragging?'none':'box-none'};})" };

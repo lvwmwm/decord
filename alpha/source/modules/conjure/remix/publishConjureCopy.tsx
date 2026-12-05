@@ -1,17 +1,17 @@
-// Module ID: 10678
-// Function ID: 10679
+// Module ID: 10728
+// Function ID: 10729
 // Name: publishConjureCopy
-// Dependencies: [5, 5402, 1071, 10679, 7785, 7828, 10667, 10681, 10683, 10698, 1113, 4370, 572, 10693, 1099, 8963, 2]
+// Dependencies: [5, 5370, 1071, 10729, 7755, 7797, 10717, 10731, 10733, 10748, 1113, 4338, 572, 10743, 1099, 8935, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 10678 (publishConjureCopy)
+// Module 10728 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import transitionToGuild from "transitionToGuild" /* 8963 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10679 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import transitionToGuild from "transitionToGuild" /* 8935 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10729 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_5, closure_7, message2;
@@ -68,7 +68,7 @@ let obj = function _allowConjureRemixPermissions() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -174,7 +174,7 @@ obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

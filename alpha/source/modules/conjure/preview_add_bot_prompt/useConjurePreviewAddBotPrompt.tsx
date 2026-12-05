@@ -1,17 +1,17 @@
-// Module ID: 19090
-// Function ID: 19091
+// Module ID: 18858
+// Function ID: 18859
 // Name: useConjurePreviewAddBotPrompt
-// Dependencies: [5, 32, 19, 5402, 7841, 504, 7828, 10681, 14975, 19091, 14967, 2]
+// Dependencies: [5, 32, 19, 5370, 7810, 504, 7797, 10731, 15044, 18859, 15036, 2]
 // Exports: useConjurePreviewAddBotPrompt
 
-// Module 19090 (useConjurePreviewAddBotPrompt)
-import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14967 */;
+// Module 18858 (useConjurePreviewAddBotPrompt)
+import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
+import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15036 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7841 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7810 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -139,7 +139,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === c4) {
           c3 = 0;

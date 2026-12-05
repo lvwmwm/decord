@@ -1,9 +1,9 @@
-// Module ID: 2169
-// Function ID: 2170
+// Module ID: 2170
+// Function ID: 2171
 // Name: ApplicationStore
 // Dependencies: [32, 2147, 504, 572, 2]
 
-// Module 2169 (ApplicationStore)
+// Module 2170 (ApplicationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -326,13 +326,25 @@ let obj = {
       continue;
     }
   },
-  APPLICATIONS_FETCH_FAIL: function handleApplicationsFetchFail(applicationIds) {
-    applicationIds = applicationIds.applicationIds;
+  APPLICATIONS_FETCH_FAIL: function handleApplicationsFetchFail(isTransient) {
     let flag = false;
-    for (const item10008 of applicationIds) {
-      let value = map5.get(item10008);
-      let result = map5.set(item10008, false);
-      flag = false !== value;
+    isTransient = isTransient.isTransient;
+    const iter = isTransient.applicationIds[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      let tmp2 = nextResult;
+      let obj = map5;
+      let value = map5.get(nextResult);
+      if (true === isTransient) {
+        let deleteResult = obj.delete(tmp2);
+      } else {
+        let result = obj.set(tmp2, false);
+      }
+      let tmp8 = flag;
+      if (!tmp8) {
+        tmp8 = value !== obj.get(tmp2);
+      }
+      flag = tmp8;
       continue;
     }
     return flag;

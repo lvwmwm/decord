@@ -1,8 +1,8 @@
-// Module ID: 12507
-// Function ID: 12508
+// Module ID: 12559
+// Function ID: 12560
 // Dependencies: [2]
 
-// Module 12507
+// Module 12559
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_base_07_glacier.webp.js");

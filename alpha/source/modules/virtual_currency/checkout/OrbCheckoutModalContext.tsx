@@ -1,15 +1,16 @@
-// Module ID: 14644
-// Function ID: 14645
+// Module ID: 14708
+// Function ID: 14709
 // Name: OrbCheckoutModalContext
-// Dependencies: [19, 5999, 21, 1271, 14645, 7730, 2]
+// Dependencies: [19, 5972, 21, 1271, 14709, 5979, 7701, 2]
 // Exports: OrbCheckoutModalContextProvider, useOrbCheckoutModalContext, useOrbCheckoutModalContextProvider
 
-// Module 14644 (OrbCheckoutModalContext)
+// Module 14708 (OrbCheckoutModalContext)
 import Fragment from "Fragment" /* 21 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7730 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14645 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5979 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7701 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14709 */;
 import react from "react" /* 19 */;
-import OrderRecord from "OrderRecord" /* 5999 */;
+import OrderRecord from "OrderRecord" /* 5972 */;
 import v1_mod from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
@@ -187,7 +188,7 @@ export function OrbCheckoutModalContextProvider(skuId) {
       if (null == tmp3) {
         let orbConstraintMessage;
         if (null != blockingConstraintReasonCode) {
-          const obj2 = OrbCheckoutUtils;
+          const obj2 = OrderConstraintUtils;
           orbConstraintMessage = obj2.getOrbConstraintMessage(tmp5);
         }
         return orbConstraintMessage;

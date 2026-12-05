@@ -1,14 +1,14 @@
-// Module ID: 12840
-// Function ID: 12841
+// Module ID: 12892
+// Function ID: 12893
 // Name: useEmbeddedAppsForChannel
-// Dependencies: [19, 5601, 1389, 5066, 504, 5139, 7642, 1257, 2]
+// Dependencies: [19, 5569, 1389, 5034, 504, 5107, 7615, 1257, 2]
 // Exports: default, useEmbeddedAppsByChannel, useEmbeddedAppsWithPresence
 
-// Module 12840 (useEmbeddedAppsForChannel)
-import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 5066 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7642 */;
+// Module 12892 (useEmbeddedAppsForChannel)
+import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 5034 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7615 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

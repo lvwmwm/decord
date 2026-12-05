@@ -1,38 +1,38 @@
-// Module ID: 16258
-// Function ID: 16259
+// Module ID: 16329
+// Function ID: 16330
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2169, 5412, 5071, 502, 5067, 5428, 5121, 1389, 16163, 5066, 1071, 16162, 1287, 5139, 12077, 5629, 1258, 9866, 12928, 12095, 14053, 5779, 1271, 2157, 9929, 2126, 1108, 572, 11642, 5417, 9871, 9876, 7637, 9914, 1113, 14116, 9916, 14118, 12068, 6149, 7663, 2]
+// Dependencies: [5, 2170, 5380, 5039, 502, 5035, 5396, 5089, 1389, 16234, 5034, 1071, 16233, 1287, 5107, 12129, 5600, 1258, 9837, 12987, 12147, 14116, 5750, 1271, 2158, 9900, 2126, 1108, 572, 11694, 5385, 9842, 9847, 7610, 9885, 1113, 14180, 9887, 14182, 12120, 6122, 7636, 2]
 
-// Module 16258 (EmbeddedActivitiesManager)
+// Module 16329 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import getURLForApplication from "getURLForApplication" /* 5417 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5629 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import InteractionTypes from "InteractionTypes" /* 6149 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9866 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9929 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12077 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12095 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12928 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14053 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16162 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
+import getURLForApplication from "getURLForApplication" /* 5385 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5600 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import InteractionTypes from "InteractionTypes" /* 6122 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9837 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9900 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12129 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12147 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12987 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14116 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16233 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16163 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16234 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size_mod from "module_2" /* 2 */;
@@ -465,7 +465,7 @@ class EmbeddedActivitiesManager extends LifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -555,7 +555,7 @@ class EmbeddedActivitiesManager extends LifecycleManager {
             }
             track(ACTIVITY_SESSION_JOIN_FAILED, obj9);
             is_activity_start = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp32) {
           is_activity_start = 3;

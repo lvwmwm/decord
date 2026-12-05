@@ -1,22 +1,22 @@
-// Module ID: 19028
-// Function ID: 19029
+// Module ID: 18796
+// Function ID: 18797
 // Name: GuildRoleSubscriptionsOverview
-// Dependencies: [19, 5790, 5255, 5089, 21, 5736, 19029, 1113, 10068, 17129, 19030, 563, 7710, 6128, 5644, 1099, 2]
+// Dependencies: [19, 5761, 5223, 5057, 21, 5707, 18797, 1113, 10058, 17207, 18798, 563, 7681, 6101, 5615, 1099, 2]
 // Exports: default
 
-// Module 19028 (GuildRoleSubscriptionsOverview)
+// Module 18796 (GuildRoleSubscriptionsOverview)
 import Fragment from "Fragment" /* 21 */;
 import router_utils from "router_utils" /* 1099 */;
 import intl4 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10068 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17129 */;
-import UnavailableNoticeDefault from "UnavailableNotice" /* 19029 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10058 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17207 */;
+import UnavailableNoticeDefault from "UnavailableNotice" /* 18797 */;
 import react_mod from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5255 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 function serverNameHook(children) {

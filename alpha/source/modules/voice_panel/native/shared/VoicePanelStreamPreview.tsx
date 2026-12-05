@@ -1,21 +1,21 @@
-// Module ID: 15591
-// Function ID: 15592
+// Module ID: 15661
+// Function ID: 15662
 // Name: VoicePanelStreamPreview
-// Dependencies: [19, 17, 5796, 502, 21, 1658, 5750, 5218, 575, 14352, 504, 5797, 5762, 5930, 5736, 1113, 2]
+// Dependencies: [19, 17, 5767, 502, 21, 1658, 5721, 5186, 575, 14416, 504, 5768, 5733, 5903, 5707, 1113, 2]
 // Exports: VoicePanelStreamPreview
 
-// Module 15591 (VoicePanelStreamPreview)
+// Module 15661 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14352 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14416 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658_mod from "module_1658" /* 1658 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let size;
 let tmp2;
-const FastImageDefault = tmp2(5930);
+const FastImageDefault = tmp2(5903);
 ({ StyleSheet: c3, View: closure_4, Pressable } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let module_1658 = module_1658_mod;
@@ -99,7 +99,7 @@ export function VoicePanelStreamPreview(stream) {
   const items2 = [closure_13, mode, , ];
   const useAnimatedStyle = stream(1658).useAnimatedStyle;
   stream(1658);
-  items2[2] = stream(5762).withTiming;
+  items2[2] = stream(5733).withTiming;
   items2[3] = closure_11;
   let c0;
   let c1;
@@ -150,7 +150,7 @@ export function VoicePanelStreamPreview(stream) {
   if (stateFromStores) {
     const obj8 = { style: tmp.ownStreamTextContainer, children: closure_7(Text, obj9) };
     obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: intl2.string(stream(1113).t["ro/HN8"]) };
-    Text = tmp8(5736).Text;
+    Text = tmp8(5707).Text;
     intl2 = tmp8(1113).intl;
     tmp22Result = tmp22(closure_4, obj8);
   } else {

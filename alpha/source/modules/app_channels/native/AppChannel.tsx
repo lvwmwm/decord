@@ -1,31 +1,31 @@
-// Module ID: 19550
-// Function ID: 19551
+// Module ID: 19318
+// Function ID: 19319
 // Name: AppChannel
-// Dependencies: [19, 17, 19551, 21, 5218, 575, 2026, 7322, 19241, 19552, 16227, 19240, 19242, 7705, 5776, 19245, 16236, 19555, 7858, 19556, 19559, 1113, 7637, 5930, 1416, 11621, 5750, 5415, 19560, 9065, 10755, 19561, 11488, 2]
+// Dependencies: [19, 17, 19319, 21, 5186, 575, 2026, 7295, 19009, 19320, 16298, 19008, 19010, 7678, 5747, 19013, 16307, 19323, 7827, 19324, 19327, 1113, 7610, 5903, 1416, 11673, 5721, 5383, 19328, 9037, 10805, 19329, 11538, 2]
 // Exports: default
 
-// Module 19550 (AppChannel)
+// Module 19318 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
-import transitionToChannel from "transitionToChannel" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7637 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7858 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9065 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 10755 */;
-import useChannelContentGate from "useChannelContentGate" /* 11488 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11621 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19241 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19551 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19559 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19560 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19561 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
+import transitionToChannel from "transitionToChannel" /* 5747 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7610 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7827 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9037 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 10805 */;
+import useChannelContentGate from "useChannelContentGate" /* 11538 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11673 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19009 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19319 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19327 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19328 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19329 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -183,7 +183,7 @@ function ClosedAppChannel(arg0) {
     name = data.name;
   }
   obj15 = { text: intl.string(intl6.t.PPYvuv), onPress: onLaunch };
-  Button = tmp2(5750).Button;
+  Button = tmp2(5721).Button;
   intl = tmp2(1113).intl;
   return metroRequire(FrameSurfaceExplanation, obj14);
 }
@@ -250,7 +250,7 @@ export default function ConnectedAppChannel(channel) {
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
     const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(19559).FrameSurfaceExplanation;
+    const FrameSurfaceExplanation = tmp(19327).FrameSurfaceExplanation;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     result = metroRequire(FrameSurfaceExplanation, obj2);

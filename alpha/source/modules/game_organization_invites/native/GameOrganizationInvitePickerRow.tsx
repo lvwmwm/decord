@@ -1,16 +1,16 @@
-// Module ID: 11998
-// Function ID: 11999
+// Module ID: 12050
+// Function ID: 12051
 // Name: GameOrganizationInvitePickerRow
-// Dependencies: [19, 10629, 5847, 21, 11999, 5727, 575, 6826, 12000, 5735, 6783, 5736, 1113, 2708, 10631, 2]
+// Dependencies: [19, 10679, 5818, 21, 12051, 5698, 575, 6799, 12052, 5706, 6756, 5707, 1113, 2678, 10681, 2]
 
-// Module 11998 (GameOrganizationInvitePickerRow)
+// Module 12050 (GameOrganizationInvitePickerRow)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import Constants from "Constants" /* 5847 */;
-import TableRow2 from "TableRow" /* 6826 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10629 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11999 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12000 */;
+import useToken from "useToken" /* 5698 */;
+import Constants from "Constants" /* 5818 */;
+import TableRow2 from "TableRow" /* 6799 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10679 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12051 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12052 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -20,8 +20,8 @@ const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSe
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const _modDef2708 = tmp(2708);
-const InviteButtonDefault = tmp(10631);
+const _modDef2678 = tmp(2678);
+const InviteButtonDefault = tmp(10681);
 let closure_4 = InstantInviteSendStateStore.useInstantInviteSendStates;
 const InviteSendStates = Constants.InviteSendStates;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -34,7 +34,6 @@ const memoResult = react.memo(function GameOrganizationInvitePickerRow(organizat
   let obj4;
   let obj8;
   let onInvite;
-  let tmp10;
   let tmp9;
   organization = organization.organization;
   ({ userId: closure_129_1, onInvite } = organization);
@@ -58,24 +57,23 @@ const memoResult = react.memo(function GameOrganizationInvitePickerRow(organizat
   ({ memberCount, maxMembers } = organization);
   const obj2 = useToken;
   const token = obj2.useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
-  const obj3 = { icon: metroRequire(tmp9, obj4), label: organization.name, subLabel: tmp10, trailing: metroRequire(InviteButtonDefault, { sendState: tmp5, onPressSend: callback }), onPress: callback, disabled: tmp5 === InviteSendStates.SENDING || tmp5 === InviteSendStates.SENT };
+  const obj3 = { icon: metroRequire(GameOrganizationIconDefault, obj4), label: organization.name, subLabel: tmp9, trailing: metroRequire(InviteButtonDefault, { sendState: tmp5, onPressSend: callback }), onPress: callback, disabled: tmp5 === InviteSendStates.SENDING || tmp5 === InviteSendStates.SENT };
   const TableRow = TableRow2.TableRow;
-  obj4 = { iconUrl: organization.iconUrl, size: token, borderRadius: nativeDefault.radii.md, fallback: "guild" };
-  tmp10 = undefined;
-  tmp9 = GameOrganizationIconDefault;
+  tmp9 = undefined;
+  obj4 = { iconUrl: organization.iconUrl, size: token, fallback: "guild" };
   if (null != memberCount) {
     if (null != maxMembers) {
       const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items1 };
-      const Stack = tmp4(5735).Stack;
+      const Stack = tmp4(5706).Stack;
       const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-      const GroupIcon = tmp4(6783).GroupIcon;
+      const GroupIcon = tmp4(6756).GroupIcon;
       items1 = [metroRequire(GroupIcon, obj6), ];
-      const obj7 = { variant: "body-xs/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2708.VuENGl, obj8) };
-      const Text = tmp4(5736).Text;
+      const obj7 = { variant: "body-xs/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2678.VuENGl, obj8) };
+      const Text = tmp4(5707).Text;
       intl = tmp4(1113).intl;
       obj8 = { count: memberCount, max: maxMembers };
       items1[1] = metroRequire(Text, obj7);
-      tmp10 = metroImportDefault(Stack, obj5);
+      tmp9 = metroImportDefault(Stack, obj5);
     }
   }
   return metroRequire(TableRow, obj3);

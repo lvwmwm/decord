@@ -1,10 +1,10 @@
-// Module ID: 17218
-// Function ID: 17219
+// Module ID: 17296
+// Function ID: 17297
 // Name: getGradientStartPont
 // Dependencies: [2]
 // Exports: default
 
-// Module 17218 (getGradientStartPont)
+// Module 17296 (getGradientStartPont)
 import size from "module_2" /* 2 */;
 
 let tmp2;

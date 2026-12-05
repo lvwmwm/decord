@@ -1,18 +1,18 @@
-// Module ID: 10283
-// Function ID: 10284
+// Module ID: 10333
+// Function ID: 10334
 // Name: useOpenProfileSettings
-// Dependencies: [19, 1389, 10284, 1071, 1081, 8668, 10285, 10286, 8234, 2]
+// Dependencies: [19, 1389, 10334, 1071, 1081, 8639, 10335, 10336, 8203, 2]
 // Exports: default
 
-// Module 10283 (useOpenProfileSettings)
+// Module 10333 (useOpenProfileSettings)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import openUserSettings from "openUserSettings" /* 8234 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10286 */;
+import openUserSettings from "openUserSettings" /* 8203 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10336 */;
 import UserStore from "UserStore" /* 1389 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
 import size from "module_2" /* 2 */;
 
 react.useCallback;

@@ -1,106 +1,52 @@
 // Module ID: 7063
 // Function ID: 7064
-// Dependencies: []
-// Exports: containsDuplicates, isComposedGesture, prepareRelations
+// Dependencies: [7037, 7054, 7028]
+// Exports: useRotationGesture
 
 // Module 7063
-let set;
+import ComposedGestureName from "ComposedGestureName" /* 7028 */;
+import _mod7037 from "module_7037" /* 7037 */;
+import _mod7054 from "module_7054" /* 7054 */;
 
+let tmp2;
+let tmp3;
+function transformRotationProps(arg0) {
+  const obj = _mod7037;
+  arg0.changeEventCalculator = obj.getChangeEventCalculator(diffCalculator);
+  arg0.fillInDefaultValues = fillInDefaultValues;
+  return arg0;
+}
+const items = [{ code: "(function diffCalculator_Pnpm_useRotationGestureTs1(current,previous){return{rotationChange:previous?current.rotation-previous.rotation:current.rotation};})" }];
+[tmp2] = items;
+function diffCalculator(rotation, rotation2) {
+  let rotationChange;
+  rotation = rotation.rotation;
+  if (rotation2) {
+    rotationChange = rotation - rotation2.rotation;
+  } else {
+    rotationChange = rotation;
+  }
+  return { rotationChange };
+}
+diffCalculator.__workletHash = 4592561053326;
+diffCalculator.__initData = tmp2;
+const items1 = [{ code: "(function fillInDefaultValues_Pnpm_useRotationGestureTs2(event){event.rotationChange=0;})" }];
+[tmp3] = items1;
+function fillInDefaultValues(arg0) {
+  arg0.rotationChange = 0;
+}
+fillInDefaultValues.__workletHash = 4459233048852;
+fillInDefaultValues.__initData = tmp3;
+const map = new Map();
+let closure_6 = {};
 
-export function isComposedGesture(gesture) {
-  return "handlerTags" in gesture;
-}
-export function prepareRelations(config, handlerTag) {
-  let items;
-  let items1;
-  let items2;
-  const f92538 = (handlerTags) => {
-    if ("handlerTags" in handlerTags) {
-      handlerTags = handlerTags.handlerTags;
-    } else {
-      handlerTags = [handlerTags.handlerTag];
-    }
-    return handlerTags;
-  };
-  const simultaneousWith1 = config.simultaneousWith;
-  let closure_0 = handlerTag;
-  if (simultaneousWith1) {
-    let tmp = globalThis;
-    const _Array = Array;
-    if (Array.isArray(simultaneousWith1)) {
-      const item = simultaneousWith1.forEach(function processSingleGesture(externalSimultaneousHandlers) {
-        let prop;
-        if ("handlerTags" in externalSimultaneousHandlers) {
-          prop = externalSimultaneousHandlers.externalSimultaneousHandlers;
-        } else {
-          prop = externalSimultaneousHandlers.gestureRelations.simultaneousHandlers;
-        }
-        const tmp = handlerTag;
-        if (!prop.includes(handlerTag)) {
-          prop.push(tmp);
-        }
-      });
-    } else {
-      let prop;
-      if ("handlerTags" in simultaneousWith1) {
-        prop = simultaneousWith1.externalSimultaneousHandlers;
-      } else {
-        prop = simultaneousWith1.gestureRelations.simultaneousHandlers;
-      }
-      if (!prop.includes(handlerTag)) {
-        prop.push(handlerTag);
-      }
-    }
+export function useRotationGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_6;
   }
-  const simultaneousWith = config.simultaneousWith;
-  if (simultaneousWith) {
-    let flatMapResult;
-    const _Array2 = Array;
-    if (Array.isArray(simultaneousWith)) {
-      flatMapResult = simultaneousWith.flatMap(f92538);
-    } else if ("handlerTags" in simultaneousWith) {
-      flatMapResult = simultaneousWith.handlerTags;
-    } else {
-      flatMapResult = [simultaneousWith.handlerTag];
-    }
-    items = flatMapResult;
-  } else {
-    items = [];
-  }
-  const requireToFail = config.requireToFail;
-  const obj = { simultaneousHandlers: items, waitFor: items1, blocksHandlers: items2 };
-  if (requireToFail) {
-    let flatMapResult1;
-    const _Array3 = Array;
-    if (Array.isArray(requireToFail)) {
-      flatMapResult1 = requireToFail.flatMap(f92538);
-    } else if ("handlerTags" in requireToFail) {
-      flatMapResult1 = requireToFail.handlerTags;
-    } else {
-      flatMapResult1 = [requireToFail.handlerTag];
-    }
-    items1 = flatMapResult1;
-  } else {
-    items1 = [];
-  }
-  const block = config.block;
-  if (block) {
-    let flatMapResult2;
-    const _Array4 = Array;
-    if (Array.isArray(block)) {
-      flatMapResult2 = block.flatMap(f92538);
-    } else if ("handlerTags" in block) {
-      flatMapResult2 = block.handlerTags;
-    } else {
-      flatMapResult2 = [block.handlerTag];
-    }
-    items2 = flatMapResult2;
-  } else {
-    items2 = [];
-  }
-  return obj;
-}
-export function containsDuplicates(flatMapResult1) {
-  set = new Set(flatMapResult1);
-  return set.size !== flatMapResult1.length;
+  const obj = _mod7037;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformRotationProps);
+  const obj2 = _mod7054;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Rotation, clonedAndRemappedConfig);
 }

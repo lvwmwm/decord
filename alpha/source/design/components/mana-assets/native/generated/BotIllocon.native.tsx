@@ -1,27 +1,27 @@
-// Module ID: 19393
-// Function ID: 19394
+// Module ID: 19161
+// Function ID: 19162
 // Name: BotIllocon
-// Dependencies: [19, 21, 19394, 19395, 19396, 6926, 5930, 2]
+// Dependencies: [19, 21, 19162, 19163, 19164, 6899, 5903, 2]
 // Exports: BotIllocon
 
-// Module 19393 (BotIllocon)
+// Module 19161 (BotIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import react_native from "react-native" /* 6926 */;
-import _modDef19394 from "module_19394" /* 19394 */;
-import _modDef19395 from "module_19395" /* 19395 */;
-import _modDef19396 from "module_19396" /* 19396 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import react_native from "react-native" /* 6899 */;
+import _modDef19162 from "module_19162" /* 19162 */;
+import _modDef19163 from "module_19163" /* 19163 */;
+import _modDef19164 from "module_19164" /* 19164 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19394 };
+let obj2 = { uri: _modDef19162 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19395 };
-({ uri: _modDef19395 });
-obj[3] = { uri: _modDef19396 };
-({ uri: _modDef19396 });
+obj[2] = { uri: _modDef19163 };
+({ uri: _modDef19163 });
+obj[3] = { uri: _modDef19164 };
+({ uri: _modDef19164 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");
 
@@ -43,6 +43,6 @@ export function BotIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(6926);
+  obj2 = num(6899);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

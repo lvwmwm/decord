@@ -1,21 +1,21 @@
-// Module ID: 20737
-// Function ID: 20738
+// Module ID: 20499
+// Function ID: 20500
 // Name: GuildSettingsModalSecurity
-// Dependencies: [19, 17, 5085, 5089, 1389, 9203, 1071, 21, 5218, 575, 504, 9202, 5736, 1113, 5750, 5930, 16566, 7379, 2]
+// Dependencies: [19, 17, 5053, 5057, 1389, 9175, 1071, 21, 5186, 575, 504, 9174, 5707, 1113, 5721, 5903, 16639, 7352, 2]
 // Exports: default
 
-// Module 20737 (GuildSettingsModalSecurity)
+// Module 20499 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
-import GuildRecord from "GuildRecord" /* 5085 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9175 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -90,11 +90,11 @@ export default function GuildSettingsModalSecurity(guildId) {
     }
   }, items2);
   const obj5 = { style: tmp.label, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl.string(guildId(1113).t.Wi9LEV) };
-  const Text = tmp2(5736).Text;
+  const Text = tmp2(5707).Text;
   intl = tmp2(1113).intl;
   items4 = [closure_12(Text, obj5), , ];
   const obj6 = { style: tmp.button, children: closure_12(Button, obj7) };
-  Button = tmp2(5750).Button;
+  Button = tmp2(5721).Button;
   const intl2 = tmp2(1113).intl;
   const string = intl2.string;
   const t = tmp2(1113).t;
@@ -119,7 +119,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   let tmp18Result = null;
   if (hasItem) {
     const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(guildId(1113).t["KG1V/E"]) };
-    const Text2 = tmp2(5736).Text;
+    const Text2 = tmp2(5707).Text;
     intl3 = tmp2(1113).intl;
     tmp18Result = tmp18(Text2, obj8);
   }
@@ -127,15 +127,15 @@ export default function GuildSettingsModalSecurity(guildId) {
   items4[2] = tmp18Result;
   items5 = [closure_13(closure_4, obj4), ];
   const obj10 = { style: tmp.center, children: items6 };
-  const obj11 = { source: stateFromStores(16566), style: tmp.image, resizeMode: "contain" };
-  const tmp23 = stateFromStores(5930);
+  const obj11 = { source: stateFromStores(16639), style: tmp.image, resizeMode: "contain" };
+  const tmp23 = stateFromStores(5903);
   items6 = [closure_12(tmp23, obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: closure_12(Text3, obj13) };
   obj13 = { variant: "body-sm/medium", color: "text-muted", children: intl4.format(guildId(1113).t["FK0+iX"], {}) };
-  Text3 = tmp2(5736).Text;
+  Text3 = tmp2(5707).Text;
   intl4 = tmp2(1113).intl;
   items6[1] = closure_12(closure_4, obj12);
   items5[1] = closure_13(closure_4, obj10);
-  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7379).NavScrim, {})];
+  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7352).NavScrim, {})];
   return closure_13(tmp15, obj9);
 };

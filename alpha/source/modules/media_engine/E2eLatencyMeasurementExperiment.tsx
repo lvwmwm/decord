@@ -1,9 +1,9 @@
-// Module ID: 15739
-// Function ID: 15740
+// Module ID: 15810
+// Function ID: 15811
 // Name: E2eLatencyMeasurementExperiment
 // Dependencies: [1454, 2]
 
-// Module 15739 (E2eLatencyMeasurementExperiment)
+// Module 15810 (E2eLatencyMeasurementExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

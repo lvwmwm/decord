@@ -1,26 +1,26 @@
-// Module ID: 13876
-// Function ID: 13877
+// Module ID: 13939
+// Function ID: 13940
 // Name: FistBumpSpotIllustration
-// Dependencies: [19, 21, 13877, 13878, 13879, 6926, 5930, 2]
+// Dependencies: [19, 21, 13940, 13941, 13942, 6899, 5903, 2]
 // Exports: FistBumpSpotIllustration
 
-// Module 13876 (FistBumpSpotIllustration)
+// Module 13939 (FistBumpSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6926 */;
-import _modDef13877 from "module_13877" /* 13877 */;
-import _modDef13878 from "module_13878" /* 13878 */;
-import _modDef13879 from "module_13879" /* 13879 */;
+import react_native from "react-native" /* 6899 */;
+import _modDef13940 from "module_13940" /* 13940 */;
+import _modDef13941 from "module_13941" /* 13941 */;
+import _modDef13942 from "module_13942" /* 13942 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13877 };
+let obj2 = { uri: _modDef13940 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13878 };
+let obj3 = { uri: _modDef13941 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13879 };
-({ uri: _modDef13879 });
+obj[3] = { uri: _modDef13942 };
+({ uri: _modDef13942 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FistBumpSpotIllustration.native.tsx");
 

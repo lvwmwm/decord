@@ -1,8 +1,8 @@
-// Module ID: 5608
-// Function ID: 5609
+// Module ID: 5579
+// Function ID: 5580
 // Dependencies: [2]
 
-// Module 5608
+// Module 5579
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/video-backgrounds/backgrounds/movie.png.js");

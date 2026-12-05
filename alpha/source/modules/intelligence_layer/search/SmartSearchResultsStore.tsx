@@ -1,16 +1,16 @@
-// Module ID: 13114
-// Function ID: 13115
+// Module ID: 13173
+// Function ID: 13174
 // Name: SmartSearchResultsStore
-// Dependencies: [5160, 1389, 13112, 1458, 13115, 504, 572, 2]
+// Dependencies: [5128, 1389, 13171, 1458, 13174, 504, 572, 2]
 
-// Module 13114 (SmartSearchResultsStore)
+// Module 13173 (SmartSearchResultsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1458 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13115 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13174 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13112 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13171 */;
 import size from "module_2" /* 2 */;
 
 let MAX_CACHED_ANSWER_GUILDS;

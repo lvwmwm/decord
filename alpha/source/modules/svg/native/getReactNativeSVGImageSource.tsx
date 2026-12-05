@@ -1,10 +1,10 @@
-// Module ID: 15321
-// Function ID: 15322
+// Module ID: 15390
+// Function ID: 15391
 // Name: getReactNativeSVGImageSource
 // Dependencies: [1381, 2]
 // Exports: default
 
-// Module 15321 (getReactNativeSVGImageSource)
+// Module 15390 (getReactNativeSVGImageSource)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

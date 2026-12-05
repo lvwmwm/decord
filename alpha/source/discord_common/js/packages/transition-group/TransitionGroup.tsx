@@ -1,10 +1,10 @@
-// Module ID: 13219
-// Function ID: 13220
+// Module ID: 13278
+// Function ID: 13279
 // Name: TransitionGroup
-// Dependencies: [109, 19, 13220, 2]
+// Dependencies: [109, 19, 13279, 2]
 
-// Module 13219 (TransitionGroup)
-import react2 from "react" /* 13220 */;
+// Module 13278 (TransitionGroup)
+import react2 from "react" /* 13279 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

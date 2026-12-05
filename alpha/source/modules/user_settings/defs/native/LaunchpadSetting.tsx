@@ -1,16 +1,16 @@
-// Module ID: 17460
-// Function ID: 17461
+// Module ID: 17538
+// Function ID: 17539
 // Name: LaunchpadSetting
-// Dependencies: [8445, 11683, 5043, 1197, 1113, 11687, 11684, 2]
+// Dependencies: [8416, 11735, 5011, 1197, 1113, 11739, 11736, 2]
 
-// Module 17460 (LaunchpadSetting)
+// Module 17538 (LaunchpadSetting)
 import intl9 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11683 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11684 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11735 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11736 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

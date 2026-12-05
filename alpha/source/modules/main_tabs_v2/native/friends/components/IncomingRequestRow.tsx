@@ -1,20 +1,20 @@
-// Module ID: 19726
-// Function ID: 19727
+// Module ID: 19494
+// Function ID: 19495
 // Name: IncomingRequestRow
-// Dependencies: [19, 5219, 2169, 8979, 1071, 21, 1658, 563, 1113, 5274, 18073, 13454, 10462, 18925, 19727, 2]
+// Dependencies: [19, 5187, 2170, 8951, 1071, 21, 1658, 563, 1113, 5242, 18155, 13513, 10512, 18693, 19495, 2]
 // Exports: ConnectedIncomingGameFriendRequestRow, IncomingFriendRequestRow
 
-// Module 19726 (IncomingRequestRow)
+// Module 19494 (IncomingRequestRow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import UserRowConstants from "UserRowConstants" /* 8979 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13454 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18073 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import UserRowConstants from "UserRowConstants" /* 8951 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13513 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18155 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 function IncomingRequestRow(user) {

@@ -1,18 +1,18 @@
-// Module ID: 10575
-// Function ID: 10576
+// Module ID: 10625
+// Function ID: 10626
 // Name: UserPlaceholderRow
-// Dependencies: [19, 17, 5219, 21, 5218, 575, 1658, 504, 5762, 6665, 2]
+// Dependencies: [19, 17, 5187, 21, 5186, 575, 1658, 504, 5733, 6638, 2]
 
-// Module 10575 (UserPlaceholderRow)
+// Module 10625 (UserPlaceholderRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import timingPresets from "timingPresets" /* 6665 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import timingPresets from "timingPresets" /* 6638 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

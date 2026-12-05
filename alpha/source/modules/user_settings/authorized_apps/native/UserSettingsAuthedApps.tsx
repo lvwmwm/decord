@@ -1,26 +1,27 @@
-// Module ID: 16760
-// Function ID: 16761
+// Module ID: 16833
+// Function ID: 16834
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 7578, 1071, 21, 5218, 575, 7869, 9176, 14950, 5947, 504, 1506, 7644, 5736, 1113, 1505, 6826, 9167, 7330, 7334, 2]
+// Dependencies: [19, 17, 7551, 1071, 21, 5186, 575, 7838, 9148, 15019, 5920, 504, 1506, 7617, 5707, 1113, 1505, 6799, 9139, 7303, 7307, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 16760 (UserSettingsAuthedApps)
+// Module 16833 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7578 */;
-import applications from "applications" /* 7869 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9167 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9176 */;
-import EmbedIcon from "EmbedIcon" /* 14950 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7551 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7617 */;
+import applications from "applications" /* 7838 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9139 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9148 */;
+import EmbedIcon from "EmbedIcon" /* 15019 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;
@@ -70,6 +71,7 @@ export function DisclosureIcon(disclosure) {
 }
 export function useAuthorizedApps() {
   let appAuthTokens;
+  let items1;
   let obj = appAuthTokens(504);
   let items = [AuthorizedAppsStore];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
@@ -80,29 +82,26 @@ export function useAuthorizedApps() {
   const fetchState = stateFromStoresObject.fetchState;
   const obj2 = appAuthTokens(1506);
   const focusEffect = obj2.useFocusEffect(react.useCallback(() => {
-    const obj = closure_1(dependencyMap[13]);
+    const obj = AuthorizedAppsActionCreatorsDefault;
     return obj.fetch();
   }, []));
-  let closure_1 = tmp3;
-  const items1 = [appAuthTokens, tmp3];
-  const obj3 = {
-    loading: fetchState !== FetchState.FETCHED,
-    apps: react.useMemo(() => {
-      let sorted;
-      const items = [];
-      if (closure_1) {
-        sorted = items;
-      } else {
-        HermesBuiltin.arraySpread(items, appAuthTokens, 0);
-        sorted = items.sort((id, id2) => {
-          const NumberResult = Number(id2.id);
-          return NumberResult - Number(id.id);
-        });
-      }
-      return sorted;
+  let tmp3 = 0 === appAuthTokens.length;
+  const obj3 = react;
+  if (tmp3) {
+    tmp3 = fetchState !== FetchState.FETCHED;
+  }
+  const obj4 = {
+    loading: tmp3,
+    apps: obj3.useMemo(() => {
+      const items = [...appAuthTokens];
+      return items.sort((id, id2) => {
+        const NumberResult = Number(id2.id);
+        return NumberResult - Number(id.id);
+      });
     }, items1)
   };
-  return obj3;
+  items1 = [appAuthTokens];
+  return obj4;
 }
 export function AuthorizedAppsHeader() {
   let intl;
@@ -163,7 +162,7 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  const TableRow = app(6826).TableRow;
+  const TableRow = app(6799).TableRow;
   obj3 = { application: app.application };
   return closure_10(TableRow, obj2);
 }

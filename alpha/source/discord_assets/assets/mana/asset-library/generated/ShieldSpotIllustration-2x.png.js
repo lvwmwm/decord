@@ -1,8 +1,8 @@
-// Module ID: 8018
-// Function ID: 8019
+// Module ID: 7987
+// Function ID: 7988
 // Dependencies: [2]
 
-// Module 8018
+// Module 7987
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ShieldSpotIllustration-2x.png.js");

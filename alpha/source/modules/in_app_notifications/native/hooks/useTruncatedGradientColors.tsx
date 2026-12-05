@@ -1,14 +1,14 @@
-// Module ID: 10779
-// Function ID: 10780
+// Module ID: 10829
+// Function ID: 10830
 // Name: useTruncatedGradientColors
-// Dependencies: [19, 5218, 5727, 575, 671, 2]
+// Dependencies: [19, 5186, 5698, 575, 671, 2]
 // Exports: default
 
-// Module 10779 (useTruncatedGradientColors)
+// Module 10829 (useTruncatedGradientColors)
 import react from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = react.useMemo;
@@ -19,7 +19,7 @@ export default function useTruncatedGradientColors() {
   let items;
   let token;
   const tmp = closure_4();
-  let obj = token(5727);
+  let obj = token(5698);
   token = obj.useToken(nativeDefault.colors.MOBILE_ALERT_BACKGROUND_DEFAULT);
   const obj2 = {
     gradientColors: useMemo(() => {

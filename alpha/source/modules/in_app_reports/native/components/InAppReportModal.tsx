@@ -1,65 +1,64 @@
-// Module ID: 8288
-// Function ID: 8289
+// Module ID: 8259
+// Function ID: 8260
 // Name: InAppReportModal
-// Dependencies: [5, 32, 19, 8289, 21, 7885, 7886, 1113, 8290, 5745, 8369, 8287, 8285, 7338, 2]
+// Dependencies: [5, 32, 19, 8260, 21, 7854, 7855, 1113, 8261, 5716, 8340, 8258, 8254, 8255, 7311, 2]
 // Exports: default
 
-// Module 8288 (InAppReportModal)
+// Module 8259 (InAppReportModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import Navigator2 from "Navigator" /* 7338 */;
-import showReportModal from "showReportModal" /* 8285 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8287 */;
-import InAppReportsConstants from "InAppReportsConstants" /* 8289 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8369 */;
+import Navigator2 from "Navigator" /* 7311 */;
+import showReportModal from "showReportModal" /* 8254 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8258 */;
+import InAppReportsConstants from "InAppReportsConstants" /* 8260 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8340 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let body, closure_2, closure_3, dependencyMap, nodeMap, nodeRef;
+let body, closure_2, closure_4, dependencyMap, nodeMap, nodeRef;
 
-let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const IN_APP_REPORTS_NODE = InAppReportsConstants.IN_APP_REPORTS_NODE;
 let jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportModal.tsx");
 
-export default function InAppReportModal(arg0) {
+export default function InAppReportModal(initialReportId) {
   let _undefined;
   let _undefined2;
   let _undefined3;
-  let c10;
   let c11;
   let c12;
   let c13;
   let c14;
   let c15;
-  let c4;
+  let c16;
   let c5;
   let c6;
   let c7;
-  let closure_9;
+  let c8;
+  let closure_10;
   let first;
   let initialStack;
   let menu;
   let name;
   let screens;
-  const f129059 = (fn) => fn();
-  ({ reportType: require, menu } = arg0);
-  ({ afterSubmit: dependencyMap, isEligibleForFeedback: _asyncToGenerator } = arg0);
-  _slicedToArray = undefined;
+  const f127885 = (fn) => fn();
+  ({ reportType: require, menu } = initialReportId);
+  ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, isEligibleForFeedback: _slicedToArray } = initialReportId);
   react = undefined;
   c6 = undefined;
   jsx = undefined;
+  c8 = undefined;
   first = undefined;
-  closure_9 = undefined;
-  c10 = undefined;
+  closure_10 = undefined;
   c11 = undefined;
   c12 = undefined;
   c13 = undefined;
   c14 = undefined;
   c15 = undefined;
+  c16 = undefined;
   function addOnCloseCallback(arg0) {
     let closure_0 = arg0;
     _undefined3((arg0) => {
@@ -70,27 +69,27 @@ export default function InAppReportModal(arg0) {
   }
   function closeModal() {
     const obj = in_app_reports_ReportUtils;
-    const result = obj.trackCloseReportModalAnalytics(require, c12, first);
+    const result = obj.trackCloseReportModalAnalytics(require, c13, first);
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined2.forEach(f129059);
+    const item = _undefined2.forEach(f127885);
     const tmp3 = require;
     const tmp4 = first;
-    const tmp8 = _asyncToGenerator;
+    const tmp8 = _slicedToArray;
     if (tmp8) {
       const tmpResult = in_app_reports_ReportUtils;
       const result1 = tmpResult.showInAppReportsFeedbackModal(tmp3, tmp4);
     }
   }
-  ({ nodes: c4, root_node_id: c5, success_node_id: c6, fail_node_id: c7 } = menu);
-  [first, closure_9] = react.useState(undefined);
+  ({ nodes: c5, root_node_id: c6, success_node_id: c7, fail_node_id: c8 } = menu);
+  [first, closure_10] = react.useState(initialReportId.initialReportId);
   let tmp3 = _slicedToArray(react.useState(undefined), 2);
-  [c10, c11] = tmp3;
+  [c11, c12] = tmp3;
   let tmp4 = _slicedToArray(react.useState([]), 2);
-  [c12, c13] = tmp4;
+  [c13, c14] = tmp4;
   let tmp5 = _slicedToArray(react.useState([]), 2);
-  [c14, c15] = tmp5;
-  let tmp7 = menu(5745)(() => {
+  [c15, c16] = tmp5;
+  let tmp7 = menu(5716)(() => {
     const obj = FamilyCenterUtils;
     const orFetchLinkedUsers = obj.getOrFetchLinkedUsers();
   });
@@ -106,7 +105,7 @@ export default function InAppReportModal(arg0) {
         let c3 = 0;
         let c4 = 0;
         return (async (arg0, value) => {
-          let obj2;
+          let obj3;
           if (c4 === 2) {
             c4 = 3;
             throw new TypeError("Generator functions may not be called on executing generators");
@@ -116,7 +115,7 @@ export default function InAppReportModal(arg0) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -136,8 +135,8 @@ export default function InAppReportModal(arg0) {
                   nodeRef = undefined;
                   c3 = 1;
                   c4 = 1;
-                  const obj5 = { value: obj2.submitReport(body, length, length), done: false };
-                  obj2 = obj(closure_2_2[11]);
+                  const obj5 = { value: obj3.submitReport(body, length, length), done: false };
+                  obj3 = closure_2_0(closure_2_2[11]);
                   return obj5;
                 }
               } else if (arg0 === 1) {
@@ -156,34 +155,36 @@ export default function InAppReportModal(arg0) {
                   }
                 }
                 if (null != report_id) {
-                  closure_1_9(report_id);
+                  closure_1_10(report_id);
+                  obj = closure_2_0(closure_2_2[13]);
+                  const result = obj.markVoiceCallReported(c3, report_id);
                 }
                 nodeRef = length[length.length - 1];
-                closure_1_11(c4[nodeRef.nodeRef].report_type);
+                closure_1_12(closure_1_5[nodeRef.nodeRef].report_type);
                 if (null != closure_2) {
-                  closure_1_16(closure_2);
+                  closure_1_17(closure_2);
                 }
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
-            } catch (tmp31) {
+            } catch (tmp36) {
               c4 = 3;
-              throw tmp31;
+              throw tmp36;
             }
           }
         })();
       });
       return obj(...arguments);
     };
-    if (null == _undefined[c5]) {
+    if (null == _undefined[name]) {
       const tmp3 = require;
       const tmp4 = dependencyMap;
       obj = in_app_reports_ReportUtils;
-      const result = obj.trackCloseReportModalAnalytics(obj, c12, first);
-      let obj2 = showReportModal;
+      let result = obj.trackCloseReportModalAnalytics(obj, c13, first);
+      const obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined2.forEach(f129059);
-      const tmp12 = closure_3;
+      const item = _undefined2.forEach(f127885);
+      const tmp12 = closure_4;
       const tmp5 = obj;
       const tmp7 = first;
       if (tmp12) {
@@ -192,15 +193,15 @@ export default function InAppReportModal(arg0) {
       }
       return {};
     } else {
-      const obj3 = { initialStack: items, screens: obj6 };
+      let obj3 = { initialStack: items, screens: obj6 };
       const obj4 = { name, params: obj5 };
       obj5 = { node: tmp2, history: [] };
       items = [obj4];
       require = tmp;
       let closure_1 = obj;
-      dependencyMap = c10;
-      closure_3 = name;
-      let closure_4 = c7;
+      dependencyMap = c11;
+      let closure_3 = c7;
+      closure_4 = c8;
       let closure_5 = first;
       let closure_6 = closeModal;
       let closure_7 = addOnCloseCallback;
@@ -209,7 +210,7 @@ export default function InAppReportModal(arg0) {
       }
       function onNavigate(arg0) {
         let closure_0 = arg0;
-        closure_1_13((arg0) => {
+        closure_1_14((arg0) => {
           const items = [];
           items[HermesBuiltin.arraySpread(items, arg0, 0)] = closure_0;
           return items;

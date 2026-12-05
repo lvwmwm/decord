@@ -1,26 +1,26 @@
-// Module ID: 15237
-// Function ID: 15238
+// Module ID: 15306
+// Function ID: 15307
 // Name: GuildActionSheetEmojiSection
-// Dependencies: [32, 19, 17, 6090, 1193, 1389, 1071, 21, 5218, 575, 504, 1499, 5727, 2178, 7636, 7663, 5645, 9948, 5225, 15238, 1113, 6835, 1188, 15239, 5647, 5648, 5924, 5930, 7603, 7604, 1416, 2]
+// Dependencies: [32, 19, 17, 6063, 1193, 1389, 1071, 21, 5186, 575, 504, 1499, 5698, 2179, 7609, 7636, 5616, 9919, 5193, 15307, 1113, 6808, 1188, 15308, 5618, 5619, 5897, 5903, 7576, 7577, 1416, 2]
 // Exports: default
 
-// Module 15237 (GuildActionSheetEmojiSection)
+// Module 15306 (GuildActionSheetEmojiSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9919 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
 import ThemeStore_mod from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 12480
-// Function ID: 12481
+// Module ID: 12532
+// Function ID: 12533
 // Name: useCheckpointCharacterExit
-// Dependencies: [32, 19, 5219, 12441, 504, 7314, 2]
+// Dependencies: [32, 19, 5187, 12493, 504, 7287, 2]
 // Exports: default
 
-// Module 12480 (useCheckpointCharacterExit)
+// Module 12532 (useCheckpointCharacterExit)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12441 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12493 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

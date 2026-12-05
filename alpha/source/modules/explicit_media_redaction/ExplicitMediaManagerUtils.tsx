@@ -1,10 +1,10 @@
-// Module ID: 20357
-// Function ID: 20358
+// Module ID: 20125
+// Function ID: 20126
 // Name: ExplicitMediaManagerUtils
 // Dependencies: [2]
 // Exports: hasAttachmentsEmbedsComponentsOrSnapshots
 
-// Module 20357 (ExplicitMediaManagerUtils)
+// Module 20125 (ExplicitMediaManagerUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");

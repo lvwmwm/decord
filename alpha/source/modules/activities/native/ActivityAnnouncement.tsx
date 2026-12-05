@@ -1,11 +1,11 @@
-// Module ID: 12083
-// Function ID: 12084
+// Module ID: 12135
+// Function ID: 12136
 // Name: ActivityAnnouncement
-// Dependencies: [19, 21, 8071, 2]
+// Dependencies: [19, 21, 8040, 2]
 // Exports: default
 
-// Module 12083 (ActivityAnnouncement)
-import inlineStyles from "inlineStyles" /* 8071 */;
+// Module 12135 (ActivityAnnouncement)
+import inlineStyles from "inlineStyles" /* 8040 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

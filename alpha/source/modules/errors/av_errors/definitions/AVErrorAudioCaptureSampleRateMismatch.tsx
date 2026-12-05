@@ -1,15 +1,15 @@
-// Module ID: 21029
-// Function ID: 21030
+// Module ID: 20791
+// Function ID: 20792
 // Name: AVErrorAudioCaptureSampleRateMismatch
-// Dependencies: [5443, 2136, 5428, 1088, 5622, 21017, 2]
+// Dependencies: [5411, 2136, 5396, 1088, 5593, 20779, 2]
 
-// Module 21029 (AVErrorAudioCaptureSampleRateMismatch)
+// Module 20791 (AVErrorAudioCaptureSampleRateMismatch)
 import DurationsDefault from "Durations" /* 1088 */;
-import AVError from "AVError" /* 5622 */;
-import AVErrorContext from "AVErrorContext" /* 21017 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5443 */;
+import AVError from "AVError" /* 5593 */;
+import AVErrorContext from "AVErrorContext" /* 20779 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5411 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = 10 * DurationsDefault.Millis.SECOND;

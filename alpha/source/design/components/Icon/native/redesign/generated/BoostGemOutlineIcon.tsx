@@ -1,14 +1,14 @@
-// Module ID: 20661
-// Function ID: 20662
+// Module ID: 20423
+// Function ID: 20424
 // Name: BoostGemOutlineIcon
-// Dependencies: [19, 21, 575, 5929, 20662, 2]
+// Dependencies: [19, 21, 575, 5902, 20424, 2]
 // Exports: BoostGemOutlineIcon
 
-// Module 20661 (BoostGemOutlineIcon)
+// Module 20423 (BoostGemOutlineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 20662 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 20424 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

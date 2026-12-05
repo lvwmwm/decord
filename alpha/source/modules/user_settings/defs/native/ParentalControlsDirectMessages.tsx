@@ -1,16 +1,16 @@
-// Module ID: 17900
-// Function ID: 17901
+// Module ID: 17983
+// Function ID: 17984
 // Name: ParentalControlsDirectMessages
-// Dependencies: [8305, 8445, 16620, 16625, 16621, 11687, 1113, 2]
+// Dependencies: [8276, 8416, 16693, 16698, 16694, 11739, 1113, 2]
 
-// Module 17900 (ParentalControlsDirectMessages)
+// Module 17983 (ParentalControlsDirectMessages)
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16620 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16621 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16625 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16698 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

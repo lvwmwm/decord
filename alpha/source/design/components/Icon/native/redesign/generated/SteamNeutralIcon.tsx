@@ -1,14 +1,14 @@
-// Module ID: 9372
-// Function ID: 9373
+// Module ID: 9344
+// Function ID: 9345
 // Name: SteamNeutralIcon
-// Dependencies: [19, 21, 575, 5929, 9373, 2]
+// Dependencies: [19, 21, 575, 5902, 9345, 2]
 // Exports: SteamNeutralIcon
 
-// Module 9372 (SteamNeutralIcon)
+// Module 9344 (SteamNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 9373 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 9345 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

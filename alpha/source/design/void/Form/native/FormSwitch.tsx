@@ -1,17 +1,17 @@
-// Module ID: 8224
-// Function ID: 8225
+// Module ID: 8193
+// Function ID: 8194
 // Name: FormSwitch
-// Dependencies: [19, 17, 21, 5218, 575, 6022, 5225, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5995, 5193, 2]
 // Exports: default
 
-// Module 8224 (FormSwitch)
+// Module 8193 (FormSwitch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5225 */;
-import useThemeDefault from "useTheme" /* 6022 */;
+import shared from "shared" /* 5193 */;
+import useThemeDefault from "useTheme" /* 5995 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

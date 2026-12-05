@@ -1,14 +1,14 @@
-// Module ID: 17465
-// Function ID: 17466
+// Module ID: 17543
+// Function ID: 17544
 // Name: SupportUtils
-// Dependencies: [5, 2193, 1380, 5175, 5922, 2192, 2]
+// Dependencies: [5, 2195, 1380, 5143, 5895, 2194, 2]
 // Exports: emailSupport
 
-// Module 17465 (SupportUtils)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import LinkingDefault from "Linking" /* 5922 */;
+// Module 17543 (SupportUtils)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import LinkingDefault from "Linking" /* 5895 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, constants;
@@ -40,7 +40,7 @@ let obj = function _emailSupport() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -74,7 +74,7 @@ let obj = function _emailSupport() {
         } else {
           openURL(value);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c3 = 3;

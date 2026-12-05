@@ -1,16 +1,16 @@
-// Module ID: 19434
-// Function ID: 19435
+// Module ID: 19202
+// Function ID: 19203
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5089, 5402, 1071, 4, 7828, 1083, 19413, 7816, 7785, 2]
+// Dependencies: [5, 5057, 5370, 1071, 4, 7797, 1083, 19181, 7785, 7755, 2]
 // Exports: default
 
-// Module 19434 (allowConjurePlanPermissions)
+// Module 19202 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, project;
@@ -109,7 +109,7 @@ let obj = function _allowConjurePlanPermissions() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -156,7 +156,7 @@ let obj = function _allowConjurePlanPermissions() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp17) {
           guild = tmp17;
           if (0 === c5) {

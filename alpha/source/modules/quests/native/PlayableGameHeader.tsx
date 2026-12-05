@@ -1,21 +1,21 @@
-// Module ID: 19893
-// Function ID: 19894
+// Module ID: 19661
+// Function ID: 19662
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 5219, 6078, 21, 5737, 575, 5218, 504, 1658, 5747, 5762, 19892, 16866, 5736, 1113, 4818, 8069, 6910, 2]
+// Dependencies: [19, 17, 5187, 6051, 21, 5708, 575, 5186, 504, 1658, 5718, 5733, 19660, 16946, 5707, 1113, 4786, 8038, 6883, 2]
 // Exports: default
 
-// Module 19893 (PlayableGameHeader)
+// Module 19661 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import TextVariants from "TextVariants" /* 5737 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import QuestConstants from "QuestConstants" /* 6078 */;
+import TextVariants from "TextVariants" /* 5708 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import QuestConstants from "QuestConstants" /* 6051 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3;

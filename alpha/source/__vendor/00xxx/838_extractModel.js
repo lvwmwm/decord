@@ -250,7 +250,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
               } else if (arg0 === 2) {
                 return { value, done: true };
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {

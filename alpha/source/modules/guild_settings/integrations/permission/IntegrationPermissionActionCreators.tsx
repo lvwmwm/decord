@@ -1,16 +1,16 @@
-// Module ID: 20710
-// Function ID: 20711
+// Module ID: 20472
+// Function ID: 20473
 // Name: IntegrationPermissionActionCreators
-// Dependencies: [5, 1071, 572, 1287, 8266, 12, 8275, 8276, 8274, 2]
+// Dependencies: [5, 1071, 572, 1287, 8235, 12, 8244, 8245, 8243, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
-// Module 20710 (IntegrationPermissionActionCreators)
+// Module 20472 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8275 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8244 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _getApplicationCommandPermissions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -85,7 +85,7 @@ let obj = function _getApplicationCommandPermissions() {
             closure_132_1(closure_132_3[2]);
             dispatch(obj9);
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           status = tmp25;

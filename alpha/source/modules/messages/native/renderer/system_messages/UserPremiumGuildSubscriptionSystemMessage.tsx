@@ -1,17 +1,17 @@
-// Module ID: 8471
-// Function ID: 8472
+// Module ID: 8442
+// Function ID: 8443
 // Name: UserPremiumGuildSubscriptionSystemMessage
-// Dependencies: [8472, 8431, 8433, 1113, 8435, 2]
+// Dependencies: [8443, 8402, 8404, 1113, 8406, 2]
 // Exports: createUserPremiumGuildSubscriptionSystemMessage
 
-// Module 8471 (UserPremiumGuildSubscriptionSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
-import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8472 */;
+// Module 8442 (UserPremiumGuildSubscriptionSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
+import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8443 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const createCommonMessageDefault = tmp(8435);
+const createCommonMessageDefault = tmp(8406);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/UserPremiumGuildSubscriptionSystemMessage.tsx");
 
 export function createUserPremiumGuildSubscriptionSystemMessage(message) {

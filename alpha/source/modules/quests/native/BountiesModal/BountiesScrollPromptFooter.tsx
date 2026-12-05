@@ -1,25 +1,25 @@
-// Module ID: 16826
-// Function ID: 16827
+// Module ID: 16906
+// Function ID: 16907
 // Name: BountiesScrollPromptFooter
-// Dependencies: [19, 17, 5219, 6078, 21, 5218, 575, 5762, 6665, 504, 1633, 1658, 5345, 16827, 16828, 8713, 2]
+// Dependencies: [19, 17, 5187, 6051, 21, 5186, 575, 5733, 6638, 504, 1633, 1658, 5313, 16907, 16908, 8684, 2]
 // Exports: default
 
-// Module 16826 (BountiesScrollPromptFooter)
+// Module 16906 (BountiesScrollPromptFooter)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import QuestConstants from "QuestConstants" /* 6078 */;
-import timingPresets from "timingPresets" /* 6665 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8713 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16827 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16828 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import QuestConstants from "QuestConstants" /* 6051 */;
+import timingPresets from "timingPresets" /* 6638 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8684 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16907 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 16908 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -75,7 +75,7 @@ function BountiesScrollPromptFooterContent(zIndex) {
   items4 = [tmp.gradient, opacityStyle];
   const View2 = _modDef1658.View;
   str = "play";
-  BountiesScrollGradientRive = zIndex(5345).BountiesScrollGradientRive;
+  BountiesScrollGradientRive = zIndex(5313).BountiesScrollGradientRive;
   const tmp8 = closure_8;
   if (stateFromStores) {
     str = "halt";

@@ -1,28 +1,28 @@
-// Module ID: 8857
-// Function ID: 8858
+// Module ID: 8828
+// Function ID: 8829
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [8858, 7578, 8590, 5796, 5130, 5601, 5160, 1389, 7817, 8742, 1071, 1082, 1416, 5602, 8761, 1258, 5599, 8864, 2]
+// Dependencies: [8829, 7551, 8561, 5767, 5098, 5569, 5128, 1389, 7786, 8713, 1071, 1082, 1416, 5570, 8732, 1258, 5567, 8835, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
-// Module 8857 (UserProfileAnalyticsUtils)
+// Module 8828 (UserProfileAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import ActivityTypes from "ActivityTypes" /* 5602 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7578 */;
-import Constants3 from "Constants" /* 8742 */;
-import useDisplayProfile from "useDisplayProfile" /* 8761 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8864 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7551 */;
+import Constants3 from "Constants" /* 8713 */;
+import useDisplayProfile from "useDisplayProfile" /* 8732 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8835 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;
@@ -492,8 +492,8 @@ export function trackUserProfileActivityJoined(userId) {
       if ("VOICE" !== activityType) {
         const _Object = Object;
         const _Object2 = Object;
-        const keys = Object.keys(tmp3(5602).ActivityTypes);
-        const values = Object.values(tmp3(5602).ActivityTypes);
+        const keys = Object.keys(tmp3(5570).ActivityTypes);
+        const values = Object.values(tmp3(5570).ActivityTypes);
         str2 = keys[values.indexOf(values, activityType)];
       }
       tmp11 = str2;
@@ -560,7 +560,7 @@ export function trackUserProfileActivityAction(userId) {
   }
   const merged3 = Object.assign(obj4);
   if (null != stream) {
-    type = tmp3(5602).ActivityTypes.STREAMING;
+    type = tmp3(5570).ActivityTypes.STREAMING;
   } else if (activity != null) {
     type = activity.type;
   }
@@ -570,8 +570,8 @@ export function trackUserProfileActivityAction(userId) {
     if ("VOICE" !== type) {
       const _Object = Object;
       const _Object2 = Object;
-      const keys = Object.keys(tmp3(5602).ActivityTypes);
-      const values = Object.values(tmp3(5602).ActivityTypes);
+      const keys = Object.keys(tmp3(5570).ActivityTypes);
+      const values = Object.values(tmp3(5570).ActivityTypes);
       str = keys[values.indexOf(values, type)];
     }
     tmp11 = str;

@@ -1,17 +1,17 @@
-// Module ID: 7655
-// Function ID: 7656
+// Module ID: 7628
+// Function ID: 7629
 // Name: ProviderConnectionCard
-// Dependencies: [5, 19, 1071, 21, 6022, 7447, 1113, 7656, 7657, 1258, 5599, 1416, 5225, 1188, 5939, 7651, 2]
+// Dependencies: [5, 19, 1071, 21, 5995, 7420, 1113, 7629, 7630, 1258, 5567, 1416, 5193, 1188, 5912, 7624, 2]
 // Exports: default
 
-// Module 7655 (ProviderConnectionCard)
+// Module 7628 (ProviderConnectionCard)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5225 */;
-import LinkIcon from "LinkIcon" /* 5939 */;
-import PlatformsDefault from "Platforms" /* 7447 */;
+import shared from "shared" /* 5193 */;
+import LinkIcon from "LinkIcon" /* 5912 */;
+import PlatformsDefault from "Platforms" /* 7420 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -75,7 +75,7 @@ export default function ProviderConnectionCard(connection) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ export default function ProviderConnectionCard(connection) {
             return obj;
           } else {
             guildId = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           guildId = 3;

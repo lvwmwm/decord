@@ -1,17 +1,17 @@
-// Module ID: 20597
-// Function ID: 20598
+// Module ID: 20359
+// Function ID: 20360
 // Name: MentionSpamTriggerFields
-// Dependencies: [32, 19, 17, 12339, 21, 5218, 19426, 1113, 6917, 5736, 6826, 6946, 20580, 6825, 2]
+// Dependencies: [32, 19, 17, 12391, 21, 5186, 19194, 1113, 6890, 5707, 6799, 6919, 20342, 6798, 2]
 // Exports: default
 
-// Module 20597 (MentionSpamTriggerFields)
+// Module 20359 (MentionSpamTriggerFields)
 import react_native from "react-native" /* 17 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20580 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20342 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import Constants from "Constants" /* 12339 */;
+import Constants from "Constants" /* 12391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,26 +49,26 @@ export default function MentionSpamTriggerFields(rule) {
   const triggerMetadata = rule.triggerMetadata;
   ({ mentionTotalLimit, mentionRaidProtectionEnabled } = triggerMetadata);
   const tmp = closure_9();
-  let obj = rule(19426);
+  let obj = rule(19194);
   let hasMentionRaidLimitAccess = obj.useHasMentionRaidLimitAccess(rule.guildId);
   const intl = rule(1113).intl;
   const stringResult = intl.string(rule(1113).t["s/26oQ"]);
   [tmp7, c3] = _slicedToArray(react.useState(true), 2);
   const tmp6 = _slicedToArray(react.useState(true), 2);
   let obj2 = { title: intl2.string(rule(1113).t.IGfuTa), hasIcons: false, helperText: tmp9, children: items };
-  const TableRowGroup = rule(6917).TableRowGroup;
+  const TableRowGroup = rule(6890).TableRowGroup;
   intl2 = rule(1113).intl;
   tmp9 = undefined;
   const tmp8 = closure_8;
   if (!tmp7) {
     let obj3 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl3.formatToPlainString(rule(1113).t["8Y5zsp"], obj4) };
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     intl3 = tmp2(1113).intl;
     obj4 = { minimum, maximum };
     tmp9 = closure_7(Text, obj3);
   }
   const obj5 = { label: stringResult, subLabel: intl4.string(rule(1113).t["8uW4/N"]), trailing: closure_7(tmp14, obj6) };
-  const TableRow = tmp2(6826).TableRow;
+  const TableRow = tmp2(6799).TableRow;
   intl4 = tmp2(1113).intl;
   obj6 = { style: tmp.limitField, children: closure_7(TextField, obj7) };
   obj7 = {
@@ -104,7 +104,7 @@ export default function MentionSpamTriggerFields(rule) {
     status: "error",
     accessibilityLabel: stringResult
   };
-  TextField = tmp2(6946).TextField;
+  TextField = tmp2(6919).TextField;
   items = [tmp13(TableRow, obj5), ];
   tmp14 = View;
   if (hasMentionRaidLimitAccess) {
@@ -121,7 +121,7 @@ export default function MentionSpamTriggerFields(rule) {
           return dependencyMap(obj);
         }
     };
-    const TableCheckboxRow = tmp2(6825).TableCheckboxRow;
+    const TableCheckboxRow = tmp2(6798).TableCheckboxRow;
     intl5 = tmp2(1113).intl;
     intl6 = tmp2(1113).intl;
     hasMentionRaidLimitAccess = tmp13(TableCheckboxRow, obj8);

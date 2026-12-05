@@ -1,11 +1,11 @@
-// Module ID: 13182
-// Function ID: 13183
+// Module ID: 13241
+// Function ID: 13242
 // Name: useMentionAnchor
-// Dependencies: [32, 19, 10908, 2]
+// Dependencies: [32, 19, 10958, 2]
 // Exports: default
 
-// Module 13182 (useMentionAnchor)
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10908 */;
+// Module 13241 (useMentionAnchor)
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10958 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

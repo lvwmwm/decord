@@ -1,15 +1,15 @@
-// Module ID: 10832
-// Function ID: 10833
+// Module ID: 10882
+// Function ID: 10883
 // Name: DebugUploadManager
-// Dependencies: [5, 5067, 3, 17, 5889, 5622, 10833, 7, 10834, 10836, 1367, 9785, 10837, 10838, 10839, 10840, 2]
+// Dependencies: [5, 5035, 3, 17, 5860, 5593, 10883, 7, 10884, 10886, 1367, 9756, 10887, 10888, 10889, 10890, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 10832 (DebugUploadManager)
+// Module 10882 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 let appFirstVisibleTimestamp, body, message;
@@ -45,7 +45,7 @@ let obj = function _uploadDebugLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _uploadDebugLogFiles() {
           } else {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp33) {
           closure_4 = tmp33;
@@ -149,7 +149,7 @@ obj = function _uploadAppLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp80;
@@ -308,7 +308,7 @@ obj = function _uploadAppLogFiles() {
               return obj13;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           c5 = 3;
           appFirstVisibleTimestamp = closure_131_8;

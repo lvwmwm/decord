@@ -1,19 +1,19 @@
-// Module ID: 19021
-// Function ID: 19022
+// Module ID: 18789
+// Function ID: 18790
 // Name: ChannelScreenFrameContainer
-// Dependencies: [19, 17, 21, 5218, 575, 11791, 5727, 1658, 5175, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 11844, 5698, 1658, 5143, 2]
 // Exports: ChannelScreenFrameTopBorder, default
 
-// Module 19021 (ChannelScreenFrameContainer)
+// Module 18789 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import DeviceUtils from "DeviceUtils" /* 5175 */;
-import useToken from "useToken" /* 5727 */;
-import useAppFrameDefault from "useAppFrame" /* 11791 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
+import useToken from "useToken" /* 5698 */;
+import useAppFrameDefault from "useAppFrame" /* 11844 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let _Math, _Math2, borderRadius, num, tmp3;

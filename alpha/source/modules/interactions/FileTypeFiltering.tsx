@@ -1,31 +1,31 @@
-// Module ID: 12244
-// Function ID: 12245
+// Module ID: 12296
+// Function ID: 12297
 // Name: FileTypeFiltering
-// Dependencies: [32, 19, 2193, 1381, 1113, 504, 5643, 2]
+// Dependencies: [32, 19, 2195, 1381, 1113, 504, 5614, 2]
 // Exports: getFileTypeFiltering, useFileTypeFiltering, useFileTypesFormattedString
 
-// Module 12244 (FileTypeFiltering)
+// Module 12296 (FileTypeFiltering)
 import intl4 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, set;
 
-const f103822 = (item) => item.startsWith(".");
-const f103823 = (arr) => arr.slice(1);
-const f103826 = () => locale.locale;
-const f103828 = (item) => {
+const f102959 = (item) => item.startsWith(".");
+const f102960 = (arr) => arr.slice(1);
+const f102963 = () => locale.locale;
+const f102965 = (item) => {
   closure_0 = item;
   return closure_0.some((item) => {
     const formatted = closure_0.toLowerCase();
     return formatted.endsWith("." + item);
   });
 };
-const f103829 = (item) => {
+const f102966 = (item) => {
   const hasItem = closure_1_6.includes(item) || closure_1_7.includes(item);
   return hasItem;
 };
@@ -77,7 +77,7 @@ export function useFileTypesFormattedString(fileTypes) {
   _require = fileTypes;
   const items = [LocaleStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f103826);
+  const stateFromStores = obj.useStateFromStores(items, f102963);
   const items1 = [fileTypes, stateFromStores];
   return react.useMemo(() => fileTypesFormattedStringHelper(closure_0, stateFromStores), items1);
 }
@@ -85,8 +85,8 @@ export function getFileTypeFiltering(fileTypes) {
   if (null != fileTypes) {
     let items3;
     if (0 !== fileTypes.length) {
-      const found = fileTypes.filter(f103822);
-      const mapped = found.map(f103823);
+      const found = fileTypes.filter(f102959);
+      const mapped = found.map(f102960);
       if (fileTypes.includes("image")) {
         const push = mapped.push;
         const items = [];
@@ -138,7 +138,7 @@ export function getFileTypeFiltering(fileTypes) {
       typesFormattedString: tmp25,
       validateFilenames(arr) {
           let closure_0 = items3;
-          const everyResult = 0 === items3.length || arr.every(f103828);
+          const everyResult = 0 === items3.length || arr.every(f102965);
           return everyResult;
         },
       showInvalidFileTypeAlert() {
@@ -153,9 +153,9 @@ export function getFileTypeFiltering(fileTypes) {
           obj2 = { types };
           show(obj);
         },
-      mediaFilesAllowed: 0 === items3.length || items3.some(f103829)
+      mediaFilesAllowed: 0 === items3.length || items3.some(f102966)
     };
-    0 === items3.length || items3.some(f103829);
+    0 === items3.length || items3.some(f102966);
     return obj;
   }
   items3 = [];
@@ -167,8 +167,8 @@ export function useFileTypeFiltering(fileTypes) {
   const memo = react.useMemo(() => {
     if (null != fileTypes) {
       if (0 !== fileTypes.length) {
-        const found = arr.filter(f103822);
-        const mapped = found.map(f103823);
+        const found = arr.filter(f102959);
+        const mapped = found.map(f102960);
         if (fileTypes.includes("image")) {
           const push = mapped.push;
           const items = [];
@@ -227,14 +227,14 @@ export function useFileTypeFiltering(fileTypes) {
   _require = fileTypes;
   let obj = require("get initialized");
   let items1 = [LocaleStore];
-  const stateFromStores = obj.useStateFromStores(items1, f103826);
+  const stateFromStores = obj.useStateFromStores(items1, f102963);
   let items2 = [fileTypes, stateFromStores];
   memo1 = react.useMemo(() => fileTypesFormattedStringHelper(closure_0, stateFromStores), items2);
   const items3 = [memo];
   const items4 = [memo1];
   const callback = react.useCallback((arr) => {
     let closure_0 = memo;
-    const everyResult = 0 === memo.length || arr.every(f103828);
+    const everyResult = 0 === memo.length || arr.every(f102965);
     return everyResult;
   }, items3);
   const items5 = [memo];
@@ -256,7 +256,7 @@ export function useFileTypeFiltering(fileTypes) {
     validateFilenames: callback,
     showInvalidFileTypeAlert: callback1,
     mediaFilesAllowed: react.useMemo(() => {
-      const tmp = 0 === memo.length || memo.some(f103829);
+      const tmp = 0 === memo.length || memo.some(f102966);
       return tmp;
     }, items5)
   };

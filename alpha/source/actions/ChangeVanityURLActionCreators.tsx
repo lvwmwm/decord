@@ -1,9 +1,9 @@
-// Module ID: 20781
-// Function ID: 20782
+// Module ID: 20543
+// Function ID: 20544
 // Name: ChangeVanityURLActionCreators
 // Dependencies: [1071, 572, 1287, 2]
 
-// Module 20781 (ChangeVanityURLActionCreators)
+// Module 20543 (ChangeVanityURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

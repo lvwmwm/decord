@@ -1,17 +1,17 @@
-// Module ID: 18128
-// Function ID: 18129
+// Module ID: 18210
+// Function ID: 18211
 // Name: MessagesItemSuggestedFriendsHeader
-// Dependencies: [19, 17, 21, 5736, 575, 5218, 1658, 8874, 10459, 1113, 2]
+// Dependencies: [19, 17, 21, 5707, 575, 5186, 1658, 8845, 10509, 1113, 2]
 
-// Module 18128 (MessagesItemSuggestedFriendsHeader)
+// Module 18210 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8874 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8845 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
@@ -26,7 +26,7 @@ let obj3;
 let tmp2;
 let tmp8;
 const intl2 = tmp2(1113);
-const ThemedGradientDefault = tmp8(10459);
+const ThemedGradientDefault = tmp8(10509);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
 const sum = Text_Text.TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;

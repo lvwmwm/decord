@@ -1,10 +1,10 @@
-// Module ID: 5280
-// Function ID: 5281
+// Module ID: 5248
+// Function ID: 5249
 // Name: react-native
 // Dependencies: [17, 2]
 // Exports: useCheckboxA11yNative, useRadioA11yNative
 
-// Module 5280 (react-native)
+// Module 5248 (react-native)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

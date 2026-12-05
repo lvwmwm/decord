@@ -1,25 +1,25 @@
-// Module ID: 20272
-// Function ID: 20273
+// Module ID: 20040
+// Function ID: 20041
 // Name: CaptchaModal
-// Dependencies: [19, 17, 17960, 17961, 21, 5218, 7294, 1506, 20273, 7622, 5735, 20274, 5736, 1113, 5750, 5968, 20278, 17967, 2]
+// Dependencies: [19, 17, 18043, 18044, 21, 5186, 7267, 1506, 20041, 7595, 5706, 20042, 5707, 1113, 5721, 5941, 20046, 18050, 2]
 // Exports: default
 
-// Module 20272 (CaptchaModal)
+// Module 20040 (CaptchaModal)
 import intl4 from "intl" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
-import RegistrationUtils from "RegistrationUtils" /* 17967 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20274 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20278 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5941 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18043 */;
+import RegistrationUtils from "RegistrationUtils" /* 18050 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20042 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20046 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RegistrationConstants from "RegistrationConstants" /* 17961 */;
+import RegistrationConstants from "RegistrationConstants" /* 18044 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -56,7 +56,7 @@ export default function CaptchaModal(arg0) {
   ({ onCaptchaVerify: require, onReject } = arg0);
   ({ close: dependencyMap, sitekey: react, captchaService: closure_4, headerText, bodyText, rqdata: closure_5, rqtoken: closure_6, userflow: closure_7 } = arg0);
   let tmp = dependencyMap;
-  const tmp2 = closure_11(onReject(7294)());
+  const tmp2 = closure_11(onReject(7267)());
   let obj = Link;
   navigation = obj.useNavigation();
   const items = [navigation];
@@ -78,7 +78,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  let closure_9 = onReject(20273)({ onReject, analyticsType: memo });
+  let closure_9 = onReject(20041)({ onReject, analyticsType: memo });
   const effect = react.useEffect(() => {
     closure_4.dismiss();
   }, []);
@@ -94,7 +94,7 @@ export default function CaptchaModal(arg0) {
   }
   const items2 = [tmp7(Text, { variant: "heading-xl/semibold", accessibilityRole: "header", children: headerText }), ];
   let obj3 = { variant: "body-md/medium", color: "text-subtle", style: tmp2.description, children: bodyText };
-  const Text2 = tmp3(5736).Text;
+  const Text2 = tmp3(5707).Text;
   if (bodyText == null) {
     const intl2 = tmp3(1113).intl;
     bodyText = intl2.string(tmp3(1113).t["/CidxO"]);
@@ -152,7 +152,7 @@ export default function CaptchaModal(arg0) {
     },
     text: intl3.string(intl4.t["cY+Oob"])
   };
-  const Button = tmp3(5750).Button;
+  const Button = tmp3(5721).Button;
   intl3 = tmp3(1113).intl;
   items1[2] = closure_9(Button, obj6);
   return closure_9(BottomSheet, obj4);

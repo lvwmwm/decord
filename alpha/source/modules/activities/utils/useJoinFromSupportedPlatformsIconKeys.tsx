@@ -1,11 +1,11 @@
-// Module ID: 14742
-// Function ID: 14743
+// Module ID: 14806
+// Function ID: 14807
 // Name: useJoinFromSupportedPlatformsIconKeys
-// Dependencies: [19, 7902, 2]
+// Dependencies: [19, 7871, 2]
 // Exports: useJoinFromSupportedPlatformsIconKeys
 
-// Module 14742 (useJoinFromSupportedPlatformsIconKeys)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7902 */;
+// Module 14806 (useJoinFromSupportedPlatformsIconKeys)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7871 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ function getJoinFromSupportedPlatformsIconKeys(isGameLaunchable) {
         if (set.has(ActivityGamePlatforms.ActivityGamePlatforms.IOS)) {
           items.push(obj.MOBILE);
         }
-        const hasItem = set.has(tmp(7902).ActivityGamePlatforms.PLAYSTATION_4) || set.has(tmp(7902).ActivityGamePlatforms.PLAYSTATION_5);
+        const hasItem = set.has(tmp(7871).ActivityGamePlatforms.PLAYSTATION_4) || set.has(tmp(7871).ActivityGamePlatforms.PLAYSTATION_5);
         if (hasItem) {
           items.push(obj.PLAYSTATION);
         }

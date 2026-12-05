@@ -1,16 +1,16 @@
-// Module ID: 6002
-// Function ID: 6003
+// Module ID: 5975
+// Function ID: 5976
 // Name: PriceUtils
-// Dependencies: [2193, 1391, 1082, 1381, 6003, 1113, 2]
+// Dependencies: [2195, 1391, 1082, 1381, 5976, 1113, 2]
 // Exports: formatDualPriceForBG, formatPercent, formatPrice, formatRate, maybeShortenPrice, shortenAndFormatPrice
 
-// Module 6002 (PriceUtils)
+// Module 5975 (PriceUtils)
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 6003 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 5976 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import size from "module_2" /* 2 */;
 
 function formatSingleCurrencyPrice(result, BGN, localeOverride) {

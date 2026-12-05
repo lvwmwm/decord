@@ -1,10 +1,10 @@
-// Module ID: 8363
-// Function ID: 8364
+// Module ID: 8334
+// Function ID: 8335
 // Name: ErrorHandlingUtils
 // Dependencies: [1071, 1244, 2]
 // Exports: captureOrIgnoreApiError
 
-// Module 8363 (ErrorHandlingUtils)
+// Module 8334 (ErrorHandlingUtils)
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import size from "module_2" /* 2 */;

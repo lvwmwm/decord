@@ -1,13 +1,13 @@
-// Module ID: 10929
-// Function ID: 10930
+// Module ID: 10979
+// Function ID: 10980
 // Name: useExpressionPickerInsets
-// Dependencies: [19, 1071, 1633, 7322, 575, 2]
+// Dependencies: [19, 1071, 1633, 7295, 575, 2]
 // Exports: default
 
-// Module 10929 (useExpressionPickerInsets)
+// Module 10979 (useExpressionPickerInsets)
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

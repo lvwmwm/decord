@@ -1,10 +1,10 @@
-// Module ID: 13168
-// Function ID: 13169
+// Module ID: 13227
+// Function ID: 13228
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5219, 6090, 1071, 1392, 21, 5218, 1381, 575, 1658, 5762, 5745, 504, 5747, 5043, 5164, 8439, 1416, 7602, 1258, 7663, 11368, 1711, 5645, 7677, 5736, 1113, 13062, 13169, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5187, 6063, 1071, 1392, 21, 5186, 1381, 575, 1658, 5733, 5716, 504, 5718, 5011, 5132, 8410, 1416, 7575, 1258, 7636, 11418, 1711, 5616, 7650, 5707, 1113, 13121, 13228, 5721, 2]
 // Exports: default
 
-// Module 13168 (DoubleTapToReactActionSheet)
+// Module 13227 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,16 +12,16 @@ import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import timing_timing from "timing/timing" /* 5762 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import timing_timing from "timing/timing" /* 5733 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ let obj7;
 let obj8;
 let tmp;
 let unpackModuleId;
-const DoubleTapToReactUtils = tmp(8439);
+const DoubleTapToReactUtils = tmp(8410);
 function EmojiConfetti(arg0) {
   let bottom;
   let emojiComponent;
@@ -395,7 +395,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -439,7 +439,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           return obj.showDoubleTapEmojiUpdatedToast(obj2);
         }, 500);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp24) {
         c3 = 3;
         throw tmp24;
@@ -483,7 +483,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
       DoubleTapToReactActionSheetTsx4.__workletHash = 601184467601;
       DoubleTapToReactActionSheetTsx4.__initData = tmp14;
       const withTiming2Result = withTiming2(1, { duration: 100 }, undefined, DoubleTapToReactActionSheetTsx4);
-      const tmp4Result = tmp4(5747);
+      const tmp4Result = tmp4(5718);
       const result1 = set(withSequence(withTimingResult, withTimingResult1, withTiming2Result, tmp4Result.withSpring(0, { stiffness: 2000, damping: 70, mass: 3 })));
     }
     if (null != ref.current) {

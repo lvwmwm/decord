@@ -1,16 +1,16 @@
-// Module ID: 10265
-// Function ID: 10266
+// Module ID: 10315
+// Function ID: 10316
 // Name: navigateToSocialLayerStorefront
-// Dependencies: [5, 5089, 7723, 1071, 10266, 7721, 1099, 8962, 7954, 2]
+// Dependencies: [5, 5057, 7694, 1071, 10316, 7692, 1099, 8934, 7923, 2]
 // Exports: default, eagerNavigateToSocialLayerStorefront, eagerNavigateToSocialLayerStorefrontForApplication
 
-// Module 10265 (navigateToSocialLayerStorefront)
+// Module 10315 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7721 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10266 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7692 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10316 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7723 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7694 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -121,7 +121,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
                 }
               } else {
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           } else if (2 === c3) {

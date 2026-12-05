@@ -1,17 +1,17 @@
-// Module ID: 13941
-// Function ID: 13942
+// Module ID: 14004
+// Function ID: 14005
 // Name: usePremiumGroupFeaturesTableCardText
-// Dependencies: [2183, 2191, 1113, 3786, 1402, 8568, 13942, 504, 2]
+// Dependencies: [2184, 2193, 1113, 3754, 1402, 8539, 14005, 504, 2]
 // Exports: default
 
-// Module 13941 (usePremiumGroupFeaturesTableCardText)
+// Module 14004 (usePremiumGroupFeaturesTableCardText)
 import get_initialized from "get initialized" /* 504 */;
 import user from "user" /* 1402 */;
-import _modDef3786 from "module_3786" /* 3786 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8568 */;
-import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 13942 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2191 */;
+import _modDef3754 from "module_3754" /* 3754 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8539 */;
+import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 14005 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2193 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -40,7 +40,7 @@ export default function usePremiumGroupFeaturesTableCardText(arg0, arg1) {
         const intl = tmp(1113).intl;
         const format = intl.format;
         const obj3 = { primaryName: tmp4, premiumGroupProductName: React3() };
-        const Nu9LNm = tmp3(3786).Nu9LNm;
+        const Nu9LNm = tmp3(3754).Nu9LNm;
         priceString = format(Nu9LNm, obj3);
       }
     }
@@ -52,12 +52,12 @@ export default function usePremiumGroupFeaturesTableCardText(arg0, arg1) {
       const intl3 = tmp(1113).intl;
       const format3 = intl3.format;
       const obj4 = { helpCenterLink: hasOwnProperty, premiumGroupProductName: React3() };
-      const prop = tmp3(3786)["+R/K74"];
+      const prop = tmp3(3754)["+R/K74"];
       format3Result = format3(prop, obj4);
     } else {
       const intl2 = tmp(1113).intl;
       const format2 = intl2.format;
-      const tmp3Result = _modDef3786;
+      const tmp3Result = _modDef3754;
       const obj5 = { helpCenterLink: hasOwnProperty };
       format3Result = format2(arg1 ? tmp3Result["xF+upx"] : tmp3Result.qqfnOm, obj5);
     }

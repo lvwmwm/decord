@@ -1,16 +1,16 @@
-// Module ID: 5390
-// Function ID: 5391
+// Module ID: 5358
+// Function ID: 5359
 // Name: useColorThemeBackground
-// Dependencies: [19, 1193, 5242, 1113, 1243, 5391, 5393, 563, 15749, 2]
+// Dependencies: [19, 1193, 5210, 1113, 1243, 5359, 5361, 563, 15820, 2]
 // Exports: default
 
-// Module 5390 (useColorThemeBackground)
+// Module 5358 (useColorThemeBackground)
 import intl2 from "intl" /* 1113 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import GuildThemePresets from "GuildThemePresets" /* 5391 */;
+import GuildThemePresets from "GuildThemePresets" /* 5359 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ export default function useColorThemeBackground() {
   let stateFromStores;
   let theme;
   let type;
-  const tmp = stateFromStores(5393)();
+  const tmp = stateFromStores(5361)();
   _require = tmp;
   let obj = require("useStateFromStores");
   let items = [ThemeStore];

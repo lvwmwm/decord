@@ -1,18 +1,18 @@
-// Module ID: 19955
-// Function ID: 19956
+// Module ID: 19723
+// Function ID: 19724
 // Name: IncentivizedAccountLinkConfirmationPromoSheet
-// Dependencies: [19, 5219, 21, 5218, 504, 5930, 17832, 17833, 10646, 5645, 2]
+// Dependencies: [19, 5187, 21, 5186, 504, 5903, 17915, 17916, 10696, 5616, 2]
 // Exports: default
 
-// Module 19955 (IncentivizedAccountLinkConfirmationPromoSheet)
+// Module 19723 (IncentivizedAccountLinkConfirmationPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import PromoSheet from "PromoSheet" /* 10646 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import PromoSheet from "PromoSheet" /* 10696 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import createStyles from "createStyles" /* 5218 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -29,7 +29,7 @@ export default function IncentivizedAccountLinkConfirmationPromoSheet(arg0) {
   let obj = get_initialized;
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const obj3 = { uri: importDefault(stateFromStores ? 17832 : 17833) };
+  const obj3 = { uri: importDefault(stateFromStores ? 17915 : 17916) };
   FastImageDefault;
   return jsx(PromoSheet.PromoSheet, {
     title,

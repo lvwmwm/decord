@@ -1,14 +1,14 @@
-// Module ID: 18707
-// Function ID: 18708
+// Module ID: 18473
+// Function ID: 18474
 // Name: GuildsBarDnDStore
-// Dependencies: [6069, 1260, 1658, 1265, 1244, 5133, 2]
+// Dependencies: [6042, 1260, 1658, 1265, 1244, 5101, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18707 (GuildsBarDnDStore)
+// Module 18473 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5133 */;
-import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import _slicedToArray from "_slicedToArray" /* 5101 */;
+import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   let closure_1 = arg1;
   obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileBytes",
+    overSpecs: "fileFinishedImporting",
     dropSpecs: "AnalyticEvents",
     dragRegion: obj2.makeMutable({ min: 0, max: 0 }),
     gestureState: obj3.makeMutable(obj),
@@ -77,7 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "state" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -149,7 +149,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        return { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        return { isDragTarget: false, dragState: "fileFinishedImporting", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
       }
     }
     let tmp2 = !closure_1;

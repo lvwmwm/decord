@@ -1,18 +1,18 @@
-// Module ID: 9189
-// Function ID: 9190
+// Module ID: 9161
+// Function ID: 9162
 // Name: TagListInput
-// Dependencies: [32, 19, 17, 21, 5218, 575, 5736, 1658, 5747, 5753, 6894, 5763, 6948, 5757, 6960, 6962, 5386, 6964, 6688, 6965, 9190, 9191, 1113, 9192, 5227, 6959, 7391, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5707, 1658, 5718, 5724, 6867, 5734, 6921, 5728, 6933, 6935, 5354, 6937, 6661, 6938, 9162, 9163, 1113, 9164, 5195, 6932, 7364, 2]
 
-// Module 9189 (TagListInput)
+// Module 9161 (TagListInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
-import Text_Text from "Text/Text" /* 5736 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import Text_Text from "Text/Text" /* 5707 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -142,12 +142,12 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   let tmp = c10();
   let tmp2 = tags;
   const tmp3 = dependencyMap;
-  let obj = tags(5757);
+  let obj = tags(5728);
   const bound = Math.min(2, obj.useFontScale());
   let ref1;
   onChangeText = undefined;
   let obj2 = ref1;
-  let result = tags(6960).InputHeights.MD * bound;
+  let result = tags(6933).InputHeights.MD * bound;
   ref1 = ref1.useRef(null);
   const ref2 = ref1.useRef("");
   const ref3 = ref1.useRef(false);
@@ -240,22 +240,22 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
     return obj;
   }, items1);
   ({ clearProps, clearState } = memo);
-  let obj3 = tags(6948);
+  let obj3 = tags(6921);
   const inputClearButton = obj3.useInputClearButton(clearProps, clearState);
   ref = ref1.useRef({ start: 0, end: 0 });
-  let obj4 = tags(6962);
+  let obj4 = tags(6935);
   const keyboardBlurring = obj4.useKeyboardBlurring(ref1);
-  let obj5 = tags(5386);
+  let obj5 = tags(5354);
   const focus = obj5.useFocus();
   ({ focusProps: c8, isFocused } = focus);
-  ({ onFocus: c9, onBlur: c10 } = focusOnAdd(6964)({ onFocus, onBlur }));
-  const tmp19 = focusOnAdd(6964)({ onFocus, onBlur });
+  ({ onFocus: c9, onBlur: c10 } = focusOnAdd(6937)({ onFocus, onBlur }));
+  const tmp19 = focusOnAdd(6937)({ onFocus, onBlur });
   const ref4 = ref1.useRef(null);
   [c12, c13] = autoClearInputOnTagAdd(ref1.useState(null), 2);
   const tmp21 = autoClearInputOnTagAdd(ref1.useState(null), 2);
   [tmp23, c14] = autoClearInputOnTagAdd(ref1.useState(false), 2);
   autoClearInputOnTagAdd(ref1.useState(false), 2);
-  const tmp24 = focusOnAdd(6688)(tags);
+  const tmp24 = focusOnAdd(6661)(tags);
   const length = tmp24;
   const ref5 = ref1.useRef(tags);
   let items2 = [focusOnAdd, onChangeText, ref5, tags, ref1, ref2, autoClearInputOnTagAdd];
@@ -312,14 +312,14 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   }, items3);
   const tmp18 = focusOnAdd;
   if (inActionSheet) {
-    BottomSheetScrollView = tmp2(6965).BottomSheetScrollView;
+    BottomSheetScrollView = tmp2(6938).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = onChangeText;
   }
   if (inActionSheet) {
-    BottomSheetTextInput = tmp2(9190).BottomSheetTextInput;
+    BottomSheetTextInput = tmp2(9162).BottomSheetTextInput;
   } else {
-    BottomSheetTextInput = tmp18(9191);
+    BottomSheetTextInput = tmp18(9163);
   }
   const result1 = 33 * bound;
   [tmp30, c17] = tmp9(obj2.useState(0), 2);
@@ -353,9 +353,9 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   const items5 = [length, , , ];
   const useAnimatedStyle = tmp2(1658).useAnimatedStyle;
   tmp2(1658);
-  items5[1] = tmp2(5747).withSpring;
+  items5[1] = tmp2(5718).withSpring;
   items5[2] = sharedValue;
-  items5[3] = tmp2(5753).springStandard;
+  items5[3] = tmp2(5724).springStandard;
   let c0;
   let c1;
   let c2;
@@ -584,10 +584,10 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   items13 = [{ minHeight: result, overflow: "hidden" }, style];
   obj13 = { size: "sm", disabled, isFocused, children: items14 };
   const tmp47Result = c8(BottomSheetScrollView, obj7);
-  InputFieldContainer = tmp2(6959).InputFieldContainer;
+  InputFieldContainer = tmp2(6932).InputFieldContainer;
   if (null == icon) {
     const obj14 = { style: tmp.iconLeft, size: "xs", color: "interactive-text-default" };
-    icon = tmp47(tmp2(7391).MagnifyingGlassIcon, obj14);
+    icon = tmp47(tmp2(7364).MagnifyingGlassIcon, obj14);
   }
   items14 = [icon, obj6.wrap(tmp47Result), ];
   if (null == footer) {

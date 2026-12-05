@@ -1,21 +1,21 @@
-// Module ID: 14566
-// Function ID: 14567
+// Module ID: 14630
+// Function ID: 14631
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5218, 575, 1658, 11730, 5762, 1188, 14567, 6993, 1711, 7594, 7627, 14568, 14558, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 11783, 5733, 1188, 14631, 6966, 1711, 7567, 7600, 14632, 14622, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14566 (MediaModalOverlayFooter)
+// Module 14630 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11730 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11783 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_0, closure_1, closure_2, flag, flag2, flag3, num3, obj1, result2, result3, set, str, str2, tmp23, tmp39, translationY;
@@ -28,7 +28,7 @@ let tmp3;
 const _mod1658 = tmp(1658);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "assign" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "backgroundColor" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 obj2 = { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 };
 let closure_8 = createStyles.createStyles(obj);
 let c9 = -1;

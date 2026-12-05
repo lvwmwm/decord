@@ -1,25 +1,25 @@
-// Module ID: 9900
-// Function ID: 9901
+// Module ID: 9871
+// Function ID: 9872
 // Name: PictureInPicture
-// Dependencies: [32, 19, 17, 9878, 1071, 21, 5218, 1188, 9901, 1499, 7322, 9904, 1658, 5747, 9905, 9906, 6993, 1381, 2]
+// Dependencies: [32, 19, 17, 9849, 1071, 21, 5186, 1188, 9872, 1499, 7295, 9875, 1658, 5718, 9876, 9877, 6966, 1381, 2]
 
-// Module 9900 (PictureInPicture)
+// Module 9871 (PictureInPicture)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
-import ChannelCallStore from "ChannelCallStore" /* 9878 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9901 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9904 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9905 */;
-import useDraggablePip2 from "useDraggablePip" /* 9906 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
+import ChannelCallStore from "ChannelCallStore" /* 9849 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9872 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9875 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9876 */;
+import useDraggablePip2 from "useDraggablePip" /* 9877 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import native_mod from "native" /* 1188 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -116,7 +116,7 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   ref = obj3.useRef(null);
   const items2 = [tmp2.pipOuterContainer, animatedStyle, style];
   const View = tmp6(1658).View;
-  const GestureDetector = tmp3(6993).GestureDetector;
+  const GestureDetector = tmp3(6966).GestureDetector;
   const items3 = [draggableGridItemStyles, ];
   const View2 = tmp6(1658).View;
   let elevationShadow;

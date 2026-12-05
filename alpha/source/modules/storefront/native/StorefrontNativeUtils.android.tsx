@@ -1,12 +1,12 @@
-// Module ID: 10397
-// Function ID: 10398
+// Module ID: 10447
+// Function ID: 10448
 // Name: StorefrontNativeUtils
-// Dependencies: [19, 10069, 504, 6012, 2]
+// Dependencies: [19, 10059, 504, 5985, 2]
 // Exports: useFormattedSKUPrice
 
-// Module 10397 (StorefrontNativeUtils)
-import IAPStoreDefault from "IAPStore" /* 6012 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10069 */;
+// Module 10447 (StorefrontNativeUtils)
+import IAPStoreDefault from "IAPStore" /* 5985 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10059 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export function useFormattedSKUPrice(sku) {
   }, items);
   const useStateFromStores = require("get initialized").useStateFromStores;
   const tmp4 = require("get initialized");
-  const items1 = [stateFromStores(6012)];
+  const items1 = [stateFromStores(5985)];
   const items2 = [tmp2];
   stateFromStores = useStateFromStores(items1, () => {
     let product = null;

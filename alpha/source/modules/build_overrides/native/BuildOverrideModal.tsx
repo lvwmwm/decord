@@ -1,17 +1,17 @@
-// Module ID: 15109
-// Function ID: 15110
+// Module ID: 15178
+// Function ID: 15179
 // Name: BuildOverrideModal
-// Dependencies: [19, 17, 11645, 21, 5218, 575, 6022, 5225, 15110, 15111, 504, 12133, 2173, 7594, 5930, 5736, 1113, 5750, 5783, 2]
+// Dependencies: [19, 17, 11697, 21, 5186, 575, 5995, 5193, 15179, 15180, 504, 12185, 2174, 7567, 5903, 5707, 1113, 5721, 5754, 2]
 // Exports: default
 
-// Module 15109 (BuildOverrideModal)
+// Module 15178 (BuildOverrideModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12133 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12185 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11645 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11697 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -53,12 +53,12 @@ export default function BuildOverrideModal(overrideUrl) {
   }
   let stateFromStores;
   const tmp = closure_8();
-  const tmp4 = stateFromStores(6022)();
-  const obj = str(5225);
+  const tmp4 = stateFromStores(5995)();
+  const obj = str(5193);
   if (obj.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(15110);
+    tmp2Result = tmp2(15179);
   } else {
-    tmp2Result = tmp2(15111);
+    tmp2Result = tmp2(15180);
   }
   const items = [BuildOverrideStore];
   const items1 = [str];
@@ -69,44 +69,44 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[str(undefined, 12133).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[str(undefined, 12185).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }
     }
   }
-  const duration = stateFromStores(2173).duration;
-  stateFromStores(2173);
+  const duration = stateFromStores(2174).duration;
+  stateFromStores(2174);
   let expiresAt;
-  const diff = stateFromStores(2173)().diff;
-  stateFromStores(2173)();
+  const diff = stateFromStores(2174)().diff;
+  stateFromStores(2174)();
   if (override != null) {
     expiresAt = override.expiresAt;
   }
   const rect = { top: true, bottom: true, style: tmp.container, children: items4 };
   const durationResult = duration(diff(expiresAt));
   const obj2 = { style: tmp.content, children: items2 };
-  const obj3 = { style: tmp.imageWrapper, children: closure_5(stateFromStores(5930), { source: tmp2Result }) };
+  const obj3 = { style: tmp.imageWrapper, children: closure_5(stateFromStores(5903), { source: tmp2Result }) };
   const humanizeResult = durationResult.humanize();
-  const SafeAreaPaddingView = tmp5(7594).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp5(7567).SafeAreaPaddingView;
   items2 = [closure_5(View, obj3), , ];
   const obj4 = { style: tmp.text, variant: "body-md/medium", children: intl.string(str(1113).t["6ILkNN"]) };
-  const Text = tmp5(5736).Text;
+  const Text = tmp5(5707).Text;
   intl = tmp5(1113).intl;
   items2[1] = closure_5(Text, obj4);
   if (null != id) {
     const obj5 = { children: items3 };
     const obj6 = { style: tmp.buildOverrideName, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: id };
-    items3 = [closure_5(str(5736).Text, obj6), ];
+    items3 = [closure_5(str(5707).Text, obj6), ];
     const obj7 = { style: tmp.buildOverrideExpiration, variant: "body-md/medium", color: "text-default", children: intl3.format(str(1113).t.lOsPpu, obj8) };
-    const Text3 = tmp5(5736).Text;
+    const Text3 = tmp5(5707).Text;
     intl3 = tmp5(1113).intl;
     obj8 = { expirationDuration: humanizeResult };
     items3[1] = closure_5(Text3, obj7);
     tmp16Result = tmp14(closure_6, obj5);
   } else {
     const obj9 = { style: tmp.buildOverrideInvalid, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(str(1113).t["cz+sue"]) };
-    const Text2 = tmp5(5736).Text;
+    const Text2 = tmp5(5707).Text;
     intl2 = tmp5(1113).intl;
     tmp16Result = tmp16(Text2, obj9);
   }
@@ -129,7 +129,7 @@ export default function BuildOverrideModal(overrideUrl) {
           const result = setBuildOverrideFromLink(str);
         }
     };
-    Button2 = tmp5(5750).Button;
+    Button2 = tmp5(5721).Button;
     intl5 = tmp5(1113).intl;
     items5 = [closure_5(View, obj12), ];
     const obj14 = {
@@ -141,7 +141,7 @@ export default function BuildOverrideModal(overrideUrl) {
           return arr.pop();
         }
     };
-    const Button3 = tmp5(5750).Button;
+    const Button3 = tmp5(5721).Button;
     intl6 = tmp5(1113).intl;
     items5[1] = closure_5(Button3, obj14);
     tmp14Result2 = tmp14(closure_6, obj11);
@@ -154,7 +154,7 @@ export default function BuildOverrideModal(overrideUrl) {
           return arr.pop();
         }
     };
-    const Button = tmp5(5750).Button;
+    const Button = tmp5(5721).Button;
     intl4 = tmp5(1113).intl;
     tmp14Result2 = tmp16(Button, obj15);
   }

@@ -1,12 +1,12 @@
-// Module ID: 10258
-// Function ID: 10259
+// Module ID: 10308
+// Function ID: 10309
 // Name: usePremiumPrimaryGradientColors
-// Dependencies: [5727, 575, 2]
+// Dependencies: [5698, 575, 2]
 // Exports: default
 
-// Module 10258 (usePremiumPrimaryGradientColors)
+// Module 10308 (usePremiumPrimaryGradientColors)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
+import useToken from "useToken" /* 5698 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/usePremiumPrimaryGradientColors.tsx");

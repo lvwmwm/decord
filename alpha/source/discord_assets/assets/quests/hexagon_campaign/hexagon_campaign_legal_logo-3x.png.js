@@ -1,8 +1,8 @@
-// Module ID: 16922
-// Function ID: 16923
+// Module ID: 17002
+// Function ID: 17003
 // Dependencies: [2]
 
-// Module 16922
+// Module 17002
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_legal_logo-3x.png.js");

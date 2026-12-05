@@ -1,16 +1,16 @@
-// Module ID: 13166
-// Function ID: 13167
+// Module ID: 13225
+// Function ID: 13226
 // Name: StaticChannelIndicator
-// Dependencies: [17, 6073, 21, 5218, 575, 5727, 2]
+// Dependencies: [17, 6046, 21, 5186, 575, 5698, 2]
 // Exports: default
 
-// Module 13166 (StaticChannelIndicator)
+// Module 13225 (StaticChannelIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
+import useToken from "useToken" /* 5698 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;

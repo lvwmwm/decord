@@ -1,21 +1,21 @@
-// Module ID: 10625
-// Function ID: 10626
+// Module ID: 10675
+// Function ID: 10676
 // Name: ImageButton
-// Dependencies: [19, 17, 21, 5218, 5755, 575, 5756, 1658, 5747, 5753, 5930, 5758, 6831, 5736, 2]
+// Dependencies: [19, 17, 21, 5186, 5726, 575, 5727, 1658, 5718, 5724, 5903, 5729, 6804, 5707, 2]
 // Exports: ImageButton
 
-// Module 10625 (ImageButton)
+// Module 10675 (ImageButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import springPresets from "springPresets" /* 5753 */;
-import ButtonConstants from "ButtonConstants" /* 5755 */;
-import ButtonHooks from "ButtonHooks" /* 5756 */;
-import FastImageDefault from "FastImage" /* 5930 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import springPresets from "springPresets" /* 5724 */;
+import ButtonConstants from "ButtonConstants" /* 5726 */;
+import ButtonHooks from "ButtonHooks" /* 5727 */;
+import FastImageDefault from "FastImage" /* 5903 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;
@@ -23,9 +23,9 @@ const _modDef1658 = _mod1658;
 let hasOwnProperty;
 let metroRequire;
 let tmp2;
-const Text_Text = tmp2(5736);
-const Button_BaseButton = tmp2(5758);
-const BaseIconButton3 = tmp2(6831);
+const Text_Text = tmp2(5707);
+const Button_BaseButton = tmp2(5729);
+const BaseIconButton3 = tmp2(6804);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {
@@ -33,9 +33,9 @@ let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {
   let rect;
   let MEDIUM_BUTTON_PADDING = ButtonConstants.LARGE_BUTTON_PADDING;
   if ("sm" === arg0) {
-    MEDIUM_BUTTON_PADDING = tmp(5755).SMALL_BUTTON_PADDING;
+    MEDIUM_BUTTON_PADDING = tmp(5726).SMALL_BUTTON_PADDING;
   } else if ("md" === arg0) {
-    MEDIUM_BUTTON_PADDING = tmp(5755).MEDIUM_BUTTON_PADDING;
+    MEDIUM_BUTTON_PADDING = tmp(5726).MEDIUM_BUTTON_PADDING;
   }
   const sum = arg1 + 2 * MEDIUM_BUTTON_PADDING;
   const tmpResult = ButtonConstants;

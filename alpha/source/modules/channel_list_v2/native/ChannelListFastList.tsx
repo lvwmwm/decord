@@ -1,12 +1,12 @@
-// Module ID: 18288
-// Function ID: 18289
+// Module ID: 18370
+// Function ID: 18371
 // Name: ChannelListFastList
-// Dependencies: [32, 19, 21, 18289, 7412, 2]
+// Dependencies: [32, 19, 21, 18371, 7385, 2]
 
-// Module 18288 (ChannelListFastList)
+// Module 18370 (ChannelListFastList)
 import Fragment from "Fragment" /* 21 */;
-import FastList from "FastList" /* 7412 */;
-import reactDefault from "react" /* 18289 */;
+import FastList from "FastList" /* 7385 */;
+import reactDefault from "react" /* 18371 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

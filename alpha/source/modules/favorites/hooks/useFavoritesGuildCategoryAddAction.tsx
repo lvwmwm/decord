@@ -1,13 +1,13 @@
-// Module ID: 13661
-// Function ID: 13662
+// Module ID: 13720
+// Function ID: 13721
 // Name: useFavoritesGuildCategoryAddAction
-// Dependencies: [19, 1071, 13662, 5092, 1113, 3952, 2]
+// Dependencies: [19, 1071, 13721, 5060, 1113, 3920, 2]
 // Exports: default
 
-// Module 13661 (useFavoritesGuildCategoryAddAction)
+// Module 13720 (useFavoritesGuildCategoryAddAction)
 import Constants from "Constants" /* 1071 */;
-import _modDef3952 from "module_3952" /* 3952 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13662 */;
+import _modDef3920 from "module_3920" /* 3920 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13721 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ export default function useFavoritesGuildCategoryAddAction(id) {
   if (obj.isFavoritesGuildId(id.getGuildId())) {
     tmp4 = null;
     if (id.type === ChannelTypes.GUILD_CATEGORY) {
-      const obj2 = { label: intl.string(_modDef3952["1QJmIL"]), perform: callback };
+      const obj2 = { label: intl.string(_modDef3920["1QJmIL"]), perform: callback };
       intl = tmp2(1113).intl;
       tmp4 = obj2;
     }

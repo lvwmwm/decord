@@ -1,12 +1,12 @@
-// Module ID: 13678
-// Function ID: 13679
+// Module ID: 13737
+// Function ID: 13738
 // Name: getFavoritesAddButtonLabel
-// Dependencies: [1113, 3952, 2]
+// Dependencies: [1113, 3920, 2]
 // Exports: getFavoritesAddButtonLabel
 
-// Module 13678 (getFavoritesAddButtonLabel)
+// Module 13737 (getFavoritesAddButtonLabel)
 import intl3 from "intl" /* 1113 */;
-import _modDef3952 from "module_3952" /* 3952 */;
+import _modDef3920 from "module_3920" /* 3920 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/utils/getFavoritesAddButtonLabel.tsx");
@@ -16,10 +16,10 @@ export function getFavoritesAddButtonLabel(length) {
   if (length >= 2) {
     const intl2 = intl3.intl;
     const obj = { count: length };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef3952.LbCa8x, obj);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef3920.LbCa8x, obj);
   } else {
     const intl = intl3.intl;
-    formatToPlainStringResult = intl.string(_modDef3952.xKXcSu);
+    formatToPlainStringResult = intl.string(_modDef3920.xKXcSu);
   }
   return formatToPlainStringResult;
 }

@@ -1,19 +1,19 @@
-// Module ID: 17266
-// Function ID: 17267
+// Module ID: 17344
+// Function ID: 17345
 // Name: DisplayNameStylesCustomColorButton
-// Dependencies: [19, 17, 21, 5218, 575, 1089, 17267, 1113, 16428, 17268, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1089, 17345, 1113, 16499, 17346, 2]
 // Exports: default
 
-// Module 17266 (DisplayNameStylesCustomColorButton)
+// Module 17344 (DisplayNameStylesCustomColorButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1113 */;
-import useCustomSwatchA11yDefault from "useCustomSwatchA11y" /* 17267 */;
-import EyeDropperIcon2 from "EyeDropperIcon" /* 17268 */;
+import useCustomSwatchA11yDefault from "useCustomSwatchA11y" /* 17345 */;
+import EyeDropperIcon2 from "EyeDropperIcon" /* 17346 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -93,7 +93,7 @@ export default function DisplayNameStylesCustomColorButton(onPress) {
   }
   if (showGummyStripes) {
     const obj2 = { colors: activeColors };
-    showGummyStripes = metroRequire(tmp6(16428), obj2);
+    showGummyStripes = metroRequire(tmp6(16499), obj2);
   }
   items1 = [showGummyStripes, , ];
   const items2 = [tmpResult.border, ];

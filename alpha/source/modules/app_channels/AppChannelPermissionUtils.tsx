@@ -1,15 +1,15 @@
-// Module ID: 11992
-// Function ID: 11993
+// Module ID: 12044
+// Function ID: 12045
 // Name: AppChannelPermissionUtils
-// Dependencies: [2169, 1071, 7708, 1083, 5157, 2]
+// Dependencies: [2170, 1071, 7679, 1083, 5125, 2]
 // Exports: getAppChannelBotUserId, getAppChannelBotUserIdFromApplication, isAppChannelFloorPermission, useAppChannelBotUserId
 
-// Module 11992 (AppChannelPermissionUtils)
+// Module 12044 (AppChannelPermissionUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AppChannelPermissions from "AppChannelPermissions" /* 5157 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7708 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import AppChannelPermissions from "AppChannelPermissions" /* 5125 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7679 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

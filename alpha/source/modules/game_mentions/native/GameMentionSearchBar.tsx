@@ -1,19 +1,18 @@
-// Module ID: 13194
-// Function ID: 13195
+// Module ID: 13253
+// Function ID: 13254
 // Name: GameMentionSearchBar
-// Dependencies: [19, 17, 21, 5218, 575, 13180, 7890, 5736, 1113, 8213, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 13239, 7859, 5707, 1113, 8182, 2]
 
-// Module 13194 (GameMentionSearchBar)
+// Module 13253 (GameMentionSearchBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import GameControllerIcon from "GameControllerIcon" /* 7890 */;
-import _mod8213 from "module_8213" /* 8213 */;
-import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13180 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import GameControllerIcon from "GameControllerIcon" /* 7859 */;
+import _mod8182 from "module_8182" /* 8182 */;
+import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13239 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -32,29 +31,37 @@ obj3 = { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, padd
 obj4 = { paddingHorizontal: 16, paddingBottom: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_DESCRIPTION_PADDING_BOTTOM };
 obj5 = { marginLeft: 0, backgroundColor: nativeDefault.colors.MOBILE_COMMAND_BAR_DIVIDER };
 let closure_5 = createStyles(obj);
-const memoResult = react.memo(function GameMentionSearchBar() {
-  let intl;
+const memoResult = react.memo(function GameMentionSearchBar(error) {
   let items;
-  let items1;
   let items2;
+  let str;
+  let string;
+  let t;
+  error = error.error;
   const tmp = closure_5();
-  const obj3 = { style: tmp.headerRow, children: items };
+  const obj2 = { style: tmp.headerRow, children: items };
   items = [, ];
   const obj = { style: tmp.container, children: items2 };
-  const obj2 = { accessible: true, accessibilityRole: "header", children: items1 };
-  const obj4 = { size: "sm", style: tmp.icon };
-  items[0] = _false(GameControllerIcon.GameControllerIcon, obj4);
-  const obj5 = { variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_TITLE_VARIANT, color: "mobile-text-heading-primary", children: "@game" };
+  const obj3 = { size: "sm", style: tmp.icon };
+  items[0] = _false(GameControllerIcon.GameControllerIcon, obj3);
+  const obj4 = { variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_TITLE_VARIANT, color: "mobile-text-heading-primary", children: "@game" };
   const Text = Text_Text.Text;
-  items[1] = _false(Text, obj5);
-  items1 = [React3(View, obj3), ];
-  const obj6 = { style: tmp.description, variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_DESCRIPTION_VARIANT, color: "text-muted", children: intl.string(intl2.t["1kR88y"]) };
+  items[1] = _false(Text, obj4);
+  const items1 = [React3(View, obj2), ];
+  const obj5 = { style: tmp.description, variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_DESCRIPTION_VARIANT, color: str, children: string(error ? t.Amioqg : t["1kR88y"]) };
   const Text2 = Text_Text.Text;
-  intl = intl2.intl;
-  items1[1] = _false(Text2, obj6);
-  items2 = [React3(View, obj2), ];
+  str = "text-muted";
+  if (error) {
+    str = "text-feedback-critical";
+  }
+  const intl = tmp5(1113).intl;
+  string = intl.string;
+  t = tmp5(1113).t;
+  const obj6 = { accessible: true, accessibilityRole: "header", children: items1 };
+  items1[1] = _false(Text2, obj5);
+  items2 = [React3(View, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = _false(_mod8213.FormDivider, obj7);
+  items2[1] = _false(_mod8182.FormDivider, obj7);
   return React3(View, obj);
 });
 const result = size.fileFinishedImporting("modules/game_mentions/native/GameMentionSearchBar.tsx");

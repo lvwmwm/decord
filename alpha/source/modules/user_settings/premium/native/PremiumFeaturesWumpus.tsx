@@ -1,31 +1,33 @@
-// Module ID: 10088
-// Function ID: 10089
+// Module ID: 10078
+// Function ID: 10079
 // Name: PremiumFeaturesWumpus
-// Dependencies: [19, 1391, 21, 5218, 7295, 10089, 10090, 10091, 10092, 10093, 10094, 5930, 2]
+// Dependencies: [19, 1391, 21, 5186, 7268, 10079, 10168, 10169, 10170, 10171, 10172, 5903, 10080, 2]
 // Exports: default
 
-// Module 10088 (PremiumFeaturesWumpus)
+// Module 10078 (PremiumFeaturesWumpus)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10089 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10094 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7268 */;
+import PremiumImages from "PremiumImages" /* 10079 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10172 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap;
+let importDefault;
 
-let closure_4;
 let hasOwnProperty;
 let items;
+let metroImportDefault;
 let metroRequire;
 let obj2;
 const PremiumTypes = PremiumConstants.PremiumTypes;
-({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
 let obj = { clouds: { position: "absolute", top: 0, right: 0 }, wumpus: { position: "absolute", top: 22, right: 22, height: 90 }, wumpusLeft: obj2 };
 obj2 = { transform: items };
 items = [{ scaleX: -1 }];
-let closure_7 = createStyles.createStyles(obj);
+let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesWumpus.tsx");
 
 export default function PremiumFeaturesWumpus(premiumType) {
@@ -33,42 +35,42 @@ export default function PremiumFeaturesWumpus(premiumType) {
   let cloudsImageSource;
   let wumpusImageSource;
   premiumType = premiumType.premiumType;
-  const tmp = closure_7();
-  const tmp2 = premiumType(7295)();
-  dependencyMap = tmp2;
+  const tmp = closure_8();
+  const tmp2 = useIsWindowLargeDefault();
+  importDefault = tmp2;
   const items = [premiumType, tmp2];
   const memo = react.useMemo(() => {
     let obj;
     let tmpResult;
     if (premiumType === PremiumTypes.TIER_0) {
-      obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 10090 : 10091) };
-      const obj2 = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 10090 : 10091) };
+      obj = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10168 : 10169) };
+      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10168 : 10169) };
     } else {
       let tmp4;
       if (closure_1) {
-        tmp4 = 10092;
+        tmp4 = 10170;
       } else {
-        tmp4 = 10093;
+        tmp4 = 10171;
       }
-      obj = { wumpusImageSource: AssetRegistryDefault2, cloudsImageSource: tmpResult };
+      obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: tmpResult };
       tmpResult = importDefault(tmp4);
     }
     return obj;
   }, items);
   ({ wumpusImageSource, cloudsImageSource } = memo);
-  let tmp4 = closure_6;
+  let tmp4 = closure_7;
   let obj = { style: tmp.clouds, resizeMode: "contain", source: cloudsImageSource };
-  const items1 = [closure_4(premiumType(5930), obj), ];
+  const items1 = [closure_5(FastImageDefault, obj), ];
   const items2 = [tmp.wumpus, ];
   let wumpusLeft = premiumType === PremiumTypes.TIER_0;
-  const tmp7 = premiumType(5930);
-  const tmp5 = closure_5;
-  const tmp6 = closure_4;
+  const PremiumImage = premiumType(10080).PremiumImage;
+  const tmp5 = closure_6;
+  const tmp6 = closure_5;
   if (wumpusLeft) {
     wumpusLeft = tmp.wumpusLeft;
   }
   let obj2 = { children: items1 };
   items2[1] = wumpusLeft;
-  items1[1] = tmp6(tmp7, { style: items2, resizeMode: "contain", source: wumpusImageSource });
+  items1[1] = tmp6(PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
   return tmp4(tmp5, obj2);
 };

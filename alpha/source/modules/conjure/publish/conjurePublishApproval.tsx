@@ -1,10 +1,10 @@
-// Module ID: 10688
-// Function ID: 10689
+// Module ID: 10738
+// Function ID: 10739
 // Name: conjurePublishApproval
 // Dependencies: [2]
 // Exports: validPublishApproval
 
-// Module 10688 (conjurePublishApproval)
+// Module 10738 (conjurePublishApproval)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishApproval.tsx");

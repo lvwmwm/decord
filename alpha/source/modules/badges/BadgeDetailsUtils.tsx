@@ -1,20 +1,20 @@
-// Module ID: 13832
-// Function ID: 13833
+// Module ID: 13895
+// Function ID: 13896
 // Name: BadgeDetailsUtils
-// Dependencies: [8858, 1391, 8743, 1113, 8859, 13828, 2157, 2]
+// Dependencies: [8829, 1391, 8714, 1113, 8830, 13891, 2158, 2]
 // Exports: getBadgeArtUrls, getBadgeCtaVariant, getBadgeDescriptionText, getBadgeProgressDisplay, getBadgeStatusText, getBadgeTitle, isLegacyDisplayBadge, isUpgradeableNitroViewer, shouldShowLegacyUnavailableNotice
 
-// Module 13832 (BadgeDetailsUtils)
+// Module 13895 (BadgeDetailsUtils)
 import intl5 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8859 */;
-import BadgeUtils from "BadgeUtils" /* 13828 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8830 */;
+import BadgeUtils from "BadgeUtils" /* 13891 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const BadgeId = tmp(8743);
+const BadgeId = tmp(8714);
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const result = size.fileFinishedImporting("modules/badges/BadgeDetailsUtils.tsx");
@@ -120,7 +120,7 @@ export function getBadgeStatusText(badge, arg1) {
       stringResult = intl4.string(tmp5(1113).t["5LcHT0"]);
     } else {
       const tmp5Result = BadgeIdResolution;
-      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8743).BadgeId.STAFF;
+      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8714).BadgeId.STAFF;
       if (!tmp7) {
         if (null != tmp) {
           let formatToPlainStringResult;
@@ -291,7 +291,7 @@ export function getBadgeProgressDisplay(badge, viewerBadge) {
     simple_icon_url1 = prop1;
   }
   let progress_helper_text;
-  const isNullOrEmpty = tmp2(2157).isNullOrEmpty;
+  const isNullOrEmpty = tmp2(2158).isNullOrEmpty;
   StringUtils;
   if (first != null) {
     progress_helper_text = first.progress_helper_text;

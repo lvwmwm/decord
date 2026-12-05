@@ -1,23 +1,23 @@
-// Module ID: 13050
-// Function ID: 13051
+// Module ID: 13109
+// Function ID: 13110
 // Name: VoicePanelChatView
-// Dependencies: [19, 17, 11494, 1071, 21, 5218, 5779, 1108, 13048, 1113, 10492, 11495, 1658, 10459, 9056, 1499, 1633, 13051, 7983, 5390, 11709, 5279, 5716, 13052, 11487, 2]
+// Dependencies: [19, 17, 11546, 1071, 21, 5186, 5750, 1108, 13107, 1113, 10542, 11547, 1658, 10509, 9028, 1499, 1633, 13110, 7952, 5358, 11761, 5247, 5687, 13111, 11537, 2]
 
-// Module 13050 (VoicePanelChatView)
+// Module 13109 (VoicePanelChatView)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10492 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11494 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13048 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10542 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11546 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13107 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,11 +1,11 @@
-// Module ID: 13126
-// Function ID: 13127
+// Module ID: 13185
+// Function ID: 13186
 // Name: SearchQueryTagManager
-// Dependencies: [9062, 9061, 2]
+// Dependencies: [9034, 9033, 2]
 
-// Module 13126 (SearchQueryTagManager)
-import TrackingConstants from "TrackingConstants" /* 9061 */;
-import SearchConstants from "SearchConstants" /* 9062 */;
+// Module 13185 (SearchQueryTagManager)
+import TrackingConstants from "TrackingConstants" /* 9033 */;
+import SearchConstants from "SearchConstants" /* 9034 */;
 import size from "module_2" /* 2 */;
 
 let set;

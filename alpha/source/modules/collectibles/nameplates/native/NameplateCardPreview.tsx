@@ -1,19 +1,19 @@
-// Module ID: 8819
-// Function ID: 8820
+// Module ID: 8790
+// Function ID: 8791
 // Name: NameplateCardPreview
-// Dependencies: [17, 21, 5218, 575, 38, 2117, 2114, 8798, 1188, 2]
+// Dependencies: [17, 21, 5186, 575, 38, 2117, 2114, 8769, 1188, 2]
 // Exports: default
 
-// Module 8819 (NameplateCardPreview)
+// Module 8790 (NameplateCardPreview)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils from "utils" /* 2114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import NameplateDummyUserPreview6 from "NameplateDummyUserPreview" /* 8798 */;
+import NameplateDummyUserPreview6 from "NameplateDummyUserPreview" /* 8769 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

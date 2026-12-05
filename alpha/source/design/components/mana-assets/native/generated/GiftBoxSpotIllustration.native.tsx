@@ -1,26 +1,26 @@
-// Module ID: 13777
-// Function ID: 13778
+// Module ID: 13840
+// Function ID: 13841
 // Name: GiftBoxSpotIllustration
-// Dependencies: [19, 21, 13778, 13779, 13780, 6926, 5930, 2]
+// Dependencies: [19, 21, 13841, 13842, 13843, 6899, 5903, 2]
 // Exports: GiftBoxSpotIllustration
 
-// Module 13777 (GiftBoxSpotIllustration)
+// Module 13840 (GiftBoxSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6926 */;
-import _modDef13778 from "module_13778" /* 13778 */;
-import _modDef13779 from "module_13779" /* 13779 */;
-import _modDef13780 from "module_13780" /* 13780 */;
+import react_native from "react-native" /* 6899 */;
+import _modDef13841 from "module_13841" /* 13841 */;
+import _modDef13842 from "module_13842" /* 13842 */;
+import _modDef13843 from "module_13843" /* 13843 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13778 };
+let obj2 = { uri: _modDef13841 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13779 };
+let obj3 = { uri: _modDef13842 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13780 };
-({ uri: _modDef13780 });
+obj[3] = { uri: _modDef13843 };
+({ uri: _modDef13843 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GiftBoxSpotIllustration.native.tsx");
 

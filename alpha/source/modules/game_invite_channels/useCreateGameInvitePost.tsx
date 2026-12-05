@@ -1,20 +1,20 @@
-// Module ID: 13642
-// Function ID: 13643
+// Module ID: 13701
+// Function ID: 13702
 // Name: useCreateGameInvitePost
-// Dependencies: [5, 32, 19, 7773, 7772, 9939, 1071, 5074, 12279, 9863, 504, 12057, 9938, 8999, 2]
+// Dependencies: [5, 32, 19, 7744, 7743, 9910, 1071, 5042, 12331, 9834, 504, 12109, 9909, 8971, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 13642 (useCreateGameInvitePost)
+// Module 13701 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 9939 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12057 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12279 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 9910 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12109 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12331 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7773 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
+import LocalActivityStore from "LocalActivityStore" /* 7744 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
 import size from "module_2" /* 2 */;
 
 const SlowmodeStore = SlowmodeStore2;
@@ -137,7 +137,7 @@ export function useCreateGameInvitePost(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -183,7 +183,7 @@ export function useCreateGameInvitePost(parentChannel) {
           c2 = 0;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp16) {
         if (0 === c2) {
           c3 = 3;

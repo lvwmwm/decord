@@ -1,24 +1,24 @@
-// Module ID: 8803
-// Function ID: 8804
+// Module ID: 8774
+// Function ID: 8775
 // Name: ProfileFrameSamplePreview
-// Dependencies: [19, 17, 8780, 7687, 21, 5218, 575, 8804, 5727, 8805, 8810, 6894, 5930, 8818, 2]
+// Dependencies: [19, 17, 8751, 7660, 21, 5186, 575, 8775, 5698, 8776, 8781, 6867, 5903, 8789, 2]
 // Exports: default
 
-// Module 8803 (ProfileFrameSamplePreview)
+// Module 8774 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef6894 from "module_6894" /* 6894 */;
-import Constants from "Constants" /* 7687 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8780 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8804 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8805 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8810 */;
-import _modDef8818 from "module_8818" /* 8818 */;
+import useToken from "useToken" /* 5698 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import _modDef6867 from "module_6867" /* 6867 */;
+import Constants from "Constants" /* 7660 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8751 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8775 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8776 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8781 */;
+import _modDef8789 from "module_8789" /* 8789 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -70,7 +70,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   obj4 = { style: absoluteFill.absoluteFill, children: items };
   items = [, , , , , , , ];
   const obj5 = { style: { position: "absolute", top: 0, left: 0, right: 0, height: overflowTop, backgroundColor: "black" } };
-  const tmp13 = _modDef6894;
+  const tmp13 = _modDef6867;
   items[0] = metroRequire(React3, obj5);
   const obj6 = { style: { position: "absolute", bottom: 0, left: 0, right: 0, height: overflowBottom, backgroundColor: "black" } };
   items[1] = metroRequire(React3, obj6);
@@ -105,7 +105,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   items3[1] = tmp16;
   const obj16 = { style: items3, children: metroRequire(tmp3Result, obj17) };
   obj17 = { source: obj18, style: tmp.sampleProfile, resizeMode: "cover" };
-  obj18 = { uri: _modDef8818 };
+  obj18 = { uri: _modDef8789 };
   tmp3Result = FastImageDefault;
   items2[1] = metroRequire(React3, obj16);
   const obj19 = { frame: profileFrame, filterLayer: tmp10, profileThemeType: tmp11.PREVIEW, frameOrder: ProfileFrameLayerOrder.ProfileFrameLayerOrder.FRONT, containerWidth: result, containerHeight: previewHeight - overflowTop - overflowBottom };

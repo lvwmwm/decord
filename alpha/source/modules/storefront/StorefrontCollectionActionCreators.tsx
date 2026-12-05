@@ -1,19 +1,19 @@
-// Module ID: 9538
-// Function ID: 9539
+// Module ID: 9509
+// Function ID: 9510
 // Name: StorefrontCollectionActionCreators
-// Dependencies: [5, 2193, 8731, 8328, 1071, 9534, 9537, 572, 5964, 5890, 2]
+// Dependencies: [5, 2195, 8702, 8299, 1071, 9505, 9508, 572, 5937, 5861, 2]
 // Exports: maybeFetchCollectionsAfter, maybeFetchCollectionsForApplication, maybeFetchCollectionsForApplicationPage, maybeFetchCollectionsWithProducts
 
-// Module 9538 (StorefrontCollectionActionCreators)
+// Module 9509 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import StoreUtils from "StoreUtils" /* 5964 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9534 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9537 */;
+import StoreUtils from "StoreUtils" /* 5937 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9505 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9508 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8731 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8328 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8702 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8299 */;
 import size from "module_2" /* 2 */;
 
 let collectionsAfterFetchState, fetchState, requestKey;
@@ -252,7 +252,7 @@ obj = function _maybeFetchCollectionsForApplicationPage() {
                   const _Date = Date;
                   if (Date.now() - collectionPageFetchedAt <= TWELVE_HOURS_MS) {
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
               }
@@ -348,7 +348,7 @@ obj = function _maybeFetchCollectionsAfter() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -394,7 +394,7 @@ obj = function _maybeFetchCollectionsAfter() {
                         const _Date = Date;
                         if (Date.now() - collectionsAfterFetchedAt <= TWELVE_HOURS_MS) {
                           c6 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "JSON" };
                         }
                       }
                     }
@@ -440,7 +440,7 @@ obj = function _maybeFetchCollectionsAfter() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp46) {
           closure_3 = tmp46;
           if (0 === c4) {
@@ -502,7 +502,7 @@ obj = function _maybeFetchCollectionsForApplication() {
                   }
                 }
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             skuTypes = 1;

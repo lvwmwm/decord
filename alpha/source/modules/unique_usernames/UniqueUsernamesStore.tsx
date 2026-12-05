@@ -1,9 +1,9 @@
-// Module ID: 16507
-// Function ID: 16508
+// Module ID: 16579
+// Function ID: 16580
 // Name: UniqueUsernamesStore
 // Dependencies: [1458, 1088, 504, 572, 2]
 
-// Module 16507 (UniqueUsernamesStore)
+// Module 16579 (UniqueUsernamesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

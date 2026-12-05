@@ -1,8 +1,8 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13843
+// Function ID: 13844
 // Dependencies: [2]
 
-// Module 13780
+// Module 13843
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-3x.png.js");

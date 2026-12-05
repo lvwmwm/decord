@@ -1,14 +1,14 @@
-// Module ID: 10239
-// Function ID: 10240
+// Module ID: 10289
+// Function ID: 10290
 // Name: getPartnerMarketingComponent
-// Dependencies: [32, 1389, 9587, 9590, 9647, 2]
+// Dependencies: [32, 1389, 9558, 9561, 9618, 2]
 // Exports: default
 
-// Module 10239 (getPartnerMarketingComponent)
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9590 */;
+// Module 10289 (getPartnerMarketingComponent)
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9561 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import PromotionsStore from "PromotionsStore" /* 9587 */;
+import PromotionsStore from "PromotionsStore" /* 9558 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

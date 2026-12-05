@@ -1,17 +1,17 @@
-// Module ID: 20397
-// Function ID: 20398
+// Module ID: 20165
+// Function ID: 20166
 // Name: InteractionModalManager
-// Dependencies: [5, 2169, 8394, 1071, 6149, 20398, 2124, 1258, 5093, 1244, 20399, 16261, 5415, 20402, 7589, 2]
+// Dependencies: [5, 2170, 8365, 1071, 6122, 20166, 2124, 1258, 5061, 1244, 20167, 16332, 5383, 20170, 7562, 2]
 
-// Module 20397 (InteractionModalManager)
+// Module 20165 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16261 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20399 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16332 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20167 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import InteractionStore from "InteractionStore" /* 8394 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import InteractionStore from "InteractionStore" /* 8365 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, data, iFrameModal, interactionDebugContext;
@@ -78,7 +78,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ let obj = function _handleInteractionModalCreate() {
               obj.addBreadcrumb(obj8);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           c4 = 3;

@@ -1,22 +1,22 @@
-// Module ID: 6144
-// Function ID: 6145
+// Module ID: 6117
+// Function ID: 6118
 // Name: InteractionComponentUtils
-// Dependencies: [6145, 3, 1416, 1113, 6147, 6149, 6150, 2122, 6151, 6152, 1271, 1257, 6153, 6154, 6167, 2]
+// Dependencies: [6118, 3, 1416, 1113, 6120, 6122, 6123, 2122, 6124, 6125, 1271, 1257, 6126, 6127, 6140, 2]
 // Exports: canSelectBeEmpty, deserializeComponentUploadId, getAllTextDisplayContent, getFileUploadComponentSubtitle, getFirstInteractionComponentMedia, getLayoutComponentErrorText, getOverflowMenuComponentActionSheetKey, getParents, getSelectPlaceholder, isActionComponent, makeComponentUploadId, transformComponents
 
-// Module 6144 (InteractionComponentUtils)
+// Module 6117 (InteractionComponentUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import intl7 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2122 */;
-import CheckpointConstants from "CheckpointConstants" /* 6145 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6147 */;
-import InteractionTypes from "InteractionTypes" /* 6149 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6150 */;
-import getComponentChildren from "getComponentChildren" /* 6151 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6153 */;
+import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6120 */;
+import InteractionTypes from "InteractionTypes" /* 6122 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6123 */;
+import getComponentChildren from "getComponentChildren" /* 6124 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6126 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -299,7 +299,7 @@ function transformComponent(type) {
     } else if (tmp(2122).ComponentType.THUMBNAIL === type2) {
       const obj67 = { type: tmp(2122).ComponentType.THUMBNAIL, id: type.id, media: tmpResult.toUnfurledMediaItem(type.media), description: null, spoiler: null };
       ({ description: obj20.description, spoiler: obj20.spoiler } = type);
-      tmpResult = tmp(6152);
+      tmpResult = tmp(6125);
       return obj67;
     } else if (tmp(2122).ComponentType.MEDIA_GALLERY === type2) {
       const obj68 = {
@@ -318,7 +318,7 @@ function transformComponent(type) {
     } else if (tmp(2122).ComponentType.FILE === type2) {
       const obj69 = { type: tmp(2122).ComponentType.FILE, id: type.id, file: tmpResult4.toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
       ({ name: obj17.name, size: obj17.size, spoiler: obj17.spoiler } = type);
-      tmpResult4 = tmp(6152);
+      tmpResult4 = tmp(6125);
       return obj69;
     } else if (tmp(2122).ComponentType.SEPARATOR === type2) {
       const obj70 = { type: tmp(2122).ComponentType.SEPARATOR, id: null, divider, spacing: SMALL };
@@ -375,11 +375,11 @@ function transformComponent(type) {
         ({ type: obj10.type, id: obj10.id } = type);
         const obj75 = { type: null, id: null, checkpointData: tmpResult5.transformCheckpoint2025CardComponent(checkpoint_data) };
         tmp19 = obj75;
-        tmpResult5 = tmp(6154);
+        tmpResult5 = tmp(6127);
       } else {
         tmp19 = null;
         if (tmp17.V2026 === version) {
-          const tmpResult6 = tmp(6167);
+          const tmpResult6 = tmp(6140);
           const result = tmpResult6.transformCheckpoint2026CardComponent(checkpoint_data);
           let tmp20 = null;
           if (null != result) {
@@ -581,7 +581,7 @@ export function getFirstInteractionComponentMedia(components) {
       if (null == first) {
         continue;
       } else {
-        let tmp4Result = tmp4(6152);
+        let tmp4Result = tmp4(6125);
         let unfurledMediaItemType = tmp4Result.getUnfurledMediaItemType(tmp14.media);
         if ("INVALID" !== unfurledMediaItemType) {
           let obj2 = { type: tmp17, alt: tmp14.description };
@@ -591,7 +591,7 @@ export function getFirstInteractionComponentMedia(components) {
         }
       }
     } else if (tmp3.type === tmp4(2122).ComponentType.THUMBNAIL) {
-      let tmp4Result2 = tmp4(6152);
+      let tmp4Result2 = tmp4(6125);
       let unfurledMediaItemType1 = tmp4Result2.getUnfurledMediaItemType(tmp3.media);
       if ("INVALID" !== unfurledMediaItemType1) {
         let obj3 = { type: tmp25, alt: tmp3.description };

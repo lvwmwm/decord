@@ -1,19 +1,19 @@
-// Module ID: 16750
-// Function ID: 16751
+// Module ID: 16823
+// Function ID: 16824
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5218, 16751, 1113, 1188, 5736, 11672, 5643, 16758, 5768, 1416, 5752, 14880, 8069, 9319, 6827, 6826, 7680, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5186, 16824, 1113, 1188, 5707, 11724, 5614, 16831, 5739, 1416, 5723, 14944, 8038, 9291, 6800, 6799, 7653, 2]
 // Exports: default
 
-// Module 16750 (ConnectedApplicationIdentity)
+// Module 16823 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Icon from "Icon" /* 5752 */;
-import AlertDefault from "Alert" /* 5768 */;
-import InfoBoxDefault from "InfoBox" /* 11672 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Icon from "Icon" /* 5723 */;
+import AlertDefault from "Alert" /* 5739 */;
+import InfoBoxDefault from "InfoBox" /* 11724 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5752);
+const IconDefault = tmp(5723);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -33,6 +33,7 @@ const View = react_native.View;
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/ConnectedApplicationIdentity.tsx");
 
 export default function ConnectedApplicationIdentity(identity) {
+  let TableRow;
   let TableRowGroupContext;
   let body;
   let c4;
@@ -40,9 +41,12 @@ export default function ConnectedApplicationIdentity(identity) {
   let intl3;
   let items3;
   let items4;
+  let obj11;
   let obj6;
-  let obj7;
+  let obj8;
   let obj9;
+  let tmp15Result;
+  let tmp21;
   let tmp6;
   identity = identity.identity;
   const token = identity.token;
@@ -160,7 +164,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -204,7 +208,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           if (0 === c3) {
@@ -229,24 +233,37 @@ export default function ConnectedApplicationIdentity(identity) {
   } else {
     let obj3 = { accessible: true, accessibilityLabel: application.name, style: items3, size: token(tmp3[15]).Sizes.LARGE, source: memo, disableColor: true };
     items3 = [, ];
-    ({ connectedApplicationIdentityIcon: arr4[0], platformIcon: arr4[1] } = legacyClassComponentStyles);
-    const tmp15 = token(tmp3[15]);
-    const tmp16 = closure_7(tmp15, obj3);
-    let obj4 = { size: "sm", variant: "icon-only", icon: closure_7(tmp2(tmp3[18]).XLargeBoldIcon, { size: "sm" }), accessibilityLabel: intl2.string(tmp2(tmp3[7]).t["DT39A+"]), onPress: callback };
+    ({ connectedApplicationIdentityIcon: arr5[0], platformIcon: arr5[1] } = legacyClassComponentStyles);
+    const tmp17 = token(tmp3[15]);
+    const tmp18 = closure_7(tmp17, obj3);
+    let obj4 = { size: "sm", variant: "icon-only", icon: closure_7(tmp2(tmp3[18]).XLargeBoldIcon, { size: "sm" }), accessibilityLabel: intl3.string(tmp2(tmp3[7]).t["DT39A+"]), onPress: callback };
     const IconButton = tmp2(tmp3[17]).IconButton;
-    intl2 = tmp2(tmp3[7]).intl;
-    let obj5 = { style: legacyClassComponentStyles.container, children: closure_7(View, obj6) };
-    obj6 = { style: legacyClassComponentStyles.connectedAccountItem, children: closure_8(TableRowGroupContext, obj7) };
-    const tmp17 = closure_7(IconButton, obj4);
-    obj7 = { value: true, children: items4 };
-    const obj8 = { style: legacyClassComponentStyles.connectedAccountHeader, children: closure_7(tmp2(tmp3[20]).TableRow, obj9) };
-    TableRowGroupContext = tmp2(tmp3[19]).TableRowGroupContext;
-    obj9 = { label: application.name, icon: tmp16, trailing: tmp17 };
-    items4 = [closure_7(View, obj8), ];
-    const obj10 = { label: intl3.string(tmp2(tmp3[7]).t.f7yOAX), value: tmp6, onValueChange: tmp12 };
-    const TableSwitchRow = tmp2(tmp3[21]).TableSwitchRow;
     intl3 = tmp2(tmp3[7]).intl;
-    items4[1] = closure_7(TableSwitchRow, obj10);
+    let obj5 = { style: legacyClassComponentStyles.container, children: tmp15(tmp20, obj6) };
+    obj6 = { style: legacyClassComponentStyles.connectedAccountItem, children: tmp21(TableRowGroupContext, obj11) };
+    const tmp19 = closure_7(IconButton, obj4);
+    let obj7 = { style: legacyClassComponentStyles.connectedAccountHeader, children: tmp15(TableRow, obj8) };
+    TableRowGroupContext = tmp2(tmp3[19]).TableRowGroupContext;
+    obj8 = { label: closure_7(tmp2(tmp3[9]).Heading, obj9), subLabel: tmp15Result, icon: tmp18, trailing: tmp19 };
+    TableRow = tmp2(tmp3[20]).TableRow;
+    const profile3 = identity.profile;
+    let username;
+    obj9 = { variant: "heading-sm/semibold", color: "text-strong", children: application.name };
+    tmp21 = closure_8;
+    if (profile3 != null) {
+      username = profile3.username;
+    }
+    tmp15Result = undefined;
+    if (null != username) {
+      const obj10 = { variant: "body-sm/normal", color: "text-subtle", children: identity.profile.username };
+      tmp15Result = tmp15(tmp2(tmp3[9]).Text, obj10);
+    }
+    obj11 = { value: true, children: items4 };
+    items4 = [tmp15(tmp20, obj7), ];
+    const obj12 = { label: intl2.string(tmp2(tmp3[7]).t.f7yOAX), value: tmp6, onValueChange: tmp12 };
+    const TableSwitchRow = tmp2(tmp3[21]).TableSwitchRow;
+    intl2 = tmp2(tmp3[7]).intl;
+    items4[1] = closure_7(TableSwitchRow, obj12);
     return closure_7(View, obj5);
   }
 };

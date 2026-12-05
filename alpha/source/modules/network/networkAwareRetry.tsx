@@ -1,12 +1,12 @@
-// Module ID: 10168
-// Function ID: 10169
+// Module ID: 10229
+// Function ID: 10230
 // Name: networkAwareRetry
-// Dependencies: [5, 502, 1482, 5037, 2]
+// Dependencies: [5, 502, 1482, 5005, 2]
 // Exports: default
 
-// Module 10168 (networkAwareRetry)
+// Module 10229 (networkAwareRetry)
 import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import retryAsyncDefault from "retryAsync" /* 5037 */;
+import retryAsyncDefault from "retryAsync" /* 5005 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let maxAttempts = function _waitUntilOnline() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -116,7 +116,7 @@ let maxAttempts = function _waitUntilOnline() {
           }
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp28) {
         closure_4 = tmp28;
         if (0 === c5) {
@@ -219,7 +219,7 @@ export default function networkAwareRetry(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -273,7 +273,7 @@ export default function networkAwareRetry(arg0) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         c4 = 3;

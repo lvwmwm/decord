@@ -1,17 +1,17 @@
-// Module ID: 20998
-// Function ID: 20999
+// Module ID: 20760
+// Function ID: 20761
 // Name: QuestFetchManager
-// Dependencies: [5, 9654, 1088, 7589, 9679, 1244, 9690, 1381, 9820, 20999, 2]
+// Dependencies: [5, 9625, 1088, 7562, 9650, 1244, 9661, 1381, 9791, 20761, 2]
 
-// Module 20998 (QuestFetchManager)
+// Module 20760 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import QuestsEligibility from "QuestsEligibility" /* 9679 */;
-import QuestActionCreators from "QuestActionCreators" /* 9690 */;
+import QuestsEligibility from "QuestsEligibility" /* 9650 */;
+import QuestActionCreators from "QuestActionCreators" /* 9661 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9654 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import QuestStore from "QuestStore" /* 9625 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -57,7 +57,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -76,7 +76,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
                 obj._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp6) {
             c0 = 3;
@@ -159,7 +159,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
       const tmp6 = importDefault;
       const tmpResult2 = PlatformUtils;
       if (tmpResult2.isMac()) {
-        const tmp6Result = tmp6(9820);
+        const tmp6Result = tmp6(9791);
         const state = tmp6Result.getState();
       }
     }

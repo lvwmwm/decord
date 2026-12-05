@@ -1,15 +1,15 @@
-// Module ID: 19638
-// Function ID: 19639
+// Module ID: 19406
+// Function ID: 19407
 // Name: SmartSearchTip
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4594, 15318, 1188, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5707, 1113, 4562, 15387, 1188, 2]
 
-// Module 19638 (SmartSearchTip)
+// Module 19406 (SmartSearchTip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -62,12 +62,12 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
   let obj = { style: tmp.container, children: items3 };
   const obj2 = { style: tmp.header, children: items2 };
   const obj3 = { style: tmp.titleContainer, children: items1 };
-  const obj4 = { variant: "body-sm/semibold", color: "text-subtle", lineClamp: 1, style: tmp.title, accessibilityRole: "header", children: intl.string(guildId(4594).ydAwWi) };
-  const Text = citations(5736).Text;
+  const obj4 = { variant: "body-sm/semibold", color: "text-subtle", lineClamp: 1, style: tmp.title, accessibilityRole: "header", children: intl.string(guildId(4562).ydAwWi) };
+  const Text = citations(5707).Text;
   intl = citations(1113).intl;
   items1 = [closure_5(Text, obj4), ];
-  const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(guildId(4594).QIdSmb) };
-  const Text2 = citations(5736).Text;
+  const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(guildId(4562).QIdSmb) };
+  const Text2 = citations(5707).Text;
   intl2 = citations(1113).intl;
   items1[1] = closure_5(Text2, obj5);
   items2 = [closure_6(View, obj3), ];
@@ -83,12 +83,12 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
           return hasOwnProperty(Avatar, obj, user.id);
         })
     };
-    const AvatarPile = tmp5(15318).AvatarPile;
+    const AvatarPile = tmp5(15387).AvatarPile;
     substr = memo.slice(0, 3);
     tmp4Result = tmp4(AvatarPile, obj6);
   }
   items2[1] = tmp4Result;
-  items3 = [tmp2(View, obj2), closure_5(citations(5736).Text, { variant: "body-md/normal", color: "text-default", children: answerText })];
+  items3 = [tmp2(View, obj2), closure_5(citations(5707).Text, { variant: "body-md/normal", color: "text-default", children: answerText })];
   return tmp2(View, obj);
 });
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/native/components/SmartSearchTip.tsx");

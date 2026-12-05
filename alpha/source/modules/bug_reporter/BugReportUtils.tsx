@@ -1,15 +1,15 @@
-// Module ID: 10831
-// Function ID: 10832
+// Module ID: 10881
+// Function ID: 10882
 // Name: bug_reporter/BugReportUtils
-// Dependencies: [5, 1193, 1071, 1287, 1113, 10832, 1381, 5888, 1266, 2]
+// Dependencies: [5, 1193, 1071, 1287, 1113, 10882, 1381, 5859, 1266, 2]
 // Exports: fetchBugReportConfig, getFeatureId, getPriorities, submitReport
 
-// Module 10831 (bug_reporter/BugReportUtils)
+// Module 10881 (bug_reporter/BugReportUtils)
 import intl9 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
-import DebugUploadManager from "DebugUploadManager" /* 10832 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
+import DebugUploadManager from "DebugUploadManager" /* 10882 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Constants from "Constants" /* 1071 */;
@@ -49,7 +49,7 @@ obj = function _submitReport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;

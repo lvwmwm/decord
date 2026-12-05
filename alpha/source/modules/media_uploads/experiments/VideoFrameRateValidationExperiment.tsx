@@ -1,10 +1,10 @@
-// Module ID: 6578
-// Function ID: 6579
+// Module ID: 6551
+// Function ID: 6552
 // Name: VideoFrameRateValidationExperiment
 // Dependencies: [1454, 2]
 // Exports: getVideoFrameRateValidationExperimentConfig
 
-// Module 6578 (VideoFrameRateValidationExperiment)
+// Module 6551 (VideoFrameRateValidationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

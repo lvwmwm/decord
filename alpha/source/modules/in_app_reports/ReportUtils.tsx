@@ -1,22 +1,22 @@
-// Module ID: 8287
-// Function ID: 8288
+// Module ID: 8258
+// Function ID: 8259
 // Name: in_app_reports/ReportUtils
-// Dependencies: [5, 19, 5739, 1071, 7976, 1287, 8286, 7991, 7998, 7981, 572, 8284, 38, 5599, 2]
+// Dependencies: [5, 19, 5710, 1071, 7945, 1287, 8257, 7960, 7967, 7950, 572, 8253, 38, 5567, 2]
 // Exports: areRequiredElementsUnfilled, fetchUrfCapabilities, getDsaExperiment, getModeratorReportEndpointSafely, getReportMenuForModeratorReport, getUnauthenticatedReportMenu, sendUnauthenticatedReportPincode, showInAppReportsFeedbackModal, submitHeadlessReport, submitReport, submitReportSecondLook, submitUnauthenticatedReport, trackCloseReportModalAnalytics, useTrackSettingsUpsellsAction, verifyUnauthenticatedReport
 
-// Module 8287 (in_app_reports/ReportUtils)
+// Module 8258 (in_app_reports/ReportUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import Constants2 from "Constants" /* 7976 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7981 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7991 */;
-import MenuTypes from "MenuTypes" /* 8284 */;
-import ReportMenuType from "ReportMenuType" /* 8286 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import Constants2 from "Constants" /* 7945 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7950 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7960 */;
+import MenuTypes from "MenuTypes" /* 8253 */;
+import ReportMenuType from "ReportMenuType" /* 8257 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5739 */;
+import DevSettingsStore from "DevSettingsStore" /* 5710 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ obj = function _submitHeadlessReport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -190,7 +190,7 @@ obj = function _submitHeadlessReport() {
           return obj;
         } else {
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c5 = 3;
@@ -296,10 +296,12 @@ function genSubmitData(version, name, arr, email_token) {
   let guildId;
   let guild_id;
   let guild_id2;
+  let guild_id3;
   let id;
   let id2;
   let id3;
   let id4;
+  let id5;
   let str;
   obj = {
     version: version.version,
@@ -339,7 +341,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "t", message_id: "code", stage_instance_id: "label", guild_id: "warn", guild_scheduled_event_id: "fileFinishedImporting", user_id: "Fragment", email_token: "AnalyticEvents", application_id: "AnalyticEvents", entrypoint: "AnalyticEvents", widget_id: "WireType" };
+  let obj2 = { channel_id: "label", message_id: "fileFinishedImporting", stage_instance_id: "replace", guild_id: "AnalyticEvents", guild_scheduled_event_id: "AnalyticEvents", user_id: "AnalyticEvents", email_token: "Boolean", application_id: "color", entrypoint: "", widget_id: "AnalyticEvents" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {
@@ -352,77 +354,83 @@ function genSubmitData(version, name, arr, email_token) {
             let merged = Object.assign(obj);
             let merged1 = Object.assign(obj2);
             return obj3;
-          } else if (name.name === MenuTypes.ReportNames.STAGE_CHANNEL) {
-            const obj6 = { name: name.name, channel_id, guild_id: guild_id2, stage_instance_id: id2 };
-            ({ id: id2, guild_id: guild_id2, channel_id } = name.record);
+          } else if (name.name === MenuTypes.ReportNames.VOICE_CALL) {
+            const obj6 = { name: name.name, channel_id: id3, guild_id: guild_id3 };
+            ({ id: id3, guild_id: guild_id3 } = name.record);
             let merged2 = Object.assign(obj);
             const merged3 = Object.assign(obj2);
             return obj6;
-          } else if (name.name === MenuTypes.ReportNames.GUILD_SCHEDULED_EVENT) {
-            const obj7 = { name: name.name, guild_id, guild_scheduled_event_id: id };
-            ({ id, guild_id } = name.record);
+          } else if (name.name === MenuTypes.ReportNames.STAGE_CHANNEL) {
+            const obj7 = { name: name.name, channel_id, guild_id: guild_id2, stage_instance_id: id2 };
+            ({ id: id2, guild_id: guild_id2, channel_id } = name.record);
             const merged4 = Object.assign(obj);
             const merged5 = Object.assign(obj2);
             return obj7;
+          } else if (name.name === MenuTypes.ReportNames.GUILD_SCHEDULED_EVENT) {
+            const obj8 = { name: name.name, guild_id, guild_scheduled_event_id: id };
+            ({ id, guild_id } = name.record);
+            const merged6 = Object.assign(obj);
+            const merged7 = Object.assign(obj2);
+            return obj8;
           } else {
             let tmp3;
             if (name.name === MenuTypes.ReportNames.USER) {
-              const obj8 = { name: name.name, user_id: name.record.id, guild_id: name.contextualGuildId };
-              const merged6 = Object.assign(obj);
-              const merged7 = Object.assign(obj2);
-              tmp3 = obj8;
-            } else if (name.name === MenuTypes.UnauthenticatedReportNames.USER) {
-              const obj9 = { name: name.name, user_id: name.record.id, guild_id: name.contextualGuildId, email_token };
+              const obj9 = { name: name.name, user_id: name.record.id, guild_id: name.contextualGuildId };
               const merged8 = Object.assign(obj);
               const merged9 = Object.assign(obj2);
               tmp3 = obj9;
-            } else if (name.name === MenuTypes.UnauthenticatedReportNames.MESSAGE) {
-              const obj10 = { name: name.name, message_id: name.record.id, email_token };
+            } else if (name.name === MenuTypes.UnauthenticatedReportNames.USER) {
+              const obj10 = { name: name.name, user_id: name.record.id, guild_id: name.contextualGuildId, email_token };
               const merged10 = Object.assign(obj);
               const merged11 = Object.assign(obj2);
               tmp3 = obj10;
-            } else if (name.name === MenuTypes.UnauthenticatedReportNames.GUILD) {
-              const obj11 = { name: name.name, guild_id: name.record.id, email_token };
+            } else if (name.name === MenuTypes.UnauthenticatedReportNames.MESSAGE) {
+              const obj11 = { name: name.name, message_id: name.record.id, email_token };
               const merged12 = Object.assign(obj);
               const merged13 = Object.assign(obj2);
               tmp3 = obj11;
-            } else if (name.name === MenuTypes.ReportNames.APPLICATION) {
-              const obj12 = { name: name.name, application_id: name.record.id };
+            } else if (name.name === MenuTypes.UnauthenticatedReportNames.GUILD) {
+              const obj12 = { name: name.name, guild_id: name.record.id, email_token };
               const merged14 = Object.assign(obj);
               const merged15 = Object.assign(obj2);
-              ({ contextualGuildId: obj5.guild_id, contextualChannelId: obj5.channel_id, entrypoint: obj5.entrypoint } = name);
               tmp3 = obj12;
-            } else if (name.name === MenuTypes.ReportNames.WIDGET) {
-              const obj13 = {};
+            } else if (name.name === MenuTypes.ReportNames.APPLICATION) {
+              const obj13 = { name: name.name, application_id: name.record.id };
               const merged16 = Object.assign(obj);
               const merged17 = Object.assign(obj2);
-              ({ name: obj4.name, user_id: obj4.user_id, widget_id: obj4.widget_id } = name);
+              ({ contextualGuildId: obj5.guild_id, contextualChannelId: obj5.channel_id, entrypoint: obj5.entrypoint } = name);
               tmp3 = obj13;
+            } else if (name.name === MenuTypes.ReportNames.WIDGET) {
+              const obj14 = {};
+              const merged18 = Object.assign(obj);
+              const merged19 = Object.assign(obj2);
+              ({ name: obj4.name, user_id: obj4.user_id, widget_id: obj4.widget_id } = name);
+              tmp3 = obj14;
             } else {
               tmp3 = null;
               if (name.name === MenuTypes.UnauthenticatedReportNames.MEDIA_TAKEDOWN) {
-                const obj14 = { name: name.name, email_token };
-                const merged18 = Object.assign(obj);
-                const merged19 = Object.assign(obj2);
-                tmp3 = obj14;
+                const obj15 = { name: name.name, email_token };
+                const merged20 = Object.assign(obj);
+                const merged21 = Object.assign(obj2);
+                tmp3 = obj15;
               }
             }
             return tmp3;
           }
         }
       }
-      const obj27 = { name: name.name, guild_id: id3 };
-      id3 = name.record.id;
-      const merged20 = Object.assign(obj);
-      const merged21 = Object.assign(obj2);
-      return obj27;
+      const obj29 = { name: name.name, guild_id: id4 };
+      id4 = name.record.id;
+      const merged22 = Object.assign(obj);
+      const merged23 = Object.assign(obj2);
+      return obj29;
     }
   }
-  const obj28 = { name: name.name, channel_id: channel_id2, message_id: id4 };
-  ({ channel_id: channel_id2, id: id4 } = name.record);
-  const merged22 = Object.assign(obj);
-  const merged23 = Object.assign(obj2);
-  return obj28;
+  const obj30 = { name: name.name, channel_id: channel_id2, message_id: id5 };
+  ({ channel_id: channel_id2, id: id5 } = name.record);
+  const merged24 = Object.assign(obj);
+  const merged25 = Object.assign(obj2);
+  return obj30;
 }
 ({ AnalyticEvents: metroRequire, Endpoints: metroImportDefault } = Constants);
 const SafetyToastType = Constants2.SafetyToastType;
@@ -451,7 +459,7 @@ export function submitReport(language, name, arr) {
     let tmp = language;
     let tmp2 = name;
     const tmp4 = obj4;
-    const REPORT_TO_MOD = obj4(8286).ReportMenuTypeSets.REPORT_TO_MOD;
+    const REPORT_TO_MOD = obj4(8257).ReportMenuTypeSets.REPORT_TO_MOD;
     if (REPORT_TO_MOD.has(name.name)) {
       let str2 = language.language;
       obj = {
@@ -493,8 +501,8 @@ export function submitReport(language, name, arr) {
         str2 = "en";
       }
       let tmp14 = null;
-      if (name.name === tmp4(8284).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "t", message_id: "code", guild_id: "paddingTop" };
+      if (name.name === tmp4(8253).ModeratorReportNames.MESSAGE) {
+        let obj2 = { channel_id: "t", message_id: "color", guild_id: "style" };
         obj4 = { name: name.name, channel_id, message_id: id };
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);
@@ -505,11 +513,11 @@ export function submitReport(language, name, arr) {
       const HTTP2 = tmp4(1287).HTTP;
       const post2 = HTTP2.post;
       const tmp22 = _modDef38;
-      const REPORT_TO_MOD2 = tmp4(8286).ReportMenuTypeSets.REPORT_TO_MOD;
+      const REPORT_TO_MOD2 = tmp4(8257).ReportMenuTypeSets.REPORT_TO_MOD;
       const _HermesInternal2 = HermesInternal;
       const hasItem = REPORT_TO_MOD2.has(name.name);
       tmp22(hasItem, "Invalid report type " + name.name);
-      if (name.name === tmp4(8284).ModeratorReportNames.MESSAGE) {
+      if (name.name === tmp4(8253).ModeratorReportNames.MESSAGE) {
         const request = { url: closure_7.SUBMIT_MODERATOR_MESSAGE_REPORT(name.record.channel_id, name.record.id), body: tmp14, rejectWithError: false };
         const post2Result = post2(request);
         nextPromise = post2Result.then((result) => {
@@ -552,7 +560,7 @@ export function submitReport(language, name, arr) {
       SUBMIT_REPORT_MENU = closure_7.SUBMIT_REPORT_MENU;
       let _Object = Object;
       const tmp8 = _modDef38;
-      const values = Object.values(tmp4(8284).ReportNames);
+      const values = Object.values(tmp4(8253).ReportNames);
       const _HermesInternal = HermesInternal;
       const hasItem1 = values.includes(name);
       tmp8(hasItem1, "Invalid report type " + name.name);
@@ -635,11 +643,11 @@ export function getModeratorReportEndpointSafely(name) {
     throw error;
   }
 }
-export function trackCloseReportModalAnalytics(name, c12, report_id) {
+export function trackCloseReportModalAnalytics(name, c13, report_id) {
   let id;
   let id1;
   let id3;
-  obj = { report_type: name.name, report_id, navigation_history: c12, message_id: id, stage_instance_id: id1, guild_scheduled_event_id: id3, guild_id: null, channel_id: null, application_id: null };
+  obj = { report_type: name.name, report_id, navigation_history: c13, message_id: id, stage_instance_id: id1, guild_scheduled_event_id: id3, guild_id: null, channel_id: null, application_id: null };
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_CLOSE = metroRequire.IAR_MODAL_CLOSE;
   AppAnalyticsUtilsDefault;
@@ -665,7 +673,9 @@ export function trackCloseReportModalAnalytics(name, c12, report_id) {
       }
     }
     obj.guild_id = id2;
-    if (name.name === MenuTypes.ReportNames.GUILD_SCHEDULED_EVENT) {
+    if (name.name === MenuTypes.ReportNames.VOICE_CALL) {
+      channelId = name.record.id;
+    } else if (name.name === MenuTypes.ReportNames.GUILD_SCHEDULED_EVENT) {
       channelId = name.record.channel_id;
     } else if (name.name === MenuTypes.ReportNames.GUILD_DIRECTORY_ENTRY) {
       channelId = name.record.channelId;

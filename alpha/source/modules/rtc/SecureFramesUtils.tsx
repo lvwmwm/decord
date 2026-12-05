@@ -1,32 +1,32 @@
-// Module ID: 9300
-// Function ID: 9301
+// Module ID: 9272
+// Function ID: 9273
 // Name: SecureFramesUtils
-// Dependencies: [32, 5, 502, 2136, 5428, 5792, 1389, 5444, 9301, 1071, 2192, 9302, 9303, 9285, 9304, 1113, 5274, 2173, 1088, 38, 206, 1287, 1244, 5643, 5831, 2]
+// Dependencies: [32, 5, 502, 2136, 5396, 5763, 1389, 5412, 9273, 1071, 2194, 9274, 9275, 9257, 9276, 1113, 5242, 2174, 1088, 38, 206, 1287, 1244, 5614, 5802, 2]
 // Exports: addVerification, deletePersistentVerification, deleteUserPersistentVerifications, deleteVerification, ensureCurrentUserPublicKey, getSecureFramesHelpdeskArticle, getSecureFramesPersistentCodesHelpdeskArticle, getSecureFramesUserVerifiedTimestamp, getSecureFramesVerifiedDevicesHelpdeskArticle, getUserVerificationDeeplink, getUserVerificationFooterText, getUserVerifyStateText, isCurrentUserPublicKeyMatch, showSecureFramesKeyInconsistentAlert, validateSecureFramesKeyConsistent
 
-// Module 9300 (SecureFramesUtils)
+// Module 9272 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import _mod9285 from "module_9285" /* 9285 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9302 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9303 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9304 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import _mod9257 from "module_9257" /* 9257 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9274 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9275 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9276 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5444 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9301 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5412 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9273 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -82,7 +82,7 @@ obj = function _isPublicKeyMatch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -158,7 +158,7 @@ obj = function _uploadCurrentUserPublicKey() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -221,7 +221,7 @@ obj = function _uploadCurrentUserPublicKey() {
             const result = obj.addUploadedKeyVersion(key_version);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp22) {
           closure_3 = tmp22;
@@ -254,7 +254,7 @@ obj = function _ensureCurrentUserPublicKey() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -285,7 +285,7 @@ obj = function _ensureCurrentUserPublicKey() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp7) {
         c1 = 3;
         throw tmp7;
@@ -309,7 +309,7 @@ obj = function _isCurrentUserPublicKeyMatch() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -478,8 +478,8 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const self = this;
     const self2 = this;
-    const serializeKey = _mod9285.serializeKey;
-    _mod9285;
+    const serializeKey = _mod9257.serializeKey;
+    _mod9257;
     const uint8Array = new Uint8Array(arg1);
     const serializeKeyResult = serializeKey(uint8Array);
     const obj2 = SecureFramesActionCreatorsDefault;
@@ -534,8 +534,8 @@ export function deleteUserPersistentVerifications(userId) {
   let result = openSecureFramesUpdateConfirmation(obj2);
 }
 export function getSecureFramesUserVerifiedTimestamp(timestamp) {
-  const tmp3 = _modDef2173(timestamp);
-  obj = _modDef2173();
+  const tmp3 = _modDef2174(timestamp);
+  obj = _modDef2174();
   const diffResult = obj.diff(tmp3, "s");
   if (diffResult > 12 * DurationsDefault.Seconds.DAYS_30) {
     const _Math6 = Math;

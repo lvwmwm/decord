@@ -1,10 +1,10 @@
-// Module ID: 5573
-// Function ID: 5574
+// Module ID: 5541
+// Function ID: 5542
 // Name: ScreenShareDtxExperiment
 // Dependencies: [1454, 2]
 // Exports: getIsScreenShareDtxEnabled
 
-// Module 5573 (ScreenShareDtxExperiment)
+// Module 5541 (ScreenShareDtxExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

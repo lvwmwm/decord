@@ -1,30 +1,30 @@
-// Module ID: 14670
-// Function ID: 14671
+// Module ID: 14734
+// Function ID: 14735
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1389, 1073, 21, 5218, 575, 6835, 5647, 5648, 1188, 14671, 5736, 1113, 7636, 8309, 5645, 14672, 8715, 504, 2178, 8681, 8322, 2]
+// Dependencies: [19, 17, 1389, 1073, 21, 5186, 575, 6808, 5618, 5619, 1188, 14735, 5707, 1113, 7609, 8280, 5616, 14736, 8686, 504, 2179, 8652, 8293, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 14670 (CollectiblesEditUserProfileListItems)
+// Module 14734 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6835 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8322 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8681 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14671 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Pressables from "Pressables" /* 6808 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8652 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14735 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -123,7 +123,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(7636)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(7609)(analyticsSource).analyticsLocations;
   const items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -138,15 +138,15 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(14672), size: analyticsSource(1188).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(14736), size: analyticsSource(1188).IconSizes.LARGE };
   const Icon = analyticsSource(1188).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1113).t.pWG4ze) };
-  const Text = analyticsSource(5736).Text;
+  const Text = analyticsSource(5707).Text;
   intl = analyticsSource(1113).intl;
   items1[1] = closure_7(Text, obj3);
   const obj4 = { style: tmp2.newIcon };
-  items1[2] = closure_7(analyticsSource(8715).NewBadge, obj4);
+  items1[2] = closure_7(analyticsSource(8686).NewBadge, obj4);
   return closure_8(EditCollectibleListItem, obj);
 }
 export function EditCollectiblesListItemProduct(arg0) {
@@ -182,7 +182,7 @@ export function EditCollectiblesListItemProduct(arg0) {
     let tmp13;
     if (!result) {
       const obj5 = { style: tmp2.lockIcon };
-      tmp13 = metroImportDefault(tmp3(8715).LockBadge, obj5);
+      tmp13 = metroImportDefault(tmp3(8686).LockBadge, obj5);
     }
     items1[1] = tmp13;
     obj4.children = items1;
@@ -194,7 +194,7 @@ export function EditCollectiblesListItemProduct(arg0) {
     if (!isTryItOut) {
       if (null == purchase) {
         const obj6 = { style: tmp2.lockIcon };
-        tmp14 = metroImportDefault(tmp3(8715).PremiumBadge, obj6);
+        tmp14 = metroImportDefault(tmp3(8686).PremiumBadge, obj6);
       } else {
         tmp14 = null;
       }

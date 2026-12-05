@@ -1,36 +1,35 @@
-// Module ID: 5066
-// Function ID: 5067
+// Module ID: 5034
+// Function ID: 5035
 // Name: EmbeddedActivitiesStore
-// Dependencies: [32, 502, 5067, 5121, 1389, 2149, 5416, 1071, 9890, 9891, 5139, 5417, 15754, 1108, 12075, 572, 11642, 12061, 1381, 2122, 8276, 504, 2]
+// Dependencies: [32, 502, 5035, 5089, 1389, 2149, 5384, 1071, 9861, 9862, 5107, 5385, 15825, 1108, 12127, 572, 11694, 12113, 1381, 2122, 504, 2]
 
-// Module 5066 (EmbeddedActivitiesStore)
+// Module 5034 (EmbeddedActivitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
 import Constants2 from "Constants" /* 2149 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9890 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 9891 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11642 */;
-import getPlatformDefault from "getPlatform" /* 12061 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9861 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 9862 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11694 */;
+import getPlatformDefault from "getPlatform" /* 12113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let embeddedActivitiesForLocationIncludingHidden, importDefault, set3;
 
 let c10;
+let c9;
 let set1;
-let unpackModuleId;
-const f89447 = (item) => {
-  closure_1_34(item);
+const f88573 = (item) => {
+  closure_1_33(item);
 };
 function participantFromServer(userId) {
   return { userId: userId.user_id, sessionId: userId.session_id, nonce: userId.nonce };
@@ -57,7 +56,7 @@ function updateEmbeddedActivities(content_classification) {
     let arr2;
     let sessionId;
     let launchParams;
-    const obj19 = application_id(5139);
+    const obj19 = application_id(5107);
     const embeddedActivityLocationChannelId = obj19.getEmbeddedActivityLocationChannelId(_location);
     if (null != embeddedActivityLocationChannelId) {
       const value = map2.get(embeddedActivityLocationChannelId);
@@ -168,7 +167,7 @@ function updateEmbeddedActivities(content_classification) {
               }
             }
             value11.upsert(application_id, _location.id, tmp58);
-            const tmp70Result = application_id(5139);
+            const tmp70Result = application_id(5107);
             const embeddedActivityLocationChannelId1 = tmp70Result.getEmbeddedActivityLocationChannelId(_location);
             if (null != embeddedActivityLocationChannelId1) {
               let value12 = map2.get(embeddedActivityLocationChannelId1);
@@ -185,7 +184,7 @@ function updateEmbeddedActivities(content_classification) {
                 }
               }
               value12.upsert(application_id, _location.id, tmp58);
-              const tmp70Result4 = application_id(5139);
+              const tmp70Result4 = application_id(5107);
               let str5 = tmp70Result4.getEmbeddedActivityLocationGuildId(_location);
               if (str5 == null) {
                 str5 = "0";
@@ -238,7 +237,7 @@ function updateEmbeddedActivities(content_classification) {
             }
             if (id1 !== _location.id) {
               let guildId;
-              const tmp70Result5 = application_id(5139);
+              const tmp70Result5 = application_id(5107);
               const embeddedActivityLocationChannelId2 = tmp70Result5.getEmbeddedActivityLocationChannelId(_location);
               const channel = ChannelStore.getChannel(embeddedActivityLocationChannelId2);
               if (channel != null) {
@@ -257,7 +256,7 @@ function updateEmbeddedActivities(content_classification) {
                   const ComponentDispatch2 = tmp70(1108).ComponentDispatch;
                   const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: tmp39, isStart: tmp72, participants: mapped, embeddedActivity: obj7, inviterUserId };
                   ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                  application_id(12075);
+                  application_id(12127);
                   if (true === renderInFramePool) {
                     let PIP = ActivityPanelModes.DISCONNECTED;
                   } else if (tmp46) {
@@ -297,7 +296,7 @@ function updateEmbeddedActivities(content_classification) {
 const ActivityPopoutWindowLayouts = Constants2.ActivityPopoutWindowLayouts;
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 const FocusedActivityLayouts = ActivityPanelConstants.FocusedActivityLayouts;
-({ ComponentActions: c10, PopoutWindowKeys: unpackModuleId } = Constants);
+({ ComponentActions: c9, PopoutWindowKeys: c10 } = Constants);
 let set = new Set([]);
 let obj = { everLaunchedActivities: set1, seenNewActivities: {}, seenUpdatedActivities: {}, lastCheckedForBadgeableActivities: null, dateRangesForSurfaces: {} };
 set1 = new Set();
@@ -384,9 +383,9 @@ const map8 = new Map();
 const map9 = new Map();
 const map10 = new Map();
 const map11 = new Map();
-let c29;
+let c28;
 let DISCONNECTED = ActivityPanelModes.DISCONNECTED;
-let RESIZABLE = FocusedActivityLayouts.RESIZABLE;
+let focusedActivityLayout = FocusedActivityLayouts.RESIZABLE;
 let NORMAL = ActivityPopoutWindowLayouts.NORMAL;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class EmbeddedActivitiesStoreClass extends PersistedStore {
@@ -580,19 +579,19 @@ class EmbeddedActivitiesStoreClass extends PersistedStore {
     return map10.get(id);
   }
   getConnectedActivityChannelId() {
-    if (null != c29) {
+    if (null != c28) {
       obj = embeddedActivityLocationUtils;
-      return obj.getEmbeddedActivityLocationChannelId(c29);
+      return obj.getEmbeddedActivityLocationChannelId(c28);
     }
   }
   getConnectedActivityLocation() {
-    return c29;
+    return c28;
   }
   getActivityPanelMode() {
     return DISCONNECTED;
   }
   getFocusedLayout() {
-    return RESIZABLE;
+    return focusedActivityLayout;
   }
   getCurrentEmbeddedActivity() {
     const selfEmbeddedActivityForLocation = this.getSelfEmbeddedActivityForLocation(this.getConnectedActivityLocation());
@@ -750,7 +749,7 @@ const obj2 = {
     let item = guilds.forEach((activity_instances) => {
       activity_instances = activity_instances.activity_instances;
       if (activity_instances != null) {
-        const item = activity_instances.forEach(f89447);
+        const item = activity_instances.forEach(f88573);
       }
     });
     id = AuthenticationStore.getId();
@@ -780,7 +779,7 @@ const obj2 = {
   GUILD_CREATE: function handleGuildCreate(guild) {
     const activity_instances = guild.guild.activity_instances;
     if (activity_instances != null) {
-      const item = activity_instances.forEach(f89447);
+      const item = activity_instances.forEach(f88573);
     }
   },
   CHANNEL_DELETE: function handleChannelDelete(channel) {
@@ -808,17 +807,11 @@ const obj2 = {
     });
   },
   EMBEDDED_ACTIVITY_LAUNCH_START: function handleEmbeddedActivityLaunchStart(applicationId) {
-    let commandOrigin;
     let componentId;
     let inviterUserId;
     let launchParams;
-    ({ componentId, commandOrigin, launchParams, inviterUserId } = applicationId);
+    ({ componentId, launchParams, inviterUserId, focusedActivityLayout } = applicationId);
     const result = map4.set("" + applicationId.applicationId + ":" + applicationId.channelId, { isLaunching: true, componentId, inviterUserId, launchParams });
-    if (commandOrigin === ApplicationCommandTypes.CommandOrigin.APP_DMS_ENTRY_POINT_COMMAND_BUTTON) {
-      RESIZABLE = FocusedActivityLayouts.NO_CHAT;
-    } else {
-      RESIZABLE = FocusedActivityLayouts.RESIZABLE;
-    }
   },
   EMBEDDED_ACTIVITY_LAUNCH_SET_PROXY_TICKET: function handleEmbeddedActivityLaunchSetProxyTicket(proxyTicket) {
     proxyTicket = proxyTicket.proxyTicket;
@@ -1039,12 +1032,12 @@ const obj2 = {
     DISCONNECTED = activityPanelMode.activityPanelMode;
   },
   EMBEDDED_ACTIVITY_SET_FOCUSED_LAYOUT: function handleSetFocusedLayout(focusedActivityLayout) {
-    RESIZABLE = focusedActivityLayout.focusedActivityLayout;
+    focusedActivityLayout = focusedActivityLayout.focusedActivityLayout;
   },
   CHANNEL_SELECT: function handleChannelSelect(arg0) {
-    if (null != c29) {
+    if (null != c28) {
       obj = embeddedActivityLocationUtils;
-      const embeddedActivityLocationChannelId = obj.getEmbeddedActivityLocationChannelId(c29);
+      const embeddedActivityLocationChannelId = obj.getEmbeddedActivityLocationChannelId(c28);
       const tmp6 = null != embeddedActivityLocationChannelId && embeddedActivityLocationChannelId !== tmp && DISCONNECTED === ActivityPanelModes.PANEL;
       if (tmp6) {
         DISCONNECTED = ActivityPanelModes.PIP;
@@ -1052,7 +1045,7 @@ const obj2 = {
     }
   },
   POPOUT_WINDOW_CLOSE: function handlePopoutWindowClose(key) {
-    if (key.key === unpackModuleId.ACTIVITY_POPOUT) {
+    if (key.key === constants2.ACTIVITY_POPOUT) {
       DISCONNECTED = ActivityPanelModes.PIP;
     }
   }

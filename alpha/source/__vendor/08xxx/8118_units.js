@@ -1,0 +1,10 @@
+// Module ID: 8118
+// Function ID: 8119
+// Name: units
+// Dependencies: []
+
+// Module 8118 (units)
+const obj = { objectBoundingBox: 0, userSpaceOnUse: 1 };
+
+export default obj;
+export const units = obj;

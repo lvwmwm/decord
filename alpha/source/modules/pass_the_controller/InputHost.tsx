@@ -1,13 +1,13 @@
-// Module ID: 15339
-// Function ID: 15340
+// Module ID: 15408
+// Function ID: 15409
 // Name: InputHost
-// Dependencies: [5, 3, 15338, 15340, 15341, 5432, 2]
+// Dependencies: [5, 3, 15407, 15409, 15410, 5400, 2]
 
-// Module 15339 (InputHost)
+// Module 15408 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
-import RTCConnection from "RTCConnection" /* 5432 */;
-import InputEvent from "InputEvent" /* 15338 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15341 */;
+import RTCConnection from "RTCConnection" /* 5400 */;
+import InputEvent from "InputEvent" /* 15407 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -73,7 +73,7 @@ class InputHost {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ class InputHost {
           } else {
             pid.hook = value;
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c2 = 3;

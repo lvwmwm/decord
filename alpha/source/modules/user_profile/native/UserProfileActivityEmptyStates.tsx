@@ -1,23 +1,23 @@
-// Module ID: 15677
-// Function ID: 15678
+// Module ID: 15747
+// Function ID: 15748
 // Name: UserProfileActivityEmptyStates
-// Dependencies: [32, 19, 17, 1071, 21, 1113, 5218, 575, 5736, 5831, 12, 7983, 5645, 5750, 8234, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 1113, 5186, 575, 5707, 5802, 12, 7952, 5616, 5721, 8203, 2]
 
-// Module 15677 (UserProfileActivityEmptyStates)
+// Module 15747 (UserProfileActivityEmptyStates)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
-import openUserSettings from "openUserSettings" /* 8234 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
+import openUserSettings from "openUserSettings" /* 8203 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -130,7 +130,7 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   let tmp = closure_10();
-  let obj = name(5831);
+  let obj = name(5802);
   name = obj.getName(guildId, channelId, user);
   const intl = user(1113).intl;
   items = [user.id];
@@ -157,7 +157,7 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
     obj3.hideAllActionSheets();
   }, items);
   obj4 = { size: "sm", variant: "secondary", text: intl2.string(user(1113).t["g33r/P"]), onPress: callback };
-  Button = user(5750).Button;
+  Button = user(5721).Button;
   intl2 = user(1113).intl;
   return closure_7(EmptyState, obj2);
 });

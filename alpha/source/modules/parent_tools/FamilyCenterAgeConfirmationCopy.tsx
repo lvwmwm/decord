@@ -1,12 +1,12 @@
-// Module ID: 16681
-// Function ID: 16682
+// Module ID: 16754
+// Function ID: 16755
 // Name: FamilyCenterAgeConfirmationCopy
-// Dependencies: [1113, 2904, 3626, 2]
+// Dependencies: [1113, 2874, 3594, 2]
 // Exports: getParentAgeLockoutCopy, getTeenViewNoticeCopy
 
-// Module 16681 (FamilyCenterAgeConfirmationCopy)
+// Module 16754 (FamilyCenterAgeConfirmationCopy)
 import intl4 from "intl" /* 1113 */;
-import _modDef2904 from "module_2904" /* 2904 */;
+import _modDef2874 from "module_2874" /* 2874 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterAgeConfirmationCopy.tsx");
@@ -15,30 +15,30 @@ export function getParentAgeLockoutCopy(arg0) {
   let intl;
   let string;
   let tmp;
-  const obj = { title: intl.string(_modDef2904.BQFHXW), description: string(arg0 ? tmp["m/it2X"] : tmp["6mjjuF"]) };
+  const obj = { title: intl.string(_modDef2874.BQFHXW), description: string(arg0 ? tmp["m/it2X"] : tmp["6mjjuF"]) };
   intl = intl4.intl;
   const intl2 = intl4.intl;
   string = intl2.string;
-  tmp = _modDef2904;
+  tmp = _modDef2874;
   return obj;
 }
 export function getTeenViewNoticeCopy(arg0, handleConfirmAge) {
   let formatResult;
   let intl;
   let stringResult;
-  const obj = { title: intl.string(_modDef2904.eLbAHJ), message: formatResult, actionText: stringResult };
+  const obj = { title: intl.string(_modDef2874.eLbAHJ), message: formatResult, actionText: stringResult };
   intl = intl4.intl;
   const intl2 = intl4.intl;
   if (arg0) {
     const obj2 = { handleOnConfirmAgeHook: handleConfirmAge };
-    formatResult = intl2.format(tmp3(2904).aN87O7, obj2);
+    formatResult = intl2.format(tmp3(2874).aN87O7, obj2);
   } else {
-    formatResult = intl2.string(tmp3(2904).Gf6Bxb);
+    formatResult = intl2.string(tmp3(2874).Gf6Bxb);
   }
   stringResult = null;
   if (!arg0) {
     const intl3 = intl4.intl;
-    stringResult = intl3.string(tmp3(3626)["cI+bc/"]);
+    stringResult = intl3.string(tmp3(3594)["cI+bc/"]);
   }
   return obj;
 }

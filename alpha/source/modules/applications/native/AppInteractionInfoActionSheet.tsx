@@ -1,22 +1,22 @@
-// Module ID: 11921
-// Function ID: 11922
+// Module ID: 11973
+// Function ID: 11974
 // Name: AppInteractionInfoActionSheet
-// Dependencies: [19, 1408, 5089, 1389, 21, 5218, 575, 7621, 1113, 6835, 6858, 7862, 504, 7827, 6826, 6677, 1188, 5787, 7622, 6917, 2]
+// Dependencies: [19, 1408, 5057, 1389, 21, 5186, 575, 7594, 1113, 6808, 6831, 7831, 504, 7796, 6799, 6650, 1188, 5758, 7595, 6890, 2]
 // Exports: default
 
-// Module 11921 (AppInteractionInfoActionSheet)
+// Module 11973 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6858 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
-import UserActionCreators from "UserActionCreators" /* 7827 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6831 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7594 */;
+import UserActionCreators from "UserActionCreators" /* 7796 */;
 import react_mod from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -72,7 +72,7 @@ export default function AppInteractionInfoActionSheet(message) {
     tmpResult = null != onBack;
     if (tmpResult) {
       const obj2 = { accessibilityRole: "button", accessibilityLabel: intl2.string(intl4.t["13/7kX"]), onPress: tmp4, children: metroImportDefault(ArrowLargeLeftIcon.ArrowLargeLeftIcon, { size: "md" }) };
-      const PressableOpacity = tmp2(6835).PressableOpacity;
+      const PressableOpacity = tmp2(6808).PressableOpacity;
       intl2 = tmp2(1113).intl;
       tmpResult = tmp(PressableOpacity, obj2);
     }
@@ -80,13 +80,13 @@ export default function AppInteractionInfoActionSheet(message) {
   }, items);
   if (interactionMetadata != null) {
     const tmp4 = message;
-    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7862).ApplicationIntegrationType.USER_INSTALL];
+    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7831).ApplicationIntegrationType.USER_INSTALL];
   }
   dependencyMap = tmp3;
   const interactionMetadata2 = message.interactionMetadata;
   let tmp6;
   if (interactionMetadata2 != null) {
-    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7862).ApplicationIntegrationType.GUILD_INSTALL];
+    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7831).ApplicationIntegrationType.GUILD_INSTALL];
   }
   react = tmp6;
   const interactionMetadata3 = message.interactionMetadata;
@@ -128,9 +128,9 @@ export default function AppInteractionInfoActionSheet(message) {
   }
   if (null != stateFromStores1) {
     const obj5 = { icon: closure_7(tmp26, obj6), label: stateFromStores1.name, subLabel: intl2.formatToPlainString(message(1113).t.ShLXXB, obj7) };
-    const TableRow2 = tmp10(6826).TableRow;
-    obj6 = { guild: stateFromStores1, size: message(6677).GuildIconSizes.SMALL_32 };
-    tmp26 = onBack(6677);
+    const TableRow2 = tmp10(6799).TableRow;
+    obj6 = { guild: stateFromStores1, size: message(6650).GuildIconSizes.SMALL_32 };
+    tmp26 = onBack(6650);
     intl2 = tmp10(1113).intl;
     obj7 = { application: message.author.username };
     tmp23 = closure_7(TableRow2, obj5);
@@ -147,7 +147,7 @@ export default function AppInteractionInfoActionSheet(message) {
             },
         arrow: true
       };
-      const TableRow = tmp10(6826).TableRow;
+      const TableRow = tmp10(6799).TableRow;
       obj9 = { user: stateFromStores, size: message(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId };
       Avatar = tmp10(1188).Avatar;
       intl = tmp10(1113).intl;
@@ -156,10 +156,10 @@ export default function AppInteractionInfoActionSheet(message) {
     }
   }
   const obj11 = { header: memo, bodyStyles: tmp.body, children: tmp28(TableRowGroup, { hasIcons: true, children: items5 }) };
-  const BottomSheet = tmp10(7622).BottomSheet;
+  const BottomSheet = tmp10(7595).BottomSheet;
   items5 = [tmp23, ];
   let tmp27Result = null;
-  TableRowGroup = tmp10(6917).TableRowGroup;
+  TableRowGroup = tmp10(6890).TableRowGroup;
   tmp28 = closure_8;
   if (null != tmp16) {
     const obj12 = {
@@ -172,7 +172,7 @@ export default function AppInteractionInfoActionSheet(message) {
         },
       arrow: true
     };
-    const TableRow3 = tmp10(6826).TableRow;
+    const TableRow3 = tmp10(6799).TableRow;
     obj13 = { user: tmp16, size: message(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId };
     Avatar2 = tmp10(1188).Avatar;
     intl3 = tmp10(1113).intl;

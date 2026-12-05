@@ -1,20 +1,20 @@
-// Module ID: 20775
-// Function ID: 20776
+// Module ID: 20537
+// Function ID: 20538
 // Name: SelectConnectionActionSheet
-// Dependencies: [32, 19, 17, 21, 11760, 6826, 1188, 6022, 7621, 1113, 9739, 1416, 5225, 5645, 9237, 7677, 9238, 6965, 7594, 6917, 2]
+// Dependencies: [32, 19, 17, 21, 11813, 6799, 1188, 5995, 7594, 1113, 9710, 1416, 5193, 5616, 9209, 7650, 9210, 6938, 7567, 6890, 2]
 // Exports: default
 
-// Module 20775 (SelectConnectionActionSheet)
+// Module 20537 (SelectConnectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5225 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useThemeDefault from "useTheme" /* 6022 */;
-import TableRow2 from "TableRow" /* 6826 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11760 */;
+import shared from "shared" /* 5193 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import useThemeDefault from "useTheme" /* 5995 */;
+import TableRow2 from "TableRow" /* 6799 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7594 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11813 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -26,13 +26,13 @@ let application, icon;
 let metroImportDefault;
 let metroRequire;
 let tmp3;
-const TableRowGroup = tmp3(6917);
-const BottomSheetModal = tmp3(6965);
-const common_SafeAreaView = tmp3(7594);
-const ActionSheet2 = tmp3(7677);
-const SegmentedControlState = tmp3(9237);
-const SegmentedControl = tmp3(9238);
-const ConnectionsHooks = tmp3(9739);
+const TableRowGroup = tmp3(6890);
+const BottomSheetModal = tmp3(6938);
+const common_SafeAreaView = tmp3(7567);
+const ActionSheet2 = tmp3(7650);
+const SegmentedControlState = tmp3(9209);
+const SegmentedControl = tmp3(9210);
+const ConnectionsHooks = tmp3(9710);
 function IdentityApplicationRow(arg0) {
   let applicationId;
   let description;
@@ -45,7 +45,7 @@ function IdentityApplicationRow(arg0) {
   } else {
     const bot = getOrFetchApplicationBatched.bot;
     let tmp6Result = null;
-    const TableRow = tmp(6826).TableRow;
+    const TableRow = tmp(6799).TableRow;
     if (null != bot) {
       const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
       const Avatar = tmp(1188).Avatar;

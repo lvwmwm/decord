@@ -1,10 +1,10 @@
-// Module ID: 17274
-// Function ID: 17275
+// Module ID: 17352
+// Function ID: 17353
 // Name: CustomTypingIndicatorNewPresetsExperiment
 // Dependencies: [1454, 2]
 // Exports: useCustomTypingIndicatorNewPresetsConfig
 
-// Module 17274 (CustomTypingIndicatorNewPresetsExperiment)
+// Module 17352 (CustomTypingIndicatorNewPresetsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

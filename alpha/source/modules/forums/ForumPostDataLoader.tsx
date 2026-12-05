@@ -1,18 +1,18 @@
-// Module ID: 11412
-// Function ID: 11413
+// Module ID: 11462
+// Function ID: 11463
 // Name: ForumPostDataLoader
-// Dependencies: [5, 5067, 9072, 8244, 10875, 1071, 12, 11, 504, 1287, 572, 2]
+// Dependencies: [5, 5035, 9044, 8213, 10925, 1071, 12, 11, 504, 1287, 572, 2]
 // Exports: preloadForumThreads, useFirstForumPostMessage, useMostRecentForumMessage
 
-// Module 11412 (ForumPostDataLoader)
+// Module 11462 (ForumPostDataLoader)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9072 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9044 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8244 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10875 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8213 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10925 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let obj = function _loadForumPostData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -58,7 +58,7 @@ let obj = function _loadForumPostData() {
               c3 = 0;
               c11 = null;
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } else if (1 === tmp4) {
@@ -109,7 +109,7 @@ obj = function _loadForumPostDataForChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -138,7 +138,7 @@ obj = function _loadForumPostDataForChannelId() {
               postResult = closure_2_10;
               closure_2_10.finishRequesting(closure_0, nextBatch);
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               channel = channel.getChannel(tmp44);
               guild_id = undefined;
@@ -150,7 +150,7 @@ obj = function _loadForumPostDataForChannelId() {
                 postResult = closure_2_10;
                 closure_2_10.finishRequesting(closure_0, nextBatch);
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const HTTP = require("HTTPUtils").HTTP;
                 const request = { url: Endpoints.FORUM_POSTS(closure_0), body: obj4, rejectWithError: true };
@@ -192,7 +192,7 @@ obj = function _loadForumPostDataForChannelId() {
           postResult = closure_0;
           closure_130_10.finishRequesting(closure_0, nextBatch);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         closure_3 = tmp37;

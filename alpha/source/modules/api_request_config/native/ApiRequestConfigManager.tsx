@@ -1,15 +1,15 @@
-// Module ID: 21005
-// Function ID: 21006
+// Module ID: 20767
+// Function ID: 20768
 // Name: ApiRequestConfigManager
-// Dependencies: [17, 502, 1287, 1258, 7589, 1381, 2]
+// Dependencies: [17, 502, 1287, 1258, 7562, 1381, 2]
 
-// Module 21005 (ApiRequestConfigManager)
+// Module 20767 (ApiRequestConfigManager)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 function updateApiRequestConfig() {

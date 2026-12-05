@@ -1,14 +1,14 @@
-// Module ID: 13426
-// Function ID: 13427
+// Module ID: 13485
+// Function ID: 13486
 // Name: NoMutualServers
-// Dependencies: [19, 21, 9195, 13427, 13428, 13429, 5225, 5930, 2]
+// Dependencies: [19, 21, 9167, 13486, 13487, 13488, 5193, 5903, 2]
 // Exports: NoMutualServers, getNoMutualServersSource, useNoMutualServersSource
 
-// Module 13426 (NoMutualServers)
+// Module 13485 (NoMutualServers)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5225 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import _mod9195 from "module_9195" /* 9195 */;
+import shared from "shared" /* 5193 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import _mod9167 from "module_9167" /* 9167 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/NoMutualServers.tsx");
 
 export function getNoMutualServersSource(theme) {
-  const obj = _mod9195;
+  const obj = _mod9167;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useNoMutualServersSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9195;
+  const obj2 = _mod9167;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function NoMutualServers(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9195;
+  const obj2 = _mod9167;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

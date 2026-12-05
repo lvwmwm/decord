@@ -1,16 +1,16 @@
-// Module ID: 7812
-// Function ID: 7813
+// Module ID: 7781
+// Function ID: 7782
 // Name: createProxyTicket
-// Dependencies: [5, 7806, 502, 1071, 7807, 1287, 5417, 5338, 7805, 2]
+// Dependencies: [5, 7775, 502, 1071, 7776, 1287, 5385, 5306, 7774, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket, rememberProxyTicket
 
-// Module 7812 (createProxyTicket)
+// Module 7781 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7807 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7776 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7806 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7775 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ obj = function _takeProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -165,7 +165,7 @@ obj = function _prefetchProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;

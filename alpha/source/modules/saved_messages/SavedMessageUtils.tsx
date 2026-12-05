@@ -1,18 +1,18 @@
-// Module ID: 11435
-// Function ID: 11436
+// Module ID: 11485
+// Function ID: 11486
 // Name: SavedMessageUtils
-// Dependencies: [5, 19, 5071, 502, 5067, 1071, 1113, 2173, 504, 7983, 7702, 5394, 2]
+// Dependencies: [5, 19, 5039, 502, 5035, 1071, 1113, 2174, 504, 7952, 7675, 5362, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11435 (SavedMessageUtils)
+// Module 11485 (SavedMessageUtils)
 import intl2 from "intl" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _savedMessageJumpToMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -85,11 +85,11 @@ let obj = function _savedMessageJumpToMessage() {
             if (null == guildId.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (guildId.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               const recipients = guildId.recipients;
               const obj2 = closure_131_1(closure_131_2[9]);
@@ -125,7 +125,7 @@ let obj = function _savedMessageJumpToMessage() {
         const obj11 = { openChannel: true, navigationReplace: !guildId };
         guildId = tmp16(CHANNELResult, obj11);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp29) {
         let closure_4 = tmp29;
         if (0 === c5) {
@@ -179,8 +179,8 @@ export function useDueInString(arg0) {
     const intl = tmp(1113).intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { duration: durationResult.humanize() };
-    const duration = _modDef2173.duration;
-    _modDef2173;
+    const duration = _modDef2174.duration;
+    _modDef2174;
     const time = dueAt.getTime();
     durationResult = duration(time - now.getTime(), "millisecond");
     return obj;

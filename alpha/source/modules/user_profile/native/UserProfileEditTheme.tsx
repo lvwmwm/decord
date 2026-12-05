@@ -1,18 +1,18 @@
-// Module ID: 16445
-// Function ID: 16446
+// Module ID: 16516
+// Function ID: 16517
 // Name: UserProfileEditTheme
-// Dependencies: [19, 17, 21, 5218, 575, 8761, 8835, 8655, 1412, 16400, 5736, 1113, 6835, 5645, 16446, 2124, 7879, 16406, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 8732, 8806, 8626, 1412, 16471, 5707, 1113, 6808, 5616, 16517, 2124, 7848, 16477, 2]
 // Exports: default
 
-// Module 16445 (UserProfileEditTheme)
+// Module 16516 (UserProfileEditTheme)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import isEqualDefault from "isEqual" /* 1412 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -109,7 +109,7 @@ export default function UserProfileEditTheme(pendingThemeColors) {
                       return onChangeColors([null, null]);
                     }
                   };
-                  obj.openLazy(asyncRequire(16446, dependencyMap.paths), "Profile Theme", obj2);
+                  obj.openLazy(asyncRequire(16517, dependencyMap.paths), "Profile Theme", obj2);
                 },
           children: closure_5(onProfileThemeColorsChanged(tmp3[16]).MoreHorizontalIcon, obj6)
         };

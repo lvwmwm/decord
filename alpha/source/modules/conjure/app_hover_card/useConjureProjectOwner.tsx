@@ -1,10 +1,10 @@
-// Module ID: 13691
-// Function ID: 13692
+// Module ID: 13750
+// Function ID: 13751
 // Name: useConjureProjectOwner
-// Dependencies: [5, 32, 19, 1389, 11724, 504, 2]
+// Dependencies: [5, 32, 19, 1389, 11777, 504, 2]
 // Exports: default
 
-// Module 13691 (useConjureProjectOwner)
+// Module 13750 (useConjureProjectOwner)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -51,7 +51,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -86,7 +86,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
                 c3(closure_0);
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp19) {
             c4 = 3;

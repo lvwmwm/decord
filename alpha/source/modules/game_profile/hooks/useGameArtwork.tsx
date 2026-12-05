@@ -1,11 +1,11 @@
-// Module ID: 9400
-// Function ID: 9401
+// Module ID: 9372
+// Function ID: 9373
 // Name: useGameArtwork
-// Dependencies: [32, 19, 2156, 2]
+// Dependencies: [32, 19, 2157, 2]
 // Exports: default, getGameArtworkSource, hasGameArtwork
 
-// Module 9400 (useGameArtwork)
-import getGameMediaRefURL from "getGameMediaRefURL" /* 2156 */;
+// Module 9372 (useGameArtwork)
+import getGameMediaRefURL from "getGameMediaRefURL" /* 2157 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -73,7 +73,7 @@ export function getGameArtworkSource(media) {
   if (!hasGameMediaRef(cover)) {
     const media2 = media.media;
     let icon;
-    const hasGameMediaRef2 = tmp(2156).hasGameMediaRef;
+    const hasGameMediaRef2 = tmp(2157).hasGameMediaRef;
     getGameMediaRefURL;
     if (media2 != null) {
       icon = media2.icon;
@@ -98,7 +98,7 @@ export function hasGameArtwork(media) {
   if (!hasGameMediaRef(cover)) {
     const media2 = media.media;
     let icon;
-    const hasGameMediaRef2 = tmp(2156).hasGameMediaRef;
+    const hasGameMediaRef2 = tmp(2157).hasGameMediaRef;
     getGameMediaRefURL;
     if (media2 != null) {
       icon = media2.icon;

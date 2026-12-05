@@ -1,27 +1,27 @@
-// Module ID: 18946
-// Function ID: 18947
+// Module ID: 18714
+// Function ID: 18715
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6072, 8938, 21, 5218, 575, 8949, 1113, 1188, 18947, 18948, 18949, 9237, 9238, 504, 18950, 5736, 7680, 5832, 2]
+// Dependencies: [32, 19, 17, 6045, 8909, 21, 5186, 575, 8920, 1113, 1188, 18715, 18716, 18717, 9209, 9210, 504, 18718, 5707, 7653, 5803, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 18946 (ICYMIContentSettingControl)
+// Module 18714 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ICYMIUtils from "ICYMIUtils" /* 8949 */;
-import SegmentedControlState from "SegmentedControlState" /* 9237 */;
-import SegmentedControl from "SegmentedControl" /* 9238 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18947 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18948 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18949 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18950 */;
+import ICYMIUtils from "ICYMIUtils" /* 8920 */;
+import SegmentedControlState from "SegmentedControlState" /* 9209 */;
+import SegmentedControl from "SegmentedControl" /* 9210 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18715 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18716 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18717 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
-import ICYMIStore from "ICYMIStore" /* 8938 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import ICYMIStore from "ICYMIStore" /* 8909 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -97,9 +97,9 @@ function ContentSettingsControl(initialValue) {
     onSetActiveIndex(arg0) {
       let MORE = ICYMIUtils.ICYMICustomScore.DEFAULT;
       if (0 === arg0) {
-        MORE = tmp(8949).ICYMICustomScore.LESS;
+        MORE = tmp(8920).ICYMICustomScore.LESS;
       } else if (2 === arg0) {
-        MORE = tmp(8949).ICYMICustomScore.MORE;
+        MORE = tmp(8920).ICYMICustomScore.MORE;
       }
       _undefined(MORE);
       require(MORE);
@@ -107,7 +107,7 @@ function ContentSettingsControl(initialValue) {
     items: items1,
     defaultIndex: num
   };
-  const useSegmentedControlState = tmp4(9237).useSegmentedControlState;
+  const useSegmentedControlState = tmp4(9209).useSegmentedControlState;
   num = 0;
   SegmentedControlState;
   if (ICYMIUtils.ICYMICustomScore.LESS !== tmp3) {
@@ -158,10 +158,10 @@ export function GuildScoreSettings(guild) {
   let obj = id(504);
   const items = [ICYMIStore];
   const stateFromStores = obj.useStateFromStores(items, () => ICYMIStore.getCustomGuildScore(id));
-  let obj2 = id(8949);
+  let obj2 = id(8920);
   const numberToCustomScoreResult = obj2.numberToCustomScore(stateFromStores);
   let c1 = numberToCustomScoreResult;
-  const tmp5 = numberToCustomScoreResult === id(8949).ICYMICustomScore.MUTED;
+  const tmp5 = numberToCustomScoreResult === id(8920).ICYMICustomScore.MUTED;
   const items1 = [id];
   const items2 = [numberToCustomScoreResult, id];
   const callback = react.useCallback((arg0) => {
@@ -192,11 +192,11 @@ export function GuildScoreSettings(guild) {
   }, items2);
   const tmp8 = closure_10();
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(id(1113).t.Clq6km) };
-  const Text = id(5736).Text;
+  const Text = id(5707).Text;
   intl = id(1113).intl;
   const items3 = [closure_8(Text, obj3), , , , ];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: intl2.format(id(1113).t["0DhU2P"], obj5) };
-  const Text2 = id(5736).Text;
+  const Text2 = id(5707).Text;
   intl2 = id(1113).intl;
   obj5 = { guildName: guild.name };
   items3[1] = closure_8(Text2, obj4);
@@ -211,11 +211,11 @@ export function GuildScoreSettings(guild) {
   const obj8 = { children: items3 };
   const obj9 = { style: tmp5 && tmp8.muted, children: closure_8(TableSwitchRow, obj10) };
   obj10 = { value: !tmp5, onValueChange: callback, label: intl3.string(tmp(1113).t.oujX73), start: true, end: true };
-  TableSwitchRow = tmp(7680).TableSwitchRow;
+  TableSwitchRow = tmp(7653).TableSwitchRow;
   intl3 = tmp(1113).intl;
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: intl4.string(tmp(1113).t.vRVs07) };
-  const Text3 = tmp(5736).Text;
+  const Text3 = tmp(5707).Text;
   intl4 = tmp(1113).intl;
   items3[4] = closure_8(Text3, obj11);
   return tmp9(View, obj8);

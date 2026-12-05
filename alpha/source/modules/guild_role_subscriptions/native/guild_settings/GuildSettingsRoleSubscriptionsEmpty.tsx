@@ -1,17 +1,17 @@
-// Module ID: 20840
-// Function ID: 20841
+// Module ID: 20602
+// Function ID: 20603
 // Name: GuildSettingsRoleSubscriptionsEmpty
-// Dependencies: [19, 5089, 1071, 1366, 21, 1505, 20841, 20842, 20843, 504, 2]
+// Dependencies: [19, 5057, 1071, 1366, 21, 1505, 20603, 20604, 20605, 504, 2]
 // Exports: default
 
-// Module 20840 (GuildSettingsRoleSubscriptionsEmpty)
+// Module 20602 (GuildSettingsRoleSubscriptionsEmpty)
 import Fragment from "Fragment" /* 21 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import useGuildApplicationDefault from "useGuildApplication" /* 20841 */;
-import PlaceholderDefault from "Placeholder" /* 20842 */;
+import useGuildApplicationDefault from "useGuildApplication" /* 20603 */;
+import PlaceholderDefault from "Placeholder" /* 20604 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -24,14 +24,14 @@ function GuildSettingsRoleSubscriptionsEmptyContent(guild) {
   const str = obj.useNavigation();
   const tmp3 = useGuildApplicationDefault(guild.id, ApplicationTypes.GUILD_ROLE_SUBSCRIPTIONS);
   if (tmp3.loading) {
-    tmp7 = jsx(tmp2(20842), {});
+    tmp7 = jsx(tmp2(20604), {});
   } else {
     const features = guild.features;
     const tmp5 = constants;
     if (!features.has(constants.CREATOR_MONETIZABLE)) {
       const features2 = guild.features;
       if (!features2.has(tmp5.CREATOR_MONETIZABLE_PROVISIONAL)) {
-        tmp7 = jsx(tmp2(20843), { guild });
+        tmp7 = jsx(tmp2(20605), { guild });
       }
     }
     if (null == tmp4) {

@@ -1,12 +1,12 @@
-// Module ID: 7708
-// Function ID: 7709
+// Module ID: 7679
+// Function ID: 7680
 // Name: useAppChannelApplication
-// Dependencies: [1071, 7637, 2]
+// Dependencies: [1071, 7610, 2]
 // Exports: useAppChannelApplication
 
-// Module 7708 (useAppChannelApplication)
+// Module 7679 (useAppChannelApplication)
 import Constants from "Constants" /* 1071 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7637 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7610 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

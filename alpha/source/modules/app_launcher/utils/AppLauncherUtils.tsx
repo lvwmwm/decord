@@ -1,30 +1,30 @@
-// Module ID: 12059
-// Function ID: 12060
+// Module ID: 12111
+// Function ID: 12112
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 9924, 2147, 12060, 1071, 6699, 5223, 1113, 2155, 5415, 7872, 12061, 1381, 2122, 8276, 11081, 8602, 6035, 5643, 1416, 12030, 12062, 8274, 12063, 2]
+// Dependencies: [109, 5, 9895, 2147, 12112, 1071, 6672, 5191, 1113, 2156, 5383, 7841, 12113, 1381, 2122, 8245, 11131, 8573, 6008, 5614, 1416, 12082, 12114, 8243, 12115, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
-// Module 12059 (AppLauncherUtils)
+// Module 12111 (AppLauncherUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2122 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2155 */;
-import MessageConstants from "MessageConstants" /* 5223 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7872 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12030 */;
-import getPlatformDefault from "getPlatform" /* 12061 */;
-import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12062 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12063 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2156 */;
+import MessageConstants from "MessageConstants" /* 5191 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7841 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12082 */;
+import getPlatformDefault from "getPlatform" /* 12113 */;
+import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12114 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12115 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9924 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9895 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import AppLauncherStore from "AppLauncherStore" /* 12060 */;
+import AppLauncherStore from "AppLauncherStore" /* 12112 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -201,7 +201,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -277,7 +277,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         commandTargetId = tmp37;

@@ -1,13 +1,13 @@
-// Module ID: 17021
-// Function ID: 17022
+// Module ID: 17099
+// Function ID: 17100
 // Name: openVideoQuestModal
-// Dependencies: [9654, 17014, 1271, 5783, 17022, 2124, 9859, 2]
+// Dependencies: [9625, 17092, 1271, 5754, 17100, 2124, 9830, 2]
 // Exports: default
 
-// Module 17021 (openVideoQuestModal)
+// Module 17099 (openVideoQuestModal)
 import v1All from "v1" /* 1271 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9859 */;
-import QuestStore from "QuestStore" /* 9654 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9830 */;
+import QuestStore from "QuestStore" /* 9625 */;
 import size from "module_2" /* 2 */;
 
 let importAll;
@@ -31,13 +31,13 @@ export default function openVideoQuestModal(questId) {
       }
     }
     if (null == completedAt) {
-      sourceQuestContent(17014)();
+      sourceQuestContent(17092)();
     }
   }
   let obj2 = v1All;
   const v4Result = obj2.v4();
   importAll = v4Result;
-  const pushLazy = sourceQuestContent(5783).pushLazy;
+  const pushLazy = sourceQuestContent(5754).pushLazy;
   const obj3 = {
     questId,
     questContentPosition,
@@ -50,8 +50,8 @@ export default function openVideoQuestModal(questId) {
     },
     sourceQuestContent
   };
-  sourceQuestContent(5783);
-  const tmp9 = questId(2124)(17022, dependencyMap.paths);
-  const obj4 = questId(9859);
+  sourceQuestContent(5754);
+  const tmp9 = questId(2124)(17100, dependencyMap.paths);
+  const obj4 = questId(9830);
   return pushLazy(tmp9, obj3, obj4.getVideoQuestModalKey(questId));
 };

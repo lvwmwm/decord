@@ -1,14 +1,14 @@
-// Module ID: 20916
-// Function ID: 20917
+// Module ID: 20678
+// Function ID: 20679
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1265, 1260, 7715, 5133, 5745, 17128, 2]
+// Dependencies: [32, 5, 1265, 1260, 7686, 5101, 5716, 17206, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20916 (RoleTierEditStore)
+// Module 20678 (RoleTierEditStore)
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray2 from "_slicedToArray" /* 5133 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7715 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17128 */;
+import _slicedToArray2 from "_slicedToArray" /* 5101 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7686 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5745)(() => {
+  tiers(5716)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -90,7 +90,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -146,7 +146,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp21) {
             if (0 === c2) {

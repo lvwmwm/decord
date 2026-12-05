@@ -1,15 +1,16 @@
-// Module ID: 8268
-// Function ID: 8269
+// Module ID: 8237
+// Function ID: 8238
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8269, 5121, 8274, 504, 572, 2]
+// Dependencies: [32, 8238, 5089, 8243, 12, 504, 572, 2]
 
-// Module 8268 (ApplicationCommandStore)
+// Module 8237 (ApplicationCommandStore)
+import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, currentSidebarChannelId;
@@ -171,6 +172,7 @@ function handleUpdateOptionStates(changedOptionStates) {
   return true;
 }
 const hasOwnProperty = {};
+let closure_9 = [];
 const Store = get_initializedDefault.Store;
 class ApplicationCommandStore extends Store {
   initialize() {
@@ -290,6 +292,17 @@ class ApplicationCommandStore extends Store {
     }
     return found;
   }
+  getMentionInputErrorLocations(id) {
+    if (!(id in closure_5)) {
+      const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
+      closure_5[id] = obj;
+    }
+    let mentionInputErrorLocations = closure_5[id].mentionInputErrorLocations;
+    if (mentionInputErrorLocations == null) {
+      mentionInputErrorLocations = closure_9;
+    }
+    return mentionInputErrorLocations;
+  }
   getState(arg0) {
     if (!(arg0 in closure_5)) {
       const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
@@ -380,6 +393,28 @@ let obj = {
       flag = flag2;
     }
     if (!flag) {
+      flag = true;
+    }
+    return flag;
+  },
+  APPLICATION_COMMAND_SET_MENTION_INPUT_ERROR: function handleSetMentionInputError(arg0) {
+    let channelId;
+    let locations;
+    ({ channelId, locations } = arg0);
+    if (!(channelId in closure_5)) {
+      const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
+      closure_5[channelId] = obj;
+    }
+    let mentionInputErrorLocations = tmp2.mentionInputErrorLocations;
+    const isEqual = _mod12.isEqual;
+    _mod12;
+    if (mentionInputErrorLocations == null) {
+      mentionInputErrorLocations = closure_9;
+    }
+    let flag = !isEqual(mentionInputErrorLocations, locations);
+    isEqual(mentionInputErrorLocations, locations);
+    if (flag) {
+      closure_5[channelId].mentionInputErrorLocations = locations;
       flag = true;
     }
     return flag;

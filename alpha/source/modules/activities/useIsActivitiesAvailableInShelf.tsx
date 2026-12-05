@@ -1,11 +1,11 @@
-// Module ID: 9913
-// Function ID: 9914
+// Module ID: 9884
+// Function ID: 9885
 // Name: useIsActivitiesAvailableInShelf
-// Dependencies: [19, 9914, 9915, 9916, 2]
+// Dependencies: [19, 9885, 9886, 9887, 2]
 // Exports: default
 
-// Module 9913 (useIsActivitiesAvailableInShelf)
-import fetchShelf from "fetchShelf" /* 9916 */;
+// Module 9884 (useIsActivitiesAvailableInShelf)
+import fetchShelf from "fetchShelf" /* 9887 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export default function useIsActivitiesAvailableInShelf(guildId, arg1) {
   let obj = require("useIsActivitiesEnabledForCurrentPlatform");
   const isActivitiesEnabledForCurrentPlatform = obj.useIsActivitiesEnabledForCurrentPlatform();
   let tmp3 = null != guildId;
-  const tmp2 = isActivitiesEnabledForCurrentPlatform(9915)(arg1);
+  const tmp2 = isActivitiesEnabledForCurrentPlatform(9886)(arg1);
   if (tmp3) {
     tmp3 = "" !== guildId;
   }

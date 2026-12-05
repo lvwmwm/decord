@@ -1,14 +1,14 @@
-// Module ID: 6756
-// Function ID: 6757
+// Module ID: 6729
+// Function ID: 6730
 // Name: isRoleRequired
-// Dependencies: [5071, 1082, 5155, 1083, 2]
+// Dependencies: [5039, 1082, 5123, 1083, 2]
 // Exports: default
 
-// Module 6756 (isRoleRequired)
+// Module 6729 (isRoleRequired)
 import Constants from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import size from "module_2" /* 2 */;
 
 const set = ChannelRecord.GUILD_NON_CATEGORY_CHANNEL_TYPES;

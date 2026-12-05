@@ -1,8 +1,8 @@
-// Module ID: 10514
-// Function ID: 10515
+// Module ID: 10564
+// Function ID: 10565
 // Dependencies: [2]
 
-// Module 10514
+// Module 10564
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-2x.png.js");

@@ -1,14 +1,14 @@
-// Module ID: 13214
-// Function ID: 13215
+// Module ID: 13273
+// Function ID: 13274
 // Name: NotificationUtils
-// Dependencies: [5, 13201, 1071, 13208, 1258, 13202, 6567, 10768, 2]
+// Dependencies: [5, 13260, 1071, 13267, 1258, 13261, 6540, 10818, 2]
 
-// Module 13214 (NotificationUtils)
+// Module 13273 (NotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SoundUtils from "SoundUtils" /* 10768 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13201 */;
-import PushNotificationDefault from "PushNotification" /* 13202 */;
+import SoundUtils from "SoundUtils" /* 10818 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13260 */;
+import PushNotificationDefault from "PushNotification" /* 13261 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, c0;
 
 let tmp;
-const react_nativeDefault = tmp(6567);
+const react_nativeDefault = tmp(6540);
 const PermissionStateType = PushNotificationPermissionStore.PermissionStateType;
 const AnalyticEvents = Constants.AnalyticEvents;
 let obj = {
@@ -89,7 +89,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ let obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp3) {
           c0 = 3;

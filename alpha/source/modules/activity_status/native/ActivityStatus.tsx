@@ -1,18 +1,18 @@
-// Module ID: 10469
-// Function ID: 10470
+// Module ID: 10519
+// Function ID: 10520
 // Name: ActivityStatus
-// Dependencies: [19, 17, 5601, 5160, 1389, 10470, 21, 5218, 504, 10471, 10472, 5602, 10473, 10474, 10479, 10480, 10487, 10489, 10478, 2]
+// Dependencies: [19, 17, 5569, 5128, 1389, 10520, 21, 5186, 504, 10521, 10522, 5570, 10523, 10524, 10529, 10530, 10537, 10539, 10528, 2]
 // Exports: default
 
-// Module 10469 (ActivityStatus)
+// Module 10519 (ActivityStatus)
 import react_native from "react-native" /* 17 */;
-import ActivityStatusConstants from "ActivityStatusConstants" /* 10470 */;
+import ActivityStatusConstants from "ActivityStatusConstants" /* 10520 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -58,8 +58,8 @@ export default function ActivityStatus(userId) {
   const items1 = [PresenceStore];
   const obj2 = userId(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => PresenceStore.getActivities(userId));
-  const tmp6 = stateFromStores1(10471)(userId);
-  const voiceChannel = stateFromStores1(10472)({ userId, guildId }).voiceChannel;
+  const tmp6 = stateFromStores1(10521)(userId);
+  const voiceChannel = stateFromStores1(10522)({ userId, guildId }).voiceChannel;
   const items2 = [stateFromStores1];
   const memo = react.useMemo(() => {
     let found;
@@ -91,8 +91,8 @@ export default function ActivityStatus(userId) {
     }
   }, items2);
   let state;
-  const useGameMentionsAsPlainText = userId(10473).useGameMentionsAsPlainText;
-  userId(10473);
+  const useGameMentionsAsPlainText = userId(10523).useGameMentionsAsPlainText;
+  userId(10523);
   const tmp2 = userId;
   if (memo != null) {
     state = memo.state;
@@ -115,9 +115,9 @@ export default function ActivityStatus(userId) {
     if (null != tmp6) {
       let found;
       const tmp19 = closure_9;
-      const tmp5Result = stateFromStores1(10474);
+      const tmp5Result = stateFromStores1(10524);
       if (stateFromStores1 != null) {
-        found = stateFromStores1.find(tmp5(10479));
+        found = stateFromStores1.find(tmp5(10529));
       }
       const obj3 = { game: found, iconStyle: items4, textStyle, maxFontSizeMultiplier, hideIcon: true === bot, hideText: null != state1 };
       items4 = [tmp.icon, iconStyle];
@@ -134,13 +134,13 @@ export default function ActivityStatus(userId) {
       if (null != found1) {
         const obj4 = { activity: found1, iconStyle: items5, textStyle, maxFontSizeMultiplier, hideIcon: true === bot, hideText: null != state1 };
         items5 = [tmp.icon, iconStyle];
-        tmp19Result = closure_9(tmp5(10480), obj4);
+        tmp19Result = closure_9(tmp5(10530), obj4);
       } else {
         tmp19Result = null;
         if (null != voiceChannel) {
           const obj5 = { channel: voiceChannel, iconStyle: items6, textStyle, maxFontSizeMultiplier, hideIcon: true === bot, hideText: null != state1 };
           items6 = [tmp.icon, iconStyle];
-          tmp19Result = closure_9(tmp5(10487), obj5);
+          tmp19Result = closure_9(tmp5(10537), obj5);
         }
       }
     }
@@ -156,13 +156,13 @@ export default function ActivityStatus(userId) {
         }
         if (tmp26) {
           const obj6 = { emoji: memo.emoji, size: emojiSize, animate, style: tmp.emoji };
-          tmp26 = closure_9(tmp5(10489), obj6);
+          tmp26 = closure_9(tmp5(10539), obj6);
         }
         const items7 = [tmp26, ];
         let tmp28 = null != memo.state;
         if (tmp28) {
           const obj7 = { variant: "body-xs/normal", style: textStyle, maxFontSizeMultiplier, children: gameMentionsAsPlainText };
-          tmp28 = closure_9(tmp5(10478), obj7);
+          tmp28 = closure_9(tmp5(10528), obj7);
         }
         const obj8 = { children: items7 };
         items7[1] = tmp28;
@@ -180,7 +180,7 @@ export default function ActivityStatus(userId) {
     }
     if (tmp32) {
       const obj10 = { variant: "body-xs/normal", style: textStyle, maxFontSizeMultiplier, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: DOT_UNICODE };
-      tmp32 = closure_9(tmp5(10478), obj10);
+      tmp32 = closure_9(tmp5(10528), obj10);
     }
     items8[1] = tmp32;
     items8[2] = tmp22;

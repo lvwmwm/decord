@@ -1,19 +1,19 @@
-// Module ID: 7585
-// Function ID: 7586
+// Module ID: 7558
+// Function ID: 7559
 // Name: NotificationSettingsUtils
-// Dependencies: [7586, 5067, 6140, 6072, 1071, 5163, 6073, 1081, 1407, 5599, 1258, 2]
+// Dependencies: [7559, 5035, 6113, 6045, 1071, 5131, 6046, 1081, 1407, 5567, 1258, 2]
 // Exports: getCurrentChannelSettings, getCurrentGuildSettings, getManyCurrentChannelSettings, getManyCurrentGuildSettings, muteConfigToTimestamp, trackAccountNotificationSettingUpdated, trackChannelNotificationSettingsUpdate, trackGuildNotificationSettingsUpdate
 
-// Module 7585 (NotificationSettingsUtils)
+// Module 7558 (NotificationSettingsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import NotificationConstants from "NotificationConstants" /* 5163 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7586 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import MessageStore from "MessageStore" /* 6140 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import NotificationConstants from "NotificationConstants" /* 5131 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7559 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageStore from "MessageStore" /* 6113 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
@@ -68,13 +68,13 @@ let obj2 = {
     }
     return UnreadsDefault;
   },
-  notifications(ONLY_MENTIONS) {
+  notifications(arg0) {
     let NotificationsDefault;
-    if (ONLY_MENTIONS === UserNotificationSettings.ALL_MESSAGES) {
+    if (arg0 === UserNotificationSettings.ALL_MESSAGES) {
       NotificationsDefault = obj.NotificationsAll;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.ONLY_MENTIONS) {
+    } else if (arg0 === UserNotificationSettings.ONLY_MENTIONS) {
       NotificationsDefault = obj.NotificationsMentions;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.NO_MESSAGES) {
+    } else if (arg0 === UserNotificationSettings.NO_MESSAGES) {
       NotificationsDefault = obj.NotificationsNothing;
     } else {
       NotificationsDefault = obj.NotificationsDefault;

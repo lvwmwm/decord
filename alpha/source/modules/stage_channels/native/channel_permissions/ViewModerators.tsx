@@ -1,21 +1,21 @@
-// Module ID: 19801
-// Function ID: 19802
+// Module ID: 19569
+// Function ID: 19570
 // Name: ViewModerators
-// Dependencies: [5, 19, 5130, 5124, 5089, 1071, 7978, 21, 1258, 5645, 19802, 2124, 1505, 504, 6050, 9156, 5075, 2122, 5644, 1113, 7983, 9157, 5924, 1188, 9185, 5735, 6917, 6826, 12917, 2]
+// Dependencies: [5, 19, 5098, 5092, 5057, 1071, 7947, 21, 1258, 5616, 19570, 2124, 1505, 504, 6023, 9128, 5043, 2122, 5615, 1113, 7952, 9129, 5897, 1188, 9157, 5706, 6890, 6799, 12976, 2]
 // Exports: default, openAddModeratorsActionSheet
 
-// Module 19801 (ViewModerators)
+// Module 19569 (ViewModerators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7978 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9185 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7947 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9157 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ export default function ViewModerators(channel) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -142,7 +142,7 @@ export default function ViewModerators(channel) {
             const obj3 = v1(handleRemovePermission[9]);
             obj3.hideActionSheet();
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           c2 = 3;
@@ -210,7 +210,7 @@ export default function ViewModerators(channel) {
                     const _HermesInternal = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj2 = { channel, canSkip: false };
-                    const tmp8 = asyncRequire(19802, dependencyMap.paths);
+                    const tmp8 = asyncRequire(19570, dependencyMap.paths);
                     openLazy(tmp8, "channel-add-moderators-" + channel.id, obj2);
                   }
                 },
@@ -259,6 +259,6 @@ export function openAddModeratorsActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channel, canSkip: flag };
-  const tmp3 = asyncRequire(19802, dependencyMap.paths);
+  const tmp3 = asyncRequire(19570, dependencyMap.paths);
   openLazy(tmp3, "channel-add-moderators-" + channel.id, obj2);
 }

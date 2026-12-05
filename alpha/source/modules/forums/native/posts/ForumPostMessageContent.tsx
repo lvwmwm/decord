@@ -1,15 +1,15 @@
-// Module ID: 12281
-// Function ID: 12282
+// Module ID: 12333
+// Function ID: 12334
 // Name: ForumPostMessageContent
-// Dependencies: [19, 21, 5218, 12282, 5736, 2]
+// Dependencies: [19, 21, 5186, 12334, 5707, 2]
 // Exports: default
 
-// Module 12281 (ForumPostMessageContent)
+// Module 12333 (ForumPostMessageContent)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 12282 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 12334 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,21 +1,21 @@
-// Module ID: 19338
-// Function ID: 19339
+// Module ID: 19106
+// Function ID: 19107
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7830, 7843, 21, 5218, 575, 8829, 504, 7669, 19146, 19270, 19339, 1113, 4370, 5926, 19165, 7677, 7621, 7678, 5736, 7594, 5750, 19148, 19166, 2]
+// Dependencies: [5, 32, 19, 17, 7799, 7812, 21, 5186, 575, 8800, 504, 7642, 18914, 19038, 19107, 1113, 4338, 5899, 18933, 7650, 7594, 7651, 5707, 7567, 5721, 18916, 18934, 2]
 // Exports: default
 
-// Module 19338 (ConjureSecretsSheet)
+// Module 19106 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
-import conjureSetupForm from "conjureSetupForm" /* 19146 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
+import conjureSetupForm from "conjureSetupForm" /* 18914 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7843 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7812 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_2, dependencyMap;
@@ -24,12 +24,12 @@ let c10;
 let c9;
 let tmp6;
 const intl8 = tmp6(1113);
-const Text_Text = tmp6(5736);
-const components_Button_Button = tmp6(5750);
-const common_SafeAreaView = tmp6(7594);
-const BottomSheetTitleHeader2 = tmp6(7621);
-const ActionSheet2 = tmp6(7677);
-const ActionSheetCloseButton = tmp6(7678);
+const Text_Text = tmp6(5707);
+const components_Button_Button = tmp6(5721);
+const common_SafeAreaView = tmp6(7567);
+const BottomSheetTitleHeader2 = tmp6(7594);
+const ActionSheet2 = tmp6(7650);
+const ActionSheetCloseButton = tmp6(7651);
 let react = react_mod;
 const View = react_native.View;
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -119,7 +119,7 @@ export default function ConjureSecretsSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -236,7 +236,7 @@ export default function ConjureSecretsSheet(arg0) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp78) {
           closure_2 = tmp78;
           if (0 === c3) {
@@ -252,7 +252,7 @@ export default function ConjureSecretsSheet(arg0) {
   };
   let tmp = request;
   let tmp2 = dependencyMap;
-  let tmp3 = request(8829)();
+  let tmp3 = request(8800)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -398,7 +398,7 @@ export default function ConjureSecretsSheet(arg0) {
   let tmp20 = loading;
   let obj2 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", header: loading(BottomSheetTitleHeader, obj3), footer: tmp21(tmp22, obj6), children: tmp21(tmp22, obj10) };
   const ActionSheet = ActionSheet2.ActionSheet;
-  obj3 = { title: intl.string(tmp(4370).TuMGZp), subtitle: intl2.formatToPlainString(tmp(4370).hoevP8, obj4), trailing: loading(ActionSheetCloseButton.ActionSheetCloseButton, obj5) };
+  obj3 = { title: intl.string(tmp(4338).TuMGZp), subtitle: intl2.formatToPlainString(tmp(4338).hoevP8, obj4), trailing: loading(ActionSheetCloseButton.ActionSheetCloseButton, obj5) };
   BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   intl = intl8.intl;
   intl2 = intl8.intl;
@@ -424,7 +424,7 @@ export default function ConjureSecretsSheet(arg0) {
   let obj8 = { bottom: true, children: tmp20(Button, obj9) };
   const SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   obj9 = {
-    text: intl3.string(tmp(4370).DUdtms),
+    text: intl3.string(tmp(4338).DUdtms),
     variant: "primary",
     loading,
     disabled: found.length <= 0,
@@ -441,7 +441,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp20Result3 = null;
     if ("" !== request.note) {
       let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(19148), obj11);
+      tmp20Result3 = tmp20(tmp(18916), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -449,11 +449,11 @@ export default function ConjureSecretsSheet(arg0) {
   if (copy_values.length > 0) {
     let obj12 = { style: tmp4Result.step, children: items4 };
     const obj13 = { style: tmp4Result.stepHeader, children: items3 };
-    const obj14 = { variant: "heading-sm/semibold", children: intl4.string(tmp(4370)["6sN6pA"]) };
+    const obj14 = { variant: "heading-sm/semibold", children: intl4.string(tmp(4338)["6sN6pA"]) };
     const Heading = Text_Text.Heading;
     intl4 = intl8.intl;
     items3 = [tmp20(Heading, obj14), ];
-    const obj15 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(tmp(4370).u0vpJw) };
+    const obj15 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(tmp(4338).u0vpJw) };
     const Text2 = Text_Text.Text;
     intl5 = intl8.intl;
     items3[1] = tmp20(Text2, obj15);
@@ -497,19 +497,19 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(19166);
+  const tmpResult = tmp(18934);
   const intl6 = intl8.intl;
   let string = intl6.string;
   if (copy_values.length > 0) {
-    ekefN9 = tmp(4370).ekefN9;
+    ekefN9 = tmp(4338).ekefN9;
   } else {
-    ekefN9 = tmp(4370)["xEfQj/"];
+    ekefN9 = tmp(4338)["xEfQj/"];
   }
   const obj16 = { title: string(ekefN9), children: mapped1 };
   items2[2] = tmp20(tmpResult, obj16);
   let tmp20Result4 = null;
   if (tmp13) {
-    const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl7.string(tmp(4370).IrMuew) };
+    const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl7.string(tmp(4338).IrMuew) };
     const Text3 = Text_Text.Text;
     intl7 = intl8.intl;
     tmp20Result4 = tmp20(Text3, obj17);

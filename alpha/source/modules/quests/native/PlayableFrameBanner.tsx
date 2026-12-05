@@ -1,23 +1,23 @@
-// Module ID: 19895
-// Function ID: 19896
+// Module ID: 19663
+// Function ID: 19664
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 16981, 1071, 21, 3, 575, 5218, 1633, 504, 9829, 5954, 1108, 572, 9818, 9831, 6085, 9705, 6081, 16865, 16864, 2]
+// Dependencies: [5, 32, 19, 17059, 1071, 21, 3, 575, 5186, 1633, 504, 9800, 5927, 1108, 572, 9789, 9802, 6058, 9676, 6054, 16945, 16944, 2]
 // Exports: default
 
-// Module 19895 (PlayableFrameBanner)
+// Module 19663 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import QuestTypes from "QuestTypes" /* 6081 */;
-import PlayableTypes from "PlayableTypes" /* 9818 */;
+import QuestTypes from "QuestTypes" /* 6054 */;
+import PlayableTypes from "PlayableTypes" /* 9789 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16981 */;
-import createStyles from "createStyles" /* 5218 */;
+import PlayableStore from "PlayableStore" /* 17059 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c6, ref2;
@@ -111,7 +111,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -178,7 +178,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp35) {
         if (0 === ref) {
           c6 = 3;

@@ -1,16 +1,16 @@
-// Module ID: 10750
-// Function ID: 10751
+// Module ID: 10800
+// Function ID: 10801
 // Name: ThreadNotificationSettings
-// Dependencies: [5067, 6072, 5152, 1112, 1071, 1407, 504, 2]
+// Dependencies: [5035, 6045, 5120, 1112, 1071, 1407, 504, 2]
 // Exports: useThreadNotificationSetting
 
-// Module 10750 (ThreadNotificationSettings)
+// Module 10800 (ThreadNotificationSettings)
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

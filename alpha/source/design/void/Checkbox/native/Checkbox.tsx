@@ -1,14 +1,14 @@
-// Module ID: 15854
-// Function ID: 15855
+// Module ID: 15925
+// Function ID: 15926
 // Name: Checkbox
-// Dependencies: [19, 21, 5930, 15855, 15856, 2]
+// Dependencies: [19, 21, 5903, 15926, 15927, 2]
 // Exports: default
 
-// Module 15854 (Checkbox)
+// Module 15925 (Checkbox)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15855 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15856 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15926 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15927 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 19603
-// Function ID: 19604
+// Module ID: 19371
+// Function ID: 19372
 // Name: guild_channels/ChannelSubtitle
-// Dependencies: [19, 21, 10785, 5736, 18255, 10790, 10798, 2]
+// Dependencies: [19, 21, 10835, 5707, 18337, 10840, 10848, 2]
 // Exports: renderChannelSubtitle
 
-// Module 19603 (guild_channels/ChannelSubtitle)
+// Module 19371 (guild_channels/ChannelSubtitle)
 import Fragment from "Fragment" /* 21 */;
-import ChannelListLayout from "ChannelListLayout" /* 10785 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10790 */;
+import ChannelListLayout from "ChannelListLayout" /* 10835 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10840 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -76,7 +76,7 @@ export function renderChannelSubtitle(arg0) {
     obj3 = ChannelListLayout;
     const tmp10 = require;
     if (typeof subtitle === "string") {
-      const Text = tmp10(5736).Text;
+      const Text = tmp10(5707).Text;
       const merged = Object.assign(obj2);
       tmp9 = <Text>{subtitle}</Text>;
     } else {

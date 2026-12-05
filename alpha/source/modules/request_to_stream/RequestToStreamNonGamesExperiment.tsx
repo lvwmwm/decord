@@ -1,9 +1,9 @@
-// Module ID: 12049
-// Function ID: 12050
+// Module ID: 12101
+// Function ID: 12102
 // Name: RequestToStreamNonGamesExperiment
 // Dependencies: [1454, 2]
 
-// Module 12049 (RequestToStreamNonGamesExperiment)
+// Module 12101 (RequestToStreamNonGamesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 11363
-// Function ID: 11364
+// Module ID: 11413
+// Function ID: 11414
 // Name: FadeOutLottieAnimation
-// Dependencies: [32, 19, 5219, 21, 5218, 504, 1658, 5762, 1711, 6614, 2]
+// Dependencies: [32, 19, 5187, 21, 5186, 504, 1658, 5733, 1711, 6587, 2]
 // Exports: default
 
-// Module 11363 (FadeOutLottieAnimation)
+// Module 11413 (FadeOutLottieAnimation)
 import Fragment from "Fragment" /* 21 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6614 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6587 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import createStyles from "createStyles" /* 5218 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let flag, importDefault;
@@ -52,7 +52,7 @@ export default function FadeOutLottieAnimation(onComplete) {
     _undefined(false);
   }, []);
   onComplete(1658);
-  let items1 = [closure_9, tmp4, first, onComplete(5762).withTiming, closure_8, onComplete(1711).scheduleOnRN, tmp7];
+  let items1 = [closure_9, tmp4, first, onComplete(5733).withTiming, closure_8, onComplete(1711).scheduleOnRN, tmp7];
   let c0;
   importDefault = undefined;
   let c2;

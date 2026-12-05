@@ -1,14 +1,15 @@
 // Module ID: 2149
 // Function ID: 2150
 // Name: Constants
-// Dependencies: [1071, 2122, 2150, 2151, 2, 2152]
+// Dependencies: [1071, 2122, 2150, 2151, 2152, 2, 2153]
 
 // Module 2149 (Constants)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
 import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2151 */;
-import ActivityApplications from "ActivityApplications" /* 2152 */;
+import EmbeddedActivityFocusedLayout from "EmbeddedActivityFocusedLayout" /* 2152 */;
+import ActivityApplications from "ActivityApplications" /* 2153 */;
 import size from "module_2" /* 2 */;
 
 let items3;
@@ -18,7 +19,7 @@ const items1 = ["1247266306231898122", "1257458870390099989", "12762390717646809
 const items2 = ["755600276941176913", "880218832743055411", "1050941315912835122", "880218394199220334"];
 const set = new Set(items2);
 const obj = { label_type: Server.EmbeddedActivityLabelTypes.NONE, release_phase: "", label_from: null, label_until: null, omit_badge_from_surfaces: [] };
-const obj2 = { application_id: "", requires_age_gate: false, legacy_responsive_aspect_ratio: false, default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, tablet_default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, supported_platforms: items3, client_platform_config: { [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.WEB]: obj, [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.IOS]: obj, [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.ANDROID]: obj }, has_csp_exception: false, displays_advertisements: false, blocked_locales: [], supported_locales: [] };
+const obj2 = { application_id: "", requires_age_gate: false, legacy_responsive_aspect_ratio: false, default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, tablet_default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, supported_platforms: items3, client_platform_config: { [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.WEB]: obj, [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.IOS]: obj, [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.ANDROID]: obj }, has_csp_exception: false, displays_advertisements: false, blocked_locales: [], supported_locales: [], default_focused_layout: EmbeddedActivityFocusedLayout.EmbeddedActivityFocusedLayout.RESIZABLE };
 items3 = [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.WEB];
 const items4 = [, , , ];
 ({ GUILD_TEXT: arr5[0], DM: arr5[1], GROUP_DM: arr5[2], GUILD_SPACE: arr5[3] } = ChannelTypes);

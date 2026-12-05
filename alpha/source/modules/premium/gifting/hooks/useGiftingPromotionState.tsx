@@ -1,14 +1,14 @@
-// Module ID: 13784
-// Function ID: 13785
+// Module ID: 13847
+// Function ID: 13848
 // Name: useGiftingPromotionState
-// Dependencies: [19, 8310, 9587, 504, 10349, 10338, 13785, 10336, 8758, 13786, 2]
+// Dependencies: [19, 8281, 9558, 504, 10399, 10388, 13848, 10386, 8729, 13849, 2]
 // Exports: useGiftingPromotionState
 
-// Module 13784 (useGiftingPromotionState)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+// Module 13847 (useGiftingPromotionState)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
-import PromotionsStore from "PromotionsStore" /* 9587 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+import PromotionsStore from "PromotionsStore" /* 9558 */;
 import size from "module_2" /* 2 */;
 
 let set;

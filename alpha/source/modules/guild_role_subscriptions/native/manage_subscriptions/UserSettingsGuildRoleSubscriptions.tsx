@@ -1,21 +1,21 @@
-// Module ID: 17125
-// Function ID: 17126
+// Module ID: 17203
+// Function ID: 17204
 // Name: UserSettingsGuildRoleSubscriptions
-// Dependencies: [19, 17, 21, 5218, 5736, 1113, 1188, 17126, 17127, 17128, 17131, 17132, 2]
+// Dependencies: [19, 17, 21, 5186, 5707, 1113, 1188, 17204, 17205, 17206, 17209, 17210, 2]
 // Exports: default
 
-// Module 17125 (UserSettingsGuildRoleSubscriptions)
+// Module 17203 (UserSettingsGuildRoleSubscriptions)
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useRestorePurchasesDefault from "useRestorePurchases" /* 17126 */;
-import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 17127 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17128 */;
-import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 17132 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useRestorePurchasesDefault from "useRestorePurchases" /* 17204 */;
+import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 17205 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
+import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 17210 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -23,7 +23,7 @@ let closure_4;
 let hasOwnProperty;
 let metroRequire;
 let tmp2;
-const LoadingIndicatorDefault = tmp2(17131);
+const LoadingIndicatorDefault = tmp2(17209);
 function GuildRoleSubscriptionsSectionHeader() {
   let intl;
   let intl2;

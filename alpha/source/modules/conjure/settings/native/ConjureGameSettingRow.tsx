@@ -1,18 +1,18 @@
-// Module ID: 19160
-// Function ID: 19161
+// Module ID: 18928
+// Function ID: 18929
 // Name: ConjureGameSettingRow
-// Dependencies: [19, 17, 21, 5218, 575, 19161, 19162, 1113, 4370, 5736, 6917, 6826, 5645, 19163, 6825, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 18929, 18930, 1113, 4338, 5707, 6890, 6799, 5616, 18931, 6798, 2]
 // Exports: default
 
-// Module 19160 (ConjureGameSettingRow)
+// Module 18928 (ConjureGameSettingRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 19163 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18931 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -37,16 +37,16 @@ export default function ConjureGameSettingRow(def) {
   def = def.def;
   ({ hint, value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  let obj = def(19161);
+  let obj = def(18929);
   let closure_3 = obj.useConjureGameNameLookup();
   let items = value;
   if (!Array.isArray(value)) {
     items = [];
   }
   const isArray = Array.isArray(value) && 0 === value.length && !pickingEmpty;
-  if (def.key === def(19162).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
+  if (def.key === def(18930).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
     const intl = tmp2(1113).intl;
-    hint = intl.string(_modDef4370.cqWCNY);
+    hint = intl.string(_modDef4338.cqWCNY);
   } else if (hint == null) {
     hint = def.label;
   }
@@ -59,8 +59,8 @@ export default function ConjureGameSettingRow(def) {
   });
   let joined = mapped.join(", ");
   let obj2 = { style: tmp.container, children: items1 };
-  items1 = [items(tmp2(5736).Text, { variant: "body-sm/normal", color: "text-default", children: hint }), , ];
-  const TableRowGroup = tmp2(6917).TableRowGroup;
+  items1 = [items(tmp2(5707).Text, { variant: "body-sm/normal", color: "text-default", children: hint }), , ];
+  const TableRowGroup = tmp2(6890).TableRowGroup;
   const obj3 = {
     label: def.label,
     subLabel: joined,
@@ -86,16 +86,16 @@ export default function ConjureGameSettingRow(def) {
       showActionSheet(obj);
     }
   };
-  const TableRow = tmp2(6826).TableRow;
+  const TableRow = tmp2(6799).TableRow;
   const tmp9 = closure_3;
   if ("" === joined) {
     const intl2 = tmp2(1113).intl;
-    joined = intl2.string(_modDef4370["74Afoq"]);
+    joined = intl2.string(_modDef4338["74Afoq"]);
   }
   const obj4 = { hasIcons: false, children: items2 };
   items2 = [items(TableRow, obj3), ];
   const obj5 = {
-    label: intl3.string(_modDef4370.dbuk9m),
+    label: intl3.string(_modDef4338.dbuk9m),
     checked: isArray,
     disabled,
     onPress(arg0) {
@@ -103,14 +103,14 @@ export default function ConjureGameSettingRow(def) {
       importDefault([]);
     }
   };
-  const TableCheckboxRow = tmp2(6825).TableCheckboxRow;
+  const TableCheckboxRow = tmp2(6798).TableCheckboxRow;
   intl3 = tmp2(1113).intl;
   items2[1] = items(TableCheckboxRow, obj5);
   items1[1] = closure_5(TableRowGroup, obj4);
   let tmp10Result = null;
   if (pickingEmpty) {
-    const obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl4.string(_modDef4370["/++Pf+"]) };
-    const Text = tmp2(5736).Text;
+    const obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl4.string(_modDef4338["/++Pf+"]) };
+    const Text = tmp2(5707).Text;
     intl4 = tmp2(1113).intl;
     tmp10Result = tmp10(Text, obj6);
   }

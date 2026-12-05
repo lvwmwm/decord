@@ -1,14 +1,14 @@
-// Module ID: 12944
-// Function ID: 12945
+// Module ID: 13003
+// Function ID: 13004
 // Name: CommandDetailsOverflowMenu
-// Dependencies: [19, 21, 5043, 1113, 7669, 5924, 11299, 9991, 8069, 7880, 2]
+// Dependencies: [19, 21, 5011, 1113, 7642, 5897, 11349, 9988, 8038, 7849, 2]
 // Exports: default
 
-// Module 12944 (CommandDetailsOverflowMenu)
+// Module 13003 (CommandDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7880 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7849 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/c
 export default function CommandDetailsOverflowMenu(commandId) {
   let intl;
   commandId = commandId.commandId;
-  const DeveloperMode = commandId(5043).DeveloperMode;
+  const DeveloperMode = commandId(5011).DeveloperMode;
   if (null != commandId) {
     if (DeveloperMode.useSetting()) {
       let obj = {
@@ -29,11 +29,11 @@ export default function CommandDetailsOverflowMenu(commandId) {
               const obj2 = ToastUtils;
               obj2.presentIdCopied();
             },
-        IconComponent: commandId(11299).IdIcon
+        IconComponent: commandId(11349).IdIcon
       };
       intl = tmp(1113).intl;
       const items = [obj];
-      return jsx(commandId(9991).ContextMenu, {
+      return jsx(commandId(9988).ContextMenu, {
         items,
         children(ref) {
               ref = ref.ref;

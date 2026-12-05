@@ -1,20 +1,20 @@
-// Module ID: 17782
-// Function ID: 17783
+// Module ID: 17865
+// Function ID: 17866
 // Name: UserSettingsDesignSystemAIShimmer
-// Dependencies: [32, 19, 17, 21, 5218, 5750, 5735, 6828, 5736, 15257, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 5721, 5706, 6801, 5707, 15326, 2]
 // Exports: default
 
-// Module 17782 (UserSettingsDesignSystemAIShimmer)
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import Card_Card from "Card/Card" /* 6828 */;
-import AIShimmer from "AIShimmer" /* 15257 */;
+// Module 17865 (UserSettingsDesignSystemAIShimmer)
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import Card_Card from "Card/Card" /* 6801 */;
+import AIShimmer from "AIShimmer" /* 15326 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

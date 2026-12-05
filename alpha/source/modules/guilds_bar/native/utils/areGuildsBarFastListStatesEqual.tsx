@@ -1,10 +1,10 @@
-// Module ID: 18776
-// Function ID: 18777
+// Module ID: 18543
+// Function ID: 18544
 // Name: areGuildsBarFastListStatesEqual
 // Dependencies: [2]
 // Exports: default
 
-// Module 18776 (areGuildsBarFastListStatesEqual)
+// Module 18543 (areGuildsBarFastListStatesEqual)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/utils/areGuildsBarFastListStatesEqual.tsx");

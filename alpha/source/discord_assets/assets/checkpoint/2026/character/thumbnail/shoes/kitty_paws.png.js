@@ -1,8 +1,8 @@
-// Module ID: 6240
-// Function ID: 6241
+// Module ID: 6213
+// Function ID: 6214
 // Dependencies: [2]
 
-// Module 6240
+// Module 6213
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/kitty_paws.png.js");

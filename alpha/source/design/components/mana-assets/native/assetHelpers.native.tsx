@@ -1,10 +1,10 @@
-// Module ID: 6926
-// Function ID: 6927
+// Module ID: 6899
+// Function ID: 6900
 // Name: react-native
 // Dependencies: [17, 2]
 // Exports: getAssetResizeMode, getAssetSizeStyle, getAssetSource
 
-// Module 6926 (react-native)
+// Module 6899 (react-native)
 import react_native from "react-native" /* 17 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -12,8 +12,8 @@ const PixelRatio = react_native.PixelRatio;
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/assetHelpers.native.tsx");
 
-export function getAssetSource(arg0) {
-  return arg0[Math.min(Math, Math.ceil(Math, PixelRatio.get(PixelRatio)), 3)];
+export function getAssetSource(sources) {
+  return sources[Math.min(Math, Math.ceil(Math, PixelRatio.get(PixelRatio)), 3)];
 }
 export function getAssetSizeStyle(size) {
   let height;

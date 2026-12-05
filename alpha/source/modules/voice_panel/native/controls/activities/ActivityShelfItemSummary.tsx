@@ -1,23 +1,23 @@
-// Module ID: 20149
-// Function ID: 20150
+// Module ID: 19917
+// Function ID: 19918
 // Name: ActivityShelfItemSummary
-// Dependencies: [32, 19, 17, 21, 5218, 575, 5215, 20150, 11771, 1188, 5760, 5736, 1658, 5767, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5183, 19918, 11824, 1188, 5731, 5707, 1658, 5738, 2]
 // Exports: default
 
-// Module 20149 (ActivityShelfItemSummary)
+// Module 19917 (ActivityShelfItemSummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ButtonPill from "ButtonPill" /* 5760 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 11771 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20150 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ButtonPill from "ButtonPill" /* 5731 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 11824 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19918 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
-import ColorUtils_mod from "ColorUtils" /* 5215 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import ColorUtils_mod from "ColorUtils" /* 5183 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;
@@ -26,7 +26,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const ButtonEllipsis = tmp2(5767);
+const ButtonEllipsis = tmp2(5738);
 function ParticipantsSummary(arg0) {
   let applicationId;
   let channelId;

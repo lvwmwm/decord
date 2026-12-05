@@ -1,10 +1,10 @@
-// Module ID: 15880
-// Function ID: 15881
+// Module ID: 15951
+// Function ID: 15952
 // Name: useFlashListAnimationDisabler
 // Dependencies: [19, 1658, 2]
 // Exports: useFlashListAnimationDisabler
 
-// Module 15880 (useFlashListAnimationDisabler)
+// Module 15951 (useFlashListAnimationDisabler)
 import _mod1658 from "module_1658" /* 1658 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

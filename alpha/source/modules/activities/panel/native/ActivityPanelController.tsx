@@ -1,27 +1,27 @@
-// Module ID: 20041
-// Function ID: 20042
+// Module ID: 19809
+// Function ID: 19810
 // Name: ActivityPanelController
-// Dependencies: [32, 19, 2169, 8896, 14171, 5067, 5066, 2149, 5416, 21, 2165, 2150, 20040, 1658, 1711, 8935, 20042, 1633, 1499, 20031, 20043, 9883, 14117, 11462, 20044, 6860, 14120, 5801, 504, 5139, 11642, 6046, 5776, 20045, 9923, 2]
+// Dependencies: [32, 19, 2170, 8867, 14235, 5035, 5034, 2149, 5384, 21, 2166, 2150, 19808, 1658, 1711, 8906, 19810, 1633, 1499, 19799, 19811, 9854, 14181, 11512, 19812, 6833, 14184, 5772, 504, 5107, 11694, 6019, 5747, 19813, 9894, 2]
 // Exports: default
 
-// Module 20041 (ActivityPanelController)
+// Module 19809 (ActivityPanelController)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 2149 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
-import transitionToChannel from "transitionToChannel" /* 5776 */;
-import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9923 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14120 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
+import transitionToChannel from "transitionToChannel" /* 5747 */;
+import ChatInputUtils from "ChatInputUtils" /* 5772 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9894 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14184 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import AppFreezeStore from "AppFreezeStore" /* 8896 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14171 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import FunctionUtils from "FunctionUtils" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import AppFreezeStore from "AppFreezeStore" /* 8867 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14235 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import FunctionUtils from "FunctionUtils" /* 2166 */;
 import size_mod from "module_2" /* 2 */;
 
 let application;
@@ -332,6 +332,6 @@ export default function ActivityPanelController(children) {
       }
     }
   }, items1);
-  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20045)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children}</BaseActivityPanelController>;
+  return <BaseActivityPanelController context={connectedActivityInTextChannelId(19813)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children}</BaseActivityPanelController>;
 };
 export { BaseActivityPanelController };

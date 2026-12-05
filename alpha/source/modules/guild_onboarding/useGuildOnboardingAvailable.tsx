@@ -1,12 +1,12 @@
-// Module ID: 11746
-// Function ID: 11747
+// Module ID: 11799
+// Function ID: 11800
 // Name: useGuildOnboardingAvailable
-// Dependencies: [5123, 1071, 504, 2]
+// Dependencies: [5091, 1071, 504, 2]
 // Exports: default, isGuildOnboardingAvailable
 
-// Module 11746 (useGuildOnboardingAvailable)
+// Module 11799 (useGuildOnboardingAvailable)
 import Constants from "Constants" /* 1071 */;
-import ImpersonateStore from "ImpersonateStore" /* 5123 */;
+import ImpersonateStore from "ImpersonateStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

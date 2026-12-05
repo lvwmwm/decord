@@ -1,16 +1,16 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19647
+// Function ID: 19648
 // Name: Settings
-// Dependencies: [19, 17, 21, 5218, 575, 19745, 1633, 7295, 5175, 19880, 11790, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19513, 1633, 7268, 5143, 19648, 11843, 2]
 // Exports: default
 
-// Module 19879 (Settings)
+// Module 19647 (Settings)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DeviceUtils from "DeviceUtils" /* 5175 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
 import react_mod from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

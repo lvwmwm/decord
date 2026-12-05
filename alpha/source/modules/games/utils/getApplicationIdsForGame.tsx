@@ -1,11 +1,11 @@
-// Module ID: 9863
-// Function ID: 9864
+// Module ID: 9834
+// Function ID: 9835
 // Name: getApplicationIdsForGame
-// Dependencies: [2169, 2145, 504, 2]
+// Dependencies: [2170, 2145, 504, 2]
 // Exports: default, useApplicationIdsForGame
 
-// Module 9863 (getApplicationIdsForGame)
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+// Module 9834 (getApplicationIdsForGame)
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 

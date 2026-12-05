@@ -1,20 +1,20 @@
-// Module ID: 16509
-// Function ID: 16510
+// Module ID: 16581
+// Function ID: 16582
 // Name: UniqueUsernamesUtils
-// Dependencies: [5987, 16504, 1113, 2]
+// Dependencies: [5960, 16576, 1113, 2]
 // Exports: formatUsernameLiveCheckValidation
 
-// Module 16509 (UniqueUsernamesUtils)
+// Module 16581 (UniqueUsernamesUtils)
 import intl2 from "intl" /* 1113 */;
-import merged5 from "merged5" /* 5987 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16504 */;
+import merged5 from "merged5" /* 5960 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16576 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/unique_usernames/UniqueUsernamesUtils.tsx");
 
 export function formatUsernameLiveCheckValidation(arg0) {
   let P;
-  const f112502 = () => {
+  const f111712 = () => {
     let intl;
     const obj = { type: UniqueUsernamesTypes.NameValidationState.RATE_LIMIT, message: intl.string(intl2.t.T15lqn) };
     intl = intl2.intl;
@@ -23,8 +23,8 @@ export function formatUsernameLiveCheckValidation(arg0) {
   const str = merged5;
   const match = str.match(arg0);
   let obj = { error: P.not(merged5.P.nullish) };
-  const _with = match.with({ rateLimited: true }, f112502).with;
-  match.with({ rateLimited: true }, f112502);
+  const _with = match.with({ rateLimited: true }, f111712).with;
+  match.with({ rateLimited: true }, f111712);
   P = merged5.P;
   const _withResult = _with(obj, (error) => {
     const obj = { type: UniqueUsernamesTypes.NameValidationState.ERROR, message: error.error };

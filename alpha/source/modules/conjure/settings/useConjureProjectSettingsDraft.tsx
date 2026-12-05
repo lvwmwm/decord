@@ -1,14 +1,14 @@
-// Module ID: 19131
-// Function ID: 19132
+// Module ID: 18899
+// Function ID: 18900
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5402, 504, 19132, 19109, 7852, 13706, 13705, 5403, 7705, 19134, 7828, 7816, 10681, 1113, 4370, 19114, 7785, 2]
+// Dependencies: [5, 32, 19, 5370, 504, 18900, 18877, 7821, 13765, 13764, 5371, 7678, 18902, 7797, 7785, 10731, 1113, 4338, 18882, 7755, 2]
 // Exports: default
 
-// Module 19131 (useConjureProjectSettingsDraft)
+// Module 18899 (useConjureProjectSettingsDraft)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -319,7 +319,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -465,7 +465,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -524,7 +524,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           c3 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         tmp14 = c3;
         if (0 === c3) {
@@ -563,7 +563,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

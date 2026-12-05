@@ -1,10 +1,10 @@
-// Module ID: 18361
-// Function ID: 18362
+// Module ID: 18437
+// Function ID: 18438
 // Name: useInterestRowVisibility
-// Dependencies: [32, 19, 7314, 2]
+// Dependencies: [32, 19, 7287, 2]
 // Exports: default
 
-// Module 18361 (useInterestRowVisibility)
+// Module 18437 (useInterestRowVisibility)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,13 +16,13 @@ let react = react_mod;
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestRowVisibility.tsx");
 
 export default function useInterestRowVisibility(arg0) {
+  let callback1;
   let closure_0;
   let items2;
   let items3;
   let items4;
   let items5;
   let ref;
-  let tmp4;
   importDefault = arg0;
   let flag = arg1;
   if (arg1 === undefined) {
@@ -92,6 +92,15 @@ export default function useInterestRowVisibility(arg0) {
     }
     callback();
   }, items1);
+  const tmp4 = require("useStableCallback")((current) => {
+    ref4.current = current;
+    if (current) {
+      callback();
+    } else {
+      current = closure_4.current;
+      current.clear();
+    }
+  });
   let obj = {
     onScroll: react.useCallback((offset, height) => {
       const obj = { offset, height };
@@ -114,20 +123,15 @@ export default function useInterestRowVisibility(arg0) {
         callback();
       }
     }, items5),
-    setGridRevealed: tmp4
+    setGridRevealed: tmp4,
+    resetScrollOffset: callback1
   };
   items2 = [callback];
+  callback1 = react.useCallback(() => {
+    ref2.current.offset = 0;
+  }, []);
   items3 = [callback];
   items4 = [callback];
   items5 = [flag, callback];
-  tmp4 = require("useStableCallback")((current) => {
-    ref4.current = current;
-    if (current) {
-      callback();
-    } else {
-      current = closure_4.current;
-      current.clear();
-    }
-  });
   return obj;
 };

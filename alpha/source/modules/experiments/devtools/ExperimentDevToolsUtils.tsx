@@ -1,12 +1,12 @@
-// Module ID: 5841
-// Function ID: 5842
+// Module ID: 5812
+// Function ID: 5813
 // Name: ExperimentDevToolsUtils
-// Dependencies: [5842, 5638, 2]
+// Dependencies: [5813, 5609, 2]
 // Exports: getExperimentVariantsForDevTools
 
-// Module 5841 (ExperimentDevToolsUtils)
-import ExperimentManager from "ExperimentManager" /* 5638 */;
-import experiment2 from "experiment" /* 5842 */;
+// Module 5812 (ExperimentDevToolsUtils)
+import ExperimentManager from "ExperimentManager" /* 5609 */;
+import experiment2 from "experiment" /* 5813 */;
 import size from "module_2" /* 2 */;
 
 const obj = { id: -1, label: "Not Eligible", shortLabel: "Not Eligible", type: experiment2.Variation_Type.OVERRIDE };

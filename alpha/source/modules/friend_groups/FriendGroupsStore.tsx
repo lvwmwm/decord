@@ -1,14 +1,14 @@
-// Module ID: 15434
-// Function ID: 15435
+// Module ID: 15503
+// Function ID: 15504
 // Name: FriendGroupsStore
-// Dependencies: [8590, 5886, 5160, 1389, 504, 572, 2]
+// Dependencies: [8561, 5857, 5128, 1389, 504, 572, 2]
 
-// Module 15434 (FriendGroupsStore)
+// Module 15503 (FriendGroupsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
-import ConsentStore from "ConsentStore" /* 5886 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
+import ConsentStore from "ConsentStore" /* 5857 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -80,11 +80,11 @@ let obj = {
     return false;
   },
   CREATE_FRIEND_GROUP: function handleCreateFriendGroup(groupId) {
-    const f110502 = (id) => id.id === groupId;
+    const f109705 = (id) => id.id === groupId;
     groupId = groupId.groupId;
     const name = groupId.name;
-    let flag = !found.some(f110502);
-    found.some(f110502);
+    let flag = !found.some(f109705);
+    found.some(f109705);
     if (flag) {
       const obj = { id: groupId, name, userIds: [] };
       found.push(obj);

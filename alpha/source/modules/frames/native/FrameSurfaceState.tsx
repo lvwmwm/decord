@@ -1,17 +1,17 @@
-// Module ID: 19559
-// Function ID: 19560
+// Module ID: 19327
+// Function ID: 19328
 // Name: FrameSurfaceState
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 6671, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5707, 6644, 2]
 // Exports: FrameSurfaceExplanation, FrameSurfaceLoading
 
-// Module 19559 (FrameSurfaceState)
+// Module 19327 (FrameSurfaceState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,15 +1,15 @@
-// Module ID: 17994
-// Function ID: 17995
+// Module ID: 18077
+// Function ID: 18078
 // Name: ExternalLink
-// Dependencies: [19, 17, 21, 5218, 575, 7294, 1505, 7318, 1113, 5736, 6064, 5750, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 7267, 1505, 7291, 1113, 5707, 6037, 5721, 2]
 // Exports: default
 
-// Module 17994 (ExternalLink)
+// Module 18077 (ExternalLink)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

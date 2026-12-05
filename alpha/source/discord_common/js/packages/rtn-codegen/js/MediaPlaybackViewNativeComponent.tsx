@@ -1,9 +1,9 @@
-// Module ID: 8910
-// Function ID: 8911
+// Module ID: 8881
+// Function ID: 8882
 // Name: MediaPlaybackViewNativeComponent
 // Dependencies: [106, 65, 114, 2]
 
-// Module 8910 (MediaPlaybackViewNativeComponent)
+// Module 8881 (MediaPlaybackViewNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

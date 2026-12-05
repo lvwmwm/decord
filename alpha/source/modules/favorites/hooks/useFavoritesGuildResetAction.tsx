@@ -1,19 +1,19 @@
-// Module ID: 18167
-// Function ID: 18168
+// Module ID: 18249
+// Function ID: 18250
 // Name: useFavoritesGuildResetAction
-// Dependencies: [19, 5251, 1071, 5043, 5092, 1099, 10640, 1113, 3952, 2]
+// Dependencies: [19, 5219, 1071, 5011, 5060, 1099, 10690, 1113, 3920, 2]
 // Exports: default
 
-// Module 18167 (useFavoritesGuildResetAction)
+// Module 18249 (useFavoritesGuildResetAction)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import intl3 from "intl" /* 1113 */;
-import _modDef3952 from "module_3952" /* 3952 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import FavoritesUtils from "FavoritesUtils" /* 5092 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10640 */;
+import _modDef3920 from "module_3920" /* 3920 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import FavoritesUtils from "FavoritesUtils" /* 5060 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10690 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -26,7 +26,7 @@ export default function useFavoritesGuildResetAction() {
   let intl2;
   const DeveloperMode = UserSettings.DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = { isAvailable: setting, label: intl.string(_modDef3952.YkET6R), subLabel: intl2.string(_modDef3952.ZzcwNk), perform: callback };
+  let obj = { isAvailable: setting, label: intl.string(_modDef3920.YkET6R), subLabel: intl2.string(_modDef3920.ZzcwNk), perform: callback };
   callback = react.useCallback(() => {
     const obj = FavoritesUtils;
     if (obj.isFavoritesGuildId(guildId.getGuildId())) {

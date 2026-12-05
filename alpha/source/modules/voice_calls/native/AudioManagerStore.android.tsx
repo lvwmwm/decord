@@ -1,9 +1,9 @@
-// Module ID: 9257
-// Function ID: 9258
+// Module ID: 9229
+// Function ID: 9230
 // Name: AudioManagerStore
-// Dependencies: [5, 17, 5121, 1071, 5430, 9258, 3, 12, 1244, 504, 572, 2]
+// Dependencies: [5, 17, 5089, 1071, 5398, 9230, 3, 12, 1244, 504, 572, 2]
 
-// Module 9257 (AudioManagerStore)
+// Module 9229 (AudioManagerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -11,10 +11,10 @@ import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import Constants2 from "Constants" /* 5430 */;
-import NativeAudioManagerModuleDefault from "NativeAudioManagerModule" /* 9258 */;
+import Constants2 from "Constants" /* 5398 */;
+import NativeAudioManagerModuleDefault from "NativeAudioManagerModule" /* 9230 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 const NativeAudioManagerModule_mod = NativeAudioManagerModuleDefault;
@@ -45,7 +45,7 @@ let obj = function _setCommunicationModeOn() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -92,7 +92,7 @@ let obj = function _setCommunicationModeOn() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         closure_3 = tmp17;
@@ -126,7 +126,7 @@ obj = function _setActiveAudioDevice() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -180,7 +180,7 @@ obj = function _setActiveAudioDevice() {
           c4 = 0;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp21) {
         closure_3 = tmp21;
         if (0 === c4) {

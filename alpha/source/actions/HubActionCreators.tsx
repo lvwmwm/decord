@@ -1,14 +1,14 @@
-// Module ID: 13599
-// Function ID: 13600
+// Module ID: 13658
+// Function ID: 13659
 // Name: HubActionCreators
-// Dependencies: [5, 1071, 5888, 1266, 5079, 1287, 572, 2]
+// Dependencies: [5, 1071, 5859, 1266, 5047, 1287, 572, 2]
 
-// Module 13599 (HubActionCreators)
+// Module 13658 (HubActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TypeUtils from "TypeUtils" /* 5079 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
+import TypeUtils from "TypeUtils" /* 5047 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -147,7 +147,7 @@ let obj = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp29) {
           body = tmp29;
           if (0 === c3) {
@@ -179,7 +179,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -213,7 +213,7 @@ let obj = {
                 return obj7;
               } else {
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           } else if (1 === constants) {

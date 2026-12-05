@@ -1,24 +1,24 @@
-// Module ID: 7666
-// Function ID: 7667
+// Module ID: 7639
+// Function ID: 7640
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5130, 5124, 1071, 21, 5218, 575, 7667, 5043, 7669, 5924, 1113, 7668, 7674, 7683, 5736, 7685, 6835, 504, 5128, 7686, 2]
+// Dependencies: [19, 17, 5098, 5092, 1071, 21, 5186, 575, 7640, 5011, 7642, 5897, 1113, 7641, 7647, 7656, 5707, 7658, 6808, 504, 5096, 7659, 2]
 // Exports: default
 
-// Module 7666 (UserProfileRolesCard)
+// Module 7639 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5128 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7683 */;
-import RoleIconDefault from "RoleIcon" /* 7685 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5096 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7656 */;
+import RoleIconDefault from "RoleIcon" /* 7658 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -186,7 +186,7 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1113).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7686);
+    const tmp7 = guildId(7659);
     intl = tmp(1113).intl;
     obj3 = { guildId, guildMemberRoleIds: roles };
     tmp4 = closure_9(tmp7, obj2);

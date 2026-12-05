@@ -1,12 +1,12 @@
-// Module ID: 16815
-// Function ID: 16816
+// Module ID: 16895
+// Function ID: 16896
 // Name: AnalyticsLocationsProvider
-// Dependencies: [19, 21, 7636, 2]
+// Dependencies: [19, 21, 7609, 2]
 // Exports: AnalyticsLocationsProvider
 
-// Module 16815 (AnalyticsLocationsProvider)
+// Module 16895 (AnalyticsLocationsProvider)
 import Fragment from "Fragment" /* 21 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7636 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7609 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

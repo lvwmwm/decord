@@ -1,20 +1,20 @@
-// Module ID: 10922
-// Function ID: 10923
+// Module ID: 10972
+// Function ID: 10973
 // Name: ExpressionPicker
-// Dependencies: [19, 17, 1229, 1071, 1392, 21, 5218, 575, 10923, 10924, 9237, 1503, 1631, 5599, 10926, 10929, 5719, 9238, 10930, 11015, 11039, 2]
+// Dependencies: [19, 17, 1229, 1071, 1392, 21, 5186, 575, 10973, 10974, 9209, 1503, 1631, 5567, 10976, 10979, 5690, 9210, 10980, 11065, 11089, 2]
 
-// Module 10922 (ExpressionPicker)
+// Module 10972 (ExpressionPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 10924 */;
-import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 10926 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 10974 */;
+import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 10976 */;
 import react from "react" /* 19 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

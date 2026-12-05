@@ -1,21 +1,21 @@
-// Module ID: 19191
-// Function ID: 19192
+// Module ID: 18959
+// Function ID: 18960
 // Name: useConjureProjects
-// Dependencies: [32, 19, 2169, 7817, 5148, 5089, 5150, 5251, 7777, 5402, 7706, 5405, 504, 1454, 7705, 2]
+// Dependencies: [32, 19, 2170, 7786, 5116, 5057, 5118, 5219, 7748, 5370, 5573, 5373, 504, 1454, 7678, 2]
 // Exports: useConjureEligibleGuilds, useConjureForMeGuildId, useConjureProjects
 
-// Module 19191 (useConjureProjects)
-import ConjureUtils from "ConjureUtils" /* 7705 */;
+// Module 18959 (useConjureProjects)
+import ConjureUtils from "ConjureUtils" /* 7678 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import ConjureChatStore from "ConjureChatStore" /* 7777 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import ConjureChatStore from "ConjureChatStore" /* 7748 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 11783
-// Function ID: 11784
+// Module ID: 11836
+// Function ID: 11837
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5788, 8401, 5781, 5823, 11784, 5780, 11, 11788, 2]
+// Dependencies: [5, 5759, 8372, 5752, 5794, 11837, 5751, 11, 11841, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 11783 (ConversationDeepLinkUtils)
-import ConversationConstants from "ConversationConstants" /* 5781 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5788 */;
-import ChannelUtils from "ChannelUtils" /* 5823 */;
+// Module 11836 (ConversationDeepLinkUtils)
+import ConversationConstants from "ConversationConstants" /* 5752 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5759 */;
+import ChannelUtils from "ChannelUtils" /* 5794 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8401 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8372 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -34,7 +34,7 @@ let obj = function _resolveConversationFocusLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -177,7 +177,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -225,7 +225,7 @@ export function consumeConversationFocusParam(state) {
                       const conversationFocus = obj.requestConversationFocus();
                     }
                     guildId = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp16) {
                   guildId = 3;

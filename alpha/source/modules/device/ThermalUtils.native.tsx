@@ -1,11 +1,11 @@
-// Module ID: 5629
-// Function ID: 5630
+// Module ID: 5600
+// Function ID: 5601
 // Name: ThermalUtils
-// Dependencies: [17, 5630, 1381, 5175, 560, 1265, 2]
+// Dependencies: [17, 5601, 1381, 5143, 560, 1265, 2]
 
-// Module 5629 (ThermalUtils)
+// Module 5600 (ThermalUtils)
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 5630 */;
+import react_nativeDefault from "react-native" /* 5601 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_4 = module_560.create((arg0) => {
     const thermalState = obj3.getThermalState();
     rawThermalState = thermalState;
   } else {
-    tmp2(5175);
+    tmp2(5143);
   }
   return { rawThermalState };
 });

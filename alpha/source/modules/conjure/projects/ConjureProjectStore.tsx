@@ -1,13 +1,13 @@
-// Module ID: 5402
-// Function ID: 5403
+// Module ID: 5370
+// Function ID: 5371
 // Name: ConjureProjectStore
-// Dependencies: [32, 1389, 5403, 504, 572, 2]
+// Dependencies: [32, 1389, 5371, 504, 572, 2]
 // Exports: canPublishProject, canRemixProject
 
-// Module 5402 (ConjureProjectStore)
+// Module 5370 (ConjureProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -51,7 +51,6 @@ let closure_17 = 0;
 let c18 = false;
 let maxProjects = null;
 let c20 = false;
-let failureCode = null;
 let obj = null;
 const set4 = new Set();
 const map4 = new Map();
@@ -104,9 +103,6 @@ class ConjureProjectStore extends Store {
   }
   hasFetchedProjectLimit() {
     return c20;
-  }
-  getProjectLimitFailureCode() {
-    return failureCode;
   }
   getProject(arg0) {
     let value = map.get(arg0);
@@ -273,7 +269,6 @@ obj = {
     unattempted = "unattempted";
     maxProjects = null;
     c20 = false;
-    failureCode = null;
   },
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
@@ -458,7 +453,6 @@ obj = {
   CONJURE_PROJECT_LIMIT_FETCH_SETTLE: function handleProjectLimitFetchSettle(maxProjects) {
     maxProjects = maxProjects.maxProjects;
     c20 = true;
-    failureCode = maxProjects.failureCode;
   },
   CONJURE_PROJECT_CREATE_SUCCESS: function handleProjectCreateSuccess(project) {
     project = project.project;

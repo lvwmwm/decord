@@ -1,13 +1,13 @@
-// Module ID: 8944
-// Function ID: 8945
+// Module ID: 8915
+// Function ID: 8916
 // Name: ICYMIUnreadStateStore
-// Dependencies: [1088, 8943, 8945, 504, 572, 2]
+// Dependencies: [1088, 8914, 8916, 504, 572, 2]
 
-// Module 8944 (ICYMIUnreadStateStore)
+// Module 8915 (ICYMIUnreadStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ICYMITypes from "ICYMITypes" /* 8943 */;
+import ICYMITypes from "ICYMITypes" /* 8914 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = 7 * DurationsDefault.Millis.DAY;
@@ -72,7 +72,7 @@ const obj = {
           result = null != prop;
         }
         if (!result) {
-          let tmp3Result = tmp3(8945);
+          let tmp3Result = tmp3(8916);
           result = tmp3Result.isItemUnreadInChannel(tmp2.data.channel_id, tmp2.data.message_id);
         }
         if (!result) {

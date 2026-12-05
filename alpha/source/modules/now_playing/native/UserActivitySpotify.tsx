@@ -1,60 +1,443 @@
-// Module ID: 12044
-// Function ID: 12045
+// Module ID: 12096
+// Function ID: 12097
 // Name: UserActivitySpotify
-// Dependencies: [19, 17, 7749, 21, 1380, 1287, 5922, 12045, 5750, 8661, 1113, 1188, 2]
-// Exports: SpotifyPlayButton, attributeInstall, canOpenSpotifyUrl, openAlbum, openArtist, openTrack, openUrl
+// Dependencies: [5, 19, 17, 7720, 21, 1380, 1287, 5895, 12097, 5721, 8632, 1113, 1188, 2]
+// Exports: SpotifyPlayButton
 
-// Module 12044 (UserActivitySpotify)
+// Module 12096 (UserActivitySpotify)
 import native from "native" /* 1188 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import react_nativeAll from "react-native" /* 1380 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8661 */;
+import SpotifyUtils from "SpotifyUtils" /* 12097 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SpotifyConstants from "SpotifyConstants" /* 7749 */;
+import SpotifyConstants from "SpotifyConstants" /* 7720 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
+let c0, c6, c7;
+
 let c10;
 let c9;
-let closure_4;
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f103523 = () => {
-
-};
-const f103525 = () => {
-
-};
-const f103527 = () => {
-
-};
-const f103528 = (result) => {
-  let closure_0 = result;
-  let obj = closure_2_0(closure_2_3[7]);
-  const spotifyMetadataFromActivity = obj.getSpotifyMetadataFromActivity(closure_1_0, closure_1_1);
-  return spotifyMetadataFromActivity.then((album_id) => {
-    let catchPromise;
-    album_id = album_id.album_id;
-    const ALBUM = constants.ALBUM;
-    if (closure_0) {
-      const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(ALBUM, album_id, true, "mobile"));
-      catchPromise = openURLResult.catch(f103523);
+function attributeInstall() {
+  return obj(...arguments);
+}
+let obj = function _attributeInstall() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    if (c0 === 2) {
+      c0 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
     } else {
-      const obj = closure_2_1(closure_2_3[6]);
-      catchPromise = obj.openURL(closure_2_7.WEB_OPEN(ALBUM, album_id, "mobile"));
+      let c2;
+      try {
+        c0 = 2;
+        if (0 === c1) {
+          if (arg0 === 1) {
+            c0 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c0 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            c2 = 1;
+            const obj5 = react_nativeAll;
+            const Identifier = obj5.getConstants().Identifier;
+            const HTTP = HTTPUtils.HTTP;
+            const obj4 = { url: metroImportDefault.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
+            const get = HTTP.get;
+            c1 = 2;
+            c0 = 1;
+            const obj6 = { value: get(obj4), done: false };
+            return obj6;
+          }
+        } else {
+          if (1 === tmp3) {
+            c2 = 0;
+          } else if (arg0 === 1) {
+            c0 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c2 = 0;
+            c0 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c2 = 0;
+          }
+          c0 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp4) {
+        if (0 === c2) {
+          c0 = 3;
+          throw tmp4;
+        } else {
+          c1 = 1;
+        }
+      }
     }
-    return catchPromise;
   });
+  return obj(...arguments);
 };
-const f103529 = () => {
-
+function openUrl() {
+  return obj(...arguments);
+}
+obj = function _openUrl() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let closure_0 = arg0;
+    let closure_1 = value;
+    let closure_2 = arg2;
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      let c5;
+      try {
+        let closure_3;
+        let fn;
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_4 = tmp;
+            closure_3 = tmp4;
+            fn = closure_2;
+            if (closure_2 === undefined) {
+              fn = function o() {
+                obj = closure_2_1(closure_2_3[7]);
+                return obj.openURL(closure_2_7.WEB_OPEN(closure_1_0, closure_1_1, "mobile"));
+              };
+            }
+            closure_3 = undefined;
+            c6 = 1;
+            c7 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_3 = closure_132_7.PLAYER_OPEN(closure_0, closure_1, true, "mobile");
+            c5 = 1;
+            c6 = 3;
+            c7 = 1;
+            const obj5 = { value: closure_132_5.openURL(closure_3), done: false };
+            return obj5;
+          }
+        } else if (2 === c6) {
+          c5 = 0;
+          c7 = 3;
+          const obj6 = { value: fn(), done: true };
+          return obj6;
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          c7 = 3;
+          const obj7 = { value, done: true };
+          return obj7;
+        } else {
+          c5 = 0;
+          c7 = 3;
+          obj = { value, done: true };
+          return obj;
+        }
+      } catch (tmp19) {
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp19;
+        } else {
+          c6 = 2;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
 };
-({ Linking: closure_4, View: hasOwnProperty } = react_native);
-({ SPOTIFY_APP_PROTOCOL: metroRequire, SpotifyEndpoints: metroImportDefault, SpotifyResourceTypes: metroImportAll } = SpotifyConstants);
+function openTrack() {
+  return obj(...arguments);
+}
+obj = function _openTrack() {
+  obj = _asyncToGenerator(async (arg0) => {
+    const sync_id = arg0;
+    let c2 = 0;
+    let c1 = 0;
+    let c3 = 0;
+    return (async (arg0, value) => {
+      if (c1 === 2) {
+        c1 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c1 = 2;
+          if (0 === c2) {
+            if (arg0 === 1) {
+              c1 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c1 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 1;
+              c2 = 2;
+              c1 = 1;
+              const obj4 = { value: openUrl(constants.TRACK, sync_id.sync_id), done: false };
+              return obj4;
+            }
+          } else {
+            if (1 === tmp3) {
+              c3 = 0;
+            } else if (arg0 === 1) {
+              c1 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c1 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 0;
+            }
+            c1 = 3;
+            return { value: "JSON", done: "JSON" };
+          }
+        } catch (tmp7) {
+          if (0 === c3) {
+            c1 = 3;
+            throw tmp7;
+          } else {
+            c2 = 1;
+          }
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
+function openArtist() {
+  return obj(...arguments);
+}
+obj = function _openArtist() {
+  obj = _asyncToGenerator(async (arg0, value, arg2) => {
+    let obj4;
+    let closure_0 = arg0;
+    let closure_1 = value;
+    let closure_2 = arg2;
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      let c5;
+      try {
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_4 = tmp;
+            let closure_3 = tmp4;
+            closure_0 = closure_2;
+            closure_1 = undefined;
+            c5 = 1;
+            c6 = 2;
+            c7 = 1;
+            const obj5 = { value: obj4.getSpotifyMetadataFromActivity(closure_0, closure_1), done: false };
+            obj4 = SpotifyUtils;
+            return obj5;
+          }
+        } else {
+          if (1 === c6) {
+            c5 = 0;
+          } else if (2 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              c7 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else {
+              closure_1 = value.artist_ids[closure_0];
+              c6 = 3;
+              c7 = 1;
+              const obj7 = { value: closure_132_13(closure_132_8.ARTIST, closure_1), done: false };
+              return obj7;
+            }
+          } else if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c7 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c5 = 0;
+          }
+          c7 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp16) {
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp16;
+        } else {
+          c6 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+function openAlbum() {
+  return obj(...arguments);
+}
+obj = function _openAlbum() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let obj4;
+    let closure_0 = arg0;
+    let closure_1 = value;
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      let c4;
+      try {
+        let album_id;
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_3 = tmp;
+            let closure_2 = tmp4;
+            album_id = undefined;
+            c4 = 1;
+            c5 = 2;
+            c6 = 1;
+            const obj5 = { value: obj4.getSpotifyMetadataFromActivity(closure_0, closure_1), done: false };
+            obj4 = SpotifyUtils;
+            return obj5;
+          }
+        } else {
+          if (1 === c5) {
+            c4 = 0;
+          } else if (2 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              c6 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else {
+              album_id = value.album_id;
+              c5 = 3;
+              c6 = 1;
+              const obj7 = { value: closure_131_13(closure_131_8.ALBUM, album_id), done: false };
+              return obj7;
+            }
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c6 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c4 = 0;
+          }
+          c6 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp14) {
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp14;
+        } else {
+          c5 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+({ Linking: hasOwnProperty, View: metroRequire } = react_native);
+({ SpotifyEndpoints: metroImportDefault, SpotifyResourceTypes: metroImportAll } = SpotifyConstants);
 ({ jsx: c9, jsxs: c10 } = Fragment);
 const PureComponent = react.PureComponent;
 class SpotifyTrack extends PureComponent {
@@ -62,22 +445,7 @@ class SpotifyTrack extends PureComponent {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;
     applyArgumentsResult.handleOpenSpotifyTrack = function handleOpenSpotifyTrack() {
-      const sync_id = require.props.activity.sync_id;
-      const canOpenURLResult = React3.canOpenURL("" + metroRequire + ":");
-      const nextPromise = canOpenURLResult.then((result) => {
-        let catchPromise;
-        const TRACK = constants.TRACK;
-        const tmp2 = result;
-        if (tmp2) {
-          const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(TRACK, sync_id, true, "mobile"));
-          catchPromise = openURLResult.catch(f103523);
-        } else {
-          const obj = closure_2_1(closure_2_3[6]);
-          catchPromise = obj.openURL(closure_2_7.WEB_OPEN(TRACK, tmp, "mobile"));
-        }
-        return catchPromise;
-      });
-      let catchPromise = nextPromise.catch(f103525);
+      openTrack(require.props.activity);
     };
     return applyArgumentsResult;
   }
@@ -85,7 +453,7 @@ class SpotifyTrack extends PureComponent {
     const self = this;
     const props = this.props;
     const onPress = props.onPress;
-    const obj = {
+    obj = {
       onPress() {
         if (onPress != null) {
           tmp();
@@ -105,29 +473,8 @@ class SpotifyArtists extends PureComponent2 {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;
     applyArgumentsResult.handleOpenSpotifyArtist = function handleOpenSpotifyArtist(arg0) {
-      let closure_129_0;
-      let closure_129_1;
-      ({ activity: closure_129_0, userId: closure_129_1 } = require.props);
-      let closure_2 = arg0;
-      const canOpenURLResult = React3.canOpenURL("" + metroRequire + ":");
-      const nextPromise = canOpenURLResult.then((result) => {
-        let closure_0 = result;
-        let obj = closure_1_0(closure_1_3[7]);
-        const spotifyMetadataFromActivity = obj.getSpotifyMetadataFromActivity(closure_0, closure_1);
-        return spotifyMetadataFromActivity.then((result) => {
-          let catchPromise;
-          const ARTIST = constants.ARTIST;
-          if (closure_0) {
-            const openURLResult = closure_3_4.openURL(closure_3_7.PLAYER_OPEN(ARTIST, result.artist_ids[closure_2], true, "mobile"));
-            catchPromise = openURLResult.catch(f103523);
-          } else {
-            const obj = closure_3_1(closure_3_3[6]);
-            catchPromise = obj.openURL(closure_3_7.WEB_OPEN(ARTIST, tmp, "mobile"));
-          }
-          return catchPromise;
-        });
-      });
-      let catchPromise = nextPromise.catch(f103527);
+      const props = require.props;
+      openArtist(props.activity, props.userId, arg0);
     };
     return applyArgumentsResult;
   }
@@ -138,7 +485,7 @@ class SpotifyArtists extends PureComponent2 {
     const tmp = authStore;
     const LegacyText = native.LegacyText;
     children = [, ];
-    const obj = {
+    obj = {
       onPress() {
         if (onPress != null) {
           tmp();
@@ -162,7 +509,7 @@ class SpotifyArtists extends PureComponent2 {
     const str = this.props.artists;
     const parts = str.split("; ");
     let closure_0 = parts.length - 1;
-    const obj = { children: parts.map((item, index) => self.renderLink(item, index, index === closure_0)) };
+    obj = { children: parts.map((item, index) => self.renderLink(item, index, index === closure_0)) };
     const LegacyText = native.LegacyText;
     return React4(LegacyText, obj);
   }
@@ -174,94 +521,24 @@ class SpotifyAlbum extends PureComponent3 {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;
     applyArgumentsResult.handleOpenSpotifyAlbum = function handleOpenSpotifyAlbum() {
-      let closure_129_0;
-      let closure_129_1;
-      ({ activity: closure_129_0, userId: closure_129_1 } = require.props);
-      const canOpenURLResult = React3.canOpenURL("" + metroRequire + ":");
-      const nextPromise = canOpenURLResult.then(f103528);
-      let catchPromise = nextPromise.catch(f103529);
+      const props = require.props;
+      openAlbum(props.activity, props.userId);
     };
     return applyArgumentsResult;
   }
   render() {
-    const obj = { onPress: this.handleOpenSpotifyAlbum, suppressHighlighting: true, children: this.props.text };
+    obj = { onPress: this.handleOpenSpotifyAlbum, suppressHighlighting: true, children: this.props.text };
     return React4(native.LegacyText, obj);
   }
 }
 const prototype3 = SpotifyAlbum.prototype;
 let result = size.fileFinishedImporting("modules/now_playing/native/UserActivitySpotify.tsx");
 
-export function canOpenSpotifyUrl() {
-  return React3.canOpenURL("" + metroRequire + ":");
-}
-export function attributeInstall() {
-  const obj = react_nativeAll;
-  const Identifier = obj.getConstants().Identifier;
-  const HTTP = HTTPUtils.HTTP;
-  const obj2 = { url: metroImportDefault.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
-  const value = HTTP.get(obj2);
-}
-export function openUrl(arg0, ALBUM, album_id) {
-  let catchPromise;
-  const tmp = arg0;
-  if (tmp) {
-    const openURLResult = React3.openURL(metroImportDefault.PLAYER_OPEN(ALBUM, album_id, true, "mobile"));
-    catchPromise = openURLResult.catch(f103523);
-  } else {
-    const obj = LinkingDefault;
-    catchPromise = obj.openURL(metroImportDefault.WEB_OPEN(ALBUM, album_id, "mobile"));
-  }
-  return catchPromise;
-}
-export function openTrack(findActivityResult) {
-  const sync_id = findActivityResult.sync_id;
-  const canOpenURLResult = closure_4.canOpenURL("" + closure_6 + ":");
-  const nextPromise = canOpenURLResult.then((result) => {
-    let catchPromise;
-    const TRACK = constants.TRACK;
-    const tmp2 = result;
-    if (tmp2) {
-      const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(TRACK, sync_id, true, "mobile"));
-      catchPromise = openURLResult.catch(f103523);
-    } else {
-      const obj = closure_2_1(closure_2_3[6]);
-      catchPromise = obj.openURL(closure_2_7.WEB_OPEN(TRACK, tmp, "mobile"));
-    }
-    return catchPromise;
-  });
-  nextPromise.catch(f103525);
-}
-export function openArtist(arg0, arg1, arg2) {
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  let closure_2 = arg2;
-  const canOpenURLResult = closure_4.canOpenURL("" + closure_6 + ":");
-  const nextPromise = canOpenURLResult.then((result) => {
-    let closure_0 = result;
-    let obj = closure_1_0(closure_1_3[7]);
-    const spotifyMetadataFromActivity = obj.getSpotifyMetadataFromActivity(closure_0, closure_1);
-    return spotifyMetadataFromActivity.then((result) => {
-      let catchPromise;
-      const ARTIST = constants.ARTIST;
-      if (closure_0) {
-        const openURLResult = closure_3_4.openURL(closure_3_7.PLAYER_OPEN(ARTIST, result.artist_ids[closure_2], true, "mobile"));
-        catchPromise = openURLResult.catch(f103523);
-      } else {
-        const obj = closure_3_1(closure_3_3[6]);
-        catchPromise = obj.openURL(closure_3_7.WEB_OPEN(ARTIST, tmp, "mobile"));
-      }
-      return catchPromise;
-    });
-  });
-  nextPromise.catch(f103527);
-}
-export function openAlbum(activity, id) {
-  let closure_0 = activity;
-  let closure_1 = id;
-  const canOpenURLResult = closure_4.canOpenURL("" + closure_6 + ":");
-  const nextPromise = canOpenURLResult.then(f103528);
-  nextPromise.catch(f103529);
-}
+export { attributeInstall };
+export { openUrl };
+export { openTrack };
+export { openArtist };
+export { openAlbum };
 export function SpotifyPlayButton(activity) {
   let Button;
   let Icon;
@@ -270,46 +547,94 @@ export function SpotifyPlayButton(activity) {
   let obj3;
   let obj4;
   activity = activity.activity;
-  let obj = { style: activity.style, children: closure_9(Button, obj2) };
+  obj = function _handlePress() {
+    let sync_id;
+    obj = _asyncToGenerator(async (arg0, value) => {
+      let v2;
+      if (c3 === 2) {
+        c3 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        let c2;
+        try {
+          c3 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              c3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              let closure_0 = tmp;
+              c2 = 1;
+              c1 = 3;
+              c3 = 1;
+              const obj5 = { value: closure_1_5.openURL(closure_1_7.PLAYER_OPEN(constants.TRACK, sync_id.sync_id)), done: false };
+              return obj5;
+            }
+          } else {
+            if (1 === c1) {
+              closure_1_11();
+              const obj2 = c1(c3[7]);
+              obj2.openURL(closure_1_7.APP_STORE);
+              c2 = 0;
+            } else if (2 === c1) {
+              c2 = 0;
+            } else if (arg0 === 1) {
+              c3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c2 = 0;
+              c3 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              c2 = 0;
+            }
+            c3 = 3;
+            return { value: "JSON", done: "JSON" };
+          }
+        } catch (tmp16) {
+          if (0 === c2) {
+            c3 = 3;
+            throw tmp16;
+          } else if (1 === tmp17) {
+            c1 = 1;
+          } else {
+            c1 = 2;
+          }
+        }
+      }
+    });
+    return obj(...arguments);
+  };
+  obj = { style: activity.style, children: closure_9(Button, obj2) };
   obj2 = {
     icon: closure_9(Icon, obj3),
     text: intl.formatToPlainString(activity(1113).t.LEgD7t, obj4),
     size: "sm",
     onPress: function handlePress() {
-      const sync_id = activity.sync_id;
-      const canOpenURLResult = React3.canOpenURL("" + metroRequire + ":");
-      const nextPromise = canOpenURLResult.then((result) => {
-        let catchPromise;
-        const tmp = result;
-        if (tmp) {
-          const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(constants.TRACK, sync_id));
-          catchPromise = openURLResult.catch(() => {
-
-          });
-        } else {
-          const obj = closure_2_2(closure_2_3[4]);
-          const Identifier = obj.getConstants().Identifier;
-          const HTTP = activity(closure_2_3[5]).HTTP;
-          const get = HTTP.get;
-          const obj2 = { url: closure_2_7.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
-          const value = get(obj2);
-          const obj3 = closure_2_1(closure_2_3[6]);
-          catchPromise = obj3.openURL(closure_2_7.APP_STORE);
-        }
-        return catchPromise;
-      });
-      let catchPromise = nextPromise.catch(() => {
-
-      });
+      return obj(...arguments);
     },
     grow: true
   };
-  Button = activity(5750).Button;
-  obj3 = { source: AssetRegistryDefault };
-  Icon = activity(5750).Button.Icon;
+  Button = activity(5721).Button;
+  obj3 = { source: obj(8632) };
+  Icon = activity(5721).Button.Icon;
   intl = activity(1113).intl;
   obj4 = { platform: activity.name };
-  return closure_9(closure_5, obj);
+  return closure_9(closure_6, obj);
 }
 export { SpotifyTrack };
 export { SpotifyArtists };

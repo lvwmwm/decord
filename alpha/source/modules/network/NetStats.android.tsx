@@ -1,21 +1,21 @@
-// Module ID: 6042
-// Function ID: 6043
+// Module ID: 6015
+// Function ID: 6016
 // Name: NetStats
-// Dependencies: [5, 17, 5790, 6043, 5089, 1071, 3, 1484, 1483, 5623, 1088, 510, 572, 9785, 6044, 9712, 9, 2]
+// Dependencies: [5, 17, 5761, 6016, 5057, 1071, 3, 1484, 1483, 5594, 1088, 510, 572, 9756, 6017, 9683, 9, 2]
 // Exports: getSignalStrength, isSlowNetwork
 
-// Module 6042 (NetStats)
+// Module 6015 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1484 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5623 */;
-import react_nativeDefault from "react-native" /* 9785 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5594 */;
+import react_nativeDefault from "react-native" /* 9756 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6043 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6016 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import NetworkUtils_mod from "utils/NetworkUtils" /* 1483 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let c14, c2, c3, c6, c7, closure_1_11, fileOnly, nativeStats, sendMessageOptions
 
 let AppState;
 let closure_4;
-const f91557 = (arg0) => {
+const f90688 = (arg0) => {
   let obj2;
   nativeStats = arg0;
   if (null == closure_1_11) {
@@ -42,7 +42,7 @@ function receiveNetworkInfoformation(result) {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f91557);
+    const networkUsage = getNetworkUsage(f90688);
   }
 }
 function updateNetworkUsage() {
@@ -50,7 +50,7 @@ function updateNetworkUsage() {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f91557);
+    const networkUsage = getNetworkUsage(f90688);
   }
 }
 ({ NativeModules: closure_4, AppState } = react_native);
@@ -149,7 +149,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ class EventTracker {
             const result = Storage.set("previousNetStatsEvents", length);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           c3 = 3;
           throw tmp23;
@@ -221,7 +221,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -276,7 +276,7 @@ class EventTracker {
             });
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;
@@ -308,7 +308,7 @@ class EventTracker {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

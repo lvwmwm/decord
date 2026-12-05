@@ -1,23 +1,23 @@
-// Module ID: 19099
-// Function ID: 19100
+// Module ID: 18867
+// Function ID: 18868
 // Name: ConjurePublishDestinationSheet
-// Dependencies: [32, 19, 17, 21, 5218, 575, 1113, 4370, 5645, 7677, 7621, 6915, 6918, 5750, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1113, 4338, 5616, 7650, 7594, 6888, 6891, 5721, 2]
 // Exports: default
 
-// Module 19099 (ConjurePublishDestinationSheet)
+// Module 18867 (ConjurePublishDestinationSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6915 */;
-import TableRadioRow from "TableRadioRow" /* 6918 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
-import ActionSheet2 from "ActionSheet" /* 7677 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6888 */;
+import TableRadioRow from "TableRadioRow" /* 6891 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
+import ActionSheet2 from "ActionSheet" /* 7650 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ function PublishDestinationSheet(arg0) {
   const tmp = closure_9();
   [value, tmp4] = react.useState(options.selected_destination_id);
   const intl = intl4.intl;
-  const stringResult = intl.string(value(4370).lJrOGW);
+  const stringResult = intl.string(value(4338).lJrOGW);
   let obj = {
     header: closure_6(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: stringResult }),
     onDismiss() {
@@ -65,7 +65,7 @@ function PublishDestinationSheet(arg0) {
   items = [closure_6(TableRadioGroup, obj3), , ];
   const obj4 = {
     variant: "primary",
-    text: intl2.string(value(4370).zh1Izp),
+    text: intl2.string(value(4338).zh1Izp),
     onPress() {
       require(first);
       const obj = ActionSheetActionCreatorsDefault;
@@ -77,7 +77,7 @@ function PublishDestinationSheet(arg0) {
   items[1] = closure_6(Button, obj4);
   const obj5 = {
     variant: "secondary",
-    text: intl3.string(value(4370).y83r6D),
+    text: intl3.string(value(4338).y83r6D),
     onPress() {
       require(null);
       const obj = ActionSheetActionCreatorsDefault;

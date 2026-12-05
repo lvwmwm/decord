@@ -1,14 +1,14 @@
-// Module ID: 10824
-// Function ID: 10825
+// Module ID: 10874
+// Function ID: 10875
 // Name: RetryIcon
-// Dependencies: [19, 21, 575, 5929, 10825, 2]
+// Dependencies: [19, 21, 575, 5902, 10875, 2]
 // Exports: RetryIcon
 
-// Module 10824 (RetryIcon)
+// Module 10874 (RetryIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 10825 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 10875 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

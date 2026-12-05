@@ -1,22 +1,22 @@
-// Module ID: 12154
-// Function ID: 12155
+// Module ID: 12206
+// Function ID: 12207
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5218, 575, 1113, 2708, 5736, 5735, 6943, 5727, 5280, 6828, 12000, 6917, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5706, 6916, 5707, 5698, 5248, 1113, 2678, 6801, 12052, 6890, 2]
 // Exports: default
 
-// Module 12154 (GameOrganizationCharacterList)
+// Module 12206 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
-import _modDef2708 from "module_2708" /* 2708 */;
-import react_native from "react-native" /* 5280 */;
-import useToken from "useToken" /* 5727 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6943 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12000 */;
+import _modDef2678 from "module_2678" /* 2678 */;
+import react_native from "react-native" /* 5248 */;
+import useToken from "useToken" /* 5698 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6916 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12052 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -32,22 +32,13 @@ let obj7;
 let obj8;
 function CharacterSubLabel(text) {
   let items;
-  let tmp6;
   text = text.text;
-  if (text.eligible) {
-    const obj2 = { variant: "body-sm/medium", color: "text-subtle", children: text };
-    tmp6 = hasOwnProperty(Text_Text.Text, obj2);
-  } else {
-    const obj = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items };
-    const Stack = Stack_Stack.Stack;
-    const obj3 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = CircleErrorIcon2.CircleErrorIcon;
-    items = [hasOwnProperty(CircleErrorIcon, obj3), ];
-    const obj4 = { variant: "body-sm/medium", color: "text-muted", children: text };
-    items[1] = hasOwnProperty(Text_Text.Text, obj4);
-    tmp6 = metroRequire(Stack, obj);
-  }
-  return tmp6;
+  const obj = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items };
+  const Stack = Stack_Stack.Stack;
+  const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
+  const CircleErrorIcon = CircleErrorIcon2.CircleErrorIcon;
+  items = [hasOwnProperty(CircleErrorIcon, obj2), hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-muted", children: text })];
+  return metroRequire(Stack, obj);
 }
 ({ StyleSheet, View: closure_4 } = react_native2);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
@@ -70,7 +61,6 @@ let closure_9 = react.memo(function CharacterCard(character) {
   let accessibilityState;
   let closure_129_1;
   let displayNoun;
-  let formatToPlainStringResult;
   let items;
   let items1;
   let items2;
@@ -86,22 +76,17 @@ let closure_9 = react.memo(function CharacterCard(character) {
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
   const obj2 = react_native;
   const radioA11yNative = obj2.useRadioA11yNative({ selected, disabled: tmp6 });
-  const description = character.description;
+  let formatToPlainStringResult = null;
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  if (character.eligible) {
-    formatToPlainStringResult = description;
-  } else {
-    formatToPlainStringResult = description;
-    if (description == null) {
-      const intl = tmp2(1113).intl;
-      const formatToPlainString = intl.formatToPlainString;
-      const VNY3C1 = tmp4(2708).VNY3C1;
-      if (displayNoun == null) {
-        displayNoun = "other";
-      }
-      const obj3 = { displayNoun };
-      formatToPlainStringResult = formatToPlainString(VNY3C1, obj3);
+  if (!eligible) {
+    const intl = tmp2(1113).intl;
+    const formatToPlainString = intl.formatToPlainString;
+    const VNY3C1 = tmp4(2678).VNY3C1;
+    if (displayNoun == null) {
+      displayNoun = "other";
     }
+    const obj3 = { displayNoun };
+    formatToPlainStringResult = formatToPlainString(VNY3C1, obj3);
   }
   const obj4 = {
     onPress() {
@@ -115,7 +100,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     accessibilityLabel: name,
     children: metroRequire(Stack, obj5)
   };
-  const Card = tmp2(6828).Card;
+  const Card = tmp2(6801).Card;
   if (null != formatToPlainStringResult) {
     const _HermesInternal = HermesInternal;
     name = "" + character.name + ", " + formatToPlainStringResult;
@@ -123,40 +108,40 @@ let closure_9 = react.memo(function CharacterCard(character) {
     name = character.name;
   }
   obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items, children: items1 };
-  Stack = tmp2(5735).Stack;
+  Stack = tmp2(5706).Stack;
   items = [tmp.cardContent, selected && tmp.selectedCardContent];
-  let tmp10Result = selected;
-  if (tmp10Result) {
+  let tmp9Result = selected;
+  if (tmp9Result) {
     const obj6 = { pointerEvents: "none", style: tmp.selectedCardTint };
-    tmp10Result = tmp10(React3, obj6);
+    tmp9Result = tmp9(React3, obj6);
   }
-  items1 = [tmp10Result, , , ];
+  items1 = [tmp9Result, , , ];
   const obj7 = { iconUrl: character.iconUrl, size: 48, borderRadius: nativeDefault.radii.md, fallback: "character" };
   const tmp4Result = GameOrganizationIconDefault;
   items1[1] = hasOwnProperty(tmp4Result, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items2 };
-  const Stack2 = tmp2(5735).Stack;
+  const Stack2 = tmp2(5706).Stack;
   const obj9 = { variant: token, color: str3, children: character.name };
   str3 = "text-default";
-  const Text = tmp2(5736).Text;
+  const Text = tmp2(5707).Text;
   if (!eligible) {
     str3 = "text-muted";
   }
   items2 = [hasOwnProperty(Text, obj9), ];
-  let tmp10Result2 = null != formatToPlainStringResult;
-  if (tmp10Result2) {
-    const obj10 = { text: formatToPlainStringResult, eligible: character.eligible };
-    tmp10Result2 = tmp10(CharacterSubLabel, obj10);
+  let tmp9Result2 = null != formatToPlainStringResult;
+  if (tmp9Result2) {
+    const obj10 = { text: formatToPlainStringResult };
+    tmp9Result2 = tmp9(CharacterSubLabel, obj10);
   }
-  items2[1] = tmp10Result2;
+  items2[1] = tmp9Result2;
   items1[2] = metroRequire(Stack2, obj8);
   const items3 = [tmp.cardBorder, ];
-  const tmp18 = React3;
+  const tmp17 = React3;
   if (selected) {
     selected = tmp.selectedCard;
   }
   items3[1] = selected;
-  items1[3] = hasOwnProperty(tmp18, { pointerEvents: "none", style: items3 });
+  items1[3] = hasOwnProperty(tmp17, { pointerEvents: "none", style: items3 });
   return hasOwnProperty(Card, obj4);
 });
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationCharacterList.tsx");
@@ -182,13 +167,13 @@ export default function GameOrganizationCharacterList(characters) {
   }, items);
   let someResult = characters.some((eligible) => !eligible.eligible);
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
-  const Stack = characters(5735).Stack;
+  const Stack = characters(5706).Stack;
   const obj2 = { style: tmp.title, title: formatToPlainString(prop, { displayNoun: str }) };
-  const TableRowGroupTitle = characters(6917).TableRowGroupTitle;
+  const TableRowGroupTitle = characters(6890).TableRowGroupTitle;
   const intl = characters(1113).intl;
   formatToPlainString = intl.formatToPlainString;
   str = displayNoun;
-  prop = _modDef2708["Xm+emB"];
+  prop = _modDef2678["Xm+emB"];
   const tmp3 = closure_6;
   if (displayNoun == null) {
     str = "other";
@@ -204,10 +189,10 @@ export default function GameOrganizationCharacterList(characters) {
   };
   items1[1] = closure_5(closure_4, obj3);
   if (someResult) {
-    const Text = tmp4(5736).Text;
+    const Text = tmp4(5707).Text;
     const intl2 = tmp4(1113).intl;
     const formatToPlainString2 = intl2.formatToPlainString;
-    const ybJIQJ = _modDef2708.ybJIQJ;
+    const ybJIQJ = _modDef2678.ybJIQJ;
     if (displayNoun == null) {
       displayNoun = "other";
     }

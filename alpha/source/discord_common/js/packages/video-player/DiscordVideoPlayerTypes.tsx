@@ -1,9 +1,9 @@
-// Module ID: 9657
-// Function ID: 9658
+// Module ID: 9628
+// Function ID: 9629
 // Name: DiscordVideoPlayerTypes
 // Dependencies: [2]
 
-// Module 9657 (DiscordVideoPlayerTypes)
+// Module 9628 (DiscordVideoPlayerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/video-player/DiscordVideoPlayerTypes.tsx");

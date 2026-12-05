@@ -1,29 +1,29 @@
-// Module ID: 9654
-// Function ID: 9655
+// Module ID: 9625
+// Function ID: 9626
 // Name: QuestStore
-// Dependencies: [32, 9655, 9656, 6078, 12, 6086, 9659, 9660, 9661, 1244, 6081, 9662, 9663, 9671, 504, 572, 2]
+// Dependencies: [32, 9626, 9627, 6051, 12, 6059, 9630, 9631, 9632, 1244, 6054, 9633, 9634, 9642, 504, 572, 2]
 
-// Module 9654 (QuestStore)
+// Module 9625 (QuestStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import QuestConstants from "QuestConstants" /* 6078 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9659 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9660 */;
-import getQuestLogger from "getQuestLogger" /* 9662 */;
-import QuestServerUtils from "QuestServerUtils" /* 9663 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9671 */;
+import QuestConstants from "QuestConstants" /* 6051 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9630 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9631 */;
+import getQuestLogger from "getQuestLogger" /* 9633 */;
+import QuestServerUtils from "QuestServerUtils" /* 9634 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9642 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9655 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9656 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9626 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9627 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c0, c10, c11, c27, c3, c4, c5, closure_25, map2, set, set2;
 
 let tmp;
-const QuestExpirationUtils = tmp(9661);
+const QuestExpirationUtils = tmp(9632);
 function initializeState() {
   c3 = false;
   c4 = false;
@@ -94,7 +94,7 @@ function syncQuestProgressingOnDesktop(questId, userStatus) {
       let tmp5 = require;
       let obj2 = _mod12;
       if (!obj2.isNil(item10011)) {
-        let DESKTOP = tmp5(6086).FirstPartyQuestTaskTypesSets.DESKTOP;
+        let DESKTOP = tmp5(6059).FirstPartyQuestTaskTypesSets.DESKTOP;
         if (DESKTOP.has(tmp4.eventName)) {
           let heartbeat = tmp4.heartbeat;
           let lastBeatAt;
@@ -419,7 +419,7 @@ let obj = {
       const self4 = this;
       const id = tmp3.id;
       set = new Map(closure_25).set;
-      const tmp22Result = tmp22(9661);
+      const tmp22Result = tmp22(9632);
       closure_25 = set(id, tmp22Result.isQuestExpired(tmp3));
       if (null != c34) {
         const _clearTimeout = clearTimeout;
@@ -486,11 +486,11 @@ let obj = {
       set = map1.set;
       let id = nextResult.id;
       let tmp15 = mapped;
-      let obj3 = mapped(9661);
+      let obj3 = mapped(9632);
       let result1 = set(id, obj3.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6081).QuestContent.QUEST_BAR)) {
-        let tmp15Result = tmp15(9662);
+      if (targetedContent.includes(mapped(6054).QuestContent.QUEST_BAR)) {
+        let tmp15Result = tmp15(9633);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp15Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -516,7 +516,7 @@ let obj = {
         let result3 = map.set(tmp28.id, tmp28);
         set2 = map1.set;
         let id2 = tmp28.id;
-        let obj8 = mapped(9661);
+        let obj8 = mapped(9632);
         let set2Result = set2(id2, obj8.isQuestExpired(tmp28));
       }
       continue;
@@ -610,7 +610,7 @@ let obj = {
           map2 = new Map(closure_25);
           closure_25 = map2;
           set = map2.set;
-          let tmp34Result = tmp34(9661);
+          let tmp34Result = tmp34(9632);
           let result4 = set(tmp10, tmp34Result.isQuestExpired(result2));
         }
       }

@@ -1,11 +1,11 @@
-// Module ID: 11666
-// Function ID: 11667
+// Module ID: 11718
+// Function ID: 11719
 // Name: useSocialLayerStorefrontMobileAccountLinkingDisabled
-// Dependencies: [7723, 504, 2]
+// Dependencies: [7694, 504, 2]
 // Exports: useSocialLayerStorefrontMobileAccountLinkingDisabled
 
-// Module 11666 (useSocialLayerStorefrontMobileAccountLinkingDisabled)
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7723 */;
+// Module 11718 (useSocialLayerStorefrontMobileAccountLinkingDisabled)
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7694 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

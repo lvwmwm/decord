@@ -1,17 +1,17 @@
-// Module ID: 14643
-// Function ID: 14644
+// Module ID: 14707
+// Function ID: 14708
 // Name: OrbCheckoutModal
-// Dependencies: [19, 1071, 1082, 21, 14644, 5735, 14646, 14648, 9795, 10169, 1258, 5783, 8013, 8015, 12155, 38, 1271, 14649, 1113, 6854, 11955, 2]
+// Dependencies: [19, 1071, 1082, 21, 14708, 5706, 14710, 14712, 9766, 10230, 1258, 5754, 7982, 7984, 12207, 38, 1271, 14713, 1113, 6827, 12007, 2]
 // Exports: default
 
-// Module 14643 (OrbCheckoutModal)
+// Module 14707 (OrbCheckoutModal)
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9795 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14644 */;
-import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14646 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9766 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14708 */;
+import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14710 */;
 import "react";
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -40,12 +40,12 @@ function OrbCheckoutModalContent(orbBalance) {
   const tmp4 = authStore2;
   if (tmp5) {
     const obj2 = { error: orbCheckoutErrorMessage };
-    tmp5 = unpackModuleId(tmp(14646).OrbCheckoutErrorCard, obj2);
+    tmp5 = unpackModuleId(tmp(14710).OrbCheckoutErrorCard, obj2);
   }
   const items = [tmp5, , ];
   const obj3 = { skuId, orbPriceAmount };
   orbPriceAmount = undefined;
-  const OrbCheckoutOrderSummary = tmp(14646).OrbCheckoutOrderSummary;
+  const OrbCheckoutOrderSummary = tmp(14710).OrbCheckoutOrderSummary;
   if (orbProductContext != null) {
     orbPriceAmount = orbProductContext.orbPriceAmount;
   }

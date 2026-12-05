@@ -1,19 +1,19 @@
-// Module ID: 21059
-// Function ID: 21060
+// Module ID: 20821
+// Function ID: 20822
 // Name: AgeVerificationScreen
-// Dependencies: [19, 17, 1389, 1071, 21, 5218, 1271, 21052, 504, 12368, 21047, 2122, 5872, 21055, 8016, 1113, 3270, 3594, 8005, 2192, 15317, 5884, 5736, 12370, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5186, 1271, 20814, 504, 12420, 20809, 2122, 5843, 20817, 7985, 1113, 3238, 3562, 7974, 2194, 15386, 5855, 5707, 12422, 2]
 // Exports: default
 
-// Module 21059 (AgeVerificationScreen)
+// Module 20821 (AgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import types from "types" /* 21047 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import types from "types" /* 20809 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;

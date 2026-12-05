@@ -1,12 +1,12 @@
-// Module ID: 17964
-// Function ID: 17965
+// Module ID: 18047
+// Function ID: 18048
 // Name: useShouldShowChooseAccount
-// Dependencies: [13209, 504, 2]
+// Dependencies: [13268, 504, 2]
 // Exports: default
 
-// Module 17964 (useShouldShowChooseAccount)
+// Module 18047 (useShouldShowChooseAccount)
 import get_initialized from "get initialized" /* 504 */;
-import MultiAccountStore from "MultiAccountStore" /* 13209 */;
+import MultiAccountStore from "MultiAccountStore" /* 13268 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/multi_account/useShouldShowChooseAccount.tsx");

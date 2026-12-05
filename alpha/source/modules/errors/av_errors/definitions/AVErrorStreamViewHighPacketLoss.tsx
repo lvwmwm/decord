@@ -1,16 +1,16 @@
-// Module ID: 21021
-// Function ID: 21022
+// Module ID: 20783
+// Function ID: 20784
 // Name: AVErrorStreamViewHighPacketLoss
-// Dependencies: [5796, 502, 5792, 21020, 5797, 5622, 21017, 2]
+// Dependencies: [5767, 502, 5763, 20782, 5768, 5593, 20779, 2]
 
-// Module 21021 (AVErrorStreamViewHighPacketLoss)
-import AVError from "AVError" /* 5622 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import AVErrorContext from "AVErrorContext" /* 21017 */;
-import AVErrorUtils from "AVErrorUtils" /* 21020 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+// Module 20783 (AVErrorStreamViewHighPacketLoss)
+import AVError from "AVError" /* 5593 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import AVErrorContext from "AVErrorContext" /* 20779 */;
+import AVErrorUtils from "AVErrorUtils" /* 20782 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
 import size from "module_2" /* 2 */;
 
 let getRTCConnection;

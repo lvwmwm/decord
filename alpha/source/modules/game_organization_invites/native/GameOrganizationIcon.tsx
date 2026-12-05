@@ -1,20 +1,20 @@
-// Module ID: 12000
-// Function ID: 12001
+// Module ID: 12052
+// Function ID: 12053
 // Name: GameOrganizationIcon
-// Dependencies: [32, 19, 17, 21, 12001, 12005, 5218, 575, 5930, 2161, 2]
+// Dependencies: [32, 19, 17, 21, 12053, 12057, 5186, 575, 5903, 2162, 2]
 // Exports: default
 
-// Module 12000 (GameOrganizationIcon)
+// Module 12052 (GameOrganizationIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2161 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import GuildFallbackAbstractUI from "GuildFallbackAbstractUI" /* 12001 */;
-import CharacterFallbackAbstractUI from "CharacterFallbackAbstractUI" /* 12005 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import GuildFallbackAbstractUI from "GuildFallbackAbstractUI" /* 12053 */;
+import CharacterFallbackAbstractUI from "CharacterFallbackAbstractUI" /* 12057 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

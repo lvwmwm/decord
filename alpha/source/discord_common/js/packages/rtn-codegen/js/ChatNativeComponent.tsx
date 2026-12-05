@@ -1,9 +1,9 @@
-// Module ID: 11396
-// Function ID: 11397
+// Module ID: 11446
+// Function ID: 11447
 // Name: ChatNativeComponent
 // Dependencies: [26, 106, 65, 114, 2]
 
-// Module 11396 (ChatNativeComponent)
+// Module 11446 (ChatNativeComponent)
 import _mod26 from "module_26" /* 26 */;
 import renderElement from "renderElement" /* 114 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;

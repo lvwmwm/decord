@@ -1,11 +1,11 @@
-// Module ID: 9516
-// Function ID: 9517
+// Module ID: 9488
+// Function ID: 9489
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 5980, 2]
+// Dependencies: [5, 5953, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9516 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 5980 */;
+// Module 9488 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 5953 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _getLoadedStripe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -117,7 +117,7 @@ obj = function _confirmCardPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -157,7 +157,7 @@ obj = function _confirmCardPayment() {
             throw error;
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp16) {

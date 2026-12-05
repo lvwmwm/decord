@@ -1,23 +1,23 @@
-// Module ID: 5408
-// Function ID: 5409
+// Module ID: 5376
+// Function ID: 5377
 // Name: PrivateChannelSortStore
-// Dependencies: [5409, 5410, 5071, 5067, 5089, 5411, 6072, 1389, 5074, 11, 5145, 2173, 8419, 504, 572, 2]
+// Dependencies: [5377, 5378, 5039, 5035, 5057, 5379, 6045, 1389, 5042, 11, 5113, 2174, 8390, 504, 572, 2]
 
-// Module 5408 (PrivateChannelSortStore)
+// Module 5376 (PrivateChannelSortStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5145 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8419 */;
-import MessageRequestStore from "MessageRequestStore" /* 5409 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5113 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8390 */;
+import MessageRequestStore from "MessageRequestStore" /* 5377 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ function makeSortedChannel(channel, id) {
     const isMessageRequestTimestamp = channel.isMessageRequestTimestamp;
     let tmp2 = id;
     if (null != isMessageRequestTimestamp) {
-      const obj = _modDef2173(isMessageRequestTimestamp);
+      const obj = _modDef2174(isMessageRequestTimestamp);
       const valueOfResult = obj.valueOf();
       const obj2 = SnowflakeUtilsDefault;
       let fromTimestampResult = obj2.fromTimestamp(valueOfResult);
@@ -84,7 +84,7 @@ const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(function index
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f35247 = () => {
+const f34983 = () => {
 
 };
 const Store = get_initializedDefault.Store;
@@ -95,7 +95,7 @@ class PrivateChannelSortStore extends Store {
     this.syncWith(items, handleConnectionOpen);
   }
   getPrivateChannelIds() {
-    if (typeof f35247 === "function") {
+    if (typeof f34983 === "function") {
       values = secondaryIndexMap.values(constants.FAVORITE);
       values2 = secondaryIndexMap.values(constants.DEFAULT);
       const tmp4 = values === values && values2 === values2;

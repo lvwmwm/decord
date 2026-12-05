@@ -1,14 +1,14 @@
-// Module ID: 17178
-// Function ID: 17179
+// Module ID: 17256
+// Function ID: 17257
 // Name: PaintPaletteIcon
-// Dependencies: [19, 21, 575, 5929, 17179, 2]
+// Dependencies: [19, 21, 575, 5902, 17257, 2]
 // Exports: PaintPaletteIcon
 
-// Module 17178 (PaintPaletteIcon)
+// Module 17256 (PaintPaletteIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 17179 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 17257 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 14582
-// Function ID: 14583
+// Module ID: 14646
+// Function ID: 14647
 // Name: MediaModalSpoilerOverlay
-// Dependencies: [32, 19, 17, 21, 5218, 575, 1381, 5727, 14559, 1658, 5722, 6775, 5736, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1381, 5698, 14623, 1658, 5693, 6748, 5707, 1113, 2]
 
-// Module 14582 (MediaModalSpoilerOverlay)
+// Module 14646 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
-import useToken from "useToken" /* 5727 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6775 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14559 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5693 */;
+import useToken from "useToken" /* 5698 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6748 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14623 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -74,7 +74,7 @@ const memoResult = react.memo(function MediaModalSpoilerOverlay(source) {
       obj6.style = tmp.obscureContentContainer;
       const items2 = [metroRequire(ImageWarningIcon.ImageWarningIcon, { size: "lg", color: "white" }), ];
       const obj7 = { accessibilityRole: "text", variant: "heading-sm/medium", color: "text-overlay-light", children: intl2.string(intl3.t.SpxcUR) };
-      const Text2 = tmp2(5736).Text;
+      const Text2 = tmp2(5707).Text;
       intl2 = tmp2(1113).intl;
       items2[1] = metroRequire(Text2, obj7);
       obj6.children = items2;
@@ -82,7 +82,7 @@ const memoResult = react.memo(function MediaModalSpoilerOverlay(source) {
     } else {
       obj6.style = tmp.spoilerOverlayBackground;
       const obj8 = { accessibilityRole: "text", variant: "heading-sm/medium", color: "text-overlay-light", children: str2.toUpperCase() };
-      const Text = tmp2(5736).Text;
+      const Text = tmp2(5707).Text;
       const intl = tmp2(1113).intl;
       str2 = intl.string(intl3.t["F+x38C"]);
       obj6.children = metroRequire(Text, obj8);

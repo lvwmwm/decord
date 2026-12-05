@@ -1,18 +1,18 @@
-// Module ID: 8758
-// Function ID: 8759
+// Module ID: 8729
+// Function ID: 8730
 // Name: maybeFetchUserProfile
-// Dependencies: [5067, 5130, 7817, 8309, 8655, 7660, 7827, 8759, 5338, 2]
+// Dependencies: [5035, 5098, 7786, 8280, 8626, 7633, 7796, 8730, 5306, 2]
 // Exports: default
 
-// Module 8758 (maybeFetchUserProfile)
-import ConnectionsUtils from "ConnectionsUtils" /* 7660 */;
-import UserActionCreators from "UserActionCreators" /* 7827 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
-import useAvatarColor from "useAvatarColor" /* 8655 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8759 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+// Module 8729 (maybeFetchUserProfile)
+import ConnectionsUtils from "ConnectionsUtils" /* 7633 */;
+import UserActionCreators from "UserActionCreators" /* 7796 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
+import useAvatarColor from "useAvatarColor" /* 8626 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8730 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_profile/maybeFetchUserProfile.tsx");
@@ -157,7 +157,7 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
     if (tmp18) {
       resolved = profile;
       if (!flag3) {
-        const tmp42Result = tmp42(5338);
+        const tmp42Result = tmp42(5306);
         tmp42Result.ignoreErrors(profile);
         resolved = Promise.resolve();
       }

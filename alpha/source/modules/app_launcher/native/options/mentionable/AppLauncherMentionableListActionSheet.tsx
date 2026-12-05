@@ -1,17 +1,17 @@
-// Module ID: 12969
-// Function ID: 12970
+// Module ID: 13028
+// Function ID: 13029
 // Name: AppLauncherMentionableListActionSheet
-// Dependencies: [32, 19, 5130, 1071, 21, 504, 12221, 11291, 8274, 6076, 5645, 12955, 12956, 10462, 5736, 5274, 12970, 6602, 12968, 10524, 6826, 2]
+// Dependencies: [32, 19, 5098, 1071, 21, 504, 12273, 11341, 8243, 6049, 5616, 13014, 13015, 10512, 5707, 5242, 13029, 6575, 13027, 10574, 6799, 2]
 // Exports: default
 
-// Module 12969 (AppLauncherMentionableListActionSheet)
+// Module 13028 (AppLauncherMentionableListActionSheet)
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6076 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6049 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

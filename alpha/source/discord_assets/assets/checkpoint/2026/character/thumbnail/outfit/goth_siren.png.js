@@ -1,8 +1,8 @@
-// Module ID: 6331
-// Function ID: 6332
+// Module ID: 6304
+// Function ID: 6305
 // Dependencies: [2]
 
-// Module 6331
+// Module 6304
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/goth_siren.png.js");

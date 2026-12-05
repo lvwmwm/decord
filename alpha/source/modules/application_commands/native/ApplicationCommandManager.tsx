@@ -1,47 +1,57 @@
-// Module ID: 13198
-// Function ID: 13199
+// Module ID: 13257
+// Function ID: 13258
 // Name: ApplicationCommandManager
-// Dependencies: [32, 8242, 8268, 1071, 6700, 1629, 12249, 12248, 8266, 8274, 11087, 8276, 11082, 2122, 9941, 5803, 1631, 12945, 12, 12287, 12807, 5782, 12947, 12250, 5647, 5599, 10908, 2]
+// Dependencies: [32, 8211, 8237, 1071, 6673, 1629, 12300, 12301, 8235, 5618, 5195, 1113, 8243, 11137, 8245, 11132, 2122, 9912, 5774, 1631, 13004, 12, 12339, 12859, 5753, 13006, 12302, 5567, 10958, 2]
 
-// Module 13198 (ApplicationCommandManager)
+// Module 13257 (ApplicationCommandManager)
 import _modDef12 from "module_12" /* 12 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
 import Server from "Server" /* 2122 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import DraftStore2 from "DraftStore" /* 8242 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8266 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9941 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10908 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11082 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11087 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12248 */;
-import ChatInputParser from "ChatInputParser" /* 12249 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12250 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 12947 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import DraftStore2 from "DraftStore" /* 8211 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8235 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10958 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11132 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11137 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12300 */;
+import ChatInputParser from "ChatInputParser" /* 12301 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12302 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13006 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8237 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6700 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6673 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
 const ApplicationCommandActionCreatorsAll = ApplicationCommandActionCreators;
 const ChatInputParserDefault = ChatInputParser;
 const DraftStore = DraftStore2;
-let dependencyMap, importAll, importDefault, set;
+let importAll, importDefault, set;
 
 let c10;
 let c9;
 let closure_12;
+let map1;
 let metroImportAll;
 let unpackModuleId;
-const DraftType = DraftStore2.DraftType;
+const f104848 = (location, location2) => location.location - location2.location;
+function getMentionInputNodes(text) {
+  const items = [...ChatInputCommandOptionParser.getTimestampMentionInputNodes(text)];
+  ChatInputCommandOptionParser;
+  const obj2 = ChatInputCommandOptionParser;
+  HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp2);
+  return items.sort(f104848);
+}
+let _slicedToArray = _slicedToArray_mod;
+let DraftType = DraftStore2.DraftType;
 ({ AnalyticEvents: metroImportAll, AutoCompleteResultTypes: c9, WHITESPACE_RE: c10 } = Constants);
-({ COMMAND_SENTINEL: unpackModuleId, formatGameMentionRaw: closure_12 } = ChannelAutocompleteConstants);
+({ COMMAND_SENTINEL: unpackModuleId, TIMESTAMP_MENTION_INPUT_PREFIX: closure_12, formatGameMentionRaw: map1 } = ChannelAutocompleteConstants);
 const MediaKeyboardTarget = MediaKeyboardConstants.MediaKeyboardTarget;
-const gesture = { FULL_COMMAND: 0, [0]: "FULL_COMMAND", PARTIAL_COMMAND: 1, [1]: "PARTIAL_COMMAND" };
+const authStore3 = { FULL_COMMAND: 0, [0]: "FULL_COMMAND", PARTIAL_COMMAND: 1, [1]: "PARTIAL_COMMAND" };
 let result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandManager.tsx");
 class ApplicationCommandManager {
   constructor(arg0) {
@@ -272,48 +282,51 @@ class ApplicationCommandManager {
         let commandErrorOptionResult;
         let styles;
         let styles3;
-        let styles4;
         if (null == style.style) {
           return style;
         } else {
           const type = style.type;
-          if (obj(dependencyMap[6]).ChatInputNodeType.COMMAND_OPTION !== type) {
-            if (obj(dependencyMap[6]).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE !== type) {
-              if (obj(dependencyMap[6]).ChatInputNodeType.GAME_HIGHLIGHT === type) {
-                const obj2 = { style: styles4.gameMention() };
+          if (obj(dependencyMap[7]).ChatInputNodeType.COMMAND_OPTION !== type) {
+            if (obj(dependencyMap[7]).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE !== type) {
+              if (obj(dependencyMap[7]).ChatInputNodeType.GAME_HIGHLIGHT === type) {
+                const obj2 = { style: styles3.gameMention() };
                 const merged = Object.assign(style);
-                styles4 = closure_1_0.styles;
-                return obj2;
-              } else if (obj(dependencyMap[6]).ChatInputNodeType.GAME_MENTION_INPUT === type) {
-                const obj3 = { style: styles3.commandOption() };
-                const merged1 = Object.assign(style);
                 styles3 = closure_1_0.styles;
-                return obj3;
-              } else if (obj(dependencyMap[6]).ChatInputNodeType.ROLE_HIGHLIGHT === type) {
-                const data = style.data;
-                let color;
-                if (data != null) {
-                  color = data.color;
-                }
-                const obj4 = { style: autocomplete(color) };
-                const merged2 = Object.assign(style);
-                const styles2 = closure_1_0.styles;
-                autocomplete = styles2.autocomplete;
-                return obj4;
+                return obj2;
               } else {
-                if (obj(dependencyMap[6]).ChatInputNodeType.EMOJI_HIGHLIGHT !== type) {
-                  if (obj(dependencyMap[6]).ChatInputNodeType.USER_HIGHLIGHT !== type) {
-                    if (obj(dependencyMap[6]).ChatInputNodeType.CHANNEL_HIGHLIGHT !== type) {
-                      if (obj(dependencyMap[6]).ChatInputNodeType.SILENT_HIGHLIGHT !== type) {
-                        return style;
+                if (obj(dependencyMap[7]).ChatInputNodeType.GAME_MENTION_INPUT !== type) {
+                  if (obj(dependencyMap[7]).ChatInputNodeType.TIMESTAMP_MENTION_INPUT !== type) {
+                    if (obj(dependencyMap[7]).ChatInputNodeType.ROLE_HIGHLIGHT === type) {
+                      const data = style.data;
+                      let color;
+                      if (data != null) {
+                        color = data.color;
                       }
+                      const obj3 = { style: autocomplete(color) };
+                      const merged1 = Object.assign(style);
+                      const styles2 = closure_1_0.styles;
+                      autocomplete = styles2.autocomplete;
+                      return obj3;
+                    } else {
+                      if (obj(dependencyMap[7]).ChatInputNodeType.EMOJI_HIGHLIGHT !== type) {
+                        if (obj(dependencyMap[7]).ChatInputNodeType.USER_HIGHLIGHT !== type) {
+                          if (obj(dependencyMap[7]).ChatInputNodeType.CHANNEL_HIGHLIGHT !== type) {
+                            if (obj(dependencyMap[7]).ChatInputNodeType.SILENT_HIGHLIGHT !== type) {
+                              return style;
+                            }
+                          }
+                        }
+                      }
+                      obj = { style: styles.autocomplete() };
+                      const merged2 = Object.assign(style);
+                      styles = closure_1_0.styles;
+                      return obj;
                     }
                   }
                 }
-                obj = { style: styles.autocomplete() };
+                const obj4 = { style: closure_1_0.mentionInputStyle(style.location) };
                 const merged3 = Object.assign(style);
-                styles = closure_1_0.styles;
-                return obj;
+                return obj4;
               }
             }
           }
@@ -341,11 +354,11 @@ class ApplicationCommandManager {
           }
           const obj5 = { style: commandErrorOptionResult };
           const merged4 = Object.assign(style);
-          const styles5 = closure_1_0.styles;
+          const styles4 = closure_1_0.styles;
           if (tmp19) {
-            commandErrorOptionResult = styles5.commandErrorOption();
+            commandErrorOptionResult = styles4.commandErrorOption();
           } else {
-            commandErrorOptionResult = styles5.commandOption();
+            commandErrorOptionResult = styles4.commandOption();
           }
           return obj5;
         }
@@ -361,7 +374,7 @@ class ApplicationCommandManager {
         ruleId: "commandOptionParserRuleId",
         type: ChatInputParser.ChatInputNodeType.COMMAND_OPTION,
         matchFunction(c22, activeCommand) {
-          obj = closure_1_0(closure_1_3[7]);
+          obj = closure_1_0(closure_1_3[6]);
           return obj.getMatchedOptions(c22, activeCommand);
         },
         style() {
@@ -377,7 +390,7 @@ class ApplicationCommandManager {
         ruleId: "commandOptionValueParserRuleId",
         type: ChatInputParser.ChatInputNodeType.COMMAND_OPTION_WITH_VALUE,
         matchFunction(arg0, arg1) {
-          obj = closure_1_0(closure_1_3[7]);
+          obj = closure_1_0(closure_1_3[6]);
           return obj.getMatchedOptionsWithValue(arg0, arg1);
         },
         style() {
@@ -390,7 +403,7 @@ class ApplicationCommandManager {
           if (data != null) {
             type = data.option.type;
           }
-          return type === obj(closure_1_3[13]).ApplicationCommandOptionType.ATTACHMENT;
+          return type === obj(closure_1_3[16]).ApplicationCommandOptionType.ATTACHMENT;
         }
       };
       parser2.addRule(obj2);
@@ -399,7 +412,7 @@ class ApplicationCommandManager {
         ruleId: "emojiHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.EMOJI_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(dependencyMap[7]);
+          obj = obj(dependencyMap[6]);
           return obj.getEmojiHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -416,7 +429,7 @@ class ApplicationCommandManager {
         ruleId: "roleHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.ROLE_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(dependencyMap[7]);
+          obj = obj(dependencyMap[6]);
           return obj.getRoleHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style(data) {
@@ -439,7 +452,7 @@ class ApplicationCommandManager {
         ruleId: "userHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.USER_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(dependencyMap[7]);
+          obj = obj(dependencyMap[6]);
           return obj.getUsernameHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -456,7 +469,7 @@ class ApplicationCommandManager {
         ruleId: "channelHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.CHANNEL_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(dependencyMap[7]);
+          obj = obj(dependencyMap[6]);
           return obj.getChannelHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -473,7 +486,7 @@ class ApplicationCommandManager {
         ruleId: "silentHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.SILENT_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = closure_1_0(closure_1_3[7]);
+          obj = closure_1_0(closure_1_3[6]);
           return obj.getSilentHighlightNodes(arg0);
         },
         style() {
@@ -490,7 +503,7 @@ class ApplicationCommandManager {
         ruleId: "gameHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.GAME_HIGHLIGHT,
         matchFunction(text) {
-          obj = obj(dependencyMap[7]);
+          obj = obj(dependencyMap[6]);
           return obj.getGameHighlightNodes(closure_1_0.mentionGames, text);
         },
         style() {
@@ -508,12 +521,11 @@ class ApplicationCommandManager {
         ruleId: "gameMentionInputRuleId",
         type: ChatInputParser.ChatInputNodeType.GAME_MENTION_INPUT,
         matchFunction(arr) {
-          obj = closure_1_0(closure_1_3[7]);
+          obj = closure_1_0(closure_1_3[6]);
           return obj.getGameMentionInputNodes(arr);
         },
-        style() {
-          const styles = obj.styles;
-          return styles.commandOption();
+        style(location) {
+          return obj.mentionInputStyle(location.location);
         },
         deleteNodeOnBackspace: true,
         editDisabled() {
@@ -526,7 +538,7 @@ class ApplicationCommandManager {
         ruleId: "timestampHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.TIMESTAMP_HIGHLIGHT,
         matchFunction(text) {
-          obj = obj(dependencyMap[7]);
+          obj = obj(dependencyMap[6]);
           return obj.getTimestampHighlightNodes(closure_1_0.mentionTimestamps, text);
         },
         style() {
@@ -544,12 +556,11 @@ class ApplicationCommandManager {
         ruleId: "timestampMentionInputRuleId",
         type: ChatInputParser.ChatInputNodeType.TIMESTAMP_MENTION_INPUT,
         matchFunction(arr) {
-          obj = closure_1_0(closure_1_3[7]);
+          obj = closure_1_0(closure_1_3[6]);
           return obj.getTimestampMentionInputNodes(arr);
         },
-        style() {
-          const styles = obj.styles;
-          return styles.commandOption();
+        style(location) {
+          return obj.mentionInputStyle(location.location);
         },
         deleteNodeOnBackspace: true,
         editDisabled() {
@@ -593,7 +604,7 @@ class ApplicationCommandManager {
               return null;
             } else {
               let obj3 = { channel, type: "channel" };
-              const tmp3Result = tmp3(12287);
+              const tmp3Result = tmp3(12339);
               const commandContext = tmp3Result.getCommandContext(obj3);
               let preferredCommandType;
               if (preferredCommand != null) {
@@ -616,7 +627,7 @@ class ApplicationCommandManager {
                   return tmp20;
                 }
               } else {
-                const tmp3Result2 = tmp3(12807);
+                const tmp3Result2 = tmp3(12859);
                 const draftCommand = tmp3Result2.resolveDraftCommand(channel, text, DraftStore.getDraftCommand(channel.id, DraftType.ChannelMessage));
                 if (null != draftCommand) {
                   const obj8 = { command: obj9, section: draftCommand.section };
@@ -636,13 +647,13 @@ class ApplicationCommandManager {
                       const joined = substr.join(" ");
                       const tmp3 = closure_2_0;
                       contextCommands = contextCommands.contextCommands;
-                      const getMatchingGroupCommands = closure_2_0(closure_2_3[9]).getMatchingGroupCommands;
-                      closure_2_0(closure_2_3[9]);
-                      const obj2 = closure_2_1(closure_2_3[21]);
+                      const getMatchingGroupCommands = closure_2_0(closure_2_3[12]).getMatchingGroupCommands;
+                      closure_2_0(closure_2_3[12]);
+                      const obj2 = closure_2_1(closure_2_3[24]);
                       const regExp = new RegExp("^" + obj2.escape(joined), "i");
                       const matchingGroupCommands = getMatchingGroupCommands(contextCommands, regExp, closure_4, 2);
                       const found = matchingGroupCommands.filter((inputType) => {
-                        let tmp = inputType.inputType !== channel(closure_2_3[11]).ApplicationCommandInputType.PLACEHOLDER;
+                        let tmp = inputType.inputType !== channel(closure_2_3[14]).ApplicationCommandInputType.PLACEHOLDER;
                         if (tmp) {
                           tmp = inputType.displayName === joined || inputType.untranslatedName === tmp2;
                         }
@@ -652,8 +663,8 @@ class ApplicationCommandManager {
                         let obj4;
                         const first = found[0];
                         obj = { channel, type: "channel" };
-                        const obj3 = closure_2_2(closure_2_3[10]);
-                        const cachedApplicationSection = obj3.getCachedApplicationSection(obj, tmp3(tmp4[13]).ApplicationCommandType.CHAT, first.applicationId);
+                        const obj3 = closure_2_2(closure_2_3[13]);
+                        const cachedApplicationSection = obj3.getCachedApplicationSection(obj, tmp3(tmp4[16]).ApplicationCommandType.CHAT, first.applicationId);
                         if (null == cachedApplicationSection) {
                           obj4 = { v: null };
                         } else {
@@ -1116,6 +1127,57 @@ class ApplicationCommandManager {
     const mentionTimestamps = this.mentionTimestamps;
     mentionTimestamps.clear();
   }
+  mentionInputStyle(location) {
+    let commandErrorOptionResult;
+    const mentionInputErrorLocations = ApplicationCommandStore.getMentionInputErrorLocations(this.props.channel.id);
+    const styles = this.styles;
+    if (mentionInputErrorLocations.includes(location)) {
+      commandErrorOptionResult = styles.commandErrorOption();
+    } else {
+      commandErrorOptionResult = styles.commandOption();
+    }
+    return commandErrorOptionResult;
+  }
+  flagUnresolvedMentionInputs(text) {
+    let arr3;
+    let tmp7;
+    const items = [...ChatInputCommandOptionParser.getTimestampMentionInputNodes(text)];
+    ChatInputCommandOptionParser;
+    const obj2 = ChatInputCommandOptionParser;
+    HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp4);
+    const sorted = items.sort(f104848);
+    [arr3, tmp7] = sorted;
+    _slicedToArray(sorted, 2);
+    if (null == arr3) {
+      return false;
+    } else {
+      const self = this;
+      const obj4 = ApplicationCommandActionCreatorsAll;
+      const result = obj4.setMentionInputErrorLocations(this.props.channel.id, sorted.map((location) => location.location));
+      this.updateStyles(this.styles);
+      const sum = arr3.location + arr3.length;
+      const substr = text.slice(sum);
+      const searchResult = substr.search(/\n|\s\s/);
+      const tmp8 = -1 === searchResult ? text.length : sum + searchResult;
+      let bound = tmp8;
+      if (null != tmp7) {
+        const _Math = Math;
+        bound = Math.min(tmp8, tmp7.location - 1);
+      }
+      const current = self.ref.current;
+      current.setSelectedRange(bound, 0);
+      const tmp2Result = HapticUtils;
+      const result1 = tmp2Result.triggerHapticFeedback(tmp2(5618).HapticFeedbackTypes.NOTIFICATION_ERROR);
+      const startsWithResult = text.startsWith(authStore2, arr3.location);
+      const AccessibilityAnnouncer = tmp2(5195).AccessibilityAnnouncer;
+      const announce = AccessibilityAnnouncer.announce;
+      const intl = tmp2(1113).intl;
+      const string = intl.string;
+      const t = tmp2(1113).t;
+      announce(string(startsWithResult ? t.qNorwt : t.Amioqg));
+      return true;
+    }
+  }
   buildTimestampMentionNode(addTimestampMentionResult) {
     let styles;
     const obj = { type: ChatInputParser.ChatInputNodeType.TIMESTAMP_HIGHLIGHT, style: styles.timestampMention(), deleteNodeOnBackspace: true, editDisabled: true, location: 0, length: addTimestampMentionResult.length };
@@ -1135,20 +1197,86 @@ class ApplicationCommandManager {
     let activeCommandSection;
     let channel;
     let closure_2;
-    let closure_3;
+    let closure_4;
+    let closure_6;
     let command;
-    let currentOption;
+    let first;
     let focused;
     let id2;
     let lastCommandAutocompleteResponseNonce;
-    let obj10;
     let obj11;
+    let obj12;
     let queryCommands;
     let section;
     let selectionEnd;
     let selectionStart;
     let text;
+    let tmp33;
     let tmp5;
+    function shiftLocationsPastEdit(text, text2, mentionInputErrorLocations) {
+      let c0 = 0;
+      let num = 0;
+      if (0 < text.length) {
+        num = 0;
+        if (0 < text2.length) {
+          let num3 = 0;
+          num = 0;
+          if (text[0] === text2[0]) {
+            const sum = num3 + 1;
+            c0 = sum;
+            num = sum;
+            while (sum < text.length) {
+              num = sum;
+              if (sum >= text2.length) {
+                break;
+              } else {
+                num3 = sum;
+                num = sum;
+                if (text[sum] !== text2[sum]) {
+                  break;
+                }
+              }
+            }
+          }
+        }
+      }
+      let length = text.length;
+      let length2 = text2.length;
+      if (length > num) {
+        if (length2 > num) {
+          if (text[length - 1] === text2[length2 - 1]) {
+            const diff = length - 1;
+            length = diff;
+            const diff1 = length2 - 1;
+            length2 = diff1;
+            while (diff > num) {
+              if (diff1 <= num) {
+                break;
+              } else {
+                length2 = diff1;
+                length = diff;
+                if (text[diff - 1] !== text2[diff1 - 1]) {
+                  break;
+                }
+              }
+            }
+          }
+        }
+      }
+      return mentionInputErrorLocations.flatMap((item) => {
+        let items2;
+        if (item < c0) {
+          const items = [item];
+          items2 = items;
+        } else if (item >= length) {
+          const items1 = [item + length2 - tmp];
+          items2 = items1;
+        } else {
+          items2 = [];
+        }
+        return items2;
+      });
+    }
     const self = this;
     importDefault = editId;
     const props = this.props;
@@ -1184,26 +1312,26 @@ class ApplicationCommandManager {
       if (activeCommand3 != null) {
         id1 = activeCommand3.id;
       }
-      let tmp75 = id !== id1;
-      dependencyMap = tmp75;
+      let tmp78 = id !== id1;
+      _slicedToArray = tmp78;
       let activeOption = self.activeOption;
-      currentOption = activeOption;
-      const tmp76 = text !== editId.text || tmp4 || focused !== tmp5 || tmp75;
-      if (tmp76) {
+      let currentOption = activeOption;
+      const tmp79 = text !== editId.text || tmp4 || focused !== tmp5 || tmp78;
+      if (tmp79) {
         let focused2 = editId.focused;
         const getCurrentOption = self.getCurrentOption;
         if (!focused2) {
-          const obj5 = obj11(5803);
-          const keyboardType = obj5.getKeyboardType();
-          focused2 = keyboardType !== obj11(1631).KeyboardTypes.SYSTEM;
+          const obj6 = obj12(set[18]);
+          const keyboardType = obj6.getKeyboardType();
+          focused2 = keyboardType !== obj12(set[19]).KeyboardTypes.SYSTEM;
         }
         currentOption = getCurrentOption(focused2, editId.selectionStart);
         activeOption = currentOption;
       }
-      const tmp83 = tmp75 && null != self.activeCommand;
-      if (tmp83) {
-        const obj6 = UploadAttachmentActionCreatorsDefault;
-        obj6.clearAll(channel.id, self.SlashCommand);
+      const tmp86 = tmp78 && null != self.activeCommand;
+      if (tmp86) {
+        const obj7 = require("UploadAttachmentActionCreators");
+        obj7.clearAll(channel.id, DraftType.SlashCommand);
       }
       let name1;
       if (activeOption != null) {
@@ -1214,26 +1342,26 @@ class ApplicationCommandManager {
       if (activeOption2 != null) {
         name3 = activeOption2.name;
       }
-      let closure_5 = tmp91;
-      let tmp92 = tmp3;
+      DraftType = tmp94;
+      let tmp95 = tmp3;
       const lastCommandAutocompleteResponseNonce2 = editId.lastCommandAutocompleteResponseNonce;
       if (text === editId.text) {
-        tmp92 = tmp91;
+        tmp95 = tmp94;
       }
-      if (!tmp92) {
-        tmp92 = lastCommandAutocompleteResponseNonce !== lastCommandAutocompleteResponseNonce2;
+      if (!tmp95) {
+        tmp95 = lastCommandAutocompleteResponseNonce !== lastCommandAutocompleteResponseNonce2;
       }
-      if (tmp92) {
+      if (tmp95) {
         let preferredCommandType;
         if (activeCommand != null) {
           preferredCommandType = activeCommand.preferredCommandType;
         }
-        tmp92 = preferredCommandType === constants3.FULL_COMMAND;
+        tmp95 = preferredCommandType === constants3.FULL_COMMAND;
       }
-      if (tmp92) {
+      if (tmp95) {
         self.optionValues = self.getAllCommandOptionValues(activeCommand, editId.text);
-        const obj7 = obj11(12945);
-        self.optionValidationResults = obj7.getValidationResults(activeCommand, self.optionValues, editId.channel.guild_id, editId.channel.id, false);
+        const obj8 = obj12(set[20]);
+        self.optionValidationResults = obj8.getValidationResults(activeCommand, self.optionValues, editId.channel.guild_id, editId.channel.id, false);
         const chatInputNodes = self.chatInputNodes;
         self.chatInputNodes = chatInputNodes.map((type) => {
           let styles2;
@@ -1289,17 +1417,17 @@ class ApplicationCommandManager {
           return type;
         });
       }
-      const tmp101 = text !== editId.text || tmp75 || name1 !== name3 || editId !== editId.editId;
-      if (tmp101) {
+      const tmp104 = text !== editId.text || tmp78 || name1 !== name3 || editId !== editId.editId;
+      if (tmp104) {
         const current = self.ref.current;
         let result = current.updateNativeTextBlocksThrottled(self.chatInputNodes, editId.editId);
       }
-      const tmp103 = tmp75 && null != activeCommand;
-      if (tmp103) {
+      const tmp106 = tmp78 && null != activeCommand;
+      if (tmp106) {
         self.canAutoInsertFirstOption = true;
       }
-      const obj8 = obj11(12);
-      if (!obj8.isEmpty(self.optionsToNodes)) {
+      const obj9 = obj12(set[21]);
+      if (!obj9.isEmpty(self.optionsToNodes)) {
         self.canAutoInsertFirstOption = false;
       }
       let preferredCommandType1;
@@ -1318,7 +1446,7 @@ class ApplicationCommandManager {
       } else {
         items = [];
       }
-      const tmp110 = items.filter((required) => required.required).length > 0;
+      const tmp113 = items.filter((required) => required.required).length > 0;
       let preferredCommandType2;
       if (activeCommand != null) {
         preferredCommandType2 = activeCommand.preferredCommandType;
@@ -1342,18 +1470,19 @@ class ApplicationCommandManager {
         if (activeCommand != null) {
           preferredCommandType3 = activeCommand.preferredCommandType;
         }
-        canAutoInsertFirstOption = preferredCommandType3 === tmp109.FULL_COMMAND;
+        canAutoInsertFirstOption = preferredCommandType3 === tmp112.FULL_COMMAND;
       }
       if (canAutoInsertFirstOption) {
-        const tmp105Result = obj11(12);
-        canAutoInsertFirstOption = tmp105Result.isEmpty(self.optionsToNodes);
+        const tmp108Result = obj12(set[21]);
+        canAutoInsertFirstOption = tmp108Result.isEmpty(self.optionsToNodes);
       }
       if (canAutoInsertFirstOption) {
         canAutoInsertFirstOption = editId.text.length >= text.length;
       }
       if (canAutoInsertFirstOption) {
-        if (!self.insertFirstOptionIfValid(editId.text, activeCommand, activeCommand.displayName, tmp110, 1 === length)) {
-          let result1 = self.insertFirstOptionIfValid(editId.text, activeCommand, activeCommand.untranslatedName, tmp110, tmp115);
+        let num3 = 1;
+        if (!self.insertFirstOptionIfValid(editId.text, activeCommand, activeCommand.displayName, tmp113, 1 === length)) {
+          let result1 = self.insertFirstOptionIfValid(editId.text, activeCommand, activeCommand.untranslatedName, tmp113, tmp118);
         }
       }
       if (name1 !== name3) {
@@ -1361,16 +1490,16 @@ class ApplicationCommandManager {
         if (activeOption != null) {
           type = activeOption.type;
         }
-        if (type === obj11(2122).ApplicationCommandOptionType.ATTACHMENT) {
+        if (type === obj12(set[16]).ApplicationCommandOptionType.ATTACHMENT) {
           if (!self.optionValidationResults[activeOption.name].success) {
             const current2 = self.ref.current;
             const openCustomKeyboard = current2.openCustomKeyboard;
-            const obj9 = { type: obj11(1631).KeyboardTypes.MEDIA, context: obj10 };
-            obj10 = { target: MediaKeyboardTarget.COMMAND, option: activeOption };
-            openCustomKeyboard(obj9);
+            const obj10 = { type: obj12(set[19]).KeyboardTypes.MEDIA, context: obj11 };
+            obj11 = { target: MediaKeyboardTarget.COMMAND, option: activeOption };
+            openCustomKeyboard(obj10);
           }
           self.props = editId;
-          obj11 = {};
+          obj12 = {};
           let preferredCommandType4;
           if (activeCommand != null) {
             preferredCommandType4 = activeCommand.preferredCommandType;
@@ -1386,7 +1515,7 @@ class ApplicationCommandManager {
                     let tmp4;
                     name = name.name;
                     let name1;
-                    const tmp2 = obj11;
+                    const tmp2 = obj12;
                     if (currentOption != null) {
                       name1 = currentOption.name;
                     }
@@ -1410,15 +1539,15 @@ class ApplicationCommandManager {
               }
               if (name1 !== name3) {
                 if (null != activeOption) {
-                  obj11[activeOption.name].hasValue = true;
+                  obj12[activeOption.name].hasValue = true;
                 }
                 if (null != self.activeOption) {
                   let hasValue;
-                  if (obj11[self.activeOption.name] != null) {
-                    hasValue = tmp142.hasValue;
+                  if (obj12[self.activeOption.name] != null) {
+                    hasValue = tmp145.hasValue;
                   }
                   if (hasValue) {
-                    obj11[self.activeOption.name].lastValidationResult = self.optionValidationResults[self.activeOption.name];
+                    obj12[self.activeOption.name].lastValidationResult = self.optionValidationResults[self.activeOption.name];
                   }
                 }
               }
@@ -1428,9 +1557,9 @@ class ApplicationCommandManager {
           if (text !== editId.text) {
             if (null != currentOption1) {
               let name2 = currentOption1.name;
-              let obj12 = obj11[name2];
-              if (obj12 == null) {
-                obj12 = {};
+              let obj13 = obj12[name2];
+              if (obj13 == null) {
+                obj13 = {};
               }
               let optionsToNodes2 = self.optionsToNodes;
               let value = optionsToNodes2.get(name2);
@@ -1438,42 +1567,42 @@ class ApplicationCommandManager {
               if (value != null) {
                 _location = value.location;
               }
-              obj12.location = _location;
+              obj13.location = _location;
               const optionsToNodes3 = self.optionsToNodes;
               const value3 = optionsToNodes3.get(name2);
               let length1;
               if (value3 != null) {
                 length1 = value3.length;
               }
-              obj12.length = length1;
-              obj12.optionValue = self.optionValues[name2];
-              obj12.hasValue = true;
+              obj13.length = length1;
+              obj13.optionValue = self.optionValues[name2];
+              obj13.hasValue = true;
               let success;
               if (self.optionValidationResults[name2] != null) {
-                success = tmp148.success;
+                success = tmp151.success;
               }
               if (success) {
-                obj12.lastValidationResult = self.optionValidationResults[name2];
+                obj13.lastValidationResult = self.optionValidationResults[name2];
               }
-              obj11[name2] = obj12;
+              obj12[name2] = obj13;
             }
           }
           self.activeCommand = activeCommand;
           self.activeCommandSection = tmp7;
           self.activeOption = activeOption;
-          if (!tmp75) {
+          if (!tmp78) {
             const _Object = Object;
-            tmp75 = Object.keys(obj11).length > 0;
+            tmp78 = Object.keys(obj12).length > 0;
           }
-          if (!tmp75) {
-            tmp75 = flag;
+          if (!tmp78) {
+            tmp78 = flag;
           }
-          if (tmp75) {
+          if (tmp78) {
             const activeCommand4 = self.activeCommand;
             let preferredCommandType5;
-            const obj13 = { channelId: editId.channel.id, command: activeCommand1, section: activeCommandSection, preferredCommandId: id2, location: self.location, changedOptionStates: obj11 };
-            const updateChannelState = ApplicationCommandActionCreatorsAll.updateChannelState;
-            ApplicationCommandActionCreatorsAll;
+            const obj14 = { channelId: editId.channel.id, command: activeCommand1, section: activeCommandSection, preferredCommandId: id2, location: self.location, changedOptionStates: obj12 };
+            const updateChannelState = require("ApplicationCommandActionCreators").updateChannelState;
+            require("ApplicationCommandActionCreators");
             if (activeCommand4 != null) {
               preferredCommandType5 = activeCommand4.preferredCommandType;
             }
@@ -1493,17 +1622,17 @@ class ApplicationCommandManager {
             if (id2 == null) {
               id2 = null;
             }
-            updateChannelState(obj13);
+            updateChannelState(obj14);
           }
         }
       }
-      let tmp132 = tmp91 && null != activeOption && activeOption.type !== tmp105(2122).ApplicationCommandOptionType.ATTACHMENT;
-      if (tmp132) {
-        const tmp105Result2 = obj11(5803);
-        const keyboardType1 = tmp105Result2.getKeyboardType();
-        tmp132 = keyboardType1 !== tmp105(1631).KeyboardTypes.SYSTEM;
+      let tmp135 = tmp94 && null != activeOption && activeOption.type !== tmp108(tmp110[16]).ApplicationCommandOptionType.ATTACHMENT;
+      if (tmp135) {
+        const tmp108Result2 = obj12(set[18]);
+        const keyboardType1 = tmp108Result2.getKeyboardType();
+        tmp135 = keyboardType1 !== tmp108(tmp110[19]).KeyboardTypes.SYSTEM;
       }
-      if (tmp132) {
+      if (tmp135) {
         const current3 = self.ref.current;
         current3.closeCustomKeyboard();
         const current4 = self.ref.current;
@@ -1527,6 +1656,7 @@ class ApplicationCommandManager {
           tmp8 = currentCommand;
         }
       }
+      let self2 = self;
       currentCommand = self.getCurrentCommand(editId.text, editId.channel, self.preferredCommand, self.preferredCommandSection);
     }
     command = null;
@@ -1554,15 +1684,15 @@ class ApplicationCommandManager {
       if (preferredCommand3 != null) {
         preferredCommandType6 = preferredCommand3.preferredCommandType;
       }
-      let tmp15 = preferredCommandType6 === constants3.PARTIAL_COMMAND;
-      if (tmp15) {
+      let tmp14 = preferredCommandType6 === constants3.PARTIAL_COMMAND;
+      if (tmp14) {
         let preferredCommandType7;
         if (command != null) {
           preferredCommandType7 = command.preferredCommandType;
         }
-        tmp15 = preferredCommandType7 === tmp14.FULL_COMMAND;
+        tmp14 = preferredCommandType7 === tmp13.FULL_COMMAND;
       }
-      if (tmp15) {
+      if (tmp14) {
         self.preferredCommand = command;
       }
     }
@@ -1575,8 +1705,8 @@ class ApplicationCommandManager {
     if (preferredCommand4 != null) {
       id6 = preferredCommand4.id;
     }
-    let tmp19 = id5 !== id6;
-    if (!tmp19) {
+    let tmp18 = id5 !== id6;
+    if (!tmp18) {
       let preferredCommandType8;
       if (preferredCommand != null) {
         preferredCommandType8 = preferredCommand.preferredCommandType;
@@ -1586,11 +1716,25 @@ class ApplicationCommandManager {
       if (preferredCommand5 != null) {
         preferredCommandType9 = preferredCommand5.preferredCommandType;
       }
-      tmp19 = preferredCommandType8 !== preferredCommandType9;
+      tmp18 = preferredCommandType8 !== preferredCommandType9;
     }
-    let obj14 = self.preferredOptionValues[channel.id];
-    if (obj14 == null) {
-      obj14 = {};
+    const mentionInputErrorLocations = self.getMentionInputErrorLocations(editId.channel.id);
+    if (mentionInputErrorLocations.length > 0) {
+      const _Set = Set;
+      const self3 = this;
+      self2 = this;
+      const arr14 = getMentionInputNodes(editId.text);
+      set = new Set(arr14.map((location) => location.location));
+      let arr2 = mentionInputErrorLocations;
+      if (channel.id === editId.channel.id) {
+        arr2 = shiftLocationsPastEdit(text, editId.text, mentionInputErrorLocations);
+      }
+      let obj2 = require("ApplicationCommandActionCreators");
+      const result2 = obj2.setMentionInputErrorLocations(editId.channel.id, arr2.filter((item) => set.has(item)));
+    }
+    let obj15 = self.preferredOptionValues[channel.id];
+    if (obj15 == null) {
+      obj15 = {};
     }
     const parser = self.parser;
     let preferredCommandType10;
@@ -1599,25 +1743,23 @@ class ApplicationCommandManager {
     if (command != null) {
       preferredCommandType10 = command.preferredCommandType;
     }
-    let tmp23 = null;
+    let tmp26 = null;
     if (preferredCommandType10 === constants3.FULL_COMMAND) {
-      tmp23 = command;
+      tmp26 = command;
     }
-    self.chatInputNodes = parse(text2, { activeCommand: tmp23, preferredOptionValues: obj14 });
+    self.chatInputNodes = parse(text2, { activeCommand: tmp26, preferredOptionValues: obj15 });
     const mentionGames = self.mentionGames;
-    const items2 = [...mentionGames.values()];
+    let items2 = [...mentionGames.values()];
     const mentionGames2 = self.mentionGames;
     const mapped = items2.map((name) => name.name);
-    const tmp25 = mentionGames2[Symbol.iterator]();
-    while (tmp25 !== undefined) {
-      let tmp28 = currentOption(tmp26, 2);
-      let first = tmp28[0];
-      let tmp30 = tmp28[1];
-      let obj3 = obj11(12248);
-      let hasItem = 0 !== obj3.findGameMentionTokens(editId.text, tmp30.name, mapped).locations.length;
+    const tmp28 = mentionGames2[Symbol.iterator]();
+    while (tmp28 !== undefined) {
+      [first, tmp33] = tmp29;
+      let obj4 = obj12(set[6]);
+      let hasItem = 0 !== obj4.findGameMentionTokens(editId.text, tmp33.name, mapped).locations.length;
       if (!hasItem) {
         let text3 = editId.text;
-        hasItem = text3.includes(closure_12(first));
+        hasItem = text3.includes(closure_13(first));
       }
       if (!hasItem) {
         let mentionGames3 = self.mentionGames;
@@ -1642,14 +1784,14 @@ class ApplicationCommandManager {
           const result = optionsToNodes.set(type.data.option.name, type);
         }
       }
-      let tmp5 = type.type === tmp(12249).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
+      let tmp5 = type.type === tmp(12301).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
       if (tmp5) {
         const data2 = type.data;
         let type1;
         if (data2 != null) {
           type1 = data2.type;
         }
-        tmp5 = type1 === tmp(12249).ChatInputParseResultDataType.COMMAND_OPTION;
+        tmp5 = type1 === tmp(12301).ChatInputParseResultDataType.COMMAND_OPTION;
       }
       if (tmp5) {
         const optionValueNodes = self.optionValueNodes;
@@ -1673,43 +1815,44 @@ class ApplicationCommandManager {
           options3 = [];
         }
         const iter = options3[Symbol.iterator]();
+        let num = 1;
         const nextResult = iter.next();
         while (iter !== undefined) {
-          let tmp49 = nextResult;
+          let tmp52 = nextResult;
           let name = nextResult.name;
-          let tmp51 = obj14[name];
-          let tmp52 = tmp51;
+          let tmp54 = obj15[name];
+          let tmp55 = tmp54;
           let optionValueNodes2 = self.optionValueNodes;
-          let tmp50 = name;
+          let tmp53 = name;
           let value4 = optionValueNodes2.get(name);
-          let tmp53 = null == tmp51;
-          if (!tmp53) {
-            tmp53 = "" === tmp52.displayText;
+          let tmp56 = null == tmp54;
+          if (!tmp56) {
+            tmp56 = "" === tmp55.displayText;
           }
-          if (!tmp53) {
-            let tmp56 = null != value4;
-            if (tmp56) {
+          if (!tmp56) {
+            let tmp59 = null != value4;
+            if (tmp59) {
               let str2 = editId.text;
-              tmp56 = str2.substring(value4.location + tmp49.displayName.length + 1, value4.location + value4.length) === tmp52.displayText;
+              tmp59 = str2.substring(value4.location + tmp52.displayName.length + 1, value4.location + value4.length) === tmp55.displayText;
             }
-            tmp53 = tmp56;
+            tmp56 = tmp59;
           }
-          if (!tmp53) {
-            delete obj2[name];
-            if (tmp49.type === obj11(2122).ApplicationCommandOptionType.ATTACHMENT) {
-              let arr = items3.push(tmp50);
+          if (!tmp56) {
+            delete obj3[name];
+            if (tmp52.type === obj12(set[16]).ApplicationCommandOptionType.ATTACHMENT) {
+              let arr = items3.push(tmp53);
             }
           }
           continue;
         }
         if (items3.length > 0) {
-          const obj4 = UploadAttachmentActionCreatorsDefault;
-          obj4.removeFiles(channel.id, items3, self.SlashCommand);
+          const obj5 = require("UploadAttachmentActionCreators");
+          obj5.removeFiles(channel.id, items3, DraftType.SlashCommand);
         }
       }
     }
-    self.preferredOptionValues[channel.id] = obj14;
-    flag = tmp19;
+    self.preferredOptionValues[channel.id] = obj15;
+    flag = tmp18;
     tmp7 = section;
     activeCommand = command;
   }

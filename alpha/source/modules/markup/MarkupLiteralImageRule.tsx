@@ -1,11 +1,11 @@
-// Module ID: 14871
-// Function ID: 14872
+// Module ID: 14935
+// Function ID: 14936
 // Name: MarkupLiteralImageRule
-// Dependencies: [2073, 5770, 2]
+// Dependencies: [2073, 5741, 2]
 
-// Module 14871 (MarkupLiteralImageRule)
+// Module 14935 (MarkupLiteralImageRule)
 import _modDef2073 from "module_2073" /* 2073 */;
-import MarkupTypes from "MarkupTypes" /* 5770 */;
+import MarkupTypes from "MarkupTypes" /* 5741 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

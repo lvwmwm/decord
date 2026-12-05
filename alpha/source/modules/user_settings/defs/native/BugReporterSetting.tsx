@@ -1,17 +1,17 @@
-// Module ID: 17694
-// Function ID: 17695
+// Module ID: 17772
+// Function ID: 17773
 // Name: BugReporterSetting
-// Dependencies: [10828, 5783, 10829, 2124, 10870, 11687, 1113, 17695, 2]
+// Dependencies: [10878, 5754, 10879, 2124, 10920, 11739, 1113, 17773, 2]
 // Exports: useBugReporterExperimentSettingPredicate
 
-// Module 17694 (BugReporterSetting)
+// Module 17772 (BugReporterSetting)
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import BugReporterExperimentDefault from "BugReporterExperiment" /* 10870 */;
-import BugIcon from "BugIcon" /* 17695 */;
-import BugReportStore from "BugReportStore" /* 10828 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import BugReporterExperimentDefault from "BugReporterExperiment" /* 10920 */;
+import BugIcon from "BugIcon" /* 17773 */;
+import BugReportStore from "BugReportStore" /* 10878 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 function useBugReporterExperimentSettingPredicate() {
@@ -30,7 +30,7 @@ let obj = {
     if (!BugReportStore.getField("isReportOpen")) {
       obj.setState({ isReportOpen: true });
       const obj2 = ModalActionCreatorsDefault;
-      obj2.pushLazy(asyncRequire(10829, dependencyMap.paths));
+      obj2.pushLazy(asyncRequire(10879, dependencyMap.paths));
     }
   },
   withArrow: true,

@@ -1,23 +1,23 @@
-// Module ID: 13597
-// Function ID: 13598
+// Module ID: 13656
+// Function ID: 13657
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5067, 13583, 1071, 21, 5218, 575, 5232, 1505, 7322, 5645, 13598, 2124, 13599, 5889, 1113, 5736, 13593, 13600, 6938, 1188, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 13642, 1071, 21, 5186, 575, 5200, 1505, 7295, 5616, 13657, 2124, 13658, 5860, 1113, 5707, 13652, 13659, 6912, 5721, 2]
 // Exports: default
 
-// Module 13597 (HubEmailConnectionContent)
+// Module 13656 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import react2 from "react" /* 5232 */;
+import react2 from "react" /* 5200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import HubConstants from "HubConstants" /* 13583 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import HubConstants from "HubConstants" /* 13642 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,11 +30,11 @@ let map1;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const native = tmp(1188);
-const Text_Text = tmp(5736);
-const components_Button_Button = tmp(5750);
-const HubEmailConnectionModal = tmp(13593);
-const InkQuillSpotIllustration = tmp(13600);
+const Text_Text = tmp(5707);
+const components_Button_Button = tmp(5721);
+const TextInput_TextInput = tmp(6912);
+const HubEmailConnectionModal = tmp(13652);
+const InkQuillSpotIllustration = tmp(13659);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -42,14 +42,12 @@ const MarketingURLs = Constants.MarketingURLs;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 let closure_14 = createStyles.createStyles((arg0) => {
   let str;
-  const obj = { container: { paddingHorizontal: 16 }, header: { marginTop: 16, marginBottom: 16, alignSelf: "center" }, scrollViewContainer: { flexGrow: 2 }, title: { textAlign: "center", marginBottom: 8 }, description: { alignItems: "center", marginBottom: 24 }, descriptionText: { textAlign: "center" }, learnMore: { alignSelf: "center", textDecorationLine: str }, input: { marginBottom: 32 }, textInput: { borderRadius: nativeDefault.radii.lg }, placeholder: { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT }, growSpacing: { flexGrow: 2, minHeight: nativeDefault.space.PX_24 }, buttonContainer: { paddingHorizontal: nativeDefault.space.PX_16 } };
+  const obj = { container: { paddingHorizontal: 16 }, header: { marginTop: 16, marginBottom: 16, alignSelf: "center" }, scrollViewContainer: { flexGrow: 2 }, title: { textAlign: "center", marginBottom: 8 }, description: { alignItems: "center", marginBottom: 24 }, descriptionText: { textAlign: "center" }, learnMore: { alignSelf: "center", textDecorationLine: str }, input: { marginBottom: 32 }, growSpacing: { flexGrow: 2, minHeight: nativeDefault.space.PX_24 }, buttonContainer: { paddingHorizontal: nativeDefault.space.PX_16 } };
   str = "none";
   const tmp = arg0;
   if (tmp) {
     str = "underline";
   }
-  ({ borderRadius: nativeDefault.radii.lg });
-  ({ color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT });
   ({ flexGrow: 2, minHeight: nativeDefault.space.PX_24 });
   ({ paddingHorizontal: nativeDefault.space.PX_16 });
   return obj;
@@ -97,7 +95,7 @@ export default function HubEmailConnectionContent(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -225,7 +223,7 @@ export default function HubEmailConnectionContent(arg0) {
             c5 = 0;
             closure_131_5(false);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp78) {
           closure_4 = tmp78;
@@ -255,11 +253,12 @@ export default function HubEmailConnectionContent(arg0) {
   const first1 = tmp7[0];
   [obj2, c6] = value(react.useState(null), 2);
   const tmp9 = value(react.useState(null), 2);
-  const insets = invite(7322)().insets;
+  const insets = invite(7295)().insets;
   const ref = react.useRef(null);
   let intl = intl9.intl;
   const stringResult = intl.string(intl9.t.H1jCHH);
   let guild;
+  const tmp10 = invite;
   if (invite != null) {
     guild = invite.guild;
   }
@@ -342,18 +341,17 @@ export default function HubEmailConnectionContent(arg0) {
   items2[2] = closure_12(c6, obj11);
   const obj14 = {
     label: intl5.string(intl9.t["K/7rLI"]),
+    required: true,
     placeholder: intl6.string(intl9.t.ImAOh5),
-    placeholderTextColor: tmp3.placeholder.color,
     value,
     textContentType: "emailAddress",
     autoCapitalize: "none",
     keyboardType: "email-address",
-    hint: intl7.format(intl9.t.RPT0vj, obj15),
-    textStyle: tmp3.textInput,
-    onChangeText: tmp6,
-    style: tmp3.input,
-    clearButtonVisibility: native.ClearButtonVisibility.WITH_CONTENT,
-    error: stringResult1,
+    description: intl7.format(intl9.t.RPT0vj, obj15),
+    onChange: tmp6,
+    containerStyle: tmp3.input,
+    clearable: true,
+    errorMessage: stringResult1,
     onFocus() {
       const timerId = setTimeout(() => {
         const current = ref.current;
@@ -371,12 +369,12 @@ export default function HubEmailConnectionContent(arg0) {
       }, 100);
     }
   };
-  const tmp10Result = invite(6938);
+  const TextInput = TextInput_TextInput.TextInput;
   intl5 = intl9.intl;
   intl6 = intl9.intl;
   intl7 = intl9.intl;
   obj15 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
-  items2[3] = closure_12(tmp10Result, obj14);
+  items2[3] = closure_12(TextInput, obj14);
   items3 = [tmp20(tmp22, obj8), , ];
   const obj16 = { style: tmp3.growSpacing };
   items3[1] = closure_12(c6, obj16);

@@ -1,23 +1,23 @@
-// Module ID: 10342
-// Function ID: 10343
+// Module ID: 10392
+// Function ID: 10393
 // Name: GiftingBadgeInfoActionSheet
-// Dependencies: [19, 17, 5219, 8858, 1071, 21, 5218, 575, 1633, 504, 8743, 1258, 7622, 5736, 1113, 3000, 10343, 10344, 2]
+// Dependencies: [19, 17, 5187, 8829, 1071, 21, 5186, 575, 1633, 504, 8714, 1258, 7595, 5707, 1113, 2970, 10393, 10394, 2]
 // Exports: default
 
-// Module 10342 (GiftingBadgeInfoActionSheet)
+// Module 10392 (GiftingBadgeInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef3000 from "module_3000" /* 3000 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8858 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10343 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10344 */;
+import _modDef2970 from "module_2970" /* 2970 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8829 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10393 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10394 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,11 +83,11 @@ export default function GiftingBadgeInfoActionSheet() {
   let tmp5 = closure_10;
   items2[1] = obj4;
   let obj5 = { style: tmp.headerContainer, children: items3 };
-  let obj6 = { style: tmp.title, variant: "heading-xl/semibold", color: "text-strong", accessibilityRole: "header", children: intl.string(_modDef3000["0MB2C6"]) };
+  let obj6 = { style: tmp.title, variant: "heading-xl/semibold", color: "text-strong", accessibilityRole: "header", children: intl.string(_modDef2970["0MB2C6"]) };
   let Text = require("Text/Text").Text;
   intl = require("intl").intl;
   items3 = [closure_9(Text, obj6), ];
-  let obj7 = { style: tmp.description, variant: "body-md/medium", color: "text-default", children: intl2.string(_modDef3000.k9sNVH) };
+  let obj7 = { style: tmp.description, variant: "body-md/medium", color: "text-default", children: intl2.string(_modDef2970.k9sNVH) };
   const Text2 = require("Text/Text").Text;
   intl2 = require("intl").intl;
   items3[1] = closure_9(Text2, obj7);
@@ -137,8 +137,8 @@ export default function GiftingBadgeInfoActionSheet() {
         let tmp13Result = null != tmp4;
         const tmp13 = React4;
         if (tmp13Result) {
-          const obj6 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef3000.qvx9E4, obj7) };
-          const Text = tmp8(5736).Text;
+          const obj6 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef2970.qvx9E4, obj7) };
+          const Text = tmp8(5707).Text;
           intl = tmp8(1113).intl;
           obj7 = { count: tmp4 };
           tmp13Result = tmp13(Text, obj6);

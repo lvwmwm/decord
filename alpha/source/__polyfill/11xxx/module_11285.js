@@ -1,120 +1,72 @@
 // Module ID: 11285
 // Function ID: 11286
-// Dependencies: [11095, 11102, 11104, 11128, 11140, 11286, 11288, 11289, 11290, 11135]
-// Exports: createCasualConfiguration, createConfiguration, parse, parseDate
+// Dependencies: [41, 42, 93, 95, 98, 11170]
 
 // Module 11285
-import _mod11128 from "module_11128" /* 11128 */;
-import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11135 */;
-import _mod11140 from "module_11140" /* 11140 */;
-import _mod11286 from "module_11286" /* 11286 */;
-import _mod11288 from "module_11288" /* 11288 */;
-import _mod11289 from "module_11289" /* 11289 */;
-import _mod11290 from "module_11290" /* 11290 */;
-import { Chrono } from "module_11095" /* 11095 */;
+import _mod11170 from "module_11170" /* 11170 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import map from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-const require = globalThis.__r;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
 
-let items;
-const fn = this && this.__importDefault || ((__esModule) => {
-  let tmp2;
-  const tmp = __esModule;
-  if (!tmp) {
-    tmp2 = { default: __esModule };
-    const obj = { default: __esModule };
-  } else {
-    tmp2 = __esModule;
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
-  return tmp2;
-});
-function createCasualConfiguration() {
-  let items;
-  let flag = arg0;
-  if (arg0 === undefined) {
-    flag = true;
-  }
-  if (flag === undefined) {
-    flag = true;
-  }
-  const obj = { parsers: items, refiners: [] };
-  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
-  items = [new module_11140.default(), , , , ];
-  new module_11140.default();
-  items[1] = new module_11128.default(flag);
-  new module_11128.default(flag);
-  items[2] = new module_11288.default();
-  new module_11288.default();
-  items[3] = new module_11286.default();
-  new module_11286.default();
-  items[4] = new module_11289.default();
-  new module_11289.default();
-  const result = includeCommonConfiguration(obj, false);
-  const parsers = result.parsers;
-  const unshift = parsers.unshift;
-  const _default5 = new module_11290.default();
-  unshift(_default5);
-  return result;
 }
-function createConfiguration(flag) {
-  let items;
-  if (flag === undefined) {
-    flag = true;
-  }
-  let flag2 = arg1;
-  if (arg1 === undefined) {
-    flag2 = true;
-  }
-  const obj = { parsers: items, refiners: [] };
-  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
-  items = [new module_11140.default(), , , , ];
-  new module_11140.default();
-  items[1] = new module_11128.default(flag2);
-  new module_11128.default(flag2);
-  items[2] = new module_11288.default();
-  new module_11288.default();
-  items[3] = new module_11286.default();
-  new module_11286.default();
-  items[4] = new module_11289.default();
-  new module_11289.default();
-  return includeCommonConfiguration(obj, flag);
+let fn = this;
+if (this) {
+  fn = this.__importDefault;
 }
-const module_11128 = fn(_mod11128);
-const module_11140 = fn(_mod11140);
-const module_11286 = fn(_mod11286);
-const module_11288 = fn(_mod11288);
-const module_11289 = fn(_mod11289);
-const module_11290 = fn(_mod11290);
-const chrono = new require("module_11095").Chrono(createCasualConfiguration());
-const obj7 = { parsers: items, refiners: [] };
-let includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
-const _default = new module_11140.default();
-items = [_default, , , , ];
-const _default1 = new module_11128.default(true);
-items[1] = _default1;
-const _default2 = new module_11288.default();
-items[2] = _default2;
-const _default3 = new module_11286.default();
-items[3] = _default3;
-const _default4 = new module_11289.default();
-items[4] = _default4;
-const chrono1 = new Chrono(includeCommonConfiguration(obj7, true));
-const Chrono_export = require("module_11095").Chrono;
+if (!fn) {
+  fn = (__esModule) => {
+    let tmp2;
+    const tmp = __esModule;
+    if (!tmp) {
+      tmp2 = { default: __esModule };
+      const obj = { default: __esModule };
+    } else {
+      tmp2 = __esModule;
+    }
+    return tmp2;
+  };
+}
+class RUMergeDateTimeRefiner {
+  constructor() {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, RUMergeDateTimeRefiner);
+    const obj = _getPrototypeOf(RUMergeDateTimeRefiner);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = map;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+    } else {
+      constructResult = obj(...arguments);
+    }
+    return tmp3(self, constructResult);
+  }
+}
+_inherits(RUMergeDateTimeRefiner, fn(_mod11170).default);
+const entry = {
+  key: "patternBetween",
+  value: function patternBetween() {
+    const regExp = new RegExp("^\\s*(T|\u0432|,|-)?\\s*$");
+    return regExp;
+  }
+};
+const items = [entry];
 
-export function parse(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parse(arg0, arg1, arg2);
-}
-export function parseDate(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parseDate(arg0, arg1, arg2);
-}
-export { createCasualConfiguration };
-export { createConfiguration };
-export { Chrono_export as Chrono };
-export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
-export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
-export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
-export const Meridiem = require("Meridiem").Meridiem;
-export const Weekday = require("Meridiem").Weekday;
-export const casual = chrono;
-export const strict = chrono1;
+export default _createClass(RUMergeDateTimeRefiner, items);

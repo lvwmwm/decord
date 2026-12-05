@@ -1,13 +1,13 @@
-// Module ID: 8952
-// Function ID: 8953
+// Module ID: 8923
+// Function ID: 8924
 // Name: parseWaterwheelsCard
-// Dependencies: [109, 3, 12, 8953, 2]
+// Dependencies: [109, 3, 12, 8924, 2]
 // Exports: isSupportedDiscoverCard, parseWaterwheelsCard
 
-// Module 8952 (parseWaterwheelsCard)
+// Module 8923 (parseWaterwheelsCard)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod12 from "module_12" /* 12 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8953 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 

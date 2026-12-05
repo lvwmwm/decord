@@ -1,16 +1,16 @@
-// Module ID: 12931
-// Function ID: 12932
+// Module ID: 12990
+// Function ID: 12991
 // Name: useShowTryItOutButtonInAppLauncher
-// Dependencies: [12903, 12932, 12928, 2]
+// Dependencies: [12962, 12991, 12987, 2]
 // Exports: default
 
-// Module 12931 (useShowTryItOutButtonInAppLauncher)
-import getPrimaryAppCommand from "getPrimaryAppCommand" /* 12903 */;
-import useIsAppDMDefault from "useIsAppDM" /* 12932 */;
+// Module 12990 (useShowTryItOutButtonInAppLauncher)
+import getPrimaryAppCommand from "getPrimaryAppCommand" /* 12962 */;
+import useIsAppDMDefault from "useIsAppDM" /* 12991 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const canLaunchContextlessFrame = tmp(12928);
+const canLaunchContextlessFrame = tmp(12987);
 let result = size.fileFinishedImporting("modules/app_dms/useShowTryItOutButtonInAppLauncher.tsx");
 
 export default function useShowTryItOutButtonInAppLauncher(arg0) {

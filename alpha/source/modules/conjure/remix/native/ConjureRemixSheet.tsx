@@ -1,26 +1,26 @@
-// Module ID: 10660
-// Function ID: 10661
+// Module ID: 10710
+// Function ID: 10711
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 5089, 21, 5218, 575, 10661, 10665, 10666, 1658, 8829, 10662, 1113, 4370, 10668, 10676, 5762, 5645, 10677, 6838, 6800, 10678, 5924, 10709, 7677, 7621, 7594, 5736, 5750, 10710, 6939, 5403, 6917, 6826, 6677, 6915, 6918, 5943, 10713, 2]
+// Dependencies: [5, 32, 19, 17, 5057, 21, 5186, 575, 10711, 10715, 10716, 1658, 8800, 10712, 1113, 4338, 10718, 10726, 5733, 5616, 10727, 6811, 6773, 10728, 5897, 10759, 7650, 7594, 7567, 5707, 5721, 10760, 6912, 5371, 6890, 6799, 6650, 6888, 6891, 5916, 10763, 2]
 // Exports: default
 
-// Module 10660 (ConjureRemixSheet)
+// Module 10710 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import AppsIcon from "AppsIcon" /* 6800 */;
-import TableRowIcon4 from "TableRowIcon" /* 6838 */;
-import ConjureRemix from "ConjureRemix" /* 10662 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10665 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10677 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import AppsIcon from "AppsIcon" /* 6773 */;
+import TableRowIcon4 from "TableRowIcon" /* 6811 */;
+import ConjureRemix from "ConjureRemix" /* 10712 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10715 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10727 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, set;
@@ -282,7 +282,7 @@ export default function ConjureRemixSheet(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -362,7 +362,7 @@ export default function ConjureRemixSheet(project) {
                 if (null != _var) {
                   if (onRemixed.ok) {
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     const obj9 = _var(shareTicket[24]);
                     obj9.presentError(onRemixed.message);
@@ -432,7 +432,7 @@ export default function ConjureRemixSheet(project) {
           closure_130_1(projectId, guildId);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp89) {
         c4 = 3;
         throw tmp89;

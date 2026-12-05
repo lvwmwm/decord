@@ -1,11 +1,11 @@
-// Module ID: 16472
-// Function ID: 16473
+// Module ID: 16544
+// Function ID: 16545
 // Name: GuildProfileEmptyStateSvg
-// Dependencies: [19, 21, 8071, 2]
+// Dependencies: [19, 21, 8040, 2]
 // Exports: default
 
-// Module 16472 (GuildProfileEmptyStateSvg)
-import inlineStyles from "inlineStyles" /* 8071 */;
+// Module 16544 (GuildProfileEmptyStateSvg)
+import inlineStyles from "inlineStyles" /* 8040 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

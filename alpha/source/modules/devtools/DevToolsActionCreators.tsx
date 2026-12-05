@@ -1,12 +1,12 @@
-// Module ID: 17506
-// Function ID: 17507
+// Module ID: 17584
+// Function ID: 17585
 // Name: DevToolsActionCreators
-// Dependencies: [9695, 572, 2]
+// Dependencies: [9666, 572, 2]
 // Exports: clearAnalyticsLog, openDevTools, toggleDisplayDevTools, updateDevToolsSettings
 
-// Module 17506 (DevToolsActionCreators)
+// Module 17584 (DevToolsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9695 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9666 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/devtools/DevToolsActionCreators.tsx");

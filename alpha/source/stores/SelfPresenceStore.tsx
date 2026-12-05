@@ -1,26 +1,26 @@
-// Module ID: 7772
-// Function ID: 7773
+// Module ID: 7743
+// Function ID: 7744
 // Name: SelfPresenceStore
-// Dependencies: [5066, 7748, 1233, 5067, 2163, 6045, 2167, 7773, 5601, 5423, 1071, 5602, 8359, 5043, 14984, 10485, 1346, 12, 504, 572, 2]
+// Dependencies: [5034, 7719, 1233, 5035, 2164, 6018, 2168, 7744, 5569, 5391, 1071, 5570, 5571, 8330, 5011, 15053, 10535, 1346, 12, 504, 572, 2]
 
-// Module 7772 (SelfPresenceStore)
+// Module 7743 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import PresenceStore2 from "PresenceStore" /* 5601 */;
-import ActivityTypes from "ActivityTypes" /* 5602 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8359 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14984 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import SpotifyStore from "SpotifyStore" /* 7748 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import PresenceStore2 from "PresenceStore" /* 5569 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8330 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15053 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import SpotifyStore from "SpotifyStore" /* 7719 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import DetectableGameStore from "DetectableGameStore" /* 2163 */;
-import IdleStore from "IdleStore" /* 6045 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2167 */;
-import LocalActivityStore from "LocalActivityStore" /* 7773 */;
-import SessionsStore from "SessionsStore" /* 5423 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import DetectableGameStore from "DetectableGameStore" /* 2164 */;
+import IdleStore from "IdleStore" /* 6018 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2168 */;
+import LocalActivityStore from "LocalActivityStore" /* 7744 */;
+import SessionsStore from "SessionsStore" /* 5391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ const PresenceStore = PresenceStore2;
 let IDLE;
 let closure_18;
 let tmp;
-const isListeningOnSpotifyDefault = tmp(10485);
+const isListeningOnSpotifyDefault = tmp(10535);
 function filterPlayingActivities(arg0) {
   if (0 === arg0.length) {
     return arg0;
@@ -40,12 +40,15 @@ function filterPlayingActivities(arg0) {
     const nextResult = iter.next();
     while (iter !== undefined) {
       let tmp5 = nextResult;
+      let tmp6 = require;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let arr = items1.push(tmp5);
-      } else {
-        let arr2 = items.push(tmp5);
+        let tmp6Result = tmp6(5571);
+        if (!tmp6Result.isConjurePresenceActivity(tmp5)) {
+          let arr = items1.push(tmp5);
+        }
+        continue;
       }
-      continue;
+      let arr2 = items.push(tmp5);
     }
     if (0 === items1.length) {
       return arg0;
@@ -91,14 +94,14 @@ function shouldShowActivity(type) {
           const tmp3Result5 = LibraryApplicationUtils;
           result = tmp3Result5.shouldShareApplicationActivity(first, LibraryApplicationStore);
         } else {
-          const ShowCurrentGame = tmp3(5043).ShowCurrentGame;
+          const ShowCurrentGame = tmp3(5011).ShowCurrentGame;
           result = ShowCurrentGame.getSetting();
         }
       }
       return result;
     } else {
       if (ActivityTypes.ActivityTypes.STREAMING !== type) {
-        const WATCHING = tmp3(5602).ActivityTypes.WATCHING;
+        const WATCHING = tmp3(5570).ActivityTypes.WATCHING;
       }
       let result1 = null == type.application_id;
       if (!result1) {

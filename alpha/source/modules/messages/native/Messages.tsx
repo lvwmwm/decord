@@ -1,68 +1,68 @@
-// Module ID: 11644
-// Function ID: 11645
+// Module ID: 11696
+// Function ID: 11697
 // Name: Messages
-// Dependencies: [32, 19, 5219, 5066, 7770, 2169, 11645, 9713, 5412, 11646, 6090, 5634, 8620, 11400, 7638, 8426, 8380, 5846, 6038, 8637, 8394, 11647, 8395, 7578, 11648, 11649, 6031, 11650, 11651, 8397, 11511, 5152, 8248, 2193, 1193, 502, 5067, 11652, 11653, 5130, 5089, 6048, 5834, 6140, 5150, 5601, 5428, 5411, 5423, 8402, 1389, 5424, 6600, 11681, 5429, 1071, 11401, 1391, 21, 504, 12, 558, 7637, 1257, 5043, 11682, 11689, 11693, 11696, 11700, 9687, 6028, 2178, 8453, 6063, 11537, 11538, 11352, 8447, 10102, 11704, 5803, 11513, 11705, 11707, 11399, 8878, 5862, 11405, 8636, 11708, 11712, 8655, 5845, 11713, 11719, 11726, 10459, 11727, 2]
+// Dependencies: [32, 19, 5187, 5034, 7741, 2170, 11697, 9684, 5380, 11698, 6063, 5605, 8591, 11450, 7611, 8397, 8351, 5817, 6011, 8608, 8365, 11699, 8366, 7551, 11700, 11701, 6004, 11702, 11703, 8368, 11563, 5120, 8217, 2195, 1193, 502, 5035, 11704, 11705, 5098, 5057, 6021, 5805, 6113, 5118, 5569, 5396, 5379, 5391, 8373, 1389, 5392, 6573, 11733, 5397, 1071, 11451, 1391, 21, 504, 12, 558, 7610, 1257, 5011, 11734, 11741, 11745, 11748, 11752, 9658, 6001, 2179, 8424, 6036, 11589, 11590, 11402, 8418, 10180, 11756, 5774, 11565, 11757, 11759, 11449, 8849, 5833, 11455, 8607, 11760, 11764, 8626, 5816, 11765, 11771, 11779, 10509, 11780, 2]
 
-// Module 11644 (Messages)
+// Module 11696 (Messages)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11352 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11707 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11402 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11451 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11759 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7770 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11645 */;
-import CacheStore from "CacheStore" /* 9713 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11646 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import ExperimentStore from "ExperimentStore" /* 5634 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8620 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11400 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7638 */;
-import BasicGuildStore from "BasicGuildStore" /* 8426 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8380 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6038 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8637 */;
-import InteractionStore from "InteractionStore" /* 8394 */;
-import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11647 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8395 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11648 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11649 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6031 */;
-import PushFeedbackStore from "PushFeedbackStore" /* 11650 */;
-import PendingReplyStore from "PendingReplyStore" /* 11651 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8397 */;
-import SummaryStore from "SummaryStore" /* 11511 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8248 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7741 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11697 */;
+import CacheStore from "CacheStore" /* 9684 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11698 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import ExperimentStore from "ExperimentStore" /* 5605 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8591 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11450 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7611 */;
+import BasicGuildStore from "BasicGuildStore" /* 8397 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8351 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8608 */;
+import InteractionStore from "InteractionStore" /* 8365 */;
+import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11699 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8366 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7551 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11700 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11701 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6004 */;
+import PushFeedbackStore from "PushFeedbackStore" /* 11702 */;
+import PendingReplyStore from "PendingReplyStore" /* 11703 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8368 */;
+import SummaryStore from "SummaryStore" /* 11563 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8217 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import EditMessageStore from "EditMessageStore" /* 11652 */;
-import GiftCodeStore from "GiftCodeStore" /* 11653 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
-import InviteStore from "InviteStore" /* 5834 */;
-import MessageStore from "MessageStore" /* 6140 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
-import SessionsStore from "SessionsStore" /* 5423 */;
-import UploadStore from "UploadStore" /* 8402 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import EditMessageStore from "EditMessageStore" /* 11704 */;
+import GiftCodeStore from "GiftCodeStore" /* 11705 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+import InviteStore from "InviteStore" /* 5805 */;
+import MessageStore from "MessageStore" /* 6113 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import SessionsStore from "SessionsStore" /* 5391 */;
+import UploadStore from "UploadStore" /* 8373 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import SKUStore from "SKUStore" /* 6600 */;
-import ActivityLauncherStore from "ActivityLauncherStore" /* 11681 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import SKUStore from "SKUStore" /* 6573 */;
+import ActivityLauncherStore from "ActivityLauncherStore" /* 11733 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
@@ -120,7 +120,7 @@ class MessagesConnected {
     let unloadedContentEntryMessageIds;
     let useReducedMotion;
     let version;
-    const f102436 = () => {
+    const f101574 = () => {
       const items = [LocalInteractionComponentStateStore.getInteractionComponentStates(), LocalInteractionComponentStateStore.getInteractionComponentStateVersion()];
       return items;
     };
@@ -485,8 +485,8 @@ class MessagesConnected {
     const stateFromStoresObject4 = tmp2Result117.useStateFromStoresObject(items54, () => messageInteractionStates.getMessageInteractionStates());
     const items55 = [LocalInteractionComponentStateStore];
     const tmp2Result118 = tmp2(tmp3[59]);
-    [tmp73, tmp74] = guildId(tmp2Result118.useStateFromStores(items55, f102436, [], tmp2(tmp3[74]).isVersionEqual), 2);
-    guildId(tmp2Result118.useStateFromStores(items55, f102436, [], tmp2(tmp3[74]).isVersionEqual), 2);
+    [tmp73, tmp74] = guildId(tmp2Result118.useStateFromStores(items55, f101574, [], tmp2(tmp3[74]).isVersionEqual), 2);
+    guildId(tmp2Result118.useStateFromStores(items55, f101574, [], tmp2(tmp3[74]).isVersionEqual), 2);
     const items56 = [ExperimentStore];
     const tmp2Result119 = tmp2(tmp3[59]);
     let stateFromStores23 = tmp2Result119.useStateFromStores(items56, () => hasLoadedExperiments.hasLoadedExperiments);

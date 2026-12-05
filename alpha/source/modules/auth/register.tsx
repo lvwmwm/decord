@@ -1,21 +1,21 @@
-// Module ID: 17970
-// Function ID: 17971
+// Module ID: 18053
+// Function ID: 18054
 // Name: register
-// Dependencies: [5, 17971, 502, 1071, 1096, 2173, 1258, 5888, 1266, 5890, 5968, 572, 17972, 17973, 17974, 2]
+// Dependencies: [5, 18054, 502, 1071, 1096, 2174, 1258, 5859, 1266, 5861, 5941, 572, 18055, 18056, 18057, 2]
 // Exports: default, registerPhone, scorePassword
 
-// Module 17970 (register)
+// Module 18053 (register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
-import APIErrorDefault from "APIError" /* 5890 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17972 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17974 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
+import APIErrorDefault from "APIError" /* 5861 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5941 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18055 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18057 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 17971 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18054 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
@@ -45,7 +45,7 @@ let obj = function _scorePassword() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ obj = function _registerPhone() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -245,7 +245,7 @@ function registerFull(giftCodeSKUId) {
     let obj2 = { source: constants5.REGISTER, action: constants4.AGE_GATE_SUBMITTED };
     const tmp4Result = AnalyticsUtilsDefault;
     tmp4Result.track(metroRequire.AGE_GATE_ACTION, obj2);
-    const obj10 = _modDef2173();
+    const obj10 = _modDef2174();
     const diffResult = obj10.diff(birthday, "years");
     const tmp15 = metroRequire;
     if (diffResult >= 13) {
@@ -273,7 +273,7 @@ function registerFull(giftCodeSKUId) {
   const post = tmp4Result4.post;
   tmp9 = undefined;
   if (null != birthday) {
-    tmp9 = tmp4(17973)(birthday);
+    tmp9 = tmp4(18056)(birthday);
   }
   checked = undefined;
   if (promoEmailConsent != null) {

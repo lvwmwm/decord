@@ -1,24 +1,24 @@
-// Module ID: 15084
-// Function ID: 15085
+// Module ID: 15153
+// Function ID: 15154
 // Name: NitroOrbsDeliveredModal
-// Dependencies: [32, 19, 17, 1071, 1073, 21, 5218, 575, 5743, 1266, 8309, 7663, 8234, 14397, 7594, 7678, 5930, 15085, 5736, 1113, 5750, 2]
+// Dependencies: [32, 19, 17, 1071, 1073, 21, 5186, 575, 5714, 1266, 8280, 7636, 8203, 14461, 7567, 7651, 5903, 15154, 5707, 1113, 5721, 2]
 // Exports: default
 
-// Module 15084 (NitroOrbsDeliveredModal)
+// Module 15153 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import openUserSettings from "openUserSettings" /* 8234 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15085 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5714 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import openUserSettings from "openUserSettings" /* 8203 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15154 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -96,7 +96,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   }, items1);
   [tmp10, c1] = react.useState(false);
   let obj2 = { style: tmp.root, children: items2 };
-  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(14397).OrbsRewardBackground, obj4) };
+  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(14461).OrbsRewardBackground, obj4) };
   _slicedToArray(react.useState(false), 2);
   const callback2 = react.useCallback(() => _undefined(true), []);
   obj4 = { style: tmp.background, onReady: callback2 };
@@ -109,8 +109,8 @@ export default function NitroOrbsDeliveredModal(arg0) {
   items2[1] = tmp14Result;
   if (tmp12Result) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: items3 };
-    const obj6 = { style: tmp.header, children: closure_10(onClose(7678).ActionSheetCloseButton, obj7) };
-    const SafeAreaPaddingView = tmp5(7594).SafeAreaPaddingView;
+    const obj6 = { style: tmp.header, children: closure_10(onClose(7651).ActionSheetCloseButton, obj7) };
+    const SafeAreaPaddingView = tmp5(7567).SafeAreaPaddingView;
     obj7 = { onPress: onClose, variant: "overlay" };
     items3 = [closure_10(View, obj6), , ];
     const obj8 = { style: tmp.body, children: items4 };
@@ -119,12 +119,12 @@ export default function NitroOrbsDeliveredModal(arg0) {
     items4 = [closure_10(tmp2Result, obj9), ];
     const obj10 = { children: items5 };
     const obj11 = { variant: "heading-lg/semibold", color: "text-overlay-light", style: tmp.title, children: intl.formatToPlainString(onClose(1113).t["O2/Bj8"], obj12) };
-    const Text = tmp5(5736).Text;
+    const Text = tmp5(5707).Text;
     intl = tmp5(1113).intl;
     obj12 = { orbAmount: orbsAmount };
     items5 = [closure_10(Text, obj11), ];
     const obj13 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.description, children: intl2.format(onClose(1113).t.qiZPb6, obj14) };
-    const Text2 = tmp5(5736).Text;
+    const Text2 = tmp5(5707).Text;
     intl2 = tmp5(1113).intl;
     obj14 = { orbAmount: orbsAmount };
     items5[1] = closure_10(Text2, obj13);
@@ -132,11 +132,11 @@ export default function NitroOrbsDeliveredModal(arg0) {
     items3[1] = closure_11(View, obj8);
     const obj15 = { style: tmp.footer, children: items6 };
     const obj16 = { text: intl3.string(onClose(1113).t.OhOWfI), variant: "primary", size: "lg", onPress: callback };
-    const Button = tmp5(5750).Button;
+    const Button = tmp5(5721).Button;
     intl3 = tmp5(1113).intl;
     items6 = [closure_10(Button, obj16), ];
     const obj17 = { text: intl4.string(onClose(1113).t.CvXwDY), variant: "secondary-overlay", size: "lg", onPress: callback1 };
-    const Button2 = tmp5(5750).Button;
+    const Button2 = tmp5(5721).Button;
     intl4 = tmp5(1113).intl;
     items6[1] = closure_10(Button2, obj17);
     items3[2] = closure_11(View, obj15);

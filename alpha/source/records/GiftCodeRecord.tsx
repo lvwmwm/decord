@@ -1,15 +1,15 @@
-// Module ID: 10320
-// Function ID: 10321
+// Module ID: 10370
+// Function ID: 10371
 // Name: GiftCodeRecord
-// Dependencies: [1409, 6034, 9588, 2175, 1391, 2173, 1407, 2]
+// Dependencies: [1409, 6007, 9559, 2176, 1391, 2174, 1407, 2]
 
-// Module 10320 (GiftCodeRecord)
+// Module 10370 (GiftCodeRecord)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2173 from "module_2173" /* 2173 */;
+import _modDef2174 from "module_2174" /* 2174 */;
 import Record from "Record" /* 1409 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6034 */;
-import PromotionRecord from "PromotionRecord" /* 9588 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2175 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6007 */;
+import PromotionRecord from "PromotionRecord" /* 9559 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ class GiftCodeRecord extends Record {
     }
     let tmp5 = null;
     if (null != user.expires_at) {
-      tmp5 = _modDef2173(user.expires_at);
+      tmp5 = _modDef2174(user.expires_at);
     }
     const redeemed = user.redeemed;
     if (null != user.subscription_plan) {
@@ -103,7 +103,7 @@ class GiftCodeRecord extends Record {
     const expiresAt = this.expiresAt;
     let isAfterResult = null != expiresAt;
     if (isAfterResult) {
-      const obj = _modDef2173();
+      const obj = _modDef2174();
       isAfterResult = obj.isAfter(expiresAt);
     }
     return isAfterResult;

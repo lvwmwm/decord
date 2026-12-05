@@ -1,9 +1,9 @@
-// Module ID: 8235
-// Function ID: 8236
+// Module ID: 8204
+// Function ID: 8205
 // Name: UserSettingsAccountStore
 // Dependencies: [1389, 1071, 504, 572, 2]
 
-// Module 8235 (UserSettingsAccountStore)
+// Module 8204 (UserSettingsAccountStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

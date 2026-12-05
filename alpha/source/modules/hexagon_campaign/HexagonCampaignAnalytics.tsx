@@ -1,19 +1,19 @@
-// Module ID: 16341
-// Function ID: 16342
+// Module ID: 16412
+// Function ID: 16413
 // Name: HexagonCampaignAnalytics
-// Dependencies: [5, 19, 5243, 1071, 9694, 6085, 9705, 9711, 1258, 2]
+// Dependencies: [5, 19, 5211, 1071, 9665, 6058, 9676, 9682, 1258, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 16341 (HexagonCampaignAnalytics)
+// Module 16412 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AdCreativeType from "AdCreativeType" /* 6085 */;
-import AnalyticsActions from "AnalyticsActions" /* 9694 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9711 */;
+import AdCreativeType from "AdCreativeType" /* 6058 */;
+import AnalyticsActions from "AnalyticsActions" /* 9665 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9682 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, questContentCTA;
@@ -38,7 +38,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
               obj5.sourceQuestContent = sourceQuestContent;
               trackAdContentEvent(obj5);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp12) {

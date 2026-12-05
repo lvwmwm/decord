@@ -1,17 +1,17 @@
-// Module ID: 9569
-// Function ID: 9570
+// Module ID: 9540
+// Function ID: 9541
 // Name: LoginHandoffSource
-// Dependencies: [5074, 1081, 5780, 6088, 2]
+// Dependencies: [5042, 1081, 5751, 6061, 2]
 // Exports: getLoginHandoffSourceFromRedirectTo
 
-// Module 9569 (LoginHandoffSource)
+// Module 9540 (LoginHandoffSource)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import LinkUtils from "LinkUtils" /* 5780 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import LinkUtils from "LinkUtils" /* 5751 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserSettingsURLUtils = tmp(6088);
+const UserSettingsURLUtils = tmp(6061);
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const UserSettingsPath = UserSettingsConstants.UserSettingsPath;
 const LoginHandoffSource = { ROLE_SUBSCRIPTION: "role_subscription", ROLE_SUBSCRIPTION_SETTING: "role_subscription_setting", GUILD_ANALYTICS_SETTING: "guild_analytics_setting", GAME_CLAIM: "game_claim" };

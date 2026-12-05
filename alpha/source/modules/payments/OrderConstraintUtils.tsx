@@ -1,15 +1,14 @@
-// Module ID: 6006
-// Function ID: 6007
+// Module ID: 5979
+// Function ID: 5980
 // Name: OrderConstraintUtils
-// Dependencies: [6005, 5960, 2191, 1113, 3786, 2]
-// Exports: getBlockingConstraintReasonCode, getOrderConstraintMessage
+// Dependencies: [5978, 5933, 1113, 3754, 2]
+// Exports: getBlockingConstraintReasonCode, getOrbConstraintMessage
 
-// Module 6006 (OrderConstraintUtils)
-import intl8 from "intl" /* 1113 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2191 */;
-import _modDef3786 from "module_3786" /* 3786 */;
-import PaymentConstants from "PaymentConstants" /* 5960 */;
-import OrderConstants from "OrderConstants" /* 6005 */;
+// Module 5979 (OrderConstraintUtils)
+import intl9 from "intl" /* 1113 */;
+import _modDef3754 from "module_3754" /* 3754 */;
+import PaymentConstants from "PaymentConstants" /* 5933 */;
+import OrderConstants from "OrderConstants" /* 5978 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {
@@ -18,9 +17,42 @@ function isSpendingLimitReasonCode(reason_code) {
 function isOrderDriftReasonCode(reason_code) {
   return reason_code === ConstraintReasonCode.ORDER_HYDRATION_DRIFT;
 }
+function getOrderConstraintMessage(reason_code, intl) {
+  let intl3;
+  if (ConstraintReasonCode.SPENDING_LIMIT_REACHED !== reason_code) {
+    if (ConstraintReasonCode.SPENDING_LIMIT_WILL_EXCEED !== reason_code) {
+      if (ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE === reason_code) {
+        const intl7 = intl9.intl;
+        return intl7.string(intl9.t.keFvXM);
+      } else if (ConstraintReasonCode.SKU_ALREADY_OWNED === reason_code) {
+        const intl6 = intl9.intl;
+        return intl6.string(intl9.t.m371Mx);
+      } else if (ConstraintReasonCode.BUNDLE_PARTIALLY_OWNED === reason_code) {
+        const intl5 = intl9.intl;
+        return intl5.string(intl9.t.v9oC0p);
+      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_ACTIVE_MOBILE_SUBSCRIPTION === reason_code) {
+        const intl4 = intl9.intl;
+        return intl4.string(intl9.t.NbveHD);
+      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
+        const intl2 = intl9.intl;
+        const formatToPlainString = intl2.formatToPlainString;
+        const obj = { premiumGroupProductName: intl3.string(_modDef3754.aFBQ3d) };
+        const Mssjzg = _modDef3754.Mssjzg;
+        intl3 = intl9.intl;
+        return formatToPlainString(Mssjzg, obj);
+      } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
+        intl = intl9.intl;
+        return intl.string(intl9.t["0LgOKH"]);
+      } else {
+        return intl;
+      }
+    }
+  }
+  const intl8 = intl9.intl;
+  return intl8.string(intl9.t["73Islf"]);
+}
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 const OrderStatus = PaymentConstants.OrderStatus;
-let closure_4 = PremiumGroupConstants.getPremiumGroupProductName;
 const items = [, ];
 ({ SPENDING_LIMIT_REACHED: arr[0], SPENDING_LIMIT_WILL_EXCEED: arr[1] } = ConstraintReasonCode);
 const set = new Set(items);
@@ -63,35 +95,8 @@ export function getBlockingConstraintReasonCode(arg0, arg1) {
     return null;
   }
 }
-export function getOrderConstraintMessage(reason_code, intl) {
-  if (ConstraintReasonCode.SPENDING_LIMIT_REACHED !== reason_code) {
-    if (ConstraintReasonCode.SPENDING_LIMIT_WILL_EXCEED !== reason_code) {
-      if (ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE === reason_code) {
-        const intl6 = intl8.intl;
-        return intl6.string(intl8.t.keFvXM);
-      } else if (ConstraintReasonCode.SKU_ALREADY_OWNED === reason_code) {
-        const intl5 = intl8.intl;
-        return intl5.string(intl8.t.m371Mx);
-      } else if (ConstraintReasonCode.BUNDLE_PARTIALLY_OWNED === reason_code) {
-        const intl4 = intl8.intl;
-        return intl4.string(intl8.t.v9oC0p);
-      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_ACTIVE_MOBILE_SUBSCRIPTION === reason_code) {
-        const intl3 = intl8.intl;
-        return intl3.string(intl8.t.NbveHD);
-      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
-        const intl2 = intl8.intl;
-        const formatToPlainString = intl2.formatToPlainString;
-        const obj = { premiumGroupProductName: closure_4() };
-        const Mssjzg = _modDef3786.Mssjzg;
-        return formatToPlainString(Mssjzg, obj);
-      } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
-        intl = intl8.intl;
-        return intl.string(intl8.t["0LgOKH"]);
-      } else {
-        return intl;
-      }
-    }
-  }
-  const intl7 = intl8.intl;
-  return intl7.string(intl8.t["73Islf"]);
+export { getOrderConstraintMessage };
+export function getOrbConstraintMessage(reason_code) {
+  const intl = intl9.intl;
+  return getOrderConstraintMessage(reason_code, intl.string(intl9.t.fqJZ11));
 }

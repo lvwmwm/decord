@@ -1,23 +1,23 @@
-// Module ID: 13918
-// Function ID: 13919
+// Module ID: 13981
+// Function ID: 13982
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 6015, 1391, 21, 575, 5218, 5763, 1091, 5736, 1113, 13919, 13922, 13925, 13928, 5719, 1630, 10353, 1188, 7636, 8829, 1499, 1258, 2]
+// Dependencies: [32, 19, 17, 1071, 5988, 1391, 21, 575, 5186, 5734, 1091, 5707, 1113, 13982, 13985, 13988, 13991, 5690, 1630, 10403, 1188, 7609, 8800, 1499, 1258, 2]
 // Exports: default
 
-// Module 13918 (PremiumFeaturesCarouselSection)
+// Module 13981 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import ColorConstants from "ColorConstants" /* 6015 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import ColorConstants from "ColorConstants" /* 5988 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -72,7 +72,7 @@ function PremiumFeaturesCarousel(arg0) {
   let mapped;
   react = undefined;
   const tmp = closure_14();
-  let obj = onEndReached(5719);
+  let obj = onEndReached(5690);
   const isScreenReaderEnabled = obj.useIsScreenReaderEnabled();
   const tmp5 = mapped(react.useState(0), 2);
   dependencyMap = tmp7;
@@ -161,7 +161,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp5[1]
       };
-      tmp19 = closure_10(currentIndex(10353), obj3);
+      tmp19 = closure_10(currentIndex(10403), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -210,11 +210,11 @@ export default function PremiumFeaturesCarouselSection(style) {
   dependencyMap = undefined;
   style = style.style;
   let tmp = closure_14();
-  const analyticsLocations = first(7636)().analyticsLocations;
+  const analyticsLocations = first(7609)().analyticsLocations;
   let obj = react;
   [first, dependencyMap] = react.useState(false);
-  ({ width, ref, onLayout } = first(8829)());
-  const tmp5 = first(8829)();
+  ({ width, ref, onLayout } = first(8800)());
+  const tmp5 = first(8800)();
   if (undefined === width) {
     let obj2 = analyticsLocations(1499);
     width = obj2.getWindowDimensions().width;
@@ -232,7 +232,7 @@ export default function PremiumFeaturesCarouselSection(style) {
     }
   }, items);
   const obj4 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(analyticsLocations(1113).t.RGadQR) };
-  const Text = analyticsLocations(5736).Text;
+  const Text = analyticsLocations(5707).Text;
   intl = analyticsLocations(1113).intl;
   items2 = [closure_10(Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
   return closure_11(closure_6, obj3);

@@ -1,19 +1,19 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18666
+// Function ID: 18667
 // Name: useNotificationCenterItemsLoader
-// Dependencies: [5, 32, 19, 9044, 9046, 18897, 6073, 504, 18899, 7581, 8846, 2]
+// Dependencies: [5, 32, 19, 9016, 9018, 18665, 6046, 504, 18667, 7554, 8817, 2]
 // Exports: useNotificationCenterItemsLoader
 
-// Module 18898 (useNotificationCenterItemsLoader)
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18899 */;
+// Module 18666 (useNotificationCenterItemsLoader)
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18667 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9044 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9046 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18897 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9016 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9018 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18665 */;
 import size from "module_2" /* 2 */;
 
 let c2, with_mentions;
@@ -132,7 +132,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
           _undefined(false);
         }
         with_mentions = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp22) {
         with_mentions = 3;
         throw tmp22;

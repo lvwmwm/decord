@@ -1,9 +1,9 @@
-// Module ID: 8953
-// Function ID: 8954
+// Module ID: 8924
+// Function ID: 8925
 // Name: WaterwheelsCardTypes
 // Dependencies: [2]
 
-// Module 8953 (WaterwheelsCardTypes)
+// Module 8924 (WaterwheelsCardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/cards/WaterwheelsCardTypes.tsx");

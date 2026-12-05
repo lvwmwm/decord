@@ -1,20 +1,20 @@
-// Module ID: 17936
-// Function ID: 17937
+// Module ID: 18019
+// Function ID: 18020
 // Name: EffectiveNotifSettingsLayout
-// Dependencies: [19, 1233, 502, 15388, 21, 5218, 575, 17937, 5735, 8066, 1113, 3302, 15402, 504, 572, 16486, 7378, 2]
+// Dependencies: [19, 1233, 502, 15457, 21, 5186, 575, 18020, 5706, 8035, 1113, 3270, 15471, 504, 572, 16558, 7351, 2]
 // Exports: default
 
-// Module 17936 (EffectiveNotifSettingsLayout)
+// Module 18019 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3302 from "module_3302" /* 3302 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 17937 */;
+import _modDef3270 from "module_3270" /* 3270 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18020 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15388 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15457 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -51,9 +51,9 @@ function EffectiveSettingsHeader() {
   let tmp8 = null;
   if (unavailable) {
     let obj = { style: tmp.notice, children: closure_7(InlineNotice, obj2) };
-    const Stack = loading(5735).Stack;
-    obj2 = { type: "warning", role: "status", message: intl.string(_modDef3302.Nu2TMI), action: obj3 };
-    InlineNotice = loading(8066).InlineNotice;
+    const Stack = loading(5706).Stack;
+    obj2 = { type: "warning", role: "status", message: intl.string(_modDef3270.Nu2TMI), action: obj3 };
+    InlineNotice = loading(8035).InlineNotice;
     intl = loading(1113).intl;
     obj3 = { text: intl2.string(loading(1113).t["5911Lb"]), onPress: callback, loading };
     intl2 = loading(1113).intl;

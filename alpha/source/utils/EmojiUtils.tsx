@@ -1,24 +1,24 @@
-// Module ID: 5168
-// Function ID: 5169
+// Module ID: 5136
+// Function ID: 5137
 // Name: EmojiUtils
-// Dependencies: [5, 5169, 5071, 5150, 1389, 1071, 1392, 1391, 5167, 2113, 2178, 5172, 5142, 5174, 1496, 1416, 2]
+// Dependencies: [5, 5137, 5039, 5118, 1389, 1071, 1392, 1391, 5135, 2113, 2179, 5140, 5110, 5142, 1496, 1416, 2]
 // Exports: countEmoji, getAllEmojiNamesString, getEmojiColors, getEmojiUrl
 
-// Module 5168 (EmojiUtils)
+// Module 5136 (EmojiUtils)
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageUtils from "ImageUtils" /* 1496 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5142 */;
-import EmojiTypes from "EmojiTypes" /* 5167 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5172 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5174 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5110 */;
+import EmojiTypes from "EmojiTypes" /* 5135 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5140 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5142 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmojiPackStore from "EmojiPackStore" /* 5169 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import EmojiPackStore from "EmojiPackStore" /* 5137 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -208,7 +208,7 @@ let obj = function _getEmojiColors() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -288,7 +288,7 @@ obj = {
       const tmp2 = require;
       if (EmojiTypes.EmojiTypes.GUILD !== type) {
         flag = true;
-        if (tmp2(5167).EmojiTypes.PACK !== type) {
+        if (tmp2(5135).EmojiTypes.PACK !== type) {
           flag = null != type.guildId;
         }
       }
@@ -428,7 +428,7 @@ export function countEmoji(arr, arg1) {
         } else {
           closure_3 = closure_3 + 1;
         }
-      } else if (tmp2(5167).EmojiTypes.PACK === type) {
+      } else if (tmp2(5135).EmojiTypes.PACK === type) {
         closure_3 = closure_3 + 1;
       }
       if (id.animated) {

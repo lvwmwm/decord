@@ -1,23 +1,23 @@
-// Module ID: 9486
-// Function ID: 9487
+// Module ID: 9458
+// Function ID: 9459
 // Name: CollectiblesShopCardV2
-// Dependencies: [19, 17, 1193, 8310, 1073, 21, 5218, 575, 9487, 8321, 9488, 8686, 8825, 8740, 1113, 5925, 7636, 9489, 8822, 504, 5225, 6835, 8322, 5736, 8715, 8717, 8719, 8716, 8720, 8735, 9491, 9502, 8702, 5645, 8684, 2178, 8823, 9525, 9526, 9528, 1271, 2]
+// Dependencies: [19, 17, 1193, 8281, 1073, 21, 5186, 575, 9459, 8292, 9460, 8657, 8796, 8711, 1113, 5898, 7609, 9461, 8793, 504, 5193, 6808, 8293, 5707, 8686, 8688, 8690, 8687, 8691, 8706, 9463, 9474, 8673, 5616, 8655, 2179, 8794, 9497, 9498, 1271, 2]
 
-// Module 9486 (CollectiblesShopCardV2)
+// Module 9458 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import v1 from "v1" /* 1271 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8684 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8702 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8655 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8673 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let PixelRatio;
@@ -30,7 +30,6 @@ let obj2;
 let obj3;
 let obj4;
 let size;
-let unpackModuleId;
 function CollectiblesShopCardInternalV2(product) {
   let Text;
   let cardStyle;
@@ -78,7 +77,7 @@ function CollectiblesShopCardInternalV2(product) {
   handleToggle = undefined;
   let closure_9;
   ({ disableBundleStaticBackground, muteBundleStaticBackground } = product);
-  let tmp = closure_12();
+  let tmp = closure_11();
   let obj = require("useDefaultVariantIndex");
   const defaultVariantIndex = obj.useDefaultVariantIndex(product);
   let obj2 = require("CollectiblesProductUtils");
@@ -270,13 +269,12 @@ function CollectiblesShopCardV2Inner(product) {
   let muteBundleStaticBackground;
   let preferVCPrice;
   let solidBackground;
-  let tmp16Result;
+  let tmp14Result;
   let unpublishedAt;
   product = product.product;
   require = product;
   let onPress = product.onPress;
   let analyticsLocations;
-  const tmp2 = analyticsLocations;
   ({ unpublishedAt, solidBackground, preferVCPrice, cardWidth, cardStyle, hideWishlistButton, hidePrice, disableBundleStaticBackground, muteBundleStaticBackground } = product);
   let obj = require("useDefaultVariantIndex");
   const defaultVariantIndex = obj.useDefaultVariantIndex(product);
@@ -312,7 +310,7 @@ function CollectiblesShopCardV2Inner(product) {
   let result = obj9.isPremiumCollectiblesProduct(selectedProduct);
   const obj10 = require("CollectiblesUtils");
   let result1 = obj10.isFreeCollectiblesProduct(selectedProduct);
-  let closure_6 = tmp13;
+  let closure_6 = tmp11;
   if (!result1) {
     if (result) {
       result = canUseCollectiblesResult;
@@ -321,31 +319,21 @@ function CollectiblesShopCardV2Inner(product) {
   }
   const items1 = [result1, isPartiallyOwnedBundle, isPurchased, result && !canUseCollectiblesResult && !result1];
   if (product.skuId !== result1.FRACTIONAL_PREMIUM_1_DAY) {
-    let tmp19 = null;
-    const tmp16 = closure_10;
-    const tmp17 = closure_11;
-    const tmpResult = require("FractionalNitroPricingExperiment");
-    if (tmpResult.isFractionalNitroPricingSku(product.skuId)) {
-      tmp19 = closure_9(tmp(tmp2[39]).FractionalNitroPricingExposure, { location: "product_card" });
-    }
-    const items2 = [tmp19, ];
-    const obj11 = { product, onPress, collectibleProductState: tmp14, unpublishedAt, solidBackground, preferVCPrice, isDisabled, cardWidth, cardStyle, hideWishlistButton, hidePrice, disableBundleStaticBackground, muteBundleStaticBackground };
-    const tmp21 = closure_9;
-    const tmp22 = CollectiblesShopCardInternalV2;
+    const obj11 = { product, onPress, collectibleProductState: tmp12, unpublishedAt, solidBackground, preferVCPrice, isDisabled, cardWidth, cardStyle, hideWishlistButton, hidePrice, disableBundleStaticBackground, muteBundleStaticBackground };
+    const tmp14 = closure_9;
+    const tmp15 = CollectiblesShopCardInternalV2;
     if (onPress == null) {
       onPress = callback;
     }
-    const obj12 = { children: items2 };
-    items2[1] = tmp21(tmp22, obj11);
-    tmp16Result = tmp16(tmp17, obj12);
+    tmp14Result = tmp14(tmp15, obj11);
   } else {
-    tmp16Result = null;
+    tmp14Result = null;
   }
-  return tmp16Result;
+  return tmp14Result;
 }
 ({ PixelRatio, View: closure_4 } = react_native);
 ({ EXTERNAL_PRODUCT_SKU_IDS: metroImportDefault, ShopCtaEnum: metroImportAll } = CollectiblesShopConstants);
-({ jsx: c9, jsxs: c10, Fragment: unpackModuleId } = Fragment);
+({ jsx: c9, jsxs: c10 } = Fragment);
 let num = 170;
 if (PixelRatio.getFontScale() >= 1.78) {
   num = 302;
@@ -357,7 +345,7 @@ createStyles = createStyles.createStyles;
 obj2 = { paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: 1.5, borderRadius: nativeDefault.radii.round, flexShrink: 1 };
 obj3 = { backgroundColor: nativeDefault.colors.WHITE };
 obj4 = { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND };
-let closure_12 = createStyles(obj);
+let closure_11 = createStyles(obj);
 const memoResult = react.memo(function CollectiblesShopCardV2(arg0) {
   let obj2;
   if (arg0 == null) {

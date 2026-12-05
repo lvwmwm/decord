@@ -1,12 +1,12 @@
-// Module ID: 13862
-// Function ID: 13863
+// Module ID: 13925
+// Function ID: 13926
 // Name: useCanUseTenureBadge
-// Dependencies: [1389, 504, 13796, 2]
+// Dependencies: [1389, 504, 13859, 2]
 // Exports: useCanUseTenureBadge
 
-// Module 13862 (useCanUseTenureBadge)
+// Module 13925 (useCanUseTenureBadge)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 13796 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 13859 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 19557
-// Function ID: 19558
+// Module ID: 19325
+// Function ID: 19326
 // Name: useConjureChatToastMessages
-// Dependencies: [32, 19, 19558, 6140, 1088, 504, 6142, 572, 2]
+// Dependencies: [32, 19, 19326, 6113, 1088, 504, 6115, 572, 2]
 // Exports: default
 
-// Module 19557 (useConjureChatToastMessages)
+// Module 19325 (useConjureChatToastMessages)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CallChatToastsStore from "CallChatToastsStore" /* 19558 */;
-import MessageStore from "MessageStore" /* 6140 */;
+import CallChatToastsStore from "CallChatToastsStore" /* 19326 */;
+import MessageStore from "MessageStore" /* 6113 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

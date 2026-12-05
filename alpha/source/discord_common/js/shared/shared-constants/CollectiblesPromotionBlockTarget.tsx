@@ -1,9 +1,9 @@
-// Module ID: 8696
-// Function ID: 8697
+// Module ID: 8667
+// Function ID: 8668
 // Name: CollectiblesPromotionBlockTarget
 // Dependencies: [2]
 
-// Module 8696 (CollectiblesPromotionBlockTarget)
+// Module 8667 (CollectiblesPromotionBlockTarget)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionBlockTarget.tsx");

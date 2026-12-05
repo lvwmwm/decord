@@ -1,8 +1,8 @@
-// Module ID: 6226
-// Function ID: 6227
+// Module ID: 6199
+// Function ID: 6200
 // Dependencies: [2]
 
-// Module 6226
+// Module 6199
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/fancy_heels.png.js");

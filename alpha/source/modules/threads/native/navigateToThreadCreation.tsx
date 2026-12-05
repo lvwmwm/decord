@@ -1,16 +1,16 @@
-// Module ID: 11331
-// Function ID: 11332
+// Module ID: 11381
+// Function ID: 11382
 // Name: navigateToThreadCreation
-// Dependencies: [8239, 5394, 5776, 2]
+// Dependencies: [8208, 5362, 5747, 2]
 // Exports: navigateToThreadCreation
 
-// Module 11331 (navigateToThreadCreation)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8239 */;
+// Module 11381 (navigateToThreadCreation)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8208 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const transitionToChannel = tmp3(5776);
+const transitionToChannel = tmp3(5747);
 let result = size.fileFinishedImporting("modules/threads/native/navigateToThreadCreation.tsx");
 
 export function navigateToThreadCreation(channel, Message) {

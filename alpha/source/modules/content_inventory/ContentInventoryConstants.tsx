@@ -1,9 +1,9 @@
-// Module ID: 8946
-// Function ID: 8947
+// Module ID: 8917
+// Function ID: 8918
 // Name: ContentInventoryConstants
 // Dependencies: [2]
 
-// Module 8946 (ContentInventoryConstants)
+// Module 8917 (ContentInventoryConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryConstants.tsx");

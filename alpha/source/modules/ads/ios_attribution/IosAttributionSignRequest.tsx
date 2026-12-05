@@ -1,10 +1,10 @@
-// Module ID: 9858
-// Function ID: 9859
+// Module ID: 9829
+// Function ID: 9830
 // Name: IosAttributionSignRequest
 // Dependencies: [5, 1071, 1287, 1244, 2]
 // Exports: fetchIosAttributionSignedPayloads
 
-// Module 9858 (IosAttributionSignRequest)
+// Module 9829 (IosAttributionSignRequest)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let obj = function _fetchIosAttributionSignedPayloads() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

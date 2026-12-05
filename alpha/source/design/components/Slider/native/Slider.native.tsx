@@ -1,19 +1,19 @@
-// Module ID: 14256
-// Function ID: 14257
+// Module ID: 14320
+// Function ID: 14321
 // Name: Slider
-// Dependencies: [32, 19, 17, 21, 5218, 575, 5279, 8884, 5647, 5648, 5383, 14257, 14258, 1381, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5247, 8855, 5618, 5619, 5351, 14321, 14322, 1381, 2]
 // Exports: Slider, useLatestSliderValue
 
-// Module 14256 (Slider)
+// Module 14320 (Slider)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import _modDef8884 from "module_8884" /* 8884 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
+import _modDef8855 from "module_8855" /* 8855 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -96,7 +96,7 @@ export function Slider(maxValue) {
   ({ accessibilityLabel, accessibilityHint, testID } = maxValue);
   const tmp = closure_8();
   const tmp2 = step;
-  let obj = step(5279);
+  let obj = step(5247);
   const theme = obj.useThemeContext().theme;
   [first, _slicedToArray] = react.useState(false);
   let tmp7 = defaultValue;
@@ -182,15 +182,15 @@ export function Slider(maxValue) {
     testID,
     onResponderGrant: fn
   };
-  const tmp24 = _modDef8884;
+  const tmp24 = _modDef8855;
   if (value == null) {
     value = first1;
   }
-  const tmp2Result = tmp2(5383);
+  const tmp2Result = tmp2(5351);
   if (tmp2Result.isThemeDark(theme)) {
-    tmp2Result3 = tmp2(14257);
+    tmp2Result3 = tmp2(14321);
   } else {
-    tmp2Result3 = tmp2(14258);
+    tmp2Result3 = tmp2(14322);
   }
   tmp26 = undefined;
   if (null != formatValue) {

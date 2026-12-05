@@ -1,9 +1,9 @@
-// Module ID: 13216
-// Function ID: 13217
+// Module ID: 13275
+// Function ID: 13276
 // Name: PostReactionPermissionNudgeExperiment
 // Dependencies: [1454, 2]
 
-// Module 13216 (PostReactionPermissionNudgeExperiment)
+// Module 13275 (PostReactionPermissionNudgeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

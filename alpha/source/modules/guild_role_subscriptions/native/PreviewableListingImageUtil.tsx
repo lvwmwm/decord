@@ -1,11 +1,11 @@
-// Module ID: 20909
-// Function ID: 20910
+// Module ID: 20671
+// Function ID: 20672
 // Name: PreviewableListingImageUtil
-// Dependencies: [20910, 2]
+// Dependencies: [20672, 2]
 // Exports: getSource
 
-// Module 20909 (PreviewableListingImageUtil)
-import ListingImageUtilAll from "ListingImageUtil" /* 20910 */;
+// Module 20671 (PreviewableListingImageUtil)
+import ListingImageUtilAll from "ListingImageUtil" /* 20672 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/PreviewableListingImageUtil.tsx");

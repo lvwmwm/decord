@@ -1,14 +1,14 @@
-// Module ID: 12800
-// Function ID: 12801
+// Module ID: 12852
+// Function ID: 12853
 // Name: RefreshChatInputCoachmark
-// Dependencies: [32, 19, 5064, 9672, 5051, 5232, 1113, 12801, 5371, 11371, 2]
+// Dependencies: [32, 19, 5032, 9643, 5019, 5200, 1113, 12853, 5339, 11421, 2]
 // Exports: default, useRefreshChatInputCoachmark
 
-// Module 12800 (RefreshChatInputCoachmark)
+// Module 12852 (RefreshChatInputCoachmark)
 import intl3 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
-import useCoachmark from "useCoachmark" /* 11371 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12801 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import useCoachmark from "useCoachmark" /* 11421 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12853 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 let _require;
 
 let tmp;
-const OmnibuttonCoachmarkRive = tmp(5371);
+const OmnibuttonCoachmarkRive = tmp(5339);
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const result = size.fileFinishedImporting("modules/chat_input/native/RefreshChatInputCoachmark.tsx");
 

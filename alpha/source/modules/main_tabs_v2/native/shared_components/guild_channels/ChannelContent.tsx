@@ -1,19 +1,19 @@
-// Module ID: 19607
-// Function ID: 19608
+// Module ID: 19375
+// Function ID: 19376
 // Name: ChannelContent
-// Dependencies: [19, 17, 5773, 6073, 21, 5218, 1381, 10785, 6756, 19608, 6789, 8067, 18148, 5736, 2]
+// Dependencies: [19, 17, 5744, 6046, 21, 5186, 1381, 10835, 6729, 19376, 6762, 8036, 18230, 5707, 2]
 // Exports: renderChannelContent
 
-// Module 19607 (ChannelContent)
+// Module 19375 (ChannelContent)
 import react_native from "react-native" /* 17 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5773 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
-import ChannelListLayout from "ChannelListLayout" /* 10785 */;
-import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19608 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6729 */;
+import ChannelListLayout from "ChannelListLayout" /* 10835 */;
+import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19376 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let metroRequire;
 let num2;
 let obj2;
 let tmp13;
-const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18148);
+const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18230);
 function ChannelContentComponent(arg0) {
   let channel;
   let connected;
@@ -99,12 +99,12 @@ function ChannelContentComponent(arg0) {
     items2[1] = obj8;
     if (tmp10Result) {
       const obj9 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      tmp10Result = tmp10(tmp2(6789).LockIcon, obj9);
+      tmp10Result = tmp10(tmp2(6762).LockIcon, obj9);
     }
     items3 = [tmp10Result, , ];
     if (isNSFWResult) {
       const obj10 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      isNSFWResult = tmp10(tmp2(8067).WarningIcon, obj10);
+      isNSFWResult = tmp10(tmp2(8036).WarningIcon, obj10);
     }
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
@@ -138,7 +138,7 @@ function ChannelContentComponent(arg0) {
   const obj15 = { style: tmp10Result6 ? tmp.rightContentAbsolute : tmp.rightBox, children: items7 };
   if (tmp10Result5) {
     const obj16 = { variant: "body-xs/medium", color: "text-muted", style: { marginLeft: "auto" }, maxFontSizeMultiplier: 1.75, children: lastMessageTimestampString };
-    tmp10Result5 = tmp10(tmp2(5736).Text, obj16);
+    tmp10Result5 = tmp10(tmp2(5707).Text, obj16);
   }
   items7 = [tmp10Result5, , ];
   const items8 = [{ alignItems: "center", paddingLeft: 4 }, ];

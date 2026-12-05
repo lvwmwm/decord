@@ -1,11 +1,11 @@
-// Module ID: 14723
-// Function ID: 14724
+// Module ID: 14787
+// Function ID: 14788
 // Name: socialLayerStorefrontEmbedColors
-// Dependencies: [5218, 575, 2]
+// Dependencies: [5186, 575, 2]
 
-// Module 14723 (socialLayerStorefrontEmbedColors)
+// Module 14787 (socialLayerStorefrontEmbedColors)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const obj = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overlayTextColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT };

@@ -1,19 +1,19 @@
-// Module ID: 16352
-// Function ID: 16353
+// Module ID: 16423
+// Function ID: 16424
 // Name: ProfileCustomizationProfileSelector
-// Dependencies: [19, 17, 16353, 21, 5218, 575, 6917, 6826, 1113, 6677, 10407, 12746, 5661, 5645, 16354, 2124, 2]
+// Dependencies: [19, 17, 16424, 21, 5186, 575, 6890, 6799, 1113, 6650, 10457, 12798, 5632, 5616, 16425, 2124, 2]
 // Exports: default
 
-// Module 16352 (ProfileCustomizationProfileSelector)
+// Module 16423 (ProfileCustomizationProfileSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import react_nativeDefault from "react-native" /* 5661 */;
-import GuildIconDefault from "GuildIcon" /* 6677 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16353 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import react_nativeDefault from "react-native" /* 5632 */;
+import GuildIconDefault from "GuildIcon" /* 6650 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16424 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let id;
@@ -42,9 +42,9 @@ export default function ProfileCustomizationProfileSelector(guild) {
   guild = guild.guild;
   ({ onBeforeOpen: importDefault, onSelectMainProfile: dependencyMap, onSelectGuild: View } = guild);
   let obj = { style: closure_6().container, children: tmp(TableRowGroup, obj6) };
-  TableRowGroup = guild(6917).TableRowGroup;
+  TableRowGroup = guild(6890).TableRowGroup;
   let name;
-  const TableRow = guild(6826).TableRow;
+  const TableRow = guild(6799).TableRow;
   const tmp2 = View;
   if (guild != null) {
     name = guild.name;
@@ -79,18 +79,18 @@ export default function ProfileCustomizationProfileSelector(guild) {
     }
   };
   if (null != guild) {
-    const obj3 = { guild, size: guild(6677).GuildIconSizes.XSMALL };
+    const obj3 = { guild, size: guild(6650).GuildIconSizes.XSMALL };
     const tmp10 = GuildIconDefault;
     tmpResult = tmp(tmp10, obj3);
     tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp3(10407).ClydeIcon;
+    const ClydeIcon = tmp3(10457).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj4);
     tmp8 = importDefault;
   }
   obj5 = { size: "sm", color: tmp8(575).colors.ICON_SUBTLE };
-  ChevronSmallDownIcon = tmp3(12746).ChevronSmallDownIcon;
+  ChevronSmallDownIcon = tmp3(12798).ChevronSmallDownIcon;
   const intl2 = tmp3(1113).intl;
   formatToPlainString = intl2.formatToPlainString;
   name1 = undefined;

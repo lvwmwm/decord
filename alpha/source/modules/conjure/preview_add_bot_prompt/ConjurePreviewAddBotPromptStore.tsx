@@ -1,9 +1,9 @@
-// Module ID: 7841
-// Function ID: 7842
+// Module ID: 7810
+// Function ID: 7811
 // Name: ConjurePreviewAddBotPromptStore
 // Dependencies: [504, 572, 2]
 
-// Module 7841 (ConjurePreviewAddBotPromptStore)
+// Module 7810 (ConjurePreviewAddBotPromptStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

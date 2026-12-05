@@ -1,22 +1,22 @@
-// Module ID: 17241
-// Function ID: 17242
+// Module ID: 17319
+// Function ID: 17320
 // Name: FavoritesGuildToggleSetting
-// Dependencies: [8445, 11687, 1113, 3952, 17242, 10640, 2]
+// Dependencies: [8416, 11739, 1113, 3920, 17320, 10690, 2]
 
-// Module 17241 (FavoritesGuildToggleSetting)
+// Module 17319 (FavoritesGuildToggleSetting)
 import intl2 from "intl" /* 1113 */;
-import _modDef3952 from "module_3952" /* 3952 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10640 */;
-import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17242 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import _modDef3920 from "module_3920" /* 3920 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10690 */;
+import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17320 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3952.OT1NK5);
+    return intl.string(_modDef3920.OT1NK5);
   },
   parent: MobileUserSettings.APPEARANCE,
   useValue() {

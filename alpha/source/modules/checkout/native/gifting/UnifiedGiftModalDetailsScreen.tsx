@@ -1,16 +1,16 @@
-// Module ID: 10417
-// Function ID: 10418
+// Module ID: 10467
+// Function ID: 10468
 // Name: UnifiedGiftModalDetailsScreen
-// Dependencies: [32, 19, 17, 21, 5218, 575, 1505, 10416, 10322, 10418, 5736, 1113, 10445, 10446, 10447, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1505, 10466, 10372, 10468, 5707, 1113, 10495, 10496, 10497, 2]
 
-// Module 10417 (UnifiedGiftModalDetailsScreen)
+// Module 10467 (UnifiedGiftModalDetailsScreen)
 import nativeDefault from "native" /* 575 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10416 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10466 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

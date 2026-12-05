@@ -1,18 +1,18 @@
-// Module ID: 10084
-// Function ID: 10085
+// Module ID: 10074
+// Function ID: 10075
 // Name: PremiumFeaturesBackground
-// Dependencies: [19, 6015, 1391, 21, 5218, 575, 671, 5763, 1091, 2]
+// Dependencies: [19, 5988, 1391, 21, 5186, 575, 671, 5734, 1091, 2]
 // Exports: default
 
-// Module 10084 (PremiumFeaturesBackground)
+// Module 10074 (PremiumFeaturesBackground)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import ColorConstants from "ColorConstants" /* 6015 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import ColorConstants from "ColorConstants" /* 5988 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const Gradients = ColorConstants.Gradients;

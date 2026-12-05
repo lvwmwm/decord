@@ -1,12 +1,12 @@
-// Module ID: 5910
-// Function ID: 5911
+// Module ID: 5883
+// Function ID: 5884
 // Name: VideoStreamStats
-// Dependencies: [5616, 1071, 5062, 5434, 2]
+// Dependencies: [5587, 1071, 5030, 5402, 2]
 
-// Module 5910 (VideoStreamStats)
+// Module 5883 (VideoStreamStats)
 import Constants from "Constants" /* 1071 */;
-import TimeUtils from "TimeUtils" /* 5434 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
+import TimeUtils from "TimeUtils" /* 5402 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
 import size from "module_2" /* 2 */;
 
 const StreamLayouts = Constants.StreamLayouts;
@@ -32,7 +32,7 @@ class VideoStreamStats {
       obj._streamSettingsChanged = state.resolution !== obj._targetResolution || tmp2 !== obj._targetFPS;
     };
     obj._isSender = _isSender;
-    const interval = new obj(5062).Interval();
+    const interval = new obj(5030).Interval();
     obj._statInterval = interval;
     obj._lastLayout = _lastLayout;
     obj._layoutBuckets = {};

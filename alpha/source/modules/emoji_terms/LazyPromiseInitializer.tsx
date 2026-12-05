@@ -1,9 +1,9 @@
-// Module ID: 6097
-// Function ID: 6098
+// Module ID: 6070
+// Function ID: 6071
 // Name: LazyPromiseInitializer
 // Dependencies: [2]
 
-// Module 6097 (LazyPromiseInitializer)
+// Module 6070 (LazyPromiseInitializer)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_terms/LazyPromiseInitializer.tsx");

@@ -1,8 +1,8 @@
-// Module ID: 13364
-// Function ID: 13365
+// Module ID: 13423
+// Function ID: 13424
 // Dependencies: [2]
 
-// Module 13364
+// Module 13423
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/powerups/badge-packs/group-static.png.js");

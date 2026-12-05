@@ -1,21 +1,21 @@
-// Module ID: 8274
-// Function ID: 8275
+// Module ID: 8243
+// Function ID: 8244
 // Name: ApplicationCommandUtils
-// Dependencies: [5071, 8242, 6699, 1071, 1082, 8275, 2122, 8276, 1083, 12, 38, 14, 5599, 2]
+// Dependencies: [5039, 8211, 6672, 1071, 1082, 8244, 2122, 8245, 1083, 12, 38, 14, 5567, 2]
 // Exports: allChannelsSentinel, applicationPermissionsList, buildApplicationCommands, canUseApplicationCommands, extractInteractionDataProps, getApplicationCommandOptionQueryOptions, getApplicationCommandSection, getCommandAttachmentDraftType, getCommandTriggerSection, getInitialInteractionMetadata, getMatchingGroupCommands, hasAccess, hasCommandIndexForApp, isSnowflake, trackCommandSelected
 
-// Module 8274 (ApplicationCommandUtils)
+// Module 8243 (ApplicationCommandUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef14 from "module_14" /* 14 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1082 */;
 import Server from "Server" /* 2122 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import DraftStore from "DraftStore" /* 8242 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8275 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import DraftStore from "DraftStore" /* 8211 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8244 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ function buildCommand(arg0) {
   let rootCommand;
   let subCommandPath;
   let useKeyedPermissions;
-  const f95119 = (choices) => {
+  const f94254 = (choices) => {
     let description;
     let mapped;
     let mapped1;
@@ -63,7 +63,7 @@ function buildCommand(arg0) {
     const options = choices.options;
     mapped1 = undefined;
     if (options != null) {
-      mapped1 = options.map(f95119);
+      mapped1 = options.map(f94254);
     }
     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);
     if (name_localized == null) {
@@ -147,7 +147,7 @@ function buildCommand(arg0) {
   ({ description: obj3.untranslatedDescription, options } = command);
   mapped2 = undefined;
   if (options != null) {
-    mapped2 = options.map(f95119);
+    mapped2 = options.map(f94254);
   }
   deserializeResult = undefined;
   if (null != rootCommand.default_member_permissions) {

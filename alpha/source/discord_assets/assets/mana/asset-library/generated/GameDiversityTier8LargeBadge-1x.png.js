@@ -1,8 +1,8 @@
-// Module ID: 15635
-// Function ID: 15636
+// Module ID: 15705
+// Function ID: 15706
 // Dependencies: [2]
 
-// Module 15635
+// Module 15705
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-1x.png.js");

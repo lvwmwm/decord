@@ -1,13 +1,13 @@
-// Module ID: 9750
-// Function ID: 9751
+// Module ID: 9721
+// Function ID: 9722
 // Name: ChannelStatusStore
-// Dependencies: [5790, 504, 1092, 572, 2]
+// Dependencies: [5761, 504, 1092, 572, 2]
 
-// Module 9750 (ChannelStatusStore)
+// Module 9721 (ChannelStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionReset() {

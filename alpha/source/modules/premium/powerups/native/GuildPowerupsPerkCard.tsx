@@ -1,23 +1,23 @@
-// Module ID: 13385
-// Function ID: 13386
+// Module ID: 13444
+// Function ID: 13445
 // Name: GuildPowerupsPerkCard
-// Dependencies: [19, 17, 21, 5218, 575, 6022, 5225, 13382, 13334, 5763, 5736, 13335, 1188, 1113, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5995, 5193, 13441, 13393, 5734, 5707, 13394, 1188, 1113, 2]
 // Exports: default
 
-// Module 13385 (GuildPowerupsPerkCard)
+// Module 13444 (GuildPowerupsPerkCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5225 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import useThemeDefault from "useTheme" /* 6022 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13334 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13382 */;
+import shared from "shared" /* 5193 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import useThemeDefault from "useTheme" /* 5995 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13393 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13441 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -89,7 +89,7 @@ export default function GuildPowerupsPerkCard(arg0) {
   items3 = [React3(Text_Text.Text, { color: "text-strong", variant: "heading-md/semibold", children: title }), React3(Text_Text.Text, { variant: "body-sm/normal", children: description })];
   items4 = [hasOwnProperty(View, obj7), ];
   const obj8 = { status };
-  const GuildPowerupsCardFooter = tmp6(13335).GuildPowerupsCardFooter;
+  const GuildPowerupsCardFooter = tmp6(13394).GuildPowerupsCardFooter;
   const merged1 = Object.assign(merged);
   items4[1] = React3(GuildPowerupsCardFooter, obj8);
   items2[1] = hasOwnProperty(View, obj6);

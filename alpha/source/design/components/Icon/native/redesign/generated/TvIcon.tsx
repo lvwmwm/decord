@@ -1,14 +1,14 @@
-// Module ID: 10476
-// Function ID: 10477
+// Module ID: 10526
+// Function ID: 10527
 // Name: TvIcon
-// Dependencies: [19, 21, 575, 5929, 10477, 2]
+// Dependencies: [19, 21, 575, 5902, 10527, 2]
 // Exports: TvIcon
 
-// Module 10476 (TvIcon)
+// Module 10526 (TvIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 10477 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 10527 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

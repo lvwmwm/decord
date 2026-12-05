@@ -1,8 +1,8 @@
-// Module ID: 6433
-// Function ID: 6434
+// Module ID: 6406
+// Function ID: 6407
 // Dependencies: [2]
 
-// Module 6433
+// Module 6406
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/teddy_beanie.png.js");

@@ -1,15 +1,15 @@
-// Module ID: 19292
-// Function ID: 19293
+// Module ID: 19060
+// Function ID: 19061
 // Name: ConjureTipsHost
-// Dependencies: [19, 17, 21, 5218, 575, 19293, 19303, 19312, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19061, 19071, 19080, 2]
 // Exports: default
 
-// Module 19292 (ConjureTipsHost)
+// Module 19060 (ConjureTipsHost)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -28,8 +28,8 @@ export default function ConjureTipsHost(onShow) {
   let joined;
   ({ projectId, messages, draftHasText, onAskForIdeas } = onShow);
   const tmp = closure_6();
-  const tmp2 = joined(19293);
-  const tmp2Result = tmp2(onShow(19303).CONJURE_TIPS, projectId, messages, draftHasText, onAskForIdeas);
+  const tmp2 = joined(19061);
+  const tmp2Result = tmp2(onShow(19071).CONJURE_TIPS, projectId, messages, draftHasText, onAskForIdeas);
   const mapped = tmp2Result.map((tip) => "" + tip.tip.id + ":" + tip.presentation);
   joined = mapped.join(",");
   const items = [joined, onShow];

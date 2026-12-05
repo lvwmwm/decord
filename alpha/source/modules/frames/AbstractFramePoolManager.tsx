@@ -1,10 +1,10 @@
-// Module ID: 16235
-// Function ID: 16236
+// Module ID: 16306
+// Function ID: 16307
 // Name: AbstractFramePoolManager
-// Dependencies: [32, 16236, 2]
+// Dependencies: [32, 16307, 2]
 
-// Module 16235 (AbstractFramePoolManager)
-import FrameStackLevel from "FrameStackLevel" /* 16236 */;
+// Module 16306 (AbstractFramePoolManager)
+import FrameStackLevel from "FrameStackLevel" /* 16307 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,29 +1,29 @@
-// Module ID: 14485
-// Function ID: 14486
+// Module ID: 14549
+// Function ID: 14550
 // Name: VoiceChannelHeader
-// Dependencies: [19, 17, 5066, 5089, 5150, 1071, 21, 5218, 575, 14486, 14487, 5736, 14488, 504, 14233, 5832, 10566, 1113, 11970, 1188, 6756, 14490, 14306, 10716, 6835, 2]
+// Dependencies: [19, 17, 5034, 5057, 5118, 1071, 21, 5186, 575, 14550, 14551, 5707, 14552, 504, 14297, 5803, 10616, 1113, 12022, 1188, 6729, 14554, 14370, 10766, 6808, 2]
 
-// Module 14485 (VoiceChannelHeader)
+// Module 14549 (VoiceChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import useChannelNameDefault from "useChannelName" /* 5832 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
-import Pressables from "Pressables" /* 6835 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10566 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10716 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11970 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14233 */;
-import CallStateHooks from "CallStateHooks" /* 14486 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14487 */;
+import useChannelNameDefault from "useChannelName" /* 5803 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6729 */;
+import Pressables from "Pressables" /* 6808 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10616 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10766 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12022 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14297 */;
+import CallStateHooks from "CallStateHooks" /* 14550 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14551 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const CallStateHooksDefault = CallStateHooks;
@@ -37,7 +37,7 @@ let obj2;
 let obj3;
 let tmp2;
 let unpackModuleId;
-const OngoingCallTimerDefault = tmp2(14488);
+const OngoingCallTimerDefault = tmp2(14552);
 function PrivateChannelSubtitle(channel) {
   let items;
   channel = channel.channel;
@@ -52,10 +52,10 @@ function PrivateChannelSubtitle(channel) {
   const tmp5 = View;
   if (tmp6Result) {
     const obj3 = { style: tmp.subtitle, variant: "body-xs/medium", color: "text-overlay-light", children: " - " };
-    tmp6Result = tmp6(tmp7(5736).Text, obj3);
+    tmp6Result = tmp6(tmp7(5707).Text, obj3);
   }
   items[1] = tmp6Result;
-  let tmp6Result2 = state === tmp7(14486).CallStates.CONNECTED;
+  let tmp6Result2 = state === tmp7(14550).CallStates.CONNECTED;
   if (tmp6Result2) {
     const obj4 = { channelId: channel.id, style: tmp.subtitle };
     tmp6Result2 = tmp6(OngoingCallTimerDefault, obj4);
@@ -119,22 +119,22 @@ class VoiceChannelHeader {
     const obj6 = { size: tmp2(1188).Icon.Sizes.MEDIUM, source: tmp5Result, disableColor: true, style: tmp.icons };
     const Icon = tmp2(1188).Icon;
     if (isRoleRequiredDefault(channel)) {
-      tmp5Result = tmp5(14490);
+      tmp5Result = tmp5(14554);
     } else {
-      tmp5Result = tmp5(14306);
+      tmp5Result = tmp5(14370);
     }
     items3 = [closure_10(Icon, obj6), , ];
     let tmp14Result = formatToPlainStringResult;
     const obj7 = { style: tmp.middle, children: items4 };
     if (typeof formatToPlainStringResult === "string") {
       const obj8 = { lineClamp: 1, lineBreakMode: "tail", variant: "body-md/semibold", color: "text-overlay-light", children: formatToPlainStringResult };
-      tmp14Result = tmp14(tmp2(5736).Text, obj8);
+      tmp14Result = tmp14(tmp2(5707).Text, obj8);
     }
     items4 = [tmp14Result, ];
     let tmp14Result3 = name;
     if (typeof name === "string") {
       const obj9 = { lineClamp: 1, lineBreakMode: "tail", variant: "body-xs/medium", color: "text-overlay-light", children: name };
-      tmp14Result3 = tmp14(tmp2(5736).Text, obj9);
+      tmp14Result3 = tmp14(tmp2(5707).Text, obj9);
     }
     items4[1] = tmp14Result3;
     items3[1] = closure_11(View, obj7);

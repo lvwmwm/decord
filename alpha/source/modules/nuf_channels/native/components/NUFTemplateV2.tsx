@@ -1,16 +1,16 @@
-// Module ID: 9085
-// Function ID: 9086
+// Module ID: 9057
+// Function ID: 9058
 // Name: NUFTemplateV2
-// Dependencies: [19, 17, 21, 5218, 5736, 5750, 2]
+// Dependencies: [19, 17, 21, 5186, 5707, 5721, 2]
 // Exports: default
 
-// Module 9085 (NUFTemplateV2)
+// Module 9057 (NUFTemplateV2)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;

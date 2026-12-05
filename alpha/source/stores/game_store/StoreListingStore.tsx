@@ -1,14 +1,14 @@
-// Module ID: 16198
-// Function ID: 16199
+// Module ID: 16269
+// Function ID: 16270
 // Name: StoreListingStore
-// Dependencies: [2193, 16199, 504, 1257, 572, 2]
+// Dependencies: [2195, 16270, 504, 1257, 572, 2]
 
-// Module 16198 (StoreListingStore)
+// Module 16269 (StoreListingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
-import StoreListingRecord from "StoreListingRecord" /* 16199 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import StoreListingRecord from "StoreListingRecord" /* 16270 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, closure_6, closure_7, closure_8, locale;

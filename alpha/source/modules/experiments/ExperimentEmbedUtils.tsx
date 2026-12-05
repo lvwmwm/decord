@@ -1,13 +1,13 @@
-// Module ID: 5839
-// Function ID: 5840
+// Module ID: 5810
+// Function ID: 5811
 // Name: ExperimentEmbedUtils
-// Dependencies: [5638, 5840, 5841, 2]
+// Dependencies: [5609, 5811, 5812, 2]
 // Exports: getExperimentBuckets, getExperimentFromEmbedURL, getExperimentServerAssignmentLabel, getExperimentTreatmentFromEmbedURL, getURLForExperiment, isExperimentEmbedURL
 
-// Module 5839 (ExperimentEmbedUtils)
-import ExperimentManager from "ExperimentManager" /* 5638 */;
-import ExperimentUtilsDefault from "ExperimentUtils" /* 5840 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5841 */;
+// Module 5810 (ExperimentEmbedUtils)
+import ExperimentManager from "ExperimentManager" /* 5609 */;
+import ExperimentUtilsDefault from "ExperimentUtils" /* 5811 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5812 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("^dev://experiment/([-\\w._0-9]+)(?:/([0-9]+))?$", "i");
@@ -59,7 +59,7 @@ export function getExperimentServerAssignmentLabel(system, experimentServerAssig
       if (ExperimentManager.ExperimentSystem.LEGACY === system2) {
         const obj = ExperimentUtilsDefault;
         return obj.getExperimentBucketName(experimentServerAssignment.bucket);
-      } else if (tmp4(5638).ExperimentSystem.APEX === system2) {
+      } else if (tmp4(5609).ExperimentSystem.APEX === system2) {
         const _HermesInternal = HermesInternal;
         return "Variant " + experimentServerAssignment.variantId;
       } else {

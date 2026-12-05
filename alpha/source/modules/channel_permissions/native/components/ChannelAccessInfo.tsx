@@ -1,22 +1,22 @@
-// Module ID: 13280
-// Function ID: 13281
+// Module ID: 13339
+// Function ID: 13340
 // Name: ChannelAccessInfo
-// Dependencies: [19, 17, 5085, 5130, 5124, 21, 5218, 575, 1113, 504, 9156, 1257, 5736, 6835, 11990, 1188, 13279, 6783, 9188, 9186, 13281, 2]
+// Dependencies: [19, 17, 5053, 5098, 5092, 21, 5186, 575, 1113, 504, 9128, 1257, 5707, 6808, 12042, 1188, 13338, 6756, 9160, 9158, 13340, 2]
 // Exports: default
 
-// Module 13280 (ChannelAccessInfo)
+// Module 13339 (ChannelAccessInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildRecord from "GuildRecord" /* 5085 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9156 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11990 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9128 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12042 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -64,7 +64,7 @@ export default function ChannelAccessInfo(guild) {
     id = guild.id;
   }
   const memberIds = getMemberIds(id);
-  const tmp2Result = guild(9156);
+  const tmp2Result = guild(9128);
   const existingMembers = tmp2Result.getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
   const tmp8 = 0 === stateFromStoresArray.length && 1 === existingMembers.length && isGuildOwner(guild, existingMembers[0]);
   let first = null;
@@ -73,7 +73,7 @@ export default function ChannelAccessInfo(guild) {
   }
   const tmp12 = closure_10;
   let tmp13 = closure_8;
-  const items2 = [closure_8(tmp2(5736).Text, { variant: "body-sm/medium", children: stringResult }), ];
+  const items2 = [closure_8(tmp2(5707).Text, { variant: "body-sm/medium", children: stringResult }), ];
   let obj2 = {
     accessibilityLabel: stringResult,
     accessibilityRole: "button",
@@ -86,7 +86,7 @@ export default function ChannelAccessInfo(guild) {
   };
   const tmp14 = View;
   let obj3 = { style: tmp.sectionContent, children: tmp11(tmp12, obj9) };
-  const PressableOpacity = tmp2(6835).PressableOpacity;
+  const PressableOpacity = tmp2(6808).PressableOpacity;
   if (null != first) {
     let obj4 = { children: items3 };
     let obj5 = { style: tmp.avatar, user: first, guildId: guild.id, size: tmp2(1188).AvatarSizes.XSMALL };
@@ -94,9 +94,9 @@ export default function ChannelAccessInfo(guild) {
     items3 = [tmp13(Avatar, obj5), ];
     let obj6 = { children: items4 };
     let obj7 = { variant: "body-sm/semibold", children: first.tag };
-    items4 = [tmp13(tmp2(5736).Text, obj7), ];
+    items4 = [tmp13(tmp2(5707).Text, obj7), ];
     let obj8 = { variant: "body-xs/medium", children: intl2.string(tmp2(1113).t.rt0ERW) };
-    const Text = tmp2(5736).Text;
+    const Text = tmp2(5707).Text;
     intl2 = tmp2(1113).intl;
     items4[1] = tmp13(Text, obj8);
     items3[1] = closure_9(tmp14, obj6);
@@ -151,23 +151,23 @@ export default function ChannelAccessInfo(guild) {
         const obj7 = { size: "sm", style: closure_2.sectionIcon };
         items = [metroImportAll(GroupIcon, obj7), ];
         const obj8 = { style: closure_2.labelDetail, variant: "body-sm/medium", children: tmp5 };
-        items[1] = metroImportAll(tmp4(5736).Text, obj8);
+        items[1] = metroImportAll(tmp4(5707).Text, obj8);
         return React4(Fragment, obj6);
       }
     }
     obj9 = { children: items5 };
     const MEMBERS = constants.MEMBERS;
     const length = existingMembers.length;
-    channel(13279);
-    items5 = [renderCounts(MEMBERS, length, 0, tmp2(6783).GroupIcon), ];
+    channel(13338);
+    items5 = [renderCounts(MEMBERS, length, 0, tmp2(6756).GroupIcon), ];
     const ROLES = constants.ROLES;
     const length2 = stateFromStoresArray.length;
-    channel(9188);
-    items5[1] = renderCounts(ROLES, length2, 0, guild(9186).ShieldUserIcon);
+    channel(9160);
+    items5[1] = renderCounts(ROLES, length2, 0, guild(9158).ShieldUserIcon);
   }
   const obj10 = { children: items2 };
   items6 = [tmp13(tmp14, obj3), ];
-  const obj11 = { source: channel(13281), size: guild(1188).Icon.Sizes.SMALL };
+  const obj11 = { source: channel(13340), size: guild(1188).Icon.Sizes.SMALL };
   const Icon = tmp2(1188).Icon;
   items6[1] = tmp13(Icon, obj11);
   items2[1] = closure_9(PressableOpacity, obj2);

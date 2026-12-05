@@ -1,10 +1,10 @@
-// Module ID: 9513
-// Function ID: 9514
+// Module ID: 9485
+// Function ID: 9486
 // Name: useRedeemVirtualCurrency
-// Dependencies: [5, 32, 19, 9514, 6009, 9510, 1113, 2]
+// Dependencies: [5, 32, 19, 9486, 5982, 9482, 1113, 2]
 // Exports: useRedeemVirtualCurrency
 
-// Module 9513 (useRedeemVirtualCurrency)
+// Module 9485 (useRedeemVirtualCurrency)
 import intl3 from "intl" /* 1113 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -70,7 +70,7 @@ export function useRedeemVirtualCurrency(useOrdersAPI) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -153,7 +153,7 @@ export function useRedeemVirtualCurrency(useOrdersAPI) {
               closure_1_10(false);
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp52) {
           closure_5 = tmp52;

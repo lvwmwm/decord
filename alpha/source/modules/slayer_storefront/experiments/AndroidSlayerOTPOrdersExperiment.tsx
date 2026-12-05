@@ -1,11 +1,11 @@
-// Module ID: 10399
-// Function ID: 10400
+// Module ID: 10449
+// Function ID: 10450
 // Name: AndroidSlayerOTPOrdersExperiment
-// Dependencies: [1454, 2190, 2]
+// Dependencies: [1454, 2192, 2]
 // Exports: useIsAndroidSlayerOTPOrdersEnabled
 
-// Module 10399 (AndroidSlayerOTPOrdersExperiment)
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2190 */;
+// Module 10449 (AndroidSlayerOTPOrdersExperiment)
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2192 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

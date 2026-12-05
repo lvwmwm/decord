@@ -1,20 +1,20 @@
-// Module ID: 11654
-// Function ID: 11655
+// Module ID: 11706
+// Function ID: 11707
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2169, 8310, 8318, 1071, 1391, 572, 5962, 7637, 8309, 5889, 5039, 1244, 1287, 11655, 11656, 2]
+// Dependencies: [5, 2170, 8281, 8289, 1071, 1391, 572, 5935, 7610, 8280, 5860, 5007, 1244, 1287, 11707, 11708, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11654 (GiftCodeActionCreators)
+// Module 11706 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5039 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8318 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11655 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11656 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5007 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8289 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11707 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11708 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _resolveGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -192,7 +192,8 @@ let obj = function _resolveGiftCode() {
 function reportUnexpectedGiftCodeError(status) {
   let obj2;
   if (status instanceof errors_V6OrEarlierAPIErrorDefault) {
-    if (404 !== status.status) {
+    const tmp5 = 404 !== status.status && 429 !== status.status;
+    if (tmp5) {
       let str = status.status;
       const captureException = SentryUtilsDefault.captureException;
       const error = status.error;
@@ -256,7 +257,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -307,7 +308,7 @@ obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           closure_2 = tmp20;
@@ -372,7 +373,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -421,7 +422,7 @@ obj = {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

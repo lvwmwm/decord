@@ -1,13 +1,13 @@
-// Module ID: 15595
-// Function ID: 15596
+// Module ID: 15665
+// Function ID: 15666
 // Name: useUserProfileVoiceActivity
-// Dependencies: [5601, 5424, 9325, 10472, 504, 2]
+// Dependencies: [5569, 5392, 9297, 10522, 504, 2]
 // Exports: default, isUserProfileVoiceActivityForChannel
 
-// Module 15595 (useUserProfileVoiceActivity)
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9325 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+// Module 15665 (useUserProfileVoiceActivity)
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9297 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useUserProfileVoiceActivity.tsx");
@@ -18,7 +18,7 @@ export default function useUserProfileVoiceActivity(guildId) {
   const userId = guildId.userId;
   let id;
   let tmp = dependencyMap;
-  const tmp2 = id(10472)({ userId, guildId: guildId.guildId });
+  const tmp2 = id(10522)({ userId, guildId: guildId.guildId });
   const voiceChannel = tmp2.voiceChannel;
   id = undefined;
   const voiceState = tmp2.voiceState;

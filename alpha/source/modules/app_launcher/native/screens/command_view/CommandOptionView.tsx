@@ -1,19 +1,19 @@
-// Module ID: 12949
-// Function ID: 12950
+// Module ID: 13008
+// Function ID: 13009
 // Name: CommandOptionView
-// Dependencies: [19, 17, 5219, 21, 2122, 5218, 575, 504, 1658, 12950, 12951, 5736, 12952, 6943, 2]
+// Dependencies: [19, 17, 5187, 21, 2122, 5186, 575, 504, 1658, 13009, 13010, 5707, 13011, 6916, 2]
 // Exports: default
 
-// Module 12949 (CommandOptionView)
+// Module 13008 (CommandOptionView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import Server from "Server" /* 2122 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 12952 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13011 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -58,7 +58,7 @@ export default function CommandOptionView(option) {
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
   const ReduceMotion = option(1658).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
-  const tmp2Result = option(12950);
+  const tmp2Result = option(13009);
   const optionEnteringAnimation = tmp2Result.useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   const EnteringAnimation = optionEnteringAnimation.EnteringAnimation;
@@ -85,12 +85,12 @@ export default function CommandOptionView(option) {
     const obj3 = { skipEntering: option.required || isPreSelectedOption, children: closure_5(AwaitAnimationContext, obj4) };
     const LayoutAnimationConfig = tmp2(1658).LayoutAnimationConfig;
     obj4 = { handleQueuedCallback: fn, children: closure_5(View, obj5) };
-    AwaitAnimationContext = tmp2(12951).AwaitAnimationContext;
+    AwaitAnimationContext = tmp2(13010).AwaitAnimationContext;
     obj5 = {
       collapsable: false,
       entering: EnteringAnimation,
-      exiting: option(12950).ExitingAnimation,
-      layout: option(12950).LayoutAnimation,
+      exiting: option(13009).ExitingAnimation,
+      layout: option(13009).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },
@@ -101,7 +101,7 @@ export default function CommandOptionView(option) {
     tmp21 = View;
     if (hasItem1) {
       const obj7 = { style: tmp.labelText, variant: "body-sm/semibold", color: "text-subtle", children: option.displayName };
-      hasItem1 = tmp18(tmp2(5736).Text, obj7);
+      hasItem1 = tmp18(tmp2(5707).Text, obj7);
     }
     items2 = [hasItem1, , , ];
     const obj8 = {
@@ -127,13 +127,13 @@ export default function CommandOptionView(option) {
     };
     items2[1] = closure_5(AppLauncherCommandOptionDefault, obj8);
     const obj9 = { style: tmp.optionDescription, variant: "body-xs/medium", color: "text-muted", children: option.displayDescription };
-    items2[2] = closure_5(option(5736).Text, obj9);
+    items2[2] = closure_5(option(5707).Text, obj9);
     if (hasItem) {
       const obj10 = { collapsable: false, entering: reduceMotionResult1, exiting: reduceMotionResult, style: tmp.optionErrorContainer, children: items3 };
       const View2 = tmp19(1658).View;
-      items3 = [closure_5(option(6943).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
+      items3 = [closure_5(option(6916).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
       const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", children: optionValidationResults[option.name].error };
-      items3[1] = closure_5(option(5736).Text, obj11);
+      items3[1] = closure_5(option(5707).Text, obj11);
       hasItem = tmp20(View2, obj10);
     }
     items2[3] = hasItem;

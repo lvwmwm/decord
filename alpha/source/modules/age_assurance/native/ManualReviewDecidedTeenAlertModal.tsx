@@ -1,16 +1,16 @@
-// Module ID: 8205
-// Function ID: 8206
+// Module ID: 8174
+// Function ID: 8175
 // Name: ManualReviewDecidedTeenAlertModal
-// Dependencies: [19, 5871, 21, 5736, 8005, 2192, 1113, 3690, 5662, 5662, 1266, 2]
+// Dependencies: [19, 5842, 21, 5707, 7974, 2194, 1113, 3658, 5633, 5633, 1266, 2]
 // Exports: default
 
-// Module 8205 (ManualReviewDecidedTeenAlertModal)
+// Module 8174 (ManualReviewDecidedTeenAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef3690 from "module_3690" /* 3690 */;
-import AlertModal2 from "AlertModal" /* 5662 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5871 */;
+import _modDef3658 from "module_3658" /* 3658 */;
+import AlertModal2 from "AlertModal" /* 5633 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5842 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -47,12 +47,12 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
   }
   const tmp = jsx;
   const decidedPassed = teenAgeRange.decidedPassed;
-  const obj = { title: intl.string(_modDef3690.AA3xYb), content: formatResult, actions: tmp(AlertActions, obj4), trackingProps: obj6 };
+  const obj = { title: intl.string(_modDef3658.AA3xYb), content: formatResult, actions: tmp(AlertActions, obj4), trackingProps: obj6 };
   const AlertModal = AlertModal2.AlertModal;
   intl = intl4.intl;
   const intl2 = intl4.intl;
   const format = intl2.format;
-  const tmp4 = _modDef3690;
+  const tmp4 = _modDef3658;
   if (decidedPassed) {
     const prop = tmp4["2+f8w1"];
     if (teenAgeRange == null) {

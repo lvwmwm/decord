@@ -1,75 +1,17 @@
 // Module ID: 6981
 // Function ID: 6982
-// Dependencies: [19, 1658, 6966, 6982]
-// Exports: useScrollable
+// Dependencies: [17, 106, 65]
 
 // Module 6981
-import _mod6982 from "module_6982" /* 6982 */;
-import react from "react" /* 19 */;
+import react_native from "react-native" /* 17 */;
+import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-const require = globalThis.__r;
-let _require, dependencyMap;
+let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerDetector", directEventTypes: { topGestureHandlerEvent: { registrationName: "onGestureHandlerEvent" }, topGestureHandlerStateChange: { registrationName: "onGestureHandlerStateChange" }, topGestureHandlerTouchEvent: { registrationName: "onGestureHandlerTouchEvent" }, topGestureHandlerReanimatedEvent: { registrationName: "onGestureHandlerReanimatedEvent" }, topGestureHandlerReanimatedStateChange: { registrationName: "onGestureHandlerReanimatedStateChange" }, topGestureHandlerReanimatedTouchEvent: { registrationName: "onGestureHandlerReanimatedTouchEvent" }, topGestureHandlerAnimatedEvent: { registrationName: "onGestureHandlerAnimatedEvent" } }, validAttributes: obj2 };
+obj2 = { handlerTags: true, moduleId: true, virtualChildren: true, pointerEvents: true };
+const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onGestureHandlerEvent: true, onGestureHandlerStateChange: true, onGestureHandlerTouchEvent: true, onGestureHandlerReanimatedEvent: true, onGestureHandlerReanimatedStateChange: true, onGestureHandlerReanimatedTouchEvent: true, onGestureHandlerAnimatedEvent: true }));
 
-let c2;
-let c3;
-({ useCallback: c2, useRef: c3 } = react);
-
-export const useScrollable = () => {
-  let ref;
-  let ref2;
-  const tmp = closure_3(null);
-  _require = tmp;
-  dependencyMap = closure_3(null);
-  let obj = require("module_1658");
-  const sharedValue = obj.useSharedValue(require("GESTURE_SOURCE").SCROLLABLE_TYPE.UNDETERMINED);
-  const obj2 = require("module_1658");
-  const sharedValue1 = obj2.useSharedValue(0);
-  const obj3 = require("module_1658");
-  const sharedValue2 = obj3.useSharedValue(require("GESTURE_SOURCE").SCROLLABLE_STATE.UNDETERMINED);
-  const obj4 = require("module_1658");
-  const sharedValue3 = obj4.useSharedValue(false);
-  let tmp6 = closure_2((id) => {
-    const current = ref.current;
-    id = undefined;
-    if (current != null) {
-      id = current.id;
-    }
-    if (id == null) {
-      id = null;
-    }
-    if (id !== id.id) {
-      if (ref.current) {
-        ref2.current = ref.current;
-      }
-      ref.current = id;
-    }
-  }, []);
-  const obj5 = {
-    scrollableRef: tmp,
-    animatedScrollableType: sharedValue,
-    animatedScrollableContentOffsetY: sharedValue1,
-    animatedScrollableOverrideState: sharedValue2,
-    isScrollableRefreshable: sharedValue3,
-    setScrollableRef: tmp6,
-    removeScrollableRef: closure_2((current) => {
-      try {
-        const obj = _mod6982;
-        current = ref.current;
-        let id;
-        const findNodeHandleResult = obj.findNodeHandle(current.current);
-        const tmp6 = ref;
-        if (current != null) {
-          id = current.id;
-        }
-        if (id == null) {
-          id = null;
-        }
-        if (findNodeHandleResult === id) {
-          tmp6.current = ref2.current;
-        }
-      } catch (err) {
-      }
-    }, [])
-  };
-  return obj5;
-};
+export default module_65.get("RNGestureHandlerDetector", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

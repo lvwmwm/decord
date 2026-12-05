@@ -1,19 +1,19 @@
-// Module ID: 12267
-// Function ID: 12268
+// Module ID: 12319
+// Function ID: 12320
 // Name: ForumPostTimestamp
-// Dependencies: [19, 12254, 21, 5218, 9071, 5736, 2]
+// Dependencies: [19, 12306, 21, 5186, 9043, 5707, 2]
 // Exports: default
 
-// Module 12267 (ForumPostTimestamp)
+// Module 12319 (ForumPostTimestamp)
 import Fragment from "Fragment" /* 21 */;
-import ForumHooks from "ForumHooks" /* 9071 */;
-import ForumChannelStore from "ForumChannelStore" /* 12254 */;
+import ForumHooks from "ForumHooks" /* 9043 */;
+import ForumChannelStore from "ForumChannelStore" /* 12306 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const Text_Text = tmp2(5736);
+const Text_Text = tmp2(5707);
 const useForumChannelStore = ForumChannelStore.useForumChannelStore;
 const jsx = Fragment.jsx;
 let closure_4 = createStyles.createStyles({ text: { lineHeight: 18, height: 18 } });

@@ -1,16 +1,16 @@
-// Module ID: 16323
-// Function ID: 16324
+// Module ID: 16394
+// Function ID: 16395
 // Name: HuePicker
-// Dependencies: [32, 19, 17, 21, 5218, 575, 6993, 16320, 1711, 1658, 5763, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 6966, 16391, 1711, 1658, 5734, 2]
 // Exports: default
 
-// Module 16323 (HuePicker)
+// Module 16394 (HuePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

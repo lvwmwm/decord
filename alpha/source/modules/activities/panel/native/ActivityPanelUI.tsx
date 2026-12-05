@@ -1,14 +1,14 @@
-// Module ID: 20046
-// Function ID: 20047
+// Module ID: 19814
+// Function ID: 19815
 // Name: ActivityPanelUI
-// Dependencies: [19, 17, 5416, 21, 20047, 20052, 18884, 7630, 5279, 20065, 20045, 2]
+// Dependencies: [19, 17, 5384, 21, 19815, 19820, 18652, 7603, 5247, 19833, 19813, 2]
 // Exports: default
 
-// Module 20046 (ActivityPanelUI)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18884 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20045 */;
-import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20065 */;
+// Module 19814 (ActivityPanelUI)
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18652 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19813 */;
+import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 19833 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,9 +25,9 @@ function renderActivityOrPIP(arg0, arg1, transitionState, transitionCleanUp) {
   const tmp = metroImportDefault;
   const tmp2 = importDefault;
   if ("pip" === arg1) {
-    tmp4 = 20047;
+    tmp4 = 19815;
   } else {
-    tmp4 = 20052;
+    tmp4 = 19820;
   }
   const obj = { transitionState, transitionCleanUp };
   return tmp(tmp2(tmp4), obj, arg0);
@@ -60,10 +60,10 @@ class BaseActivityPanelUI {
       tmp4 = closure_12;
     }, items);
     const obj = { children: items1 };
-    const LayerScope = mode(7630).LayerScope;
+    const LayerScope = mode(7603).LayerScope;
     items1 = [renderActivityPanelSystemUIManager(), ];
     const obj2 = { items: memo, renderItem: renderActivityOrPIP, getItemKey: getKey, wrapChildren };
-    items1[1] = closure_7(mode(5279).TransitionGroup, obj2);
+    items1[1] = closure_7(mode(5247).TransitionGroup, obj2);
     return closure_8(LayerScope, obj);
   }
 }

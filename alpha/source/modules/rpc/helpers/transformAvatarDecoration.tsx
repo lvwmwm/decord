@@ -1,10 +1,10 @@
-// Module ID: 7760
-// Function ID: 7761
+// Module ID: 7731
+// Function ID: 7732
 // Name: transformAvatarDecoration
 // Dependencies: [2109, 2]
 // Exports: default
 
-// Module 7760 (transformAvatarDecoration)
+// Module 7731 (transformAvatarDecoration)
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
 import size from "module_2" /* 2 */;
 

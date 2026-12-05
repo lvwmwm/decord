@@ -1,9 +1,9 @@
-// Module ID: 6454
-// Function ID: 6455
+// Module ID: 6427
+// Function ID: 6428
 // Name: CheckpointCharacterWearable
 // Dependencies: [2]
 
-// Module 6454 (CheckpointCharacterWearable)
+// Module 6427 (CheckpointCharacterWearable)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterWearable.tsx");

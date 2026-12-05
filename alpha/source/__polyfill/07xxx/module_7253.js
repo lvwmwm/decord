@@ -1,73 +1,52 @@
 // Module ID: 7253
 // Function ID: 7254
-// Dependencies: [7206, 19, 7251]
-// Exports: useOnListLoad
+// Dependencies: [19, 21, 6943, 6966]
 
 // Module 7253
-import _slicedToArray2 from "_slicedToArray" /* 7251 */;
-import _slicedToArray from "_slicedToArray" /* 7206 */;
-import react from "react" /* 19 */;
+import Fragment from "Fragment" /* 21 */;
+import _mod6943 from "module_6943" /* 6943 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import react_mod from "react" /* 19 */;
 
-let isFirstLayoutComplete;
+let onFocus;
 
+let c2;
 let c3;
-let closure_4;
-let hasOwnProperty;
-let metroRequire;
-({ useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty, useState: metroRequire } = react);
-function useOnLoad(arg0, arg1) {
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  let closure_2 = hasOwnProperty(false);
-  _false(() => {
-    isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
-    if (isFirstLayoutComplete) {
-      ref.current = true;
-      f93058();
+let forwardRef;
+let memo;
+let react = react_mod;
+({ useCallback: c2, useEffect: c3 } = react);
+({ memo, forwardRef } = react);
+react = react_mod;
+const jsx = Fragment.jsx;
+const memoResult = memo(forwardRef((onFocus, ref) => {
+  onFocus = onFocus.onFocus;
+  const onBlur = onFocus.onBlur;
+  const merged = Object.assign(onFocus, Object.assign({ onFocus: 0, onBlur: 0 }));
+  const obj = _mod6943;
+  const shouldHandleKeyboardEvents = obj.useBottomSheetInternal().shouldHandleKeyboardEvents;
+  const items = [onFocus, shouldHandleKeyboardEvents];
+  const items1 = [onBlur, shouldHandleKeyboardEvents];
+  const items2 = [shouldHandleKeyboardEvents];
+  const tmp2 = React2((arg0) => {
+    shouldHandleKeyboardEvents.value = true;
+    if (onFocus) {
+      tmp(arg0);
     }
-  });
-}
-
-export const useOnListLoad = (getDataLength, arg1) => {
-  let closure_129_3;
-  let tmp3;
-  let closure_0 = getDataLength;
-  let closure_1 = arg1;
-  let tmp = hasOwnProperty;
-  let closure_2 = hasOwnProperty(Date.now());
-  [tmp3, closure_129_3] = _slicedToArray(metroRequire(false), 2);
-  const tmp2 = _slicedToArray(metroRequire(false), 2);
-  const dataLength = getDataLength.getDataLength();
-  let obj = _slicedToArray2;
-  const requestAnimationFrame = obj.useUnmountAwareAnimationFrame().requestAnimationFrame;
-  const items = [dataLength];
-  React3(() => {
-    closure_2.current = Date.now();
   }, items);
-  if (typeof useOnLoad === "function") {
-    closure_0 = getDataLength;
-    const f93058 = () => {
-      const elapsedTimeInMs = Date.now() - ref.current;
-      const tmp = closure_4(() => {
-        elapsedTimeInMs.isFirstPaintOnUiComplete = true;
-        if (f93058 != null) {
-          const obj = { elapsedTimeInMs };
-          tmp(obj);
-        }
-        closure_2_3(true);
-      });
-    };
-    closure_2 = tmp(false);
-    _false(() => {
-      isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
-      if (isFirstLayoutComplete) {
-        ref.current = true;
-        f93058();
-      }
-    });
-    return { isLoaded: tmp3 };
-  } else {
-    throw new TypeError("Trying to call a non-function");
-  }
-};
-export { useOnLoad };
+  const tmp3 = React2((arg0) => {
+    shouldHandleKeyboardEvents.value = false;
+    if (onBlur) {
+      tmp(arg0);
+    }
+  }, items1);
+  _false(() => () => {
+    shouldHandleKeyboardEvents.value = false;
+  }, items2);
+  const TextInput = LegacyBaseButton.TextInput;
+  const merged1 = Object.assign(merged);
+  return <TextInput ref={arg1} onFocus={tmp2} onBlur={tmp3} />;
+}));
+memoResult.displayName = "BottomSheetTextInput";
+
+export default memoResult;

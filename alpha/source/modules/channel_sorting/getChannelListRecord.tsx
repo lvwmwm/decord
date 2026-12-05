@@ -1,14 +1,14 @@
-// Module ID: 13680
-// Function ID: 13681
+// Module ID: 13739
+// Function ID: 13740
 // Name: getChannelListRecord
-// Dependencies: [5067, 5148, 1071, 5092, 2]
+// Dependencies: [5035, 5116, 1071, 5060, 2]
 // Exports: default
 
-// Module 13680 (getChannelListRecord)
+// Module 13739 (getChannelListRecord)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5092 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5148 */;
+import FavoritesUtils from "FavoritesUtils" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
 import size from "module_2" /* 2 */;
 
 let c3;

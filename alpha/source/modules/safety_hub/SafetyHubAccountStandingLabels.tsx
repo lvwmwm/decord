@@ -1,11 +1,11 @@
-// Module ID: 16537
-// Function ID: 16538
+// Module ID: 16610
+// Function ID: 16611
 // Name: SafetyHubAccountStandingLabels
-// Dependencies: [8012, 1113, 2]
+// Dependencies: [7981, 1113, 2]
 
-// Module 16537 (SafetyHubAccountStandingLabels)
+// Module 16610 (SafetyHubAccountStandingLabels)
 import intl from "intl" /* 1113 */;
-import SafetyHubModels from "SafetyHubModels" /* 8012 */;
+import SafetyHubModels from "SafetyHubModels" /* 7981 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

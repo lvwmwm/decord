@@ -1,12 +1,12 @@
-// Module ID: 16317
-// Function ID: 16318
+// Module ID: 16388
+// Function ID: 16389
 // Name: showCustomColorPickerActionSheet
-// Dependencies: [5645, 16318, 2124, 2]
+// Dependencies: [5616, 16389, 2124, 2]
 // Exports: default
 
-// Module 16317 (showCustomColorPickerActionSheet)
+// Module 16388 (showCustomColorPickerActionSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import size from "module_2" /* 2 */;
 
 const CustomColorPicker = "CustomColorPicker";
@@ -14,6 +14,6 @@ const result = size.fileFinishedImporting("modules/color_picker/native/showCusto
 
 export default function showCustomColorPickerActionSheet(arg0, arg1) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(16318, dependencyMap.paths), CustomColorPicker, arg0, arg1);
+  obj.openLazy(asyncRequire(16389, dependencyMap.paths), CustomColorPicker, arg0, arg1);
 };
 export const CUSTOM_COLOR_PICKER_KEY = "CustomColorPicker";

@@ -1,18 +1,18 @@
-// Module ID: 10324
-// Function ID: 10325
+// Module ID: 10374
+// Function ID: 10375
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 10070, 502, 2183, 6012, 1071, 1082, 1287, 10325, 5889, 10161, 1113, 5891, 5643, 8573, 504, 6026, 10172, 10326, 10136, 10332, 6003, 5030, 10069, 1258, 2]
+// Dependencies: [109, 5, 19, 10060, 502, 2184, 5985, 1071, 1082, 1287, 10375, 5860, 10222, 1113, 5862, 5614, 8544, 504, 5999, 10233, 10376, 10214, 10382, 5976, 4998, 10059, 1258, 2]
 // Exports: useHandlePremiumPurchase
 
-// Module 10324 (handlePremiumPurchase)
+// Module 10374 (handlePremiumPurchase)
 import Constants2 from "Constants" /* 1082 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10070 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10060 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import IAPStore from "IAPStore" /* 6012 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import IAPStore from "IAPStore" /* 5985 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ let obj = function _validatePurchase() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ let obj = function _validatePurchase() {
             } else {
               price = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp19) {

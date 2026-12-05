@@ -1,14 +1,14 @@
-// Module ID: 16357
-// Function ID: 16358
+// Module ID: 16428
+// Function ID: 16429
 // Name: UserProfileEditorV2ContentTabPages
-// Dependencies: [8742, 1113, 16358, 16367, 16368, 2]
+// Dependencies: [8713, 1113, 16429, 16438, 16439, 2]
 
-// Module 16357 (UserProfileEditorV2ContentTabPages)
+// Module 16428 (UserProfileEditorV2ContentTabPages)
 import intl2 from "intl" /* 1113 */;
-import Constants from "Constants" /* 8742 */;
-import UserProfileEditorV2MainPageDefault from "UserProfileEditorV2MainPage" /* 16358 */;
-import UserProfileEditorV2WidgetsPageDefault from "UserProfileEditorV2WidgetsPage" /* 16367 */;
-import UserProfileEditorV2WishlistPageDefault from "UserProfileEditorV2WishlistPage" /* 16368 */;
+import Constants from "Constants" /* 8713 */;
+import UserProfileEditorV2MainPageDefault from "UserProfileEditorV2MainPage" /* 16429 */;
+import UserProfileEditorV2WidgetsPageDefault from "UserProfileEditorV2WidgetsPage" /* 16438 */;
+import UserProfileEditorV2WishlistPageDefault from "UserProfileEditorV2WishlistPage" /* 16439 */;
 import size from "module_2" /* 2 */;
 
 function renderLabel() {

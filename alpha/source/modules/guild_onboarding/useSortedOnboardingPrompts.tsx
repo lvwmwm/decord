@@ -1,12 +1,12 @@
-// Module ID: 11750
-// Function ID: 11751
+// Module ID: 11803
+// Function ID: 11804
 // Name: useSortedOnboardingPrompts
-// Dependencies: [19, 7438, 563, 2]
+// Dependencies: [19, 7411, 563, 2]
 // Exports: default
 
-// Module 11750 (useSortedOnboardingPrompts)
+// Module 11803 (useSortedOnboardingPrompts)
 import react from "react" /* 19 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7438 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

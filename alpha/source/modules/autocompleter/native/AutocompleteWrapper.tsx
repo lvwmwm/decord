@@ -1,40 +1,40 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13231
+// Function ID: 13232
 // Name: AutocompleteWrapper
-// Dependencies: [32, 19, 17, 8268, 6090, 5790, 6131, 1071, 6699, 10909, 6700, 11080, 1392, 21, 6803, 7377, 11091, 5218, 1381, 575, 13173, 1499, 7322, 6912, 504, 5727, 5774, 13180, 13181, 5043, 6916, 11079, 13182, 10908, 6602, 10981, 13183, 8274, 12248, 2122, 8603, 1631, 11291, 5599, 8990, 9572, 8991, 13184, 13185, 9948, 6719, 13007, 1658, 13186, 8276, 13193, 5736, 1113, 7596, 8219, 13194, 13195, 2]
+// Dependencies: [32, 19, 17, 8237, 6063, 5761, 6104, 1071, 6672, 10959, 6673, 11130, 1392, 21, 6776, 7350, 11141, 5186, 1381, 575, 13232, 1499, 7295, 6885, 504, 5698, 5745, 13239, 13240, 5011, 6889, 11129, 13241, 10958, 6575, 11031, 13242, 8243, 12300, 2122, 8574, 1631, 11341, 5567, 8962, 9543, 8963, 13243, 13244, 9919, 6692, 13066, 1658, 13245, 8245, 13252, 5707, 1113, 7569, 8188, 13253, 13254, 2]
 
-// Module 13172 (AutocompleteWrapper)
+// Module 13231 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import Server from "Server" /* 2122 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6602 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6803 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7377 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import GameSearchSession from "GameSearchSession" /* 8990 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10908 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 11079 */;
-import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11080 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11091 */;
-import Autocomplete from "Autocomplete" /* 13173 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13184 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6575 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6776 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7350 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
+import GameSearchSession from "GameSearchSession" /* 8962 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9919 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10958 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 11129 */;
+import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11130 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11141 */;
+import Autocomplete from "Autocomplete" /* 13232 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13243 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import StickersStore from "StickersStore" /* 6131 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8237 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import StickersStore from "StickersStore" /* 6104 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10909 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6700 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10959 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6673 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let keyExtractor;
@@ -58,7 +58,7 @@ let map1;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const application_commands_ApplicationCommandUtils = tmp(13007);
+const application_commands_ApplicationCommandUtils = tmp(13066);
 function getItemKey(type, arg1) {
   type = type.type;
   if (unpackModuleId.USER === type) {
@@ -138,6 +138,7 @@ class ACWrapper {
     let _undefined;
     let _undefined2;
     let _undefined3;
+    let activeSection;
     let c25;
     let c42;
     let c43;
@@ -155,20 +156,25 @@ class ACWrapper {
     let items39;
     let items40;
     let ksAVYt;
+    let mentionInputErrorLocations;
     let num3;
     let obj15;
     let obj16;
     let obj21;
     let obj22;
-    let obj29;
+    let obj25;
+    let obj27;
+    let obj31;
     let ref;
     let screenIndex;
     let str;
     let tmp22;
     let tmp38;
     let tmp46;
+    let tmp4Result3;
+    let tmp4Result4;
     let tmp97Result4;
-    const f105562 = (arg0) => {
+    const f104744 = (arg0) => {
       closure_0 = arg0;
       if (arg0 > 0) {
         let tmp = commandsDisabled;
@@ -224,13 +230,13 @@ class ACWrapper {
     obj = analyticsLocations(canMentionEveryone[24]);
     let items = [optionStates];
     const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
-      obj = { optionStates: ApplicationCommandStore.getOptionStates(channel.id), activeOption: ApplicationCommandStore.getActiveOption(channel.id), activeCommand: ApplicationCommandStore.getActiveCommand(channel.id), activeSection: ApplicationCommandStore.getActiveCommandSection(channel.id) };
+      obj = { optionStates: ApplicationCommandStore.getOptionStates(channel.id), activeOption: ApplicationCommandStore.getActiveOption(channel.id), activeCommand: ApplicationCommandStore.getActiveCommand(channel.id), activeSection: ApplicationCommandStore.getActiveCommandSection(channel.id), mentionInputErrorLocations: ApplicationCommandStore.getMentionInputErrorLocations(channel.id) };
       return obj;
     });
     optionStates = stateFromStoresObject.optionStates;
     const activeOption = stateFromStoresObject.activeOption;
     const activeCommand = stateFromStoresObject.activeCommand;
-    const activeSection = stateFromStoresObject.activeSection;
+    ({ mentionInputErrorLocations, activeSection } = stateFromStoresObject);
     let obj2 = analyticsLocations(canMentionEveryone[25]);
     let tmp4 = channel;
     const token = obj2.useToken(channel(canMentionEveryone[19]).modules.mobile.TABLE_ROW_HEIGHT);
@@ -609,7 +615,7 @@ class ACWrapper {
       let tmp35 = tmp34[1](autocompleteType);
       tmp33(null);
     }
-    const items7 = [first2, obj5.useCallback(f105562, [])];
+    const items7 = [first2, obj5.useCallback(f104744, [])];
     [tmp38, c42] = keyboardType(items7, 2);
     keyboardType(items7, 2);
     const tmp11Result9 = keyboardType(obj5.useState(null), 2);
@@ -621,7 +627,7 @@ class ACWrapper {
       tmp11Result10[1](autocompleteType);
       tmp41(null);
     }
-    const items8 = [first3, obj5.useCallback(f105562, [])];
+    const items8 = [first3, obj5.useCallback(f104744, [])];
     [tmp46, c43] = keyboardType(items8, 2);
     keyboardType(items8, 2);
     const tmp11Result12 = keyboardType(obj5.useState(null), 2);
@@ -633,7 +639,7 @@ class ACWrapper {
       let tmp51 = tmp11Result13[1](autocompleteType);
       tmp49(null);
     }
-    const items9 = [first4, obj5.useCallback(f105562, [])];
+    const items9 = [first4, obj5.useCallback(f104744, [])];
     const tmp11Result14 = keyboardType(items9, 2);
     first5 = tmp11Result14[0];
     closure_45 = tmp11Result14[1];
@@ -1002,7 +1008,7 @@ class ACWrapper {
           tmp18 = autocompleteResultText;
           tmp19 = tmp13;
           if (null != applicationCommandManager) {
-            const tmp8Result = tmp8(6719);
+            const tmp8Result = tmp8(6692);
             const result = tmp8Result.formatTimestampMention(type.mention);
             tmp18 = autocompleteResultText;
             tmp19 = tmp13;
@@ -1084,7 +1090,7 @@ class ACWrapper {
         if (type.type === unpackModuleId.GAME_MENTION) {
           const getGameSearchSession = GameSearchSession.getGameSearchSession;
           GameSearchSession;
-          const gameSearchSession = getGameSearchSession(tmp2(9572).GameSearchSurface.CHAT_MENTION, tmp2(8991).GameSearchFilterGroup.DEFAULT);
+          const gameSearchSession = getGameSearchSession(tmp2(9543).GameSearchSurface.CHAT_MENTION, tmp2(8963).GameSearchFilterGroup.DEFAULT);
           gameSearchSession.select(type.game.id);
         }
         let num = autocompleteSelectionStart;
@@ -1359,28 +1365,40 @@ class ACWrapper {
       items32[2] = tmp97Result3;
       let tmp99Result8 = autocompleteType === tmp102.GAME_MENTIONS;
       if (tmp99Result8) {
+        let hasItem = null != anchor;
         const obj24 = {
           onLayout(nativeEvent) {
                 return _undefined2(nativeEvent.nativeEvent.layout.height);
               },
-          children: ref(tmp4(tmp2[60]), {})
+          children: ref(tmp4Result3, obj25)
         };
+        tmp4Result3 = tmp4(tmp2[60]);
+        if (hasItem) {
+          hasItem = mentionInputErrorLocations.includes(anchor);
+        }
+        obj25 = { error: hasItem };
         tmp99Result8 = tmp99(tmp98, obj24);
       }
       items32[3] = tmp99Result8;
       let tmp99Result9 = autocompleteType === tmp102.TIMESTAMPS;
       if (tmp99Result9) {
-        const obj25 = {
+        let hasItem1 = null != anchor2;
+        const obj26 = {
           onLayout(nativeEvent) {
                 return _undefined3(nativeEvent.nativeEvent.layout.height);
               },
-          children: ref(tmp4(tmp2[28]), {})
+          children: ref(tmp4Result4, obj27)
         };
-        tmp99Result9 = tmp99(tmp98, obj25);
+        tmp4Result4 = tmp4(tmp2[28]);
+        if (hasItem1) {
+          hasItem1 = mentionInputErrorLocations.includes(anchor2);
+        }
+        obj27 = { error: hasItem1 };
+        tmp99Result9 = tmp99(tmp98, obj26);
       }
       items32[4] = tmp99Result9;
       if (hasNonStickerResults) {
-        const obj26 = {
+        const obj28 = {
           ref: ref1,
           maintainVisibleContentPosition: { disabled: true },
           style: items39,
@@ -1397,22 +1415,22 @@ class ACWrapper {
         };
         items39 = [items29, tmp82Result.resultsList];
         const FlashList = tmp(tmp2[58]).FlashList;
-        hasNonStickerResults = tmp99(FlashList, obj26);
+        hasNonStickerResults = tmp99(FlashList, obj28);
       }
-      const obj27 = { children: items32 };
+      const obj29 = { children: items32 };
       items32[5] = hasNonStickerResults;
-      tmp97Result4 = tmp97(tmp101, obj27);
+      tmp97Result4 = tmp97(tmp101, obj29);
     }
     items40 = [ref(View, obj9), ];
     let tmp99Result10 = null != activeCommand && !commandsDisabled;
     if (tmp99Result10) {
-      const obj28 = { style: memo6, children: ref(tmp4(tmp2[61]), obj29) };
-      obj29 = { command: activeCommand, section: activeSection, guildId: channel.guild_id, onPressOption: callback4, currentOption: activeOption, optionStates };
-      tmp99Result10 = tmp99(tmp98, obj28);
+      const obj30 = { style: memo6, children: ref(tmp4(tmp2[61]), obj31) };
+      obj31 = { command: activeCommand, section: activeSection, guildId: channel.guild_id, onPressOption: callback4, currentOption: activeOption, optionStates };
+      tmp99Result10 = tmp99(tmp98, obj30);
     }
     items40[1] = tmp99Result10;
-    const obj30 = { style: tmp82Result.autocompletePositionRelative, children: setChatInputHeight(chatInputRef, obj8) };
-    return ref(chatInputRef, obj30);
+    const obj32 = { style: tmp82Result.autocompletePositionRelative, children: setChatInputHeight(chatInputRef, obj8) };
+    return ref(chatInputRef, obj32);
   }
 }
 ACWrapper.displayName = "AutocompleteWrapper";

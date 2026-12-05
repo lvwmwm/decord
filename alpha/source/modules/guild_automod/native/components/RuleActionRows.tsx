@@ -1,20 +1,20 @@
-// Module ID: 20607
-// Function ID: 20608
+// Module ID: 20369
+// Function ID: 20370
 // Name: RuleActionRows
-// Dependencies: [19, 5067, 5148, 12339, 21, 5218, 575, 20584, 11474, 1113, 5645, 20608, 2124, 20609, 20587, 6826, 5735, 5736, 6845, 20581, 6917, 2]
+// Dependencies: [19, 5035, 5116, 12391, 21, 5186, 575, 20346, 11524, 1113, 5616, 20370, 2124, 20371, 20349, 6799, 5706, 5707, 6818, 20343, 6890, 2]
 // Exports: default
 
-// Module 20607 (RuleActionRows)
+// Module 20369 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import TableRow2 from "TableRow" /* 6826 */;
-import FormCheckbox from "FormCheckbox" /* 6845 */;
-import Constants from "Constants" /* 12339 */;
-import getActionInfo from "getActionInfo" /* 20587 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import TableRow2 from "TableRow" /* 6799 */;
+import FormCheckbox from "FormCheckbox" /* 6818 */;
+import Constants from "Constants" /* 12391 */;
+import getActionInfo from "getActionInfo" /* 20349 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -46,17 +46,17 @@ function RuleActionRow(onPress) {
     let Yl1D84;
     const icon = actionInfo.icon;
     const obj2 = { icon: metroRequire(TableRow2.TableRow.Icon, obj3), label: actionInfo.headerText, subLabel: metroRequire(Stack, obj4), trailing: metroRequire(FormCheckbox.FormCheckbox, obj7), accessibilityValue: obj8, disabled: !actionInfo.isEditable, onPress, arrow: true };
-    const TableRow = tmp3(6826).TableRow;
+    const TableRow = tmp3(6799).TableRow;
     obj3 = { IconComponent: icon };
     obj4 = { spacing: nativeDefault.space.PX_4, style: tmp.subLabel, children: metroImportDefault(Text, obj6) };
-    Stack = tmp3(5735).Stack;
+    Stack = tmp3(5706).Stack;
     const items = [actionInfo.descriptionText, ];
     let tmp9Result = null != actionInfo.helperText;
-    Text = tmp3(5736).Text;
+    Text = tmp3(5707).Text;
     if (tmp9Result) {
       const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: items1 };
       items1 = [" ", actionInfo.helperText];
-      tmp9Result = tmp9(tmp3(5736).Text, obj5);
+      tmp9Result = tmp9(tmp3(5707).Text, obj5);
     }
     obj6 = { variant: "body-xs/medium", color: "text-subtle", children: items };
     items[1] = tmp9Result;
@@ -86,7 +86,7 @@ export default function RuleActionRows(rule) {
   const onChangeRule = rule.onChangeRule;
   let tmp = rule;
   let tmp2 = dependencyMap;
-  let obj = rule(20581);
+  let obj = rule(20343);
   const availableActionTypes = obj.getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
@@ -221,7 +221,7 @@ export default function RuleActionRows(rule) {
           return closure_1_6(RuleActionRow, obj, actionType);
         })
     };
-    const TableRowGroup = tmp(6917).TableRowGroup;
+    const TableRowGroup = tmp(6890).TableRowGroup;
     intl = tmp(1113).intl;
     tmp3 = closure_6(TableRowGroup, obj2);
   }

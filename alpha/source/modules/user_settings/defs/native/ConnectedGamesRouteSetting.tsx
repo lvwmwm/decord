@@ -1,15 +1,15 @@
-// Module ID: 17892
-// Function ID: 17893
+// Module ID: 17975
+// Function ID: 17976
 // Name: ConnectedGamesRouteSetting
-// Dependencies: [8445, 1071, 11687, 1113, 5928, 17873, 2]
+// Dependencies: [8416, 1071, 11739, 1113, 5901, 17956, 2]
 
-// Module 17892 (ConnectedGamesRouteSetting)
+// Module 17975 (ConnectedGamesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import FriendsIcon from "FriendsIcon" /* 5928 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import ContentAndSocialScreen from "ContentAndSocialScreen" /* 17873 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import FriendsIcon from "FriendsIcon" /* 5901 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import ContentAndSocialScreen from "ContentAndSocialScreen" /* 17956 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

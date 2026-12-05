@@ -1,10 +1,10 @@
-// Module ID: 5127
-// Function ID: 5128
+// Module ID: 5095
+// Function ID: 5096
 // Name: EnhancedRoleColorUtils
 // Dependencies: [1071, 1089, 2]
 // Exports: extractColorStringsFromServerColors, getAuthorHasGradientRole, getIsDefaultErc
 
-// Module 5127 (EnhancedRoleColorUtils)
+// Module 5095 (EnhancedRoleColorUtils)
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;

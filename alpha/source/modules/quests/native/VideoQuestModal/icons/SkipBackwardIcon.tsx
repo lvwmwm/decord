@@ -1,11 +1,11 @@
-// Module ID: 16856
-// Function ID: 16857
+// Module ID: 16936
+// Function ID: 16937
 // Name: SkipBackwardIcon
-// Dependencies: [19, 21, 8071, 2]
+// Dependencies: [19, 21, 8040, 2]
 // Exports: SkipBackwardIcon
 
-// Module 16856 (SkipBackwardIcon)
-import inlineStyles from "inlineStyles" /* 8071 */;
+// Module 16936 (SkipBackwardIcon)
+import inlineStyles from "inlineStyles" /* 8040 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

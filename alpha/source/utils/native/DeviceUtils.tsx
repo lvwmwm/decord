@@ -1,10 +1,10 @@
-// Module ID: 5175
-// Function ID: 5176
+// Module ID: 5143
+// Function ID: 5144
 // Name: DeviceUtils
 // Dependencies: [1353, 1381, 510, 2]
-// Exports: getDevice, getDeviceBrand, getDeviceInfo, getDeviceManufacturer, getDeviceMediaPerformanceClass, getDeviceModel, getDeviceProduct, getIsRunningOnSimulator, getMaxCpuFreq, getRamSize, getSmallestScreenWidthDp, getSocName, getSystemVersion, getSystemVersionMajor, getSystemVersionMinor, getTimeZone, isDuo, isGestureNavigationEnabled, isIpadOS, isOrientationLockSupported
+// Exports: getDevice, getDeviceBrand, getDeviceInfo, getDeviceManufacturer, getDeviceMediaPerformanceClass, getDeviceModel, getDeviceName, getDeviceProduct, getDeviceType, getIsRunningOnSimulator, getMaxCpuFreq, getRamSize, getSmallestScreenWidthDp, getSocName, getSystemVersion, getSystemVersionMajor, getSystemVersionMinor, getTimeZone, isDuo, isGestureNavigationEnabled, isIpadOS, isOrientationLockSupported
 
-// Module 5175 (DeviceUtils)
+// Module 5143 (DeviceUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_native from "react-native" /* 1353 */;
 import size from "module_2" /* 2 */;
@@ -103,6 +103,12 @@ export function getDeviceBrand() {
 }
 export function getDeviceProduct() {
   return closure_3.deviceProduct;
+}
+export function getDeviceName() {
+  return closure_3.deviceName;
+}
+export function getDeviceType() {
+  return closure_3.deviceType;
 }
 export function getDeviceManufacturer() {
   return closure_3.deviceManufacturer;

@@ -1,16 +1,16 @@
-// Module ID: 6611
-// Function ID: 6612
+// Module ID: 6584
+// Function ID: 6585
 // Name: transitionToMemberVerification
-// Dependencies: [5089, 5252, 1099, 5254, 6612, 6654, 2]
+// Dependencies: [5057, 5220, 1099, 5222, 6585, 6627, 2]
 // Exports: transitionToMemberVerification
 
-// Module 6611 (transitionToMemberVerification)
+// Module 6584 (transitionToMemberVerification)
 import router_utils from "router_utils" /* 1099 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6612 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_member_verification/transitionToMemberVerification.native.tsx");

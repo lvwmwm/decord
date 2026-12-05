@@ -1,24 +1,24 @@
-// Module ID: 15467
-// Function ID: 15468
+// Module ID: 15536
+// Function ID: 15537
 // Name: BlockedUserInVoiceChannelActionSheet
-// Dependencies: [19, 17, 5067, 5160, 1389, 15464, 15466, 1071, 21, 5218, 575, 504, 1113, 7677, 5930, 11552, 5736, 6917, 6826, 1188, 12224, 12455, 5750, 5645, 6046, 1258, 2]
+// Dependencies: [19, 17, 5035, 5128, 1389, 15533, 15535, 1071, 21, 5186, 575, 504, 1113, 7650, 5903, 11604, 5707, 6890, 6799, 1188, 12276, 12507, 5721, 5616, 6019, 1258, 2]
 // Exports: default
 
-// Module 15467 (BlockedUserInVoiceChannelActionSheet)
+// Module 15536 (BlockedUserInVoiceChannelActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15464 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15533 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15466 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15535 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

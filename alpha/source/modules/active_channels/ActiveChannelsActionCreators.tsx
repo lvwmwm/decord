@@ -1,10 +1,10 @@
-// Module ID: 18093
-// Function ID: 18094
+// Module ID: 18175
+// Function ID: 18176
 // Name: ActiveChannelsActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5890, 2]
+// Dependencies: [5, 1071, 572, 1287, 5861, 2]
 // Exports: fetchActiveChannels
 
-// Module 18093 (ActiveChannelsActionCreators)
+// Module 18175 (ActiveChannelsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ let obj = function _fetchActiveChannels() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

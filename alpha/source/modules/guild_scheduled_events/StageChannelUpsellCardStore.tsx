@@ -1,14 +1,14 @@
-// Module ID: 9149
-// Function ID: 9150
+// Module ID: 9121
+// Function ID: 9122
 // Name: StageChannelUpsellCardStore
-// Dependencies: [5073, 1260, 510, 1265, 5133, 2]
+// Dependencies: [5041, 1260, 510, 1265, 5101, 2]
 // Exports: useStageChannelUpsellCardStore
 
-// Module 9149 (StageChannelUpsellCardStore)
+// Module 9121 (StageChannelUpsellCardStore)
 import Storage2 from "Storage" /* 510 */;
 import react_native from "react-native" /* 1265 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
-import _slicedToArray from "_slicedToArray" /* 5133 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import _slicedToArray from "_slicedToArray" /* 5101 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 9213
-// Function ID: 9214
+// Module ID: 9185
+// Function ID: 9186
 // Name: getChannelA11yLabel
-// Dependencies: [5160, 1389, 1071, 1113, 5832, 6756, 5274, 8658, 2]
+// Dependencies: [5128, 1389, 1071, 1113, 5803, 6729, 5242, 8629, 2]
 // Exports: default, getChannelA11yHint, getStatusLabel
 
-// Module 9213 (getChannelA11yLabel)
-import UserUtils from "UserUtils" /* 5274 */;
-import useChannelName from "useChannelName" /* 5832 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+// Module 9185 (getChannelA11yLabel)
+import UserUtils from "UserUtils" /* 5242 */;
+import useChannelName from "useChannelName" /* 5803 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6729 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ let hasOwnProperty;
 let metroRequire;
 let tmp;
 const intl20 = tmp(1113);
-const utils = tmp(8658);
+const utils = tmp(8629);
 ({ ChannelTypes: hasOwnProperty, StatusTypes: metroRequire } = Constants);
 const result = size.fileFinishedImporting("modules/channel/getChannelA11yLabel.tsx");
 

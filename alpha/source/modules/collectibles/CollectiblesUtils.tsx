@@ -1,10 +1,10 @@
-// Module ID: 8322
-// Function ID: 8323
+// Module ID: 8293
+// Function ID: 8294
 // Name: CollectiblesUtils
-// Dependencies: [8315, 2115, 8316, 8317, 8323, 1073, 1071, 1082, 2178, 1395, 1402, 2177, 6002, 1381, 2117, 12, 1113, 8321, 2]
+// Dependencies: [8286, 2115, 8287, 8288, 8294, 1073, 1071, 1082, 2179, 1395, 1402, 2178, 5975, 1381, 2117, 12, 1113, 8292, 2]
 // Exports: canActionOnProduct, extendVariantsProducts, extractPriceByPurchaseTypes, getAnalyticsShopDiscountSource, getAssetDisplayConfig, getAvatarDecorations, getAvatarDecorationsFromCategories, getAvatarDecorationsFromPurchases, getBundleItemsPriceSum, getCollectibleTypeLabel, getCollectiblesItemTypeForDisplay, getCollectiblesPrice, getCollectiblesProductPriceComparisons, getDaysRemaining, getDefaultPriceSetAssignmentPurchaseType, getFormattedPriceForCollectiblesProduct, getLogoSize, getNameplates, getNameplatesFromCategories, getNameplatesFromPurchases, getPriceForCollectiblesProduct, getProductDiscount, getProductTypeNameForLogging, getProductsFromCategories, getProfileEffects, getProfileEffectsFromCategories, getProfileEffectsFromPurchases, getProfileFrames, getProfileFramesFromCategories, getProfileFramesFromPurchases, getShopDiscountSource, getStrikeThroughPriceAmountForCollectiblesProduct, groupProfileEffects, isBundleProduct, isCollectiblesGiftCode, isFreeCollectiblesProduct, isPremiumCollectiblesProduct, isPremiumCollectiblesPurchase, removeRewardProductsFilter, shouldHideGiftingForCurrency, shouldShowLimitedTimeBadge, sortProductsByPrice
 
-// Module 8322 (CollectiblesUtils)
+// Module 8293 (CollectiblesUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1113 */;
@@ -12,14 +12,14 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
 import NameplateRecord from "NameplateRecord" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import EntitlementTypes from "EntitlementTypes" /* 2177 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import PriceUtils from "PriceUtils" /* 6002 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8315 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8316 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8317 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8321 */;
-import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8323 */;
+import EntitlementTypes from "EntitlementTypes" /* 2178 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import PriceUtils from "PriceUtils" /* 5975 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8286 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8287 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8288 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8292 */;
+import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8294 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let c10;
 let c9;
 let metroImportAll;
 let unpackModuleId;
-const f95341 = (arr, type) => {
+const f94476 = (arr, type) => {
   let closure_0 = type;
   if (null != type) {
     const tmp = _require;
@@ -102,7 +102,7 @@ function getItemRecordsFromCategories(arr, PROFILE_EFFECT) {
   items = [...arr.values()];
   const flatMapResult = obj.flatMap(items, "products");
   obj2 = _mod12;
-  const uniqByResult = obj2.uniqBy(flatMapResult.reduce(f95341, []), "storeListingId");
+  const uniqByResult = obj2.uniqBy(flatMapResult.reduce(f94476, []), "storeListingId");
   if (PROFILE_EFFECT === CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION) {
     let tmpResult = _mod12;
     const flatMapResult1 = tmpResult.flatMap(uniqByResult, "items");
@@ -541,7 +541,7 @@ export function isFreeCollectiblesProduct(product) {
   return 0 === amount;
 }
 export function extendVariantsProducts(items) {
-  return items.reduce(f95341, []);
+  return items.reduce(f94476, []);
 }
 export function getProductsFromCategories(arr, arg1) {
   items = [...arr.values()];
@@ -551,7 +551,7 @@ export function getProductsFromCategories(arr, arg1) {
   const uniqBy = _mod12.uniqBy;
   _mod12;
   if (arg1) {
-    reduced = flatMapResult.reduce(f95341, []);
+    reduced = flatMapResult.reduce(f94476, []);
   }
   return uniqBy(reduced, "storeListingId");
 }

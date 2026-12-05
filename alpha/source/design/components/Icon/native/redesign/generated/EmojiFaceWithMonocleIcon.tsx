@@ -1,14 +1,14 @@
-// Module ID: 17293
-// Function ID: 17294
+// Module ID: 17371
+// Function ID: 17372
 // Name: EmojiFaceWithMonocleIcon
-// Dependencies: [19, 21, 575, 5929, 17294, 2]
+// Dependencies: [19, 21, 575, 5902, 17372, 2]
 // Exports: EmojiFaceWithMonocleIcon
 
-// Module 17293 (EmojiFaceWithMonocleIcon)
+// Module 17371 (EmojiFaceWithMonocleIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 17294 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 17372 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

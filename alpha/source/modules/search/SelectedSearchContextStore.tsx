@@ -1,9 +1,9 @@
-// Module ID: 13121
-// Function ID: 13122
+// Module ID: 13180
+// Function ID: 13181
 // Name: SelectedSearchContextStore
 // Dependencies: [1412, 504, 572, 2]
 
-// Module 13121 (SelectedSearchContextStore)
+// Module 13180 (SelectedSearchContextStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1412 */;

@@ -1,10 +1,10 @@
-// Module ID: 6151
-// Function ID: 6152
+// Module ID: 6124
+// Function ID: 6125
 // Name: getComponentChildren
 // Dependencies: [2122, 2]
 // Exports: getComponentChildren
 
-// Module 6151 (getComponentChildren)
+// Module 6124 (getComponentChildren)
 import Server from "Server" /* 2122 */;
 import size from "module_2" /* 2 */;
 

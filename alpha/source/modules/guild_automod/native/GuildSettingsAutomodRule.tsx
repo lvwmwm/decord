@@ -1,23 +1,23 @@
-// Module ID: 20595
-// Function ID: 20596
+// Module ID: 20357
+// Function ID: 20358
 // Name: GuildSettingsAutomodRule
-// Dependencies: [5, 32, 19, 20577, 20579, 12339, 21, 5218, 575, 1505, 19426, 5043, 20580, 5662, 1113, 6854, 7885, 8213, 5735, 5736, 6939, 7680, 20596, 20607, 20610, 6917, 6826, 12344, 5924, 5889, 7669, 7379, 2]
+// Dependencies: [5, 32, 19, 20339, 20341, 12391, 21, 5186, 575, 1505, 19194, 5011, 20342, 5633, 1113, 6827, 7854, 8182, 5706, 5707, 6912, 7653, 20358, 20369, 20372, 6890, 6799, 12396, 5897, 5860, 7642, 7352, 2]
 // Exports: default
 
-// Module 20595 (GuildSettingsAutomodRule)
+// Module 20357 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6854 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import Constants from "Constants" /* 12339 */;
-import AutomodStore from "AutomodStore" /* 20577 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20580 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6827 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import Constants from "Constants" /* 12391 */;
+import AutomodStore from "AutomodStore" /* 20339 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20342 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20579 */;
+import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20341 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c5, c6, closure_3, navigation;
@@ -121,7 +121,7 @@ export default function GuildSettingsAutomodRule(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -159,7 +159,7 @@ export default function GuildSettingsAutomodRule(guildId) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         c3 = 3;
@@ -378,7 +378,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "JSON" };
                           }
                         } else {
                           let c4;
@@ -432,7 +432,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                               c4(closure_130_1, closure_0);
                               closure_1.pop();
                               c6 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "JSON" };
                             }
                           } catch (tmp37) {
                             closure_3 = tmp37;

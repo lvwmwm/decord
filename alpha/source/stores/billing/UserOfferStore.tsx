@@ -1,22 +1,22 @@
-// Module ID: 6029
-// Function ID: 6030
+// Module ID: 6002
+// Function ID: 6003
 // Name: UserOfferStore
-// Dependencies: [6030, 6031, 8583, 6033, 1389, 8358, 2183, 1391, 1082, 12, 504, 15079, 2178, 572, 2]
+// Dependencies: [6003, 6004, 8554, 6006, 1389, 8329, 2184, 1391, 1082, 12, 504, 15148, 2179, 572, 2]
 
-// Module 6029 (UserOfferStore)
+// Module 6002 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import PremiumUtils from "PremiumUtils" /* 2178 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15079 */;
-import DiscountRecord from "DiscountRecord" /* 6030 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6031 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8583 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15148 */;
+import DiscountRecord from "DiscountRecord" /* 6003 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6004 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8554 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6006 */;
 import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8358 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import EntitlementStore from "EntitlementStore" /* 8329 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -103,7 +103,7 @@ function handleReferralTrialStoreUpdate() {
 ({ ANNUAL_DISCOUNT_IDS: c10, CHURN_DISCOUNT_IDS: unpackModuleId, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = Constants.OfferTriggerTypes;
 let closure_17 = performance.now();
-let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F2}\u{1F1E8}", isFetching: 6, lastFetchSuccessful: 1513, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
+let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F2}\u{1F1F7}", isFetching: 6, lastFetchSuccessful: 1507, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
 let closure_19 = cooldownExpirationTimestamps;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class UserOfferStore extends PersistedStore {

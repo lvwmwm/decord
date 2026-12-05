@@ -1,27 +1,27 @@
-// Module ID: 14299
-// Function ID: 14300
+// Module ID: 14363
+// Function ID: 14364
 // Name: GameConsoleDeviceListActionSheet
-// Dependencies: [5, 32, 19, 17, 5422, 1071, 21, 5218, 575, 7594, 5750, 1113, 14300, 5930, 5736, 14301, 504, 14290, 38, 14292, 5645, 1108, 1188, 11672, 7622, 7621, 6965, 2]
+// Dependencies: [5, 32, 19, 17, 5390, 1071, 21, 5186, 575, 7567, 5721, 1113, 14364, 5903, 5707, 14365, 504, 14354, 38, 14356, 5616, 1108, 1188, 11724, 7595, 7594, 6938, 2]
 // Exports: default
 
-// Module 14299 (GameConsoleDeviceListActionSheet)
+// Module 14363 (GameConsoleDeviceListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14290 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14300 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14301 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14354 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14364 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14365 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5422 */;
+import GameConsoleStore from "GameConsoleStore" /* 5390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,7 +137,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -173,7 +173,7 @@ export default function GameConsoleListActionSheet(arg0) {
             const ComponentDispatch = tmp3(c2[21]).ComponentDispatch;
             ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           c2 = 3;

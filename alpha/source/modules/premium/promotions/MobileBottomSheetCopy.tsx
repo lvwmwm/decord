@@ -1,13 +1,13 @@
-// Module ID: 17651
-// Function ID: 17652
+// Module ID: 17729
+// Function ID: 17730
 // Name: MobileBottomSheetCopy
-// Dependencies: [1113, 9645, 13791, 2]
+// Dependencies: [1113, 9616, 13854, 2]
 // Exports: getMobileBottomSheetCopy
 
-// Module 17651 (MobileBottomSheetCopy)
+// Module 17729 (MobileBottomSheetCopy)
 import intl from "intl" /* 1113 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9645 */;
-import PromotionStringUtils from "PromotionStringUtils" /* 13791 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9616 */;
+import PromotionStringUtils from "PromotionStringUtils" /* 13854 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/promotions/MobileBottomSheetCopy.tsx");

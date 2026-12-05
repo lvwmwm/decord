@@ -1,17 +1,17 @@
-// Module ID: 10227
-// Function ID: 10228
+// Module ID: 10277
+// Function ID: 10278
 // Name: PremiumManagementUtils
-// Dependencies: [1071, 1082, 21, 3, 5644, 1113, 1381, 1630, 10228, 10230, 2]
+// Dependencies: [1071, 1082, 21, 3, 5615, 1113, 1381, 1630, 10278, 10280, 2]
 // Exports: getExternalManagementMessage, getPremiumManagementMethod
 
-// Module 10227 (PremiumManagementUtils)
+// Module 10277 (PremiumManagementUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10228 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
+import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10278 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -136,7 +136,7 @@ export function getExternalManagementMessage(subscription, arg1) {
                 text: string(tmp8 ? t.tqSSSA : t["olSp/D"]),
                 variant: "body-sm/semibold"
               };
-              const LinkButton = tmp13(10230).LinkButton;
+              const LinkButton = tmp13(10280).LinkButton;
               const intl3 = tmp13(1113).intl;
               string = intl3.string;
               t = tmp13(1113).t;

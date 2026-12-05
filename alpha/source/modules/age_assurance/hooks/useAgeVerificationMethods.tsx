@@ -1,19 +1,19 @@
-// Module ID: 12368
-// Function ID: 12369
+// Module ID: 12420
+// Function ID: 12421
 // Name: useAgeVerificationMethods
-// Dependencies: [5, 32, 19, 5870, 5871, 504, 8060, 5872, 8045, 5970, 5975, 12369, 8009, 1113, 2]
+// Dependencies: [5, 32, 19, 5841, 5842, 504, 8029, 5843, 8014, 5943, 5948, 12421, 7978, 1113, 2]
 // Exports: default
 
-// Module 12368 (useAgeVerificationMethods)
+// Module 12420 (useAgeVerificationMethods)
 import intl3 from "intl" /* 1113 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
-import MetricEvents from "MetricEvents" /* 5975 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8009 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5943 */;
+import MetricEvents from "MetricEvents" /* 5948 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5870 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5871 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5841 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5842 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, id;
@@ -60,7 +60,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
         const tmp6 = require;
         const tmp9 = closure_4;
         if (result) {
-          const tmp6Result = tmp6(12369);
+          const tmp6Result = tmp6(12421);
           result = tmp6Result.isGoogleWalletEnabled("age_verification_methods");
         }
         tmp9(result);
@@ -121,7 +121,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -152,7 +152,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                     return obj;
                   } else {
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp4) {
                   c1 = 3;

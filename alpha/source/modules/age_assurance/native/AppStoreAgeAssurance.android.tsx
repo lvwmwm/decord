@@ -1,10 +1,10 @@
-// Module ID: 8188
-// Function ID: 8189
+// Module ID: 8157
+// Function ID: 8158
 // Name: AppStoreAgeAssurance
-// Dependencies: [5, 8189, 2]
+// Dependencies: [5, 8158, 2]
 
-// Module 8188 (AppStoreAgeAssurance)
-import PlayAgeSignals from "PlayAgeSignals" /* 8189 */;
+// Module 8157 (AppStoreAgeAssurance)
+import PlayAgeSignals from "PlayAgeSignals" /* 8158 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

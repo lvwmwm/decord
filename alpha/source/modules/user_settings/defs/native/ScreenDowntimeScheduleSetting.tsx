@@ -1,16 +1,16 @@
-// Module ID: 17431
-// Function ID: 17432
+// Module ID: 17509
+// Function ID: 17510
 // Name: ScreenDowntimeScheduleSetting
-// Dependencies: [8445, 16719, 8304, 11687, 1113, 5043, 17407, 2]
+// Dependencies: [8416, 16792, 8275, 11739, 1113, 5011, 17485, 2]
 
-// Module 17431 (ScreenDowntimeScheduleSetting)
+// Module 17509 (ScreenDowntimeScheduleSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import useUserLinks from "useUserLinks" /* 8304 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16719 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17407 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11687 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import useUserLinks from "useUserLinks" /* 8275 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16792 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17485 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,18 +1,18 @@
-// Module ID: 13088
-// Function ID: 13089
+// Module ID: 13147
+// Function ID: 13148
 // Name: GuildDirectoryEditDescriptionTemplate
-// Dependencies: [5, 32, 19, 17, 13083, 13076, 21, 5218, 504, 5890, 7424, 1113, 6915, 6918, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 13142, 13135, 21, 5186, 504, 5861, 7397, 1113, 6888, 6891, 5721, 2]
 // Exports: default
 
-// Module 13088 (GuildDirectoryEditDescriptionTemplate)
+// Module 13147 (GuildDirectoryEditDescriptionTemplate)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13083 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13076 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13142 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13135 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ export default function GuildDirectoryEditDescriptionTemplate(buttonLabel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -116,7 +116,7 @@ export default function GuildDirectoryEditDescriptionTemplate(buttonLabel) {
             c3 = 0;
             closure_129_5(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp32) {
           closure_2 = tmp32;

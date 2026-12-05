@@ -1,24 +1,24 @@
-// Module ID: 14811
-// Function ID: 14812
+// Module ID: 14875
+// Function ID: 14876
 // Name: UserProfileWidgetGameCoverGridReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5218, 575, 14787, 14789, 6993, 6830, 504, 14769, 7819, 14773, 14779, 1658, 14803, 1113, 14812, 14761, 2]
+// Dependencies: [19, 17, 502, 21, 5186, 575, 14851, 14853, 6966, 6803, 504, 14833, 7788, 14837, 14843, 1658, 14867, 1113, 14876, 14825, 2]
 // Exports: default
 
-// Module 14811 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 14875 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DragHandle from "DragHandle" /* 6830 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14769 */;
-import WidgetUtils from "WidgetUtils" /* 14773 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14779 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14787 */;
-import GameCoverImageDefault from "GameCoverImage" /* 14789 */;
-import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 14803 */;
+import DragHandle from "DragHandle" /* 6803 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14833 */;
+import WidgetUtils from "WidgetUtils" /* 14837 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14843 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14851 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14853 */;
+import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 14867 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -28,7 +28,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const UserProfileWidgetGameReorderGridDefault = tmp4(14812);
+const UserProfileWidgetGameReorderGridDefault = tmp4(14876);
 const View = react_native.View;
 ({ jsx: metroRequire, Fragment: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let obj = { dragHandle: obj2 };
@@ -110,7 +110,7 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   obj4 = { ref, onLayout, children: isMeasured };
   tmp13 = View;
   if (isMeasured) {
-    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / widgetType(14761).GAME_COVER_ASPECT_RATIO, gap: widgetType(14761).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
+    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / widgetType(14825).GAME_COVER_ASPECT_RATIO, gap: widgetType(14825).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
     const tmp4Result = UserProfileWidgetGameReorderGridDefault;
     isMeasured = tmp11(tmp4Result, obj5);
   }

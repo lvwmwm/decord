@@ -1,14 +1,14 @@
-// Module ID: 10073
-// Function ID: 10074
+// Module ID: 10063
+// Function ID: 10064
 // Name: UploadIcon
-// Dependencies: [19, 21, 575, 5929, 10074, 2]
+// Dependencies: [19, 21, 575, 5902, 10064, 2]
 // Exports: UploadIcon
 
-// Module 10073 (UploadIcon)
+// Module 10063 (UploadIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 10074 */;
+import BaseIconImage2 from "BaseIconImage" /* 5902 */;
+import AssetRegistry from "AssetRegistry" /* 10064 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

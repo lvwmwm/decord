@@ -1,20 +1,20 @@
-// Module ID: 16705
-// Function ID: 16706
+// Module ID: 16778
+// Function ID: 16779
 // Name: FamilyCenterTopServersBottomSheet
-// Dependencies: [8305, 21, 5218, 575, 504, 8369, 6826, 6677, 7677, 5736, 1113, 2904, 6917, 2]
+// Dependencies: [8276, 21, 5186, 575, 504, 8340, 6799, 6650, 7650, 5707, 1113, 2874, 6890, 2]
 // Exports: default
 
-// Module 16705 (FamilyCenterTopServersBottomSheet)
+// Module 16778 (FamilyCenterTopServersBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef2904 from "module_2904" /* 2904 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import GuildIconDefault from "GuildIcon" /* 6677 */;
-import TableRowGroup2 from "TableRowGroup" /* 6917 */;
-import ActionSheet2 from "ActionSheet" /* 7677 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import GuildIconDefault from "GuildIcon" /* 6650 */;
+import TableRowGroup2 from "TableRowGroup" /* 6890 */;
+import ActionSheet2 from "ActionSheet" /* 7650 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -30,10 +30,10 @@ function GuildRow(guildActivity) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp2Result = guildActivity(8369);
+    const tmp2Result = guildActivity(8340);
     const topUserOrGuildDescription = tmp2Result.getTopUserOrGuildDescription(guildActivity.messages_sent, guildActivity.call_count);
     const obj2 = { label: stateFromStores.name, subLabel: topUserOrGuildDescription, icon: closure_4(GuildIconDefault, obj3) };
-    const TableRow = tmp2(6826).TableRow;
+    const TableRow = tmp2(6799).TableRow;
     obj3 = { guild: stateFromStores, style: tmp.guildIcon };
     return closure_4(TableRow, obj2);
   }
@@ -51,7 +51,7 @@ export default function FamilyCenterTopGuildsBottomSheet(topGuildActivities) {
   let obj = { children: items };
   const tmp = closure_6();
   const ActionSheet = ActionSheet2.ActionSheet;
-  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2904.Lq9Set) };
+  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2874.Lq9Set) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [React3(Text, obj2), ];

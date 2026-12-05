@@ -1,9 +1,9 @@
-// Module ID: 7902
-// Function ID: 7903
+// Module ID: 7871
+// Function ID: 7872
 // Name: ActivityGamePlatforms
 // Dependencies: [2]
 
-// Module 7902 (ActivityGamePlatforms)
+// Module 7871 (ActivityGamePlatforms)
 import size from "module_2" /* 2 */;
 
 const obj = { CONNECT: new Set(["android", "desktop", "embedded", "ios", "meta_quest", "ps4", "ps5", "xbox"]), PLAYSTATION: new Set(["ps4", "ps5"]) };

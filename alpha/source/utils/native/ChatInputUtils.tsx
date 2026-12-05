@@ -1,19 +1,19 @@
-// Module ID: 5801
-// Function ID: 5802
+// Module ID: 5772
+// Function ID: 5773
 // Name: ChatInputUtils
-// Dependencies: [5802, 2023, 5803, 1631, 1503, 5804, 2]
+// Dependencies: [5773, 2023, 5774, 1631, 1503, 5775, 2]
 // Exports: createInputRefTracker, dismissKeyboard, getBestActiveInput, getBestActiveInputForChannelId, getChatInputRef, getHighestActiveScreenIndex
 
-// Module 5801 (ChatInputUtils)
+// Module 5772 (ChatInputUtils)
 import KeyboardUIStore from "KeyboardUIStore" /* 1503 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
-import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5802 */;
-import useKeyboardType from "useKeyboardType" /* 5803 */;
-import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5804 */;
+import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5773 */;
+import useKeyboardType from "useKeyboardType" /* 5774 */;
+import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5775 */;
 import size from "module_2" /* 2 */;
 
-const f90858 = (item) => {
+const f89987 = (item) => {
   let tmp = typeof item === "number";
   if (typeof item === "number") {
     const obj = ScreenIndexFrozen;
@@ -40,7 +40,7 @@ function getHighestIndexForScreenIndexMap(map1) {
             if (!obj.has("conjure-preview")) {
               const _Array = Array;
               const arr = Array.from(obj.keys());
-              const found = arr.filter(f90858);
+              const found = arr.filter(f89987);
               if (0 !== found.length) {
                 const _Math = Math;
                 const items = [];
@@ -165,7 +165,7 @@ export function getHighestActiveScreenIndex() {
     } else {
       const _Array = Array;
       const arr = Array.from(obj.keys());
-      const found = arr.filter(f90858);
+      const found = arr.filter(f89987);
       if (0 !== found.length) {
         const _Math = Math;
         const items = [];

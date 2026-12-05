@@ -1,23 +1,23 @@
-// Module ID: 11799
-// Function ID: 11800
+// Module ID: 11852
+// Function ID: 11853
 // Name: ConversationListScreen
-// Dependencies: [5, 32, 19, 17, 8398, 5781, 21, 5218, 575, 11800, 5736, 1113, 1508, 1633, 11804, 504, 11, 11784, 11787, 7596, 2]
+// Dependencies: [5, 32, 19, 17, 8369, 5752, 21, 5186, 575, 11853, 5707, 1113, 1508, 1633, 11857, 504, 11, 11837, 11840, 7569, 2]
 // Exports: default
 
-// Module 11799 (ConversationListScreen)
+// Module 11852 (ConversationListScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11787 */;
-import ConversationListItemDefault from "ConversationListItem" /* 11800 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11840 */;
+import ConversationListItemDefault from "ConversationListItem" /* 11853 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8398 */;
-import ConversationConstants from "ConversationConstants" /* 5781 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8369 */;
+import ConversationConstants from "ConversationConstants" /* 5752 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -80,7 +80,7 @@ export default function ConversationListScreen() {
   const bottom = guildId(1633)().bottom;
   let tmp3 = closure_14(bottom);
   dependencyMap = tmp3;
-  let obj2 = channelId(11804);
+  let obj2 = channelId(11857);
   const conversationBackoffRef = obj2.useConversationBackoffRef();
   let obj3 = react;
   const tmp5 = first(react.useState(false), 2);
@@ -130,7 +130,7 @@ export default function ConversationListScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -188,7 +188,7 @@ export default function ConversationListScreen() {
         current2.succeed();
         closure_1_5(false);
         ref = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp22) {
         if (0 === c2) {
           ref = 3;
@@ -260,7 +260,7 @@ export default function ConversationListScreen() {
   }, items9);
   obj8 = { data: memo, renderItem, keyExtractor, contentContainerStyle: tmp3.content, scrollIndicatorInsets: { bottom }, onEndReached: tmp16, ListEmptyComponent, ListFooterComponent: memo1, onViewableItemsChanged: callback1, viewabilityConfig };
   tmp16 = undefined;
-  FlashList = tmp(7596).FlashList;
+  FlashList = tmp(7569).FlashList;
   const tmp15 = memo;
   if (stateFromStores) {
     tmp16 = callback;

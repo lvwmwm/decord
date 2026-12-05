@@ -1,14 +1,14 @@
-// Module ID: 20505
-// Function ID: 20506
+// Module ID: 20267
+// Function ID: 20268
 // Name: RelationshipManager
-// Dependencies: [1071, 5225, 1113, 20506, 7589, 2]
+// Dependencies: [1071, 5193, 1113, 20268, 7562, 2]
 
-// Module 20505 (RelationshipManager)
+// Module 20267 (RelationshipManager)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5225 */;
-import RelationshipUtilsAll from "RelationshipUtils" /* 20506 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import shared from "shared" /* 5193 */;
+import RelationshipUtilsAll from "RelationshipUtils" /* 20268 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 function handleRelationshipAdd(relationship) {

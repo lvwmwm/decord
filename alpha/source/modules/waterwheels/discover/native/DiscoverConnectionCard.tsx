@@ -1,28 +1,31 @@
-// Module ID: 18340
-// Function ID: 18341
+// Module ID: 18422
+// Function ID: 18423
 // Name: DiscoverConnectionCard
-// Dependencies: [19, 17, 21, 5218, 575, 7447, 5727, 18320, 5939, 1113, 2712, 5763, 671, 5930, 1416, 18341, 5736, 5750, 9465, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1381, 7420, 5698, 18402, 5912, 1113, 2682, 5734, 671, 5903, 1416, 18423, 5707, 5721, 9437, 2]
 // Exports: default
 
-// Module 18340 (DiscoverConnectionCard)
+// Module 18422 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import _modDef2712 from "module_2712" /* 2712 */;
-import useToken from "useToken" /* 5727 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import LinkIcon2 from "LinkIcon" /* 5939 */;
-import PlatformsDefault from "Platforms" /* 7447 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18320 */;
-import AssetRegistry from "AssetRegistry" /* 18341 */;
+import _modDef2682 from "module_2682" /* 2682 */;
+import useToken from "useToken" /* 5698 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import LinkIcon2 from "LinkIcon" /* 5912 */;
+import PlatformsDefault from "Platforms" /* 7420 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18402 */;
+import AssetRegistry from "AssetRegistry" /* 18423 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
+let PixelRatio;
+let Platform;
 let StyleSheet;
 let c3;
 let closure_4;
@@ -36,31 +39,38 @@ let obj5;
 let obj6;
 let obj7;
 let obj8;
+let obj9;
 let rect;
 let rect1;
 let size;
 let size1;
-({ View: c3, StyleSheet } = react_native);
+({ PixelRatio, Platform, StyleSheet, View: c3 } = react_native);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { shadow: obj2, section: obj3, card: obj4, art: obj5, gradient: obj6, platforms: size, platform: size1, playstation: rect, steam: rect1, platformIcon: { width: 36, height: 36 }, steamIcon: { width: 62, height: 62 }, content: obj7, copy: obj8 };
+let obj = { shadow: obj2, section: obj3, card: obj4, art: obj5, gradient: obj6, gradientBackground: obj7, platforms: size, platform: size1, playstation: rect, steam: rect1, platformIcon: { width: 36, height: 36 }, steamIcon: { width: 62, height: 62 }, content: obj8, copy: obj9 };
 obj2 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 createStyles = createStyles.createStyles;
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj3 = { gap: nativeDefault.space.PX_8 };
 obj4 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
-obj5 = { height: 108, alignItems: "center", justifyContent: "center", paddingTop: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_4 };
+let num = 108;
+if (PlatformUtils.isAndroid()) {
+  num = PixelRatio.roundToNearestPixel(108);
+}
+obj5 = { height: num, alignItems: "center", justifyContent: "center", paddingTop: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_4 };
 obj6 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
+obj7 = { bottom: 1 / PixelRatio.get() };
+const merged2 = Object.assign(StyleSheet.absoluteFillObject);
 size = { width: 121, height: nativeDefault.space.PX_80 };
 size1 = { position: "absolute", width: 62, height: 62, alignItems: "center", justifyContent: "center" };
-const merged2 = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
+const merged3 = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 rect = { left: nativeDefault.space.PX_4, top: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.md, transform: items, zIndex: 1 };
 items = [{ rotate: "-10deg" }];
 rect1 = { left: nativeDefault.space.PX_48 + nativeDefault.space.PX_6, top: nativeDefault.space.PX_12 + nativeDefault.space.PX_4 / 2, borderRadius: nativeDefault.radii.round, transform: items1 };
 items1 = [{ rotate: "10deg" }];
-obj7 = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12 };
-obj8 = { gap: nativeDefault.space.PX_4 };
+obj8 = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12 };
+obj9 = { gap: nativeDefault.space.PX_4 };
 let closure_6 = createStyles(obj);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/DiscoverConnectionCard.tsx");
@@ -102,14 +112,14 @@ export default function DiscoverConnectionCard(onPress) {
   const obj5 = useToken;
   const token2 = obj5.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
   const obj6 = { style: tmp.section, children: items };
-  const obj7 = { icon: React3(LinkIcon, obj8), text: intl.string(_modDef2712["0JwYUQ"]) };
+  const obj7 = { icon: React3(LinkIcon, obj8), text: intl.string(_modDef2682["0JwYUQ"]) };
   obj8 = { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false };
   const tmp13 = WaterwheelsSectionLabelDefault;
   LinkIcon = LinkIcon2.LinkIcon;
   intl = intl5.intl;
   items = [React3(tmp13, obj7), ];
   const obj9 = { style: tmp.shadow, children: hasOwnProperty(_false, obj10) };
-  const obj12 = { pointerEvents: "none", colors: items1, start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, style: tmp.gradient };
+  const obj12 = { pointerEvents: "none", colors: items1, start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, style: tmp.gradientBackground };
   items1 = [token, token1];
   obj10 = { style: tmp.card, children: items7 };
   const obj11 = { style: tmp.art, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items2 };
@@ -155,20 +165,20 @@ export default function DiscoverConnectionCard(onPress) {
   items7 = [hasOwnProperty(_false, obj11), ];
   const obj21 = { style: tmp.content, children: items9 };
   const obj22 = { style: tmp.copy, children: items8 };
-  const obj23 = { variant: "body-md/medium", color: "text-default", children: intl2.string(_modDef2712["8mRFUA"]) };
-  const Text = tmp6(5736).Text;
+  const obj23 = { variant: "body-md/medium", color: "text-default", children: intl2.string(_modDef2682["8mRFUA"]) };
+  const Text = tmp6(5707).Text;
   intl2 = tmp6(1113).intl;
   items8 = [React3(Text, obj23), ];
-  const obj24 = { variant: "body-sm/normal", color: "text-subtle", children: intl3.string(_modDef2712["Y3JHC/"]) };
-  const Text2 = tmp6(5736).Text;
+  const obj24 = { variant: "body-sm/normal", color: "text-subtle", children: intl3.string(_modDef2682["Y3JHC/"]) };
+  const Text2 = tmp6(5707).Text;
   intl3 = tmp6(1113).intl;
   items8[1] = React3(Text2, obj24);
   items9 = [hasOwnProperty(_false, obj22), ];
-  const obj25 = { size: "sm", variant: "secondary", grow: true, text: intl4.string(_modDef2712.sbvN6F), icon: React3(ExperimentalGameControllerLinkIcon, obj26), onPress };
-  const Button = tmp6(5750).Button;
+  const obj25 = { size: "sm", variant: "secondary", grow: true, text: intl4.string(_modDef2682.sbvN6F), icon: React3(ExperimentalGameControllerLinkIcon, obj26), onPress };
+  const Button = tmp6(5721).Button;
   intl4 = tmp6(1113).intl;
   obj26 = { size: "sm", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-  ExperimentalGameControllerLinkIcon = tmp6(9465).ExperimentalGameControllerLinkIcon;
+  ExperimentalGameControllerLinkIcon = tmp6(9437).ExperimentalGameControllerLinkIcon;
   items9[1] = React3(Button, obj25);
   items7[1] = hasOwnProperty(_false, obj21);
   items[1] = React3(_false, obj9);

@@ -1,15 +1,15 @@
-// Module ID: 13309
-// Function ID: 13310
+// Module ID: 13368
+// Function ID: 13369
 // Name: useGuildPowerupRollbackNotificationConfig
-// Dependencies: [8484, 13310, 5051, 1113, 2936, 504, 8404, 13311, 2]
+// Dependencies: [8455, 13369, 5019, 1113, 2906, 504, 8375, 13370, 2]
 // Exports: default, getGuildThemeRollbackNotificationConfig
 
-// Module 13309 (useGuildPowerupRollbackNotificationConfig)
+// Module 13368 (useGuildPowerupRollbackNotificationConfig)
 import intl3 from "intl" /* 1113 */;
-import _modDef2936 from "module_2936" /* 2936 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13310 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8484 */;
+import _modDef2906 from "module_2906" /* 2906 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13369 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ export default function useGuildPowerupRollbackNotificationConfig(arg0, arg1) {
       tmp6 = null;
       if (null != storeRemovalDate) {
         const tmp8 = getGuildPowerupFormattedDateStringDefault(storeRemovalDate);
-        const obj2 = { dismissibleContent: require("dismissible_content").DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2936["6e2ry1"], obj3), description: intl2.formatToPlainString(_modDef2936.jd8fki, obj4) };
+        const obj2 = { dismissibleContent: require("dismissible_content").DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2906["6e2ry1"], obj3), description: intl2.formatToPlainString(_modDef2906.jd8fki, obj4) };
         intl = tmp(1113).intl;
         obj3 = { dateString: tmp8 };
         intl2 = tmp(1113).intl;
@@ -67,7 +67,7 @@ export function getGuildThemeRollbackNotificationConfig(storeRemovalDate) {
   if (null != storeRemovalDate) {
     if (null != storeRemovalDate) {
       const tmp3 = getGuildPowerupFormattedDateStringDefault(storeRemovalDate);
-      const obj = { dismissibleContent: dismissible_content.DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2936["6e2ry1"], obj2), description: intl2.formatToPlainString(_modDef2936.jd8fki, obj5) };
+      const obj = { dismissibleContent: dismissible_content.DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION, title: intl.formatToPlainString(_modDef2906["6e2ry1"], obj2), description: intl2.formatToPlainString(_modDef2906.jd8fki, obj5) };
       intl = intl3.intl;
       obj2 = { dateString: tmp3 };
       intl2 = intl3.intl;

@@ -1,13 +1,13 @@
-// Module ID: 13234
-// Function ID: 13235
+// Module ID: 13293
+// Function ID: 13294
 // Name: VoicePanelDockRimLight
-// Dependencies: [19, 21, 1658, 13235, 13239, 2]
+// Dependencies: [19, 21, 1658, 13294, 13298, 2]
 // Exports: VoicePanelDockRimLevel
 
-// Module 13234 (VoicePanelDockRimLight)
+// Module 13293 (VoicePanelDockRimLight)
 import Fragment from "Fragment" /* 21 */;
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13235 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13239 */;
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13294 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13298 */;
 import react from "react" /* 19 */;
 import module_1658 from "module_1658" /* 1658 */;
 import size from "module_2" /* 2 */;

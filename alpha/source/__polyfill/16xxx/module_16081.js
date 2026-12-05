@@ -1,8 +1,76 @@
 // Module ID: 16081
 // Function ID: 16082
-// Dependencies: []
+// Dependencies: [16082, 16083, 16084, 16121, 16122, 16138, 16139]
 
 // Module 16081
-const obj = { name: "react-native-url-polyfill", version: "2.0.0", description: "A lightweight and trustworthy URL polyfill for React Native", keywords: ["URL", "URLSearchParams", "polyfill", "react native", "whatwg-url"], bugs: { url: "https://github.com/charpeni/react-native-url-polyfill/issues" }, homepage: "https://github.com/charpeni/react-native-url-polyfill", readme: "https://github.com/charpeni/react-native-url-polyfill#readme", repository: { type: "git", url: "https://github.com/charpeni/react-native-url-polyfill.git" }, main: "index.js", types: "index.d.ts", scripts: { test: "jest", lint: "eslint .", prepare: "husky install", "bundle-size": "node scripts/bundle-size" }, author: "Nicolas Charpentier <nicolas.charpentier079@gmail.com>", license: "MIT", dependencies: { "whatwg-url-without-unicode": "8.0.0-3" }, devDependencies: { "@react-native-community/eslint-config": "3.2.0", detox: "20.9.1", eslint: "8.44.0", "eslint-plugin-prettier": "4.2.1", husky: "8.0.3", jest: "29.5.0", "lint-staged": "13.2.3", "metro-react-native-babel-preset": "0.76.7", nanoid: "3.3.6", prettier: "2.8.8", react: "18.2.0", "react-native": "0.72.1", "react-native-bundle-scale": "1.1.0", typescript: "5.1.6" }, peerDependencies: { "react-native": "*" }, jest: { preset: "react-native", testPathIgnorePatterns: ["/node_modules/", "./platforms/"] }, "lint-staged": { "*.js": ["eslint --fix"] } };
+import _mod16082 from "module_16082" /* 16082 */;
+import _mod16084 from "module_16084" /* 16084 */;
+import isForced from "isForced" /* 16121 */;
 
-export default obj;
+
+export default (dontCallGetSet, obj) => {
+  let _global;
+  let stat;
+  let target;
+  let tmp5;
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16082;
+  if (_global) {
+    tmp5 = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = tmp(16083)(target, {});
+      }
+      tmp5 = tmp4;
+    } else {
+      tmp5 = tmp4 && tmp(16082)[target].prototype;
+    }
+  }
+  if (tmp5) {
+    for (const key10024 in obj) {
+      let tmp8;
+      let tmp22 = obj[key10024];
+      let tmp21 = key10024;
+      if (dontCallGetSet.dontCallGetSet) {
+        obj = _mod16084;
+        let iter = obj.f(tmp5, key10024);
+        let value = iter && iter.value;
+        tmp8 = value;
+      } else {
+        tmp8 = tmp5[key10024];
+      }
+      let tmp11 = require;
+      let sum = key10024;
+      let tmp13 = isForced;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp13(sum, dontCallGetSet.forced)) {
+        if (undefined !== tmp8) {
+          if (typeof tmp22 === typeof tmp8) {
+            continue;
+          } else {
+            let tmp23 = tmp11(16122)(tmp22, tmp8);
+          }
+        }
+        continue;
+      }
+      let sham = dontCallGetSet.sham;
+      if (!sham) {
+        let sham2 = tmp8 && tmp8.sham;
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp15 = tmp11(16138)(tmp22, "sham", true);
+      }
+      let tmp20 = tmp11(16139)(tmp5, tmp21, tmp22, dontCallGetSet);
+      continue;
+    }
+  }
+};

@@ -1,12 +1,12 @@
-// Module ID: 5637
-// Function ID: 5638
+// Module ID: 5608
+// Function ID: 5609
 // Name: AuthInviteStore
-// Dependencies: [5081, 504, 572, 2]
+// Dependencies: [5049, 504, 572, 2]
 
-// Module 5637 (AuthInviteStore)
+// Module 5608 (AuthInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
 import size from "module_2" /* 2 */;
 
 const React2 = {};

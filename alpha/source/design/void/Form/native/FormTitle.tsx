@@ -1,10 +1,10 @@
-// Module ID: 8223
-// Function ID: 8224
+// Module ID: 8192
+// Function ID: 8193
 // Name: FormTitle
-// Dependencies: [19, 17, 1071, 21, 1381, 5218, 575, 1188, 2]
+// Dependencies: [19, 17, 1071, 21, 1381, 5186, 575, 1188, 2]
 // Exports: default
 
-// Module 8223 (FormTitle)
+// Module 8192 (FormTitle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let Platform;

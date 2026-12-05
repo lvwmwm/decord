@@ -1,21 +1,21 @@
-// Module ID: 9461
-// Function ID: 9462
+// Module ID: 9433
+// Function ID: 9434
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2169, 1389, 21, 5218, 575, 7295, 9462, 9463, 7639, 504, 9364, 1113, 5930, 1188, 5736, 5750, 9465, 2]
+// Dependencies: [19, 17, 2170, 1389, 21, 5186, 575, 7268, 9434, 9435, 7612, 504, 9336, 1113, 5903, 1188, 5707, 5721, 9437, 2]
 // Exports: default
 
-// Module 9461 (GameProfileLinkAccount)
+// Module 9433 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7295 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
-import GameProfileSection from "GameProfileSection" /* 9462 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9463 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7268 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
+import GameProfileSection from "GameProfileSection" /* 9434 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9435 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5218 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(9463), obj13);
+    tmp5Result = tmp5(tmp2(9435), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };

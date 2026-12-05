@@ -1,10 +1,10 @@
-// Module ID: 16273
-// Function ID: 16274
+// Module ID: 16344
+// Function ID: 16345
 // Name: CollectiblesMarketingCacheExperiment
 // Dependencies: [1454, 2]
 // Exports: getCollectiblesMarketingCacheTTL
 
-// Module 16273 (CollectiblesMarketingCacheExperiment)
+// Module 16344 (CollectiblesMarketingCacheExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

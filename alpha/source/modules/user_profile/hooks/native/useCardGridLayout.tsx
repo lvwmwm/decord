@@ -1,12 +1,12 @@
-// Module ID: 15528
-// Function ID: 15529
+// Module ID: 15598
+// Function ID: 15599
 // Name: useCardGridLayout
-// Dependencies: [7687, 1499, 2]
+// Dependencies: [7660, 1499, 2]
 // Exports: default
 
-// Module 15528 (useCardGridLayout)
+// Module 15598 (useCardGridLayout)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import Constants from "Constants" /* 7687 */;
+import Constants from "Constants" /* 7660 */;
 import size from "module_2" /* 2 */;
 
 const PROFILE_SIDE_PADDING = Constants.PROFILE_SIDE_PADDING;
@@ -71,8 +71,8 @@ export default function useCardGridLayout() {
   const bound1 = Math.min(Math.max(tmp4, num), num2);
   const diff2 = num4 - 1;
   if (diff < bound1 * num4 + num3 * diff2) {
-    obj3 = { columns: 1, cardWidth: "t", rowWidth: "code", gap: num3 };
-    const obj2 = { columns: 1, cardWidth: "t", rowWidth: "code", gap: num3 };
+    obj3 = { columns: 1, cardWidth: "t", rowWidth: "colors", gap: num3 };
+    const obj2 = { columns: 1, cardWidth: "t", rowWidth: "colors", gap: num3 };
   } else {
     obj3 = { columns: num4, cardWidth: bound1, rowWidth: bound1 * num4 + num3 * diff2, gap: num3 };
   }

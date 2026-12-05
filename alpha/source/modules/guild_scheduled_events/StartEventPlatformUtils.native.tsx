@@ -1,19 +1,19 @@
-// Module ID: 14464
-// Function ID: 14465
+// Module ID: 14528
+// Function ID: 14529
 // Name: StartEventPlatformUtils
-// Dependencies: [5, 5067, 5428, 5251, 5073, 1071, 38, 7969, 7975, 6046, 1099, 2]
+// Dependencies: [5, 5035, 5396, 5219, 5041, 1071, 38, 7938, 7944, 6019, 1099, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 14464 (StartEventPlatformUtils)
+// Module 14528 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 7969 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 7938 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -38,7 +38,7 @@ let obj = function _navigateToEvent() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -92,7 +92,7 @@ let obj = function _navigateToEvent() {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } else if (1 === c4) {
