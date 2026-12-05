@@ -1,18 +1,18 @@
-// Module ID: 7892
-// Function ID: 7893
+// Module ID: 7893
+// Function ID: 7894
 // Name: TwoWayLinkLanding
-// Dependencies: [19, 17, 7443, 21, 5218, 7893, 504, 5930, 5736, 6824, 1113, 7592, 5735, 5750, 2]
+// Dependencies: [19, 17, 7445, 21, 5218, 7894, 504, 5930, 5736, 6826, 1113, 7594, 5735, 5750, 2]
 // Exports: TwoWayLinkLanding
 
-// Module 7892 (TwoWayLinkLanding)
+// Module 7893 (TwoWayLinkLanding)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7893 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7894 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -111,7 +111,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   items3[1] = tmp9Result;
   items4 = [closure_7(tmp8, { alwaysBounceVertical: false, children: items3 }), ];
   const obj11 = { bottom: true, style: twoWayLinkStyles.footerContainer, children: closure_6(Stack, obj12) };
-  const SafeAreaPaddingView = tmp2(7592).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7594).SafeAreaPaddingView;
   obj12 = { spacing: 8, direction: "vertical", style: twoWayLinkStyles.footerButton, children: closure_6(Button, obj13) };
   Stack = tmp2(5735).Stack;
   obj13 = { variant: "primary", size: "lg", text: intl2.string(intl3.t.LhlgY9), onPress: onNext };

@@ -1,15 +1,15 @@
-// Module ID: 18102
-// Function ID: 18103
+// Module ID: 18104
+// Function ID: 18105
 // Name: HappeningNowCardUnifiedVC
-// Dependencies: [19, 5066, 5796, 5160, 21, 18103, 18115, 18116, 563, 18093, 2]
+// Dependencies: [19, 5066, 5796, 5160, 21, 18105, 18117, 18118, 563, 18095, 2]
 // Exports: default, useCallActivityData
 
-// Module 18102 (HappeningNowCardUnifiedVC)
+// Module 18104 (HappeningNowCardUnifiedVC)
 import Fragment from "Fragment" /* 21 */;
-import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18093 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18103 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18115 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18116 */;
+import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18095 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18105 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18117 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18118 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;

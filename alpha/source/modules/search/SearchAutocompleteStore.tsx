@@ -1,27 +1,27 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 19689
+// Function ID: 19690
 // Name: SearchAutocompleteStore
-// Dependencies: [5067, 5130, 5089, 5121, 5275, 1389, 13120, 1071, 6600, 13117, 8984, 5274, 1412, 6604, 6076, 13121, 13118, 504, 572, 2]
+// Dependencies: [5067, 5130, 5089, 5121, 5275, 1389, 13121, 1071, 6601, 13118, 8985, 5274, 1412, 6605, 6076, 13122, 13119, 504, 572, 2]
 
-// Module 19688 (SearchAutocompleteStore)
+// Module 19689 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1412 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6076 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6600 */;
-import GuildUtilsDefault from "GuildUtils" /* 6604 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
-import SearchUtils from "SearchUtils" /* 13117 */;
-import SearchTokens from "SearchTokens" /* 13118 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13121 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6601 */;
+import GuildUtilsDefault from "GuildUtils" /* 6605 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8985 */;
+import SearchUtils from "SearchUtils" /* 13118 */;
+import SearchTokens from "SearchTokens" /* 13119 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13122 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import StreamerModeStore from "StreamerModeStore" /* 5275 */;
 import UserStore from "UserStore" /* 1389 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13120 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13121 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 7851
-// Function ID: 7852
+// Module ID: 7852
+// Function ID: 7853
 // Name: ConjureHostApproval
-// Dependencies: [19, 504, 572, 7789, 7852, 2]
+// Dependencies: [19, 504, 572, 7791, 7853, 2]
 // Exports: answerHostApproval, removeAllowedHost, useConjureAllowedHosts, useConjureHostApprovals, useConjureRequireHostApprovalSetting
 
-// Module 7851 (ConjureHostApproval)
+// Module 7852 (ConjureHostApproval)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ let obj = {
     if (value == null) {
       value = closure_4;
     }
-    const f94175 = (id) => id.id;
+    const f94186 = (id) => id.id;
     let flag = !(value.length === asks.length && value.every((item, index) => {
       const tmp = o(item);
       return tmp === o(allowedHosts[index]);

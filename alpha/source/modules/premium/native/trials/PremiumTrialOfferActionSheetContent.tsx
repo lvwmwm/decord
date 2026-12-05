@@ -1,21 +1,21 @@
-// Module ID: 17623
-// Function ID: 17624
+// Module ID: 17625
+// Function ID: 17626
 // Name: PremiumTrialOfferActionSheetContent
-// Dependencies: [19, 17, 1391, 21, 5218, 12223, 1113, 14940, 6766, 6543, 2178, 17624, 5736, 17628, 5750, 8715, 575, 2]
+// Dependencies: [19, 17, 1391, 21, 5218, 12224, 1113, 14942, 6768, 6544, 2178, 17626, 5736, 17630, 5750, 8716, 575, 2]
 
-// Module 17623 (PremiumTrialOfferActionSheetContent)
+// Module 17625 (PremiumTrialOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2178 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6543 */;
-import FolderIcon from "FolderIcon" /* 6766 */;
-import UserIcon from "UserIcon" /* 12223 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14940 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17624 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17628 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6544 */;
+import FolderIcon from "FolderIcon" /* 6768 */;
+import UserIcon from "UserIcon" /* 12224 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 14942 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17626 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17630 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -109,7 +109,7 @@ const memoResult = react.memo(function PremiumTrialOfferActionSheetContent(onCon
   Button = tmp3(5750).Button;
   intl9 = tmp3(1113).intl;
   obj12 = { size: "md", color: nativeDefault.unsafe_rawColors.WHITE };
-  NitroWheelIcon = tmp3(8715).NitroWheelIcon;
+  NitroWheelIcon = tmp3(8716).NitroWheelIcon;
   items1[3] = hasOwnProperty(View, obj10);
   return tmp6(View, obj7);
 });

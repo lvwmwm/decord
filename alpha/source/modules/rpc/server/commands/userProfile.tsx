@@ -1,17 +1,17 @@
-// Module ID: 16202
-// Function ID: 16203
+// Module ID: 16203
+// Function ID: 16204
 // Name: commands/userProfile
-// Dependencies: [5, 5894, 1071, 16168, 16144, 16203, 16204, 16151, 2]
+// Dependencies: [5, 5894, 1071, 16169, 16145, 16204, 16205, 16152, 2]
 
-// Module 16202 (commands/userProfile)
+// Module 16203 (commands/userProfile)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5894 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16144 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16168 */;
-import getFrameProfileContextDefault from "getFrameProfileContext" /* 16203 */;
-import userProfile from "userProfile" /* 16204 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16145 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16169 */;
+import getFrameProfileContextDefault from "getFrameProfileContext" /* 16204 */;
+import userProfile from "userProfile" /* 16205 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16151 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16152 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, c4, iframeId, userId;

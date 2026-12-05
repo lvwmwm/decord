@@ -1,9 +1,9 @@
-// Module ID: 15676
-// Function ID: 15677
+// Module ID: 15677
+// Function ID: 15678
 // Name: UserProfileActivityEmptyStates
-// Dependencies: [32, 19, 17, 1071, 21, 1113, 5218, 575, 5736, 5831, 12, 7982, 5645, 5750, 8233, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 1113, 5218, 575, 5736, 5831, 12, 7983, 5645, 5750, 8234, 2]
 
-// Module 15676 (UserProfileActivityEmptyStates)
+// Module 15677 (UserProfileActivityEmptyStates)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import intl4 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

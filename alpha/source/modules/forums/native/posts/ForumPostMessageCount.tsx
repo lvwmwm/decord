@@ -1,15 +1,15 @@
-// Module ID: 12272
-// Function ID: 12273
+// Module ID: 12273
+// Function ID: 12274
 // Name: ForumPostMessageCount
-// Dependencies: [19, 17, 21, 5218, 575, 1381, 9070, 1113, 6763, 5736, 11416, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1381, 9071, 1113, 6765, 5736, 11417, 2]
 // Exports: default
 
-// Module 12272 (ForumPostMessageCount)
+// Module 12273 (ForumPostMessageCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import ForumHooks from "ForumHooks" /* 9070 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11416 */;
+import ForumHooks from "ForumHooks" /* 9071 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11417 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -70,7 +70,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   intl = tmp2(1113).intl;
   const obj3 = { size: "xs", style: hasUnreads ? tmp.iconUnread : tmp.iconRead, color: str2 };
   str2 = "icon-muted";
-  const ChatIcon = tmp2(6763).ChatIcon;
+  const ChatIcon = tmp2(6765).ChatIcon;
   const tmp6 = View;
   if (hasUnreads) {
     str2 = "interactive-text-default";

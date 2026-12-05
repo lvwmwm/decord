@@ -1,10 +1,10 @@
-// Module ID: 9084
-// Function ID: 9085
+// Module ID: 9085
+// Function ID: 9086
 // Name: NUFTemplateV2
 // Dependencies: [19, 17, 21, 5218, 5736, 5750, 2]
 // Exports: default
 
-// Module 9084 (NUFTemplateV2)
+// Module 9085 (NUFTemplateV2)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;

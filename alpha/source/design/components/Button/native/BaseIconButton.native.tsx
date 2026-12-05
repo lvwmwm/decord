@@ -1,10 +1,10 @@
-// Module ID: 6829
-// Function ID: 6830
+// Module ID: 6831
+// Function ID: 6832
 // Name: BaseIconButton
 // Dependencies: [19, 21, 5218, 5755, 1658, 5752, 5756, 5758, 5760, 2]
 // Exports: BaseIconButton
 
-// Module 6829 (BaseIconButton)
+// Module 6831 (BaseIconButton)
 import Fragment from "Fragment" /* 21 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import IconDefault from "Icon" /* 5752 */;

@@ -1,10 +1,10 @@
-// Module ID: 16460
-// Function ID: 16461
+// Module ID: 16461
+// Function ID: 16462
 // Name: UserProfileTypingIndicatorEditButton
-// Dependencies: [32, 19, 1071, 5064, 21, 1505, 12781, 9671, 5051, 7634, 7661, 1113, 16364, 4372, 12794, 2]
+// Dependencies: [32, 19, 1071, 5064, 21, 1505, 12782, 9672, 5051, 7636, 7663, 1113, 16365, 4372, 12795, 2]
 // Exports: default
 
-// Module 16460 (UserProfileTypingIndicatorEditButton)
+// Module 16461 (UserProfileTypingIndicatorEditButton)
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,17 +26,17 @@ export default function UserProfileTypingIndicatorEditButton(isTryItOut) {
   let analyticsLocations;
   let obj = isTryItOut(1505);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  const obj2 = isTryItOut(12781);
+  const obj2 = isTryItOut(12782);
   const currentCustomTypingIndicatorConfig = obj2.useCurrentCustomTypingIndicatorConfig(isTryItOut);
-  const useSelectedDismissibleContent = isTryItOut(9671).useSelectedDismissibleContent;
+  const useSelectedDismissibleContent = isTryItOut(9672).useSelectedDismissibleContent;
   const items = [];
-  isTryItOut(9671);
+  isTryItOut(9672);
   items[0] = isTryItOut(5051).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE;
   const tmp6 = analyticsLocations(useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp8;
   const first = tmp6[0];
-  const tmp10 = nativeStackNavigation(7634);
-  const tmp11 = nativeStackNavigation(7661);
+  const tmp10 = nativeStackNavigation(7636);
+  const tmp11 = nativeStackNavigation(7663);
   analyticsLocations = tmp10(isTryItOut ? tmp11.CUSTOM_TYPING_INDICATOR_PROFILE_ROW_TRY_IT_OUT : tmp11.CUSTOM_TYPING_INDICATOR_PROFILE_ROW).analyticsLocations;
   const items1 = [nativeStackNavigation, isTryItOut, tmp6[1], analyticsLocations];
   const tmp12 = useCallback(() => {
@@ -52,11 +52,11 @@ export default function UserProfileTypingIndicatorEditButton(isTryItOut) {
   }, items1);
   const intl = tmp(1113).intl;
   const string = intl.string;
-  const tmpResult = isTryItOut(12781);
+  const tmpResult = isTryItOut(12782);
   const stringResult = string(tmpResult.getCustomTypingIndicatorSuggestionMessage(currentCustomTypingIndicatorConfig.typingSuggestion));
-  const UserProfileEditFormButton = tmp(16364).UserProfileEditFormButton;
+  const UserProfileEditFormButton = tmp(16365).UserProfileEditFormButton;
   const intl2 = tmp(1113).intl;
   ({ showPremiumIcon: true, showNewBadge: first === isTryItOut(5051).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE });
-  const UserProfileEditFormLabelBadges = tmp(16364).UserProfileEditFormLabelBadges;
+  const UserProfileEditFormLabelBadges = tmp(16365).UserProfileEditFormLabelBadges;
   return <UserProfileEditFormButton label={intl2.string(nativeStackNavigation(4372)["pT+BVM"])} labelTrailing={null} leading={null} buttonText={stringResult} accessibilityValue={{ text: stringResult }} onPress={tmp12} />;
 };

@@ -1,13 +1,13 @@
-// Module ID: 20696
-// Function ID: 20697
+// Module ID: 20703
+// Function ID: 20704
 // Name: GuildSettingsModalIntegrationApplication
-// Dependencies: [19, 5150, 1071, 21, 5218, 575, 1505, 20697, 20630, 20698, 504, 5274, 8212, 5735, 13697, 5930, 1416, 5736, 5952, 1113, 11, 12223, 14620, 20699, 20639, 20722, 20724, 6915, 6824, 20726, 7377, 2]
+// Dependencies: [19, 5150, 1071, 21, 5218, 575, 1505, 20704, 20637, 20705, 504, 5274, 8213, 5735, 13698, 5930, 1416, 5736, 5952, 1113, 11, 12224, 14622, 20706, 20646, 20729, 20731, 6917, 6826, 20733, 7379, 2]
 // Exports: default
 
-// Module 20696 (GuildSettingsModalIntegrationApplication)
+// Module 20703 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20726 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20733 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,19 +1,19 @@
-// Module ID: 16699
-// Function ID: 16700
+// Module ID: 16701
+// Function ID: 16702
 // Name: useFamilyCenterActivities
-// Dependencies: [8304, 8305, 563, 8368, 6002, 2]
+// Dependencies: [8305, 8306, 563, 8369, 6002, 2]
 // Exports: useActionTotalsForDisplayType, useActionsForDisplayType, useFormattedTotalForDisplayType, useHasActionForAnyDisplayType
 
-// Module 16699 (useFamilyCenterActivities)
+// Module 16701 (useFamilyCenterActivities)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f112789 = () => FamilyCenterStore.getTotalForDisplayType(displayType);
+const f112804 = () => FamilyCenterStore.getTotalForDisplayType(displayType);
 const TeenActionDisplayType = FamilyCenterConstants.TeenActionDisplayType;
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useFamilyCenterActivities.tsx");
 
@@ -27,7 +27,7 @@ export function useActionTotalsForDisplayType(displayType) {
   _require = displayType;
   const items = [FamilyCenterStore];
   const obj = require("useStateFromStores");
-  return obj.useStateFromStores(items, f112789);
+  return obj.useStateFromStores(items, f112804);
 }
 export function useHasActionForAnyDisplayType() {
   const items = [FamilyCenterStore];
@@ -42,7 +42,7 @@ export function useFormattedTotalForDisplayType(displayType) {
   _require = displayType;
   const items = [FamilyCenterStore];
   const obj = require("useStateFromStores");
-  let num = obj.useStateFromStores(items, f112789);
+  let num = obj.useStateFromStores(items, f112804);
   if (num == null) {
     num = 0;
   }

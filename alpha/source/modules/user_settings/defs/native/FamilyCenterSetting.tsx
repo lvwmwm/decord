@@ -1,19 +1,19 @@
-// Module ID: 16666
-// Function ID: 16667
+// Module ID: 16668
+// Function ID: 16669
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1071, 21, 16667, 16668, 8066, 575, 1113, 2904, 11686, 6781, 16671, 2]
+// Dependencies: [19, 1071, 21, 16669, 16670, 8067, 575, 1113, 2904, 11687, 6783, 16673, 2]
 
-// Module 16666 (FamilyCenterSetting)
+// Module 16668 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2904 from "module_2904" /* 2904 */;
-import GroupIcon from "GroupIcon" /* 6781 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16667 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 16668 */;
+import GroupIcon from "GroupIcon" /* 6783 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16669 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 16670 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ let obj = {
       if (null != daysRemaining) {
         tmp6 = null;
         if (daysRemaining >= 0) {
-          const WarningIcon = tmp(8066).WarningIcon;
+          const WarningIcon = tmp(8067).WarningIcon;
           const intl = tmp(1113).intl;
           tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2904.wucWfE)} />;
         }

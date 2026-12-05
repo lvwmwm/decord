@@ -1,17 +1,17 @@
-// Module ID: 17379
-// Function ID: 17380
+// Module ID: 17381
+// Function ID: 17382
 // Name: UserSettingsText
-// Dependencies: [19, 17, 1389, 2183, 1194, 1195, 1071, 21, 5218, 575, 1258, 5043, 5605, 5727, 504, 2178, 1505, 7328, 1188, 11052, 5736, 1113, 8212, 5735, 6915, 7678, 6913, 6916, 2]
+// Dependencies: [19, 17, 1389, 2183, 1194, 1195, 1071, 21, 5218, 575, 1258, 5043, 5605, 5727, 504, 2178, 1505, 7330, 1188, 11053, 5736, 1113, 8213, 5735, 6917, 7680, 6915, 6918, 2]
 // Exports: default, setDataSavingMode, setImageDescriptions, setLowQualityImageMode, setStickerAutocomplete, setVideoUploadQuality
 
-// Module 17379 (UserSettingsText)
+// Module 17381 (UserSettingsText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1195 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5605 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
@@ -120,7 +120,7 @@ export default function UserSettingsText() {
   const obj7 = require("useNavigation");
   closure_4 = obj7.useNavigation();
   const obj8 = { style: tmp5.flex, children: closure_12(Form, obj24) };
-  Form = require("module_8212").Form;
+  Form = require("module_8213").Form;
   const obj9 = { spacing: videoUploadQuality(dataSavingMode[9]).space.PX_24, style: { paddingHorizontal: token }, children: items6 };
   const Stack = require("Stack/Stack").Stack;
   const obj10 = { children: items5 };

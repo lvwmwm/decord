@@ -1,15 +1,15 @@
-// Module ID: 8516
-// Function ID: 8517
+// Module ID: 8517
+// Function ID: 8518
 // Name: getTagProperties
-// Dependencies: [17, 5223, 8517, 1113, 8519, 8521, 2]
+// Dependencies: [17, 5223, 8518, 1113, 8520, 8522, 2]
 // Exports: default
 
-// Module 8516 (getTagProperties)
+// Module 8517 (getTagProperties)
 import react_native from "react-native" /* 17 */;
 import intl7 from "intl" /* 1113 */;
 import MessageConstants from "MessageConstants" /* 5223 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8517 */;
-import isCrosspostDefault from "isCrosspost" /* 8519 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8518 */;
+import isCrosspostDefault from "isCrosspost" /* 8520 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -49,7 +49,7 @@ export default function getTagProperties(arg0) {
           let uri;
           const stringResult1 = intl.string(intl7.t["9RNkeF"]);
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(tmp4(8521)).uri;
+            uri = Image.resolveAssetSource(tmp4(8522)).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = stringResult1;
@@ -97,7 +97,7 @@ export default function getTagProperties(arg0) {
       const intl6 = tmp2(1113).intl;
       stringResult3 = intl6.string(tmp2(1113).t.fyE8sH);
     }
-    const obj2 = { tagText: stringResult, tagAccessibilityLabel: tmp12, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "clearTimeout", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult3, opTagTextColor: "applicationId", opTagBackgroundColor: "Symbol" };
+    const obj2 = { tagText: stringResult, tagAccessibilityLabel: tmp12, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "assign", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult3, opTagTextColor: "-7", opTagBackgroundColor: "nick" };
     ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
     return obj2;
   }

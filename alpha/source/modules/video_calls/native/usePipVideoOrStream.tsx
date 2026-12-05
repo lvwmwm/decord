@@ -1,13 +1,13 @@
-// Module ID: 9901
-// Function ID: 9902
+// Module ID: 9902
+// Function ID: 9903
 // Name: usePipVideoOrStream
-// Dependencies: [5066, 5412, 9902, 5796, 502, 5067, 2136, 5428, 5426, 504, 5797, 5394, 9883, 2]
+// Dependencies: [5066, 5412, 9903, 5796, 502, 5067, 2136, 5428, 5426, 504, 5797, 5394, 9884, 2]
 // Exports: default, useHasPipParticipant
 
-// Module 9901 (usePipVideoOrStream)
+// Module 9902 (usePipVideoOrStream)
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 9902 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 9903 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

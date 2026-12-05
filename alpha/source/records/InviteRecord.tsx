@@ -1,9 +1,9 @@
-// Module ID: 7955
-// Function ID: 7956
+// Module ID: 7956
+// Function ID: 7957
 // Name: InviteRecord
 // Dependencies: [1409, 1408, 2173, 2]
 
-// Module 7955 (InviteRecord)
+// Module 7956 (InviteRecord)
 import _modDef2173 from "module_2173" /* 2173 */;
 import Record from "Record" /* 1409 */;
 import UserRecord from "UserRecord" /* 1408 */;

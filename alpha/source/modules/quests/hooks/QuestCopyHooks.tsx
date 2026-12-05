@@ -1,10 +1,10 @@
-// Module ID: 14386
-// Function ID: 14387
+// Module ID: 14387
+// Function ID: 14388
 // Name: QuestCopyHooks
-// Dependencies: [5, 32, 19, 2193, 1389, 6078, 1071, 1391, 1113, 9808, 9701, 9699, 2192, 14387, 2113, 504, 9686, 14388, 9354, 9363, 6081, 9813, 2030, 14115, 9859, 9830, 9704, 9703, 2]
+// Dependencies: [5, 32, 19, 2193, 1389, 6078, 1071, 1391, 1113, 9809, 9702, 9700, 2192, 14388, 2113, 504, 9687, 14389, 9355, 9364, 6081, 9814, 2030, 14116, 9860, 9831, 9705, 9704, 2]
 // Exports: getQuestsInstructionsToWinReward, getRewardCodeRedemptionInstructions, useModalCtaConfig, usePrimaryCtaCopy, useQuestBarSubtitle, useQuestBarTitle, useQuestDescription
 
-// Module 14386 (QuestCopyHooks)
+// Module 14387 (QuestCopyHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -12,14 +12,14 @@ import NumberUtils from "NumberUtils" /* 2030 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9354 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9686 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import QuestType from "QuestType" /* 9703 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9808 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9813 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14115 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14388 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9355 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9687 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import QuestType from "QuestType" /* 9704 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9809 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9814 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14116 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14389 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,9 +36,9 @@ let metroImportAll;
 let tmp;
 let tmp2;
 const intl13 = tmp(1113);
-const GameProfileAnalyticUtils = tmp2(9363);
-const utils_QuestUtils = tmp(9699);
-const SponsoredQuestUtils = tmp(14387);
+const GameProfileAnalyticUtils = tmp2(9364);
+const utils_QuestUtils = tmp(9700);
+const SponsoredQuestUtils = tmp(14388);
 function _getQuestsInstructionsToWinReward(arg0) {
   let applications;
   let currentUser;
@@ -815,7 +815,7 @@ export function usePrimaryCtaCopy(arg0) {
     }
     PLAY = constants.PLAY;
   }, items);
-  const tmp4 = quest(9686);
+  const tmp4 = quest(9687);
   if (constants3.PLAY === memo) {
     const features2 = quest.config.features;
     let hasItem = features2.includes(constants2.MOBILE_ACTIVITY_QUEST);
@@ -841,7 +841,7 @@ export function usePrimaryCtaCopy(arg0) {
         const intl6 = tmp2(1113).intl;
         return intl6.string(quest(1113).t["+qoymD"]);
       } else {
-        let tmp2Result = tmp2(9699);
+        let tmp2Result = tmp2(9700);
         if (tmp2Result.canLaunchActivity(quest)) {
           const intl5 = tmp2(1113).intl;
           const string2 = intl5.string;
@@ -856,10 +856,10 @@ export function usePrimaryCtaCopy(arg0) {
     const intl3 = tmp2(1113).intl;
     return intl3.string(quest(1113).t.l7E81v);
   } else if (constants3.WATCH_VIDEO === memo) {
-    const tmp2Result3 = quest(9859);
+    const tmp2Result3 = quest(9860);
     return tmp2Result3.getVideoQuestWatchCtaText(tmp5);
   } else if (constants3.IN_GAME === memo) {
-    let tmp2Result4 = tmp2(9699);
+    let tmp2Result4 = tmp2(9700);
     if (tmp2Result4.canLaunchActivity(quest)) {
       let stringResult;
       const features = quest.config.features;
@@ -1054,6 +1054,6 @@ export function useModalCtaConfig(quest) {
     }
     return subtitle;
   }, items);
-  obj2 = quest(9813);
+  obj2 = quest(9814);
   return obj;
 }

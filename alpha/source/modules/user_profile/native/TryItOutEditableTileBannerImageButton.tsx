@@ -1,10 +1,10 @@
-// Module ID: 16406
-// Function ID: 16407
+// Module ID: 16407
+// Function ID: 16408
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 17, 5219, 8667, 7815, 21, 1089, 575, 504, 5043, 8760, 16407, 16408, 1113, 16403, 5930, 1416, 2]
+// Dependencies: [19, 17, 5219, 8668, 7817, 21, 1089, 575, 504, 5043, 8761, 16408, 16409, 1113, 16404, 5930, 1416, 2]
 // Exports: default
 
-// Module 16406 (TryItOutEditableTileBannerImageButton)
+// Module 16407 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,14 +12,14 @@ import intl2 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8760 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16403 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16408 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8761 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16404 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16409 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -57,7 +57,7 @@ function EditableTileBannerImageButtonBase(bannerChange) {
   if (primaryColor == null) {
     primaryColor = closure_9;
   }
-  const hex = tmp5(16407)(primaryColor).hex;
+  const hex = tmp5(16408)(primaryColor).hex;
   UserProfileEditableTileBaseDefault;
   const intl = tmp(1113).intl;
   const tmpResult = UserProfileEditingAccessibilityUtils;

@@ -1,15 +1,15 @@
-// Module ID: 7678
-// Function ID: 7679
+// Module ID: 7680
+// Function ID: 7681
 // Name: TableSwitchRow
-// Dependencies: [32, 19, 17, 21, 5218, 1381, 6824, 5736, 6842, 7679, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 1381, 6826, 5736, 6844, 7681, 2]
 // Exports: TableSwitchRow
 
-// Module 7678 (TableSwitchRow)
+// Module 7680 (TableSwitchRow)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import TableRowBadge from "TableRowBadge" /* 6842 */;
-import FormSwitch from "FormSwitch" /* 7679 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import TableRowBadge from "TableRowBadge" /* 6844 */;
+import FormSwitch from "FormSwitch" /* 7681 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,19 +1,19 @@
-// Module ID: 16310
-// Function ID: 16311
+// Module ID: 16311
+// Function ID: 16312
 // Name: ChangeBannerActionSheet
-// Dependencies: [5, 19, 17, 8667, 1071, 21, 5218, 575, 7634, 2178, 1113, 16311, 5645, 6551, 16312, 7327, 7675, 7619, 8715, 6915, 6824, 8212, 16313, 16314, 16315, 504, 8676, 8760, 8844, 1089, 8671, 16316, 16318, 5736, 1188, 16323, 2]
+// Dependencies: [5, 19, 17, 8668, 1071, 21, 5218, 575, 7636, 2178, 1113, 16312, 5645, 6552, 16313, 7329, 7677, 7621, 8716, 6917, 6826, 8213, 16314, 16315, 16316, 504, 8677, 8761, 8845, 1089, 8672, 16317, 16319, 5736, 1188, 16324, 2]
 // Exports: default
 
-// Module 16310 (ChangeBannerActionSheet)
+// Module 16311 (ChangeBannerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8671 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16316 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8672 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16317 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -34,14 +34,14 @@ let obj6;
 let obj7;
 let tmp4;
 let unpackModuleId;
-const TableRow6 = tmp4(6824);
-const TableRowGroup3 = tmp4(6915);
-const BottomSheetTitleHeader3 = tmp4(7619);
-const useAnalyticsLocations = tmp4(7634);
-const ActionSheet3 = tmp4(7675);
-const _mod8212 = tmp4(8212);
-const NitroWheelIcon = tmp4(8715);
-const ProfileEditSheetNitroUpdatesExperiment = tmp4(16311);
+const TableRow6 = tmp4(6826);
+const TableRowGroup3 = tmp4(6917);
+const BottomSheetTitleHeader3 = tmp4(7621);
+const useAnalyticsLocations = tmp4(7636);
+const ActionSheet3 = tmp4(7677);
+const _mod8213 = tmp4(8213);
+const NitroWheelIcon = tmp4(8716);
+const ProfileEditSheetNitroUpdatesExperiment = tmp4(16312);
 function ChangeBannerColorRow(arg0) {
   let FormLabel;
   let c0;
@@ -76,7 +76,7 @@ function ChangeBannerColorRow(arg0) {
   const obj2 = require("RecentAvatarUtils");
   const obj3 = { userId: user.id, image: pendingAvatar };
   let pendingAvatarSrc = obj2.getPendingAvatarSrc(obj3);
-  const tmp7 = pendingAccentColor(8760)(user.id);
+  const tmp7 = pendingAccentColor(8761)(user.id);
   if (pendingAvatarSrc == null) {
     pendingAvatarSrc = user.getAvatarURL(undefined, 80);
   }
@@ -113,25 +113,25 @@ function ChangeBannerColorRow(arg0) {
     const obj = UserProfileSettingsActionCreators;
     obj.setPendingChanges({ accentColor: tmp });
   }, items1);
-  const TableRow = tmp2(6824).TableRow;
+  const TableRow = tmp2(6826).TableRow;
   if (showHexValue) {
     const obj4 = { label: closure_9(FormLabel, obj5), trailing: closure_10(View, obj6), onPress: handleChangeColor };
     obj5 = { style: tmp.label, text: intl2.string(require("intl").t.xzNfPz) };
-    FormLabel = tmp2(8212).FormLabel;
+    FormLabel = tmp2(8213).FormLabel;
     intl2 = tmp2(1113).intl;
     obj6 = { style: tmp.selectedColor, children: items2 };
     const obj7 = { style: tmp.bannerColor, color: pendingAccentColor };
-    items2 = [closure_9(pendingAccentColor(16318), obj7), , ];
+    items2 = [closure_9(pendingAccentColor(16319), obj7), , ];
     const obj8 = { style: tmp.selectedColorHex, variant: "body-md/medium", color: "interactive-text-default", children: tmp2Result7.int2hex(pendingAccentColor) };
     const Text = tmp2(5736).Text;
     tmp2Result7 = require("utils/ColorUtils");
     items2[1] = closure_9(Text, obj8);
-    const obj9 = { style: tmp.rowArrow, size: require("native").Icon.Sizes.CUSTOM, source: pendingAccentColor(16323) };
+    const obj9 = { style: tmp.rowArrow, size: require("native").Icon.Sizes.CUSTOM, source: pendingAccentColor(16324) };
     const Icon = tmp2(1188).Icon;
     items2[2] = closure_9(Icon, obj9);
     obj10 = obj4;
   } else {
-    obj10 = { label: intl.string(require("intl").t.xzNfPz), trailing: closure_9(pendingAccentColor(16318), obj11), arrow: true, accessibilityValue: obj12, onPress: handleChangeColor };
+    obj10 = { label: intl.string(require("intl").t.xzNfPz), trailing: closure_9(pendingAccentColor(16319), obj11), arrow: true, accessibilityValue: obj12, onPress: handleChangeColor };
     intl = tmp2(1113).intl;
     obj11 = { style: tmp.bannerColor, color: pendingAccentColor };
     obj12 = { text: tmp2Result8.int2hex(pendingAccentColor) };
@@ -262,7 +262,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
   };
   let tmp = closure_12();
   const tmp3 = dependencyMap;
-  const analyticsLocations2 = obj(7634)(analyticsLocations).analyticsLocations;
+  const analyticsLocations2 = obj(7636)(analyticsLocations).analyticsLocations;
   if (!flag) {
     const tmp2Result = obj(2178);
     flag = tmp2Result.canUsePremiumProfileCustomization(user);
@@ -288,7 +288,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
     let tmp10 = tmp4;
     if (profileEditSheetNitroUpdatesConfig.enabled) {
       obj = { text: intl7.string(intl13.t.TiLCgw) };
-      const tmp2Result3 = obj(16314);
+      const tmp2Result3 = obj(16315);
       intl7 = intl13.intl;
       const tmp9Result = closure_9(tmp2Result3, obj);
       let obj2 = { value: analyticsLocations2, children: tmp27(ActionSheet2, obj10) };
@@ -308,7 +308,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       let tmp9Result10 = !flag;
       if (tmp9Result10) {
         let string3Result;
-        const tmp2Result4 = obj(16315);
+        const tmp2Result4 = obj(16316);
         const intl9 = intl13.intl;
         const string3 = intl9.string;
         const t3 = intl13.t;
@@ -369,7 +369,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       const items3 = [tmp9Result12, , , ];
       const obj15 = { style: tmp.label, children: items4 };
       const TableRow = TableRow6.TableRow;
-      const FormLabel = _mod8212.FormLabel;
+      const FormLabel = _mod8213.FormLabel;
       const intl4 = intl13.intl;
       const string = intl4.string;
       const t = intl13.t;
@@ -388,7 +388,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       items4[1] = tmp9Result13;
       const obj18 = { label: closure_10(View, obj15), subLabel: closure_10(tmp18, obj22), onPress: tmp22 };
       const obj19 = { style: tmp.sublabel, numberOfLines: 2, text: string2Result };
-      const FormSubLabel = _mod8212.FormSubLabel;
+      const FormSubLabel = _mod8213.FormSubLabel;
       const intl5 = intl13.intl;
       const string2 = intl5.string;
       const t2 = intl13.t;
@@ -401,7 +401,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       const items5 = [tmp9(FormSubLabel, obj19), ];
       let tmp9Result14 = !flag;
       if (tmp9Result14) {
-        const obj20 = { style: tmp.upsellButton, children: closure_9(obj(16313), obj21) };
+        const obj20 = { style: tmp.upsellButton, children: closure_9(obj(16314), obj21) };
         obj21 = { analyticsObject: constants.EDIT_PROFILE_BANNER };
         tmp9Result14 = tmp9(tmp15, obj20);
       }
@@ -422,7 +422,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       items3[2] = tmp9Result15;
       let tmp9Result16 = showRemoveBanner;
       if (tmp9Result16) {
-        const obj24 = { label: closure_9(_mod8212.FormLabel, obj25), onPress: handleBannerDelete };
+        const obj24 = { label: closure_9(_mod8213.FormLabel, obj25), onPress: handleBannerDelete };
         const TableRow3 = TableRow6.TableRow;
         obj25 = { style: items6, text: stringResult };
         items6 = [, ];

@@ -1,21 +1,21 @@
-// Module ID: 18700
-// Function ID: 18701
+// Module ID: 18702
+// Function ID: 18703
 // Name: FavoritesGuildSidebarHeader
-// Dependencies: [19, 17, 18224, 21, 5218, 575, 13661, 5736, 1113, 3952, 6772, 6793, 6763, 5735, 2]
+// Dependencies: [19, 17, 18226, 21, 5218, 575, 13662, 5736, 1113, 3952, 6774, 6795, 6765, 5735, 2]
 // Exports: default
 
-// Module 18700 (FavoritesGuildSidebarHeader)
+// Module 18702 (FavoritesGuildSidebarHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3952 from "module_3952" /* 3952 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ChatIcon2 from "ChatIcon" /* 6763 */;
-import TextIcon2 from "TextIcon" /* 6772 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6793 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13661 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18224 */;
+import ChatIcon2 from "ChatIcon" /* 6765 */;
+import TextIcon2 from "TextIcon" /* 6774 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6795 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13662 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18226 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

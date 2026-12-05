@@ -1,10 +1,10 @@
-// Module ID: 10624
-// Function ID: 10625
+// Module ID: 10625
+// Function ID: 10626
 // Name: ImageButton
-// Dependencies: [19, 17, 21, 5218, 5755, 575, 5756, 1658, 5747, 5753, 5930, 5758, 6829, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 5755, 575, 5756, 1658, 5747, 5753, 5930, 5758, 6831, 5736, 2]
 // Exports: ImageButton
 
-// Module 10624 (ImageButton)
+// Module 10625 (ImageButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -25,7 +25,7 @@ let metroRequire;
 let tmp2;
 const Text_Text = tmp2(5736);
 const Button_BaseButton = tmp2(5758);
-const BaseIconButton3 = tmp2(6829);
+const BaseIconButton3 = tmp2(6831);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {

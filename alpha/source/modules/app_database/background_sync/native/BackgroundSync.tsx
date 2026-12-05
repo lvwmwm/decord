@@ -1,27 +1,27 @@
-// Module ID: 20307
-// Function ID: 20308
+// Module ID: 20314
+// Function ID: 20315
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 5071, 5067, 5411, 2123, 9715, 1071, 6131, 6090, 5089, 3, 1088, 510, 10892, 1381, 572, 1244, 1258, 5096, 1287, 5097, 11, 12, 9768, 9771, 9769, 17500, 9713, 1257, 9723, 2]
+// Dependencies: [32, 5, 5071, 5067, 5411, 2123, 9716, 1071, 6131, 6090, 5089, 3, 1088, 510, 10893, 1381, 572, 1244, 1258, 5096, 1287, 5097, 11, 12, 9769, 9772, 9770, 17502, 9714, 1257, 9724, 2]
 // Exports: backgroundSync
 
-// Module 20307 (background_sync/BackgroundSync)
+// Module 20314 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
-import modules_Messages from "modules/Messages" /* 9713 */;
-import GuildVersionsDefault from "GuildVersions" /* 9768 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9769 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9771 */;
+import modules_Messages from "modules/Messages" /* 9714 */;
+import GuildVersionsDefault from "GuildVersions" /* 9769 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9770 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9772 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import FileSystemStore from "FileSystemStore" /* 9715 */;
+import FileSystemStore from "FileSystemStore" /* 9716 */;
 import Constants from "Constants" /* 1071 */;
 import StickersStore from "StickersStore" /* 6131 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

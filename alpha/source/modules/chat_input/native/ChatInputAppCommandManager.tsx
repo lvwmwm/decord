@@ -1,20 +1,20 @@
-// Module ID: 13196
-// Function ID: 13197
+// Module ID: 13197
+// Function ID: 13198
 // Name: ChatInputAppCommandManager
-// Dependencies: [32, 19, 8266, 8267, 2145, 6800, 1389, 6698, 5218, 575, 12248, 12, 9329, 504, 6803, 12249, 12247, 11086, 2122, 13197, 2]
+// Dependencies: [32, 19, 8267, 8268, 2145, 6802, 1389, 6700, 5218, 575, 12249, 12, 9330, 504, 6805, 12250, 12248, 11087, 2122, 13198, 2]
 
-// Module 13196 (ChatInputAppCommandManager)
+// Module 13197 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12247 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13197 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12248 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13198 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8266 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8267 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8267 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
 import GameStore from "GameStore" /* 2145 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6800 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6802 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6698 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6700 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 

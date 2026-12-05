@@ -1,9 +1,9 @@
-// Module ID: 7325
-// Function ID: 7326
+// Module ID: 7327
+// Function ID: 7328
 // Name: ImageCroppingConstants
 // Dependencies: [5594, 2]
 
-// Module 7325 (ImageCroppingConstants)
+// Module 7327 (ImageCroppingConstants)
 import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5594 */;
 import size from "module_2" /* 2 */;
 

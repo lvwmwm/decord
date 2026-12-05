@@ -1,9 +1,9 @@
-// Module ID: 8902
-// Function ID: 8903
+// Module ID: 8903
+// Function ID: 8904
 // Name: MediaModalWebViewBase
-// Dependencies: [19, 17, 21, 1381, 5218, 1658, 5762, 5922, 8020, 2]
+// Dependencies: [19, 17, 21, 1381, 5218, 1658, 5762, 5922, 8021, 2]
 
-// Module 8902 (MediaModalWebViewBase)
+// Module 8903 (MediaModalWebViewBase)
 import LinkingDefault from "Linking" /* 5922 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,9 +1,9 @@
-// Module ID: 9793
-// Function ID: 9794
+// Module ID: 9794
+// Function ID: 9795
 // Name: captureAdUserActionTypes
 // Dependencies: [2]
 
-// Module 9793 (captureAdUserActionTypes)
+// Module 9794 (captureAdUserActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/analytics/captureAdUserActionTypes.tsx");

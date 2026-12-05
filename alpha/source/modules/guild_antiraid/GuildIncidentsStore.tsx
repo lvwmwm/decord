@@ -1,12 +1,12 @@
-// Module ID: 10741
-// Function ID: 10742
+// Module ID: 10742
+// Function ID: 10743
 // Name: GuildIncidentsStore
-// Dependencies: [5634, 1233, 5089, 5150, 8497, 504, 572, 2]
+// Dependencies: [5634, 1233, 5089, 5150, 8498, 504, 572, 2]
 
-// Module 10741 (GuildIncidentsStore)
+// Module 10742 (GuildIncidentsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8497 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8498 */;
 import ExperimentStore from "ExperimentStore" /* 5634 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -45,7 +45,7 @@ function updateGuildIncident(id) {
     let hasDetectedActivityResult = obj.hasDetectedActivity(incidentsData);
     const tmp6 = require;
     if (!hasDetectedActivityResult) {
-      const tmp6Result = tmp6(8497);
+      const tmp6Result = tmp6(8498);
       hasDetectedActivityResult = tmp6Result.isUnderLockdown(incidentsData);
     }
     if (hasDetectedActivityResult) {
@@ -108,7 +108,7 @@ let obj = {
       let hasDetectedActivityResult = obj.hasDetectedActivity(incidentsData);
       const tmp5 = require;
       if (!hasDetectedActivityResult) {
-        const tmp5Result = tmp5(8497);
+        const tmp5Result = tmp5(8498);
         hasDetectedActivityResult = tmp5Result.isUnderLockdown(incidentsData);
       }
       if (hasDetectedActivityResult) {
@@ -141,7 +141,7 @@ let obj = {
       let hasDetectedActivityResult = obj.hasDetectedActivity(incidentsData);
       const tmp5 = require;
       if (!hasDetectedActivityResult) {
-        const tmp5Result = tmp5(8497);
+        const tmp5Result = tmp5(8498);
         hasDetectedActivityResult = tmp5Result.isUnderLockdown(incidentsData);
       }
       if (hasDetectedActivityResult) {

@@ -1,10 +1,10 @@
-// Module ID: 12384
-// Function ID: 12385
+// Module ID: 12385
+// Function ID: 12386
 // Name: AppealIngestionBreadcrumbs
 // Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 2]
 // Exports: default
 
-// Module 12384 (AppealIngestionBreadcrumbs)
+// Module 12385 (AppealIngestionBreadcrumbs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;

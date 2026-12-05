@@ -1,17 +1,17 @@
-// Module ID: 16529
-// Function ID: 16530
+// Module ID: 16531
+// Function ID: 16532
 // Name: AgeGroupResetSetting
-// Dependencies: [8444, 21, 11686, 1113, 3594, 16530, 5658, 16526, 2]
+// Dependencies: [8445, 21, 11687, 1113, 3594, 16532, 5658, 16528, 2]
 
-// Module 16529 (AgeGroupResetSetting)
+// Module 16531 (AgeGroupResetSetting)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3594 from "module_3594" /* 3594 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16526 */;
-import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 16530 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16528 */;
+import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 16532 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

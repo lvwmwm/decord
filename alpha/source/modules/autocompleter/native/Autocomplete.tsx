@@ -1,9 +1,9 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13173
+// Function ID: 13174
 // Name: Autocomplete
-// Dependencies: [19, 17, 5089, 5160, 1389, 1071, 10908, 21, 5218, 575, 8212, 504, 5274, 1188, 9250, 6824, 6839, 1113, 8647, 6722, 5832, 5736, 5930, 13173, 11039, 6833, 10821, 12, 6717, 13174, 2156, 2157, 8182, 13175, 2]
+// Dependencies: [19, 17, 5089, 5160, 1389, 1071, 10909, 21, 5218, 575, 8213, 504, 5274, 1188, 9251, 6826, 6841, 1113, 8648, 6724, 5832, 5736, 5930, 13174, 11040, 6835, 10822, 12, 6719, 13175, 2156, 2157, 8183, 13176, 2]
 
-// Module 13172 (Autocomplete)
+// Module 13173 (Autocomplete)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,17 +13,17 @@ import StringUtils from "StringUtils" /* 2157 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import TimestampUtils from "TimestampUtils" /* 6717 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import Pressables from "Pressables" /* 6833 */;
-import _mod8212 from "module_8212" /* 8212 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8647 */;
-import StickerDefault from "Sticker" /* 10821 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10908 */;
-import StickersHooks from "StickersHooks" /* 11039 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13173 */;
-import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13174 */;
+import TimestampUtils from "TimestampUtils" /* 6719 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import Pressables from "Pressables" /* 6835 */;
+import _mod8213 from "module_8213" /* 8213 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8648 */;
+import StickerDefault from "Sticker" /* 10822 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10909 */;
+import StickersHooks from "StickersHooks" /* 11040 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13174 */;
+import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13175 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -47,10 +47,10 @@ let obj8;
 let size;
 let size1;
 let tmp3;
-const TableRowTrailingText2 = tmp3(6839);
+const TableRowTrailingText2 = tmp3(6841);
 function AutocompleteLabel(text) {
   const obj = { style: closure_11().leading, text: text.text };
-  return React4(_mod8212.FormRow.Label, obj);
+  return React4(_mod8213.FormRow.Label, obj);
 }
 const View = react_native.View;
 ({ ChannelTypes: metroImportAll, Fonts } = Constants);
@@ -94,8 +94,8 @@ const obj10 = {
       }
       return nickname;
     });
-    const obj2 = { DEPRECATED_style: tmp.row, onPress, accessibilityRole: "menuitem", label: closure_9(tmp6, { text: nick }), leading: closure_9(Avatar, obj4), trailing: closure_9(guildId(9250), obj5) };
-    const FormRow = user(8212).FormRow;
+    const obj2 = { DEPRECATED_style: tmp.row, onPress, accessibilityRole: "menuitem", label: closure_9(tmp6, { text: nick }), leading: closure_9(Avatar, obj4), trailing: closure_9(guildId(9251), obj5) };
+    const FormRow = user(8213).FormRow;
     tmp6 = AutocompleteLabel;
     if (nick == null) {
       nick = stateFromStores;
@@ -149,7 +149,7 @@ const obj10 = {
     const TableRow = TableRow2.TableRow;
     const items = [tmp.leading, ];
     let tmp5;
-    Label = _mod8212.FormRow.Label;
+    Label = _mod8213.FormRow.Label;
     if (null != colorString) {
       tmp5 = { color: colorString };
       const obj2 = { color: colorString };
@@ -157,7 +157,7 @@ const obj10 = {
     items[1] = tmp5;
     str = "";
     obj3 = { style: items, text: "@" + name };
-    TableRowTrailingText = tmp3(6839).TableRowTrailingText;
+    TableRowTrailingText = tmp3(6841).TableRowTrailingText;
     if (showDescription) {
       const intl = tmp3(1113).intl;
       str = intl.string(tmp3(1113).t.HrUmDH);
@@ -185,7 +185,7 @@ const obj10 = {
     const obj3 = useChannelName;
     const channelName = obj3.computeChannelName(channel, UserStore, RelationshipStore);
     const obj4 = { onPress, accessibilityRole: "menuitem", leading: tmp9, label: React4(AutocompleteLabel, { text: channelName }), trailing: React4(Text, obj5) };
-    const FormRow = _mod8212.FormRow;
+    const FormRow = _mod8213.FormRow;
     obj5 = { style: tmp.trailing, variant: "body-sm/medium", color: "text-muted", children: name };
     name = null != category;
     Text = Text_Text.Text;
@@ -223,14 +223,14 @@ const obj10 = {
     }
     const obj4 = { onPress, accessibilityRole: "menuitem", leading: tmp5, label: tmp2(AutocompleteLabel, obj5) };
     obj5 = { text: ":" + name + ":" };
-    const FormRow = _mod8212.FormRow;
+    const FormRow = _mod8213.FormRow;
     return tmp2(FormRow, obj4);
   },
   EmojiPremiumUpsell(arg0) {
     let onPress;
     ({ results, onPress } = arg0);
     const obj = { onPress, accessibilityRole: "menuitem", label: React4(ChannelAutocompleteEmojiUpsellDefault, { results }) };
-    const FormRow = _mod8212.FormRow;
+    const FormRow = _mod8213.FormRow;
     return React4(FormRow, obj);
   },
   Choice(arg0) {
@@ -240,7 +240,7 @@ const obj10 = {
     ({ choice, onPress } = arg0);
     const obj = { onPress, accessibilityRole: "menuitem", label: React4(AutocompleteLabel, obj2) };
     obj2 = { text: choice.displayName };
-    const FormRow = _mod8212.FormRow;
+    const FormRow = _mod8213.FormRow;
     return React4(FormRow, obj);
   },
   ChoiceLoading() {
@@ -256,7 +256,7 @@ const obj10 = {
     obj2 = { style: tmp.commandChoiceLoadingContainer, children: React4(View, obj3) };
     obj3 = { style: items };
     items = [tmp.commandChoiceLoadingItem, { width: memo }];
-    const FormRow = _mod8212.FormRow;
+    const FormRow = _mod8213.FormRow;
     return React4(FormRow, obj);
   },
   Sticker(arg0) {
@@ -275,7 +275,7 @@ const obj10 = {
   Label(label) {
     label = label.label;
     const obj = { label: React4(AutocompleteLabel, { text: label }) };
-    const FormRow = _mod8212.FormRow;
+    const FormRow = _mod8213.FormRow;
     return React4(FormRow, obj);
   },
   Game(game) {
@@ -293,7 +293,7 @@ const obj10 = {
     const obj2 = StringUtils;
     if (obj2.isNullOrEmpty(tmp4)) {
       const obj3 = { size: "sm", style: tmp.gameIcon };
-      tmp6Result = tmp6(tmp5(8182).UnknownGameIcon, obj3);
+      tmp6Result = tmp6(tmp5(8183).UnknownGameIcon, obj3);
       tmp9 = tmp6;
     } else {
       const items = [tmp.gameIcon, ];
@@ -310,11 +310,11 @@ const obj10 = {
     }
     const obj6 = { onPress, accessibilityRole: "menuitem", leading: tmp6Result, label: tmp9(AutocompleteLabel, obj7), trailing: tmp9Result };
     obj7 = { text: game.name };
-    const FormRow = tmp5(8212).FormRow;
+    const FormRow = tmp5(8213).FormRow;
     tmp9Result = undefined;
     if (extraChromeEnabled) {
       const obj8 = { platforms: game.platformAvailability };
-      tmp9Result = tmp9(tmp2(13175), obj8);
+      tmp9Result = tmp9(tmp2(13176), obj8);
     }
     return tmp9(FormRow, obj6);
   },
@@ -332,8 +332,8 @@ const obj10 = {
     if (null != result) {
       const obj2 = { onPress, accessibilityRole: "menuitem", label: React4(AutocompleteLabel, obj3), trailing: React4(TableRowTrailingText, obj4) };
       obj3 = { text: result.formatted };
-      const TableRow = tmp(6824).TableRow;
-      TableRowTrailingText = tmp(6839).TableRowTrailingText;
+      const TableRow = tmp(6826).TableRow;
+      TableRowTrailingText = tmp(6841).TableRowTrailingText;
       if (str == null) {
         str = "";
       }

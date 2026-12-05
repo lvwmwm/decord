@@ -1,19 +1,19 @@
-// Module ID: 18828
-// Function ID: 18829
+// Module ID: 18830
+// Function ID: 18831
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [19, 1071, 11494, 18829, 14232, 18830, 18831, 18832, 9917, 6051, 1108, 18834, 1113, 5933, 18835, 18837, 3526, 15601, 10780, 18839, 6763, 10587, 18841, 2]
+// Dependencies: [19, 1071, 11495, 18831, 14233, 18832, 18833, 18834, 9918, 6051, 1108, 18836, 1113, 5933, 18837, 18839, 3526, 15602, 10781, 18841, 6765, 10588, 18843, 2]
 // Exports: default
 
-// Module 18828 (useVoicePanelDockContextMenuItems)
+// Module 18830 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl6 from "intl" /* 1113 */;
 import _modDef3526 from "module_3526" /* 3526 */;
 import UserPlusIcon from "UserPlusIcon" /* 5933 */;
-import ChatIcon from "ChatIcon" /* 6763 */;
-import SettingsIcon from "SettingsIcon" /* 10587 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18834 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18839 */;
+import ChatIcon from "ChatIcon" /* 6765 */;
+import SettingsIcon from "SettingsIcon" /* 10588 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18836 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18841 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -89,9 +89,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const obj2 = { label: closure_6.text, IconComponent: MobilePhoneShareIcon, action: tmp14.onPress };
       tmp14 = closure_6;
       if (closure_6.isActive) {
-        MobilePhoneShareIcon = tmp15(18835).MobilePhoneXIcon;
+        MobilePhoneShareIcon = tmp15(18837).MobilePhoneXIcon;
       } else {
-        MobilePhoneShareIcon = tmp15(18837).MobilePhoneShareIcon;
+        MobilePhoneShareIcon = tmp15(18839).MobilePhoneShareIcon;
       }
       push2(obj2);
     }
@@ -116,9 +116,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       }
       const obj3 = { label: stringResult, IconComponent: VideoIcon, action: closure_7.onPress };
       if (closure_7.isVideoEnabled) {
-        VideoIcon = tmp28(15601).VideoSlashIcon;
+        VideoIcon = tmp28(15602).VideoSlashIcon;
       } else {
-        VideoIcon = tmp28(10780).VideoIcon;
+        VideoIcon = tmp28(10781).VideoIcon;
       }
       push3(obj3);
     }

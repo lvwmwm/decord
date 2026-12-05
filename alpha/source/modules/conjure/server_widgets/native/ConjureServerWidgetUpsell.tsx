@@ -1,15 +1,15 @@
-// Module ID: 15638
-// Function ID: 15639
+// Module ID: 15639
+// Function ID: 15640
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 1389, 21, 5218, 575, 15639, 5735, 6675, 5736, 1113, 4370, 15648, 5750, 15650, 14820, 504, 2]
+// Dependencies: [19, 17, 1389, 21, 5218, 575, 15640, 5735, 6677, 5736, 1113, 4370, 15649, 5750, 15651, 14822, 504, 2]
 // Exports: default
 
-// Module 15638 (ConjureServerWidgetUpsell)
+// Module 15639 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15639 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15650 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15640 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15651 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ function ServerWidgetUpsellCard(cardStyle) {
   ({ guildId, onDismiss } = cardStyle);
   cardStyle = cardStyle.cardStyle;
   const tmp = closure_7();
-  const obj = widget(15639);
+  const obj = widget(15640);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
@@ -56,8 +56,8 @@ function ServerWidgetUpsellCard(cardStyle) {
     ({ application, rendererProps } = conjureServerWidgetUpsellDetails);
     const obj3 = { direction: "horizontal", spacing: onDismiss(575).space.PX_12, align: "flex-start", children: items };
     const Stack2 = tmp2(5735).Stack;
-    const obj4 = { guild, size: widget(6675).GuildIconSizes.SMALL_36 };
-    const tmp11 = onDismiss(6675);
+    const obj4 = { guild, size: widget(6677).GuildIconSizes.SMALL_36 };
+    const tmp11 = onDismiss(6677);
     items = [closure_5(tmp11, obj4), ];
     const obj5 = { spacing: onDismiss(575).space.PX_4, style: tmp.copy, children: items1 };
     const Stack3 = tmp2(5735).Stack;
@@ -74,7 +74,7 @@ function ServerWidgetUpsellCard(cardStyle) {
     let tmp10Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp10Result = tmp10(tmp9(15648), obj10);
+      tmp10Result = tmp10(tmp9(15649), obj10);
     }
     items1[2] = tmp10Result;
     items[1] = closure_6(Stack3, obj5);
@@ -97,7 +97,7 @@ function ServerWidgetUpsellCard(cardStyle) {
     intl2 = tmp2(1113).intl;
     items3[1] = closure_5(Button2, obj13);
     items2[1] = closure_6(Stack, obj11);
-    const obj14 = { style: tmp.container, children: closure_5(onDismiss(14820), obj15) };
+    const obj14 = { style: tmp.container, children: closure_5(onDismiss(14822), obj15) };
     obj15 = { userId, widget, cardStyle, rendererProps, footer: closure_6(View, obj2) };
     closure_6(View, obj2);
     return closure_5(View, obj14);

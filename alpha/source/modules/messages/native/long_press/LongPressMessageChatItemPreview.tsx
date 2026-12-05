@@ -1,14 +1,14 @@
-// Module ID: 11896
-// Function ID: 11897
+// Module ID: 11897
+// Function ID: 11898
 // Name: LongPressMessageChatItemPreview
-// Dependencies: [21, 5218, 575, 8373, 9979, 2]
+// Dependencies: [21, 5218, 575, 8374, 9980, 2]
 // Exports: default
 
-// Module 11896 (LongPressMessageChatItemPreview)
+// Module 11897 (LongPressMessageChatItemPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RowGeneratorDefault from "RowGenerator" /* 8373 */;
-import ChatItemDefault from "ChatItem" /* 9979 */;
+import RowGeneratorDefault from "RowGenerator" /* 8374 */;
+import ChatItemDefault from "ChatItem" /* 9980 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 

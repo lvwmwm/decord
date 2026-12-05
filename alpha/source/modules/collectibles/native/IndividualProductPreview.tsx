@@ -1,18 +1,18 @@
-// Module ID: 8831
-// Function ID: 8832
+// Module ID: 8832
+// Function ID: 8833
 // Name: IndividualProductPreview
-// Dependencies: [19, 17, 1073, 21, 5218, 575, 5763, 8685, 8832, 10305, 14624, 14625, 2117, 1074, 14626, 14629, 2]
+// Dependencies: [19, 17, 1073, 21, 5218, 575, 5763, 8686, 8833, 10306, 14626, 14627, 2117, 1074, 14628, 14631, 2]
 // Exports: IndividualProductPreview
 
-// Module 8831 (IndividualProductPreview)
+// Module 8832 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import useCurrentUser from "useCurrentUser" /* 8685 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8832 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10305 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14624 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14625 */;
+import useCurrentUser from "useCurrentUser" /* 8686 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8833 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10306 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14626 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14627 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -151,11 +151,11 @@ export function IndividualProductPreview(arg0) {
     let tmp5;
     const ALL = tmp(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      tmp5 = metroImportDefault(tmp(14626).FractionalNitroPreview, {});
+      tmp5 = metroImportDefault(tmp(14628).FractionalNitroPreview, {});
     } else {
       tmp5 = null;
       if (product.skuId === hasOwnProperty.ORB_PROFILE_BADGE) {
-        tmp5 = metroImportDefault(tmp(14629).OrbBadgePreview, {});
+        tmp5 = metroImportDefault(tmp(14631).OrbBadgePreview, {});
       }
     }
     return tmp5;

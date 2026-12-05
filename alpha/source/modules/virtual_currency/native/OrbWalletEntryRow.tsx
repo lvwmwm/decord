@@ -1,17 +1,17 @@
-// Module ID: 17636
-// Function ID: 17637
+// Module ID: 17638
+// Function ID: 17639
 // Name: OrbWalletEntryRow
-// Dependencies: [19, 17, 15470, 21, 5218, 575, 6840, 1113, 2444, 6826, 8719, 5736, 7686, 2]
+// Dependencies: [19, 17, 15471, 21, 5218, 575, 6842, 1113, 2444, 6828, 8720, 5736, 7688, 2]
 // Exports: OrbWalletEntryRow
 
-// Module 17636 (OrbWalletEntryRow)
+// Module 17638 (OrbWalletEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2444 from "module_2444" /* 2444 */;
-import Card_Card from "Card/Card" /* 6826 */;
-import Badge_Badge from "Badge/Badge" /* 6840 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15470 */;
+import Card_Card from "Card/Card" /* 6828 */;
+import Badge_Badge from "Badge/Badge" /* 6842 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15471 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -82,7 +82,7 @@ export function OrbWalletEntryRow(onPress) {
   obj2 = { style: tmp.row, children: items1 };
   const obj3 = { style: tmp.balance, children: items };
   const obj4 = { size: "sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const OrbsIcon = tmp3(8719).OrbsIcon;
+  const OrbsIcon = tmp3(8720).OrbsIcon;
   items = [hasOwnProperty(OrbsIcon, obj4), ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.balanceText, children: intl2.formatToPlainString(intl3.t["8xDISf"], { balance: str }) };
   const Text = tmp3(5736).Text;
@@ -92,7 +92,7 @@ export function OrbWalletEntryRow(onPress) {
   const obj6 = { style: tmp.trailing, children: items2 };
   items2 = [hasOwnProperty(OrbWalletEntryBadge, { notificationType }), ];
   const obj7 = { size: "refresh_sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const ChevronSmallRightIcon = tmp3(7686).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = tmp3(7688).ChevronSmallRightIcon;
   items2[1] = hasOwnProperty(ChevronSmallRightIcon, obj7);
   items1[1] = metroRequire(View, obj6);
   return hasOwnProperty(Card, obj);

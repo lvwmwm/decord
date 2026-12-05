@@ -1,9 +1,9 @@
-// Module ID: 9749
-// Function ID: 9750
+// Module ID: 9750
+// Function ID: 9751
 // Name: ChannelStatusStore
 // Dependencies: [5790, 504, 1092, 572, 2]
 
-// Module 9749 (ChannelStatusStore)
+// Module 9750 (ChannelStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;

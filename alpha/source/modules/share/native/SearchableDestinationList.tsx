@@ -1,19 +1,19 @@
-// Module ID: 13665
-// Function ID: 13666
+// Module ID: 13666
+// Function ID: 13667
 // Name: SearchableDestinationList
-// Dependencies: [32, 19, 17, 1071, 8978, 21, 5218, 575, 13666, 7375, 8979, 8981, 9774, 1257, 7387, 5774, 12865, 10455, 13144, 1113, 10458, 7388, 2]
+// Dependencies: [32, 19, 17, 1071, 8979, 21, 5218, 575, 13667, 7377, 8980, 8982, 9775, 1257, 7389, 5774, 12866, 10456, 13145, 1113, 10459, 7390, 2]
 // Exports: default
 
-// Module 13665 (SearchableDestinationList)
+// Module 13666 (SearchableDestinationList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7375 */;
-import UserRowConstants from "UserRowConstants" /* 8978 */;
-import formatResults from "formatResults" /* 8979 */;
-import _mod8981 from "module_8981" /* 8981 */;
-import UserSearchUtils from "UserSearchUtils" /* 9774 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12865 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7377 */;
+import UserRowConstants from "UserRowConstants" /* 8979 */;
+import formatResults from "formatResults" /* 8980 */;
+import _mod8982 from "module_8982" /* 8982 */;
+import UserSearchUtils from "UserSearchUtils" /* 9775 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12866 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -246,7 +246,7 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
     let type;
     ({ type, record } = results[arg1]);
     const arr = results;
-    if (type !== _mod8981.AutocompleterResultTypes.HEADER) {
+    if (type !== _mod8982.AutocompleterResultTypes.HEADER) {
       const destinationKey = formatResults.destinationKey;
       formatResults;
       const tmp2Result4 = formatResults;
@@ -289,20 +289,20 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
         const obj2 = { onLongPress: NOOP };
       }
       const merged = Object.assign(tmp17);
-      if (_mod8981.AutocompleterResultTypes.USER === type) {
+      if (_mod8982.AutocompleterResultTypes.USER === type) {
         const element = { type: "user", props: obj3 };
         obj3 = { user: record, type: tmp2Result5.getRelationshipType(record.id), onPress: callback3 };
         const merged1 = Object.assign(obj);
         tmp2Result5 = UserSearchUtils;
         return element;
-      } else if (_mod8981.AutocompleterResultTypes.GROUP_DM === type) {
+      } else if (_mod8982.AutocompleterResultTypes.GROUP_DM === type) {
         const element1 = { type: "gdm", props: obj4 };
         obj4 = { channel: record, onPress: callback4 };
         const merged2 = Object.assign(obj);
         return element1;
       } else {
-        if (_mod8981.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-          if (_mod8981.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+        if (_mod8982.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+          if (_mod8982.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
             const tmp2Result6 = GlobalUtils;
             return tmp2Result6.assertNever(type);
           }
@@ -325,7 +325,7 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
     let type;
     ({ type, record } = results[arg1]);
     let tmp2;
-    if (type !== _mod8981.AutocompleterResultTypes.HEADER) {
+    if (type !== _mod8982.AutocompleterResultTypes.HEADER) {
       let lineClamp;
       if (getRowIsUnavailable != null) {
         const tmp5 = getRowIsUnavailable(record);

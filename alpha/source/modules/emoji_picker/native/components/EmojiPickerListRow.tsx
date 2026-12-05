@@ -1,22 +1,22 @@
-// Module ID: 10952
-// Function ID: 10953
+// Module ID: 10953
+// Function ID: 10954
 // Name: EmojiPickerListRow
-// Dependencies: [19, 17, 1193, 10934, 1229, 21, 5218, 575, 1381, 671, 6787, 10953, 6833, 5930, 5225, 7601, 7602, 1188, 10954, 2]
+// Dependencies: [19, 17, 1193, 10935, 1229, 21, 5218, 575, 1381, 671, 6789, 10954, 6835, 5930, 5225, 7603, 7604, 1188, 10955, 2]
 
-// Module 10952 (EmojiPickerListRow)
+// Module 10953 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import shared from "shared" /* 5225 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import LockIcon from "LockIcon" /* 6787 */;
-import Pressables from "Pressables" /* 6833 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10953 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10954 */;
+import LockIcon from "LockIcon" /* 6789 */;
+import Pressables from "Pressables" /* 6835 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10954 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10955 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 10934 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 10935 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -84,9 +84,9 @@ class EmojiItem {
       const tmp2Result = FastImageDefault;
       const tmp6Result = shared;
       if (tmp6Result.isThemeDark(ThemeStore.theme)) {
-        tmp2Result2 = tmp2(7601);
+        tmp2Result2 = tmp2(7603);
       } else {
-        tmp2Result2 = tmp2(7602);
+        tmp2Result2 = tmp2(7604);
       }
       obj3 = { uri: tmp4 };
       tmp10Result = tmp10(tmp2Result, obj2);

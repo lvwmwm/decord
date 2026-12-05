@@ -1,10 +1,10 @@
-// Module ID: 12726
-// Function ID: 12727
+// Module ID: 12727
+// Function ID: 12728
 // Name: CheckpointHeader
-// Dependencies: [17, 12429, 6145, 21, 5218, 575, 5647, 5783, 6174, 6175, 1633, 504, 12727, 6793, 12666, 12457, 12437, 1113, 6908, 2]
+// Dependencies: [17, 12430, 6145, 21, 5218, 575, 5647, 5783, 6175, 6176, 1633, 504, 12728, 6795, 12667, 12458, 12438, 1113, 6910, 2]
 // Exports: default
 
-// Module 12726 (CheckpointHeader)
+// Module 12727 (CheckpointHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,13 +12,13 @@ import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import _modDef6174 from "module_6174" /* 6174 */;
 import _modDef6175 from "module_6175" /* 6175 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12437 */;
-import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12457 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12666 */;
-import CheckpointStore from "CheckpointStore" /* 12429 */;
+import _modDef6176 from "module_6176" /* 6176 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12438 */;
+import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12458 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12667 */;
+import CheckpointStore from "CheckpointStore" /* 12430 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -62,11 +62,11 @@ export default function CheckpointHeader(logoAnimatedUri) {
   let t;
   logoAnimatedUri = logoAnimatedUri.logoAnimatedUri;
   if (logoAnimatedUri === undefined) {
-    logoAnimatedUri = _modDef6174;
+    logoAnimatedUri = _modDef6175;
   }
   let logoStaticUri = logoAnimatedUri.logoStaticUri;
   if (logoStaticUri === undefined) {
-    logoStaticUri = _modDef6175;
+    logoStaticUri = _modDef6176;
   }
   let color = logoAnimatedUri.color;
   if (color === undefined) {
@@ -78,9 +78,9 @@ export default function CheckpointHeader(logoAnimatedUri) {
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => isMuted.isMuted);
   if (stateFromStores) {
-    VoiceNormalIcon = tmp8(12727).VoiceXIcon;
+    VoiceNormalIcon = tmp8(12728).VoiceXIcon;
   } else {
-    VoiceNormalIcon = tmp8(6793).VoiceNormalIcon;
+    VoiceNormalIcon = tmp8(6795).VoiceNormalIcon;
   }
   const obj2 = { style: items1, children: items2 };
   items1 = [tmp5.nav, { marginTop: rect.top, marginLeft: rect.left, marginRight: rect.right }];

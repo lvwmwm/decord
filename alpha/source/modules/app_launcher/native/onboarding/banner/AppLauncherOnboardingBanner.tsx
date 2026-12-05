@@ -1,15 +1,15 @@
-// Module ID: 12827
-// Function ID: 12828
+// Module ID: 12828
+// Function ID: 12829
 // Name: AppLauncherOnboardingBanner
-// Dependencies: [19, 21, 5051, 12828, 12845, 12846, 2]
+// Dependencies: [19, 21, 5051, 12829, 12846, 12847, 2]
 // Exports: default
 
-// Module 12827 (AppLauncherOnboardingBanner)
+// Module 12828 (AppLauncherOnboardingBanner)
 import Fragment from "Fragment" /* 21 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
-import ActivitiesBannerDefault from "ActivitiesBanner" /* 12828 */;
-import AppsBannerDefault from "AppsBanner" /* 12845 */;
-import BotsBannerDefault from "BotsBanner" /* 12846 */;
+import ActivitiesBannerDefault from "ActivitiesBanner" /* 12829 */;
+import AppsBannerDefault from "AppsBanner" /* 12846 */;
+import BotsBannerDefault from "BotsBanner" /* 12847 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

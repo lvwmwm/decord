@@ -1,10 +1,10 @@
-// Module ID: 18740
-// Function ID: 18741
+// Module ID: 18742
+// Function ID: 18743
 // Name: VoiceSubtitle
 // Dependencies: [19, 21, 5736, 1113, 5831, 2]
 // Exports: default
 
-// Module 18740 (VoiceSubtitle)
+// Module 18742 (VoiceSubtitle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;

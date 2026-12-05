@@ -1,9 +1,9 @@
-// Module ID: 11650
-// Function ID: 11651
+// Module ID: 11651
+// Function ID: 11652
 // Name: PendingReplyStore
 // Dependencies: [32, 5067, 6140, 11, 504, 572, 2]
 
-// Module 11650 (PendingReplyStore)
+// Module 11651 (PendingReplyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

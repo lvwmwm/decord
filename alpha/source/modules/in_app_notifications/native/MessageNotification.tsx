@@ -1,20 +1,20 @@
-// Module ID: 10776
-// Function ID: 10777
+// Module ID: 10777
+// Function ID: 10778
 // Name: MessageNotification
-// Dependencies: [19, 5219, 10760, 21, 5218, 10777, 504, 1188, 1113, 6517, 10805, 8601, 5227, 5783, 5776, 10806, 2124, 10815, 10819, 2]
+// Dependencies: [19, 5219, 10761, 21, 5218, 10778, 504, 1188, 1113, 6518, 10806, 8602, 5227, 5783, 5776, 10807, 2124, 10816, 10820, 2]
 
-// Module 10776 (MessageNotification)
+// Module 10777 (MessageNotification)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import MessageParserDefault from "MessageParser" /* 8601 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 10777 */;
+import MessageParserDefault from "MessageParser" /* 8602 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 10778 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10760 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10761 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -113,7 +113,7 @@ const memoResult = react.memo(function MessageNotification(notification) {
   const callback1 = guild.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channelId: channel.id };
-    return obj.pushLazy(asyncRequire(10806, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
+    return obj.pushLazy(asyncRequire(10807, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
   }, items3);
   const memo = guild.useMemo(() => ({ type: "message", channel, parentChannel, guild, author: nullableMessageAuthor, onDismiss: handleDismissNotification }), items4);
   const NotificationPressable = tmp11(tmp12[17]).NotificationPressable;

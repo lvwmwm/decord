@@ -1,10 +1,10 @@
-// Module ID: 12970
-// Function ID: 12971
+// Module ID: 12971
+// Function ID: 12972
 // Name: UsernameText
 // Dependencies: [19, 21, 5831, 5736, 2]
 // Exports: default
 
-// Module 12970 (UsernameText)
+// Module 12971 (UsernameText)
 import NicknameUtils from "NicknameUtils" /* 5831 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

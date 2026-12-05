@@ -1,14 +1,14 @@
-// Module ID: 10515
-// Function ID: 10516
+// Module ID: 10516
+// Function ID: 10517
 // Name: UserNameplateRow
-// Dependencies: [32, 19, 21, 5218, 575, 6825, 5727, 6826, 8798, 6824, 6821, 2]
+// Dependencies: [32, 19, 21, 5218, 575, 6827, 5727, 6828, 8799, 6826, 6823, 2]
 // Exports: UserNameplateRow
 
-// Module 10515 (UserNameplateRow)
+// Module 10516 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5727 */;
-import TableRowDivider from "TableRowDivider" /* 6821 */;
-import react2 from "react" /* 6825 */;
+import TableRowDivider from "TableRowDivider" /* 6823 */;
+import react2 from "react" /* 6827 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp11;
-const NameplateDefault = tmp11(8798);
+const NameplateDefault = tmp11(8799);
 ({ jsx: hasOwnProperty, jsxs: metroRequire, Fragment: metroImportDefault } = Fragment);
 const obj = { card: obj2 };
 obj2 = { padding: 0, paddingRight: nativeDefault.space.PX_40, overflow: "hidden" };
@@ -87,13 +87,13 @@ export function UserNameplateRow(onPressOut) {
   const token = tmp3Result.useToken(nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS);
   const obj2 = { shadow: "none", border: "none", padding: "none", radius: token, start: tmp14, end: !context && true === end, onPress, onPressIn: callback, onPressOut: callback1, disabled: flag, style: tmp2.card, draggable, dragHandlePressableProps, children: items2 };
   tmp14 = !context;
-  const Card = tmp3(6826).Card;
+  const Card = tmp3(6828).Card;
   if (!context) {
     tmp14 = true === start;
   }
   const merged1 = Object.assign(merged);
   items2 = [hasOwnProperty(NameplateDefault, { nameplate, isPressed: first, invertPressOpacity: true, fullOpacity: isPreviewRow, animate: isPreviewRow }), ];
-  const TableRowInner = tmp3(6824).TableRowInner;
+  const TableRowInner = tmp3(6826).TableRowInner;
   items2[1] = hasOwnProperty(TableRowInner, { height: "100%", label, subLabel, icon, trailing, arrow, disabled: flag, labelLineClamp, subLabelLineClamp, variant, draggable });
   const tmp13Result = metroRequire(Card, obj2);
   let tmp13Result2 = tmp13Result;

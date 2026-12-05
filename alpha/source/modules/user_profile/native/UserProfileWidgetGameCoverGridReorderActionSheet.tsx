@@ -1,44 +1,47 @@
-// Module ID: 14809
-// Function ID: 14810
+// Module ID: 14811
+// Function ID: 14812
 // Name: UserProfileWidgetGameCoverGridReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5218, 575, 14785, 14787, 6991, 6828, 504, 14767, 7817, 14771, 14777, 1658, 14801, 1113, 14810, 14759, 2]
+// Dependencies: [19, 17, 502, 21, 5218, 575, 14787, 14789, 6993, 6830, 504, 14769, 7819, 14773, 14779, 1658, 14803, 1113, 14812, 14761, 2]
 // Exports: default
 
-// Module 14809 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 14811 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DragHandle from "DragHandle" /* 6828 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import WidgetUtils from "WidgetUtils" /* 14771 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14785 */;
-import GameCoverImageDefault from "GameCoverImage" /* 14787 */;
+import DragHandle from "DragHandle" /* 6830 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14769 */;
+import WidgetUtils from "WidgetUtils" /* 14773 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14779 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14787 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14789 */;
+import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 14803 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
 let importDefault;
 
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
+let tmp4;
+const UserProfileWidgetGameReorderGridDefault = tmp4(14812);
 const View = react_native.View;
 ({ jsx: metroRequire, Fragment: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let obj = { dragHandle: obj2 };
 obj2 = { position: "absolute", top: nativeDefault.space.PX_8, start: 0 };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = react.memo(function ReorderableGameCover(arg0) {
-  let coverWidth;
   let gameId;
   let handleGesture;
   let items;
   let obj4;
-  ({ gameId, coverWidth, handleGesture } = arg0);
+  ({ gameId, handleGesture } = arg0);
   const obj = { children: items };
-  const obj2 = { width: coverWidth, accessible: false };
+  const obj2 = { accessible: false };
   const tmp = closure_9();
   const tmp2 = useGameNameAndCoverImageDefault(gameId);
   const tmp3 = GameCoverImageDefault;
@@ -65,20 +68,17 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   let tmp13;
   widgetType = widgetType.widgetType;
   importDefault = undefined;
-  coverWidth = undefined;
-  const tmp2 = coverWidth;
   const returnFocusRef = widgetType.returnFocusRef;
-  let obj = widgetType(coverWidth[10]);
+  let obj = widgetType(504);
   const items = [AuthenticationStore];
   const stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  const tmp5 = require("useUserProfileWidgets")(stateFromStores);
-  const tmp4 = importDefault;
+  const tmp5 = useUserProfileWidgetsDefault(stateFromStores);
   importDefault = tmp5;
   const items1 = [tmp5, widgetType];
   const memo = react.useMemo(() => {
     let mapped;
     const found = closure_1.find((type) => {
-      const obj = widgetType(coverWidth[12]);
+      const obj = widgetType(dependencyMap[12]);
       const isGameWidgetResult = obj.isGameWidget(type) && type.type === closure_1_0;
       return isGameWidgetResult;
     });
@@ -91,29 +91,27 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
     }
     return mapped;
   }, items1);
-  const tmp7 = require("useGameCoverLayout")();
-  ({ isMeasured, coverWidth } = tmp7);
-  ({ ref, onLayout, columns } = tmp7);
-  const obj2 = widgetType(coverWidth[15]);
+  ({ isMeasured, coverWidth, ref, onLayout, columns } = useGameCoverLayoutDefault());
+  useGameCoverLayoutDefault();
+  const obj2 = widgetType(1658);
   const animatedRef = obj2.useAnimatedRef();
   const items2 = [widgetType];
-  const items3 = [coverWidth];
   const callback = react.useCallback((items) => {
     const obj = WidgetUtils;
     return obj.setGameOrderInWidget(widgetType, items);
   }, items2);
   const callback1 = react.useCallback((gameId, handleGesture) => {
-    const obj = { gameId, coverWidth, handleGesture };
-    return metroRequire(closure_10, obj);
-  }, items3);
-  const obj3 = { dismissAccessibilityLabel: intl.string(widgetType(coverWidth[17]).t.rnh54p), returnFocusRef, scrollRef: animatedRef, children: closure_6(tmp13, obj4) };
-  const tmp12 = require("UserProfileCustomDragReorderActionSheet");
-  intl = widgetType(coverWidth[17]).intl;
+    const obj = { gameId, handleGesture };
+    return closure_1_6(closure_1_10, obj);
+  }, []);
+  const obj3 = { dismissAccessibilityLabel: intl.string(widgetType(1113).t.rnh54p), returnFocusRef, scrollRef: animatedRef, children: closure_6(tmp13, obj4) };
+  const tmp12 = UserProfileCustomDragReorderActionSheetDefault;
+  intl = widgetType(1113).intl;
   obj4 = { ref, onLayout, children: isMeasured };
   tmp13 = View;
   if (isMeasured) {
-    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / widgetType(tmp2[19]).GAME_COVER_ASPECT_RATIO, gap: widgetType(tmp2[19]).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
-    const tmp4Result = tmp4(tmp2[18]);
+    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / widgetType(14761).GAME_COVER_ASPECT_RATIO, gap: widgetType(14761).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
+    const tmp4Result = UserProfileWidgetGameReorderGridDefault;
     isMeasured = tmp11(tmp4Result, obj5);
   }
   return closure_6(tmp12, obj3);

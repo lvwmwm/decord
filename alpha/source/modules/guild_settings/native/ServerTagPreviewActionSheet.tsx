@@ -1,16 +1,16 @@
-// Module ID: 15158
-// Function ID: 15159
+// Module ID: 15159
+// Function ID: 15160
 // Name: ServerTagPreviewActionSheet
-// Dependencies: [19, 17, 9171, 21, 5218, 575, 9172, 9173, 15159, 5645, 5736, 1113, 5750, 7376, 7675, 7619, 2]
+// Dependencies: [19, 17, 9172, 21, 5218, 575, 9173, 9174, 15160, 5645, 5736, 1113, 5750, 7378, 7677, 7621, 2]
 // Exports: default
 
-// Module 15158 (ServerTagPreviewActionSheet)
+// Module 15159 (ServerTagPreviewActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildProfileStore from "GuildProfileStore" /* 9171 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9173 */;
-import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15159 */;
+import GuildProfileStore from "GuildProfileStore" /* 9172 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9174 */;
+import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15160 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -37,7 +37,7 @@ export default function ServerTagPreviewActionSheet(guildId) {
   let tmp8;
   guildId = guildId.guildId;
   const tmp = closure_8();
-  let obj = guildId(9172);
+  let obj = guildId(9173);
   const guildProfile1 = obj.useGuildProfile(guildId);
   let guildProfile = guildProfile1.guildProfile;
   const items = [guildId];
@@ -83,13 +83,13 @@ export default function ServerTagPreviewActionSheet(guildId) {
     tmp7 = closure_7(View, obj3);
     tmp8 = closure_6;
   } else {
-    tmp7 = closure_6(tmp2(7376).SceneLoadingIndicator, {});
+    tmp7 = closure_6(tmp2(7378).SceneLoadingIndicator, {});
     tmp8 = closure_6;
   }
   const obj7 = { children: items2 };
-  const ActionSheet = tmp2(7675).ActionSheet;
+  const ActionSheet = tmp2(7677).ActionSheet;
   const obj13 = { title: intl3.string(guildId(1113).t["2QmKZ2"]) };
-  const BottomSheetTitleHeader = tmp2(7619).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = tmp2(7621).BottomSheetTitleHeader;
   intl3 = tmp2(1113).intl;
   items2 = [tmp8(BottomSheetTitleHeader, obj13), tmp7];
   return closure_7(ActionSheet, obj7);

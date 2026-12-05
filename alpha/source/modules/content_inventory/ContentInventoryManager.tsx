@@ -1,25 +1,25 @@
-// Module ID: 20988
-// Function ID: 20989
+// Module ID: 20995
+// Function ID: 20996
 // Name: ContentInventoryManager
-// Dependencies: [5, 5790, 7443, 6045, 6649, 12424, 8938, 8945, 1071, 1088, 12, 15675, 572, 15423, 20989, 7587, 2]
+// Dependencies: [5, 5790, 7445, 6045, 6651, 12425, 8939, 8946, 1071, 1088, 12, 15676, 572, 15424, 20996, 7589, 2]
 
-// Module 20988 (ContentInventoryManager)
+// Module 20995 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8945 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15423 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15675 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 20989 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8946 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15424 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15676 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 20996 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import IdleStore from "IdleStore" /* 6045 */;
-import WindowStore from "WindowStore" /* 6649 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12424 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8938 */;
+import WindowStore from "WindowStore" /* 6651 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12425 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8939 */;
 import module_12 from "module_12" /* 12 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let refresh_token;

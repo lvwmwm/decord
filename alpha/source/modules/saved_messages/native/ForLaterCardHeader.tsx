@@ -1,16 +1,16 @@
-// Module ID: 9976
-// Function ID: 9977
+// Module ID: 9977
+// Function ID: 9978
 // Name: ForLaterCardHeader
-// Dependencies: [17, 5089, 21, 5218, 575, 7686, 504, 6675, 9977, 1188, 6763, 5832, 6722, 1113, 5736, 2]
+// Dependencies: [17, 5089, 21, 5218, 575, 7688, 504, 6677, 9978, 1188, 6765, 5832, 6724, 1113, 5736, 2]
 // Exports: ForLaterCardHeader
 
-// Module 9976 (ForLaterCardHeader)
+// Module 9977 (ForLaterCardHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7686 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7688 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -27,7 +27,7 @@ function HeaderIcon(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   if (null != stateFromStores) {
-    const obj2 = { guild: stateFromStores, size: channel(6675).GuildIconSizes.XSMALL };
+    const obj2 = { guild: stateFromStores, size: channel(6677).GuildIconSizes.XSMALL };
     const tmp13 = GuildIconDefault;
     tmp6Result = closure_5(tmp13, obj2);
   } else {
@@ -40,7 +40,7 @@ function HeaderIcon(channel) {
       const tmp10 = GroupDMAvatarDefault;
       tmp6Result = tmp6(tmp10, obj3);
     } else {
-      const obj4 = { style: tmp.dmIcon, children: closure_5(channel(6763).ChatIcon, { size: "xxs" }) };
+      const obj4 = { style: tmp.dmIcon, children: closure_5(channel(6765).ChatIcon, { size: "xxs" }) };
       tmp6Result = tmp6(View, obj4);
     }
   }
@@ -54,7 +54,7 @@ function ChannelName(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   const tmp5 = useChannelNameDefault(channel, false);
-  const obj2 = channel(6722);
+  const obj2 = channel(6724);
   const channelIconComponentWithGuild = obj2.getChannelIconComponentWithGuild(channel, stateFromStores);
   let formatToPlainStringResult = tmp5;
   const isPrivateResult = channel.isPrivate() || null == channelIconComponentWithGuild;

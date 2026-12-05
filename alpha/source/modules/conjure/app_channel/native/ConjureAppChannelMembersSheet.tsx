@@ -1,14 +1,14 @@
-// Module ID: 14527
-// Function ID: 14528
+// Module ID: 14529
+// Function ID: 14530
 // Name: ConjureAppChannelMembersSheet
-// Dependencies: [19, 5067, 10456, 21, 5218, 504, 14526, 7620, 11956, 2]
+// Dependencies: [19, 5067, 10457, 21, 5218, 504, 14528, 7622, 11957, 2]
 
-// Module 14527 (ConjureAppChannelMembersSheet)
+// Module 14529 (ConjureAppChannelMembersSheet)
 import Fragment from "Fragment" /* 21 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14526 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14528 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10456 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10457 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ const memoResult = react.memo(function ConjureAppChannelMembersSheet(channelId) 
   }, items2);
   let tmp7 = null;
   if (null != guild_id) {
-    const BottomSheet = tmp2(7620).BottomSheet;
+    const BottomSheet = tmp2(7622).BottomSheet;
     tmp7 = <BottomSheet startExpanded scrollable bodyStyles={tmp.body}>{null}</BottomSheet>;
   }
   return tmp7;

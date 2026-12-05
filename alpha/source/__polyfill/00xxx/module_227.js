@@ -324,7 +324,7 @@ let items = [
   {
     key: "sort",
     value: function sort() {
-      const f124524 = (arg0, arg1) => {
+      const f124542 = (arg0, arg1) => {
         let obj;
         let tmp;
         [obj] = arg0;
@@ -333,8 +333,8 @@ let items = [
       };
       const _searchParams = this._searchParams;
       const items = [..._searchParams.entries()];
-      this._searchParams = new Map(items.sort(f124524));
-      new Map(items.sort(f124524));
+      this._searchParams = new Map(items.sort(f124542));
+      new Map(items.sort(f124542));
     }
   },
 ,

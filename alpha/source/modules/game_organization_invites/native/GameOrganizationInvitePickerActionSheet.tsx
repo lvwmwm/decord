@@ -1,10 +1,10 @@
-// Module ID: 11996
-// Function ID: 11997
+// Module ID: 11997
+// Function ID: 11998
 // Name: GameOrganizationInvitePickerActionSheet
-// Dependencies: [19, 17, 11400, 21, 5218, 575, 5735, 5930, 7648, 5736, 6915, 11997, 12008, 5743, 1266, 1113, 2708, 7675, 5274, 2]
+// Dependencies: [19, 17, 11401, 21, 5218, 575, 5735, 5930, 7650, 5736, 6917, 11998, 12009, 5743, 1266, 1113, 2708, 7677, 5274, 2]
 // Exports: default
 
-// Module 11996 (GameOrganizationInvitePickerActionSheet)
+// Module 11997 (GameOrganizationInvitePickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2708 from "module_2708" /* 2708 */;
@@ -13,9 +13,9 @@ import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
-import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 11997 */;
-import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12008 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
+import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 11998 */;
+import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12009 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -30,7 +30,7 @@ let obj3;
 let obj4;
 let size;
 let tmp5;
-const AssetRegistryDefault = tmp5(7648);
+const AssetRegistryDefault = tmp5(7650);
 function GameSection(arg0) {
   let gameOrganizations;
   let group;
@@ -68,7 +68,7 @@ function GameSection(arg0) {
     })
   };
   gameOrganizations = group.gameOrganizations;
-  const TableRowGroup = tmp3(6915).TableRowGroup;
+  const TableRowGroup = tmp3(6917).TableRowGroup;
   items1[1] = closure_5(TableRowGroup, obj6);
   return closure_6(Stack, obj);
 }
@@ -156,7 +156,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     tmp9 = closure_5(Stack, obj5);
   }
   const obj6 = { scrollable: true, dismissAccessibilityLabel: intl3.string(userId(1113).t.cpT0Cq), header: tmp15(Stack2, obj7), children: tmp9 };
-  const ActionSheet = tmp6(7675).ActionSheet;
+  const ActionSheet = tmp6(7677).ActionSheet;
   intl3 = tmp6(1113).intl;
   obj7 = { spacing: nativeDefault.space.PX_4, style: tmp.header, children: items2 };
   Stack2 = tmp6(5735).Stack;

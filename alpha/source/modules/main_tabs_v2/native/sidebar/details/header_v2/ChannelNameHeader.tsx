@@ -1,9 +1,9 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19695
+// Function ID: 19696
 // Name: ChannelNameHeader
-// Dependencies: [19, 17, 5067, 5089, 5150, 5601, 1389, 1071, 21, 5218, 575, 504, 1188, 5832, 1505, 5776, 6833, 5736, 1113, 5823, 4306, 9977, 6722, 10307, 7634, 5787, 2]
+// Dependencies: [19, 17, 5067, 5089, 5150, 5601, 1389, 1071, 21, 5218, 575, 504, 1188, 5832, 1505, 5776, 6835, 5736, 1113, 5823, 4306, 9978, 6724, 10308, 7636, 5787, 2]
 
-// Module 19694 (ChannelNameHeader)
+// Module 19695 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5736 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -255,7 +255,7 @@ function DMChannelNameHeader(channel) {
   let analyticsLocations;
   const containerStyle = channel.containerStyle;
   let tmp = closure_15();
-  analyticsLocations = analyticsLocations(7634)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7636)().analyticsLocations;
   const items = [channel, analyticsLocations];
   const callback = react.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -267,7 +267,7 @@ function DMChannelNameHeader(channel) {
   }, items);
   let obj = { style: items1, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   items1 = [tmp.container, containerStyle];
-  const PressableOpacity = channel(6833).PressableOpacity;
+  const PressableOpacity = channel(6835).PressableOpacity;
   return closure_12(PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {

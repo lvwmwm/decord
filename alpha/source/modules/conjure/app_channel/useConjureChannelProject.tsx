@@ -1,10 +1,10 @@
-// Module ID: 13683
-// Function ID: 13684
+// Module ID: 13684
+// Function ID: 13685
 // Name: useConjureChannelProject
-// Dependencies: [5130, 5089, 5150, 5402, 1071, 7703, 504, 11, 5403, 2]
+// Dependencies: [5130, 5089, 5150, 5402, 1071, 7705, 504, 11, 5403, 2]
 // Exports: default
 
-// Module 13683 (useConjureChannelProject)
+// Module 13684 (useConjureChannelProject)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5402 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

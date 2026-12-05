@@ -1,8 +1,8 @@
-// Module ID: 13391
-// Function ID: 13392
+// Module ID: 13392
+// Function ID: 13393
 // Dependencies: [2]
 
-// Module 13391
+// Module 13392
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/game_servers/game_server_tile.png.js");

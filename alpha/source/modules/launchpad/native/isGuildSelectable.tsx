@@ -1,13 +1,13 @@
-// Module ID: 19991
-// Function ID: 19992
+// Module ID: 19992
+// Function ID: 19993
 // Name: isGuildSelectable
-// Dependencies: [5072, 5796, 9042, 6072, 2]
+// Dependencies: [5072, 5796, 9043, 6072, 2]
 // Exports: default
 
-// Module 19991 (isGuildSelectable)
+// Module 19992 (isGuildSelectable)
 import StageInstanceStore from "StageInstanceStore" /* 5072 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9043 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import size from "module_2" /* 2 */;
 

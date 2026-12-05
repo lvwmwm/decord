@@ -1,11 +1,11 @@
-// Module ID: 13685
-// Function ID: 13686
+// Module ID: 13686
+// Function ID: 13687
 // Name: useFrameRunsInBackground
-// Dependencies: [1195, 5413, 504, 7812, 2]
+// Dependencies: [1195, 5413, 504, 7814, 2]
 // Exports: default
 
-// Module 13685 (useFrameRunsInBackground)
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7812 */;
+// Module 13686 (useFrameRunsInBackground)
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7814 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import FramesStore from "FramesStore" /* 5413 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 8002
-// Function ID: 8003
+// Module ID: 8003
+// Function ID: 8004
 // Name: StageInstanceActionCreators
 // Dependencies: [5, 1071, 1287, 2]
 // Exports: endStageInstance, startStageInstance, updateStageInstance
 
-// Module 8002 (StageInstanceActionCreators)
+// Module 8003 (StageInstanceActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

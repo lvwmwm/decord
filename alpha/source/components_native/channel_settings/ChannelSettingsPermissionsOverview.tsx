@@ -1,10 +1,10 @@
-// Module ID: 19802
-// Function ID: 19803
+// Module ID: 19803
+// Function ID: 19804
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5125, 5067, 5124, 5089, 5160, 1389, 1071, 21, 5218, 575, 5643, 1113, 5832, 5155, 11991, 9157, 8236, 12, 6915, 6824, 13715, 1505, 13622, 10915, 17227, 504, 2122, 10560, 19803, 13580, 9039, 7982, 1658, 2]
+// Dependencies: [32, 5, 19, 17, 5125, 5067, 5124, 5089, 5160, 1389, 1071, 21, 5218, 575, 5643, 1113, 5832, 5155, 11992, 9158, 8237, 12, 6917, 6826, 13716, 1505, 13623, 10916, 17229, 504, 2122, 10561, 19804, 13581, 9040, 7983, 1658, 2]
 // Exports: default
 
-// Module 19802 (ChannelSettingsPermissionsOverview)
+// Module 19803 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,12 +12,12 @@ import intl5 from "intl" /* 1113 */;
 import Server from "Server" /* 2122 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import TableRow3 from "TableRow" /* 6824 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10560 */;
-import RoleLabel from "RoleLabel" /* 10915 */;
-import CircleMinusIcon2 from "CircleMinusIcon" /* 17227 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19803 */;
+import TableRow3 from "TableRow" /* 6826 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10561 */;
+import RoleLabel from "RoleLabel" /* 10916 */;
+import CircleMinusIcon2 from "CircleMinusIcon" /* 17229 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19804 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -152,7 +152,7 @@ function ChannelPermissionSyncModule(channel) {
   let obj = channel(5832);
   const channelName = obj.computeChannelName(category, UserStore, RelationshipStore);
   let obj2 = { style: tmp.tableRowGroupContainer, children: tmp6(TableRowGroup, obj5) };
-  TableRowGroup = channel(6915).TableRowGroup;
+  TableRowGroup = channel(6917).TableRowGroup;
   let intl = channel(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   const t = channel(1113).t;
@@ -165,8 +165,8 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   obj5 = { title: formatToPlainStringResult, hasIcons: true, children: tmp6(TableRow, obj6) };
-  obj6 = { icon: tmp6(tmp3(13715).RefreshIcon, {}), label: intl2.string(tmp3(1113).t.NVwuHq), onPress: callback };
-  TableRow = tmp3(6824).TableRow;
+  obj6 = { icon: tmp6(tmp3(13716).RefreshIcon, {}), label: intl2.string(tmp3(1113).t.NVwuHq), onPress: callback };
+  TableRow = tmp3(6826).TableRow;
   intl2 = tmp3(1113).intl;
   return closure_16(tmp7, obj2);
 }
@@ -230,7 +230,7 @@ function RoleRow(onDelete) {
     tmp2Result = null;
     if (!tmp) {
       const obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessibilityLabel: intl.string(intl5.t.N86XcP) };
-      const CircleMinusIcon = tmp3(17227).CircleMinusIcon;
+      const CircleMinusIcon = tmp3(17229).CircleMinusIcon;
       intl = tmp3(1113).intl;
       tmp2Result = tmp2(CircleMinusIcon, obj2);
     }
@@ -288,7 +288,7 @@ function RoleOverwrites(guild) {
       return closure_1_16(RoleRow, obj, role.id);
     })
   };
-  TableRowGroup = tmp2(6915).TableRowGroup;
+  TableRowGroup = tmp2(6917).TableRowGroup;
   intl = tmp2(1113).intl;
   return closure_16(View, obj4);
 }
@@ -355,7 +355,7 @@ function MemberOverwrites(channel) {
           return closure_1_16(MemberRow, obj, user.id);
         })
     };
-    TableRowGroup = guild_id(6915).TableRowGroup;
+    TableRowGroup = guild_id(6917).TableRowGroup;
     intl = guild_id(1113).intl;
     tmp4 = closure_16(View, obj2);
   }

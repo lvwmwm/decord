@@ -1,10 +1,10 @@
-// Module ID: 17835
-// Function ID: 17836
+// Module ID: 17837
+// Function ID: 17838
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1389, 1073, 1071, 6078, 8741, 21, 5218, 575, 12923, 5736, 1113, 504, 9507, 9678, 16800, 8308, 7661, 7603, 1258, 5645, 9683, 6081, 5783, 5787, 10286, 8068, 8737, 9990, 17836, 1505, 2]
+// Dependencies: [19, 17, 1389, 1073, 1071, 6078, 8742, 21, 5218, 575, 12924, 5736, 1113, 504, 9508, 9679, 16802, 8309, 7663, 7605, 1258, 5645, 9684, 6081, 5783, 5787, 10287, 8069, 8738, 9991, 17838, 1505, 2]
 // Exports: default
 
-// Module 17835 (useCollectiblesShopHeader)
+// Module 17837 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -14,9 +14,9 @@ import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import QuestConstants from "QuestConstants" /* 6078 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import Constants2 from "Constants" /* 8741 */;
-import ShopIcon from "ShopIcon" /* 12923 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import Constants2 from "Constants" /* 8742 */;
+import ShopIcon from "ShopIcon" /* 12924 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const CheckmarkSmallIcon3 = tmp(7603);
+const CheckmarkSmallIcon3 = tmp(7605);
 function CollectiblesShopHeaderTitle(currentScreen) {
   let items;
   let stringResult;

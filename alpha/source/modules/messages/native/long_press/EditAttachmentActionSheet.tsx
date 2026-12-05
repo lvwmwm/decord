@@ -1,15 +1,15 @@
-// Module ID: 11905
-// Function ID: 11906
+// Module ID: 11906
+// Function ID: 11907
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6140, 5223, 1071, 11337, 21, 8677, 8872, 1407, 1113, 5227, 6035, 7675, 7619, 5735, 575, 5736, 7422, 6823, 5750, 2]
+// Dependencies: [5, 32, 19, 6140, 5223, 1071, 11338, 21, 8678, 8873, 1407, 1113, 5227, 6035, 7677, 7621, 5735, 575, 5736, 7424, 6825, 5750, 2]
 // Exports: default
 
-// Module 11905 (EditAttachmentActionSheet)
+// Module 11906 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5223 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
-import react2 from "react" /* 8677 */;
-import AttachmentConstants from "AttachmentConstants" /* 11337 */;
+import react2 from "react" /* 8678 */;
+import AttachmentConstants from "AttachmentConstants" /* 11338 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -27,10 +27,10 @@ const FlagUtils = tmp(1407);
 const Stack_Stack = tmp(5735);
 const Text_Text = tmp(5736);
 const components_Button_Button = tmp(5750);
-const TableCheckboxRow2 = tmp(6823);
-const TextArea2 = tmp(7422);
-const BottomSheetTitleHeader = tmp(7619);
-const ActionSheet2 = tmp(7675);
+const TableCheckboxRow2 = tmp(6825);
+const TextArea2 = tmp(7424);
+const BottomSheetTitleHeader = tmp(7621);
+const ActionSheet2 = tmp(7677);
 let closure_7 = MessageConstants.LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;
 let closure_9 = AttachmentConstants.MAX_ATTACHMENT_DESCRIPTION_LENGTH;
@@ -163,7 +163,7 @@ export default function EditAttachmentActionSheet(arg0) {
   ({ bottomSheetClose: c2, bottomSheetRef } = bottomSheetRef1);
   const tmp4 = attachment;
   const filename = attachment.filename;
-  const tmp5 = attachment(8872)(attachment);
+  const tmp5 = attachment(8873)(attachment);
   const startsWithResult = filename.startsWith(c7);
   let obj2 = first2;
   let str = attachment.description;

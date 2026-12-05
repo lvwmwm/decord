@@ -1,10 +1,10 @@
-// Module ID: 12975
-// Function ID: 12976
+// Module ID: 12976
+// Function ID: 12977
 // Name: MobileVisualRefreshExperiment
 // Dependencies: [1455, 2]
 // Exports: default, isMobileVisualRefreshEnabled, resolveRefreshToken, useMobileVisualRefreshConfig
 
-// Module 12975 (MobileVisualRefreshExperiment)
+// Module 12976 (MobileVisualRefreshExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

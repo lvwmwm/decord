@@ -1,9 +1,9 @@
-// Module ID: 8247
-// Function ID: 8248
+// Module ID: 8248
+// Function ID: 8249
 // Name: ThreadMessageStore
 // Dependencies: [5071, 5161, 1408, 5067, 6140, 1112, 1071, 12, 11, 6142, 504, 572, 2]
 
-// Module 8247 (ThreadMessageStore)
+// Module 8248 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;

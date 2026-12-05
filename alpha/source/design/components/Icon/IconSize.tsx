@@ -1,11 +1,11 @@
-// Module ID: 6956
-// Function ID: 6957
+// Module ID: 6958
+// Function ID: 6959
 // Name: IconSize
 // Dependencies: [2]
 
-// Module 6956 (IconSize)
+// Module 6958 (IconSize)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Icon/IconSize.tsx");
 
-export const ICON_SIZE = { xxs: 12, xs: 16, sm: 18, md: 24, lg: 32, custom: "error", refresh_sm: true };
+export const ICON_SIZE = { xxs: 12, xs: 16, sm: 18, md: 24, lg: 32, custom: "fileBytes", refresh_sm: true };

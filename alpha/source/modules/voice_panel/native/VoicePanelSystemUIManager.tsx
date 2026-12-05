@@ -1,14 +1,14 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20167
+// Function ID: 20168
 // Name: VoicePanelSystemUIManager
-// Dependencies: [32, 19, 5412, 11495, 11493, 5426, 21, 11494, 1265, 1381, 551, 1658, 9906, 1711, 9892, 9894, 2]
+// Dependencies: [32, 19, 5412, 11496, 11494, 5426, 21, 11495, 1265, 1381, 551, 1658, 9907, 1711, 9893, 9895, 2]
 
-// Module 20166 (VoicePanelSystemUIManager)
+// Module 20167 (VoicePanelSystemUIManager)
 import react_native from "react-native" /* 1265 */;
 import CallConstants from "CallConstants" /* 5426 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11493 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11494 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
@@ -22,8 +22,8 @@ let c10;
 let c9;
 let tmp;
 let unpackModuleId;
-const StatusBarDefault = tmp(9892);
-const HomeIndicatorDefault = tmp(9894);
+const StatusBarDefault = tmp(9893);
+const HomeIndicatorDefault = tmp(9895);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const ParticipantTypes = CallConstants.ParticipantTypes;
@@ -189,7 +189,7 @@ const memoResult = react.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx1.__initData = tmp16;
   const items4 = [closure_13, , , ];
   const useAnimatedReaction = tmp15.useAnimatedReaction;
-  items4[1] = tmp14(9906).cheapWorkletShallowEqual;
+  items4[1] = tmp14(9907).cheapWorkletShallowEqual;
   items4[2] = tmp14(1711).scheduleOnRN;
   items4[3] = handleStateChange;
   c0 = undefined;

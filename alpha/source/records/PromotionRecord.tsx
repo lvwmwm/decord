@@ -1,12 +1,12 @@
-// Module ID: 9587
-// Function ID: 9588
+// Module ID: 9588
+// Function ID: 9589
 // Name: PromotionRecord
-// Dependencies: [1409, 9588, 9635, 1407, 2]
+// Dependencies: [1409, 9589, 9636, 1407, 2]
 
-// Module 9587 (PromotionRecord)
+// Module 9588 (PromotionRecord)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import Record from "Record" /* 1409 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9588 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9589 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

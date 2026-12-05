@@ -1,18 +1,18 @@
-// Module ID: 17156
-// Function ID: 17157
+// Module ID: 17158
+// Function ID: 17159
 // Name: GuildRoleSubscriptionBenefitUtils
-// Dependencies: [19, 21, 5164, 6722, 6772, 2]
+// Dependencies: [19, 21, 5164, 6724, 6774, 2]
 // Exports: getBenefitEmojiId, getChannelIconComponentOrDefault, renderChannelIcon
 
-// Module 17156 (GuildRoleSubscriptionBenefitUtils)
+// Module 17158 (GuildRoleSubscriptionBenefitUtils)
 import Fragment from "Fragment" /* 21 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const TextIcon2 = tmp(6772);
+const TextIcon2 = tmp(6774);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitUtils.tsx");
 
@@ -41,7 +41,7 @@ export function getChannelIconComponentOrDefault(channel, guild) {
     TextIcon = obj.getChannelIconComponent(channel);
   }
   if (TextIcon == null) {
-    TextIcon = tmp(6772).TextIcon;
+    TextIcon = tmp(6774).TextIcon;
   }
   return TextIcon;
 }

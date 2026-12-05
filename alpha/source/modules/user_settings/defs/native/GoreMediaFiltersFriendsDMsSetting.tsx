@@ -1,17 +1,17 @@
-// Module ID: 16633
-// Function ID: 16634
+// Module ID: 16635
+// Function ID: 16636
 // Name: GoreMediaFiltersFriendsDMsSetting
-// Dependencies: [8444, 16627, 8624, 8301, 16628, 1113, 11686, 16630, 2]
+// Dependencies: [8445, 16629, 8625, 8302, 16630, 1113, 11687, 16632, 2]
 
-// Module 16633 (GoreMediaFiltersFriendsDMsSetting)
+// Module 16635 (GoreMediaFiltersFriendsDMsSetting)
 import intl4 from "intl" /* 1113 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8301 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8624 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16627 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16628 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 16630 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8302 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8625 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16629 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16630 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 16632 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

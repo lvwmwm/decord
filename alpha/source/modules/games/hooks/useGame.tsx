@@ -1,10 +1,10 @@
-// Module ID: 9329
-// Function ID: 9330
+// Module ID: 9330
+// Function ID: 9331
 // Name: useGame
-// Dependencies: [5, 19, 2145, 1071, 504, 1088, 9330, 2]
+// Dependencies: [5, 19, 2145, 1071, 504, 1088, 9331, 2]
 // Exports: useGames
 
-// Module 9329 (useGame)
+// Module 9330 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -20,15 +20,15 @@ const QueryIds = Constants.QueryIds;
 let obj = {
   getQueryId: QueryIds.GAME,
   failureStaleAfter: 15 * DurationsDefault.Seconds.SECOND,
-  get(nextResult) {
+  get(gameId) {
     let tmp = null;
-    if (null != nextResult) {
+    if (null != gameId) {
       let NO_DATA;
       const obj = GameStore;
-      if (GameStore.hasNoData(nextResult)) {
+      if (GameStore.hasNoData(gameId)) {
         NO_DATA = require("get initialized").NO_DATA;
       } else {
-        NO_DATA = obj.getGame(nextResult);
+        NO_DATA = obj.getGame(gameId);
         if (NO_DATA == null) {
           NO_DATA = null;
         }

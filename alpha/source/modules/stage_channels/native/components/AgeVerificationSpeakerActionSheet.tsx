@@ -1,16 +1,16 @@
-// Module ID: 14228
-// Function ID: 14229
+// Module ID: 14229
+// Function ID: 14230
 // Name: AgeVerificationSpeakerActionSheet
-// Dependencies: [19, 17, 21, 5218, 575, 1633, 5645, 7675, 6920, 5736, 1113, 5750, 8004, 5872, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1633, 5645, 7677, 6922, 5736, 1113, 5750, 8005, 5872, 2]
 // Exports: default
 
-// Module 14228 (AgeVerificationSpeakerActionSheet)
+// Module 14229 (AgeVerificationSpeakerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -46,8 +46,8 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
   }
   const tmp = closure_6();
   let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, obj2), children: closure_5(View, obj3) };
-  obj2 = { style: tmp.header, children: closure_4(onClose(6920).TrafficConeSpotIllustration, { width: 120, height: 120 }) };
-  const ActionSheet = onClose(7675).ActionSheet;
+  obj2 = { style: tmp.header, children: closure_4(onClose(6922).TrafficConeSpotIllustration, { width: 120, height: 120 }) };
+  const ActionSheet = onClose(7677).ActionSheet;
   obj3 = { style: tmp.container, children: items };
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(onClose(1113).t.zvubnM) };
   const Text = onClose(5736).Text;

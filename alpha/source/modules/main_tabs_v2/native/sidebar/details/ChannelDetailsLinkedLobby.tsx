@@ -1,15 +1,15 @@
-// Module ID: 19696
-// Function ID: 19697
+// Module ID: 19697
+// Function ID: 19698
 // Name: ChannelDetailsLinkedLobby
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 7640, 5736, 1113, 2192, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 7642, 5736, 1113, 2192, 2]
 // Exports: default
 
-// Module 19696 (ChannelDetailsLinkedLobby)
+// Module 19697 (ChannelDetailsLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7640 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7642 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

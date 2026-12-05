@@ -1,10 +1,10 @@
-// Module ID: 18708
-// Function ID: 18709
+// Module ID: 18710
+// Function ID: 18711
 // Name: GuildsBarFolderSettingsModalActionCreators
-// Dependencies: [5783, 18709, 2124, 2]
+// Dependencies: [5783, 18711, 2124, 2]
 // Exports: hideGuildsBarFolderModal, showGuildsBarFolderModal
 
-// Module 18708 (GuildsBarFolderSettingsModalActionCreators)
+// Module 18710 (GuildsBarFolderSettingsModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarFo
 export function showGuildsBarFolderModal(folderId) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { folderId };
-  obj.pushLazy(asyncRequire(18709, dependencyMap.paths), obj2, GUILD_FOLDER_SETTINGS_MODAL_KEY);
+  obj.pushLazy(asyncRequire(18711, dependencyMap.paths), obj2, GUILD_FOLDER_SETTINGS_MODAL_KEY);
 }
 export function hideGuildsBarFolderModal() {
   const obj = ModalActionCreatorsDefault;

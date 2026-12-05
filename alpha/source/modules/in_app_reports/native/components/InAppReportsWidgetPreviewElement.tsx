@@ -1,15 +1,15 @@
-// Module ID: 14757
-// Function ID: 14758
+// Module ID: 14759
+// Function ID: 14760
 // Name: InAppReportsWidgetPreviewElement
-// Dependencies: [19, 17, 21, 5218, 575, 8836, 7817, 14758, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 8837, 7819, 14760, 5736, 1113, 2]
 // Exports: default
 
-// Module 14757 (InAppReportsWidgetPreviewElement)
+// Module 14759 (InAppReportsWidgetPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7819 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8837 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -40,7 +40,7 @@ export default function WidgetPreview(widget) {
     if (widget.games.length > 0) {
       const obj2 = { userId, widget, disableInteraction: true, cardStyle: items };
       items = [tmp3.card, tmp.card];
-      tmp5 = React3(tmp4(14758).WidgetSection, obj2);
+      tmp5 = React3(tmp4(14760).WidgetSection, obj2);
     }
   }
   let tmp7 = null;

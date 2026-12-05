@@ -1,10 +1,10 @@
-// Module ID: 12092
-// Function ID: 12093
+// Module ID: 12093
+// Function ID: 12094
 // Name: voiceChannelAppSession
 // Dependencies: [5415, 2]
 // Exports: hasVoiceChannelAppSession, voiceChannelAppSurface
 
-// Module 12092 (voiceChannelAppSession)
+// Module 12093 (voiceChannelAppSession)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
 import size from "module_2" /* 2 */;
 

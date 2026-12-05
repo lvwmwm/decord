@@ -1,10 +1,10 @@
-// Module ID: 8029
-// Function ID: 8030
+// Module ID: 8030
+// Function ID: 8031
 // Name: AgeVerificationCustomTab
 // Dependencies: [5, 3, 560, 5955, 1381, 2]
 // Exports: getIsAgeVerificationCustomTabAwaitingResult, openAgeVerificationCustomTab, resumeAgeVerificationCustomTab, setAgeVerificationCustomTabCopy, useAgeVerificationCustomTabCopy, useIsAgeVerificationCustomTabOpen
 
-// Module 8029 (AgeVerificationCustomTab)
+// Module 8030 (AgeVerificationCustomTab)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_nativeDefault from "react-native" /* 5955 */;

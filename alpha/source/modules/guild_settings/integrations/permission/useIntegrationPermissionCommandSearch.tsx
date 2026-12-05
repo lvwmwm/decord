@@ -1,14 +1,14 @@
-// Module ID: 20721
-// Function ID: 20722
+// Module ID: 20728
+// Function ID: 20729
 // Name: useIntegrationPermissionCommandSearch
-// Dependencies: [32, 19, 20700, 504, 7861, 2122, 20716, 2]
+// Dependencies: [32, 19, 20707, 504, 7862, 2122, 20723, 2]
 // Exports: useIntegrationPermissionCommandSearch
 
-// Module 20721 (useIntegrationPermissionCommandSearch)
-import fuzzysearch from "fuzzysearch" /* 20716 */;
+// Module 20728 (useIntegrationPermissionCommandSearch)
+import fuzzysearch from "fuzzysearch" /* 20723 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20700 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20707 */;
 import size from "module_2" /* 2 */;
 
 let integration_types, type;

@@ -1,21 +1,21 @@
-// Module ID: 12695
-// Function ID: 12696
+// Module ID: 12696
+// Function ID: 12697
 // Name: CheckpointEmphasis
-// Dependencies: [19, 17, 6145, 21, 1361, 6512, 5218, 575, 5757, 5774, 8070, 5736, 2]
+// Dependencies: [19, 17, 6145, 21, 1361, 6513, 5218, 575, 5757, 5774, 8071, 5736, 2]
 // Exports: default
 
-// Module 12695 (CheckpointEmphasis)
+// Module 12696 (CheckpointEmphasis)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useFontScale from "useFontScale" /* 5757 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6513 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 

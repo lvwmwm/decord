@@ -1,12 +1,12 @@
-// Module ID: 20302
-// Function ID: 20303
+// Module ID: 20309
+// Function ID: 20310
 // Name: AudioSessionModeManager
-// Dependencies: [17, 5066, 6054, 5796, 502, 5067, 2136, 5121, 5424, 2123, 1071, 1381, 20303, 7587, 2]
+// Dependencies: [17, 5066, 6054, 5796, 502, 5067, 2136, 5121, 5424, 2123, 1071, 1381, 20310, 7589, 2]
 
-// Module 20302 (AudioSessionModeManager)
+// Module 20309 (AudioSessionModeManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import VoicePermissionManager from "VoicePermissionManager" /* 20303 */;
+import VoicePermissionManager from "VoicePermissionManager" /* 20310 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6054 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
@@ -17,7 +17,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let map;

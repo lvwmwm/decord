@@ -1,12 +1,12 @@
-// Module ID: 8042
-// Function ID: 8043
+// Module ID: 8043
+// Function ID: 8044
 // Name: AgeVerificationMethodAvailability
-// Dependencies: [5, 32, 19, 1402, 1381, 8043, 8044, 2]
+// Dependencies: [5, 32, 19, 1402, 1381, 8044, 8045, 2]
 // Exports: getAvailableMethodsV2, useAvailableMethodsV2
 
-// Module 8042 (AgeVerificationMethodAvailability)
+// Module 8043 (AgeVerificationMethodAvailability)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GoogleWalletActionCreators from "GoogleWalletActionCreators" /* 8044 */;
+import GoogleWalletActionCreators from "GoogleWalletActionCreators" /* 8045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let c5, c6, method;
 
 let tmp;
-const AppStoreAgeSignalSupport = tmp(8043);
+const AppStoreAgeSignalSupport = tmp(8044);
 function filterByAvailability(arr, arg1) {
   ({ googleWallet: require, appStoreSignal: dependencyMap } = arg1);
   return arr.filter((method) => {

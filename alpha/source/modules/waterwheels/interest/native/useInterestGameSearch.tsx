@@ -1,18 +1,18 @@
-// Module ID: 18358
-// Function ID: 18359
+// Module ID: 18360
+// Function ID: 18361
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 6800, 8990, 6801, 8989, 9571, 8988, 2]
+// Dependencies: [5, 32, 19, 6802, 8991, 6803, 8990, 9572, 8989, 2]
 // Exports: default
 
-// Module 18358 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6801 */;
-import GameSearchSession from "GameSearchSession" /* 8989 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8990 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9571 */;
+// Module 18360 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6803 */;
+import GameSearchSession from "GameSearchSession" /* 8990 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8991 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6800 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6802 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;

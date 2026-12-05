@@ -1,12 +1,12 @@
-// Module ID: 10081
-// Function ID: 10082
+// Module ID: 10082
+// Function ID: 10083
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 10082, 8572, 6002, 2]
+// Dependencies: [19, 1082, 10083, 8573, 6002, 2]
 // Exports: useDiscountedPremiumProductInfo
 
-// Module 10081 (useDiscountedPremiumProductInfo)
+// Module 10082 (useDiscountedPremiumProductInfo)
 import Constants from "Constants" /* 1082 */;
-import ProductIds from "ProductIds" /* 8572 */;
+import ProductIds from "ProductIds" /* 8573 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

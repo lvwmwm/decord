@@ -1,16 +1,16 @@
-// Module ID: 8368
-// Function ID: 8369
+// Module ID: 8369
+// Function ID: 8370
 // Name: FamilyCenterUtils
-// Dependencies: [8304, 8305, 1113, 2904, 2173, 8306, 2]
+// Dependencies: [8305, 8306, 1113, 2904, 2173, 8307, 2]
 // Exports: formatLinkTimestamp, formatTotalTime, formatUserActivityTimestamp, getActivityTypeTextConfigs, getActivityWindowTimestampFormatter, getEmptyActivityFormatter, getFailureCodeForAPIError, getOrFetchLinkedUsers, getSortedActivityTypeConfigs, getTopUserOrGuildDescription, hasActiveParentLinks, isGift, isGuildAction, isParentallyControlled, isPurchase, isUserAction
 
-// Module 8368 (FamilyCenterUtils)
+// Module 8369 (FamilyCenterUtils)
 import intl5 from "intl" /* 1113 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import _modDef2904 from "module_2904" /* 2904 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8306 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8307 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f95376 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
+const f95388 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
 ({ ACTION_TO_TEXT: closure_4, FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty, FamilyCenterFailureCode: metroRequire, TeenActionDisplayType: metroImportDefault, UserLinkStatus: metroImportAll, UserLinkType: c9 } = FamilyCenterConstants);
 let c10 = 86400;
 let c11 = 172800;
@@ -181,11 +181,11 @@ export function getOrFetchLinkedUsers() {
 }
 export function hasActiveParentLinks() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f95376);
+  return values.some(f95388);
 }
 export function isParentallyControlled() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f95376);
+  return values.some(f95388);
 }
 export function getTopUserOrGuildDescription(dms_sent, call_count) {
   let formatToPlainStringResult;

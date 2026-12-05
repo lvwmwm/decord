@@ -1,12 +1,12 @@
-// Module ID: 8485
-// Function ID: 8486
+// Module ID: 8486
+// Function ID: 8487
 // Name: GameServerConstants
-// Dependencies: [1406, 8486, 2]
+// Dependencies: [1406, 8487, 2]
 // Exports: GAME_SERVER_SURVEY_URL
 
-// Module 8485 (GameServerConstants)
+// Module 8486 (GameServerConstants)
 import UserStoreConstants from "UserStoreConstants" /* 1406 */;
-import GameServerProviderType from "GameServerProviderType" /* 8486 */;
+import GameServerProviderType from "GameServerProviderType" /* 8487 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

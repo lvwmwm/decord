@@ -1,10 +1,10 @@
-// Module ID: 7304
-// Function ID: 7305
+// Module ID: 7306
+// Function ID: 7307
 // Name: makePasswordResetLink
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 7304 (makePasswordResetLink)
+// Module 7306 (makePasswordResetLink)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

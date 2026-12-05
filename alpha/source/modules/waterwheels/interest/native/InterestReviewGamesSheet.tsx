@@ -1,14 +1,14 @@
-// Module ID: 18361
-// Function ID: 18362
+// Module ID: 18363
+// Function ID: 18364
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5218, 575, 7675, 1113, 2712, 5736, 9409, 18356, 8068, 6908, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 7677, 1113, 2712, 5736, 9410, 18358, 8069, 6910, 2]
 // Exports: default
 
-// Module 18361 (InterestReviewGamesSheet)
+// Module 18363 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2712 from "module_2712" /* 2712 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9409 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9410 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -61,7 +61,7 @@ export default function InterestReviewGamesSheet(onRemove) {
   [arr, c2] = _slicedToArray(react.useState(initialGames), 2);
   const tmp2 = _slicedToArray(react.useState(initialGames), 2);
   let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2712.e2w2u2), children: closure_7(View, obj2) };
-  const ActionSheet = onRemove(7675).ActionSheet;
+  const ActionSheet = onRemove(7677).ActionSheet;
   intl = onRemove(1113).intl;
   obj2 = { style: tmp.content, children: items1 };
   let obj3 = { style: tmp.header, children: items };

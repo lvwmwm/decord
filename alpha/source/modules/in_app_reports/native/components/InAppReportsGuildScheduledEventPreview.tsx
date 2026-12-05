@@ -1,13 +1,13 @@
-// Module ID: 14893
-// Function ID: 14894
+// Module ID: 14895
+// Function ID: 14896
 // Name: InAppReportsGuildScheduledEventPreview
-// Dependencies: [19, 17, 5089, 21, 5218, 575, 504, 5215, 5736, 1113, 6675, 2]
+// Dependencies: [19, 17, 5089, 21, 5218, 575, 504, 5215, 5736, 1113, 6677, 2]
 // Exports: default
 
-// Module 14893 (InAppReportsGuildScheduledEventPreview)
+// Module 14895 (InAppReportsGuildScheduledEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;
@@ -54,7 +54,7 @@ export default function GuildScheduledEventPreview(event) {
     const obj5 = { borderColor: hexWithOpacityResult };
     items2[1] = obj5;
     const obj6 = { style: tmp.guildInfo, children: items3 };
-    const obj7 = { guild: stateFromStores, size: event(6675).GuildIconSizes.XXSMALL, selected: false };
+    const obj7 = { guild: stateFromStores, size: event(6677).GuildIconSizes.XXSMALL, selected: false };
     const tmp10 = GuildIconDefault;
     items3 = [closure_5(tmp10, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };

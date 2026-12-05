@@ -1,13 +1,13 @@
-// Module ID: 10087
-// Function ID: 10088
+// Module ID: 10088
+// Function ID: 10089
 // Name: PremiumFeaturesWumpus
-// Dependencies: [19, 1391, 21, 5218, 7293, 10088, 10089, 10090, 10091, 10092, 10093, 5930, 2]
+// Dependencies: [19, 1391, 21, 5218, 7295, 10089, 10090, 10091, 10092, 10093, 10094, 5930, 2]
 // Exports: default
 
-// Module 10087 (PremiumFeaturesWumpus)
+// Module 10088 (PremiumFeaturesWumpus)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10088 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10093 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10089 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10094 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -34,21 +34,21 @@ export default function PremiumFeaturesWumpus(premiumType) {
   let wumpusImageSource;
   premiumType = premiumType.premiumType;
   const tmp = closure_7();
-  const tmp2 = premiumType(7293)();
+  const tmp2 = premiumType(7295)();
   dependencyMap = tmp2;
   const items = [premiumType, tmp2];
   const memo = react.useMemo(() => {
     let obj;
     let tmpResult;
     if (premiumType === PremiumTypes.TIER_0) {
-      obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 10089 : 10090) };
-      const obj2 = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 10089 : 10090) };
+      obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 10090 : 10091) };
+      const obj2 = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: importDefault(closure_1 ? 10090 : 10091) };
     } else {
       let tmp4;
       if (closure_1) {
-        tmp4 = 10091;
-      } else {
         tmp4 = 10092;
+      } else {
+        tmp4 = 10093;
       }
       obj = { wumpusImageSource: AssetRegistryDefault2, cloudsImageSource: tmpResult };
       tmpResult = importDefault(tmp4);

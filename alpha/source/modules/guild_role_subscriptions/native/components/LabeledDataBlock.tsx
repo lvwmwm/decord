@@ -1,10 +1,10 @@
-// Module ID: 17134
-// Function ID: 17135
+// Module ID: 17136
+// Function ID: 17137
 // Name: LabeledDataBlock
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 6833, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 6835, 2]
 // Exports: default
 
-// Module 17134 (LabeledDataBlock)
+// Module 17136 (LabeledDataBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
@@ -44,7 +44,7 @@ export default function LabeledDataBlock(arg0) {
   let tmp4Result = null != icon;
   if (tmp4Result) {
     const obj4 = { accessibilityRole: "button", onPress: onPressIcon, children: _false(icon, { size: "sm" }) };
-    const PressableOpacity = tmp5(6833).PressableOpacity;
+    const PressableOpacity = tmp5(6835).PressableOpacity;
     tmp4Result = tmp4(PressableOpacity, obj4);
   }
   items1[1] = tmp4Result;

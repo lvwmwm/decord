@@ -1,10 +1,10 @@
-// Module ID: 6704
-// Function ID: 6705
+// Module ID: 6706
+// Function ID: 6707
 // Name: MarkupChannelMentionRule
-// Dependencies: [5122, 5067, 5089, 5150, 5160, 1389, 1071, 2157, 1416, 1113, 6705, 5823, 5832, 6706, 5780, 6703, 2073, 2]
+// Dependencies: [5122, 5067, 5089, 5150, 5160, 1389, 1071, 2157, 1416, 1113, 6707, 5823, 5832, 6708, 5780, 6705, 2073, 2]
 // Exports: getGuildIdFromChannelId
 
-// Module 6704 (MarkupChannelMentionRule)
+// Module 6706 (MarkupChannelMentionRule)
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2073 from "module_2073" /* 2073 */;
@@ -12,9 +12,9 @@ import StringUtils from "StringUtils" /* 2157 */;
 import LinkUtils from "LinkUtils" /* 5780 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6703 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6705 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6706 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6705 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6707 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6708 */;
 import GatedChannelStore from "GatedChannelStore" /* 5122 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -157,7 +157,7 @@ function parseChannel(channel, messageId, guildIdFromChannelId, url) {
           obj11 = obj4;
           obj20 = StringUtils;
         } else if (null != url) {
-          const obj9 = { type: "link", content: items4, target: url, title: "clearTimeout" };
+          const obj9 = { type: "link", content: items4, target: url, title: "code" };
           items4 = [{ type: "text", content: url }];
           obj11 = obj9;
           const obj10 = { type: "text", content: url };
@@ -343,7 +343,7 @@ obj3 = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: items, target: tmp, title: "clearTimeout" };
+      const obj = { type: "link", content: items, target: tmp, title: "code" };
       items = [{ type: "text", content: tmp }];
       return obj;
     } else {
@@ -427,7 +427,7 @@ obj4 = {
         }
       }
     }
-    const obj = { type: "link", content: items, target: tmp, title: "clearTimeout" };
+    const obj = { type: "link", content: items, target: tmp, title: "code" };
     items = [{ type: "text", content: tmp }];
     return obj;
   }

@@ -1,23 +1,23 @@
-// Module ID: 9693
-// Function ID: 9694
+// Module ID: 9694
+// Function ID: 9695
 // Name: AnalyticsActions
-// Dependencies: [5, 9694, 1363, 9653, 1071, 6044, 9696, 9698, 9699, 9701, 9704, 6085, 5599, 1258, 9705, 9710, 1381, 1271, 9791, 6081, 2]
+// Dependencies: [5, 9695, 1363, 9654, 1071, 6044, 9697, 9699, 9700, 9702, 9705, 6085, 5599, 1258, 9706, 9711, 1381, 1271, 9792, 6081, 2]
 // Exports: createAppStoreOverlayCarouselScrollTracker, getAdSessionProperties, getAppStoreOverlayStoreAppIds, trackAdContentAppStoreOverlayEvent, trackAdContentClicked, trackAdContentQuestBarOrDockModeChange, trackAdContentRenderingFailure, trackAppStoreOverlayCarouselScroll, trackAppStoreOverlayEvent, trackBountyCarouselEmptyStateViewed, trackBountyVerticalScroll, trackQuestContentClicked, trackQuestContentQuestBarOrDockModeChange, trackQuestContentRenderingFailure, trackQuestEmbedFallbackViewed, trackQuestHomeCarouselScroll, trackQuestHomeOrbShopCarouselScroll, trackQuestHomeOrbShopCarouselViewed, trackQuestHomeSearchClosed, trackQuestHomeSearchEntered, trackQuestHomeSearchQuerySubmitted
 
-// Module 9693 (AnalyticsActions)
+// Module 9694 (AnalyticsActions)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9696 */;
-import QuestDataUtils from "QuestDataUtils" /* 9698 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9699 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9697 */;
+import QuestDataUtils from "QuestDataUtils" /* 9699 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9700 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9694 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9695 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import QuestStore from "QuestStore" /* 9653 */;
+import QuestStore from "QuestStore" /* 9654 */;
 import size from "module_2" /* 2 */;
 
 let _null, _null2, _null3;

@@ -1,9 +1,9 @@
-// Module ID: 20274
-// Function ID: 20275
+// Module ID: 20281
+// Function ID: 20282
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2193, 1389, 1071, 21, 5218, 504, 1505, 2122, 1633, 1113, 5968, 5730, 5735, 575, 5736, 1381, 20272, 6833, 10490, 2]
+// Dependencies: [109, 19, 17, 2193, 1389, 1071, 21, 5218, 504, 1505, 2122, 1633, 1113, 5968, 5730, 5735, 575, 5736, 1381, 20279, 6835, 10491, 2]
 
-// Module 20274 (HcaptchaModal)
+// Module 20281 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -90,17 +90,17 @@ class HcaptchaModal {
     items3 = [tmp13Result, , ];
     const obj7 = { style: absoluteFillObject.absoluteFillObject, children: closure_11(tmp9Result, obj8) };
     obj8 = { languageCode: LocaleStore.locale, onMessage };
-    tmp9Result = onPress(20272);
+    tmp9Result = onPress(20279);
     const merged = Object.assign(tmp);
     items3[1] = closure_11(closure_7, obj7);
     const obj9 = { style: items4, pointerEvents: "box-none", children: closure_11(PressableOpacity, obj11) };
     items4 = [tmp2.closeButtonContainer, { paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 }];
     obj11 = { accessibilityRole: "button", accessibilityLabel: intl2.string(onMessage(1113).t.cpT0Cq), onPress, style: tmp2.closeButtonHitArea, children: closure_11(XLargeIcon, obj12) };
     ({ paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 });
-    PressableOpacity = tmp3(6833).PressableOpacity;
+    PressableOpacity = tmp3(6835).PressableOpacity;
     intl2 = tmp3(1113).intl;
     obj12 = { color: onPress(575).colors.INTERACTIVE_ICON_DEFAULT };
-    XLargeIcon = tmp3(10490).XLargeIcon;
+    XLargeIcon = tmp3(10491).XLargeIcon;
     items3[2] = closure_11(closure_7, obj9);
     return closure_12(closure_7, obj3);
   }

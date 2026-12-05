@@ -1,10 +1,10 @@
-// Module ID: 9312
-// Function ID: 9313
+// Module ID: 9313
+// Function ID: 9314
 // Name: SecureFramesCode
 // Dependencies: [19, 17, 1082, 21, 5218, 575, 5736, 2]
 // Exports: default
 
-// Module 9312 (SecureFramesCode)
+// Module 9313 (SecureFramesCode)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import Text_Text from "Text/Text" /* 5736 */;

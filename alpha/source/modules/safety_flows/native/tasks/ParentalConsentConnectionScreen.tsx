@@ -1,22 +1,22 @@
-// Module ID: 21054
-// Function ID: 21055
+// Module ID: 21061
+// Function ID: 21062
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8304, 1389, 8305, 21, 5218, 575, 21045, 21044, 12399, 5745, 20487, 16685, 8303, 504, 16683, 21055, 21040, 5925, 1113, 3270, 5645, 16684, 2124, 21048, 12154, 5735, 21056, 13676, 21057, 5736, 2904, 16686, 2]
+// Dependencies: [5, 32, 19, 17, 8305, 1389, 8306, 21, 5218, 575, 21052, 21051, 12400, 5745, 20494, 16687, 8304, 504, 16685, 21062, 21047, 5925, 1113, 3270, 5645, 16686, 2124, 21055, 12155, 5735, 21063, 13677, 21064, 5736, 2904, 16688, 2]
 // Exports: default
 
-// Module 21054 (ParentalConsentConnectionScreen)
+// Module 21061 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import _modDef3270 from "module_3270" /* 3270 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16683 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16685 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -242,7 +242,7 @@ export default function ParentalConsentConnectionScreen() {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3270.dMMSA0), body: intl2.format(_modDef3270["6GaRTu"], obj2) };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(16684, dependencyMap.paths);
+    const tmp2 = asyncRequire(16686, dependencyMap.paths);
     intl = intl5.intl;
     intl2 = intl5.intl;
     obj2 = { link };

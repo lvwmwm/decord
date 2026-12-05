@@ -1,10 +1,10 @@
-// Module ID: 18250
-// Function ID: 18251
+// Module ID: 18252
+// Function ID: 18253
 // Name: getChannelAppLaunchTarget
 // Dependencies: [5067, 5150, 5414, 1071, 5878, 5905, 5417, 2]
 // Exports: default
 
-// Module 18250 (getChannelAppLaunchTarget)
+// Module 18252 (getChannelAppLaunchTarget)
 import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

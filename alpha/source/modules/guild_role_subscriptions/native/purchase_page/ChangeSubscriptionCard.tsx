@@ -1,10 +1,10 @@
-// Module ID: 19040
-// Function ID: 19041
+// Module ID: 19043
+// Function ID: 19044
 // Name: ChangeSubscriptionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 5736, 1633, 17139, 2173, 7620, 1113, 1188, 19033, 5783, 19041, 2124, 5645, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 5736, 1633, 17141, 2173, 7622, 1113, 1188, 19036, 5783, 19044, 2124, 5645, 2]
 // Exports: default
 
-// Module 19040 (ChangeSubscriptionCard)
+// Module 19043 (ChangeSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import _modDef2173 from "module_2173" /* 2173 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17139 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17141 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -62,7 +62,7 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const obj5 = { paddingBottom: 16 + bottom };
   items[1] = obj5;
   const formatResult = obj3.format("MMMM Do");
-  const BottomSheet = activeSubscription(7620).BottomSheet;
+  const BottomSheet = activeSubscription(7622).BottomSheet;
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.format(activeSubscription(1113).t.l3uCCX, { activeListingName: first }) };
   const Text = activeSubscription(5736).Text;
   intl = activeSubscription(1113).intl;
@@ -88,12 +88,12 @@ export default function ChangeSubscriptionCard(activeSubscription) {
       onPress: function handleCancelSubscription() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { subscriptionId: activeSubscription.id };
-          obj.pushLazy(asyncRequire(19041, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(19044, dependencyMap.paths), obj2);
           const obj3 = ActionSheetActionCreatorsDefault;
           obj3.hideActionSheet();
         }
     };
-    const ArrowButton = tmp7(19033).ArrowButton;
+    const ArrowButton = tmp7(19036).ArrowButton;
     intl4 = tmp7(1113).intl;
     items3[1] = closure_7(ArrowButton, obj11);
     tmp8Result = tmp8(closure_9, obj10);

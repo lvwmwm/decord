@@ -1,20 +1,20 @@
-// Module ID: 13831
-// Function ID: 13832
+// Module ID: 13832
+// Function ID: 13833
 // Name: BadgeDetailsUtils
-// Dependencies: [8857, 1391, 8742, 1113, 8858, 13827, 2157, 2]
+// Dependencies: [8858, 1391, 8743, 1113, 8859, 13828, 2157, 2]
 // Exports: getBadgeArtUrls, getBadgeCtaVariant, getBadgeDescriptionText, getBadgeProgressDisplay, getBadgeStatusText, getBadgeTitle, isLegacyDisplayBadge, isUpgradeableNitroViewer, shouldShowLegacyUnavailableNotice
 
-// Module 13831 (BadgeDetailsUtils)
+// Module 13832 (BadgeDetailsUtils)
 import intl5 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import StringUtils from "StringUtils" /* 2157 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8858 */;
-import BadgeUtils from "BadgeUtils" /* 13827 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8859 */;
+import BadgeUtils from "BadgeUtils" /* 13828 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const BadgeId = tmp(8742);
+const BadgeId = tmp(8743);
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const result = size.fileFinishedImporting("modules/badges/BadgeDetailsUtils.tsx");
@@ -120,7 +120,7 @@ export function getBadgeStatusText(badge, arg1) {
       stringResult = intl4.string(tmp5(1113).t["5LcHT0"]);
     } else {
       const tmp5Result = BadgeIdResolution;
-      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8742).BadgeId.STAFF;
+      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8743).BadgeId.STAFF;
       if (!tmp7) {
         if (null != tmp) {
           let formatToPlainStringResult;

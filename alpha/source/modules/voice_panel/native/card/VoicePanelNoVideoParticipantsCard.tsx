@@ -1,14 +1,14 @@
-// Module ID: 20138
-// Function ID: 20139
+// Module ID: 20139
+// Function ID: 20140
 // Name: VoicePanelNoVideoParticipantsCard
-// Dependencies: [19, 17, 21, 5218, 575, 11494, 5779, 6678, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 11495, 5779, 6680, 5736, 1113, 2]
 
-// Module 20138 (VoicePanelNoVideoParticipantsCard)
+// Module 20139 (VoicePanelNoVideoParticipantsCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

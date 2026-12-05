@@ -1,10 +1,10 @@
-// Module ID: 19202
-// Function ID: 19203
+// Module ID: 19204
+// Function ID: 19205
 // Name: ConjureVersionRestoreConfirm
-// Dependencies: [32, 19, 21, 5662, 1113, 4370, 6915, 6823, 5658, 2]
+// Dependencies: [32, 19, 21, 5662, 1113, 4370, 6917, 6825, 5658, 2]
 // Exports: confirmRestoreVersion
 
-// Module 19202 (ConjureVersionRestoreConfirm)
+// Module 19204 (ConjureVersionRestoreConfirm)
 import intl7 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
@@ -42,9 +42,9 @@ function ConjureVersionRestoreAlert(matchingBackup) {
   tmp4Result = undefined;
   if (null != matchingBackup) {
     const obj2 = { hasIcons: false, children: hasOwnProperty(TableCheckboxRow, obj3) };
-    const TableRowGroup = tmp5(6915).TableRowGroup;
+    const TableRowGroup = tmp5(6917).TableRowGroup;
     obj3 = { label: intl3.string(_modDef4370["+/pFME"]), subLabel: intl4.string(_modDef4370["+I112y"]), checked: first, onPress: tmp3 };
-    TableCheckboxRow = tmp5(6823).TableCheckboxRow;
+    TableCheckboxRow = tmp5(6825).TableCheckboxRow;
     intl3 = tmp5(1113).intl;
     intl4 = tmp5(1113).intl;
     tmp4Result = tmp4(TableRowGroup, obj2);

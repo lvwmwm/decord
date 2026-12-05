@@ -1,10 +1,10 @@
-// Module ID: 11055
-// Function ID: 11056
+// Module ID: 11056
+// Function ID: 11057
 // Name: StickerPickerListRow
-// Dependencies: [19, 17, 1389, 5046, 10918, 1229, 21, 5218, 575, 671, 6787, 1381, 5043, 5647, 5648, 6526, 11041, 6133, 10821, 11056, 1244, 6833, 2]
+// Dependencies: [19, 17, 1389, 5046, 10919, 1229, 21, 5218, 575, 671, 6789, 1381, 5043, 5647, 5648, 6527, 11042, 6133, 10822, 11057, 1244, 6835, 2]
 // Exports: default
 
-// Module 11055 (StickerPickerListRow)
+// Module 11056 (StickerPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
@@ -12,12 +12,12 @@ import UserSettings from "UserSettings" /* 5043 */;
 import StickersConstants from "StickersConstants" /* 5046 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import StickersUtils from "StickersUtils" /* 6526 */;
-import LockIcon from "LockIcon" /* 6787 */;
+import StickersUtils from "StickersUtils" /* 6527 */;
+import LockIcon from "LockIcon" /* 6789 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 10918 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 10919 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let metroImportAll;
 let obj2;
 let obj3;
 let tmp;
-const StickerSendability = tmp(11041);
+const StickerSendability = tmp(11042);
 function StickerItemLockedOverlay() {
   let obj2;
   const tmp = closure_10();
@@ -210,7 +210,7 @@ export default function StickerPickerListRow(stickers) {
           let tmp16 = dependencyMap;
           ({ isOpaque, isDisabled, isLocked } = rowTraitsResult);
           let push2 = items.push;
-          obj5 = stickers(10821);
+          obj5 = stickers(10822);
           let push2Result = push2(obj2);
           tmp12 = dependencyMap;
         } else {
@@ -247,7 +247,7 @@ export default function StickerPickerListRow(stickers) {
             }
       };
       obj7 = { rowContentWidth: containerWidth, rowContentPaddingVertical, itemSize: STICKER_SIZE, items };
-      return closure_8(isSectionNitroLocked(11056), obj6);
+      return closure_8(isSectionNitroLocked(11057), obj6);
     } catch (tmp23) {
       const tmp25 = isSectionNitroLocked(1244);
       const obj8 = { message: "Error in StickerPickerListRowNativeComponent", category: "sticker", data: obj9 };

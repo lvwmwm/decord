@@ -1,10 +1,10 @@
-// Module ID: 18997
-// Function ID: 18998
+// Module ID: 19000
+// Function ID: 19001
 // Name: CaughtUpRow
-// Dependencies: [5, 32, 19, 17, 21, 1658, 5736, 18936, 575, 8949, 18953, 18949, 5395, 5762, 5727, 15564, 1113, 5750, 18975, 5763, 1091, 671, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1658, 5736, 18939, 575, 8950, 18956, 18952, 5395, 5762, 5727, 15565, 1113, 5750, 18978, 5763, 1091, 671, 2]
 // Exports: default
 
-// Module 18997 (CaughtUpRow)
+// Module 19000 (CaughtUpRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createICYMIStyles from "createICYMIStyles" /* 18936 */;
+import createICYMIStyles from "createICYMIStyles" /* 18939 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -268,7 +268,7 @@ export default function ExploreServersRow(visible) {
   let obj2 = { children: items13 };
   let obj3 = { style: tmp.container, children: items11 };
   let obj4 = { style: tmp.textContainer, children: items8 };
-  let obj5 = { style: items7, children: closure_7(tmp2(15564).FlashIcon, obj6) };
+  let obj5 = { style: items7, children: closure_7(tmp2(15565).FlashIcon, obj6) };
   items7 = [tmp.iconWrapper, animatedStyle];
   View = sharedValue(1658).View;
   obj6 = { size: "custom", style: tmp.icon, color: "background-brand" };
@@ -292,7 +292,7 @@ export default function ExploreServersRow(visible) {
   intl4 = tmp2(1113).intl;
   items12[1] = closure_7(Button2, obj11);
   items11[1] = closure_8(View, obj9);
-  items13 = [closure_8(View, obj3), closure_7(tmp2(18975).Separator, {}), ];
+  items13 = [closure_8(View, obj3), closure_7(tmp2(18978).Separator, {}), ];
   const obj12 = { style: tmp.gradient, start: tmp2(1091).VerticalGradient.START, end: tmp2(1091).VerticalGradient.END, colors: items14, pointerEvents: "none" };
   const tmp33 = sharedValue(5763);
   items14 = [, ];

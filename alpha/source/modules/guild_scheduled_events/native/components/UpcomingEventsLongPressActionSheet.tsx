@@ -1,16 +1,16 @@
-// Module ID: 13160
-// Function ID: 13161
+// Module ID: 13161
+// Function ID: 13162
 // Name: UpcomingEventsLongPressActionSheet
-// Dependencies: [19, 17, 5089, 6072, 6073, 21, 5218, 504, 7675, 7619, 6675, 1113, 8212, 1188, 13161, 7579, 5645, 13162, 13163, 7588, 7583, 2]
+// Dependencies: [19, 17, 5089, 6072, 6073, 21, 5218, 504, 7677, 7621, 6677, 1113, 8213, 1188, 13162, 7581, 5645, 13163, 13164, 7590, 7585, 2]
 // Exports: default
 
-// Module 13160 (UpcomingEventsLongPressActionSheet)
+// Module 13161 (UpcomingEventsLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7585 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7590 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
@@ -48,12 +48,12 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   let obj2 = guildId(504);
   const items1 = [UserGuildSettingsStore];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => UserGuildSettingsStore.isMuteScheduledEventsEnabled(guildId));
-  const ActionSheet = guildId(7675).ActionSheet;
+  const ActionSheet = guildId(7677).ActionSheet;
   const obj3 = { leading: closure_7(View, obj4), title: intl.string(guildId(1113).t.tlopTM) };
   obj4 = { style: tmp.headerIcon, children: closure_7(tmp9, obj5) };
-  const BottomSheetTitleHeader = guildId(7619).BottomSheetTitleHeader;
-  obj5 = { guild: stateFromStores, size: guildId(6675).GuildIconSizes.LARGE };
-  tmp9 = stateFromStores1(6675);
+  const BottomSheetTitleHeader = guildId(7621).BottomSheetTitleHeader;
+  obj5 = { guild: stateFromStores, size: guildId(6677).GuildIconSizes.LARGE };
+  tmp9 = stateFromStores1(6677);
   intl = guildId(1113).intl;
   const items2 = [closure_7(BottomSheetTitleHeader, obj3), , ];
   const obj6 = {
@@ -66,14 +66,14 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       obj2.hideActionSheet();
     }
   };
-  const FormRow = guildId(8212).FormRow;
-  obj7 = { source: stateFromStores1(13161) };
+  const FormRow = guildId(8213).FormRow;
+  obj7 = { source: stateFromStores1(13162) };
   Icon = guildId(1188).Icon;
   obj8 = { text: intl2.string(guildId(1113).t.e6RscS) };
-  FormLabel = guildId(8212).FormLabel;
+  FormLabel = guildId(8213).FormLabel;
   intl2 = guildId(1113).intl;
   items2[1] = closure_7(FormRow, obj6);
-  const FormRow2 = guildId(8212).FormRow;
+  const FormRow2 = guildId(8213).FormRow;
   const obj9 = {
     leading: closure_7(Icon2, obj10),
     label: closure_7(FormLabel2, { text: stringResult }),
@@ -85,9 +85,9 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       const result = updateGuildNotificationSettings(guildId, obj, NotificationLabel.mutedEvents(!stateFromStores1));
     }
   };
-  obj10 = { source: stateFromStores1(stateFromStores1 ? 13162 : 13163) };
+  obj10 = { source: stateFromStores1(stateFromStores1 ? 13163 : 13164) };
   Icon2 = guildId(1188).Icon;
-  FormLabel2 = tmp2(8212).FormLabel;
+  FormLabel2 = tmp2(8213).FormLabel;
   const intl3 = tmp2(1113).intl;
   const string = intl3.string;
   const t = tmp2(1113).t;

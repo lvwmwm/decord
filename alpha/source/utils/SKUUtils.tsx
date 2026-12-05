@@ -1,10 +1,10 @@
-// Module ID: 9396
-// Function ID: 9397
+// Module ID: 9397
+// Function ID: 9398
 // Name: SKUUtils
 // Dependencies: [32, 1071, 5256, 1113, 5964, 1381, 2173, 2]
 // Exports: canUserInstall, getGenreIdFromURLSlug, getGenreText, getGenreURLSlugFromId, getReadablePreorderReleaseDate, getSKUIdFromURL, isThirdPartySKU
 
-// Module 9396 (SKUUtils)
+// Module 9397 (SKUUtils)
 import intl71 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef2173 from "module_2173" /* 2173 */;

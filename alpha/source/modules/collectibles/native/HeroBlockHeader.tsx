@@ -1,16 +1,16 @@
-// Module ID: 17802
-// Function ID: 17803
+// Module ID: 17804
+// Function ID: 17805
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 9485, 5218, 575, 9683, 6083, 1505, 8701, 6022, 5727, 5215, 9678, 5225, 17803, 17804, 5763, 5930, 5736, 5750, 1113, 6833, 1258, 7686, 2]
+// Dependencies: [19, 17, 1071, 21, 9486, 5218, 575, 9684, 6083, 1505, 8702, 6022, 5727, 5215, 9679, 5225, 17805, 17806, 5763, 5930, 5736, 5750, 1113, 6835, 1258, 7688, 2]
 // Exports: default
 
-// Module 17802 (HeroBlockHeader)
+// Module 17804 (HeroBlockHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import QuestContent from "QuestContent" /* 6083 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9485 */;
-import QuestUtils from "QuestUtils" /* 9683 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9486 */;
+import QuestUtils from "QuestUtils" /* 9684 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ export default function HeroBlockHeader(heroBlock) {
   const tmp2 = dependencyMap;
   let obj = heroBlock(1505);
   dependencyMap = obj.useNavigation();
-  let obj2 = heroBlock(8701);
+  let obj2 = heroBlock(8702);
   const analyticsContext = obj2.useCollectiblesAnalyticsContext();
   const tmp4 = category(6022)();
   const tmp5 = closure_10();
@@ -85,7 +85,7 @@ export default function HeroBlockHeader(heroBlock) {
   const hexToRgbaStringResult = hexToRgbaString(obj4.hexWithOpacity(token, 0));
   const obj5 = heroBlock(5727);
   const token1 = obj5.useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
-  const obj6 = heroBlock(9678);
+  const obj6 = heroBlock(9679);
   let isEligibleForQuests = obj6.getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
@@ -98,9 +98,9 @@ export default function HeroBlockHeader(heroBlock) {
     let tmp3Result;
     const tmpResult = tmp(5225);
     if (tmpResult.isThemeDark(tmp4)) {
-      tmp3Result = tmp3(17803);
+      tmp3Result = tmp3(17805);
     } else {
-      tmp3Result = tmp3(17804);
+      tmp3Result = tmp3(17806);
     }
     heroBannerUrl = tmp3Result;
   }
@@ -190,7 +190,7 @@ export default function HeroBlockHeader(heroBlock) {
         },
       children: closure_9(analyticsContext, obj24)
     };
-    const PressableOpacity = tmp(6833).PressableOpacity;
+    const PressableOpacity = tmp(6835).PressableOpacity;
     intl = tmp(1113).intl;
     obj22 = { category: category.name };
     intl2 = tmp(1113).intl;
@@ -204,7 +204,7 @@ export default function HeroBlockHeader(heroBlock) {
       tmp16Result6 = tmp16(tmp17, obj25);
     }
     items5 = [tmp16Result6, ];
-    const obj28 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7686).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
+    const obj28 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7688).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
     items5[1] = closure_7(analyticsContext, obj28);
     tmp14Result2 = tmp16(PressableOpacity, obj21, category.storeListingId);
   }

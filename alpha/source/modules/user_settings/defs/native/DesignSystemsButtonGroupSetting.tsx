@@ -1,12 +1,12 @@
-// Module ID: 17717
-// Function ID: 17718
+// Module ID: 17719
+// Function ID: 17720
 // Name: DesignSystemsButtonGroupSetting
-// Dependencies: [8444, 1071, 11686, 17718, 2]
+// Dependencies: [8445, 1071, 11687, 17720, 2]
 
-// Module 17717 (DesignSystemsButtonGroupSetting)
+// Module 17719 (DesignSystemsButtonGroupSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,18 @@
-// Module ID: 14134
-// Function ID: 14135
+// Module ID: 14135
+// Function ID: 14136
 // Name: buildEmbeddedContext
-// Dependencies: [5066, 5413, 8393, 5067, 5414, 14135, 5420, 5415, 5139, 2]
+// Dependencies: [5066, 5413, 8394, 5067, 5414, 14136, 5420, 5415, 5139, 2]
 // Exports: default
 
-// Module 14134 (buildEmbeddedContext)
+// Module 14135 (buildEmbeddedContext)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
 import FramesConstants from "FramesConstants" /* 5414 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5420 */;
-import ActivityPlatform from "ActivityPlatform" /* 14135 */;
+import ActivityPlatform from "ActivityPlatform" /* 14136 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import FramesStore from "FramesStore" /* 5413 */;
-import InteractionStore from "InteractionStore" /* 8393 */;
+import InteractionStore from "InteractionStore" /* 8394 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 17983
-// Function ID: 17984
+// Module ID: 17985
+// Function ID: 17986
 // Name: RegisterUsernameInput
-// Dependencies: [109, 32, 19, 17958, 21, 5218, 1658, 16502, 5735, 6941, 575, 5736, 1113, 15315, 6937, 1381, 2]
+// Dependencies: [109, 32, 19, 17960, 21, 5218, 1658, 16504, 5735, 6943, 575, 5736, 1113, 15316, 6939, 1381, 2]
 // Exports: RegisterUsernameInput
 
-// Module 17983 (RegisterUsernameInput)
+// Module 17985 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15315 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16502 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15316 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16504 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -46,7 +46,7 @@ function UsernameStatusMessage(arg0) {
     obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", children: items };
     const Stack = tmp3(5735).Stack;
     const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
-    const CircleErrorIcon = tmp3(6941).CircleErrorIcon;
+    const CircleErrorIcon = tmp3(6943).CircleErrorIcon;
     items = [React4(CircleErrorIcon, obj3), ];
     const obj4 = { variant: "body-xs/medium", color: "text-feedback-critical", style: tmp.status, animated: true, children: usernameStatus.message };
     const Text3 = tmp3(5736).Text;
@@ -143,7 +143,7 @@ export function RegisterUsernameInput(setUsername) {
     closure_1(false);
   }, items2);
   const obj3 = { ref, label: intl.string(setUsername(1113).t.IEpCBQ), accessibilityHint: intl2.string(setUsername(1113).t["47dcUZ"]), onChange: callback, autoCorrect: false, secureTextEntry: obj4.isAndroid(), keyboardType: str, value: username, onSubmitEditing, returnKeyType: "next", autoComplete: "username", textContentType: "username", autoCapitalize: "none", onFocus: callback1, onBlur: callback2, clearable: true, status: str2, submitBehavior };
-  const TextInput = setUsername(6937).TextInput;
+  const TextInput = setUsername(6939).TextInput;
   intl = setUsername(1113).intl;
   intl2 = setUsername(1113).intl;
   str = "default";
@@ -160,7 +160,7 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   str2 = undefined;
-  if (type === tmp15(16502).NameValidationState.ERROR) {
+  if (type === tmp15(16504).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: items3 };

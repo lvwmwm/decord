@@ -1,10 +1,10 @@
-// Module ID: 11084
-// Function ID: 11085
+// Module ID: 11085
+// Function ID: 11086
 // Name: PlaintextResolvers
-// Dependencies: [32, 6090, 6136, 5067, 5148, 5130, 5124, 5089, 5150, 5160, 1389, 1071, 1392, 11085, 5832, 11, 6076, 5164, 8604, 5168, 2]
+// Dependencies: [32, 6090, 6136, 5067, 5148, 5130, 5124, 5089, 5150, 5160, 1389, 1071, 1392, 11086, 5832, 11, 6076, 5164, 8605, 5168, 2]
 // Exports: resolveApplicationCommandOption
 
-// Module 11084 (PlaintextResolvers)
+// Module 11085 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -12,7 +12,7 @@ import GuildChannelStore2 from "GuildChannelStore" /* 5148 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6076 */;
-import SlateUtils from "SlateUtils" /* 11085 */;
+import SlateUtils from "SlateUtils" /* 11086 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
@@ -208,7 +208,7 @@ function resolvePlaintextInlineVoid(text, id5, id, arg3) {
     if (null != match) {
       const tmp8 = match[1];
       const disambiguatedEmojiContext = EmojiStore.getDisambiguatedEmojiContext(id5);
-      let tmp11 = tmp4(8604)(disambiguatedEmojiContext, tmp8);
+      let tmp11 = tmp4(8605)(disambiguatedEmojiContext, tmp8);
       let channel = null;
       if (null != id) {
         let tmp13 = ChannelStore;

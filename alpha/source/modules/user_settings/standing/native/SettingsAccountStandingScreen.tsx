@@ -1,12 +1,12 @@
-// Module ID: 16536
-// Function ID: 16537
+// Module ID: 16538
+// Function ID: 16539
 // Name: SettingsAccountStandingScreen
-// Dependencies: [21, 16537, 2]
+// Dependencies: [21, 16539, 2]
 // Exports: default
 
-// Module 16536 (SettingsAccountStandingScreen)
+// Module 16538 (SettingsAccountStandingScreen)
 import Fragment from "Fragment" /* 21 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16537 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16539 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,14 +1,14 @@
-// Module ID: 14117
-// Function ID: 14118
+// Module ID: 14118
+// Function ID: 14119
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2147, 5067, 5089, 5150, 1389, 5424, 5066, 14114, 14053, 5643, 1113, 7635, 5878, 9913, 12073, 2]
+// Dependencies: [5, 2147, 5067, 5089, 5150, 1389, 5424, 5066, 14115, 14054, 5643, 1113, 7637, 5878, 9914, 12074, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 14117 (handlePressJoinActivity)
+// Module 14118 (handlePressJoinActivity)
 import intl11 from "intl" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14053 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14114 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14054 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14115 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

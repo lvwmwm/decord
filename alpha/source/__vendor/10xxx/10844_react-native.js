@@ -1,14 +1,11 @@
 // Module ID: 10844
 // Function ID: 10845
 // Name: react-native
-// Dependencies: [10843]
-// Exports: keepLocalCopy
+// Dependencies: [17]
 
 // Module 10844 (react-native)
-import react_native from "react-native" /* 10843 */;
+import react_native from "react-native" /* 17 */;
 
+const TurboModuleRegistry = react_native.TurboModuleRegistry;
 
-export function keepLocalCopy(arg0) {
-  const NativeDocumentPicker = react_native.NativeDocumentPicker;
-  return NativeDocumentPicker.keepLocalCopy(arg0);
-}
+export const NativeDocumentPicker = TurboModuleRegistry.getEnforcing("RNDocumentPicker");

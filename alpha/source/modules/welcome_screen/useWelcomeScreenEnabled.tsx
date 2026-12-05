@@ -1,10 +1,10 @@
-// Module ID: 13483
-// Function ID: 13484
+// Module ID: 13484
+// Function ID: 13485
 // Name: useWelcomeScreenEnabled
 // Dependencies: [5071, 5067, 5089, 5121, 1071, 504, 2]
 // Exports: default
 
-// Module 13483 (useWelcomeScreenEnabled)
+// Module 13484 (useWelcomeScreenEnabled)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

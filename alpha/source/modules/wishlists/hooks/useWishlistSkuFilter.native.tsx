@@ -1,12 +1,12 @@
-// Module ID: 10390
-// Function ID: 10391
+// Module ID: 10391
+// Function ID: 10392
 // Name: useWishlistSkuFilter
-// Dependencies: [19, 7720, 1071, 8771, 7724, 2]
+// Dependencies: [19, 7722, 1071, 8772, 7726, 2]
 // Exports: useWishlistSkuFilter
 
-// Module 10390 (useWishlistSkuFilter)
+// Module 10391 (useWishlistSkuFilter)
 import Constants from "Constants" /* 1071 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7720 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7722 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

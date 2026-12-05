@@ -1,18 +1,18 @@
-// Module ID: 20455
-// Function ID: 20456
+// Module ID: 20462
+// Function ID: 20463
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8667, 1071, 21, 5218, 575, 1633, 504, 16312, 20436, 8676, 8844, 6551, 8671, 8673, 5736, 1113, 20445, 5750, 20433, 2]
+// Dependencies: [5, 32, 19, 17, 8668, 1071, 21, 5218, 575, 1633, 504, 16313, 20443, 8677, 8845, 6552, 8672, 8674, 5736, 1113, 20452, 5750, 20440, 2]
 // Exports: default
 
-// Module 20455 (RedesignAddAvatarModal)
+// Module 20462 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20433 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20440 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

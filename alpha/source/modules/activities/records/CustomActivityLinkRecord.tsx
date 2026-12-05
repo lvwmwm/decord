@@ -1,11 +1,11 @@
-// Module ID: 14698
-// Function ID: 14699
+// Module ID: 14700
+// Function ID: 14701
 // Name: CustomActivityLinkRecord
-// Dependencies: [14699, 7767, 2]
+// Dependencies: [14701, 7769, 2]
 
-// Module 14698 (CustomActivityLinkRecord)
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7767 */;
-import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14699 */;
+// Module 14700 (CustomActivityLinkRecord)
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7769 */;
+import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14701 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/activities/records/CustomActivityLinkRecord.tsx");

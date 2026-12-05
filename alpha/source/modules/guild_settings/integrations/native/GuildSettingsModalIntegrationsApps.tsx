@@ -1,12 +1,12 @@
-// Module ID: 20638
-// Function ID: 20639
+// Module ID: 20645
+// Function ID: 20646
 // Name: GuildSettingsModalIntegrationsApps
-// Dependencies: [19, 20628, 21, 5218, 5727, 575, 504, 6915, 20639, 9166, 6824, 5735, 5736, 17121, 11936, 19690, 12026, 2]
+// Dependencies: [19, 20635, 21, 5218, 5727, 575, 504, 6917, 20646, 9167, 6826, 5735, 5736, 17123, 11937, 19691, 12027, 2]
 // Exports: default
 
-// Module 20638 (GuildSettingsModalIntegrationsApps)
+// Module 20645 (GuildSettingsModalIntegrationsApps)
 import react from "react" /* 19 */;
-import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20628 */;
+import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20635 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -111,6 +111,6 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       tmp16Result = tmp16(Stack2, obj8);
     })
   };
-  const TableRowGroup = guildId(6915).TableRowGroup;
+  const TableRowGroup = guildId(6917).TableRowGroup;
   return closure_4(TableRowGroup, obj4);
 };

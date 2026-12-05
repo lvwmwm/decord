@@ -1,20 +1,20 @@
-// Module ID: 9039
-// Function ID: 9040
+// Module ID: 9040
+// Function ID: 9041
 // Name: HeaderShared
-// Dependencies: [19, 17, 9040, 21, 5218, 575, 5727, 6853, 5736, 6833, 1381, 9041, 9053, 1633, 1506, 9055, 558, 9058, 14515, 1188, 2]
+// Dependencies: [19, 17, 9041, 21, 5218, 575, 5727, 6855, 5736, 6835, 1381, 9042, 9054, 1633, 1506, 9056, 558, 9059, 14517, 1188, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
-// Module 9039 (HeaderShared)
+// Module 9040 (HeaderShared)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useToken2 from "useToken" /* 5727 */;
-import Pressables from "Pressables" /* 6833 */;
-import react_native from "react-native" /* 9040 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9053 */;
-import ChannelActionsDefault from "ChannelActions" /* 9058 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14515 */;
+import Pressables from "Pressables" /* 6835 */;
+import react_native from "react-native" /* 9041 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9054 */;
+import ChannelActionsDefault from "ChannelActions" /* 9059 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14517 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,7 +78,7 @@ class GenericHeaderTitle {
     }
     const tmp6 = closure_8();
     closure_5 = tmp6;
-    const tmp7 = tmp5(6853)("os-drawn");
+    const tmp7 = tmp5(6855)("os-drawn");
     if (null == subtitle) {
       let renderTitleContainerResult;
       if (null == tmp7) {

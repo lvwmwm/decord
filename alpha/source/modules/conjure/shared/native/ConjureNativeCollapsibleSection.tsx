@@ -1,10 +1,10 @@
-// Module ID: 19401
-// Function ID: 19402
+// Module ID: 19402
+// Function ID: 19403
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 12745, 7686, 9118, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 12746, 7688, 9119, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 19401 (ConjureNativeCollapsibleSection)
+// Module 19402 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
@@ -61,10 +61,10 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   ({ hideLabel, children } = showHeader);
   const tmp = closure_6();
   if (flag3) {
-    ChevronSmallRightIcon = tmp2(12745).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp2(12746).ChevronSmallDownIcon;
     tmp4 = tmp2;
   } else {
-    ChevronSmallRightIcon = tmp2(7686).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp2(7688).ChevronSmallRightIcon;
     tmp4 = tmp2;
   }
   let tmp6Result = null;
@@ -81,7 +81,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       if (null != onToggleExpanded) {
         const obj5 = { scaleAmountInPx: 4, hitSlop: PX_8, accessibilityState: obj6, accessibilityLabel: showLabel, onPress: onToggleExpanded, children: React3(ChevronSmallRightIcon, obj7) };
         obj6 = { expanded: flag3 };
-        const PressableScale = tmp4(9118).PressableScale;
+        const PressableScale = tmp4(9119).PressableScale;
         if (flag3) {
           showLabel = hideLabel;
         }

@@ -1,10 +1,10 @@
-// Module ID: 19531
-// Function ID: 19532
+// Module ID: 19532
+// Function ID: 19533
 // Name: ConjureHistoryState
 // Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4370, 2]
 // Exports: ConjureHistoryNotice, ConjureHistoryPlaceholder
 
-// Module 19531 (ConjureHistoryState)
+// Module 19532 (ConjureHistoryState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

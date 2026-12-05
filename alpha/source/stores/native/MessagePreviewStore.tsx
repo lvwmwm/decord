@@ -1,9 +1,9 @@
-// Module ID: 8963
-// Function ID: 8964
+// Module ID: 8964
+// Function ID: 8965
 // Name: MessagePreviewStore
 // Dependencies: [6142, 504, 12, 572, 2]
 
-// Module 8963 (MessagePreviewStore)
+// Module 8964 (MessagePreviewStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

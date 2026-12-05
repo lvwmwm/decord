@@ -1,21 +1,21 @@
-// Module ID: 10876
-// Function ID: 10877
+// Module ID: 10877
+// Function ID: 10878
 // Name: LongPressForumPostActionSheet
-// Dependencies: [19, 5151, 5152, 8247, 502, 5089, 5411, 1071, 5074, 21, 10656, 10724, 1113, 10725, 10727, 6953, 7579, 5937, 8238, 9219, 5952, 10490, 10877, 6787, 9989, 10879, 11, 7661, 10587, 8236, 11349, 5645, 11347, 2124, 5939, 11351, 10729, 10809, 10731, 11409, 10716, 5643, 5950, 6035, 1188, 11298, 7667, 5924, 504, 11411, 7743, 9070, 5043, 5832, 11412, 6675, 7675, 1630, 11413, 7677, 2]
+// Dependencies: [19, 5151, 5152, 8248, 502, 5089, 5411, 1071, 5074, 21, 10657, 10725, 1113, 10726, 10728, 6955, 7581, 5937, 8239, 9220, 5952, 10491, 10878, 6789, 9990, 10880, 11, 7663, 10588, 8237, 11350, 5645, 11348, 2124, 5939, 11352, 10730, 10810, 10732, 11410, 10717, 5643, 5950, 6035, 1188, 11299, 7669, 5924, 504, 11412, 7745, 9071, 5043, 5832, 11413, 6677, 7677, 1630, 11414, 7679, 2]
 // Exports: default
 
-// Module 10876 (LongPressForumPostActionSheet)
+// Module 10877 (LongPressForumPostActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7677 */;
-import buildFavoritesSectionButtonsDefault from "buildFavoritesSectionButtons" /* 10656 */;
-import useFavoritesGuildChannelActionsDefault from "useFavoritesGuildChannelActions" /* 11412 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7679 */;
+import buildFavoritesSectionButtonsDefault from "buildFavoritesSectionButtons" /* 10657 */;
+import useFavoritesGuildChannelActionsDefault from "useFavoritesGuildChannelActions" /* 11413 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5151 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8247 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
@@ -75,7 +75,7 @@ export default function ForumPostLongPressActionSheet(thread) {
   const items3 = [ReadStateStore];
   const obj4 = thread(504);
   const stateFromStores3 = obj4.useStateFromStores(items3, () => ReadStateStore.hasUnreadOrMentions(thread.id));
-  const obj5 = thread(10727);
+  const obj5 = thread(10728);
   const canMarkChannelUnread = obj5.useCanMarkChannelUnread(thread);
   const items4 = [LurkingStore];
   const obj6 = thread(504);
@@ -83,15 +83,15 @@ export default function ForumPostLongPressActionSheet(thread) {
     const isLurkingResult = null != closure_2 && LurkingStore.isLurking(tmp);
     return isLurkingResult;
   });
-  const obj7 = thread(11411);
+  const obj7 = thread(11412);
   const firstMessage = obj7.useFirstForumPostMessage(thread).firstMessage;
-  const obj8 = thread(7743);
+  const obj8 = thread(7745);
   const isThreadModerator = obj8.useIsThreadModerator(parentChannel);
-  const obj9 = thread(7743);
+  const obj9 = thread(7745);
   const canManageThread = obj9.useCanManageThread(thread);
-  const obj10 = thread(7743);
+  const obj10 = thread(7745);
   const canUnarchiveThread = obj10.useCanUnarchiveThread(thread);
-  const obj11 = thread(9070);
+  const obj11 = thread(9071);
   const existingPin = obj11.useExistingPin(thread);
   const items5 = [ThreadMessageStore];
   const obj12 = thread(504);
@@ -115,7 +115,7 @@ export default function ForumPostLongPressActionSheet(thread) {
   const tmp19 = useFavoritesGuildChannelActionsDefault(thread);
   if (null != stateFromStores) {
     GuildIconDefault;
-    tmp21 = <tmp17Result guild={stateFromStores} size={tmp(6675).GuildIconSizes.LARGE} />;
+    tmp21 = <tmp17Result guild={stateFromStores} size={tmp(6677).GuildIconSizes.LARGE} />;
     tmp20 = jsx;
   } else {
     tmp20 = jsx;
@@ -141,7 +141,7 @@ export default function ForumPostLongPressActionSheet(thread) {
     items7.push(obj16);
   }
   const obj17 = { sectionKey: "mark-as-read", buttons: [] };
-  const MarkChannelUnreadExperiment = tmp(10724).MarkChannelUnreadExperiment;
+  const MarkChannelUnreadExperiment = tmp(10725).MarkChannelUnreadExperiment;
   if (MarkChannelUnreadExperiment.getConfig({ location: "forum_post_action_sheet" }).enabled) {
     if (!stateFromStores3) {
       if (canMarkChannelUnread) {
@@ -149,7 +149,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const push = buttons.push;
         const obj18 = {
           label: intl.string(tmp(1113).t.RpE9k7),
-          IconComponent: tmp(10725).ChatMarkUnreadIcon,
+          IconComponent: tmp(10726).ChatMarkUnreadIcon,
           onPress() {
                   require("markChannelUnread")(thread.id);
                 }
@@ -176,7 +176,7 @@ export default function ForumPostLongPressActionSheet(thread) {
           push3(obj20);
         } else {
           obj20.label = string(t.ihLPiO);
-          obj20.IconComponent = tmp(9219).BellIcon;
+          obj20.IconComponent = tmp(9220).BellIcon;
           obj20.onPress = function onPress() {
             const obj = require("ThreadActionCreators");
             return obj.joinThread(thread, "Context Menu");
@@ -204,7 +204,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const push4 = buttons3.push;
         const obj22 = {
           label: intl4.string(tmp(1113).t.BTs4Kb),
-          IconComponent: tmp(10490).XLargeIcon,
+          IconComponent: tmp(10491).XLargeIcon,
           onPress() {
                   const obj = require("ThreadActionCreators");
                   obj.archiveThread(thread, false);
@@ -222,7 +222,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const t2 = tmp(1113).t;
         if (locked) {
           obj23.label = string2(t2["/OKSxp"]);
-          obj23.IconComponent = tmp(10877).LockUnlockedIcon;
+          obj23.IconComponent = tmp(10878).LockUnlockedIcon;
           obj23.onPress = function onPress() {
             const obj = require("ThreadActionCreators");
             obj.unlockThread(thread);
@@ -230,7 +230,7 @@ export default function ForumPostLongPressActionSheet(thread) {
           push6(obj23);
         } else {
           obj23.label = string2(t2["Ur/0Na"]);
-          obj23.IconComponent = tmp(6787).LockIcon;
+          obj23.IconComponent = tmp(6789).LockIcon;
           obj23.onPress = function onPress() {
             const obj = require("ThreadActionCreators");
             obj.lockThread(thread);
@@ -244,7 +244,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const push7 = buttons5.push;
         const obj24 = {
           label: intl7.string(tmp(1113).t.NP1yHG),
-          IconComponent: tmp(9989).PencilIcon,
+          IconComponent: tmp(9990).PencilIcon,
           onPress() {
                   let items;
                   let obj2;
@@ -266,7 +266,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const push8 = buttons6.push;
         const obj25 = {
           label: intl8.string(tmp(1113).t.SGuVbR),
-          IconComponent: tmp(10587).SettingsIcon,
+          IconComponent: tmp(10588).SettingsIcon,
           onPress() {
                   const obj = require("ChannelSettingsActionCreators");
                   obj.setSection(constants4.OVERVIEW);
@@ -282,7 +282,7 @@ export default function ForumPostLongPressActionSheet(thread) {
           const push9 = buttons7.push;
           const obj26 = {
             label: intl9.string(tmp(1113).t["436ZFw"]),
-            IconComponent: tmp(11349).TagsIcon,
+            IconComponent: tmp(11350).TagsIcon,
             onPress() {
                       const obj = require("ActionSheetActionCreators");
                       const obj2 = { thread, parentChannel, canManageThread };
@@ -317,7 +317,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const t3 = tmp(1113).t;
         if (stateFromStores2) {
           obj29.label = string3(t3["0JQfsP"]);
-          obj29.IconComponent = tmp(9219).BellIcon;
+          obj29.IconComponent = tmp(9220).BellIcon;
           obj29.onPress = function onPress() {
             const obj = require("ThreadActionCreators");
             const obj2 = { muted: !stateFromStores2 };
@@ -326,7 +326,7 @@ export default function ForumPostLongPressActionSheet(thread) {
           push11(obj29);
         } else {
           obj29.label = string3(t3["nP+Ykd"]);
-          obj29.IconComponent = tmp(10729).BellSlashIcon;
+          obj29.IconComponent = tmp(10730).BellSlashIcon;
           obj29.onPress = function onPress() {
             const openLazy = require("ActionSheetActionCreators").openLazy;
             require("ActionSheetActionCreators");
@@ -341,7 +341,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const push12 = buttons10.push;
         const obj30 = {
           label: intl12.string(tmp(1113).t.HcoRu0),
-          IconComponent: tmp(10731).ChannelNotificationIcon,
+          IconComponent: tmp(10732).ChannelNotificationIcon,
           onPress() {
                   const obj = thread(isThreadModerator[39]);
                   return obj.showThreadNotificationsBottomSheet(thread);
@@ -362,7 +362,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const t4 = tmp(1113).t;
         if (hasFlagResult) {
           obj32.label = string4(t4.trD8ao);
-          obj32.IconComponent = tmp(10716).PinIcon;
+          obj32.IconComponent = tmp(10717).PinIcon;
           obj32.onPress = function onPress() {
             const obj = require("ThreadActionCreators");
             return obj.unpin(thread);
@@ -370,7 +370,7 @@ export default function ForumPostLongPressActionSheet(thread) {
           push13(obj32);
         } else {
           obj32.label = string4(t4.EnaWhu);
-          obj32.IconComponent = tmp(10716).PinIcon;
+          obj32.IconComponent = tmp(10717).PinIcon;
           obj32.onPress = function onPress() {
             let intl;
             let intl2;
@@ -493,7 +493,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const push15 = items7.push;
         const obj35 = {
           label: intl15.string(tmp(1113).t.DQ797g),
-          IconComponent: tmp(11298).IdIcon,
+          IconComponent: tmp(11299).IdIcon,
           onPress() {
                   const obj = thread(isThreadModerator[46]);
                   obj.copy(thread.id);
@@ -508,7 +508,7 @@ export default function ForumPostLongPressActionSheet(thread) {
       const obj36 = {
         showGradient: true,
         startExpanded: tmpResult.isMetaQuest(),
-        header: tmp20(tmp(11413).ActionSheetIconHeader, obj37),
+        header: tmp20(tmp(11414).ActionSheetIconHeader, obj37),
         children: items7.map((buttons) => {
               buttons = buttons.buttons;
               const sectionKey = buttons.sectionKey;
@@ -543,7 +543,7 @@ export default function ForumPostLongPressActionSheet(thread) {
               })}</Group>;
             })
       };
-      const ActionSheet = tmp(7675).ActionSheet;
+      const ActionSheet = tmp(7677).ActionSheet;
       tmpResult = tmp(1630);
       obj37 = { title: tmp18, icon: tmp21 };
       return tmp20(ActionSheet, obj36);
@@ -553,7 +553,7 @@ export default function ForumPostLongPressActionSheet(thread) {
   const push2 = buttons13.push;
   const obj38 = {
     label: intl2.string(tmp(1113).t.e6RscS),
-    IconComponent: tmp(6953).EyeIcon,
+    IconComponent: tmp(6955).EyeIcon,
     onPress() {
       const obj = thread(isThreadModerator[16]);
       const obj2 = { object: constants2.MARK_FORUM_POST_AS_READ_BUTTON, objectType: constants.ACK_MANUAL };

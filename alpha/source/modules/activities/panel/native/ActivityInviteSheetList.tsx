@@ -1,10 +1,10 @@
-// Module ID: 20056
-// Function ID: 20057
+// Module ID: 20057
+// Function ID: 20058
 // Name: ActivityInviteSheetList
-// Dependencies: [19, 1071, 21, 5218, 5820, 575, 1188, 1113, 6833, 5645, 5395, 5736, 20057, 7320, 7594, 2]
+// Dependencies: [19, 1071, 21, 5218, 5820, 575, 1188, 1113, 6835, 5645, 5395, 5736, 20058, 7322, 7596, 2]
 // Exports: default
 
-// Module 20056 (ActivityInviteSheetList)
+// Module 20057 (ActivityInviteSheetList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
@@ -12,8 +12,8 @@ import native from "native" /* 1188 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20057 */;
+import Pressables from "Pressables" /* 6835 */;
+import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20058 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,14 +1,14 @@
-// Module ID: 8267
-// Function ID: 8268
+// Module ID: 8268
+// Function ID: 8269
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8268, 5121, 8273, 504, 572, 2]
+// Dependencies: [32, 8269, 5121, 8274, 504, 572, 2]
 
-// Module 8267 (ApplicationCommandStore)
+// Module 8268 (ApplicationCommandStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8268 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8269 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
@@ -159,7 +159,7 @@ function handleUpdateOptionStates(changedOptionStates) {
           }
         }
       } else {
-        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "applicationId", length: "toLowerCase" };
+        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "JSON" };
         if (tmp.activeOptionName === tmp9) {
           tmp.activeOptionName = null;
         }

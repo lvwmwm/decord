@@ -1,14 +1,14 @@
-// Module ID: 6610
-// Function ID: 6611
+// Module ID: 6611
+// Function ID: 6612
 // Name: transitionToMemberVerification
-// Dependencies: [5089, 5252, 1099, 5254, 6611, 6652, 2]
+// Dependencies: [5089, 5252, 1099, 5254, 6612, 6654, 2]
 // Exports: transitionToMemberVerification
 
-// Module 6610 (transitionToMemberVerification)
+// Module 6611 (transitionToMemberVerification)
 import router_utils from "router_utils" /* 1099 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6611 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6612 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 import size from "module_2" /* 2 */;

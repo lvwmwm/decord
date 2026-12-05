@@ -1,16 +1,16 @@
-// Module ID: 19830
-// Function ID: 19831
+// Module ID: 19831
+// Function ID: 19832
 // Name: ChannelSettingsEditForumTag
-// Dependencies: [32, 19, 17, 6090, 5067, 1392, 21, 5218, 575, 1505, 504, 5736, 1113, 9073, 7884, 5735, 6915, 6824, 6833, 11364, 7600, 1416, 9478, 1188, 6947, 7678, 5644, 2]
+// Dependencies: [32, 19, 17, 6090, 5067, 1392, 21, 5218, 575, 1505, 504, 5736, 1113, 9074, 7885, 5735, 6917, 6826, 6835, 11365, 7602, 1416, 9479, 1188, 6949, 7680, 5644, 2]
 // Exports: default
 
-// Module 19830 (ChannelSettingsEditForumTag)
+// Module 19831 (ChannelSettingsEditForumTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9073 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11364 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9074 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11365 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
@@ -275,8 +275,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
   const obj5 = { style: tmp.container, children: null };
   const obj6 = { spacing: 24, style: tmp.sections, children: null };
   const Stack = tmp3(5735).Stack;
-  const TableRowGroup = tmp3(6915).TableRowGroup;
-  const TableRow = tmp3(6824).TableRow;
+  const TableRowGroup = tmp3(6917).TableRowGroup;
+  const TableRow = tmp3(6826).TableRow;
   const obj7 = {
     style: tmp.emojiIconWrapper,
     accessibilityRole: "button",
@@ -312,9 +312,9 @@ export default function ChannelSettingsEditForumTag(channelId) {
                   closure_6(null);
                   closure_8("");
                 },
-          children: closure_10(channelId(6947).CircleXIcon, { size: "xs" })
+          children: closure_10(channelId(6949).CircleXIcon, { size: "xs" })
         };
-        const PressableOpacity = tmp3(6833).PressableOpacity;
+        const PressableOpacity = tmp3(6835).PressableOpacity;
         tmp27Result = tmp27(PressableOpacity, obj12);
       } else {
         tmp27Result = null;
@@ -328,7 +328,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       intl2 = tmp3(1113).intl;
       items6[1] = closure_10(emoji, obj15);
       const items7 = [channel(emoji, obj13), , ];
-      const TableRowGroup2 = tmp3(6915).TableRowGroup;
+      const TableRowGroup2 = tmp3(6917).TableRowGroup;
       const obj17 = {
         label: intl3.string(channelId(1113).t["rMH+rt"]),
         value: flag,
@@ -345,7 +345,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
               tmp(tmp2);
             }
       };
-      const TableSwitchRow = tmp3(7678).TableSwitchRow;
+      const TableSwitchRow = tmp3(7680).TableSwitchRow;
       intl3 = tmp3(1113).intl;
       if (flag == null) {
         flag = false;
@@ -355,7 +355,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       let tmp27Result3 = null;
       if (!tmp2) {
         const obj19 = { hasIcons: false, children: closure_10(TableRow2, obj20) };
-        const TableRowGroup3 = tmp3(6915).TableRowGroup;
+        const TableRowGroup3 = tmp3(6917).TableRowGroup;
         obj20 = {
           variant: "danger",
           label: intl4.string(channelId(1113).t.huYSMr),
@@ -388,7 +388,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
                   show(obj);
                 }
         };
-        TableRow2 = tmp3(6824).TableRow;
+        TableRow2 = tmp3(6826).TableRow;
         intl4 = tmp3(1113).intl;
         tmp27Result3 = tmp27(TableRowGroup3, obj19);
       }
@@ -401,7 +401,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
     ({ textEmoji: obj9.textEmojiStyle, imageEmoji: obj9.fastImageStyle } = tmp);
     emojiURL = undefined;
     const tmp31 = tag;
-    const tmp32 = tag(7600);
+    const tmp32 = tag(7602);
     if (null != stateFromStores) {
       const obj22 = { id: null, animated: null, size };
       ({ id: obj11.id, animated: obj11.animated } = stateFromStores);
@@ -417,5 +417,5 @@ export default function ChannelSettingsEditForumTag(channelId) {
     }
     tmp27Result4 = tmp27(tmp32, obj21);
   }
-  tmp27Result4 = tmp27(tmp3(9478).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9479).ReactionIcon, {});
 };

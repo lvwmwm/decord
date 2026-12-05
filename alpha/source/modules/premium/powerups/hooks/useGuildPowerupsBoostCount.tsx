@@ -1,15 +1,15 @@
-// Module ID: 8479
-// Function ID: 8480
+// Module ID: 8480
+// Function ID: 8481
 // Name: useGuildPowerupsBoostCount
-// Dependencies: [19, 8480, 5089, 8483, 7740, 504, 2]
+// Dependencies: [19, 8481, 5089, 8484, 7742, 504, 2]
 // Exports: default, getGuildPowerupsBoostCount
 
-// Module 8479 (useGuildPowerupsBoostCount)
-import GameServerExperiment from "GameServerExperiment" /* 7740 */;
+// Module 8480 (useGuildPowerupsBoostCount)
+import GameServerExperiment from "GameServerExperiment" /* 7742 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8480 */;
+import GameServerStore from "GameServerStore" /* 8481 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8484 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
-// Module ID: 10676
-// Function ID: 10677
+// Module ID: 10677
+// Function ID: 10678
 // Name: ConjureServerPickerSheet
-// Dependencies: [32, 19, 17, 21, 5218, 575, 7675, 7619, 7388, 1113, 4370, 6963, 5736, 6913, 5645, 6916, 6675, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 7677, 7621, 7390, 1113, 4370, 6965, 5736, 6915, 5645, 6918, 6677, 2]
 // Exports: default
 
-// Module 10676 (ConjureServerPickerSheet)
+// Module 10677 (ConjureServerPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import TableRadioRow2 from "TableRadioRow" /* 6916 */;
-import SearchBar2 from "SearchBar" /* 7388 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
-import ActionSheet2 from "ActionSheet" /* 7675 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import TableRadioRow2 from "TableRadioRow" /* 6918 */;
+import SearchBar2 from "SearchBar" /* 7390 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
+import ActionSheet2 from "ActionSheet" /* 7677 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -112,7 +112,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     return tmp7(ActionSheet, obj);
   }
   let selected;
-  const TableRadioGroup = tmp8(6913).TableRadioGroup;
+  const TableRadioGroup = tmp8(6915).TableRadioGroup;
   if (otherOption != null) {
     selected = otherOption.selected;
   }
@@ -146,7 +146,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
   if (null != tmp6) {
     const obj8 = { value: other, label: null, labelLineClamp: 1, icon: null };
     ({ label: obj7.label, icon: obj7.icon } = tmp6);
-    const items2 = [tmp10(tmp8(6916).TableRadioRow, obj8, other)];
+    const items2 = [tmp10(tmp8(6918).TableRadioRow, obj8, other)];
     items3 = items2;
   } else {
     items3 = [];

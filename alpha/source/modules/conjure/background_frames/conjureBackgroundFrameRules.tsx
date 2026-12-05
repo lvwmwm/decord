@@ -1,20 +1,20 @@
-// Module ID: 16227
-// Function ID: 16228
+// Module ID: 16228
+// Function ID: 16229
 // Name: conjureBackgroundFrameRules
-// Dependencies: [5066, 5413, 1195, 16228, 14957, 5414, 7812, 16143, 5415, 7796, 2]
+// Dependencies: [5066, 5413, 1195, 16229, 14959, 5414, 7814, 16144, 5415, 7798, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
-// Module 16227 (conjureBackgroundFrameRules)
+// Module 16228 (conjureBackgroundFrameRules)
 import FramesConstants from "FramesConstants" /* 5414 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7796 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7812 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16143 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7798 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7814 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16144 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import FramesStore from "FramesStore" /* 5413 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16228 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14957 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16229 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14959 */;
 import size from "module_2" /* 2 */;
 
 const FrameIntent = FramesConstants.FrameIntent;
@@ -37,7 +37,7 @@ export function shouldRunInBackgroundOnRelease(frame) {
     let tmp11 = frame.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
     const tmp10 = require;
     if (tmp11) {
-      const tmp10Result = tmp10(7796);
+      const tmp10Result = tmp10(7798);
       tmp11 = !tmp10Result.isConjurePreviewSurface(frame.surface);
     }
     let isAppVisibleResult = !tmp11;

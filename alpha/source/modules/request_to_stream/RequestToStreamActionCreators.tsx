@@ -1,12 +1,12 @@
-// Module ID: 15579
-// Function ID: 15580
+// Module ID: 15580
+// Function ID: 15581
 // Name: RequestToStreamActionCreators
-// Dependencies: [15580, 572, 2]
+// Dependencies: [15581, 572, 2]
 // Exports: dismissStreamRequestReminder, startStreamRequestCooldown
 
-// Module 15579 (RequestToStreamActionCreators)
+// Module 15580 (RequestToStreamActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RequestToStreamConstants from "RequestToStreamConstants" /* 15580 */;
+import RequestToStreamConstants from "RequestToStreamConstants" /* 15581 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

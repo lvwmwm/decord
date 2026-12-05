@@ -1,15 +1,15 @@
-// Module ID: 12892
-// Function ID: 12893
+// Module ID: 12893
+// Function ID: 12894
 // Name: InThisServerSection
-// Dependencies: [19, 17, 21, 5218, 575, 12870, 1257, 5736, 1113, 6833, 12830, 9118, 12029, 12835, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 12871, 1257, 5736, 1113, 6835, 12831, 9119, 12030, 12836, 2]
 // Exports: default
 
-// Module 12892 (InThisServerSection)
+// Module 12893 (InThisServerSection)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12029 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 12870 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12030 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 12871 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ function AppInThisServer(onAppSelected) {
   let tmp = closure_7();
   const application = appItem.application;
   let tmp2 = onAppSelected;
-  let obj = onAppSelected(12830);
+  let obj = onAppSelected(12831);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp6 = null;
   const obj2 = {
@@ -51,11 +51,11 @@ function AppInThisServer(onAppSelected) {
     style: tmp.appCardContainer,
     children: items
   };
-  const PressableScale = onAppSelected(9118).PressableScale;
+  const PressableScale = onAppSelected(9119).PressableScale;
   const tmp5 = closure_6;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(12835), obj3);
+    tmp6 = closure_5(application(12836), obj3);
   }
   items = [tmp6, ];
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name };
@@ -122,7 +122,7 @@ export default function InThisServerSection(arg0) {
         accessibilityRole: "button",
         children: closure_5(Text2, obj5)
       };
-      const PressableOpacity = tmp11(6833).PressableOpacity;
+      const PressableOpacity = tmp11(6835).PressableOpacity;
       obj5 = { variant: "body-sm/medium", color: "text-brand", children: intl2.string(intl3.t["/qG8v7"]) };
       Text2 = tmp11(5736).Text;
       intl2 = tmp11(1113).intl;

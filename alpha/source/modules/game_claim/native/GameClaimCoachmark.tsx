@@ -1,18 +1,18 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18214
+// Function ID: 18215
 // Name: GameClaimCoachmark
-// Dependencies: [5, 19, 17, 1071, 5064, 21, 575, 18213, 5774, 5755, 5218, 18214, 14785, 1113, 6826, 6833, 6908, 5736, 5750, 12292, 9564, 9568, 2]
+// Dependencies: [5, 19, 17, 1071, 5064, 21, 575, 18215, 5774, 5755, 5218, 18216, 14787, 1113, 6828, 6835, 6910, 5736, 5750, 12293, 9565, 9569, 2]
 // Exports: getScaledGameClaimNoticeHeight
 
-// Module 18212 (GameClaimCoachmark)
+// Module 18214 (GameClaimCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14785 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18213 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18214 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14787 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18215 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18216 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -36,11 +36,11 @@ let tmp5;
 const intl5 = tmp2(1113);
 const Text_Text = tmp2(5736);
 const components_Button_Button = tmp2(5750);
-const Card_Card = tmp2(6826);
-const Pressables = tmp2(6833);
-const XSmallIcon = tmp2(6908);
-const LinkExternalSmallIcon = tmp2(12292);
-const GameClaimCardStackDefault = tmp5(18213);
+const Card_Card = tmp2(6828);
+const Pressables = tmp2(6835);
+const XSmallIcon = tmp2(6910);
+const LinkExternalSmallIcon = tmp2(12293);
+const GameClaimCardStackDefault = tmp5(18215);
 const View = react_native.View;
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: metroRequire } = Constants);
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

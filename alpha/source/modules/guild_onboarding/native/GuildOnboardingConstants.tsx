@@ -1,9 +1,9 @@
-// Module ID: 7433
-// Function ID: 7434
+// Module ID: 7435
+// Function ID: 7436
 // Name: GuildOnboardingConstants
 // Dependencies: [2]
 
-// Module 7433 (GuildOnboardingConstants)
+// Module 7435 (GuildOnboardingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding/native/GuildOnboardingConstants.tsx");

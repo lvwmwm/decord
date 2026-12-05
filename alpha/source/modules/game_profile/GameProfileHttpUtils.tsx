@@ -1,21 +1,21 @@
-// Module ID: 9481
-// Function ID: 9482
+// Module ID: 9482
+// Function ID: 9483
 // Name: GameProfileHttpUtils
-// Dependencies: [5, 8329, 2193, 9360, 1071, 9482, 572, 5964, 1287, 504, 559, 1088, 9472, 2]
+// Dependencies: [5, 8330, 2193, 9361, 1071, 9483, 572, 5964, 1287, 504, 559, 1088, 9473, 2]
 // Exports: getGameAnnouncements, getShopCollection
 
-// Module 9481 (GameProfileHttpUtils)
+// Module 9482 (GameProfileHttpUtils)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import StoreUtils from "StoreUtils" /* 5964 */;
-import SimilarGamesConstants from "SimilarGamesConstants" /* 9482 */;
+import SimilarGamesConstants from "SimilarGamesConstants" /* 9483 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8329 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8330 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
-import GameProfileStore from "GameProfileStore" /* 9360 */;
+import GameProfileStore from "GameProfileStore" /* 9361 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 16625
-// Function ID: 16626
+// Module ID: 16627
+// Function ID: 16628
 // Name: SensitiveContentFiltersNotices
-// Dependencies: [19, 7975, 21, 16615, 8301, 16482, 1113, 5922, 2192, 8004, 5872, 2]
+// Dependencies: [19, 7976, 21, 16617, 8302, 16484, 1113, 5922, 2192, 8005, 5872, 2]
 // Exports: SensitiveContentFiltersAgeVerificationNotice, SensitiveContentFiltersTeenNotice
 
-// Module 16625 (SensitiveContentFiltersNotices)
+// Module 16627 (SensitiveContentFiltersNotices)
 import Fragment from "Fragment" /* 21 */;
 import intl from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import Constants from "Constants" /* 7975 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16482 */;
+import Constants from "Constants" /* 7976 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16484 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ export function SensitiveContentFiltersTeenNotice() {
   const obj2 = require("SensitiveMediaGoreRedactionSettingsUtils");
   _require = obj2.useSensitiveContentFilterHelpArticle();
   if (isAgeNoticeSettingsNoticeEnabled) {
-    tmp4Result = tmp4(tmp(16615).ContentFiltersTeenNotice, {});
+    tmp4Result = tmp4(tmp(16617).ContentFiltersTeenNotice, {});
   } else {
     const obj3 = {
       label: tmp(1113).t.EUo0yj,

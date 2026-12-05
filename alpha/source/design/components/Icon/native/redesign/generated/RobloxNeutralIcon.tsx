@@ -1,14 +1,14 @@
-// Module ID: 9375
-// Function ID: 9376
+// Module ID: 9376
+// Function ID: 9377
 // Name: RobloxNeutralIcon
-// Dependencies: [19, 21, 575, 5929, 9376, 2]
+// Dependencies: [19, 21, 575, 5929, 9377, 2]
 // Exports: RobloxNeutralIcon
 
-// Module 9375 (RobloxNeutralIcon)
+// Module 9376 (RobloxNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 9376 */;
+import AssetRegistry from "AssetRegistry" /* 9377 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 14252
-// Function ID: 14253
+// Module ID: 14253
+// Function ID: 14254
 // Name: VoiceSensitivity
-// Dependencies: [5, 32, 19, 17, 2136, 6053, 2123, 1071, 6552, 21, 5218, 575, 5215, 1499, 504, 6559, 5451, 5227, 1113, 1188, 8212, 8883, 1381, 2]
+// Dependencies: [5, 32, 19, 17, 2136, 6053, 2123, 1071, 6553, 21, 5218, 575, 5215, 1499, 504, 6560, 5451, 5227, 1113, 1188, 8213, 8884, 1381, 2]
 // Exports: default
 
-// Module 14252 (VoiceSensitivity)
+// Module 14253 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6552 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6553 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

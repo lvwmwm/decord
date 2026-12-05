@@ -1,9 +1,9 @@
-// Module ID: 7935
-// Function ID: 7936
+// Module ID: 7936
+// Function ID: 7937
 // Name: CrunchyrollConnectionConstants
 // Dependencies: [5852, 2]
 
-// Module 7935 (CrunchyrollConnectionConstants)
+// Module 7936 (CrunchyrollConnectionConstants)
 import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 11860
-// Function ID: 11861
+// Module ID: 11861
+// Function ID: 11862
 // Name: RatingSelector
-// Dependencies: [19, 17, 11856, 21, 5218, 11861, 11862, 1113, 11866, 11867, 11871, 11872, 8214, 5930, 6833, 2]
+// Dependencies: [19, 17, 11857, 21, 5218, 11862, 11863, 1113, 11867, 11868, 11872, 11873, 8215, 5930, 6835, 2]
 // Exports: default
 
-// Module 11860 (RatingSelector)
+// Module 11861 (RatingSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11861 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11866 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11871 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11862 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11867 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11872 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 11856 */;
+import Constants from "Constants" /* 11857 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ export default function RatingSelector(ratingOptions) {
   };
   obj3 = { selected: AssetRegistryDefault, normal: obj4.useFeedbackModalSadDesaturatedSource() };
   const BAD = constants.BAD;
-  obj4 = textLabels(11862);
+  obj4 = textLabels(11863);
   obj[BAD] = obj2;
   let obj5 = {
     source: obj6,
@@ -72,7 +72,7 @@ export default function RatingSelector(ratingOptions) {
   };
   obj6 = { selected: AssetRegistryDefault2, normal: obj7.useFeedbackModalNeutralDesaturatedSource() };
   const NEUTRAL = constants.NEUTRAL;
-  obj7 = textLabels(11867);
+  obj7 = textLabels(11868);
   obj[NEUTRAL] = obj5;
   const obj8 = {
     source: obj9,
@@ -85,7 +85,7 @@ export default function RatingSelector(ratingOptions) {
   const GOOD = constants.GOOD;
   obj9 = { selected: AssetRegistryDefault3, normal: obj10.useFeedbackModalHappyDesaturatedSource() };
   obj[GOOD] = obj8;
-  obj10 = textLabels(11872);
+  obj10 = textLabels(11873);
   const mapped = ratingOptions.map((item) => obj[item]);
   return <closure_3 style={tmp2.ratings}>{mapped.map((rating) => {
     let RowButton;

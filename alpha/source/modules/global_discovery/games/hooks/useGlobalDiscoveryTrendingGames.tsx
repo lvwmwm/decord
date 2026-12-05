@@ -1,17 +1,17 @@
-// Module ID: 18364
-// Function ID: 18365
+// Module ID: 18366
+// Function ID: 18367
 // Name: useGlobalDiscoveryTrendingGames
-// Dependencies: [5, 1389, 18365, 1071, 504, 1088, 1287, 572, 18367, 2]
+// Dependencies: [5, 1389, 18367, 1071, 504, 1088, 1287, 572, 18369, 2]
 // Exports: default
 
-// Module 18364 (useGlobalDiscoveryTrendingGames)
+// Module 18366 (useGlobalDiscoveryTrendingGames)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import useVisibleTrendingGamesDefault from "useVisibleTrendingGames" /* 18367 */;
+import useVisibleTrendingGamesDefault from "useVisibleTrendingGames" /* 18369 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import GlobalDiscoveryGamesStore from "GlobalDiscoveryGamesStore" /* 18365 */;
+import GlobalDiscoveryGamesStore from "GlobalDiscoveryGamesStore" /* 18367 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

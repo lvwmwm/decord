@@ -1,13 +1,13 @@
-// Module ID: 14917
-// Function ID: 14918
+// Module ID: 14919
+// Function ID: 14920
 // Name: VoicePanelSpoilerAlert
-// Dependencies: [19, 21, 5662, 5662, 1113, 6605, 6046, 2]
+// Dependencies: [19, 21, 5662, 5662, 1113, 6606, 6046, 2]
 // Exports: default
 
-// Module 14917 (VoicePanelSpoilerAlert)
+// Module 14919 (VoicePanelSpoilerAlert)
 import intl5 from "intl" /* 1113 */;
 import AlertModal2 from "AlertModal" /* 5662 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

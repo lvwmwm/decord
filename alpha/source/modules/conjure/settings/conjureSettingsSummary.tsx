@@ -1,12 +1,12 @@
-// Module ID: 19272
-// Function ID: 19273
+// Module ID: 19274
+// Function ID: 19275
 // Name: conjureSettingsSummary
-// Dependencies: [1113, 4370, 19142, 14969, 2]
+// Dependencies: [1113, 4370, 19144, 14971, 2]
 // Exports: conjureSavedKeysSummary, conjureSettingsSummary
 
-// Module 19272 (conjureSettingsSummary)
+// Module 19274 (conjureSettingsSummary)
 import _modDef4370 from "module_4370" /* 4370 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19142 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19144 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ let _require;
 
 let tmp;
 const intl7 = tmp(1113);
-const conjureSettingValues = tmp(14969);
+const conjureSettingValues = tmp(14971);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSummary.tsx");
 
 export function conjureSettingsSummary(request2, settings, arg2) {

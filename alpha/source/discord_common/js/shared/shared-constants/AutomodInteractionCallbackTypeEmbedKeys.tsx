@@ -1,9 +1,9 @@
-// Module ID: 8386
-// Function ID: 8387
+// Module ID: 8387
+// Function ID: 8388
 // Name: AutomodInteractionCallbackTypeEmbedKeys
 // Dependencies: [2]
 
-// Module 8386 (AutomodInteractionCallbackTypeEmbedKeys)
+// Module 8387 (AutomodInteractionCallbackTypeEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx");

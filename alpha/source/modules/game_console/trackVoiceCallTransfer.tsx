@@ -1,10 +1,10 @@
-// Module ID: 14296
-// Function ID: 14297
+// Module ID: 14297
+// Function ID: 14298
 // Name: trackVoiceCallTransfer
 // Dependencies: [5067, 5428, 5423, 1071, 1258, 2]
 // Exports: default
 
-// Module 14296 (trackVoiceCallTransfer)
+// Module 14297 (trackVoiceCallTransfer)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

@@ -1,17 +1,17 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 14450
+// Function ID: 14451
 // Name: GuildTagCreateGuildListBottomSheet
-// Dependencies: [19, 5600, 21, 504, 6824, 1113, 6675, 5645, 13291, 8403, 7675, 7619, 6915, 2]
+// Dependencies: [19, 5600, 21, 504, 6826, 1113, 6677, 5645, 13292, 8404, 7677, 7621, 6917, 2]
 // Exports: default
 
-// Module 14448 (GuildTagCreateGuildListBottomSheet)
+// Module 14450 (GuildTagCreateGuildListBottomSheet)
 import intl3 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRowGroup2 from "TableRowGroup" /* 6915 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7619 */;
-import ActionSheet2 from "ActionSheet" /* 7675 */;
-import Powerups from "Powerups" /* 8403 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13291 */;
+import TableRowGroup2 from "TableRowGroup" /* 6917 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
+import ActionSheet2 from "ActionSheet" /* 7677 */;
+import Powerups from "Powerups" /* 8404 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13292 */;
 import react from "react" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
 import Fragment from "Fragment" /* 21 */;
@@ -43,14 +43,14 @@ function GuildRow(guild) {
     }
   };
   formatToPlainStringResult = null;
-  const TableRow = guild(6824).TableRow;
+  const TableRow = guild(6826).TableRow;
   if (null != stateFromStores) {
     const intl = tmp(1113).intl;
     const obj3 = { count: stateFromStores };
     formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t.zRl6XR, obj3);
   }
-  obj4 = { guild, size: guild(6675).GuildIconSizes.SMALL_32 };
-  tmp6 = analyticsLocation(6675);
+  obj4 = { guild, size: guild(6677).GuildIconSizes.SMALL_32 };
+  tmp6 = analyticsLocation(6677);
   return closure_4(TableRow, obj2);
 }
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);

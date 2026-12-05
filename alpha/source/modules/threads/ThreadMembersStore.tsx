@@ -1,9 +1,9 @@
-// Module ID: 8246
-// Function ID: 8247
+// Module ID: 8247
+// Function ID: 8248
 // Name: ThreadMembersStore
 // Dependencies: [5071, 5067, 12, 504, 572, 2]
 
-// Module 8246 (ThreadMembersStore)
+// Module 8247 (ThreadMembersStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

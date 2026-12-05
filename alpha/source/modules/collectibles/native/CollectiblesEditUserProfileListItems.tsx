@@ -1,10 +1,10 @@
-// Module ID: 14668
-// Function ID: 14669
+// Module ID: 14670
+// Function ID: 14671
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1389, 1073, 21, 5218, 575, 6833, 5647, 5648, 1188, 14669, 5736, 1113, 7634, 8308, 5645, 14670, 8714, 504, 2178, 8680, 8321, 2]
+// Dependencies: [19, 17, 1389, 1073, 21, 5218, 575, 6835, 5647, 5648, 1188, 14671, 5736, 1113, 7636, 8309, 5645, 14672, 8715, 504, 2178, 8681, 8322, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 14668 (CollectiblesEditUserProfileListItems)
+// Module 14670 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,11 +16,11 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8680 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14669 */;
+import Pressables from "Pressables" /* 6835 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8322 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8681 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14671 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -123,7 +123,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(7634)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(7636)(analyticsSource).analyticsLocations;
   const items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -138,7 +138,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(14670), size: analyticsSource(1188).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(14672), size: analyticsSource(1188).IconSizes.LARGE };
   const Icon = analyticsSource(1188).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1113).t.pWG4ze) };
@@ -146,7 +146,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   intl = analyticsSource(1113).intl;
   items1[1] = closure_7(Text, obj3);
   const obj4 = { style: tmp2.newIcon };
-  items1[2] = closure_7(analyticsSource(8714).NewBadge, obj4);
+  items1[2] = closure_7(analyticsSource(8715).NewBadge, obj4);
   return closure_8(EditCollectibleListItem, obj);
 }
 export function EditCollectiblesListItemProduct(arg0) {
@@ -182,7 +182,7 @@ export function EditCollectiblesListItemProduct(arg0) {
     let tmp13;
     if (!result) {
       const obj5 = { style: tmp2.lockIcon };
-      tmp13 = metroImportDefault(tmp3(8714).LockBadge, obj5);
+      tmp13 = metroImportDefault(tmp3(8715).LockBadge, obj5);
     }
     items1[1] = tmp13;
     obj4.children = items1;
@@ -194,7 +194,7 @@ export function EditCollectiblesListItemProduct(arg0) {
     if (!isTryItOut) {
       if (null == purchase) {
         const obj6 = { style: tmp2.lockIcon };
-        tmp14 = metroImportDefault(tmp3(8714).PremiumBadge, obj6);
+        tmp14 = metroImportDefault(tmp3(8715).PremiumBadge, obj6);
       } else {
         tmp14 = null;
       }

@@ -1,10 +1,10 @@
-// Module ID: 7687
-// Function ID: 7688
+// Module ID: 7689
+// Function ID: 7690
 // Name: UserProfileCardTitle
 // Dependencies: [19, 17, 21, 5218, 575, 5736, 2]
 // Exports: default
 
-// Module 7687 (UserProfileCardTitle)
+// Module 7689 (UserProfileCardTitle)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 11785
-// Function ID: 11786
+// Module ID: 11786
+// Function ID: 11787
 // Name: ConversationExperiments
 // Dependencies: [5089, 1071, 1454, 504, 2]
 // Exports: isConversationDebugUXEnabled, isTopicalNavEnabled, useIsConversationDebugUXEnabled, useIsTopicalNavEnabled
 
-// Module 11785 (ConversationExperiments)
+// Module 11786 (ConversationExperiments)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1454 */;

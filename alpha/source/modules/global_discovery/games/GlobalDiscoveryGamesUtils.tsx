@@ -1,15 +1,15 @@
-// Module ID: 18368
-// Function ID: 18369
+// Module ID: 18370
+// Function ID: 18371
 // Name: GlobalDiscoveryGamesUtils
-// Dependencies: [18366, 18369, 2347, 1113, 18370, 2]
+// Dependencies: [18368, 18371, 2347, 1113, 18372, 2]
 // Exports: getTrendingCategoryLabels, isNewReleaseTrendingGame
 
-// Module 18368 (GlobalDiscoveryGamesUtils)
+// Module 18370 (GlobalDiscoveryGamesUtils)
 import intl2 from "intl" /* 1113 */;
 import _modDef2347 from "module_2347" /* 2347 */;
-import CategoryId from "CategoryId" /* 18369 */;
-import _mod18370 from "module_18370" /* 18370 */;
-import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18366 */;
+import CategoryId from "CategoryId" /* 18371 */;
+import _mod18372 from "module_18372" /* 18372 */;
+import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18368 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -55,11 +55,11 @@ export function getTrendingCategoryLabels(arr) {
 export function isNewReleaseTrendingGame(total_players_pct_change, firstReleaseDate, arg2) {
   if (0 === total_players_pct_change) {
     if (null != firstReleaseDate) {
-      obj = _mod18370;
+      obj = _mod18372;
       const parseISOResult = obj.parseISO(firstReleaseDate.slice(0, 10));
-      const obj2 = _mod18370;
+      const obj2 = _mod18372;
       const parseISOResult1 = obj2.parseISO(arg2);
-      const obj3 = _mod18370;
+      const obj3 = _mod18372;
       const tmp9 = parseISOResult > obj3.subDays(parseISOResult1, _false) && parseISOResult <= parseISOResult1;
       return tmp9;
     }

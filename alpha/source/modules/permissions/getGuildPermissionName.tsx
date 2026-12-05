@@ -1,11 +1,11 @@
-// Module ID: 19413
-// Function ID: 19414
+// Module ID: 19414
+// Function ID: 19415
 // Name: getGuildPermissionName
-// Dependencies: [7827, 2]
+// Dependencies: [7829, 2]
 // Exports: default
 
-// Module 19413 (getGuildPermissionName)
-import permissions from "permissions" /* 7827 */;
+// Module 19414 (getGuildPermissionName)
+import permissions from "permissions" /* 7829 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/permissions/getGuildPermissionName.tsx");

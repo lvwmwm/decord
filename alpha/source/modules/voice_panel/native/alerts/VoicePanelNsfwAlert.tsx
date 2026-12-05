@@ -1,12 +1,12 @@
-// Module ID: 20209
-// Function ID: 20210
+// Module ID: 20210
+// Function ID: 20211
 // Name: VoicePanelNsfwAlert
-// Dependencies: [19, 5085, 5089, 21, 5662, 5662, 1113, 6605, 2]
+// Dependencies: [19, 5085, 5089, 21, 5662, 5662, 1113, 6606, 2]
 // Exports: default
 
-// Module 20209 (VoicePanelNsfwAlert)
+// Module 20210 (VoicePanelNsfwAlert)
 import GuildRecord from "GuildRecord" /* 5085 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import Fragment from "Fragment" /* 21 */;

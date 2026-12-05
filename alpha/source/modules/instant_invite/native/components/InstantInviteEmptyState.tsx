@@ -1,17 +1,17 @@
-// Module ID: 10585
-// Function ID: 10586
+// Module ID: 10586
+// Function ID: 10587
 // Name: InstantInviteEmptyState
-// Dependencies: [19, 17, 10566, 21, 5218, 575, 504, 1188, 10586, 1113, 7287, 6833, 10587, 5736, 10567, 5750, 2]
+// Dependencies: [19, 17, 10567, 21, 5218, 575, 504, 1188, 10587, 1113, 7289, 6835, 10588, 5736, 10568, 5750, 2]
 // Exports: default
 
-// Module 10585 (InstantInviteEmptyState)
+// Module 10586 (InstantInviteEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7287 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10567 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10586 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7289 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10568 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10587 */;
 import react from "react" /* 19 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10567 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -59,8 +59,8 @@ export default function InstantInviteEmptyState(link) {
     str = "";
   }
   items2 = [closure_5(tmp9, obj5), ];
-  const obj6 = { accessibilityLabel: intl3.string(stateFromStores(1113).t["3D5yo/"]), accessibilityRole: "button", onPress: onPressSettings, style: tmp.settingsButton, children: closure_5(stateFromStores(10587).SettingsIcon, {}) };
-  const PressableOpacity = tmp2(6833).PressableOpacity;
+  const obj6 = { accessibilityLabel: intl3.string(stateFromStores(1113).t["3D5yo/"]), accessibilityRole: "button", onPress: onPressSettings, style: tmp.settingsButton, children: closure_5(stateFromStores(10588).SettingsIcon, {}) };
+  const PressableOpacity = tmp2(6835).PressableOpacity;
   intl3 = tmp2(1113).intl;
   items2[1] = closure_5(PressableOpacity, obj6);
   items1[1] = closure_6(View, obj4);
@@ -79,7 +79,7 @@ export default function InstantInviteEmptyState(link) {
       }
       str3 = str4;
     }
-    const getMaxUsesOptions = tmp8(10567).getMaxUsesOptions;
+    const getMaxUsesOptions = tmp8(10568).getMaxUsesOptions;
     const found = getMaxUsesOptions.find((value) => value.value === stateFromStores.maxUses);
     let str5 = "";
     if (null != found) {

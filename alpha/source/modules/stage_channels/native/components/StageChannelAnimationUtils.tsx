@@ -1,15 +1,15 @@
-// Module ID: 14332
-// Function ID: 14333
+// Module ID: 14333
+// Function ID: 14334
 // Name: StageChannelAnimationUtils
-// Dependencies: [1658, 11460, 14177, 1633, 5762, 2]
+// Dependencies: [1658, 11461, 14178, 1633, 5762, 2]
 // Exports: useStageActionBarAnimation
 
-// Module 14332 (StageChannelAnimationUtils)
+// Module 14333 (StageChannelAnimationUtils)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11460 */;
-import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14177 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11461 */;
+import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14178 */;
 import size from "module_2" /* 2 */;
 
 let sum, tmp3, tmp4;

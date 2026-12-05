@@ -1,10 +1,10 @@
-// Module ID: 16522
-// Function ID: 16523
+// Module ID: 16524
+// Function ID: 16525
 // Name: AgeNoticeAgeGroupHeader
-// Dependencies: [32, 19, 17, 5881, 5064, 21, 5218, 575, 5051, 11815, 3626, 8004, 16512, 9671, 5947, 5736, 1113, 6833, 6908, 16523, 5750, 2]
+// Dependencies: [32, 19, 17, 5881, 5064, 21, 5218, 575, 5051, 11816, 3626, 8005, 16514, 9672, 5947, 5736, 1113, 6835, 6910, 16525, 5750, 2]
 // Exports: AgeNoticeAgeGroupHeader
 
-// Module 16522 (AgeNoticeAgeGroupHeader)
+// Module 16524 (AgeNoticeAgeGroupHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -13,9 +13,9 @@ import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 5881 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 11815 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16523 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 11816 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16525 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -60,7 +60,7 @@ function AccountStatusNotice(ageGroup) {
       obj6 = { handleOnBlogHook: handleOpenBlog };
       items[1] = closure_8(Text, obj5);
       const obj7 = { style: tmp.noticeDismiss, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: intl2.string(require("intl").t.WAI6xu), hitSlop: 12, onPress: tmp8, children: closure_8(require("XSmallIcon").XSmallIcon, { size: "sm", color: "icon-strong" }) };
-      const PressableOpacity = tmp2(6833).PressableOpacity;
+      const PressableOpacity = tmp2(6835).PressableOpacity;
       intl2 = tmp2(1113).intl;
       items[2] = closure_8(PressableOpacity, obj7);
       tmp9 = closure_9(View, obj3);

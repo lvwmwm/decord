@@ -1,9 +1,9 @@
-// Module ID: 7381
-// Function ID: 7382
+// Module ID: 7383
+// Function ID: 7384
 // Name: PhoneConstants
 // Dependencies: [2]
 
-// Module 7381 (PhoneConstants)
+// Module 7383 (PhoneConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/phone/PhoneConstants.tsx");

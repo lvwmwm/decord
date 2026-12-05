@@ -1,22 +1,22 @@
-// Module ID: 14686
-// Function ID: 14687
+// Module ID: 14688
+// Function ID: 14689
 // Name: ExecutedCommand
-// Dependencies: [17, 1408, 5067, 1389, 1071, 1419, 1416, 6517, 11849, 575, 8273, 6149, 8431, 8433, 12086, 1113, 12058, 2]
+// Dependencies: [17, 1408, 5067, 1389, 1071, 1419, 1416, 6518, 11850, 575, 8274, 6149, 8432, 8434, 12087, 1113, 12059, 2]
 // Exports: createExecutedCommand
 
-// Module 14686 (ExecutedCommand)
+// Module 14688 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
-import useMessageAuthor from "useMessageAuthor" /* 6517 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8431 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8433 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11849 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12058 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12086 */;
+import useMessageAuthor from "useMessageAuthor" /* 6518 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8434 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11850 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12059 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12087 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import UserStore from "UserStore" /* 1389 */;

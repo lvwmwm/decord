@@ -1,15 +1,15 @@
-// Module ID: 10959
-// Function ID: 10960
+// Module ID: 10960
+// Function ID: 10961
 // Name: EmojiPickerListComponentEmpty
-// Dependencies: [19, 17, 21, 5218, 575, 10960, 10964, 6963, 1188, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 10961, 10965, 6965, 1188, 1113, 2]
 
-// Module 10959 (EmojiPickerListComponentEmpty)
+// Module 10960 (EmojiPickerListComponentEmpty)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import SearchEmpty from "SearchEmpty" /* 10960 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 10964 */;
+import SearchEmpty from "SearchEmpty" /* 10961 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 10965 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ const memoResult = react.memo(function EmojiPickerListComponentEmpty(insetBottom
   const obj2 = useModalDismissGuardRefreshControl;
   const modalDismissGuardRefreshControl = obj2.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp3(6963).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp3(6965).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }

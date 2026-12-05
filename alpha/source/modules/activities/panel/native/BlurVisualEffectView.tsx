@@ -1,9 +1,9 @@
-// Module ID: 20053
-// Function ID: 20054
+// Module ID: 20054
+// Function ID: 20055
 // Name: BlurVisualEffectView
 // Dependencies: [19, 17, 1071, 21, 5215, 575, 5727, 5722, 2]
 
-// Module 20053 (BlurVisualEffectView)
+// Module 20054 (BlurVisualEffectView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

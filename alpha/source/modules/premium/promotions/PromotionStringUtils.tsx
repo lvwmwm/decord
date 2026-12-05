@@ -1,10 +1,10 @@
-// Module ID: 13790
-// Function ID: 13791
+// Module ID: 13791
+// Function ID: 13792
 // Name: PromotionStringUtils
 // Dependencies: [2182, 1391, 504, 2178, 6002, 1113, 2192, 2]
 // Exports: getHelpArticleLinkProps, useFormatStringWithCommonPremiumParams
 
-// Module 13790 (PromotionStringUtils)
+// Module 13791 (PromotionStringUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;

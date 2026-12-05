@@ -1,12 +1,12 @@
-// Module ID: 14271
-// Function ID: 14272
+// Module ID: 14272
+// Function ID: 14273
 // Name: getEffectiveNoiseCancellation
-// Dependencies: [1381, 14272, 2]
+// Dependencies: [1381, 14273, 2]
 // Exports: default
 
-// Module 14271 (getEffectiveNoiseCancellation)
+// Module 14272 (getEffectiveNoiseCancellation)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import WindowsEffectsExperiment from "WindowsEffectsExperiment" /* 14272 */;
+import WindowsEffectsExperiment from "WindowsEffectsExperiment" /* 14273 */;
 import size from "module_2" /* 2 */;
 
 const deep_noise_suppression = "deep_noise_suppression";

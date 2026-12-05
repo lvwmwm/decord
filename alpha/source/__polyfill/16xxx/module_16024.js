@@ -1,37 +1,44 @@
 // Module ID: 16024
 // Function ID: 16025
-// Dependencies: [16025, 16028, 16010, 16032, 16033, 16029]
+// Dependencies: [16025, 16036, 16038, 16041, 16044, 16045]
 
 // Module 16024
-import _mod16010 from "module_16010" /* 16010 */;
 import _mod16025 from "module_16025" /* 16025 */;
-import _mod16029 from "module_16029" /* 16029 */;
-import _mod16032 from "module_16032" /* 16032 */;
-import _mod16033 from "module_16033" /* 16033 */;
-import prop from "module_16028" /* 16028 */;
+import _mod16036 from "module_16036" /* 16036 */;
+import _mod16038 from "module_16038" /* 16038 */;
+import _mod16041 from "module_16041" /* 16041 */;
+import _mod16044 from "module_16044" /* 16044 */;
+import _mod16045 from "module_16045" /* 16045 */;
 
-let tmp2;
-let closure_2 = _mod16025("wks");
-const _Symbol = _mod16010.Symbol;
-if (prop) {
-  tmp2 = _Symbol.for || _mod16010.Symbol;
-  const tmp3 = _Symbol.for || _mod16010.Symbol;
-} else {
-  tmp2 = _Symbol && _mod16010.Symbol.withoutSetter || _mod16032;
-}
-let closure_3 = tmp2;
+let closure_3 = _mod16025("toPrimitive");
 
-export default (arg0) => {
-  if (!_mod16033(closure_2, arg0)) {
-    if (_mod16029) {
-      let tmp6;
-      const tmpResult = _mod16033;
-      if (tmpResult(_mod16010.Symbol, arg0)) {
-        tmp6 = tmp(16010).Symbol[arg0];
+export default function(arg0, arg1) {
+  if (_mod16036(arg0)) {
+    if (!_mod16038(arg0)) {
+      let str = arg1;
+      const tmp4 = _mod16041(arg0, closure_3);
+      if (tmp4) {
+        if (undefined === str) {
+          str = "default";
+        }
+        const tmp5 = _mod16044(tmp4, arg0, str);
+        if (_mod16036(tmp5)) {
+          if (!_mod16038(tmp5)) {
+            const self = this;
+            const self2 = this;
+            const tmp7 = new TypeError("Can't convert object to primitive value");
+            throw tmp7;
+          }
+        }
+        return tmp5;
+      } else {
+        let str2 = str;
+        if (undefined === str) {
+          str2 = "number";
+        }
+        return _mod16045(arg0, str2);
       }
-      closure_2[arg0] = tmp6;
     }
-    tmp6 = closure_3(`Symbol.${arg0}`);
   }
-  return closure_2[arg0];
+  return arg0;
 };

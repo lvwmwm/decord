@@ -1,9 +1,9 @@
-// Module ID: 8982
-// Function ID: 8983
+// Module ID: 8983
+// Function ID: 8984
 // Name: Autocompleter
-// Dependencies: [7744, 8983, 5148, 5160, 1389, 6600, 6076, 8984, 5048, 6604, 8986, 8990, 2157, 5833, 5837, 2073, 1382, 12, 6603, 2]
+// Dependencies: [7746, 8984, 5148, 5160, 1389, 6601, 6076, 8985, 5048, 6605, 8987, 8991, 2157, 5833, 5837, 2073, 1382, 12, 6604, 2]
 
-// Module 8982 (Autocompleter)
+// Module 8983 (Autocompleter)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import _modDef2073 from "module_2073" /* 2073 */;
@@ -12,12 +12,12 @@ import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import findCodedLinks from "findCodedLinks" /* 5833 */;
 import CodedLink from "CodedLink" /* 5837 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6076 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6600 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6603 */;
-import GuildUtilsDefault from "GuildUtils" /* 6604 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7744 */;
-import LinkRecord from "LinkRecord" /* 8983 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6601 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6604 */;
+import GuildUtilsDefault from "GuildUtils" /* 6605 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8985 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7746 */;
+import LinkRecord from "LinkRecord" /* 8984 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

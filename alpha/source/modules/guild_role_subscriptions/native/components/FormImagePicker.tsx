@@ -1,15 +1,15 @@
-// Module ID: 20911
-// Function ID: 20912
+// Module ID: 20918
+// Function ID: 20919
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5218, 575, 6551, 1451, 12355, 1113, 5930, 19121, 9989, 5736, 5750, 2]
+// Dependencies: [5, 19, 17, 21, 5218, 575, 6552, 1451, 12356, 1113, 5930, 19124, 9990, 5736, 5750, 2]
 // Exports: default
 
-// Module 20911 (FormImagePicker)
+// Module 20918 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6551 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12355 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6552 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(19121).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(19124).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;
@@ -179,7 +179,7 @@ class ImagePickerIcon {
         standalone = tmp.standaloneIcon;
       }
       items4[1] = standalone;
-      const obj4 = { style: items4, children: tmp10(image(9989).PencilIcon, { color: "#292b30", size: "sm" }) };
+      const obj4 = { style: items4, children: tmp10(image(9990).PencilIcon, { color: "#292b30", size: "sm" }) };
       tmp10Result = tmp10(tmp15, obj4);
     }
     items3[1] = tmp10Result;

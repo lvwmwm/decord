@@ -1,10 +1,10 @@
-// Module ID: 9147
-// Function ID: 9148
+// Module ID: 9148
+// Function ID: 9149
 // Name: StageChannelUpsell
-// Dependencies: [32, 19, 17, 5071, 9148, 9104, 1071, 21, 5218, 575, 6833, 1188, 7885, 5930, 9149, 5736, 1113, 5750, 5783, 9150, 2124, 5645, 2]
+// Dependencies: [32, 19, 17, 5071, 9149, 9105, 1071, 21, 5218, 575, 6835, 1188, 7886, 5930, 9150, 5736, 1113, 5750, 5783, 9151, 2124, 5645, 2]
 // Exports: default
 
-// Module 9147 (StageChannelUpsell)
+// Module 9148 (StageChannelUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,11 +17,11 @@ import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import Pressables from "Pressables" /* 6833 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7885 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9104 */;
-import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9148 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9149 */;
+import Pressables from "Pressables" /* 6835 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7886 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9105 */;
+import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9149 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9150 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -117,7 +117,7 @@ export default function StageChannelUpsell(arg0) {
               obj.popWithKey(closure_1_11);
             }
           };
-          obj2.pushLazy(asyncRequire(9150, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
+          obj2.pushLazy(asyncRequire(9151, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
           closure_2();
           const obj4 = ActionSheetActionCreatorsDefault;
           obj4.hideActionSheet();

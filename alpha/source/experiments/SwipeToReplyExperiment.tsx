@@ -1,13 +1,13 @@
-// Module ID: 11681
-// Function ID: 11682
+// Module ID: 11682
+// Function ID: 11683
 // Name: SwipeToReplyExperiment
-// Dependencies: [11682, 11683, 11684, 2]
+// Dependencies: [11683, 11684, 11685, 2]
 // Exports: useIsMessageSwipeActionsEnabled
 
-// Module 11681 (SwipeToReplyExperiment)
-import LaunchPadConstants from "LaunchPadConstants" /* 11682 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11683 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11684 */;
+// Module 11682 (SwipeToReplyExperiment)
+import LaunchPadConstants from "LaunchPadConstants" /* 11683 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11684 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11685 */;
 import size from "module_2" /* 2 */;
 
 const LaunchPadTypes = LaunchPadConstants.LaunchPadTypes;

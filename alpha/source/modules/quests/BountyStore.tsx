@@ -1,9 +1,9 @@
-// Module ID: 9688
-// Function ID: 9689
+// Module ID: 9689
+// Function ID: 9690
 // Name: BountyStore
 // Dependencies: [6085, 504, 572, 2]
 
-// Module 9688 (BountyStore)
+// Module 9689 (BountyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;

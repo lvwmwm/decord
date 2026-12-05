@@ -1,17 +1,17 @@
-// Module ID: 13194
-// Function ID: 13195
+// Module ID: 13195
+// Function ID: 13196
 // Name: ApplicationCommandBar
-// Dependencies: [32, 19, 17, 5130, 21, 5218, 575, 6075, 6833, 1113, 1188, 504, 13006, 5930, 5736, 8212, 5876, 13195, 2]
+// Dependencies: [32, 19, 17, 5130, 21, 5218, 575, 6075, 6835, 1113, 1188, 504, 13007, 5930, 5736, 8213, 5876, 13196, 2]
 // Exports: default
 
-// Module 13194 (ApplicationCommandBar)
+// Module 13195 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import usePreviousDefault from "usePrevious" /* 5876 */;
 import LegacyTokens from "LegacyTokens" /* 6075 */;
-import Pressables from "Pressables" /* 6833 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13006 */;
+import Pressables from "Pressables" /* 6835 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13007 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -41,7 +41,7 @@ let size1;
 let tmp2;
 let tmp4;
 const native = tmp4(1188);
-const DescriptionEllipsisDefault = tmp2(13195);
+const DescriptionEllipsisDefault = tmp2(13196);
 function ApplicationCommandOptionItem(arg0) {
   let LegacyText;
   let intl;
@@ -417,9 +417,9 @@ export default function _default(command) {
   items5[3] = tmp19Result;
   items8 = [c10(tmp21, obj3), , , ];
   const obj9 = { style: tmp.applicationDescriptionDivider };
-  items8[1] = ref(command(8212).FormDivider, obj9);
+  items8[1] = ref(command(8213).FormDivider, obj9);
   items8[2] = ref(stateFromStores, { command, option: currentOption, optionState: tmp17 });
   const obj10 = { style: tmp.applicationDescriptionDivider };
-  items8[3] = ref(command(8212).FormDivider, obj10);
+  items8[3] = ref(command(8213).FormDivider, obj10);
   return c10(onPressOption, obj2);
 };

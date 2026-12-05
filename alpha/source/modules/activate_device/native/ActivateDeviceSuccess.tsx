@@ -1,17 +1,17 @@
-// Module ID: 15123
-// Function ID: 15124
+// Module ID: 15124
+// Function ID: 15125
 // Name: ActivateDeviceSuccess
-// Dependencies: [19, 17, 21, 5218, 1113, 5851, 5930, 1416, 15122, 5736, 5750, 2]
+// Dependencies: [19, 17, 21, 5218, 1113, 5851, 5930, 1416, 15123, 5736, 5750, 2]
 // Exports: ActivateDeviceSuccess
 
-// Module 15123 (ActivateDeviceSuccess)
+// Module 15124 (ActivateDeviceSuccess)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import scopes2 from "scopes" /* 5851 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15122 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15123 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

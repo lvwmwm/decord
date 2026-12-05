@@ -1,10 +1,10 @@
-// Module ID: 15688
-// Function ID: 15689
+// Module ID: 15689
+// Function ID: 15690
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 1389, 8741, 6015, 5064, 21, 5218, 575, 15689, 8855, 504, 2178, 11294, 5051, 1188, 5736, 1113, 6833, 6908, 5750, 8715, 12923, 2]
+// Dependencies: [19, 17, 1389, 8742, 6015, 5064, 21, 5218, 575, 15690, 8856, 504, 2178, 11295, 5051, 1188, 5736, 1113, 6835, 6910, 5750, 8716, 12924, 2]
 // Exports: default
 
-// Module 15688 (UserProfileDismissibleUpsells)
+// Module 15689 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -12,10 +12,10 @@ import native from "native" /* 1188 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import ColorConstants from "ColorConstants" /* 6015 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
-import Constants from "Constants" /* 8741 */;
-import ShopIcon from "ShopIcon" /* 12923 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8716 */;
+import Constants from "Constants" /* 8742 */;
+import ShopIcon from "ShopIcon" /* 12924 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -121,7 +121,7 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
                 },
               children: metroImportAll(XSmallIcon.XSmallIcon, { size: "sm" })
             };
-            const PressableOpacity = tmp(6833).PressableOpacity;
+            const PressableOpacity = tmp(6835).PressableOpacity;
             intl2 = tmp(1113).intl;
             items[1] = metroImportAll(PressableOpacity, obj6);
             items1 = [React4(View, obj4), ];

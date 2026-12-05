@@ -1,10 +1,10 @@
-// Module ID: 13255
-// Function ID: 13256
+// Module ID: 13256
+// Function ID: 13257
 // Name: SpamMessageHamActionSheet
-// Dependencies: [32, 19, 17, 1389, 21, 5218, 575, 504, 13250, 5925, 1113, 5645, 7620, 7619, 7676, 8212, 5750, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5218, 575, 504, 13251, 5925, 1113, 5645, 7622, 7621, 7678, 8213, 5750, 2]
 // Exports: default
 
-// Module 13255 (SpamMessageHamActionSheet)
+// Module 13256 (SpamMessageHamActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,11 +12,11 @@ import intl4 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7619 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7676 */;
-import _mod8212 from "module_8212" /* 8212 */;
-import useMessageRequestActions from "useMessageRequestActions" /* 13250 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7678 */;
+import _mod8213 from "module_8213" /* 8213 */;
+import useMessageRequestActions from "useMessageRequestActions" /* 13251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -114,7 +114,7 @@ export default function SpamMessageRequestHamActionSheet(arg0) {
       return closure_4(arg0);
     }
   };
-  const FormSwitchRow = _mod8212.FormSwitchRow;
+  const FormSwitchRow = _mod8213.FormSwitchRow;
   intl2 = intl4.intl;
   items2 = [closure_7(FormSwitchRow, obj8), ];
   const obj9 = { style: tmp.buttonContainer, children: closure_7(Button, obj10) };

@@ -1,22 +1,22 @@
-// Module ID: 10627
-// Function ID: 10628
+// Module ID: 10628
+// Function ID: 10629
 // Name: InstantInviteRow
-// Dependencies: [19, 17, 5067, 10566, 5089, 10578, 1389, 10628, 5847, 21, 5218, 575, 504, 5832, 10567, 10629, 6833, 1188, 9250, 5274, 1113, 1416, 2157, 5736, 6824, 10630, 2]
+// Dependencies: [19, 17, 5067, 10567, 5089, 10579, 1389, 10629, 5847, 21, 5218, 575, 504, 5832, 5227, 1113, 10568, 10630, 6835, 1188, 9251, 5274, 1416, 2157, 5736, 6826, 10631, 2]
 
-// Module 10627 (InstantInviteRow)
+// Module 10628 (InstantInviteRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 5847 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10567 */;
-import InviteQueue from "InviteQueue" /* 10629 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10568 */;
+import InviteQueue from "InviteQueue" /* 10630 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10567 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10578 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10579 */;
 import UserStore from "UserStore" /* 1389 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10628 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10629 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -71,26 +71,27 @@ const memoResult = react.memo(function InstantInviteRow(row) {
   let obj3 = row(onPressAvatar[12]);
   const items2 = [ChannelStore];
   const stateFromStores2 = obj3.useStateFromStores(items2, () => ChannelStore.getChannel(id));
+  const tmp8 = code;
   let str = code(onPressAvatar[13])(stateFromStores2);
   if (null == code) {
     return null;
   } else {
     let type = row.type;
-    if (tmp2(tmp3[14]).RowTypes.DM !== type) {
+    if (tmp2(tmp3[16]).RowTypes.DM !== type) {
       let str2;
       let T;
       let tmp15;
-      if (tmp2(tmp3[14]).RowTypes.FRIEND !== type) {
-        if (tmp2(tmp3[14]).RowTypes.GROUP_DM === type) {
+      if (tmp2(tmp3[16]).RowTypes.FRIEND !== type) {
+        if (tmp2(tmp3[16]).RowTypes.GROUP_DM === type) {
           let tmp20 = null;
           if (null != stateFromStores2) {
-            const Avatar2 = tmp2(tmp3[17]).Avatar;
-            const makeSource2 = tmp8(tmp3[21]).makeSource;
-            code(tmp3[21]);
+            const Avatar2 = tmp2(tmp3[19]).Avatar;
+            const makeSource2 = tmp8(tmp3[22]).makeSource;
+            tmp8(tmp3[22]);
             let obj5 = { id: null, icon: null, applicationId: null, size: 32 };
             ({ id: obj12.id, icon: obj12.icon, application_id: obj12.applicationId } = stateFromStores2);
-            tmp20 = <Avatar2 source={makeSource2(code(tmp3[21]).getChannelIconURL(obj5))} size={tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32} />;
-            const tmp8Result6 = code(tmp3[21]);
+            tmp20 = <Avatar2 source={makeSource2(tmp8(tmp3[22]).getChannelIconURL(obj5))} size={tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32} />;
+            const tmp8Result6 = tmp8(tmp3[22]);
           }
           if (str == null) {
             str = "";
@@ -98,7 +99,7 @@ const memoResult = react.memo(function InstantInviteRow(row) {
           str2 = str;
           T = undefined;
           tmp15 = tmp20;
-        } else if (tmp2(tmp3[14]).RowTypes.CHANNEL === type) {
+        } else if (tmp2(tmp3[16]).RowTypes.CHANNEL === type) {
           let guild_id;
           if (stateFromStores2 != null) {
             guild_id = stateFromStores2.guild_id;
@@ -111,15 +112,15 @@ const memoResult = react.memo(function InstantInviteRow(row) {
             return null;
           } else {
             if (null != guild.icon) {
-              const Avatar = tmp2(tmp3[17]).Avatar;
-              const makeSource = tmp8(tmp3[21]).makeSource;
-              code(tmp3[21]);
+              const Avatar = tmp2(tmp3[19]).Avatar;
+              const makeSource = tmp8(tmp3[22]).makeSource;
+              tmp8(tmp3[22]);
               const obj7 = { id: null, icon: null, size: 32 };
               ({ id: obj9.id, icon: obj9.icon } = guild);
-              tmp15 = <Avatar source={makeSource(code(tmp3[21]).getGuildIconURL(obj7))} size={tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32} />;
-              const tmp8Result8 = code(tmp3[21]);
+              tmp15 = <Avatar source={makeSource(tmp8(tmp3[22]).getGuildIconURL(obj7))} size={tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32} />;
+              const tmp8Result8 = tmp8(tmp3[22]);
             } else {
-              const tmp2Result = tmp2(tmp3[22]);
+              const tmp2Result = tmp2(tmp3[23]);
               const acronym = tmp2Result.getAcronym(guild.name);
               tmp15 = <View style={tmp.acronym}>{null}</View>;
             }
@@ -144,6 +145,10 @@ const memoResult = react.memo(function InstantInviteRow(row) {
             if (null != code) {
               closure_2_9(tmp, id, arg0 ? InviteSendStates.SENT : InviteSendStates.ERROR);
               if (arg0) {
+                const AccessibilityAnnouncer = row(onPressAvatar[14]).AccessibilityAnnouncer;
+                const announce = AccessibilityAnnouncer.announce;
+                const intl = row(onPressAvatar[15]).intl;
+                announce(intl.string(row(onPressAvatar[15]).t.PuLLzP));
                 if (closure_1_3 != null) {
                   closure_1_3();
                 }
@@ -183,7 +188,7 @@ const memoResult = react.memo(function InstantInviteRow(row) {
         }
       }
       const obj11 = { start, end, icon: tmp15, label: str2, trailing: null, onPress: handlePress, disabled: tmp32, accessibilityActions: tmp19, onAccessibilityAction: T };
-      const TableRow = tmp2(tmp3[24]).TableRow;
+      const TableRow = tmp2(tmp3[25]).TableRow;
       tmp32 = null != stateFromStores1 || stateFromStores;
       const tmp31 = jsx;
       if (!tmp32) {
@@ -204,27 +209,27 @@ const memoResult = react.memo(function InstantInviteRow(row) {
       style: { padding: 8, margin: -8 },
       children: jsx(Avatar3, obj15)
     };
-    const PressableOpacity = tmp2(tmp3[16]).PressableOpacity;
+    const PressableOpacity = tmp2(tmp3[18]).PressableOpacity;
     let avatarSource;
-    Avatar3 = tmp2(tmp3[17]).Avatar;
+    Avatar3 = tmp2(tmp3[19]).Avatar;
     if (user != null) {
       avatarSource = user.getAvatarSource(undefined);
     }
     if (avatarSource == null) {
       avatarSource = null;
     }
-    obj15 = { source: avatarSource, size: tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32 };
+    obj15 = { source: avatarSource, size: tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32 };
     const obj16 = { nick: tmp8Result10.getGlobalName(user), user };
     const tmp24Result = jsx(PressableOpacity, obj14);
-    const tmp8Result9 = code(tmp3[18]);
+    const tmp8Result9 = tmp8(tmp3[20]);
     let tmp29;
-    tmp8Result10 = code(tmp3[19]);
+    tmp8Result10 = tmp8(tmp3[21]);
     const tmp24Result2 = jsx(tmp8Result9, obj16);
     if (null != onPressAvatar) {
-      const intl = tmp2(tmp3[20]).intl;
+      let intl = tmp2(tmp3[15]).intl;
       const formatToPlainString = intl.formatToPlainString;
       let tag;
-      const uCenkh = tmp2(tmp3[20]).t.uCenkh;
+      const uCenkh = tmp2(tmp3[15]).t.uCenkh;
       if (user != null) {
         tag = user.tag;
       }

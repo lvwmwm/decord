@@ -1,10 +1,10 @@
-// Module ID: 20673
-// Function ID: 20674
+// Module ID: 20680
+// Function ID: 20681
 // Name: useEmojiName
 // Dependencies: [6090, 504, 38, 5164, 2]
 // Exports: default
 
-// Module 20673 (useEmojiName)
+// Module 20680 (useEmojiName)
 import _modDef38 from "module_38" /* 38 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import EmojiStore from "EmojiStore" /* 6090 */;

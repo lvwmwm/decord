@@ -1,9 +1,9 @@
-// Module ID: 7744
-// Function ID: 7745
+// Module ID: 7746
+// Function ID: 7747
 // Name: ThreadMemberListStore
-// Dependencies: [32, 5067, 5130, 7745, 5601, 7770, 1389, 1071, 12, 11, 5155, 5274, 1257, 504, 572, 2]
+// Dependencies: [32, 5067, 5130, 7747, 5601, 7772, 1389, 1071, 12, 11, 5155, 5274, 1257, 504, 572, 2]
 
-// Module 7744 (ThreadMemberListStore)
+// Module 7746 (ThreadMemberListStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,9 +13,9 @@ import UserUtilsDefault from "UserUtils" /* 5274 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7745 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7747 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

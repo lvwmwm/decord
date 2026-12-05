@@ -1,15 +1,15 @@
-// Module ID: 18845
-// Function ID: 18846
+// Module ID: 18847
+// Function ID: 18848
 // Name: SecureFramesCallVerificationBottomSheet
-// Dependencies: [19, 5428, 1071, 21, 504, 9302, 8964, 9314, 1113, 9299, 2]
+// Dependencies: [19, 5428, 1071, 21, 504, 9303, 8965, 9315, 1113, 9300, 2]
 // Exports: default
 
-// Module 18845 (SecureFramesCallVerificationBottomSheet)
+// Module 18847 (SecureFramesCallVerificationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showShareActionSheet from "showShareActionSheet" /* 8964 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9302 */;
-import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9314 */;
+import showShareActionSheet from "showShareActionSheet" /* 8965 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9303 */;
+import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9315 */;
 import react from "react" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import size from "module_2" /* 2 */;
@@ -49,6 +49,6 @@ export default function SecureFramesCallVerificationBottomSheet(channelId) {
   const format = intl3.format;
   let obj3 = { helpArticle: obj4.getSecureFramesHelpdeskArticle() };
   const wKxADe = channelId(1113).t.wKxADe;
-  obj4 = channelId(9299);
+  obj4 = channelId(9300);
   return <tmp3 title={intl.string(channelId(1113).t.cTQI5t)} subtitle={intl2.string(channelId(1113).t["MPp7+C"])} footer={format(wKxADe, obj3)} epochAuthenticator={stateFromStores} onShareClick={callback} />;
 };

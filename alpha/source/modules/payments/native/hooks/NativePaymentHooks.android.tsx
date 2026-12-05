@@ -1,10 +1,10 @@
-// Module ID: 10067
-// Function ID: 10068
+// Module ID: 10068
+// Function ID: 10069
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 6012, 3, 504, 12, 10068, 2190, 2]
+// Dependencies: [5, 32, 19, 502, 6012, 3, 504, 12, 10069, 2190, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
-// Module 10067 (NativePaymentHooks)
+// Module 10068 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

@@ -1,15 +1,15 @@
-// Module ID: 15127
-// Function ID: 15128
+// Module ID: 15128
+// Function ID: 15129
 // Name: GuildSettingsPickerBottomSheet
-// Dependencies: [19, 17, 21, 5218, 575, 15128, 7620, 7619, 15132, 5645, 5750, 38, 9201, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 15129, 7622, 7621, 15133, 5645, 5750, 38, 9202, 2]
 
-// Module 15127 (GuildSettingsPickerBottomSheet)
+// Module 15128 (GuildSettingsPickerBottomSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
-import GuildPickerDefault from "GuildPicker" /* 15132 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
+import GuildPickerDefault from "GuildPicker" /* 15133 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -38,11 +38,11 @@ class GuildSettingsPickerBottomSheet {
     feature = feature.feature;
     ({ section: importDefault, subsection: dependencyMap, guildId } = feature);
     const tmp = closure_6();
-    let obj = feature(15128);
+    let obj = feature(15129);
     const guildSettingsPickerFeature = obj.useGuildSettingsPickerFeature(feature);
     ({ selectGuildCta, title, description, isGuildSupported } = guildSettingsPickerFeature);
-    let obj2 = { startExpanded: true, header: closure_4(feature(7619).BottomSheetTitleHeader, { title, subtitle: description }), children: closure_5(guildId, obj3) };
-    const BottomSheet = feature(7620).BottomSheet;
+    let obj2 = { startExpanded: true, header: closure_4(feature(7621).BottomSheetTitleHeader, { title, subtitle: description }), children: closure_5(guildId, obj3) };
+    const BottomSheet = feature(7622).BottomSheet;
     obj3 = { style: tmp.content, children: items };
     items = [, ];
     const obj4 = {

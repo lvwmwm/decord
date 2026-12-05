@@ -1,10 +1,10 @@
-// Module ID: 6151
-// Function ID: 6152
+// Module ID: 6152
+// Function ID: 6153
 // Name: MediaTypes
 // Dependencies: [1071, 1407, 2122, 5828, 1382, 2]
 // Exports: embedMediaToMediaItem, getMediaItemDisplayUrl, getUnfurledMediaItemType, isVisualUnfurledMediaItem, messageAttachmentToMediaItem, toContentScanMetadata, toUnfurledMediaItem
 
-// Module 6151 (MediaTypes)
+// Module 6152 (MediaTypes)
 import Constants from "Constants" /* 1071 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import FlagUtils from "FlagUtils" /* 1407 */;

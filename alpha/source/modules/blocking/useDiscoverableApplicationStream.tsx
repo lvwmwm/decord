@@ -1,10 +1,10 @@
-// Module ID: 10470
-// Function ID: 10471
+// Module ID: 10471
+// Function ID: 10472
 // Name: useDiscoverableApplicationStream
 // Dependencies: [5796, 5160, 1071, 504, 2]
 // Exports: default
 
-// Module 10470 (useDiscoverableApplicationStream)
+// Module 10471 (useDiscoverableApplicationStream)
 import Constants from "Constants" /* 1071 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;

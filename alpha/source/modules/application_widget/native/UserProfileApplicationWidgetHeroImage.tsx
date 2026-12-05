@@ -1,15 +1,15 @@
-// Module ID: 14870
-// Function ID: 14871
+// Module ID: 14872
+// Function ID: 14873
 // Name: UserProfileApplicationWidgetHeroImage
-// Dependencies: [19, 17, 1071, 21, 5218, 6892, 5763, 5930, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 6894, 5763, 5930, 2]
 // Exports: default
 
-// Module 14870 (UserProfileApplicationWidgetHeroImage)
+// Module 14872 (UserProfileApplicationWidgetHeroImage)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef6892 from "module_6892" /* 6892 */;
+import _modDef6894 from "module_6894" /* 6894 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -82,7 +82,7 @@ export default function UserProfileApplicationWidgetHeroImage(arg0) {
     }
   }
   let str2 = bound;
-  const tmp12 = _modDef6892;
+  const tmp12 = _modDef6894;
   if (bound == null) {
     str2 = "100%";
   }

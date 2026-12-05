@@ -1,19 +1,19 @@
-// Module ID: 13503
-// Function ID: 13504
+// Module ID: 13504
+// Function ID: 13505
 // Name: ContactSyncManager
-// Dependencies: [5, 7443, 1389, 13501, 13500, 1071, 510, 13502, 7587, 7375, 2]
+// Dependencies: [5, 7445, 1389, 13502, 13501, 1071, 510, 13503, 7589, 7377, 2]
 // Exports: removeLastUserContactsUpload
 
-// Module 13503 (ContactSyncManager)
+// Module 13504 (ContactSyncManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13500 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13502 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13501 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13503 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import UserStore from "UserStore" /* 1389 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13501 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13502 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, localAccount, set;

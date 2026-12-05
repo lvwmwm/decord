@@ -1,23 +1,23 @@
-// Module ID: 7441
-// Function ID: 7442
+// Module ID: 7443
+// Function ID: 7444
 // Name: GuildOnboardingActionCreators
-// Dependencies: [5, 32, 5123, 5067, 5130, 1389, 7436, 1071, 5136, 6073, 1287, 572, 1244, 6635, 12, 7442, 1257, 7578, 1258, 5599, 7579, 11, 1407, 7582, 7589, 2]
+// Dependencies: [5, 32, 5123, 5067, 5130, 1389, 7438, 1071, 5136, 6073, 1287, 572, 1244, 6636, 12, 7444, 1257, 7580, 1258, 5599, 7581, 11, 1407, 7584, 7591, 2]
 
-// Module 7441 (GuildOnboardingActionCreators)
+// Module 7443 (GuildOnboardingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6635 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6636 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7436 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7438 */;
 import Constants from "Constants" /* 1071 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -180,23 +180,23 @@ let obj = {
       tmp = prompts[prompts.length - 1];
     }
     const selectedOptions = GuildOnboardingPromptsStore.getSelectedOptions(guildId);
-    const obj2 = items1(7442);
+    const obj2 = items1(7444);
     const selectedRoleIds = obj2.getSelectedRoleIds(selectedOptions);
-    const obj3 = items1(7442);
+    const obj3 = items1(7444);
     const selectedChannelIds = obj3.getSelectedChannelIds(selectedOptions);
     if (GuildOnboardingPromptsStore.getEnabled(guildId)) {
       defaultChannelIds = obj.getDefaultChannelIds(guildId);
     } else {
       defaultChannelIds = [];
     }
-    const tmp2Result = items1(7442);
+    const tmp2Result = items1(7444);
     [arr3, arr4] = tmp2Result.getChannelCoverageForOnboarding(guildId, prompts, defaultChannelIds);
     const items = [...defaultChannelIds];
     _slicedToArray(tmp2Result.getChannelCoverageForOnboarding(guildId, prompts, defaultChannelIds), 2);
     const mapped = items.map((item) => channel.getChannel(item));
     const found = mapped.filter(tmp2(1257).isNotNullish);
-    const getFlattenedChannels = items1(7578).getFlattenedChannels;
-    items1(7578);
+    const getFlattenedChannels = items1(7580).getFlattenedChannels;
+    items1(7580);
     set = new Set(items);
     const length = getFlattenedChannels(guildId, set, found, true).length;
     if (null == tmp) {
@@ -206,9 +206,9 @@ let obj = {
       items1 = options.map((id) => id.id);
     }
     const connections = obj.getConnections(guildId);
-    const tmp2Result12 = items1(7442);
+    const tmp2Result12 = items1(7444);
     const providerConnectionState = tmp2Result12.getProviderConnectionState(connections);
-    const tmp2Result13 = items1(7442);
+    const tmp2Result13 = items1(7444);
     const applicationConnectionState = tmp2Result13.getApplicationConnectionState(connections);
     const obj4 = { step: prompts.length - 1, options_selected: num2, skipped: items1.length > 0, back: false, in_onboarding: true, is_final_step: true, roles_granted: selectedRoleIds.size, channels_granted: length, guild_onboarding_covered_channel_ids: arr3.map((id) => id.id), guild_onboarding_uncovered_channel_ids: arr4.map((id) => id.id) };
     const track = AnalyticsUtilsDefault.track;
@@ -223,20 +223,20 @@ let obj = {
     ({ connected: obj7.provider_connections_connected, notConnected: obj7.provider_connections_not_connected } = providerConnectionState);
     ({ connected: obj7.application_connections_connected, notConnected: obj7.application_connections_not_connected } = applicationConnectionState);
     track(GUILD_ONBOARDING_STEP_COMPLETED, obj4);
-    const ackGuildFeature = items1(7579).ackGuildFeature;
+    const ackGuildFeature = items1(7581).ackGuildFeature;
     const GUILD_ONBOARDING_QUESTION = ReadStateTypes.GUILD_ONBOARDING_QUESTION;
-    items1(7579);
+    items1(7581);
     const tmp13Result = SnowflakeUtilsDefault;
     ackGuildFeature(guildId, GUILD_ONBOARDING_QUESTION, tmp13Result.fromTimestamp(Date.now()));
     _updateOnboardingResponses(guildId, true);
     if (ImpersonateStore.isFullServerPreview(guildId)) {
-      const tmp2Result16 = items1(6635);
+      const tmp2Result16 = items1(6636);
       const result = tmp2Result16.updateImpersonatedChannels(guildId, items, []);
       const obj5 = { optInEnabled: defaultChannelIds.length > 0 };
-      const tmp2Result17 = items1(6635);
+      const tmp2Result17 = items1(6636);
       const result1 = tmp2Result17.updateImpersonatedData(guildId, obj5);
       const _Array = Array;
-      const tmp2Result18 = items1(6635);
+      const tmp2Result18 = items1(6636);
       const result2 = tmp2Result18.updateImpersonatedRoles(guildId, Array.from(selectedRoleIds));
       const currentUser = UserStore.getCurrentUser();
       if (null != currentUser) {
@@ -250,8 +250,8 @@ let obj = {
         }
         const obj6 = { memberOptions: obj8 };
         obj8 = { flags: tmp2Result20.setFlag(num3, GuildMemberFlags.COMPLETED_ONBOARDING, true) };
-        const updateImpersonatedData = items1(6635).updateImpersonatedData;
-        items1(6635);
+        const updateImpersonatedData = items1(6636).updateImpersonatedData;
+        items1(6636);
         tmp2Result20 = items1(1407);
         const result3 = updateImpersonatedData(guildId, obj6);
       }

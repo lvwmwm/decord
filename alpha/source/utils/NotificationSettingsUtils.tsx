@@ -1,16 +1,16 @@
-// Module ID: 7583
-// Function ID: 7584
+// Module ID: 7585
+// Function ID: 7586
 // Name: NotificationSettingsUtils
-// Dependencies: [7584, 5067, 6140, 6072, 1071, 5163, 6073, 1081, 1407, 5599, 1258, 2]
+// Dependencies: [7586, 5067, 6140, 6072, 1071, 5163, 6073, 1081, 1407, 5599, 1258, 2]
 // Exports: getCurrentChannelSettings, getCurrentGuildSettings, getManyCurrentChannelSettings, getManyCurrentGuildSettings, muteConfigToTimestamp, trackAccountNotificationSettingUpdated, trackChannelNotificationSettingsUpdate, trackGuildNotificationSettingsUpdate
 
-// Module 7583 (NotificationSettingsUtils)
+// Module 7585 (NotificationSettingsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import NotificationConstants from "NotificationConstants" /* 5163 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7584 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7586 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MessageStore from "MessageStore" /* 6140 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;

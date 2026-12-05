@@ -1,9 +1,9 @@
-// Module ID: 20643
-// Function ID: 20644
+// Module ID: 20650
+// Function ID: 20651
 // Name: EmojiRecord
 // Dependencies: [1409, 1408, 2]
 
-// Module 20643 (EmojiRecord)
+// Module 20650 (EmojiRecord)
 import Record from "Record" /* 1409 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;

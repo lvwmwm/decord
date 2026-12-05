@@ -1,18 +1,18 @@
-// Module ID: 19742
-// Function ID: 19743
+// Module ID: 19743
+// Function ID: 19744
 // Name: YouScreenContainer
-// Dependencies: [19, 17, 10278, 21, 5218, 575, 1633, 18041, 1499, 5397, 5175, 11789, 19743, 1361, 2]
+// Dependencies: [19, 17, 10279, 21, 5218, 575, 1633, 18043, 1499, 5397, 5175, 11790, 19744, 1361, 2]
 
-// Module 19742 (YouScreenContainer)
+// Module 19743 (YouScreenContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import DeviceUtils from "DeviceUtils" /* 5175 */;
-import MainTabsConstants from "MainTabsConstants" /* 10278 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11789 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18041 */;
+import MainTabsConstants from "MainTabsConstants" /* 10279 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11790 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18043 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -67,12 +67,12 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       tmp6Result2 = tmp6(tmp8, obj6);
     } else {
       const obj9 = { initialTab };
-      tmp6Result2 = tmp6(tmp2(19743), obj9);
+      tmp6Result2 = tmp6(tmp2(19744), obj9);
     }
     tmp6Result = tmp6(tmp8, obj5);
   } else {
     const obj10 = { initialTab };
-    tmp6Result = tmp6(tmp2(19743), obj10);
+    tmp6Result = tmp6(tmp2(19744), obj10);
   }
   return tmp6Result;
 });

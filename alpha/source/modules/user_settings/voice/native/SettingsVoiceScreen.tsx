@@ -1,21 +1,21 @@
-// Module ID: 17161
-// Function ID: 17162
+// Module ID: 17163
+// Function ID: 17164
 // Name: SettingsVoiceScreen
-// Dependencies: [19, 17, 2136, 8444, 1071, 21, 2192, 5218, 6022, 5225, 14274, 14275, 5930, 1113, 6991, 14273, 5736, 14270, 11686, 16484, 2]
+// Dependencies: [19, 17, 2136, 8445, 1071, 21, 2192, 5218, 6022, 5225, 14275, 14276, 5930, 1113, 6993, 14274, 5736, 14271, 11687, 16486, 2]
 // Exports: default
 
-// Module 17161 (SettingsVoiceScreen)
+// Module 17163 (SettingsVoiceScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
 import shared from "shared" /* 5225 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14270 */;
-import KrispLogo2 from "KrispLogo" /* 14273 */;
-import SettingLayoutDefault from "SettingLayout" /* 16484 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14271 */;
+import KrispLogo2 from "KrispLogo" /* 14274 */;
+import SettingLayoutDefault from "SettingLayout" /* 16486 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import Fragment from "Fragment" /* 21 */;
@@ -40,9 +40,9 @@ function KrispLogo() {
   const tmp4 = useThemeDefault();
   const obj = shared;
   if (obj.isThemeLight(tmp4)) {
-    tmp2Result = tmp2(14274);
-  } else {
     tmp2Result = tmp2(14275);
+  } else {
+    tmp2Result = tmp2(14276);
   }
   const obj2 = { style: tmp.krisp, children: items };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: intl.string(intl10.t.vFiCSx) };
@@ -50,7 +50,7 @@ function KrispLogo() {
   intl = tmp5(1113).intl;
   items = [metroImportAll(tmp2Result2, obj3), ];
   const obj4 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl10.t.hvVgAZ), onPress: KrispLogo2.handleKrispLinkPressed, children: metroImportAll(Text, obj5) };
-  const LegacyPressable = tmp5(6991).LegacyPressable;
+  const LegacyPressable = tmp5(6993).LegacyPressable;
   intl2 = tmp5(1113).intl;
   obj5 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl10.t.hvVgAZ) };
   Text = tmp5(5736).Text;

@@ -1,10 +1,10 @@
-// Module ID: 14139
-// Function ID: 14140
+// Module ID: 14140
+// Function ID: 14141
 // Name: RPCHelpers
-// Dependencies: [5, 2169, 2147, 5071, 5089, 2136, 6140, 5601, 1389, 5424, 5894, 1071, 1382, 5782, 1088, 12, 7758, 6035, 14140, 5831, 7757, 1384, 5852, 1287, 7759, 5417, 14142, 2]
+// Dependencies: [5, 2169, 2147, 5071, 5089, 2136, 6140, 5601, 1389, 5424, 5894, 1071, 1382, 5782, 1088, 12, 7760, 6035, 14141, 5831, 7759, 1384, 5852, 1287, 7761, 5417, 14143, 2]
 // Exports: containsSameValues, getDeprecatedVoiceSettingsWithShortcut, getVoiceConnectionState, getVoiceSettingsWithShortcut, hasMessageReadPermission, isMatchingOrigin, processSocketThrottlers, transformApplicationRelationship, transformBaseRelationship, transformBigFlag, transformChannel, transformGuildMember, transformRole, transformVoiceState, validateActivityInvite, validateApplication, validateOriginAndUpdateSocket, validatePostMessageTransport, validateSocketApplication
 
-// Module 14139 (RPCHelpers)
+// Module 14140 (RPCHelpers)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -14,11 +14,11 @@ import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import transformUserDefault from "transformUser" /* 7757 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7758 */;
-import RPCErrorDefault from "RPCError" /* 7759 */;
-import transformMessage from "transformMessage" /* 14140 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14142 */;
+import transformUserDefault from "transformUser" /* 7759 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7760 */;
+import RPCErrorDefault from "RPCError" /* 7761 */;
+import transformMessage from "transformMessage" /* 14141 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14143 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
@@ -617,18 +617,18 @@ export function getDeprecatedVoiceSettingsWithShortcut(fn) {
   let sorted;
   let sorted1;
   let tmp2;
-  const f133319 = (index, index2) => index.index - index2.index;
-  const f133320 = (id) => ({ id: id.id, name: id.name });
+  const f133341 = (index, index2) => index.index - index2.index;
+  const f133342 = (id) => ({ id: id.id, name: id.name });
   const settings = MediaEngineStore.getSettings();
   obj = { input: obj3, output: obj5, mode: { type: settings.mode, auto_threshold: settings.modeOptions.autoThreshold, threshold: settings.modeOptions.threshold, shortcut: tmp2, delay: settings.modeOptions.delay }, automatic_gain_control: null, echo_cancellation: null, noise_suppression: null, qos: null, silence_warning: null, deaf: null, mute: null };
-  obj3 = { available_devices: sorted.map(f133320), device_id: null, volume: null };
+  obj3 = { available_devices: sorted.map(f133342), device_id: null, volume: null };
   tmp2 = fn(settings);
   const values = Object.values(MediaEngineStore.getInputDevices());
-  sorted = values.sort(f133319);
+  sorted = values.sort(f133341);
   ({ inputDeviceId: obj2.device_id, inputVolume: obj2.volume } = settings);
-  obj5 = { available_devices: sorted1.map(f133320), device_id: null, volume: null };
+  obj5 = { available_devices: sorted1.map(f133342), device_id: null, volume: null };
   const values2 = Object.values(MediaEngineStore.getOutputDevices());
-  sorted1 = values2.sort(f133319);
+  sorted1 = values2.sort(f133341);
   ({ outputDeviceId: obj4.device_id, outputVolume: obj4.volume } = settings);
   ({ automaticGainControl: obj.automatic_gain_control, echoCancellation: obj.echo_cancellation, noiseSuppression: obj.noise_suppression, qos: obj.qos, silenceWarning: obj.silence_warning, deaf: obj.deaf, mute: obj.mute } = settings);
   return obj;

@@ -1,10 +1,10 @@
-// Module ID: 14520
-// Function ID: 14521
+// Module ID: 14522
+// Function ID: 14523
 // Name: ChatLoadingIndicator
-// Dependencies: [32, 19, 17, 5219, 5790, 6140, 5121, 1389, 2123, 1071, 21, 5218, 575, 5644, 5768, 2124, 504, 5736, 14521, 1658, 5762, 1113, 6833, 2]
+// Dependencies: [32, 19, 17, 5219, 5790, 6140, 5121, 1389, 2123, 1071, 21, 5218, 575, 5644, 5768, 2124, 504, 5736, 14523, 1658, 5762, 1113, 6835, 2]
 // Exports: ChannelHeaderLoadingIndicator, useShouldChannelShowLoadingIndicator
 
-// Module 14520 (ChatLoadingIndicator)
+// Module 14522 (ChatLoadingIndicator)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -324,7 +324,7 @@ export function ChannelHeaderLoadingIndicator() {
   const tmp14 = map1;
   if (stateFromStores1) {
     const obj6 = { onPress: openLoadingIndicatorDebugBody, children: tmp15 };
-    tmp14Result = tmp14(tmp2(6833).PressableOpacity, obj6);
+    tmp14Result = tmp14(tmp2(6835).PressableOpacity, obj6);
   }
   return tmp14Result;
 }

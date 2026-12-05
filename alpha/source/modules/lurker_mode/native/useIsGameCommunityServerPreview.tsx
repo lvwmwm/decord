@@ -1,10 +1,10 @@
-// Module ID: 18132
-// Function ID: 18133
+// Module ID: 18134
+// Function ID: 18135
 // Name: useIsGameCommunityServerPreview
 // Dependencies: [5151, 1071, 504, 2]
 // Exports: default, isGameCommunityServerPreview
 
-// Module 18132 (useIsGameCommunityServerPreview)
+// Module 18134 (useIsGameCommunityServerPreview)
 import Constants from "Constants" /* 1071 */;
 import LurkingStore from "LurkingStore" /* 5151 */;
 import size from "module_2" /* 2 */;

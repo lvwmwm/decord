@@ -135,7 +135,7 @@ class Spoiler extends PureComponent {
       let tmp6 = jsx;
       let mapped = Children1.map(hiddenContent, (type) => {
         let validElement;
-        const f90799 = (props) => {
+        const f90806 = (props) => {
           let Children;
           let cloneElement;
           let items;
@@ -147,7 +147,7 @@ class Spoiler extends PureComponent {
             if (Array.isArray(style)) {
               flattenResult = closure_2_5.flatten(style);
             }
-            const obj = { children: Children.map(props.props.children, f90799), style: items, onPress: "t" };
+            const obj = { children: Children.map(props.props.children, f90806), style: items, onPress: "t" };
             ({ Children, cloneElement } = tmp);
             items = [flattenResult, spoiler.spoiler];
             return cloneElement(props, obj);
@@ -183,7 +183,7 @@ class Spoiler extends PureComponent {
             mapped = type;
             if (!revealed) {
               const Children = tmp.Children;
-              mapped = Children.map(type, f90799);
+              mapped = Children.map(type, f90806);
             }
           }
           tmp10 = mapped;

@@ -1,9 +1,9 @@
-// Module ID: 14772
-// Function ID: 14773
+// Module ID: 14774
+// Function ID: 14775
 // Name: shared/ClipsConstants
 // Dependencies: [2]
 
-// Module 14772 (shared/ClipsConstants)
+// Module 14774 (shared/ClipsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ClipsConstants.tsx");

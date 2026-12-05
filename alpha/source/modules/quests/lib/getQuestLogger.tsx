@@ -1,10 +1,10 @@
-// Module ID: 9661
-// Function ID: 9662
+// Module ID: 9662
+// Function ID: 9663
 // Name: getQuestLogger
 // Dependencies: [1363, 1082, 3, 2]
 // Exports: getQuestLogger
 
-// Module 9661 (getQuestLogger)
+// Module 9662 (getQuestLogger)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;

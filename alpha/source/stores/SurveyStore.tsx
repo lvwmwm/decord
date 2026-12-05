@@ -1,16 +1,16 @@
-// Module ID: 7991
-// Function ID: 7992
+// Module ID: 7992
+// Function ID: 7993
 // Name: SurveyStore
-// Dependencies: [5600, 5089, 5150, 5251, 1389, 1071, 1088, 7992, 1083, 510, 2173, 504, 572, 2]
+// Dependencies: [5600, 5089, 5150, 5251, 1389, 1071, 1088, 7993, 1083, 510, 2173, 504, 572, 2]
 
-// Module 7991 (SurveyStore)
+// Module 7992 (SurveyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2173 from "module_2173" /* 2173 */;
-import surveyFetch from "surveyFetch" /* 7992 */;
+import surveyFetch from "surveyFetch" /* 7993 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

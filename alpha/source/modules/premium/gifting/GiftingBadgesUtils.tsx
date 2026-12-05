@@ -1,15 +1,15 @@
-// Module ID: 10342
-// Function ID: 10343
+// Module ID: 10343
+// Function ID: 10344
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 8857, 1389, 1113, 3000, 504, 5250, 5051, 8742, 8862, 2]
+// Dependencies: [19, 8858, 1389, 1113, 3000, 504, 5250, 5051, 8743, 8863, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useIsEligibleToShowGiftingBadgeCoachmark
 
-// Module 10342 (GiftingBadgesUtils)
+// Module 10343 (GiftingBadgesUtils)
 import intl2 from "intl" /* 1113 */;
 import _modDef3000 from "module_3000" /* 3000 */;
-import BadgeId from "BadgeId" /* 8742 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8857 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8862 */;
+import BadgeId from "BadgeId" /* 8743 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8858 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8863 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

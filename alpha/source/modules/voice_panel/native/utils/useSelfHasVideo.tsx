@@ -1,11 +1,11 @@
-// Module ID: 20092
-// Function ID: 20093
+// Module ID: 20093
+// Function ID: 20094
 // Name: useSelfHasVideo
-// Dependencies: [5412, 502, 2136, 504, 11500, 2]
+// Dependencies: [5412, 502, 2136, 504, 11501, 2]
 // Exports: default
 
-// Module 20092 (useSelfHasVideo)
-import participantHasVideo from "participantHasVideo" /* 11500 */;
+// Module 20093 (useSelfHasVideo)
+import participantHasVideo from "participantHasVideo" /* 11501 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

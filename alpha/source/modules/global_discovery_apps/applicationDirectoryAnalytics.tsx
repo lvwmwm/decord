@@ -1,10 +1,10 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15065
+// Function ID: 15066
 // Name: applicationDirectoryAnalytics
 // Dependencies: [5121, 5251, 1071, 1258, 2]
 // Exports: trackAppDirectoryProfileEmbed
 
-// Module 15064 (applicationDirectoryAnalytics)
+// Module 15065 (applicationDirectoryAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;

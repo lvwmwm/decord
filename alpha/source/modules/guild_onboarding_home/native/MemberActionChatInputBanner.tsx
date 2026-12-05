@@ -1,9 +1,9 @@
-// Module ID: 13057
-// Function ID: 13058
+// Module ID: 13058
+// Function ID: 13059
 // Name: MemberActionChatInputBanner
-// Dependencies: [32, 19, 17, 5219, 6090, 5067, 5130, 1071, 1392, 21, 5218, 575, 563, 5832, 5736, 1113, 1188, 12130, 5930, 1416, 5164, 13058, 7734, 1658, 5762, 13059, 6833, 1099, 13056, 7732, 2]
+// Dependencies: [32, 19, 17, 5219, 6090, 5067, 5130, 1071, 1392, 21, 5218, 575, 563, 5832, 5736, 1113, 1188, 12131, 5930, 1416, 5164, 13059, 7736, 1658, 5762, 13060, 6835, 1099, 13057, 7734, 2]
 
-// Module 13057 (MemberActionChatInputBanner)
+// Module 13058 (MemberActionChatInputBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,11 +15,11 @@ import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import Pressables from "Pressables" /* 6833 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12130 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13056 */;
-import MemberActionUtils from "MemberActionUtils" /* 13058 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13059 */;
+import Pressables from "Pressables" /* 6835 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12131 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13057 */;
+import MemberActionUtils from "MemberActionUtils" /* 13059 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13060 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -41,7 +41,7 @@ let obj3;
 let size;
 let size1;
 let tmp;
-const GuildOnboardingHomeTypes = tmp(7734);
+const GuildOnboardingHomeTypes = tmp(7736);
 function ActionChannelInfo(action) {
   let MkzlDL;
   let format;
@@ -431,7 +431,7 @@ let closure_18 = { code: "(function MemberActionChatInputBannerTsx1(){let[useRed
 let closure_19 = { code: "(function MemberActionChatInputBannerTsx2(){let[useReducedMotion,nextHeight,withDelay,isViewAction,completed,withTiming,DECELERATED_EASING]=this.__closure;if(useReducedMotion){return{height:nextHeight.get()};}return{height:withDelay(!isViewAction&&completed?1200:0,withTiming(nextHeight.get(),{duration:400,easing:DECELERATED_EASING}))};})" };
 const memoResult = react.memo(function MemberActionChatInputBannerGuarded(channel) {
   channel = channel.channel;
-  const obj = channel(7732);
+  const obj = channel(7734);
   const canSeeOnboardingHome = obj.useCanSeeOnboardingHome(channel.guild_id);
   const items = [GuildMemberStore];
   const obj2 = channel(563);
@@ -444,7 +444,7 @@ const memoResult = react.memo(function MemberActionChatInputBannerGuarded(channe
     return true === isPending;
   });
   let tmp3 = null;
-  const obj3 = channel(13058);
+  const obj3 = channel(13059);
   if (!obj3.useAllActionsCompleted(channel.guild_id)) {
     tmp3 = null;
     if (!stateFromStores) {

@@ -1,19 +1,19 @@
-// Module ID: 18942
-// Function ID: 18943
+// Module ID: 18945
+// Function ID: 18946
 // Name: ItemDetailsActionSheet
-// Dependencies: [19, 17, 5067, 5089, 8937, 21, 5218, 575, 504, 5832, 6854, 6675, 1188, 8948, 7675, 11413, 18943, 6915, 6824, 2]
+// Dependencies: [19, 17, 5067, 5089, 8938, 21, 5218, 575, 504, 5832, 6856, 6677, 1188, 8949, 7677, 11414, 18946, 6917, 6826, 2]
 // Exports: default
 
-// Module 18942 (ItemDetailsActionSheet)
+// Module 18945 (ItemDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6854 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6856 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import ICYMIStore from "ICYMIStore" /* 8937 */;
+import ICYMIStore from "ICYMIStore" /* 8938 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -25,14 +25,14 @@ let obj2;
 let tmp;
 let tmp5;
 const native = tmp(1188);
-const GuildIcon = tmp(6675);
-const GuildIconDefault = tmp5(6675);
-const TableRow2 = tmp(6824);
-const TableRowGroup2 = tmp(6915);
-const ActionSheet2 = tmp(7675);
-const ICYMIUtils = tmp(8948);
-const ActionSheetIconHeader2 = tmp(11413);
-const ICYMIContentSettingControl = tmp(18943);
+const GuildIcon = tmp(6677);
+const GuildIconDefault = tmp5(6677);
+const TableRow2 = tmp(6826);
+const TableRowGroup2 = tmp(6917);
+const ActionSheet2 = tmp(7677);
+const ICYMIUtils = tmp(8949);
+const ActionSheetIconHeader2 = tmp(11414);
+const ICYMIContentSettingControl = tmp(18946);
 const View = react_native.View;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { divider: obj2 };

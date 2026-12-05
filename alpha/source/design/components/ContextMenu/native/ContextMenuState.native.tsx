@@ -1,10 +1,10 @@
-// Module ID: 9992
-// Function ID: 9993
+// Module ID: 9993
+// Function ID: 9994
 // Name: ContextMenuState
 // Dependencies: [19, 560, 1265, 1711, 5647, 1658, 2]
 // Exports: hideContextMenu, resetContextMenuState, showContextMenu, updateContextMenuState, useActiveContextMenu, useContextMenuState, useIsContextMenuActive
 
-// Module 9992 (ContextMenuState)
+// Module 9993 (ContextMenuState)
 import react_native from "react-native" /* 1265 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;

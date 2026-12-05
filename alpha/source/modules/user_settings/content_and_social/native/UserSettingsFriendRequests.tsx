@@ -1,14 +1,14 @@
-// Module ID: 19736
-// Function ID: 19737
+// Module ID: 19737
+// Function ID: 19738
 // Name: UserSettingsFriendRequests
-// Dependencies: [19, 17, 1071, 21, 5043, 7332, 6915, 1113, 7678, 1407, 2]
+// Dependencies: [19, 17, 1071, 21, 5043, 7334, 6917, 1113, 7680, 1407, 2]
 // Exports: default
 
-// Module 19736 (UserSettingsFriendRequests)
+// Module 19737 (UserSettingsFriendRequests)
 import react_native from "react-native" /* 17 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -41,7 +41,7 @@ export default function UserSettingsFriendRequests() {
   }, items);
   let obj = { children: closure_8(TableRowGroup, obj2) };
   obj2 = { title: intl.string(setting(1113).t.vyodkM), hasIcons: false, children: items1 };
-  TableRowGroup = setting(6915).TableRowGroup;
+  TableRowGroup = setting(6917).TableRowGroup;
   intl = setting(1113).intl;
   const obj3 = {
     label: intl2.string(setting(1113).t.mGr3CX),
@@ -58,7 +58,7 @@ export default function UserSettingsFriendRequests() {
       return updateSetting(tmp3);
     }
   };
-  const TableSwitchRow = setting(7678).TableSwitchRow;
+  const TableSwitchRow = setting(7680).TableSwitchRow;
   intl2 = setting(1113).intl;
   items1 = [closure_7(TableSwitchRow, obj3), , ];
   const obj4 = {
@@ -78,7 +78,7 @@ export default function UserSettingsFriendRequests() {
       return updateSetting(addFlagResult);
     }
   };
-  const TableSwitchRow2 = setting(7678).TableSwitchRow;
+  const TableSwitchRow2 = setting(7680).TableSwitchRow;
   intl3 = setting(1113).intl;
   items1[1] = closure_7(TableSwitchRow2, obj4);
   const obj5 = {
@@ -98,7 +98,7 @@ export default function UserSettingsFriendRequests() {
       return updateSetting(addFlagResult);
     }
   };
-  const TableSwitchRow3 = setting(7678).TableSwitchRow;
+  const TableSwitchRow3 = setting(7680).TableSwitchRow;
   intl4 = setting(1113).intl;
   items1[2] = closure_7(TableSwitchRow3, obj5);
   return closure_7(View, obj);

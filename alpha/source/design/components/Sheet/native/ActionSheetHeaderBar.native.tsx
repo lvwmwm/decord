@@ -1,10 +1,10 @@
-// Module ID: 7625
-// Function ID: 7626
+// Module ID: 7627
+// Function ID: 7628
 // Name: ActionSheetHeaderBar
 // Dependencies: [19, 17, 21, 5218, 575, 1113, 1499, 5727, 5719, 2]
 // Exports: ActionSheetHeaderBar
 
-// Module 7625 (ActionSheetHeaderBar)
+// Module 7627 (ActionSheetHeaderBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;

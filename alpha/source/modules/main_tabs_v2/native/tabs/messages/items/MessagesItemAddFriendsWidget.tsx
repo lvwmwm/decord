@@ -1,20 +1,20 @@
-// Module ID: 18127
-// Function ID: 18128
+// Module ID: 18129
+// Function ID: 18130
 // Name: MessagesItemAddFriendsWidget
-// Dependencies: [5, 19, 17, 1071, 21, 14497, 575, 5218, 7953, 5924, 1113, 10565, 10564, 5395, 6833, 5736, 15089, 18128, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 14499, 575, 5218, 7954, 5924, 1113, 10566, 10565, 5395, 6835, 5736, 15090, 18130, 2]
 
-// Module 18127 (MessagesItemAddFriendsWidget)
+// Module 18129 (MessagesItemAddFriendsWidget)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7953 */;
-import IconActionButton from "IconActionButton" /* 14497 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15089 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18128 */;
+import Pressables from "Pressables" /* 6835 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7954 */;
+import IconActionButton from "IconActionButton" /* 14499 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15090 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18130 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

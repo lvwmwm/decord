@@ -1,14 +1,14 @@
-// Module ID: 13593
-// Function ID: 13594
+// Module ID: 13594
+// Function ID: 13595
 // Name: HubEmailConnectionStudentPrompt
-// Dependencies: [19, 17, 13582, 1071, 21, 5218, 5820, 575, 1505, 13592, 1188, 1113, 7607, 5930, 13594, 1258, 13595, 2]
+// Dependencies: [19, 17, 13583, 1071, 21, 5218, 5820, 575, 1505, 13593, 1188, 1113, 7609, 5930, 13595, 1258, 13596, 2]
 // Exports: default
 
-// Module 13593 (HubEmailConnectionStudentPrompt)
+// Module 13594 (HubEmailConnectionStudentPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HubConstants from "HubConstants" /* 13582 */;
+import HubConstants from "HubConstants" /* 13583 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,7 +56,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   dependencyMap = obj.useNavigation();
   let obj2 = { children: closure_7(View, obj3) };
   obj3 = { style: tmp.container, children: items };
-  const HubEmailConnectionScreen = onClose(13592).HubEmailConnectionScreen;
+  const HubEmailConnectionScreen = onClose(13593).HubEmailConnectionScreen;
   const obj4 = { style: tmp.header, children: intl.string(onClose(1113).t["+/Pv0h"]) };
   const LegacyText = onClose(1188).LegacyText;
   intl = onClose(1113).intl;
@@ -64,7 +64,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const obj5 = {
     DEPRECATED_style: tmp.row,
     leading: closure_6(tmp3, obj6),
-    trailing: invite(7607).Arrow,
+    trailing: invite(7609).Arrow,
     label: intl2.string(onClose(1113).t["a7a/D+"]),
     subLabel: intl3.string(onClose(1113).t.Gsegk8),
     onPress: function onContinue() {
@@ -74,15 +74,15 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
       closure_2.push(HubEmailConnectionSteps.VERIFY_EMAIL, obj2);
     }
   };
-  obj6 = { source: invite(13594) };
-  const tmp2 = invite(7607);
+  obj6 = { source: invite(13595) };
+  const tmp2 = invite(7609);
   tmp3 = invite(5930);
   intl2 = onClose(1113).intl;
   intl3 = onClose(1113).intl;
   items[1] = closure_6(tmp2, obj5);
-  const obj7 = { DEPRECATED_style: tmp.row, leading: closure_6(tmp5, obj8), trailing: invite(7607).Arrow, label: intl4.string(onClose(1113).t.GLG9n4), onPress: onClose };
-  obj8 = { source: invite(13595) };
-  const tmp4 = invite(7607);
+  const obj7 = { DEPRECATED_style: tmp.row, leading: closure_6(tmp5, obj8), trailing: invite(7609).Arrow, label: intl4.string(onClose(1113).t.GLG9n4), onPress: onClose };
+  obj8 = { source: invite(13596) };
+  const tmp4 = invite(7609);
   tmp5 = invite(5930);
   intl4 = onClose(1113).intl;
   items[2] = closure_6(tmp4, obj7);

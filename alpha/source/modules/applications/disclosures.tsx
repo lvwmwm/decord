@@ -1,14 +1,14 @@
-// Module ID: 7867
-// Function ID: 7868
+// Module ID: 7868
+// Function ID: 7869
 // Name: disclosures
-// Dependencies: [5, 1071, 1287, 7868, 1113, 2]
+// Dependencies: [5, 1071, 1287, 7869, 1113, 2]
 // Exports: ackDisclosures, getDisclosures, getTextForDisclosure
 
-// Module 7867 (disclosures)
+// Module 7868 (disclosures)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import applications from "applications" /* 7868 */;
+import applications from "applications" /* 7869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

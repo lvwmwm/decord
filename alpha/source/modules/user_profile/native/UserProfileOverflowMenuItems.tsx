@@ -1,10 +1,10 @@
-// Module ID: 15534
-// Function ID: 15535
+// Module ID: 15535
+// Function ID: 15536
 // Name: UserProfileOverflowMenuItems
-// Dependencies: [1071, 11564, 1113, 7985, 5645, 11568, 2124, 1266, 7980, 11565, 15535, 15535, 8282, 1381, 13444, 1258, 7667, 5274, 5924, 7673, 2]
+// Dependencies: [1071, 11565, 1113, 7986, 5645, 11569, 2124, 1266, 7981, 11566, 15536, 15536, 8283, 1381, 13445, 1258, 7669, 5274, 5924, 7675, 2]
 // Exports: getBlockMenuItem, getDeveloperCopyMenuItem, getIgnoreMenuItem, getReportMenuItem
 
-// Module 15534 (UserProfileOverflowMenuItems)
+// Module 15535 (UserProfileOverflowMenuItems)
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -12,15 +12,15 @@ import asyncRequire from "asyncRequire" /* 2124 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7673 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7980 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
-import ReportModals from "ReportModals" /* 8282 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13444 */;
-import BotReportChooser from "BotReportChooser" /* 15535 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7675 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7981 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7986 */;
+import ReportModals from "ReportModals" /* 8283 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13445 */;
+import BotReportChooser from "BotReportChooser" /* 15536 */;
 import Constants from "Constants" /* 1071 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11564 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11565 */;
 import size from "module_2" /* 2 */;
 
 let avatarURL;
@@ -64,7 +64,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.action = function action() {
         const openLazy = ActionSheetActionCreatorsDefault.openLazy;
         ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequire(11568, dependencyMap.paths);
+        const tmp2 = asyncRequire(11569, dependencyMap.paths);
         let obj = {
           userId: require.id,
           channelId: importDefault,
@@ -122,7 +122,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
       action() {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp2 = asyncRequire(11565, dependencyMap.paths);
+          const tmp2 = asyncRequire(11566, dependencyMap.paths);
           let obj = {
             userId: require.id,
             channelId: importDefault,
@@ -171,7 +171,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
           if (user.bot) {
             const openLazy = ActionSheetActionCreatorsDefault.openLazy;
             const obj4 = { user, entrypoint, contextualGuildId: tmp3, contextualChannelId: importDefault };
-            const tmp19 = asyncRequire(15535, dependencyMap.paths);
+            const tmp19 = asyncRequire(15536, dependencyMap.paths);
             openLazy(tmp19, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj4, "replaceAll");
           } else {
             const obj2 = ReportModals;
@@ -291,7 +291,7 @@ export function getDeveloperCopyMenuItem(arg0, arg1) {
       }
       const obj6 = { options: items, key: "copy-info", header: obj7, stackingBehavior: "stack", hasIcons: false };
       obj7 = { title: intl5.string(intl6.t.QvQeLv) };
-      const showSimpleActionSheet = tmp(7673).showSimpleActionSheet;
+      const showSimpleActionSheet = tmp(7675).showSimpleActionSheet;
       Sheet_showSimpleActionSheet;
       intl5 = tmp(1113).intl;
       let result = showSimpleActionSheet(obj6);

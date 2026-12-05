@@ -1,18 +1,18 @@
-// Module ID: 20546
-// Function ID: 20547
+// Module ID: 20553
+// Function ID: 20554
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 5061, 1071, 21, 5218, 575, 7672, 1113, 5884, 1633, 6858, 5730, 7825, 5743, 1266, 5736, 5750, 12355, 9244, 2]
+// Dependencies: [5, 32, 19, 17, 5061, 1071, 21, 5218, 575, 7674, 1113, 5884, 1633, 6860, 5730, 7827, 5743, 1266, 5736, 5750, 12356, 9245, 2]
 // Exports: default
 
-// Module 20546 (NewTermsModal)
+// Module 20553 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7672 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9244 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12355 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7674 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9245 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -106,7 +106,7 @@ export default function NewTermsModal() {
   const bottom = rect.bottom;
   const memo = react.useMemo(() => action.getAction(), []);
   [first, importDefault] = react.useState(false);
-  let obj = memo(6858);
+  let obj = memo(6860);
   obj.useNavigatorBackPressHandler(memo(5730).BackPressHandler.minimize);
   dependencyMap = react.useCallback(_asyncToGenerator(async (arg0, value) => {
     let closure_0;

@@ -1,14 +1,14 @@
-// Module ID: 20838
-// Function ID: 20839
+// Module ID: 20845
+// Function ID: 20846
 // Name: WarningNotice
-// Dependencies: [19, 17, 21, 5218, 575, 6941, 5736, 5750, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 6943, 5736, 5750, 2]
 // Exports: default
 
-// Module 20838 (WarningNotice)
+// Module 20845 (WarningNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6941 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6943 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

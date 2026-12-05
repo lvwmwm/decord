@@ -1,10 +1,10 @@
-// Module ID: 6597
-// Function ID: 6598
+// Module ID: 6598
+// Function ID: 6599
 // Name: isSystemMessage
 // Dependencies: [1087, 2]
 // Exports: default
 
-// Module 6597 (isSystemMessage)
+// Module 6598 (isSystemMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
 import size from "module_2" /* 2 */;
 

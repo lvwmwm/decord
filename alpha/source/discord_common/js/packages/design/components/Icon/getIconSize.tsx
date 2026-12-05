@@ -1,13 +1,13 @@
-// Module ID: 14410
-// Function ID: 14411
+// Module ID: 14411
+// Function ID: 14412
 // Name: getIconSize
 // Dependencies: [2]
 // Exports: getIconSize
 
-// Module 14410 (getIconSize)
+// Module 14411 (getIconSize)
 import size_mod from "module_2" /* 2 */;
 
-const ICON_SIZE = { xxs: 12, xs: 16, sm: 18, md: 24, lg: 32, custom: "error", refresh_sm: true };
+const ICON_SIZE = { xxs: 12, xs: 16, sm: 18, md: 24, lg: 32, custom: "fileBytes", refresh_sm: true };
 let size = size_mod;
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Icon/getIconSize.tsx");
 

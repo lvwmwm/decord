@@ -1,16 +1,16 @@
-// Module ID: 10870
-// Function ID: 10871
+// Module ID: 10871
+// Function ID: 10872
 // Name: AlertNotification
-// Dependencies: [19, 17, 21, 6675, 8793, 575, 5218, 10762, 1113, 5776, 10815, 8066, 10777, 2]
+// Dependencies: [19, 17, 21, 6677, 8794, 575, 5218, 10763, 1113, 5776, 10816, 8067, 10778, 2]
 // Exports: default
 
-// Module 10870 (AlertNotification)
+// Module 10871 (AlertNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import ClipView from "ClipView" /* 8793 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import ClipView from "ClipView" /* 8794 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -40,7 +40,7 @@ export default function AlertNotification(notification) {
   const guild = notification.guild;
   const key = notification.key;
   const tmp = closure_9();
-  let obj = channel(10762);
+  let obj = channel(10763);
   const incidentData = obj.useGuildIncidentsState(key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
@@ -70,16 +70,16 @@ export default function AlertNotification(notification) {
     const obj = transitionToChannel;
     obj.transitionToChannel(channel.id, { navigationReplace: true });
   }, items1);
-  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(10777).SystemMessageText, { text: stringResult }), onPress: callback, notification };
+  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(10778).SystemMessageText, { text: stringResult }), onPress: callback, notification };
   obj3 = { children: items3 };
-  const NotificationPressable = tmp2(10815).NotificationPressable;
-  const obj4 = { cutouts: items2, children: closure_5(guild(6675), { guild, selected: false }) };
+  const NotificationPressable = tmp2(10816).NotificationPressable;
+  const obj4 = { cutouts: items2, children: closure_5(guild(6677), { guild, selected: false }) };
   items2 = [size];
-  const tmp8 = guild(8793);
+  const tmp8 = guild(8794);
   items3 = [closure_5(tmp8, obj4), ];
   const obj5 = { style: tmp.warningBadge, children: closure_5(WarningIcon, obj6) };
   obj6 = { style: tmp.warningIcon, color: guild(575).colors.ICON_FEEDBACK_WARNING };
-  WarningIcon = tmp2(8066).WarningIcon;
+  WarningIcon = tmp2(8067).WarningIcon;
   items3[1] = closure_5(View, obj5);
   return closure_5(NotificationPressable, obj2);
 };

@@ -1,17 +1,17 @@
-// Module ID: 10798
-// Function ID: 10799
+// Module ID: 10799
+// Function ID: 10800
 // Name: usePreviewableMedia
-// Dependencies: [19, 17, 1071, 21, 5218, 5727, 575, 8070, 9405, 10799, 5828, 10801, 6598, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 5727, 575, 8071, 9406, 10800, 5828, 10802, 6599, 2]
 // Exports: usePreviewableMedia
 
-// Module 10798 (usePreviewableMedia)
+// Module 10799 (usePreviewableMedia)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5727 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 5828 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6598 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9405 */;
-import WaveformIcon from "WaveformIcon" /* 10799 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6599 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9406 */;
+import WaveformIcon from "WaveformIcon" /* 10800 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -109,7 +109,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.id = "" + id + "-" + tmp13.AUDIO;
               obj5.type = tmp13.AUDIO;
               obj5.media = tmp6;
-              obj5.icon = metroImportDefault(tmp8(9405).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
+              obj5.icon = metroImportDefault(tmp8(9406).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
               let str5 = null;
               if (isForward) {
                 str5 = "forward";
@@ -122,7 +122,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.type = tmp13.FILE;
               obj5.media = tmp6;
               let obj6 = { size: "lg", color: nativeDefault.colors.ICON_SUBTLE };
-              let FileIcon = tmp8(10801).FileIcon;
+              let FileIcon = tmp8(10802).FileIcon;
               obj5.icon = metroImportDefault(FileIcon, obj6);
               let str4 = null;
               if (isForward) {

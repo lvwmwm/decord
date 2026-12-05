@@ -1,14 +1,14 @@
-// Module ID: 16313
-// Function ID: 16314
+// Module ID: 16314
+// Function ID: 16315
 // Name: UserProfileUpsellButton
-// Dependencies: [19, 1071, 1391, 21, 5218, 7634, 6025, 1258, 5750, 9947, 1113, 8715, 2]
+// Dependencies: [19, 1071, 1391, 21, 5218, 7636, 6025, 1258, 5750, 9948, 1113, 8716, 2]
 // Exports: default
 
-// Module 16313 (UserProfileUpsellButton)
+// Module 16314 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -29,7 +29,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
   let analyticsLocations;
   const label = analyticsObject.label;
   const tmp = closure_10();
-  analyticsLocations = analyticsLocations(7634)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7636)().analyticsLocations;
   let obj = analyticsObject(6025);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   const items = [analyticsLocations, analyticsObject];

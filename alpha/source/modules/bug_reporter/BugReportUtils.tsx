@@ -1,15 +1,15 @@
-// Module ID: 10830
-// Function ID: 10831
+// Module ID: 10831
+// Function ID: 10832
 // Name: bug_reporter/BugReportUtils
-// Dependencies: [5, 1193, 1071, 1287, 1113, 10831, 1381, 5888, 1266, 2]
+// Dependencies: [5, 1193, 1071, 1287, 1113, 10832, 1381, 5888, 1266, 2]
 // Exports: fetchBugReportConfig, getFeatureId, getPriorities, submitReport
 
-// Module 10830 (bug_reporter/BugReportUtils)
+// Module 10831 (bug_reporter/BugReportUtils)
 import intl9 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
-import DebugUploadManager from "DebugUploadManager" /* 10831 */;
+import DebugUploadManager from "DebugUploadManager" /* 10832 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,23 +1,23 @@
-// Module ID: 13992
-// Function ID: 13993
+// Module ID: 13993
+// Function ID: 13994
 // Name: GuildBoostingGuildList
-// Dependencies: [19, 17, 5089, 6069, 1071, 21, 5218, 575, 6022, 504, 8479, 12355, 8962, 7328, 6675, 5736, 5930, 11064, 1113, 13961, 2]
+// Dependencies: [19, 17, 5089, 6069, 1071, 21, 5218, 575, 6022, 504, 8480, 12356, 8963, 7330, 6677, 5736, 5930, 11065, 1113, 13962, 2]
 // Exports: default
 
-// Module 13992 (GuildBoostingGuildList)
+// Module 13993 (GuildBoostingGuildList)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8479 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11064 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12355 */;
-import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 13961 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8480 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11065 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12356 */;
+import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 13962 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SortedGuildStore from "SortedGuildStore" /* 6069 */;
@@ -58,7 +58,7 @@ function GuildBoostingGuildListItem(guildId) {
         },
       children: items1
     };
-    const obj3 = { guild: stateFromStores, size: guildId(6675).GuildIconSizes.LARGE, style: tmp.guildIcon, selected: false };
+    const obj3 = { guild: stateFromStores, size: guildId(6677).GuildIconSizes.LARGE, style: tmp.guildIcon, selected: false };
     const tmp2Result = TouchableHitBoxDefault;
     const tmp2Result3 = GuildIconDefault;
     items1 = [closure_7(tmp2Result3, obj3), , ];

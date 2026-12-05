@@ -1,15 +1,15 @@
-// Module ID: 17503
-// Function ID: 17504
+// Module ID: 17505
+// Function ID: 17506
 // Name: ShowDevWidgetSetting
-// Dependencies: [9694, 17504, 504, 11686, 17505, 16644, 2]
+// Dependencies: [9695, 17506, 504, 11687, 17507, 16646, 2]
 
-// Module 17503 (ShowDevWidgetSetting)
+// Module 17505 (ShowDevWidgetSetting)
 import get_initialized from "get initialized" /* 504 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16644 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 17504 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17505 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9694 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16646 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 17506 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17507 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9695 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

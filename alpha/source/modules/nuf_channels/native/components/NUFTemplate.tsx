@@ -1,10 +1,10 @@
-// Module ID: 9090
-// Function ID: 9091
+// Module ID: 9091
+// Function ID: 9092
 // Name: NUFTemplate
 // Dependencies: [19, 17, 21, 5218, 575, 5736, 5930, 5750, 2]
 // Exports: default
 
-// Module 9090 (NUFTemplate)
+// Module 9091 (NUFTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;

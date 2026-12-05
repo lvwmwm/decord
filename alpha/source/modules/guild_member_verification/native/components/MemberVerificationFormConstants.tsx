@@ -1,10 +1,10 @@
-// Module ID: 6657
-// Function ID: 6658
+// Module ID: 6659
+// Function ID: 6660
 // Name: MemberVerificationFormConstants
 // Dependencies: [575, 1499, 2]
 // Exports: useBannerHeight
 
-// Module 6657 (MemberVerificationFormConstants)
+// Module 6659 (MemberVerificationFormConstants)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import size_mod from "module_2" /* 2 */;

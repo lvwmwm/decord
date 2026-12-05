@@ -1,10 +1,10 @@
-// Module ID: 14513
-// Function ID: 14514
+// Module ID: 14515
+// Function ID: 14516
 // Name: ConfirmStartCall
 // Dependencies: [19, 21, 5662, 1113, 5662, 5658, 2]
 // Exports: confirmStartCall
 
-// Module 14513 (ConfirmStartCall)
+// Module 14515 (ConfirmStartCall)
 import intl5 from "intl" /* 1113 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
 import AlertModal2 from "AlertModal" /* 5662 */;

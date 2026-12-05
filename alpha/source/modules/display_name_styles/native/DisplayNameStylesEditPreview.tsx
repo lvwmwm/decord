@@ -1,25 +1,25 @@
-// Module ID: 16916
-// Function ID: 16917
+// Module ID: 16918
+// Function ID: 16919
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5219, 8667, 21, 5218, 575, 8673, 2114, 504, 8676, 8833, 1113, 3398, 10306, 16915, 9891, 8666, 5040, 1188, 8843, 10307, 10308, 5736, 2]
+// Dependencies: [19, 17, 5219, 8668, 21, 5218, 575, 8674, 2114, 504, 8677, 8834, 1113, 3398, 10307, 16917, 9892, 8667, 5040, 1188, 8844, 10308, 10309, 5736, 2]
 // Exports: default
 
-// Module 16916 (DisplayNameStylesEditPreview)
+// Module 16918 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import DateUtils from "DateUtils" /* 5040 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8666 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8676 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8843 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9891 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10307 */;
-import types from "types" /* 10308 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8667 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8677 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8844 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9892 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10308 */;
+import types from "types" /* 10309 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

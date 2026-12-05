@@ -1,7 +1,7 @@
 // Module ID: 5427
 // Function ID: 5428
 // Name: SoundboardStore
-// Dependencies: [32, 1233, 5428, 1389, 15741, 6712, 1071, 1081, 1088, 559, 5442, 2173, 12, 5043, 1258, 5590, 11, 504, 572, 2]
+// Dependencies: [32, 1233, 5428, 1389, 15742, 6714, 1071, 1081, 1088, 559, 5442, 2173, 12, 5043, 1258, 5590, 11, 504, 572, 2]
 
 // Module 5427 (SoundboardStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -20,8 +20,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import UserStore from "UserStore" /* 1389 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15741 */;
-import SoundboardConstants from "SoundboardConstants" /* 6712 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15742 */;
+import SoundboardConstants from "SoundboardConstants" /* 6714 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

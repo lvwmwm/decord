@@ -1,9 +1,9 @@
-// Module ID: 7982
-// Function ID: 7983
+// Module ID: 7983
+// Function ID: 7984
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 7983, 5071, 5067, 5411, 1071, 7984, 1287, 7990, 7997, 6607, 5395, 5776, 6046, 572, 7949, 1258, 1099, 5225, 1113, 8000, 5778, 5964, 2]
+// Dependencies: [32, 5, 7984, 5071, 5067, 5411, 1071, 7985, 1287, 7991, 7998, 6608, 5395, 5776, 6046, 572, 7950, 1258, 1099, 5225, 1113, 8001, 5778, 5964, 2]
 
-// Module 7982 (ChannelActionCreators)
+// Module 7983 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -13,11 +13,11 @@ import shared from "shared" /* 5225 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import preloadChannelDefault from "preloadChannel" /* 5778 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7949 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7950 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7991 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7983 */;
+import ChangelogStore from "ChangelogStore" /* 7984 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ let tmp;
 let tmp5;
 let unpackModuleId;
 const transitionToChannel = tmp5(5776);
-const SurveyActionTypes = tmp(7997);
+const SurveyActionTypes = tmp(7998);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -492,7 +492,7 @@ let obj = {
     if (flag3 == null) {
       flag3 = false;
     }
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     tmpResult2.dispatch(obj2);
     if (flag) {

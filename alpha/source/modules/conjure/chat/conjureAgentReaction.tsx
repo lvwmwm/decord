@@ -1,10 +1,10 @@
-// Module ID: 7779
-// Function ID: 7780
+// Module ID: 7781
+// Function ID: 7782
 // Name: conjureAgentReaction
 // Dependencies: [5164, 1113, 4370, 2]
 // Exports: agentReactionFromStep, getConjureAgentReactionLabel, sameAgentReaction
 
-// Module 7779 (conjureAgentReaction)
+// Module 7781 (conjureAgentReaction)
 import intl2 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;

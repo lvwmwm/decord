@@ -1,15 +1,15 @@
-// Module ID: 21048
-// Function ID: 21049
+// Module ID: 21055
+// Function ID: 21056
 // Name: SafetyFlowTaskScreen
-// Dependencies: [19, 21, 5218, 8012, 8014, 5735, 5736, 12154, 21046, 13676, 2]
+// Dependencies: [19, 21, 5218, 8013, 8015, 5735, 5736, 12155, 21053, 13677, 2]
 // Exports: default
 
-// Module 21048 (SafetyFlowTaskScreen)
+// Module 21055 (SafetyFlowTaskScreen)
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ModalScreen2 from "ModalScreen" /* 8012 */;
-import ModalContent2 from "ModalContent" /* 8014 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21046 */;
+import ModalScreen2 from "ModalScreen" /* 8013 */;
+import ModalContent2 from "ModalContent" /* 8015 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21053 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -65,7 +65,7 @@ export default function SafetyFlowTaskScreen(title) {
   items1 = [React3(Stack, { align: "center", justify: "center", spacing: 8, children: items }), children];
   const children1 = [React3(ModalContent, obj3), ];
   if (undefined === footer) {
-    const ModalFooter = tmp4(12154).ModalFooter;
+    const ModalFooter = tmp4(12155).ModalFooter;
     if (withLogout) {
       withLogout = tmp7(LogOutDisclaimerDefault, {});
     }
@@ -73,7 +73,7 @@ export default function SafetyFlowTaskScreen(title) {
     let tmp7Result2 = null != action;
     if (tmp7Result2) {
       const obj4 = { variant: "primary", text: action, onPress: onAction, loading: submitting };
-      tmp7Result2 = tmp7(tmp4(13676).ModalActionButton, obj4);
+      tmp7Result2 = tmp7(tmp4(13677).ModalActionButton, obj4);
     }
     const obj5 = { children: items3 };
     items3[1] = tmp7Result2;

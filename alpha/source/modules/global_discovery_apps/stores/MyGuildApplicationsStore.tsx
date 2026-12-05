@@ -1,9 +1,9 @@
-// Module ID: 12856
-// Function ID: 12857
+// Module ID: 12857
+// Function ID: 12858
 // Name: MyGuildApplicationsStore
 // Dependencies: [1088, 504, 572, 2]
 
-// Module 12856 (MyGuildApplicationsStore)
+// Module 12857 (MyGuildApplicationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

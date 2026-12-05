@@ -1,22 +1,22 @@
-// Module ID: 14483
-// Function ID: 14484
+// Module ID: 14485
+// Function ID: 14486
 // Name: VoiceChannelHeader
-// Dependencies: [19, 17, 5066, 5089, 5150, 1071, 21, 5218, 575, 14484, 14485, 5736, 14486, 504, 14232, 5832, 10565, 1113, 11969, 1188, 6754, 14488, 14305, 10715, 6833, 2]
+// Dependencies: [19, 17, 5066, 5089, 5150, 1071, 21, 5218, 575, 14486, 14487, 5736, 14488, 504, 14233, 5832, 10566, 1113, 11970, 1188, 6756, 14490, 14306, 10716, 6835, 2]
 
-// Module 14483 (VoiceChannelHeader)
+// Module 14485 (VoiceChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6754 */;
-import Pressables from "Pressables" /* 6833 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10715 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11969 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14232 */;
-import CallStateHooks from "CallStateHooks" /* 14484 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14485 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
+import Pressables from "Pressables" /* 6835 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10566 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10716 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11970 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14233 */;
+import CallStateHooks from "CallStateHooks" /* 14486 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14487 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -37,7 +37,7 @@ let obj2;
 let obj3;
 let tmp2;
 let unpackModuleId;
-const OngoingCallTimerDefault = tmp2(14486);
+const OngoingCallTimerDefault = tmp2(14488);
 function PrivateChannelSubtitle(channel) {
   let items;
   channel = channel.channel;
@@ -55,7 +55,7 @@ function PrivateChannelSubtitle(channel) {
     tmp6Result = tmp6(tmp7(5736).Text, obj3);
   }
   items[1] = tmp6Result;
-  let tmp6Result2 = state === tmp7(14484).CallStates.CONNECTED;
+  let tmp6Result2 = state === tmp7(14486).CallStates.CONNECTED;
   if (tmp6Result2) {
     const obj4 = { channelId: channel.id, style: tmp.subtitle };
     tmp6Result2 = tmp6(OngoingCallTimerDefault, obj4);
@@ -119,9 +119,9 @@ class VoiceChannelHeader {
     const obj6 = { size: tmp2(1188).Icon.Sizes.MEDIUM, source: tmp5Result, disableColor: true, style: tmp.icons };
     const Icon = tmp2(1188).Icon;
     if (isRoleRequiredDefault(channel)) {
-      tmp5Result = tmp5(14488);
+      tmp5Result = tmp5(14490);
     } else {
-      tmp5Result = tmp5(14305);
+      tmp5Result = tmp5(14306);
     }
     items3 = [closure_10(Icon, obj6), , ];
     let tmp14Result = formatToPlainStringResult;

@@ -1,12 +1,12 @@
-// Module ID: 9668
-// Function ID: 9669
+// Module ID: 9669
+// Function ID: 9670
 // Name: Reward
-// Dependencies: [6081, 9658, 2]
+// Dependencies: [6081, 9659, 2]
 // Exports: questRewardsConfigV2FromServer
 
-// Module 9668 (Reward)
+// Module 9669 (Reward)
 import QuestTypes from "QuestTypes" /* 6081 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9658 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9659 */;
 import size from "module_2" /* 2 */;
 
 function _rewardRedemptionInstructionsFromServer(redemption_instructions_by_platform) {

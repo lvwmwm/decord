@@ -1,32 +1,32 @@
-// Module ID: 18088
-// Function ID: 18089
+// Module ID: 18090
+// Function ID: 18091
 // Name: HappeningNow
-// Dependencies: [32, 19, 17, 17210, 1071, 21, 7411, 5218, 575, 6991, 7312, 18089, 1258, 5745, 1506, 18090, 7634, 7661, 18097, 18098, 1658, 11499, 12, 7594, 1113, 18099, 18100, 18117, 18118, 18119, 18103, 18116, 18120, 18115, 18102, 1257, 2]
+// Dependencies: [32, 19, 17, 17212, 1071, 21, 7413, 5218, 575, 6993, 7314, 18091, 1258, 5745, 1506, 18092, 7636, 7663, 18099, 18100, 1658, 11500, 12, 7596, 1113, 18101, 18102, 18119, 18120, 18121, 18105, 18118, 18122, 18117, 18104, 1257, 2]
 
-// Module 18088 (HappeningNow)
+// Module 18090 (HappeningNow)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11499 */;
-import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18097 */;
-import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18099 */;
-import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18100 */;
-import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18102 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18103 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18115 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18116 */;
-import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18117 */;
-import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18118 */;
-import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18119 */;
-import HappeningNowActions from "HappeningNowActions" /* 18120 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11500 */;
+import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18099 */;
+import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18101 */;
+import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18102 */;
+import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18104 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18105 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18117 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18118 */;
+import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18119 */;
+import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18120 */;
+import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18121 */;
+import HappeningNowActions from "HappeningNowActions" /* 18122 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17210 */;
-import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7411 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17212 */;
+import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7413 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -277,7 +277,7 @@ const memoResult = react.memo(function HappeningNow(listRef) {
   let tmp3 = data;
   let obj = listRef(data[14]);
   const isFocused1 = obj.useIsFocused();
-  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: 3, isFocused: isFocused1 };
+  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: -2981557468799455000000000000000000000000000000000000000000000000000000000, isFocused: isFocused1 };
   const tmp7 = _slicedToArray(isFocused1(data[15])(cards, obj2), 2);
   data = tmp7[0];
   const tmp6 = _slicedToArray;

@@ -1,10 +1,10 @@
-// Module ID: 10395
-// Function ID: 10396
+// Module ID: 10396
+// Function ID: 10397
 // Name: carouselMediaItems
-// Dependencies: [5964, 7719, 2]
+// Dependencies: [5964, 7721, 2]
 // Exports: convertCarouselItemsToMediaItems, getThumbnailSrc
 
-// Module 10395 (carouselMediaItems)
+// Module 10396 (carouselMediaItems)
 import StoreUtils from "StoreUtils" /* 5964 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ export function convertCarouselItemsToMediaItems(carouselItems, applicationId, s
             assetURL1 = undefined;
             if (null != tmp4.backgroundAssetId) {
               let tmp26Result2 = tmp26(5964);
-              assetURL1 = tmp26Result2.getAssetURL(applicationId, tmp4.backgroundAssetId, heroWidth, tmp26(7719).LARGE_ASSET_FORMAT);
+              assetURL1 = tmp26Result2.getAssetURL(applicationId, tmp4.backgroundAssetId, heroWidth, tmp26(7721).LARGE_ASSET_FORMAT);
             }
             let arr2 = push(obj3);
           } else {
@@ -82,7 +82,7 @@ export function convertCarouselItemsToMediaItems(carouselItems, applicationId, s
             assetURL3 = undefined;
             if (null != tmp4.backgroundAssetId) {
               let tmp8Result2 = tmp8(5964);
-              assetURL3 = tmp8Result2.getAssetURL(applicationId, tmp4.backgroundAssetId, heroWidth, tmp8(7719).LARGE_ASSET_FORMAT);
+              assetURL3 = tmp8Result2.getAssetURL(applicationId, tmp4.backgroundAssetId, heroWidth, tmp8(7721).LARGE_ASSET_FORMAT);
             }
             let arr3 = push(obj);
           }

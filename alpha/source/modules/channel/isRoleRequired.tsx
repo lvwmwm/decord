@@ -1,10 +1,10 @@
-// Module ID: 6754
-// Function ID: 6755
+// Module ID: 6756
+// Function ID: 6757
 // Name: isRoleRequired
 // Dependencies: [5071, 1082, 5155, 1083, 2]
 // Exports: default
 
-// Module 6754 (isRoleRequired)
+// Module 6756 (isRoleRequired)
 import Constants from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;

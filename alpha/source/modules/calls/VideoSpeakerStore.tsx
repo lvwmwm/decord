@@ -1,9 +1,9 @@
-// Module ID: 9902
-// Function ID: 9903
+// Module ID: 9903
+// Function ID: 9904
 // Name: VideoSpeakerStore
 // Dependencies: [5796, 502, 2136, 6053, 5412, 5426, 5797, 12, 504, 572, 2]
 
-// Module 9902 (VideoSpeakerStore)
+// Module 9903 (VideoSpeakerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CallConstants from "CallConstants" /* 5426 */;

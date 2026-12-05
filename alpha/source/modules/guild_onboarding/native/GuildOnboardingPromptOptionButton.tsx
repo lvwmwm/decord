@@ -1,10 +1,10 @@
-// Module ID: 7596
-// Function ID: 7597
+// Module ID: 7598
+// Function ID: 7599
 // Name: GuildOnboardingPromptOptionButton
-// Dependencies: [32, 19, 17, 5219, 6090, 1392, 21, 1658, 5218, 575, 504, 5762, 5747, 7597, 5227, 1113, 5727, 5280, 6833, 7600, 1416, 5736, 7603, 1188, 2]
+// Dependencies: [32, 19, 17, 5219, 6090, 1392, 21, 1658, 5218, 575, 504, 5762, 5747, 7599, 5227, 1113, 5727, 5280, 6835, 7602, 1416, 5736, 7605, 1188, 2]
 // Exports: default
 
-// Module 7596 (GuildOnboardingPromptOptionButton)
+// Module 7598 (GuildOnboardingPromptOptionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -193,7 +193,7 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx1.__workletHash = 7034596428204;
   GuildOnboardingPromptOptionButtonTsx1.__initData = tmp8;
   const animatedStyle = useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx1);
-  const tmp17 = selected(7597)(guildId);
+  const tmp17 = selected(7599)(guildId);
   react = tmp17;
   num = 0;
   if (null != tmp17) {
@@ -527,7 +527,7 @@ export default function PromptOptionButton(option) {
     children: items19
   };
   let id1;
-  const PressableOpacity = tmp3(6833).PressableOpacity;
+  const PressableOpacity = tmp3(6835).PressableOpacity;
   if (option != null) {
     const emoji4 = option.emoji;
     if (emoji4 != null) {
@@ -550,7 +550,7 @@ export default function PromptOptionButton(option) {
     obj6 = { textEmojiStyle: null, fastImageStyle: null, src: emojiURL, name: str };
     ({ optionTextEmoji: obj13.textEmojiStyle, optionImageEmoji: obj13.fastImageStyle } = tmp2);
     emojiURL = undefined;
-    tmp16Result = selected(7600);
+    tmp16Result = selected(7602);
     const tmp80 = num;
     if (null != stateFromStores) {
       const obj7 = { id: null, animated: null, size };
@@ -600,7 +600,7 @@ export default function PromptOptionButton(option) {
   items23 = [tmp2.checkIcon, animatedStyle];
   const View3 = tmp16(1658).View;
   obj17 = { size: "xs", color: selected(575).colors.WHITE };
-  CheckmarkSmallIcon = tmp3(7603).CheckmarkSmallIcon;
+  CheckmarkSmallIcon = tmp3(7605).CheckmarkSmallIcon;
   items21[2] = ref(View3, obj16);
   if (canBeNew) {
     canBeNew = !selected;

@@ -1,10 +1,10 @@
-// Module ID: 9985
-// Function ID: 9986
+// Module ID: 9986
+// Function ID: 9987
 // Name: ForLaterCardStatusHeader
 // Dependencies: [17, 21, 5218, 575, 5736, 2]
 // Exports: ForLaterCardStatusHeader
 
-// Module 9985 (ForLaterCardStatusHeader)
+// Module 9986 (ForLaterCardStatusHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;

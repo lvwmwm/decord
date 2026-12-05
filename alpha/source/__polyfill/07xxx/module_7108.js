@@ -1,19 +1,17 @@
 // Module ID: 7108
 // Function ID: 7109
-// Dependencies: [7107, 7053]
-// Exports: useExclusiveGestures
+// Dependencies: [7109, 7055]
+// Exports: useCompetingGestures
 
 // Module 7108
-import ComposedGestureName from "ComposedGestureName" /* 7053 */;
-import _mod7107 from "module_7107" /* 7107 */;
+import ComposedGestureName from "ComposedGestureName" /* 7055 */;
+import _mod7109 from "module_7109" /* 7109 */;
 
 
-export function useExclusiveGestures() {
+export function useCompetingGestures() {
   const items = [...arguments];
-  const useComposedGesture = _mod7107.useComposedGesture;
-  _mod7107;
-  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
-  const applyResult = useComposedGesture.apply(items1);
-  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
-  return applyResult;
+  const useComposedGesture = _mod7109.useComposedGesture;
+  _mod7109;
+  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
+  return useComposedGesture.apply(items1);
 }

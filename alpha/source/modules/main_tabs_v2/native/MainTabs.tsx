@@ -1,18 +1,18 @@
-// Module ID: 18020
-// Function ID: 18021
+// Module ID: 18022
+// Function ID: 18023
 // Name: MainTabs
-// Dependencies: [19, 17, 18021, 21, 5218, 575, 5390, 9057, 11790, 5727, 5279, 10458, 18022, 19702, 2]
+// Dependencies: [19, 17, 18023, 21, 5218, 575, 5390, 9058, 11791, 5727, 5279, 10459, 18024, 19703, 2]
 
-// Module 18020 (MainTabs)
+// Module 18022 (MainTabs)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5279 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
 import useToken from "useToken" /* 5727 */;
-import useActiveTheme from "useActiveTheme" /* 9057 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
-import useAppFrameDefault from "useAppFrame" /* 11790 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18021 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18022 */;
+import useActiveTheme from "useActiveTheme" /* 9058 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
+import useAppFrameDefault from "useAppFrame" /* 11791 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18023 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18024 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = metroRequire(tmp(10458), { absolute: true, mix: true });
+      tmp10 = metroRequire(tmp(10459), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
@@ -103,7 +103,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroImportDefault(ThemeContextProvider, obj4), ];
   let tmp13Result4 = null;
   if (null != styles.container) {
-    tmp13Result4 = tmp13(tmp(19702), {});
+    tmp13Result4 = tmp13(tmp(19703), {});
   }
   items6[1] = tmp13Result4;
   return metroImportDefault(React3, obj3);

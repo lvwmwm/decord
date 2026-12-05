@@ -1,15 +1,15 @@
-// Module ID: 15108
-// Function ID: 15109
+// Module ID: 15109
+// Function ID: 15110
 // Name: BuildOverrideModal
-// Dependencies: [19, 17, 11644, 21, 5218, 575, 6022, 5225, 15109, 15110, 504, 12132, 2173, 7592, 5930, 5736, 1113, 5750, 5783, 2]
+// Dependencies: [19, 17, 11645, 21, 5218, 575, 6022, 5225, 15110, 15111, 504, 12133, 2173, 7594, 5930, 5736, 1113, 5750, 5783, 2]
 // Exports: default
 
-// Module 15108 (BuildOverrideModal)
+// Module 15109 (BuildOverrideModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12132 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12133 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11644 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11645 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -56,9 +56,9 @@ export default function BuildOverrideModal(overrideUrl) {
   const tmp4 = stateFromStores(6022)();
   const obj = str(5225);
   if (obj.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(15109);
-  } else {
     tmp2Result = tmp2(15110);
+  } else {
+    tmp2Result = tmp2(15111);
   }
   const items = [BuildOverrideStore];
   const items1 = [str];
@@ -69,7 +69,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[str(undefined, 12132).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[str(undefined, 12133).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }
@@ -88,7 +88,7 @@ export default function BuildOverrideModal(overrideUrl) {
   const obj2 = { style: tmp.content, children: items2 };
   const obj3 = { style: tmp.imageWrapper, children: closure_5(stateFromStores(5930), { source: tmp2Result }) };
   const humanizeResult = durationResult.humanize();
-  const SafeAreaPaddingView = tmp5(7592).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp5(7594).SafeAreaPaddingView;
   items2 = [closure_5(View, obj3), , ];
   const obj4 = { style: tmp.text, variant: "body-md/medium", children: intl.string(str(1113).t["6ILkNN"]) };
   const Text = tmp5(5736).Text;

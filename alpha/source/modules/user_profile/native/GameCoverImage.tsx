@@ -1,15 +1,15 @@
-// Module ID: 14787
-// Function ID: 14788
+// Module ID: 14789
+// Function ID: 14790
 // Name: GameCoverImage
-// Dependencies: [19, 17, 21, 5218, 14759, 575, 1113, 9398, 2]
+// Dependencies: [19, 17, 21, 5218, 14761, 575, 1113, 9399, 2]
 
-// Module 14787 (GameCoverImage)
+// Module 14789 (GameCoverImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import GameCoverArt from "GameCoverArt" /* 9398 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14759 */;
+import GameCoverArt from "GameCoverArt" /* 9399 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14761 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -31,14 +31,18 @@ const memoResult = react.memo(function GameCoverImage(ref) {
   let iconImageUrl;
   let isLoading;
   let width;
-  ({ gameName, isLoading, accessible } = ref);
-  ({ coverImageUrl, iconImageUrl, hasGameData, width } = ref);
+  ({ gameName, isLoading, width, accessible } = ref);
+  ({ coverImageUrl, iconImageUrl, hasGameData } = ref);
   if (accessible === undefined) {
     accessible = true;
   }
   ref = ref.ref;
   const tmp = closure_4();
-  const items = [tmp.cover, { width }];
+  const items = [tmp.cover, ];
+  if (width == null) {
+    width = "100%";
+  }
+  items[1] = { width };
   let stringResult = gameName;
   if (isLoading) {
     const intl = intl2.intl;

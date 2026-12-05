@@ -1,30 +1,30 @@
-// Module ID: 18309
-// Function ID: 18310
+// Module ID: 18311
+// Function ID: 18312
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2145, 5252, 502, 5089, 13200, 1071, 6552, 5925, 8952, 1113, 2712, 7945, 18310, 572, 9355, 9330, 9358, 9363, 7880, 6609, 6567, 13213, 5254, 8953, 1287, 8961, 6610, 18311, 6605, 6751, 18312, 5647, 2]
+// Dependencies: [5, 19, 2145, 5252, 502, 5089, 13201, 1071, 6553, 5925, 8953, 1113, 2712, 7946, 18312, 572, 9356, 9331, 9359, 9364, 7881, 6610, 6568, 13214, 5254, 8954, 1287, 8962, 6611, 18313, 6606, 6753, 18314, 5647, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18309 (useWaterwheelsActions)
+// Module 18311 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6552 */;
-import react_nativeDefault from "react-native" /* 6567 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
-import _asyncToGenerator2 from "_asyncToGenerator" /* 8953 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8961 */;
-import GameActionCreators from "GameActionCreators" /* 9330 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13213 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18310 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 18311 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6553 */;
+import react_nativeDefault from "react-native" /* 6568 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8953 */;
+import _asyncToGenerator2 from "_asyncToGenerator" /* 8954 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8962 */;
+import GameActionCreators from "GameActionCreators" /* 9331 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13214 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18312 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 18313 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13200 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13201 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

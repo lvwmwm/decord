@@ -1,10 +1,10 @@
-// Module ID: 10474
-// Function ID: 10475
+// Module ID: 10475
+// Function ID: 10476
 // Name: ActivityStatusIcon
 // Dependencies: [19, 21, 5218, 2]
 // Exports: default
 
-// Module 10474 (ActivityStatusIcon)
+// Module 10475 (ActivityStatusIcon)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;

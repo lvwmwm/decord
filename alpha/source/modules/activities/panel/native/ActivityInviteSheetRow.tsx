@@ -1,9 +1,9 @@
-// Module ID: 20057
-// Function ID: 20058
+// Module ID: 20058
+// Function ID: 20059
 // Name: ActivityInviteSheetRow
-// Dependencies: [19, 17, 5067, 5089, 1389, 5847, 21, 5218, 575, 504, 5832, 10567, 6833, 1188, 9250, 5274, 1113, 1416, 2157, 5736, 6824, 10630, 2]
+// Dependencies: [19, 17, 5067, 5089, 1389, 5847, 21, 5218, 575, 504, 5832, 10568, 6835, 1188, 9251, 5274, 1113, 1416, 2157, 5736, 6826, 10631, 2]
 
-// Module 20057 (ActivityInviteSheetRow)
+// Module 20058 (ActivityInviteSheetRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

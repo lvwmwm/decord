@@ -1,10 +1,10 @@
-// Module ID: 18686
-// Function ID: 18687
+// Module ID: 18688
+// Function ID: 18689
 // Name: DiscoverFeedSkeleton
-// Dependencies: [32, 19, 17, 5219, 21, 5218, 575, 5727, 504, 1658, 5762, 1113, 2712, 6892, 5763, 2]
+// Dependencies: [32, 19, 17, 5219, 21, 5218, 575, 5727, 504, 1658, 5762, 1113, 2712, 6894, 5763, 2]
 // Exports: default
 
-// Module 18686 (DiscoverFeedSkeleton)
+// Module 18688 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -188,7 +188,7 @@ export default function DiscoverFeedSkeleton() {
   let items4 = [tmp.fill, ];
   let staticFill = stateFromStores;
   obj8 = { style: tmp.masked, maskElement: tmp21, children: closure_7(sharedValue, obj9) };
-  tmp4Result = require("module_6892");
+  tmp4Result = require("module_6894");
   if (!stateFromStores) {
     staticFill = !first;
   }

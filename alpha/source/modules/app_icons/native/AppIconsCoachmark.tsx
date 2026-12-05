@@ -1,19 +1,19 @@
-// Module ID: 19920
-// Function ID: 19921
+// Module ID: 19921
+// Function ID: 19922
 // Name: AppIconsCoachmark
-// Dependencies: [19, 17, 1389, 5064, 21, 5218, 575, 504, 2178, 5645, 7620, 5930, 19921, 1188, 10004, 5736, 1113, 5750, 13887, 2]
+// Dependencies: [19, 17, 1389, 5064, 21, 5218, 575, 504, 2178, 5645, 7622, 5930, 19922, 1188, 10005, 5736, 1113, 5750, 13888, 2]
 // Exports: default
 
-// Module 19920 (AppIconsCoachmark)
+// Module 19921 (AppIconsCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10004 */;
-import AppIconUtils from "AppIconUtils" /* 13887 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19921 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10005 */;
+import AppIconUtils from "AppIconUtils" /* 13888 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19922 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -70,7 +70,7 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
     children: items4
   };
   const obj4 = { style: tmp.info, children: items2 };
-  const BottomSheet = markAsDismissed(7620).BottomSheet;
+  const BottomSheet = markAsDismissed(7622).BottomSheet;
   const obj5 = { source: AssetRegistryDefault2, style: tmp.image };
   const tmp10 = FastImageDefault;
   items2 = [closure_7(tmp10, obj5), , ];

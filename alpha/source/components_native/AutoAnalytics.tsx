@@ -1,21 +1,21 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19704
+// Function ID: 19705
 // Name: AutoAnalytics
-// Dependencies: [19, 5412, 5790, 5846, 5072, 5067, 5130, 5089, 2136, 5565, 5428, 5121, 5251, 7770, 6072, 1389, 1071, 5074, 21, 8255, 8259, 5599, 19704, 19705, 5092, 19706, 1258, 1257, 19707, 504, 5602, 19708, 19709, 2]
+// Dependencies: [19, 5412, 5790, 5846, 5072, 5067, 5130, 5089, 2136, 5565, 5428, 5121, 5251, 7772, 6072, 1389, 1071, 5074, 21, 8256, 8260, 5599, 19705, 19706, 5092, 19707, 1258, 1257, 19708, 504, 5602, 19709, 19710, 2]
 // Exports: default
 
-// Module 19703 (AutoAnalytics)
+// Module 19704 (AutoAnalytics)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8255 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8259 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19704 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19705 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19707 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8256 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8260 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19705 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19706 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19708 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
@@ -29,7 +29,7 @@ import NetworkStore from "NetworkStore" /* 5565 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -89,7 +89,7 @@ class AutoAnalytics extends PureComponent {
       const obj8 = FavoritesUtils;
       const tmp14 = importDefault;
       if (obj8.isFavoritesGuildId(selectedGuildId)) {
-        tmp14(19706)();
+        tmp14(19707)();
       }
     }
   }
@@ -272,7 +272,7 @@ class AutoAnalytics extends PureComponent {
         const obj19 = FavoritesUtils;
         const tmp70 = importDefault;
         if (obj19.isFavoritesGuildId(selectedGuildId)) {
-          tmp70(19706)();
+          tmp70(19707)();
         }
       }
     }

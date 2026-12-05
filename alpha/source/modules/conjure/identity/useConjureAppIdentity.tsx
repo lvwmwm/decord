@@ -1,10 +1,10 @@
-// Module ID: 19107
-// Function ID: 19108
+// Module ID: 19110
+// Function ID: 19111
 // Name: useConjureAppIdentity
-// Dependencies: [5402, 504, 7635, 2]
+// Dependencies: [5402, 504, 7637, 2]
 // Exports: default
 
-// Module 19107 (useConjureAppIdentity)
+// Module 19110 (useConjureAppIdentity)
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
 

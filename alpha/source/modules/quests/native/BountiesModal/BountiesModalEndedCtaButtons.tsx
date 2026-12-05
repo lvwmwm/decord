@@ -1,16 +1,16 @@
-// Module ID: 16868
-// Function ID: 16869
+// Module ID: 16870
+// Function ID: 16871
 // Name: BountiesModalEndedCtaButtons
-// Dependencies: [21, 5218, 575, 9828, 1658, 5762, 6663, 16862, 5750, 9830, 6085, 6083, 9704, 1113, 2]
+// Dependencies: [21, 5218, 575, 9829, 1658, 5762, 6665, 16864, 5750, 9831, 6085, 6083, 9705, 1113, 2]
 // Exports: default
 
-// Module 16868 (BountiesModalEndedCtaButtons)
+// Module 16870 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import QuestContent from "QuestContent" /* 6083 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9831 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -51,14 +51,14 @@ export default function BountiesModalEndedCtaButtons(bounty) {
     flag = false;
   }
   let tmp = closure_5();
-  let obj = bounty(9828);
+  let obj = bounty(9829);
   dependencyMap = obj.useGetQuestImpressionId();
   const items = [closure_6, , , ];
   const useAnimatedStyle = bounty(1658).useAnimatedStyle;
   bounty(1658);
   items[1] = bounty(5762).withTiming;
   items[2] = visible;
-  items[3] = bounty(6663).timingStandard;
+  items[3] = bounty(6665).timingStandard;
   let c0;
   let c1;
   let c2;
@@ -79,7 +79,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
   BountiesModalEndedCtaButtonsTsx1.__workletHash = 17030874897727;
   BountiesModalEndedCtaButtonsTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(BountiesModalEndedCtaButtonsTsx1);
-  bounty(16862);
+  bounty(16864);
   if (visible) {
     let obj2 = { style: items2, children: items3 };
     items2 = [tmp.container, animatedStyle];

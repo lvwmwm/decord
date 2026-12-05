@@ -1,18 +1,18 @@
-// Module ID: 20730
-// Function ID: 20731
+// Module ID: 20737
+// Function ID: 20738
 // Name: GuildSettingsModalSecurity
-// Dependencies: [19, 17, 5085, 5089, 1389, 9202, 1071, 21, 5218, 575, 504, 9201, 5736, 1113, 5750, 5930, 16564, 7377, 2]
+// Dependencies: [19, 17, 5085, 5089, 1389, 9203, 1071, 21, 5218, 575, 504, 9202, 5736, 1113, 5750, 5930, 16566, 7379, 2]
 // Exports: default
 
-// Module 20730 (GuildSettingsModalSecurity)
+// Module 20737 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
 import GuildRecord from "GuildRecord" /* 5085 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -127,7 +127,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   items4[2] = tmp18Result;
   items5 = [closure_13(closure_4, obj4), ];
   const obj10 = { style: tmp.center, children: items6 };
-  const obj11 = { source: stateFromStores(16564), style: tmp.image, resizeMode: "contain" };
+  const obj11 = { source: stateFromStores(16566), style: tmp.image, resizeMode: "contain" };
   const tmp23 = stateFromStores(5930);
   items6 = [closure_12(tmp23, obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: closure_12(Text3, obj13) };
@@ -136,6 +136,6 @@ export default function GuildSettingsModalSecurity(guildId) {
   intl4 = tmp2(1113).intl;
   items6[1] = closure_12(closure_4, obj12);
   items5[1] = closure_13(closure_4, obj10);
-  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7377).NavScrim, {})];
+  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7379).NavScrim, {})];
   return closure_13(tmp15, obj9);
 };

@@ -1,10 +1,10 @@
-// Module ID: 13330
-// Function ID: 13331
+// Module ID: 13331
+// Function ID: 13332
 // Name: useGetGuildPowerupBannerImage
 // Dependencies: [5219, 504, 2]
 // Exports: default, getGuildPowerupBannerImage
 
-// Module 13330 (useGetGuildPowerupBannerImage)
+// Module 13331 (useGetGuildPowerupBannerImage)
 import get_initialized from "get initialized" /* 504 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import size from "module_2" /* 2 */;

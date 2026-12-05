@@ -1,10 +1,10 @@
-// Module ID: 16784
-// Function ID: 16785
+// Module ID: 16786
+// Function ID: 16787
 // Name: PremiumTabBadge
-// Dependencies: [32, 19, 17, 2183, 1391, 6015, 21, 5218, 575, 5225, 6022, 5736, 5743, 1266, 1188, 16785, 6026, 8579, 2178, 5250, 5051, 504, 9671, 8575, 8574, 10258, 9590, 16786, 1113, 5763, 1091, 1381, 2]
+// Dependencies: [32, 19, 17, 2183, 1391, 6015, 21, 5218, 575, 5225, 6022, 5736, 5743, 1266, 1188, 16787, 6026, 8580, 2178, 5250, 5051, 504, 9672, 8576, 8575, 10259, 9591, 16788, 1113, 5763, 1091, 1381, 2]
 // Exports: default
 
-// Module 16784 (PremiumTabBadge)
+// Module 16786 (PremiumTabBadge)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -24,12 +24,12 @@ import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import ColorConstants from "ColorConstants" /* 6015 */;
 import useThemeDefault from "useTheme" /* 6022 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8574 */;
-import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8575 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8579 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9671 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10258 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 16786 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8575 */;
+import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8576 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8580 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9672 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10259 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 16788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
@@ -48,7 +48,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const AssetRegistryDefault = tmp2(16785);
+const AssetRegistryDefault = tmp2(16787);
 function ThemedTabBadge(label) {
   let Text;
   let items1;
@@ -184,7 +184,7 @@ export default function PremiumTabBadge() {
       const tmp2Result14 = ReferralProgramUtils;
       const isReferralProgramEntrypointBadgeAcknowledged = tmp2Result14.useIsReferralProgramEntrypointBadgeAcknowledged();
       const tmp2Result15 = usePromotionMarketingSurface;
-      const promotionMarketingSurface = tmp2Result15.usePromotionMarketingSurface(tmp2(9590).MarketingSurfaceType.PREMIUM_TAB);
+      const promotionMarketingSurface = tmp2Result15.usePromotionMarketingSurface(tmp2(9591).MarketingSurfaceType.PREMIUM_TAB);
       let prop = null;
       const useSelectedSnowflakeBoundDismissibleContent = useSelectedDismissibleContent.useSelectedSnowflakeBoundDismissibleContent;
       const tmp2Result16 = useSelectedDismissibleContent;

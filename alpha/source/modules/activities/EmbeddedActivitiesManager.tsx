@@ -1,9 +1,9 @@
-// Module ID: 16257
-// Function ID: 16258
+// Module ID: 16258
+// Function ID: 16259
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2169, 5412, 5071, 502, 5067, 5428, 5121, 1389, 16162, 5066, 1071, 16161, 1287, 5139, 12076, 5629, 1258, 9865, 12927, 12094, 14052, 5779, 1271, 2157, 9928, 2126, 1108, 572, 11641, 5417, 9870, 9875, 7635, 9913, 1113, 14115, 9915, 14117, 12067, 6149, 7661, 2]
+// Dependencies: [5, 2169, 5412, 5071, 502, 5067, 5428, 5121, 1389, 16163, 5066, 1071, 16162, 1287, 5139, 12077, 5629, 1258, 9866, 12928, 12095, 14053, 5779, 1271, 2157, 9929, 2126, 1108, 572, 11642, 5417, 9871, 9876, 7637, 9914, 1113, 14116, 9916, 14118, 12068, 6149, 7663, 2]
 
-// Module 16257 (EmbeddedActivitiesManager)
+// Module 16258 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -15,14 +15,14 @@ import getURLForApplication from "getURLForApplication" /* 5417 */;
 import ThermalUtilsDefault from "ThermalUtils" /* 5629 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9865 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9928 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12076 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12094 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12927 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14052 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16161 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9866 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9929 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12077 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12095 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12928 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14053 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16162 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
@@ -31,7 +31,7 @@ import ChannelStore from "ChannelStore" /* 5067 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16162 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16163 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;

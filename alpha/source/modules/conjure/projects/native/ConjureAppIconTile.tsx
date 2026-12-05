@@ -1,14 +1,14 @@
-// Module ID: 11620
-// Function ID: 11621
+// Module ID: 11621
+// Function ID: 11622
 // Name: ConjureAppIconTile
-// Dependencies: [19, 17, 21, 5218, 11621, 11623, 5736, 6798, 2]
+// Dependencies: [19, 17, 21, 5218, 11622, 11624, 5736, 6800, 2]
 // Exports: default
 
-// Module 11620 (ConjureAppIconTile)
+// Module 11621 (ConjureAppIconTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11621 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11623 */;
+import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11622 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11624 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -42,7 +42,7 @@ export default function ConjureAppIconTile(size) {
     tmp5Result = tmp5(tmp3(5736).Text, obj3);
   } else {
     const obj4 = { size: "custom", style: tmp4.glyph, color: foregroundColor };
-    tmp5Result = tmp5(tmp3(6798).AppsIcon, obj4);
+    tmp5Result = tmp5(tmp3(6800).AppsIcon, obj4);
   }
   return <tmp6 style={tmp4.tile} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">{tmp5Result}</tmp6>;
 };

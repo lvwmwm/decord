@@ -1,10 +1,10 @@
-// Module ID: 20831
-// Function ID: 20832
+// Module ID: 20838
+// Function ID: 20839
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5218, 575, 5925, 6826, 5736, 5947, 1113, 11632, 20832, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5925, 6828, 5736, 5947, 1113, 11633, 20839, 2]
 // Exports: default
 
-// Module 20831 (GuildSettingsAnalyticsCard)
+// Module 20838 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
 import react from "react" /* 19 */;
@@ -58,7 +58,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
   }, items);
   let obj = { variant: "secondary", border: "subtle", style: tmp.card, children: items2 };
   let obj2 = { style: tmp.line, children: items1 };
-  const Card = metricKey(6826).Card;
+  const Card = metricKey(6828).Card;
   items1 = [closure_6(metricKey(5736).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
   let tmp7Result = null;
   if (null != description) {
@@ -86,7 +86,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     const obj6 = { style: tmp.line, children: items3 };
     if (isTrendingUp) {
       const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: intl2.string(metricKey(1113).t["8mcccd"]) };
-      const ArrowLargeUpIcon = tmp4(11632).ArrowLargeUpIcon;
+      const ArrowLargeUpIcon = tmp4(11633).ArrowLargeUpIcon;
       intl2 = tmp4(1113).intl;
       tmp7Result3 = tmp7(ArrowLargeUpIcon, obj7);
     }
@@ -94,7 +94,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     let tmp7Result4 = null;
     if (isTrendingDown) {
       const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: intl3.string(metricKey(1113).t.NLl6Q3) };
-      const ArrowLargeDownIcon = tmp4(20832).ArrowLargeDownIcon;
+      const ArrowLargeDownIcon = tmp4(20839).ArrowLargeDownIcon;
       intl3 = tmp4(1113).intl;
       tmp7Result4 = tmp7(ArrowLargeDownIcon, obj8);
     }

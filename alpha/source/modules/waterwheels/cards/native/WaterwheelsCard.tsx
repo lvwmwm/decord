@@ -1,21 +1,21 @@
-// Module ID: 18315
-// Function ID: 18316
+// Module ID: 18317
+// Function ID: 18318
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7443, 13200, 1071, 6552, 21, 5218, 575, 8952, 504, 18316, 5930, 5736, 18317, 5750, 6679, 1113, 7686, 2]
+// Dependencies: [19, 17, 7445, 13201, 1071, 6553, 21, 5218, 575, 8953, 504, 18318, 5930, 5736, 18319, 5750, 6681, 1113, 7688, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
-// Module 18315 (WaterwheelsCard)
+// Module 18317 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6552 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18316 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6553 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8953 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18318 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13200 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13201 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -163,8 +163,8 @@ function WaterwheelsCardContent(card) {
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(8952).WaterwheelsActionType.OPEN_CONNECTION) {
-        const obj12 = { style: tmp.card, children: closure_10(onAction(18317), obj13) };
+      if (type === tmp2(8953).WaterwheelsActionType.OPEN_CONNECTION) {
+        const obj12 = { style: tmp.card, children: closure_10(onAction(18319), obj13) };
         obj13 = { post: layout, action, onAction: handleAction };
         tmp26Result = closure_10(closure_5, obj12);
       } else {

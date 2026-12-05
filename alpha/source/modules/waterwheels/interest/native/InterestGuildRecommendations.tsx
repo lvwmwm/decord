@@ -1,10 +1,10 @@
-// Module ID: 20461
-// Function ID: 20462
+// Module ID: 20468
+// Function ID: 20469
 // Name: InterestGuildRecommendations
-// Dependencies: [32, 19, 17, 5069, 1071, 21, 6852, 5218, 575, 5736, 1113, 18353, 5727, 1416, 6833, 2712, 5645, 18324, 8793, 6675, 5735, 9344, 5081, 7686, 18327, 504, 18359, 18360, 1258, 6858, 7592, 9039, 18328, 1658, 20462, 5750, 2]
+// Dependencies: [32, 19, 17, 5069, 1071, 21, 6854, 5218, 575, 5736, 1113, 18355, 5727, 1416, 6835, 2712, 5645, 18326, 8794, 6677, 5735, 9345, 5081, 7688, 18329, 504, 18361, 18362, 1258, 6860, 7594, 9040, 18330, 1658, 20469, 5750, 2]
 // Exports: default
 
-// Module 20461 (InterestGuildRecommendations)
+// Module 20468 (InterestGuildRecommendations)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,19 +12,19 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2712 from "module_2712" /* 2712 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import ClipViewDefault from "ClipView" /* 8793 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9344 */;
-import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18324 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18327 */;
-import InterestGuildActions from "InterestGuildActions" /* 18328 */;
-import InterestGhostDefault from "InterestGhost" /* 18353 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import ClipViewDefault from "ClipView" /* 8794 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9345 */;
+import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18326 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18329 */;
+import InterestGuildActions from "InterestGuildActions" /* 18330 */;
+import InterestGhostDefault from "InterestGhost" /* 18355 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5069 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -231,7 +231,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     style: tmp.row,
     children: items6
   };
-  const PressableHighlight = guild(6833).PressableHighlight;
+  const PressableHighlight = guild(6835).PressableHighlight;
   intl = guild(1113).intl;
   const obj7 = { style: tmp.rowHeader, children: items5 };
   const obj8 = { style: tmp.profile, children: items1 };
@@ -240,7 +240,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
   const obj10 = { borderRadius: token * nativeDefault.space.PX_40 / token1 };
   items[1] = obj10;
   const tmp11 = ClipViewDefault;
-  obj11 = { icon: guildIconURL, value: guild.name, size: guild(6675).GuildIconSizes.NORMAL, selected: false, style: tmp.guildIconImage };
+  obj11 = { icon: guildIconURL, value: guild.name, size: guild(6677).GuildIconSizes.NORMAL, selected: false, style: tmp.guildIconImage };
   tmp12 = GuildIconDefault;
   items1 = [closure_9(tmp11, obj9), ];
   const obj12 = { style: tmp.details, spacing: nativeDefault.space.PX_0, children: items3 };
@@ -270,7 +270,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     hasItem = tmp10(tmp4Result, obj15);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(tmp2(7686).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(tmp2(7688).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   items3 = [closure_10(View, obj13), ];
   const obj18 = { style: tmp.online, children: items4 };
   items4 = [, ];

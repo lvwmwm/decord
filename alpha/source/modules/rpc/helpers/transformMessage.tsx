@@ -1,16 +1,16 @@
-// Module ID: 14140
-// Function ID: 14141
+// Module ID: 14141
+// Function ID: 14142
 // Name: transformMessage
-// Dependencies: [1408, 5067, 5160, 1389, 1071, 14141, 2122, 1257, 6691, 6517, 7757, 2]
+// Dependencies: [1408, 5067, 5160, 1389, 1071, 14142, 2122, 1257, 6693, 6518, 7759, 2]
 // Exports: transformMessageRecord, transformServerMessage
 
-// Module 14140 (transformMessage)
+// Module 14141 (transformMessage)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
-import useMessageAuthor from "useMessageAuthor" /* 6517 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import transformUserDefault from "transformUser" /* 7757 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14141 */;
+import useMessageAuthor from "useMessageAuthor" /* 6518 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import transformUserDefault from "transformUser" /* 7759 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14142 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -21,7 +21,7 @@ let images, results;
 
 let tmp;
 const GlobalUtils = tmp(1257);
-const f107619 = (emoji) => {
+const f107633 = (emoji) => {
   let id;
   let obj2;
   const obj = { emoji: obj2 };
@@ -60,6 +60,7 @@ function transformComponent(type) {
   let found2;
   let groups;
   let items;
+  let items2;
   let media;
   let options;
   let size1;
@@ -70,29 +71,29 @@ function transformComponent(type) {
   type = type.type;
   let tmp = require;
   if (Server.ComponentType.ACTION_ROW === type) {
-    const obj41 = { type: null, id: null, components: found };
-    ({ type: obj22.type, id: obj22.id, components: components3 } = type);
+    const obj43 = { type: null, id: null, components: found };
+    ({ type: obj23.type, id: obj23.id, components: components3 } = type);
     found = undefined;
     if (components3 != null) {
       let mapped = components3.map(transformComponent);
       found = mapped.filter(GlobalUtils.isNotNullish);
     }
-    return obj41;
+    return obj43;
   } else if (Server.ComponentType.BUTTON === type) {
-    const obj42 = { type: null, id: null, custom_id: null, disabled: null, style: null, label: null, url: null, emoji: tmp26, sku_id: type.skuId };
-    ({ type: obj20.type, id: obj20.id, customId: obj20.custom_id, disabled: obj20.disabled, style: obj20.style, label: obj20.label, url: obj20.url, emoji: emoji2 } = type);
+    const obj44 = { type: null, id: null, custom_id: null, disabled: null, style: null, label: null, url: null, emoji: tmp26, sku_id: type.skuId };
+    ({ type: obj21.type, id: obj21.id, customId: obj21.custom_id, disabled: obj21.disabled, style: obj21.style, label: obj21.label, url: obj21.url, emoji: emoji2 } = type);
     tmp26 = undefined;
     if (null != emoji2) {
-      const obj43 = { id: null, name: null, animated: null };
-      ({ id: obj21.id, name: obj21.name, animated: obj21.animated } = emoji2);
-      tmp26 = obj43;
+      const obj45 = { id: null, name: null, animated: null };
+      ({ id: obj22.id, name: obj22.name, animated: obj22.animated } = emoji2);
+      tmp26 = obj45;
     }
-    return obj42;
+    return obj44;
   } else if (Server.ComponentType.STRING_SELECT === type) {
-    ({ type: obj18.type, id: obj18.id } = type);
-    const obj45 = { custom_id: null, disabled: null, required: null, placeholder: null, min_values: null, max_values: null };
-    ({ customId: obj19.custom_id, disabled: obj19.disabled, required: obj19.required, placeholder: obj19.placeholder, minValues: obj19.min_values, maxValues: obj19.max_values } = type);
-    const obj44 = {
+    ({ type: obj19.type, id: obj19.id } = type);
+    const obj47 = { custom_id: null, disabled: null, required: null, placeholder: null, min_values: null, max_values: null };
+    ({ customId: obj20.custom_id, disabled: obj20.disabled, required: obj20.required, placeholder: obj20.placeholder, minValues: obj20.min_values, maxValues: obj20.max_values } = type);
+    const obj46 = {
       type: null,
       id: null,
       options: options.map((label) => {
@@ -108,21 +109,21 @@ function transformComponent(type) {
           return obj;
         })
     };
-    const merged = Object.assign(obj45);
+    let merged = Object.assign(obj47);
     options = type.options;
-    return obj44;
+    return obj46;
   } else {
     if (Server.ComponentType.USER_SELECT !== type) {
       if (Server.ComponentType.ROLE_SELECT !== type) {
         if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
           if (Server.ComponentType.CHANNEL_SELECT === type) {
-            const obj46 = { type: null, id: null };
-            ({ type: obj14.type, id: obj14.id } = type);
-            const obj47 = { custom_id: null, disabled: null, required: null, placeholder: null, min_values: null, max_values: null };
-            ({ customId: obj15.custom_id, disabled: obj15.disabled, required: obj15.required, placeholder: obj15.placeholder, minValues: obj15.min_values, maxValues: obj15.max_values } = type);
-            const merged1 = Object.assign(obj47);
-            ({ channelTypes: obj14.channel_types, defaultValues: obj14.default_values } = type);
-            return obj46;
+            const obj48 = { type: null, id: null };
+            ({ type: obj15.type, id: obj15.id } = type);
+            const obj49 = { custom_id: null, disabled: null, required: null, placeholder: null, min_values: null, max_values: null };
+            ({ customId: obj16.custom_id, disabled: obj16.disabled, required: obj16.required, placeholder: obj16.placeholder, minValues: obj16.min_values, maxValues: obj16.max_values } = type);
+            const merged1 = Object.assign(obj49);
+            ({ channelTypes: obj15.channel_types, defaultValues: obj15.default_values } = type);
+            return obj48;
           } else if (Server.ComponentType.SECTION === type) {
             if (null == type.accessory) {
               return null;
@@ -131,36 +132,36 @@ function transformComponent(type) {
               let tmp14 = null;
               const tmp12 = transformComponent;
               if (null != tmp13) {
-                const obj48 = { type: null, id: null, components: found1, accessory: tmp13 };
-                ({ type: obj13.type, id: obj13.id, components: components2 } = type);
+                const obj50 = { type: null, id: null, components: found1, accessory: tmp13 };
+                ({ type: obj14.type, id: obj14.id, components: components2 } = type);
                 found1 = undefined;
                 if (components2 != null) {
                   const mapped1 = components2.map(tmp12);
                   found1 = mapped1.filter(GlobalUtils.isNotNullish);
                 }
-                tmp14 = obj48;
+                tmp14 = obj50;
               }
               return tmp14;
             }
           } else if (Server.ComponentType.TEXT_DISPLAY === type) {
-            const obj49 = { type: null, id: null, content: null };
-            ({ type: obj12.type, id: obj12.id, content: obj12.content } = type);
-            return obj49;
+            const obj51 = { type: null, id: null, content: null };
+            ({ type: obj13.type, id: obj13.id, content: obj13.content } = type);
+            return obj51;
           } else if (Server.ComponentType.THUMBNAIL === type) {
-            const obj50 = { type: null, id: null, media: size, description: null, spoiler: spoiler2 };
-            ({ type: obj10.type, id: obj10.id, media } = type);
+            const obj52 = { type: null, id: null, media: size, description: null, spoiler: spoiler2 };
+            ({ type: obj11.type, id: obj11.id, media } = type);
             size = { url: null, proxy_url: null, loading_state: null, height: null, width: null, placeholder: null, placeholder_version: null, content_type: null, original_content_type: null, flags: null };
-            ({ url: obj11.url, proxyUrl: obj11.proxy_url, loadingState: obj11.loading_state, height: obj11.height, width: obj11.width, placeholder: obj11.placeholder, placeholderVersion: obj11.placeholder_version, contentType: obj11.content_type, originalContentType: obj11.original_content_type, flags: obj11.flags } = media);
-            ({ description: obj10.description, spoiler: spoiler2 } = type);
+            ({ url: obj12.url, proxyUrl: obj12.proxy_url, loadingState: obj12.loading_state, height: obj12.height, width: obj12.width, placeholder: obj12.placeholder, placeholderVersion: obj12.placeholder_version, contentType: obj12.content_type, originalContentType: obj12.original_content_type, flags: obj12.flags } = media);
+            ({ description: obj11.description, spoiler: spoiler2 } = type);
             if (spoiler2 == null) {
               spoiler2 = false;
             }
-            return obj50;
+            return obj52;
           } else if (Server.ComponentType.MEDIA_GALLERY === type) {
-            const obj51 = {
+            const obj53 = {
               type: null,
               id: null,
-              items: items.map((description) => {
+              items: items2.map((description) => {
                           let flag;
                           let media;
                           const obj = { media: { url: media.url, proxy_url: media.proxyUrl, loading_state: media.loadingState, height: media.height, width: media.width, placeholder: media.placeholder, placeholder_version: media.placeholderVersion, content_type: media.contentType, original_content_type: media.originalContentType, flags: media.flags }, description: description.description, spoiler: flag };
@@ -172,37 +173,56 @@ function transformComponent(type) {
                           return obj;
                         })
             };
-            ({ type: obj9.type, id: obj9.id, items } = type);
-            return obj51;
+            ({ type: obj10.type, id: obj10.id, items: items2 } = type);
+            return obj53;
           } else if (Server.ComponentType.FILE === type) {
-            const obj52 = { type: null, id: null, file: size1, name: null, size: null, spoiler };
-            ({ type: obj7.type, id: obj7.id, file } = type);
+            const obj54 = { type: null, id: null, file: size1, name: null, size: null, spoiler };
+            ({ type: obj8.type, id: obj8.id, file } = type);
             size1 = { url: null, proxy_url: null, loading_state: null, height: null, width: null, placeholder: null, placeholder_version: null, content_type: null, original_content_type: null, flags: null };
-            ({ url: obj8.url, proxyUrl: obj8.proxy_url, loadingState: obj8.loading_state, height: obj8.height, width: obj8.width, placeholder: obj8.placeholder, placeholderVersion: obj8.placeholder_version, contentType: obj8.content_type, originalContentType: obj8.original_content_type, flags: obj8.flags } = file);
-            ({ name: obj7.name, size: obj7.size, spoiler } = type);
+            ({ url: obj9.url, proxyUrl: obj9.proxy_url, loadingState: obj9.loading_state, height: obj9.height, width: obj9.width, placeholder: obj9.placeholder, placeholderVersion: obj9.placeholder_version, contentType: obj9.content_type, originalContentType: obj9.original_content_type, flags: obj9.flags } = file);
+            ({ name: obj8.name, size: obj8.size, spoiler } = type);
             if (spoiler == null) {
               spoiler = false;
             }
-            return obj52;
-          } else if (Server.ComponentType.SEPARATOR === type) {
-            const obj53 = { type: null, id: null, divider: null, spacing: null };
-            ({ type: obj6.type, id: obj6.id, divider: obj6.divider, spacing: obj6.spacing } = type);
-            return obj53;
-          } else if (Server.ComponentType.CONTENT_INVENTORY_ENTRY === type) {
-            const obj54 = { type: null, id: null, content_inventory_entry: null };
-            ({ type: obj5.type, id: obj5.id, contentInventoryEntry: obj5.content_inventory_entry } = type);
             return obj54;
+          } else if (Server.ComponentType.SEPARATOR === type) {
+            const obj55 = { type: null, id: null, divider: null, spacing: null };
+            ({ type: obj7.type, id: obj7.id, divider: obj7.divider, spacing: obj7.spacing } = type);
+            return obj55;
+          } else if (Server.ComponentType.CONTENT_INVENTORY_ENTRY === type) {
+            const obj56 = { type: null, id: null, content_inventory_entry: null };
+            ({ type: obj6.type, id: obj6.id, contentInventoryEntry: obj6.content_inventory_entry } = type);
+            return obj56;
           } else if (Server.ComponentType.CONTAINER === type) {
-            const obj55 = { type: null, id: null, accent_color: null, spoiler: null, components: found2 };
-            ({ type: obj4.type, id: obj4.id, accentColor: obj4.accent_color, spoiler: obj4.spoiler, components } = type);
+            const obj57 = { type: null, id: null, accent_color: null, spoiler: null, components: found2 };
+            ({ type: obj5.type, id: obj5.id, accentColor: obj5.accent_color, spoiler: obj5.spoiler, components } = type);
             found2 = undefined;
             if (components != null) {
               const mapped2 = components.map(transformComponent);
               found2 = mapped2.filter(GlobalUtils.isNotNullish);
             }
-            return obj55;
+            return obj57;
+          } else if (Server.ComponentType.COLLAPSIBLE === type) {
+            const obj58 = {
+              type: null,
+              id: null,
+              items: items.map((components) => {
+                          let found;
+                          const obj = { components: found };
+                          const merged = Object.assign(components);
+                          components = components.components;
+                          found = undefined;
+                          if (components != null) {
+                            const mapped = components.map(transformComponent);
+                            found = mapped.filter(GlobalUtils.isNotNullish);
+                          }
+                          return obj;
+                        })
+            };
+            ({ type: obj4.type, id: obj4.id, items } = type);
+            return obj58;
           } else if (Server.ComponentType.OVERFLOW_MENU === type) {
-            const obj56 = {
+            const obj59 = {
               type: null,
               id: null,
               groups: groups.map((label) => {
@@ -218,42 +238,30 @@ function transformComponent(type) {
                         })
             };
             ({ type: obj3.type, id: obj3.id, groups } = type);
-            return obj56;
+            return obj59;
           } else if (Server.ComponentType.MENU_ACTION_ITEM === type) {
             let obj = { type: null, id: null, custom_id: null, disabled: null, style: null, label: null, description: null, url: null, emoji: tmp5 };
             ({ type: obj.type, id: obj.id, customId: obj.custom_id, disabled: obj.disabled, style: obj.style, label: obj.label, description: obj.description, url: obj.url, emoji } = type);
             tmp5 = undefined;
             if (null != emoji) {
-              const obj57 = { id: null, name: null, animated: null };
+              const obj60 = { id: null, name: null, animated: null };
               ({ id: obj2.id, name: obj2.name, animated: obj2.animated } = emoji);
-              tmp5 = obj57;
+              tmp5 = obj60;
             }
             return obj;
           } else {
-            if (Server.ComponentType.TEXT_INPUT !== type) {
-              if (Server.ComponentType.LABEL !== type) {
-                if (Server.ComponentType.FILE_UPLOAD !== type) {
-                  if (Server.ComponentType.RADIO_GROUP !== type) {
-                    if (Server.ComponentType.CHECKBOX_GROUP !== type) {
-                      if (Server.ComponentType.CHECKBOX !== type) {
-                        const CHECKPOINT_CARD = Server.ComponentType.CHECKPOINT_CARD;
-                      }
-                    }
-                  }
-                }
-              }
-            }
+            const type2 = type.type;
             return null;
           }
         }
       }
     }
-    const obj58 = { type: null, id: null, default_values: type.defaultValues };
-    ({ type: obj16.type, id: obj16.id } = type);
-    const obj59 = { custom_id: null, disabled: null, required: null, placeholder: null, min_values: null, max_values: null };
-    ({ customId: obj17.custom_id, disabled: obj17.disabled, required: obj17.required, placeholder: obj17.placeholder, minValues: obj17.min_values, maxValues: obj17.max_values } = type);
-    const merged2 = Object.assign(obj59);
-    return obj58;
+    const obj61 = { type: null, id: null, default_values: type.defaultValues };
+    ({ type: obj17.type, id: obj17.id } = type);
+    const obj62 = { custom_id: null, disabled: null, required: null, placeholder: null, min_values: null, max_values: null };
+    ({ customId: obj18.custom_id, disabled: obj18.disabled, required: obj18.required, placeholder: obj18.placeholder, minValues: obj18.min_values, maxValues: obj18.max_values } = type);
+    const merged2 = Object.assign(obj62);
+    return obj61;
   }
 }
 function transformEmbed(type) {
@@ -415,7 +423,7 @@ export function transformMessageRecord(id) {
       return items;
     }),
     components: found1,
-    reactions: mapped2.map(f107619),
+    reactions: mapped2.map(f107633),
     nonce: null,
     pinned: null,
     webhook_id: null,
@@ -658,7 +666,7 @@ export function transformServerMessage(message) {
   mapped1 = undefined;
   if (null != message.reactions) {
     const reactions = message.reactions;
-    mapped1 = reactions.map(f107619);
+    mapped1 = reactions.map(f107633);
   }
   ({ nonce: obj.nonce, pinned: obj.pinned, webhook_id: obj.webhook_id, type: obj.type, activity: obj.activity, application: obj.application, application_id: obj.application_id, message_reference: obj.message_reference, flags: obj.flags, sticker_items: obj.sticker_items, poll: obj.poll } = message);
   tmp12 = undefined;

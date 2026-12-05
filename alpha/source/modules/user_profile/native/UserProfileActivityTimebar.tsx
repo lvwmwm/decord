@@ -1,14 +1,14 @@
-// Module ID: 15581
-// Function ID: 15582
+// Module ID: 15582
+// Function ID: 15583
 // Name: UserProfileActivityTimebar
-// Dependencies: [19, 17, 21, 5218, 575, 8880, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 8881, 5736, 2]
 // Exports: default
 
-// Module 15581 (UserProfileActivityTimebar)
+// Module 15582 (UserProfileActivityTimebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useActivityTimer from "useActivityTimer" /* 8880 */;
+import useActivityTimer from "useActivityTimer" /* 8881 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,17 +1,17 @@
-// Module ID: 10810
-// Function ID: 10811
+// Module ID: 10811
+// Function ID: 10812
 // Name: MuteSettingsUtils
-// Dependencies: [5152, 5067, 5089, 5160, 6072, 1389, 1071, 1081, 1113, 5832, 8238, 7588, 7583, 10811, 2]
+// Dependencies: [5152, 5067, 5089, 5160, 6072, 1389, 1071, 1081, 1113, 5832, 8239, 7590, 7585, 10812, 2]
 // Exports: getMessageNotificationsText, getMuteOptions, getMuteSettingLabel, getMuteSettingSublabel, getMuteSettings, handleMuteSettingPress, handleUnmutePress
 
-// Module 10810 (MuteSettingsUtils)
+// Module 10811 (MuteSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl7 from "intl" /* 1113 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
-import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10811 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7585 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7590 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8239 */;
+import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10812 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;

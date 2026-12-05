@@ -1,10 +1,10 @@
-// Module ID: 8625
-// Function ID: 8626
+// Module ID: 8626
+// Function ID: 8627
 // Name: SelfModUtils
 // Dependencies: [1389, 2]
 // Exports: isCurrentUserTeen
 
-// Module 8625 (SelfModUtils)
+// Module 8626 (SelfModUtils)
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

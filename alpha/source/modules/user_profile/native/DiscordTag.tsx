@@ -1,14 +1,14 @@
-// Module ID: 9250
-// Function ID: 9251
+// Module ID: 9251
+// Function ID: 9252
 // Name: DiscordTag
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 9251, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 9252, 2]
 // Exports: default
 
-// Module 9250 (DiscordTag)
+// Module 9251 (DiscordTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import BotTagDefault from "BotTag" /* 9251 */;
+import BotTagDefault from "BotTag" /* 9252 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

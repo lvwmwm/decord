@@ -1,13 +1,13 @@
-// Module ID: 9592
-// Function ID: 9593
+// Module ID: 9593
+// Function ID: 9594
 // Name: announcement_modal_variant_1_properties
-// Dependencies: [32, 1198, 9593, 9594, 9595, 2]
+// Dependencies: [32, 1198, 9594, 9595, 9596, 2]
 
-// Module 9592 (announcement_modal_variant_1_properties)
+// Module 9593 (announcement_modal_variant_1_properties)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9593 */;
-import help_article from "help_article" /* 9594 */;
-import cta_button from "cta_button" /* 9595 */;
+import localized_string from "localized_string" /* 9594 */;
+import help_article from "help_article" /* 9595 */;
+import cta_button from "cta_button" /* 9596 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

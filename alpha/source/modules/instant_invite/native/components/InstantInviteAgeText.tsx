@@ -1,17 +1,17 @@
-// Module ID: 10625
-// Function ID: 10626
+// Module ID: 10626
+// Function ID: 10627
 // Name: InstantInviteAgeText
-// Dependencies: [19, 17, 10566, 21, 5218, 504, 5736, 10567, 6833, 10565, 1113, 2]
+// Dependencies: [19, 17, 10567, 21, 5218, 504, 5736, 10568, 6835, 10566, 1113, 2]
 // Exports: default
 
-// Module 10625 (InstantInviteAgeText)
+// Module 10626 (InstantInviteAgeText)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1113 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10567 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10566 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10568 */;
 import react from "react" /* 19 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10567 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ export default function InstantInviteAgeText(style) {
         hitSlop: { top: 8, left: 8, bottom: 8, right: 8 },
         children: closure_5(Text2, obj5)
       };
-      const PressableOpacity = tmp2(6833).PressableOpacity;
+      const PressableOpacity = tmp2(6835).PressableOpacity;
       intl = tmp2(1113).intl;
       obj5 = { variant: "body-md/medium", color: "text-link", children: intl2.string(intl3.t["VNe8P/"]) };
       Text2 = tmp2(5736).Text;

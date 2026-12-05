@@ -1,17 +1,17 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 19344
+// Function ID: 19345
 // Name: ConjurePublishNotesSheet
-// Dependencies: [5, 32, 19, 17, 5089, 5160, 1389, 21, 5218, 575, 19344, 5645, 11474, 1113, 4370, 7675, 7619, 7422, 5736, 5832, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5089, 5160, 1389, 21, 5218, 575, 19345, 5645, 11475, 1113, 4370, 7677, 7621, 7424, 5736, 5832, 5750, 2]
 // Exports: default
 
-// Module 19343 (ConjurePublishNotesSheet)
+// Module 19344 (ConjurePublishNotesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11474 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19344 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11475 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19345 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -180,9 +180,9 @@ export default function ConjurePublishNotesSheet(guildId) {
     }
   }), items2);
   let obj = { startExpanded: true, header: closure_10(BottomSheetTitleHeader, obj2), children: tmp15(tmp16, obj3) };
-  const ActionSheet = guildId(7675).ActionSheet;
+  const ActionSheet = guildId(7677).ActionSheet;
   obj2 = { title: intl.formatToPlainString(_modDef4370.lsYQII, { projectName }) };
-  BottomSheetTitleHeader = guildId(7619).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = guildId(7621).BottomSheetTitleHeader;
   intl = guildId(1113).intl;
   obj3 = { style: tmp.container, children: items4 };
   let tmp15Result = null;
@@ -190,7 +190,7 @@ export default function ConjurePublishNotesSheet(guildId) {
     let combined;
     let obj4 = { style: tmp.notesSection, children: items3 };
     const obj5 = { label: intl2.string(_modDef4370.r4du8k), placeholder: string(drafting ? tmp6Result.aYQksU : tmp6Result["3hV1Gc"]), description: stringResult, errorMessage: stringResult1, maxLength: maxNotesLength, value: str, onChange: callback, disabled: sending };
-    const TextArea = tmp14(7422).TextArea;
+    const TextArea = tmp14(7424).TextArea;
     intl2 = tmp14(1113).intl;
     const intl3 = tmp14(1113).intl;
     string = intl3.string;

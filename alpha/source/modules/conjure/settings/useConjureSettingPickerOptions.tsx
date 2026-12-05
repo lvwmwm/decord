@@ -1,12 +1,12 @@
-// Module ID: 19140
-// Function ID: 19141
+// Module ID: 19142
+// Function ID: 19143
 // Name: useConjureSettingPickerOptions
-// Dependencies: [32, 19, 5148, 5089, 5160, 5275, 1389, 5402, 504, 7703, 5403, 1113, 4370, 12, 19141, 5832, 5831, 2]
+// Dependencies: [32, 19, 5148, 5089, 5160, 5275, 1389, 5402, 504, 7705, 5403, 1113, 4370, 12, 19143, 5832, 5831, 2]
 // Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, useConjureSettingsServers, withPickCap, withSavedPicks
 
-// Module 19140 (useConjureSettingPickerOptions)
+// Module 19142 (useConjureSettingPickerOptions)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
-import ConjureUtils from "ConjureUtils" /* 7703 */;
+import ConjureUtils from "ConjureUtils" /* 7705 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;

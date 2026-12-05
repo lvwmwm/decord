@@ -1,19 +1,19 @@
-// Module ID: 19337
-// Function ID: 19338
+// Module ID: 19338
+// Function ID: 19339
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7828, 7842, 21, 5218, 575, 8828, 504, 7667, 19144, 19268, 19338, 1113, 4370, 5926, 19163, 7675, 7619, 7676, 5736, 7592, 5750, 19146, 19164, 2]
+// Dependencies: [5, 32, 19, 17, 7830, 7843, 21, 5218, 575, 8829, 504, 7669, 19146, 19270, 19339, 1113, 4370, 5926, 19165, 7677, 7621, 7678, 5736, 7594, 5750, 19148, 19166, 2]
 // Exports: default
 
-// Module 19337 (ConjureSecretsSheet)
+// Module 19338 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
-import conjureSetupForm from "conjureSetupForm" /* 19144 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
+import conjureSetupForm from "conjureSetupForm" /* 19146 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7842 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7843 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -26,10 +26,10 @@ let tmp6;
 const intl8 = tmp6(1113);
 const Text_Text = tmp6(5736);
 const components_Button_Button = tmp6(5750);
-const common_SafeAreaView = tmp6(7592);
-const BottomSheetTitleHeader2 = tmp6(7619);
-const ActionSheet2 = tmp6(7675);
-const ActionSheetCloseButton = tmp6(7676);
+const common_SafeAreaView = tmp6(7594);
+const BottomSheetTitleHeader2 = tmp6(7621);
+const ActionSheet2 = tmp6(7677);
+const ActionSheetCloseButton = tmp6(7678);
 let react = react_mod;
 const View = react_native.View;
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -252,7 +252,7 @@ export default function ConjureSecretsSheet(arg0) {
   };
   let tmp = request;
   let tmp2 = dependencyMap;
-  let tmp3 = request(8828)();
+  let tmp3 = request(8829)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -441,7 +441,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp20Result3 = null;
     if ("" !== request.note) {
       let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(19146), obj11);
+      tmp20Result3 = tmp20(tmp(19148), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -497,7 +497,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(19164);
+  const tmpResult = tmp(19166);
   const intl6 = intl8.intl;
   let string = intl6.string;
   if (copy_values.length > 0) {

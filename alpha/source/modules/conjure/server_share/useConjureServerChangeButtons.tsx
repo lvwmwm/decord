@@ -1,14 +1,14 @@
-// Module ID: 19454
-// Function ID: 19455
+// Module ID: 19455
+// Function ID: 19456
 // Name: useConjureServerChangeButtons
-// Dependencies: [5089, 7775, 5402, 4370, 504, 1113, 5404, 19188, 2]
+// Dependencies: [5089, 7777, 5402, 4370, 504, 1113, 5404, 19190, 2]
 // Exports: default
 
-// Module 19454 (useConjureServerChangeButtons)
+// Module 19455 (useConjureServerChangeButtons)
 import _modDef4370 from "module_4370" /* 4370 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5402 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

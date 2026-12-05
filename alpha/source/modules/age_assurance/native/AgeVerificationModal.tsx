@@ -1,10 +1,10 @@
-// Module ID: 8033
-// Function ID: 8034
+// Module ID: 8034
+// Function ID: 8035
 // Name: AgeVerificationModal
-// Dependencies: [19, 21, 5922, 8020, 1113, 3594, 5218, 575, 5783, 7884, 7336, 2]
+// Dependencies: [19, 21, 5922, 8021, 1113, 3594, 5218, 575, 5783, 7885, 7338, 2]
 // Exports: default
 
-// Module 8033 (AgeVerificationModal)
+// Module 8034 (AgeVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5922 */;

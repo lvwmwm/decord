@@ -1,22 +1,22 @@
-// Module ID: 7336
-// Function ID: 7337
+// Module ID: 7338
+// Function ID: 7339
 // Name: Navigator
-// Dependencies: [32, 19, 17, 21, 5218, 575, 7337, 7338, 6852, 5727, 7339, 1633, 5736, 1113, 12, 7372, 1506, 5733, 6022, 7379, 6859, 1245, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 7339, 7340, 6854, 5727, 7341, 1633, 5736, 1113, 12, 7374, 1506, 5733, 6022, 7381, 6861, 1245, 2]
 // Exports: Navigator, useAccessibilityNativeStackOptions, useNavigatorScreens
 
-// Module 7336 (Navigator)
+// Module 7338 (Navigator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import SentryInitUtils from "SentryInitUtils" /* 1245 */;
 import Link from "Link" /* 1506 */;
 import BackPressTracking from "BackPressTracking" /* 5733 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import _mod6859 from "module_6859" /* 6859 */;
-import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7337 */;
-import react2 from "react" /* 7338 */;
-import NavigatorScreen2 from "NavigatorScreen" /* 7372 */;
-import useNavigationTheme from "useNavigationTheme" /* 7379 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import _mod6861 from "module_6861" /* 6861 */;
+import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7339 */;
+import react2 from "react" /* 7340 */;
+import NavigatorScreen2 from "NavigatorScreen" /* 7374 */;
+import useNavigationTheme from "useNavigationTheme" /* 7381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -188,13 +188,13 @@ function NavigationStack(screens) {
           return obj;
         };
       } else {
-        fn2 = tmp4(7339).CardStyleInterpolators.forHorizontalIOS;
+        fn2 = tmp4(7341).CardStyleInterpolators.forHorizontalIOS;
       }
       const tmp9 = disableHeaderAnimation;
       if (tmp9) {
-        fn3 = tmp4(7339).HeaderStyleInterpolators.forNoAnimation;
+        fn3 = tmp4(7341).HeaderStyleInterpolators.forNoAnimation;
       } else if (navigatorShouldCrossfade) {
-        fn3 = tmp4(7339).HeaderStyleInterpolators.forFade;
+        fn3 = tmp4(7341).HeaderStyleInterpolators.forFade;
       } else {
         fn3 = (arg0) => {
           let current;
@@ -285,7 +285,7 @@ function WrappedNavigationStack(arg0) {
   const obj3 = useNavigationTheme;
   let navigationTheme1 = obj3.useNavigationTheme(tmp5);
   const NavigationIndependentTree = Link.NavigationIndependentTree;
-  const Provider = _mod6859.HeaderBackContext.Provider;
+  const Provider = _mod6861.HeaderBackContext.Provider;
   const NavigationContainer = Link.NavigationContainer;
   if (null != navigationTheme) {
     navigationTheme1 = navigationTheme;

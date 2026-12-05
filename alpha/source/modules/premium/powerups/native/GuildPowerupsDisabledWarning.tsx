@@ -1,14 +1,14 @@
-// Module ID: 13358
-// Function ID: 13359
+// Module ID: 13359
+// Function ID: 13360
 // Name: GuildPowerupsDisabledWarning
-// Dependencies: [17, 21, 5218, 575, 8066, 5736, 2]
+// Dependencies: [17, 21, 5218, 575, 8067, 5736, 2]
 // Exports: default
 
-// Module 13358 (GuildPowerupsDisabledWarning)
+// Module 13359 (GuildPowerupsDisabledWarning)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import WarningIcon2 from "WarningIcon" /* 8066 */;
+import WarningIcon2 from "WarningIcon" /* 8067 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

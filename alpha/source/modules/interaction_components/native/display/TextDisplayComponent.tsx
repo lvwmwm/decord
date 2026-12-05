@@ -1,15 +1,15 @@
-// Module ID: 12237
-// Function ID: 12238
+// Module ID: 12238
+// Function ID: 12239
 // Name: TextDisplayComponent
-// Dependencies: [32, 19, 5219, 5067, 5121, 8634, 21, 8635, 38, 6691, 8545, 504, 5043, 8877, 12238, 11808, 11939, 2]
+// Dependencies: [32, 19, 5219, 5067, 5121, 8635, 21, 8636, 38, 6693, 8546, 504, 5043, 8878, 12239, 11809, 11940, 2]
 // Exports: default
 
-// Module 12237 (TextDisplayComponent)
+// Module 12238 (TextDisplayComponent)
 import Fragment from "Fragment" /* 21 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8545 */;
-import InteractionComponentConstants from "InteractionComponentConstants" /* 8634 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 11808 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8546 */;
+import InteractionComponentConstants from "InteractionComponentConstants" /* 8635 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 11809 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -25,7 +25,7 @@ export default function TextDisplayComponent(type) {
   let renderOptions;
   let tmp6;
   let tmp7;
-  const f103801 = () => {
+  const f103814 = () => {
     const items = [, ];
     ({ roleStyle: arr[0], alwaysShowLinkDecorations: arr[1] } = AccessibilityStore);
     return items;
@@ -51,8 +51,8 @@ export default function TextDisplayComponent(type) {
   }, items);
   let obj2 = type(content[11]);
   const items1 = [AccessibilityStore];
-  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f103801), 2);
-  channelId(obj2.useStateFromStoresArray(items1, f103801), 2);
+  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f103814), 2);
+  channelId(obj2.useStateFromStoresArray(items1, f103814), 2);
   const AnimateEmoji = type(content[12]).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   let obj3 = type(content[11]);

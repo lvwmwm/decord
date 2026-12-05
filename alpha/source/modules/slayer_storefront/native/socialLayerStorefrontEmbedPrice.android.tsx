@@ -1,16 +1,16 @@
-// Module ID: 11714
-// Function ID: 11715
+// Module ID: 11715
+// Function ID: 11716
 // Name: socialLayerStorefrontEmbedPrice
-// Dependencies: [19, 502, 6599, 1071, 6012, 504, 2190, 10068, 2]
+// Dependencies: [19, 502, 6600, 1071, 6012, 504, 2190, 10069, 2]
 // Exports: getSocialLayerStorefrontEmbedPrice, useFetchSocialLayerStorefrontEmbedPrices
 
-// Module 11714 (socialLayerStorefrontEmbedPrice)
+// Module 11715 (socialLayerStorefrontEmbedPrice)
 import Constants from "Constants" /* 1071 */;
 import IAPStoreDefault from "IAPStore" /* 6012 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10068 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10069 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6599 */;
+import SKUStore from "SKUStore" /* 6600 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,7 +51,7 @@ export function useFetchSocialLayerStorefrontEmbedPrices(singleSkuIds) {
   let items = [SKUStore];
   let items1 = [singleSkuIds];
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
-    const f131444 = (item) => {
+    const f131466 = (item) => {
       let items1;
       const value = closure_1_5.get(item);
       let tmp2;
@@ -69,8 +69,8 @@ export function useFetchSocialLayerStorefrontEmbedPrices(singleSkuIds) {
       }
       return items1;
     };
-    let items = [...new Set(singleSkuIds.flatMap(f131444))];
-    new Set(singleSkuIds.flatMap(f131444));
+    let items = [...new Set(singleSkuIds.flatMap(f131466))];
+    new Set(singleSkuIds.flatMap(f131466));
     return items;
   }, items1);
   let tmp2 = require("get initialized");

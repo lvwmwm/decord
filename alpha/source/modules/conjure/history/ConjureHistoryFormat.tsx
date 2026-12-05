@@ -1,14 +1,14 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 19200
+// Function ID: 19201
 // Name: ConjureHistoryFormat
-// Dependencies: [6155, 5040, 1113, 4370, 2]
+// Dependencies: [6156, 5040, 1113, 4370, 2]
 // Exports: backupRow, formatAuthoredAt, formatHistoryDateTime, formatHistoryTime, groupHistoryByDay, historyDatabaseTitle, historyEnvironmentLabel, historyPreviewSha, historyRewindCopy, matchingPreviewBackup, parseTimestampMs, versionTitle, visibleBackups
 
-// Module 19198 (ConjureHistoryFormat)
+// Module 19200 (ConjureHistoryFormat)
 import intl8 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import DateUtils from "DateUtils" /* 5040 */;
-import getTimestampString from "getTimestampString" /* 6155 */;
+import getTimestampString from "getTimestampString" /* 6156 */;
 import size from "module_2" /* 2 */;
 
 function startOfDayMs(arg0) {

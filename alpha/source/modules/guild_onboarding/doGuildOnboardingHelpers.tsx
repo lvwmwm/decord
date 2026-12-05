@@ -1,13 +1,13 @@
-// Module ID: 7440
-// Function ID: 7441
+// Module ID: 7442
+// Function ID: 7443
 // Name: doGuildOnboardingHelpers
-// Dependencies: [5130, 5136, 1407, 7441, 2]
+// Dependencies: [5130, 5136, 1407, 7443, 2]
 // Exports: waitForOnboardingCompletion
 
-// Module 7440 (doGuildOnboardingHelpers)
+// Module 7442 (doGuildOnboardingHelpers)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7441 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7443 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import size from "module_2" /* 2 */;
 

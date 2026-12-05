@@ -1,8 +1,8 @@
-// Module ID: 6162
-// Function ID: 6163
+// Module ID: 6163
+// Function ID: 6164
 // Dependencies: [2]
 
-// Module 6162
+// Module 6163
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-duck.png.js");

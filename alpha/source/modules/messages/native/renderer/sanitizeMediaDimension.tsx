@@ -1,10 +1,10 @@
-// Module ID: 8627
-// Function ID: 8628
+// Module ID: 8628
+// Function ID: 8629
 // Name: sanitizeMediaDimension
 // Dependencies: [2]
 // Exports: sanitizeMediaDimension
 
-// Module 8627 (sanitizeMediaDimension)
+// Module 8628 (sanitizeMediaDimension)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/sanitizeMediaDimension.tsx");

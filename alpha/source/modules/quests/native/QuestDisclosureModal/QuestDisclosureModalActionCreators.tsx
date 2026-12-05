@@ -1,30 +1,32 @@
-// Module ID: 17003
-// Function ID: 17004
+// Module ID: 17005
+// Function ID: 17006
 // Name: QuestDisclosureModalActionCreators
-// Dependencies: [6085, 9701, 9692, 9793, 16992, 5783, 17004, 2124, 2]
+// Dependencies: [6085, 9702, 9693, 9794, 16994, 5783, 17006, 2124, 2]
 
-// Module 17003 (QuestDisclosureModalActionCreators)
+// Module 17005 (QuestDisclosureModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9692 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 16992 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9693 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9794 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 16994 */;
 import size from "module_2" /* 2 */;
 
 const QUEST_DISCLOSURE_MODAL = "QUEST_DISCLOSURE_MODAL";
 let obj = {
-  showModal(isTargetedDisclosure) {
+  showModal(arg0) {
     let creative;
     let gamePublisher;
     let gameTitle;
+    let isTargetedDisclosure;
     let name;
+    let returnRef;
     let tmp8;
     let tmpResult;
     let trackingCtx;
-    ({ creative, trackingCtx } = isTargetedDisclosure);
-    isTargetedDisclosure = isTargetedDisclosure.isTargetedDisclosure;
+    ({ creative, trackingCtx } = arg0);
+    ({ isTargetedDisclosure, returnRef } = arg0);
     const tmp3 = captureAdUserAction2;
     const obj = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL };
     const captureAdUserAction = tmp3.captureAdUserAction;
@@ -35,7 +37,7 @@ let obj = {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     const type = creative.type;
     ModalActionCreatorsDefault;
-    const tmp7 = asyncRequire(17004, dependencyMap.paths);
+    const tmp7 = asyncRequire(17006, dependencyMap.paths);
     if (AdCreativeType.AdCreativeType.QUEST === type) {
       const obj3 = { adCreativeType: AdCreativeType.AdCreativeType.QUEST, gamePublisher, gameTitle, cosponsorName: name, isVideoQuest: tmpResult.hasWatchVideoTasks(creative.quest) };
       ({ gamePublisher, gameTitle } = creative.quest.config.messages);
@@ -53,7 +55,7 @@ let obj = {
       tmp8 = { adCreativeType: AdCreativeType.AdCreativeType.PLAYABLE, gamePublisher: creative.playable.advertiserName };
       const obj5 = { adCreativeType: AdCreativeType.AdCreativeType.PLAYABLE, gamePublisher: creative.playable.advertiserName };
     }
-    const obj6 = { isTargetedDisclosure };
+    const obj6 = { isTargetedDisclosure, returnRef };
     const merged1 = Object.assign(tmp8);
     pushLazy(tmp7, obj6, QUEST_DISCLOSURE_MODAL);
   },

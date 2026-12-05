@@ -1,12 +1,12 @@
-// Module ID: 6845
-// Function ID: 6846
+// Module ID: 6847
+// Function ID: 6848
 // Name: UserVerification
-// Dependencies: [19, 21, 5218, 5254, 6846, 5736, 1113, 2]
+// Dependencies: [19, 21, 5218, 5254, 6848, 5736, 1113, 2]
 // Exports: default
 
-// Module 6845 (UserVerification)
+// Module 6847 (UserVerification)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6846 */;
+import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6848 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

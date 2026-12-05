@@ -1,13 +1,13 @@
-// Module ID: 12152
-// Function ID: 12153
+// Module ID: 12153
+// Function ID: 12154
 // Name: MultiCharacterContent
-// Dependencies: [19, 21, 6669, 12153, 2]
+// Dependencies: [19, 21, 6671, 12154, 2]
 // Exports: default
 
-// Module 12152 (MultiCharacterContent)
+// Module 12153 (MultiCharacterContent)
 import Fragment from "Fragment" /* 21 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import GameOrganizationCharacterListDefault from "GameOrganizationCharacterList" /* 12153 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import GameOrganizationCharacterListDefault from "GameOrganizationCharacterList" /* 12154 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 17022
-// Function ID: 17023
+// Module ID: 17024
+// Function ID: 17025
 // Name: QuestModalContentCloudBackground
-// Dependencies: [19, 17, 21, 5218, 5240, 6022, 5763, 5930, 17023, 17024, 2]
+// Dependencies: [19, 17, 21, 5218, 5240, 6022, 5763, 5930, 17025, 17026, 2]
 // Exports: default
 
-// Module 17022 (QuestModalContentCloudBackground)
+// Module 17024 (QuestModalContentCloudBackground)
 import themes from "themes" /* 5240 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import FastImageDefault from "FastImage" /* 5930 */;
@@ -92,7 +92,7 @@ export default function QuestModalContentCloudBackground(align) {
     tmp9 = tmp7;
   }
   items1 = [tmp7Result, ];
-  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17023 : 17024), resizeMode: str2 };
+  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17025 : 17026), resizeMode: str2 };
   items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
   const tmp12 = FastImageDefault;
   items1[1] = tmp9(tmp12, obj5);

@@ -1,8 +1,8 @@
-// Module ID: 17803
-// Function ID: 17804
+// Module ID: 17805
+// Function ID: 17806
 // Dependencies: [2]
 
-// Module 17803
+// Module 17805
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/header_dark.jpg.js");

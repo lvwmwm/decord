@@ -1,14 +1,14 @@
-// Module ID: 20101
-// Function ID: 20102
+// Module ID: 20102
+// Function ID: 20103
 // Name: useVoicePanelDockStatus
-// Dependencies: [32, 19, 5412, 5427, 502, 5428, 6053, 1389, 5424, 18851, 5426, 6712, 11494, 504, 1088, 572, 2]
+// Dependencies: [32, 19, 5412, 5427, 502, 5428, 6053, 1389, 5424, 18853, 5426, 6714, 11495, 504, 1088, 572, 2]
 // Exports: default
 
-// Module 20101 (useVoicePanelDockStatus)
+// Module 20102 (useVoicePanelDockStatus)
 import DurationsDefault from "Durations" /* 1088 */;
 import CallConstants from "CallConstants" /* 5426 */;
-import SoundboardConstants from "SoundboardConstants" /* 6712 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import SoundboardConstants from "SoundboardConstants" /* 6714 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
@@ -18,7 +18,7 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import SpeakingStore from "SpeakingStore" /* 6053 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18851 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18853 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, map, set, speakers, streamParticipants;

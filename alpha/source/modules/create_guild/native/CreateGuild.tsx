@@ -1,10 +1,10 @@
-// Module ID: 13104
-// Function ID: 13105
+// Module ID: 13105
+// Function ID: 13106
 // Name: CreateGuild
-// Dependencies: [19, 17, 1389, 1071, 21, 5218, 575, 5719, 5729, 5735, 5736, 1113, 12124, 6937, 7678, 5750, 7289, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5218, 575, 5719, 5729, 5735, 5736, 1113, 12125, 6939, 7680, 5750, 7291, 2]
 // Exports: default
 
-// Module 13104 (CreateGuild)
+// Module 13105 (CreateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -91,9 +91,9 @@ export default function CreateGuild(arg0) {
   }
   items1[1] = closure_7(Text2, obj4);
   const obj5 = { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon };
-  items1[2] = closure_7(ref(12124), obj5);
+  items1[2] = closure_7(ref(12125), obj5);
   const obj6 = { clearable: true, label: intl3.string(isScreenReaderEnabled(1113).t.dBih7e), errorMessage: firstFieldErrorMessage, value: guild.name, onChange: onNameChange, autoFocus, autoCorrect: false, returnKeyType: "done" };
-  const TextInput = tmp4(6937).TextInput;
+  const TextInput = tmp4(6939).TextInput;
   intl3 = tmp4(1113).intl;
   firstFieldErrorMessage = undefined;
   const tmp12 = ref;
@@ -107,7 +107,7 @@ export default function CreateGuild(arg0) {
   items1[3] = closure_7(TextInput, obj6);
   if (tmp9Result) {
     const obj7 = { onValueChange: onStaffOnlyChange, value: guild.staffOnly, start: true, end: true, label: "Staff Only", subLabel: intl4.string(isScreenReaderEnabled(1113).t.edQ5va) };
-    const TableSwitchRow = tmp4(7678).TableSwitchRow;
+    const TableSwitchRow = tmp4(7680).TableSwitchRow;
     intl4 = tmp4(1113).intl;
     tmp9Result = tmp9(TableSwitchRow, obj7);
   }
@@ -143,7 +143,7 @@ export default function CreateGuild(arg0) {
       tmp9Result2 = null;
       if ("" !== message1) {
         let message2;
-        const tmp12Result = tmp12(7289);
+        const tmp12Result = tmp12(7291);
         if (error != null) {
           message2 = error.message;
         }

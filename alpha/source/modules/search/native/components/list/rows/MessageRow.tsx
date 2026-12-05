@@ -1,9 +1,9 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 19621
+// Function ID: 19622
 // Name: MessageRow
-// Dependencies: [19, 17, 5219, 5070, 5067, 5089, 6072, 1071, 21, 5218, 575, 504, 6722, 5832, 1188, 5736, 10812, 11045, 9251, 5274, 7825, 19621, 11442, 19622, 6517, 8431, 5905, 19583, 1113, 10779, 9062, 2]
+// Dependencies: [19, 17, 5219, 5070, 5067, 5089, 6072, 1071, 21, 5218, 575, 504, 6724, 5832, 1188, 5736, 10813, 11046, 9252, 5274, 7827, 19622, 11443, 19623, 6518, 8432, 5905, 19584, 1113, 10780, 9063, 2]
 
-// Module 19620 (MessageRow)
+// Module 19621 (MessageRow)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,14 +12,14 @@ import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6517 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8431 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
-import BotTagDefault from "BotTag" /* 9251 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10812 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11045 */;
-import SearchListRow2 from "SearchListRow" /* 19583 */;
-import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19621 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6518 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9063 */;
+import BotTagDefault from "BotTag" /* 9252 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10813 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11046 */;
+import SearchListRow2 from "SearchListRow" /* 19584 */;
+import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19622 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -37,7 +37,7 @@ let closure_4;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const PollBadgeDefault = tmp5(19622);
+const PollBadgeDefault = tmp5(19623);
 function GuildChannelMessageRowHeader(channel) {
   let isFavorite;
   let items1;
@@ -55,7 +55,7 @@ function GuildChannelMessageRowHeader(channel) {
     }
     return rulesChannelId;
   });
-  const obj2 = channel(6722);
+  const obj2 = channel(6724);
   const obj3 = { isRulesChannel: stateFromStores === channel.id };
   const channelIcon = obj2.getChannelIcon(channel, obj3);
   const obj4 = { style: tmp.header, children: items1 };
@@ -118,22 +118,22 @@ function PrivateChannelMessageRowLabel(message) {
       });
     }
   }, items1);
-  let obj = message(19621);
+  let obj = message(19622);
   const searchMessageTimestamp = obj.useSearchMessageTimestamp(message, channel);
   const obj2 = { style: tmp.labelContainer, children: items3 };
   const obj3 = { style: tmp.authorRow, children: items2 };
   ({ timestamp, timestampAccessibilityLabel } = searchMessageTimestamp);
   items2 = [closure_11(message(5736).Text, { lineClamp: 1, variant: "body-md/semibold", color: "interactive-text-active", children: memo }), , ];
   if (muted) {
-    const obj4 = { source: channel(10812), size: message(1188).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj4 = { source: channel(10813), size: message(1188).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     const Icon = tmp4(1188).Icon;
     muted = tmp9(Icon, obj4);
   }
   items2[1] = muted;
   let isSystemDMResult = channel.isSystemDM();
   if (isSystemDMResult) {
-    const obj5 = { type: channel(9251).Types.SYSTEM_DM, verified: true };
-    const tmp13 = channel(9251);
+    const obj5 = { type: channel(9252).Types.SYSTEM_DM, verified: true };
+    const tmp13 = channel(9252);
     isSystemDMResult = tmp9(tmp13, obj5);
   }
   items2[2] = isSystemDMResult;
@@ -143,13 +143,13 @@ function PrivateChannelMessageRowLabel(message) {
   let tmp9Result = null;
   if (message.hasFlag(MessageFlags.SUPPRESS_NOTIFICATIONS)) {
     const obj7 = { size: "xs", style: tmp.suppressNotificationsIcon };
-    tmp9Result = tmp9(tmp4(11442).BellZIcon, obj7);
+    tmp9Result = tmp9(tmp4(11443).BellZIcon, obj7);
   }
   items3[2] = tmp9Result;
   let tmp9Result2 = null;
   if (message.isPoll()) {
     const obj8 = { style: tmp.pollBadge };
-    tmp9Result2 = tmp9(channel(19622), obj8);
+    tmp9Result2 = tmp9(channel(19623), obj8);
   }
   items3[3] = tmp9Result2;
   return closure_12(closure_4, obj2);
@@ -204,7 +204,7 @@ function GuildChannelMessageRowLabel(arg0) {
     let tmp21Result = null;
     if (message.hasFlag(MessageFlags.SUPPRESS_NOTIFICATIONS)) {
       const obj8 = { size: "xs", style: tmp.suppressNotificationsIcon };
-      tmp21Result = tmp21(tmp2(11442).BellZIcon, obj8);
+      tmp21Result = tmp21(tmp2(11443).BellZIcon, obj8);
     }
     items2[2] = tmp21Result;
     let tmp21Result2 = null;
@@ -248,7 +248,7 @@ function MessageRowContent(message) {
     tmp4Result = tmp4(Text, obj2);
   } else {
     const obj3 = { message, channel, muted: false, layout: ChannelListLayoutTypes.ChannelListLayoutTypes.COZY, color: "interactive-text-default", lineClamp, messageSizeCacheRef };
-    const NativeMessageChannelRowPreview = tmp5(10779).NativeMessageChannelRowPreview;
+    const NativeMessageChannelRowPreview = tmp5(10780).NativeMessageChannelRowPreview;
     tmp4Result = tmp4(NativeMessageChannelRowPreview, obj3);
   }
   return unpackModuleId(SearchListRow, obj);

@@ -1,15 +1,15 @@
-// Module ID: 14435
-// Function ID: 14436
+// Module ID: 14436
+// Function ID: 14437
 // Name: GameIcon
-// Dependencies: [19, 17, 21, 5218, 575, 1416, 14436, 6833, 5930, 14437, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1416, 14437, 6835, 5930, 14438, 2]
 // Exports: default
 
-// Module 14435 (GameIcon)
+// Module 14436 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ClanGameplayActivity from "ClanGameplayActivity" /* 14436 */;
+import ClanGameplayActivity from "ClanGameplayActivity" /* 14437 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -69,7 +69,7 @@ export default function GameIcon(arg0) {
     if (null != onPress) {
       const obj2 = { style: items1, onPress: callback, children: items2 };
       items1 = [style, tmp.gameIcon];
-      const PressableHighlight = tmp7(6833).PressableHighlight;
+      const PressableHighlight = tmp7(6835).PressableHighlight;
       const obj3 = { style: tmp.gameIconImage, source };
       items2 = [hasOwnProperty(FastImageDefault, obj3), ];
       const tmp13 = metroRequire;
@@ -77,7 +77,7 @@ export default function GameIcon(arg0) {
       if (tmp14Result) {
         const obj4 = { style: tmp.gameIconMask, children: hasOwnProperty(FireIcon2, obj5) };
         obj5 = { style: tmp.fireIcon, color: tmp15(575).unsafe_rawColors.ORANGE_260 };
-        FireIcon2 = tmp7(14437).FireIcon;
+        FireIcon2 = tmp7(14438).FireIcon;
         tmp14Result = tmp14(View, obj4);
       }
       items2[1] = tmp14Result;
@@ -93,7 +93,7 @@ export default function GameIcon(arg0) {
       if (tmp19Result) {
         const obj8 = { style: tmp.gameIconMask, children: hasOwnProperty(FireIcon, obj9) };
         obj9 = { style: tmp.fireIcon, color: tmp20(575).unsafe_rawColors.ORANGE_330 };
-        FireIcon = tmp7(14437).FireIcon;
+        FireIcon = tmp7(14438).FireIcon;
         tmp19Result = tmp19(tmp18, obj8);
       }
       items4[1] = tmp19Result;

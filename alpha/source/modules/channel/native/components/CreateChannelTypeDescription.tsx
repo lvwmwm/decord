@@ -1,16 +1,16 @@
-// Module ID: 9170
-// Function ID: 9171
+// Module ID: 9171
+// Function ID: 9172
 // Name: CreateChannelTypeDescription
-// Dependencies: [19, 17, 9171, 1071, 21, 9172, 6634, 5736, 1113, 2]
+// Dependencies: [19, 17, 9172, 1071, 21, 9173, 6635, 5736, 1113, 2]
 // Exports: default
 
-// Module 9170 (CreateChannelTypeDescription)
+// Module 9171 (CreateChannelTypeDescription)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import GuildProfileStore from "GuildProfileStore" /* 9171 */;
-import useGuildProfile from "useGuildProfile" /* 9172 */;
+import GuildProfileStore from "GuildProfileStore" /* 9172 */;
+import useGuildProfile from "useGuildProfile" /* 9173 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export default function CreateChannelTypeDescription(guildId) {
   const fetchStatus = guildProfile1.fetchStatus;
   const FETCHED = GuildProfileFetchStatus.FETCHED;
   if (hasItem) {
-    const VISIBLE = tmp(6634).GuildProfileVisibilitySets.VISIBLE;
+    const VISIBLE = tmp(6635).GuildProfileVisibilitySets.VISIBLE;
     hasItem = VISIBLE.has(guildProfile.visibility);
   }
   let tmp6 = fetchStatus === FETCHED && !hasItem;

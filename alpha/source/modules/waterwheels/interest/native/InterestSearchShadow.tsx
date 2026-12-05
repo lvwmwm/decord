@@ -1,17 +1,17 @@
-// Module ID: 18362
-// Function ID: 18363
+// Module ID: 18364
+// Function ID: 18365
 // Name: InterestSearchShadow
-// Dependencies: [19, 17, 21, 5218, 575, 5727, 1658, 18360, 1381, 5763, 671, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5727, 1658, 18362, 1381, 5763, 671, 2]
 // Exports: default
 
-// Module 18362 (InterestSearchShadow)
+// Module 18364 (InterestSearchShadow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useToken from "useToken" /* 5727 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import InterestScrollHeader from "InterestScrollHeader" /* 18360 */;
+import InterestScrollHeader from "InterestScrollHeader" /* 18362 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

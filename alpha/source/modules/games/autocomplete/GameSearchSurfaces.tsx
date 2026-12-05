@@ -1,9 +1,9 @@
-// Module ID: 9571
-// Function ID: 9572
+// Module ID: 9572
+// Function ID: 9573
 // Name: GameSearchSurfaces
 // Dependencies: [2]
 
-// Module 9571 (GameSearchSurfaces)
+// Module 9572 (GameSearchSurfaces)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/autocomplete/GameSearchSurfaces.tsx");

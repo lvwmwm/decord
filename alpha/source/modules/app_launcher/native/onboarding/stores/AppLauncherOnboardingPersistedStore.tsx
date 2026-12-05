@@ -1,9 +1,9 @@
-// Module ID: 12823
-// Function ID: 12824
+// Module ID: 12824
+// Function ID: 12825
 // Name: AppLauncherOnboardingPersistedStore
 // Dependencies: [504, 572, 2]
 
-// Module 12823 (AppLauncherOnboardingPersistedStore)
+// Module 12824 (AppLauncherOnboardingPersistedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 9330
-// Function ID: 9331
+// Module ID: 9331
+// Function ID: 9332
 // Name: GameActionCreators
 // Dependencies: [5, 2145, 1071, 1287, 572, 5062, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9330 (GameActionCreators)
+// Module 9331 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -198,8 +198,8 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
   }
 });
 obj = {
-  predicate(nextResult) {
-    return !GameStore.hasNoData(nextResult);
+  predicate(gameId) {
+    return !GameStore.hasNoData(gameId);
   },
   onQueued(gameIds) {
     obj = DispatcherDefault;

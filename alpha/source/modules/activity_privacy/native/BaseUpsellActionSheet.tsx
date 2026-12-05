@@ -1,15 +1,15 @@
-// Module ID: 16655
-// Function ID: 16656
+// Module ID: 16657
+// Function ID: 16658
 // Name: BaseUpsellActionSheet
-// Dependencies: [19, 17, 5089, 21, 5218, 575, 504, 6675, 16653, 1113, 5736, 13440, 13146, 5645, 5925, 7620, 5750, 2]
+// Dependencies: [19, 17, 5089, 21, 5218, 575, 504, 6677, 16655, 1113, 5736, 13441, 13147, 5645, 5925, 7622, 5750, 2]
 // Exports: default
 
-// Module 16655 (BaseUpsellActionSheet)
+// Module 16657 (BaseUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16653 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16655 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -36,7 +36,7 @@ function StoreGuildIcon(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const obj2 = { guild: stateFromStores, size: guildId(6675).GuildIconSizes.XSMALL };
+  const obj2 = { guild: stateFromStores, size: guildId(6677).GuildIconSizes.XSMALL };
   const tmp2 = GuildIconDefault;
   return closure_7(tmp2, obj2);
 }
@@ -189,7 +189,7 @@ export default function BaseUpsellActionSheet(toastContent) {
   }, []);
   let obj = { startExpanded: true, children: closure_8(closure_5, obj2) };
   obj2 = { style: tmp.container, children: items1 };
-  const BottomSheet = toastContent(7620).BottomSheet;
+  const BottomSheet = toastContent(7622).BottomSheet;
   let obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "text-strong", children: title };
   items1 = [closure_7(toastContent(5736).Text, obj3), , , ];
   const obj4 = { style: tmp.description, variant: "body-md/medium", color: "text-default", children: subtitle };

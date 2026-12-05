@@ -1,25 +1,25 @@
-// Module ID: 10455
-// Function ID: 10456
+// Module ID: 10456
+// Function ID: 10457
 // Name: UsersFastList
-// Dependencies: [32, 19, 17, 10456, 21, 5218, 575, 10457, 6824, 9055, 1658, 5736, 1113, 1188, 6833, 10458, 1633, 7387, 10460, 10461, 10516, 10518, 13722, 13723, 7393, 2]
+// Dependencies: [32, 19, 17, 10457, 21, 5218, 575, 10458, 6826, 9056, 1658, 5736, 1113, 1188, 6835, 10459, 1633, 7389, 10461, 10462, 10517, 10519, 13723, 13724, 7395, 2]
 // Exports: UsersFastList
 
-// Module 10455 (UsersFastList)
+// Module 10456 (UsersFastList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9055 */;
-import useFastestListTableRowPlaceholderConfig from "useFastestListTableRowPlaceholderConfig" /* 10457 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
-import UserRowDefault from "UserRow" /* 10461 */;
-import GroupDMRowDefault from "GroupDMRow" /* 10516 */;
-import ChannelRowDefault from "ChannelRow" /* 10518 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9056 */;
+import useFastestListTableRowPlaceholderConfig from "useFastestListTableRowPlaceholderConfig" /* 10458 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
+import UserRowDefault from "UserRow" /* 10462 */;
+import GroupDMRowDefault from "GroupDMRow" /* 10517 */;
+import ChannelRowDefault from "ChannelRow" /* 10519 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10456 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10457 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -226,7 +226,7 @@ let closure_16 = react.memo(function UserSectionInner(arg0) {
   let tmp27 = tmp19Result4;
   if (null != onTitlePress) {
     const obj10 = { accessibilityRole: "button", style: tmp.titlePressable, onPress: onTitlePress, children: tmp19Result4 };
-    tmp27 = metroImportDefault(tmp3(6833).PressableOpacity, obj10);
+    tmp27 = metroImportDefault(tmp3(6835).PressableOpacity, obj10);
   }
   const obj11 = { style: memo1, children: items11 };
   items11 = [tmp27, ];
@@ -234,7 +234,7 @@ let closure_16 = react.memo(function UserSectionInner(arg0) {
   const tmp29 = View;
   if (null != actionTitle) {
     const obj12 = { onPress: action, children: metroImportDefault(Text_Text.Text, obj13) };
-    const PressableOpacity = tmp3(6833).PressableOpacity;
+    const PressableOpacity = tmp3(6835).PressableOpacity;
     obj13 = { variant: "body-sm/semibold", color: "text-brand", children: actionTitle };
     tmp30 = metroImportDefault(PressableOpacity, obj12);
   }

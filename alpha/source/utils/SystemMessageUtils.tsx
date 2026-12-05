@@ -1,22 +1,22 @@
-// Module ID: 8457
-// Function ID: 8458
+// Module ID: 8458
+// Function ID: 8459
 // Name: SystemMessageUtils
-// Dependencies: [32, 5161, 502, 5067, 5089, 5160, 1389, 1071, 1113, 11, 6818, 8458, 5831, 5832, 8459, 8461, 6517, 6142, 8462, 8463, 8389, 8419, 2]
+// Dependencies: [32, 5161, 502, 5067, 5089, 5160, 1389, 1071, 1113, 11, 6820, 8459, 5831, 5832, 8460, 8462, 6518, 6142, 8463, 8464, 8390, 8420, 2]
 
-// Module 8457 (SystemMessageUtils)
+// Module 8458 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import useMessageAuthor from "useMessageAuthor" /* 6517 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6818 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8419 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8458 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8459 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8461 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8462 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8463 */;
+import useMessageAuthor from "useMessageAuthor" /* 6518 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6820 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8420 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8459 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8460 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8462 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8463 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8464 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5161 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

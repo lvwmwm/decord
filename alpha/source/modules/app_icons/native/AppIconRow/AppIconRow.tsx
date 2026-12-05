@@ -1,10 +1,10 @@
-// Module ID: 17453
-// Function ID: 17454
+// Module ID: 17455
+// Function ID: 17456
 // Name: AppIconRow
-// Dependencies: [32, 19, 21, 1113, 5218, 575, 5244, 12, 5280, 6824, 16915, 6917, 2]
+// Dependencies: [32, 19, 21, 1113, 5218, 575, 5244, 12, 5280, 6826, 16917, 6919, 2]
 // Exports: default
 
-// Module 17453 (AppIconRow)
+// Module 17455 (AppIconRow)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -93,7 +93,7 @@ export default function AppIconRow(arg0) {
       accessibilityState,
       trailing: null
     };
-    const TableRow = tmp3(6824).TableRow;
+    const TableRow = tmp3(6826).TableRow;
     if (currentAppIcon !== id) {
       let tmp11Result2;
       if (isPremium) {
@@ -103,6 +103,6 @@ export default function AppIconRow(arg0) {
       tmp11Result = tmp11(TableRow, obj2, id);
     }
     const obj4 = { selected: currentAppIcon === id };
-    tmp11Result2 = tmp11(tmp3(6917).FormRadio, obj4);
+    tmp11Result2 = tmp11(tmp3(6919).FormRadio, obj4);
   }
 };

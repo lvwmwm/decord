@@ -1,24 +1,13 @@
 // Module ID: 8038
 // Function ID: 8039
 // Name: createAggregator
-// Dependencies: [514, 8039, 8040, 583]
+// Dependencies: [8039, 667]
 
 // Module 8038 (createAggregator)
-import _mod514 from "module_514" /* 514 */;
-import baseIteratee from "baseIteratee" /* 583 */;
+import baseAssignValue from "baseAssignValue" /* 667 */;
+import createAggregator from "createAggregator" /* 8039 */;
 
 
-export default function createAggregator(arg0, arg1) {
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  return (arg0, arg1) => {
-    let tmpResult;
-    if (_mod514(arg0)) {
-      tmpResult = tmp(8039);
-    } else {
-      tmpResult = tmp(8040);
-    }
-    const tmp4 = closure_1 ? closure_1() : {};
-    return tmpResult(arg0, closure_0, baseIteratee(arg1, 2), tmp4);
-  };
-};
+export default createAggregator((arg0, arg1, arg2) => {
+  baseAssignValue(arg0, arg2, arg1);
+});

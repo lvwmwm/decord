@@ -1,21 +1,21 @@
-// Module ID: 19796
-// Function ID: 19797
+// Module ID: 19797
+// Function ID: 19798
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8237, 5067, 1071, 21, 5218, 575, 1633, 504, 8236, 10548, 1188, 10634, 10635, 1113, 7376, 19797, 7393, 2]
+// Dependencies: [32, 19, 17, 8238, 5067, 1071, 21, 5218, 575, 1633, 504, 8237, 10549, 1188, 10635, 10636, 1113, 7378, 19798, 7395, 2]
 // Exports: default
 
-// Module 19796 (ChannelSettingsInstantInvites)
+// Module 19797 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import FastestListDefault from "FastestList" /* 7393 */;
-import InstantInvite from "InstantInvite" /* 10548 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10634 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10635 */;
+import FastestListDefault from "FastestList" /* 7395 */;
+import InstantInvite from "InstantInvite" /* 10549 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10635 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10636 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8237 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8238 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -146,14 +146,14 @@ export default function ConnectedChannelSettingsInstantInvites() {
     tmp21 = tmp17Result;
   }
   const obj7 = { style: tmp.content, children: items8 };
-  items8 = [closure_9(tmp7(7376).SceneLoadingIndicator, {}), ];
+  items8 = [closure_9(tmp7(7378).SceneLoadingIndicator, {}), ];
   let tmp19Result = null;
   const tmp17 = closure_10;
   const tmp18 = stateFromStoresArray;
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(19797), obj8);
+    tmp19Result = tmp19(tmp2(19798), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

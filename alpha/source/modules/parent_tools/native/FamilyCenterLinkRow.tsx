@@ -1,13 +1,13 @@
-// Module ID: 16726
-// Function ID: 16727
+// Module ID: 16728
+// Function ID: 16729
 // Name: FamilyCenterLinkRow
-// Dependencies: [19, 17, 21, 5218, 16727, 16728, 2]
+// Dependencies: [19, 17, 21, 5218, 16729, 16730, 2]
 // Exports: default
 
-// Module 16726 (FamilyCenterLinkRow)
+// Module 16728 (FamilyCenterLinkRow)
 import react_native from "react-native" /* 17 */;
-import FamilyCenterLinkWrapperDefault from "FamilyCenterLinkWrapper" /* 16727 */;
-import FamilyCenterRequestorDetailsDefault from "FamilyCenterRequestorDetails" /* 16728 */;
+import FamilyCenterLinkWrapperDefault from "FamilyCenterLinkWrapper" /* 16729 */;
+import FamilyCenterRequestorDetailsDefault from "FamilyCenterRequestorDetails" /* 16730 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

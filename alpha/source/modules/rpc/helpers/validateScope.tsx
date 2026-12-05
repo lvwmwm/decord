@@ -1,10 +1,10 @@
-// Module ID: 7761
-// Function ID: 7762
+// Module ID: 7763
+// Function ID: 7764
 // Name: validateScope
 // Dependencies: [5894, 2]
 // Exports: default
 
-// Module 7761 (validateScope)
+// Module 7763 (validateScope)
 import Constants from "Constants" /* 5894 */;
 import size from "module_2" /* 2 */;
 

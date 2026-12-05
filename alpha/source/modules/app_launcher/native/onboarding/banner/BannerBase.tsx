@@ -1,13 +1,13 @@
-// Module ID: 12843
-// Function ID: 12844
+// Module ID: 12844
+// Function ID: 12845
 // Name: BannerBase
-// Dependencies: [32, 19, 17, 5219, 21, 575, 5218, 12829, 1658, 1499, 5215, 504, 5747, 5763, 6613, 12844, 5736, 2]
+// Dependencies: [32, 19, 17, 5219, 21, 575, 5218, 12830, 1658, 1499, 5215, 504, 5747, 5763, 6614, 12845, 5736, 2]
 // Exports: default
 
-// Module 12843 (BannerBase)
+// Module 12844 (BannerBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationsImage from "ApplicationsImage" /* 12829 */;
+import ApplicationsImage from "ApplicationsImage" /* 12830 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -132,7 +132,7 @@ export default function BannerBase(image) {
   if (tmp17Result) {
     const obj7 = { style: tmp.imageContainer, children: items7 };
     const obj8 = { style: tmp.trinketsLottie, source: require("AssetRegistry"), autoPlay: !stateFromStores };
-    const tmp7Result = sharedValue(6613);
+    const tmp7Result = sharedValue(6614);
     items7 = [closure_7(tmp7Result, obj8), image];
     tmp17Result = tmp17(View, obj7);
   }

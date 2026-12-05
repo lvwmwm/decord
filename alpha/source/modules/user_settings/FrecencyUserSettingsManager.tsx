@@ -1,9 +1,9 @@
-// Module ID: 20372
-// Function ID: 20373
+// Module ID: 20379
+// Function ID: 20380
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 9925, 9924, 6090, 5427, 6130, 6139, 1233, 1081, 1366, 1088, 7587, 5048, 1234, 1235, 12, 2]
+// Dependencies: [5, 9926, 9925, 6090, 5427, 6130, 6139, 1233, 1081, 1366, 1088, 7589, 5048, 1234, 1235, 12, 2]
 
-// Module 20372 (FrecencyUserSettingsManager)
+// Module 20379 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
@@ -12,13 +12,13 @@ import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
 import FrecencyStore2 from "FrecencyStore" /* 6139 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9925 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9924 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9926 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9925 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import SoundboardStore from "SoundboardStore" /* 5427 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6130 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 const FrecencyStore = FrecencyStore2;

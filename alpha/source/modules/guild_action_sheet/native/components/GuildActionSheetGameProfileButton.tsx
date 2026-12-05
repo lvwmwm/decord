@@ -1,29 +1,29 @@
-// Module ID: 15231
-// Function ID: 15232
+// Module ID: 15232
+// Function ID: 15233
 // Name: GuildActionSheetGameProfileButton
-// Dependencies: [19, 21, 9354, 9363, 15229, 15230, 8068, 1113, 7890, 5645, 15232, 15208, 2]
+// Dependencies: [19, 21, 9355, 9364, 15230, 15231, 8069, 1113, 7891, 5645, 15233, 15209, 2]
 // Exports: default
 
-// Module 15231 (GuildActionSheetGameProfileButton)
+// Module 15232 (GuildActionSheetGameProfileButton)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9354 */;
-import GuildActionSheetUtils from "GuildActionSheetUtils" /* 15208 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15229 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15230 */;
-import GameProfilesServerPreviewExperiment from "GameProfilesServerPreviewExperiment" /* 15232 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9355 */;
+import GuildActionSheetUtils from "GuildActionSheetUtils" /* 15209 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15230 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15231 */;
+import GameProfilesServerPreviewExperiment from "GameProfilesServerPreviewExperiment" /* 15233 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let tmp;
-const AssetRegistryDefault = tmp(7890);
+const AssetRegistryDefault = tmp(7891);
 function GameProfileButton(applicationId) {
   let closure_1;
   const guildId = applicationId.guildId;
   importDefault = undefined;
-  let obj = { applicationId: applicationId.applicationId, source: guildId(9363).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
+  let obj = { applicationId: applicationId.applicationId, source: guildId(9364).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
   let obj2 = {
     onOpened(gameId) {
       const obj = GuildActionSheetAnalyticsUtils;
@@ -36,7 +36,7 @@ function GameProfileButton(applicationId) {
   importDefault = tmp3Result;
   let tmp6 = null;
   if (null != tmp3Result) {
-    const IconButton = tmp4(8068).IconButton;
+    const IconButton = tmp4(8069).IconButton;
     const intl = tmp4(1113).intl;
     tmp6 = <IconButton variant="secondary" label={intl.string(guildId(1113).t.f7aVGn)} icon={AssetRegistryDefault} grow onPress={function onPress() {
       const obj = ActionSheetActionCreatorsDefault;

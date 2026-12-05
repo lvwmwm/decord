@@ -1,10 +1,10 @@
-// Module ID: 7595
-// Function ID: 7596
+// Module ID: 7597
+// Function ID: 7598
 // Name: usePromptHelpText
 // Dependencies: [5067, 5124, 5150, 5160, 1389, 1071, 1113, 504, 5832, 2]
 // Exports: default, useCustomizeCommunityPromptHelpText
 
-// Module 7595 (usePromptHelpText)
+// Module 7597 (usePromptHelpText)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;

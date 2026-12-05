@@ -1,10 +1,10 @@
-// Module ID: 11617
-// Function ID: 11618
+// Module ID: 11618
+// Function ID: 11619
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 5160, 1389, 21, 5218, 575, 6833, 1381, 10307, 5736, 1188, 11618, 9977, 5727, 6722, 11619, 1113, 5832, 5930, 1416, 11620, 9251, 2]
+// Dependencies: [32, 19, 17, 5160, 1389, 21, 5218, 575, 6835, 1381, 10308, 5736, 1188, 11619, 9978, 5727, 6724, 11620, 1113, 5832, 5930, 1416, 11621, 9252, 2]
 // Exports: renderAppSubTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 11617 (ChannelHeaderShared)
+// Module 11618 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -14,14 +14,14 @@ import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import Pressables from "Pressables" /* 6833 */;
-import BotTagDefault from "BotTag" /* 9251 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10307 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11618 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11619 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11620 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import Pressables from "Pressables" /* 6835 */;
+import BotTagDefault from "BotTag" /* 9252 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10308 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11619 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11620 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11621 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

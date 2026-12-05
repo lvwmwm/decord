@@ -1,15 +1,15 @@
-// Module ID: 13577
-// Function ID: 13578
+// Module ID: 13578
+// Function ID: 13579
 // Name: AcceptInviteContainer
-// Dependencies: [5, 19, 5130, 5089, 5834, 1071, 5136, 21, 5218, 575, 1505, 504, 6852, 1407, 7432, 2124, 5845, 9103, 13578, 7953, 11811, 13579, 7592, 5279, 2]
+// Dependencies: [5, 19, 5130, 5089, 5834, 1071, 5136, 21, 5218, 575, 1505, 504, 6854, 1407, 7434, 2124, 5845, 9104, 13579, 7954, 11812, 13580, 7594, 5279, 2]
 // Exports: default
 
-// Module 13577 (AcceptInviteContainer)
+// Module 13578 (AcceptInviteContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

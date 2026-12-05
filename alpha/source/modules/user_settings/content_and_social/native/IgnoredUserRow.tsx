@@ -1,13 +1,13 @@
-// Module ID: 16607
-// Function ID: 16608
+// Module ID: 16609
+// Function ID: 16610
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1389, 21, 7985, 7634, 1113, 5787, 6824, 1188, 16604, 5750, 504, 7825, 2]
+// Dependencies: [5, 19, 1389, 21, 7986, 7636, 1113, 5787, 6826, 1188, 16606, 5750, 504, 7827, 2]
 // Exports: default
 
-// Module 16607 (IgnoredUserRow)
+// Module 16609 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7986 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -19,7 +19,7 @@ function IgnoredUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7634)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7636)().analyticsLocations;
   const intl = userRecord(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
@@ -32,7 +32,7 @@ function IgnoredUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(e3qAIz, { name: username });
-  const TableRow = tmp2(6824).TableRow;
+  const TableRow = tmp2(6826).TableRow;
   let obj2 = { source: userRecord.getAvatarSource(undefined), size: tmp2(1188).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp2(1188).Avatar;
   const items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];

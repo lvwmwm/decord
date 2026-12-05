@@ -1,18 +1,18 @@
-// Module ID: 14929
-// Function ID: 14930
+// Module ID: 14931
+// Function ID: 14932
 // Name: useConjureProjectCreator
-// Dependencies: [19, 1389, 7775, 1113, 4370, 13443, 504, 11723, 5274, 2]
+// Dependencies: [19, 1389, 7777, 1113, 4370, 13444, 504, 11724, 5274, 2]
 // Exports: default, getConjureProjectCreatorLabel
 
-// Module 14929 (useConjureProjectCreator)
+// Module 14931 (useConjureProjectCreator)
 import intl3 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import UserUtils from "UserUtils" /* 5274 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11723 */;
-import ListUtils from "ListUtils" /* 13443 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11724 */;
+import ListUtils from "ListUtils" /* 13444 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
 import size from "module_2" /* 2 */;
 
 let set;

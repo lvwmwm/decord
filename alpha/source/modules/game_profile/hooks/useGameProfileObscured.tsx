@@ -1,12 +1,12 @@
-// Module ID: 6803
-// Function ID: 6804
+// Module ID: 6805
+// Function ID: 6806
 // Name: useGameProfileObscured
-// Dependencies: [1389, 6804, 504, 2]
+// Dependencies: [1389, 6806, 504, 2]
 // Exports: default, isGameProfileObscured
 
-// Module 6803 (useGameProfileObscured)
+// Module 6805 (useGameProfileObscured)
 import get_initialized from "get initialized" /* 504 */;
-import utils from "utils" /* 6804 */;
+import utils from "utils" /* 6806 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

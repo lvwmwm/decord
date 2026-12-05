@@ -1,13 +1,13 @@
-// Module ID: 18032
-// Function ID: 18033
+// Module ID: 18034
+// Function ID: 18035
 // Name: getJankScreenName
-// Dependencies: [18033, 5395, 18034, 2]
+// Dependencies: [18035, 5395, 18036, 2]
 // Exports: default, getBaseScreenName, getChatPanelScreenName, getComponentDisplayName, getPanelListScreenName, getWideViewScreenName, isModalScreenName
 
-// Module 18032 (getJankScreenName)
+// Module 18034 (getJankScreenName)
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import getScreenAnalyticsName from "getScreenAnalyticsName" /* 18034 */;
-import JankScreenConstants from "JankScreenConstants" /* 18033 */;
+import getScreenAnalyticsName from "getScreenAnalyticsName" /* 18036 */;
+import JankScreenConstants from "JankScreenConstants" /* 18035 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -15,7 +15,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f115690 = (name) => name.name === tabs;
+const f115705 = (name) => name.name === tabs;
 function resolveScreenName(items) {
   const params = tmp.params;
   if (items[items.length - 1].name === channel) {
@@ -181,7 +181,7 @@ export default function getJankScreenName() {
               let tmp14 = tmp11;
               if (name === channel) {
                 let routes1 = tmp9.routes;
-                let found = routes1.find(f115690);
+                let found = routes1.find(f115705);
                 if (found == null) {
                   found = tmp11;
                 }
@@ -240,7 +240,7 @@ export default function getJankScreenName() {
         }
         ({ focused, rendered } = obj5);
         if (0 === focused.length) {
-          let obj9 = { screen: metroRequire, expectedScreenIds: "", focusedRoute: "t", chatScreens: "NUF Connect Guardian" };
+          let obj9 = { screen: metroRequire, expectedScreenIds: "", focusedRoute: "t", chatScreens: "PassTheController" };
           obj10 = obj9;
         } else {
           obj10 = { screen: resolveScreenName(focused), expectedScreenIds: mapped1.join(","), focusedRoute: focused[focused.length - 1], chatScreens: tmp17 };
@@ -327,7 +327,7 @@ export function getPanelListScreenName() {
         let tmp6 = tmp3;
         if (name === channel) {
           let routes1 = rootState.routes;
-          let found = routes1.find(f115690);
+          let found = routes1.find(f115705);
           if (found == null) {
             found = tmp3;
           }

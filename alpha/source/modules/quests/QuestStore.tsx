@@ -1,29 +1,29 @@
-// Module ID: 9653
-// Function ID: 9654
+// Module ID: 9654
+// Function ID: 9655
 // Name: QuestStore
-// Dependencies: [32, 9654, 9655, 6078, 12, 6086, 9658, 9659, 9660, 1244, 6081, 9661, 9662, 9670, 504, 572, 2]
+// Dependencies: [32, 9655, 9656, 6078, 12, 6086, 9659, 9660, 9661, 1244, 6081, 9662, 9663, 9671, 504, 572, 2]
 
-// Module 9653 (QuestStore)
+// Module 9654 (QuestStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import QuestConstants from "QuestConstants" /* 6078 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9658 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9659 */;
-import getQuestLogger from "getQuestLogger" /* 9661 */;
-import QuestServerUtils from "QuestServerUtils" /* 9662 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9670 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9659 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9660 */;
+import getQuestLogger from "getQuestLogger" /* 9662 */;
+import QuestServerUtils from "QuestServerUtils" /* 9663 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9654 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9655 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9655 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9656 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c0, c10, c11, c27, c3, c4, c5, closure_25, map2, set, set2;
 
 let tmp;
-const QuestExpirationUtils = tmp(9660);
+const QuestExpirationUtils = tmp(9661);
 function initializeState() {
   c3 = false;
   c4 = false;
@@ -419,7 +419,7 @@ let obj = {
       const self4 = this;
       const id = tmp3.id;
       set = new Map(closure_25).set;
-      const tmp22Result = tmp22(9660);
+      const tmp22Result = tmp22(9661);
       closure_25 = set(id, tmp22Result.isQuestExpired(tmp3));
       if (null != c34) {
         const _clearTimeout = clearTimeout;
@@ -486,11 +486,11 @@ let obj = {
       set = map1.set;
       let id = nextResult.id;
       let tmp15 = mapped;
-      let obj3 = mapped(9660);
+      let obj3 = mapped(9661);
       let result1 = set(id, obj3.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
       if (targetedContent.includes(mapped(6081).QuestContent.QUEST_BAR)) {
-        let tmp15Result = tmp15(9661);
+        let tmp15Result = tmp15(9662);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp15Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -516,7 +516,7 @@ let obj = {
         let result3 = map.set(tmp28.id, tmp28);
         set2 = map1.set;
         let id2 = tmp28.id;
-        let obj8 = mapped(9660);
+        let obj8 = mapped(9661);
         let set2Result = set2(id2, obj8.isQuestExpired(tmp28));
       }
       continue;
@@ -610,7 +610,7 @@ let obj = {
           map2 = new Map(closure_25);
           closure_25 = map2;
           set = map2.set;
-          let tmp34Result = tmp34(9660);
+          let tmp34Result = tmp34(9661);
           let result4 = set(tmp10, tmp34Result.isQuestExpired(result2));
         }
       }

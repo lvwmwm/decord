@@ -1,10 +1,10 @@
-// Module ID: 17951
-// Function ID: 17952
+// Module ID: 17953
+// Function ID: 17954
 // Name: RiveAppStatePlaybackExperiment
 // Dependencies: [1454, 2]
 // Exports: useRiveAppStatePlaybackExperiment
 
-// Module 17951 (RiveAppStatePlaybackExperiment)
+// Module 17953 (RiveAppStatePlaybackExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

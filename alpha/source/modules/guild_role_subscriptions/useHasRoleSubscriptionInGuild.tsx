@@ -1,10 +1,10 @@
-// Module ID: 7709
-// Function ID: 7710
+// Module ID: 7711
+// Function ID: 7712
 // Name: useHasRoleSubscriptionInGuild
 // Dependencies: [502, 5130, 5124, 5089, 1071, 504, 2]
 // Exports: default
 
-// Module 7709 (useHasRoleSubscriptionInGuild)
+// Module 7711 (useHasRoleSubscriptionInGuild)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

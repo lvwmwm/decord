@@ -1,13 +1,13 @@
-// Module ID: 10236
-// Function ID: 10237
+// Module ID: 10237
+// Function ID: 10238
 // Name: useIsUserEligibleForThirdPartyPerks
-// Dependencies: [1389, 2183, 504, 2113, 10237, 2]
+// Dependencies: [1389, 2183, 504, 2113, 10238, 2]
 // Exports: useIsUserEligibleForThirdPartyPerks
 
-// Module 10236 (useIsUserEligibleForThirdPartyPerks)
+// Module 10237 (useIsUserEligibleForThirdPartyPerks)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10237 */;
+import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10238 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 import size from "module_2" /* 2 */;

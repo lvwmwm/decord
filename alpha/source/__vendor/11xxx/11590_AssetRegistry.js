@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/self_mod/inappropriate_conversation/images", scales: [1], hash: "36009032ec223227f4eb6ee6b24d1834", name: "vibing_wumpus", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/self_mod/inappropriate_conversation/images", width: 375, height: 440, scales: [2, 3], hash: "e694efa471e40e6ddee4114aae5df7df", name: "vibing_wumpus_rings", type: "png" });

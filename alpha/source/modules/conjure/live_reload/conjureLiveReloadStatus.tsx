@@ -1,10 +1,10 @@
-// Module ID: 19130
-// Function ID: 19131
+// Module ID: 19133
+// Function ID: 19134
 // Name: conjureLiveReloadStatus
 // Dependencies: [4370, 1113, 2]
 // Exports: liveReloadDescription, liveReloadDirection, liveReloadSettledDirection
 
-// Module 19130 (conjureLiveReloadStatus)
+// Module 19133 (conjureLiveReloadStatus)
 import intl4 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import size from "module_2" /* 2 */;

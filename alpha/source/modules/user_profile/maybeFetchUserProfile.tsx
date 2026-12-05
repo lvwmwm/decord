@@ -1,18 +1,18 @@
-// Module ID: 8757
-// Function ID: 8758
+// Module ID: 8758
+// Function ID: 8759
 // Name: maybeFetchUserProfile
-// Dependencies: [5067, 5130, 7815, 8308, 8654, 7658, 7825, 8758, 5338, 2]
+// Dependencies: [5067, 5130, 7817, 8309, 8655, 7660, 7827, 8759, 5338, 2]
 // Exports: default
 
-// Module 8757 (maybeFetchUserProfile)
-import ConnectionsUtils from "ConnectionsUtils" /* 7658 */;
-import UserActionCreators from "UserActionCreators" /* 7825 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
-import useAvatarColor from "useAvatarColor" /* 8654 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8758 */;
+// Module 8758 (maybeFetchUserProfile)
+import ConnectionsUtils from "ConnectionsUtils" /* 7660 */;
+import UserActionCreators from "UserActionCreators" /* 7827 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
+import useAvatarColor from "useAvatarColor" /* 8655 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8759 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_profile/maybeFetchUserProfile.tsx");

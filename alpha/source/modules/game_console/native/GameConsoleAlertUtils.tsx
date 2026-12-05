@@ -1,14 +1,14 @@
-// Module ID: 14294
-// Function ID: 14295
+// Module ID: 14295
+// Function ID: 14296
 // Name: game_console/GameConsoleAlertUtils
-// Dependencies: [19, 2136, 7900, 1071, 21, 5250, 5051, 1113, 5644, 14295, 7880, 2]
+// Dependencies: [19, 2136, 7901, 1071, 21, 5250, 5051, 1113, 5644, 14296, 7881, 2]
 
-// Module 14294 (game_console/GameConsoleAlertUtils)
+// Module 14295 (game_console/GameConsoleAlertUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7880 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7900 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7881 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7901 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import Constants from "Constants" /* 1071 */;
@@ -89,7 +89,7 @@ let obj = {
     };
     const show = tmp.show;
     ({ body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
-    const SelfDismissibleAlertBody = reconnectPlatformType(14295).SelfDismissibleAlertBody;
+    const SelfDismissibleAlertBody = reconnectPlatformType(14296).SelfDismissibleAlertBody;
     show(obj);
   }
 };

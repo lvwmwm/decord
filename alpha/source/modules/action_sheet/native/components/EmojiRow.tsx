@@ -1,22 +1,22 @@
-// Module ID: 11922
-// Function ID: 11923
+// Module ID: 11923
+// Function ID: 11924
 // Name: EmojiRow
-// Dependencies: [19, 17, 7621, 21, 5218, 5645, 5647, 8415, 5162, 6035, 11366, 5727, 575, 11923, 11924, 11352, 11925, 7661, 2]
+// Dependencies: [19, 17, 7623, 21, 5218, 5645, 5647, 8416, 5162, 6035, 11367, 5727, 575, 11924, 11925, 11353, 11926, 7663, 2]
 // Exports: default
 
-// Module 11922 (EmojiRow)
+// Module 11923 (EmojiRow)
 import react_native from "react-native" /* 17 */;
 import ReactionUtils from "ReactionUtils" /* 5162 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import useToken from "useToken" /* 5727 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8415 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11352 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11366 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 11923 */;
-import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 11924 */;
-import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 11925 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7623 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8416 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11353 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11367 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 11924 */;
+import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 11925 */;
+import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 11926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -101,7 +101,7 @@ export default function EmojiRow(arg0) {
   };
   items[1] = token(EmojiReactionRowButton2.EmojiPickerRowButton, obj9);
   items1 = [closure_6(emojiFontSize, obj8), ];
-  const obj10 = { location: channel(7661).MESSAGE_LONG_PRESS_MENU };
+  const obj10 = { location: channel(7663).MESSAGE_LONG_PRESS_MENU };
   const DoubleTapEmojiEditNudge = DoubleTapEmojiEditNudge2.DoubleTapEmojiEditNudge;
   items1[1] = token(DoubleTapEmojiEditNudge, obj10);
   return closure_6(emojiFontSize, obj7);

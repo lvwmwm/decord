@@ -1,9 +1,9 @@
-// Module ID: 11956
-// Function ID: 11957
+// Module ID: 11957
+// Function ID: 11958
 // Name: GuildChannelUserList
-// Dependencies: [32, 19, 17, 7769, 5067, 5130, 5089, 5121, 1389, 1071, 21, 8981, 504, 11290, 6604, 550, 11957, 7634, 7387, 5155, 11959, 9155, 5831, 5274, 1113, 5787, 575, 7388, 10455, 2]
+// Dependencies: [32, 19, 17, 7771, 5067, 5130, 5089, 5121, 1389, 1071, 21, 8982, 504, 11291, 6605, 550, 11958, 7636, 7389, 5155, 11960, 9156, 5831, 5274, 1113, 5787, 575, 7390, 10456, 2]
 
-// Module 11956 (GuildChannelUserList)
+// Module 11957 (GuildChannelUserList)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
@@ -12,7 +12,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 57
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7769 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7771 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;

@@ -1,16 +1,16 @@
-// Module ID: 16340
-// Function ID: 16341
+// Module ID: 16341
+// Function ID: 16342
 // Name: HexagonCampaignAnalytics
-// Dependencies: [5, 19, 5243, 1071, 9693, 6085, 9704, 9710, 1258, 2]
+// Dependencies: [5, 19, 5243, 1071, 9694, 6085, 9705, 9711, 1258, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 16340 (HexagonCampaignAnalytics)
+// Module 16341 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9710 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9711 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;

@@ -1,13 +1,13 @@
-// Module ID: 17117
-// Function ID: 17118
+// Module ID: 17119
+// Function ID: 17120
 // Name: NoFillQuestDock
-// Dependencies: [19, 17, 16984, 21, 5218, 16990, 14389, 6085, 6081, 2]
+// Dependencies: [19, 17, 16986, 21, 5218, 16992, 14390, 6085, 6081, 2]
 // Exports: default
 
-// Module 17117 (NoFillQuestDock)
+// Module 17119 (NoFillQuestDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import QuestDockConstants from "QuestDockConstants" /* 16984 */;
+import QuestDockConstants from "QuestDockConstants" /* 16986 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

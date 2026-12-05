@@ -1,16 +1,16 @@
-// Module ID: 17916
-// Function ID: 17917
+// Module ID: 17918
+// Function ID: 17919
 // Name: NotifyFriendsOnCustomStatusUpdateSetting
-// Dependencies: [8444, 11686, 1113, 3140, 5043, 17917, 17918, 2]
+// Dependencies: [8445, 11687, 1113, 3140, 5043, 17919, 17920, 2]
 
-// Module 17916 (NotifyFriendsOnCustomStatusUpdateSetting)
+// Module 17918 (NotifyFriendsOnCustomStatusUpdateSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3140 from "module_3140" /* 3140 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17917 */;
-import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17918 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17919 */;
+import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17920 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

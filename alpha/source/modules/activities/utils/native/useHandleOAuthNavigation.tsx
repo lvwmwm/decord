@@ -1,13 +1,13 @@
-// Module ID: 20043
-// Function ID: 20044
+// Module ID: 20044
+// Function ID: 20045
 // Name: useHandleOAuthNavigation
-// Dependencies: [19, 1071, 12202, 5783, 7863, 2124, 1108, 2]
+// Dependencies: [19, 1071, 12203, 5783, 7864, 2124, 1108, 2]
 // Exports: default
 
-// Module 20043 (useHandleOAuthNavigation)
+// Module 20044 (useHandleOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import Constants2 from "Constants" /* 12202 */;
+import Constants2 from "Constants" /* 12203 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

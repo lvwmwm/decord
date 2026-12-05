@@ -1,10 +1,10 @@
-// Module ID: 20401
-// Function ID: 20402
+// Module ID: 20408
+// Function ID: 20409
 // Name: buildImageLoadMetricProperties
 // Dependencies: [1071, 2]
 // Exports: buildImageLoadMetricProperties
 
-// Module 20401 (buildImageLoadMetricProperties)
+// Module 20408 (buildImageLoadMetricProperties)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

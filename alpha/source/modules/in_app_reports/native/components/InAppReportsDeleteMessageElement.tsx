@@ -1,10 +1,10 @@
-// Module ID: 14902
-// Function ID: 14903
+// Module ID: 14904
+// Function ID: 14905
 // Name: InAppReportsDeleteMessageElement
-// Dependencies: [32, 19, 6140, 1071, 21, 504, 5599, 6035, 14898, 1113, 5950, 2]
+// Dependencies: [32, 19, 6140, 1071, 21, 504, 5599, 6035, 14900, 1113, 5950, 2]
 // Exports: default
 
-// Module 14902 (InAppReportsDeleteMessageElement)
+// Module 14904 (InAppReportsDeleteMessageElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
@@ -45,7 +45,7 @@ export default function DeleteMessageElement(message) {
     const obj3 = MessageActionCreatorsDefault;
     obj3.deleteMessage(message.getChannelId(), message.id);
   }, items3);
-  reportId(14898);
+  reportId(14900);
   const intl = message(1113).intl;
   const intl2 = message(1113).intl;
   const intl3 = message(1113).intl;

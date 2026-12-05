@@ -1,10 +1,10 @@
-// Module ID: 11909
-// Function ID: 11910
+// Module ID: 11910
+// Function ID: 11911
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5219, 6090, 5067, 6140, 1389, 21, 5218, 575, 504, 1416, 7600, 8525, 6691, 1113, 6833, 5736, 8413, 6991, 11910, 7634, 11916, 11374, 8416, 5831, 5274, 6824, 1188, 9250, 5787, 1658, 5762, 7594, 6022, 5930, 5225, 11917, 11918, 7661, 5645, 7620, 2]
+// Dependencies: [32, 5, 19, 17, 5219, 6090, 5067, 6140, 1389, 21, 5218, 575, 504, 1416, 7602, 8526, 6693, 1113, 6835, 5736, 8414, 6993, 11911, 7636, 11917, 11375, 8417, 5831, 5274, 6826, 1188, 9251, 5787, 1658, 5762, 7596, 6022, 5930, 5225, 11918, 11919, 7663, 5645, 7622, 2]
 // Exports: default
 
-// Module 11909 (PollVotesActionSheet)
+// Module 11910 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -14,11 +14,11 @@ import timing_timing from "timing/timing" /* 5762 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import PollsUtils from "PollsUtils" /* 8413 */;
-import PollTextUtils from "PollTextUtils" /* 8525 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 11910 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import PollsUtils from "PollsUtils" /* 8414 */;
+import PollTextUtils from "PollTextUtils" /* 8526 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 11911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -497,9 +497,9 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(11917);
-  } else {
     tmp2Result = tmp2(11918);
+  } else {
+    tmp2Result = tmp2(11919);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };

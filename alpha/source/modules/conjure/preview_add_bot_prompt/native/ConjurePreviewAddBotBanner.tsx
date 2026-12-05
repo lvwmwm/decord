@@ -1,17 +1,17 @@
-// Module ID: 19236
-// Function ID: 19237
+// Module ID: 19238
+// Function ID: 19239
 // Name: ConjurePreviewAddBotBanner
-// Dependencies: [19, 17, 21, 5218, 575, 19137, 5736, 1113, 4370, 5750, 8068, 6908, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 19139, 5736, 1113, 4370, 5750, 8069, 6910, 2]
 // Exports: default
 
-// Module 19236 (ConjurePreviewAddBotBanner)
+// Module 19238 (ConjurePreviewAddBotBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19137 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19139 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -84,7 +84,7 @@ export default function ConjurePreviewAddBotBanner(loading) {
   const obj7 = { variant: "primary", size: "sm", text: string2(permissions.length > 0 ? tmp4Result2.MPmoqj : tmp4Result2.RGeB11), onPress: onAddBot, loading };
   items1[1] = React3(Button, obj7);
   const obj8 = { variant: "tertiary", size: "sm", icon: React3(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: onDismiss, disabled: loading, accessibilityLabel: intl4.string(_modDef4370.fTN8Xq) };
-  const IconButton = tmp9(8068).IconButton;
+  const IconButton = tmp9(8069).IconButton;
   intl4 = tmp9(1113).intl;
   items1[2] = React3(IconButton, obj8);
   return hasOwnProperty(tmp6, obj);

@@ -1,20 +1,20 @@
-// Module ID: 9937
-// Function ID: 9938
+// Module ID: 9938
+// Function ID: 9939
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9071, 502, 5067, 8241, 6140, 9938, 1112, 1071, 5223, 7743, 8601, 9162, 1113, 9939, 11, 1287, 8264, 9940, 8603, 1407, 6542, 9942, 8240, 5599, 6035, 5643, 572, 5225, 1088, 10663, 14049, 2]
+// Dependencies: [32, 5, 19, 9072, 502, 5067, 8242, 6140, 9939, 1112, 1071, 5223, 7745, 8602, 9163, 1113, 9940, 11, 1287, 8265, 9941, 8604, 1407, 6543, 9943, 8241, 5599, 6035, 5643, 572, 5225, 1088, 10664, 14050, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 9937 (ThreadCreationHooks)
+// Module 9938 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import MessageConstants from "MessageConstants" /* 5223 */;
-import ThreadHooks from "ThreadHooks" /* 7743 */;
-import DraftStore from "DraftStore" /* 8241 */;
-import MessageParserDefault from "MessageParser" /* 8601 */;
-import SlowmodeStore from "SlowmodeStore" /* 9938 */;
+import ThreadHooks from "ThreadHooks" /* 7745 */;
+import DraftStore from "DraftStore" /* 8242 */;
+import MessageParserDefault from "MessageParser" /* 8602 */;
+import SlowmodeStore from "SlowmodeStore" /* 9939 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9071 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9072 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MessageStore from "MessageStore" /* 6140 */;
@@ -103,7 +103,7 @@ function getDefaultThreadName(stateFromStores, parentMessageId) {
       str3 = "";
     }
     const str4 = unparse(str3, stateFromStores.id, true);
-    const tmp17Result = tmp17(9162);
+    const tmp17Result = tmp17(9163);
     const str6 = tmp17Result(str4.split("\n")[0], true);
     let str7 = str6.replace(/^[ #-]+/, "");
     const items = [];

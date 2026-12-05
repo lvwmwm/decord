@@ -1,41 +1,41 @@
-// Module ID: 10026
-// Function ID: 10027
+// Module ID: 10027
+// Function ID: 10028
 // Name: AppIconConstants
-// Dependencies: [5243, 5244, 10027, 1113, 10028, 10029, 10030, 10031, 10032, 10033, 10034, 10035, 10036, 10037, 10038, 10039, 10040, 10041, 10042, 10043, 10044, 10045, 10046, 10047, 10048, 10049, 10050, 10051, 5248, 10052, 5246, 4754, 2]
+// Dependencies: [5243, 5244, 10028, 1113, 10029, 10030, 10031, 10032, 10033, 10034, 10035, 10036, 10037, 10038, 10039, 10040, 10041, 10042, 10043, 10044, 10045, 10046, 10047, 10048, 10049, 10050, 10051, 10052, 5248, 10053, 5246, 4754, 2]
 // Exports: getDefaultIcon, getIconById, getIcons, getOfficialAlternateIcons, isIconExpired
 
-// Module 10026 (AppIconConstants)
+// Module 10027 (AppIconConstants)
 import intl25 from "intl" /* 1113 */;
 import _modDef4754 from "module_4754" /* 4754 */;
 import AppIconTypes from "AppIconTypes" /* 5244 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5246 */;
 import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5248 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10027 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10028 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10029 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10030 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10031 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10032 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10033 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10034 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10035 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10036 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10037 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10038 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10039 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10040 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 10041 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 10042 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 10043 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 10044 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 10045 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 10046 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 10047 */;
-import AssetRegistryDefault22 from "AssetRegistry" /* 10048 */;
-import AssetRegistryDefault23 from "AssetRegistry" /* 10049 */;
-import AssetRegistryDefault24 from "AssetRegistry" /* 10050 */;
-import AssetRegistryDefault25 from "AssetRegistry" /* 10051 */;
-import AssetRegistryDefault26 from "AssetRegistry" /* 10052 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10028 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10029 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10030 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10031 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10032 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10033 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10034 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10035 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10036 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10037 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10038 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10039 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10040 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10041 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10042 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 10043 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 10044 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 10045 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 10046 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 10047 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 10048 */;
+import AssetRegistryDefault22 from "AssetRegistry" /* 10049 */;
+import AssetRegistryDefault23 from "AssetRegistry" /* 10050 */;
+import AssetRegistryDefault24 from "AssetRegistry" /* 10051 */;
+import AssetRegistryDefault25 from "AssetRegistry" /* 10052 */;
+import AssetRegistryDefault26 from "AssetRegistry" /* 10053 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ let intl6;
 let intl7;
 let intl8;
 let intl9;
-const f99085 = (expiresAt) => {
+const f99098 = (expiresAt) => {
   let tmp = null != expiresAt.expiresAt;
   if (tmp) {
     const _Date = Date;
@@ -190,14 +190,14 @@ export function isIconExpired(expiresAt) {
   return tmp;
 }
 export function getOfficialAlternateIcons() {
-  return items.filter(f99085);
+  return items.filter(f99098);
 }
 export { getLimitedAlternateIcons };
 export function getIcons() {
   let intl;
   const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: AssetRegistryDefault, name: intl.string(intl25.t.ANxkLy), isPremium: false };
   intl = intl25.intl;
-  items = [obj, ...items.filter(f99085), ...getLimitedAlternateIcons()];
+  items = [obj, ...items.filter(f99098), ...getLimitedAlternateIcons()];
   return items;
 }
 export function getIconById(currentAppIcon) {
@@ -207,7 +207,7 @@ export function getIconById(currentAppIcon) {
   let tmp = require;
   const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: AssetRegistryDefault, name: intl.string(intl25.t.ANxkLy), isPremium: false };
   intl = intl25.intl;
-  items = [obj, ...items.filter(f99085), ...getLimitedAlternateIcons()];
+  items = [obj, ...items.filter(f99098), ...getLimitedAlternateIcons()];
   let found = items.find((id) => id.id === closure_0);
   if (null == found) {
     const obj2 = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: AssetRegistryDefault, name: intl2.string(intl25.t.ANxkLy), isPremium: false };

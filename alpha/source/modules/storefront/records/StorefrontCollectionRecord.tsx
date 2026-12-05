@@ -1,12 +1,12 @@
-// Module ID: 8327
-// Function ID: 8328
+// Module ID: 8328
+// Function ID: 8329
 // Name: StorefrontCollectionRecord
-// Dependencies: [8328, 8322, 8329, 2]
+// Dependencies: [8329, 8323, 8330, 2]
 
-// Module 8327 (StorefrontCollectionRecord)
-import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8322 */;
-import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8328 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8329 */;
+// Module 8328 (StorefrontCollectionRecord)
+import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8323 */;
+import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8329 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8330 */;
 import size from "module_2" /* 2 */;
 
 const AssetDisplayConfigRecord = ShopAssetConfigRecord.AssetDisplayConfigRecord;

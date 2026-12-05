@@ -1,10 +1,10 @@
-// Module ID: 13676
-// Function ID: 13677
+// Module ID: 13677
+// Function ID: 13678
 // Name: ModalActionButton
 // Dependencies: [19, 17, 21, 5218, 5750, 2]
 // Exports: ModalActionButton
 
-// Module 13676 (ModalActionButton)
+// Module 13677 (ModalActionButton)
 import react_native from "react-native" /* 17 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import react from "react" /* 19 */;

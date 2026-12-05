@@ -1,10 +1,10 @@
-// Module ID: 14588
-// Function ID: 14589
+// Module ID: 14590
+// Function ID: 14591
 // Name: MediaViewerItemTransformPresenter
-// Dependencies: [19, 17, 21, 14586, 8870, 14585, 1658, 2]
+// Dependencies: [19, 17, 21, 14588, 8871, 14587, 1658, 2]
 // Exports: canPresentWithTransforms, default
 
-// Module 14588 (MediaViewerItemTransformPresenter)
+// Module 14590 (MediaViewerItemTransformPresenter)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

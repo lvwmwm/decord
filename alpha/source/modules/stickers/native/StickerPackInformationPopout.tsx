@@ -1,15 +1,15 @@
-// Module ID: 11054
-// Function ID: 11055
+// Module ID: 11055
+// Function ID: 11056
 // Name: StickerPackInformationPopout
-// Dependencies: [19, 17, 21, 5218, 575, 6526, 1113, 5736, 6833, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 6527, 1113, 5736, 6835, 2]
 // Exports: default, doesStickerPackHavePopoutInformation
 
-// Module 11054 (StickerPackInformationPopout)
+// Module 11055 (StickerPackInformationPopout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import StickersUtils from "StickersUtils" /* 6526 */;
+import StickersUtils from "StickersUtils" /* 6527 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -63,7 +63,7 @@ export default function StickerPackInformationPopout(stickerPack) {
   obj6 = { stickerPackName: stickerPack.name };
   items2 = [closure_3(Text, obj5), ];
   const obj7 = { onPress: onClose, accessibilityRole: "button", accessibilityLabel: intl3.string(require("intl").t.cpT0Cq), children: closure_3(Text2, obj8) };
-  const PressableOpacity = tmp2(6833).PressableOpacity;
+  const PressableOpacity = tmp2(6835).PressableOpacity;
   intl3 = tmp2(1113).intl;
   obj8 = { variant: "body-md/semibold", color: "text-brand", children: intl4.string(require("intl").t.cpT0Cq) };
   Text2 = tmp2(5736).Text;

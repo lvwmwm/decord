@@ -1,7 +1,7 @@
 // Module ID: 5174
 // Function ID: 5175
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5165, 5175, 1381, 12, 1416, 2028, 5176, 1496, 5215, 5217, 15751, 2]
+// Dependencies: [32, 5, 17, 5165, 5175, 1381, 12, 1416, 2028, 5176, 1496, 5215, 5217, 15752, 2]
 
 // Module 5174 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
@@ -15,7 +15,7 @@ import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_5165 from "module_5165" /* 5165 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 15751 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 15752 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;

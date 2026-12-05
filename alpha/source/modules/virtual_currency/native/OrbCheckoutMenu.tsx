@@ -1,10 +1,10 @@
-// Module ID: 17637
-// Function ID: 17638
+// Module ID: 17639
+// Function ID: 17640
 // Name: OrbCheckoutMenu
-// Dependencies: [32, 19, 21, 5218, 5783, 14641, 2124, 5925, 6826, 5736, 6937, 5750, 2]
+// Dependencies: [32, 19, 21, 5218, 5783, 14643, 2124, 5925, 6828, 5736, 6939, 5750, 2]
 // Exports: default
 
-// Module 17637 (OrbCheckoutMenu)
+// Module 17639 (OrbCheckoutMenu)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -37,11 +37,11 @@ export default function OrbCheckoutMenu() {
             obj.open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      obj.pushLazy(asyncRequire(14641, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(14643, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: items1 };
-  const Card = value(6826).Card;
+  const Card = value(6828).Card;
   let obj2 = { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" };
   items1 = [closure_5(value(5736).Text, obj2), , , ];
   const obj3 = {
@@ -53,7 +53,7 @@ export default function OrbCheckoutMenu() {
     },
     clearable: true
   };
-  items1[1] = closure_5(value(6937).TextInput, obj3);
+  items1[1] = closure_5(value(6939).TextInput, obj3);
   const obj4 = { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" };
   items1[2] = closure_5(value(5736).Text, obj4);
   const obj5 = { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value };

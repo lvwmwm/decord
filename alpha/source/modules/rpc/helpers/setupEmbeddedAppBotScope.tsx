@@ -1,12 +1,12 @@
-// Module ID: 14137
-// Function ID: 14138
+// Module ID: 14138
+// Function ID: 14139
 // Name: setupEmbeddedAppBotScope
-// Dependencies: [5130, 7763, 5852, 6605, 2]
+// Dependencies: [5130, 7765, 5852, 6606, 2]
 // Exports: default
 
-// Module 14137 (setupEmbeddedAppBotScope)
+// Module 14138 (setupEmbeddedAppBotScope)
 import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
 import GuildMemberStore_mod from "GuildMemberStore" /* 5130 */;
 import size from "module_2" /* 2 */;
 

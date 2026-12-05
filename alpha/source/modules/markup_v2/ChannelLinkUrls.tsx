@@ -1,10 +1,10 @@
-// Module ID: 8559
-// Function ID: 8560
+// Module ID: 8560
+// Function ID: 8561
 // Name: ChannelLinkUrls
 // Dependencies: [32, 5780, 2]
 // Exports: parseChannelLinkUrl
 
-// Module 8559 (ChannelLinkUrls)
+// Module 8560 (ChannelLinkUrls)
 import LinkUtils from "LinkUtils" /* 5780 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

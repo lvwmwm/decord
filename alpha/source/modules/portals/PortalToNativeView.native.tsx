@@ -1,10 +1,10 @@
-// Module ID: 7408
-// Function ID: 7409
+// Module ID: 7410
+// Function ID: 7411
 // Name: PortalToNativeView
 // Dependencies: [19, 17, 21, 5218, 2]
 // Exports: default
 
-// Module 7408 (PortalToNativeView)
+// Module 7410 (PortalToNativeView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

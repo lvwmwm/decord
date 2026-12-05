@@ -1,14 +1,14 @@
-// Module ID: 10094
-// Function ID: 10095
+// Module ID: 10095
+// Function ID: 10096
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5218, 5820, 575, 8212, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 5820, 575, 8213, 2]
 // Exports: default
 
-// Module 10094 (PremiumFeatureList)
+// Module 10095 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod8212 from "module_8212" /* 8212 */;
+import _mod8213 from "module_8213" /* 8213 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -55,7 +55,7 @@ export default function PremiumFeatureList(style) {
       items2 = [React3(View, obj2), ];
       const obj4 = { numberOfLines: 2, style: items3, text: color.label };
       items3 = [closure_4.label, react];
-      items2[1] = React3(_mod8212.FormRow.Label, obj4);
+      items2[1] = React3(_mod8213.FormRow.Label, obj4);
       const children = [hasOwnProperty(View, obj, index), ];
       let tmp3 = null;
       const tmp = hasOwnProperty;

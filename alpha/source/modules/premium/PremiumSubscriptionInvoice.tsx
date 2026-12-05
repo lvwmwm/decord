@@ -1,10 +1,10 @@
-// Module ID: 10219
-// Function ID: 10220
+// Module ID: 10220
+// Function ID: 10221
 // Name: PremiumSubscriptionInvoice
 // Dependencies: [109, 32, 5, 19, 2186, 1071, 2178, 1287, 572, 5889, 38, 5964, 2]
 // Exports: getItemUnitPriceWithDiscount, useFetchGenericInvoicePreview, useFetchSubscriptionGiftInvoicePreview, useFetchSubscriptionInvoicePreview, useGetSubscriptionInvoice
 
-// Module 10219 (PremiumSubscriptionInvoice)
+// Module 10220 (PremiumSubscriptionInvoice)
 import Constants from "Constants" /* 1071 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

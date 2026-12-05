@@ -1,10 +1,10 @@
-// Module ID: 19785
-// Function ID: 19786
+// Module ID: 19786
+// Function ID: 19787
 // Name: getCannotSwapApplicationText
-// Dependencies: [2193, 5150, 5157, 1113, 7827, 2]
+// Dependencies: [2193, 5150, 5157, 1113, 7829, 2]
 // Exports: default
 
-// Module 19785 (getCannotSwapApplicationText)
+// Module 19786 (getCannotSwapApplicationText)
 import LocaleStore from "LocaleStore" /* 2193 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;

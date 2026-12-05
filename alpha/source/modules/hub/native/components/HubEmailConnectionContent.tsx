@@ -1,10 +1,10 @@
-// Module ID: 13596
-// Function ID: 13597
+// Module ID: 13597
+// Function ID: 13598
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5067, 13582, 1071, 21, 5218, 575, 5232, 1505, 7320, 5645, 13597, 2124, 13598, 5889, 1113, 5736, 13592, 13599, 6936, 1188, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 13583, 1071, 21, 5218, 575, 5232, 1505, 7322, 5645, 13598, 2124, 13599, 5889, 1113, 5736, 13593, 13600, 6938, 1188, 5750, 2]
 // Exports: default
 
-// Module 13596 (HubEmailConnectionContent)
+// Module 13597 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1113 */;
@@ -15,7 +15,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import HubConstants from "HubConstants" /* 13582 */;
+import HubConstants from "HubConstants" /* 13583 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -33,8 +33,8 @@ let tmp;
 const native = tmp(1188);
 const Text_Text = tmp(5736);
 const components_Button_Button = tmp(5750);
-const HubEmailConnectionModal = tmp(13592);
-const InkQuillSpotIllustration = tmp(13599);
+const HubEmailConnectionModal = tmp(13593);
+const InkQuillSpotIllustration = tmp(13600);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -255,7 +255,7 @@ export default function HubEmailConnectionContent(arg0) {
   const first1 = tmp7[0];
   [obj2, c6] = value(react.useState(null), 2);
   const tmp9 = value(react.useState(null), 2);
-  const insets = invite(7320)().insets;
+  const insets = invite(7322)().insets;
   const ref = react.useRef(null);
   let intl = intl9.intl;
   const stringResult = intl.string(intl9.t.H1jCHH);
@@ -371,7 +371,7 @@ export default function HubEmailConnectionContent(arg0) {
       }, 100);
     }
   };
-  const tmp10Result = invite(6936);
+  const tmp10Result = invite(6938);
   intl5 = intl9.intl;
   intl6 = intl9.intl;
   intl7 = intl9.intl;

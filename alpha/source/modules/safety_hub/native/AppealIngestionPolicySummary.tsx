@@ -1,16 +1,16 @@
-// Module ID: 12379
-// Function ID: 12380
+// Module ID: 12380
+// Function ID: 12381
 // Name: AppealIngestionPolicySummary
-// Dependencies: [19, 17, 21, 5218, 575, 8009, 5215, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 8010, 5215, 5736, 1113, 2]
 // Exports: default
 
-// Module 12379 (AppealIngestionPolicySummary)
+// Module 12380 (AppealIngestionPolicySummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8009 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

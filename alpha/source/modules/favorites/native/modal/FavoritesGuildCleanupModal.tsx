@@ -1,16 +1,16 @@
-// Module ID: 18166
-// Function ID: 18167
+// Module ID: 18168
+// Function ID: 18169
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5080, 21, 5218, 575, 5783, 1633, 18167, 5735, 6913, 1113, 3952, 6916, 5736, 5750, 6852, 11954, 2]
+// Dependencies: [19, 17, 5080, 21, 5218, 575, 5783, 1633, 18169, 5735, 6915, 1113, 3952, 6918, 5736, 5750, 6854, 11955, 2]
 // Exports: default
 
-// Module 18166 (FavoritesGuildCleanupModal)
+// Module 18168 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3952 from "module_3952" /* 3952 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import TableRadioRow7 from "TableRadioRow" /* 6916 */;
-import Modal from "Modal" /* 11954 */;
+import TableRadioRow7 from "TableRadioRow" /* 6918 */;
+import Modal from "Modal" /* 11955 */;
 import react from "react" /* 19 */;
 import FavoritesConstants from "FavoritesConstants" /* 5080 */;
 import Fragment from "Fragment" /* 21 */;
@@ -62,7 +62,7 @@ function CleanupScreen() {
   let tmp = loading;
   const tmp2 = dependencyMap;
   const tmp3 = closure_14(loading(1633)().bottom);
-  const tmp4 = loading(18167)(closeCleanup);
+  const tmp4 = loading(18169)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };
@@ -140,7 +140,7 @@ function CleanupScreen() {
   intl11 = require("intl").intl;
   items3 = [closure_12(TableRadioRow5, obj12), ];
   const obj13 = { label: intl12.string(tmp(3952)["gOUr+P"]), value: value4, disabled: loading || !tmp4.prune };
-  const TableRadioRow6 = tmp6(6916).TableRadioRow;
+  const TableRadioRow6 = tmp6(6918).TableRadioRow;
   intl12 = tmp6(1113).intl;
   items3[1] = closure_12(TableRadioRow6, obj13);
   items1[2] = closure_13(TableRadioGroup3, obj11);

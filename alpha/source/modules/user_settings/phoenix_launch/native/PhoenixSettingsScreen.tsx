@@ -1,17 +1,17 @@
-// Module ID: 17686
-// Function ID: 17687
+// Module ID: 17688
+// Function ID: 17689
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 1391, 21, 5218, 575, 10095, 7661, 10064, 1113, 4850, 1381, 5750, 8569, 1633, 17681, 504, 2113, 17683, 17687, 5735, 6840, 17511, 5736, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 1391, 21, 5218, 575, 10096, 7663, 10065, 1113, 4850, 1381, 5750, 8570, 1633, 17683, 504, 2113, 17685, 17689, 5735, 6842, 17513, 5736, 2]
 // Exports: default
 
-// Module 17686 (PhoenixSettingsScreen)
+// Module 17688 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
-import switchToPhoenix from "switchToPhoenix" /* 17687 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10065 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10096 */;
+import switchToPhoenix from "switchToPhoenix" /* 17689 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -85,7 +85,7 @@ export default function PhoenixSettingsScreen() {
     ({ paddingBottom: bottom + nativeDefault.space.PX_16 });
     return items;
   }, items);
-  let obj2 = bottom(17681);
+  let obj2 = bottom(17683);
   const requiresNitro = obj2.useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
   let obj3 = require("get initialized");
   const items1 = [UserStore];
@@ -207,7 +207,7 @@ export default function PhoenixSettingsScreen() {
     const intl2 = tmp5(1113).intl;
     obj6.body = intl2.string(bottom(4850)["4AA4MK"]);
     tmp16 = closure_11;
-    const obj9 = { variant: "expressive", icon: bottom(8569), text: intl3.string(bottom(4850).SdwcaZ), onPress: openNitroUpgrade };
+    const obj9 = { variant: "expressive", icon: bottom(8570), text: intl3.string(bottom(4850).SdwcaZ), onPress: openNitroUpgrade };
     const Button = tmp5(5750).Button;
     intl3 = tmp5(1113).intl;
     obj6.action = closure_11(Button, obj9);
@@ -221,7 +221,7 @@ export default function PhoenixSettingsScreen() {
   const obj12 = { style: tmp.badge, children: tmp16(Badge, obj13) };
   obj13 = { type: obj14, variant: "primary", icon: require("BeakerIcon").BeakerIcon };
   obj14 = { text: intl7.string(bottom(4850)["V9mMV+"]) };
-  Badge = tmp5(6840).Badge;
+  Badge = tmp5(6842).Badge;
   intl7 = tmp5(1113).intl;
   items4 = [tmp16(closure_7, obj12), , ];
   const obj15 = { spacing: bottom(575).space.PX_8, children: items5 };

@@ -1,10 +1,10 @@
-// Module ID: 10233
-// Function ID: 10234
+// Module ID: 10234
+// Function ID: 10235
 // Name: PremiumReferralTrialPill
 // Dependencies: [17, 21, 5218, 575, 5736, 1113, 2]
 // Exports: PremiumReferralTrialPill
 
-// Module 10233 (PremiumReferralTrialPill)
+// Module 10234 (PremiumReferralTrialPill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

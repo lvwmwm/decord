@@ -1,9 +1,9 @@
-// Module ID: 14151
-// Function ID: 14152
+// Module ID: 14152
+// Function ID: 14153
 // Name: shimVersion
 // Dependencies: [2]
 
-// Module 14151 (shimVersion)
+// Module 14152 (shimVersion)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/embedded-app-shims/src/shared/shimVersion.tsx");

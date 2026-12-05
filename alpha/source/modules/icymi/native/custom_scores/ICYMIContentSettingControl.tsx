@@ -1,25 +1,25 @@
-// Module ID: 18943
-// Function ID: 18944
+// Module ID: 18946
+// Function ID: 18947
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6072, 8937, 21, 5218, 575, 8948, 1113, 1188, 18944, 18945, 18946, 9236, 9237, 504, 18947, 5736, 7678, 5832, 2]
+// Dependencies: [32, 19, 17, 6072, 8938, 21, 5218, 575, 8949, 1113, 1188, 18947, 18948, 18949, 9237, 9238, 504, 18950, 5736, 7680, 5832, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 18943 (ICYMIContentSettingControl)
+// Module 18946 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ICYMIUtils from "ICYMIUtils" /* 8948 */;
-import SegmentedControlState from "SegmentedControlState" /* 9236 */;
-import SegmentedControl from "SegmentedControl" /* 9237 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18944 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18945 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18946 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18947 */;
+import ICYMIUtils from "ICYMIUtils" /* 8949 */;
+import SegmentedControlState from "SegmentedControlState" /* 9237 */;
+import SegmentedControl from "SegmentedControl" /* 9238 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18947 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18948 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18949 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
-import ICYMIStore from "ICYMIStore" /* 8937 */;
+import ICYMIStore from "ICYMIStore" /* 8938 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -97,9 +97,9 @@ function ContentSettingsControl(initialValue) {
     onSetActiveIndex(arg0) {
       let MORE = ICYMIUtils.ICYMICustomScore.DEFAULT;
       if (0 === arg0) {
-        MORE = tmp(8948).ICYMICustomScore.LESS;
+        MORE = tmp(8949).ICYMICustomScore.LESS;
       } else if (2 === arg0) {
-        MORE = tmp(8948).ICYMICustomScore.MORE;
+        MORE = tmp(8949).ICYMICustomScore.MORE;
       }
       _undefined(MORE);
       require(MORE);
@@ -107,7 +107,7 @@ function ContentSettingsControl(initialValue) {
     items: items1,
     defaultIndex: num
   };
-  const useSegmentedControlState = tmp4(9236).useSegmentedControlState;
+  const useSegmentedControlState = tmp4(9237).useSegmentedControlState;
   num = 0;
   SegmentedControlState;
   if (ICYMIUtils.ICYMICustomScore.LESS !== tmp3) {
@@ -158,10 +158,10 @@ export function GuildScoreSettings(guild) {
   let obj = id(504);
   const items = [ICYMIStore];
   const stateFromStores = obj.useStateFromStores(items, () => ICYMIStore.getCustomGuildScore(id));
-  let obj2 = id(8948);
+  let obj2 = id(8949);
   const numberToCustomScoreResult = obj2.numberToCustomScore(stateFromStores);
   let c1 = numberToCustomScoreResult;
-  const tmp5 = numberToCustomScoreResult === id(8948).ICYMICustomScore.MUTED;
+  const tmp5 = numberToCustomScoreResult === id(8949).ICYMICustomScore.MUTED;
   const items1 = [id];
   const items2 = [numberToCustomScoreResult, id];
   const callback = react.useCallback((arg0) => {
@@ -211,7 +211,7 @@ export function GuildScoreSettings(guild) {
   const obj8 = { children: items3 };
   const obj9 = { style: tmp5 && tmp8.muted, children: closure_8(TableSwitchRow, obj10) };
   obj10 = { value: !tmp5, onValueChange: callback, label: intl3.string(tmp(1113).t.oujX73), start: true, end: true };
-  TableSwitchRow = tmp(7678).TableSwitchRow;
+  TableSwitchRow = tmp(7680).TableSwitchRow;
   intl3 = tmp(1113).intl;
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: intl4.string(tmp(1113).t.vRVs07) };

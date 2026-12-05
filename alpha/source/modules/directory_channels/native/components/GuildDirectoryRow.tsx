@@ -1,15 +1,15 @@
-// Module ID: 13105
-// Function ID: 13106
+// Module ID: 13106
+// Function ID: 13107
 // Name: GuildDirectoryRow
-// Dependencies: [5, 32, 19, 17, 5067, 5089, 1071, 21, 5218, 575, 504, 7594, 8962, 6605, 10575, 1197, 6609, 1416, 1113, 6826, 6675, 5081, 5736, 13083, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 5089, 1071, 21, 5218, 575, 504, 7596, 8963, 6606, 10576, 1197, 6610, 1416, 1113, 6828, 6677, 5081, 5736, 13084, 5750, 2]
 
-// Module 13105 (GuildDirectoryRow)
+// Module 13106 (GuildDirectoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13083 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13084 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -192,7 +192,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   const tmp4 = null != obj.useStateFromStores(items, () => GuildStore.getGuild(entry.guildId));
   importDefault = tmp4;
   dependencyMap = react.useRef(0);
-  let obj2 = entry(7594);
+  let obj2 = entry(7596);
   const items1 = [entry.guildId];
   const tmp5 = obj(obj2.useRecyclingState(false, items1, () => {
     ref.current = ref.current + 1;
@@ -212,7 +212,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   obj6 = { style: tmp.guildWrapper, children: items8 };
   let obj7 = { style: tmp.headerContainer, children: items7 };
   let obj8 = { style: tmp.titleContainer, children: items2 };
-  const Card = tmp2(6826).Card;
+  const Card = tmp2(6828).Card;
   let obj9 = { style: tmp.guildIcon, icon: guildIconURL, guild: result, selected: false };
   result = undefined;
   const tmp7Result = GuildIconDefault;

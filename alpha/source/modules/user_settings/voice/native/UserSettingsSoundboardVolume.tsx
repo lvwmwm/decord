@@ -1,16 +1,16 @@
-// Module ID: 14258
-// Function ID: 14259
+// Module ID: 14259
+// Function ID: 14260
 // Name: UserSettingsSoundboardVolume
-// Dependencies: [19, 17, 1071, 21, 5218, 14259, 7634, 14245, 1113, 6824, 14254, 11666, 5736, 2192, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 14260, 7636, 14246, 1113, 6826, 14255, 11667, 5736, 2192, 2]
 // Exports: default
 
-// Module 14258 (UserSettingsSoundboardVolume)
+// Module 14259 (UserSettingsSoundboardVolume)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11666 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14254 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11667 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14255 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -41,14 +41,14 @@ export default function SoundboardVolume() {
   let obj9;
   let tmp3;
   const tmp = closure_8();
-  let obj = analyticsLocations(14259);
+  let obj = analyticsLocations(14260);
   const amplitudinalSoundboardVolume = obj.getAmplitudinalSoundboardVolume();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const obj2 = { title: intl.string(analyticsLocations(1113).t.xbMc8r), hasIcons: false, children: closure_5(TableRow, obj3) };
-  const UserSettingsTableRowGroup = analyticsLocations(14245).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = analyticsLocations(14246).UserSettingsTableRowGroup;
   intl = analyticsLocations(1113).intl;
   obj3 = { label: intl2.string(analyticsLocations(1113).t.wQKOBb), subLabel: closure_7(closure_6, obj4) };
-  TableRow = analyticsLocations(6824).TableRow;
+  TableRow = analyticsLocations(6826).TableRow;
   intl2 = analyticsLocations(1113).intl;
   obj4 = { children: items };
   const obj5 = { style: tmp.slider, children: closure_5(tmp3, obj6) };

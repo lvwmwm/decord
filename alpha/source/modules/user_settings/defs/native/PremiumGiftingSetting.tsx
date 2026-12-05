@@ -1,19 +1,19 @@
-// Module ID: 16796
-// Function ID: 16797
+// Module ID: 16798
+// Function ID: 16799
 // Name: PremiumGiftingSetting
-// Dependencies: [19, 1071, 21, 10101, 10130, 9585, 1188, 11686, 1113, 12406, 2190, 14013, 2]
+// Dependencies: [19, 1071, 21, 10102, 10131, 9586, 1188, 11687, 1113, 12407, 2190, 14014, 2]
 
-// Module 16796 (PremiumGiftingSetting)
+// Module 16798 (PremiumGiftingSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2190 */;
-import PromotionsHooks from "PromotionsHooks" /* 9585 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10101 */;
-import GiftIcon from "GiftIcon" /* 12406 */;
+import PromotionsHooks from "PromotionsHooks" /* 9586 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10102 */;
+import GiftIcon from "GiftIcon" /* 12407 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

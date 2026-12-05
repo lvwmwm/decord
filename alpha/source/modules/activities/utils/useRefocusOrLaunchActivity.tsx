@@ -1,10 +1,10 @@
-// Module ID: 9864
-// Function ID: 9865
+// Module ID: 9865
+// Function ID: 9866
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 5413, 5066, 5414, 7635, 504, 9865, 9876, 12067, 2]
+// Dependencies: [5, 19, 5413, 5066, 5414, 7637, 504, 9866, 9877, 12068, 2]
 // Exports: default
 
-// Module 9864 (useRefocusOrLaunchActivity)
+// Module 9865 (useRefocusOrLaunchActivity)
 import FramesConstants from "FramesConstants" /* 5414 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

@@ -1,25 +1,25 @@
-// Module ID: 7770
-// Function ID: 7771
+// Module ID: 7772
+// Function ID: 7773
 // Name: SelfPresenceStore
-// Dependencies: [5066, 7746, 1233, 5067, 2163, 6045, 2167, 7771, 5601, 5423, 1071, 5602, 8358, 5043, 14983, 10484, 1346, 12, 504, 572, 2]
+// Dependencies: [5066, 7748, 1233, 5067, 2163, 6045, 2167, 7773, 5601, 5423, 1071, 5602, 8359, 5043, 14984, 10485, 1346, 12, 504, 572, 2]
 
-// Module 7770 (SelfPresenceStore)
+// Module 7772 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import PresenceStore2 from "PresenceStore" /* 5601 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8358 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14983 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8359 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14984 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import SpotifyStore from "SpotifyStore" /* 7746 */;
+import SpotifyStore from "SpotifyStore" /* 7748 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import DetectableGameStore from "DetectableGameStore" /* 2163 */;
 import IdleStore from "IdleStore" /* 6045 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2167 */;
-import LocalActivityStore from "LocalActivityStore" /* 7771 */;
+import LocalActivityStore from "LocalActivityStore" /* 7773 */;
 import SessionsStore from "SessionsStore" /* 5423 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ const PresenceStore = PresenceStore2;
 let IDLE;
 let closure_18;
 let tmp;
-const isListeningOnSpotifyDefault = tmp(10484);
+const isListeningOnSpotifyDefault = tmp(10485);
 function filterPlayingActivities(arg0) {
   if (0 === arg0.length) {
     return arg0;

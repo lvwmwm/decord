@@ -1,10 +1,10 @@
-// Module ID: 14112
-// Function ID: 14113
+// Module ID: 14113
+// Function ID: 14114
 // Name: AnimatedEffectEmoji
-// Dependencies: [19, 17, 5219, 21, 1088, 5218, 575, 5930, 1188, 504, 1658, 5762, 14083, 2]
+// Dependencies: [19, 17, 5219, 21, 1088, 5218, 575, 5930, 1188, 504, 1658, 5762, 14084, 2]
 // Exports: default
 
-// Module 14112 (AnimatedEffectEmoji)
+// Module 14113 (AnimatedEffectEmoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -140,7 +140,7 @@ export default function AnimatedEffectEmoji(userId) {
     items4[3] = hasNotch;
     const obj3 = { style: tmp.voiceChannelEffectEmoji, children: null };
     ({ url: tmp2Result2.getEffectUrl(emoji), surrogates: emoji.name });
-    tmp2Result2 = tmp2(14083);
+    tmp2Result2 = tmp2(14084);
     tmp16Result = tmp16(View, obj2);
   }
   return tmp16Result;

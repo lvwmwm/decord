@@ -1,28 +1,28 @@
-// Module ID: 7864
-// Function ID: 7865
+// Module ID: 7865
+// Function ID: 7866
 // Name: useOAuth2AuthorizeForm
-// Dependencies: [5, 32, 19, 17, 5165, 5219, 2147, 7443, 1389, 7865, 1071, 21, 5218, 5155, 504, 5719, 1658, 5762, 7635, 5850, 5851, 1083, 7866, 1287, 1271, 7867, 7869, 7872, 7861, 7642, 1244, 7873, 7874, 5599, 7827, 5730, 7875, 5750, 1113, 6669, 7445, 7877, 14938, 5852, 7870, 14939, 14943, 14942, 14944, 14945, 14946, 14947, 14950, 7600, 2]
+// Dependencies: [5, 32, 19, 17, 5165, 5219, 2147, 7445, 1389, 7866, 1071, 21, 5218, 5155, 504, 5719, 1658, 5762, 7637, 5850, 5851, 1083, 7867, 1287, 1271, 7868, 7870, 7873, 7862, 7644, 1244, 7874, 7875, 5599, 7829, 5730, 7876, 5750, 1113, 6671, 7447, 7878, 14940, 5852, 7871, 14941, 14945, 14944, 14946, 14947, 14948, 14949, 14952, 7602, 2]
 // Exports: default
 
-// Module 7864 (useOAuth2AuthorizeForm)
+// Module 7865 (useOAuth2AuthorizeForm)
 import react_native from "react-native" /* 17 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
 import Authorize from "Authorize" /* 5850 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7861 */;
-import react_nativeDefault from "react-native" /* 7866 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7637 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7862 */;
+import react_nativeDefault from "react-native" /* 7867 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import module_5165 from "module_5165" /* 5165 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants_mod from "Constants" /* 7865 */;
+import Constants_mod from "Constants" /* 7866 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -1033,7 +1033,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             const error1 = new Error("Invalid scope: " + found[0]);
             closure_23(error1);
           } else {
-            const tmp27Result = tmp27(7827);
+            const tmp27Result = tmp27(7829);
             if (tmp27Result.containsDisallowedPermission(memo4)) {
               const _Error = Error;
               const self = this;

@@ -1,10 +1,10 @@
-// Module ID: 13581
-// Function ID: 13582
+// Module ID: 13582
+// Function ID: 13583
 // Name: InviteDetails
-// Dependencies: [32, 19, 17, 13208, 1408, 1389, 1071, 13582, 21, 5218, 575, 6075, 5845, 1188, 13487, 5274, 1113, 6679, 5736, 1416, 5930, 1258, 504, 13583, 9214, 5750, 6064, 2]
+// Dependencies: [32, 19, 17, 13209, 1408, 1389, 1071, 13583, 21, 5218, 575, 6075, 5845, 1188, 13488, 5274, 1113, 6681, 5736, 1416, 5930, 1258, 504, 13584, 9215, 5750, 6064, 2]
 // Exports: default
 
-// Module 13581 (InviteDetails)
+// Module 13582 (InviteDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
@@ -14,13 +14,13 @@ import UserUtilsDefault from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5845 */;
 import LegacyTokens from "LegacyTokens" /* 6075 */;
-import GuildBadgeDefault from "GuildBadge" /* 6679 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13487 */;
-import HubConstants from "HubConstants" /* 13582 */;
-import InviteRolesListDefault from "InviteRolesList" /* 13583 */;
+import GuildBadgeDefault from "GuildBadge" /* 6681 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13488 */;
+import HubConstants from "HubConstants" /* 13583 */;
+import InviteRolesListDefault from "InviteRolesList" /* 13584 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13208 */;
+import MultiAccountStore from "MultiAccountStore" /* 13209 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -403,11 +403,11 @@ export default function InviteDetails(invite) {
   if (tmp8Result) {
     const obj10 = { event: guild_scheduled_event };
     const obj9 = { style: tmp.embedDetailsCard, children: items3 };
-    items3 = [closure_12(invite(9214).GuildEventCardHeader, obj10), , ];
+    items3 = [closure_12(invite(9215).GuildEventCardHeader, obj10), , ];
     const obj11 = { event: guild_scheduled_event };
-    items3[1] = closure_12(invite(9214).GuildEventCardMetaInfo, obj11);
+    items3[1] = closure_12(invite(9215).GuildEventCardMetaInfo, obj11);
     const obj12 = { event: guild_scheduled_event };
-    items3[2] = closure_12(invite(9214).GuildEventCardGuildInfo, obj12);
+    items3[2] = closure_12(invite(9215).GuildEventCardGuildInfo, obj12);
     tmp8Result = tmp8(View, obj9);
   }
   items2[5] = tmp8Result;

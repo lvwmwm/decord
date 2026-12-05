@@ -1,16 +1,16 @@
-// Module ID: 11815
-// Function ID: 11816
+// Module ID: 11816
+// Function ID: 11817
 // Name: useAgeGroupPresentation
-// Dependencies: [1071, 5862, 8004, 2192, 5872, 1113, 2]
+// Dependencies: [1071, 5862, 8005, 2192, 5872, 1113, 2]
 // Exports: handleOpenAgeGatedContentArticle, handleShowAgeVerification, useAgeGroupState, useAgeGroupValueLabel
 
-// Module 11815 (useAgeGroupPresentation)
+// Module 11816 (useAgeGroupPresentation)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

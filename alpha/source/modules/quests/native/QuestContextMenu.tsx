@@ -1,9 +1,9 @@
-// Module ID: 17045
-// Function ID: 17046
+// Module ID: 17047
+// Function ID: 17048
 // Name: QuestContextMenu
-// Dependencies: [109, 19, 9653, 1071, 21, 8068, 7879, 1113, 9686, 504, 6081, 9828, 9813, 9699, 1381, 5958, 9683, 9830, 9704, 5227, 17003, 6085, 9689, 12292, 16973, 5943, 9701, 7667, 6847, 9692, 9793, 9990, 2]
+// Dependencies: [109, 19, 9654, 1071, 21, 8069, 7880, 1113, 1658, 9687, 504, 6081, 9829, 9814, 9700, 1381, 5958, 9684, 9831, 9705, 5227, 17005, 6085, 9690, 12293, 16975, 5943, 9702, 7669, 6849, 9693, 9794, 9991, 2]
 
-// Module 17045 (QuestContextMenu)
+// Module 17047 (QuestContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
@@ -13,23 +13,23 @@ import CopyIcon from "CopyIcon" /* 5943 */;
 import parseURLDefault from "parseURL" /* 5958 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6847 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7879 */;
-import IconButton2 from "IconButton" /* 8068 */;
-import QuestUtils from "QuestUtils" /* 9683 */;
-import QuestActionCreators from "QuestActionCreators" /* 9689 */;
-import captureAdUserAction from "captureAdUserAction" /* 9692 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9813 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12292 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16973 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17003 */;
+import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6849 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7880 */;
+import IconButton2 from "IconButton" /* 8069 */;
+import QuestUtils from "QuestUtils" /* 9684 */;
+import QuestActionCreators from "QuestActionCreators" /* 9690 */;
+import captureAdUserAction from "captureAdUserAction" /* 9693 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9794 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9814 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9831 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12293 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16975 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17005 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9653 */;
+import QuestStore from "QuestStore" /* 9654 */;
 import size from "module_2" /* 2 */;
 
 function renderDefaultButton(ref) {
@@ -45,10 +45,10 @@ let closure_3 = ["ref"];
 const LinkingTypes = Constants.LinkingTypes;
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function QuestContextMenu(children) {
-  let stateFromStores;
+  let handleResetHasBeenSeenClick;
   children = children.children;
   if (children === undefined) {
-    children = stateFromStores;
+    children = handleResetHasBeenSeenClick;
   }
   const quest = children.quest;
   let flag = children.showShareLink;
@@ -74,26 +74,28 @@ const memoResult = react.memo(function QuestContextMenu(children) {
   let tmp = quest;
   const tmp2 = sourceQuestContent;
   let obj = quest(sourceQuestContent[8]);
-  const questPreviewActions = obj.useQuestPreviewActions(quest.id);
+  const buttonRef = obj.useAnimatedRef();
+  let obj2 = quest(sourceQuestContent[9]);
+  const questPreviewActions = obj2.useQuestPreviewActions(quest.id);
   const handleComplete = questPreviewActions.handleComplete;
   const handleProgress = questPreviewActions.handleProgress;
   const handleResetDismissibilityClick = questPreviewActions.handleResetDismissibilityClick;
   const handleResetStatusClick = questPreviewActions.handleResetStatusClick;
   const handleOverridePreviewClick = questPreviewActions.handleOverridePreviewClick;
-  const handleResetHasBeenSeenClick = questPreviewActions.handleResetHasBeenSeenClick;
-  let obj2 = quest(sourceQuestContent[9]);
-  let items = [handleResetStatusClick];
-  stateFromStores = obj2.useStateFromStores(items, () => handleResetStatusClick.getQuestPreviewOverride(quest(sourceQuestContent[10]).QuestContent.QUEST_BAR_MOBILE), []);
-  let obj3 = quest(sourceQuestContent[11]);
-  const getQuestImpressionId = obj3.useGetQuestImpressionId();
+  handleResetHasBeenSeenClick = questPreviewActions.handleResetHasBeenSeenClick;
+  let obj3 = quest(sourceQuestContent[10]);
+  let items = [handleResetDismissibilityClick];
+  const stateFromStores = obj3.useStateFromStores(items, () => handleResetDismissibilityClick.getQuestPreviewOverride(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE), []);
   let obj4 = quest(sourceQuestContent[12]);
-  const externalCtaLabel = obj4.getExternalCtaLabel(quest);
+  const getQuestImpressionId = obj4.useGetQuestImpressionId();
+  let obj5 = quest(sourceQuestContent[13]);
+  const externalCtaLabel = obj5.getExternalCtaLabel(quest);
   if (flag) {
-    let tmpResult = tmp(tmp2[13]);
+    let tmpResult = tmp(tmp2[14]);
     flag = tmpResult.isShareableQuest(quest.config);
   }
   let items1 = [quest, getQuestImpressionId, sourceQuestContent];
-  action = handleResetDismissibilityClick.useCallback(() => {
+  action = handleProgress.useCallback(() => {
     const obj = PlatformUtils;
     let isIOSResult = obj.isIOS();
     if (isIOSResult) {
@@ -110,7 +112,7 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     tmpResult4.openGameLinkDirectly(quest, obj2);
   }, items1);
   let items2 = [flag, quest.id, getQuestImpressionId, sourceQuestContent];
-  callback1 = handleResetDismissibilityClick.useCallback(() => {
+  callback1 = handleProgress.useCallback(() => {
     const tmp = flag;
     if (tmp) {
       const obj = { content: QuestTypes.QuestContent.QUEST_HOME_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.CONTEXT_MENU_COPY_LINK, impressionId: getQuestImpressionId(), sourceQuestContent };
@@ -124,26 +126,26 @@ const memoResult = react.memo(function QuestContextMenu(children) {
       announce(intl.string(intl3.t["+5kSoW"]));
     }
   }, items2);
-  let items3 = [quest, sourceQuestContent];
-  callback2 = handleResetDismissibilityClick.useCallback(() => {
-    const obj = { creative: { type: AdCreativeType.AdCreativeType.QUEST, quest }, isTargetedDisclosure: false, trackingCtx: { content: QuestTypes.QuestContent.QUEST_HOME_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.CONTEXT_MENU_OPEN_DISCLOSURE, sourceQuestContent } };
+  let items3 = [quest, sourceQuestContent, buttonRef];
+  callback2 = handleProgress.useCallback(() => {
+    const obj = { creative: { type: AdCreativeType.AdCreativeType.QUEST, quest }, isTargetedDisclosure: false, returnRef: buttonRef, trackingCtx: { content: QuestTypes.QuestContent.QUEST_HOME_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.CONTEXT_MENU_OPEN_DISCLOSURE, sourceQuestContent } };
     const showModal = QuestDisclosureModalActionCreatorsDefault.showModal;
     ({ type: AdCreativeType.AdCreativeType.QUEST, quest });
     ({ content: QuestTypes.QuestContent.QUEST_HOME_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.CONTEXT_MENU_OPEN_DISCLOSURE, sourceQuestContent });
     showModal(obj);
   }, items3);
   const items4 = [quest.id];
-  callback3 = handleResetDismissibilityClick.useCallback(() => {
+  callback3 = handleProgress.useCallback(() => {
     const obj = QuestActionCreators;
     return obj.manuallyStartConsoleQuest(quest.id, true);
   }, items4);
   const items5 = [quest.id];
-  callback4 = handleResetDismissibilityClick.useCallback(() => {
+  callback4 = handleProgress.useCallback(() => {
     const obj = QuestActionCreators;
     return obj.manualStopConsoleQuest(quest.id);
   }, items5);
   const items6 = [externalCtaLabel, action, callback2, flag, callback1];
-  memo = handleResetDismissibilityClick.useMemo(() => {
+  memo = handleProgress.useMemo(() => {
     let intl;
     let intl2;
     let items2;
@@ -165,7 +167,7 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     return items;
   }, items6);
   const items7 = [quest, callback3, callback4];
-  memo1 = handleResetDismissibilityClick.useMemo(() => {
+  memo1 = handleProgress.useMemo(() => {
     let items1;
     const obj = QuestTaskUtils;
     if (obj.isConsoleQuest(quest)) {
@@ -180,7 +182,7 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     return items1;
   }, items7);
   const items8 = [memo1, handleComplete, handleResetDismissibilityClick, handleProgress, handleResetStatusClick, handleResetHasBeenSeenClick, quest.id];
-  memo2 = handleResetDismissibilityClick.useMemo(() => {
+  memo2 = handleProgress.useMemo(() => {
     let id;
     let obj = {
       label: "Set Random Quest Progress",
@@ -200,17 +202,17 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     items[HermesBuiltin.arraySpread(items, memo1, 5)] = {
       label: "Copy Quest ID",
       action() {
-        const obj = quest(sourceQuestContent[27]);
+        const obj = quest(sourceQuestContent[28]);
         return obj.copy(id.id);
       }
     };
     return items;
   }, items8);
-  const tmpResult2 = tmp(tmp2[8]);
+  const tmpResult2 = tmp(tmp2[9]);
   shouldShowQuestPreviewOverrides = tmpResult2.useShouldShowQuestPreviewOverrides(quest);
   const items9 = [handleOverridePreviewClick, quest.id, ];
   let id;
-  const useMemo = handleResetDismissibilityClick.useMemo;
+  const useMemo = handleProgress.useMemo;
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
@@ -221,7 +223,7 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     const obj = {
       label: "Show in Quest Bar",
       action() {
-        return handleOverridePreviewClick(quest(sourceQuestContent[10]).QuestContent.QUEST_BAR_MOBILE);
+        return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
       },
       IconComponent: CheckmarkLargeIcon
     };
@@ -236,7 +238,7 @@ const memoResult = react.memo(function QuestContextMenu(children) {
   }, items9);
   const items10 = [memo, memo2, quest.preview, shouldShowQuestPreviewOverrides, memo3, additionalItems];
   const items11 = [quest.id, getQuestImpressionId, sourceQuestContent];
-  const items12 = obj6.useMemo(() => {
+  const items12 = obj7.useMemo(() => {
     let items1;
     if (null != additionalItems) {
       const items = [memo, tmp2];
@@ -257,12 +259,12 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     }
     return tmp8;
   }, items10);
-  const onOpen = obj6.useCallback(() => {
+  const onOpen = obj7.useCallback(() => {
     const obj = captureAdUserAction;
     const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: AnalyticsTypes.QuestContentCTA.OPEN_CONTEXT_MENU, surfaceId: QuestTypes.QuestContent.QUEST_HOME_MOBILE, sourceQuestContent, impressionId: getQuestImpressionId() };
     obj.captureAdUserAction(obj2);
   }, items11);
-  return handleResetHasBeenSeenClick(tmp(tmp2[31]).ContextMenu, { items: items12, onOpen, triggerOnTap: true, children });
+  return handleOverridePreviewClick(tmp(tmp2[32]).ContextMenu, { items: items12, onOpen, buttonRef, triggerOnTap: true, children });
 });
 let result = size.fileFinishedImporting("modules/quests/native/QuestContextMenu.tsx");
 

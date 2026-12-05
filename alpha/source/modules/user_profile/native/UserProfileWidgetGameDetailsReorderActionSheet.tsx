@@ -1,18 +1,18 @@
-// Module ID: 14783
-// Function ID: 14784
+// Module ID: 14785
+// Function ID: 14786
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 14777, 14784, 1113, 1658, 14797, 14771, 14800, 14801, 14802, 575, 14803, 14804, 504, 14767, 7817, 14808, 2]
+// Dependencies: [32, 19, 17, 502, 21, 14779, 14786, 1113, 1658, 14799, 14773, 14802, 14803, 14804, 575, 14805, 14806, 504, 14769, 7819, 14810, 2]
 // Exports: default
 
-// Module 14783 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14785 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import WidgetUtils from "WidgetUtils" /* 14771 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14777 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14797 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14800 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 14803 */;
+import WidgetUtils from "WidgetUtils" /* 14773 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14779 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14799 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14802 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 14805 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -23,7 +23,7 @@ const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(14784);
+const UserProfileGameDetailsRowDefault = tmp(14786);
 function getGameMovedAnnouncement(from, to) {
   const intl = intl2.intl;
   const obj = { from, to };

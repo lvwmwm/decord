@@ -1,16 +1,16 @@
-// Module ID: 20109
-// Function ID: 20110
+// Module ID: 20110
+// Function ID: 20111
 // Name: VoicePanelHeaderUserState
-// Dependencies: [19, 5412, 21, 1658, 9118, 5218, 575, 20110, 20108, 9267, 6678, 11494, 504, 5762, 2]
+// Dependencies: [19, 5412, 21, 1658, 9119, 5218, 575, 20111, 20109, 9268, 6680, 11495, 504, 5762, 2]
 
-// Module 20109 (VoicePanelHeaderUserState)
+// Module 20110 (VoicePanelHeaderUserState)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import native from "native" /* 9118 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
-import useStableParticipant from "useStableParticipant" /* 20108 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20110 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import native from "native" /* 9119 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import useStableParticipant from "useStableParticipant" /* 20109 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20111 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import module_1658 from "module_1658" /* 1658 */;
@@ -45,21 +45,21 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
     let tmp11 = require;
     if (nextResult.type === useVoicePanelCardUserStateIcons.VoicePanelCardUserStateIconType.USER_VIDEO_ICON) {
       let push = items.push;
-      let BackgroundBlurView = tmp11(9118).BackgroundBlurView;
+      let BackgroundBlurView = tmp11(9119).BackgroundBlurView;
       let obj3 = { style: tmp.floatingIcon, state: tmp9.videoIconState };
       let arr = push(<BackgroundBlurView key="video" blurTheme="dark" style={tmp.floatingIconWrapper}>{null}</BackgroundBlurView>);
     }
-    if (tmp9.type === tmp11(20110).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
+    if (tmp9.type === tmp11(20111).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
       let tmp35 = jsx;
       let push2 = items.push;
       let tmp36 = jsx;
       let items1 = [tmp.floatingIconWrapper, ];
       let leftMargin;
-      let BackgroundBlurView2 = tmp11(9118).BackgroundBlurView;
+      let BackgroundBlurView2 = tmp11(9119).BackgroundBlurView;
       if (tmp9.withLeftMargin) {
         leftMargin = tmp.leftMargin;
       }
-      let obj4 = { blurTheme: "dark", style: items1, children: tmp36(tmp11(9267).MuteDeafenIcon, obj5) };
+      let obj4 = { blurTheme: "dark", style: items1, children: tmp36(tmp11(9268).MuteDeafenIcon, obj5) };
       items1[1] = leftMargin;
       obj5 = { style: tmp.floatingIcon, state: tmp9.muteDeafenIconState };
       let push2Result = push2(tmp35(BackgroundBlurView2, obj4, "mute-deafen"));

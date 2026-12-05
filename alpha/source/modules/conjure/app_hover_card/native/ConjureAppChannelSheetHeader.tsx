@@ -1,12 +1,12 @@
-// Module ID: 13695
-// Function ID: 13696
+// Module ID: 13696
+// Function ID: 13697
 // Name: ConjureAppChannelSheetHeader
-// Dependencies: [19, 5402, 21, 504, 11721, 13696, 13701, 13720, 2]
+// Dependencies: [19, 5402, 21, 504, 11722, 13697, 13702, 13721, 2]
 // Exports: default
 
-// Module 13695 (ConjureAppChannelSheetHeader)
+// Module 13696 (ConjureAppChannelSheetHeader)
 import Fragment from "Fragment" /* 21 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11721 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11722 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
@@ -52,12 +52,12 @@ export default function ConjureAppChannelSheetHeader(arg0) {
     }
     return conjureSharedProjectTypes(items);
   }, items2);
-  stateFromStores(13696);
+  stateFromStores(13697);
   let tmp4Result = null;
   const tmp5 = stateFromStores;
   if (null != creator) {
     const obj3 = { creator, guildId, onClose };
-    tmp4Result = tmp4(tmp5(13720), obj3);
+    tmp4Result = tmp4(tmp5(13721), obj3);
   }
   return <tmp6 application={application} coverURL={coverURL} onCoverError={onCoverError} onClose={onClose} types={memo} actions={null} footer={tmp4Result} />;
 };

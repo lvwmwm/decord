@@ -1,9 +1,9 @@
-// Module ID: 19255
-// Function ID: 19256
+// Module ID: 19257
+// Function ID: 19258
 // Name: MediaKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 1629, 1071, 21, 1630, 1381, 5218, 575, 1113, 12861, 5279, 5390, 6963, 1658, 5647, 5648, 1258, 5719, 5729, 1711, 5745, 1633, 5716, 5801, 2]
+// Dependencies: [32, 19, 17, 1629, 1071, 21, 1630, 1381, 5218, 575, 1113, 12862, 5279, 5390, 6965, 1658, 5647, 5648, 1258, 5719, 5729, 1711, 5745, 1633, 5716, 5801, 2]
 
-// Module 19255 (MediaKeyboardBottomSheet)
+// Module 19257 (MediaKeyboardBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -92,7 +92,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   let tmp2 = onClose;
   const tmp3 = dependencyMap;
   let tmp = closure_13();
-  let tmp4 = onClose(12861)({ forceMaxHeight: false });
+  let tmp4 = onClose(12862)({ forceMaxHeight: false });
   let tmp6 = transitionState === bottomSheetRef(5279).TransitionStates.YEETED;
   _slicedToArray = tmp6;
   let obj = isScreenReaderEnabled;
@@ -264,7 +264,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   const ThemeContextProvider = tmp5(5279).ThemeContextProvider;
   const obj4 = { style: { marginLeft: left, marginRight: right }, BodyComponent: tmp2(1658).View, ref: bottomSheetRef, animationConfigs, animatedIndex, animatedPosition, enableContentPanningGesture: tmp39, enableHandlePanningGesture: !(isScreenReaderEnabled || tmp6), handleComponent, backgroundComponent: callback, backgroundStyle: tmp.background, backdropComponent: callback1, onAnimate: callback2, handleHeight, onClose, children: closure_9(bottomSheetRef(5716).AccessibilityViewAnimated, obj5) };
   tmp39 = !tmp12;
-  const tmp2Result = tmp2(6963);
+  const tmp2Result = tmp2(6965);
   const tmp36 = closure_10;
   if (tmp39) {
     tmp39 = !closure_11;

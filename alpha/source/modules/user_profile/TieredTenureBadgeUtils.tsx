@@ -1,10 +1,10 @@
-// Module ID: 7821
-// Function ID: 7822
+// Module ID: 7823
+// Function ID: 7824
 // Name: TieredTenureBadgeUtils
 // Dependencies: [1391, 2173, 2]
 // Exports: getEarnedOnDate, getEarnedTenureBadge, getTieredTenureBadge, getTieredTenureBadgeData
 
-// Module 7821 (TieredTenureBadgeUtils)
+// Module 7823 (TieredTenureBadgeUtils)
 import _modDef2173 from "module_2173" /* 2173 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

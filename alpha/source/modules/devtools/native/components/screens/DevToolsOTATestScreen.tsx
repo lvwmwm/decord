@@ -1,15 +1,15 @@
-// Module ID: 17585
-// Function ID: 17586
+// Module ID: 17587
+// Function ID: 17588
 // Name: DevToolsOTATestScreen
-// Dependencies: [5, 32, 19, 17, 1082, 21, 5218, 575, 7620, 7619, 5736, 12134, 5645, 5735, 6915, 6824, 17488, 7667, 14491, 5945, 17586, 2]
+// Dependencies: [5, 32, 19, 17, 1082, 21, 5218, 575, 7622, 7621, 5736, 12135, 5645, 5735, 6917, 6826, 17490, 7669, 14493, 5945, 17588, 2]
 // Exports: default
 
-// Module 17585 (DevToolsOTATestScreen)
+// Module 17587 (DevToolsOTATestScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12134 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -223,9 +223,9 @@ export default function DevToolsOTATestScreen() {
   obj = { style: tmp.wrap, contentContainerStyle: tmp.contentContainer, children: tmp15(Stack, obj11) };
   Stack = subLabel(5735).Stack;
   let obj2 = { title: "OTA Status", hasIcons: true, children: items };
-  const TableRowGroup = subLabel(6915).TableRowGroup;
-  let obj3 = { label: "Status", subLabel: first1, icon: closure_8(subLabel(17488).WrenchIcon, {}) };
-  const TableRow = subLabel(6824).TableRow;
+  const TableRowGroup = subLabel(6917).TableRowGroup;
+  let obj3 = { label: "Status", subLabel: first1, icon: closure_8(subLabel(17490).WrenchIcon, {}) };
+  const TableRow = subLabel(6826).TableRow;
   items = [closure_8(TableRow, obj3), ];
   let obj4 = {
     label: "Root Path (tap to copy)",
@@ -235,11 +235,11 @@ export default function DevToolsOTATestScreen() {
       obj.copy(first);
     }
   };
-  items[1] = closure_8(subLabel(6824).TableRow, obj4);
+  items[1] = closure_8(subLabel(6826).TableRow, obj4);
   const items1 = [closure_9(TableRowGroup, obj2), , , ];
-  const TableRowGroup2 = subLabel(6915).TableRowGroup;
+  const TableRowGroup2 = subLabel(6917).TableRowGroup;
   let str;
-  const TableRow2 = subLabel(6824).TableRow;
+  const TableRow2 = subLabel(6826).TableRow;
   const tmp14 = obj;
   if (tmp5 != null) {
     str = tmp5.source;
@@ -247,10 +247,10 @@ export default function DevToolsOTATestScreen() {
   if (str == null) {
     str = "Unknown";
   }
-  let obj5 = { label: "Manifest Source", subLabel: str, icon: tmp13(tmp16(17488).WrenchIcon, {}) };
+  let obj5 = { label: "Manifest Source", subLabel: str, icon: tmp13(tmp16(17490).WrenchIcon, {}) };
   const items2 = [tmp13(TableRow2, obj5), ];
-  let obj6 = { icon: tmp13(tmp16(14491).PaperIcon, {}), label: str2 };
-  const TableRow3 = tmp16(6824).TableRow;
+  let obj6 = { icon: tmp13(tmp16(14493).PaperIcon, {}), label: str2 };
+  const TableRow3 = tmp16(6826).TableRow;
   str2 = "{}";
   if (null != tmp5) {
     let metadata = tmp5.metadata;
@@ -263,9 +263,9 @@ export default function DevToolsOTATestScreen() {
   let obj7 = { title: "Manifest", hasIcons: true, children: items2 };
   items2[1] = closure_8(TableRow3, obj6);
   items1[1] = closure_9(TableRowGroup2, obj7);
-  const TableRowGroup3 = tmp16(6915).TableRowGroup;
-  let obj8 = { icon: tmp13(tmp16(17488).WrenchIcon, {}), label: "Is cookie set?", subLabel: str3 };
-  const TableRow4 = tmp16(6824).TableRow;
+  const TableRowGroup3 = tmp16(6917).TableRowGroup;
+  let obj8 = { icon: tmp13(tmp16(17490).WrenchIcon, {}), label: "Is cookie set?", subLabel: str3 };
+  const TableRow4 = tmp16(6826).TableRow;
   str3 = "Yes";
   if (null == tmp7) {
     str3 = "No";
@@ -273,19 +273,19 @@ export default function DevToolsOTATestScreen() {
   const items3 = [tmp13(TableRow4, obj8), ];
   let tmp13Result = null != tmp7;
   if (tmp13Result) {
-    const obj9 = { icon: closure_8(subLabel(17488).WrenchIcon, {}), label: JSON.stringify(tmp7, null, 2) };
-    const TableRow5 = tmp16(6824).TableRow;
+    const obj9 = { icon: closure_8(subLabel(17490).WrenchIcon, {}), label: JSON.stringify(tmp7, null, 2) };
+    const TableRow5 = tmp16(6826).TableRow;
     const _JSON2 = JSON;
     tmp13Result = tmp13(TableRow5, obj9);
   }
   items3[1] = tmp13Result;
   items1[2] = closure_9(TableRowGroup3, { title: "Build Override Cookie", hasIcons: true, children: items3 });
-  const TableRowGroup4 = tmp16(6915).TableRowGroup;
+  const TableRowGroup4 = tmp16(6917).TableRowGroup;
   const obj10 = { label: "Check for Update & Reload", icon: closure_8(subLabel(5945).DownloadIcon, {}), onPress: BundleUpdaterDefault.checkForUpdateAndReload };
-  const TableRow6 = tmp16(6824).TableRow;
+  const TableRow6 = tmp16(6826).TableRow;
   const items4 = [tmp13(TableRow6, obj10), ];
   let str4 = "Verify content hashes for all app files";
-  const TableRow7 = tmp16(6824).TableRow;
+  const TableRow7 = tmp16(6826).TableRow;
   if (tmp11) {
     str4 = "Verification in progress";
   }
@@ -294,7 +294,7 @@ export default function DevToolsOTATestScreen() {
   const obj13 = {
     label: "Verify OTA Files",
     subLabel: str4,
-    icon: closure_8(subLabel(17586).ClipboardCheckIcon, {}),
+    icon: closure_8(subLabel(17588).ClipboardCheckIcon, {}),
     onPress: function verifyFiles() {
       return obj(...arguments);
     },

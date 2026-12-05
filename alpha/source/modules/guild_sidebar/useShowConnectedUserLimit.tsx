@@ -1,12 +1,12 @@
-// Module ID: 13064
-// Function ID: 13065
+// Module ID: 13065
+// Function ID: 13066
 // Name: useShowConnectedUserLimit
-// Dependencies: [1071, 9258, 2]
+// Dependencies: [1071, 9259, 2]
 // Exports: default, useConnectedUserLimit, useConnectedUserLimitFormatted
 
-// Module 13064 (useShowConnectedUserLimit)
+// Module 13065 (useShowConnectedUserLimit)
 import Constants from "Constants" /* 1071 */;
-import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 9258 */;
+import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 9259 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.MAX_STAGE_VOICE_USER_LIMIT;

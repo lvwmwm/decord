@@ -1,9 +1,9 @@
-// Module ID: 7291
-// Function ID: 7292
+// Module ID: 7293
+// Function ID: 7294
 // Name: PhoneStore
 // Dependencies: [5864, 504, 572, 2]
 
-// Module 7291 (PhoneStore)
+// Module 7293 (PhoneStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CountryCodeUtils from "CountryCodeUtils" /* 5864 */;

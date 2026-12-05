@@ -1,18 +1,18 @@
-// Module ID: 16454
-// Function ID: 16455
+// Module ID: 16455
+// Function ID: 16456
 // Name: EditProfileFrameSection
-// Dependencies: [19, 17, 8316, 8814, 21, 575, 5218, 14667, 16453, 14668, 7661, 8802, 2]
+// Dependencies: [19, 17, 8317, 8815, 21, 575, 5218, 14669, 16454, 14670, 7663, 8803, 2]
 
-// Module 16454 (EditProfileFrameSection)
+// Module 16455 (EditProfileFrameSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8316 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8802 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8814 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14667 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14668 */;
-import useProfileFrameSections from "useProfileFrameSections" /* 16453 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8317 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8803 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8815 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 14669 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14670 */;
+import useProfileFrameSections from "useProfileFrameSections" /* 16454 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -57,7 +57,7 @@ const memoResult = react.memo((arg0) => {
         return metroImportDefault(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (profileFrame === useProfileFrameSections.SHOP_ITEM) {
         const obj3 = { size: width, analyticsSource: AnalyticsLocationDefault.EDIT_PROFILE_FRAME_SHEET };
-        const EditCollectiblesListItemShop = tmp(14668).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(14670).EditCollectiblesListItemShop;
         return metroImportDefault(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isProfileFrameRecord(profileFrame)) {
         const obj4 = { profileFrame, isSelected: require === profileFrame.skuId, setSelectedProfileFrame, size: width };

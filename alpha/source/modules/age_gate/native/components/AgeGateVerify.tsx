@@ -1,16 +1,16 @@
-// Module ID: 20290
-// Function ID: 20291
+// Module ID: 20297
+// Function ID: 20298
 // Name: AgeGateVerify
-// Dependencies: [19, 21, 5218, 575, 11491, 5878, 5750, 8004, 5872, 7592, 5736, 6064, 2]
+// Dependencies: [19, 21, 5218, 575, 11492, 5878, 5750, 8005, 5872, 7594, 5736, 6064, 2]
 // Exports: default
 
-// Module 20290 (AgeGateVerify)
+// Module 20297 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
-import GatedContent from "GatedContent" /* 11491 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import GatedContent from "GatedContent" /* 11492 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -78,7 +78,7 @@ export default function AgeGateVerify(onBack) {
     }
   }
   const obj4 = { top: true, style: tmp.container, children: items };
-  const SafeAreaPaddingView = tmp2(7592).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7594).SafeAreaPaddingView;
   items = [, , ];
   const obj5 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: verifyTitle };
   items[0] = _false(Text_Text.Heading, obj5);

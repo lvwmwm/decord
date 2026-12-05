@@ -1,15 +1,15 @@
-// Module ID: 13051
-// Function ID: 13052
+// Module ID: 13052
+// Function ID: 13053
 // Name: VoicePanelControlsDrawerTitle
-// Dependencies: [19, 17, 11493, 21, 5218, 575, 1658, 6678, 13052, 5736, 2]
+// Dependencies: [19, 17, 11494, 21, 5218, 575, 1658, 6680, 13053, 5736, 2]
 
-// Module 13051 (VoicePanelControlsDrawerTitle)
+// Module 13052 (VoicePanelControlsDrawerTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11493 */;
-import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13052 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11494 */;
+import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13053 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

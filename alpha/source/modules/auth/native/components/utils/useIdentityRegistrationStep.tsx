@@ -1,19 +1,19 @@
-// Module ID: 17967
-// Function ID: 17968
+// Module ID: 17969
+// Function ID: 17970
 // Name: useIdentityRegistrationStep
-// Dependencies: [5, 32, 19, 17958, 17959, 1071, 1505, 17955, 1113, 17968, 5968, 7296, 17965, 1091, 17957, 1506, 7311, 7305, 7951, 2]
+// Dependencies: [5, 32, 19, 17960, 17961, 1071, 1505, 17957, 1113, 17970, 5968, 7298, 17967, 1091, 17959, 1506, 7313, 7307, 7952, 2]
 // Exports: useIdentityRegistrationStep
 
-// Module 17967 (useIdentityRegistrationStep)
+// Module 17969 (useIdentityRegistrationStep)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7311 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 7951 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7313 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 7952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
-import RegistrationConstants from "RegistrationConstants" /* 17959 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
+import RegistrationConstants from "RegistrationConstants" /* 17961 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -213,7 +213,12 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
     return closure_0(...arguments);
   }, items1);
   if (inputMode === require("PhoneOrEmailUtils").PhoneOrEmailSelectorForceMode.PHONE) {
-    tmp14 = require("getError")("phone", tmp10);
+    let tmp16 = require("getError")("phone", tmp10);
+    const tmp15 = importDefault;
+    if (tmp16 == null) {
+      tmp16 = tmp15(tmp[17])("phone_token", tmp10);
+    }
+    tmp14 = tmp16;
   } else {
     let str = "email";
     tmp14 = require("getError")("email", tmp10);

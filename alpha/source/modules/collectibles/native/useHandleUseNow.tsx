@@ -1,14 +1,14 @@
-// Module ID: 10277
-// Function ID: 10278
+// Module ID: 10278
+// Function ID: 10279
 // Name: useHandleUseNow
-// Dependencies: [19, 10278, 5645, 5783, 5395, 5925, 1113, 10279, 10282, 2]
+// Dependencies: [19, 10279, 5645, 5783, 5395, 5925, 1113, 10280, 10283, 2]
 // Exports: useHandleUseNow
 
-// Module 10277 (useHandleUseNow)
+// Module 10278 (useHandleUseNow)
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import MainTabsConstants from "MainTabsConstants" /* 10278 */;
+import MainTabsConstants from "MainTabsConstants" /* 10279 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 19447
-// Function ID: 19448
+// Module ID: 19448
+// Function ID: 19449
 // Name: ConjurePublishCtaCard
-// Dependencies: [19, 21, 19098, 5735, 5750, 10680, 19261, 19448, 5736, 2]
+// Dependencies: [19, 21, 19101, 5735, 5750, 10681, 19263, 19449, 5736, 2]
 // Exports: default
 
-// Module 19447 (ConjurePublishCtaCard)
+// Module 19448 (ConjurePublishCtaCard)
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10680 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19098 */;
-import conjurePublishCard from "conjurePublishCard" /* 19261 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10681 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19101 */;
+import conjurePublishCard from "conjurePublishCard" /* 19263 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let c3;
 let closure_4;
 let tmp;
-const ConjureTipInlineCalloutDefault = tmp(19448);
+const ConjureTipInlineCalloutDefault = tmp(19449);
 function PublishCta(publish) {
   let tmp2;
   publish = publish.publish;

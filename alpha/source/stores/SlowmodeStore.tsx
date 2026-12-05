@@ -1,9 +1,9 @@
-// Module ID: 9938
-// Function ID: 9939
+// Module ID: 9939
+// Function ID: 9940
 // Name: SlowmodeStore
-// Dependencies: [5067, 5150, 8998, 5062, 572, 1088, 504, 2]
+// Dependencies: [5067, 5150, 8999, 5062, 572, 1088, 504, 2]
 
-// Module 9938 (SlowmodeStore)
+// Module 9939 (SlowmodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

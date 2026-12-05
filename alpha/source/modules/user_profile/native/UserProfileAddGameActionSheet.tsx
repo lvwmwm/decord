@@ -1,10 +1,10 @@
-// Module ID: 14765
-// Function ID: 14766
+// Module ID: 14767
+// Function ID: 14768
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 14766, 8741, 21, 5218, 575, 6824, 2156, 2157, 8182, 5930, 13175, 7320, 7387, 13174, 504, 14767, 7817, 14768, 9571, 14775, 14769, 14770, 14771, 5227, 1113, 5729, 8856, 9637, 5645, 14764, 7620, 7619, 7388, 6669, 5736, 7393, 2]
+// Dependencies: [32, 19, 17, 502, 14768, 8742, 21, 5218, 575, 6826, 2156, 2157, 8183, 5930, 13176, 7322, 7389, 13175, 504, 14769, 7819, 14770, 9572, 14777, 14771, 14772, 14773, 5227, 1113, 5729, 8857, 9638, 5645, 14766, 7622, 7621, 7390, 6671, 5736, 7395, 2]
 // Exports: default
 
-// Module 14765 (UserProfileAddGameActionSheet)
+// Module 14767 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,18 +12,18 @@ import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2156 */;
 import StringUtils from "StringUtils" /* 2157 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
-import Constants from "Constants" /* 8741 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
-import _extends from "_extends" /* 9637 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13175 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14764 */;
-import WidgetUtils from "WidgetUtils" /* 14771 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7819 */;
+import Constants from "Constants" /* 8742 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8857 */;
+import _extends from "_extends" /* 9638 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13176 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14766 */;
+import WidgetUtils from "WidgetUtils" /* 14773 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 14766 */;
+import WidgetStore from "WidgetStore" /* 14768 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -91,7 +91,7 @@ let closure_12 = react.memo(function AddGameRow(option) {
     const tmp12 = require;
     if (obj3.isNullOrEmpty(tmp7Result)) {
       const obj4 = { size: "sm", style: tmp.gameIcon };
-      tmp11Result = tmp11(tmp12(8182).UnknownGameIcon, obj4);
+      tmp11Result = tmp11(tmp12(8183).UnknownGameIcon, obj4);
     } else {
       const obj5 = { style: items, source: obj6 };
       items = [, ];

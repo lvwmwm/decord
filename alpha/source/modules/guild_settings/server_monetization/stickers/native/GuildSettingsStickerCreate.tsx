@@ -1,21 +1,21 @@
-// Module ID: 20659
-// Function ID: 20660
+// Module ID: 20666
+// Function ID: 20667
 // Name: GuildSettingsStickerCreate
-// Dependencies: [5, 32, 19, 17, 6090, 6131, 1071, 1392, 5046, 21, 5218, 575, 7320, 11338, 6686, 5164, 6551, 20660, 11040, 6526, 5736, 1113, 5895, 2192, 5750, 5735, 6833, 10821, 20661, 11364, 7600, 1416, 9478, 6937, 7422, 2]
+// Dependencies: [5, 32, 19, 17, 6090, 6131, 1071, 1392, 5046, 21, 5218, 575, 7322, 11339, 6688, 5164, 6552, 20667, 11041, 6527, 5736, 1113, 5895, 2192, 5750, 5735, 6835, 10822, 20668, 11365, 7602, 1416, 9479, 6939, 7424, 2]
 // Exports: default
 
-// Module 20659 (GuildSettingsStickerCreate)
+// Module 20666 (GuildSettingsStickerCreate)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import StickersConstants from "StickersConstants" /* 5046 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import reactDefault from "react" /* 6686 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import StickerDefault from "Sticker" /* 10821 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11338 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11364 */;
+import reactDefault from "react" /* 6688 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import StickerDefault from "Sticker" /* 10822 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11339 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11365 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -583,7 +583,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
   intl5 = stickerId(1113).intl;
   items4 = [onPressEmoji(Text4, obj15), , , , , , ];
   const obj16 = { style: tmp.stickerPreview, disabled: null != tmp17Result, onPress: handleImagePicker, accessibilityRole: "button", accessibilityLabel: intl6.string(stickerId(1113).t.O1REe1), children: tmp35Result };
-  const PressableHighlight = stickerId(6833).PressableHighlight;
+  const PressableHighlight = stickerId(6835).PressableHighlight;
   intl6 = stickerId(1113).intl;
   if (null != tmp17Result) {
     const obj17 = { sticker: tmp17Result, size: nativeDefault.space.PX_96, animated: true };
@@ -594,7 +594,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     obj19 = { uri: first1 };
     tmp35Result = tmp35(first, obj18);
   } else {
-    tmp35Result = tmp35(tmp34(20661).StickerPlusIcon, { size: "lg" });
+    tmp35Result = tmp35(tmp34(20668).StickerPlusIcon, { size: "lg" });
   }
   items4[1] = onPressEmoji(PressableHighlight, obj16);
   const obj20 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.stickerPreviewLabel, children: intl7.string(stickerId(1113).t["3BQmiC"]) };
@@ -610,7 +610,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     },
     children: items5
   };
-  const PressableHighlight2 = tmp34(6833).PressableHighlight;
+  const PressableHighlight2 = tmp34(6835).PressableHighlight;
   if (null != first2) {
     const obj22 = { fastImageStyle: { width: 24, height: 24 }, name: null == first2.id ? first2.surrogates : first2.name, src: emojiURL };
     emojiURL = undefined;
@@ -623,7 +623,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     }
     tmp35Result2 = tmp35(tmp15Result5, obj22);
   } else {
-    tmp35Result2 = tmp35(tmp34(9478).ReactionIcon, { size: "md", color: "text-subtle" });
+    tmp35Result2 = tmp35(tmp34(9479).ReactionIcon, { size: "md", color: "text-subtle" });
   }
   items5 = [tmp35Result2, ];
   const Text6 = tmp34(5736).Text;
@@ -657,12 +657,12 @@ export default function GuildSettingsStickerCreate(stickerId) {
     returnKeyType: "next",
     submitBehavior: "submit"
   };
-  const TextInput = tmp34(6937).TextInput;
+  const TextInput = tmp34(6939).TextInput;
   intl9 = tmp34(1113).intl;
   intl10 = tmp34(1113).intl;
   items4[4] = onPressEmoji(TextInput, obj24);
   const obj26 = { ref: ref3, maxLength: 100, label: intl11.string(stickerId(1113).t.uGccej), placeholder: intl12.string(stickerId(1113).t.zwR0fa), onChange: tmp9, onFocus };
-  const TextArea = tmp34(7422).TextArea;
+  const TextArea = tmp34(7424).TextArea;
   intl11 = tmp34(1113).intl;
   intl12 = tmp34(1113).intl;
   items4[5] = onPressEmoji(TextArea, obj26);

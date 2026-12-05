@@ -1,10 +1,10 @@
-// Module ID: 10458
-// Function ID: 10459
+// Module ID: 10459
+// Function ID: 10460
 // Name: ThemedGradient
-// Dependencies: [19, 17, 5242, 21, 5218, 5225, 5216, 5388, 5215, 1499, 5763, 6022, 575, 5391, 671, 1244, 563, 5393, 10459, 1243, 2]
+// Dependencies: [19, 17, 5242, 21, 5218, 5225, 5216, 5388, 5215, 1499, 5763, 6022, 575, 5391, 671, 1244, 563, 5393, 10460, 1243, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
-// Module 10458 (ThemedGradient)
+// Module 10459 (ThemedGradient)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,7 +19,7 @@ import GuildThemePresets from "GuildThemePresets" /* 5391 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5393 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10459 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10460 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
 import Fragment from "Fragment" /* 21 */;

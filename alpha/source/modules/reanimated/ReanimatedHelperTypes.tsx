@@ -1,10 +1,10 @@
-// Module ID: 7411
-// Function ID: 7412
+// Module ID: 7413
+// Function ID: 7414
 // Name: ReanimatedHelperTypes
 // Dependencies: [2]
 // Exports: createFakeSharedValue
 
-// Module 7411 (ReanimatedHelperTypes)
+// Module 7413 (ReanimatedHelperTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/reanimated/ReanimatedHelperTypes.tsx");

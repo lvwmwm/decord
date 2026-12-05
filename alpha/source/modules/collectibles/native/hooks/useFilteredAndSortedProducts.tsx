@@ -1,10 +1,10 @@
-// Module ID: 16892
-// Function ID: 16893
+// Module ID: 16894
+// Function ID: 16895
 // Name: useFilteredAndSortedProducts
-// Dependencies: [19, 1389, 1073, 16893, 16894, 16895, 504, 2178, 8320, 2]
+// Dependencies: [19, 1389, 1073, 16895, 16896, 16897, 504, 2178, 8321, 2]
 // Exports: useFilteredAndSortedProducts
 
-// Module 16892 (useFilteredAndSortedProducts)
+// Module 16894 (useFilteredAndSortedProducts)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;

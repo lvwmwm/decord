@@ -1,9 +1,9 @@
-// Module ID: 14869
-// Function ID: 14870
+// Module ID: 14871
+// Function ID: 14872
 // Name: MarkupLiteralImageRule
 // Dependencies: [2073, 5770, 2]
 
-// Module 14869 (MarkupLiteralImageRule)
+// Module 14871 (MarkupLiteralImageRule)
 import _modDef2073 from "module_2073" /* 2073 */;
 import MarkupTypes from "MarkupTypes" /* 5770 */;
 import size from "module_2" /* 2 */;

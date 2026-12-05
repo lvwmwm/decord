@@ -1,19 +1,19 @@
-// Module ID: 20490
-// Function ID: 20491
+// Module ID: 20497
+// Function ID: 20498
 // Name: MobileGiftIntentCardManager
-// Dependencies: [8589, 5067, 6140, 5121, 8597, 1391, 20491, 1092, 5043, 10338, 5743, 1266, 5062, 10450, 2]
+// Dependencies: [8590, 5067, 6140, 5121, 8598, 1391, 20498, 1092, 5043, 10339, 5743, 1266, 5062, 10451, 2]
 
-// Module 20490 (MobileGiftIntentCardManager)
+// Module 20497 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Timers from "Timers" /* 5062 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10450 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10451 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MessageStore from "MessageStore" /* 6140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8597 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8598 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20491 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20498 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ class MobileGiftIntentCardManager extends GiftIntentReconcilingManager {
           if (MessageStore.isReady(id)) {
             const tmp6 = constants2;
             if (self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)) {
-              const tmpResult = tmp(10338);
+              const tmpResult = tmp(10339);
               const result = tmpResult.logMessageGiftIntentShown(found);
               const userAffinity = self.getUserAffinity(found);
               const obj = { name: tmp(1266).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1266).ImpressionTypes.VIEW, properties: obj2 };

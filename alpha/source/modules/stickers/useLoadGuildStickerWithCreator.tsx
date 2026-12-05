@@ -1,10 +1,10 @@
-// Module ID: 20656
-// Function ID: 20657
+// Module ID: 20663
+// Function ID: 20664
 // Name: useLoadGuildStickerWithCreator
-// Dependencies: [5, 32, 19, 1389, 6132, 504, 11040, 2]
+// Dependencies: [5, 32, 19, 1389, 6132, 504, 11041, 2]
 // Exports: default
 
-// Module 20656 (useLoadGuildStickerWithCreator)
+// Module 20663 (useLoadGuildStickerWithCreator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

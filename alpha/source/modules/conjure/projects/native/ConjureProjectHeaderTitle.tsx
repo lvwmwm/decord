@@ -1,17 +1,17 @@
-// Module ID: 19232
-// Function ID: 19233
+// Module ID: 19234
+// Function ID: 19235
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 17, 21, 5218, 575, 6833, 1113, 4370, 13708, 5736, 6840, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 6835, 1113, 4370, 13709, 5736, 6842, 2]
 // Exports: default
 
-// Module 19232 (ConjureProjectHeaderTitle)
+// Module 19234 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13708 */;
+import Pressables from "Pressables" /* 6835 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13709 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -68,7 +68,7 @@ export default function ConjureProjectHeaderTitle(arg0) {
   if (draft) {
     const obj6 = { type: obj7, variant: "secondary" };
     obj7 = { text: intl2.string(_modDef4370["2+GiMw"]) };
-    const Badge = tmp11(6840).Badge;
+    const Badge = tmp11(6842).Badge;
     intl2 = tmp11(1113).intl;
     tmp10Result = tmp10(Badge, obj6);
   }

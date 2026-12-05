@@ -1,20 +1,20 @@
-// Module ID: 14459
-// Function ID: 14460
+// Module ID: 14461
+// Function ID: 14462
 // Name: StartEventModal
-// Dependencies: [5, 32, 19, 17, 5067, 5089, 5073, 9104, 21, 5218, 575, 5783, 6833, 1113, 1188, 7426, 5736, 14458, 504, 9101, 14460, 7592, 8003, 14463, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 5089, 5073, 9105, 21, 5218, 575, 5783, 6835, 1113, 1188, 7428, 5736, 14460, 504, 9102, 14462, 7594, 8004, 14465, 5750, 2]
 // Exports: default
 
-// Module 14459 (StartEventModal)
+// Module 14461 (StartEventModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import Pressables from "Pressables" /* 6833 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7426 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9104 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14458 */;
+import Pressables from "Pressables" /* 6835 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7428 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9105 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14460 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

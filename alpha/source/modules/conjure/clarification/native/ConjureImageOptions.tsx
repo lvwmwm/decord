@@ -1,17 +1,17 @@
-// Module ID: 19438
-// Function ID: 19439
+// Module ID: 19439
+// Function ID: 19440
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5218, 575, 19154, 6773, 5736, 1113, 4370, 5930, 5280, 6826, 6843, 6917, 19436, 8068, 5950, 19439, 8828, 19152, 8865, 19440, 5750, 19121, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5218, 575, 19156, 6775, 5736, 1113, 4370, 5930, 5280, 6828, 6845, 6919, 19437, 8069, 5950, 19440, 8829, 19154, 8866, 19441, 5750, 19124, 2]
 // Exports: default
 
-// Module 19438 (ConjureImageOptions)
+// Module 19439 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import react_native from "react-native" /* 5280 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import openMediaModal from "openMediaModal" /* 8865 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19154 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19436 */;
+import openMediaModal from "openMediaModal" /* 8866 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19156 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19437 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -65,7 +65,7 @@ function ImageOptionPicture(onMeasured) {
   if (gone) {
     const obj3 = { style: tmp.broken, children: items1 };
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImageWarningIcon = tmp2(6773).ImageWarningIcon;
+    const ImageWarningIcon = tmp2(6775).ImageWarningIcon;
     items1 = [metroImportAll(ImageWarningIcon, obj4), ];
     const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.brokenText, children: intl.string(_modDef4370.lhgD88) };
     const Text = tmp2(5736).Text;
@@ -185,7 +185,7 @@ function ImageOptionTile(option) {
     children: items4
   };
   tmp11 = disabled;
-  const Card = tmp2(6826).Card;
+  const Card = tmp2(6828).Card;
   if (disabled) {
     tmp11 = null == option.image;
   }
@@ -222,10 +222,10 @@ function ImageOptionTile(option) {
     const obj13 = { style: tmp.indicator, children: tmp13Result };
     if (multi) {
       const obj14 = { checked: selected };
-      tmp13Result = tmp13(tmp2(6843).FormCheckbox, obj14);
+      tmp13Result = tmp13(tmp2(6845).FormCheckbox, obj14);
     } else {
       const obj15 = { selected };
-      tmp13Result = tmp13(tmp2(6917).FormRadio, obj15);
+      tmp13Result = tmp13(tmp2(6919).FormRadio, obj15);
     }
     tmp13Result3 = tmp13(tmp9, obj13);
   } else {
@@ -247,11 +247,11 @@ function ImageOptionTile(option) {
       items6 = [tmp.view, ];
       items6[1] = { top: frameHeight - nativeDefault.space.PX_32 };
       const obj18 = { top: frameHeight - nativeDefault.space.PX_32 };
-      IconButton = tmp2(8068).IconButton;
+      IconButton = tmp2(8069).IconButton;
       if (null != onRemove) {
         MaximizeIcon = tmp2(5950).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(19439).MaximizeIcon;
+        MaximizeIcon = tmp2(19440).MaximizeIcon;
       }
       obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4370.JGjZMs, obj20) };
       if (null == onRemove) {

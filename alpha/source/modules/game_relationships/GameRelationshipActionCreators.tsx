@@ -1,9 +1,9 @@
-// Module ID: 10464
-// Function ID: 10465
+// Module ID: 10465
+// Function ID: 10466
 // Name: GameRelationshipActionCreators
 // Dependencies: [5, 1071, 5889, 5643, 1113, 1287, 5225, 2]
 
-// Module 10464 (GameRelationshipActionCreators)
+// Module 10465 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1113 */;
 import shared from "shared" /* 5225 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;

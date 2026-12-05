@@ -1,23 +1,23 @@
-// Module ID: 9184
-// Function ID: 9185
+// Module ID: 9185
+// Function ID: 9186
 // Name: ChannelOverwritesItem
-// Dependencies: [19, 17, 1389, 7977, 21, 5218, 5662, 1113, 7982, 5924, 6833, 6947, 6824, 9185, 9155, 5736, 1188, 9186, 9187, 5280, 6843, 2]
+// Dependencies: [19, 17, 1389, 7978, 21, 5218, 5662, 1113, 7983, 5924, 6835, 6949, 6826, 9186, 9156, 5736, 1188, 9187, 9188, 5280, 6845, 2]
 // Exports: ChannelOverwritesCheckboxItem
 
-// Module 9184 (ChannelOverwritesItem)
+// Module 9185 (ChannelOverwritesItem)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import react_native2 from "react-native" /* 5280 */;
 import AlertModal from "AlertModal" /* 5662 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import FormCheckbox from "FormCheckbox" /* 6843 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9155 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9185 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9186 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9187 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import FormCheckbox from "FormCheckbox" /* 6845 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7978 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9156 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9186 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9187 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9188 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -77,10 +77,10 @@ function RemoveIcon(item) {
         },
       children: tmp3(CircleXIcon, obj2)
     };
-    const PressableOpacity = item(6833).PressableOpacity;
+    const PressableOpacity = item(6835).PressableOpacity;
     intl = item(1113).intl;
     let prop;
-    CircleXIcon = item(6947).CircleXIcon;
+    CircleXIcon = item(6949).CircleXIcon;
     if (item.disabled) {
       prop = tmp.rowRemoveIconDisabled;
     }
@@ -154,7 +154,7 @@ function MemberItem(arg0) {
   }
   items1[1] = tmp4Result;
   const tmp2Result = tmp2(tmp3, obj);
-  const TableRow = tmp5(6824).TableRow;
+  const TableRow = tmp5(6826).TableRow;
   const Avatar = tmp5(1188).Avatar;
   const user = UserStore.getUser(item.id);
   let avatarSource;

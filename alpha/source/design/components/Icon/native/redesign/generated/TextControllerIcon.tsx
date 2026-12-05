@@ -1,14 +1,14 @@
-// Module ID: 6771
-// Function ID: 6772
+// Module ID: 6773
+// Function ID: 6774
 // Name: TextControllerIcon
-// Dependencies: [19, 21, 575, 5929, 6755, 2]
+// Dependencies: [19, 21, 575, 5929, 6757, 2]
 // Exports: TextControllerIcon
 
-// Module 6771 (TextControllerIcon)
+// Module 6773 (TextControllerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 6755 */;
+import AssetRegistry from "AssetRegistry" /* 6757 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

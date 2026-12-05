@@ -1,15 +1,15 @@
-// Module ID: 11459
-// Function ID: 11460
+// Module ID: 11460
+// Function ID: 11461
 // Name: StageSpeakInviteNotification
-// Dependencies: [19, 17, 10760, 21, 5218, 575, 5832, 1113, 11460, 11461, 10805, 10815, 11463, 5735, 8068, 6908, 7974, 7603, 11465, 5736, 7969, 2]
+// Dependencies: [19, 17, 10761, 21, 5218, 575, 5832, 1113, 11461, 11462, 10806, 10816, 11464, 5735, 8069, 6910, 7975, 7605, 11466, 5736, 7970, 2]
 
-// Module 11459 (StageSpeakInviteNotification)
+// Module 11460 (StageSpeakInviteNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7969 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10760 */;
-import speakOnStageDefault from "speakOnStage" /* 11465 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7970 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7975 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10761 */;
+import speakOnStageDefault from "speakOnStage" /* 11466 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -61,11 +61,11 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     stringResult = intl.string(channel(1113).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(11460)();
+  const tmp6 = guild(11461)();
   react = tmp6;
-  let obj = channel(11461);
+  let obj = channel(11462);
   isVoicePanelOpen = obj.useIsVoicePanelOpen(channel.id);
-  const obj2 = channel(10805);
+  const obj2 = channel(10806);
   handleDismissNotification = obj2.useInAppNotificationContext().handleDismissNotification;
   ref = react.useRef(false);
   const items = [handleDismissNotification];
@@ -112,15 +112,15 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     notification
   };
   obj4 = { style: tmp.iconContainer, children: ref(HandRequestSpeakIcon, obj5) };
-  const NotificationPressable = channel(10815).NotificationPressable;
+  const NotificationPressable = channel(10816).NotificationPressable;
   obj5 = { size: "md", color: guild(575).colors.WHITE };
-  HandRequestSpeakIcon = channel(11463).HandRequestSpeakIcon;
+  HandRequestSpeakIcon = channel(11464).HandRequestSpeakIcon;
   obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: items4 };
   Stack = channel(5735).Stack;
   const obj7 = {
     size: "sm",
     variant: "secondary",
-    icon: ref(channel(6908).XSmallIcon, {}),
+    icon: ref(channel(6910).XSmallIcon, {}),
     accessibilityLabel: intl2.string(channel(1113).t["1YDv7a"]),
     onPress() {
       const obj = StageChannelActionCreators;
@@ -128,20 +128,20 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
       callback("declined");
     }
   };
-  const IconButton = channel(8068).IconButton;
+  const IconButton = channel(8069).IconButton;
   intl2 = channel(1113).intl;
   items4 = [ref(IconButton, obj7), ];
   const obj8 = {
     size: "sm",
     variant: "primary",
-    icon: ref(channel(7603).CheckmarkSmallIcon, { color: "white" }),
+    icon: ref(channel(7605).CheckmarkSmallIcon, { color: "white" }),
     accessibilityLabel: intl3.string(channel(1113).t.MpO0px),
     onPress() {
       speakOnStageDefault(channel);
       callback("accepted");
     }
   };
-  const IconButton2 = channel(8068).IconButton;
+  const IconButton2 = channel(8069).IconButton;
   intl3 = channel(1113).intl;
   items4[1] = ref(IconButton2, obj8);
   obj9 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp: handleDismissNotification, children: intl4.string(channel(1113).t.Ul1RJQ) };

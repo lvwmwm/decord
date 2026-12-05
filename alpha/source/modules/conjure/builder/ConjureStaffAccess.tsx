@@ -1,10 +1,10 @@
-// Module ID: 19511
-// Function ID: 19512
+// Module ID: 19512
+// Function ID: 19513
 // Name: ConjureStaffAccess
 // Dependencies: [5148, 5089, 5160, 1389, 1071, 504, 5832, 2]
 // Exports: useConjureStaffAccessTarget
 
-// Module 19511 (ConjureStaffAccess)
+// Module 19512 (ConjureStaffAccess)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;

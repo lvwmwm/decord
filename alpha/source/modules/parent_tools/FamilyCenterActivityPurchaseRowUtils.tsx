@@ -1,15 +1,15 @@
-// Module ID: 16707
-// Function ID: 16708
+// Module ID: 16709
+// Function ID: 16710
 // Name: FamilyCenterActivityPurchaseRowUtils
-// Dependencies: [8314, 8315, 1391, 2117, 1113, 2904, 1416, 2]
+// Dependencies: [8315, 8316, 1391, 2117, 1113, 2904, 1416, 2]
 // Exports: getAvatarDecorationPreviewUrl, getProfileEffectPreviewUrl, getPurchaseDisplayInfo, isGuildBoostSubscription
 
-// Module 16707 (FamilyCenterActivityPurchaseRowUtils)
+// Module 16709 (FamilyCenterActivityPurchaseRowUtils)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import _modDef2904 from "module_2904" /* 2904 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8314 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8315 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8315 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8316 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

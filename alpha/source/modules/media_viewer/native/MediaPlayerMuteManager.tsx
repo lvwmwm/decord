@@ -1,9 +1,9 @@
-// Module ID: 8869
-// Function ID: 8870
+// Module ID: 8870
+// Function ID: 8871
 // Name: MediaPlayerMuteManager
 // Dependencies: [17, 560, 1265, 2]
 
-// Module 8869 (MediaPlayerMuteManager)
+// Module 8870 (MediaPlayerMuteManager)
 import react_native from "react-native" /* 17 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

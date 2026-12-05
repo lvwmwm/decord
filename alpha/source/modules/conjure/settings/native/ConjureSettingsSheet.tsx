@@ -1,9 +1,9 @@
-// Module ID: 19126
-// Function ID: 19127
+// Module ID: 19129
+// Function ID: 19130
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7828, 7838, 5402, 21, 4370, 5218, 575, 5645, 8828, 504, 19127, 19139, 19166, 19168, 5750, 1113, 7675, 7619, 19144, 7676, 5736, 7592, 5735, 19169, 19172, 19179, 19180, 6669, 9236, 13435, 9237, 2]
+// Dependencies: [5, 32, 19, 17, 7830, 7839, 5402, 21, 4370, 5218, 575, 5645, 8829, 504, 19130, 19141, 19168, 19170, 5750, 1113, 7677, 7621, 19146, 7678, 5736, 7594, 5735, 19171, 19174, 19181, 19182, 6671, 9237, 13436, 9238, 2]
 
-// Module 19126 (ConjureSettingsSheet)
+// Module 19129 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
@@ -11,8 +11,8 @@ import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7838 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7839 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5402 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

@@ -1,10 +1,10 @@
-// Module ID: 10259
-// Function ID: 10260
+// Module ID: 10260
+// Function ID: 10261
 // Name: passesTrialOfferGate
 // Dependencies: [2]
 // Exports: default
 
-// Module 10259 (passesTrialOfferGate)
+// Module 10260 (passesTrialOfferGate)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/promotions/utils/passesTrialOfferGate.tsx");

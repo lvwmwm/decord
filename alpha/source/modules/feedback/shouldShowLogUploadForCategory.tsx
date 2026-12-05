@@ -1,11 +1,11 @@
-// Module ID: 20360
-// Function ID: 20361
+// Module ID: 20367
+// Function ID: 20368
 // Name: shouldShowLogUploadForCategory
-// Dependencies: [11856, 2]
+// Dependencies: [11857, 2]
 // Exports: shouldShowLogUploadForCategory
 
-// Module 20360 (shouldShowLogUploadForCategory)
-import Constants from "Constants" /* 11856 */;
+// Module 20367 (shouldShowLogUploadForCategory)
+import Constants from "Constants" /* 11857 */;
 import size from "module_2" /* 2 */;
 
 const FeedbackRating = Constants.FeedbackRating;

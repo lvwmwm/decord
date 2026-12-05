@@ -1,10 +1,10 @@
-// Module ID: 16748
-// Function ID: 16749
+// Module ID: 16750
+// Function ID: 16751
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5218, 16749, 1113, 1188, 5736, 11671, 5643, 16756, 5768, 1416, 5752, 14878, 8068, 9318, 6825, 6824, 7678, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5218, 16751, 1113, 1188, 5736, 11672, 5643, 16758, 5768, 1416, 5752, 14880, 8069, 9319, 6827, 6826, 7680, 2]
 // Exports: default
 
-// Module 16748 (ConnectedApplicationIdentity)
+// Module 16750 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -13,7 +13,7 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import Icon from "Icon" /* 5752 */;
 import AlertDefault from "Alert" /* 5768 */;
-import InfoBoxDefault from "InfoBox" /* 11671 */;
+import InfoBoxDefault from "InfoBox" /* 11672 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

@@ -1,17 +1,17 @@
-// Module ID: 9583
-// Function ID: 9584
+// Module ID: 9584
+// Function ID: 9585
 // Name: GameProfileFloatingNav
-// Dependencies: [32, 19, 17, 21, 575, 1658, 5218, 9584, 14411, 9118, 5736, 1633, 14434, 5727, 671, 5762, 9388, 7889, 1113, 6781, 5763, 2]
+// Dependencies: [32, 19, 17, 21, 575, 1658, 5218, 9585, 14412, 9119, 5736, 1633, 14435, 5727, 671, 5762, 9389, 7890, 1113, 6783, 5763, 2]
 // Exports: default
 
-// Module 9583 (GameProfileFloatingNav)
+// Module 9584 (GameProfileFloatingNav)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import native from "native" /* 9118 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9584 */;
-import YouScreenNavIconMeasurer2 from "YouScreenNavIconMeasurer" /* 14411 */;
+import native from "native" /* 9119 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9585 */;
+import YouScreenNavIconMeasurer2 from "YouScreenNavIconMeasurer" /* 14412 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -83,7 +83,7 @@ function FloatingNav(navigation) {
   const onLayout = navigation.onLayout;
   const tmp3 = closure_14(selectTab(1633)().bottom);
   dependencyMap = tmp3;
-  let obj = selectedTab(14434);
+  let obj = selectedTab(14435);
   const isGameProfileCommunitiesMobileEnabled = obj.useIsGameProfileCommunitiesMobileEnabled({ location: "GameProfileFloatingNav" });
   let obj2 = selectedTab(5727);
   const token = obj2.useToken(selectTab(575).colors.BACKGROUND_BASE_LOWEST);
@@ -154,17 +154,17 @@ function FloatingNav(navigation) {
   GameProfileFloatingNavTsx1.__workletHash = 15050593289877;
   GameProfileFloatingNavTsx1.__initData = tmp12;
   if (isGameProfileCommunitiesMobileEnabled) {
-    let obj3 = { tab: tmp4(9388).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(7889).GameControllerIcon, label: intl.string(tmp4(1113).t.qHmbyh) };
+    let obj3 = { tab: tmp4(9389).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(7890).GameControllerIcon, label: intl.string(tmp4(1113).t.qHmbyh) };
     intl = tmp4(1113).intl;
     const items3 = [obj3, ];
-    let obj4 = { tab: tmp4(9388).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6781).GroupIcon, label: intl2.string(tmp4(1113).t["3xFZEo"]) };
+    let obj4 = { tab: tmp4(9389).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6783).GroupIcon, label: intl2.string(tmp4(1113).t["3xFZEo"]) };
     intl2 = tmp4(1113).intl;
     items3[1] = obj4;
     const obj5 = { style: tmp3.wrap, pointerEvents: "box-none", onLayout, children: items4 };
     const obj6 = { colors: memo, style: tmp3.scrim, pointerEvents: "none" };
     items4 = [closure_7(tmp(5763), obj6), ];
     const obj7 = { style: tmp3.pill, accessibilityRole: "tablist", children: items5 };
-    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(selectedTab(9118).BackgroundBlurFill, {}) };
+    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(selectedTab(9119).BackgroundBlurFill, {}) };
     items5 = [closure_7(closure_5, obj8), ];
     const obj10 = { style: items6, pointerEvents: "none" };
     items6 = [tmp3.selection, tmp17];
@@ -189,7 +189,7 @@ function FloatingNav(navigation) {
           return closure_1_7(NavItem, obj, tab);
         })
     };
-    const YouScreenNavIconMeasurer = tmp4(14411).YouScreenNavIconMeasurer;
+    const YouScreenNavIconMeasurer = tmp4(14412).YouScreenNavIconMeasurer;
     items7[1] = closure_7(YouScreenNavIconMeasurer, obj11);
     items5[1] = closure_8(closure_5, obj9);
     items4[1] = closure_8(closure_5, obj7);

@@ -1,10 +1,10 @@
 // Module ID: 6887
 // Function ID: 6888
 // Name: react
-// Dependencies: [6884]
+// Dependencies: [6888]
 
 // Module 6887 (react)
-import react from "react" /* 6884 */;
+import react from "react" /* 6888 */;
 
 
-export const HeaderShownContext = react.getNamedContext("HeaderShownContext", false);
+export default react;

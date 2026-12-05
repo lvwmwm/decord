@@ -1,23 +1,23 @@
-// Module ID: 19798
-// Function ID: 19799
+// Module ID: 19799
+// Function ID: 19800
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19799, 5067, 5130, 5124, 5089, 5150, 5160, 1389, 7977, 1071, 21, 5218, 575, 1505, 11991, 504, 9155, 9156, 9157, 1113, 5832, 5643, 9184, 5155, 5735, 6915, 7678, 8065, 6824, 12916, 11989, 6858, 5599, 9236, 9237, 19800, 19802, 2]
+// Dependencies: [32, 5, 19, 17, 19800, 5067, 5130, 5124, 5089, 5150, 5160, 1389, 7978, 1071, 21, 5218, 575, 1505, 11992, 504, 9156, 9157, 9158, 1113, 5832, 5643, 9185, 5155, 5735, 6917, 7680, 8066, 6826, 12917, 11990, 6860, 5599, 9237, 9238, 19801, 19803, 2]
 // Exports: default
 
-// Module 19798 (EasyChannelPermissionSettings)
+// Module 19799 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9155 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9156 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9184 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11989 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7978 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9156 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9157 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9185 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11990 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19799 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19800 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;

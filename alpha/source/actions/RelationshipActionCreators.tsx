@@ -1,26 +1,26 @@
-// Module ID: 7985
-// Function ID: 7986
+// Module ID: 7986
+// Function ID: 7987
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5160, 1389, 1071, 7986, 7975, 6636, 5643, 6607, 1113, 7987, 7988, 7989, 7990, 7997, 1287, 5274, 5225, 7981, 572, 7980, 2]
+// Dependencies: [32, 5, 5160, 1389, 1071, 7987, 7976, 6637, 5643, 6608, 1113, 7988, 7989, 7990, 7991, 7998, 1287, 5274, 5225, 7982, 572, 7981, 2]
 
-// Module 7985 (RelationshipActionCreators)
+// Module 7986 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl10 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import shared from "shared" /* 5225 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6607 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6636 */;
-import Constants2 from "Constants" /* 7975 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7980 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7981 */;
-import RelationshipConstants from "RelationshipConstants" /* 7986 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7987 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7988 */;
-import FriendsUtils from "FriendsUtils" /* 7989 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7997 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6608 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6637 */;
+import Constants2 from "Constants" /* 7976 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7981 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 7982 */;
+import RelationshipConstants from "RelationshipConstants" /* 7987 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7988 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7989 */;
+import FriendsUtils from "FriendsUtils" /* 7990 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7991 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -126,6 +126,8 @@ function fireFriendRequestSurveyAction(arg0) {
 ({ Endpoints: metroImportAll, AbortCodes: c9, RelationshipTypes: c10 } = Constants);
 const ClearFriendRequestFilters = RelationshipConstants.ClearFriendRequestFilters;
 const SafetyToastType = Constants2.SafetyToastType;
+const items = [, ];
+({ SPAM: arr[0], IGNORED: arr[1] } = ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = { SHOW_ALWAYS: 0, [0]: "SHOW_ALWAYS", SHOW_ONLY_IF_ACTION_NEEDED: 1, [1]: "SHOW_ONLY_IF_ACTION_NEEDED" };
 let obj2 = {
   sendRequest(arg0) {
@@ -393,7 +395,7 @@ let obj2 = {
     });
   },
   clearPendingSpamAndIgnored() {
-    let items;
+    let filters;
     let obj4;
     let query;
     const HTTP = HTTPUtils.HTTP;
@@ -401,13 +403,12 @@ let obj2 = {
     const del = HTTP.del;
     query = { relationship_type: constants2.PENDING_INCOMING };
     obj2 = { filters: items };
-    items = [, ];
-    ({ SPAM: arr[0], IGNORED: arr[1] } = ClearFriendRequestFilters);
     obj4 = HTTPUtils;
     const delResult = del(request);
     const nextPromise = delResult.then(() => {
       obj = DispatcherDefault;
-      obj.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED" });
+      obj2 = { type: "RELATIONSHIP_PENDING_INCOMING_REMOVED", filters };
+      obj.dispatch(obj2);
     });
     return nextPromise.catch(() => {
       const AccessibilityAnnouncer = require("shared").AccessibilityAnnouncer;

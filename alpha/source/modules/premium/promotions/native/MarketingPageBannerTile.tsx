@@ -1,16 +1,16 @@
-// Module ID: 10262
-// Function ID: 10263
+// Module ID: 10263
+// Function ID: 10264
 // Name: MarketingPageBannerTile
-// Dependencies: [19, 17, 21, 5218, 575, 7634, 10263, 5743, 1266, 13790, 5930, 5736, 5922, 10005, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 7636, 10264, 5743, 1266, 13791, 5930, 5736, 5922, 10006, 2]
 // Exports: default
 
-// Module 10262 (MarketingPageBannerTile)
+// Module 10263 (MarketingPageBannerTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10005 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10006 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -61,7 +61,7 @@ export default function MarketingPageBannerTile(bannerFields) {
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const button = bannerFields.button;
   let buttonAction;
-  const getButtonActionHandler = helpArticleLinkProps(10263).getButtonActionHandler;
+  const getButtonActionHandler = helpArticleLinkProps(10264).getButtonActionHandler;
   if (button != null) {
     buttonAction = button.buttonAction;
   }
@@ -89,9 +89,9 @@ export default function MarketingPageBannerTile(bannerFields) {
   const buttonActionHandler = getButtonActionHandler(obj);
   const tmp2Result = useTrackImpressionDefault;
   tmp2Result(obj2);
-  const tmp4Result = helpArticleLinkProps(13790);
+  const tmp4Result = helpArticleLinkProps(13791);
   const formatStringWithCommonPremiumParams = tmp4Result.useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result2 = helpArticleLinkProps(13790);
+  const tmp4Result2 = helpArticleLinkProps(13791);
   helpArticleLinkProps = tmp4Result2.getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj3 = { style: items, children: closure_5(View, obj4) };
   items = [tmp.container, style];

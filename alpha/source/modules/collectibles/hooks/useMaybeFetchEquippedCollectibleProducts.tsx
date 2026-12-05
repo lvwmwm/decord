@@ -1,11 +1,11 @@
-// Module ID: 13785
-// Function ID: 13786
+// Module ID: 13786
+// Function ID: 13787
 // Name: useMaybeFetchEquippedCollectibleProducts
-// Dependencies: [19, 1389, 504, 8760, 9891, 10492, 9535, 2]
+// Dependencies: [19, 1389, 504, 8761, 9892, 10493, 9536, 2]
 // Exports: default
 
-// Module 13785 (useMaybeFetchEquippedCollectibleProducts)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9535 */;
+// Module 13786 (useMaybeFetchEquippedCollectibleProducts)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9536 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

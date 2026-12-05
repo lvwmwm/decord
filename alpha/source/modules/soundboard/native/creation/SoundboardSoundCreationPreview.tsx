@@ -1,10 +1,10 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20682
+// Function ID: 20683
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5219, 6712, 5586, 21, 575, 5218, 5755, 20676, 5727, 1658, 8910, 7312, 10771, 1381, 20668, 504, 5762, 8845, 16265, 5924, 1113, 6833, 6669, 19346, 7931, 20677, 5736, 2]
+// Dependencies: [32, 5, 19, 17, 5219, 6714, 5586, 21, 575, 5218, 5755, 20683, 5727, 1658, 8911, 7314, 10772, 1381, 20675, 504, 5762, 8846, 16266, 5924, 1113, 6835, 6671, 19347, 7932, 20684, 5736, 2]
 // Exports: default
 
-// Module 20675 (SoundboardSoundCreationPreview)
+// Module 20682 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -12,9 +12,9 @@ import Constants from "Constants" /* 5586 */;
 import useToken from "useToken" /* 5727 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import SoundboardConstants from "SoundboardConstants" /* 6712 */;
-import TextTrackTypeDefault from "TextTrackType" /* 8910 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20676 */;
+import SoundboardConstants from "SoundboardConstants" /* 6714 */;
+import TextTrackTypeDefault from "TextTrackType" /* 8911 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20683 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -122,11 +122,11 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7312)(onLoad);
+  let tmp = volume(7314)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7312)(onEnd);
+  const tmp2 = volume(7314)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7312)(onError);
+  const tmp3 = volume(7314)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {

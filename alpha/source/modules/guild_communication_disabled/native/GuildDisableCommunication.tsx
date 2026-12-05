@@ -1,9 +1,9 @@
-// Module ID: 12310
-// Function ID: 12311
+// Module ID: 12311
+// Function ID: 12312
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5132, 1071, 21, 1113, 5218, 575, 7320, 11338, 5745, 1258, 12311, 5925, 5831, 5736, 6913, 6916, 7422, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5132, 1071, 21, 1113, 5218, 575, 7322, 11339, 5745, 1258, 12312, 5925, 5831, 5736, 6915, 6918, 7424, 5750, 2]
 
-// Module 12310 (GuildDisableCommunication)
+// Module 12311 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
@@ -11,11 +11,11 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6913 */;
-import TableRadioRow2 from "TableRadioRow" /* 6916 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
-import TextArea2 from "TextArea" /* 7422 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11338 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6915 */;
+import TableRadioRow2 from "TableRadioRow" /* 6918 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import TextArea2 from "TextArea" /* 7424 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11339 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

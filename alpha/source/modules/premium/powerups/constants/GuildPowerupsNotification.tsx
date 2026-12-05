@@ -1,9 +1,9 @@
-// Module ID: 13307
-// Function ID: 13308
+// Module ID: 13308
+// Function ID: 13309
 // Name: GuildPowerupsNotification
 // Dependencies: [2]
 
-// Module 13307 (GuildPowerupsNotification)
+// Module 13308 (GuildPowerupsNotification)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/constants/GuildPowerupsNotification.tsx");

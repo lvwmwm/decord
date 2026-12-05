@@ -1,13 +1,13 @@
-// Module ID: 12218
-// Function ID: 12219
+// Module ID: 12219
+// Function ID: 12220
 // Name: ComponentEmojiIcon
-// Dependencies: [19, 21, 5218, 575, 7600, 2]
+// Dependencies: [19, 21, 5218, 575, 7602, 2]
 // Exports: default
 
-// Module 12218 (ComponentEmojiIcon)
+// Module 12219 (ComponentEmojiIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import EmojiDefault from "Emoji" /* 7600 */;
+import EmojiDefault from "Emoji" /* 7602 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

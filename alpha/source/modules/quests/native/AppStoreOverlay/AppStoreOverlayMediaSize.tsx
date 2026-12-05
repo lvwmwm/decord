@@ -1,10 +1,10 @@
-// Module ID: 9846
-// Function ID: 9847
+// Module ID: 9847
+// Function ID: 9848
 // Name: AppStoreOverlayMediaSize
 // Dependencies: [32, 19, 17, 2161, 1416, 2]
 // Exports: getAppStoreOverlayCarouselImageUrl, getMediaSizeFromLoadEvent, getMediaTileSize, useAppStoreOverlayMediaSizes
 
-// Module 9846 (AppStoreOverlayMediaSize)
+// Module 9847 (AppStoreOverlayMediaSize)
 import react_native from "react-native" /* 17 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2161 */;

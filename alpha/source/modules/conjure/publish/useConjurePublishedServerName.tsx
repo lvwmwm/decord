@@ -1,10 +1,10 @@
-// Module ID: 19340
-// Function ID: 19341
+// Module ID: 19341
+// Function ID: 19342
 // Name: useConjurePublishedServerName
 // Dependencies: [5089, 5402, 504, 2]
 // Exports: default
 
-// Module 19340 (useConjurePublishedServerName)
+// Module 19341 (useConjurePublishedServerName)
 import GuildStore from "GuildStore" /* 5089 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;

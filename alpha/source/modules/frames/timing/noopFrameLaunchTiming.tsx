@@ -1,9 +1,9 @@
-// Module ID: 7808
-// Function ID: 7809
+// Module ID: 7810
+// Function ID: 7811
 // Name: noopFrameLaunchTiming
 // Dependencies: [2]
 
-// Module 7808 (noopFrameLaunchTiming)
+// Module 7810 (noopFrameLaunchTiming)
 import size from "module_2" /* 2 */;
 
 const obj = {

@@ -1,10 +1,10 @@
-// Module ID: 13399
-// Function ID: 13400
+// Module ID: 13400
+// Function ID: 13401
 // Name: getBoostRowMessageText
-// Dependencies: [1113, 2936, 13394, 2]
+// Dependencies: [1113, 2936, 13395, 2]
 // Exports: default
 
-// Module 13399 (getBoostRowMessageText)
+// Module 13400 (getBoostRowMessageText)
 import intl4 from "intl" /* 1113 */;
 import _modDef2936 from "module_2936" /* 2936 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export default function getBoostRowMessageText(phase) {
       const _Date = Date;
       const self = this;
       const self2 = this;
-      endsAt = new Date(phase.sortKey + tmp4(13394).BOOST_EXPIRING_DISPLAY_WINDOW_MS);
+      endsAt = new Date(phase.sortKey + tmp4(13395).BOOST_EXPIRING_DISPLAY_WINDOW_MS);
     }
     const obj = { date: endsAt };
     return formatToPlainString(vct4l8, obj);

@@ -1,10 +1,10 @@
-// Module ID: 14747
-// Function ID: 14748
+// Module ID: 14749
+// Function ID: 14750
 // Name: createMediaPostPreviewEmbedContent
-// Dependencies: [17, 5739, 5067, 5089, 5251, 1389, 11646, 5826, 5780, 1113, 8430, 8432, 575, 5828, 5830, 14748, 8624, 5862, 5827, 2]
+// Dependencies: [17, 5739, 5067, 5089, 5251, 1389, 11647, 5826, 5780, 1113, 8431, 8433, 575, 5828, 5830, 14750, 8625, 5862, 5827, 2]
 // Exports: default
 
-// Module 14747 (createMediaPostPreviewEmbedContent)
+// Module 14749 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import LinkUtils from "LinkUtils" /* 5780 */;
@@ -13,10 +13,10 @@ import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5827 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 5828 */;
 import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5830 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8624 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11646 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8625 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11647 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -110,7 +110,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                 mediaPostEmbedCommonData.coverImage = tmpResult12.withMediaFormat(mediaPostEmbedCommonData.coverImage, "webp");
               }
               if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
-                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(14748)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
+                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(14750)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
                 const merged = Object.assign(mediaPostEmbedCommonData);
                 return obj5;
               } else {

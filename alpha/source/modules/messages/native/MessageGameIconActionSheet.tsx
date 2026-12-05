@@ -1,10 +1,10 @@
-// Module ID: 12213
-// Function ID: 12214
+// Module ID: 12214
+// Function ID: 12215
 // Name: MessageGameIconActionSheet
-// Dependencies: [19, 17, 2169, 1071, 21, 5218, 1381, 575, 504, 7620, 1188, 5736, 1113, 2192, 2]
+// Dependencies: [19, 17, 2169, 1071, 21, 5218, 1381, 575, 504, 7622, 1188, 5736, 1113, 2192, 2]
 // Exports: default
 
-// Module 12213 (MessageGameIconActionSheet)
+// Module 12214 (MessageGameIconActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -51,7 +51,7 @@ export default function MessageGameIconActionSheet(applicationId) {
   if (null != stateFromStores) {
     const obj2 = { style: tmp.contentWrapper, children: closure_7(View, obj3) };
     obj3 = { style: tmp.gameDescriptionWrapperOuter, children: items1 };
-    const BottomSheet = tmp2(7620).BottomSheet;
+    const BottomSheet = tmp2(7622).BottomSheet;
     let str;
     const obj4 = { style: tmp.gameIcon, resizeMode: "contain", source: obj6, disableColor: true };
     const Icon = tmp2(1188).Icon;

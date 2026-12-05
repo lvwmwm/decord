@@ -1,10 +1,10 @@
-// Module ID: 18363
-// Function ID: 18364
+// Module ID: 18365
+// Function ID: 18366
 // Name: InterestTrendingGames
-// Dependencies: [19, 17, 21, 5218, 575, 18364, 14771, 5736, 1113, 2712, 6823, 9331, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 18366, 14773, 5736, 1113, 2712, 6825, 9332, 2]
 // Exports: default
 
-// Module 18363 (InterestTrendingGames)
+// Module 18365 (InterestTrendingGames)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

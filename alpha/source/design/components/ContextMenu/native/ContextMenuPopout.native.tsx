@@ -1,18 +1,18 @@
-// Module ID: 15303
-// Function ID: 15304
+// Module ID: 15304
+// Function ID: 15305
 // Name: ContextMenuPopout
-// Dependencies: [32, 19, 17, 21, 5218, 575, 9991, 5279, 7320, 1499, 1381, 6673, 6672, 5762, 1658, 5747, 1711, 9992, 6991, 5730, 5736, 15301, 5719, 5720, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 9992, 5279, 7322, 1499, 1381, 6675, 6674, 5762, 1658, 5747, 1711, 9993, 6993, 5730, 5736, 15302, 5719, 5720, 1113, 2]
 // Exports: ContextMenuPopout
 
-// Module 15303 (ContextMenuPopout)
+// Module 15304 (ContextMenuPopout)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import native from "native" /* 5279 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9991 */;
-import ContextMenuState from "ContextMenuState" /* 9992 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9992 */;
+import ContextMenuState from "ContextMenuState" /* 9993 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -419,7 +419,7 @@ export function ContextMenuPopout(cleanUp) {
     update.__closure = items1;
     update.__workletHash = 13202368878205;
     update.__initData = tmp4;
-    const Gesture = tmp(6991).Gesture;
+    const Gesture = tmp(6993).Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(!first);
     const onStartResult = enabledResult.onStart(update);

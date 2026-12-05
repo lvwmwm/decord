@@ -1,14 +1,14 @@
-// Module ID: 17038
-// Function ID: 17039
+// Module ID: 17040
+// Function ID: 17041
 // Name: VideoQuestCaptions
-// Dependencies: [19, 17, 21, 5218, 575, 671, 17039, 17041, 5722, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 671, 17041, 17043, 5722, 5736, 2]
 // Exports: VideoQuestCaptions
 
-// Module 17038 (VideoQuestCaptions)
+// Module 17040 (VideoQuestCaptions)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VideoQuestCaptionsUtils from "VideoQuestCaptionsUtils" /* 17041 */;
+import VideoQuestCaptionsUtils from "VideoQuestCaptionsUtils" /* 17043 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import module_671 from "module_671" /* 671 */;

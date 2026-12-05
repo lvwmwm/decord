@@ -1,18 +1,18 @@
-// Module ID: 12153
-// Function ID: 12154
+// Module ID: 12154
+// Function ID: 12155
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5218, 575, 1113, 2708, 5736, 5735, 6941, 5727, 5280, 6826, 11999, 6915, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1113, 2708, 5736, 5735, 6943, 5727, 5280, 6828, 12000, 6917, 2]
 // Exports: default
 
-// Module 12153 (GameOrganizationCharacterList)
+// Module 12154 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import _modDef2708 from "module_2708" /* 2708 */;
 import react_native from "react-native" /* 5280 */;
 import useToken from "useToken" /* 5727 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6941 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11999 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6943 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12000 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -115,7 +115,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     accessibilityLabel: name,
     children: metroRequire(Stack, obj5)
   };
-  const Card = tmp2(6826).Card;
+  const Card = tmp2(6828).Card;
   if (null != formatToPlainStringResult) {
     const _HermesInternal = HermesInternal;
     name = "" + character.name + ", " + formatToPlainStringResult;
@@ -184,7 +184,7 @@ export default function GameOrganizationCharacterList(characters) {
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
   const Stack = characters(5735).Stack;
   const obj2 = { style: tmp.title, title: formatToPlainString(prop, { displayNoun: str }) };
-  const TableRowGroupTitle = characters(6915).TableRowGroupTitle;
+  const TableRowGroupTitle = characters(6917).TableRowGroupTitle;
   const intl = characters(1113).intl;
   formatToPlainString = intl.formatToPlainString;
   str = displayNoun;

@@ -1,15 +1,15 @@
-// Module ID: 17382
-// Function ID: 17383
+// Module ID: 17384
+// Function ID: 17385
 // Name: SaveCameraUploadsToDeviceSetting
-// Dependencies: [1195, 8444, 504, 5605, 11686, 1113, 2]
+// Dependencies: [1195, 8445, 504, 5605, 11687, 1113, 2]
 
-// Module 17382 (SaveCameraUploadsToDeviceSetting)
+// Module 17384 (SaveCameraUploadsToDeviceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5605 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

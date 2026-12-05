@@ -1,11 +1,11 @@
-// Module ID: 19585
-// Function ID: 19586
+// Module ID: 19586
+// Function ID: 19587
 // Name: useCanShowNoSearchResults
-// Dependencies: [13124, 504, 2]
+// Dependencies: [13125, 504, 2]
 // Exports: useCanShowNoSearchResults
 
-// Module 19585 (useCanShowNoSearchResults)
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
+// Module 19586 (useCanShowNoSearchResults)
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
-// Module ID: 19436
-// Function ID: 19437
+// Module ID: 19437
+// Function ID: 19438
 // Name: ConjureImageOptions
-// Dependencies: [32, 1113, 4370, 7948, 2]
+// Dependencies: [32, 1113, 4370, 7949, 2]
 // Exports: answeredOptionIds, hasTypedAnswer, imageOptionCaption, imageOptionViewerSize, imageOptionsLayout, isImageQuestion, noImageAnswer, ownImageOption, ownImageUploadText, registrableDomain, uploadHint, viewableImageOptions
 
-// Module 19436 (ConjureImageOptions)
+// Module 19437 (ConjureImageOptions)
 import intl3 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7948 */;
+import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7949 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 
-const f119347 = (image) => null != image.image;
+const f119355 = (image) => null != image.image;
 let closure_4 = [];
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/clarification/ConjureImageOptions.tsx");
@@ -20,7 +20,7 @@ export function isImageQuestion(upload) {
   let someResult = true === upload.upload;
   if (!someResult) {
     const options = upload.options;
-    someResult = options.some(f119347);
+    someResult = options.some(f119355);
   }
   return someResult;
 }
@@ -32,7 +32,7 @@ export function hasTypedAnswer(allow_custom) {
       let someResult = true === allow_custom.upload;
       if (!someResult) {
         const options = allow_custom.options;
-        someResult = options.some(f119347);
+        someResult = options.some(f119355);
       }
       tmp2 = !someResult;
     }

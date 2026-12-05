@@ -1,10 +1,10 @@
-// Module ID: 14945
-// Function ID: 14946
+// Module ID: 14947
+// Function ID: 14948
 // Name: WebhookGuildChannelSelector
-// Dependencies: [5, 32, 19, 17, 5071, 5160, 1389, 21, 5218, 575, 5645, 9128, 2124, 1113, 5832, 7872, 5736, 1188, 8212, 2]
+// Dependencies: [5, 32, 19, 17, 5071, 5160, 1389, 21, 5218, 575, 5645, 9129, 2124, 1113, 5832, 7873, 5736, 1188, 8213, 2]
 // Exports: default
 
-// Module 14945 (WebhookGuildChannelSelector)
+// Module 14947 (WebhookGuildChannelSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -85,7 +85,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
         hasIcons: false
       };
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(9128, dependencyMap.paths);
+      const tmp8 = asyncRequire(9129, dependencyMap.paths);
       intl = intl4.intl;
       channels = tmp.channels;
       openLazy(tmp8, WebhookGuildChannelSelector_str, obj);

@@ -1,13 +1,13 @@
-// Module ID: 20058
-// Function ID: 20059
+// Module ID: 20059
+// Function ID: 20060
 // Name: MinimizeActivityButton
-// Dependencies: [19, 17, 5416, 21, 5218, 5750, 12746, 1113, 8068, 2]
+// Dependencies: [19, 17, 5416, 21, 5218, 5750, 12747, 1113, 8069, 2]
 
-// Module 20058 (MinimizeActivityButton)
+// Module 20059 (MinimizeActivityButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12746 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12747 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -35,7 +35,7 @@ const memoResult = react.memo(function MinimizeActivityButton(arg0) {
     }
     return tmp3;
   }
-  const IconButton = setMode(8068).IconButton;
+  const IconButton = setMode(8069).IconButton;
   const intl = setMode(1113).intl;
   tmp3 = <IconButton icon={AssetRegistryDefault} accessibilityLabel={intl.string(setMode(1113).t.brPQ5U)} onPress={callback} size="sm" variant="secondary-overlay" maxFontSizeMultiplier={1} />;
 });

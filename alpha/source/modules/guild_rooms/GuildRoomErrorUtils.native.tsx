@@ -1,10 +1,10 @@
-// Module ID: 11844
-// Function ID: 11845
+// Module ID: 11845
+// Function ID: 11846
 // Name: GuildRoomErrorUtils
 // Dependencies: [1071, 2]
 // Exports: handleGuildRoomError
 
-// Module 11844 (GuildRoomErrorUtils)
+// Module 11845 (GuildRoomErrorUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

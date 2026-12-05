@@ -1,17 +1,17 @@
-// Module ID: 15146
-// Function ID: 15147
+// Module ID: 15147
+// Function ID: 15148
 // Name: AccountSwitcherListItem
-// Dependencies: [19, 17, 1408, 5275, 1389, 13208, 21, 5218, 504, 7650, 575, 5947, 5736, 1113, 6833, 5280, 1188, 5274, 2]
+// Dependencies: [19, 17, 1408, 5275, 1389, 13209, 21, 5218, 504, 7652, 575, 5947, 5736, 1113, 6835, 5280, 1188, 5274, 2]
 // Exports: default
 
-// Module 15146 (AccountSwitcherListItem)
+// Module 15147 (AccountSwitcherListItem)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import react_native from "react-native" /* 5280 */;
-import MultiAccountStore from "MultiAccountStore" /* 13208 */;
+import MultiAccountStore from "MultiAccountStore" /* 13209 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -40,7 +40,7 @@ class AccountStatusIcon {
     }
     if (id === id1) {
       const obj2 = { color: nativeDefault.colors.TEXT_BRAND };
-      const CircleCheckIcon = tmp(7650).CircleCheckIcon;
+      const CircleCheckIcon = tmp(7652).CircleCheckIcon;
       tmp6 = React4(CircleCheckIcon, obj2);
     } else {
       tmp6 = null;
@@ -108,7 +108,7 @@ export default function AccountSwitcherListItem(arg0) {
     if (null == onPressUser) {
       PressableOpacity = _false;
     } else {
-      PressableOpacity = tmp2(6833).PressableOpacity;
+      PressableOpacity = tmp2(6835).PressableOpacity;
     }
     const obj5 = { selected: id === id1 };
     const tmp2Result = react_native;
@@ -123,7 +123,7 @@ export default function AccountSwitcherListItem(arg0) {
     const merged = Object.assign(sortHandlers);
     items2 = [leading, , ];
     const obj8 = { style: tmp.accountInfo, children: items3 };
-    const obj9 = { user: obj3, guildId: "isArray" };
+    const obj9 = { user: obj3, guildId: "t" };
     items3 = [React4(native.Avatar, obj9), ];
     const obj10 = { style: tmp.accountListTag, children: items5 };
     const obj11 = { style: tmp.tagContainer, children: items4 };

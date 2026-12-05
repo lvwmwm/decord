@@ -1,10 +1,10 @@
-// Module ID: 6843
-// Function ID: 6844
+// Module ID: 6845
+// Function ID: 6846
 // Name: FormCheckbox
-// Dependencies: [19, 21, 5218, 575, 1658, 5752, 5232, 6844, 5747, 5753, 2]
+// Dependencies: [19, 21, 5218, 575, 1658, 5752, 5232, 6846, 5747, 5753, 2]
 // Exports: FormCheckbox
 
-// Module 6843 (FormCheckbox)
+// Module 6845 (FormCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -12,7 +12,7 @@ import react2 from "react" /* 5232 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import IconDefault from "Icon" /* 5752 */;
 import springPresets from "springPresets" /* 5753 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6844 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6846 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;

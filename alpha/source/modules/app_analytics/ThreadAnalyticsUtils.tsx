@@ -1,16 +1,16 @@
-// Module ID: 8254
-// Function ID: 8255
+// Module ID: 8255
+// Function ID: 8256
 // Name: ThreadAnalyticsUtils
-// Dependencies: [8246, 8247, 5071, 5150, 1071, 1099, 11, 2]
+// Dependencies: [8247, 8248, 5071, 5150, 1071, 1099, 11, 2]
 // Exports: collectThreadMetadata
 
-// Module 8254 (ThreadAnalyticsUtils)
+// Module 8255 (ThreadAnalyticsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8246 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8247 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8247 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8248 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 19519
-// Function ID: 19520
+// Module ID: 19520
+// Function ID: 19521
 // Name: ConjurePerfTraceStats
-// Dependencies: [7849, 19520, 2]
+// Dependencies: [7850, 19521, 2]
 // Exports: perfTraceStats, sumPerfTraceStats
 
-// Module 19519 (ConjurePerfTraceStats)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7849 */;
-import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19520 */;
+// Module 19520 (ConjurePerfTraceStats)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7850 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19521 */;
 import size from "module_2" /* 2 */;
 
 let id, map, set;
 
-const f119602 = (acc, ms) => acc + ms.ms;
+const f119610 = (acc, ms) => acc + ms.ms;
 function categoryTotals(item, perfTraceCategorySetResult) {
   let obj = ConjurePerfTraceLayout;
   const perfSpanSelfTimesResult = obj.perfSpanSelfTimes(item);
@@ -57,7 +57,7 @@ export function perfTraceStats(trace) {
     const items = [trace];
     summaryResult = perfTraceCategorySetResult.summary(items);
   }
-  const obj2 = { categorySet: perfTraceCategorySetResult, categories: arr, busyMs: arr.reduce(f119602, 0), summary: summaryResult };
+  const obj2 = { categorySet: perfTraceCategorySetResult, categories: arr, busyMs: arr.reduce(f119610, 0), summary: summaryResult };
   return obj2;
 }
 export function sumPerfTraceStats(AGENT_CATEGORY_SET, memo) {
@@ -70,7 +70,7 @@ export function sumPerfTraceStats(AGENT_CATEGORY_SET, memo) {
     return obj;
   });
   let summaryResult = null;
-  const reduced = mapped.reduce((acc, arr) => acc + arr.reduce(f119602, 0), 0);
+  const reduced = mapped.reduce((acc, arr) => acc + arr.reduce(f119610, 0), 0);
   if (null != AGENT_CATEGORY_SET.summary) {
     summaryResult = AGENT_CATEGORY_SET.summary(memo);
   }

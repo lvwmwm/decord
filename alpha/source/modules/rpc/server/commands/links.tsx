@@ -1,30 +1,30 @@
-// Module ID: 16178
-// Function ID: 16179
+// Module ID: 16179
+// Function ID: 16180
 // Name: links
-// Dependencies: [5, 5066, 2169, 5894, 1071, 2149, 16168, 1258, 5139, 1381, 16179, 16144, 16180, 5224, 16181, 5918, 7945, 16182, 7759, 16151, 14139, 14136, 8233, 2155, 16183, 16186, 2]
+// Dependencies: [5, 5066, 2169, 5894, 1071, 2149, 16169, 1258, 5139, 1381, 16180, 16145, 16181, 5224, 16182, 5918, 7946, 16183, 7761, 16152, 14140, 14137, 8234, 2155, 16184, 16187, 2]
 
-// Module 16178 (links)
+// Module 16179 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5224 */;
-import RPCErrorDefault from "RPCError" /* 7759 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14136 */;
-import RPCHelpers from "RPCHelpers" /* 14139 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16144 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16168 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16179 */;
-import internalDeepLinks from "internalDeepLinks" /* 16180 */;
-import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16181 */;
-import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16183 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 16186 */;
+import RPCErrorDefault from "RPCError" /* 7761 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14137 */;
+import RPCHelpers from "RPCHelpers" /* 14140 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16145 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16169 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16180 */;
+import internalDeepLinks from "internalDeepLinks" /* 16181 */;
+import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16182 */;
+import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16184 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16187 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import Constants_mod from "Constants" /* 5894 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2149 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16151 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16152 */;
 import size from "module_2" /* 2 */;
 
 let currentEmbeddedActivity, getApplication;
@@ -40,7 +40,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const openUserSettings = tmp(8233);
+const openUserSettings = tmp(8234);
 function trackExternalLink(application, arg1, arg2) {
   const str = new URL(arg1);
   const tmp = "client.vibeyard.tools" === str.hostname && "/link" === str.pathname;
@@ -345,9 +345,9 @@ let obj4 = {
     ({ custom_id: importDefault, message: dependencyMap, link_id: _asyncToGenerator } = socket.args);
     let tmp2 = dependencyMap;
     let tmp = socket;
-    obj = socket(14139);
+    obj = socket(14140);
     let result = obj.validatePostMessageTransport(socket.transport);
-    let obj2 = socket(14139);
+    let obj2 = socket(14140);
     const validateApplicationResult = obj2.validateApplication(socket.application);
     let c4 = validateApplicationResult;
     if (null == validateApplicationResult) {

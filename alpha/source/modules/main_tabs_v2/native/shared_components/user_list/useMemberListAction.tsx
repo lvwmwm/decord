@@ -1,15 +1,15 @@
-// Module ID: 11959
-// Function ID: 11960
+// Module ID: 11960
+// Function ID: 11961
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 5067, 5150, 5160, 1389, 10456, 1071, 11400, 21, 5218, 563, 11960, 11961, 9155, 11963, 11968, 7387, 11969, 11978, 11979, 1113, 10715, 10714, 5250, 5051, 11981, 11988, 10587, 11989, 2023, 10565, 5735, 8214, 11993, 11995, 2708, 2]
+// Dependencies: [32, 19, 17, 5067, 5150, 5160, 1389, 10457, 1071, 11401, 21, 5218, 563, 11961, 11962, 9156, 11964, 11969, 7389, 11970, 11979, 11980, 1113, 10716, 10715, 5250, 5051, 11982, 11989, 10588, 11990, 2023, 10566, 5735, 8215, 11994, 11996, 2708, 2]
 // Exports: default
 
-// Module 11959 (useMemberListAction)
+// Module 11960 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10456 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 11960 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11969 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10457 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 11961 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11970 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -35,7 +35,7 @@ const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PA
 ({ Permissions: unpackModuleId, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
 let closure_14 = GameOrganizationInviteConstants.GameOrganizationInviteSources;
 ({ jsx: closure_15, jsxs: closure_16 } = Fragment);
-let closure_17 = { listActionRenderer: "fileBytes", listActionHeight: "AnalyticEvents" };
+let closure_17 = { listActionRenderer: "getGuild", listActionHeight: "defineProperty" };
 let closure_18 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_19 = createStyles.createStyles(obj);

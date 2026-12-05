@@ -1,13 +1,13 @@
-// Module ID: 12065
-// Function ID: 12066
+// Module ID: 12066
+// Function ID: 12067
 // Name: getShouldShowAppAuthPrompt
-// Dependencies: [7576, 7639, 7642, 2]
+// Dependencies: [7578, 7641, 7644, 2]
 // Exports: getShouldShowAppAuthPrompt
 
-// Module 12065 (getShouldShowAppAuthPrompt)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7576 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7639 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7642 */;
+// Module 12066 (getShouldShowAppAuthPrompt)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7578 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7641 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7644 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;

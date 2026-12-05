@@ -1,21 +1,21 @@
-// Module ID: 19044
-// Function ID: 19045
+// Module ID: 19047
+// Function ID: 19048
 // Name: GuildFeedBanner
-// Dependencies: [19, 17, 15223, 5089, 19045, 1071, 21, 5218, 575, 1658, 1499, 6022, 15224, 1381, 1416, 6679, 504, 7293, 11709, 5930, 5225, 19046, 19047, 5762, 6663, 6675, 5736, 1188, 6833, 5925, 1113, 11613, 9345, 2]
+// Dependencies: [19, 17, 15224, 5089, 19048, 1071, 21, 5218, 575, 1658, 1499, 6022, 15225, 1381, 1416, 6681, 504, 7295, 11710, 5930, 5225, 19049, 19050, 5762, 6665, 6677, 5736, 1188, 6835, 5925, 1113, 11614, 9346, 2]
 
-// Module 19044 (GuildFeedBanner)
+// Module 19047 (GuildFeedBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import timingPresets from "timingPresets" /* 6663 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15224 */;
+import timingPresets from "timingPresets" /* 6665 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15225 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15223 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15224 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import GuildFeedConstants from "GuildFeedConstants" /* 19045 */;
+import GuildFeedConstants from "GuildFeedConstants" /* 19048 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -118,7 +118,7 @@ function GuildFeedBanner(guild) {
   if (description == null) {
     description = guild.description;
   }
-  const tmp2Result = tmp2(6679);
+  const tmp2Result = tmp2(6681);
   const guildBadgeSource = tmp2Result.getGuildBadgeSource(guild);
   const items4 = [drawerWidth];
   const items5 = [guild];
@@ -127,12 +127,12 @@ function GuildFeedBanner(guild) {
     const obj = { discoverableGuild: GuildPopoutStore.getGuild(guild.id) };
     return obj;
   }, items5).discoverableGuild;
-  const tmp14 = sharedValue(7293)();
+  const tmp14 = sharedValue(7295)();
   dependencyMap = tmp14;
   size = tmp8(1499)();
   width = size.width;
   height = size.height;
-  const tmp2Result5 = tmp2(11709);
+  const tmp2Result5 = tmp2(11710);
   drawerWidth = tmp2Result5.useDrawerWidth();
   const items6 = [width, height, tmp14, drawerWidth];
   let obj4 = { style: tmp.container, children: items8 };
@@ -166,9 +166,9 @@ function GuildFeedBanner(guild) {
     let tmp8Result3;
     const tmp2Result6 = tmp2(5225);
     if (tmp2Result6.isThemeDark(tmp10)) {
-      tmp8Result3 = tmp8(19046);
+      tmp8Result3 = tmp8(19049);
     } else {
-      tmp8Result3 = tmp8(19047);
+      tmp8Result3 = tmp8(19050);
     }
     memo = tmp8Result3;
   }
@@ -179,8 +179,8 @@ function GuildFeedBanner(guild) {
   obj8 = { style: items10, children: items11 };
   items10 = [tmp.content, { width: memo1, marginTop: -32 }];
   const obj9 = { style: tmp.guildIconContainer, children: closure_10(tmp8Result4, obj10) };
-  obj10 = { style: tmp.avatar, guild, size: tmp2(6675).GuildIconSizes.XLARGE, animate: true };
-  tmp8Result4 = sharedValue(6675);
+  obj10 = { style: tmp.avatar, guild, size: tmp2(6677).GuildIconSizes.XLARGE, animate: true };
+  tmp8Result4 = sharedValue(6677);
   items11 = [closure_10(height, obj9), , , ];
   const obj11 = { style: tmp.textContainer, children: items12 };
   items12 = [, ];
@@ -218,9 +218,9 @@ function GuildFeedBanner(guild) {
             },
         children: items13
       };
-      const PressableOpacity = tmp2(6833).PressableOpacity;
+      const PressableOpacity = tmp2(6835).PressableOpacity;
       const obj17 = { size: "custom", color: sharedValue(575).colors.BADGE_INVERTED_BACKGROUND, secondaryColor: sharedValue(575).colors.BADGE_INVERTED_TEXT, style: tmp.publicIcon };
-      const ExperimentalWebBadgeIcon = tmp2(9345).ExperimentalWebBadgeIcon;
+      const ExperimentalWebBadgeIcon = tmp2(9346).ExperimentalWebBadgeIcon;
       items13 = [closure_10(ExperimentalWebBadgeIcon, obj17), ];
       const obj18 = { variant: "body-xs/medium", color: "text-default", children: intl.string(tmp2(1113).t["B/vjCu"]) };
       const Text = tmp2(5736).Text;

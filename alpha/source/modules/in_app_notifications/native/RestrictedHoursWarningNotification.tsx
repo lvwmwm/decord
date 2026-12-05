@@ -1,16 +1,16 @@
-// Module ID: 11455
-// Function ID: 11456
+// Module ID: 11456
+// Function ID: 11457
 // Name: RestrictedHoursWarningNotification
-// Dependencies: [19, 17, 10760, 1071, 21, 5218, 575, 11456, 5783, 10761, 8233, 10815, 5736, 2]
+// Dependencies: [19, 17, 10761, 1071, 21, 5218, 575, 11457, 5783, 10762, 8234, 10816, 5736, 2]
 
-// Module 11455 (RestrictedHoursWarningNotification)
+// Module 11456 (RestrictedHoursWarningNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10760 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10761 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10761 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10762 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -30,7 +30,7 @@ const memoResult = react.memo(function RestrictedHoursWarningNotification(notifi
   notification = notification.notification;
   const type = notification.type;
   let obj2 = { size: "sm", color: type(575).colors.WHITE };
-  const ThemeDarkIcon = notification(11456).ThemeDarkIcon;
+  const ThemeDarkIcon = notification(11457).ThemeDarkIcon;
   const items = [notification.title];
   const items1 = [type];
   const tmp = <View style={closure_9().iconContainer}>{null}</View>;
@@ -46,7 +46,7 @@ const memoResult = react.memo(function RestrictedHoursWarningNotification(notifi
     const obj4 = { screen: metroImportDefault.FAMILY_CENTER };
     obj3.openUserSettings(obj4);
   }, items1);
-  const NotificationPressable = notification(10815).NotificationPressable;
+  const NotificationPressable = notification(10816).NotificationPressable;
   let obj4 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp, children: notification.subtitle };
   return <NotificationPressable icon={tmp} header={memo} onPress={callback} notification={notification}>{null}</NotificationPressable>;
 });

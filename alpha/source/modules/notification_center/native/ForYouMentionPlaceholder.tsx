@@ -1,10 +1,10 @@
-// Module ID: 18899
-// Function ID: 18900
+// Module ID: 18902
+// Function ID: 18903
 // Name: ForYouMentionPlaceholder
 // Dependencies: [19, 17, 5219, 21, 5218, 575, 504, 1658, 5762, 2]
 // Exports: ForYouMentionPlaceholder
 
-// Module 18899 (ForYouMentionPlaceholder)
+// Module 18902 (ForYouMentionPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;

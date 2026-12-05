@@ -1,10 +1,10 @@
-// Module ID: 15095
-// Function ID: 15096
+// Module ID: 15096
+// Function ID: 15097
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5218, 575, 1633, 1499, 1361, 1258, 5783, 5394, 1099, 5658, 5662, 6941, 1113, 5662, 5884, 10458, 5388, 5930, 15096, 5736, 7290, 2]
+// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5218, 575, 1633, 1499, 1361, 1258, 5783, 5394, 1099, 5658, 5662, 6943, 1113, 5662, 5884, 10459, 5388, 5930, 15097, 5736, 7292, 2]
 // Exports: default
 
-// Module 15095 (OneTimeLoginModal)
+// Module 15096 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
@@ -15,8 +15,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
 import AlertModal2 from "AlertModal" /* 5662 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -282,7 +282,7 @@ export default function OneTimeLoginModal(token) {
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15096), style: tmp.logo };
+  let obj6 = { source: token(15097), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };
@@ -299,7 +299,7 @@ export default function OneTimeLoginModal(token) {
   intl2 = token(1113).intl;
   items10 = [closure_12(Text2, obj10), ];
   let obj11 = { textColor: "text-default", text: intl3.string(token(1113).t.FIEwfG), variant: "body-sm/medium", onPress, textStyle: tmp.link };
-  const LinkButton = token(7290).LinkButton;
+  const LinkButton = token(7292).LinkButton;
   intl3 = token(1113).intl;
   items10[1] = closure_12(LinkButton, obj11);
   items9[1] = closure_13(callback1, obj9);

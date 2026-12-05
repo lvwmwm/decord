@@ -1,9 +1,9 @@
-// Module ID: 19073
-// Function ID: 19074
+// Module ID: 19076
+// Function ID: 19077
 // Name: JoinRequestOtherApplications
-// Dependencies: [19, 17, 21, 5218, 575, 5254, 7650, 6947, 19074, 5736, 1113, 19070, 5040, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5254, 7652, 6949, 19077, 5736, 1113, 19073, 5040, 2]
 
-// Module 19073 (JoinRequestOtherApplications)
+// Module 19076 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5040 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
@@ -28,11 +28,11 @@ function ApplicationStatusIcon(status) {
   status = status.status;
   if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED === status) {
     const obj2 = { size: "sm", color: nativeDefault.colors.STATUS_POSITIVE_BACKGROUND, secondaryColor: nativeDefault.colors.STATUS_POSITIVE_TEXT };
-    const CircleCheckIcon = tmp(7650).CircleCheckIcon;
+    const CircleCheckIcon = tmp(7652).CircleCheckIcon;
     return metroRequire(CircleCheckIcon, obj2);
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED === status) {
     const obj = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, secondaryColor: nativeDefault.colors.WHITE };
-    const CircleXIcon = tmp(6947).CircleXIcon;
+    const CircleXIcon = tmp(6949).CircleXIcon;
     return metroRequire(CircleXIcon, obj);
   } else {
     return null;

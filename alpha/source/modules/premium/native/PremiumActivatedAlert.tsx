@@ -1,10 +1,10 @@
-// Module ID: 10136
-// Function ID: 10137
+// Module ID: 10137
+// Function ID: 10138
 // Name: PremiumActivatedAlert
-// Dependencies: [19, 17, 1071, 21, 5218, 6075, 2178, 10137, 10138, 10139, 10140, 10141, 10088, 10142, 10143, 10144, 10145, 10146, 10147, 8585, 10148, 5225, 10149, 10150, 10151, 10152, 10153, 10154, 10155, 10156, 10157, 1113, 6022, 5768, 5930, 10158, 10159, 1188, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 6075, 2178, 10138, 10139, 10140, 10141, 10142, 10089, 10143, 10144, 10145, 10146, 10147, 10148, 8586, 10149, 5225, 10150, 10151, 10152, 10153, 10154, 10155, 10156, 10157, 10158, 1113, 6022, 5768, 5930, 10159, 10160, 1188, 2]
 // Exports: default
 
-// Module 10136 (PremiumActivatedAlert)
+// Module 10137 (PremiumActivatedAlert)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2178 */;
@@ -13,8 +13,8 @@ import AlertDefault from "Alert" /* 5768 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
 import LegacyTokens from "LegacyTokens" /* 6075 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10158 */;
-import ShineAnimationDefault from "ShineAnimation" /* 10159 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10159 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10160 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -127,33 +127,33 @@ export default function PremiumActivatedAlert(subscription) {
   const obj7 = { style: tmp.header, children: items };
   const tmp4Result14 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result15 = tmp4(10137);
-  } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
     tmp4Result15 = tmp4(10138);
-  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
+  } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
     tmp4Result15 = tmp4(10139);
-  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
+  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result15 = tmp4(10140);
-  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
     tmp4Result15 = tmp4(10141);
+  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+    tmp4Result15 = tmp4(10142);
   }
   items = [, , , ];
   const obj8 = { source: tmp4Result15, style: tmp.headerBackground };
   items[0] = hasOwnProperty(tmp4Result14, obj8);
   const tmp4Result16 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result17 = tmp4(10146);
-  } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
     tmp4Result17 = tmp4(10147);
+  } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
+    tmp4Result17 = tmp4(10148);
   } else {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tmp4Result17 = tmp4(10148);
+          tmp4Result17 = tmp4(10149);
         }
       }
     }
-    tmp4Result17 = tmp4(8585);
+    tmp4Result17 = tmp4(8586);
   }
   const obj9 = { source: tmp4Result17, style: tmp9.logo };
   items[1] = hasOwnProperty(tmp4Result16, obj9);
@@ -166,15 +166,15 @@ export default function PremiumActivatedAlert(subscription) {
   items[2] = tmp15Result;
   const tmp4Result19 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result20 = tmp4(10088);
+    tmp4Result20 = tmp4(10089);
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result20 = tmp4(10142);
-  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result20 = tmp4(10143);
-  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
+  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result20 = tmp4(10144);
-  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
     tmp4Result20 = tmp4(10145);
+  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+    tmp4Result20 = tmp4(10146);
   }
   const obj11 = { source: tmp4Result20, style: items1 };
   items1 = [tmp10.headerImage, tmp.headerImage];
@@ -186,40 +186,40 @@ export default function PremiumActivatedAlert(subscription) {
     let tmp4Result22;
     const tmp7Result = shared;
     if (tmp7Result.isThemeDark(tmp6)) {
-      tmp4Result22 = tmp4(10149);
-    } else {
       tmp4Result22 = tmp4(10150);
+    } else {
+      tmp4Result22 = tmp4(10151);
     }
     tmp4Result26 = tmp4Result22;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
     let tmp4Result23;
     const tmp7Result5 = shared;
     if (tmp7Result5.isThemeDark(tmp6)) {
-      tmp4Result23 = tmp4(10151);
-    } else {
       tmp4Result23 = tmp4(10152);
+    } else {
+      tmp4Result23 = tmp4(10153);
     }
     tmp4Result26 = tmp4Result23;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     let tmp4Result24;
     const tmp7Result6 = shared;
     if (tmp7Result6.isThemeDark(tmp6)) {
-      tmp4Result24 = tmp4(10153);
-    } else {
       tmp4Result24 = tmp4(10154);
+    } else {
+      tmp4Result24 = tmp4(10155);
     }
     tmp4Result26 = tmp4Result24;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
     let tmp4Result25;
     const tmp7Result7 = shared;
     if (tmp7Result7.isThemeDark(tmp6)) {
-      tmp4Result25 = tmp4(10155);
-    } else {
       tmp4Result25 = tmp4(10156);
+    } else {
+      tmp4Result25 = tmp4(10157);
     }
     tmp4Result26 = tmp4Result25;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result26 = tmp4(10157);
+    tmp4Result26 = tmp4(10158);
   }
   const items3 = [, ];
   const obj13 = { source: tmp4Result26, style: tmp11.animation };

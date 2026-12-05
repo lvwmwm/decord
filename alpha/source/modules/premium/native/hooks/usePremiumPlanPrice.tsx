@@ -1,13 +1,13 @@
-// Module ID: 10066
-// Function ID: 10067
+// Module ID: 10067
+// Function ID: 10068
 // Name: usePremiumPlanPrice
-// Dependencies: [19, 2182, 6012, 1071, 1082, 8686, 10067, 504, 10070, 8572, 1381, 6686, 559, 7714, 6002, 2]
+// Dependencies: [19, 2182, 6012, 1071, 1082, 8687, 10068, 504, 10071, 8573, 1381, 6688, 559, 7716, 6002, 2]
 // Exports: default
 
-// Module 10066 (usePremiumPlanPrice)
+// Module 10067 (usePremiumPlanPrice)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7714 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7716 */;
 import react from "react" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2182 */;
 import IAPStore from "IAPStore" /* 6012 */;

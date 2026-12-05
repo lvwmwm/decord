@@ -1,10 +1,10 @@
-// Module ID: 8441
-// Function ID: 8442
+// Module ID: 8442
+// Function ID: 8443
 // Name: canAddNewReactions
 // Dependencies: [6048, 5150, 1071, 2]
 // Exports: default
 
-// Module 8441 (canAddNewReactions)
+// Module 8442 (canAddNewReactions)
 import Constants from "Constants" /* 1071 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

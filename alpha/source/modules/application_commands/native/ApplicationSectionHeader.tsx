@@ -1,10 +1,10 @@
-// Module ID: 13187
-// Function ID: 13188
+// Module ID: 13188
+// Function ID: 13189
 // Name: ApplicationSectionHeader
-// Dependencies: [19, 17, 5130, 21, 5218, 575, 504, 13006, 1113, 5930, 5736, 2]
+// Dependencies: [19, 17, 5130, 21, 5218, 575, 504, 13007, 1113, 5930, 5736, 2]
 // Exports: default
 
-// Module 13187 (ApplicationSectionHeader)
+// Module 13188 (ApplicationSectionHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ export default function ApplicationSectionHeader(section) {
       }
     }
   });
-  const obj2 = section(13006);
+  const obj2 = section(13007);
   const applicationCommandsIconSource = obj2.getApplicationCommandsIconSource(section, stateFromStores);
   let nick;
   if (stateFromStores != null) {

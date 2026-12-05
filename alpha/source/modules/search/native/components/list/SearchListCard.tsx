@@ -1,10 +1,10 @@
-// Module ID: 19618
-// Function ID: 19619
+// Module ID: 19619
+// Function ID: 19620
 // Name: SearchListCard
-// Dependencies: [19, 17, 21, 5218, 575, 1188, 5736, 5274, 5832, 9977, 6780, 1113, 6722, 6826, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1188, 5736, 5274, 5832, 9978, 6782, 1113, 6724, 6828, 2]
 // Exports: SearchListCardContainer, SearchListCardContent, SearchListCardFooter, SearchListCardThumbnail
 
-// Module 19618 (SearchListCard)
+// Module 19619 (SearchListCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,9 +12,9 @@ import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import ForumIcon from "ForumIcon" /* 6780 */;
-import Card_Card from "Card/Card" /* 6826 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import ForumIcon from "ForumIcon" /* 6782 */;
+import Card_Card from "Card/Card" /* 6828 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -26,7 +26,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const GroupDMAvatarDefault = tmp2(9977);
+const GroupDMAvatarDefault = tmp2(9978);
 class SearchListContentAuthor {
   constructor(author) {
     let items;

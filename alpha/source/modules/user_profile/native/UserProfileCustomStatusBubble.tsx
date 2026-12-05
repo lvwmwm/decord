@@ -1,10 +1,10 @@
-// Module ID: 14596
-// Function ID: 14597
+// Module ID: 14598
+// Function ID: 14599
 // Name: UserProfileCustomStatusBubble
-// Dependencies: [32, 19, 17, 7685, 1392, 1082, 21, 1381, 5218, 575, 8070, 5043, 5930, 1416, 5736, 7600, 5727, 8855, 10472, 5774, 5645, 14597, 7661, 1113, 6833, 12916, 2]
+// Dependencies: [32, 19, 17, 7687, 1392, 1082, 21, 1381, 5218, 575, 8071, 5043, 5930, 1416, 5736, 7602, 5727, 8856, 10473, 5774, 5645, 14599, 7663, 1113, 6835, 12917, 2]
 // Exports: default
 
-// Module 14596 (UserProfileCustomStatusBubble)
+// Module 14598 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -13,11 +13,11 @@ import UserSettings from "UserSettings" /* 5043 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import Constants2 from "Constants" /* 7685 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14597 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import Constants2 from "Constants" /* 7687 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14599 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

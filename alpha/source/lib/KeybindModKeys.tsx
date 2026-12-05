@@ -1,9 +1,9 @@
-// Module ID: 15834
-// Function ID: 15835
+// Module ID: 15835
+// Function ID: 15836
 // Name: KeybindModKeys
 // Dependencies: [1381, 2]
 
-// Module 15834 (KeybindModKeys)
+// Module 15835 (KeybindModKeys)
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 21029
-// Function ID: 21030
+// Module ID: 21036
+// Function ID: 21037
 // Name: ApplicationStreamingManager
-// Dependencies: [19, 5616, 5525, 5430, 21, 3, 21030, 5644, 21031, 2124, 12109, 5580, 2]
+// Dependencies: [19, 5616, 5525, 5430, 21, 3, 21037, 5644, 21038, 2124, 12110, 5580, 2]
 
-// Module 21029 (ApplicationStreamingManager)
+// Module 21036 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 5430 */;
 import StreamSettingsConstants from "StreamSettingsConstants" /* 5525 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12109 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12110 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
-import ApplicationStreamingManager2 from "go_live/ApplicationStreamingManager" /* 21030 */;
+import ApplicationStreamingManager2 from "go_live/ApplicationStreamingManager" /* 21037 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

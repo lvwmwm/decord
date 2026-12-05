@@ -1,14 +1,14 @@
-// Module ID: 18327
-// Function ID: 18328
+// Module ID: 18329
+// Function ID: 18330
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5069, 21, 5218, 575, 504, 6628, 5254, 8845, 18328, 1113, 2712, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5069, 21, 5218, 575, 504, 6629, 5254, 8846, 18330, 1113, 2712, 5750, 2]
 // Exports: default
 
-// Module 18327 (InterestGuildJoinButton)
+// Module 18329 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import reactDefault from "react" /* 8845 */;
+import reactDefault from "react" /* 8846 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -141,7 +141,7 @@ export default function InterestGuildJoinButton(guildId) {
   const items = [closure_7];
   const items1 = [guildId];
   let stateFromStores = obj.useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
-  let obj2 = guildId(6628);
+  let obj2 = guildId(6629);
   const currentUserGuildJoinRequest = obj2.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {

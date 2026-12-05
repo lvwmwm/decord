@@ -1,17 +1,17 @@
-// Module ID: 11366
-// Function ID: 11367
+// Module ID: 11367
+// Function ID: 11368
 // Name: DoubleTapReminderToast
-// Dependencies: [5064, 5250, 5051, 5043, 8438, 5925, 1113, 11367, 2]
+// Dependencies: [5064, 5250, 5051, 5043, 8439, 5925, 1113, 11368, 2]
 // Exports: maybeShowDoubleTapReminderToast
 
-// Module 11366 (DoubleTapReminderToast)
+// Module 11367 (DoubleTapReminderToast)
 import intl2 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8438 */;
-import DoubleTapEmojiUpdatedToast from "DoubleTapEmojiUpdatedToast" /* 11367 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8439 */;
+import DoubleTapEmojiUpdatedToast from "DoubleTapEmojiUpdatedToast" /* 11368 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

@@ -1,17 +1,17 @@
-// Module ID: 12145
-// Function ID: 12146
+// Module ID: 12146
+// Function ID: 12147
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 5089, 11400, 21, 5645, 12146, 12147, 1266, 504, 8962, 2708, 10645, 7619, 1113, 5750, 2]
+// Dependencies: [19, 5089, 11401, 21, 5645, 12147, 12148, 1266, 504, 8963, 2708, 10646, 7621, 1113, 5750, 2]
 // Exports: default
 
-// Module 12145 (GameOrganizationCantJoinActionSheet)
+// Module 12146 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12146 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12147 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -19,7 +19,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 const _modDef2708 = tmp(2708);
-const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12147);
+const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12148);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -69,7 +69,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     } else {
       lXyJMS = _modDef2708["IIR/NZ"];
     }
-    const PromoSheet = tmp9(10645).PromoSheet;
+    const PromoSheet = tmp9(10646).PromoSheet;
     const intl = tmp9(1113).intl;
     const obj4 = { displayNoun: str };
     const intl2 = tmp9(1113).intl;

@@ -1,15 +1,15 @@
-// Module ID: 13991
-// Function ID: 13992
+// Module ID: 13992
+// Function ID: 13993
 // Name: PremiumSubscriptionPricingUpsell
-// Dependencies: [32, 19, 17, 2193, 1389, 2182, 2183, 6012, 1071, 1391, 21, 5218, 504, 2178, 10235, 10103, 8572, 5736, 1381, 6003, 6002, 1113, 2030, 2]
+// Dependencies: [32, 19, 17, 2193, 1389, 2182, 2183, 6012, 1071, 1391, 21, 5218, 504, 2178, 10236, 10104, 8573, 5736, 1381, 6003, 6002, 1113, 2030, 2]
 // Exports: default
 
-// Module 13991 (PremiumSubscriptionPricingUpsell)
+// Module 13992 (PremiumSubscriptionPricingUpsell)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10235 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
@@ -65,7 +65,7 @@ function PricingSubheadingCopy() {
   let tmp16;
   let tmp2Result17;
   let tmp2Result18;
-  const f107399 = () => {
+  const f107412 = () => {
     const items = [IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_GUILD_1_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_PREMIUM_GUILD_1_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_YEARLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_PREMIUM_GUILD_1_YEARLY)];
     return items;
   };
@@ -101,8 +101,8 @@ function PricingSubheadingCopy() {
   }, []);
   const items4 = [IAPStore];
   const obj7 = require("get initialized");
-  [tmp12, tmp13, tmp14, tmp15, tmp16] = str2(obj7.useStateFromStoresArray(items4, f107399), 5);
-  str2(obj7.useStateFromStoresArray(items4, f107399), 5);
+  [tmp12, tmp13, tmp14, tmp15, tmp16] = str2(obj7.useStateFromStoresArray(items4, f107412), 5);
+  str2(obj7.useStateFromStoresArray(items4, f107412), 5);
   const obj8 = IAPStore;
   if (stateFromStores2 == null) {
     stateFromStores2 = closure_13[constants.PREMIUM_MONTH_GUILD];

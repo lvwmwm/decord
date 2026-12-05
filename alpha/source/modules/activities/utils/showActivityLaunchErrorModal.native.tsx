@@ -1,10 +1,10 @@
-// Module ID: 9875
-// Function ID: 9876
+// Module ID: 9876
+// Function ID: 9877
 // Name: showActivityLaunchErrorModal
 // Dependencies: [5644, 1113, 2]
 // Exports: default
 
-// Module 9875 (showActivityLaunchErrorModal)
+// Module 9876 (showActivityLaunchErrorModal)
 import intl2 from "intl" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import size from "module_2" /* 2 */;

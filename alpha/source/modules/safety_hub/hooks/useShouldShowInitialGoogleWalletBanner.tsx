@@ -1,15 +1,15 @@
-// Module ID: 16539
-// Function ID: 16540
+// Module ID: 16541
+// Function ID: 16542
 // Name: useShouldShowInitialGoogleWalletBanner
-// Dependencies: [5, 32, 19, 8036, 8010, 504, 1381, 8009, 8041, 1402, 8044, 2]
+// Dependencies: [5, 32, 19, 8037, 8011, 504, 1381, 8010, 8042, 1402, 8045, 2]
 // Exports: useShouldShowInitialGoogleWalletBanner
 
-// Module 16539 (useShouldShowInitialGoogleWalletBanner)
-import SafetyHubConstants from "SafetyHubConstants" /* 8010 */;
+// Module 16541 (useShouldShowInitialGoogleWalletBanner)
+import SafetyHubConstants from "SafetyHubConstants" /* 8011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8036 */;
+import SafetyHubStore from "SafetyHubStore" /* 8037 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
                 c2 = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: obj5.fetchAgeVerificationMethodsV2SuspendedUser(), done: false };
+                const obj6 = { value: obj5.getAgeVerificationMethodsV2(), done: false };
                 obj5 = _true(closure_2_1[8]);
                 return obj6;
               }

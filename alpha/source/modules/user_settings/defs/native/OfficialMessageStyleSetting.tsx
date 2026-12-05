@@ -1,17 +1,17 @@
-// Module ID: 17247
-// Function ID: 17248
+// Module ID: 17249
+// Function ID: 17250
 // Name: OfficialMessageStyleSetting
-// Dependencies: [19, 5219, 8444, 504, 16118, 1113, 11686, 2]
+// Dependencies: [19, 5219, 8445, 504, 16119, 1113, 11687, 2]
 // Exports: onOfficialMessageStyleSettingValueChange, useOfficialMessageStyleSettingOptions, useOfficialMessageStyleSettingValue
 
-// Module 17247 (OfficialMessageStyleSetting)
+// Module 17249 (OfficialMessageStyleSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl5 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16118 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16119 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 function useOfficialMessageStyleSettingValue() {

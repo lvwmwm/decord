@@ -1,15 +1,15 @@
-// Module ID: 20318
-// Function ID: 20319
+// Module ID: 20325
+// Function ID: 20326
 // Name: ChannelSafetyWarningsManager
-// Dependencies: [5067, 5121, 11541, 11582, 20319, 7587, 2]
+// Dependencies: [5067, 5121, 11542, 11583, 20326, 7589, 2]
 
-// Module 20318 (ChannelSafetyWarningsManager)
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11541 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11582 */;
-import showTakeoverModal2 from "showTakeoverModal" /* 20319 */;
+// Module 20325 (ChannelSafetyWarningsManager)
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11542 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11583 */;
+import showTakeoverModal2 from "showTakeoverModal" /* 20326 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 function handleChannelSelect(channelId) {

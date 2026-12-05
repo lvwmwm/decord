@@ -1,15 +1,15 @@
-// Module ID: 11488
-// Function ID: 11489
+// Module ID: 11489
+// Function ID: 11490
 // Name: NsfwGateChat
-// Dependencies: [19, 17, 21, 5218, 575, 5930, 11489, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5930, 11490, 5736, 1113, 2]
 // Exports: default
 
-// Module 11488 (NsfwGateChat)
+// Module 11489 (NsfwGateChat)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11489 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11490 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

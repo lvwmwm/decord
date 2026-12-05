@@ -1,12 +1,12 @@
-// Module ID: 17725
-// Function ID: 17726
+// Module ID: 17727
+// Function ID: 17728
 // Name: DesignSystemsAlertModalSetting
-// Dependencies: [8444, 1071, 11686, 17726, 2]
+// Dependencies: [8445, 1071, 11687, 17728, 2]
 
-// Module 17725 (DesignSystemsAlertModalSetting)
+// Module 17727 (DesignSystemsAlertModalSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

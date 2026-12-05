@@ -1,15 +1,15 @@
-// Module ID: 14132
-// Function ID: 14133
+// Module ID: 14133
+// Function ID: 14134
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 5066, 5413, 5894, 1071, 5414, 1088, 14133, 568, 1108, 1258, 5139, 7759, 7809, 7807, 5420, 14134, 7810, 5421, 7755, 2124, 14136, 14137, 2]
+// Dependencies: [5, 32, 5066, 5413, 5894, 1071, 5414, 1088, 14134, 568, 1108, 1258, 5139, 7761, 7811, 7809, 5420, 14135, 7812, 5421, 7757, 2124, 14137, 14138, 2]
 
-// Module 14132 (PostMessageTransport)
+// Module 14133 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FramesConstants from "FramesConstants" /* 5414 */;
-import RPCErrorDefault from "RPCError" /* 7759 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7809 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14133 */;
+import RPCErrorDefault from "RPCError" /* 7761 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7811 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14134 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7807).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7809).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {

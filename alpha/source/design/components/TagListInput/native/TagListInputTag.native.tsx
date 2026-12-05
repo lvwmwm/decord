@@ -1,15 +1,15 @@
-// Module ID: 9191
-// Function ID: 9192
+// Module ID: 9192
+// Function ID: 9193
 // Name: TagListInputTag
-// Dependencies: [19, 17, 21, 5218, 575, 1113, 9192, 6833, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1113, 9193, 6835, 5736, 2]
 // Exports: TagListInputTagComponent
 
-// Module 9191 (TagListInputTag)
+// Module 9192 (TagListInputTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Pressables from "Pressables" /* 6833 */;
-import reactDefault from "react" /* 9192 */;
+import Pressables from "Pressables" /* 6835 */;
+import reactDefault from "react" /* 9193 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -40,7 +40,7 @@ export function TagListInputTagComponent(end) {
   let start;
   let str;
   let tag;
-  const f97075 = () => closure_1_0("remove");
+  const f97088 = () => closure_1_0("remove");
   ({ tag, selected, onPress: closure_129_0, start } = end);
   if (start === undefined) {
     start = false;
@@ -53,10 +53,10 @@ export function TagListInputTagComponent(end) {
   const intl = intl2.intl;
   const obj = { text: tag.text };
   const formatToPlainStringResult = intl.formatToPlainString(intl2.t["0Vb9FQ"], obj);
-  ({ onAccessibilityAction, accessibilityActions } = reactDefault(f97075, formatToPlainStringResult));
+  ({ onAccessibilityAction, accessibilityActions } = reactDefault(f97088, formatToPlainStringResult));
   const items = [tmp.tagWrapper, , , ];
   let prop;
-  reactDefault(f97075, formatToPlainStringResult);
+  reactDefault(f97088, formatToPlainStringResult);
   const PressableOpacity = Pressables.PressableOpacity;
   const tmp6 = hasOwnProperty;
   if (selected) {

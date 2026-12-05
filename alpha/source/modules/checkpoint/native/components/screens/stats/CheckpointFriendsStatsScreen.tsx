@@ -1,19 +1,19 @@
-// Module ID: 12716
-// Function ID: 12717
+// Module ID: 12717
+// Function ID: 12718
 // Name: CheckpointFriendsStatsScreen
-// Dependencies: [32, 19, 17, 5219, 12429, 6145, 12440, 21, 575, 5218, 12672, 504, 12717, 12718, 12662, 5274, 6514, 12719, 1658, 1499, 12721, 12664, 1113, 3590, 12481, 12722, 3558, 12723, 2]
+// Dependencies: [32, 19, 17, 5219, 12430, 6145, 12441, 21, 575, 5218, 12673, 504, 12718, 12719, 12663, 5274, 6515, 12720, 1658, 1499, 12722, 12665, 1113, 3590, 12482, 12723, 3558, 12724, 2]
 // Exports: default
 
-// Module 12716 (CheckpointFriendsStatsScreen)
+// Module 12717 (CheckpointFriendsStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12672 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12673 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import CheckpointStore from "CheckpointStore" /* 12429 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12440 */;
+import CheckpointStore from "CheckpointStore" /* 12430 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12441 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -326,7 +326,7 @@ export default function CheckpointFriendsStatsScreen(arg0) {
       }
       tmp36Result7 = tmp36Result6;
     } else {
-      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "error" };
+      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "fileBytes" };
       user3 = undefined;
       const tmp23Result16 = width(height[20]);
       if (stateFromStores1 != null) {

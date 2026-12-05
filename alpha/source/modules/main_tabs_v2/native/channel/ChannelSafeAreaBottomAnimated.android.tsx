@@ -1,15 +1,15 @@
-// Module ID: 13470
-// Function ID: 13471
+// Module ID: 13471
+// Function ID: 13472
 // Name: ChannelSafeAreaBottomAnimated
-// Dependencies: [19, 17, 21, 11517, 1658, 11528, 11526, 12778, 2]
+// Dependencies: [19, 17, 21, 11518, 1658, 11529, 11527, 12779, 2]
 
-// Module 13470 (ChannelSafeAreaBottomAnimated)
+// Module 13471 (ChannelSafeAreaBottomAnimated)
 import Fragment from "Fragment" /* 21 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11517 */;
-import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11526 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11528 */;
-import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12778 */;
+import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11518 */;
+import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11527 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11529 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12779 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

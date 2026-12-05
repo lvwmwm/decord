@@ -1,14 +1,14 @@
-// Module ID: 20104
-// Function ID: 20105
+// Module ID: 20105
+// Function ID: 20106
 // Name: useControlsHoverGesture
-// Dependencies: [19, 11495, 11493, 11494, 1658, 6991, 1711, 2]
+// Dependencies: [19, 11496, 11494, 11495, 1658, 6993, 1711, 2]
 // Exports: default
 
-// Module 20104 (useControlsHoverGesture)
+// Module 20105 (useControlsHoverGesture)
 import _mod1711 from "module_1711" /* 1711 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11493 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11494 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11496 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

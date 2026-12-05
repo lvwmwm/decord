@@ -1,12 +1,14 @@
-// Module ID: 18859
-// Function ID: 18860
+// Module ID: 18861
+// Function ID: 18862
 // Name: useSoundboardConfig
-// Dependencies: [19, 5067, 2136, 504, 18860, 14265, 1113, 2]
+// Dependencies: [19, 5067, 2136, 5064, 504, 18862, 18863, 5250, 5051, 14266, 1113, 2]
 // Exports: default
 
-// Module 18859 (useSoundboardConfig)
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14265 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18860 */;
+// Module 18861 (useSoundboardConfig)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14266 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18863 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -15,17 +17,16 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
+const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const SoundboardButtonLocation = { VOICE_CONTROLS: "call control drawer", VOICE_PANEL_CONTROLS: "voice panel controls", VOICE_PANEL_DOCK: "voice panel dock" };
 let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useSoundboardConfig.tsx");
 
 export default function useSoundboardConfig(arg0, analyticsSource) {
   let closure_0;
   let deaf;
+  let enabled;
   let stringResult;
-  const f117460 = () => {
-    const tmp = canChannelUseSoundboardDefault;
-    return tmp(ChannelStore.getChannel(closure_0));
-  };
+  let tmp7;
   _require = arg0;
   let tmp = _require;
   let obj = require("get initialized");
@@ -37,7 +38,9 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
     if (tmp4.VOICE_PANEL_CONTROLS !== analyticsSource) {
       flag = false;
     }
-    const items1 = [arg0, analyticsSource];
+    const tmpResult = tmp(enabled[5]);
+    enabled = tmpResult.useSoundboardMobileNUXConfig({ location: "useSoundboardConfig" }).enabled;
+    const items1 = [arg0, analyticsSource, enabled];
     const items2 = [arg0];
     const callback = react.useCallback(() => {
       let flag;
@@ -57,14 +60,23 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
           }
         }
         const result = showSoundboardSoundPickerActionSheet(obj);
+        const tmp3 = enabled;
+        if (tmp3) {
+          const obj2 = { dismissAction: ContentDismissActionType.INDIRECT_ACTION };
+          const tmp6Result = DismissibleContentUnsafeUtils;
+          const result1 = tmp6Result.UNSAFE_markDismissibleContentAsDismissed(tmp6(5051).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX, obj2);
+        }
       }
     }, items1);
-    const obj2 = { visible: flag, handlePress: callback, disabled: stateFromStores || !react.useMemo(f117460, items2), disabledAccessibilityHint: stringResult };
+    let obj2 = { visible: flag, handlePress: callback, disabled: tmp7, disabledAccessibilityHint: stringResult };
     stringResult = undefined;
-    stateFromStores || !react.useMemo(f117460, items2);
+    tmp7 = stateFromStores || !react.useMemo(() => {
+      const tmp = canChannelUseSoundboardDefault;
+      return tmp(ChannelStore.getChannel(closure_0));
+    }, items2);
     if (stateFromStores) {
-      const intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t.X1lQli);
+      const intl = tmp(tmp2[10]).intl;
+      stringResult = intl.string(tmp(tmp2[10]).t.X1lQli);
     }
     return obj2;
   }

@@ -1,20 +1,20 @@
-// Module ID: 14185
-// Function ID: 14186
+// Module ID: 14186
+// Function ID: 14187
 // Name: GlobalStageChannelStatus
-// Dependencies: [5, 32, 19, 17, 5646, 5072, 1071, 21, 5218, 575, 5832, 1113, 504, 5745, 13201, 8210, 14177, 6055, 8004, 5872, 7974, 7969, 1188, 5736, 14186, 5751, 5750, 11460, 9917, 6022, 5240, 9892, 6722, 2]
+// Dependencies: [5, 32, 19, 17, 5646, 5072, 1071, 21, 5218, 575, 5832, 1113, 504, 5745, 13202, 8211, 14178, 6055, 8005, 5872, 7975, 7970, 1188, 5736, 14187, 5751, 5750, 11461, 9918, 6022, 5240, 9893, 6724, 2]
 // Exports: default
 
-// Module 14185 (GlobalStageChannelStatus)
+// Module 14186 (GlobalStageChannelStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
-import StatusBarDefault from "StatusBar" /* 9892 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11460 */;
-import PushNotificationDefault from "PushNotification" /* 13201 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7975 */;
+import StatusBarDefault from "StatusBar" /* 9893 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11461 */;
+import PushNotificationDefault from "PushNotification" /* 13202 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -175,20 +175,20 @@ class StageChannelRaiseHandAck {
     [tmp10, c3] = _slicedToArray(react.useState(false), 2);
     const tmp9 = _slicedToArray(react.useState(false), 2);
     let id1;
-    const useStageBlockedUsersCount = channel(8210).useStageBlockedUsersCount;
-    const tmp11 = channel(8210);
+    const useStageBlockedUsersCount = channel(8211).useStageBlockedUsersCount;
+    const tmp11 = channel(8211);
     if (channel != null) {
       id1 = channel.id;
     }
     const stageBlockedUsersCount = useStageBlockedUsersCount(id1);
     let id2;
-    const useStageIgnoredUsersCount = tmp6(8210).useStageIgnoredUsersCount;
-    channel(8210);
+    const useStageIgnoredUsersCount = tmp6(8211).useStageIgnoredUsersCount;
+    channel(8211);
     if (channel != null) {
       id2 = channel.id;
     }
     const stageIgnoredUsersCount = useStageIgnoredUsersCount(id2);
-    channel(14177);
+    channel(14178);
     if (channel != null) {
       const id = channel.id;
     }
@@ -206,7 +206,7 @@ class StageChannelRaiseHandAck {
       items3 = [closure_10(View, obj4), , ];
       if (stageBlockedUsersCount > 0) {
         const obj6 = { style: tmp.row, children: closure_10(Text, obj7) };
-        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14186)(stageBlockedUsersCount, stageIgnoredUsersCount) };
+        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14187)(stageBlockedUsersCount, stageIgnoredUsersCount) };
         Text = tmp6(5736).Text;
         tmp22Result = tmp22(tmp21, obj6);
       } else {
@@ -291,7 +291,7 @@ export default function GlobalStageChannelStatus(arg0) {
     stringResult = intl.string(id(1113).t["/YzI63"]);
   }
   const tmp7 = useIsInvitedToSpeakDefault();
-  let invitedHeaderText = tmp3(9917)(id);
+  let invitedHeaderText = tmp3(9918)(id);
   const items = [StageInstanceStore];
   const items1 = [id];
   const obj = id(504);
@@ -329,7 +329,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2 = [closure_10(StatusBarDefault, obj4), , ];
           const obj5 = { style: activeSpeakerIcon, size: id(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result2.getChannelIconWithGuild(channel, guild) };
           const Icon = tmp8(1188).Icon;
-          tmp8Result2 = id(6722);
+          tmp8Result2 = id(6724);
           items2[1] = closure_10(Icon, obj5);
           let tmp13Result = "" !== str2;
           const LegacyText = tmp8(1188).LegacyText;

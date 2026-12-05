@@ -1,18 +1,18 @@
-// Module ID: 16651
-// Function ID: 16652
+// Module ID: 16653
+// Function ID: 16654
 // Name: IOSConversationSuggestionsSetting
-// Dependencies: [19, 17, 8444, 1260, 1265, 5133, 1381, 3, 11686, 1113, 2]
+// Dependencies: [19, 17, 8445, 1260, 1265, 5133, 1381, 3, 11687, 1113, 2]
 
-// Module 16651 (IOSConversationSuggestionsSetting)
+// Module 16653 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _slicedToArray from "_slicedToArray" /* 5133 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
 import react from "react" /* 19 */;
 import module_1260 from "module_1260" /* 1260 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 let conversationSuggestionsEnabled;

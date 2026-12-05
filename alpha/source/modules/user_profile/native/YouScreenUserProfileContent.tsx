@@ -1,50 +1,50 @@
-// Module ID: 19757
-// Function ID: 19758
+// Module ID: 19758
+// Function ID: 19759
 // Name: YouScreenUserProfileContent
-// Dependencies: [32, 19, 17, 5059, 7770, 7815, 8741, 7685, 5064, 16419, 21, 9682, 18792, 1381, 8851, 8836, 15637, 15672, 5727, 575, 8855, 5051, 15545, 5750, 9989, 6669, 1113, 19758, 19763, 19754, 19765, 19766, 15617, 15618, 12780, 17634, 9671, 15620, 14609, 19767, 15621, 19768, 1506, 8760, 8837, 8841, 504, 8834, 8745, 5961, 19770, 14888, 15664, 14808, 15685, 8828, 14600, 19771, 15688, 15696, 15547, 14619, 15691, 19773, 15606, 15702, 15711, 15717, 9236, 1658, 7628, 14596, 9212, 13435, 2]
+// Dependencies: [32, 19, 17, 5059, 7772, 7817, 8742, 7687, 5064, 16420, 21, 9683, 18794, 1381, 8852, 8837, 15638, 15673, 5727, 575, 8856, 5051, 15546, 5750, 9990, 6671, 1113, 19759, 19764, 19755, 19766, 19767, 15618, 15619, 12781, 17636, 9672, 15621, 14611, 19768, 15622, 19769, 1506, 8761, 8838, 8842, 504, 8835, 8746, 5961, 19771, 14890, 15665, 14810, 15686, 8829, 14602, 19772, 15689, 15697, 15548, 14621, 15692, 19774, 15607, 15703, 15712, 15718, 9237, 1658, 7630, 14598, 9213, 13436, 2]
 // Exports: default
 
-// Module 19757 (YouScreenUserProfileContent)
+// Module 19758 (YouScreenUserProfileContent)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5059 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
-import Constants from "Constants" /* 7685 */;
-import Constants2 from "Constants" /* 8741 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
-import UserProfileAvatarDefault from "UserProfileAvatar" /* 8851 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9671 */;
-import Tracking from "Tracking" /* 9682 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12780 */;
-import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 14600 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14609 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14619 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 15547 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 15606 */;
-import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15617 */;
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15618 */;
-import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15620 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15637 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15672 */;
-import UserProfileConnections from "UserProfileConnections" /* 15691 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15696 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15702 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15711 */;
-import UserProfileEditConstants from "UserProfileEditConstants" /* 16419 */;
-import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17634 */;
-import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18792 */;
-import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19765 */;
-import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19766 */;
-import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19767 */;
-import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19768 */;
-import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19771 */;
-import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19773 */;
+import Constants from "Constants" /* 7687 */;
+import Constants2 from "Constants" /* 8742 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8837 */;
+import UserProfileAvatarDefault from "UserProfileAvatar" /* 8852 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9672 */;
+import Tracking from "Tracking" /* 9683 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12781 */;
+import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 14602 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14611 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14621 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 15548 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 15607 */;
+import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15618 */;
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15619 */;
+import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15621 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15638 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15673 */;
+import UserProfileConnections from "UserProfileConnections" /* 15692 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15697 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15703 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15712 */;
+import UserProfileEditConstants from "UserProfileEditConstants" /* 16420 */;
+import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17636 */;
+import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18794 */;
+import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19766 */;
+import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19767 */;
+import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19768 */;
+import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19769 */;
+import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19772 */;
+import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19774 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -251,7 +251,7 @@ function YouScreenPrimaryInfoSection(arg0) {
   const tmp31 = View;
   if (tmp32Result) {
     const obj6 = { targetRef: entryPointRef, userId: id, variantProps: badgeDirectoryNuxCoachmarkVariant.variantProps, visible: tmp28, markAsDismissed: tmp27 };
-    tmp32Result = tmp32(tmp(15621), obj6);
+    tmp32Result = tmp32(tmp(15622), obj6);
   }
   items2[2] = tmp32Result;
   items2[3] = map1(EditSection, { navigateToProfileCustomization, initialEditingTab, isProfileLoaded, visibleContent: tmp26, markAsDismissed: tmp27 });
@@ -464,14 +464,14 @@ export default function YouScreenUserProfileContent(user) {
     const tmp6 = navigateToPremium;
     if (tmp3Result) {
       const obj4 = { navigateToPremium: tmp6, navigateToShop, hasCustomProfileTheme };
-      tmp3Result = tmp3(tmp4(15688), obj4);
+      tmp3Result = tmp3(tmp4(15689), obj4);
     }
     items2[1] = tmp3Result;
     items2[2] = map1(CheckpointProfileEntrypointDefault, { source: "user_profile" });
     let tmp3Result2 = enabled;
     if (tmp3Result2) {
       const obj5 = { orbWalletEntryRowRef: ref2 };
-      tmp3Result2 = tmp3(tmp4(17634), obj5);
+      tmp3Result2 = tmp3(tmp4(17636), obj5);
     }
     items2[3] = tmp3Result2;
     const obj6 = { user, currentUser: user, style: items };

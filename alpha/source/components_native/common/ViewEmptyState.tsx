@@ -1,10 +1,10 @@
-// Module ID: 7391
-// Function ID: 7392
+// Module ID: 7393
+// Function ID: 7394
 // Name: ViewEmptyState
 // Dependencies: [19, 17, 1071, 21, 5218, 5820, 575, 5930, 1188, 2]
 // Exports: default
 
-// Module 7391 (ViewEmptyState)
+// Module 7393 (ViewEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

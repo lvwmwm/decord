@@ -1,10 +1,10 @@
-// Module ID: 7753
-// Function ID: 7754
+// Module ID: 7755
+// Function ID: 7756
 // Name: isPostMessageSocket
 // Dependencies: [5894, 2]
 // Exports: default
 
-// Module 7753 (isPostMessageSocket)
+// Module 7755 (isPostMessageSocket)
 import Constants from "Constants" /* 5894 */;
 import size from "module_2" /* 2 */;
 

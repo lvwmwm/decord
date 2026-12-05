@@ -1,11 +1,16 @@
 // Module ID: 16019
 // Function ID: 16020
-// Dependencies: [16017]
+// Dependencies: [16015]
 
 // Module 16019
-import _mod16017 from "module_16017" /* 16017 */;
+import _mod16015 from "module_16015" /* 16015 */;
 
-let closure_0 = _mod16017({}.toString);
-let closure_1 = _mod16017("".slice);
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export default !_mod16015(() => {
+  const fn = () => {
+
+  };
+  const bindResult = fn.bind();
+  const hasOwnPropertyResult = typeof bindResult !== "function" || bindResult.hasOwnProperty("prototype");
+  return hasOwnPropertyResult;
+});

@@ -1,10 +1,10 @@
-// Module ID: 8223
-// Function ID: 8224
+// Module ID: 8224
+// Function ID: 8225
 // Name: FormSwitch
 // Dependencies: [19, 17, 21, 5218, 575, 6022, 5225, 2]
 // Exports: default
 
-// Module 8223 (FormSwitch)
+// Module 8224 (FormSwitch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

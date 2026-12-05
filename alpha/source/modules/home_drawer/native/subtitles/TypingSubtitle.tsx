@@ -1,13 +1,13 @@
-// Module ID: 18743
-// Function ID: 18744
+// Module ID: 18745
+// Function ID: 18746
 // Name: TypingSubtitle
-// Dependencies: [19, 17, 21, 18742, 6722, 6772, 5736, 2]
+// Dependencies: [19, 17, 21, 18744, 6724, 6774, 5736, 2]
 // Exports: default
 
-// Module 18743 (TypingSubtitle)
+// Module 18745 (TypingSubtitle)
 import react_native from "react-native" /* 17 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18742 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18744 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ export default function TypingSubtitle(arg0) {
     channelIconComponentWithGuild = tmpResult.getChannelIconComponentWithGuild(channel, guild);
   }
   if (channelIconComponentWithGuild == null) {
-    channelIconComponentWithGuild = tmp(6772).TextIcon;
+    channelIconComponentWithGuild = tmp(6774).TextIcon;
   }
   let tmp7 = null;
   const obj2 = { style: subtitleStyles.subtitleRow, children: items };

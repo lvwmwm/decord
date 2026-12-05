@@ -1,13 +1,13 @@
-// Module ID: 18365
-// Function ID: 18366
+// Module ID: 18367
+// Function ID: 18368
 // Name: GlobalDiscoveryGamesStore
-// Dependencies: [18366, 559, 504, 572, 2]
+// Dependencies: [18368, 559, 504, 572, 2]
 
-// Module 18365 (GlobalDiscoveryGamesStore)
+// Module 18367 (GlobalDiscoveryGamesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18366 */;
+import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18368 */;
 import size from "module_2" /* 2 */;
 
 let set;

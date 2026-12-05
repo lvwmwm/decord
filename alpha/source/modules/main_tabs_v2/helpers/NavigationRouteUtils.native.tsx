@@ -1,7 +1,7 @@
 // Module ID: 5394
 // Function ID: 5395
 // Name: NavigationRouteUtils
-// Dependencies: [32, 19, 5395, 1506, 1271, 5396, 9784, 5785, 5801, 2]
+// Dependencies: [32, 19, 5395, 1506, 1271, 5396, 9785, 5785, 5801, 2]
 // Exports: coerceChannelSecondaryViewChatRoute, coerceICYMIRoute, coerceModalRoute, coerceSidebarRoute, getCurrentNavigationRouteName, getCurrentRouteParents, getICYMIRouteIfActive, getOpenModalKey, getSelectedChannelFromRoute, getSelectedGuildFromRoute, getTabsRouteIfActive, isGuildsOnTopOfTabs, navigateToChannel, navigateToContextMenuCommands, navigateToCreateThread, navigateToNewGroupDM, navigateToRootTab, popAllModals, popModalsAboveKey, popScreens, pushModal, resetToAuthRoute, routesBelowFirstRemoved, setHomeDrawerState, useCurrentNavigationRouteName, useIsModalOpen, useOpenModalKey
 
 // Module 5394 (NavigationRouteUtils)
@@ -9,7 +9,7 @@ import v1 from "v1" /* 1271 */;
 import Link from "Link" /* 1506 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import react_nativeDefault from "react-native" /* 9784 */;
+import react_nativeDefault from "react-native" /* 9785 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

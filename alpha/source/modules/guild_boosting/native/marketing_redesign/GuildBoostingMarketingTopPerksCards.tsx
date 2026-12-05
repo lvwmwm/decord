@@ -1,19 +1,19 @@
-// Module ID: 15023
-// Function ID: 15024
+// Module ID: 15024
+// Function ID: 15025
 // Name: GuildBoostingMarketingTopPerksCards
-// Dependencies: [19, 17, 5219, 21, 5218, 575, 1113, 5930, 15024, 6613, 15025, 15026, 5736, 13377, 2]
+// Dependencies: [19, 17, 5219, 21, 5218, 575, 1113, 5930, 15025, 6614, 15026, 15027, 5736, 13378, 2]
 // Exports: default
 
-// Module 15023 (GuildBoostingMarketingTopPerksCards)
+// Module 15024 (GuildBoostingMarketingTopPerksCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6613 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15024 */;
-import AssetRegistry from "AssetRegistry" /* 15025 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15026 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6614 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15025 */;
+import AssetRegistry from "AssetRegistry" /* 15026 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15027 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;

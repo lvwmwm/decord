@@ -1,10 +1,10 @@
-// Module ID: 20419
-// Function ID: 20420
+// Module ID: 20426
+// Function ID: 20427
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5067, 11698, 20420, 20412, 8757, 2]
+// Dependencies: [5, 5067, 11699, 20427, 20419, 8758, 2]
 // Exports: default
 
-// Module 20419 (resolveUserProfileCodedLink)
+// Module 20426 (resolveUserProfileCodedLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
       tmp10 = guild_id;
     }
     guild_id = tmp10;
-    const tmp6Result = tmp6(20412);
+    const tmp6Result = tmp6(20419);
     const result = tmp6Result.queueMessageLinkFetch(_asyncToGenerator(async (arg0, value) => {
       let v1;
       if (c0 === 2) {

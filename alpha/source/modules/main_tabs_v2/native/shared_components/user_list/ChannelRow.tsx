@@ -1,9 +1,9 @@
-// Module ID: 10518
-// Function ID: 10519
+// Module ID: 10519
+// Function ID: 10520
 // Name: ChannelRow
-// Dependencies: [19, 17, 5067, 5089, 5411, 5160, 1389, 8978, 6073, 21, 5218, 575, 504, 5832, 10519, 13721, 6780, 6772, 5736, 5040, 2173, 9212, 5384, 6823, 6824, 2]
+// Dependencies: [19, 17, 5067, 5089, 5411, 5160, 1389, 8979, 6073, 21, 5218, 575, 504, 5832, 10520, 13722, 6782, 6774, 5736, 5040, 2173, 9213, 5384, 6825, 6826, 2]
 
-// Module 10518 (ChannelRow)
+// Module 10519 (ChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5040 */;
@@ -11,10 +11,10 @@ import getNodeText from "getNodeText" /* 5384 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import UserRowConstants from "UserRowConstants" /* 8978 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9212 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
-import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 13721 */;
+import UserRowConstants from "UserRowConstants" /* 8979 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9213 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10520 */;
+import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 13722 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -147,9 +147,9 @@ const memoResult = react.memo(function ChannelRow(channel) {
         }
       }
       if (channel.isForumPost()) {
-        TextIcon = tmp3(6780).ForumIcon;
+        TextIcon = tmp3(6782).ForumIcon;
       } else {
-        TextIcon = tmp3(6772).TextIcon;
+        TextIcon = tmp3(6774).TextIcon;
       }
       const obj = { style: closure_8.subLabel, children: items };
       const obj2 = { color: nativeDefault.colors.TEXT_SUBTLE, style: closure_8.subLabelIcon };

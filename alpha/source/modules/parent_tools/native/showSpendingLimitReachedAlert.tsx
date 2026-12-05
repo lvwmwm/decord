@@ -1,15 +1,15 @@
-// Module ID: 10160
-// Function ID: 10161
+// Module ID: 10161
+// Function ID: 10162
 // Name: showSpendingLimitReachedAlert
-// Dependencies: [5889, 5891, 8303, 5644, 1113, 10161, 8353, 5924, 2904, 2]
+// Dependencies: [5889, 5891, 8304, 5644, 1113, 10162, 8354, 5924, 2904, 2]
 // Exports: isSpendingLimitError, showSpendingLimitReachedAlert
 
-// Module 10160 (showSpendingLimitReachedAlert)
+// Module 10161 (showSpendingLimitReachedAlert)
 import _modDef2904 from "module_2904" /* 2904 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5889 */;
-import LayerActionCreators from "LayerActionCreators" /* 8353 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10161 */;
+import LayerActionCreators from "LayerActionCreators" /* 8354 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10162 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");
@@ -30,7 +30,7 @@ export function showSpendingLimitReachedAlert() {
   let intl4;
   let obj4;
   let tmp = activeLinkUserIds;
-  let obj = activeLinkUserIds(8303);
+  let obj = activeLinkUserIds(8304);
   activeLinkUserIds = obj.getActiveLinkUserIds();
   const obj2 = { title: intl.string(activeLinkUserIds(1113).t.QJKKrT), body: intl2.string(activeLinkUserIds(1113).t["73Islf"]), isDismissable: true };
   const show = actions_AlertActionCreatorsDefault.show;

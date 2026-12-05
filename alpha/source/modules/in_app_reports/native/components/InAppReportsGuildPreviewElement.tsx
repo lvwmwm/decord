@@ -1,16 +1,16 @@
-// Module ID: 14892
-// Function ID: 14893
+// Module ID: 14894
+// Function ID: 14895
 // Name: InAppReportsGuildPreviewElement
-// Dependencies: [19, 17, 21, 5218, 575, 5215, 5736, 1113, 6675, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5215, 5736, 1113, 6677, 2]
 // Exports: default
 
-// Module 14892 (InAppReportsGuildPreviewElement)
+// Module 14894 (InAppReportsGuildPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

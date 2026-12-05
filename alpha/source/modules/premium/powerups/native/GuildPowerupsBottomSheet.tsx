@@ -1,10 +1,10 @@
-// Module ID: 13326
-// Function ID: 13327
+// Module ID: 13327
+// Function ID: 13328
 // Name: GuildPowerupsBottomSheet
-// Dependencies: [17, 5219, 8484, 8485, 21, 5218, 575, 13327, 13328, 13329, 13330, 504, 13331, 5365, 13333, 5736, 13334, 13336, 13337, 5947, 1113, 2936, 13321, 13345, 8403, 9204, 13346, 13347, 13352, 13357, 13358, 5750, 13356, 7620, 2]
+// Dependencies: [17, 5219, 8485, 8486, 21, 5218, 575, 13328, 13329, 13330, 13331, 504, 13332, 5365, 13334, 5736, 13335, 13337, 13338, 5947, 1113, 2936, 13322, 13346, 8404, 9205, 13347, 13348, 13353, 13358, 13359, 5750, 13357, 7636, 7622, 2]
 // Exports: default
 
-// Module 13326 (GuildPowerupsBottomSheet)
+// Module 13327 (GuildPowerupsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,21 +13,21 @@ import _modDef2936 from "module_2936" /* 2936 */;
 import GameServerHostingRive from "GameServerHostingRive" /* 5365 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import Powerups from "Powerups" /* 8403 */;
-import GameServerConstants from "GameServerConstants" /* 8485 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13321 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13327 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13328 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13329 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13330 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13334 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13336 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13337 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13345 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13356 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import Powerups from "Powerups" /* 8404 */;
+import GameServerConstants from "GameServerConstants" /* 8486 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13322 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13328 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13329 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13330 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13331 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13335 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13337 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13338 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13346 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13357 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8484 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8485 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -47,10 +47,10 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const useCanGuildPowerupBeToggledDefault = tmp2(13346);
-const useGuildPowerupOnActivateDefault = tmp2(13347);
-const useGuildPowerupOnShowDeactivateDefault = tmp2(13352);
-const GuildPowerupsDisabledWarningDefault = tmp2(13358);
+const useCanGuildPowerupBeToggledDefault = tmp2(13347);
+const useGuildPowerupOnActivateDefault = tmp2(13348);
+const useGuildPowerupOnShowDeactivateDefault = tmp2(13353);
+const GuildPowerupsDisabledWarningDefault = tmp2(13359);
 function GuildPowerupsBottomSheetHeader(arg0) {
   let guildId;
   let items1;
@@ -81,7 +81,7 @@ function GuildPowerupsBottomSheetHeader(arg0) {
   }
   if (powerup.type === hasOwnProperty.LEVEL) {
     const obj2 = { style: tmp.gemContainer };
-    tmp15 = metroImportAll(tmp2(13331), obj2);
+    tmp15 = metroImportAll(tmp2(13332), obj2);
     tmp14 = metroImportAll;
   } else if (tmp10 === tmp9) {
     const obj3 = { style: tmp.image, children: metroImportAll(GameServerHostingRive.GameServerHostingRive, obj4) };
@@ -92,7 +92,7 @@ function GuildPowerupsBottomSheetHeader(arg0) {
   } else {
     tmp14 = metroImportAll;
     const obj6 = { imageUrl: str, style: tmp.image, isAnimated: true };
-    tmp15 = metroImportAll(tmp2(13333), obj6);
+    tmp15 = metroImportAll(tmp2(13334), obj6);
   }
   const obj7 = { children: items1 };
   items1 = [tmp15, ];
@@ -189,7 +189,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     let result = powerup.skuId !== Powerups.GUILD_POWERUP_TAG_SKU_ID;
     const tmp6 = require;
     if (!result) {
-      const tmp6Result = tmp6(9204);
+      const tmp6Result = tmp6(9205);
       result = tmp6Result.canUseMobileServerTagSettings(guildId);
     }
     showConfigureButton = result;
@@ -300,17 +300,30 @@ let closure_11 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/GuildPowerupsBottomSheet.tsx");
 
 export default function GuildPowerupsBottomSheet(arg0) {
+  let BottomSheet;
   let guildId;
-  let items;
+  let items1;
+  let items2;
   let obj3;
+  let obj4;
   let powerup;
-  ({ guildId, powerup } = arg0);
+  let sourceAnalyticsLocation;
+  ({ guildId, powerup, sourceAnalyticsLocation } = arg0);
   const tmp = closure_11();
   const obj = GuildPowerupAnalytics;
-  const logPowerupModalOpened = obj.useLogPowerupModalOpened(guildId, powerup, GuildPowerupAnalytics.ModalType.DETAIL);
-  const obj2 = { startExpanded: true, children: React4(View, obj3) };
-  obj3 = { style: tmp.container, children: items };
-  const BottomSheet = Sheet_BottomSheet.BottomSheet;
-  items = [metroImportAll(GuildPowerupsBottomSheetHeader, { guildId, powerup }), metroImportAll(GuildPowerupsBottomSheetBody, { guildId, powerup }), metroImportAll(GuildPowerupsBottomSheetFooter, { guildId, powerup })];
-  return metroImportAll(BottomSheet, obj2);
+  const logPowerupModalOpened = obj.useLogPowerupModalOpened(guildId, powerup, GuildPowerupAnalytics.ModalType.DETAIL, sourceAnalyticsLocation);
+  const tmp5 = useAnalyticsLocationsDefault;
+  if (null != sourceAnalyticsLocation) {
+    const items = [sourceAnalyticsLocation];
+    items1 = items;
+  } else {
+    items1 = [];
+  }
+  const obj2 = { value: tmp5(items1).analyticsLocations, children: metroImportAll(BottomSheet, obj3) };
+  const AnalyticsLocationProvider = tmp2(7636).AnalyticsLocationProvider;
+  obj3 = { startExpanded: true, children: React4(View, obj4) };
+  obj4 = { style: tmp.container, children: items2 };
+  BottomSheet = tmp2(7622).BottomSheet;
+  items2 = [metroImportAll(GuildPowerupsBottomSheetHeader, { guildId, powerup }), metroImportAll(GuildPowerupsBottomSheetBody, { guildId, powerup }), metroImportAll(GuildPowerupsBottomSheetFooter, { guildId, powerup })];
+  return metroImportAll(AnalyticsLocationProvider, obj2);
 };

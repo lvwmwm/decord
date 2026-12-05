@@ -1,10 +1,10 @@
-// Module ID: 19886
-// Function ID: 19887
+// Module ID: 19887
+// Function ID: 19888
 // Name: PlayableGameScreen
-// Dependencies: [32, 19, 17, 5413, 16979, 1071, 19887, 5414, 21, 5218, 575, 1633, 1506, 19888, 504, 5658, 7813, 5662, 1113, 9892, 13473, 19243, 16235, 19889, 19892, 19893, 19894, 19895, 5279, 2]
+// Dependencies: [32, 19, 17, 5413, 16981, 1071, 19888, 5414, 21, 5218, 575, 1633, 1506, 19889, 504, 5658, 7815, 5662, 1113, 9893, 13474, 19245, 16236, 19890, 19893, 19894, 19895, 19896, 5279, 2]
 // Exports: default
 
-// Module 19886 (PlayableGameScreen)
+// Module 19887 (PlayableGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,12 +13,12 @@ import Link from "Link" /* 1506 */;
 import native from "native" /* 5279 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
 import AlertModal from "AlertModal" /* 5662 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19887 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19888 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19888 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19889 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5413 */;
-import PlayableStore from "PlayableStore" /* 16979 */;
+import PlayableStore from "PlayableStore" /* 16981 */;
 import FramesConstants from "FramesConstants" /* 5414 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -90,7 +90,7 @@ function PlayableGameScreenBody(navigation) {
       const tmp2 = require;
       const tmp7 = frameId;
       if (null != FramesStore.getFrame(frameId)) {
-        const tmp2Result = tmp2(7813);
+        const tmp2Result = tmp2(7815);
         tmp2Result.leaveFrame(tmp7);
       }
     }

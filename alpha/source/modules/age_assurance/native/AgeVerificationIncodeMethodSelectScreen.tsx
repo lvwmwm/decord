@@ -1,12 +1,12 @@
-// Module ID: 8007
-// Function ID: 8008
+// Module ID: 8008
+// Function ID: 8009
 // Name: AgeVerificationIncodeMethodSelectScreen
-// Dependencies: [5, 32, 19, 1193, 5871, 8005, 21, 5218, 8008, 8012, 8014, 5735, 6669, 8015, 5736, 1113, 3594, 6915, 6824, 2]
+// Dependencies: [5, 32, 19, 1193, 5871, 8006, 21, 5218, 8009, 8013, 8015, 5735, 6671, 8016, 5736, 1113, 3594, 6917, 6826, 2]
 // Exports: default
 
-// Module 8007 (AgeVerificationIncodeMethodSelectScreen)
+// Module 8008 (AgeVerificationIncodeMethodSelectScreen)
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5871 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8005 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8006 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -153,11 +153,11 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     return closure_0(...arguments);
   }, items);
   const obj = { children: null };
-  const ModalScreen = onMethodSelected(8012).ModalScreen;
-  const ModalContent = onMethodSelected(8014).ModalContent;
+  const ModalScreen = onMethodSelected(8013).ModalScreen;
+  const ModalContent = onMethodSelected(8015).ModalContent;
   const obj2 = { children: null };
   if (tmp2) {
-    let obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: tmp6(tmp7(6669).ActivityIndicator, { size: "large" }) };
+    let obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: tmp6(tmp7(6671).ActivityIndicator, { size: "large" }) };
     const Stack4 = tmp7(5735).Stack;
     obj2.children = closure_9(Stack4, obj3);
     obj.children = closure_9(ModalContent, obj2);
@@ -167,7 +167,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     const Stack = tmp7(5735).Stack;
     let obj5 = { align: "center", justify: "center", spacing: 16, children: items1 };
     const Stack2 = tmp7(5735).Stack;
-    items1 = [tmp6(tmp7(8015).ShieldSpotIllustration, { height: 100, width: 177 }), ];
+    items1 = [tmp6(tmp7(8016).ShieldSpotIllustration, { height: 100, width: 177 }), ];
     const obj6 = { align: "center", justify: "center", spacing: 8, children: items2 };
     const Stack3 = tmp7(5735).Stack;
     let obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.header, children: intl.string(trustedOrigin(3594).eZvwAe) };
@@ -188,7 +188,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     }
     items3[1] = tmp6Result;
     const obj10 = { hasIcons: false, children: items4 };
-    const TableRowGroup = tmp7(6915).TableRowGroup;
+    const TableRowGroup = tmp7(6917).TableRowGroup;
     const obj11 = {
       arrow: true,
       label: intl4.string(trustedOrigin(3594).rgXXcW),
@@ -197,7 +197,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
           closure_4(VerificationMethod.FACIAL_AGE_ESTIMATION);
         }
     };
-    const TableRow = tmp7(6824).TableRow;
+    const TableRow = tmp7(6826).TableRow;
     intl4 = tmp7(1113).intl;
     intl5 = tmp7(1113).intl;
     items4 = [tmp6(TableRow, obj11), ];
@@ -209,7 +209,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
           closure_4(VerificationMethod.ID_VERIFICATION);
         }
     };
-    const TableRow2 = tmp7(6824).TableRow;
+    const TableRow2 = tmp7(6826).TableRow;
     intl6 = tmp7(1113).intl;
     intl7 = tmp7(1113).intl;
     items4[1] = closure_9(TableRow2, obj12);

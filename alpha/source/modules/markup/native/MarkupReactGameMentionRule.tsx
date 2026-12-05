@@ -1,15 +1,15 @@
-// Module ID: 10791
-// Function ID: 10792
+// Module ID: 10792
+// Function ID: 10793
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 5773, 21, 575, 5218, 5736, 5774, 6799, 10792, 5757, 2156, 1113, 6820, 5735, 2157, 8182, 5930, 9358, 9363, 9329, 2]
+// Dependencies: [19, 17, 5773, 21, 575, 5218, 5736, 5774, 6801, 10793, 5757, 2156, 1113, 6822, 5735, 2157, 8183, 5930, 9359, 9364, 9330, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 10791 (MarkupReactGameMentionRule)
+// Module 10792 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5773 */;
-import useGame from "useGame" /* 9329 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import useGame from "useGame" /* 9330 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9359 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -40,9 +40,9 @@ class MarkupGameMention {
     }
     const gameId = node.gameId;
     const muted = state.muted;
-    let obj = state(6799);
+    let obj = state(6801);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(10792);
+    let obj2 = state(10793);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
     const obj3 = state(5757);
@@ -96,7 +96,7 @@ class MarkupGameMention {
     if (mentionPillOffsetY == null) {
       let prop1;
       if (true === state.noStyleAndInteraction) {
-        prop1 = tmp(6820).MENTION_PILL_OFFSET_Y;
+        prop1 = tmp(6822).MENTION_PILL_OFFSET_Y;
       }
       mentionPillOffsetY = prop1;
     }
@@ -129,7 +129,7 @@ class MarkupGameMention {
     const tmpResult2 = state(2157);
     if (tmpResult2.isNullOrEmpty(tmp13Result)) {
       const obj8 = { size: "custom", color: str, style: tmp11.icon, accessible: false };
-      tmp21Result = tmp21(tmp(8182).UnknownGameIcon, obj8);
+      tmp21Result = tmp21(tmp(8183).UnknownGameIcon, obj8);
       tmp23 = tmp21;
     } else {
       const obj9 = { source: obj10, resizeMode: "contain", style: tmp11.icon, accessible: false };

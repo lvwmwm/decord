@@ -1,10 +1,10 @@
-// Module ID: 9048
-// Function ID: 9049
+// Module ID: 9049
+// Function ID: 9050
 // Name: isOptInEnabled
 // Dependencies: [5089, 5150, 6072, 1389, 1071, 504, 2]
 // Exports: isOptInEnabledForGuild, useOptInEnabledForGuild, useShouldShowOnboardingAdminUpsellForGuild
 
-// Module 9048 (isOptInEnabled)
+// Module 9049 (isOptInEnabled)
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;

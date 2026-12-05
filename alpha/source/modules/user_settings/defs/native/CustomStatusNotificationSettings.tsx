@@ -1,18 +1,18 @@
-// Module ID: 17408
-// Function ID: 17409
+// Module ID: 17410
+// Function ID: 17411
 // Name: CustomStatusNotificationSettings
-// Dependencies: [8444, 1071, 5163, 5043, 1197, 1258, 11686, 1113, 2]
+// Dependencies: [8445, 1071, 5163, 5043, 1197, 1258, 11687, 1113, 2]
 // Exports: onChange
 
-// Module 17408 (CustomStatusNotificationSettings)
+// Module 17410 (CustomStatusNotificationSettings)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import NotificationConstants from "NotificationConstants" /* 5163 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 function onChange(custom_status_push_notifications) {

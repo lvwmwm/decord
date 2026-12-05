@@ -1,17 +1,17 @@
-// Module ID: 16715
-// Function ID: 16716
+// Module ID: 16717
+// Function ID: 16718
 // Name: SpendingLimitDisplay
-// Dependencies: [1233, 8304, 1391, 504, 16621, 6002, 6003, 1113, 2904, 2]
+// Dependencies: [1233, 8305, 1391, 504, 16623, 6002, 6003, 1113, 2904, 2]
 // Exports: useSpendingLimitDisplayState, useSpendingLimitFromUserSettings
 
-// Module 16715 (SpendingLimitDisplay)
+// Module 16717 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef2904 from "module_2904" /* 2904 */;
 import PriceUtils from "PriceUtils" /* 6002 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16621 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16623 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
 import size from "module_2" /* 2 */;
 
 function getSpendingLimitDisplayState(amount, arg1) {

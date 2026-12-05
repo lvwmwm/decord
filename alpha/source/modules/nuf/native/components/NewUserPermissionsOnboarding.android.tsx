@@ -1,14 +1,14 @@
-// Module ID: 13510
-// Function ID: 13511
+// Module ID: 13511
+// Function ID: 13512
 // Name: NewUserPermissionsOnboarding
-// Dependencies: [19, 17, 21, 5218, 6910, 575, 5736, 5750, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 6912, 575, 5736, 5750, 1113, 2]
 // Exports: default
 
-// Module 13510 (NewUserPermissionsOnboarding)
+// Module 13511 (NewUserPermissionsOnboarding)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import NavigatorConstants from "NavigatorConstants" /* 6912 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

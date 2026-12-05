@@ -1,10 +1,10 @@
-// Module ID: 18338
-// Function ID: 18339
+// Module ID: 18340
+// Function ID: 18341
 // Name: DiscoverConnectionCard
-// Dependencies: [19, 17, 21, 5218, 575, 7445, 5727, 18318, 5939, 1113, 2712, 5763, 671, 5930, 1416, 18339, 5736, 5750, 9464, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 7447, 5727, 18320, 5939, 1113, 2712, 5763, 671, 5930, 1416, 18341, 5736, 5750, 9465, 2]
 // Exports: default
 
-// Module 18338 (DiscoverConnectionCard)
+// Module 18340 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl5 from "intl" /* 1113 */;
@@ -14,9 +14,9 @@ import useToken from "useToken" /* 5727 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import LinkIcon2 from "LinkIcon" /* 5939 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18318 */;
-import AssetRegistry from "AssetRegistry" /* 18339 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18320 */;
+import AssetRegistry from "AssetRegistry" /* 18341 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -168,7 +168,7 @@ export default function DiscoverConnectionCard(onPress) {
   const Button = tmp6(5750).Button;
   intl4 = tmp6(1113).intl;
   obj26 = { size: "sm", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-  ExperimentalGameControllerLinkIcon = tmp6(9464).ExperimentalGameControllerLinkIcon;
+  ExperimentalGameControllerLinkIcon = tmp6(9465).ExperimentalGameControllerLinkIcon;
   items9[1] = React3(Button, obj25);
   items7[1] = hasOwnProperty(_false, obj21);
   items[1] = React3(_false, obj9);

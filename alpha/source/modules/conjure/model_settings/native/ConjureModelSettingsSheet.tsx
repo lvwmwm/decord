@@ -1,23 +1,23 @@
-// Module ID: 19180
-// Function ID: 19181
+// Module ID: 19182
+// Function ID: 19183
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 7828, 7838, 21, 504, 7855, 19181, 5735, 575, 19182, 5736, 1113, 4370, 7675, 7619, 2]
+// Dependencies: [32, 19, 17, 7830, 7839, 21, 504, 7856, 19183, 5735, 575, 19184, 5736, 1113, 4370, 7677, 7621, 2]
 // Exports: default
 
-// Module 19180 (ConjureModelSettingsSheet)
+// Module 19182 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7619 */;
-import ActionSheet2 from "ActionSheet" /* 7675 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7855 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19181 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19182 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
+import ActionSheet2 from "ActionSheet" /* 7677 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7856 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19183 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19184 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7838 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7839 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

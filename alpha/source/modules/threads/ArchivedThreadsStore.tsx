@@ -1,9 +1,9 @@
-// Module ID: 8239
-// Function ID: 8240
+// Module ID: 8240
+// Function ID: 8241
 // Name: ArchivedThreadsStore
-// Dependencies: [32, 5071, 5067, 5411, 5152, 5076, 8240, 12, 5078, 11, 8252, 504, 572, 2]
+// Dependencies: [32, 5071, 5067, 5411, 5152, 5076, 8241, 12, 5078, 11, 8253, 504, 572, 2]
 
-// Module 8239 (ArchivedThreadsStore)
+// Module 8240 (ArchivedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,8 +11,8 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5076 */;
 import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5078 */;
-import Tracking from "Tracking" /* 8240 */;
-import ForumUtils from "ForumUtils" /* 8252 */;
+import Tracking from "Tracking" /* 8241 */;
+import ForumUtils from "ForumUtils" /* 8253 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;

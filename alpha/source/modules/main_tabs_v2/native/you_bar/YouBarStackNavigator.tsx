@@ -1,17 +1,17 @@
-// Module ID: 18039
-// Function ID: 18040
+// Module ID: 18041
+// Function ID: 18042
 // Name: YouBarStackNavigator
-// Dependencies: [19, 17, 5121, 5251, 10278, 21, 10531, 5218, 18040, 18885, 18933, 504, 19006, 8954, 11790, 7336, 7628, 2]
+// Dependencies: [19, 17, 5121, 5251, 10279, 21, 10532, 5218, 18042, 18888, 18936, 504, 19009, 8955, 11791, 7338, 7630, 2]
 
-// Module 18039 (YouBarStackNavigator)
-import MainTabsConstants from "MainTabsConstants" /* 10278 */;
-import Notifications from "Notifications" /* 18885 */;
+// Module 18041 (YouBarStackNavigator)
+import MainTabsConstants from "MainTabsConstants" /* 10279 */;
+import Notifications from "Notifications" /* 18888 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10531 */;
+import NativeStackView from "NativeStackView" /* 10532 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -69,12 +69,12 @@ const memoResult = react.memo(function YouBarStackNavigator() {
     ref.current = obj3;
   }
   current = ref.current;
-  iCYMIEnabled(19006)();
-  const tmp2Result = tmp2(8954);
+  iCYMIEnabled(19009)();
+  const tmp2Result = tmp2(8955);
   iCYMIEnabled = tmp2Result.useICYMIEnabled("TabsNavigator");
-  const tmp10 = closure_13(iCYMIEnabled(11790)().topGap);
+  const tmp10 = closure_13(iCYMIEnabled(11791)().topGap);
   dependencyMap = tmp10;
-  const tmp2Result2 = tmp2(7336);
+  const tmp2Result2 = tmp2(7338);
   accessibilityNativeStackOptions = tmp2Result2.useAccessibilityNativeStackOptions();
   const items1 = [accessibilityNativeStackOptions, tmp10];
   let obj4 = { style: tmp10.container, children: closure_9(LayerScope, obj5) };
@@ -130,7 +130,7 @@ const memoResult = react.memo(function YouBarStackNavigator() {
     }, items2)
   };
   items2 = [current, iCYMIEnabled, accessibilityNativeStackOptions];
-  LayerScope = tmp2(7628).LayerScope;
+  LayerScope = tmp2(7630).LayerScope;
   Navigator = Navigator.Navigator;
   return closure_9(closure_5, obj4);
 });

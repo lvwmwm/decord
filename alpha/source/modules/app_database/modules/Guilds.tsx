@@ -1,9 +1,9 @@
-// Module ID: 9765
-// Function ID: 9766
+// Module ID: 9766
+// Function ID: 9767
 // Name: Guilds
 // Dependencies: [5, 5085, 502, 5130, 5124, 5089, 3, 5096, 5128, 5126, 5081, 2]
 
-// Module 9765 (Guilds)
+// Module 9766 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
 import GuildRecordUtilsAll from "GuildRecordUtils" /* 5081 */;
 import GuildRecord from "GuildRecord" /* 5085 */;

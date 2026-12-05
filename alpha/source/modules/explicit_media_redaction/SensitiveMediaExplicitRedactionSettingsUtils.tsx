@@ -1,16 +1,16 @@
-// Module ID: 8297
-// Function ID: 8298
+// Module ID: 8298
+// Function ID: 8299
 // Name: SensitiveMediaExplicitRedactionSettingsUtils
-// Dependencies: [1389, 5045, 1197, 5875, 8298, 5862, 5043, 8299, 2]
+// Dependencies: [1389, 5045, 1197, 5875, 8299, 5862, 5043, 8300, 2]
 // Exports: getExplicitContentSettingOrDefault, resolveSettingWithDefaultsForTeen, shouldRedactMessageMediaForForum, updateExplicitContentSetting
 
-// Module 8297 (SensitiveMediaExplicitRedactionSettingsUtils)
+// Module 8298 (SensitiveMediaExplicitRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import DMSafetyConstants from "DMSafetyConstants" /* 5045 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8298 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8299 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -245,7 +245,7 @@ export function shouldRedactMessageMediaForForum() {
     }
     obj3 = { setting: prop2, isDm: true, isFriend: true };
     resolveExplicitContentSettingWithDefaults(obj3);
-    const tmp7Result = tmp7(8299);
+    const tmp7Result = tmp7(8300);
     return tmp7Result.getShouldObscureForSetting(tmp10Result);
   }
 }

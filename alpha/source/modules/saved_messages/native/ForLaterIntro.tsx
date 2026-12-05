@@ -1,19 +1,19 @@
-// Module ID: 11445
-// Function ID: 11446
+// Module ID: 11446
+// Function ID: 11447
 // Name: ForLaterIntro
-// Dependencies: [17, 7621, 21, 5218, 575, 11420, 11446, 11450, 5736, 1113, 5930, 11454, 11432, 5952, 7686, 2]
+// Dependencies: [17, 7623, 21, 5218, 575, 11421, 11447, 11451, 5736, 1113, 5930, 11455, 11433, 5952, 7688, 2]
 // Exports: default
 
-// Module 11445 (ForLaterIntro)
+// Module 11446 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import ClockIcon from "ClockIcon" /* 5952 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11420 */;
-import BookmarkIcon from "BookmarkIcon" /* 11432 */;
-import _modDef11454 from "module_11454" /* 11454 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7623 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11421 */;
+import BookmarkIcon from "BookmarkIcon" /* 11433 */;
+import _modDef11455 from "module_11455" /* 11455 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -35,7 +35,7 @@ let obj9;
 let size;
 let size1;
 let tmp8;
-const ChevronSmallRightIcon2 = tmp8(7686);
+const ChevronSmallRightIcon2 = tmp8(7688);
 function IntroDemo(isReminder) {
   let intl;
   let intl2;
@@ -53,7 +53,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items2 };
   const obj2 = { style: tmp.messages, children: items };
   const obj3 = { source: obj4, style: tmp.avatar };
-  obj4 = { uri: _modDef11454 };
+  obj4 = { uri: _modDef11455 };
   const tmp2 = FastImageDefault;
   items = [hasOwnProperty(tmp2, obj3), ];
   const obj5 = { style: tmp.messageLines, children: items1 };
@@ -158,9 +158,9 @@ export default function ForLaterIntro(type) {
   const tmp = closure_7();
   const tmp4 = type === SavedMessagesTypes.SavedMessageSortTypes.REMINDER;
   if (tmp4) {
-    BookmarksSpotIllustration = tmp2(11446).ReminderWatchSpotIllustration;
+    BookmarksSpotIllustration = tmp2(11447).ReminderWatchSpotIllustration;
   } else {
-    BookmarksSpotIllustration = tmp2(11450).BookmarksSpotIllustration;
+    BookmarksSpotIllustration = tmp2(11451).BookmarksSpotIllustration;
   }
   const obj = { style: tmp.scrollView, contentContainerStyle: tmp.pageContainer, children: metroRequire(React3, obj2) };
   obj2 = { style: tmp.container, children: items };

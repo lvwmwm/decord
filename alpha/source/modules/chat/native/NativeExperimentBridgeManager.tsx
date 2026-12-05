@@ -1,23 +1,23 @@
-// Module ID: 20995
-// Function ID: 20996
+// Module ID: 21002
+// Function ID: 21003
 // Name: NativeExperimentBridgeManager
-// Dependencies: [17, 2193, 502, 8906, 1381, 11466, 9789, 1258, 20996, 1287, 7587, 2]
+// Dependencies: [17, 2193, 502, 8907, 1381, 11467, 9790, 1258, 21003, 1287, 7589, 2]
 
-// Module 20995 (NativeExperimentBridgeManager)
+// Module 21002 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9789 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20996 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9790 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21003 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8906 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8907 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11466);
+const YYTextReplacementExperiment = tmp(11467);
 function syncYYTextReplacementExperiment() {
   const obj = PlatformUtils;
   if (obj.isIOS()) {

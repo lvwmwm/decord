@@ -1,9 +1,9 @@
-// Module ID: 9160
-// Function ID: 9161
+// Module ID: 9161
+// Function ID: 9162
 // Name: PinotConstants
 // Dependencies: [2]
 
-// Module 9160 (PinotConstants)
+// Module 9161 (PinotConstants)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ SWP_CHANNEL_SUMMARIES_DISABLED: "SWP_CHANNEL_SUMMARIES_DISABLED", SWP_CHANNEL_MESSAGES_DISABLED: "SWP_CHANNEL_MESSAGES_DISABLED" });

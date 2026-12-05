@@ -1,14 +1,14 @@
-// Module ID: 19344
-// Function ID: 19345
+// Module ID: 19345
+// Function ID: 19346
 // Name: useConjurePatchNotesComposer
-// Dependencies: [5, 32, 19, 5148, 5223, 504, 7703, 9936, 19345, 10682, 8601, 6035, 2]
+// Dependencies: [5, 32, 19, 5148, 5223, 504, 7705, 9937, 19346, 10683, 8602, 6035, 2]
 // Exports: default
 
-// Module 19344 (useConjurePatchNotesComposer)
+// Module 19345 (useConjurePatchNotesComposer)
 import GuildChannelStore2 from "GuildChannelStore" /* 5148 */;
 import MessageConstants from "MessageConstants" /* 5223 */;
-import ConjureUtils from "ConjureUtils" /* 7703 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19345 */;
+import ConjureUtils from "ConjureUtils" /* 7705 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19346 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

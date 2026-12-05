@@ -1,25 +1,25 @@
-// Module ID: 9541
-// Function ID: 9542
+// Module ID: 9542
+// Function ID: 9543
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8945, 21, 8766, 9542, 7308, 9385, 9544, 9546, 9375, 5218, 575, 5922, 9548, 9549, 9396, 1113, 2122, 5040, 9550, 5736, 2]
+// Dependencies: [19, 17, 8946, 21, 8767, 9543, 7310, 9386, 9545, 9547, 9376, 5218, 575, 5922, 9549, 9550, 9397, 1113, 2122, 5040, 9551, 5736, 2]
 // Exports: default
 
-// Module 9541 (GameProfileDetails)
+// Module 9542 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
 import Server from "Server" /* 2122 */;
 import DateUtilsAll from "DateUtils" /* 5040 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7308 */;
-import PlatformType from "PlatformType" /* 8766 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8945 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9375 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9385 */;
-import SKUUtils from "SKUUtils" /* 9396 */;
-import ScreenIcon from "ScreenIcon" /* 9542 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9544 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9546 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7310 */;
+import PlatformType from "PlatformType" /* 8767 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8946 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9376 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9386 */;
+import SKUUtils from "SKUUtils" /* 9397 */;
+import ScreenIcon from "ScreenIcon" /* 9543 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9545 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9547 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9548);
+  obj = game(9549);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9549)(game);
+  const tmp5 = trackAction(9550)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);

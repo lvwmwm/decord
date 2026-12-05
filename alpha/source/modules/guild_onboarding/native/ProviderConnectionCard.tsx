@@ -1,17 +1,17 @@
-// Module ID: 7653
-// Function ID: 7654
+// Module ID: 7655
+// Function ID: 7656
 // Name: ProviderConnectionCard
-// Dependencies: [5, 19, 1071, 21, 6022, 7445, 1113, 7654, 7655, 1258, 5599, 1416, 5225, 1188, 5939, 7649, 2]
+// Dependencies: [5, 19, 1071, 21, 6022, 7447, 1113, 7656, 7657, 1258, 5599, 1416, 5225, 1188, 5939, 7651, 2]
 // Exports: default
 
-// Module 7653 (ProviderConnectionCard)
+// Module 7655 (ProviderConnectionCard)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5225 */;
 import LinkIcon from "LinkIcon" /* 5939 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

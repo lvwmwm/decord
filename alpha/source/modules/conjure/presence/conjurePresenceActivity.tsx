@@ -1,10 +1,10 @@
-// Module ID: 7782
-// Function ID: 7783
+// Module ID: 7784
+// Function ID: 7785
 // Name: conjurePresenceActivity
 // Dependencies: [5602, 2]
 // Exports: isConjurePresenceActivity
 
-// Module 7782 (conjurePresenceActivity)
+// Module 7784 (conjurePresenceActivity)
 import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;
 

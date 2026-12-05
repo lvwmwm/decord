@@ -1,12 +1,12 @@
-// Module ID: 13200
-// Function ID: 13201
+// Module ID: 13201
+// Function ID: 13202
 // Name: PushNotificationPermissionStore
-// Dependencies: [504, 13201, 572, 2]
+// Dependencies: [504, 13202, 572, 2]
 
-// Module 13200 (PushNotificationPermissionStore)
+// Module 13201 (PushNotificationPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PushNotificationDefault from "PushNotification" /* 13201 */;
+import PushNotificationDefault from "PushNotification" /* 13202 */;
 import size from "module_2" /* 2 */;
 
 let set;

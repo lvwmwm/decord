@@ -1,10 +1,10 @@
-// Module ID: 6858
-// Function ID: 6859
+// Module ID: 6860
+// Function ID: 6861
 // Name: useNavigatorBackPressHandler
 // Dependencies: [19, 1506, 5730, 2]
 // Exports: useNavigatorBackPressHandler
 
-// Module 6858 (useNavigatorBackPressHandler)
+// Module 6860 (useNavigatorBackPressHandler)
 import useBackPressHandler from "useBackPressHandler" /* 5730 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

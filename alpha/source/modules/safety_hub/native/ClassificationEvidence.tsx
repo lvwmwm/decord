@@ -1,15 +1,15 @@
-// Module ID: 12375
-// Function ID: 12376
+// Module ID: 12376
+// Function ID: 12377
 // Name: ClassificationEvidence
-// Dependencies: [19, 17, 21, 5218, 1188, 575, 5736, 1113, 12376, 2]
+// Dependencies: [19, 17, 21, 5218, 1188, 575, 5736, 1113, 12377, 2]
 // Exports: default
 
-// Module 12375 (ClassificationEvidence)
+// Module 12376 (ClassificationEvidence)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ClassificationMessageEvidenceDefault from "ClassificationMessageEvidence" /* 12376 */;
+import ClassificationMessageEvidenceDefault from "ClassificationMessageEvidence" /* 12377 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

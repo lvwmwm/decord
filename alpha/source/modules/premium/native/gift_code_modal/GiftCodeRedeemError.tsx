@@ -1,17 +1,17 @@
-// Module ID: 11677
-// Function ID: 11678
+// Module ID: 11678
+// Function ID: 11679
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5218, 575, 1506, 7592, 5930, 11678, 11679, 5736, 1113, 5750, 5783, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1506, 7594, 5930, 11679, 11680, 5736, 1113, 5750, 5783, 2]
 // Exports: default
 
-// Module 11677 (GiftCodeRedeemError)
+// Module 11678 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Link from "Link" /* 1506 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -48,9 +48,9 @@ export default function GiftCodeRedeemError(message) {
   const tmp6 = React3;
   const tmp9 = FastImageDefault;
   if (theme.dark) {
-    tmp8Result = tmp8(11678);
-  } else {
     tmp8Result = tmp8(11679);
+  } else {
+    tmp8Result = tmp8(11680);
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };

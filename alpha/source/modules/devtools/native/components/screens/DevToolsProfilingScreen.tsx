@@ -1,18 +1,18 @@
-// Module ID: 17588
-// Function ID: 17589
+// Module ID: 17590
+// Function ID: 17591
 // Name: DevToolsProfilingScreen
-// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 10837, 5735, 6915, 6824, 5736, 17589, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 10838, 5735, 6917, 6826, 5736, 17591, 2]
 // Exports: default
 
-// Module 17588 (DevToolsProfilingScreen)
+// Module 17590 (DevToolsProfilingScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import TableRowGroup3 from "TableRowGroup" /* 6915 */;
-import ComponentProfiler from "ComponentProfiler" /* 10837 */;
-import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 17589 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import TableRowGroup3 from "TableRowGroup" /* 6917 */;
+import ComponentProfiler from "ComponentProfiler" /* 10838 */;
+import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 17591 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -72,7 +72,7 @@ export default function DevToolsProfilingScreen() {
   if (tmp7) {
     let obj3 = { children: items };
     let obj4 = { title: "Component Profiler", hasIcons: false, children: closure_5(TableRow2.TableRow, obj5) };
-    const TableRowGroup2 = tmp4(6915).TableRowGroup;
+    const TableRowGroup2 = tmp4(6917).TableRowGroup;
     obj5 = { variant: "danger", arrow: true, label: "Reset Stats", onPress: callback };
     items = [closure_5(TableRowGroup2, obj4), ];
     const _Object = Object;
@@ -110,9 +110,9 @@ export default function DevToolsProfilingScreen() {
     tmp8Result = tmp10(closure_6, obj3);
   } else {
     const obj6 = { title: "Component Profiler", hasIcons: false, children: closure_5(TableRow, obj7) };
-    let TableRowGroup = tmp4(6915).TableRowGroup;
+    let TableRowGroup = tmp4(6917).TableRowGroup;
     obj7 = { label: "No components rendered yet.", subLabel: closure_7(Text, obj8) };
-    TableRow = tmp4(6824).TableRow;
+    TableRow = tmp4(6826).TableRow;
     obj8 = { variant: "body-xs/medium", color: "text-subtle", children: items1 };
     Text = tmp4(5736).Text;
     const obj9 = { variant: "body-xs/semibold", style: tmp3.monospace, children: "<ComponentProfiler />" };

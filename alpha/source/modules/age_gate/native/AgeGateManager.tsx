@@ -1,9 +1,9 @@
-// Module ID: 20286
-// Function ID: 20287
+// Module ID: 20293
+// Function ID: 20294
 // Name: AgeGateManager
-// Dependencies: [5, 5067, 5121, 5251, 1096, 1071, 7587, 5878, 5783, 20287, 2124, 20291, 1091, 2]
+// Dependencies: [5, 5067, 5121, 5251, 1096, 1071, 7589, 5878, 5783, 20294, 2124, 20298, 1091, 2]
 
-// Module 20286 (AgeGateManager)
+// Module 20293 (AgeGateManager)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -12,7 +12,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;

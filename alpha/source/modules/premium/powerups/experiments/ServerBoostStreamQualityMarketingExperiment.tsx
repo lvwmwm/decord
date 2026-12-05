@@ -1,10 +1,10 @@
-// Module ID: 15011
-// Function ID: 15012
+// Module ID: 15012
+// Function ID: 15013
 // Name: ServerBoostStreamQualityMarketingExperiment
 // Dependencies: [1455, 2]
 // Exports: getServerBoostStreamQualityMarketingResolution
 
-// Module 15011 (ServerBoostStreamQualityMarketingExperiment)
+// Module 15012 (ServerBoostStreamQualityMarketingExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

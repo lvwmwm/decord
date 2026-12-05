@@ -1,9 +1,9 @@
-// Module ID: 10344
-// Function ID: 10345
+// Module ID: 10345
+// Function ID: 10346
 // Name: PremiumGiftFeaturesCard
-// Dependencies: [19, 17, 9586, 1391, 1082, 21, 575, 5218, 5820, 504, 9590, 10071, 10345, 10346, 10083, 10087, 10085, 5736, 1113, 10094, 5750, 10347, 10337, 10348, 5279, 5763, 10349, 10350, 5952, 2157, 2]
+// Dependencies: [19, 17, 9587, 1391, 1082, 21, 575, 5218, 5820, 504, 9591, 10072, 10346, 10347, 10084, 10088, 10086, 5736, 1113, 10095, 5750, 10348, 10338, 10349, 5279, 5763, 10350, 10351, 5952, 2157, 2]
 
-// Module 10344 (PremiumGiftFeaturesCard)
+// Module 10345 (PremiumGiftFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,21 +11,21 @@ import intl5 from "intl" /* 1113 */;
 import StringUtils from "StringUtils" /* 2157 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import TextStylesDefault from "TextStyles" /* 5820 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9590 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10071 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10083 */;
-import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10085 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10087 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10094 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10337 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10345 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10346 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 10347 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10348 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10349 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10350 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9591 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10072 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10084 */;
+import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10086 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10088 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10095 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10338 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10346 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10347 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 10348 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10349 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10350 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10351 */;
 import react from "react" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9586 */;
+import PromotionsStore from "PromotionsStore" /* 9587 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;

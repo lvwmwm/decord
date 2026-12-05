@@ -1,18 +1,18 @@
-// Module ID: 18149
-// Function ID: 18150
+// Module ID: 18151
+// Function ID: 18152
 // Name: VoiceUsers
-// Dependencies: [19, 17, 5130, 21, 5218, 575, 10784, 9056, 9269, 504, 18150, 5774, 1113, 13340, 5736, 18154, 12279, 18155, 2]
+// Dependencies: [19, 17, 5130, 21, 5218, 575, 10785, 9057, 9270, 504, 18152, 5774, 1113, 13341, 5736, 18156, 12280, 18157, 2]
 // Exports: default, getAudienceItemHeight
 
-// Module 18149 (VoiceUsers)
+// Module 18151 (VoiceUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9056 */;
-import ChannelListLayout from "ChannelListLayout" /* 10784 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13340 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9057 */;
+import ChannelListLayout from "ChannelListLayout" /* 10785 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13341 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import Fragment from "Fragment" /* 21 */;
@@ -82,10 +82,10 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   const collapsed = voiceState.collapsed;
   const voiceState2 = voiceState.voiceState;
   const isFirst = voiceState.isFirst;
-  const tmp3 = closure_11(channel(9056)());
-  const withLocalSelfMuteDeaf = user(9269).withLocalSelfMuteDeaf;
-  user(9269);
-  let obj = user(9269);
+  const tmp3 = closure_11(channel(9057)());
+  const withLocalSelfMuteDeaf = user(9270).withLocalSelfMuteDeaf;
+  user(9270);
+  let obj = user(9270);
   const result = withLocalSelfMuteDeaf(voiceState2, obj.useLocalSelfMuteDeaf());
   const items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
@@ -106,7 +106,7 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   }
   const obj3 = { style: userCollapsedOverlap, children: closure_6(tmpResult, obj6, user.id) };
   obj6 = { user, member, mute: null, deaf: null, selfVideo: null, selfMute: null, selfDeaf: null, suppress: null, collapsed, sessionId: result.sessionId, channel, isGuest };
-  tmpResult = tmp(18150);
+  tmpResult = tmp(18152);
   if (member == null) {
     member = storeMember;
   }

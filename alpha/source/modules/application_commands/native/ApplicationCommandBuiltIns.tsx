@@ -1,14 +1,14 @@
-// Module ID: 9933
-// Function ID: 9934
+// Module ID: 9934
+// Function ID: 9935
 // Name: application_commands/ApplicationCommandBuiltIns
-// Dependencies: [5160, 1389, 6697, 2122, 8275, 1113, 5832, 9934, 7982, 6035, 2]
+// Dependencies: [5160, 1389, 6699, 2122, 8276, 1113, 5832, 9935, 7983, 6035, 2]
 
-// Module 9933 (application_commands/ApplicationCommandBuiltIns)
+// Module 9934 (application_commands/ApplicationCommandBuiltIns)
 import Server from "Server" /* 2122 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6697 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -69,8 +69,8 @@ let obj = {
             }
           }
       };
-      const openLeaveGroupDMConfirmationAlert = channel(9934).openLeaveGroupDMConfirmationAlert;
-      channel(9934);
+      const openLeaveGroupDMConfirmationAlert = channel(9935).openLeaveGroupDMConfirmationAlert;
+      channel(9935);
       intl3 = tmp5(1113).intl;
       intl4 = tmp5(1113).intl;
       const result = openLeaveGroupDMConfirmationAlert(obj6);

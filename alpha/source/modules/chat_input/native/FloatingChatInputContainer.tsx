@@ -1,10 +1,10 @@
-// Module ID: 13198
-// Function ID: 13199
+// Module ID: 13199
+// Function ID: 13200
 // Name: FloatingChatInputContainer
-// Dependencies: [32, 19, 21, 1658, 5727, 575, 1647, 5803, 1631, 5762, 6663, 2]
+// Dependencies: [32, 19, 21, 1658, 5727, 575, 1647, 5803, 1631, 5762, 6665, 2]
 // Exports: default
 
-// Module 13198 (FloatingChatInputContainer)
+// Module 13199 (FloatingChatInputContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -18,7 +18,7 @@ const _modDef1658 = _mod1658;
 let closure_2, dependencyMap, set;
 
 let tmp2;
-const timingPresets = tmp2(6663);
+const timingPresets = tmp2(6665);
 function useKeyboardOpenPaddingStyle() {
   let easing;
   let sharedValue;

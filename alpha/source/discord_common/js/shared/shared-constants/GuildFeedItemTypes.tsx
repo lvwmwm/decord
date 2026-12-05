@@ -1,9 +1,9 @@
-// Module ID: 20611
-// Function ID: 20612
+// Module ID: 20618
+// Function ID: 20619
 // Name: GuildFeedItemTypes
 // Dependencies: [2]
 
-// Module 20611 (GuildFeedItemTypes)
+// Module 20618 (GuildFeedItemTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["conversation", "forum_post", "message", "message_bundle"]) };

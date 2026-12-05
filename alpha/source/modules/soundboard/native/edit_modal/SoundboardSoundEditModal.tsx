@@ -1,9 +1,9 @@
-// Module ID: 20671
-// Function ID: 20672
+// Module ID: 20678
+// Function ID: 20679
 // Name: SoundboardSoundEditModal
-// Dependencies: [19, 1071, 21, 5783, 1113, 6852, 20672, 5745, 1258, 7336, 2]
+// Dependencies: [19, 1071, 21, 5783, 1113, 6854, 20679, 5745, 1258, 7338, 2]
 
-// Module 20671 (SoundboardSoundEditModal)
+// Module 20678 (SoundboardSoundEditModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -19,7 +19,7 @@ let _require;
 let ModalAnimation;
 let closure_4;
 let tmp;
-const NavigatorHeader = tmp(6852);
+const NavigatorHeader = tmp(6854);
 function close() {
   const arr = ModalActionCreatorsDefault;
   arr.pop();

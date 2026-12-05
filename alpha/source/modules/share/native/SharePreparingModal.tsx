@@ -1,18 +1,18 @@
-// Module ID: 8970
-// Function ID: 8971
+// Module ID: 8971
+// Function ID: 8972
 // Name: SharePreparingModal
-// Dependencies: [19, 17, 21, 5218, 575, 5720, 8971, 8972, 1113, 6908, 6669, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5720, 8972, 8973, 1113, 6910, 6671, 5736, 2]
 // Exports: default
 
-// Module 8970 (SharePreparingModal)
+// Module 8971 (SharePreparingModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Backdrop from "Backdrop" /* 5720 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import MediaModalOverlayHeaderWrapper2 from "MediaModalOverlayHeaderWrapper" /* 8971 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8972 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import MediaModalOverlayHeaderWrapper2 from "MediaModalOverlayHeaderWrapper" /* 8972 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8973 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

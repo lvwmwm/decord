@@ -1,19 +1,19 @@
-// Module ID: 19697
-// Function ID: 19698
+// Module ID: 19698
+// Function ID: 19699
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1389, 10522, 1071, 21, 5218, 1381, 19698, 1658, 5747, 6691, 6820, 6833, 5736, 1113, 5763, 504, 5274, 5823, 2]
+// Dependencies: [32, 19, 17, 1389, 10523, 1071, 21, 5218, 1381, 19699, 1658, 5747, 6693, 6822, 6835, 5736, 1113, 5763, 504, 5274, 5823, 2]
 
-// Module 19697 (ChannelDetailsTopic)
+// Module 19698 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import MentionPillOffset from "MentionPillOffset" /* 6820 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import MentionPillOffset from "MentionPillOffset" /* 6822 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10522 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10523 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

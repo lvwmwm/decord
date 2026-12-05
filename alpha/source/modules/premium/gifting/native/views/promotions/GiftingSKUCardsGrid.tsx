@@ -1,10 +1,10 @@
-// Module ID: 13764
-// Function ID: 13765
+// Module ID: 13765
+// Function ID: 13766
 // Name: GiftingSKUCardsGrid
-// Dependencies: [19, 17, 8314, 2115, 8315, 8316, 1071, 8779, 21, 575, 5218, 8685, 8818, 8790, 5930, 8817, 8782, 8802, 5727, 5215, 5763, 8774, 5280, 11664, 6833, 5736, 1113, 1499, 12, 2]
+// Dependencies: [19, 17, 8315, 2115, 8316, 8317, 1071, 8780, 21, 575, 5218, 8686, 8819, 8791, 5930, 8818, 8783, 8803, 5727, 5215, 5763, 8775, 5280, 11665, 6835, 5736, 1113, 1499, 12, 2]
 // Exports: default
 
-// Module 13764 (GiftingSKUCardsGrid)
+// Module 13765 (GiftingSKUCardsGrid)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,12 +15,12 @@ import react_native from "react-native" /* 5280 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8314 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8315 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8316 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8774 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8779 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11664 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8315 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8316 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8317 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8775 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8780 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11665 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -48,7 +48,7 @@ function GiftingSKUCardItemPreview(arg0) {
   let tmp8;
   ({ item, isSelected } = arg0);
   const tmp = closure_18();
-  const obj = isSelected(8685);
+  const obj = isSelected(8686);
   const currentUser = obj.useCurrentUser();
   const items = [isSelected, currentUser];
   const memo = react.useMemo(() => {
@@ -60,25 +60,25 @@ function GiftingSKUCardItemPreview(arg0) {
   }, items);
   if (isNameplateRecord(item)) {
     const obj2 = { item, animate: isSelected };
-    tmp8 = closure_10(currentUser(8818), obj2);
+    tmp8 = closure_10(currentUser(8819), obj2);
   } else if (isAvatarDecorationRecord(item)) {
     const obj3 = { item, size, animate: isSelected, avatarSource: memo };
-    tmp8 = closure_10(currentUser(8790), obj3);
+    tmp8 = closure_10(currentUser(8791), obj3);
   } else if (isProfileEffectRecord(item)) {
     const obj4 = { style: tmp.profileEffect, children: items1 };
     const obj5 = { source: obj6, style: tmp.sampleProfile, resizeMode: "cover" };
-    obj6 = { uri: currentUser(8817) };
+    obj6 = { uri: currentUser(8818) };
     const tmp19 = currentUser(5930);
     items1 = [closure_10(tmp19, obj5), ];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
-    items1[1] = closure_10(currentUser(8782), obj7);
+    items1[1] = closure_10(currentUser(8783), obj7);
     tmp8 = closure_11(closure_4, obj4);
   } else {
     tmp8 = null;
     if (isProfileFrameRecord(item)) {
       const obj8 = { style: tmp.profileFrame, children: closure_10(tmp12, obj9) };
       obj9 = { profileFrame: item, previewWidth, previewHeight, profileBackgroundColor: currentUser(575).colors.BACKGROUND_BASE_LOW };
-      tmp12 = currentUser(8802);
+      tmp12 = currentUser(8803);
       tmp8 = closure_10(closure_4, obj8);
     }
   }
@@ -190,7 +190,7 @@ let closure_22 = react.memo(function GiftingSKUCard(rewardSkuId) {
     const first = product.items[0];
     const items = [tmp.card, ];
     let selected = isSelected;
-    const PressableOpacity = tmp2(6833).PressableOpacity;
+    const PressableOpacity = tmp2(6835).PressableOpacity;
     if (isSelected) {
       selected = tmp.selected;
     }

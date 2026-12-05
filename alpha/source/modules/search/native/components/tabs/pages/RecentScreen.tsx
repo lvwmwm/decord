@@ -1,30 +1,30 @@
-// Module ID: 19587
-// Function ID: 19588
+// Module ID: 19588
+// Function ID: 19589
 // Name: RecentScreen
-// Dependencies: [32, 5, 19, 8269, 13140, 19588, 13124, 9061, 13126, 1071, 21, 6833, 13138, 1113, 5736, 10449, 19589, 7982, 13131, 13117, 504, 13112, 19580, 1506, 19592, 13109, 16628, 8004, 5872, 19593, 19594, 19597, 2]
+// Dependencies: [32, 5, 19, 8270, 13141, 19589, 13125, 9062, 13127, 1071, 21, 6835, 13139, 1113, 5736, 10450, 19590, 7983, 13132, 13118, 504, 13113, 19581, 1506, 19593, 13110, 16630, 8005, 5872, 19594, 19595, 19598, 2]
 
-// Module 19587 (RecentScreen)
+// Module 19588 (RecentScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13109 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13112 */;
-import SearchUtils from "SearchUtils" /* 13117 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13126 */;
-import TrackingDefault from "Tracking" /* 13131 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13138 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16628 */;
+import Pressables from "Pressables" /* 6835 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13110 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13113 */;
+import SearchUtils from "SearchUtils" /* 13118 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13127 */;
+import TrackingDefault from "Tracking" /* 13132 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13139 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16630 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8269 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13140 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19588 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
-import SearchConstants from "SearchConstants" /* 9061 */;
+import SearchMessageStore from "SearchMessageStore" /* 8270 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13141 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19589 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
+import SearchConstants from "SearchConstants" /* 9062 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ const AgeVerificationAnalyticsUtils = tmp2(5872);
 function ClearAllHistory(searchContext) {
   let intl2;
   searchContext = searchContext.searchContext;
-  const PressableHighlight = searchContext(6833).PressableHighlight;
+  const PressableHighlight = searchContext(6835).PressableHighlight;
   const intl = searchContext(1113).intl;
   ({ variant: "body-sm/semibold", color: "text-brand", children: intl2.string(searchContext(1113).t.LFTAUp) });
   const Text = searchContext(5736).Text;
@@ -66,7 +66,7 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let _undefined;
   let c1;
   let tmp4;
-  const f137557 = () => memo.getSearchHistory(searchContextId);
+  const f137581 = () => memo.getSearchHistory(searchContextId);
   searchContext = searchContext.searchContext;
   const onJumpToMedia = searchContext.onJumpToMedia;
   const suggestedData = searchContext.suggestedData;
@@ -89,8 +89,8 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let obj2 = searchContext(suggestedData[19]);
   const searchContextId = obj2.getSearchContextId(searchContext);
   c1 = undefined;
-  [tmp4, c1] = messages(isInitialSearchQuery.useState(f137557), 2);
-  const tmp3 = messages(isInitialSearchQuery.useState(f137557), 2);
+  [tmp4, c1] = messages(isInitialSearchQuery.useState(f137581), 2);
+  const tmp3 = messages(isInitialSearchQuery.useState(f137581), 2);
   const obj3 = searchContext(suggestedData[23]);
   let items1 = [searchContextId];
   const focusEffect = obj3.useFocusEffect(isInitialSearchQuery.useCallback(() => {

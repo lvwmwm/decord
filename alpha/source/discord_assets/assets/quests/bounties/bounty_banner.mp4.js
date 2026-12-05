@@ -1,8 +1,8 @@
-// Module ID: 16898
-// Function ID: 16899
+// Module ID: 16900
+// Function ID: 16901
 // Dependencies: [2]
 
-// Module 16898
+// Module 16900
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/bounty_banner.mp4.js");

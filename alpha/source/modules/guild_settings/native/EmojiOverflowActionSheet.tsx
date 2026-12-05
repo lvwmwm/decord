@@ -1,13 +1,13 @@
-// Module ID: 20646
-// Function ID: 20647
+// Module ID: 20653
+// Function ID: 20654
 // Name: EmojiOverflowActionSheet
-// Dependencies: [5, 19, 17, 21, 5218, 7675, 5930, 1416, 5736, 6915, 6824, 5950, 1113, 10983, 9989, 5889, 5924, 6908, 2]
+// Dependencies: [5, 19, 17, 21, 5218, 7677, 5930, 1416, 5736, 6917, 6826, 5950, 1113, 10984, 9990, 5889, 5924, 6910, 2]
 // Exports: default
 
-// Module 20646 (EmojiOverflowActionSheet)
+// Module 20653 (EmojiOverflowActionSheet)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 10983 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 10984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -49,7 +49,7 @@ export default function EmojiOverflowActionSheet(emoji) {
   const tmp3 = emoji;
   const tmp4 = dependencyMap;
   let obj = { style: tmp.header, children: items };
-  const ActionSheet = emoji(7675).ActionSheet;
+  const ActionSheet = emoji(7677).ActionSheet;
   let obj2 = { style: tmp.emojiImage, source: obj3 };
   obj3 = { uri: obj4.getEmojiURL(obj5) };
   const tmp6 = FastImageDefault;
@@ -60,7 +60,7 @@ export default function EmojiOverflowActionSheet(emoji) {
   const Text = emoji(5736).Text;
   items[1] = closure_6(Text, obj6);
   const items1 = [closure_7(View, obj), ];
-  const TableRowGroup = emoji(6915).TableRowGroup;
+  const TableRowGroup = emoji(6917).TableRowGroup;
   let obj7 = {
     icon: closure_6(emoji(5950).TrashIcon, { color: "text-feedback-critical" }),
     label: closure_6(Text2, obj8),
@@ -70,20 +70,20 @@ export default function EmojiOverflowActionSheet(emoji) {
       onClose();
     }
   };
-  const TableRow = emoji(6824).TableRow;
+  const TableRow = emoji(6826).TableRow;
   obj8 = { variant: "body-md/semibold", color: "text-feedback-critical", children: intl.string(emoji(1113).t.oyYWHE) };
   Text2 = emoji(5736).Text;
   intl = emoji(1113).intl;
   const items2 = [closure_6(TableRow, obj7), , , ];
   const obj9 = {
-    icon: closure_6(emoji(9989).PencilIcon, {}),
+    icon: closure_6(emoji(9990).PencilIcon, {}),
     label: closure_6(Text3, obj10),
     onPress() {
       dependencyMap();
       onClose();
     }
   };
-  const TableRow2 = emoji(6824).TableRow;
+  const TableRow2 = emoji(6826).TableRow;
   obj10 = { variant: "body-md/semibold", children: intl2.string(emoji(1113).t.bt75uw) };
   Text3 = emoji(5736).Text;
   intl2 = emoji(1113).intl;
@@ -91,7 +91,7 @@ export default function EmojiOverflowActionSheet(emoji) {
   let tmp5Result = null;
   if (null != onSelectRolesForEmoji) {
     const obj11 = {
-      icon: closure_6(tmp3(9989).PencilIcon, {}),
+      icon: closure_6(tmp3(9990).PencilIcon, {}),
       label: closure_6(Text4, obj12),
       onPress: onClose(function*(arg0, value) {
           let obj2;
@@ -191,7 +191,7 @@ export default function EmojiOverflowActionSheet(emoji) {
           }
         })
     };
-    const TableRow3 = tmp3(6824).TableRow;
+    const TableRow3 = tmp3(6826).TableRow;
     obj12 = { variant: "body-md/semibold", children: intl3.string(tmp3(1113).t["+riKdA"]) };
     Text4 = tmp3(5736).Text;
     intl3 = tmp3(1113).intl;
@@ -200,8 +200,8 @@ export default function EmojiOverflowActionSheet(emoji) {
   const obj13 = { children: items1 };
   const obj14 = { hasIcons: true, children: items2 };
   items2[2] = tmp5Result;
-  const obj15 = { icon: closure_6(tmp3(6908).XSmallIcon, {}), label: closure_6(Text5, obj16), onPress: onClose };
-  const TableRow4 = tmp3(6824).TableRow;
+  const obj15 = { icon: closure_6(tmp3(6910).XSmallIcon, {}), label: closure_6(Text5, obj16), onPress: onClose };
+  const TableRow4 = tmp3(6826).TableRow;
   obj16 = { variant: "body-md/semibold", children: intl4.string(tmp3(1113).t["ETE/oC"]) };
   Text5 = tmp3(5736).Text;
   intl4 = tmp3(1113).intl;

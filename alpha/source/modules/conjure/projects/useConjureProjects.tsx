@@ -1,20 +1,20 @@
-// Module ID: 19189
-// Function ID: 19190
+// Module ID: 19191
+// Function ID: 19192
 // Name: useConjureProjects
-// Dependencies: [32, 19, 2169, 7815, 5148, 5089, 5150, 5251, 7775, 5402, 7704, 5405, 504, 1454, 7703, 2]
+// Dependencies: [32, 19, 2169, 7817, 5148, 5089, 5150, 5251, 7777, 5402, 7706, 5405, 504, 1454, 7705, 2]
 // Exports: useConjureEligibleGuilds, useConjureForMeGuildId, useConjureProjects
 
-// Module 19189 (useConjureProjects)
-import ConjureUtils from "ConjureUtils" /* 7703 */;
+// Module 19191 (useConjureProjects)
+import ConjureUtils from "ConjureUtils" /* 7705 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 18069
-// Function ID: 18070
+// Module ID: 18071
+// Function ID: 18072
 // Name: MessagesItemSuggestedFriend
-// Dependencies: [32, 19, 17, 5160, 1071, 21, 5218, 575, 5774, 5787, 2124, 563, 1113, 5274, 18070, 18071, 1258, 6833, 1188, 5736, 5750, 5941, 7594, 13725, 2]
+// Dependencies: [32, 19, 17, 5160, 1071, 21, 5218, 575, 5774, 5787, 2124, 563, 1113, 5274, 18072, 18073, 1258, 6835, 1188, 5736, 5750, 5941, 7596, 13726, 2]
 // Exports: getMessagesItemSuggestedFriendHeight
 
-// Module 18069 (MessagesItemSuggestedFriend)
+// Module 18071 (MessagesItemSuggestedFriend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -12,10 +12,10 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7594 */;
-import LegendList from "LegendList" /* 13725 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18070 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18071 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7596 */;
+import LegendList from "LegendList" /* 13726 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18072 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18073 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;

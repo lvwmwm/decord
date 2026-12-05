@@ -1,12 +1,12 @@
-// Module ID: 7968
-// Function ID: 7969
+// Module ID: 7969
+// Function ID: 7970
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5796, 5067, 5089, 5150, 5121, 5075, 7969, 14911, 6605, 14912, 6046, 5797, 11817, 14913, 2]
+// Dependencies: [5, 5796, 5067, 5089, 5150, 5121, 5075, 7970, 14913, 6606, 14914, 6046, 5797, 11818, 14915, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
-// Module 7968 (StageChannelModalActionCreators)
+// Module 7969 (StageChannelModalActionCreators)
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7969 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7970 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -170,7 +170,7 @@ function connectToStage(channel, flag) {
       let num = obj2.shouldShowBlockedUsers(channel.id) && tmp !== channel.id;
       const tmp7 = importAll;
       if (num) {
-        const tmp7Result = tmp7(7969);
+        const tmp7Result = tmp7(7970);
         const result = tmp7Result.openStageBlockedUsersSheet(channel, () => {
           connectAndOpen(channel, true);
         });
@@ -219,14 +219,14 @@ function connectAndOpen(channel, flag, flag2, arg3) {
     result = obj.shouldShowVoiceChannelChangeConfirmation(channel);
   }
   if (result) {
-    const obj2 = flag2(7969);
+    const obj2 = flag2(7970);
     result = obj2.showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(channel, flag, flag2, true);
     });
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      const obj3 = flag2(7969);
+      const obj3 = flag2(7970);
       obj3.navigateToStage(channel, voiceChannelId);
     }
   }

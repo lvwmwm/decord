@@ -1,56 +1,54 @@
-// Module ID: 7828
-// Function ID: 7829
+// Module ID: 7830
+// Function ID: 7831
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1389, 7775, 7829, 5402, 7832, 7833, 7834, 7836, 7837, 7838, 7839, 7840, 7793, 7841, 7842, 7843, 7844, 572, 7845, 7847, 7848, 7851, 7853, 7854, 7855, 7856, 14965, 10682, 10704, 14966, 10662, 14968, 14970, 14971, 14972, 14973, 14974, 7846, 14975, 14962, 7790, 10671, 559, 14976, 7789, 14977, 7859, 14978, 10663, 14959, 504, 2]
+// Dependencies: [32, 5, 1389, 7777, 7831, 5402, 7834, 7835, 7837, 7838, 7839, 7840, 7841, 7795, 7842, 7843, 7844, 7845, 572, 7846, 7848, 7849, 7852, 7854, 7855, 7856, 7857, 14967, 10683, 10705, 14968, 10663, 14970, 14972, 14973, 14974, 14975, 7847, 14976, 14964, 7792, 10672, 559, 14977, 7791, 14978, 7860, 14979, 10664, 14961, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, prepareTemplate, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
-// Module 7828 (ConjureConnectionStore)
+// Module 7830 (ConjureConnectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureChatStore2 from "ConjureChatStore" /* 7775 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
-import conjureChatConnection from "conjureChatConnection" /* 7845 */;
-import conjureBrowserSessionsConnection from "conjureBrowserSessionsConnection" /* 7847 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 7848 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7851 */;
-import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7853 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7854 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7855 */;
-import conjurePreviewConnection from "conjurePreviewConnection" /* 7856 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7859 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 10662 */;
-import createNonce from "createNonce" /* 10663 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10682 */;
-import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10704 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 14959 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 14962 */;
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14965 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 14966 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 14968 */;
-import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14970 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 14971 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 14972 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 14973 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 14974 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 14978 */;
+import ConjureChatStore2 from "ConjureChatStore" /* 7777 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
+import conjureChatConnection from "conjureChatConnection" /* 7846 */;
+import conjureBrowserSessionsConnection from "conjureBrowserSessionsConnection" /* 7848 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7849 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7852 */;
+import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7854 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7855 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7856 */;
+import conjurePreviewConnection from "conjurePreviewConnection" /* 7857 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7860 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 10663 */;
+import createNonce from "createNonce" /* 10664 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10683 */;
+import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10705 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 14961 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 14964 */;
+import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14967 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 14968 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 14970 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 14972 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 14973 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 14974 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 14975 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 14979 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7829 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7831 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjureBrowserSessionsStore from "ConjureBrowserSessionsStore" /* 7832 */;
-import ConjureSmartContextStore from "ConjureSmartContextStore" /* 7833 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7834 */;
-import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7836 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7837 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7838 */;
-import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7839 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7840 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7841 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7842 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7843 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7844 */;
+import ConjureBrowserSessionsStore from "ConjureBrowserSessionsStore" /* 7834 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7835 */;
+import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7837 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7838 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7839 */;
+import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7840 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7841 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7795 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7842 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7843 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7844 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7845 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -126,8 +124,8 @@ function failPendingSends(projectId, value, message) {
 }
 function handleEvent(projectId, pendingEvents, type) {
   let messages;
-  let tmp21;
-  let tmp56;
+  let tmp23;
+  let tmp58;
   function flushPendingSends(projectId, ws) {
     let attachments;
     let content;
@@ -214,7 +212,7 @@ function handleEvent(projectId, pendingEvents, type) {
       }
       if (deleteResult) {
         const obj9 = { type: "CONJURE_CHAT_INTERRUPTED", projectId };
-        const tmp16Result = tmp16(dependencyMap[19]);
+        const tmp16Result = tmp16(dependencyMap[18]);
         tmp16Result.dispatch(obj9);
       }
     } else if (null != closure_1_20[kind.kind]) {
@@ -224,151 +222,154 @@ function handleEvent(projectId, pendingEvents, type) {
       const tmp7 = _require;
       const tmp8 = dependencyMap;
       if (obj2.isKnownStepKind(kind.kind)) {
-        const tmp7Result = tmp7(tmp8[20]);
+        const tmp7Result = tmp7(tmp8[19]);
         tmp7Result.appendTurnStep(projectId, kind);
       }
     }
   }
-  if (!set2.has(type.type)) {
-    let str = "open";
-    if ("open" !== map1.get(projectId)) {
-      const pendingEvents1 = pendingEvents.pendingEvents;
-      pendingEvents1.push(type);
+  if (!set3.has(type.type)) {
+    if (!set2.has(type.type)) {
+      let str = "open";
+      if ("open" !== map1.get(projectId)) {
+        const pendingEvents1 = pendingEvents.pendingEvents;
+        pendingEvents1.push(type);
+      }
     }
-  }
-  obj = { projectId, ws: pendingEvents.ws };
-  type = type.type;
-  if ("history_page" === type) {
-    let obj6 = map4;
-    if (type.requested === map4.get(projectId)) {
-      let deleteResult = obj6.delete(projectId);
-      if (true !== type.failed) {
-        obj2 = { type: "CONJURE_CHAT_HISTORY_PREPEND", projectId, entries: messages.slice(), cursor: tmp56 };
-        messages = type.messages;
-        const dispatch2 = DispatcherDefault.dispatch;
-        DispatcherDefault;
-        if (messages == null) {
-          messages = [];
-        }
-        tmp56 = null;
-        if (true === type.has_more) {
-          let cursor = type.cursor;
-          if (cursor == null) {
-            cursor = null;
+    obj = { projectId, ws: pendingEvents.ws };
+    type = type.type;
+    if ("history_page" === type) {
+      let obj6 = map4;
+      if (type.requested === map4.get(projectId)) {
+        let deleteResult = obj6.delete(projectId);
+        if (true !== type.failed) {
+          obj2 = { type: "CONJURE_CHAT_HISTORY_PREPEND", projectId, entries: messages.slice(), cursor: tmp58 };
+          messages = type.messages;
+          const dispatch2 = DispatcherDefault.dispatch;
+          DispatcherDefault;
+          if (messages == null) {
+            messages = [];
           }
-          tmp56 = cursor;
+          tmp58 = null;
+          if (true === type.has_more) {
+            let cursor = type.cursor;
+            if (cursor == null) {
+              cursor = null;
+            }
+            tmp58 = cursor;
+          }
+          dispatch2(obj2);
         }
-        dispatch2(obj2);
       }
-    }
-  } else if ("hello" === type) {
-    pendingEvents.helloSeen = true;
-    pendingEvents.warmTemplateId = null;
-    pendingEvents.debugOnDemand = true === type.debug_on_demand;
-    const backoff = pendingEvents.backoff;
-    backoff.succeed();
-    if (true === type.heartbeat) {
-      const heartbeat = pendingEvents.heartbeat;
-      heartbeat.start();
-    }
-    if (map5.has(projectId)) {
-      announceBuilder(pendingEvents);
-    }
-  } else if ("preview_bot_ready" === type) {
-    let obj3 = DispatcherDefault;
-    let obj4 = { type: "CONJURE_PREVIEW_BOT_READY", projectId };
-    obj3.dispatch(obj4);
-    if (type.checked) {
-      let obj5 = conjurePreviewBotConnection;
-      let result = obj5.refreshAfterConjurePreviewBotReady(projectId);
-    }
-  } else if ("history" === type) {
-    let messages1 = type.messages;
-    let tmp16 = null;
-    if (messages1 == null) {
-      messages1 = [];
-    }
-    const substr = messages1.slice();
-    let obj7 = { type: "CONJURE_CHAT_HISTORY_SET", projectId, entries: substr, cursor: tmp21, degraded: true === type.degraded };
-    tmp21 = null;
-    const dispatch = DispatcherDefault.dispatch;
-    DispatcherDefault;
-    if (true === type.has_more) {
-      let cursor1 = type.cursor;
-      if (cursor1 == null) {
-        cursor1 = null;
+    } else if ("hello" === type) {
+      pendingEvents.helloSeen = true;
+      pendingEvents.warmTemplateId = null;
+      pendingEvents.debugOnDemand = true === type.debug_on_demand;
+      const backoff = pendingEvents.backoff;
+      backoff.succeed();
+      if (true === type.heartbeat) {
+        const heartbeat = pendingEvents.heartbeat;
+        heartbeat.start();
       }
-      tmp21 = cursor1;
-    }
-    dispatch(obj7);
-    if (undefined !== type.active_turn_id) {
-      setRunningTurn(projectId, pendingEvents, type.active_turn_id);
-    }
-    map4.delete(projectId);
-    pendingEvents = pendingEvents.pendingEvents;
-    pendingEvents.pendingEvents = [];
-    setConnState(projectId, "open");
-    for (const item10089 of pendingEvents) {
-      let tmp33 = handleEvent(projectId, pendingEvents, item10089);
-      continue;
-    }
-    let num5 = map3.get(projectId);
-    if (num5 == null) {
-      num5 = 0;
-    }
-    if (num5 > 0) {
-      requestDebugBacklog(0, pendingEvents);
-    }
-    const pendingModelSettings = pendingEvents.pendingModelSettings;
-    pendingEvents.pendingModelSettings = null;
-    if (null != pendingModelSettings) {
-      try {
-        let ws = pendingEvents.ws;
-        ws.sendModelSettings(pendingModelSettings);
-      } catch (err) {
+      if (map5.has(projectId)) {
+        announceBuilder(pendingEvents);
       }
-    }
-    const pendingTemplatePrep = pendingEvents.pendingTemplatePrep;
-    pendingEvents.pendingTemplatePrep = null;
-    if (null != pendingTemplatePrep) {
-      sendTemplatePrep(pendingEvents, pendingTemplatePrep);
-    }
-    flushPendingSends(projectId, pendingEvents);
-  } else if ("user_message" === type) {
-    appendAcceptedUserMessage(projectId, type);
-  } else if ("step" === type) {
-    const tmp5 = handleStep(type, obj);
-    const turn_id = type.turn_id;
-    if (undefined !== pendingEvents.runningTurnId) {
+    } else if ("preview_bot_ready" === type) {
+      let obj3 = DispatcherDefault;
+      let obj4 = { type: "CONJURE_PREVIEW_BOT_READY", projectId };
+      obj3.dispatch(obj4);
+      if (type.checked) {
+        let obj5 = conjurePreviewBotConnection;
+        let result = obj5.refreshAfterConjurePreviewBotReady(projectId);
+      }
+    } else if ("history" === type) {
+      let messages1 = type.messages;
+      if (messages1 == null) {
+        messages1 = [];
+      }
+      const substr = messages1.slice();
+      let obj7 = { type: "CONJURE_CHAT_HISTORY_SET", projectId, entries: substr, cursor: tmp23, degraded: true === type.degraded };
+      tmp23 = null;
+      const dispatch = DispatcherDefault.dispatch;
+      DispatcherDefault;
+      if (true === type.has_more) {
+        let cursor1 = type.cursor;
+        if (cursor1 == null) {
+          cursor1 = null;
+        }
+        tmp23 = cursor1;
+      }
+      dispatch(obj7);
+      if (undefined !== type.active_turn_id) {
+        setRunningTurn(projectId, pendingEvents, type.active_turn_id);
+      }
+      map4.delete(projectId);
+      pendingEvents = pendingEvents.pendingEvents;
+      pendingEvents.pendingEvents = [];
+      setConnState(projectId, "open");
+      for (const item10090 of pendingEvents) {
+        let tmp35 = handleEvent(projectId, pendingEvents, item10090);
+        continue;
+      }
+      let num5 = map3.get(projectId);
+      if (num5 == null) {
+        num5 = 0;
+      }
+      if (num5 > 0) {
+        requestDebugBacklog(0, pendingEvents);
+      }
+      const pendingModelSettings = pendingEvents.pendingModelSettings;
+      pendingEvents.pendingModelSettings = null;
+      if (null != pendingModelSettings) {
+        try {
+          let ws = pendingEvents.ws;
+          ws.sendModelSettings(pendingModelSettings);
+        } catch (err) {
+        }
+      }
+      const pendingTemplatePrep = pendingEvents.pendingTemplatePrep;
+      pendingEvents.pendingTemplatePrep = null;
+      if (null != pendingTemplatePrep) {
+        sendTemplatePrep(pendingEvents, pendingTemplatePrep);
+      }
+      flushPendingSends(projectId, pendingEvents);
+    } else if ("user_message" === type) {
+      appendAcceptedUserMessage(projectId, type);
+    } else if ("step" === type) {
+      let tmp7 = handleStep(type, obj);
+      const turn_id = type.turn_id;
+      if (undefined !== pendingEvents.runningTurnId) {
+        let tmp8 = null;
+        if (null != turn_id) {
+          if ("turn_result" === type.kind) {
+            const endedTurnIds2 = pendingEvents.endedTurnIds;
+            endedTurnIds2.add(turn_id);
+            if (turn_id === pendingEvents.runningTurnId) {
+              const tmp14 = setRunningTurn;
+              setRunningTurn(projectId, pendingEvents, null);
+            }
+            let tmp16 = tmp13;
+          } else {
+            let hasItem = turn_id === pendingEvents.runningTurnId;
+            if (!hasItem) {
+              const endedTurnIds = pendingEvents.endedTurnIds;
+              hasItem = endedTurnIds.has(turn_id);
+            }
+            if (!hasItem) {
+              const tmp10 = setRunningTurn;
+              setRunningTurn(projectId, pendingEvents, turn_id);
+            }
+          }
+        }
+      }
+    } else {
+      let log = obj[type.type];
       let tmp6 = null;
-      if (null != turn_id) {
-        if ("turn_result" === type.kind) {
-          const endedTurnIds2 = pendingEvents.endedTurnIds;
-          endedTurnIds2.add(turn_id);
-          if (turn_id === pendingEvents.runningTurnId) {
-            setRunningTurn(projectId, pendingEvents, null);
-          }
-          const tmp14 = tmp11;
-        } else {
-          let hasItem = turn_id === pendingEvents.runningTurnId;
-          if (!hasItem) {
-            const endedTurnIds = pendingEvents.endedTurnIds;
-            hasItem = endedTurnIds.has(turn_id);
-          }
-          if (!hasItem) {
-            let tmp8 = setRunningTurn;
-            setRunningTurn(projectId, pendingEvents, turn_id);
-          }
-        }
+      if (log == null) {
+        log = obj.log;
       }
-    }
-  } else {
-    let log = obj[type.type];
-    if (log == null) {
-      log = obj.log;
-    }
-    if (log != null) {
-      log(type, obj);
+      if (log != null) {
+        log(type, obj);
+      }
     }
   }
 }
@@ -502,7 +503,7 @@ let obj = function _openWithFreshTicket() {
                 const tmp25 = closure_6;
                 if (tmp25) {
                   const obj14 = { type: "CONJURE_PROJECT_ACCESS_REFUSED", projectId };
-                  const obj3 = closure_133_1(closure_133_2[19]);
+                  const obj3 = closure_133_1(closure_133_2[18]);
                   obj3.dispatch(obj14);
                 }
                 mintWorkerTicketResult = closure_1;
@@ -516,22 +517,22 @@ let obj = function _openWithFreshTicket() {
                 tmp34(tmp35, mintWorkerTicketResult, str);
                 closure_1.pendingModelSettings = null;
                 closure_1.pendingTemplatePrep = null;
-                const obj5 = closure_133_0(closure_133_2[29]);
+                const obj5 = closure_133_0(closure_133_2[28]);
                 obj5.rejectPendingPublish(projectId, "Connection failed before the publish result arrived");
-                const obj6 = closure_133_0(closure_133_2[31]);
+                const obj6 = closure_133_0(closure_133_2[30]);
                 const result = obj6.rejectPendingPublishSchedule(projectId);
-                const obj7 = closure_133_0(closure_133_2[30]);
+                const obj7 = closure_133_0(closure_133_2[29]);
                 const result1 = obj7.rejectPendingPublishEval(projectId);
-                const obj8 = closure_133_0(closure_133_2[30]);
+                const obj8 = closure_133_0(closure_133_2[29]);
                 const result2 = obj8.releasePublishEvalOnTicketRefused(projectId, closure_7);
-                const obj9 = closure_133_0(closure_133_2[29]);
+                const obj9 = closure_133_0(closure_133_2[28]);
                 const result3 = obj9.rejectPendingPatchNotesDraft(projectId, "Connection failed before the draft arrived");
-                const obj10 = closure_133_0(closure_133_2[29]);
+                const obj10 = closure_133_0(closure_133_2[28]);
                 const result4 = obj10.failPendingSafetyRecheck(projectId);
                 mintWorkerTicketResult = projectId;
-                const obj15 = { location: "connection", code: closure_133_0(closure_133_2[39]).ConjureErrorCodes.WS_OPEN_FAILED, message: str2 };
-                const trackConjureErrored = closure_133_0(closure_133_2[39]).trackConjureErrored;
-                closure_133_0(closure_133_2[39]);
+                const obj15 = { location: "connection", code: closure_133_0(closure_133_2[37]).ConjureErrorCodes.WS_OPEN_FAILED, message: str2 };
+                const trackConjureErrored = closure_133_0(closure_133_2[37]).trackConjureErrored;
+                closure_133_0(closure_133_2[37]);
                 const _Error2 = Error;
                 str2 = "ws open failed";
                 if (closure_7 instanceof Error) {
@@ -567,14 +568,14 @@ let obj = function _openWithFreshTicket() {
                   onEvent(arg0) {
                               const heartbeat = closure_1_1.heartbeat;
                               heartbeat.received();
-                              closure_2_22(projectId, closure_1_1, arg0);
+                              closure_2_23(projectId, closure_1_1, arg0);
                             },
                   onPong() {
                               const heartbeat = closure_1_1.heartbeat;
                               return heartbeat.pong();
                             },
                   onClose() {
-                              closure_2_24(projectId, closure_1_1);
+                              closure_2_25(projectId, closure_1_1);
                             },
                   onError() {
 
@@ -606,7 +607,7 @@ let obj = function _openWithFreshTicket() {
   return obj(...arguments);
 };
 function connect(projectId) {
-  let closure_37;
+  let closure_38;
   let conjureSocketHeartbeat;
   let interval;
   let tmp8;
@@ -627,7 +628,7 @@ function connect(projectId) {
     conjureWebSocket = new require("ConjureWebSocket").ConjureWebSocket();
     if (interval == null) {
       const _setInterval = setInterval;
-      interval = setInterval(closeIdleConnections, c36);
+      interval = setInterval(closeIdleConnections, c37);
     }
     obj2 = { lastUsedAt: Date.now(), ws: conjureWebSocket, backoff: tmp8, heartbeat: conjureSocketHeartbeat, helloSeen: false, disposed: false, reconnectPending: false, pendingSends: [], pendingEvents: [], pendingModelSettings: null, pendingTemplatePrep: null, warmTemplateId: null, debugOnDemand: false, endedTurnIds: set, accessRefusedUserId: null, builderAnnounced: false };
     const _Date = Date;
@@ -636,7 +637,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp8 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp23(14976).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp23(14977).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {
@@ -815,7 +816,7 @@ function closeIdleConnections() {
           obj = conjurePublishConnection;
           if (!obj.isPublishPending(tmp8)) {
             if (!ConjureChatStore.isThinking(tmp8)) {
-              if (timestamp - tmp9.lastUsedAt >= c35) {
+              if (timestamp - tmp9.lastUsedAt >= c36) {
                 let tmp22 = teardown(tmp8);
               }
             }
@@ -826,11 +827,11 @@ function closeIdleConnections() {
     }
     tmp9.lastUsedAt = timestamp;
   }
-  const tmp24 = 0 === map.size && null != c37;
+  const tmp24 = 0 === map.size && null != c38;
   if (tmp24) {
     const _clearInterval = clearInterval;
-    clearInterval(c37);
-    c37 = null;
+    clearInterval(c38);
+    c38 = null;
   }
 }
 function closeAllConnections() {
@@ -865,21 +866,21 @@ const merged10 = Object.assign(conjurePublishEvalConnection.publishEvalFrameHand
 const merged11 = Object.assign(conjurePublishScheduleRequests.publishScheduleFrameHandlers);
 const merged12 = Object.assign(conjureRemixConnection.remixFrameHandlers);
 const merged13 = Object.assign(conjureSettingsConnection.settingsFrameHandlers);
-const merged14 = Object.assign(conjureSmartContextConnection.smartContextFrameHandlers);
 let obj2 = {};
-const merged15 = Object.assign(conjureAppBuildRequestConnection.appBuildRequestStepHandlers);
-const merged16 = Object.assign(conjureChatConnection.chatStepHandlers);
-const merged17 = Object.assign(conjureDebugConnection.debugStepHandlers);
-const merged18 = Object.assign(conjurePreviewConnection.previewStepHandlers);
-const merged19 = Object.assign(conjureProjectConnection.projectStepHandlers);
-const merged20 = Object.assign(conjurePublishConnection.publishStepHandlers);
-const merged21 = Object.assign(conjureUsageConnection.usageStepHandlers);
+const merged14 = Object.assign(conjureAppBuildRequestConnection.appBuildRequestStepHandlers);
+const merged15 = Object.assign(conjureChatConnection.chatStepHandlers);
+const merged16 = Object.assign(conjureDebugConnection.debugStepHandlers);
+const merged17 = Object.assign(conjurePreviewConnection.previewStepHandlers);
+const merged18 = Object.assign(conjureProjectConnection.projectStepHandlers);
+const merged19 = Object.assign(conjurePublishConnection.publishStepHandlers);
+const merged20 = Object.assign(conjureUsageConnection.usageStepHandlers);
 const set2 = new Set(["hello", "preview_bot_ready", "history", "capture_preview", "control_preview", "control_claim", "control_abort", "capture_claim", "preview_operation", "request_upstream_ticket", "host_approvals", "preview_add_bot_prompt"]);
+const set3 = new Set(["smart_context", "context_switch"]);
 const map3 = new Map();
 const map4 = new Map();
-let c35 = 600000;
-let c36 = 60000;
-let c37 = null;
+let c36 = 600000;
+let c37 = 60000;
+let c38 = null;
 const map5 = new Map();
 const Store = get_initializedDefault.Store;
 class ConjureConnectionStore extends Store {

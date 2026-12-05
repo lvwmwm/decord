@@ -1,13 +1,13 @@
-// Module ID: 12312
-// Function ID: 12313
+// Module ID: 12313
+// Function ID: 12314
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1389, 5132, 1071, 21, 5218, 8446, 5745, 1258, 12311, 5925, 1113, 5768, 5736, 5831, 10546, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 5132, 1071, 21, 5218, 8447, 5745, 1258, 12312, 5925, 1113, 5768, 5736, 5831, 10547, 2]
 // Exports: default
 
-// Module 12312 (GuildEnableCommunicationAlert)
+// Module 12313 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CountDownDefault from "CountDown" /* 10546 */;
+import CountDownDefault from "CountDown" /* 10547 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -116,7 +116,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const tmp2 = closure_12();
   dependencyMap = tmp2;
   const tmp3 = userId;
-  let closure_3 = obj(userId(8446)(userId, guildId), 1)[0];
+  let closure_3 = obj(userId(8447)(userId, guildId), 1)[0];
   userId(5745)(() => {
     obj = AnalyticsUtilsDefault;
     const obj2 = { type: metroImportDefault, guild_id: guildId, other_user_id: userId };

@@ -1,10 +1,10 @@
-// Module ID: 10132
-// Function ID: 10133
+// Module ID: 10133
+// Function ID: 10134
 // Name: BlockedPaymentsCountryDisplay
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 6022, 1188, 1113, 2192, 5930, 5225, 10133, 10134, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 6022, 1188, 1113, 2192, 5930, 5225, 10134, 10135, 2]
 // Exports: default
 
-// Module 10132 (BlockedPaymentsCountryDisplay)
+// Module 10133 (BlockedPaymentsCountryDisplay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -60,9 +60,9 @@ export default function BlockedPaymentsCountryDisplay() {
   const tmp6 = View;
   const tmp7 = hasOwnProperty;
   if (obj7.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(10133);
-  } else {
     tmp2Result = tmp2(10134);
+  } else {
+    tmp2Result = tmp2(10135);
   }
   items[2] = tmp7(tmp8, obj6);
   return tmp5(tmp6, obj);

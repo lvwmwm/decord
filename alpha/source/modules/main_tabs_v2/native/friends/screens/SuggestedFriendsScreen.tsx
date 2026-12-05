@@ -1,14 +1,14 @@
-// Module ID: 19734
-// Function ID: 19735
+// Module ID: 19735
+// Function ID: 19736
 // Name: SuggestedFriendsScreen
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 7634, 7661, 1258, 18073, 19723, 5787, 19727, 10458, 10455, 13144, 1113, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 7636, 7663, 1258, 18075, 19724, 5787, 19728, 10459, 10456, 13145, 1113, 2]
 // Exports: default
 
-// Module 19734 (SuggestedFriendsScreen)
+// Module 19735 (SuggestedFriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19727 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19728 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

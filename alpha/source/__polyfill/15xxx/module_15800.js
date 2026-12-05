@@ -1,14 +1,9 @@
 // Module ID: 15800
 // Function ID: 15801
-// Dependencies: [15783]
+// Dependencies: [15798]
 
 // Module 15800
-import _mod15783 from "module_15783" /* 15783 */;
+import _mod15798 from "module_15798" /* 15798 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod15783(arg0, arg2);
-  const tmp = new _mod15783(arg1, arg2);
-  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
-  return tmp2;
-};
+export default (arg0, arg1) => _mod15798(arg0, arg1, true);

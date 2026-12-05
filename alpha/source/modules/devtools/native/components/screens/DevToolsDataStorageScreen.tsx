@@ -1,10 +1,10 @@
-// Module ID: 17541
-// Function ID: 17542
+// Module ID: 17543
+// Function ID: 17544
 // Name: DevToolsDataStorageScreen
-// Dependencies: [32, 19, 17, 505, 502, 21, 5218, 575, 6824, 5096, 5925, 504, 5113, 1506, 7320, 7387, 10460, 10457, 7388, 5645, 5736, 7393, 7675, 7619, 7677, 2]
+// Dependencies: [32, 19, 17, 505, 502, 21, 5218, 575, 6826, 5096, 5925, 504, 5113, 1506, 7322, 7389, 10461, 10458, 7390, 5645, 5736, 7395, 7677, 7621, 7679, 2]
 // Exports: default
 
-// Module 17541 (DevToolsDataStorageScreen)
+// Module 17543 (DevToolsDataStorageScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -16,7 +16,7 @@ import DatabaseManagerDefault from "DatabaseManager" /* 5113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import TableRow3 from "TableRow" /* 6824 */;
+import TableRow3 from "TableRow" /* 6826 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -28,10 +28,10 @@ let obj3;
 function DevToolsPersistedStoresActionSheet(store) {
   store = store.store;
   const close = store.close;
-  const ActionSheet = store(7675).ActionSheet;
+  const ActionSheet = store(7677).ActionSheet;
   ({ title: store.getName() });
-  const BottomSheetTitleHeader = store(7619).BottomSheetTitleHeader;
-  const Group = store(7677).ActionSheetRow.Group;
+  const BottomSheetTitleHeader = store(7621).BottomSheetTitleHeader;
+  const Group = store(7679).ActionSheetRow.Group;
   return <ActionSheet header={null}>{null}</ActionSheet>;
 }
 const View = react_native.View;

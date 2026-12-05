@@ -1,12 +1,12 @@
-// Module ID: 14028
-// Function ID: 14029
+// Module ID: 14029
+// Function ID: 14030
 // Name: copyGiftCode
-// Dependencies: [5, 5962, 7667, 5924, 2]
+// Dependencies: [5, 5962, 7669, 5924, 2]
 // Exports: default
 
-// Module 14028 (copyGiftCode)
+// Module 14029 (copyGiftCode)
 import GiftCodeUtils from "GiftCodeUtils" /* 5962 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

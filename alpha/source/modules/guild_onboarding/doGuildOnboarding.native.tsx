@@ -1,10 +1,10 @@
-// Module ID: 7432
-// Function ID: 7433
+// Module ID: 7434
+// Function ID: 7435
 // Name: doGuildOnboarding
-// Dependencies: [32, 5, 17, 5251, 5407, 7433, 1071, 1117, 7434, 5645, 5783, 6605, 7435, 1416, 2027, 2028, 7439, 7440, 7441, 7590, 2124, 1099, 2]
+// Dependencies: [32, 5, 17, 5251, 5407, 7435, 1071, 1117, 7436, 5645, 5783, 6606, 7437, 1416, 2027, 2028, 7441, 7442, 7443, 7592, 2124, 1099, 2]
 // Exports: default, discardOnboardingPromise, isOnboardingActiveForGuild
 
-// Module 7432 (doGuildOnboarding)
+// Module 7434 (doGuildOnboarding)
 import react_native from "react-native" /* 17 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -12,9 +12,9 @@ import react_nativeDefault from "react-native" /* 2027 */;
 import react_nativeDefault2 from "react-native" /* 2028 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7433 */;
-import AssetRegistry from "AssetRegistry" /* 7434 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7441 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7435 */;
+import AssetRegistry from "AssetRegistry" /* 7436 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7443 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
@@ -304,7 +304,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: closure_13[guildId],
       isFirstOpen: true
     };
-    const pushLazyResult = obj.pushLazy(asyncRequire(7590, dependencyMap.paths), obj2, closure_8);
+    const pushLazyResult = obj.pushLazy(asyncRequire(7592, dependencyMap.paths), obj2, closure_8);
     pushLazyResult.then(() => {
       if (guildId.getGuildId() !== closure_1_0) {
         obj = closure_0(dependencyMap[21]);

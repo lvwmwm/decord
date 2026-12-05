@@ -1,23 +1,23 @@
-// Module ID: 9572
-// Function ID: 9573
+// Module ID: 9573
+// Function ID: 9574
 // Name: GameProfileCommunities
-// Dependencies: [32, 5, 19, 17, 5089, 5121, 9393, 1071, 5074, 21, 5218, 575, 5081, 504, 9358, 9388, 9363, 5400, 8961, 7661, 6609, 9467, 1113, 9573, 9576, 5645, 9578, 5736, 8068, 9580, 12, 9462, 2]
+// Dependencies: [32, 5, 19, 17, 5089, 5121, 9394, 1071, 5074, 21, 5218, 575, 5081, 504, 9359, 9389, 9364, 5400, 8962, 7663, 6610, 9468, 1113, 9574, 9577, 5645, 9579, 5736, 8069, 9581, 12, 9463, 2]
 // Exports: default
 
-// Module 9572 (GameProfileCommunities)
+// Module 9573 (GameProfileCommunities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
-import GameProfileNavTypes from "GameProfileNavTypes" /* 9388 */;
-import GameProfileConstants from "GameProfileConstants" /* 9393 */;
-import useGameProfileCommunitiesDefault from "useGameProfileCommunities" /* 9573 */;
-import useGameProfileCommunitiesLocaleFilterDefault from "useGameProfileCommunitiesLocaleFilter" /* 9576 */;
-import GameProfileCommunitiesLocaleFilterActionSheet from "GameProfileCommunitiesLocaleFilterActionSheet" /* 9578 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9359 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
+import GameProfileNavTypes from "GameProfileNavTypes" /* 9389 */;
+import GameProfileConstants from "GameProfileConstants" /* 9394 */;
+import useGameProfileCommunitiesDefault from "useGameProfileCommunities" /* 9574 */;
+import useGameProfileCommunitiesLocaleFilterDefault from "useGameProfileCommunitiesLocaleFilter" /* 9577 */;
+import GameProfileCommunitiesLocaleFilterActionSheet from "GameProfileCommunitiesLocaleFilterActionSheet" /* 9579 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -262,8 +262,8 @@ export default function GameProfileCommunities(game) {
   intl = game(1113).intl;
   items1 = [closure_11(Heading, obj3), ];
   if (showLocaleFilter) {
-    const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(9580).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1113).t.OlOHDH), onPress: callback };
-    const IconButton = tmp12(8068).IconButton;
+    const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(9581).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1113).t.OlOHDH), onPress: callback };
+    const IconButton = tmp12(8069).IconButton;
     intl2 = tmp12(1113).intl;
     showLocaleFilter = tmp11(IconButton, obj4);
   }

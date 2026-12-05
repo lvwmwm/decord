@@ -1,21 +1,21 @@
-// Module ID: 9899
-// Function ID: 9900
+// Module ID: 9900
+// Function ID: 9901
 // Name: PictureInPicture
-// Dependencies: [32, 19, 17, 9877, 1071, 21, 5218, 1188, 9900, 1499, 7320, 9903, 1658, 5747, 9904, 9905, 6991, 1381, 2]
+// Dependencies: [32, 19, 17, 9878, 1071, 21, 5218, 1188, 9901, 1499, 7322, 9904, 1658, 5747, 9905, 9906, 6993, 1381, 2]
 
-// Module 9899 (PictureInPicture)
+// Module 9900 (PictureInPicture)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
-import ChannelCallStore from "ChannelCallStore" /* 9877 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9900 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9903 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9904 */;
-import useDraggablePip2 from "useDraggablePip" /* 9905 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import ChannelCallStore from "ChannelCallStore" /* 9878 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9901 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9904 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9905 */;
+import useDraggablePip2 from "useDraggablePip" /* 9906 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -116,7 +116,7 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   ref = obj3.useRef(null);
   const items2 = [tmp2.pipOuterContainer, animatedStyle, style];
   const View = tmp6(1658).View;
-  const GestureDetector = tmp3(6991).GestureDetector;
+  const GestureDetector = tmp3(6993).GestureDetector;
   const items3 = [draggableGridItemStyles, ];
   const View2 = tmp6(1658).View;
   let elevationShadow;

@@ -1,10 +1,10 @@
-// Module ID: 7395
-// Function ID: 7396
+// Module ID: 7397
+// Function ID: 7398
 // Name: useFastestListComputedStyles
 // Dependencies: [19, 17, 2]
 // Exports: default
 
-// Module 7395 (useFastestListComputedStyles)
+// Module 7397 (useFastestListComputedStyles)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

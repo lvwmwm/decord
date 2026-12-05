@@ -1,16 +1,16 @@
-// Module ID: 12719
-// Function ID: 12720
+// Module ID: 12720
+// Function ID: 12721
 // Name: SidekickMessageInput
-// Dependencies: [5, 17, 6145, 21, 575, 5218, 1499, 5398, 12720, 12437, 5924, 1113, 1188, 12427, 10315, 7661, 12406, 5941, 2]
+// Dependencies: [5, 17, 6145, 21, 575, 5218, 1499, 5398, 12721, 12438, 5924, 1113, 1188, 12428, 10316, 7663, 12407, 5941, 2]
 // Exports: default, useSidekickMessageInputKeyboardOffset
 
-// Module 12719 (SidekickMessageInput)
+// Module 12720 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5398 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
-import Tracking from "Tracking" /* 12427 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
+import Tracking from "Tracking" /* 12428 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
@@ -72,7 +72,7 @@ export default function SidekickMessageInput(user) {
     obj = _asyncToGenerator(async (arg0, value) => {
       let closure_0;
       let obj2;
-      const f145656 = (arg0) => {
+      const f145688 = (arg0) => {
         obj = { isSending: false };
         const merged = Object.assign(arg0);
         return obj;
@@ -120,7 +120,7 @@ export default function SidekickMessageInput(user) {
             }
           } else if (1 === c4) {
             c3 = 0;
-            closure_129_1(f145656);
+            closure_129_1(f145688);
             throw closure_2;
           } else {
             if (2 === c4) {
@@ -134,7 +134,7 @@ export default function SidekickMessageInput(user) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              closure_129_1(f145656);
+              closure_129_1(f145688);
               c5 = 3;
               obj = { value, done: true };
               return obj;
@@ -147,7 +147,7 @@ export default function SidekickMessageInput(user) {
               c3 = 1;
             }
             c3 = 0;
-            closure_129_1(f145656);
+            closure_129_1(f145688);
           }
           c5 = 3;
           return { value: "JSON", done: null };

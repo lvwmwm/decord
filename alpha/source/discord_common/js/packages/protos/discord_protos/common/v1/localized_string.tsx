@@ -1,9 +1,9 @@
-// Module ID: 9593
-// Function ID: 9594
+// Module ID: 9594
+// Function ID: 9595
 // Name: localized_string
 // Dependencies: [32, 1198, 2]
 
-// Module 9593 (localized_string)
+// Module 9594 (localized_string)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

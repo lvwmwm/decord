@@ -1,10 +1,10 @@
-// Module ID: 6647
-// Function ID: 6648
+// Module ID: 6649
+// Function ID: 6650
 // Name: FileExtensionUtils
 // Dependencies: [1382, 2]
 // Exports: decideFileExtension, getExtensionFromContentType
 
-// Module 6647 (FileExtensionUtils)
+// Module 6649 (FileExtensionUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 19934
-// Function ID: 19935
+// Module ID: 19935
+// Function ID: 19936
 // Name: GiftingBadgesCoachmarkActionSheet
-// Dependencies: [19, 17, 8857, 5064, 21, 5218, 575, 10342, 5645, 5395, 7620, 10343, 5736, 1113, 3000, 5750, 10315, 7661, 5930, 19935, 12406, 504, 8742, 2]
+// Dependencies: [19, 17, 8858, 5064, 21, 5218, 575, 10343, 5645, 5395, 7622, 10344, 5736, 1113, 3000, 5750, 10316, 7663, 5930, 19936, 12407, 504, 8743, 2]
 // Exports: default
 
-// Module 19934 (GiftingBadgesCoachmarkActionSheet)
+// Module 19935 (GiftingBadgesCoachmarkActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,13 +13,13 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import BadgeId from "BadgeId" /* 8742 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10343 */;
-import _modDef19935 from "module_19935" /* 19935 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import BadgeId from "BadgeId" /* 8743 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10344 */;
+import _modDef19936 from "module_19936" /* 19936 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ function HasBadgeCoachmark(markAsDismissed) {
   markAsDismissed = markAsDismissed.markAsDismissed;
   ({ currentTier, giftCount } = markAsDismissed);
   const tmp = closure_9();
-  let obj = markAsDismissed(10342);
+  let obj = markAsDismissed(10343);
   const giftingBadgeTierIconUrl = obj.getGiftingBadgeTierIconUrl(currentTier);
   const items = [markAsDismissed];
   const items1 = [markAsDismissed];
@@ -68,7 +68,7 @@ function HasBadgeCoachmark(markAsDismissed) {
   const obj4 = { style: tmp.graphicContainer, children: tmp7Result };
   tmp7Result = null != giftingBadgeTierIconUrl;
   obj3 = { style: tmp.container, children: items2 };
-  const BottomSheet = markAsDismissed(7620).BottomSheet;
+  const BottomSheet = markAsDismissed(7622).BottomSheet;
   if (tmp7Result) {
     const obj5 = { icon: giftingBadgeTierIconUrl, size: 120 };
     tmp7Result = tmp7(GiftingBadgeIconDefault, obj5);
@@ -138,9 +138,9 @@ function NewBadgeCoachmark(markAsDismissed) {
   let obj = { startExpanded: true, onDismiss: callback1, children: closure_8(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
   const obj3 = { style: tmp.graphicContainer, children: closure_7(tmp4, obj4) };
-  const BottomSheet = markAsDismissed(7620).BottomSheet;
+  const BottomSheet = markAsDismissed(7622).BottomSheet;
   obj4 = { source: obj5, style: tmp.newBadgeImage };
-  obj5 = { uri: _modDef19935 };
+  obj5 = { uri: _modDef19936 };
   tmp4 = FastImageDefault;
   items2 = [closure_7(View, obj3), , ];
   const obj6 = { style: tmp.textContainer, children: items3 };
@@ -158,7 +158,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   Button = markAsDismissed(5750).Button;
   intl3 = markAsDismissed(1113).intl;
   obj11 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = markAsDismissed(12406).GiftIcon;
+  GiftIcon = markAsDismissed(12407).GiftIcon;
   items2[2] = closure_7(View, obj9);
   return closure_7(BottomSheet, obj);
 }

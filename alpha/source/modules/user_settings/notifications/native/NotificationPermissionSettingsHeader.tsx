@@ -1,16 +1,16 @@
-// Module ID: 17402
-// Function ID: 17403
+// Module ID: 17404
+// Function ID: 17405
 // Name: NotificationPermissionSettingsHeader
-// Dependencies: [19, 17, 1071, 13205, 21, 5218, 575, 13206, 1258, 6826, 10729, 5736, 1113, 5750, 2]
+// Dependencies: [19, 17, 1071, 13206, 21, 5218, 575, 13207, 1258, 6828, 10730, 5736, 1113, 5750, 2]
 // Exports: default
 
-// Module 17402 (NotificationPermissionSettingsHeader)
+// Module 17404 (NotificationPermissionSettingsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13205 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13206 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -56,7 +56,7 @@ export default function NotificationPermissionSettingsHeader() {
   let obj4;
   let obj6;
   let tmp = closure_13();
-  let obj = canSeePushNotificationNudge(13206);
+  let obj = canSeePushNotificationNudge(13207);
   canSeePushNotificationNudge = obj.useCanSeePushNotificationNudge();
   const items = [canSeePushNotificationNudge];
   const effect = react.useEffect(() => {
@@ -73,9 +73,9 @@ export default function NotificationPermissionSettingsHeader() {
     obj3 = { border: "none", shadow: "none", children: closure_12(View, obj4) };
     obj4 = { style: tmp.cardContent, children: items1 };
     const obj5 = { style: tmp.iconCircle, children: closure_11(BellSlashIcon, obj6) };
-    Card = tmp2(6826).Card;
+    Card = tmp2(6828).Card;
     obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    BellSlashIcon = tmp2(10729).BellSlashIcon;
+    BellSlashIcon = tmp2(10730).BellSlashIcon;
     items1 = [closure_11(View, obj5), , , ];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: intl.string(canSeePushNotificationNudge(1113).t.MUwOvc) };
     const Text = tmp2(5736).Text;

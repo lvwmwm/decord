@@ -1,23 +1,23 @@
-// Module ID: 17138
-// Function ID: 17139
+// Module ID: 17140
+// Function ID: 17141
 // Name: UserSettingsGuildRoleSubscriptionsCancel
-// Dependencies: [5, 32, 19, 17, 2183, 21, 5218, 575, 17139, 2173, 1113, 6675, 1188, 5736, 17131, 5930, 17147, 7634, 7661, 10067, 5644, 5965, 5924, 5891, 5750, 17135, 17126, 17148, 17149, 504, 2]
+// Dependencies: [5, 32, 19, 17, 2183, 21, 5218, 575, 17141, 2173, 1113, 6677, 1188, 5736, 17133, 5930, 17149, 7636, 7663, 10068, 5644, 5965, 5924, 5891, 5750, 17137, 17128, 17150, 17151, 504, 2]
 // Exports: default
 
-// Module 17138 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17140 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17126 */;
-import FormSeparatorDefault from "FormSeparator" /* 17131 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17135 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17139 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17147 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17149 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17128 */;
+import FormSeparatorDefault from "FormSeparator" /* 17133 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17137 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17141 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17149 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ let obj2;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const FastAssetImageDefault = tmp2(17148);
+const FastAssetImageDefault = tmp2(17150);
 function WhatYouLose(subscription) {
   let guild;
   let intl3;
@@ -104,9 +104,9 @@ function CancelSubscriptionButtonFooter(guild) {
   [tmp3, c3] = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp4 = dependencyMap;
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
-  const tmp5 = subscription(7634);
-  const analyticsLocations = tmp5(subscription(7661).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
-  let obj = subscription(10067);
+  const tmp5 = subscription(7636);
+  const analyticsLocations = tmp5(subscription(7663).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
+  let obj = subscription(10068);
   const cancelSubscription1 = obj.useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
@@ -347,7 +347,7 @@ function Content(subscription) {
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);
 let c12 = "M/DD/YY";
 let createStyles = createStyles_mod;
-let obj = { container: { flex: 1 }, body: { marginVertical: 24, marginHorizontal: 16 }, heroImage: { width: "100%", height: "__initData", aspectRatio: "<string:2353406737>" }, footer: obj2 };
+let obj = { container: { flex: 1 }, body: { marginVertical: 24, marginHorizontal: 16 }, heroImage: { width: "100%", height: "set", aspectRatio: "<string:2353406737>" }, footer: obj2 };
 obj2 = { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 };
 let closure_13 = createStyles.createStyles(obj);
 createStyles = createStyles_mod;

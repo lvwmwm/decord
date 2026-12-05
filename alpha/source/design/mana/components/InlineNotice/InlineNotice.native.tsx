@@ -1,10 +1,10 @@
-// Module ID: 8065
-// Function ID: 8066
+// Module ID: 8066
+// Function ID: 8067
 // Name: InlineNotice
-// Dependencies: [19, 17, 21, 6941, 575, 2228, 8066, 5947, 7650, 5737, 5218, 5736, 5757, 1113, 5282, 1361, 5227, 5750, 8068, 6908, 2]
+// Dependencies: [19, 17, 21, 6943, 575, 2228, 8067, 5947, 7652, 5737, 5218, 5736, 5757, 1113, 5282, 1361, 5227, 5750, 8069, 6910, 2]
 // Exports: InlineNotice
 
-// Module 8065 (InlineNotice)
+// Module 8066 (InlineNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -12,9 +12,9 @@ import _modDef2228 from "module_2228" /* 2228 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import TextVariants from "TextVariants" /* 5737 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7650 */;
-import WarningIcon from "WarningIcon" /* 8066 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7652 */;
+import WarningIcon from "WarningIcon" /* 8067 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

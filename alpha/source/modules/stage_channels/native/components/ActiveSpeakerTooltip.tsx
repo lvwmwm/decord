@@ -1,17 +1,17 @@
-// Module ID: 14362
-// Function ID: 14363
+// Module ID: 14363
+// Function ID: 14364
 // Name: ActiveSpeakerTooltip
-// Dependencies: [32, 19, 17, 5412, 14335, 1071, 21, 5218, 575, 504, 6063, 6833, 11770, 5736, 1113, 2]
+// Dependencies: [32, 19, 17, 5412, 14336, 1071, 21, 5218, 575, 504, 6063, 6835, 11771, 5736, 1113, 2]
 
-// Module 14362 (ActiveSpeakerTooltip)
+// Module 14363 (ActiveSpeakerTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 11770 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 11771 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import StageChannelListStore from "StageChannelListStore" /* 14335 */;
+import StageChannelListStore from "StageChannelListStore" /* 14336 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +61,7 @@ const memoResult = react.memo(function ActiveSpeakerTooltip(channel) {
       const obj2 = { accessibilityRole: "button", style: tmp.container, onPress: tmp5, children: closure_9(View, obj3) };
       obj3 = { style: tmp.participantItemContainer, children: items2 };
       const obj4 = { style: tmp.participantAvatarContainer, children: closure_8(tmp11, obj5) };
-      const PressableOpacity = tmp2(6833).PressableOpacity;
+      const PressableOpacity = tmp2(6835).PressableOpacity;
       obj5 = { namesStyle: tmp.participantAvatarText, users: first, withNames: true, channelId: channel.id, guildId: channel.getGuildId() };
       tmp11 = UserSummaryItemDefault;
       items2 = [closure_8(View, obj4), ];

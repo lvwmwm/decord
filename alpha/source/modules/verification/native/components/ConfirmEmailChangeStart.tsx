@@ -1,10 +1,10 @@
-// Module ID: 6931
-// Function ID: 6932
+// Module ID: 6933
+// Function ID: 6934
 // Name: ConfirmEmailChangeStart
-// Dependencies: [5, 32, 19, 17, 1389, 21, 5218, 1505, 504, 6932, 1091, 5890, 5925, 1113, 5930, 6933, 5736, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 21, 5218, 1505, 504, 6934, 1091, 5890, 5925, 1113, 5930, 6935, 5736, 5750, 2]
 // Exports: default
 
-// Module 6931 (ConfirmEmailChangeStart)
+// Module 6933 (ConfirmEmailChangeStart)
 import Text_Text from "Text/Text" /* 5736 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -54,7 +54,7 @@ export default function ConfirmEmailChangeStart() {
     let obj3 = { oldEmail: stateFromStores.email };
     let obj4 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_6, obj5) };
     obj5 = { style: tmp.container, children: items1 };
-    let obj6 = { style: tmp.image, source: navigation(6933) };
+    let obj6 = { style: tmp.image, source: navigation(6935) };
     const formatResult = intl.format(require("intl").t.oMFSgi, obj3);
     const tmp14 = navigation(5930);
     items1 = [closure_9(tmp14, obj6), , , ];

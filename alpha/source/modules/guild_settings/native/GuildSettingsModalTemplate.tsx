@@ -1,10 +1,10 @@
-// Module ID: 20779
-// Function ID: 20780
+// Module ID: 20786
+// Function ID: 20787
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5218, 575, 20780, 8212, 5736, 1113, 7376, 1505, 5662, 12118, 5889, 6852, 7884, 5735, 6937, 7422, 5750, 7377, 6826, 7650, 6947, 20781, 7667, 5924, 6938, 9118, 5943, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5218, 575, 20787, 8213, 5736, 1113, 7378, 1505, 5662, 12119, 5889, 6854, 7885, 5735, 6939, 7424, 5750, 7379, 6828, 7652, 6949, 20788, 7669, 5924, 6940, 9119, 5943, 2]
 // Exports: default
 
-// Module 20779 (GuildSettingsModalTemplate)
+// Module 20786 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
@@ -13,13 +13,13 @@ import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
 import CopyIcon2 from "CopyIcon" /* 5943 */;
-import Card_Card from "Card/Card" /* 6826 */;
-import Input2 from "Input" /* 6938 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7884 */;
-import native from "native" /* 9118 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12118 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20780 */;
+import Card_Card from "Card/Card" /* 6828 */;
+import Input2 from "Input" /* 6940 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7885 */;
+import native from "native" /* 9119 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12119 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20787 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -458,10 +458,10 @@ function CopyRow(copies) {
   const label = copies.label;
   const tmp = closure_10();
   if (copies) {
-    CircleXIcon = tmp2(7650).CircleCheckIcon;
+    CircleXIcon = tmp2(7652).CircleCheckIcon;
     tmp4 = tmp2;
   } else {
-    CircleXIcon = tmp2(6947).CircleXIcon;
+    CircleXIcon = tmp2(6949).CircleXIcon;
     tmp4 = tmp2;
   }
   const obj = { style: tmp.copyRow, children: items };
@@ -725,7 +725,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   };
   [first, _slicedToArray] = react.useState(false);
   const tmp3 = dependencyMap;
-  const tmp4 = guildTemplate(20781)(guildTemplate.code);
+  const tmp4 = guildTemplate(20788)(guildTemplate.code);
   react = tmp4;
   obj = { spacing: guildTemplate(575).space.PX_12, children: items };
   const Stack = Stack_Stack.Stack;
@@ -847,11 +847,11 @@ export default function GuildSettingsModalTemplate(arg0) {
     if (null != loadError) {
       const obj2 = { style: tmp.container, contentContainerStyle: items, children: metroImportDefault(Text_Text.Text, obj3) };
       items = [tmp.containerContent, contentContainerStyle];
-      const Form2 = tmp2(8212).Form;
+      const Form2 = tmp2(8213).Form;
       obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", children: loadError.message };
       tmp12Result = metroImportDefault(Form2, obj2);
     } else if (tmp8) {
-      tmp12Result = tmp12(tmp2(7376).SceneLoadingIndicator, {});
+      tmp12Result = tmp12(tmp2(7378).SceneLoadingIndicator, {});
     } else {
       const obj4 = { guildId, guildTemplate: tmp9, contentContainerStyle };
       tmp12Result = tmp12(TemplateForm, obj4);
@@ -860,7 +860,7 @@ export default function GuildSettingsModalTemplate(arg0) {
   } else {
     const obj5 = { style: tmp.container, contentContainerStyle: items1, children: metroImportDefault(Text, obj6) };
     items1 = [tmp.containerContent, contentContainerStyle];
-    const Form = tmp2(8212).Form;
+    const Form = tmp2(8213).Form;
     obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(intl9.t.f0IPAG) };
     Text = tmp2(5736).Text;
     intl = tmp2(1113).intl;

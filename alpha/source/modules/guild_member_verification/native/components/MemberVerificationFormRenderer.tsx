@@ -1,10 +1,10 @@
-// Module ID: 6688
-// Function ID: 6689
+// Module ID: 6690
+// Function ID: 6691
 // Name: MemberVerificationFormRenderer
-// Dependencies: [19, 17, 21, 5218, 5254, 6689, 6845, 7420, 7421, 7425, 2]
+// Dependencies: [19, 17, 21, 5218, 5254, 6691, 6847, 7422, 7423, 7427, 2]
 // Exports: default
 
-// Module 6688 (MemberVerificationFormRenderer)
+// Module 6690 (MemberVerificationFormRenderer)
 import Fragment from "Fragment" /* 21 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
 import react from "react" /* 19 */;

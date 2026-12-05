@@ -1,9 +1,9 @@
-// Module ID: 9476
-// Function ID: 9477
+// Module ID: 9477
+// Function ID: 9478
 // Name: ImageWithThumbhashPlaceholderNativeComponent
 // Dependencies: [65, 2]
 
-// Module 9476 (ImageWithThumbhashPlaceholderNativeComponent)
+// Module 9477 (ImageWithThumbhashPlaceholderNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

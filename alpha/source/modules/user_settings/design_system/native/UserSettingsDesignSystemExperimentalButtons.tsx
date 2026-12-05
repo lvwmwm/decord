@@ -1,10 +1,10 @@
-// Module ID: 17722
-// Function ID: 17723
+// Module ID: 17724
+// Function ID: 17725
 // Name: UserSettingsDesignSystemExperimentalButtons
-// Dependencies: [19, 17, 1071, 21, 5727, 575, 9118, 5735, 6915, 6838, 7390, 5944, 5750, 5736, 5279, 5763, 8214, 10588, 2]
+// Dependencies: [19, 17, 1071, 21, 5727, 575, 9119, 5735, 6917, 6840, 7392, 5944, 5750, 5736, 5279, 5763, 8215, 10589, 2]
 // Exports: default
 
-// Module 17722 (UserSettingsDesignSystemExperimentalButtons)
+// Module 17724 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5279 */;
@@ -14,12 +14,12 @@ import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import AssetRegistryDefault from "AssetRegistry" /* 5944 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 6838 */;
-import TableRowGroup7 from "TableRowGroup" /* 6915 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 7390 */;
-import RowButton2 from "RowButton" /* 8214 */;
-import native2 from "native" /* 9118 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10588 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 6840 */;
+import TableRowGroup7 from "TableRowGroup" /* 6917 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 7392 */;
+import RowButton2 from "RowButton" /* 8215 */;
+import native2 from "native" /* 9119 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10589 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

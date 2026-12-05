@@ -1,14 +1,14 @@
-// Module ID: 18178
-// Function ID: 18179
+// Module ID: 18180
+// Function ID: 18181
 // Name: FavoritesGuildAddCategoryActionSheet
-// Dependencies: [32, 19, 5080, 21, 5218, 575, 5092, 10639, 5645, 7620, 7619, 1113, 6937, 5750, 2]
+// Dependencies: [32, 19, 5080, 21, 5218, 575, 5092, 10640, 5645, 7622, 7621, 1113, 6939, 5750, 2]
 // Exports: openFavoritesGuildAddCategoryActionSheet
 
-// Module 18178 (FavoritesGuildAddCategoryActionSheet)
+// Module 18180 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
 import FavoritesConstants from "FavoritesConstants" /* 5080 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10639 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10640 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -48,12 +48,12 @@ function FavoritesGuildAddCategoryActionSheet() {
     }
   }, items);
   let obj2 = { contentStyles: tmp.content, bodyStyles: tmp.body, keyboardShouldPersistTaps: "always", header: closure_6(BottomSheetTitleHeader, obj3), children: items1 };
-  const BottomSheet = value(7620).BottomSheet;
+  const BottomSheet = value(7622).BottomSheet;
   obj3 = { title: intl.string(value(1113).t["ISN+NM"]) };
-  BottomSheetTitleHeader = value(7619).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = value(7621).BottomSheetTitleHeader;
   intl = value(1113).intl;
   const obj4 = { label: intl2.string(value(1113).t.OCAkGP), placeholder: intl3.string(value(1113).t.eTVbtx), value, onChange: tmp4, maxLength, autoFocus: true, clearable: true, returnKeyType: "done", onSubmitEditing: callback };
-  const TextInput = value(6937).TextInput;
+  const TextInput = value(6939).TextInput;
   intl2 = value(1113).intl;
   intl3 = value(1113).intl;
   items1 = [closure_6(TextInput, obj4), ];

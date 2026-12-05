@@ -1,10 +1,10 @@
-// Module ID: 13606
-// Function ID: 13607
+// Module ID: 13607
+// Function ID: 13608
 // Name: HubEmailConnectionGuildSelect
-// Dependencies: [5, 32, 19, 17, 13582, 21, 5218, 575, 8212, 6675, 5081, 5736, 1113, 1633, 5750, 1188, 1505, 7884, 7389, 13598, 5889, 13592, 7594, 2]
+// Dependencies: [5, 32, 19, 17, 13583, 21, 5218, 575, 8213, 6677, 5081, 5736, 1113, 1633, 5750, 1188, 1505, 7885, 7391, 13599, 5889, 13593, 7596, 2]
 // Exports: default
 
-// Module 13606 (HubEmailConnectionGuildSelect)
+// Module 13607 (HubEmailConnectionGuildSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,9 +12,9 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import _mod8212 from "module_8212" /* 8212 */;
-import HubConstants from "HubConstants" /* 13582 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import _mod8213 from "module_8213" /* 8213 */;
+import HubConstants from "HubConstants" /* 13583 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -43,8 +43,8 @@ class HubEmailConnectionGuildSelectRow {
     guildInfo = guildInfo.guildInfo;
     ({ signup, loading } = guildInfo);
     const tmp = closure_10();
-    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8212.FormRow.Arrow, {}) };
-    const FormRow = _mod8212.FormRow;
+    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8213.FormRow.Arrow, {}) };
+    const FormRow = _mod8213.FormRow;
     obj2 = { style: tmp.guildIcon, guild: fromGuildBasic(obj3) };
     obj3 = { features: [] };
     tmp2 = GuildIconDefault;

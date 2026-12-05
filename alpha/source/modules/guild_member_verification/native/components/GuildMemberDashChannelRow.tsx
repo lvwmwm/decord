@@ -1,17 +1,17 @@
-// Module ID: 18236
-// Function ID: 18237
+// Module ID: 18238
+// Function ID: 18239
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 5074, 5773, 21, 5218, 575, 18237, 6625, 5254, 1099, 13164, 1113, 6781, 1188, 2]
+// Dependencies: [19, 1071, 5074, 5773, 21, 5218, 575, 18239, 6626, 5254, 1099, 13165, 1113, 6783, 1188, 2]
 // Exports: default
 
-// Module 18236 (GuildMemberDashChannelRow)
+// Module 18238 (GuildMemberDashChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5773 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6625 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6626 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -43,7 +43,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   let tmp = closure_8();
   const id = guild.id;
-  let obj = id(18237);
+  let obj = id(18239);
   let num = obj.useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
@@ -65,15 +65,15 @@ export default function GuildMemberDashChannelRow(arg0) {
     const obj = router_utils;
     obj.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13164).ChannelModes;
+  const ChannelModes = tmp2(13165).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
-  hasItem(13164);
+  hasItem(13165);
   const intl = tmp2(1113).intl;
   ({ name: intl2.string(id(1113).t["9Oq93m"]), mode: tmp7 });
-  const BaseChannelName = tmp2(13164).BaseChannelName;
+  const BaseChannelName = tmp2(13165).BaseChannelName;
   intl2 = tmp2(1113).intl;
-  ({ mode: tmp7, IconComponent: id(6781).GroupIcon });
-  const BaseChannelIcon = tmp2(13164).BaseChannelIcon;
+  ({ mode: tmp7, IconComponent: id(6783).GroupIcon });
+  const BaseChannelIcon = tmp2(13165).BaseChannelIcon;
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: num };

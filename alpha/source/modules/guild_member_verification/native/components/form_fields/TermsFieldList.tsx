@@ -1,17 +1,17 @@
-// Module ID: 6690
-// Function ID: 6691
+// Module ID: 6692
+// Function ID: 6693
 // Name: TermsFieldList
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 6691, 6820, 6821, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 6693, 6822, 6823, 2]
 // Exports: default
 
-// Module 6690 (TermsFieldList)
+// Module 6692 (TermsFieldList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import MentionPillOffset from "MentionPillOffset" /* 6820 */;
-import TableRowDivider from "TableRowDivider" /* 6821 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import MentionPillOffset from "MentionPillOffset" /* 6822 */;
+import TableRowDivider from "TableRowDivider" /* 6823 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,19 +1,19 @@
-// Module ID: 20309
-// Function ID: 20310
+// Module ID: 20316
+// Function ID: 20317
 // Name: CallIdleManager
-// Dependencies: [5066, 5067, 5424, 5429, 20310, 6035, 1113, 6046, 7587, 5062, 2]
+// Dependencies: [5066, 5067, 5424, 5429, 20317, 6035, 1113, 6046, 7589, 5062, 2]
 
-// Module 20309 (CallIdleManager)
+// Module 20316 (CallIdleManager)
 import intl2 from "intl" /* 1113 */;
 import Timers from "Timers" /* 5062 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import CampInDmExperiment from "CampInDmExperiment" /* 20310 */;
+import CampInDmExperiment from "CampInDmExperiment" /* 20317 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 function disconnect() {

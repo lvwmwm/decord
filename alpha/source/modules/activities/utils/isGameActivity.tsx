@@ -1,10 +1,10 @@
-// Module ID: 10478
-// Function ID: 10479
+// Module ID: 10479
+// Function ID: 10480
 // Name: isGameActivity
 // Dependencies: [5602, 2]
 // Exports: default
 
-// Module 10478 (isGameActivity)
+// Module 10479 (isGameActivity)
 import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;
 

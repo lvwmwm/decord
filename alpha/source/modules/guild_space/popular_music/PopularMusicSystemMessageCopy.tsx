@@ -1,12 +1,12 @@
-// Module ID: 8421
-// Function ID: 8422
+// Module ID: 8422
+// Function ID: 8423
 // Name: PopularMusicSystemMessageCopy
-// Dependencies: [8420, 2776, 2]
+// Dependencies: [8421, 2776, 2]
 // Exports: getMobileMusicSystemMessage, getMusicSystemMessage
 
-// Module 8421 (PopularMusicSystemMessageCopy)
+// Module 8422 (PopularMusicSystemMessageCopy)
 import _modDef2776 from "module_2776" /* 2776 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8420 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8421 */;
 import size from "module_2" /* 2 */;
 
 function getMusicSystemMessageFor(trackTitle, name, BlHpAk) {

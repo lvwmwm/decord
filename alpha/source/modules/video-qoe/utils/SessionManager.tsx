@@ -1,9 +1,9 @@
-// Module ID: 17032
-// Function ID: 17033
+// Module ID: 17034
+// Function ID: 17035
 // Name: SessionManager
 // Dependencies: [2]
 
-// Module 17032 (SessionManager)
+// Module 17034 (SessionManager)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video-qoe/utils/SessionManager.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 15533
-// Function ID: 15534
+// Module ID: 15534
+// Function ID: 15535
 // Name: AddFriendNicknameModal
-// Dependencies: [5, 32, 19, 17, 5160, 1389, 21, 5218, 575, 10543, 504, 1113, 5783, 7985, 6670, 5768, 5736, 6944, 5274, 2]
+// Dependencies: [5, 32, 19, 17, 5160, 1389, 21, 5218, 575, 10544, 504, 1113, 5783, 7986, 6672, 5768, 5736, 6946, 5274, 2]
 // Exports: default
 
-// Module 15533 (AddFriendNicknameModal)
+// Module 15534 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -171,7 +171,7 @@ export default function AddFriendNicknameModal(arg0) {
   const tmp3 = showUserProfile;
   const tmp4 = dependencyMap;
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  _slicedToArray = showUserProfile(10543)();
+  _slicedToArray = showUserProfile(10544)();
   let obj2 = get_initialized;
   const items = [obj];
   const stateFromStores = obj2.useStateFromStores(items, () => RelationshipStore.getNickname(require));
@@ -213,7 +213,7 @@ export default function AddFriendNicknameModal(arg0) {
     onCancel: callback1,
     children: items3
   };
-  tmp3Result = tmp3(6670);
+  tmp3Result = tmp3(6672);
   tmp3Result3 = tmp3(5768);
   intl3 = tmp5(1113).intl;
   intl4 = tmp5(1113).intl;
@@ -224,7 +224,7 @@ export default function AddFriendNicknameModal(arg0) {
   intl5 = tmp5(1113).intl;
   items3[1] = closure_9(Text, obj7);
   let obj8 = { onChange: callback, autoFocus: true, accessibilityLabel: intl6.string(tmp5(1113).t.pqG6GS), placeholder: tmp3Result4.getName(stateFromStores1), defaultValue: stateFromStores, maxLength: 32, clearable: true };
-  const TextField = tmp5(6944).TextField;
+  const TextField = tmp5(6946).TextField;
   intl6 = tmp5(1113).intl;
   tmp3Result4 = tmp3(5274);
   items3[2] = closure_9(TextField, obj8);

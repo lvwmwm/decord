@@ -1,12 +1,12 @@
-// Module ID: 11429
-// Function ID: 11430
+// Module ID: 11430
+// Function ID: 11431
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5150, 1071, 21, 5218, 575, 6826, 6941, 5736, 1113, 8068, 5951, 11430, 11434, 5783, 1258, 11420, 2173, 11435, 11436, 504, 11444, 9976, 9978, 2]
+// Dependencies: [5, 19, 17, 5150, 1071, 21, 5218, 575, 6828, 6943, 5736, 1113, 8069, 5951, 11431, 11435, 5783, 1258, 11421, 2173, 11436, 11437, 504, 11445, 9977, 9979, 2]
 
-// Module 11429 (ForLaterMessageCard)
+// Module 11430 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11430 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11431 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
@@ -38,9 +38,9 @@ class ForLaterDeletedMessageCard {
     let obj = { variant: "primary", border: "subtle", shadow: "none", style: items, children: items1 };
     items = [, ];
     ({ card: arr[0], deletedCard: arr[1] } = tmp);
-    const Card = savedMessage(6826).Card;
+    const Card = savedMessage(6828).Card;
     const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = savedMessage(6941).CircleErrorIcon;
+    const CircleErrorIcon = savedMessage(6943).CircleErrorIcon;
     items1 = [closure_10(CircleErrorIcon, obj2), , ];
     const obj3 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.deletedText, children: stringResult };
     const Text = savedMessage(5736).Text;
@@ -54,7 +54,7 @@ class ForLaterDeletedMessageCard {
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(8068).IconButton;
+    IconButton = tmp3(8069).IconButton;
     const intl3 = tmp3(1113).intl;
     const string = intl3.string;
     const tmp8 = View;

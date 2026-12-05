@@ -1,13 +1,13 @@
-// Module ID: 19862
-// Function ID: 19863
+// Module ID: 19863
+// Function ID: 19864
 // Name: MessageRequestEmpty
-// Dependencies: [19, 21, 1188, 19863, 2]
+// Dependencies: [19, 21, 1188, 19864, 2]
 // Exports: default
 
-// Module 19862 (MessageRequestEmpty)
+// Module 19863 (MessageRequestEmpty)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import Pending from "Pending" /* 19863 */;
+import Pending from "Pending" /* 19864 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

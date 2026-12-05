@@ -1,13 +1,13 @@
-// Module ID: 7998
-// Function ID: 7999
+// Module ID: 7999
+// Function ID: 8000
 // Name: useCanRing
-// Dependencies: [502, 7999, 5067, 5160, 1071, 504, 2]
+// Dependencies: [502, 8000, 5067, 5160, 1071, 504, 2]
 // Exports: canRingUsersInChannel, useCanRing
 
-// Module 7998 (useCanRing)
+// Module 7999 (useCanRing)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7999 */;
+import CallStore from "CallStore" /* 8000 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import size from "module_2" /* 2 */;

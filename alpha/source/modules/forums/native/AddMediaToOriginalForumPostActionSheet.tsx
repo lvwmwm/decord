@@ -1,17 +1,17 @@
-// Module ID: 12250
-// Function ID: 12251
+// Module ID: 12251
+// Function ID: 12252
 // Name: AddMediaToOriginalForumPostActionSheet
-// Dependencies: [32, 5, 19, 17, 5067, 8241, 5089, 6140, 1071, 21, 5218, 575, 10890, 6547, 6576, 5645, 9943, 9940, 11, 6542, 9942, 8238, 1287, 12251, 6035, 8624, 5644, 1113, 504, 7634, 8240, 6551, 7620, 12252, 5736, 5751, 2]
+// Dependencies: [32, 5, 19, 17, 5067, 8242, 5089, 6140, 1071, 21, 5218, 575, 10891, 6548, 6577, 5645, 9944, 9941, 11, 6543, 9943, 8239, 1287, 12252, 6035, 8625, 5644, 1113, 504, 7636, 8241, 6552, 7622, 12253, 5736, 5751, 2]
 // Exports: default
 
-// Module 12250 (AddMediaToOriginalForumPostActionSheet)
+// Module 12251 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6551 */;
-import Tracking from "Tracking" /* 8240 */;
-import DraftStore from "DraftStore" /* 8241 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6552 */;
+import Tracking from "Tracking" /* 8241 */;
+import DraftStore from "DraftStore" /* 8242 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

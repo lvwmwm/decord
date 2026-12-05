@@ -1,17 +1,17 @@
-// Module ID: 12396
-// Function ID: 12397
+// Module ID: 12397
+// Function ID: 12398
 // Name: FamilyCenterNativeUtils
-// Dependencies: [11647, 8305, 1071, 1258, 8306, 5783, 12397, 2124, 2]
+// Dependencies: [11648, 8306, 1071, 1258, 8307, 5783, 12398, 2124, 2]
 // Exports: handleFamilyCenterQRCodeScan, resumeFamilyCenterConnection
 
-// Module 12396 (FamilyCenterNativeUtils)
+// Module 12397 (FamilyCenterNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8306 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11647 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8307 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11648 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -34,7 +34,7 @@ export function handleFamilyCenterQRCodeScan(pathname, FamilyCenterQRCodeScan) {
     obj3.setPendingConnection(match[1], match[2]);
     const obj5 = { userId: match[1], linkCode: match[2] };
     const obj4 = ModalActionCreatorsDefault;
-    obj4.pushLazy(asyncRequire(12397, dependencyMap.paths), obj5, c7);
+    obj4.pushLazy(asyncRequire(12398, dependencyMap.paths), obj5, c7);
   }
 }
 export function resumeFamilyCenterConnection() {
@@ -46,7 +46,7 @@ export function resumeFamilyCenterConnection() {
     const obj4 = { userId: null, linkCode: null };
     ({ teenId: obj3.userId, linkCode: obj3.linkCode } = pendingConnection);
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(12397, dependencyMap.paths), obj4, c7);
+    obj2.pushLazy(asyncRequire(12398, dependencyMap.paths), obj4, c7);
     flag = true;
   }
   return flag;

@@ -1,10 +1,10 @@
-// Module ID: 17749
-// Function ID: 17750
+// Module ID: 17751
+// Function ID: 17752
 // Name: UserSettingsDesignSystemBackdrop
-// Dependencies: [32, 19, 17, 21, 5218, 6826, 5735, 5736, 5750, 1658, 5747, 5753, 5715, 5720, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 6828, 5735, 5736, 5750, 1658, 5747, 5753, 5715, 5720, 2]
 // Exports: default
 
-// Module 17749 (UserSettingsDesignSystemBackdrop)
+// Module 17751 (UserSettingsDesignSystemBackdrop)
 import _mod1658 from "module_1658" /* 1658 */;
 import Backdrop from "Backdrop" /* 5720 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5736 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import springPresets from "springPresets" /* 5753 */;
-import Card_Card from "Card/Card" /* 6826 */;
+import Card_Card from "Card/Card" /* 6828 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -129,7 +129,7 @@ export default function UserSettingsDesignSystemBackdrop() {
     items4 = [metroRequire(Backdrop.Backdrop, obj4), ];
     const obj5 = { style: tmp.backdropContent, pointerEvents: "box-none", children: metroRequire(Card, obj6) };
     obj6 = { children: metroImportDefault(Text_Text.Text, obj7) };
-    Card = tmp8(6826).Card;
+    Card = tmp8(6828).Card;
     obj7 = { variant: "body-md/normal", children: items5 };
     items5 = ["blur style: ", tmp6];
     items4[1] = metroRequire(hasOwnProperty, obj5);

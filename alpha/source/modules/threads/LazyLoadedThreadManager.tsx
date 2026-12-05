@@ -1,9 +1,9 @@
-// Module ID: 10654
-// Function ID: 10655
+// Module ID: 10655
+// Function ID: 10656
 // Name: LazyLoadedThreadManager
-// Dependencies: [5790, 5071, 5067, 5121, 1071, 5074, 572, 8418, 5256, 5269, 1287, 2]
+// Dependencies: [5790, 5071, 5067, 5121, 1071, 5074, 572, 8419, 5256, 5269, 1287, 2]
 
-// Module 10654 (LazyLoadedThreadManager)
+// Module 10655 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
@@ -20,7 +20,7 @@ let c9;
 let closure_4;
 let hasOwnProperty;
 let metroImportAll;
-const f100020 = () => {
+const f100033 = () => {
   closure_11 = {};
   channelId = channelId.getChannelId();
   const tmp2 = null != channelId && null == channel.getChannel(channelId);
@@ -33,7 +33,7 @@ function initialize() {
   if (!tmp) {
     c12 = true;
     const obj = DispatcherDefault;
-    const subscription = obj.subscribe("CONNECTION_OPEN", f100020);
+    const subscription = obj.subscribe("CONNECTION_OPEN", f100033);
   }
 }
 function dispatchLoadedThread(nextResult, arg1) {
@@ -64,7 +64,7 @@ function loadThread(c1) {
       c12 = true;
       let tmp2 = importDefault;
       let obj = DispatcherDefault;
-      const subscription = obj.subscribe("CONNECTION_OPEN", f100020);
+      const subscription = obj.subscribe("CONNECTION_OPEN", f100033);
     }
     if (GatewayConnectionStore.isConnected()) {
       if (null != closure_11[c1]) {
@@ -159,7 +159,7 @@ let obj = {
       let nextResult = iter.next();
       while (iter !== undefined) {
         let tmp10 = nextResult;
-        if (nextResult !== items1(8418).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+        if (nextResult !== items1(8419).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
           if (!isStaticChannelRoute(tmp10)) {
             if (null == ChannelStore.getChannel(tmp10)) {
               let tmp19 = closure_11[tmp10];

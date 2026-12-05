@@ -1,16 +1,16 @@
-// Module ID: 19622
-// Function ID: 19623
+// Module ID: 19623
+// Function ID: 19624
 // Name: PollBadge
-// Dependencies: [19, 17, 21, 5218, 575, 1188, 11308, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1188, 11309, 5736, 1113, 2]
 // Exports: default
 
-// Module 19622 (PollBadge)
+// Module 19623 (PollBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11308 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11309 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

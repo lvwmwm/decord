@@ -1,10 +1,10 @@
-// Module ID: 6816
-// Function ID: 6817
+// Module ID: 6818
+// Function ID: 6819
 // Name: MarkupInvisibleUnicode
 // Dependencies: [2]
 // Exports: stripLeadingInvisibleUnicode
 
-// Module 6816 (MarkupInvisibleUnicode)
+// Module 6818 (MarkupInvisibleUnicode)
 import size from "module_2" /* 2 */;
 
 const re0 = /^[\u200B-\u200D\uFEFF\u180E\u061C]+/;

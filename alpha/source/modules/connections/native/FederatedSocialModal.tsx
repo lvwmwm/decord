@@ -1,11 +1,11 @@
-// Module ID: 7943
-// Function ID: 7944
+// Module ID: 7944
+// Function ID: 7945
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 21, 5218, 7445, 1113, 7657, 5922, 7944, 7592, 5736, 6936, 1188, 5750, 6852, 7336, 2]
+// Dependencies: [5, 32, 19, 21, 5218, 7447, 1113, 7659, 5922, 7945, 7594, 5736, 6938, 1188, 5750, 6854, 7338, 2]
 // Exports: default
 
-// Module 7943 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7445 */;
+// Module 7944 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7447 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

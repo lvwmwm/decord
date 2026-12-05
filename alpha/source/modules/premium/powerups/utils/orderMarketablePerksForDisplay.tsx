@@ -1,12 +1,12 @@
-// Module ID: 14999
-// Function ID: 15000
+// Module ID: 15000
+// Function ID: 15001
 // Name: orderMarketablePerksForDisplay
-// Dependencies: [32, 8485, 8403, 2]
+// Dependencies: [32, 8486, 8404, 2]
 // Exports: default
 
-// Module 14999 (orderMarketablePerksForDisplay)
-import Powerups from "Powerups" /* 8403 */;
-import GameServerConstants from "GameServerConstants" /* 8485 */;
+// Module 15000 (orderMarketablePerksForDisplay)
+import Powerups from "Powerups" /* 8404 */;
+import GameServerConstants from "GameServerConstants" /* 8486 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

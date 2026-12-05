@@ -1,20 +1,20 @@
-// Module ID: 11303
-// Function ID: 11304
+// Module ID: 11304
+// Function ID: 11305
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 8241, 1071, 7621, 21, 5218, 575, 38, 6541, 1499, 1633, 5745, 5645, 6553, 11304, 1258, 5925, 6551, 11331, 11332, 7620, 6963, 5735, 5736, 1381, 8904, 11320, 6915, 6824, 11333, 11335, 1113, 6823, 11340, 9940, 6779, 11342, 5750, 5950, 2]
+// Dependencies: [32, 19, 17, 8242, 1071, 7623, 21, 5218, 575, 38, 6542, 1499, 1633, 5745, 5645, 6554, 11305, 1258, 5925, 6552, 11332, 11333, 7622, 6965, 5735, 5736, 1381, 8905, 11321, 6917, 6826, 11334, 11336, 1113, 6825, 11341, 9941, 6781, 11343, 5750, 5950, 2]
 // Exports: default
 
-// Module 11303 (UploadPreviewActionSheet)
+// Module 11304 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6551 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
-import DraftStore from "DraftStore" /* 8241 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9940 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11304 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11335 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6552 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7623 */;
+import DraftStore from "DraftStore" /* 8242 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9941 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11305 */;
+import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11336 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

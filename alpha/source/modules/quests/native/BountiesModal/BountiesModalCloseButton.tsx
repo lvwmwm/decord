@@ -1,15 +1,15 @@
-// Module ID: 16875
-// Function ID: 16876
+// Module ID: 16877
+// Function ID: 16878
 // Name: BountiesModalCloseButton
-// Dependencies: [19, 21, 5218, 575, 6833, 1113, 6908, 2]
+// Dependencies: [19, 21, 5218, 575, 6835, 1113, 6910, 2]
 // Exports: default
 
-// Module 16875 (BountiesModalCloseButton)
+// Module 16877 (BountiesModalCloseButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Pressables from "Pressables" /* 6833 */;
-import XSmallIcon2 from "XSmallIcon" /* 6908 */;
+import Pressables from "Pressables" /* 6835 */;
+import XSmallIcon2 from "XSmallIcon" /* 6910 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;

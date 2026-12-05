@@ -1,10 +1,10 @@
-// Module ID: 14557
-// Function ID: 14558
+// Module ID: 14559
+// Function ID: 14560
 // Name: useMediaItemSpoilerState
-// Dependencies: [32, 19, 8870, 1658, 5762, 1188, 1711, 2]
+// Dependencies: [32, 19, 8871, 1658, 5762, 1188, 1711, 2]
 // Exports: useMediaItemSpoilerState
 
-// Module 14557 (useMediaItemSpoilerState)
+// Module 14559 (useMediaItemSpoilerState)
 import native from "native" /* 1188 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import timing_timing from "timing/timing" /* 5762 */;
@@ -25,7 +25,7 @@ export function useMediaItemSpoilerState(index) {
   let tmp5;
   let tmp9;
   const tmp = mediaItemHasSpoiler;
-  let obj = mediaItemHasSpoiler(8870);
+  let obj = mediaItemHasSpoiler(8871);
   mediaItemHasSpoiler = obj.useMediaItemHasSpoiler(index);
   const tmp4 = sharedValue(react.useState(mediaItemHasSpoiler), 2);
   [tmp5, dependencyMap] = tmp4;

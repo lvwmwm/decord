@@ -1,16 +1,16 @@
-// Module ID: 9466
-// Function ID: 9467
+// Module ID: 9467
+// Function ID: 9468
 // Name: GameProfileCommunity
-// Dependencies: [19, 21, 9462, 9461, 9467, 9394, 9363, 8962, 9468, 1113, 5081, 2]
+// Dependencies: [19, 21, 9463, 9462, 9468, 9395, 9364, 8963, 9469, 1113, 5081, 2]
 // Exports: default
 
-// Module 9466 (GameProfileCommunity)
+// Module 9467 (GameProfileCommunity)
 import Fragment from "Fragment" /* 21 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
-import GameProfileSection from "GameProfileSection" /* 9461 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9462 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9468 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
+import GameProfileSection from "GameProfileSection" /* 9462 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9463 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9469 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

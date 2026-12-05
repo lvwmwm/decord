@@ -1,14 +1,14 @@
-// Module ID: 8044
-// Function ID: 8045
+// Module ID: 8045
+// Function ID: 8046
 // Name: GoogleWalletActionCreators
-// Dependencies: [5, 502, 1071, 8009, 1287, 8045, 2]
+// Dependencies: [5, 502, 1071, 8010, 1287, 8046, 2]
 // Exports: checkGoogleWalletAvailable, getGoogleWalletCredential, requestGoogleWalletVerification, verifyGoogleWalletCredential
 
-// Module 8044 (GoogleWalletActionCreators)
+// Module 8045 (GoogleWalletActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8009 */;
-import react_nativeDefault from "react-native" /* 8045 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
+import react_nativeDefault from "react-native" /* 8046 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

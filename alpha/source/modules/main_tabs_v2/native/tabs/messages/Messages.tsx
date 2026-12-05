@@ -1,20 +1,20 @@
-// Module ID: 18049
-// Function ID: 18050
+// Module ID: 18051
+// Function ID: 18052
 // Name: messages/Messages
-// Dependencies: [19, 5790, 21, 7634, 7661, 1658, 16990, 18050, 18054, 18072, 1381, 18074, 18075, 18076, 13889, 18077, 9711, 9, 16988, 1113, 18078, 8794, 575, 18055, 18080, 18085, 18129, 18130, 12022, 2]
+// Dependencies: [19, 5790, 21, 7636, 7663, 1658, 16992, 18052, 18056, 18074, 1381, 18076, 18077, 18078, 13890, 18079, 9712, 9, 16990, 1113, 18080, 8795, 575, 18057, 18082, 18087, 18131, 18132, 12023, 2]
 
-// Module 18049 (messages/Messages)
+// Module 18051 (messages/Messages)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9711 */;
-import useMessagesSpecsDefault from "useMessagesSpecs" /* 18054 */;
-import MessagesHeaderDefault from "MessagesHeader" /* 18055 */;
-import useMessagesDataDefault from "useMessagesData" /* 18072 */;
-import useMessagesScrollToTopDefault from "useMessagesScrollToTop" /* 18075 */;
-import useMessagesReconnectToCallsEffectDefault from "useMessagesReconnectToCallsEffect" /* 18076 */;
-import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18078 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9712 */;
+import useMessagesSpecsDefault from "useMessagesSpecs" /* 18056 */;
+import MessagesHeaderDefault from "MessagesHeader" /* 18057 */;
+import useMessagesDataDefault from "useMessagesData" /* 18074 */;
+import useMessagesScrollToTopDefault from "useMessagesScrollToTop" /* 18077 */;
+import useMessagesReconnectToCallsEffectDefault from "useMessagesReconnectToCallsEffect" /* 18078 */;
+import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18080 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,11 +52,11 @@ const memoResult = react.memo(function Messages(style) {
   const analyticsLocations = tmp3(AnalyticsLocationDefault.MESSAGES).analyticsLocations;
   let obj = sections(1658);
   const sharedValue = obj.useSharedValue(0);
-  const obj2 = sections(16990);
+  const obj2 = sections(16992);
   const youBarTotalHeight = obj2.useYouBarTotalHeight();
-  const obj3 = sections(16990);
+  const obj3 = sections(16992);
   const youBarTotalHeight1 = obj3.useYouBarTotalHeight(-16);
-  const obj4 = sections(18050);
+  const obj4 = sections(18052);
   const doesLandOnHomeDrawer = obj4.useDoesLandOnHomeDrawer();
   ({ headerSize, listItemHeight, listItemSizes, listItemSuggestedFriendHeight, listLeft, listTop } = useMessagesSpecsDefault());
   useMessagesSpecsDefault();
@@ -76,8 +76,8 @@ const memoResult = react.memo(function Messages(style) {
   ({ list, recycleItems } = config);
   useMessagesScrollToTopDefault({ listRef: ref, listRefHappeningNow: ref1 });
   useMessagesReconnectToCallsEffectDefault();
-  const tmp4Result = sections(13889);
-  const commonTriggerPoint = tmp4Result.useCommonTriggerPoint(tmp4(18077).DmGdmListRenderTriggerPoint);
+  const tmp4Result = sections(13890);
+  const commonTriggerPoint = tmp4Result.useCommonTriggerPoint(tmp4(18079).DmGdmListRenderTriggerPoint);
   const layoutEffect = obj5.useLayoutEffect(() => {
     const obj = TTIAnalyticsUtils;
     obj.trackAppUIViewed();
@@ -86,7 +86,7 @@ const memoResult = react.memo(function Messages(style) {
     const reduced = sections.reduce((acc, item) => acc + item, 0);
     recordRender(reduced, GatewayConnectionStore.isConnected());
   });
-  const tmp4Result3 = sections(16988);
+  const tmp4Result3 = sections(16990);
   const items = [closure_7, sharedValue, tmp4Result3.useExternalScrollEventHandler({ id: "messages" })];
   let c0;
   let c1;
@@ -107,21 +107,21 @@ const memoResult = react.memo(function Messages(style) {
   animatedScrollHandler = tmp4Result4.useAnimatedScrollHandler(MessagesTsx1);
   intl = tmp4(1113).intl;
   const obj8 = { value: analyticsLocations, children: closure_5(tmpResult, obj9) };
-  const AnalyticsLocationProvider = tmp4(7634).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp4(7636).AnalyticsLocationProvider;
   obj9 = { style, children: tmp26(CutoutBackgroundProvider, obj10) };
   obj10 = { backgroundColor: nativeDefault.colors.PANEL_BG, children: items2 };
   tmpResult = ChannelListPanelBackdropDefault;
-  CutoutBackgroundProvider = tmp4(8794).CutoutBackgroundProvider;
+  CutoutBackgroundProvider = tmp4(8795).CutoutBackgroundProvider;
   items2 = [closure_5(MessagesHeaderDefault, { height: headerSize, scrollPosition: sharedValue }), , ];
   tmp26 = closure_6;
   if (showFullscreenEmptyState) {
-    tmp24Result = tmp24(tmp(18080), {});
+    tmp24Result = tmp24(tmp(18082), {});
   } else {
     let tmp27;
     if ("legend" === list) {
-      tmp27 = 18085;
+      tmp27 = 18087;
     } else {
-      tmp27 = "flash" === list ? 18129 : 18130;
+      tmp27 = "flash" === list ? 18131 : 18132;
     }
     const obj11 = { ref };
     const tmpResult2 = importDefault(tmp27);
@@ -131,7 +131,7 @@ const memoResult = react.memo(function Messages(style) {
   items2[1] = tmp24Result;
   let tmp24Result2 = null;
   if (!doesLandOnHomeDrawer) {
-    tmp24Result2 = tmp24(tmp4(12022).TTIFirstContentfulPaint, { label: "messages_tabs" });
+    tmp24Result2 = tmp24(tmp4(12023).TTIFirstContentfulPaint, { label: "messages_tabs" });
   }
   items2[2] = tmp24Result2;
   return closure_5(AnalyticsLocationProvider, obj8);

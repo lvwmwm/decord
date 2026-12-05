@@ -1,20 +1,20 @@
-// Module ID: 13242
-// Function ID: 13243
+// Module ID: 13243
+// Function ID: 13244
 // Name: ChatInputGuardWrapper
-// Dependencies: [19, 5151, 5071, 5130, 5089, 6048, 5160, 1389, 12776, 1071, 7381, 21, 504, 6687, 5137, 5156, 13243, 13244, 11537, 11536, 13245, 13246, 5599, 7985, 5783, 7380, 2124, 7383, 6849, 11766, 11330, 13248, 13257, 13256, 5947, 1113, 13259, 13262, 13263, 13264, 13268, 13269, 13272, 13273, 9228, 13275, 2]
+// Dependencies: [19, 5151, 5071, 5130, 5089, 6048, 5160, 1389, 12777, 1071, 7383, 21, 504, 6689, 5137, 5156, 13244, 13245, 11538, 11537, 13246, 13247, 5599, 7986, 5783, 7382, 2124, 7385, 6851, 11767, 11331, 13249, 13258, 13257, 5947, 1113, 13260, 13263, 13264, 13265, 13269, 13270, 13273, 13274, 9229, 13276, 2]
 // Exports: default
 
-// Module 13242 (ChatInputGuardWrapper)
+// Module 13243 (ChatInputGuardWrapper)
 import Fragment from "Fragment" /* 21 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5137 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6687 */;
-import PhoneConstants from "PhoneConstants" /* 7381 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11330 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11766 */;
-import ChatInputConstants from "ChatInputConstants" /* 12776 */;
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6689 */;
+import PhoneConstants from "PhoneConstants" /* 7383 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7986 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11331 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11767 */;
+import ChatInputConstants from "ChatInputConstants" /* 12777 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5151 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

@@ -1,15 +1,15 @@
-// Module ID: 18741
-// Function ID: 18742
+// Module ID: 18743
+// Function ID: 18744
 // Name: MentionSubtitle
-// Dependencies: [19, 17, 21, 18742, 6722, 6772, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 18744, 6724, 6774, 5736, 1113, 2]
 // Exports: default
 
-// Module 18741 (MentionSubtitle)
+// Module 18743 (MentionSubtitle)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18742 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18744 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export default function MentionSubtitle(channel) {
     channelIconComponentWithGuild = tmpResult.getChannelIconComponentWithGuild(channel, guild);
   }
   if (channelIconComponentWithGuild == null) {
-    channelIconComponentWithGuild = tmp(6772).TextIcon;
+    channelIconComponentWithGuild = tmp(6774).TextIcon;
   }
   const obj2 = { style: subtitleStyles.subtitleRow, children: items };
   items = [, ];

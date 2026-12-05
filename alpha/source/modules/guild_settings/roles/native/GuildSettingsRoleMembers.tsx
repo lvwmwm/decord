@@ -1,10 +1,10 @@
-// Module ID: 20764
-// Function ID: 20765
+// Module ID: 20771
+// Function ID: 20772
 // Name: GuildSettingsRoleMembers
-// Dependencies: [32, 19, 17, 7598, 1071, 21, 5218, 575, 5925, 1113, 20742, 12279, 504, 5643, 9201, 1188, 1258, 5645, 20743, 2124, 10560, 8068, 6947, 7388, 5947, 5736, 6824, 12916, 2]
+// Dependencies: [32, 19, 17, 7600, 1071, 21, 5218, 575, 5925, 1113, 20749, 12280, 504, 5643, 9202, 1188, 1258, 5645, 20750, 2124, 10561, 8069, 6949, 7390, 5947, 5736, 6826, 12917, 2]
 // Exports: default
 
-// Module 20764 (GuildSettingsRoleMembers)
+// Module 20771 (GuildSettingsRoleMembers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,10 +13,10 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7598 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7600 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -147,7 +147,7 @@ export default function GuildSettingsRoleMembers(guild) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj2 = { guild, role };
-    const tmp3 = asyncRequire(20743, dependencyMap.paths);
+    const tmp3 = asyncRequire(20750, dependencyMap.paths);
     openLazy(tmp3, "role-add-members-" + guild.id + "-" + role.id, obj2);
   }, items3);
   closure_6 = found.useCallback((item) => {

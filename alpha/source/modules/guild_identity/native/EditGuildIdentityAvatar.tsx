@@ -1,14 +1,14 @@
-// Module ID: 16474
-// Function ID: 16475
+// Module ID: 16476
+// Function ID: 16477
 // Name: EditGuildIdentityAvatar
-// Dependencies: [19, 5130, 1389, 1071, 1391, 21, 5218, 504, 7634, 7661, 8666, 16329, 8676, 2178, 8673, 9947, 5645, 16330, 2124, 16324, 16324, 8664, 6833, 1113, 8852, 16332, 2]
+// Dependencies: [19, 5130, 1389, 1071, 1391, 21, 5218, 504, 7636, 7663, 8667, 16330, 8677, 2178, 8674, 9948, 5645, 16331, 2124, 16325, 16325, 8665, 6835, 1113, 8853, 16333, 2]
 // Exports: default
 
-// Module 16474 (EditGuildIdentityAvatar)
+// Module 16476 (EditGuildIdentityAvatar)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;

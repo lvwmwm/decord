@@ -1,13 +1,13 @@
-// Module ID: 18706
-// Function ID: 18707
+// Module ID: 18708
+// Function ID: 18709
 // Name: getGuildsBarGuildMenuItems
-// Dependencies: [5, 5089, 1071, 7418, 1113, 15207, 2124, 9219, 7588, 10587, 15149, 2]
+// Dependencies: [5, 5089, 1071, 7420, 1113, 15208, 2124, 9220, 7590, 10588, 15150, 2]
 // Exports: default
 
-// Module 18706 (getGuildsBarGuildMenuItems)
+// Module 18708 (getGuildsBarGuildMenuItems)
 import Constants from "Constants" /* 1071 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15149 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7590 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;

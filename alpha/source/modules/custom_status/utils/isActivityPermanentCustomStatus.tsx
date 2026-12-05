@@ -1,10 +1,10 @@
-// Module ID: 18094
-// Function ID: 18095
+// Module ID: 18096
+// Function ID: 18097
 // Name: isActivityPermanentCustomStatus
 // Dependencies: [5602, 2]
 // Exports: isActivityPermanentCustomStatus
 
-// Module 18094 (isActivityPermanentCustomStatus)
+// Module 18096 (isActivityPermanentCustomStatus)
 import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;
 

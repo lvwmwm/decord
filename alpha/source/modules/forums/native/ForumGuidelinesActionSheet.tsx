@@ -1,19 +1,19 @@
-// Module ID: 10912
-// Function ID: 10913
+// Module ID: 10913
+// Function ID: 10914
 // Name: ForumGuidelinesActionSheet
-// Dependencies: [32, 19, 17, 8253, 21, 5218, 575, 9070, 1633, 10913, 1381, 10914, 5645, 7592, 5751, 1113, 5257, 5780, 8236, 7620, 6963, 6833, 5736, 9989, 6691, 10912, 2124, 2]
+// Dependencies: [32, 19, 17, 8254, 21, 5218, 575, 9071, 1633, 10914, 1381, 10915, 5645, 7594, 5751, 1113, 5257, 5780, 8237, 7622, 6965, 6835, 5736, 9990, 6693, 10913, 2124, 2]
 // Exports: default, openForumGuidelinesActionSheet
 
-// Module 10912 (ForumGuidelinesActionSheet)
+// Module 10913 (ForumGuidelinesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import LinkUtils from "LinkUtils" /* 5780 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8236 */;
-import ForumConstants from "ForumConstants" /* 8253 */;
-import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 10914 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8237 */;
+import ForumConstants from "ForumConstants" /* 8254 */;
+import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 10915 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -212,7 +212,7 @@ export function openForumGuidelinesActionSheet(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = {};
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(10912, dependencyMap.paths);
+  const tmp2 = asyncRequire(10913, dependencyMap.paths);
   const merged = Object.assign(arg0);
   openLazy(tmp2, closure_6, obj);
 }

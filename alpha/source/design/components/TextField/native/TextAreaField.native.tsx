@@ -1,20 +1,20 @@
-// Module ID: 7423
-// Function ID: 7424
+// Module ID: 7425
+// Function ID: 7426
 // Name: TextAreaField
-// Dependencies: [19, 17, 21, 5218, 575, 5727, 5774, 6957, 6945, 5383, 7424, 1113, 6960, 7285, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5727, 5774, 6959, 6947, 5383, 7426, 1113, 6962, 7287, 5736, 2]
 // Exports: TextAreaField
 
-// Module 7423 (TextAreaField)
+// Module 7425 (TextAreaField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 5383 */;
 import useToken from "useToken" /* 5727 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import useTextField from "useTextField" /* 6945 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 6957 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 7285 */;
-import useCharacterLimitAnnouncement2 from "useCharacterLimitAnnouncement" /* 7424 */;
+import useTextField from "useTextField" /* 6947 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 6959 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 7287 */;
+import useCharacterLimitAnnouncement2 from "useCharacterLimitAnnouncement" /* 7426 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -81,10 +81,10 @@ export function TextAreaField(ref) {
   intl = tmp2(1113).intl;
   const characterLimitAnnouncement = useCharacterLimitAnnouncement(obj3);
   const obj4 = { isFocused, children: items1 };
-  const InputFieldContainer = tmp2(6957).InputFieldContainer;
+  const InputFieldContainer = tmp2(6959).InputFieldContainer;
   const merged1 = Object.assign(merged);
   const obj5 = { ref: innerRef, style: items, placeholderTextColor: inputStyles.placeholderText.color, multiline: true };
-  const NativeTextInput = tmp2(6960).NativeTextInput;
+  const NativeTextInput = tmp2(6962).NativeTextInput;
   const propsForNativeTextInput = _objectWithoutProperties.propsForNativeTextInput;
   _objectWithoutProperties;
   const tmp2Result14 = native;

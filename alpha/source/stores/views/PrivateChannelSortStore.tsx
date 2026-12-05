@@ -1,7 +1,7 @@
 // Module ID: 5408
 // Function ID: 5409
 // Name: PrivateChannelSortStore
-// Dependencies: [5409, 5410, 5071, 5067, 5089, 5411, 6072, 1389, 5074, 11, 5145, 2173, 8418, 504, 572, 2]
+// Dependencies: [5409, 5410, 5071, 5067, 5089, 5411, 6072, 1389, 5074, 11, 5145, 2173, 8419, 504, 572, 2]
 
 // Module 5408 (PrivateChannelSortStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,7 +11,7 @@ import _modDef2173 from "module_2173" /* 2173 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import SecondaryIndexMap from "SecondaryIndexMap" /* 5145 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8418 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8419 */;
 import MessageRequestStore from "MessageRequestStore" /* 5409 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -84,7 +84,7 @@ const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(function index
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f35239 = () => {
+const f35247 = () => {
 
 };
 const Store = get_initializedDefault.Store;
@@ -95,7 +95,7 @@ class PrivateChannelSortStore extends Store {
     this.syncWith(items, handleConnectionOpen);
   }
   getPrivateChannelIds() {
-    if (typeof f35239 === "function") {
+    if (typeof f35247 === "function") {
       values = secondaryIndexMap.values(constants.FAVORITE);
       values2 = secondaryIndexMap.values(constants.DEFAULT);
       const tmp4 = values === values && values2 === values2;

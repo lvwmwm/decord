@@ -1,10 +1,10 @@
-// Module ID: 9125
-// Function ID: 9126
+// Module ID: 9126
+// Function ID: 9127
 // Name: FloatingActionButton
-// Dependencies: [19, 21, 5218, 575, 5755, 1658, 5747, 6829, 2]
+// Dependencies: [19, 21, 5218, 575, 5755, 1658, 5747, 6831, 2]
 // Exports: FloatingActionButton
 
-// Module 9125 (FloatingActionButton)
+// Module 9126 (FloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -18,7 +18,7 @@ const _modDef1658 = _mod1658;
 let rect, tmp;
 
 let tmp3;
-const BaseIconButton2 = tmp3(6829);
+const BaseIconButton2 = tmp3(6831);
 const jsx = Fragment.jsx;
 const styles = createStyles.createStyles(() => {
   let obj2;

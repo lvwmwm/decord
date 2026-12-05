@@ -1,17 +1,17 @@
-// Module ID: 13279
-// Function ID: 13280
+// Module ID: 13280
+// Function ID: 13281
 // Name: ChannelAccessInfo
-// Dependencies: [19, 17, 5085, 5130, 5124, 21, 5218, 575, 1113, 504, 9155, 1257, 5736, 6833, 11989, 1188, 13278, 6781, 9187, 9185, 13280, 2]
+// Dependencies: [19, 17, 5085, 5130, 5124, 21, 5218, 575, 1113, 504, 9156, 1257, 5736, 6835, 11990, 1188, 13279, 6783, 9188, 9186, 13281, 2]
 // Exports: default
 
-// Module 13279 (ChannelAccessInfo)
+// Module 13280 (ChannelAccessInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import GuildRecord from "GuildRecord" /* 5085 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9155 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11989 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9156 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11990 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
@@ -64,7 +64,7 @@ export default function ChannelAccessInfo(guild) {
     id = guild.id;
   }
   const memberIds = getMemberIds(id);
-  const tmp2Result = guild(9155);
+  const tmp2Result = guild(9156);
   const existingMembers = tmp2Result.getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
   const tmp8 = 0 === stateFromStoresArray.length && 1 === existingMembers.length && isGuildOwner(guild, existingMembers[0]);
   let first = null;
@@ -86,7 +86,7 @@ export default function ChannelAccessInfo(guild) {
   };
   const tmp14 = View;
   let obj3 = { style: tmp.sectionContent, children: tmp11(tmp12, obj9) };
-  const PressableOpacity = tmp2(6833).PressableOpacity;
+  const PressableOpacity = tmp2(6835).PressableOpacity;
   if (null != first) {
     let obj4 = { children: items3 };
     let obj5 = { style: tmp.avatar, user: first, guildId: guild.id, size: tmp2(1188).AvatarSizes.XSMALL };
@@ -158,16 +158,16 @@ export default function ChannelAccessInfo(guild) {
     obj9 = { children: items5 };
     const MEMBERS = constants.MEMBERS;
     const length = existingMembers.length;
-    channel(13278);
-    items5 = [renderCounts(MEMBERS, length, 0, tmp2(6781).GroupIcon), ];
+    channel(13279);
+    items5 = [renderCounts(MEMBERS, length, 0, tmp2(6783).GroupIcon), ];
     const ROLES = constants.ROLES;
     const length2 = stateFromStoresArray.length;
-    channel(9187);
-    items5[1] = renderCounts(ROLES, length2, 0, guild(9185).ShieldUserIcon);
+    channel(9188);
+    items5[1] = renderCounts(ROLES, length2, 0, guild(9186).ShieldUserIcon);
   }
   const obj10 = { children: items2 };
   items6 = [tmp13(tmp14, obj3), ];
-  const obj11 = { source: channel(13280), size: guild(1188).Icon.Sizes.SMALL };
+  const obj11 = { source: channel(13281), size: guild(1188).Icon.Sizes.SMALL };
   const Icon = tmp2(1188).Icon;
   items6[1] = tmp13(Icon, obj11);
   items2[1] = closure_9(PressableOpacity, obj2);

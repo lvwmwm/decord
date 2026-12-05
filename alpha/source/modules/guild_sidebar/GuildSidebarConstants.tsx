@@ -1,9 +1,9 @@
-// Module ID: 9754
-// Function ID: 9755
+// Module ID: 9755
+// Function ID: 9756
 // Name: GuildSidebarConstants
 // Dependencies: [2]
 
-// Module 9754 (GuildSidebarConstants)
+// Module 9755 (GuildSidebarConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/GuildSidebarConstants.tsx");

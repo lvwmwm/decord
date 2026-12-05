@@ -1,10 +1,10 @@
-// Module ID: 14987
-// Function ID: 14988
+// Module ID: 14988
+// Function ID: 14989
 // Name: isAccessibleNonStaticChannelPath
 // Dependencies: [5122, 5780, 2]
 // Exports: default
 
-// Module 14987 (isAccessibleNonStaticChannelPath)
+// Module 14988 (isAccessibleNonStaticChannelPath)
 import LinkUtils from "LinkUtils" /* 5780 */;
 import GatedChannelStore from "GatedChannelStore" /* 5122 */;
 import size from "module_2" /* 2 */;

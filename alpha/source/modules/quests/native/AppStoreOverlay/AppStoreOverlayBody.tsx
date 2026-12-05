@@ -1,20 +1,20 @@
-// Module ID: 9837
-// Function ID: 9838
+// Module ID: 9838
+// Function ID: 9839
 // Name: AppStoreOverlayBody
-// Dependencies: [19, 17, 1071, 7621, 21, 5218, 575, 9693, 5930, 5736, 9838, 1113, 9845, 9850, 1633, 5727, 671, 5763, 5750, 2]
+// Dependencies: [19, 17, 1071, 7623, 21, 5218, 575, 9694, 5930, 5736, 9839, 1113, 9846, 9851, 1633, 5727, 671, 5763, 5750, 2]
 // Exports: AppStoreOverlayBody, AppStoreOverlayFooter
 
-// Module 9837 (AppStoreOverlayBody)
+// Module 9838 (AppStoreOverlayBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9838 */;
-import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9845 */;
-import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9850 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7623 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9839 */;
+import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9846 */;
+import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9851 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,18 +1,18 @@
-// Module ID: 7335
-// Function ID: 7336
+// Module ID: 7337
+// Function ID: 7338
 // Name: ChangeEmailComplete
-// Dependencies: [19, 17, 6851, 21, 5218, 575, 6849, 5930, 6933, 5736, 1113, 5750, 2]
+// Dependencies: [19, 17, 6853, 21, 5218, 575, 6851, 5930, 6935, 5736, 1113, 5750, 2]
 // Exports: default
 
-// Module 7335 (ChangeEmailComplete)
+// Module 7337 (ChangeEmailComplete)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6851 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6933 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6851 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6853 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6935 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

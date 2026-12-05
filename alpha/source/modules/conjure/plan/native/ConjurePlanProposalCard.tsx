@@ -1,26 +1,26 @@
-// Module ID: 19402
-// Function ID: 19403
+// Module ID: 19403
+// Function ID: 19404
 // Name: ConjurePlanProposalCard
-// Dependencies: [32, 19, 17, 5402, 21, 5218, 575, 19403, 19408, 19409, 5930, 19154, 19155, 1113, 4370, 19410, 5736, 19405, 6691, 19210, 19411, 19414, 19417, 504, 19419, 19418, 19137, 19401, 19420, 19427, 19428, 19429, 19431, 5750, 19433, 2]
+// Dependencies: [32, 19, 17, 5402, 21, 5218, 575, 19404, 19409, 19410, 5930, 19156, 19157, 1113, 4370, 19411, 5736, 19406, 6693, 19212, 19412, 19415, 19418, 504, 19420, 19419, 19139, 19402, 19421, 19428, 19429, 19430, 19432, 5750, 19434, 2]
 // Exports: default
 
-// Module 19402 (ConjurePlanProposalCard)
+// Module 19403 (ConjurePlanProposalCard)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19154 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 19155 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19210 */;
-import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19403 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19405 */;
-import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19408 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19409 */;
-import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19428 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19429 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19431 */;
-import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19433 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19156 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 19157 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19212 */;
+import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19404 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19406 */;
+import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19409 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19410 */;
+import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19429 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19430 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19432 */;
+import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19434 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -164,10 +164,10 @@ function PlanOverlayDesign(projectId) {
   dependencyMap = tmp;
   let tmp2 = projectId;
   const tmp3 = dependencyMap;
-  let obj = projectId(19154);
+  let obj = projectId(19156);
   const conjureAttachmentImage = obj.useConjureAttachmentImage(projectId, design.id);
   ({ src, handleError, gone } = conjureAttachmentImage);
-  let obj2 = projectId(19410);
+  let obj2 = projectId(19411);
   const obj3 = { ready: null != src };
   const conjurePlanOverlaySlides = obj2.useConjurePlanOverlaySlides(obj3);
   const slide = conjurePlanOverlaySlides.slide;
@@ -324,7 +324,7 @@ function PlanReferences(projectId) {
   projectId = projectId.projectId;
   const proposal = projectId.proposal;
   const tmp = closure_13();
-  let obj = projectId(19405);
+  let obj = projectId(19406);
   const result = obj.conjurePlanReferenceImages(proposal);
   importDefault = result;
   let tmp4 = null;

@@ -1,10 +1,10 @@
-// Module ID: 10749
-// Function ID: 10750
+// Module ID: 10750
+// Function ID: 10751
 // Name: ThreadNotificationSettings
 // Dependencies: [5067, 6072, 5152, 1112, 1071, 1407, 504, 2]
 // Exports: useThreadNotificationSetting
 
-// Module 10749 (ThreadNotificationSettings)
+// Module 10750 (ThreadNotificationSettings)
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1407 */;

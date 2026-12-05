@@ -1,10 +1,10 @@
-// Module ID: 13448
-// Function ID: 13449
+// Module ID: 13449
+// Function ID: 13450
 // Name: UserProfileConfirmVideoUnstableConnection
 // Dependencies: [19, 21, 5662, 1113, 5662, 2]
 // Exports: default
 
-// Module 13448 (UserProfileConfirmVideoUnstableConnection)
+// Module 13449 (UserProfileConfirmVideoUnstableConnection)
 import intl5 from "intl" /* 1113 */;
 import AlertModal2 from "AlertModal" /* 5662 */;
 import react from "react" /* 19 */;

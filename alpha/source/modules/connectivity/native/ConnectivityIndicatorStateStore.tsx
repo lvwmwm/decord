@@ -1,15 +1,15 @@
-// Module ID: 15414
-// Function ID: 15415
+// Module ID: 15415
+// Function ID: 15416
 // Name: ConnectivityIndicatorStateStore
-// Dependencies: [9712, 502, 6140, 5121, 2123, 1071, 3, 15415, 504, 1482, 572, 2]
+// Dependencies: [9713, 502, 6140, 5121, 2123, 1071, 3, 15416, 504, 1482, 572, 2]
 
-// Module 15414 (ConnectivityIndicatorStateStore)
+// Module 15415 (ConnectivityIndicatorStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import CacheStore from "CacheStore" /* 9712 */;
+import CacheStore from "CacheStore" /* 9713 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MessageStore from "MessageStore" /* 6140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
@@ -60,7 +60,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj4 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp24 };
             if (CacheStore.hasCache()) {
-              const obj16 = state(15415);
+              const obj16 = state(15416);
               let num2 = obj16.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
@@ -85,7 +85,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj8 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp19 };
             if (CacheStore.hasCache()) {
-              const obj11 = state(15415);
+              const obj11 = state(15416);
               let num = obj11.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;

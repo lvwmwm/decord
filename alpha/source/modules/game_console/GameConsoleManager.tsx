@@ -1,9 +1,9 @@
-// Module ID: 20373
-// Function ID: 20374
+// Module ID: 20380
+// Function ID: 20381
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2136, 5428, 5423, 5424, 5422, 7900, 5430, 3, 38, 5580, 14287, 7587, 5062, 14289, 1257, 5643, 1113, 20374, 14293, 2]
+// Dependencies: [5, 502, 2136, 5428, 5423, 5424, 5422, 7901, 5430, 3, 38, 5580, 14288, 7589, 5062, 14290, 1257, 5643, 1113, 20381, 14294, 2]
 
-// Module 20373 (GameConsoleManager)
+// Module 20380 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1113 */;
@@ -11,9 +11,9 @@ import GlobalUtils from "GlobalUtils" /* 1257 */;
 import Timers from "Timers" /* 5062 */;
 import Constants from "Constants" /* 5430 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14289 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14293 */;
-import _modDef20374 from "module_20374" /* 20374 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14290 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14294 */;
+import _modDef20381 from "module_20381" /* 20381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -21,8 +21,8 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import SessionsStore from "SessionsStore" /* 5423 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import GameConsoleStore from "GameConsoleStore" /* 5422 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7900 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7901 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, channelId, sessionById, sessionId;
@@ -270,7 +270,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               str2 = "";
             }
             let device = getDevice(type, str2);
-            const tmp8 = _modDef20374;
+            const tmp8 = _modDef20381;
             if (device == null) {
               obj = { id: "id", platform: intl.string(intl3.t["UQMV/E"]), name: intl2.string(intl3.t["UQMV/E"]) };
               intl = intl3.intl;
@@ -282,7 +282,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               const obj4 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: type1 };
               ({ title: obj2.title, body: obj2.body, errorCodeMessage: obj2.errorCodeMessage } = tmp8Result);
               type1 = undefined;
-              const showSelfDismissableAlert = tmp6(14293).showSelfDismissableAlert;
+              const showSelfDismissableAlert = tmp6(14294).showSelfDismissableAlert;
               GameConsoleAlertUtilsDefault;
               if (tmp8Result.isAccountLinkError) {
                 type1 = awaitingRemoteSessionInfo.type;

@@ -1,9 +1,9 @@
-// Module ID: 8307
-// Function ID: 8308
+// Module ID: 8308
+// Function ID: 8309
 // Name: FamilyCenterControlledSettingsStore
 // Dependencies: [1235, 1197, 504, 572, 2]
 
-// Module 8307 (FamilyCenterControlledSettingsStore)
+// Module 8308 (FamilyCenterControlledSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;

@@ -1,16 +1,16 @@
-// Module ID: 19241
-// Function ID: 19242
+// Module ID: 19243
+// Function ID: 19244
 // Name: ConjureNativeControlOverlay
-// Dependencies: [19, 17, 5219, 21, 5218, 575, 19242, 14954, 504, 1658, 5747, 5753, 5762, 1113, 4370, 15252, 17754, 5736, 5750, 2]
+// Dependencies: [19, 17, 5219, 21, 5218, 575, 19244, 14956, 504, 1658, 5747, 5753, 5762, 1113, 4370, 15253, 17756, 5736, 5750, 2]
 // Exports: default
 
-// Module 19241 (ConjureNativeControlOverlay)
+// Module 19243 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import springPresets from "springPresets" /* 5753 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import useConjureControlBar from "useConjureControlBar" /* 19242 */;
+import useConjureControlBar from "useConjureControlBar" /* 19244 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -89,12 +89,12 @@ export default function ConjureNativeControlOverlay(arg0) {
   ({ active, children } = arg0);
   let tmp = closure_9();
   let tmp2 = conjureControlPhase;
-  let obj = conjureControlPhase(19242);
+  let obj = conjureControlPhase(19244);
   conjureControlPhase = obj.useConjureControlPhase(active);
-  let obj2 = conjureControlPhase(19242);
+  let obj2 = conjureControlPhase(19244);
   const conjureControlStop = obj2.useConjureControlStop(projectId);
   ({ stop, stopping } = conjureControlStop);
-  const obj3 = conjureControlPhase(14954);
+  const obj3 = conjureControlPhase(14956);
   const conjureControlTuning = obj3.useConjureControlTuning(projectId);
   let items = [sharedValue2];
   const obj4 = conjureControlPhase(504);
@@ -261,10 +261,10 @@ export default function ConjureNativeControlOverlay(arg0) {
       items10 = [tmp.bar, animatedStyle1];
       View2 = tmp28(1658).View;
       if (tmp8) {
-        tmp44Result = tmp44(tmp2(15252).AILoader, { size: 12, color: "text-overlay-light" });
+        tmp44Result = tmp44(tmp2(15253).AILoader, { size: 12, color: "text-overlay-light" });
       } else {
         const obj8 = { size: "sm", color: tmp28(575).colors.TEXT_OVERLAY_LIGHT };
-        const SparklesIcon = tmp2(17754).SparklesIcon;
+        const SparklesIcon = tmp2(17756).SparklesIcon;
         tmp44Result = tmp44(SparklesIcon, obj8);
       }
       items11 = [tmp44Result, , ];

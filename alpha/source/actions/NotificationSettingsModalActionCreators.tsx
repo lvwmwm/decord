@@ -1,9 +1,9 @@
-// Module ID: 7588
-// Function ID: 7589
+// Module ID: 7590
+// Function ID: 7591
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6072, 1071, 5163, 1081, 572, 7583, 7585, 11, 5225, 1113, 1407, 1287, 2]
+// Dependencies: [5, 6072, 1071, 5163, 1081, 572, 7585, 7587, 11, 5225, 1113, 1407, 1287, 2]
 
-// Module 7588 (NotificationSettingsModalActionCreators)
+// Module 7590 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,8 +11,8 @@ import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
 import NotificationConstants from "NotificationConstants" /* 5163 */;
 import shared from "shared" /* 5225 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7585 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7585 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7587 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import size from "module_2" /* 2 */;

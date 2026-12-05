@@ -1,18 +1,18 @@
-// Module ID: 17077
-// Function ID: 17078
+// Module ID: 17079
+// Function ID: 17080
 // Name: QuestDockContentExpanded
-// Dependencies: [19, 17, 6078, 16984, 21, 5218, 16985, 11522, 1658, 16983, 5747, 2]
+// Dependencies: [19, 17, 6078, 16986, 21, 5218, 16987, 11523, 1658, 16985, 5747, 2]
 
-// Module 17077 (QuestDockContentExpanded)
+// Module 17079 (QuestDockContentExpanded)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import QuestConstants from "QuestConstants" /* 6078 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11522 */;
-import QuestDockUtils from "QuestDockUtils" /* 16983 */;
-import QuestDockConstants from "QuestDockConstants" /* 16984 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16985 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11523 */;
+import QuestDockUtils from "QuestDockUtils" /* 16985 */;
+import QuestDockConstants from "QuestDockConstants" /* 16986 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 16987 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;

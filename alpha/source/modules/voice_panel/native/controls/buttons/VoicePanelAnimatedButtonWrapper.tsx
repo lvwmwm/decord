@@ -1,17 +1,17 @@
-// Module ID: 20203
-// Function ID: 20204
+// Module ID: 20204
+// Function ID: 20205
 // Name: VoicePanelAnimatedButtonWrapper
-// Dependencies: [19, 17, 11495, 21, 5218, 575, 1658, 20098, 1381, 5747, 5762, 2]
+// Dependencies: [19, 17, 11496, 21, 5218, 575, 1658, 20099, 1381, 5747, 5762, 2]
 // Exports: default
 
-// Module 20203 (VoicePanelAnimatedButtonWrapper)
+// Module 20204 (VoicePanelAnimatedButtonWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11496 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import module_1658 from "module_1658" /* 1658 */;

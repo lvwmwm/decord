@@ -1,14 +1,14 @@
-// Module ID: 11898
-// Function ID: 11899
+// Module ID: 11899
+// Function ID: 11900
 // Name: ChannelPinsStore
-// Dependencies: [2193, 5067, 5130, 5089, 6140, 5160, 1389, 6142, 12, 6533, 504, 572, 2]
+// Dependencies: [2193, 5067, 5130, 5089, 6140, 5160, 1389, 6142, 12, 6534, 504, 572, 2]
 
-// Module 11898 (ChannelPinsStore)
+// Module 11899 (ChannelPinsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6533 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6534 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

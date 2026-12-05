@@ -1,10 +1,10 @@
-// Module ID: 8630
-// Function ID: 8631
+// Module ID: 8631
+// Function ID: 8632
 // Name: isConjureProjectLinkEmbed
 // Dependencies: [1071, 5858, 2]
 // Exports: default
 
-// Module 8630 (isConjureProjectLinkEmbed)
+// Module 8631 (isConjureProjectLinkEmbed)
 import Constants from "Constants" /* 1071 */;
 import conjureProjectLink from "conjureProjectLink" /* 5858 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 12360
-// Function ID: 12361
+// Module ID: 12361
+// Function ID: 12362
 // Name: AutomatedUnderageAppealModalActionCreators
-// Dependencies: [5, 8010, 5871, 21, 12357, 572, 5645, 12361, 2124, 8009, 12359, 5872, 8034, 8004, 5783, 8046, 12362, 2]
+// Dependencies: [5, 8011, 5871, 21, 12358, 572, 5645, 12362, 2124, 8010, 12360, 5872, 8035, 8005, 5783, 8047, 12363, 2]
 
-// Module 12360 (AutomatedUnderageAppealModalActionCreators)
+// Module 12361 (AutomatedUnderageAppealModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5871 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8010 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8011 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ let obj = {
     obj.dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_MODAL_OPEN" });
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { classificationId, onClose };
-    obj2.openLazy(asyncRequire(12361, dependencyMap.paths), React3, obj3);
+    obj2.openLazy(asyncRequire(12362, dependencyMap.paths), React3, obj3);
   },
   openV2(classificationId, onClose) {
     _require = classificationId;
@@ -41,7 +41,7 @@ let obj = {
     let tmp4 = _require;
     let obj2 = require("SafetyHubUtils");
     if (obj2.isCurrentUserSuspended()) {
-      const tmp4Result = tmp4(12359);
+      const tmp4Result = tmp4(12360);
       if (tmp4Result.isExpressiveModalV2Enabled(tmp4(5872).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS)) {
         let tmp6 = globalThis;
         const _Math = Math;

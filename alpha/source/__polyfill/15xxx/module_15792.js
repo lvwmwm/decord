@@ -1,60 +1,28 @@
 // Module ID: 15792
 // Function ID: 15793
-// Dependencies: [15782]
+// Dependencies: [15784]
 
 // Module 15792
-import _mod15782 from "module_15782" /* 15782 */;
+import _mod15784 from "module_15784" /* 15784 */;
 
 
-export default (arg0, arg1) => {
-  const obj = _mod15782(arg0, null, true);
-  const tmp = _mod15782(arg1, null, true);
-  const compareResult = obj.compare(tmp);
-  if (0 === compareResult) {
+export default function(version, pre, major2, arg3, arg4) {
+  let tmp = arg4;
+  let tmp2 = arg3;
+  if (typeof major2 === "string") {
+    tmp = arg3;
+    tmp2 = major2;
+  }
+  try {
+    const tmp7 = _mod15784;
+    if (version instanceof _mod15784) {
+      version = version.version;
+    }
+    const self = this;
+    const self2 = this;
+    const tmp72 = new tmp7(version, major2);
+    return tmp72.inc(pre, tmp2, tmp).version;
+  } catch (err) {
     return null;
-  } else {
-    let str5;
-    let tmp3 = tmp;
-    if (compareResult > 0) {
-      tmp3 = obj;
-    }
-    let tmp4 = obj;
-    if (compareResult > 0) {
-      tmp4 = tmp;
-    }
-    if (tmp4.prerelease.length) {
-      if (!tmp3.prerelease.length) {
-        let str;
-        if (tmp4.patch) {
-          let str2 = "patch";
-          if (!tmp3.patch) {
-            let str3 = "major";
-            if (tmp3.minor) {
-              str3 = "minor";
-            }
-            str2 = str3;
-          }
-          str = str2;
-        } else {
-          str = "major";
-        }
-        return str;
-      }
-    }
-    let str4 = "";
-    if (tmp3.prerelease.length) {
-      str4 = "pre";
-    }
-    if (obj.major !== tmp.major) {
-      str5 = `${str4}major`;
-    } else if (obj.minor !== tmp.minor) {
-      str5 = `${str4}minor`;
-    } else {
-      str5 = "prerelease";
-      if (obj.patch !== tmp.patch) {
-        str5 = `${str4}patch`;
-      }
-    }
-    return str5;
   }
 };

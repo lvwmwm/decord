@@ -1,7 +1,7 @@
 // Module ID: 5918
 // Function ID: 5919
 // Name: openURL
-// Dependencies: [5, 5919, 7952, 2124, 2]
+// Dependencies: [5, 5919, 7953, 2124, 2]
 // Exports: default
 
 // Module 5918 (openURL)

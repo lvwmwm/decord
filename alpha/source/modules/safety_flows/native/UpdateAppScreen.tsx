@@ -1,10 +1,10 @@
-// Module ID: 21051
-// Function ID: 21052
+// Module ID: 21058
+// Function ID: 21059
 // Name: UpdateAppScreen
 // Dependencies: [17, 21, 5218, 575, 5736, 1113, 3270, 5750, 2]
 // Exports: default
 
-// Module 21051 (UpdateAppScreen)
+// Module 21058 (UpdateAppScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef3270 from "module_3270" /* 3270 */;

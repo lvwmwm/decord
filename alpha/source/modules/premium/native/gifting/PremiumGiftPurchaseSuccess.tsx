@@ -1,21 +1,21 @@
-// Module ID: 13786
-// Function ID: 13787
+// Module ID: 13787
+// Function ID: 13788
 // Name: PremiumGiftPurchaseSuccess
-// Dependencies: [19, 17, 6599, 1391, 1071, 21, 5218, 575, 10318, 1505, 5962, 10316, 8964, 5750, 1113, 2178, 7667, 5924, 10418, 5736, 9118, 5944, 2]
+// Dependencies: [19, 17, 6600, 1391, 1071, 21, 5218, 575, 10319, 1505, 5962, 10317, 8965, 5750, 1113, 2178, 7669, 5924, 10419, 5736, 9119, 5944, 2]
 // Exports: PremiumGiftSuccessActions, default
 
-// Module 13786 (PremiumGiftPurchaseSuccess)
+// Module 13787 (PremiumGiftPurchaseSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5962 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import showShareActionSheet from "showShareActionSheet" /* 8964 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 10316 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import showShareActionSheet from "showShareActionSheet" /* 8965 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10317 */;
 import react from "react" /* 19 */;
-import SKUStore from "SKUStore" /* 6599 */;
+import SKUStore from "SKUStore" /* 6600 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -58,7 +58,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   let subscriptionPlanId;
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   let tmp = closure_11();
-  let obj = giftCodeRecord(10318);
+  let obj = giftCodeRecord(10319);
   const nativeGiftContext = obj.useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
   let obj2 = giftCodeRecord(5962);
@@ -78,7 +78,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   const obj5 = giftCodeURL(2178);
   const intervalType = obj5.getInterval(subscriptionPlanId).intervalType;
   const YEAR = SubscriptionIntervalTypes.YEAR;
-  let obj3 = { children: closure_8(giftCodeURL(10418), { giftStyle }) };
+  let obj3 = { children: closure_8(giftCodeURL(10419), { giftStyle }) };
   const callback = react.useCallback(() => {
     const value = SKUStore.get(giftCodeRecord.skuId);
     const tmp = giftCodeRecord;
@@ -116,7 +116,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   intl3 = tmp2(1113).intl;
   items2 = [closure_8(Text3, obj10), ];
   const obj11 = { text: giftCodeURL, icon: tmp6(5944), iconPosition: "end", onPress: callback };
-  const InputButton = tmp2(9118).InputButton;
+  const InputButton = tmp2(9119).InputButton;
   items2[1] = closure_8(InputButton, obj11);
   items1[3] = closure_10(tmp12, obj9);
   const obj12 = { style: tmp.disclaimer, variant: "body-xs/normal", children: intl4.string(giftCodeRecord(1113).t.As9eLl) };

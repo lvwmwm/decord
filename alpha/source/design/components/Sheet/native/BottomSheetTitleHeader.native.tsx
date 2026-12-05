@@ -1,16 +1,16 @@
-// Module ID: 7619
-// Function ID: 7620
+// Module ID: 7621
+// Function ID: 7622
 // Name: BottomSheetTitleHeader
-// Dependencies: [32, 19, 17, 21, 5218, 575, 1499, 5727, 5736, 6853, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 1499, 5727, 5736, 6855, 2]
 // Exports: BottomSheetTitleHeader
 
-// Module 7619 (BottomSheetTitleHeader)
+// Module 7621 (BottomSheetTitleHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6853 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6855 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

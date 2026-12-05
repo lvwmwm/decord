@@ -1,17 +1,17 @@
-// Module ID: 17995
-// Function ID: 17996
+// Module ID: 17997
+// Function ID: 17998
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5885, 17958, 1071, 21, 5218, 5736, 1113, 5280, 6843, 8212, 17996, 2]
+// Dependencies: [19, 17, 5885, 17960, 1071, 21, 5218, 5736, 1113, 5280, 6845, 8213, 17998, 2]
 // Exports: default
 
-// Module 17995 (PrivacyHint)
+// Module 17997 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import react_native from "react-native" /* 5280 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5885 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 17996 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 17998 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -54,11 +54,11 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
   const tmp6 = React3;
   if (asCheckbox) {
     const obj3 = { checked: consent };
-    tmp7Result = tmp7(tmp2(6843).FormCheckbox, obj3);
+    tmp7Result = tmp7(tmp2(6845).FormCheckbox, obj3);
     tmp9 = tmp7;
   } else {
     const obj4 = { selected: consent };
-    tmp7Result = tmp7(tmp2(8212).FormRow.Radio, obj4);
+    tmp7Result = tmp7(tmp2(8213).FormRow.Radio, obj4);
     tmp9 = tmp7;
   }
   items = [tmp7Result, ];

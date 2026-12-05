@@ -1,19 +1,19 @@
-// Module ID: 21037
-// Function ID: 21038
+// Module ID: 21044
+// Function ID: 21045
 // Name: NavigationTTIDispatcherManager
-// Dependencies: [5067, 6140, 5121, 19014, 12017, 12769, 7587, 2]
+// Dependencies: [5067, 6140, 5121, 19017, 12018, 12770, 7589, 2]
 
-// Module 21037 (NavigationTTIDispatcherManager)
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12017 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19014 */;
+// Module 21044 (NavigationTTIDispatcherManager)
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12018 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19017 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MessageStore from "MessageStore" /* 6140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NavigationTTIDefinition = tmp(12769);
+const NavigationTTIDefinition = tmp(12770);
 function handleChannelSelect(arg0) {
   let channelId;
   let fromChannelId;

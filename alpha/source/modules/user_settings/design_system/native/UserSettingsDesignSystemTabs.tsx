@@ -1,12 +1,12 @@
-// Module ID: 17732
-// Function ID: 17733
+// Module ID: 17734
+// Function ID: 17735
 // Name: UserSettingsDesignSystemTabs
-// Dependencies: [32, 19, 17, 21, 5218, 575, 5736, 5727, 5215, 8828, 9236, 5735, 13435, 13629, 13438, 5750, 7678, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 5736, 5727, 5215, 8829, 9237, 5735, 13436, 13630, 13439, 5750, 7680, 2]
 // Exports: default
 
-// Module 17732 (UserSettingsDesignSystemTabs)
+// Module 17734 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8829 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -92,7 +92,7 @@ export default function UserSettingsDesignSystemTabs() {
     }
     return items;
   }, items);
-  let obj = first(9236);
+  let obj = first(9237);
   const segmentedControlState = obj.useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = first(5727);
   const token = obj2.useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
@@ -101,17 +101,17 @@ export default function UserSettingsDesignSystemTabs() {
   items1[1] = obj3.hexWithOpacity(token, 0);
   const obj4 = { style: tmp15.container, ref, onLayout, children: closure_7(Stack, obj7) };
   Stack = first(5735).Stack;
-  const items2 = [closure_8(first(13435).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(13436).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp21Result = first2;
   const tmp22 = closure_6;
   if (tmp21Result) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp21Result = tmp21(tmp(13629), obj5);
+    tmp21Result = tmp21(tmp(13630), obj5);
   }
   obj7 = { spacing: 24, children: items3 };
   items2[1] = tmp21Result;
   const obj6 = { children: closure_8(closure_5, obj4) };
-  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13438).SegmentedControlPages, { state: segmentedControlState }), , ];
+  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13439).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: items4 };
   const Stack2 = tmp18(5735).Stack;
   items4 = [, ];
@@ -137,7 +137,7 @@ export default function UserSettingsDesignSystemTabs() {
   items4[1] = closure_8(first(5750).Button, obj10);
   items3[2] = closure_7(Stack2, obj8);
   const obj11 = { children: items5 };
-  items5 = [closure_8(first(7678).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp8 }), closure_8(first(7678).TableSwitchRow, { label: "Enable Counts", value: tmp10, onValueChange: tmp11 }), closure_8(first(7678).TableSwitchRow, { end: true, label: "Enable Overflow Gradient", value: first2, onValueChange: tmp14 })];
+  items5 = [closure_8(first(7680).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp8 }), closure_8(first(7680).TableSwitchRow, { label: "Enable Counts", value: tmp10, onValueChange: tmp11 }), closure_8(first(7680).TableSwitchRow, { end: true, label: "Enable Overflow Gradient", value: first2, onValueChange: tmp14 })];
   items3[3] = closure_7(closure_5, obj11);
   return closure_8(tmp22, obj6);
 };

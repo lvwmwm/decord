@@ -1,10 +1,10 @@
-// Module ID: 19924
-// Function ID: 19925
+// Module ID: 19925
+// Function ID: 19926
 // Name: GooglePlayPriceChangeActionSheet
-// Dependencies: [19, 17, 2183, 19925, 1071, 5064, 21, 5218, 575, 504, 2178, 6002, 7620, 5736, 1113, 2192, 5750, 2]
+// Dependencies: [19, 17, 2183, 19926, 1071, 5064, 21, 5218, 575, 504, 2178, 6002, 7622, 5736, 1113, 2192, 5750, 2]
 // Exports: default
 
-// Module 19924 (GooglePlayPriceChangeActionSheet)
+// Module 19925 (GooglePlayPriceChangeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19925 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19926 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -75,7 +75,7 @@ export default function GooglePlayPriceChangeActionSheet(markAsDismissed) {
   obj4 = { style: tmp.container, children: items3 };
   const obj5 = { style: tmp.textContainer, children: items2 };
   const formatPriceResult1 = tmp2Result8.formatPrice(stateFromStores.newPrice, stateFromStores.newCurrency);
-  const BottomSheet = tmp2(7620).BottomSheet;
+  const BottomSheet = tmp2(7622).BottomSheet;
   const obj6 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.format(markAsDismissed(1113).t.x0bFvn, { subscriptionName: tierDisplayNameByPlanId }) };
   const Text = tmp2(5736).Text;
   intl = tmp2(1113).intl;

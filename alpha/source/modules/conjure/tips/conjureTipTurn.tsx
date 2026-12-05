@@ -1,17 +1,17 @@
-// Module ID: 19298
-// Function ID: 19299
+// Module ID: 19300
+// Function ID: 19301
 // Name: conjureTipTurn
-// Dependencies: [7776, 2]
+// Dependencies: [7778, 2]
 // Exports: countSettledTurns, entryActivityAt, hasOpenAsk, hasRunningTurn, newestSettledTurn
 
-// Module 19298 (conjureTipTurn)
-import conjureChatTurns from "conjureChatTurns" /* 7776 */;
+// Module 19300 (conjureTipTurn)
+import conjureChatTurns from "conjureChatTurns" /* 7778 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 function isTranscriptNote(kind) {
-  return "publish_notice" === kind.kind || "project_event" === kind.kind || "context_boundary" === kind.kind;
+  return "publish_notice" === kind.kind || "project_event" === kind.kind;
 }
 function endsOnAsk(proposal) {
   return null != proposal.proposal || null != proposal.clarification || null != proposal.intake;
@@ -28,9 +28,6 @@ export function newestSettledTurn(arr) {
         tmp3 = "project_event" === tmp2.kind;
       }
       if (!tmp3) {
-        tmp3 = "context_boundary" === tmp2.kind;
-      }
-      if (!tmp3) {
         if ("user" === tmp2.role) {
           break;
         } else {
@@ -39,7 +36,7 @@ export function newestSettledTurn(arr) {
           if (obj.turnSettled(tmp2)) {
             return tmp2;
           } else {
-            let tmp5Result = tmp5(7776);
+            let tmp5Result = tmp5(7778);
             if (!tmp5Result.isStrandedSegment(arr, diff)) {
               return null;
             }

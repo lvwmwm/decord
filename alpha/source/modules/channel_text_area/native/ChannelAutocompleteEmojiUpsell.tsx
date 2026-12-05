@@ -1,10 +1,10 @@
-// Module ID: 13173
-// Function ID: 13174
+// Module ID: 13174
+// Function ID: 13175
 // Name: ChannelAutocompleteEmojiUpsell
 // Dependencies: [19, 17, 1392, 21, 5218, 575, 5930, 1416, 5736, 1113, 2]
 // Exports: default
 
-// Module 13173 (ChannelAutocompleteEmojiUpsell)
+// Module 13174 (ChannelAutocompleteEmojiUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;

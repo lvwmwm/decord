@@ -1,10 +1,10 @@
-// Module ID: 18916
-// Function ID: 18917
+// Module ID: 18919
+// Function ID: 18920
 // Name: ForYouRecentActivitySectionHeader
 // Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 2]
 // Exports: ForYouRecentActivitySectionHeader
 
-// Module 18916 (ForYouRecentActivitySectionHeader)
+// Module 18919 (ForYouRecentActivitySectionHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

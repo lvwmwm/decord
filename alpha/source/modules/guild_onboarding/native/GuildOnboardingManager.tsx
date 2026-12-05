@@ -1,17 +1,17 @@
-// Module ID: 20377
-// Function ID: 20378
+// Module ID: 20384
+// Function ID: 20385
 // Name: GuildOnboardingManager
-// Dependencies: [5130, 5089, 5251, 1071, 5136, 7587, 7432, 1407, 2]
+// Dependencies: [5130, 5089, 5251, 1071, 5136, 7589, 7434, 1407, 2]
 
-// Module 20377 (GuildOnboardingManager)
+// Module 20384 (GuildOnboardingManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
-import doGuildOnboarding from "doGuildOnboarding" /* 7432 */;
+import doGuildOnboarding from "doGuildOnboarding" /* 7434 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 const doGuildOnboardingDefault = doGuildOnboarding;

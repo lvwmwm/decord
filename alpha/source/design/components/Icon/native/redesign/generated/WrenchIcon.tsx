@@ -1,14 +1,14 @@
-// Module ID: 17488
-// Function ID: 17489
+// Module ID: 17490
+// Function ID: 17491
 // Name: WrenchIcon
-// Dependencies: [19, 21, 575, 5929, 17489, 2]
+// Dependencies: [19, 21, 575, 5929, 17491, 2]
 // Exports: WrenchIcon
 
-// Module 17488 (WrenchIcon)
+// Module 17490 (WrenchIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 17489 */;
+import AssetRegistry from "AssetRegistry" /* 17491 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

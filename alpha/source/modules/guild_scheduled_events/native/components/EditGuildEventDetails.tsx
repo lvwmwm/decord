@@ -1,18 +1,18 @@
-// Module ID: 9209
-// Function ID: 9210
+// Module ID: 9210
+// Function ID: 9211
 // Name: EditGuildEventDetails
-// Dependencies: [32, 19, 5846, 5073, 21, 5218, 2173, 1113, 9096, 5227, 1505, 5736, 5750, 2023, 9109, 9115, 9199, 9117, 2]
+// Dependencies: [32, 19, 5846, 5073, 21, 5218, 2173, 1113, 9097, 5227, 1505, 5736, 5750, 2023, 9110, 9116, 9200, 9118, 2]
 // Exports: default
 
-// Module 9209 (EditGuildEventDetails)
+// Module 9210 (EditGuildEventDetails)
 import intl9 from "intl" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
-import ScheduleUtils from "ScheduleUtils" /* 9096 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9109 */;
+import ScheduleUtils from "ScheduleUtils" /* 9097 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9110 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,7 +50,7 @@ export default function EditGuildEventDetails(guildEvent) {
   let name;
   let scheduledStartTime;
   let tmp12;
-  const f97127 = () => {
+  const f97140 = () => {
     const obj = ScheduleUtils;
     return obj.recurrenceRuleToOption(_modDef2173(scheduledStartTime), recurrenceRule);
   };
@@ -83,8 +83,8 @@ export default function EditGuildEventDetails(guildEvent) {
     }
     return addResult;
   }, items1);
-  [c6, c7] = recurrenceRule(memo.useState(f97127), 2);
-  const tmp4 = recurrenceRule(memo.useState(f97127), 2);
+  [c6, c7] = recurrenceRule(memo.useState(f97140), 2);
+  const tmp4 = recurrenceRule(memo.useState(f97140), 2);
   const memo2 = memo.useMemo(() => onChange(scheduledEndTime[6])(), []);
   const items2 = [memo];
   const memo3 = memo.useMemo(() => {

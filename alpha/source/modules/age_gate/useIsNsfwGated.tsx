@@ -1,10 +1,10 @@
-// Module ID: 9069
-// Function ID: 9070
+// Module ID: 9070
+// Function ID: 9071
 // Name: useIsNsfwGated
 // Dependencies: [5879, 1389, 504, 2]
 // Exports: default
 
-// Module 9069 (useIsNsfwGated)
+// Module 9070 (useIsNsfwGated)
 import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5879 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// Module ID: 20330
-// Function ID: 20331
+// Module ID: 20337
+// Function ID: 20338
 // Name: DeclarativeSystemNotifPermissionManager
-// Dependencies: [17933, 7587, 2]
+// Dependencies: [17935, 7589, 2]
 
-// Module 20330 (DeclarativeSystemNotifPermissionManager)
-import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 17933 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+// Module 20337 (DeclarativeSystemNotifPermissionManager)
+import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 17935 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 function handleAppStateChanged(state) {

@@ -1,10 +1,10 @@
-// Module ID: 13679
-// Function ID: 13680
+// Module ID: 13680
+// Function ID: 13681
 // Name: getChannelListRecord
 // Dependencies: [5067, 5148, 1071, 5092, 2]
 // Exports: default
 
-// Module 13679 (getChannelListRecord)
+// Module 13680 (getChannelListRecord)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

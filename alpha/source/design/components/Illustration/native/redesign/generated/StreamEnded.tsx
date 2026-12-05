@@ -1,14 +1,14 @@
-// Module ID: 20182
-// Function ID: 20183
+// Module ID: 20183
+// Function ID: 20184
 // Name: StreamEnded
-// Dependencies: [19, 21, 9194, 20183, 20184, 5225, 5930, 2]
+// Dependencies: [19, 21, 9195, 20184, 20185, 5225, 5930, 2]
 // Exports: StreamEnded, getStreamEndedSource, useStreamEndedSource
 
-// Module 20182 (StreamEnded)
+// Module 20183 (StreamEnded)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5225 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _mod9194 from "module_9194" /* 9194 */;
+import _mod9195 from "module_9195" /* 9195 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,21 +24,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/StreamEnded.tsx");
 
 export function getStreamEndedSource(theme) {
-  const obj = _mod9194;
+  const obj = _mod9195;
   const obj2 = { dark, darker };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useStreamEndedSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9194;
+  const obj2 = _mod9195;
   const obj3 = { dark, darker };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function StreamEnded(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9194;
+  const obj2 = _mod9195;
   const obj3 = { dark, darker };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

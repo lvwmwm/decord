@@ -1,9 +1,9 @@
-// Module ID: 9082
-// Function ID: 9083
+// Module ID: 9083
+// Function ID: 9084
 // Name: NUFChannelsManager
-// Dependencies: [5130, 5089, 5251, 1389, 1071, 5136, 1072, 510, 5274, 7587, 5395, 5394, 1407, 5645, 9083, 2124, 2]
+// Dependencies: [5130, 5089, 5251, 1389, 1071, 5136, 1072, 510, 5274, 7589, 5395, 5394, 1407, 5645, 9084, 2124, 2]
 
-// Module 9082 (NUFChannelsManager)
+// Module 9083 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
@@ -18,7 +18,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;
@@ -99,7 +99,7 @@ class NUFChannelsManager extends AutomaticLifecycleManager {
             }
             if (isNewUserResult) {
               const obj3 = ActionSheetActionCreatorsDefault;
-              obj3.openLazy(asyncRequire(9083, tmp2.paths), "NUFChannelsActionSheet");
+              obj3.openLazy(asyncRequire(9084, tmp2.paths), "NUFChannelsActionSheet");
               const Storage2 = tmp(510).Storage;
               const result = Storage2.set(tmp14, true);
             }

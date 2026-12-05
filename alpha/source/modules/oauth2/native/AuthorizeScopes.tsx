@@ -1,10 +1,10 @@
-// Module ID: 14943
-// Function ID: 14944
+// Module ID: 14945
+// Function ID: 14946
 // Name: AuthorizeScopes
-// Dependencies: [19, 17, 21, 5218, 1113, 6947, 575, 7650, 5736, 6686, 5851, 7861, 5852, 2]
+// Dependencies: [19, 17, 21, 5218, 1113, 6949, 575, 7652, 5736, 6688, 5851, 7862, 5852, 2]
 // Exports: default
 
-// Module 14943 (AuthorizeScopes)
+// Module 14945 (AuthorizeScopes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -46,11 +46,11 @@ function Scope(arg0) {
   const obj2 = { style: tmp.iconWrapper, accessible: false, importantForAccessibility: "no-hide-descendants", children: tmp10Result };
   if (isFake) {
     const obj3 = { style: tmp.fakeScopeIcon, color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    const CircleXIcon = tmp6(6947).CircleXIcon;
+    const CircleXIcon = tmp6(6949).CircleXIcon;
     tmp10Result = tmp10(CircleXIcon, obj3);
   } else {
     const obj4 = { color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    const CircleCheckIcon = tmp6(7650).CircleCheckIcon;
+    const CircleCheckIcon = tmp6(7652).CircleCheckIcon;
     tmp10Result = tmp10(CircleCheckIcon, obj4);
   }
   items = [React3(View, obj2), ];
@@ -108,7 +108,7 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(7861).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(7862).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
       hasItem = requestedScopes.includes(tmp5(5852).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }

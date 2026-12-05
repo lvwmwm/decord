@@ -1,15 +1,15 @@
-// Module ID: 6919
-// Function ID: 6920
+// Module ID: 6921
+// Function ID: 6922
 // Name: ChangeEmailWarning
-// Dependencies: [19, 17, 1389, 6912, 1071, 21, 5218, 575, 1505, 504, 1258, 1091, 6920, 5736, 1113, 5750, 6849, 2]
+// Dependencies: [19, 17, 1389, 6914, 1071, 21, 5218, 575, 1505, 504, 1258, 1091, 6922, 5736, 1113, 5750, 6851, 2]
 // Exports: default
 
-// Module 6919 (ChangeEmailWarning)
+// Module 6921 (ChangeEmailWarning)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import VerificationConstants from "VerificationConstants" /* 6912 */;
+import VerificationConstants from "VerificationConstants" /* 6914 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -62,7 +62,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
   if (null != stateFromStores) {
     const obj3 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_4, obj4) };
     obj4 = { style: tmp.container, children: items2 };
-    items2 = [closure_9(changeEmailReason(6920).TrafficConeSpotIllustration, {}), , , ];
+    items2 = [closure_9(changeEmailReason(6922).TrafficConeSpotIllustration, {}), , , ];
     const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(changeEmailReason(1113).t.hhR7gX) };
     const Text = tmp2(5736).Text;
     intl = tmp2(1113).intl;

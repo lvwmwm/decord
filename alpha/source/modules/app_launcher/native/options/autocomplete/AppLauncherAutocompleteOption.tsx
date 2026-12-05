@@ -1,10 +1,10 @@
-// Module ID: 12958
-// Function ID: 12959
+// Module ID: 12959
+// Function ID: 12960
 // Name: AppLauncherAutocompleteOption
-// Dependencies: [32, 19, 17, 1192, 21, 5218, 6957, 5727, 575, 2023, 5645, 12959, 2124, 12957, 6833, 5736, 2]
+// Dependencies: [32, 19, 17, 1192, 21, 5218, 6959, 5727, 575, 2023, 5645, 12960, 2124, 12958, 6835, 5736, 2]
 // Exports: default
 
-// Module 12958 (AppLauncherAutocompleteOption)
+// Module 12959 (AppLauncherAutocompleteOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,9 +13,9 @@ import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import useToken from "useToken" /* 5727 */;
-import Pressables from "Pressables" /* 6833 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 6957 */;
-import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 12957 */;
+import Pressables from "Pressables" /* 6835 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 6959 */;
+import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 12958 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -61,7 +61,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
       onDismissAutocompleteSheet: _slicedToArray,
       optionValues: ANDROID_FOREGROUND_RIPPLE.current
     };
-    obj2.openLazy(asyncRequire(12959, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", obj3);
+    obj2.openLazy(asyncRequire(12960, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", obj3);
   }
   ({ autoFocus, hasError } = arg0);
   [initChoice, closure_9] = react.useState(() => {

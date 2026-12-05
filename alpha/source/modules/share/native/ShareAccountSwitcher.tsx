@@ -1,20 +1,20 @@
-// Module ID: 15145
-// Function ID: 15146
+// Module ID: 15146
+// Function ID: 15147
 // Name: ShareAccountSwitcher
-// Dependencies: [19, 17, 13208, 502, 15086, 13209, 21, 5218, 575, 15138, 504, 5645, 15141, 1113, 13212, 7675, 7619, 15146, 2]
+// Dependencies: [19, 17, 13209, 502, 15087, 13210, 21, 5218, 575, 15139, 504, 5645, 15142, 1113, 13213, 7677, 7621, 15147, 2]
 // Exports: default
 
-// Module 15145 (ShareAccountSwitcher)
+// Module 15146 (ShareAccountSwitcher)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import MultiAccountStore from "MultiAccountStore" /* 13208 */;
-import Constants from "Constants" /* 13209 */;
-import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13212 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15086 */;
-import ShareUtils from "ShareUtils" /* 15141 */;
+import MultiAccountStore from "MultiAccountStore" /* 13209 */;
+import Constants from "Constants" /* 13210 */;
+import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13213 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15087 */;
+import ShareUtils from "ShareUtils" /* 15142 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -36,7 +36,7 @@ export default function ShareAccountSwitcher() {
   let intl;
   let stateFromStores;
   let tmp = closure_10();
-  let obj = stateFromStores(15138);
+  let obj = stateFromStores(15139);
   const multiAccountUsers = obj.useMultiAccountUsers().multiAccountUsers;
   let obj2 = stateFromStores(504);
   const items = [AuthenticationStore];
@@ -59,9 +59,9 @@ export default function ShareAccountSwitcher() {
       }
     }
   }, items1);
-  const ActionSheet = stateFromStores(7675).ActionSheet;
+  const ActionSheet = stateFromStores(7677).ActionSheet;
   ({ title: intl.string(stateFromStores(1113).t.WbFpq4) });
-  const BottomSheetTitleHeader = stateFromStores(7619).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = stateFromStores(7621).BottomSheetTitleHeader;
   intl = stateFromStores(1113).intl;
   ({
     style: tmp.list,

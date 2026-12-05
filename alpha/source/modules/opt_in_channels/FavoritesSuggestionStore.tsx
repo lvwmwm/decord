@@ -1,9 +1,9 @@
-// Module ID: 9750
-// Function ID: 9751
+// Module ID: 9751
+// Function ID: 9752
 // Name: FavoritesSuggestionStore
 // Dependencies: [5067, 5121, 6072, 504, 572, 2]
 
-// Module 9750 (FavoritesSuggestionStore)
+// Module 9751 (FavoritesSuggestionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

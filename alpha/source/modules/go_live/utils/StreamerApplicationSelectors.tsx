@@ -1,13 +1,13 @@
-// Module ID: 9323
-// Function ID: 9324
+// Module ID: 9324
+// Function ID: 9325
 // Name: StreamerApplicationSelectors
-// Dependencies: [5601, 5602, 9324, 558, 504, 2]
+// Dependencies: [5601, 5602, 9325, 558, 504, 2]
 // Exports: getStreamerActivity, getStreamerActivityByUserId, getStreamerApplication, useGetStreamApplication
 
-// Module 9323 (StreamerApplicationSelectors)
+// Module 9324 (StreamerApplicationSelectors)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9324 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9325 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
 import size from "module_2" /* 2 */;
 

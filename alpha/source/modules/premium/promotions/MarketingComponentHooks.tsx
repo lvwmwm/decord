@@ -1,10 +1,10 @@
-// Module ID: 10347
-// Function ID: 10348
+// Module ID: 10348
+// Function ID: 10349
 // Name: MarketingComponentHooks
 // Dependencies: [5219, 6022, 504, 5240, 2]
 // Exports: getThemeAndReducedMotionAwareAssetUrl, useThemeAndReducedMotionAwareAssetUrl
 
-// Module 10347 (MarketingComponentHooks)
+// Module 10348 (MarketingComponentHooks)
 import get_initialized from "get initialized" /* 504 */;
 import themes from "themes" /* 5240 */;
 import useThemeDefault from "useTheme" /* 6022 */;

@@ -1,19 +1,19 @@
-// Module ID: 18758
-// Function ID: 18759
+// Module ID: 18760
+// Function ID: 18761
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 5071, 5160, 6072, 1389, 1082, 21, 5218, 504, 5832, 18759, 17232, 11442, 10729, 5736, 10779, 9062, 18726, 15747, 5397, 2]
+// Dependencies: [19, 17, 5071, 5160, 6072, 1389, 1082, 21, 5218, 504, 5832, 18761, 17234, 11443, 10730, 5736, 10780, 9063, 18728, 15748, 5397, 2]
 // Exports: default
 
-// Module 18758 (HomeDrawerDM)
+// Module 18760 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 10779 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15747 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17232 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9063 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 10780 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15748 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17234 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
@@ -52,7 +52,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   });
-  const obj3 = channel(18759);
+  const obj3 = channel(18761);
   let tmp3 = useMessagePreviewsDefault(channel, { unread: obj3.useBaseChannelUnreadBadgeState(channel, false).unread });
   let closure_4 = tmp3;
   const items2 = [UserGuildSettingsStore];
@@ -97,9 +97,9 @@ function HomeDrawerDMExpandedChildren(channel) {
         isTemporary = tmp.isTemporary;
       }
       if (isTemporary) {
-        BellSlashIcon = tmp5(11442).BellZIcon;
+        BellSlashIcon = tmp5(11443).BellZIcon;
       } else {
-        BellSlashIcon = tmp5(10729).BellSlashIcon;
+        BellSlashIcon = tmp5(10730).BellSlashIcon;
       }
       tmp3 = BellSlashIcon;
     } else {
@@ -121,7 +121,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18726).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18728).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = react_native.View;
 const isMultiUserDM = ChannelRecord.isMultiUserDM;

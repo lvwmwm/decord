@@ -1,9 +1,9 @@
-// Module ID: 7298
-// Function ID: 7299
+// Module ID: 7300
+// Function ID: 7301
 // Name: WebAuthnTypes
 // Dependencies: [2]
 
-// Module 7298 (WebAuthnTypes)
+// Module 7300 (WebAuthnTypes)
 import size from "module_2" /* 2 */;
 
 class IgnorableWebAuthnError extends Error {

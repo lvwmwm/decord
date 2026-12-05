@@ -1,15 +1,15 @@
-// Module ID: 17459
-// Function ID: 17460
+// Module ID: 17461
+// Function ID: 17462
 // Name: ChannelListLayoutSetting
-// Dependencies: [8444, 5043, 1113, 9062, 11686, 2]
+// Dependencies: [8445, 5043, 1113, 9063, 11687, 2]
 // Exports: useChannelListLayoutPredicate
 
-// Module 17459 (ChannelListLayoutSetting)
+// Module 17461 (ChannelListLayoutSetting)
 import intl3 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9063 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 function useChannelListLayoutPredicate() {

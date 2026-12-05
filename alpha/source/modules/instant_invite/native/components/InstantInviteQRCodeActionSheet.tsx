@@ -1,15 +1,15 @@
-// Module ID: 10596
-// Function ID: 10597
+// Module ID: 10597
+// Function ID: 10598
 // Name: InstantInviteQRCodeActionSheet
-// Dependencies: [19, 17, 5089, 1389, 1071, 21, 5218, 575, 6675, 504, 1113, 572, 5924, 7675, 7619, 10597, 5736, 2]
+// Dependencies: [19, 17, 5089, 1389, 1071, 21, 5218, 575, 6677, 504, 1113, 572, 5924, 7677, 7621, 10598, 5736, 2]
 // Exports: default
 
-// Module 10596 (InstantInviteQRCodeActionSheet)
+// Module 10597 (InstantInviteQRCodeActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10597 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10598 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -88,7 +88,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
       tmp13 = null;
       const obj8 = GuildStore;
       if (null != GuildStore.getGuild(channel2.guild_id)) {
-        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6675).GuildIconSizes.LARGE };
+        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6677).GuildIconSizes.LARGE };
         const tmp16 = GuildIconDefault;
         tmp13 = closure_9(tmp16, obj4);
       }
@@ -109,8 +109,8 @@ export default function InstantInviteQRCodeActionSheet(link) {
         obj.unsubscribe("RELATIONSHIP_ADD", handleRelationshipAdd);
       };
     }, items1);
-    const obj5 = { header: closure_9(tmp6(7619).BottomSheetTitleHeader, obj6), children: closure_10(View, obj7) };
-    const ActionSheet = tmp6(7675).ActionSheet;
+    const obj5 = { header: closure_9(tmp6(7621).BottomSheetTitleHeader, obj6), children: closure_10(View, obj7) };
+    const ActionSheet = tmp6(7677).ActionSheet;
     const obj9 = { text: link, size: 240, style: tmp.code, accessibilityLabel: plainText };
     plainText = undefined;
     obj6 = { title: stringResult };

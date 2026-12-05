@@ -1,20 +1,20 @@
-// Module ID: 6852
-// Function ID: 6853
+// Module ID: 6854
+// Function ID: 6855
 // Name: NavigatorHeader
-// Dependencies: [5, 19, 17, 1071, 21, 5218, 575, 5736, 5757, 6853, 6856, 1506, 6858, 1113, 6859, 6908, 1633, 6910, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5218, 575, 5736, 5757, 6855, 6858, 1506, 6860, 1113, 6861, 6910, 1633, 6912, 2]
 // Exports: FauxHeader, HeaderSubmittingIndicator, NavigatorHeader, getHeaderBackButton, getHeaderCloseButton, getHeaderConditionalBackButton, getHeaderNoTitle, getHeaderTextButton, renderBackImage, useNavigatorHeaderSize
 
-// Module 6852 (NavigatorHeader)
+// Module 6854 (NavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useFontScale from "useFontScale" /* 5757 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6853 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6856 */;
-import _mod6859 from "module_6859" /* 6859 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6855 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6858 */;
+import _mod6861 from "module_6861" /* 6861 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import NavigatorConstants from "NavigatorConstants" /* 6912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -79,7 +79,7 @@ function CloseButton(onPress) {
 function CustomHeaderBackButton(onPress) {
   onPress = onPress.onPress;
   const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
-  const obj = onPress(6858);
+  const obj = onPress(6860);
   obj.useNavigatorBackPressHandler(() => {
     if (null != onPress) {
       tmp();
@@ -93,7 +93,7 @@ function CustomHeaderBackButton(onPress) {
       return closure_1_6(HeaderBackImage, {});
     }
   };
-  const HeaderBackButton = onPress(6859).HeaderBackButton;
+  const HeaderBackButton = onPress(6861).HeaderBackButton;
   const merged1 = Object.assign(merged);
   return closure_6(HeaderBackButton, obj2);
 }
@@ -113,7 +113,7 @@ function HeaderTextButton(text) {
     },
     accessibilityLabel: text
   };
-  const HeaderBackButton = _mod6859.HeaderBackButton;
+  const HeaderBackButton = _mod6861.HeaderBackButton;
   const merged2 = Object.assign(merged);
   return metroRequire(HeaderBackButton, obj2);
 }

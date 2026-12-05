@@ -1,9 +1,9 @@
-// Module ID: 9667
-// Function ID: 9668
+// Module ID: 9668
+// Function ID: 9669
 // Name: QuestTaskJoinOperator
 // Dependencies: [2]
 
-// Module 9667 (QuestTaskJoinOperator)
+// Module 9668 (QuestTaskJoinOperator)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx");

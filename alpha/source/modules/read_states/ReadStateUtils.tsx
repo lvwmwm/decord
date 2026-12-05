@@ -1,10 +1,10 @@
-// Module ID: 8994
-// Function ID: 8995
+// Module ID: 8995
+// Function ID: 8996
 // Name: ReadStateUtils
 // Dependencies: [5411, 6072, 6073, 504, 2]
 // Exports: getHasImportantUnread, useHasImportantUnread
 
-// Module 8994 (ReadStateUtils)
+// Module 8995 (ReadStateUtils)
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;

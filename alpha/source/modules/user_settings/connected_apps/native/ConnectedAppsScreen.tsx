@@ -1,10 +1,10 @@
-// Module ID: 16747
-// Function ID: 16748
+// Module ID: 16749
+// Function ID: 16750
 // Name: ConnectedAppsScreen
-// Dependencies: [19, 17, 7576, 502, 7443, 2193, 1071, 21, 5218, 575, 6022, 9738, 504, 15693, 1506, 7657, 5736, 1113, 4786, 5735, 16748, 16749, 6826, 7880, 16757, 5930, 1416, 5225, 5750, 1633, 16758, 1505, 5645, 16759, 2124, 7594, 2]
+// Dependencies: [19, 17, 7578, 502, 7445, 2193, 1071, 21, 5218, 575, 6022, 9739, 504, 15694, 1506, 7659, 5736, 1113, 4786, 5735, 16750, 16751, 6828, 7881, 16759, 5930, 1416, 5225, 5750, 1633, 16760, 1505, 5645, 16761, 2124, 7596, 2]
 // Exports: default
 
-// Module 16747 (ConnectedAppsScreen)
+// Module 16749 (ConnectedAppsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
@@ -12,16 +12,16 @@ import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5225 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import Card_Card from "Card/Card" /* 6826 */;
-import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15693 */;
-import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 16748 */;
-import ConnectedAccountDefault from "ConnectedAccount" /* 16749 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16758 */;
+import Card_Card from "Card/Card" /* 6828 */;
+import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15694 */;
+import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 16750 */;
+import ConnectedAccountDefault from "ConnectedAccount" /* 16751 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16760 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7576 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -216,7 +216,7 @@ export default function ConnectedAppsScreen() {
   let stackNavigation;
   const tmp = closure_14();
   const bottom = stackNavigation(1633)().bottom;
-  let obj = apps(16758);
+  let obj = apps(16760);
   const authorizedApps = obj.useAuthorizedApps();
   apps = authorizedApps.apps;
   const loading = authorizedApps.loading;
@@ -237,7 +237,7 @@ export default function ConnectedAppsScreen() {
   const obj3 = {
     contentContainerStyle: items1,
     ListHeaderComponent: closure_12(closure_13, obj5),
-    ListEmptyComponent: closure_11(apps(16758).AuthorizedAppsEmpty, { loading }),
+    ListEmptyComponent: closure_11(apps(16760).AuthorizedAppsEmpty, { loading }),
     data: apps,
     renderItem(app) {
       const index = app.index;
@@ -250,9 +250,9 @@ export default function ConnectedAppsScreen() {
   };
   items1 = [tmp.container, ];
   const obj4 = { paddingBottom: bottom + stackNavigation(575).space.PX_24 };
-  const FlashList = apps(7594).FlashList;
+  const FlashList = apps(7596).FlashList;
   items1[1] = obj4;
   obj5 = { children: items2 };
-  items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(16758).AuthorizedAppsHeader, {})];
+  items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(16760).AuthorizedAppsHeader, {})];
   return closure_11(FlashList, obj3);
 };

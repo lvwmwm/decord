@@ -1,13 +1,13 @@
-// Module ID: 19397
-// Function ID: 19398
+// Module ID: 19398
+// Function ID: 19399
 // Name: ConjureTaskOutcome
-// Dependencies: [1113, 4370, 10707, 2]
+// Dependencies: [1113, 4370, 10708, 2]
 // Exports: describeTaskOutcome, taskTitle
 
-// Module 19397 (ConjureTaskOutcome)
+// Module 19398 (ConjureTaskOutcome)
 import intl7 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureDuration from "ConjureDuration" /* 10707 */;
+import ConjureDuration from "ConjureDuration" /* 10708 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTaskOutcome.tsx");

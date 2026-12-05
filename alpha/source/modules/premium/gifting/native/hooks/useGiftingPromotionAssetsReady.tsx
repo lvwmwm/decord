@@ -1,10 +1,10 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 19970
+// Function ID: 19971
 // Name: useGiftingPromotionAssetsReady
-// Dependencies: [32, 19, 10347, 2028, 2]
+// Dependencies: [32, 19, 10348, 2028, 2]
 // Exports: default
 
-// Module 19969 (useGiftingPromotionAssetsReady)
+// Module 19970 (useGiftingPromotionAssetsReady)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ export default function useGiftingPromotionAssetsReady(asset, asset2) {
   let first1;
   let themeAndReducedMotionAwareAssetUrl;
   let themeAndReducedMotionAwareAssetUrl1;
-  const f120986 = () => {
+  const f120994 = () => {
     let tmp;
     if (null != c0) {
       c0 = true;
@@ -49,24 +49,24 @@ export default function useGiftingPromotionAssetsReady(asset, asset2) {
   }
   const tmp2 = themeAndReducedMotionAwareAssetUrl;
   let tmp3 = dependencyMap;
-  let obj = themeAndReducedMotionAwareAssetUrl(10347);
+  let obj = themeAndReducedMotionAwareAssetUrl(10348);
   themeAndReducedMotionAwareAssetUrl = obj.useThemeAndReducedMotionAwareAssetUrl(asset);
   let obj2 = react;
   [first, closure_1] = react.useState(null);
   const items = [themeAndReducedMotionAwareAssetUrl];
-  const effect = react.useEffect(f120986, items);
+  const effect = react.useEffect(f120994, items);
   let asset1;
   const obj3 = { isGiftCoachmarkAssetReady: null == themeAndReducedMotionAwareAssetUrl || first === themeAndReducedMotionAwareAssetUrl, isGiftReminderAssetReady: null == themeAndReducedMotionAwareAssetUrl1 || first1 === themeAndReducedMotionAwareAssetUrl1 };
   const tmp5 = _slicedToArray;
   if (asset2 != null) {
     asset1 = asset2.asset;
   }
-  const tmp2Result = tmp2(10347);
+  const tmp2Result = tmp2(10348);
   themeAndReducedMotionAwareAssetUrl1 = tmp2Result.useThemeAndReducedMotionAwareAssetUrl(asset1);
   const tmp5Result = tmp5(obj2.useState(null), 2);
   closure_1 = tmp5Result[1];
   const items1 = [themeAndReducedMotionAwareAssetUrl1];
   first1 = tmp5Result[0];
-  const effect1 = obj2.useEffect(f120986, items1);
+  const effect1 = obj2.useEffect(f120994, items1);
   return obj3;
 };

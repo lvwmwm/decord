@@ -1,18 +1,18 @@
-// Module ID: 9838
-// Function ID: 9839
+// Module ID: 9839
+// Function ID: 9840
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5218, 9839, 1113, 9840, 5736, 1381, 6991, 9693, 9704, 2]
+// Dependencies: [19, 17, 21, 575, 5218, 9840, 1113, 9841, 5736, 1381, 6993, 9694, 9705, 2]
 // Exports: default
 
-// Module 9838 (AppStoreOverlayStatsCarousel)
+// Module 9839 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9839 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9840 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9840 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9841 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -193,9 +193,9 @@ export default function AppStoreOverlayStatsCarousel(arg0) {
         if (bound !== current) {
           const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.STATS, scrollingDirection: LEFT, carouselPosition: bound, carouselSize: length };
           if (bound > current) {
-            LEFT = tmp2(9704).HorizontalScrollingDirection.RIGHT;
+            LEFT = tmp2(9705).HorizontalScrollingDirection.RIGHT;
           } else {
-            LEFT = tmp2(9704).HorizontalScrollingDirection.LEFT;
+            LEFT = tmp2(9705).HorizontalScrollingDirection.LEFT;
           }
           tmp(obj);
           tmp11.current = bound;

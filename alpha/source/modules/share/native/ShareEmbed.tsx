@@ -1,15 +1,15 @@
-// Module ID: 15143
-// Function ID: 15144
+// Module ID: 15144
+// Function ID: 15145
 // Name: ShareEmbed
-// Dependencies: [19, 17, 21, 5218, 575, 6669, 5930, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 6671, 5930, 5736, 2]
 // Exports: default
 
-// Module 15143 (ShareEmbed)
+// Module 15144 (ShareEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,13 +1,13 @@
-// Module ID: 16456
-// Function ID: 16457
+// Module ID: 16457
+// Function ID: 16458
 // Name: useFetchNameplate
-// Dependencies: [11664, 2117, 2114, 2]
+// Dependencies: [11665, 2117, 2114, 2]
 // Exports: useFetchNameplate
 
-// Module 16456 (useFetchNameplate)
+// Module 16457 (useFetchNameplate)
 import utils from "utils" /* 2114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11664 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11665 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/hooks/useFetchNameplate.tsx");

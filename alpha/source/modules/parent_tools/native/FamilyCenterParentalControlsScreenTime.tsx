@@ -1,10 +1,10 @@
-// Module ID: 16741
-// Function ID: 16742
+// Module ID: 16743
+// Function ID: 16744
 // Name: FamilyCenterParentalControlsScreenTime
-// Dependencies: [17, 1071, 21, 5218, 575, 10744, 6824, 5736, 1113, 2904, 16698, 1505, 6915, 2]
+// Dependencies: [17, 1071, 21, 5218, 575, 10745, 6826, 5736, 1113, 2904, 16700, 1505, 6917, 2]
 // Exports: default
 
-// Module 16741 (FamilyCenterParentalControlsScreenTime)
+// Module 16743 (FamilyCenterParentalControlsScreenTime)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -31,11 +31,11 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  let obj = rule(10744);
+  let obj = rule(10745);
   const scheduleRuleDateRange = obj.getScheduleRuleDateRange(rule);
-  let obj2 = rule(10744);
+  let obj2 = rule(10745);
   const obj3 = { label: scheduleRuleDateRange, subLabel: obj2.formatDays(rule.days), trailing: closure_5(Text, { variant: "body-sm/medium", color: "text-subtle", children: stringResult }), arrow: !readOnly, onPress: fn };
-  const TableRow = rule(6824).TableRow;
+  const TableRow = rule(6826).TableRow;
   Text = rule(5736).Text;
   const enabled = rule.enabled;
   const intl = rule(1113).intl;

@@ -1,17 +1,17 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20307
+// Function ID: 20308
 // Name: AutomodRemovedContentSheet
-// Dependencies: [19, 17, 1071, 21, 8373, 5218, 575, 1113, 6142, 7675, 7619, 9979, 5736, 2]
+// Dependencies: [19, 17, 1071, 21, 8374, 5218, 575, 1113, 6142, 7677, 7621, 9980, 5736, 2]
 // Exports: default
 
-// Module 20300 (AutomodRemovedContentSheet)
+// Module 20307 (AutomodRemovedContentSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import RowGeneratorDefault from "RowGenerator" /* 8373 */;
-import ChatItemDefault from "ChatItem" /* 9979 */;
+import RowGeneratorDefault from "RowGenerator" /* 8374 */;
+import ChatItemDefault from "ChatItem" /* 9980 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -72,8 +72,8 @@ export default function AutomodRemovedContentSheet(action) {
     return messageRecord;
   }, items);
   const tmp5 = message;
-  const ActionSheet = message(7675).ActionSheet;
-  const BottomSheetTitleHeader = message(7619).BottomSheetTitleHeader;
+  const ActionSheet = message(7677).ActionSheet;
+  const BottomSheetTitleHeader = message(7621).BottomSheetTitleHeader;
   let intl = message(1113).intl;
   const string = intl.string;
   if (null != thread) {

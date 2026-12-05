@@ -1,9 +1,9 @@
-// Module ID: 8393
-// Function ID: 8394
+// Module ID: 8394
+// Function ID: 8395
 // Name: InteractionStore
 // Dependencies: [32, 502, 5067, 1088, 6150, 6149, 6035, 504, 572, 2]
 
-// Module 8393 (InteractionStore)
+// Module 8394 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

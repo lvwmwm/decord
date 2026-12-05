@@ -1,10 +1,10 @@
-// Module ID: 7973
-// Function ID: 7974
+// Module ID: 7974
+// Function ID: 7975
 // Name: StartStageChannelActionSheet
-// Dependencies: [5, 32, 19, 17, 5072, 6049, 1071, 5073, 21, 5218, 575, 504, 6055, 5745, 1258, 2023, 7974, 5645, 5889, 5736, 1113, 7620, 7592, 6937, 8003, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5072, 6049, 1071, 5073, 21, 5218, 575, 504, 6055, 5745, 1258, 2023, 7975, 5645, 5889, 5736, 1113, 7622, 7594, 6939, 8004, 5750, 2]
 // Exports: default
 
-// Module 7973 (StartStageChannelActionSheet)
+// Module 7974 (StartStageChannelActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -230,12 +230,12 @@ export default function StartStageChannelEventActionSheet(channel) {
   function handleSave() {
     return obj(...arguments);
   }
-  const BottomSheet = tmp2(7620).BottomSheet;
+  const BottomSheet = tmp2(7622).BottomSheet;
   let obj7 = { bottom: true, style: tmp.container, children: items2 };
   items2 = [tmp14Result, , , , , ];
-  const SafeAreaPaddingView = tmp2(7592).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7594).SafeAreaPaddingView;
   let obj8 = { label: intl6.string(tmp2(1113).t["5FPBOB"]), maxLength, value, placeholder: intl7.string(tmp2(1113).t.ZwWruY), onChange: tmp7, autoFocus: true, returnKeyType: "done", clearable: true, onSubmitEditing: handleSave };
-  const TextInput = tmp2(6937).TextInput;
+  const TextInput = tmp2(6939).TextInput;
   intl6 = tmp2(1113).intl;
   intl7 = tmp2(1113).intl;
   items2[1] = closure_13(TextInput, obj8);
@@ -247,7 +247,7 @@ export default function StartStageChannelEventActionSheet(channel) {
     style: tmp.ageVerificationNotice,
     channelId: channel.id
   };
-  items2[2] = closure_13(tmp12(8003), obj9);
+  items2[2] = closure_13(tmp12(8004), obj9);
   let tmp16Result = null;
   if (null != obj3) {
     const obj10 = { style: tmp.error, variant: "body-xs/medium", color: "text-feedback-critical", children: obj3.getAnyErrorMessage() };

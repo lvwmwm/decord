@@ -1,17 +1,17 @@
-// Module ID: 10817
-// Function ID: 10818
+// Module ID: 10818
+// Function ID: 10819
 // Name: MessageNotificationHeader
-// Dependencies: [19, 17, 5219, 5160, 1389, 21, 5218, 575, 5736, 5832, 1092, 6763, 6765, 6722, 504, 2]
+// Dependencies: [19, 17, 5219, 5160, 1389, 21, 5218, 575, 5736, 5832, 1092, 6765, 6767, 6724, 504, 2]
 // Exports: SimpleNotificationHeader, default
 
-// Module 10817 (MessageNotificationHeader)
+// Module 10818 (MessageNotificationHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -49,11 +49,11 @@ function LocationText(channel) {
         if (null != parentChannel) {
           let ThreadIcon;
           if (parentChannel.type === ChannelTypes.ChannelTypes.GUILD_FORUM) {
-            ThreadIcon = tmp3(6763).ChatIcon;
+            ThreadIcon = tmp3(6765).ChatIcon;
           }
           simpleChannelIconComponent = ThreadIcon;
         }
-        ThreadIcon = tmp3(6765).ThreadIcon;
+        ThreadIcon = tmp3(6767).ThreadIcon;
       } else {
         const tmp3Result = utils_ChannelUtils;
         simpleChannelIconComponent = tmp3Result.getSimpleChannelIconComponent(tmp);

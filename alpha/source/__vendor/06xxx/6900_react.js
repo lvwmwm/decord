@@ -1,23 +1,10 @@
 // Module ID: 6900
 // Function ID: 6901
 // Name: react
-// Dependencies: [19, 6899]
-// Exports: useHeaderHeight
+// Dependencies: [6886]
 
 // Module 6900 (react)
-import react2 from "react" /* 6899 */;
-import react from "react" /* 19 */;
+import react from "react" /* 6886 */;
 
 
-export function useHeaderHeight() {
-  const context = react.useContext(react2.HeaderHeightContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a navigator with a header?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export const HeaderBackContext = react.getNamedContext("HeaderBackContext", undefined);

@@ -1,16 +1,16 @@
-// Module ID: 13770
-// Function ID: 13771
+// Module ID: 13771
+// Function ID: 13772
 // Name: useGiftingPostPurchaseState
-// Dependencies: [19, 10336, 13771, 2]
+// Dependencies: [19, 10337, 13772, 2]
 // Exports: useGiftingPostPurchaseState
 
-// Module 13770 (useGiftingPostPurchaseState)
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10336 */;
+// Module 13771 (useGiftingPostPurchaseState)
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10337 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const GiftingPostPurchaseModalExperiment2 = tmp(13771);
+const GiftingPostPurchaseModalExperiment2 = tmp(13772);
 let closure_3 = [];
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useGiftingPostPurchaseState.tsx");
 

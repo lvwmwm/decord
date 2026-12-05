@@ -1,26 +1,26 @@
-// Module ID: 10647
-// Function ID: 10648
+// Module ID: 10648
+// Function ID: 10649
 // Name: FavoritesSpotIllustration
-// Dependencies: [19, 21, 10648, 10649, 10650, 6924, 5930, 2]
+// Dependencies: [19, 21, 10649, 10650, 10651, 6926, 5930, 2]
 // Exports: FavoritesSpotIllustration
 
-// Module 10647 (FavoritesSpotIllustration)
+// Module 10648 (FavoritesSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6924 */;
-import _modDef10648 from "module_10648" /* 10648 */;
+import react_native from "react-native" /* 6926 */;
 import _modDef10649 from "module_10649" /* 10649 */;
 import _modDef10650 from "module_10650" /* 10650 */;
+import _modDef10651 from "module_10651" /* 10651 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10648 };
+let obj2 = { uri: _modDef10649 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10649 };
+let obj3 = { uri: _modDef10650 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10650 };
-({ uri: _modDef10650 });
+obj[3] = { uri: _modDef10651 };
+({ uri: _modDef10651 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FavoritesSpotIllustration.native.tsx");
 

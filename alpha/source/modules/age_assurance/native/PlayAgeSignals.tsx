@@ -1,11 +1,11 @@
-// Module ID: 8188
-// Function ID: 8189
+// Module ID: 8189
+// Function ID: 8190
 // Name: PlayAgeSignals
-// Dependencies: [5, 8189, 8190, 2]
+// Dependencies: [5, 8190, 8191, 2]
 // Exports: getAgeSignals
 
-// Module 8188 (PlayAgeSignals)
-import react_nativeDefault from "react-native" /* 8189 */;
+// Module 8189 (PlayAgeSignals)
+import react_nativeDefault from "react-native" /* 8190 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

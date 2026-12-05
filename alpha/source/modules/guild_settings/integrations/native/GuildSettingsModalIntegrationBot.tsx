@@ -1,21 +1,21 @@
-// Module ID: 20722
-// Function ID: 20723
+// Module ID: 20729
+// Function ID: 20730
 // Name: GuildSettingsModalIntegrationBot
-// Dependencies: [19, 1071, 21, 5218, 575, 1505, 20723, 5735, 5930, 1416, 5736, 1113, 9251, 7664, 6824, 20639, 20705, 11936, 6826, 20637, 2]
+// Dependencies: [19, 1071, 21, 5218, 575, 1505, 20730, 5735, 5930, 1416, 5736, 1113, 9252, 7666, 6826, 20646, 20712, 11937, 6828, 20644, 2]
 // Exports: default
 
-// Module 20722 (GuildSettingsModalIntegrationBot)
+// Module 20729 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import BotTagDefault from "BotTag" /* 9251 */;
-import RobotIcon from "RobotIcon" /* 11936 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20639 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20705 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20723 */;
+import BotTagDefault from "BotTag" /* 9252 */;
+import RobotIcon from "RobotIcon" /* 11937 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20646 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20712 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20730 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -88,7 +88,7 @@ function BotDetails(arg0) {
       obj11 = { numRoles: roleIds.length };
       items2 = [closure_4(Text, obj10), ];
       const obj13 = { guildId: guild.id, guildMemberRoleIds: roleIds };
-      items2[1] = closure_4(application(7664).RolesList, obj13);
+      items2[1] = closure_4(application(7666).RolesList, obj13);
       tmp7Result = tmp7(Stack, obj9);
     }
     items1[1] = tmp7Result;
@@ -103,7 +103,7 @@ function BotDetails(arg0) {
           return closure_1.push(GuildSettingsSections.INTEGRATION_BOT_PERMISSIONS, obj);
         }
     };
-    const TableRow = tmp2(6824).TableRow;
+    const TableRow = tmp2(6826).TableRow;
     intl2 = tmp2(1113).intl;
     intl3 = tmp2(1113).intl;
     obj15 = { count: grantedPermissions.length };
@@ -142,11 +142,11 @@ export default function GuildSettingsModalIntegrationBot(application) {
     if (integrationHasBotResult) {
       const obj5 = { children: React3(BotDetails, obj6) };
       obj6 = { guild: tmp, application };
-      const Card = tmp6(6826).Card;
+      const Card = tmp6(6828).Card;
       tmp11Result = tmp11(Card, obj5);
     } else {
       const obj = { text: intl.string(intl5.t.pfLnza) };
-      const tmp10Result = tmp10(20637);
+      const tmp10Result = tmp10(20644);
       intl = tmp6(1113).intl;
       tmp11Result = tmp11(tmp10Result, obj);
     }

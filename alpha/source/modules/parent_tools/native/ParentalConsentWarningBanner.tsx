@@ -1,17 +1,17 @@
-// Module ID: 20008
-// Function ID: 20009
+// Module ID: 20009
+// Function ID: 20010
 // Name: ParentalConsentWarningBanner
-// Dependencies: [19, 17, 8305, 1071, 21, 575, 5218, 1633, 16668, 16667, 20009, 14179, 5727, 8319, 1258, 8306, 8233, 5736, 5763, 1113, 2904, 2]
+// Dependencies: [19, 17, 8306, 1071, 21, 575, 5218, 1633, 16670, 16669, 20010, 14180, 5727, 8320, 1258, 8307, 8234, 5736, 5763, 1113, 2904, 2]
 // Exports: default
 
-// Module 20008 (ParentalConsentWarningBanner)
+// Module 20009 (ParentalConsentWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8306 */;
-import _modDef8319 from "module_8319" /* 8319 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8307 */;
+import _modDef8320 from "module_8320" /* 8320 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -79,7 +79,7 @@ export default function ParentalConsentWarningBanner(children) {
   daysRemaining = undefined;
   const memo = react.useMemo(() => {
     const items = [token, ];
-    const obj = _modDef8319(token);
+    const obj = _modDef8320(token);
     const setAlphaResult = obj.setAlpha(0);
     items[1] = setAlphaResult.toRgbString();
     return items;

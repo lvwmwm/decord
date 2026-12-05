@@ -1,17 +1,17 @@
-// Module ID: 17768
-// Function ID: 17769
+// Module ID: 17770
+// Function ID: 17771
 // Name: UserSettingsDesignSystemHaptics
-// Dependencies: [19, 17, 21, 5218, 5750, 5647, 5648, 5735, 6826, 5736, 5649, 2]
+// Dependencies: [19, 17, 21, 5218, 5750, 5647, 5648, 5735, 6828, 5736, 5649, 2]
 // Exports: default
 
-// Module 17768 (UserSettingsDesignSystemHaptics)
+// Module 17770 (UserSettingsDesignSystemHaptics)
 import react_native from "react-native" /* 17 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
 import Patterns from "Patterns" /* 5649 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Card_Card from "Card/Card" /* 6826 */;
+import Card_Card from "Card/Card" /* 6828 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

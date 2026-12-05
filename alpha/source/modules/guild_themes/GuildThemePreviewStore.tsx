@@ -1,16 +1,16 @@
-// Module ID: 15156
-// Function ID: 15157
+// Module ID: 15157
+// Function ID: 15158
 // Name: GuildThemePreviewStore
-// Dependencies: [502, 15157, 5062, 572, 5088, 12, 504, 2]
+// Dependencies: [502, 15158, 5062, 572, 5088, 12, 504, 2]
 
-// Module 15156 (GuildThemePreviewStore)
+// Module 15157 (GuildThemePreviewStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Timers from "Timers" /* 5062 */;
 import guildThemeSerialization from "guildThemeSerialization" /* 5088 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildThemePreviewConstants from "GuildThemePreviewConstants" /* 15157 */;
+import GuildThemePreviewConstants from "GuildThemePreviewConstants" /* 15158 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;
@@ -141,7 +141,7 @@ let obj = {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: tmp, customUserThemeSettings: "isArray" };
+      const obj2 = { presetId: tmp, customUserThemeSettings: "t" };
       const obj3 = _mod12;
       const isEqualResult = obj3.isEqual(closure_5.draft, obj2);
       let flag = !isEqualResult;

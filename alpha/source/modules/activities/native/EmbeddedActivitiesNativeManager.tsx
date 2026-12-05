@@ -1,9 +1,9 @@
-// Module ID: 16255
-// Function ID: 16256
+// Module ID: 16256
+// Function ID: 16257
 // Name: EmbeddedActivitiesNativeManager
-// Dependencies: [17, 5067, 5428, 5066, 1071, 1381, 16256, 16257, 1108, 5629, 5139, 1258, 572, 16148, 16149, 9922, 5801, 5644, 1113, 5925, 1257, 14122, 2]
+// Dependencies: [17, 5067, 5428, 5066, 1071, 1381, 16257, 16258, 1108, 5629, 5139, 1258, 572, 16149, 16150, 9923, 5801, 5644, 1113, 5925, 1257, 14123, 2]
 
-// Module 16255 (EmbeddedActivitiesNativeManager)
+// Module 16256 (EmbeddedActivitiesNativeManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -14,15 +14,15 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5629 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import ChatInputUtils from "ChatInputUtils" /* 5801 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9922 */;
-import activityWebViewController from "activityWebViewController" /* 14122 */;
-import react_nativeDefault from "react-native" /* 16256 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9923 */;
+import activityWebViewController from "activityWebViewController" /* 14123 */;
+import react_nativeDefault from "react-native" /* 16257 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16257 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16258 */;
 import size from "module_2" /* 2 */;
 
 let basicChannel, currentEmbeddedActivity, rawThermalState;

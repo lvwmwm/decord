@@ -1,19 +1,19 @@
-// Module ID: 16704
-// Function ID: 16705
+// Module ID: 16706
+// Function ID: 16707
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8305, 21, 5218, 575, 12403, 8368, 16699, 5736, 5924, 1113, 2904, 12399, 16705, 6833, 2]
+// Dependencies: [32, 19, 17, 8306, 21, 5218, 575, 12404, 8369, 16701, 5736, 5924, 1113, 2904, 12400, 16707, 6835, 2]
 // Exports: default
 
-// Module 16704 (FamilyCenterActivitySection)
+// Module 16706 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8368 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12403 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16699 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8369 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12404 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16701 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8305 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8306 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -101,9 +101,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(16699);
+  let obj = displayType(16701);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(16699);
+  const obj2 = displayType(16701);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[11]).presentFailedToast;
@@ -111,7 +111,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[12]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[13]).Wu8BK2));
   }, []);
-  const obj3 = displayType(12399);
+  const obj3 = displayType(12400);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;
@@ -149,7 +149,7 @@ export default function FamilyCenterActivitySection(displayType) {
         tmp20Result = tmp20(tmp19, obj8);
       } else {
         const obj10 = { style: tmp.loadMore, accessibilityLabel: formatToPlainStringResult, accessibilityRole: "button", onPress: tmp9, children: closure_9(displayType(5736).Text, obj11) };
-        const PressableOpacity = tmp2(6833).PressableOpacity;
+        const PressableOpacity = tmp2(6835).PressableOpacity;
         obj11 = { style: tmp.loadMoreButton, variant: "body-xs/semibold", color: "text-overlay-light", children: formatToPlainStringResult };
         tmp20Result = tmp20(PressableOpacity, obj10);
       }

@@ -1,17 +1,17 @@
-// Module ID: 18854
-// Function ID: 18855
+// Module ID: 18856
+// Function ID: 18857
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 11519, 21, 1188, 18748, 5218, 5279, 5762, 1711, 1658, 8793, 2]
+// Dependencies: [19, 17, 11520, 21, 1188, 18750, 5218, 5279, 5762, 1711, 1658, 8794, 2]
 // Exports: default
 
-// Module 18854 (VoicePanelDockBadgedIcon)
+// Module 18856 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
 import native2 from "native" /* 5279 */;
 import react from "react" /* 19 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11519 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11520 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18748 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18750 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -180,7 +180,7 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   items2[4] = sharedValue(1658).Extrapolation;
   items2[5] = 0.8;
   items2[6] = sum2;
-  items2[7] = sharedValue(8793).CutoutShape;
+  items2[7] = sharedValue(8794).CutoutShape;
   items2[8] = closure_10;
   items2[9] = closure_11;
   items2[10] = closure_9;
@@ -225,7 +225,7 @@ export default function VoicePanelDockBadgedIcon(streaming) {
     return hasOwnProperty(StreamBadge, obj, arg0);
   }, items4);
   let obj = { style: tmp.clip, animatedProps, children };
-  const items5 = [closure_5(tmp2(8793).ClipViewAnimated, obj), ];
+  const items5 = [closure_5(tmp2(8794).ClipViewAnimated, obj), ];
   const TransitionItem = tmp2(5279).TransitionItem;
   let obj2 = { children: items5 };
   items5[1] = closure_5(TransitionItem, { item: streaming, renderItem: callback });

@@ -1,15 +1,15 @@
-// Module ID: 8581
-// Function ID: 8582
+// Module ID: 8582
+// Function ID: 8583
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8582, 6033, 6029, 1071, 1381, 572, 1258, 1287, 1244, 5250, 5051, 5048, 2]
+// Dependencies: [5, 8583, 6033, 6029, 1071, 1381, 572, 1258, 1287, 1244, 5250, 5051, 5048, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8581 (UserOfferActionCreators)
+// Module 8582 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8582 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8583 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
 import UserOfferStore from "UserOfferStore" /* 6029 */;
 import Constants from "Constants" /* 1071 */;
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "fileBytes", paymentGatewayOverride: "AnalyticEvents" };
+                obj5 = { offerId: "getGuild", paymentGatewayOverride: "defineProperty" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;

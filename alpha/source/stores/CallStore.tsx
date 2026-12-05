@@ -1,9 +1,9 @@
-// Module ID: 7999
-// Function ID: 8000
+// Module ID: 8000
+// Function ID: 8001
 // Name: CallStore
 // Dependencies: [5067, 5121, 5251, 1071, 572, 1287, 12, 504, 2]
 
-// Module 7999 (CallStore)
+// Module 8000 (CallStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

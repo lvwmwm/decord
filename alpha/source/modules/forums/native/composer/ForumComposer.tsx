@@ -1,10 +1,10 @@
-// Module ID: 10883
-// Function ID: 10884
+// Module ID: 10884
+// Function ID: 10885
 // Name: ForumComposer
-// Dependencies: [5, 32, 19, 17, 5219, 1193, 8241, 5130, 5150, 5121, 9938, 8248, 1389, 1071, 5074, 5064, 1229, 1112, 1082, 21, 5218, 575, 7634, 504, 5225, 5803, 9936, 5832, 9070, 8601, 10884, 5274, 7320, 1658, 8264, 5776, 6035, 12, 9073, 8236, 10889, 10901, 5644, 1113, 10902, 10904, 1381, 10905, 10906, 10909, 5051, 10910, 2124, 10911, 10912, 8212, 1188, 9162, 1631, 1503, 7289, 5787, 10915, 5736, 10916, 11076, 11294, 11295, 8825, 11296, 11300, 7884, 11345, 6779, 11304, 8240, 5645, 11347, 9478, 5750, 6763, 2]
+// Dependencies: [5, 32, 19, 17, 5219, 1193, 8242, 5130, 5150, 5121, 9939, 8249, 1389, 1071, 5074, 5064, 1229, 1112, 1082, 21, 5218, 575, 7636, 504, 5225, 5803, 9937, 5832, 9071, 8602, 10885, 5274, 7322, 1658, 8265, 5776, 6035, 12, 9074, 8237, 10890, 10902, 5644, 1113, 10903, 10905, 1381, 10906, 10907, 10910, 5051, 10911, 2124, 10912, 10913, 8213, 1188, 9163, 1631, 1503, 7291, 5787, 10916, 5736, 10917, 11077, 11295, 11296, 8826, 11297, 11301, 7885, 11346, 6781, 11305, 8241, 5645, 11348, 9479, 5750, 6765, 2]
 // Exports: default
 
-// Module 10883 (ForumComposer)
+// Module 10884 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import intl6 from "intl" /* 1113 */;
@@ -20,18 +20,18 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import useKeyboardTypeDefault from "useKeyboardType" /* 5803 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
-import Tracking from "Tracking" /* 8240 */;
-import DraftStore2 from "DraftStore" /* 8241 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8264 */;
-import MessageParser from "MessageParser" /* 8601 */;
-import TagIcon from "TagIcon" /* 8825 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9162 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 9938 */;
-import useFocusHandlers from "useFocusHandlers" /* 10904 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 10912 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 10916 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11304 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import Tracking from "Tracking" /* 8241 */;
+import DraftStore2 from "DraftStore" /* 8242 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8265 */;
+import MessageParser from "MessageParser" /* 8602 */;
+import TagIcon from "TagIcon" /* 8826 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9163 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 9939 */;
+import useFocusHandlers from "useFocusHandlers" /* 10905 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 10913 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 10917 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -41,7 +41,7 @@ import ThemeStore from "ThemeStore" /* 1193 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
@@ -76,8 +76,8 @@ let size;
 let size1;
 let tmp;
 let tmp5;
-const DismissibleActionSheet = tmp(11295);
-const ImageCarouselDefault = tmp5(11300);
+const DismissibleActionSheet = tmp(11296);
+const ImageCarouselDefault = tmp5(11301);
 function Tags(tags) {
   let items;
   tags = tags.tags;
@@ -194,15 +194,15 @@ function ActionBar(channel) {
         },
       foregroundRipple: true
     };
-    const HeaderActionButton = tmp2(7884).HeaderActionButton;
+    const HeaderActionButton = tmp2(7885).HeaderActionButton;
     intl = tmp2(1113).intl;
     items4 = [, ];
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     const tmp16 = closure_29;
     if (tmp8) {
-      ImageIcon = tmp2(11345).KeyboardIcon;
+      ImageIcon = tmp2(11346).KeyboardIcon;
     } else {
-      ImageIcon = tmp2(6779).ImageIcon;
+      ImageIcon = tmp2(6781).ImageIcon;
     }
     tmp16Result = tmp16(HeaderActionButton, obj6);
   }
@@ -211,7 +211,7 @@ function ActionBar(channel) {
     const obj7 = {
       accessibilityLabel: intl2.string(tmp2(1113).t["112vVE"]),
       style: items6,
-      IconComponent: tmp2(8825).TagIcon,
+      IconComponent: tmp2(8826).TagIcon,
       onPress: function handlePressTagsButton() {
           let intl;
           metroRequire.dismiss();
@@ -234,23 +234,23 @@ function ActionBar(channel) {
               }
             }
           };
-          const tmp3 = asyncRequire(11347, dependencyMap.paths);
+          const tmp3 = asyncRequire(11348, dependencyMap.paths);
           intl = intl6.intl;
           openLazy(tmp3, "ForumPostTagsActionSheet", obj);
         },
       foregroundRipple: true
     };
-    const HeaderActionButton2 = tmp2(7884).HeaderActionButton;
+    const HeaderActionButton2 = tmp2(7885).HeaderActionButton;
     intl2 = tmp2(1113).intl;
     items6 = [, ];
     ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
     tmp10 = closure_29(HeaderActionButton2, obj7);
   }
   items5[1] = tmp10;
-  let tmp18 = lastInput === tmp2(10904).PostComposerInputs.CONTENT;
+  let tmp18 = lastInput === tmp2(10905).PostComposerInputs.CONTENT;
   if (tmp18) {
-    const obj8 = { accessibilityLabel: intl3.string(tmp2(1113).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9478).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
-    const HeaderActionButton3 = tmp2(7884).HeaderActionButton;
+    const obj8 = { accessibilityLabel: intl3.string(tmp2(1113).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9479).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
+    const HeaderActionButton3 = tmp2(7885).HeaderActionButton;
     intl3 = tmp2(1113).intl;
     tmp18 = closure_29(HeaderActionButton3, obj8);
   }
@@ -281,7 +281,7 @@ function ActionBar(channel) {
     submitting = !canPost;
   }
   obj11 = { size: "sm", color: nativeDefault.colors.WHITE };
-  ChatIcon = tmp2(6763).ChatIcon;
+  ChatIcon = tmp2(6765).ChatIcon;
   items5[3] = closure_29(closure_9, obj9);
   items3[1] = closure_30(closure_9, obj5);
   return closure_30(closure_9, obj3);
@@ -1121,7 +1121,7 @@ export default function ForumComposer(parentChannel) {
               }
               if (tmp7Result !== name2) {
                 const obj = { name: tmp7Result };
-                const tmp5Result = tmp5(8264);
+                const tmp5Result = tmp5(8265);
                 tmp5Result.changeThreadSettings(parentChannel.id, obj);
                 closure_15(tmp7Result);
               }

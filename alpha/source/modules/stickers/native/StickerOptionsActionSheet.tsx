@@ -1,14 +1,14 @@
-// Module ID: 11059
-// Function ID: 11060
+// Module ID: 11060
+// Function ID: 11061
 // Name: StickerOptionsActionSheet
-// Dependencies: [19, 21, 7667, 5924, 5645, 7675, 6915, 6824, 5939, 1113, 2]
+// Dependencies: [19, 21, 7669, 5924, 5645, 7677, 6917, 6826, 5939, 1113, 2]
 // Exports: default
 
-// Module 11059 (StickerOptionsActionSheet)
+// Module 11060 (StickerOptionsActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,11 +27,11 @@ export default function StickerOptionsActionSheet(stickerUrl) {
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();
   }, items);
-  const ActionSheet = stickerUrl(7675).ActionSheet;
+  const ActionSheet = stickerUrl(7677).ActionSheet;
   let obj2 = { hasIcons: true, children: null };
-  const TableRowGroup = stickerUrl(6915).TableRowGroup;
+  const TableRowGroup = stickerUrl(6917).TableRowGroup;
   let obj3 = { icon: null, label: intl.string(stickerUrl(1113).t.B1ubHx), onPress: callback };
-  const TableRow = stickerUrl(6824).TableRow;
+  const TableRow = stickerUrl(6826).TableRow;
   intl = stickerUrl(1113).intl;
   return <ActionSheet>{null}</ActionSheet>;
 };

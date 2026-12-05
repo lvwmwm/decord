@@ -1,10 +1,10 @@
-// Module ID: 7425
-// Function ID: 7426
+// Module ID: 7427
+// Function ID: 7428
 // Name: MultipleChoiceField
-// Dependencies: [19, 17, 1082, 21, 5218, 5820, 575, 5736, 6913, 6916, 2]
+// Dependencies: [19, 17, 1082, 21, 5218, 5820, 575, 5736, 6915, 6918, 2]
 // Exports: default
 
-// Module 7425 (MultipleChoiceField)
+// Module 7427 (MultipleChoiceField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

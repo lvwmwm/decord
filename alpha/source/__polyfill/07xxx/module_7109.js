@@ -1,17 +1,72 @@
 // Module ID: 7109
 // Function ID: 7110
-// Dependencies: [7107, 7053]
-// Exports: useSimultaneousGestures
+// Dependencies: [7064, 6997, 7037]
+// Exports: useComposedGesture
 
 // Module 7109
-import ComposedGestureName from "ComposedGestureName" /* 7053 */;
-import _mod7107 from "module_7107" /* 7107 */;
+import _mod7064 from "module_7064" /* 7064 */;
+
+const require = globalThis.__r;
+let _require, dependencyMap, handlerTags;
 
 
-export function useSimultaneousGestures() {
-  const items = [...arguments];
-  const useComposedGesture = _mod7107.useComposedGesture;
-  _mod7107;
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return useComposedGesture.apply(items1);
+export function useComposedGesture(type) {
+  let _undefined;
+  _require = type;
+  const substr = [...arguments].slice();
+  const flatMapResult = substr.flatMap((type) => {
+    const obj = _mod7064;
+    if (obj.isComposedGesture(type)) {
+      let gestures;
+      if (type.type === type) {
+        gestures = type.gestures;
+      }
+      return gestures;
+    }
+    gestures = [type];
+  });
+  dependencyMap = flatMapResult;
+  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
+    const obj = type(_undefined[0]);
+    if (obj.isComposedGesture(handlerTags)) {
+      handlerTags = handlerTags.handlerTags;
+    } else {
+      handlerTags = [handlerTags.handlerTag];
+    }
+    return handlerTags;
+  });
+  let tmp2 = _require;
+  const obj2 = require("module_7064");
+  if (obj2.containsDuplicates(flatMapResult1)) {
+    const _Error2 = Error;
+    const self3 = this;
+    const self4 = this;
+    const tmp2Result = tmp2(6997);
+    const error = new Error(tmp2Result.tagMessage("Each gesture can be used only once in the gesture composition."));
+    throw error;
+  } else {
+    let obj = { shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector), dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents) };
+    if (obj.shouldUseReanimatedDetector) {
+      if (obj.dispatchesAnimatedEvents) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const tmp2Result2 = tmp2(6997);
+        const error1 = new Error(tmp2Result2.tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."));
+        throw error1;
+      }
+    }
+    const Reanimated = tmp2(7037).Reanimated;
+    let composedEventHandler;
+    if (Reanimated != null) {
+      composedEventHandler = Reanimated.useComposedEventHandler(flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null));
+    }
+    const found = flatMapResult.filter((detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler);
+    let animatedEventHandler;
+    if (found.length > 0) {
+      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
+    }
+    const obj3 = { handlerTags: flatMapResult1, type, config: obj, detectorCallbacks: obj4, externalSimultaneousHandlers: [], gestures: flatMapResult };
+    return obj3;
+  }
 }

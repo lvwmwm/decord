@@ -1,10 +1,10 @@
-// Module ID: 19171
-// Function ID: 19172
+// Module ID: 19173
+// Function ID: 19174
 // Name: conjurePublishSchedule
 // Dependencies: [1113, 4370, 2]
 // Exports: formatPublishScheduleTime, publishScheduleDetails
 
-// Module 19171 (conjurePublishSchedule)
+// Module 19173 (conjurePublishSchedule)
 import intl7 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import size from "module_2" /* 2 */;

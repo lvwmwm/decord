@@ -1,10 +1,10 @@
-// Module ID: 7442
-// Function ID: 7443
+// Module ID: 7444
+// Function ID: 7445
 // Name: GuildOnboardingUtils
-// Dependencies: [5067, 7443, 5148, 5089, 5150, 7437, 1071, 5136, 504, 1407, 6754, 7438, 5155, 1257, 558, 2157, 7576, 2]
+// Dependencies: [5067, 7445, 5148, 5089, 5150, 7439, 1071, 5136, 504, 1407, 6756, 7440, 5155, 1257, 558, 2157, 7578, 2]
 // Exports: getApplicationConnectionState, getChannelCoverageForOnboarding, getChattableDefaultChannels, getMinimumSetOfDefaultChannelIds, getProviderConnectionState, getSelectedChannelIds, getSelectedRoleIds, isBlockedByOnboarding, isChattableChannelId, isGuildOnboardingSettingsAvailable, showRulesInOnboarding, useChannelCoverageForOnboarding, useChattableDefaultChannels, useGuildOnboardingSettingsAvailable, useIsChattableChannel
 
-// Module 7442 (GuildOnboardingUtils)
+// Module 7444 (GuildOnboardingUtils)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
@@ -12,11 +12,11 @@ import StringUtils from "StringUtils" /* 2157 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5148 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6754 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7437 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7438 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7439 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7440 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
@@ -28,7 +28,7 @@ let _require, application_id, authStore, navigation, provider_id, set;
 
 let closure_12;
 let unpackModuleId;
-const f93379 = (isCategory) => {
+const f93391 = (isCategory) => {
   const isCategoryResult = isCategory.isCategory();
   const tmp2 = !isCategoryResult && !isCategory.isThread() && !isRoleRequiredDefault(isCategory);
   return tmp2;
@@ -210,7 +210,7 @@ export function getChannelCoverageForOnboarding(guildId, arr, defaultChannelIds)
     });
   });
   const item1 = defaultChannelIds.forEach((item) => set.add(item));
-  const found = mapped.filter(f93379);
+  const found = mapped.filter(f93391);
   const items = [
     found.filter((id) => {
       let hasItem = set.has(id.id);
@@ -253,7 +253,7 @@ export function useChannelCoverageForOnboarding(arg0, arr, arr2) {
     });
   });
   const item1 = arr2.forEach((item) => set.add(item));
-  const found = mapped.filter(f93379);
+  const found = mapped.filter(f93391);
   const items1 = [
     found.filter((id) => {
       let hasItem = set.has(id.id);

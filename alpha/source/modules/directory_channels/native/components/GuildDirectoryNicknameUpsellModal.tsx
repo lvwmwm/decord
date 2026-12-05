@@ -1,21 +1,21 @@
-// Module ID: 13489
-// Function ID: 13490
+// Module ID: 13490
+// Function ID: 13491
 // Name: GuildDirectoryNicknameUpsellModal
-// Dependencies: [5, 32, 19, 17, 5089, 13479, 21, 5218, 6910, 575, 504, 7320, 7589, 5889, 6675, 5736, 1113, 6936, 1188, 5750, 13480, 13488, 6852, 7336, 6686, 2]
+// Dependencies: [5, 32, 19, 17, 5089, 13480, 21, 5218, 6912, 575, 504, 7322, 7591, 5889, 6677, 5736, 1113, 6938, 1188, 5750, 13481, 13489, 6854, 7338, 6688, 2]
 // Exports: default
 
-// Module 13489 (GuildDirectoryNicknameUpsellModal)
+// Module 13490 (GuildDirectoryNicknameUpsellModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import reactDefault from "react" /* 6686 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import NavigatorConstants from "NavigatorConstants" /* 6910 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
-import Constants from "Constants" /* 13479 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import reactDefault from "react" /* 6688 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import NavigatorConstants from "NavigatorConstants" /* 6912 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import Constants from "Constants" /* 13480 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -38,7 +38,7 @@ let obj4;
 let obj5;
 let tmp5;
 let unpackModuleId;
-const FreeFormInputGroupDefault = tmp5(6936);
+const FreeFormInputGroupDefault = tmp5(6938);
 function GuildDirectoryNicknameUpsell(arg0) {
   let Button;
   let _undefined;

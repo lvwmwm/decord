@@ -1,18 +1,18 @@
-// Module ID: 14794
-// Function ID: 14795
+// Module ID: 14796
+// Function ID: 14797
 // Name: UserProfileWidgetGameTags
-// Dependencies: [19, 17, 502, 8741, 21, 6956, 575, 5774, 5218, 5736, 1113, 6908, 14759, 14771, 5227, 8856, 5729, 14795, 2]
+// Dependencies: [19, 17, 502, 8742, 21, 6958, 575, 5774, 5218, 5736, 1113, 6910, 14761, 14773, 5227, 8857, 5729, 14797, 2]
 
-// Module 14794 (UserProfileWidgetGameTags)
+// Module 14796 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import IconSize from "IconSize" /* 6956 */;
-import Constants from "Constants" /* 8741 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
-import WidgetUtils from "WidgetUtils" /* 14771 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14795 */;
+import IconSize from "IconSize" /* 6958 */;
+import Constants from "Constants" /* 8742 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8857 */;
+import WidgetUtils from "WidgetUtils" /* 14773 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14797 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -60,7 +60,7 @@ function GameTag(removeButtonRef) {
     obj5 = { tag: metadata.getText() };
     GCn1ne = tmp8(1113).t.GCn1ne;
     obj6 = { size: tmp5, color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp8(6908).XSmallIcon;
+    XSmallIcon = tmp8(6910).XSmallIcon;
     tmp4Result = tmp4(React3, obj4);
   }
   items[2] = tmp4Result;

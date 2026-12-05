@@ -1,15 +1,15 @@
-// Module ID: 18268
-// Function ID: 18269
+// Module ID: 18270
+// Function ID: 18271
 // Name: SectionFooterHelpers
-// Dependencies: [7586, 5150, 9754, 1071, 9748, 5092, 2]
+// Dependencies: [7588, 5150, 9755, 1071, 9749, 5092, 2]
 // Exports: getSectionFooterActiveVoiceChannels, getSectionFooterConfig, isSectionFooterWithActiveVoiceChannels
 
-// Module 18268 (SectionFooterHelpers)
+// Module 18270 (SectionFooterHelpers)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
-import ChannelListState from "ChannelListState" /* 9748 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9754 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7586 */;
+import ChannelListState from "ChannelListState" /* 9749 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9755 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7588 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
@@ -33,18 +33,18 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
   }
   let tmp6 = !tmp3;
   if (tmp6) {
-    let tmp7 = section === tmp(9748).SECTION_INDEX_GUILD_ACTIONS;
+    let tmp7 = section === tmp(9749).SECTION_INDEX_GUILD_ACTIONS;
     if (!tmp7) {
       let tmp8;
       const tmpResult = FavoritesUtils;
       if (tmpResult.isFavoritesGuildId(guildChannels.id)) {
         tmp8 = section !== guildChannels.getSections(false).length - 1;
       } else {
-        tmp8 = section === tmp(9748).SECTION_INDEX_FAVORITES;
+        tmp8 = section === tmp(9749).SECTION_INDEX_FAVORITES;
         if (!tmp8) {
           let tmp10 = optInChannelsEnabled;
           if (tmp10) {
-            let tmp11 = section !== tmp(9748).SECTION_INDEX_UNCATEGORIZED_CHANNELS;
+            let tmp11 = section !== tmp(9749).SECTION_INDEX_UNCATEGORIZED_CHANNELS;
             if (tmp11) {
               let flag2 = section === guildChannels.recentsSectionNumber;
               if (!flag2) {

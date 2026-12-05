@@ -1,20 +1,20 @@
-// Module ID: 7732
-// Function ID: 7733
+// Module ID: 7734
+// Function ID: 7735
 // Name: OnboardingHomeUtils
-// Dependencies: [5123, 5067, 5089, 7733, 1071, 5074, 7734, 7735, 563, 5092, 7736, 7442, 2]
+// Dependencies: [5123, 5067, 5089, 7735, 1071, 5074, 7736, 7737, 563, 5092, 7738, 7444, 2]
 // Exports: canSeeOnboardingHome, useCanSeeOnboardingHome
 
-// Module 7732 (OnboardingHomeUtils)
+// Module 7734 (OnboardingHomeUtils)
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7442 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7734 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7735 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7736 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7444 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7736 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7737 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7738 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7733 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7735 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           let tmp11;
           if (ImpersonateStore.isFullServerPreview(guild_id)) {
             const id = guild.id;
-            const tmp25Result = tmp25(7734);
+            const tmp25Result = tmp25(7736);
             const isSettingsEmptyResult = tmp25Result.isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
             let hasItem1 = !isSettingsEmptyResult;
             const enabled = GuildOnboardingHomeSettingsStore.getEnabled(id);

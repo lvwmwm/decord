@@ -1,10 +1,10 @@
-// Module ID: 19510
-// Function ID: 19511
+// Module ID: 19511
+// Function ID: 19512
 // Name: ConjureStaffAccessNotice
-// Dependencies: [19, 1071, 21, 19511, 1099, 5922, 8065, 1113, 4370, 2]
+// Dependencies: [19, 1071, 21, 19512, 1099, 5922, 8066, 1113, 4370, 2]
 // Exports: default
 
-// Module 19510 (ConjureStaffAccessNotice)
+// Module 19511 (ConjureStaffAccessNotice)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -19,15 +19,15 @@ const result = size.fileFinishedImporting("modules/conjure/builder/native/Conjur
 
 export default function ConjureStaffAccessNotice() {
   let conjureStaffAccessTarget;
-  let obj = conjureStaffAccessTarget(19511);
+  let obj = conjureStaffAccessTarget(19512);
   conjureStaffAccessTarget = obj.useConjureStaffAccessTarget();
   [][0] = conjureStaffAccessTarget;
   let tmp5 = null;
   if (null != conjureStaffAccessTarget) {
-    const InlineNotice = tmp(8065).InlineNotice;
+    const InlineNotice = tmp(8066).InlineNotice;
     const intl = tmp(1113).intl;
     const format = intl.format;
-    const obj3 = { channel: conjureStaffAccessTarget(19511).CONJURE_STAFF_ACCESS_CHANNEL_NAME, onNavigate: tmp4 };
+    const obj3 = { channel: conjureStaffAccessTarget(19512).CONJURE_STAFF_ACCESS_CHANNEL_NAME, onNavigate: tmp4 };
     const v6anmu1 = _modDef4370["6anmu1"];
     tmp5 = <InlineNotice type="info" role="none" message={format(v6anmu1, obj3)} />;
   }

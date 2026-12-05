@@ -1,9 +1,9 @@
-// Module ID: 15857
-// Function ID: 15858
+// Module ID: 15858
+// Function ID: 15859
 // Name: Ellipsis
 // Dependencies: [19, 17, 5219, 21, 5218, 575, 1658, 5762, 504, 2]
 
-// Module 15857 (Ellipsis)
+// Module 15858 (Ellipsis)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;

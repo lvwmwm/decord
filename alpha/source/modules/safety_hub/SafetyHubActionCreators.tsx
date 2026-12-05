@@ -1,17 +1,17 @@
-// Module ID: 12357
-// Function ID: 12358
+// Module ID: 12358
+// Function ID: 12359
 // Name: SafetyHubActionCreators
-// Dependencies: [5, 502, 8036, 8010, 1071, 572, 1287, 5828, 8009, 2]
+// Dependencies: [5, 502, 8037, 8011, 1071, 572, 1287, 5828, 8010, 2]
 // Exports: getSafetyHubDataForClassification, requestReview, requestSuspendedUserAgeVerification, resetAgeCheckStatus
 
-// Module 12357 (SafetyHubActionCreators)
+// Module 12358 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8036 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8010 */;
+import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8011 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ let c0, c3, c4, signal, suspendedUserToken, user_input;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f104145 = (filename) => {
+const f104158 = (filename) => {
   filename = filename.filename;
   obj = closure_1_0(closure_1_2[7]);
   let isImageFileResult = obj.isImageFile(filename);
@@ -130,7 +130,7 @@ let obj = function _getSafetyHubData() {
                     let items;
                     const first = flagged_content.flagged_content[0];
                     const attachments = first.attachments;
-                    first.attachments = attachments.filter(f104145);
+                    first.attachments = attachments.filter(f104158);
                     let tmp2 = closure_1_0;
                     obj = closure_1_0(closure_1_2[8]);
                     if (obj.isFlaggedContentEmpty(first)) {
@@ -282,7 +282,7 @@ obj = function _getSafetyHubDataForClassification() {
                       let items;
                       const first = found.flagged_content[0];
                       const attachments = first.attachments;
-                      first.attachments = attachments.filter(f104145);
+                      first.attachments = attachments.filter(f104158);
                       const obj3 = closure_2_0(closure_2_2[8]);
                       if (obj3.isFlaggedContentEmpty(first)) {
                         items = [];

@@ -1,9 +1,9 @@
-// Module ID: 15846
-// Function ID: 15847
+// Module ID: 15847
+// Function ID: 15848
 // Name: NormalTelemetry
 // Dependencies: [2130, 2131, 2]
 
-// Module 15846 (NormalTelemetry)
+// Module 15847 (NormalTelemetry)
 import TelemetryRingNative2 from "TelemetryRingNative" /* 2131 */;
 import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2130 */;
 import size from "module_2" /* 2 */;

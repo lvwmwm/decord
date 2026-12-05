@@ -1,23 +1,23 @@
-// Module ID: 14212
-// Function ID: 14213
+// Module ID: 14213
+// Function ID: 14214
 // Name: StageAudienceActionSheet
-// Dependencies: [32, 19, 17, 5067, 5130, 21, 5218, 575, 14213, 7678, 1113, 7634, 504, 5825, 7974, 6824, 1188, 5787, 5735, 11570, 6951, 10076, 8068, 14209, 6908, 5736, 4500, 6050, 6062, 14214, 14216, 7675, 7619, 7594, 6915, 7661, 2]
+// Dependencies: [32, 19, 17, 5067, 5130, 21, 5218, 575, 14214, 7680, 1113, 7636, 504, 5825, 7975, 6826, 1188, 5787, 5735, 11571, 6953, 10077, 8069, 14210, 6910, 5736, 4500, 6050, 6062, 14215, 14217, 7677, 7621, 7596, 6917, 7663, 2]
 // Exports: default
 
-// Module 14212 (StageAudienceActionSheet)
+// Module 14213 (StageAudienceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef4500 from "module_4500" /* 4500 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import TableRowGroup2 from "TableRowGroup" /* 6915 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7678 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14213 */;
-import useStageSummaryDefault from "useStageSummary" /* 14216 */;
+import TableRowGroup2 from "TableRowGroup" /* 6917 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7680 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7975 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14214 */;
+import useStageSummaryDefault from "useStageSummary" /* 14217 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -96,7 +96,7 @@ function StageAudienceActionSheetContent(channel) {
   const canToggleRequestToSpeak = obj2.useCanToggleRequestToSpeak(channel);
   let obj3 = channel(6062);
   const sortedRequestToSpeakParticipants = obj3.useSortedRequestToSpeakParticipants(channel.id);
-  let obj4 = channel(14214);
+  let obj4 = channel(14215);
   const throttledStageAudience = obj4.useThrottledStageAudience(channel.id);
   let items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = react.useMemo(() => {
@@ -135,11 +135,11 @@ function StageAudienceActionSheetContent(channel) {
     });
     return items;
   }, items);
-  const obj5 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl.string(_modDef4500["ZSmz+r"]), header: closure_8(BottomSheetTitleHeader, obj6), children: closure_8(channel(7594).BottomSheetFlashList, obj7) };
-  const ActionSheet = channel(7675).ActionSheet;
+  const obj5 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl.string(_modDef4500["ZSmz+r"]), header: closure_8(BottomSheetTitleHeader, obj6), children: closure_8(channel(7596).BottomSheetFlashList, obj7) };
+  const ActionSheet = channel(7677).ActionSheet;
   intl = channel(1113).intl;
   obj6 = { title: intl2.string(channel(1113).t.suRApw), subtitle: tmp2 };
-  BottomSheetTitleHeader = channel(7619).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = channel(7621).BottomSheetTitleHeader;
   intl2 = channel(1113).intl;
   obj7 = {
     contentContainerStyle: tmp.list,
@@ -336,7 +336,7 @@ export default function StageAudienceActionSheet(channelId) {
   if (null != stateFromStores) {
     const obj2 = { value: analyticsLocations, children: closure_8(StageAudienceActionSheetContent, obj3) };
     obj3 = { channel: stateFromStores };
-    const AnalyticsLocationProvider = tmp3(7634).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp3(7636).AnalyticsLocationProvider;
     tmp5 = closure_8(AnalyticsLocationProvider, obj2);
   }
   return tmp5;

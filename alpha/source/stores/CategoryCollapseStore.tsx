@@ -1,9 +1,9 @@
-// Module ID: 7586
-// Function ID: 7587
+// Module ID: 7588
+// Function ID: 7589
 // Name: CategoryCollapseStore
 // Dependencies: [1233, 5067, 6071, 5148, 1071, 1197, 1257, 5092, 504, 572, 2]
 
-// Module 7586 (CategoryCollapseStore)
+// Module 7588 (CategoryCollapseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

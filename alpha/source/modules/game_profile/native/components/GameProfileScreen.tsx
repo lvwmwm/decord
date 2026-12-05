@@ -1,22 +1,22 @@
-// Module ID: 9359
-// Function ID: 9360
+// Module ID: 9360
+// Function ID: 9361
 // Name: GameProfileScreen
-// Dependencies: [32, 19, 17, 9360, 21, 5218, 575, 5750, 1113, 8677, 9361, 5922, 9363, 9329, 6803, 1658, 9358, 9364, 5762, 1711, 9365, 9370, 9387, 5645, 9389, 7620, 6963, 9390, 9388, 9392, 9572, 9582, 9583, 7625, 2]
+// Dependencies: [32, 19, 17, 9361, 21, 5218, 575, 5750, 1113, 8678, 9362, 5922, 9364, 9330, 6805, 1658, 9359, 9365, 5762, 1711, 9366, 9371, 9388, 5645, 9390, 7622, 6965, 9391, 9389, 9393, 9573, 9583, 9584, 7627, 2]
 // Exports: default
 
-// Module 9359 (GameProfileScreen)
+// Module 9360 (GameProfileScreen)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
-import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9370 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9389 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9359 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
+import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9371 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9390 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameProfileStore from "GameProfileStore" /* 9360 */;
+import GameProfileStore from "GameProfileStore" /* 9361 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

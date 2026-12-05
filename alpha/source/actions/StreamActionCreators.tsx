@@ -1,10 +1,10 @@
-// Module ID: 11817
-// Function ID: 11818
+// Module ID: 11818
+// Function ID: 11819
 // Name: StreamActionCreators
-// Dependencies: [5, 5422, 11818, 11819, 5616, 5796, 502, 5067, 5089, 5121, 5424, 1071, 5793, 572, 5797, 38, 5823, 11820, 5779, 11846, 1287, 1088, 5888, 1266, 5615, 6046, 7982, 7984, 2]
+// Dependencies: [5, 5422, 11819, 11820, 5616, 5796, 502, 5067, 5089, 5121, 5424, 1071, 5793, 572, 5797, 38, 5823, 11821, 5779, 11847, 1287, 1088, 5888, 1266, 5615, 6046, 7983, 7985, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 11817 (StreamActionCreators)
+// Module 11818 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -14,13 +14,13 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7984 */;
-import transitionToStreamDefault from "transitionToStream" /* 11846 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7985 */;
+import transitionToStreamDefault from "transitionToStream" /* 11847 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5422 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11818 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11819 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11819 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11820 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -66,7 +66,7 @@ function watchStream(stream, forceMultiple) {
       }
       dispatch(obj3);
       if (null != guildId) {
-        const tmp12Result = tmp12(11820);
+        const tmp12Result = tmp12(11821);
         const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
       }
       let forceFocus;

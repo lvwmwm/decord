@@ -1,26 +1,26 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20335
+// Function ID: 20336
 // Name: ConjureTurnNotificationManager
-// Dependencies: [8304, 1233, 10742, 5121, 5251, 7770, 7781, 5402, 1071, 5074, 7587, 7859, 5043, 7786, 10767, 7703, 19314, 2]
+// Dependencies: [8305, 1233, 10743, 5121, 5251, 7772, 7783, 5402, 1071, 5074, 7589, 7860, 5043, 7788, 10768, 7705, 19316, 2]
 
-// Module 20328 (ConjureTurnNotificationManager)
+// Module 20335 (ConjureTurnNotificationManager)
 import UserSettings from "UserSettings" /* 5043 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
-import ConjureUtils from "ConjureUtils" /* 7703 */;
-import conjureProjectMute from "conjureProjectMute" /* 7786 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7859 */;
-import SoundUtils from "SoundUtils" /* 10767 */;
-import conjureMentions from "conjureMentions" /* 19314 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import ConjureUtils from "ConjureUtils" /* 7705 */;
+import conjureProjectMute from "conjureProjectMute" /* 7788 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7860 */;
+import SoundUtils from "SoundUtils" /* 10768 */;
+import conjureMentions from "conjureMentions" /* 19316 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10742 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10743 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7781 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7783 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

@@ -1,12 +1,12 @@
-// Module ID: 6960
-// Function ID: 6961
+// Module ID: 6962
+// Function ID: 6963
 // Name: NativeTextInput
-// Dependencies: [19, 17, 1501, 1071, 21, 6961, 5745, 5719, 6962, 5279, 5383, 2]
+// Dependencies: [19, 17, 1501, 1071, 21, 6963, 5745, 5719, 6964, 5279, 5383, 2]
 // Exports: NativeTextInput, useKeyboardBlurring
 
-// Module 6960 (NativeTextInput)
+// Module 6962 (NativeTextInput)
 import Constants from "Constants" /* 1071 */;
-import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6962 */;
+import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6964 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
@@ -106,7 +106,7 @@ export const NativeTextInput = function TextInput(ref) {
   }
   const obj3 = { ref: tmp6Result4.mergeRefs(ref1, ref) };
   const tmp6Result3 = ref1(5383);
-  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "fileBytes", defaultValue: "AnalyticEvents" }));
+  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "getGuild", defaultValue: "defineProperty" }));
   tmp6Result4 = ref1(5383);
   const tmp15 = closure_10(closure_5, obj3);
   let tmp17Result = tmp15;

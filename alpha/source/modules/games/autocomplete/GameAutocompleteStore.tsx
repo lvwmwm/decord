@@ -1,14 +1,14 @@
-// Module ID: 6800
-// Function ID: 6801
+// Module ID: 6802
+// Function ID: 6803
 // Name: GameAutocompleteStore
-// Dependencies: [1088, 1458, 504, 6801, 572, 2]
+// Dependencies: [1088, 1458, 504, 6803, 572, 2]
 
-// Module 6800 (GameAutocompleteStore)
+// Module 6802 (GameAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import LRUCacheDefault from "LRUCache" /* 1458 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6801 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6803 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,7 +67,7 @@ class GameAutocompleteStore extends Store {
       const hasItem = navigation.has(combined);
       let result1 = !hasItem && !set.has(combined);
       if (result1) {
-        const tmpResult = tmp(6801);
+        const tmpResult = tmp(6803);
         result1 = tmpResult.shouldSuppressAutocompleteFetch(result, (arg0) => navigation.peek("" + closure_0 + ":" + arg0));
       }
       return result1;

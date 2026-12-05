@@ -1,9 +1,9 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18368
+// Function ID: 18369
 // Name: GlobalDiscoveryGamesConstants
 // Dependencies: [1088, 2]
 
-// Module 18366 (GlobalDiscoveryGamesConstants)
+// Module 18368 (GlobalDiscoveryGamesConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

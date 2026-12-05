@@ -1,24 +1,24 @@
-// Module ID: 19687
-// Function ID: 19688
+// Module ID: 19688
+// Function ID: 19689
 // Name: AutocompleteScreen
-// Dependencies: [32, 19, 5067, 5160, 1389, 19688, 13124, 9061, 1071, 21, 504, 19593, 13109, 13138, 13131, 5274, 5832, 13117, 19689, 13115, 13118, 19651, 19584, 1113, 19597, 2]
+// Dependencies: [32, 19, 5067, 5160, 1389, 19689, 13125, 9062, 1071, 21, 504, 19594, 13110, 13139, 13132, 5274, 5832, 13118, 19690, 13116, 13119, 19652, 19585, 1113, 19598, 2]
 
-// Module 19687 (AutocompleteScreen)
+// Module 19688 (AutocompleteScreen)
 import Fragment from "Fragment" /* 21 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13109 */;
-import TrackingDefault from "Tracking" /* 13131 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13138 */;
-import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19689 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13110 */;
+import TrackingDefault from "Tracking" /* 13132 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13139 */;
+import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19690 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19688 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
-import SearchConstants from "SearchConstants" /* 9061 */;
+import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19689 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
+import SearchConstants from "SearchConstants" /* 9062 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

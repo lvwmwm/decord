@@ -1,18 +1,18 @@
-// Module ID: 7318
-// Function ID: 7319
+// Module ID: 7320
+// Function ID: 7321
 // Name: JoinServer
-// Dependencies: [19, 17, 7319, 21, 5218, 575, 5736, 1113, 7320, 1505, 1499, 6937, 5750, 2]
+// Dependencies: [19, 17, 7321, 21, 5218, 575, 5736, 1113, 7322, 1505, 1499, 6939, 5750, 2]
 // Exports: default
 
-// Module 7318 (JoinServer)
+// Module 7320 (JoinServer)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7319 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7321 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -116,7 +116,7 @@ export default function JoinServer(arg0) {
   const obj7 = { children: items3 };
   items3 = [tmp6Result, , ];
   const obj8 = { label: intl3.string(navigation(1113).t.qreV25), required: true, errorMessage: error, value: inviteString, onChange: onInviteChange, placeholder, accessibilityLabel: intl4.string(navigation(1113).t.qreV25), autoFocus: true, autoCapitalize: "none", autoCorrect: false, returnKeyType: "join", onSubmitEditing: onDone };
-  const TextInput = tmp3(6937).TextInput;
+  const TextInput = tmp3(6939).TextInput;
   intl3 = tmp3(1113).intl;
   intl4 = tmp3(1113).intl;
   items3[1] = closure_8(TextInput, obj8);

@@ -98,7 +98,7 @@ class CustomThemeMobileStore extends PersistedStore {
       obj = { theme, customTheme: prop };
       const obj2 = { theme, customTheme: prop };
     } else {
-      obj = { theme: "fileBytes", customTheme: "AnalyticEvents" };
+      obj = { theme: "getGuild", customTheme: "defineProperty" };
     }
     return obj;
   }

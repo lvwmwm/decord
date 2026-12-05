@@ -1,10 +1,10 @@
-// Module ID: 10083
-// Function ID: 10084
+// Module ID: 10084
+// Function ID: 10085
 // Name: PremiumFeaturesBackground
 // Dependencies: [19, 6015, 1391, 21, 5218, 575, 671, 5763, 1091, 2]
 // Exports: default
 
-// Module 10083 (PremiumFeaturesBackground)
+// Module 10084 (PremiumFeaturesBackground)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;

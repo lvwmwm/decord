@@ -1,13 +1,13 @@
-// Module ID: 19469
-// Function ID: 19470
+// Module ID: 19470
+// Function ID: 19471
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5218, 575, 19336, 19137, 5736, 1113, 4370, 5750, 8068, 6908, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 19337, 19139, 5736, 1113, 4370, 5750, 8069, 6910, 2]
 // Exports: default
 
-// Module 19469 (ConjureSetupAskBar)
+// Module 19470 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19336 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19337 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -44,7 +44,7 @@ export default function ConjureSetupAskBar(projectId) {
   const obj = { style: tmp.bar, children: items2 };
   const obj2 = { style: tmp.label, children: items1 };
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4370).DLw3tf) };
-  const tmp3 = ask(19137);
+  const tmp3 = ask(19139);
   const Text = projectId(5736).Text;
   intl = projectId(1113).intl;
   items1 = [closure_5(Text, obj3), ];
@@ -58,8 +58,8 @@ export default function ConjureSetupAskBar(projectId) {
   const Button = projectId(5750).Button;
   intl3 = projectId(1113).intl;
   items2[1] = closure_5(Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6908).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4370)["920tul"]) };
-  const IconButton = projectId(8068).IconButton;
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6910).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4370)["920tul"]) };
+  const IconButton = projectId(8069).IconButton;
   intl4 = projectId(1113).intl;
   items2[2] = closure_5(IconButton, obj7);
   return closure_6(tmp3, obj);

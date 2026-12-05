@@ -1,9 +1,9 @@
-// Module ID: 10159
-// Function ID: 10160
+// Module ID: 10160
+// Function ID: 10161
 // Name: ShineAnimation
 // Dependencies: [19, 17, 21, 5218, 575, 1658, 5762, 671, 5930, 2]
 
-// Module 10159 (ShineAnimation)
+// Module 10160 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;

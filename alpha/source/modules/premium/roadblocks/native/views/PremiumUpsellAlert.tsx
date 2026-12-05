@@ -1,9 +1,9 @@
-// Module ID: 10025
-// Function ID: 10026
+// Module ID: 10026
+// Function ID: 10027
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10026, 21, 5218, 575, 5279, 5930, 5736, 6026, 1113, 2178, 9948, 9949, 6022, 5225, 10053, 10054, 10055, 9936, 10056, 10057, 10058, 10059, 504, 7678, 5605, 9947, 1499, 7634, 7661, 5745, 1258, 10060, 5895, 5768, 1188, 10062, 10063, 9951, 2]
+// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10027, 21, 5218, 575, 5279, 5930, 5736, 6026, 1113, 2178, 9949, 9950, 6022, 5225, 10054, 10055, 10056, 9937, 10057, 10058, 10059, 10060, 504, 7680, 5605, 9948, 1499, 7636, 7663, 5745, 1258, 10061, 5895, 5768, 1188, 10063, 10064, 9952, 2]
 
-// Module 10025 (PremiumUpsellAlert)
+// Module 10026 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,12 +17,12 @@ import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9936 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9948 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9949 */;
-import AppIconConstants from "AppIconConstants" /* 10026 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10055 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10062 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9937 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9949 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9950 */;
+import AppIconConstants from "AppIconConstants" /* 10027 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10056 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10063 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -165,9 +165,9 @@ function PremiumGuildIdentityUpsell(alertWidth) {
   const tmp6 = map1;
   const tmp7 = PremiumUpsellItem;
   if (obj3.isThemeDark(tmp5)) {
-    tmp4Result = tmp4(10053);
-  } else {
     tmp4Result = tmp4(10054);
+  } else {
+    tmp4Result = tmp4(10055);
   }
   obj4 = { image: tmp4Result, title: intl.string(intl6.t.OVN9la), description: intl2.string(intl6.t.j0dyAG) };
   intl = tmp(1113).intl;
@@ -231,9 +231,9 @@ function LongerMessageUpsell(alertWidth) {
   const tmp7 = map1;
   const tmp8 = PremiumUpsellItem;
   if (obj3.isThemeDark(tmp5)) {
-    tmp4Result = tmp4(10056);
-  } else {
     tmp4Result = tmp4(10057);
+  } else {
+    tmp4Result = tmp4(10058);
   }
   obj4 = { image: tmp4Result, title: intl.string(intl6.t["8cjmTj"]), description: intl2.formatToPlainString(intl6.t.moN9wh, { maxLength: tmp6 }) };
   intl = tmp(1113).intl;
@@ -254,9 +254,9 @@ function GuildCapUpsell(alertWidth) {
   const tmp6 = map1;
   const tmp7 = PremiumUpsellItem;
   if (obj3.isThemeDark(tmp5)) {
-    tmp4Result = tmp4(10058);
-  } else {
     tmp4Result = tmp4(10059);
+  } else {
+    tmp4Result = tmp4(10060);
   }
   obj4 = { image: tmp4Result, title: intl.string(intl6.t["CoNXB+"]), description: intl2.format(intl6.t.mkXb2F, {}) };
   intl = tmp(1113).intl;
@@ -292,7 +292,7 @@ function UploadUpsell(arg0) {
           const result = obj.updatedUnsyncedSettings(obj2);
         }
     };
-    const TableSwitchRow = tmp(7678).TableSwitchRow;
+    const TableSwitchRow = tmp(7680).TableSwitchRow;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     tmp7Result = tmp7(TableSwitchRow, obj2);

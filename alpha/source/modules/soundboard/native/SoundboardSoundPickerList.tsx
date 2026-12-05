@@ -1,10 +1,10 @@
-// Module ID: 18868
-// Function ID: 18869
+// Module ID: 18871
+// Function ID: 18872
 // Name: SoundboardSoundPickerList
-// Dependencies: [32, 19, 17, 1389, 18863, 21, 5218, 575, 6714, 1113, 10991, 504, 2178, 10021, 10949, 18869, 5757, 5232, 12, 6963, 1658, 1711, 6675, 1188, 18876, 11045, 5952, 9401, 10948, 7410, 5736, 6840, 2]
+// Dependencies: [32, 19, 17, 1389, 18866, 21, 5218, 575, 6716, 1113, 10992, 504, 2178, 10022, 10950, 18872, 5757, 5232, 12, 6965, 1658, 1711, 6677, 1188, 18879, 11046, 5952, 9402, 10949, 7412, 5736, 6842, 2]
 // Exports: scrollToSoundboardCategory
 
-// Module 18868 (SoundboardSoundPickerList)
+// Module 18871 (SoundboardSoundPickerList)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,20 +12,20 @@ import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ClockIcon from "ClockIcon" /* 5952 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import SoundboardTypes from "SoundboardTypes" /* 6714 */;
-import Badge_Badge from "Badge/Badge" /* 6840 */;
-import TrophyIcon from "TrophyIcon" /* 9401 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10021 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 10948 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10949 */;
-import chunkDefault from "chunk" /* 10991 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11045 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18876 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import SoundboardTypes from "SoundboardTypes" /* 6716 */;
+import Badge_Badge from "Badge/Badge" /* 6842 */;
+import TrophyIcon from "TrophyIcon" /* 9402 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10022 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 10949 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10950 */;
+import chunkDefault from "chunk" /* 10992 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11046 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18879 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18863 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18866 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -92,7 +92,7 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (result) {
-      const tmp2Result = section(10021);
+      const tmp2Result = section(10022);
       result = tmp2Result.isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
     }
     c5 = result;
@@ -100,7 +100,7 @@ function SoundPickerButtonRow(section) {
     const obj2 = { style: tmp.row, children: items1 };
     const tmp6 = closure_9;
     if (result) {
-      result = closure_8(tmp2(10949).PremiumUpsellGradientBackground, {});
+      result = closure_8(tmp2(10950).PremiumUpsellGradientBackground, {});
     }
     items1 = [result, ];
     const arr3 = section.soundsByRow[row];
@@ -111,7 +111,7 @@ function SoundPickerButtonRow(section) {
         const sound = type.sound;
         const obj = { sound, channel, style: soundButtonNotFirst, isSectionLocked, isNew: true === tmp13, newSheenStartTime: _slicedToArray };
         soundButtonNotFirst = null;
-        const SoundButton = tmp(18869).SoundButton;
+        const SoundButton = tmp(18872).SoundButton;
         const tmp7 = metroImportAll;
         if (index > 0) {
           soundButtonNotFirst = soundButtonNotFirst.soundButtonNotFirst;
@@ -386,7 +386,7 @@ const memoResult = react.memo(function SoundboardSoundPickerListComponent(channe
   }, []);
   const items5 = [memo3];
   const effect1 = obj2.useEffect(() => () => memo3.cancel(), items5);
-  const tmpResult = tmp(6963);
+  const tmpResult = tmp(6965);
   const bottomSheetInternal = tmpResult.useBottomSheetInternal();
   ({ animatedPosition, animatedSnapPoints } = bottomSheetInternal);
   ref6 = obj2.useRef(Number.MAX_SAFE_INTEGER);
@@ -733,7 +733,7 @@ const memoResult = react.memo(function SoundboardSoundPickerListComponent(channe
     optimizeListItemRender: true,
     inActionSheet: true
   };
-  return showNewSoundBadges(num(7410), obj3);
+  return showNewSoundBadges(num(7412), obj3);
 });
 let result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPickerList.tsx");
 

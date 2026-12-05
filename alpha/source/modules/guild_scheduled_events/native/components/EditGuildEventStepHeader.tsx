@@ -1,10 +1,10 @@
-// Module ID: 9199
-// Function ID: 9200
+// Module ID: 9200
+// Function ID: 9201
 // Name: EditGuildEventStepHeader
 // Dependencies: [19, 17, 21, 5218, 5736, 2]
 // Exports: default
 
-// Module 9199 (EditGuildEventStepHeader)
+// Module 9200 (EditGuildEventStepHeader)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import react from "react" /* 19 */;

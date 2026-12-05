@@ -1,10 +1,10 @@
-// Module ID: 14316
-// Function ID: 14317
+// Module ID: 14317
+// Function ID: 14318
 // Name: ChannelCallSingleController
-// Dependencies: [19, 5796, 502, 1071, 5426, 21, 1258, 5599, 504, 14317, 14319, 14320, 2]
+// Dependencies: [19, 5796, 502, 1071, 5426, 21, 1258, 5599, 504, 14318, 14320, 14321, 2]
 // Exports: ChannelCallSingleController
 
-// Module 14316 (ChannelCallSingleController)
+// Module 14317 (ChannelCallSingleController)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -40,11 +40,11 @@ export function ChannelCallSingleController(selectedParticipant) {
     const id = selectedParticipant.user.id;
     let tmp15Result = null;
     if (null != tmp4) {
-      tmp15Result = jsx(channel(id === tmp13 ? 14317 : 14319), { participant: selectedParticipant, channel });
+      tmp15Result = jsx(channel(id === tmp13 ? 14318 : 14320), { participant: selectedParticipant, channel });
     }
     return tmp15Result;
   } else if (ParticipantTypes.USER === type) {
-    return jsx(channel(14320), { participant: selectedParticipant, channel });
+    return jsx(channel(14321), { participant: selectedParticipant, channel });
   } else if (ParticipantTypes.HIDDEN_STREAM === type) {
     return null;
   } else if (ParticipantTypes.ACTIVITY === type) {

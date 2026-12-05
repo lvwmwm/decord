@@ -1,14 +1,14 @@
-// Module ID: 11934
-// Function ID: 11935
+// Module ID: 11935
+// Function ID: 11936
 // Name: BookmarkOutlineIcon
-// Dependencies: [19, 21, 575, 5929, 11935, 2]
+// Dependencies: [19, 21, 575, 5929, 11936, 2]
 // Exports: BookmarkOutlineIcon
 
-// Module 11934 (BookmarkOutlineIcon)
+// Module 11935 (BookmarkOutlineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 11935 */;
+import AssetRegistry from "AssetRegistry" /* 11936 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

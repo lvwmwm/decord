@@ -1,10 +1,10 @@
-// Module ID: 19179
-// Function ID: 19180
+// Module ID: 19181
+// Function ID: 19182
 // Name: ConjureBotPermissionsTab
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4370, 6915, 7678, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4370, 6917, 7680, 2]
 // Exports: default
 
-// Module 19179 (ConjureBotPermissionsTab)
+// Module 19181 (ConjureBotPermissionsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
@@ -102,7 +102,7 @@ export default function ConjureBotPermissionsTab(permissions) {
           stringResult = stringResult1;
         })
     };
-    const TableRowGroup = tmp4(6915).TableRowGroup;
+    const TableRowGroup = tmp4(6917).TableRowGroup;
     tmp3Result = tmp3(TableRowGroup, obj4);
   }
   items[1] = tmp3Result;

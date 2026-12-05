@@ -1,15 +1,15 @@
-// Module ID: 12890
-// Function ID: 12891
+// Module ID: 12891
+// Function ID: 12892
 // Name: ExpandableList
-// Dependencies: [32, 19, 17, 21, 5218, 5876, 1658, 5762, 6663, 6824, 1113, 5736, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 5876, 1658, 5762, 6665, 6826, 1113, 5736, 2]
 // Exports: default
 
-// Module 12890 (ExpandableList)
+// Module 12891 (ExpandableList)
 import react_native from "react-native" /* 17 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import usePreviousDefault from "usePrevious" /* 5876 */;
-import timingPresets from "timingPresets" /* 6663 */;
+import timingPresets from "timingPresets" /* 6665 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,7 +51,7 @@ export default function ExpandableList(onExpand) {
   let tmp21;
   let tmp22;
   let tmp23;
-  const f132250 = (fn, index) => {
+  const f132272 = (fn, index) => {
     const isLastRow = closure_1 && index === memo1.length - 1;
     return fn({ isLastRow });
   };
@@ -169,7 +169,7 @@ export default function ExpandableList(onExpand) {
     onLayout: function handleCollapsedListLayout(nativeEvent) {
       const result = sharedValue.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: memo.map(f132250)
+    children: memo.map(f132272)
   };
   View = _modDef1658.View;
   const tmp26 = metroImportAll;
@@ -187,7 +187,7 @@ export default function ExpandableList(onExpand) {
         },
       accessibilityElementsHidden: !first,
       importantForAccessibility: "no-hide-descendants",
-      children: memo1.map(f132250)
+      children: memo1.map(f132272)
     };
     tmp27Result = tmp27(tmp28, obj7);
   }
@@ -196,7 +196,7 @@ export default function ExpandableList(onExpand) {
   if (showsExpandCTAOverride) {
     let stringResult;
     let stringResult1;
-    const TableRow = tmp10(6824).TableRow;
+    const TableRow = tmp10(6826).TableRow;
     if (first) {
       const intl2 = tmp10(1113).intl;
       stringResult = intl2.string(tmp10(1113).t.nPGLFQ);

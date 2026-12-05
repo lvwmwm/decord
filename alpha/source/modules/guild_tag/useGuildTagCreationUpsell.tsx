@@ -1,14 +1,14 @@
-// Module ID: 14444
-// Function ID: 14445
+// Module ID: 14445
+// Function ID: 14446
 // Name: useGuildTagCreationUpsell
-// Dependencies: [19, 5089, 5150, 1389, 2179, 2183, 14445, 504, 12, 8672, 13321, 2113, 5965, 2]
+// Dependencies: [19, 5089, 5150, 1389, 2179, 2183, 14446, 504, 12, 8673, 13322, 2113, 5965, 2]
 // Exports: useGuildTagCreationUpsell
 
-// Module 14444 (useGuildTagCreationUpsell)
+// Module 14445 (useGuildTagCreationUpsell)
 import _modDef12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14445 */;
+import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14446 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
@@ -21,7 +21,7 @@ let guildsArray;
 
 let result = size.fileFinishedImporting("modules/guild_tag/useGuildTagCreationUpsell.tsx");
 
-export function useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, arg1) {
+export function useGuildTagCreationUpsell(GuildProfileCreateTagUpsell_str, arg1) {
   let combined;
   let tmp = arg1;
   if (arg1 === undefined) {
@@ -92,9 +92,9 @@ export function useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, arg1) {
   if (!tmp6) {
     const _HermesInternal = HermesInternal;
     let str = "-Disabled";
-    combined = "" + GuildProfileCreateTagUpsell + "-Disabled";
+    combined = "" + GuildProfileCreateTagUpsell_str + "-Disabled";
   } else {
-    combined = GuildProfileCreateTagUpsell;
+    combined = GuildProfileCreateTagUpsell_str;
   }
   const config = useConfig({ location: combined });
   let enabled = config.enabled;

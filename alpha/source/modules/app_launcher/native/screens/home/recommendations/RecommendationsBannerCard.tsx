@@ -1,17 +1,17 @@
-// Module ID: 12873
-// Function ID: 12874
+// Module ID: 12874
+// Function ID: 12875
 // Name: RecommendationsBannerCard
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 12058, 8757, 1416, 12864, 6833, 12874, 2122, 12868, 5736, 1113, 12835, 6837, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 12059, 8758, 1416, 12865, 6835, 12875, 2122, 12869, 5736, 1113, 12836, 6839, 2]
 // Exports: default
 
-// Module 12873 (RecommendationsBannerCard)
+// Module 12874 (RecommendationsBannerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12868 */;
-import RecommendationsBannerDefault from "RecommendationsBanner" /* 12874 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12869 */;
+import RecommendationsBannerDefault from "RecommendationsBanner" /* 12875 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -65,10 +65,10 @@ export default function RecommendationsBannerCard(application) {
   const overrideImageUrl = application.overrideImageUrl;
   let tmp = closure_8();
   if (!showsPromoted) {
-    const obj = application(12058);
+    const obj = application(12059);
     showsPromoted = obj.isPromotedApplication(application);
   }
-  const obj2 = application(12058);
+  const obj2 = application(12059);
   const shelfBadgeTypeIfActive = obj2.getShelfBadgeTypeIfActive(application);
   let bot = application.bot;
   let id;
@@ -94,13 +94,13 @@ export default function RecommendationsBannerCard(application) {
   const applicationIconSource = obj3.getApplicationIconSource(obj4);
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    tmp12Result2 = closure_6(tmp4(12864).BaseAppRow, obj5);
+    tmp12Result2 = closure_6(tmp4(12865).BaseAppRow, obj5);
   } else {
     let tmp12Result;
     const items1 = [tmp.container, , ];
     let num = 8;
     let num2 = 8;
-    const PressableOpacity = tmp4(6833).PressableOpacity;
+    const PressableOpacity = tmp4(6835).PressableOpacity;
     if (isFirst) {
       num2 = 0;
     }
@@ -115,7 +115,7 @@ export default function RecommendationsBannerCard(application) {
     const obj10 = { applicationBot: application.bot, isActivity: tmp4Result.isActivityApp(application), applicationId: null, applicationIcon: icon, overrideImageUrl };
     const tmp10Result = RecommendationsBannerDefault;
     ({ id: obj8.applicationId, icon } = application);
-    tmp4Result = application(12058);
+    tmp4Result = application(12059);
     items2 = [closure_6(tmp10Result, obj10), ];
     if (showsPromoted) {
       const obj11 = { style: tmp.notifsContainer, children: items3 };
@@ -139,7 +139,7 @@ export default function RecommendationsBannerCard(application) {
     const obj15 = { style: tmp.appDetailsContainer, children: items5 };
     if (tmp14Result) {
       const obj16 = { iconSource: applicationIconSource, iconSize: 36, wrapperStyle: tmp.appIconContainer };
-      tmp14Result = tmp14(tmp10(12835), obj16);
+      tmp14Result = tmp14(tmp10(12836), obj16);
     }
     items5 = [tmp14Result, , ];
     const obj17 = { style: tmp.appDetails, children: items6 };
@@ -148,7 +148,7 @@ export default function RecommendationsBannerCard(application) {
     const obj19 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: application.description };
     items6[1] = closure_6(application(5736).Text, obj19);
     items5[1] = closure_7(View, obj17);
-    items5[2] = closure_6(application(6837).TableRowArrow, {});
+    items5[2] = closure_6(application(6839).TableRowArrow, {});
     items4[1] = closure_7(View, obj15);
     tmp12Result2 = tmp12(PressableOpacity, obj7);
   }

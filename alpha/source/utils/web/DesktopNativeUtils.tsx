@@ -1,26 +1,26 @@
-// Module ID: 6643
-// Function ID: 6644
+// Module ID: 6644
+// Function ID: 6645
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 6530, 1381, 510, 6644, 6645, 4, 6646, 6647, 1382, 1287, 5431, 2]
+// Dependencies: [32, 5, 1071, 38, 1381, 510, 6645, 6646, 6647, 4, 6648, 6649, 1382, 1287, 6531, 5431, 2]
 
-// Module 6643 (DesktopNativeUtils)
+// Module 6644 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5431 */;
-import flow_Client from "flow/Client" /* 6530 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6644 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6645 */;
-import IPCEvents from "IPCEvents" /* 6646 */;
+import flow_Client from "flow/Client" /* 6531 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6645 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6647 */;
+import IPCEvents from "IPCEvents" /* 6648 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c10, c9, closeResult, importDefault;
+let _require, c10, c9, closeResult;
 
 let tmp2;
-const FileExtensionUtils = tmp2(6647);
+const FileExtensionUtils = tmp2(6649);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -178,60 +178,6 @@ obj = function _transcodeImageToPng() {
   });
   return obj(...arguments);
 };
-function normalizeRunningGame(id) {
-  let UNKNOWN;
-  let _parseInt;
-  let flag;
-  let name;
-  let name2;
-  let pidPath;
-  let sandboxed;
-  let str2;
-  let windowHandle;
-  let tmp = arg1;
-  if (arg1 === undefined) {
-    tmp = closure_13;
-  }
-  let str = id.id;
-  if (str == null) {
-    str = "";
-  }
-  obj = { id: tmp[str], nativeProcessObserverId: _parseInt(str2, 10), name, origGameName: null, processName: name2, hidden: null, elevated: null, sandboxed, lastFocused: null, exePath: null, exeName: null, cmdLine: null, distributor: null, sku: null, pid: null, pidPath, gameMetadata: null, windowHandle, fullscreenType: UNKNOWN, isLauncher: flag, executableFingerprint: id.executableFingerprint };
-  str2 = id.id;
-  _parseInt = parseInt;
-  if (str2 == null) {
-    str2 = "";
-  }
-  name = id.gameName;
-  if (name == null) {
-    name = id.name;
-  }
-  ({ origGameName: obj.origGameName, name: name2 } = id);
-  if (name2 == null) {
-    name2 = "";
-  }
-  ({ hidden: obj.hidden, elevated: obj.elevated, sandboxed } = id);
-  if (sandboxed == null) {
-    sandboxed = false;
-  }
-  ({ lastFocused: obj.lastFocused, exePath: obj.exePath, exeName: obj.exeName, cmdLine: obj.cmdLine, distributor: obj.distributor, sku: obj.sku, pid: obj.pid, pidPath } = id);
-  if (pidPath == null) {
-    pidPath = [];
-  }
-  ({ gameMetadata: obj.gameMetadata, windowHandle } = id);
-  if (windowHandle == null) {
-    windowHandle = null;
-  }
-  UNKNOWN = id.fullscreenType;
-  if (UNKNOWN == null) {
-    UNKNOWN = flow_Client.RunningProcessFullscreenType.UNKNOWN;
-  }
-  flag = id.isLauncher;
-  if (flag == null) {
-    flag = false;
-  }
-  return obj;
-}
 function backwardCompatSend(APP_ASYNC_INDEX_TSX_LOADED) {
   const substr = [...arguments].slice();
   obj = require("PlatformUtils");
@@ -449,35 +395,31 @@ let obj2 = {
     }
   },
   setObservedGamesCallback(arr, arg1, arg2) {
-    let sum;
-    let closure_0 = arg1;
+    let closure_0;
+    _require = arg1;
     try {
       const self = this;
-      closure_13 = {};
-      importDefault = 0;
+      let idToApplicationId = {};
       const discordUtils = this.getDiscordUtils();
-      let closure_2 = closure_13;
-      let tmp6 = null != arg2;
-      const mapped = arr.map((id) => {
-        importDefault = importDefault + 1;
-        if (null != id.id) {
-          closure_13[importDefault] = id.id;
-        }
-        obj = { cmdline: id.cmdLine, id: importDefault };
-        const merged = Object.assign(id);
-        return obj;
-      });
-      if (tmp6) {
-        tmp6 = null != discordUtils.setProcessObserverUserId;
+      obj2 = require("RunningGameDetectionTransforms");
+      const result = obj2.assignNativeProcessObserverIds(arr);
+      idToApplicationId = result.idToApplicationId;
+      let tmp7 = null != arg2;
+      const entries = result.entries;
+      if (tmp7) {
+        tmp7 = null != discordUtils.setProcessObserverUserId;
       }
-      if (tmp6) {
-        const result = discordUtils.setProcessObserverUserId(arg2);
+      if (tmp7) {
+        const result1 = discordUtils.setProcessObserverUserId(arg2);
       }
-      const result1 = discordUtils.setObservedGamesCallback2(mapped, function normalizeCallback(arr) {
-        return closure_0(arr.map((item) => normalizeRunningGame(item, closure_1_2)));
+      const result2 = discordUtils.setObservedGamesCallback2(entries, function normalizeCallback(arr) {
+        return closure_0(arr.map((item) => {
+          obj = closure_0(dependencyMap[7]);
+          return obj.normalizeRunningGame(item, idToApplicationId);
+        }));
       });
       if (discordUtils.setGameDetectionCallback != null) {
-        const result2 = setGameDetectionCallback(() => {
+        const result3 = setGameDetectionCallback(() => {
 
         });
       }
@@ -550,7 +492,10 @@ let obj2 = {
     let closure_0 = arg0;
     const discordUtils = this.getDiscordUtils();
     const result = discordUtils.setCandidateGamesCallback((arr) => {
-      closure_0(arr.map((item) => closure_1_29(item)));
+      closure_0(arr.map((item) => {
+        obj = closure_1_0(closure_1_2[7]);
+        return obj.normalizeRunningGame(item, closure_1_13);
+      }));
     });
   },
   clearCandidateGamesCallback() {
@@ -802,7 +747,7 @@ let obj2 = {
               c0 = 3;
               const obj3 = { value, done: true };
               return obj3;
-            } else if (c0(dependencyMap[5]).isPlatformEmbedded) {
+            } else if (c0(dependencyMap[4]).isPlatformEmbedded) {
               clipboard = clipboard.clipboard;
               c1 = 1;
               c0 = 1;
@@ -865,7 +810,7 @@ let obj2 = {
               tmp = undefined;
               combined = undefined;
               const tmp53 = tmp(closure_2[3]);
-              tmp53(closure_0(closure_2[5]).isPlatformEmbedded, "Copy image method called outside native app");
+              tmp53(closure_0(closure_2[4]).isPlatformEmbedded, "Copy image method called outside native app");
               tmp(closure_2[3])(typeof DiscordNative.clipboard.copyImage === "function", "Copy image not supported");
               c3 = 1;
               c4 = 1;
@@ -1036,7 +981,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(6647);
+        const tmpResult = tmp(6649);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;
@@ -1088,7 +1033,7 @@ let obj2 = {
               closure_4 = undefined;
               c5 = undefined;
               const tmp75 = png(directory[3]);
-              tmp75(unknown_str(directory[5]).isPlatformEmbedded, "Save image method called outside native app");
+              tmp75(unknown_str(directory[4]).isPlatformEmbedded, "Save image method called outside native app");
               const obj15 = png(directory[12]);
               const toURLSafeResult = obj15.toURLSafe(closure_0);
               if (null == toURLSafeResult) {
@@ -1145,7 +1090,7 @@ let obj2 = {
                 closure_3 = value;
                 const _Buffer = Buffer;
                 closure_4 = Buffer.from(closure_3);
-                const Storage2 = unknown_str(directory[6]).Storage;
+                const Storage2 = unknown_str(directory[5]).Storage;
                 get = Storage2.get;
                 c5 = get(lastImageSaveDirectory);
                 if (typeof c5 !== "string") {
@@ -1223,7 +1168,7 @@ let obj2 = {
               if (null != directory) {
                 let ERRORED;
                 if ("" !== directory) {
-                  const Storage = unknown_str(directory[6]).Storage;
+                  const Storage = unknown_str(directory[5]).Storage;
                   get = lastImageSaveDirectory;
                   const result = Storage.set(lastImageSaveDirectory, directory);
                   ERRORED = constants.SAVED;
@@ -1258,7 +1203,7 @@ let obj2 = {
       let closure_3 = tmp;
       let closure_2 = tmp2;
       const tmp27 = closure_1(closure_2[3]);
-      tmp27(unknown_str(closure_2[5]).isPlatformEmbedded, "Save file method called outside native app");
+      tmp27(unknown_str(closure_2[4]).isPlatformEmbedded, "Save file method called outside native app");
       const obj8 = closure_1(closure_2[12]);
       const toURLSafeResult = obj8.toURLSafe(closure_0);
       const tmp30 = closure_0;
@@ -1300,7 +1245,7 @@ let obj2 = {
       let v1;
       let v3;
       const tmp10 = c1(closure_1_2[3]);
-      tmp10(c0(closure_1_2[5]).isPlatformEmbedded, "Download ML model file method called outside native app");
+      tmp10(c0(closure_1_2[4]).isPlatformEmbedded, "Download ML model file method called outside native app");
       const obj6 = c1(closure_1_2[12]);
       const toURLSafeResult = obj6.toURLSafe(closure_0);
       c1(closure_1_2[3])(null != toURLSafeResult, "Could not download ML model, fileSrc was not a valid path");
@@ -1347,7 +1292,7 @@ let obj2 = {
       let v1;
       let v3;
       const tmp10 = c1(closure_1_2[3]);
-      tmp10(c0(closure_1_2[5]).isPlatformEmbedded, "Download clips file method called outside native app");
+      tmp10(c0(closure_1_2[4]).isPlatformEmbedded, "Download clips file method called outside native app");
       const obj6 = c1(closure_1_2[12]);
       const toURLSafeResult = obj6.toURLSafe(closure_0);
       c1(closure_1_2[3])(null != toURLSafeResult, "Could not download clips file, fileSrc was not a valid path");
@@ -1401,7 +1346,7 @@ let obj2 = {
       let v1;
       let v3;
       const tmp10 = c1(closure_1_2[3]);
-      tmp10(c0(closure_1_2[5]).isPlatformEmbedded, "Download OpenH264 file method called outside native app");
+      tmp10(c0(closure_1_2[4]).isPlatformEmbedded, "Download OpenH264 file method called outside native app");
       const obj6 = c1(closure_1_2[12]);
       const toURLSafeResult = obj6.toURLSafe(closure_0);
       c1(closure_1_2[3])(null != toURLSafeResult, "Could not download OpenH264, fileSrc was not a valid path");
@@ -3070,7 +3015,7 @@ let obj2 = {
       let getGpuStats;
       let items;
       let gpuStats = tmp;
-      if (!gpuStats(c2[5]).isPlatformEmbedded) {
+      if (!gpuStats(c2[4]).isPlatformEmbedded) {
         return [];
       }
       await self.ensureModule("discord_media");

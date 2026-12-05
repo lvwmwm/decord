@@ -1,14 +1,14 @@
-// Module ID: 9457
-// Function ID: 9458
+// Module ID: 9458
+// Function ID: 9459
 // Name: html_parser/HTMLText
-// Dependencies: [19, 21, 5218, 5736, 7945, 9458, 9459, 2]
+// Dependencies: [19, 21, 5218, 5736, 7946, 9459, 9460, 2]
 // Exports: HTMLText
 
-// Module 9457 (html_parser/HTMLText)
+// Module 9458 (html_parser/HTMLText)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7945 */;
-import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9459 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7946 */;
+import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9460 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -129,23 +129,23 @@ export function HTMLText(runs) {
   runs = runs.runs;
   let DEFAULT_TEXT_VARIANT = runs.textVariant;
   if (DEFAULT_TEXT_VARIANT === undefined) {
-    DEFAULT_TEXT_VARIANT = runs(9458).DEFAULT_TEXT_VARIANT;
+    DEFAULT_TEXT_VARIANT = runs(9459).DEFAULT_TEXT_VARIANT;
   }
   let DEFAULT_BOLD_TEXT_VARIANT = runs.boldTextVariant;
   if (DEFAULT_BOLD_TEXT_VARIANT === undefined) {
-    DEFAULT_BOLD_TEXT_VARIANT = runs(9458).DEFAULT_BOLD_TEXT_VARIANT;
+    DEFAULT_BOLD_TEXT_VARIANT = runs(9459).DEFAULT_BOLD_TEXT_VARIANT;
   }
   let DEFAULT_HEADING_VARIANTS = runs.headingVariants;
   if (DEFAULT_HEADING_VARIANTS === undefined) {
-    DEFAULT_HEADING_VARIANTS = runs(9458).DEFAULT_HEADING_VARIANTS;
+    DEFAULT_HEADING_VARIANTS = runs(9459).DEFAULT_HEADING_VARIANTS;
   }
   let native = runs.headingColor;
   if (native === undefined) {
-    native = runs(9458).DEFAULT_HEADING_COLORS.native;
+    native = runs(9459).DEFAULT_HEADING_COLORS.native;
   }
   let DEFAULT_LINK_COLOR = runs.linkColor;
   if (DEFAULT_LINK_COLOR === undefined) {
-    DEFAULT_LINK_COLOR = runs(9458).DEFAULT_LINK_COLOR;
+    DEFAULT_LINK_COLOR = runs(9459).DEFAULT_LINK_COLOR;
   }
   let flag = runs.linksAccessible;
   if (flag === undefined) {

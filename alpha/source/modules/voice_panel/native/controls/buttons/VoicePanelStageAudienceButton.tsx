@@ -1,15 +1,15 @@
-// Module ID: 20221
-// Function ID: 20222
+// Module ID: 20228
+// Function ID: 20229
 // Name: VoicePanelStageAudienceButton
-// Dependencies: [19, 1190, 21, 5218, 11494, 20202, 6050, 6062, 6056, 20203, 20222, 1113, 4500, 20211, 6678, 6781, 1188, 2]
+// Dependencies: [19, 1190, 21, 5218, 11495, 20203, 6050, 6062, 6056, 20204, 20229, 1113, 4500, 20212, 6680, 6783, 1188, 2]
 // Exports: default
 
-// Module 20221 (VoicePanelStageAudienceButton)
-import NativeViewDefault from "NativeView" /* 6678 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20203 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20211 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20222 */;
+// Module 20228 (VoicePanelStageAudienceButton)
+import NativeViewDefault from "NativeView" /* 6680 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20204 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20212 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20229 */;
 import react from "react" /* 19 */;
 import BadgeConstants from "BadgeConstants" /* 1190 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ export default function StageAudienceButton(props) {
   const wrapperSpecs = props.wrapperSpecs;
   const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const obj = channelId(20202);
+  const obj = channelId(20203);
   const voicePanelButtonStyles = obj.useVoicePanelButtonStyles(wrapperSpecs);
   const obj2 = channelId(6050);
   const canModerateRequestToSpeak = obj2.useCanModerateRequestToSpeak(channelId);
@@ -66,7 +66,7 @@ export default function StageAudienceButton(props) {
   items = [, , ];
   const obj4 = { fill: voicePanelButtonStyles.iconBg.backgroundColor, circleRadius: props.width / 2, cutoutRadius, enableCutout: num > 0, cutoutPositionInDegrees: 45, alignBadgeEdgeWithCircleEdge: true, badgeRadius, scaleToPixelDensity: true };
   items[0] = closure_4(CircleWithCutoutDefault, obj4);
-  const obj5 = { style: tmp3.iconContainer, children: closure_4(channelId(6781).GroupIcon, obj6) };
+  const obj5 = { style: tmp3.iconContainer, children: closure_4(channelId(6783).GroupIcon, obj6) };
   obj6 = { color: voicePanelButtonStyles.iconFill.color };
   const tmpResult3 = NativeViewDefault;
   items[1] = closure_4(tmpResult3, obj5);

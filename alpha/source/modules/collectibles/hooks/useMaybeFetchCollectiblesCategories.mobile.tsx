@@ -1,12 +1,12 @@
-// Module ID: 10275
-// Function ID: 10276
+// Module ID: 10276
+// Function ID: 10277
 // Name: useMaybeFetchCollectiblesCategories
-// Dependencies: [5739, 504, 10276, 2]
+// Dependencies: [5739, 504, 10277, 2]
 // Exports: default
 
-// Module 10275 (useMaybeFetchCollectiblesCategories)
+// Module 10276 (useMaybeFetchCollectiblesCategories)
 import get_initialized from "get initialized" /* 504 */;
-import useMaybeFetchCollectiblesCategoriesShared2 from "useMaybeFetchCollectiblesCategoriesShared" /* 10276 */;
+import useMaybeFetchCollectiblesCategoriesShared2 from "useMaybeFetchCollectiblesCategoriesShared" /* 10277 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
 import size from "module_2" /* 2 */;
 

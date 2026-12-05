@@ -1,10 +1,10 @@
-// Module ID: 19771
-// Function ID: 19772
+// Module ID: 19772
+// Function ID: 19773
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15451, 1071, 6015, 1391, 21, 1088, 5218, 575, 19772, 1258, 1113, 2173, 563, 6026, 6023, 19770, 2192, 5736, 2178, 6833, 1188, 8715, 5763, 7684, 2]
+// Dependencies: [19, 17, 15452, 1071, 6015, 1391, 21, 1088, 5218, 575, 19773, 1258, 1113, 2173, 563, 6026, 6023, 19771, 2192, 5736, 2178, 6835, 1188, 8716, 5763, 7686, 2]
 // Exports: default
 
-// Module 19771 (YouExpiringTrialOfferCard)
+// Module 19772 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -14,9 +14,9 @@ import _modDef2173 from "module_2173" /* 2173 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import ColorConstants from "ColorConstants" /* 6015 */;
 import useCountdownDefault from "useCountdown" /* 6023 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19772 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19773 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15451 */;
+import NoticeStore from "NoticeStore" /* 15452 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -35,7 +35,7 @@ let obj2;
 let obj3;
 let tmp;
 const HelpdeskUtilsDefault = tmp(2192);
-const UserProfileCardDefault = tmp(7684);
+const UserProfileCardDefault = tmp(7686);
 const View = react_native.View;
 ({ AnalyticEvents: metroRequire, HelpdeskArticles: metroImportDefault, HorizontalGradient: metroImportAll, NoticeTypes: c9 } = Constants);
 const Gradients = ColorConstants.Gradients;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(19770);
+  const tmp4Result = tmp4(19771);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {
@@ -165,7 +165,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
                 },
           children: closure_12(tmp4(1188).CloseIcon, size)
         };
-        const PressableOpacity = tmp4(6833).PressableOpacity;
+        const PressableOpacity = tmp4(6835).PressableOpacity;
         intl4 = tmp4(1113).intl;
         size = { width: 16, height: 16, color: tmp3.closeIcon.color };
         items2[1] = closure_12(PressableOpacity, obj11);

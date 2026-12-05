@@ -1,15 +1,15 @@
-// Module ID: 15149
-// Function ID: 15150
+// Module ID: 15150
+// Function ID: 15151
 // Name: openGuildActionSheet
-// Dependencies: [1071, 5092, 1258, 10938, 5645, 15150, 2124, 15221, 15227, 2]
+// Dependencies: [1071, 5092, 1258, 10939, 5645, 15151, 2124, 15222, 15228, 2]
 // Exports: default
 
-// Module 15149 (openGuildActionSheet)
+// Module 15150 (openGuildActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 10938 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 10939 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ export default function openGuildActionSheet(id) {
     if (tmpResult.shouldNSFWGateGuild(id.id)) {
       const obj4 = { guild: id };
       const tmp3Result = ActionSheetActionCreatorsDefault;
-      tmp3Result.openLazy(asyncRequire(15150, dependencyMap.paths), "NsfwGateGuildSettingsActionSheet", obj4);
+      tmp3Result.openLazy(asyncRequire(15151, dependencyMap.paths), "NsfwGateGuildSettingsActionSheet", obj4);
     } else {
       const features = id.features;
       const hasItem = features.has(constants2.HUB);
@@ -42,12 +42,12 @@ export default function openGuildActionSheet(id) {
       if (hasItem) {
         const _HermesInternal2 = HermesInternal;
         const obj5 = { guild: id, expanded: flag };
-        const tmpResult1Result = tmpResult2(15221, dependencyMap.paths);
+        const tmpResult1Result = tmpResult2(15222, dependencyMap.paths);
         openLazy(tmpResult1Result, "GuildActionSheet:" + id.id, obj5);
       } else {
         const _HermesInternal = HermesInternal;
         const obj6 = { guild: id, expanded: flag };
-        const tmpResult1Result1 = tmpResult2(15227, dependencyMap.paths);
+        const tmpResult1Result1 = tmpResult2(15228, dependencyMap.paths);
         openLazy(tmpResult1Result1, "GuildActionSheet:" + id.id, obj6);
       }
     }

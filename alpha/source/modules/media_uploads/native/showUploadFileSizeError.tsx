@@ -1,10 +1,10 @@
-// Module ID: 9943
-// Function ID: 9944
+// Module ID: 9944
+// Function ID: 9945
 // Name: showUploadFileSizeError
-// Dependencies: [1195, 1389, 1071, 5223, 1391, 2113, 9944, 5599, 9945, 9946, 6543, 6551, 9947, 1091, 7661, 1113, 5895, 6542, 5643, 2]
+// Dependencies: [1195, 1389, 1071, 5223, 1391, 2113, 9945, 5599, 9946, 9947, 6544, 6552, 9948, 1091, 7663, 1113, 5895, 6543, 5643, 2]
 // Exports: default
 
-// Module 9943 (showUploadFileSizeError)
+// Module 9944 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
@@ -12,14 +12,14 @@ import MessageConstants from "MessageConstants" /* 5223 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import FileSizeUtils from "FileSizeUtils" /* 5895 */;
-import UploadUtils from "UploadUtils" /* 6542 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6543 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6551 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9944 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9945 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9946 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
+import UploadUtils from "UploadUtils" /* 6543 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6544 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6552 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9945 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9946 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9947 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

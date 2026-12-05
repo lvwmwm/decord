@@ -1,18 +1,18 @@
-// Module ID: 20464
-// Function ID: 20465
+// Module ID: 20471
+// Function ID: 20472
 // Name: RedesignDiscoverabilityLanding
-// Dependencies: [19, 17, 21, 5218, 575, 1633, 6910, 5736, 1113, 20465, 13502, 5750, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1633, 6912, 5736, 1113, 20472, 13503, 5750, 2]
 // Exports: default
 
-// Module 20464 (RedesignDiscoverabilityLanding)
+// Module 20471 (RedesignDiscoverabilityLanding)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import NavigatorConstants from "NavigatorConstants" /* 6910 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13502 */;
-import LanternSpotIllustration from "LanternSpotIllustration" /* 20465 */;
+import NavigatorConstants from "NavigatorConstants" /* 6912 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13503 */;
+import LanternSpotIllustration from "LanternSpotIllustration" /* 20472 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

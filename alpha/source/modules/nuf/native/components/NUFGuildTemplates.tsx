@@ -1,23 +1,23 @@
-// Module ID: 13529
-// Function ID: 13530
+// Module ID: 13530
+// Function ID: 13531
 // Name: NUFGuildTemplates
-// Dependencies: [5, 19, 17, 5255, 1071, 13530, 7319, 21, 6605, 13283, 12031, 13531, 13613, 1258, 1266, 6852, 13505, 1099, 13533, 13562, 13103, 1113, 13576, 13577, 13614, 13592, 7336, 2]
+// Dependencies: [5, 19, 17, 5255, 1071, 13531, 7321, 21, 6606, 13284, 12032, 13532, 13614, 1258, 1266, 6854, 13506, 1099, 13534, 13563, 13104, 1113, 13577, 13578, 13615, 13593, 7338, 2]
 // Exports: default
 
-// Module 13529 (NUFGuildTemplates)
+// Module 13530 (NUFGuildTemplates)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import Navigator2 from "Navigator" /* 7336 */;
-import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13530 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import Navigator2 from "Navigator" /* 7338 */;
+import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13531 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5255 */;
 import Constants from "Constants" /* 1071 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7319 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7321 */;
 import size from "module_2" /* 2 */;
 
 let c9;

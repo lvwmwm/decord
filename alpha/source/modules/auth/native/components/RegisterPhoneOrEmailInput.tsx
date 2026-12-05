@@ -1,16 +1,16 @@
-// Module ID: 17975
-// Function ID: 17976
+// Module ID: 17977
+// Function ID: 17978
 // Name: RegisterPhoneOrEmailInput
-// Dependencies: [19, 7291, 17958, 21, 1505, 15315, 504, 7311, 1091, 1113, 7310, 2]
+// Dependencies: [19, 7293, 17960, 21, 1505, 15316, 504, 7313, 1091, 1113, 7312, 2]
 // Exports: RegisterPhoneOrEmailInput
 
-// Module 17975 (RegisterPhoneOrEmailInput)
+// Module 17977 (RegisterPhoneOrEmailInput)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7311 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7313 */;
 import react from "react" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7291 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
+import PhoneStore from "PhoneStore" /* 7293 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -39,8 +39,7 @@ export function RegisterPhoneOrEmailInput(loginPhone) {
   ({ inputError, autoFocus } = loginPhone);
   let closure_7;
   let callback;
-  const tmp = loginPhone;
-  const tmp2 = setLoginPhone;
+  let tmp = loginPhone;
   ({ onSubmit, submitBehavior } = loginPhone);
   let obj = loginPhone(setLoginPhone[4]);
   navigation = obj.useNavigation();
@@ -53,28 +52,32 @@ export function RegisterPhoneOrEmailInput(loginPhone) {
   }
   tmp6(obj3);
   const items = [inputMode];
-  const tmpResult = tmp(tmp2[6]);
+  const tmpResult = tmp(setLoginPhone[6]);
   const stateFromStores = tmpResult.useStateFromStores(items, () => inputMode.getCountryCode());
   const code = stateFromStores.code;
   const tmp9 = ref((errors) => errors.errors);
   closure_7 = tmp9;
   const items1 = [tmp9];
-  callback = obj2.useCallback((arg0) => {
-    if (null != closure_7[arg0]) {
+  callback = obj2.useCallback((arr) => {
+    if (arr.some((item) => null != closure_1_7[item])) {
       const obj = {};
-      const merged = Object.assign(tmp2);
-      delete obj[tmp];
-      hasOwnProperty(obj);
+      const tmp = closure_7;
+      const merged = Object.assign(closure_7);
+      const item = arr.forEach((item) => {
+        delete obj[item];
+        return tmp;
+      });
+      navigation(obj);
     }
   }, items1);
   const items2 = [inputMode, callback, setLoginPhone, setLoginEmail];
   const items3 = [navigation];
   const callback1 = obj2.useCallback((arg0, arg1) => {
     if (inputMode === PhoneOrEmailUtils.PhoneOrEmailSelectorForceMode.PHONE) {
-      callback("phone");
+      callback(["phone", "phone_token"]);
       setLoginPhone(arg0, arg1);
     } else {
-      callback("email");
+      callback(["email"]);
       setLoginEmail(arg0);
     }
   }, items2);
@@ -99,14 +102,14 @@ export function RegisterPhoneOrEmailInput(loginPhone) {
       }
     }
   }, items4);
-  if (inputMode === tmp(tmp2[7]).PhoneOrEmailSelectorForceMode.PHONE) {
+  if (inputMode === tmp(setLoginPhone[7]).PhoneOrEmailSelectorForceMode.PHONE) {
     const intl2 = tmp(tmp2[9]).intl;
     stringResult = intl2.string(tmp(tmp2[9]).t["eJnn0+"]);
   } else {
     const intl = tmp(tmp2[9]).intl;
     stringResult = intl.string(tmp(tmp2[9]).t.dI4d4S);
   }
-  if (inputMode === tmp(tmp2[7]).PhoneOrEmailSelectorForceMode.PHONE) {
+  if (inputMode === tmp(setLoginPhone[7]).PhoneOrEmailSelectorForceMode.PHONE) {
     const intl4 = tmp(tmp2[9]).intl;
     stringResult1 = intl4.string(tmp(tmp2[9]).t.wpJ1dT);
   } else {
@@ -116,12 +119,12 @@ export function RegisterPhoneOrEmailInput(loginPhone) {
   const obj4 = { ref, alpha2: stateFromStores.alpha2, countryCode: code, onChange: callback1, onSubmitEditing: onSubmit, placeholder: stringResult, returnKeyType: "next", autoCapitalize: "none", accessibilityHint: stringResult1, label: stringResult, errorMessage: inputError, onPressCountrySelector: callback2, forceMode: inputMode, submitBehavior, autoComplete: str, keyboardType: str2, clearable: true, status: str3 };
   str = "email";
   const tmp16 = closure_7;
-  const tmp5Result = tmp5(tmp2[10]);
-  if (inputMode === tmp(tmp2[7]).PhoneOrEmailSelectorForceMode.PHONE) {
+  const tmp5Result = tmp5(setLoginPhone[10]);
+  if (inputMode === tmp(setLoginPhone[7]).PhoneOrEmailSelectorForceMode.PHONE) {
     str = "tel";
   }
   str2 = "email-address";
-  if (inputMode === tmp(tmp2[7]).PhoneOrEmailSelectorForceMode.PHONE) {
+  if (inputMode === tmp(setLoginPhone[7]).PhoneOrEmailSelectorForceMode.PHONE) {
     str2 = "number-pad";
   }
   str3 = undefined;

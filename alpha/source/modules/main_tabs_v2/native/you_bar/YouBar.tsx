@@ -1,9 +1,9 @@
-// Module ID: 18781
-// Function ID: 18782
+// Module ID: 18783
+// Function ID: 18784
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5242, 5251, 1389, 16987, 1071, 5064, 21, 5218, 575, 16978, 12778, 11518, 11527, 11709, 16986, 16991, 1658, 5747, 8947, 8954, 9679, 18782, 16512, 504, 10492, 18791, 5395, 5647, 1257, 12, 18792, 2124, 5394, 12032, 8962, 5051, 1113, 8233, 11521, 6991, 1711, 1188, 18806, 18807, 18808, 18813, 18815, 18817, 13232, 5279, 18818, 18819, 2]
+// Dependencies: [5, 19, 17, 5242, 5251, 1389, 16989, 1071, 5064, 21, 5218, 575, 16980, 12779, 11519, 11528, 11710, 16988, 16993, 1658, 5747, 8948, 8955, 9680, 18784, 16514, 504, 10493, 18793, 5395, 5647, 1257, 12, 18794, 2124, 5394, 12033, 8963, 5051, 1113, 8234, 11522, 6993, 1711, 1188, 18808, 18809, 18810, 18815, 18817, 18819, 13233, 5279, 18820, 18821, 2]
 
-// Module 18781 (YouBar)
+// Module 18783 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,19 +14,19 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */
 import native from "native" /* 5279 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12032 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18818 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18819 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12033 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18820 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18821 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 16987 */;
+import YouBarConstants from "YouBarConstants" /* 16989 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;

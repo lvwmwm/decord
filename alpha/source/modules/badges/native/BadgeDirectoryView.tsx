@@ -1,23 +1,23 @@
-// Module ID: 13845
-// Function ID: 13846
+// Module ID: 13846
+// Function ID: 13847
 // Name: BadgeDirectoryView
-// Dependencies: [19, 17, 10283, 1389, 8857, 1071, 21, 5218, 575, 1499, 5736, 9118, 1113, 13846, 1633, 504, 8862, 13827, 13754, 13848, 13843, 8233, 13824, 5750, 6669, 2]
+// Dependencies: [19, 17, 10284, 1389, 8858, 1071, 21, 5218, 575, 1499, 5736, 9119, 1113, 13847, 1633, 504, 8863, 13828, 13755, 13849, 13844, 8234, 13825, 5750, 6671, 2]
 // Exports: default
 
-// Module 13845 (BadgeDirectoryView)
+// Module 13846 (BadgeDirectoryView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8862 */;
-import native from "native" /* 9118 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13824 */;
-import BadgeUtils from "BadgeUtils" /* 13827 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13846 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8863 */;
+import native from "native" /* 9119 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13825 */;
+import BadgeUtils from "BadgeUtils" /* 13828 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13847 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -230,13 +230,13 @@ export default function BadgeDirectoryView(arg0) {
   ({ owned, earnable } = memo);
   let tmp35Result = !tmp7;
   let someResult = tmp35Result;
-  const useIsBadgeUnreadStateEnabled = tmp5(13754).useIsBadgeUnreadStateEnabled;
-  tmp5(13754);
+  const useIsBadgeUnreadStateEnabled = tmp5(13755).useIsBadgeUnreadStateEnabled;
+  tmp5(13755);
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
   isBadgeUnreadStateEnabled = useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
-  const tmp5Result8 = tmp5(13848);
+  const tmp5Result8 = tmp5(13849);
   badgeIndicatorIds = tmp5Result8.useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp35Result }).badgeIndicatorIds;
   const items11 = [stateFromStoresArray, isBadgeUnreadStateEnabled, tmp7, badgeIndicatorIds];
   const memo1 = obj7.useMemo(function() {
@@ -353,7 +353,7 @@ export default function BadgeDirectoryView(arg0) {
       items16[1] = tmp35Result2;
       tmp32Result = tmp32(tmp33, obj9);
     } else {
-      const obj17 = { style: tmp.centered, children: closure_10(tmp5(6669).ActivityIndicator, {}) };
+      const obj17 = { style: tmp.centered, children: closure_10(tmp5(6671).ActivityIndicator, {}) };
       tmp32Result = closure_10(isBadgeUnreadStateEnabled, obj17);
     }
     tmp27 = tmp32Result;

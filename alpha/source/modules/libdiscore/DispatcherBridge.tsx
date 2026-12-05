@@ -1,9 +1,9 @@
-// Module ID: 21103
-// Function ID: 21104
+// Module ID: 21110
+// Function ID: 21111
 // Name: DispatcherBridge
-// Dependencies: [5739, 6091, 6132, 15468, 502, 5124, 5089, 1071, 3, 5095, 5093, 1258, 572, 2123, 1244, 2]
+// Dependencies: [5739, 6091, 6132, 15469, 502, 5124, 5089, 1071, 3, 5095, 5093, 1258, 572, 2123, 1244, 2]
 
-// Module 21103 (DispatcherBridge)
+// Module 21110 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -11,7 +11,7 @@ import libdiscoreExperiments from "libdiscoreExperiments" /* 5093 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6091 */;
 import GuildStickersStore from "GuildStickersStore" /* 6132 */;
-import NoteStore from "NoteStore" /* 15468 */;
+import NoteStore from "NoteStore" /* 15469 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
 import GuildStore from "GuildStore" /* 5089 */;

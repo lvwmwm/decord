@@ -1,23 +1,23 @@
-// Module ID: 13072
-// Function ID: 13073
+// Module ID: 13073
+// Function ID: 13074
 // Name: GuildDirectorySearch
-// Dependencies: [32, 19, 17, 5089, 13073, 1071, 21, 5218, 575, 5930, 13076, 5736, 1113, 1188, 504, 13077, 13078, 1633, 13105, 13106, 7594, 6852, 13108, 13086, 13070, 1258, 2]
+// Dependencies: [32, 19, 17, 5089, 13074, 1071, 21, 5218, 575, 5930, 13077, 5736, 1113, 1188, 504, 13078, 13079, 1633, 13106, 13107, 7596, 6854, 13109, 13087, 13071, 1258, 2]
 // Exports: default
 
-// Module 13072 (GuildDirectorySearch)
+// Module 13073 (GuildDirectorySearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13070 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13076 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13078 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13086 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13071 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13077 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13079 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13087 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13073 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13074 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -65,7 +65,7 @@ function EmptyState(channel) {
   let obj = channel(504);
   const items = [GuildStore];
   importDefault = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.getGuildId()));
-  let obj2 = channel(13077);
+  let obj2 = channel(13078);
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const intl = channel(1113).intl;
   if (canCreateOrAddGuildInDirectory) {

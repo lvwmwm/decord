@@ -1,21 +1,21 @@
-// Module ID: 16758
-// Function ID: 16759
+// Module ID: 16760
+// Function ID: 16761
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 7576, 1071, 21, 5218, 575, 7868, 9175, 14948, 5947, 504, 1506, 7642, 5736, 1113, 1505, 6824, 9166, 7328, 7332, 2]
+// Dependencies: [19, 17, 7578, 1071, 21, 5218, 575, 7869, 9176, 14950, 5947, 504, 1506, 7644, 5736, 1113, 1505, 6826, 9167, 7330, 7334, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 16758 (UserSettingsAuthedApps)
+// Module 16760 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7576 */;
-import applications from "applications" /* 7868 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9166 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9175 */;
-import EmbedIcon from "EmbedIcon" /* 14948 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7578 */;
+import applications from "applications" /* 7869 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9167 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9176 */;
+import EmbedIcon from "EmbedIcon" /* 14950 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -163,7 +163,7 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  const TableRow = app(6824).TableRow;
+  const TableRow = app(6826).TableRow;
   obj3 = { application: app.application };
   return closure_10(TableRow, obj2);
 }

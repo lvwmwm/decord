@@ -1,13 +1,13 @@
-// Module ID: 18153
-// Function ID: 18154
+// Module ID: 18155
+// Function ID: 18156
 // Name: VoiceGuildTag
-// Dependencies: [19, 17, 1389, 8402, 21, 1381, 5218, 575, 504, 8672, 9332, 5736, 2]
+// Dependencies: [19, 17, 1389, 8403, 21, 1381, 5218, 575, 504, 8673, 9333, 5736, 2]
 // Exports: default
 
-// Module 18153 (VoiceGuildTag)
+// Module 18155 (VoiceGuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8402 */;
+import GuildTagConstants from "GuildTagConstants" /* 8403 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,8 +52,8 @@ export default function VoiceGuildTagChiplet(userId) {
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(userId), items1);
   let primaryGuild;
-  const getUserPrimaryGuild = userId(8672).getUserPrimaryGuild;
-  userId(8672);
+  const getUserPrimaryGuild = userId(8673).getUserPrimaryGuild;
+  userId(8673);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }
@@ -63,11 +63,11 @@ export default function VoiceGuildTagChiplet(userId) {
     if (null != tag) {
       const obj2 = { style: tmp.gapContainer, children: closure_6(View, obj3) };
       obj3 = { style: tmp.tagContainer, children: items2 };
-      const tmp2Result = userId(8672);
+      const tmp2Result = userId(8673);
       const guildTagBadgeUrl = tmp2Result.getGuildTagBadgeUrl(guildId, tmp8, GuildTagBadgeSize.SIZE_12);
       const obj4 = { source: obj5, size: GuildTagBadgeSize.SIZE_12 };
       obj5 = { uri: guildTagBadgeUrl };
-      items2 = [closure_5(userId(9332).GuildTagBadge, obj4), ];
+      items2 = [closure_5(userId(9333).GuildTagBadge, obj4), ];
       const obj6 = { variant: "body-xs/semibold", color: "text-default", style: tmp.tag, children: tag };
       items2[1] = closure_5(userId(5736).Text, obj6);
       return closure_5(View, obj2);

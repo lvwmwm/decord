@@ -1,8 +1,8 @@
-// Module ID: 20883
-// Function ID: 20884
+// Module ID: 20890
+// Function ID: 20891
 // Dependencies: [2]
 
-// Module 20883
+// Module 20890
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StarCoinsSpotIllustration-2x.png.js");

@@ -1,14 +1,14 @@
-// Module ID: 19133
-// Function ID: 19134
+// Module ID: 19135
+// Function ID: 19136
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5218, 575, 19108, 7854, 6915, 7678, 1113, 4370, 5736, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 19111, 7855, 6917, 7680, 1113, 4370, 5736, 2]
 // Exports: default
 
-// Module 19133 (ConjureDownstreamUpdatesSwitch)
+// Module 19135 (ConjureDownstreamUpdatesSwitch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7854 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7855 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -41,7 +41,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   importDefault = undefined;
   const tmp = closure_8();
-  let obj = projectId(19108);
+  let obj = projectId(19111);
   const conjureDownstreamUpdates = obj.useConjureDownstreamUpdates(projectId);
   [first, importDefault] = react.useState(false);
   [][0] = projectId;
@@ -50,9 +50,9 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     let tmp11Result;
     const obj2 = { style: tmp.container, children: items };
     const obj3 = { hasIcons: false, children: closure_6(TableSwitchRow, obj5) };
-    const TableRowGroup = tmp2(6915).TableRowGroup;
+    const TableRowGroup = tmp2(6917).TableRowGroup;
     obj5 = { label: intl.string(_modDef4370["Nf+zrD"]), subLabel: intl2.string(_modDef4370.heoCNf), value: null, disabled: null, onValueChange: tmp7 };
-    TableSwitchRow = tmp2(7678).TableSwitchRow;
+    TableSwitchRow = tmp2(7680).TableSwitchRow;
     intl = tmp2(1113).intl;
     intl2 = tmp2(1113).intl;
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);

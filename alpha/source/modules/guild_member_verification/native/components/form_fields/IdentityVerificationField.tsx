@@ -1,16 +1,16 @@
-// Module ID: 6846
-// Function ID: 6847
+// Module ID: 6848
+// Function ID: 6849
 // Name: IdentityVerificationField
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 6847, 5750, 5254, 6849, 5783, 7380, 2124, 7383, 7418, 7308, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 6849, 5750, 5254, 6851, 5783, 7382, 2124, 7385, 7420, 7310, 2]
 // Exports: default
 
-// Module 6846 (IdentityVerificationField)
+// Module 6848 (IdentityVerificationField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6847 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6849 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -22,8 +22,8 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp;
-const MobilePhoneIcon = tmp(7308);
-const EnvelopeIcon = tmp(7418);
+const MobilePhoneIcon = tmp(7310);
+const EnvelopeIcon = tmp(7420);
 function BaseIdentityVerificationField(icon) {
   let Button;
   let intl;

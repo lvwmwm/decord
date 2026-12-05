@@ -1,10 +1,10 @@
-// Module ID: 18172
-// Function ID: 18173
+// Module ID: 18174
+// Function ID: 18175
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 5067, 5089, 5150, 5160, 1389, 18170, 1071, 21, 5218, 5820, 575, 5092, 5279, 1113, 5225, 1089, 8212, 1188, 18173, 504, 6722, 5832, 6833, 1633, 5750, 7672, 9158, 9522, 7884, 5155, 13682, 18174, 7377, 8236, 18175, 18171, 12130, 17213, 10639, 11991, 6605, 5643, 1505, 38, 5757, 2]
+// Dependencies: [19, 17, 5067, 5089, 5150, 5160, 1389, 18172, 1071, 21, 5218, 5820, 575, 5092, 5279, 1113, 5225, 1089, 8213, 1188, 18175, 504, 6724, 5832, 6835, 1633, 5750, 7674, 9159, 9523, 7885, 5155, 13683, 18176, 7379, 8237, 18177, 18173, 12131, 17215, 10640, 11992, 6606, 5643, 1505, 38, 5757, 2]
 // Exports: default
 
-// Module 18172 (GuildSettingsModalChannels)
+// Module 18174 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -18,17 +18,17 @@ import native2 from "native" /* 5279 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import useFontScale from "useFontScale" /* 5757 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import Pressables from "Pressables" /* 6833 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7672 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7884 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8236 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10639 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12130 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13682 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17213 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18171 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18175 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import Pressables from "Pressables" /* 6835 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7674 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7885 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8237 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10640 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12131 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13683 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17215 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18173 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18177 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -36,7 +36,7 @@ import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18170 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18172 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -104,9 +104,9 @@ function ChannelItem(isFavoritesGuild) {
     }
     return tmp;
   }, items1);
-  const tmpResult = tmp(6722);
+  const tmpResult = tmp(6724);
   const channelIcon = tmpResult.getChannelIcon(channel);
-  const tmpResult5 = tmp(6722);
+  const tmpResult5 = tmp(6724);
   const channelIconComponent = tmpResult5.getChannelIconComponent(channel);
   const tmpResult6 = tmp(5225);
   const isThemeDarkResult = tmpResult6.isThemeDark(theme);
@@ -132,13 +132,13 @@ function ChannelItem(isFavoritesGuild) {
     }
   }
   obj6 = { style: obj5, children: closure_16(FormRow, obj9) };
-  FormRow = tmp(8212).FormRow;
+  FormRow = tmp(8213).FormRow;
   if (null != channelIconComponent) {
     const obj7 = { style: channelIconStyle, size: "sm" };
     tmp7Result = tmp7(channelIconComponent, obj7);
   } else {
     const obj8 = { size: tmp(1188).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
-    const Icon = tmp(8212).FormRow.Icon;
+    const Icon = tmp(8213).FormRow.Icon;
     tmp7Result = tmp7(Icon, obj8);
   }
   obj9 = { leading: tmp7Result, style: legacyClassComponentStyles.formRowStyle, label: tmpResult8.computeChannelName(channel, UserStore, RelationshipStore), onPress: fn, trailing: tmp7Result2, numberOfLines: num3 };
@@ -151,8 +151,8 @@ function ChannelItem(isFavoritesGuild) {
   if (stateFromStores) {
     tmp7Result2 = null;
     if (sortingEnabled) {
-      const obj10 = { source: tmp13(18173), style: actionIconStyle };
-      const Icon2 = tmp(8212).FormRow.Icon;
+      const obj10 = { source: tmp13(18175), style: actionIconStyle };
+      const Icon2 = tmp(8213).FormRow.Icon;
       tmp7Result2 = tmp7(Icon2, obj10);
     }
   }
@@ -213,7 +213,7 @@ function CreateButton(guild) {
           items[1] = obj4;
           const result = showSimpleActionSheet(obj);
         },
-      icon: closure_16(tmp(9522).PlusSmallIcon, { color: "white" })
+      icon: closure_16(tmp(9523).PlusSmallIcon, { color: "white" })
     };
     Button = tmp(5750).Button;
     intl = tmp(1113).intl;
@@ -300,7 +300,7 @@ class Category extends PureComponent {
     const obj4 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: items1, icon: tmp3Result };
     items1 = [tmp.categoryView, ];
     let sortingCategoryView = null;
-    const FormTitle = tmp5(8212).FormTitle;
+    const FormTitle = tmp5(8213).FormTitle;
     tmp13 = hasOwnProperty;
     if (sortingEnabled) {
       sortingCategoryView = tmp.sortingCategoryView;
@@ -317,7 +317,7 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj6 = { source: tmp11(18173), style: actionIconStyle };
+        const obj6 = { source: tmp11(18175), style: actionIconStyle };
         const Icon = tmp5(1188).Icon;
         tmp3Result = tmp3(Icon, obj6);
       }

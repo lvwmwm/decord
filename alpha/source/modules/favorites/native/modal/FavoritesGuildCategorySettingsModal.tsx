@@ -1,17 +1,17 @@
-// Module ID: 18140
-// Function ID: 18141
+// Module ID: 18142
+// Function ID: 18143
 // Name: FavoritesGuildCategorySettingsModal
-// Dependencies: [32, 19, 17, 5070, 5080, 21, 5218, 575, 1505, 504, 5092, 10639, 9039, 1113, 5643, 1188, 5735, 6937, 6915, 6824, 5950, 10528, 10530, 2]
+// Dependencies: [32, 19, 17, 5070, 5080, 21, 5218, 575, 1505, 504, 5092, 10640, 9040, 1113, 5643, 1188, 5735, 6939, 6917, 6826, 5950, 10529, 10531, 2]
 // Exports: default
 
-// Module 18140 (FavoritesGuildCategorySettingsModal)
+// Module 18142 (FavoritesGuildCategorySettingsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import FavoritesConstants from "FavoritesConstants" /* 5080 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10639 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10640 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5070 */;
@@ -167,7 +167,7 @@ export default function FavoritesGuildCategorySettingsModal(categoryId) {
   let intl;
   categoryId = categoryId.categoryId;
   let onGoBack;
-  onGoBack = onGoBack(10528)().onGoBack;
+  onGoBack = onGoBack(10529)().onGoBack;
   let obj = {
     screenKey: "favoritesGuildCategorySettings",
     title: intl.string(categoryId(1113).t["/uELTj"]),
@@ -176,7 +176,7 @@ export default function FavoritesGuildCategorySettingsModal(categoryId) {
       return metroImportAll(FavoritesGuildCategorySettings, obj);
     }
   };
-  const tmp = onGoBack(10530);
+  const tmp = onGoBack(10531);
   intl = categoryId(1113).intl;
   return closure_8(tmp, obj);
 };

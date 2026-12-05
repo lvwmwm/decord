@@ -1,18 +1,18 @@
-// Module ID: 19978
-// Function ID: 19979
+// Module ID: 19979
+// Function ID: 19980
 // Name: useLaunchPadGesture
-// Dependencies: [19, 11682, 5394, 1633, 6991, 1381, 12812, 11499, 1711, 5647, 2]
+// Dependencies: [19, 11683, 5394, 1633, 6993, 1381, 12813, 11500, 1711, 5647, 2]
 // Exports: default
 
-// Module 19978 (useLaunchPadGesture)
+// Module 19979 (useLaunchPadGesture)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11499 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 12812 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11500 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 12813 */;
 import react from "react" /* 19 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11682 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11683 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;

@@ -1,16 +1,16 @@
-// Module ID: 20601
-// Function ID: 20602
+// Module ID: 20608
+// Function ID: 20609
 // Name: TimeoutDurationActionSheet
-// Dependencies: [19, 12338, 5132, 21, 20580, 7675, 7619, 5736, 1113, 6913, 5645, 6916, 2]
+// Dependencies: [19, 12339, 5132, 21, 20587, 7677, 7621, 5736, 1113, 6915, 5645, 6918, 2]
 // Exports: default
 
-// Module 20601 (TimeoutDurationActionSheet)
+// Module 20608 (TimeoutDurationActionSheet)
 import intl3 from "intl" /* 1113 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5132 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRadioRow2 from "TableRadioRow" /* 6916 */;
-import Constants from "Constants" /* 12338 */;
-import getActionInfo from "getActionInfo" /* 20580 */;
+import TableRadioRow2 from "TableRadioRow" /* 6918 */;
+import Constants from "Constants" /* 12339 */;
+import getActionInfo from "getActionInfo" /* 20587 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,9 +40,9 @@ export default function TimeoutDurationActionSheet(triggerType) {
   if (action != null) {
     durationSeconds = action.metadata.durationSeconds;
   }
-  const ActionSheet = tmp(7675).ActionSheet;
+  const ActionSheet = tmp(7677).ActionSheet;
   let str;
-  const BottomSheetTitleHeader = tmp(7619).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = tmp(7621).BottomSheetTitleHeader;
   if (actionInfo != null) {
     str = actionInfo.headerText;
   }
@@ -55,7 +55,7 @@ export default function TimeoutDurationActionSheet(triggerType) {
   intl = tmp(1113).intl;
   items = [tmp6(Text, obj3), ];
   let headerText;
-  const TableRadioGroup = tmp(6913).TableRadioGroup;
+  const TableRadioGroup = tmp(6915).TableRadioGroup;
   if (actionInfo != null) {
     headerText = actionInfo.headerText;
   }
@@ -81,7 +81,7 @@ export default function TimeoutDurationActionSheet(triggerType) {
     str2 = String(durationSeconds);
   }
   const obj5 = { value: "", label: intl2.string(intl3.t.PoWNfe) };
-  let TableRadioRow = tmp(6916).TableRadioRow;
+  let TableRadioRow = tmp(6918).TableRadioRow;
   intl2 = tmp(1113).intl;
   items1 = [
     tmp6(TableRadioRow, obj5),

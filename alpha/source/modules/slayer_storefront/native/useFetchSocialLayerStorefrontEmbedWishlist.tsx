@@ -1,16 +1,16 @@
-// Module ID: 11717
-// Function ID: 11718
+// Module ID: 11718
+// Function ID: 11719
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7815, 8748, 502, 1389, 504, 8757, 8755, 8754, 2]
+// Dependencies: [19, 7817, 8749, 502, 1389, 504, 8758, 8756, 8755, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 11717 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8754 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8755 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
+// Module 11718 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8755 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8756 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
-import WishlistStore from "WishlistStore" /* 8748 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
+import WishlistStore from "WishlistStore" /* 8749 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "metadata", wishlist: "hut", updatedAt: "construction_site", storedUpdatedAt: "building_construction", fetching: "factory", error: "office" };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "nl-SR", updatedAt: "nl", storedUpdatedAt: false, fetching: null, error: null };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

@@ -1,10 +1,10 @@
-// Module ID: 10318
-// Function ID: 10319
+// Module ID: 10319
+// Function ID: 10320
 // Name: NativeGiftContext
-// Dependencies: [5, 32, 19, 8857, 9586, 10319, 1389, 1071, 6013, 1391, 1082, 21, 3, 6007, 10320, 6008, 5030, 10321, 1113, 10322, 2178, 8572, 10323, 10333, 504, 10334, 8862, 8742, 5644, 1258, 7661, 10338, 572, 1381, 10135, 10332, 2]
+// Dependencies: [5, 32, 19, 8858, 9587, 10320, 1389, 1071, 6013, 1391, 1082, 21, 3, 6007, 10321, 6008, 5030, 10322, 1113, 10323, 2178, 8573, 10324, 10334, 504, 10335, 8863, 8743, 5644, 1258, 7663, 10339, 572, 1381, 10136, 10333, 2]
 // Exports: NativeGiftContextProvider
 
-// Module 10318 (NativeGiftContext)
+// Module 10319 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -15,15 +15,15 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import ContextUtilsDefault from "ContextUtils" /* 6007 */;
 import Constants3 from "Constants" /* 6013 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10135 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10338 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10136 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10339 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
-import PromotionsStore from "PromotionsStore" /* 9586 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10319 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
+import PromotionsStore from "PromotionsStore" /* 9587 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10320 */;
 import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -311,7 +311,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     let closure_10 = tmp5;
     setCustomGiftMessage = tmp9;
     let closure_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "hut" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "nl-SR" };
     obj7 = { premiumType, planInterval: first1 };
     constants = obj.useRef(obj6);
     let closure_14 = obj.useRef(false);

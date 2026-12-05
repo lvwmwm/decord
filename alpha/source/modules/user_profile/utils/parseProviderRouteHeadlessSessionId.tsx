@@ -1,11 +1,11 @@
-// Module ID: 15568
-// Function ID: 15569
+// Module ID: 15569
+// Function ID: 15570
 // Name: parseProviderRouteHeadlessSessionId
-// Dependencies: [32, 7445, 2]
+// Dependencies: [32, 7447, 2]
 // Exports: default
 
-// Module 15568 (parseProviderRouteHeadlessSessionId)
-import PlatformsDefault from "Platforms" /* 7445 */;
+// Module 15569 (parseProviderRouteHeadlessSessionId)
+import PlatformsDefault from "Platforms" /* 7447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

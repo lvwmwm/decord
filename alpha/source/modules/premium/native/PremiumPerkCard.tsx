@@ -1,10 +1,10 @@
-// Module ID: 10234
-// Function ID: 10235
+// Module ID: 10235
+// Function ID: 10236
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1391, 1071, 21, 5757, 10235, 2178, 10236, 10237, 8233, 7661, 1113, 10239, 10240, 10241, 10242, 10243, 10244, 10245, 10246, 10247, 10248, 10249, 10250, 10251, 10252, 10253, 10254, 10255, 5736, 2192, 5218, 575, 5930, 10256, 5750, 2]
+// Dependencies: [19, 17, 1391, 1071, 21, 5757, 10236, 2178, 10237, 10238, 8234, 7663, 1113, 10240, 10241, 10242, 10243, 10244, 10245, 10246, 10247, 10248, 10249, 10250, 10251, 10252, 10253, 10254, 10255, 10256, 5736, 2192, 5218, 575, 5930, 10257, 5750, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
-// Module 10234 (PremiumPerkCard)
+// Module 10235 (PremiumPerkCard)
 import nativeDefault from "native" /* 575 */;
 import intl38 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -12,26 +12,26 @@ import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import useFontScale from "useFontScale" /* 5757 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10239 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10240 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10241 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10242 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10243 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10244 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10245 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10246 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10247 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10248 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10249 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10250 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10251 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10252 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 10253 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 10254 */;
-import _modDef10255 from "module_10255" /* 10255 */;
-import PillTextDefault from "PillText" /* 10256 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10240 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10241 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10242 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10243 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10244 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10245 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10246 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10247 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10248 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10249 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10250 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10251 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10252 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10253 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10254 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 10255 */;
+import _modDef10256 from "module_10256" /* 10256 */;
+import PillTextDefault from "PillText" /* 10257 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -248,17 +248,17 @@ export function usePremiumPerkCard() {
   let subscriptionPlansLoaded;
   let tmp12Result;
   const tmp = subscriptionPlansLoaded;
-  let obj = subscriptionPlansLoaded(10235);
+  let obj = subscriptionPlansLoaded(10236);
   subscriptionPlansLoaded = obj.useSubscriptionPlansLoaded();
   let obj2 = subscriptionPlansLoaded(2178);
   const maxFileSizeForPremiumType = obj2.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
-  let obj3 = subscriptionPlansLoaded(10236);
+  let obj3 = subscriptionPlansLoaded(10237);
   const isUserEligibleForThirdPartyPerks = obj3.useIsUserEligibleForThirdPartyPerks();
   let state;
   if (isUserEligibleForThirdPartyPerks != null) {
     state = isUserEligibleForThirdPartyPerks.state;
   }
-  const UPSELL = tmp(10237).ThirdPartyPerkClaimState.UPSELL;
+  const UPSELL = tmp(10238).ThirdPartyPerkClaimState.UPSELL;
   const callback = react.useCallback(() => {
     const obj2 = { screen: constants.COLLECTIBLES_SHOP, params: { analyticsSource: AnalyticsLocationDefault.PREMIUM_MARKETING_PERK_CARD } };
     const obj = subscriptionPlansLoaded(dependencyMap[10]);
@@ -339,10 +339,10 @@ export function usePremiumPerkCard() {
   intl32 = tmp(1113).intl;
   intl33 = tmp(1113).intl;
   intl34 = tmp(1113).intl;
-  obj21 = { title: intl35.string(tmp(1113).t.aJE9i1), imageSrc: { uri: _modDef10255 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
+  obj21 = { title: intl35.string(tmp(1113).t.aJE9i1), imageSrc: { uri: _modDef10256 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
   intl35 = tmp(1113).intl;
   stringResult = null;
-  ({ uri: _modDef10255 });
+  ({ uri: _modDef10256 });
   if (state === UPSELL) {
     const intl36 = tmp(1113).intl;
     stringResult = intl36.string(tmp(1113).t["/VzCKE"]);

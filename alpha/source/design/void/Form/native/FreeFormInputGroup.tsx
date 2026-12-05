@@ -1,16 +1,16 @@
-// Module ID: 6936
-// Function ID: 6937
+// Module ID: 6938
+// Function ID: 6939
 // Name: FreeFormInputGroup
-// Dependencies: [19, 17, 21, 5218, 1381, 6914, 6937, 1188, 7286, 7287, 7289, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 1381, 6916, 6939, 1188, 7288, 7289, 7291, 5736, 2]
 // Exports: default
 
-// Module 6936 (FreeFormInputGroup)
+// Module 6938 (FreeFormInputGroup)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RedesignCompat from "RedesignCompat" /* 6914 */;
-import FreeFormLabelDefault from "FreeFormLabel" /* 7286 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7287 */;
+import RedesignCompat from "RedesignCompat" /* 6916 */;
+import FreeFormLabelDefault from "FreeFormLabel" /* 7288 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7289 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -67,7 +67,7 @@ export default (textStyle) => {
   if (context) {
     ({ placeholder, onChangeText, clearButtonVisibility } = merged);
     const obj3 = { containerStyle: style, value, label, errorMessage: error, description: hint, placeholder, onChange: onChangeText, clearable: clearButtonVisibility !== native.ClearButtonVisibility.WITH_CONTENT, keyboardType: str, secureTextEntry: isAndroidResult, autoCapitalize: merged.autoCapitalize };
-    const TextInput = tmp8(6937).TextInput;
+    const TextInput = tmp8(6939).TextInput;
     return hasOwnProperty(TextInput, obj3);
   } else {
     let tmp14 = null;
@@ -97,7 +97,7 @@ export default (textStyle) => {
     let tmp17Result = null;
     if (null != error) {
       const obj7 = { style: tmp2.error, children: error };
-      tmp17Result = tmp17(tmp18(7289), obj7);
+      tmp17Result = tmp17(tmp18(7291), obj7);
     }
     items[2] = tmp17Result;
     let tmp17Result2 = null;

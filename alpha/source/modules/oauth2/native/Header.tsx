@@ -1,10 +1,10 @@
-// Module ID: 14950
-// Function ID: 14951
+// Module ID: 14952
+// Function ID: 14953
 // Name: Header
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 1416, 1188, 5736, 9251, 1407, 1113, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1416, 1188, 5736, 9252, 1407, 1113, 2]
 // Exports: default
 
-// Module 14950 (Header)
+// Module 14952 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import native from "native" /* 1188 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import BotTagDefault from "BotTag" /* 9251 */;
+import BotTagDefault from "BotTag" /* 9252 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,14 +1,14 @@
-// Module ID: 11651
-// Function ID: 11652
+// Module ID: 11652
+// Function ID: 11653
 // Name: EditMessageStore
-// Dependencies: [6140, 5043, 8601, 11085, 504, 572, 2]
+// Dependencies: [6140, 5043, 8602, 11086, 504, 572, 2]
 
-// Module 11651 (EditMessageStore)
+// Module 11652 (EditMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import MessageParserDefault from "MessageParser" /* 8601 */;
-import SlateUtils from "SlateUtils" /* 11085 */;
+import MessageParserDefault from "MessageParser" /* 8602 */;
+import SlateUtils from "SlateUtils" /* 11086 */;
 import MessageStore from "MessageStore" /* 6140 */;
 import size from "module_2" /* 2 */;
 

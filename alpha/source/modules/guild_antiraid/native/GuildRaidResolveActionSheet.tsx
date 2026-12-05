@@ -1,20 +1,20 @@
-// Module ID: 12336
-// Function ID: 12337
+// Module ID: 12337
+// Function ID: 12338
 // Name: GuildRaidResolveActionSheet
-// Dependencies: [5, 32, 19, 17, 1071, 7975, 21, 5218, 575, 1113, 8391, 5645, 5599, 12298, 7980, 7675, 6670, 5736, 8212, 1188, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 7976, 21, 5218, 575, 1113, 8392, 5645, 5599, 12299, 7981, 7677, 6672, 5736, 8213, 1188, 5750, 2]
 // Exports: default
 
-// Module 12336 (GuildRaidResolveActionSheet)
+// Module 12337 (GuildRaidResolveActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6670 */;
-import ActionSheet2 from "ActionSheet" /* 7675 */;
-import Constants2 from "Constants" /* 7975 */;
-import AutomodFeedback from "AutomodFeedback" /* 8391 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6672 */;
+import ActionSheet2 from "ActionSheet" /* 7677 */;
+import Constants2 from "Constants" /* 7976 */;
+import AutomodFeedback from "AutomodFeedback" /* 8392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -223,7 +223,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
       leading: handleTextInputChange(Checkbox, obj3),
       label: text
     };
-    const FormRow = require("module_8212").FormRow;
+    const FormRow = require("module_8213").FormRow;
     obj3 = { selected: _undefined.includes(value) };
     Checkbox = require("native").Checkbox;
     items = [handleTextInputChange(FormRow, obj2), ];

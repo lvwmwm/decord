@@ -1,10 +1,10 @@
-// Module ID: 20766
-// Function ID: 20767
+// Module ID: 20773
+// Function ID: 20774
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 7659, 21, 5218, 575, 6022, 11759, 1188, 1416, 5225, 6824, 1113, 6833, 6908, 7678, 20767, 1381, 5736, 7445, 6915, 2]
+// Dependencies: [32, 19, 17, 1071, 7661, 21, 5218, 575, 6022, 11760, 1188, 1416, 5225, 6826, 1113, 6835, 6910, 7680, 20774, 1381, 5736, 7447, 6917, 2]
 // Exports: default
 
-// Module 20766 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20773 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -14,14 +14,14 @@ import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5225 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import TableRowGroup3 from "TableRowGroup" /* 6915 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
-import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 11759 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20767 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import TableRowGroup3 from "TableRowGroup" /* 6917 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
+import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 11760 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20774 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7659 */;
+import Constants from "Constants" /* 7661 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ function Header(arg0) {
     tmp9Result = authStore2(Icon, obj3);
   }
   const obj4 = { icon: tmp9Result, label: format(Nj0a3j, { platformName: name2 }), trailing: authStore2(PressableOpacity, obj5) };
-  const TableRow = tmp3(6824).TableRow;
+  const TableRow = tmp3(6826).TableRow;
   const intl = tmp3(1113).intl;
   format = intl.format;
   name2 = undefined;
@@ -132,7 +132,7 @@ function Header(arg0) {
     name2 = name;
   }
   obj5 = { "aria-label": intl2.string(intl3.t.N86XcP), onPress: onRemove, disabled: locked, children: authStore2(XSmallIcon.XSmallIcon, {}) };
-  PressableOpacity = tmp3(6833).PressableOpacity;
+  PressableOpacity = tmp3(6835).PressableOpacity;
   intl2 = tmp3(1113).intl;
   return authStore2(TableRow, obj4);
 }
@@ -181,7 +181,7 @@ function BooleanConfigRule(metadataField) {
     }
   };
   value = undefined;
-  const TableSwitchRow = metadataField(7678).TableSwitchRow;
+  const TableSwitchRow = metadataField(7680).TableSwitchRow;
   const tmp2 = closure_12;
   if (existingPendingConfiguration != null) {
     value = existingPendingConfiguration.configuration.value;
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(20767);
+  let obj = metadataField(20774);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(20767);
+  const tmp2Result = tmp2(20774);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);
@@ -358,7 +358,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       tmp10(tmp3, num);
     }
   };
-  return onInputValueChange(tmp2(7678).TableSwitchRow, obj8, metadataField);
+  return onInputValueChange(tmp2(7680).TableSwitchRow, obj8, metadataField);
 }
 function BlueskyMetadataRules(arg0) {
   let configMetadataMap;

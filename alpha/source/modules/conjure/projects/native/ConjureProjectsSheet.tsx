@@ -1,24 +1,24 @@
-// Module ID: 14418
-// Function ID: 14419
+// Module ID: 14419
+// Function ID: 14420
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5218, 575, 14419, 1633, 9679, 5745, 7783, 7675, 7619, 1113, 4370, 8068, 10717, 6963, 7388, 6915, 6824, 13708, 10674, 14422, 2]
+// Dependencies: [32, 19, 21, 5218, 575, 14420, 1633, 9680, 5745, 7785, 7677, 7621, 1113, 4370, 8069, 10718, 6965, 7390, 6917, 6826, 13709, 10675, 14423, 2]
 // Exports: default
 
-// Module 14418 (ConjureProjectsSheet)
+// Module 14419 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7619 */;
-import ActionSheet2 from "ActionSheet" /* 7675 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9679 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10674 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10717 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 13708 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14419 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14422 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
+import ActionSheet2 from "ActionSheet" /* 7677 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9680 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10675 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10718 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 13709 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14420 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14423 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -73,20 +73,20 @@ export default function ConjureProjectsSheet() {
   tmp10Result = undefined;
   if ("you_screen" === placement) {
     const obj2 = { icon: AssetRegistryDefault, variant: "tertiary", size: "sm", accessibilityLabel: intl2.string(_modDef4370.qCBh6V), onPress: confirmPin };
-    const IconButton = tmp11(8068).IconButton;
+    const IconButton = tmp11(8069).IconButton;
     intl2 = tmp11(1113).intl;
     tmp10Result = tmp10(IconButton, obj2);
   }
   const obj3 = { scrollable: true, startExpanded: true, header: hasOwnProperty(BottomSheetTitleHeader, obj), children: metroRequire(BottomSheetScrollView, obj4) };
   obj4 = { contentContainerStyle: tmp3.scrollContent, scrollIndicatorInsets: { bottom }, keyboardShouldPersistTaps: "handled", children: items };
-  BottomSheetScrollView = tmp11(6963).BottomSheetScrollView;
+  BottomSheetScrollView = tmp11(6965).BottomSheetScrollView;
   const obj5 = { size: "md", onChange: tmp6, placeholder: intl3.string(_modDef4370["2y8sUh"]), accessibilityLabel: intl4.string(_modDef4370.u0kEN9) };
-  const SearchBar = tmp11(7388).SearchBar;
+  const SearchBar = tmp11(7390).SearchBar;
   intl3 = tmp11(1113).intl;
   intl4 = tmp11(1113).intl;
   items = [hasOwnProperty(SearchBar, obj5), , ];
   const obj6 = { hasIcons: true, children: hasOwnProperty(TableRow, obj7) };
-  const TableRowGroup = tmp11(6915).TableRowGroup;
+  const TableRowGroup = tmp11(6917).TableRowGroup;
   obj7 = {
     label: intl5.string(_modDef4370.bnVYYC),
     subLabel: intl6.string(_modDef4370.gnzLwZ),
@@ -96,7 +96,7 @@ export default function ConjureProjectsSheet() {
       return openConjureHomeScreenDefault(undefined, { focusComposer: true });
     }
   };
-  TableRow = tmp11(6824).TableRow;
+  TableRow = tmp11(6826).TableRow;
   intl5 = tmp11(1113).intl;
   intl6 = tmp11(1113).intl;
   items[1] = hasOwnProperty(TableRowGroup, obj6);

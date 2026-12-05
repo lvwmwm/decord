@@ -1,10 +1,10 @@
-// Module ID: 9922
-// Function ID: 9923
+// Module ID: 9923
+// Function ID: 9924
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 9923, 2169, 5412, 11818, 502, 5067, 5089, 5150, 1389, 5424, 5066, 2149, 1071, 1366, 5064, 12927, 10663, 9865, 12096, 12094, 14052, 12079, 572, 7810, 7799, 12100, 7806, 5890, 6148, 2155, 5415, 12086, 12902, 2122, 12285, 12078, 11080, 1258, 12075, 12755, 5878, 14053, 5643, 1113, 11641, 12085, 1266, 5888, 5139, 9887, 5779, 1287, 7953, 5848, 6035, 7982, 8601, 5052, 5051, 2]
+// Dependencies: [32, 5, 9924, 2169, 5412, 11819, 502, 5067, 5089, 5150, 1389, 5424, 5066, 2149, 1071, 1366, 5064, 12928, 10664, 9866, 12097, 12095, 14053, 12080, 572, 7812, 7801, 12101, 7808, 5890, 6148, 2155, 5415, 12087, 12903, 2122, 12286, 12079, 11081, 1258, 12076, 12756, 5878, 14054, 5643, 1113, 11642, 12086, 1266, 5888, 5139, 9888, 5779, 1287, 7954, 5848, 6035, 7983, 8602, 5052, 5051, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
-// Module 9922 (EmbeddedActivitiesActionCreators)
+// Module 9923 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
@@ -13,14 +13,14 @@ import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5052 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import createProxyTicket2 from "createProxyTicket" /* 7810 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9887 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9923 */;
+import createProxyTicket2 from "createProxyTicket" /* 7812 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9888 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9924 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11818 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11819 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -1080,7 +1080,7 @@ function stopEmbeddedActivity(showFeedback) {
         if ("" !== id) {
           const obj4 = { applicationId, instanceId: compositeInstanceId };
           compositeInstanceId = undefined;
-          const getEmbeddedActivityParticipantId = tmp7(9887).getEmbeddedActivityParticipantId;
+          const getEmbeddedActivityParticipantId = tmp7(9888).getEmbeddedActivityParticipantId;
           ChannelRTCParticipants;
           if (found != null) {
             compositeInstanceId = found.compositeInstanceId;

@@ -1,15 +1,15 @@
-// Module ID: 19677
-// Function ID: 19678
+// Module ID: 19678
+// Function ID: 19679
 // Name: useSmartSearchMessages
-// Dependencies: [19, 13110, 9061, 13112, 19577, 13134, 504, 13114, 2]
+// Dependencies: [19, 13111, 9062, 13113, 19578, 13135, 504, 13115, 2]
 // Exports: useSmartSearchMessages
 
-// Module 19677 (useSmartSearchMessages)
-import SearchConstants from "SearchConstants" /* 9061 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13112 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13114 */;
+// Module 19678 (useSmartSearchMessages)
+import SearchConstants from "SearchConstants" /* 9062 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13113 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13115 */;
 import react from "react" /* 19 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13110 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13111 */;
 import size from "module_2" /* 2 */;
 
 const SearchListItemTypes = SearchConstants.SearchListItemTypes;
@@ -60,7 +60,7 @@ export function useSmartSearchMessages(searchContext) {
             const tmp5 = smartSearchStatus;
             const tmp6 = require;
             if (smartSearchStatus !== SmartSearchTypes.SmartSearchStatus.NOT_QUALIFIED) {
-              const tmp6Result = tmp6(13112);
+              const tmp6Result = tmp6(13113);
               if (!tmp6Result.isSmartSearchEmptyOrErrored(tmp5)) {
                 const element = { type: SearchListItemTypes.SMART_SEARCH, props: obj };
                 tmp2 = element;

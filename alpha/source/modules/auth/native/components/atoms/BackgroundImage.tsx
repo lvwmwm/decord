@@ -1,10 +1,10 @@
-// Module ID: 6664
-// Function ID: 6665
+// Module ID: 6666
+// Function ID: 6667
 // Name: BackgroundImage
-// Dependencies: [19, 17, 21, 6022, 5225, 6665, 6666, 5930, 2]
+// Dependencies: [19, 17, 21, 6022, 5225, 6667, 6668, 5930, 2]
 // Exports: default
 
-// Module 6664 (BackgroundImage)
+// Module 6666 (BackgroundImage)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5225 */;
 import react from "react" /* 19 */;
@@ -39,9 +39,9 @@ export default function BackgroundImage(backgroundImageSource) {
       let tmp5Result;
       const obj2 = shared;
       if (obj2.isThemeDark(closure_2)) {
-        tmp5Result = tmp5(6665);
+        tmp5Result = tmp5(6667);
       } else {
-        tmp5Result = tmp5(6666);
+        tmp5Result = tmp5(6668);
       }
       tmp = tmp5Result;
     }

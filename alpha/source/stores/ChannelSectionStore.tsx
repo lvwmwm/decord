@@ -1,10 +1,10 @@
-// Module ID: 8268
-// Function ID: 8269
+// Module ID: 8269
+// Function ID: 8270
 // Name: ChannelSectionStore
-// Dependencies: [2169, 5634, 8269, 5067, 5089, 5150, 5121, 5251, 1389, 1071, 5074, 1082, 8270, 8271, 8272, 1108, 11, 5627, 504, 1454, 572, 2]
+// Dependencies: [2169, 5634, 8270, 5067, 5089, 5150, 5121, 5251, 1389, 1071, 5074, 1082, 8271, 8272, 8273, 1108, 11, 5627, 504, 1454, 572, 2]
 // Exports: isViewChannelSidebar
 
-// Module 8268 (ChannelSectionStore)
+// Module 8269 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,12 +12,12 @@ import Constants2 from "Constants" /* 1082 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5627 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8270 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8271 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8272 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8271 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8272 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8273 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import ExperimentStore from "ExperimentStore" /* 5634 */;
-import SearchMessageStore from "SearchMessageStore" /* 8269 */;
+import SearchMessageStore from "SearchMessageStore" /* 8270 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
@@ -229,7 +229,7 @@ class ChannelSectionStore extends PersistedStore {
       const obj = FriendsSidebarExperimentDefault;
       const tmp11 = importDefault;
       if (obj.getConfig({ location: "ChannelSectionStore" }).appBarToggleEnabled ? flag5 : flag4) {
-        const tmp11Result = tmp11(8271);
+        const tmp11Result = tmp11(8272);
         if (tmp11Result.getConfig({ location: "ChannelSectionStore" }).sidebarEnabled) {
           NONE = constants.FRIENDS;
         }

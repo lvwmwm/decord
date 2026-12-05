@@ -1,7 +1,7 @@
 // Module ID: 5396
 // Function ID: 5397
 // Name: getInitialNavigationState
-// Dependencies: [32, 502, 5255, 5121, 1071, 3, 5397, 5400, 6046, 1099, 5256, 5269, 15747, 2]
+// Dependencies: [32, 502, 5255, 5121, 1071, 3, 5397, 5400, 6046, 1099, 5256, 5269, 15748, 2]
 // Exports: computeInitialNavigationState, default, getInitialAuthState, selectInitialPrivateChannel, wrapRouteForRootNavigator
 
 // Module 5396 (getInitialNavigationState)
@@ -11,7 +11,7 @@ import matchPathCompat from "matchPathCompat" /* 5256 */;
 import RouteUtils from "RouteUtils" /* 5269 */;
 import useChatLayout from "useChatLayout" /* 5397 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15747 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15748 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5255 */;

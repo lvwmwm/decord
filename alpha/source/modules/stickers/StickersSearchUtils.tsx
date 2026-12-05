@@ -1,12 +1,12 @@
-// Module ID: 11047
-// Function ID: 11048
+// Module ID: 11048
+// Function ID: 11049
 // Name: StickersSearchUtils
-// Dependencies: [6076, 11041, 2]
+// Dependencies: [6076, 11042, 2]
 // Exports: searchAllStickers, searchSendableStickers, searchUnsendableStickers
 
-// Module 11047 (StickersSearchUtils)
+// Module 11048 (StickersSearchUtils)
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6076 */;
-import StickerSendability from "StickerSendability" /* 11041 */;
+import StickerSendability from "StickerSendability" /* 11042 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stickers/StickersSearchUtils.tsx");

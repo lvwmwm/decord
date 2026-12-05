@@ -1,12 +1,12 @@
-// Module ID: 7580
-// Function ID: 7581
+// Module ID: 7582
+// Function ID: 7583
 // Name: GuildCategoryStore
-// Dependencies: [5070, 502, 5067, 5148, 5089, 1071, 7581, 504, 572, 2]
+// Dependencies: [5070, 502, 5067, 5148, 5089, 1071, 7583, 504, 572, 2]
 
-// Module 7580 (GuildCategoryStore)
+// Module 7582 (GuildCategoryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7581 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7583 */;
 import FavoriteStore from "FavoriteStore" /* 5070 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

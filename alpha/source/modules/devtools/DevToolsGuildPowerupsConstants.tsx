@@ -1,10 +1,10 @@
-// Module ID: 17642
-// Function ID: 17643
+// Module ID: 17644
+// Function ID: 17645
 // Name: DevToolsGuildPowerupsConstants
 // Dependencies: [5051, 2]
 // Exports: getGuildDCString, getUserDCString
 
-// Module 17642 (DevToolsGuildPowerupsConstants)
+// Module 17644 (DevToolsGuildPowerupsConstants)
 import dismissible_content from "dismissible_content" /* 5051 */;
 import size from "module_2" /* 2 */;
 

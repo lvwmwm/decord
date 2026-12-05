@@ -1,19 +1,19 @@
-// Module ID: 16680
-// Function ID: 16681
+// Module ID: 16682
+// Function ID: 16683
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5218, 8303, 12403, 16681, 575, 12402, 1113, 2904, 5930, 16688, 16689, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 8304, 12404, 16683, 575, 12403, 1113, 2904, 5930, 16690, 16691, 5736, 2]
 // Exports: default
 
-// Module 16680 (FamilyCenterActivityBanner)
+// Module 16682 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef2904 from "module_2904" /* 2904 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import useUserLinks from "useUserLinks" /* 8303 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12402 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12403 */;
+import useUserLinks from "useUserLinks" /* 8304 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12403 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12404 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -25,7 +25,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(16681);
+const FamilyCenterBannerButton = tmp2(16683);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_6();
@@ -77,7 +77,7 @@ export default function FamilyCenterActivityBanner() {
   const intl4 = intl5.intl;
   const obj2 = { style: tmp4.container, children: items };
   const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2904.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj3 = { source: importDefault(tmp3 ? 16688 : 16689), style: tmp4.art };
+  const obj3 = { source: importDefault(tmp3 ? 16690 : 16691), style: tmp4.art };
   const tmp16 = FastImageDefault;
   items = [React3(tmp16, obj3), , , ];
   const obj4 = { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText };

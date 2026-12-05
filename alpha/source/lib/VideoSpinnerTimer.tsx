@@ -1,9 +1,9 @@
-// Module ID: 14070
-// Function ID: 14071
+// Module ID: 14071
+// Function ID: 14072
 // Name: VideoSpinnerTimer
 // Dependencies: [502, 5067, 5565, 5428, 5424, 1071, 3, 5434, 1258, 2]
 
-// Module 14070 (VideoSpinnerTimer)
+// Module 14071 (VideoSpinnerTimer)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

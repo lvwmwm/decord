@@ -1,19 +1,19 @@
-// Module ID: 11050
-// Function ID: 11051
+// Module ID: 11051
+// Function ID: 11052
 // Name: StickerPackHeader
-// Dependencies: [19, 17, 10918, 21, 5218, 575, 5736, 6526, 1188, 11051, 11052, 1113, 11053, 6833, 2]
+// Dependencies: [19, 17, 10919, 21, 5218, 575, 5736, 6527, 1188, 11052, 11053, 1113, 11054, 6835, 2]
 
-// Module 11050 (StickerPackHeader)
+// Module 11051 (StickerPackHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import StickersUtils from "StickersUtils" /* 6526 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11051 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11052 */;
+import StickersUtils from "StickersUtils" /* 6527 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11052 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11053 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 10918 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 10919 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let size;
 let tmp10;
-const StickerPackBannerDefault = tmp10(11053);
+const StickerPackBannerDefault = tmp10(11054);
 const View = react_native.View;
 ({ PADDING_VERTICAL, PADDING_HORIZONTAL } = StickerPickerConstants);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
@@ -107,7 +107,7 @@ const memoResult = react.memo(function StickerPackHeader(withDescription) {
   if (null != onPress) {
     const obj15 = { style: items3, onPress, accessibilityRole: "header", children: tmp2Result };
     items3 = [tmp.section, style];
-    tmp4Result = tmp4(tmp6(6833).PressableOpacity, obj15);
+    tmp4Result = tmp4(tmp6(6835).PressableOpacity, obj15);
   } else {
     const obj28 = { style: items4, children: tmp2Result };
     items4 = [tmp.section, style];

@@ -1,17 +1,17 @@
-// Module ID: 20538
-// Function ID: 20539
+// Module ID: 20545
+// Function ID: 20546
 // Name: VerificationModal
-// Dependencies: [5, 19, 17, 20539, 5061, 1389, 1071, 21, 5218, 1188, 20540, 1113, 5750, 1506, 1266, 6852, 7884, 9244, 7672, 5884, 20544, 6925, 6934, 6931, 7321, 7382, 7383, 6926, 20545, 7415, 7330, 504, 5645, 5801, 7336, 2]
+// Dependencies: [5, 19, 17, 20546, 5061, 1389, 1071, 21, 5218, 1188, 20547, 1113, 5750, 1506, 1266, 6854, 7885, 9245, 7674, 5884, 20551, 6927, 6936, 6933, 7323, 7384, 7385, 6928, 20552, 7417, 7332, 504, 5645, 5801, 7338, 2]
 // Exports: default
 
-// Module 20538 (VerificationModal)
+// Module 20545 (VerificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1506 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PhoneVerificationStore from "PhoneVerificationStore" /* 20539 */;
+import PhoneVerificationStore from "PhoneVerificationStore" /* 20546 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -50,7 +50,7 @@ function PhoneThenEmailInterstitial(navigation) {
   });
   const Button = navigation(5750).Button;
   intl3 = navigation(1113).intl;
-  return <EmptyState Illustration={navigation(20540).VerifyPhone} title={intl.string(navigation(1113).t.KLnLIP)} body={intl2.string(navigation(1113).t.XGbCq3)}>{null}</EmptyState>;
+  return <EmptyState Illustration={navigation(20547).VerifyPhone} title={intl.string(navigation(1113).t.KLnLIP)} body={intl2.string(navigation(1113).t.XGbCq3)}>{null}</EmptyState>;
 }
 const View = react_native.View;
 ({ UserRequiredActions: c9, VerificationModalScenes: c10 } = Constants);
@@ -82,7 +82,7 @@ export default function VerificationModal() {
     const obj2 = stateFromStores(dependencyMap[33]);
     obj2.dismissKeyboard();
   }, []);
-  const Navigator = stateFromStores(7336).Navigator;
+  const Navigator = stateFromStores(7338).Navigator;
   let intl = stateFromStores(1113).intl;
   return <Navigator screens={react.useMemo(() => {
     let obj10;

@@ -1,15 +1,15 @@
-// Module ID: 11753
-// Function ID: 11754
+// Module ID: 11754
+// Function ID: 11755
 // Name: useBatchUpdateChannelSettings
-// Dependencies: [19, 7586, 6072, 1071, 572, 504, 7582, 11754, 11751, 2]
+// Dependencies: [19, 7588, 6072, 1071, 572, 504, 7584, 11755, 11752, 2]
 // Exports: default
 
-// Module 11753 (useBatchUpdateChannelSettings)
+// Module 11754 (useBatchUpdateChannelSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
 import react from "react" /* 19 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7586 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7588 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import size from "module_2" /* 2 */;
 

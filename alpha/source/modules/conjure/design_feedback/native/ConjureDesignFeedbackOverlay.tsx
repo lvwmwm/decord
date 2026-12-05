@@ -1,13 +1,13 @@
-// Module ID: 19245
-// Function ID: 19246
+// Module ID: 19247
+// Function ID: 19248
 // Name: ConjureDesignFeedbackOverlay
-// Dependencies: [32, 19, 17, 21, 5218, 575, 5645, 19246, 7859, 14953, 1113, 4370, 5736, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 5645, 19248, 7860, 14955, 1113, 4370, 5736, 2]
 // Exports: default
 
-// Module 19245 (ConjureDesignFeedbackOverlay)
+// Module 19247 (ConjureDesignFeedbackOverlay)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19246 */;
+import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

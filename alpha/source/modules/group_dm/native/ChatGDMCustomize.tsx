@@ -1,9 +1,9 @@
-// Module ID: 10542
-// Function ID: 10543
+// Module ID: 10543
+// Function ID: 10544
 // Name: ChatGDMCustomize
-// Dependencies: [5, 32, 19, 17, 5067, 1071, 21, 5218, 575, 7320, 504, 5832, 6686, 1416, 10543, 7982, 1113, 5925, 10544, 6833, 5736, 6937, 5750, 10546, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 1071, 21, 5218, 575, 7322, 504, 5832, 6688, 1416, 10544, 7983, 1113, 5925, 10545, 6835, 5736, 6939, 5750, 10547, 2]
 
-// Module 10542 (ChatGDMCustomize)
+// Module 10543 (ChatGDMCustomize)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

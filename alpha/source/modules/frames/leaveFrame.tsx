@@ -1,10 +1,10 @@
-// Module ID: 7813
-// Function ID: 7814
+// Module ID: 7815
+// Function ID: 7816
 // Name: leaveFrame
 // Dependencies: [5413, 1257, 572, 2]
 // Exports: leaveFrame
 
-// Module 7813 (leaveFrame)
+// Module 7815 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FramesStore from "FramesStore" /* 5413 */;

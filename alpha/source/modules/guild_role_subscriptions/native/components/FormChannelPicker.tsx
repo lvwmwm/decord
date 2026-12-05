@@ -1,10 +1,10 @@
-// Module ID: 20932
-// Function ID: 20933
+// Module ID: 20939
+// Function ID: 20940
 // Name: FormChannelPicker
-// Dependencies: [19, 5067, 21, 504, 5832, 17156, 6772, 6824, 5736, 1113, 5645, 20933, 2124, 2]
+// Dependencies: [19, 5067, 21, 504, 5832, 17158, 6774, 6826, 5736, 1113, 5645, 20940, 2124, 2]
 // Exports: default
 
-// Module 20932 (FormChannelPicker)
+// Module 20939 (FormChannelPicker)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
@@ -31,12 +31,12 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    const tmpResult = tmp(17156);
+    const tmpResult = tmp(17158);
     let TextIcon = tmpResult.getChannelIconComponentOrDefault(stateFromStores);
   } else {
-    TextIcon = tmp(6772).TextIcon;
+    TextIcon = tmp(6774).TextIcon;
   }
-  const TableRow = tmp(6824).TableRow;
+  const TableRow = tmp(6826).TableRow;
   if (tmp5Result == null) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: intl.string(tmp(1113).t.r2ptsz) };
     const Text = tmp(5736).Text;
@@ -49,7 +49,7 @@ export default function FormChannelPicker(channelId) {
     const obj = { guildId: importDefault, selectedChannelId: id, onChannelSelected: dependencyMap };
     id = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(20933, dependencyMap.paths);
+    const tmp2 = asyncRequire(20940, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }

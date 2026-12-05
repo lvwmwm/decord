@@ -1,21 +1,21 @@
-// Module ID: 11821
-// Function ID: 11822
+// Module ID: 11822
+// Function ID: 11823
 // Name: guildRoomConnect
-// Dependencies: [5, 502, 11822, 1071, 11824, 1287, 11825, 572, 11843, 7990, 7997, 11, 11823, 11844, 11845, 2]
+// Dependencies: [5, 502, 11823, 1071, 11825, 1287, 11826, 572, 11844, 7991, 7998, 11, 11824, 11845, 11846, 2]
 // Exports: clearGuildRoomPendingPosition, createGuildRoomNote, deleteGuildRoomNote, fetchGuildRoom, guildRoomConnect, guildRoomDisconnect, guildRoomLocalDisconnect, guildRoomObjectUpdate, guildRoomToggleLayout, guildRoomUpdate, maybeSetGuildRoomVideoOverlay, placePendingGuildRoomNote, selectGuildRoomLocalPosition, setGuildRoomRememberVideoOverlayVisibility, setGuildRoomVideoOverlayVisibility, startPendingGuildRoomNote
 
-// Module 11821 (guildRoomConnect)
+// Module 11822 (guildRoomConnect)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 11823 */;
-import GuildRoomSeats from "GuildRoomSeats" /* 11824 */;
-import GuildRoomAnalytics from "GuildRoomAnalytics" /* 11843 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11845 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 11824 */;
+import GuildRoomSeats from "GuildRoomSeats" /* 11825 */;
+import GuildRoomAnalytics from "GuildRoomAnalytics" /* 11844 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11846 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 11822 */;
+import GuildRoomStore from "GuildRoomStore" /* 11823 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, closure_6, closure_8, originalRoom, originalRoomObjects, originalRoomUsers, pendingPosition, pendingSeat, room, update;
@@ -722,7 +722,7 @@ export function maybeSetGuildRoomVideoOverlay(value, guildId, channelId) {
     obj3.dispatch(obj4);
     if (value !== videoOverlayVisibility) {
       let str = "video_overlay_closed";
-      const trackGuildRoomInteracted = tmp(11843).trackGuildRoomInteracted;
+      const trackGuildRoomInteracted = tmp(11844).trackGuildRoomInteracted;
       GuildRoomAnalytics;
       if (value) {
         str = "video_overlay_opened";

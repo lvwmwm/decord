@@ -1,7 +1,7 @@
 // Module ID: 1244
 // Function ID: 1245
 // Name: SentryUtils
-// Dependencies: [17, 3, 1245, 674, 15849, 673, 1380, 2]
+// Dependencies: [17, 3, 1245, 674, 15850, 673, 1380, 2]
 
 // Module 1244 (SentryUtils)
 import LoggerDefault from "Logger" /* 3 */;

@@ -1,22 +1,22 @@
-// Module ID: 16325
-// Function ID: 16326
+// Module ID: 16326
+// Function ID: 16327
 // Name: UserProfileEditBannerButton
-// Dependencies: [19, 17, 10283, 8741, 21, 5218, 575, 7634, 8855, 8856, 5787, 6833, 1113, 5736, 9989, 8828, 15501, 8842, 16326, 2]
+// Dependencies: [19, 17, 10284, 8742, 21, 5218, 575, 7636, 8856, 8857, 5787, 6835, 1113, 5736, 9990, 8829, 15502, 8843, 16327, 2]
 // Exports: default
 
-// Module 16325 (UserProfileEditBannerButton)
+// Module 16326 (UserProfileEditBannerButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import Pressables from "Pressables" /* 6833 */;
-import Constants from "Constants" /* 8741 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8842 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
-import PencilIcon2 from "PencilIcon" /* 9989 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15501 */;
+import Pressables from "Pressables" /* 6835 */;
+import Constants from "Constants" /* 8742 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8829 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8843 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8857 */;
+import PencilIcon2 from "PencilIcon" /* 9990 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15502 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let metroImportDefault;
 let rect;
 let size;
 let tmp2;
-const EditButtonDefault = tmp2(16326);
+const EditButtonDefault = tmp2(16327);
 function ProfilePreviewButton(userId) {
   let Text;
   let intl;

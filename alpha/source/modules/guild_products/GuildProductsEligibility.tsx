@@ -1,10 +1,10 @@
-// Module ID: 7715
-// Function ID: 7716
+// Module ID: 7717
+// Function ID: 7718
 // Name: GuildProductsEligibility
 // Dependencies: [5089, 1071, 504, 2]
 // Exports: isGuildEligibleForGuildProducts, useGuildEligibleForGuildProducts
 
-// Module 7715 (GuildProductsEligibility)
+// Module 7717 (GuildProductsEligibility)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;

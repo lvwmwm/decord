@@ -1,23 +1,23 @@
-// Module ID: 12321
-// Function ID: 12322
+// Module ID: 12322
+// Function ID: 12323
 // Name: ConjureRemovedItems
-// Dependencies: [19, 17, 21, 5218, 575, 1113, 9251, 6798, 11936, 6766, 5735, 5736, 5280, 6843, 4370, 6915, 6823, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1113, 9252, 6800, 11937, 6768, 5735, 5736, 5280, 6845, 4370, 6917, 6825, 2]
 // Exports: ConjureRemoveEverythingField, default, formatWithAppTag
 
-// Module 12321 (ConjureRemovedItems)
+// Module 12322 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import react_native from "react-native" /* 5280 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import FolderIcon from "FolderIcon" /* 6766 */;
-import AppsIcon from "AppsIcon" /* 6798 */;
-import TableCheckboxRow2 from "TableCheckboxRow" /* 6823 */;
-import FormCheckbox from "FormCheckbox" /* 6843 */;
-import TableRowGroup2 from "TableRowGroup" /* 6915 */;
-import BotTagDefault from "BotTag" /* 9251 */;
-import RobotIcon from "RobotIcon" /* 11936 */;
+import FolderIcon from "FolderIcon" /* 6768 */;
+import AppsIcon from "AppsIcon" /* 6800 */;
+import TableCheckboxRow2 from "TableCheckboxRow" /* 6825 */;
+import FormCheckbox from "FormCheckbox" /* 6845 */;
+import TableRowGroup2 from "TableRowGroup" /* 6917 */;
+import BotTagDefault from "BotTag" /* 9252 */;
+import RobotIcon from "RobotIcon" /* 11937 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;

@@ -1,15 +1,15 @@
-// Module ID: 12686
-// Function ID: 12687
+// Module ID: 12687
+// Function ID: 12688
 // Name: CheckpointCharacterUnavailableScreen
-// Dependencies: [21, 12661, 12687, 12664, 1113, 3590, 2]
+// Dependencies: [21, 12662, 12688, 12665, 1113, 3590, 2]
 // Exports: default
 
-// Module 12686 (CheckpointCharacterUnavailableScreen)
+// Module 12687 (CheckpointCharacterUnavailableScreen)
 import intl3 from "intl" /* 1113 */;
 import _modDef3590 from "module_3590" /* 3590 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12661 */;
-import CheckpointTextDefault from "CheckpointText" /* 12664 */;
-import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12687 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12662 */;
+import CheckpointTextDefault from "CheckpointText" /* 12665 */;
+import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12688 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

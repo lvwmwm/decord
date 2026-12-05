@@ -1,10 +1,10 @@
-// Module ID: 6608
-// Function ID: 6609
+// Module ID: 6609
+// Function ID: 6610
 // Name: QuarantineModeInfoAlert
 // Dependencies: [19, 1071, 21, 5218, 5820, 575, 5768, 1188, 1113, 5736, 2]
 // Exports: default
 
-// Module 6608 (QuarantineModeInfoAlert)
+// Module 6609 (QuarantineModeInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;

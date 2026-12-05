@@ -1,10 +1,10 @@
-// Module ID: 7316
-// Function ID: 7317
+// Module ID: 7318
+// Function ID: 7319
 // Name: AuthHeader
 // Dependencies: [19, 1071, 21, 5218, 5820, 575, 1188, 2]
 // Exports: default
 
-// Module 7316 (AuthHeader)
+// Module 7318 (AuthHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

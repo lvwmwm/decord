@@ -1,18 +1,18 @@
-// Module ID: 15090
-// Function ID: 15091
+// Module ID: 15091
+// Function ID: 15092
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 1113, 5736, 6944, 7989, 7985, 5924, 1258, 5227, 7422, 5750, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 1113, 5736, 6946, 7990, 7986, 5924, 1258, 5227, 7424, 5750, 2]
 // Exports: default
 
-// Module 15090 (AddFriendById)
+// Module 15091 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import TextField2 from "TextField" /* 6944 */;
-import FriendsUtils from "FriendsUtils" /* 7989 */;
+import TextField2 from "TextField" /* 6946 */;
+import FriendsUtils from "FriendsUtils" /* 7990 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -378,7 +378,7 @@ export default function _default(arg0) {
   const items7 = [closure_9(Text, obj5), , ];
   const obj6 = { returnKeyType: "done", submitBehavior: "submit", value: first2, maxLength: 120, onSubmitEditing: handleSubmitEditing, onChange: callback1, status: str2 };
   str2 = undefined;
-  const TextArea = sourcePage(7422).TextArea;
+  const TextArea = sourcePage(7424).TextArea;
   const tmp19 = constants3;
   if (first1.field === constants3.MESSAGE) {
     if (first1.status === tmp4.ERROR) {

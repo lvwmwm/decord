@@ -1,12 +1,12 @@
-// Module ID: 9921
-// Function ID: 9922
+// Module ID: 9922
+// Function ID: 9923
 // Name: IgnoreThermalStateAlert
-// Dependencies: [19, 21, 5218, 5768, 1113, 9922, 5736, 2]
+// Dependencies: [19, 21, 5218, 5768, 1113, 9923, 5736, 2]
 // Exports: IgnoreThermalStateAlert
 
-// Module 9921 (IgnoreThermalStateAlert)
+// Module 9922 (IgnoreThermalStateAlert)
 import AlertDefault from "Alert" /* 5768 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9922 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9923 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

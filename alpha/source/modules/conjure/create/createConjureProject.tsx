@@ -1,12 +1,12 @@
-// Module ID: 19491
-// Function ID: 19492
+// Module ID: 19492
+// Function ID: 19493
 // Name: createConjureProject
-// Dependencies: [5, 7828, 7783, 19492, 2]
+// Dependencies: [5, 7830, 7785, 19493, 2]
 // Exports: default
 
-// Module 19491 (createConjureProject)
+// Module 19492 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, guild_id, templateId;

@@ -1,10 +1,10 @@
-// Module ID: 15687
-// Function ID: 15688
+// Module ID: 15688
+// Function ID: 15689
 // Name: UserProfilePrivateInfoBanner
 // Dependencies: [17, 21, 5218, 575, 5736, 1113, 2]
 // Exports: default
 
-// Module 15687 (UserProfilePrivateInfoBanner)
+// Module 15688 (UserProfilePrivateInfoBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

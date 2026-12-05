@@ -1,10 +1,10 @@
-// Module ID: 9728
-// Function ID: 9729
+// Module ID: 9729
+// Function ID: 9730
 // Name: timeRequire
 // Dependencies: [10, 2]
 // Exports: default
 
-// Module 9728 (timeRequire)
+// Module 9729 (timeRequire)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 11746
-// Function ID: 11747
+// Module ID: 11747
+// Function ID: 11748
 // Name: CustomizeCommunity
-// Dependencies: [19, 17, 6090, 5089, 5411, 5251, 7436, 7437, 1071, 1392, 6073, 21, 5218, 575, 5820, 5240, 6022, 504, 5930, 11747, 11748, 1188, 1113, 5736, 7442, 7595, 7632, 7661, 1633, 11749, 7435, 7579, 7441, 7600, 1416, 1257, 5727, 1658, 5762, 11750, 5645, 7605, 2124, 6833, 7630, 7596, 2]
+// Dependencies: [19, 17, 6090, 5089, 5411, 5251, 7438, 7439, 1071, 1392, 6073, 21, 5218, 575, 5820, 5240, 6022, 504, 5930, 11748, 11749, 1188, 1113, 5736, 7444, 7597, 7634, 7663, 1633, 11750, 7437, 7581, 7443, 7602, 1416, 1257, 5727, 1658, 5762, 11751, 5645, 7607, 2124, 6835, 7632, 7598, 2]
 // Exports: default
 
-// Module 11746 (CustomizeCommunity)
+// Module 11747 (CustomizeCommunity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -14,19 +14,19 @@ import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7435 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7442 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import ConnectionCardDefault from "ConnectionCard" /* 7632 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7437 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7444 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import ConnectionCardDefault from "ConnectionCard" /* 7634 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7436 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7437 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7438 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7439 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import TextStyles from "TextStyles" /* 5820 */;
@@ -74,7 +74,7 @@ function EmptyCustomizeCommunity(setTab) {
   const tmp4 = importDefault;
   importDefault = obj2.useStateFromStores(items, () => guildId.getGuildId());
   const obj3 = { style: tmp.emptyContainer, children: items1 };
-  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 11747 : 11748) };
+  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 11748 : 11749) };
   const tmp9 = FastImageDefault;
   items1 = [closure_15(tmp9, obj4), , ];
   const obj5 = { style: tmp.emptyContainerHeader, children: intl.string(setTab(1113).t.leKHQz) };
@@ -386,7 +386,7 @@ function DropdownPrompt(guildId) {
       canBeNew: !_prompt.isNew,
       returnToCustomize: true
     };
-    obj.openLazy(asyncRequire(7605, dependencyMap.paths), "DropdownOptions", obj2);
+    obj.openLazy(asyncRequire(7607, dependencyMap.paths), "DropdownOptions", obj2);
   }, items3);
   let obj3 = { style: items4, children: items5 };
   items4 = [tmp.promptContainer, animatedStyle];
@@ -607,7 +607,7 @@ export default function CustomizeCommunity(guildId) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(11749)(guildId);
+  const tmp7 = stateFromStores(11750)(guildId);
   ({ newOnboardingPrompts, onboardingPromptsWithNewAnswers, onboardingPrompts } = tmp7);
   const items2 = [guildId, stateFromStores, stateFromStores1];
   ({ onboardingPromptsRaw, newAnswersCount } = tmp7);

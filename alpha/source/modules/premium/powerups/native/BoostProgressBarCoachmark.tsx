@@ -1,16 +1,16 @@
-// Module ID: 18190
-// Function ID: 18191
+// Module ID: 18192
+// Function ID: 18193
 // Name: BoostProgressBarCoachmark
-// Dependencies: [19, 17, 5064, 21, 5218, 9201, 1113, 2936, 5343, 11370, 2]
+// Dependencies: [19, 17, 5064, 21, 5218, 9202, 1113, 2936, 5343, 11371, 2]
 // Exports: default
 
-// Module 18190 (BoostProgressBarCoachmark)
+// Module 18192 (BoostProgressBarCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2936 from "module_2936" /* 2936 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export default function BoostProgressBarCoachmark(guild) {
     intl3 = intl4.intl;
     return obj;
   }, items2);
-  let obj = guild(11370);
+  let obj = guild(11371);
   const coachmark = obj.useCoachmark(targetRef, memo);
   return null;
 };

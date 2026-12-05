@@ -1,10 +1,10 @@
-// Module ID: 17669
-// Function ID: 17670
+// Module ID: 17671
+// Function ID: 17672
 // Name: DevToolsInAppNotificationTestingScreen
-// Dependencies: [19, 17, 6131, 5071, 5161, 5067, 5089, 5121, 1389, 1071, 21, 5218, 575, 5925, 10759, 10761, 6133, 11, 1633, 1188, 6915, 6824, 17511, 6837, 2]
+// Dependencies: [19, 17, 6131, 5071, 5161, 5067, 5089, 5121, 1389, 1071, 21, 5218, 575, 5925, 10760, 10762, 6133, 11, 1633, 1188, 6917, 6826, 17513, 6839, 2]
 // Exports: default
 
-// Module 17669 (DevToolsInAppNotificationTestingScreen)
+// Module 17671 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,9 +13,9 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
 import StickersTypes from "StickersTypes" /* 6133 */;
-import TableRowGroup2 from "TableRowGroup" /* 6915 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10759 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10761 */;
+import TableRowGroup2 from "TableRowGroup" /* 6917 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10760 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10762 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6131 */;
 import MessageRecord from "MessageRecord" /* 5161 */;

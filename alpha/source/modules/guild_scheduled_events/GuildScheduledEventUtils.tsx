@@ -1,10 +1,10 @@
-// Module ID: 9095
-// Function ID: 9096
+// Module ID: 9096
+// Function ID: 9097
 // Name: GuildScheduledEventUtils
 // Dependencies: [5073, 2173, 11, 2]
 // Exports: getNextShownUpcomingEventNoticeType
 
-// Module 9095 (GuildScheduledEventUtils)
+// Module 9096 (GuildScheduledEventUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;

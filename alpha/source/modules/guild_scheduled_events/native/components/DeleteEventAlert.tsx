@@ -1,10 +1,10 @@
-// Module ID: 14467
-// Function ID: 14468
+// Module ID: 14469
+// Function ID: 14470
 // Name: DeleteEventAlert
-// Dependencies: [5, 19, 5846, 21, 5218, 504, 9108, 5645, 5662, 1113, 5736, 2]
+// Dependencies: [5, 19, 5846, 21, 5218, 504, 9109, 5645, 5662, 1113, 5736, 2]
 // Exports: default
 
-// Module 14467 (DeleteEventAlert)
+// Module 14469 (DeleteEventAlert)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

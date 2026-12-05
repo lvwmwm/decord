@@ -1,10 +1,10 @@
-// Module ID: 17607
-// Function ID: 17608
+// Module ID: 17609
+// Function ID: 17610
 // Name: ClipboardCopyInput
-// Dependencies: [5, 19, 17, 2123, 1071, 21, 5218, 504, 7312, 7375, 7667, 6937, 2]
+// Dependencies: [5, 19, 17, 2123, 1071, 21, 5218, 504, 7314, 7377, 7669, 6939, 2]
 // Exports: default
 
-// Module 17607 (ClipboardCopyInput)
+// Module 17609 (ClipboardCopyInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

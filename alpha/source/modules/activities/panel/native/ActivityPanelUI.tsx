@@ -1,14 +1,14 @@
-// Module ID: 20045
-// Function ID: 20046
+// Module ID: 20046
+// Function ID: 20047
 // Name: ActivityPanelUI
-// Dependencies: [19, 17, 5416, 21, 20046, 20051, 18881, 7628, 5279, 20064, 20044, 2]
+// Dependencies: [19, 17, 5416, 21, 20047, 20052, 18884, 7630, 5279, 20065, 20045, 2]
 // Exports: default
 
-// Module 20045 (ActivityPanelUI)
+// Module 20046 (ActivityPanelUI)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18881 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20044 */;
-import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20064 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18884 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20045 */;
+import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20065 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,9 +25,9 @@ function renderActivityOrPIP(arg0, arg1, transitionState, transitionCleanUp) {
   const tmp = metroImportDefault;
   const tmp2 = importDefault;
   if ("pip" === arg1) {
-    tmp4 = 20046;
+    tmp4 = 20047;
   } else {
-    tmp4 = 20051;
+    tmp4 = 20052;
   }
   const obj = { transitionState, transitionCleanUp };
   return tmp(tmp2(tmp4), obj, arg0);
@@ -60,7 +60,7 @@ class BaseActivityPanelUI {
       tmp4 = closure_12;
     }, items);
     const obj = { children: items1 };
-    const LayerScope = mode(7628).LayerScope;
+    const LayerScope = mode(7630).LayerScope;
     items1 = [renderActivityPanelSystemUIManager(), ];
     const obj2 = { items: memo, renderItem: renderActivityOrPIP, getItemKey: getKey, wrapChildren };
     items1[1] = closure_7(mode(5279).TransitionGroup, obj2);

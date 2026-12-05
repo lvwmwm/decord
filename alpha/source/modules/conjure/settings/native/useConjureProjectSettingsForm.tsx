@@ -1,19 +1,19 @@
-// Module ID: 19127
-// Function ID: 19128
+// Module ID: 19130
+// Function ID: 19131
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 5124, 1071, 21, 5218, 575, 504, 5403, 5645, 1113, 4370, 7675, 5736, 7619, 9136, 7388, 6915, 6823, 19128, 19108, 19117, 19119, 6824, 13710, 2124, 13710, 19133, 15296, 19134, 19136, 2]
+// Dependencies: [5, 32, 19, 17, 5124, 1071, 21, 5218, 575, 504, 5403, 5645, 1113, 4370, 7677, 5736, 7621, 9137, 7390, 6917, 6825, 19131, 19111, 19120, 19122, 6826, 13711, 2124, 13711, 19135, 15297, 19136, 19138, 2]
 // Exports: default
 
-// Module 19127 (useConjureProjectSettingsForm)
+// Module 19130 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl15 from "intl" /* 1113 */;
+import intl13 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13710 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13711 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -234,6 +234,7 @@ const result = size.fileFinishedImporting("modules/conjure/settings/native/useCo
 export default function useConjureProjectSettingsForm(projectId, arg1) {
   let TableCheckboxRow2;
   let TableCheckboxRow3;
+  let TableCheckboxRow4;
   let _undefined;
   let c1;
   let c5;
@@ -251,7 +252,6 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   let handleNameChange;
   let handleRequireHostApprovalChange;
   let handleRoleSelectionChange;
-  let handleSmartContextChange;
   let handleUsesPreviewAppChange;
   let hostApproval;
   let iconURL;
@@ -259,8 +259,6 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   let intl10;
   let intl11;
   let intl12;
-  let intl13;
-  let intl14;
   let intl2;
   let intl3;
   let intl4;
@@ -273,7 +271,6 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   let items4;
   let items6;
   let items7;
-  let items8;
   let liveReload;
   let name;
   let nameChanged;
@@ -283,13 +280,13 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   let obj21;
   let obj24;
   let obj26;
-  let obj59;
+  let obj28;
+  let obj57;
   let onChange;
   let saveError;
   let saving;
   let selectedRoleIds;
   let sharingOptions;
-  let smartContext;
   let submit;
   let supportsCollaboration;
   let supportsCollaboratorRoles;
@@ -322,7 +319,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const showsManageServerDefault = tmp4.showsManageServerDefault;
   ({ supportsVisibility, saving, saveError, experimentalError, handleFlagChange: c5, handleSharingModeChange: c6, handleRoleSelectionChange } = tmp4);
   const ensureAppInGuild = tmp4.ensureAppInGuild;
-  ({ iconURL, description, smartContext, hostApproval, name, nameError, nameChanged, usesPreviewApp, canChangePreviewApp, supportsCollaboration, supportsCollaboratorRoles, checkingAppInGuild, canSave, handleIconChange, handleNameChange, handleDescriptionChange, handleUsesPreviewAppChange, handleLiveReloadChange, handleSmartContextChange, handleRequireHostApprovalChange, submit } = tmp4);
+  ({ iconURL, description, hostApproval, name, nameError, nameChanged, usesPreviewApp, canChangePreviewApp, supportsCollaboration, supportsCollaboratorRoles, checkingAppInGuild, canSave, handleIconChange, handleNameChange, handleDescriptionChange, handleUsesPreviewAppChange, handleLiveReloadChange, handleRequireHostApprovalChange, submit } = tmp4);
   const found = sharingOptions.find((value) => value.value === c1);
   let obj2 = require("useConjureManagedCopy");
   const isConjureManagedCopy = obj2.useIsConjureManagedCopy(projectId);
@@ -345,7 +342,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     const tmp = showsManageServerDefault;
     if (tmp) {
       let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4370.Ukbq9W) };
-      intl = intl15.intl;
+      intl = intl13.intl;
       const items = [obj];
       mapped = items;
     } else {
@@ -483,7 +480,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
               const obj = { options: sharingOptions, value, onChange };
-              const tmp2 = asyncRequire(13710, dependencyMap.paths);
+              const tmp2 = asyncRequire(13711, dependencyMap.paths);
               return openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
             }
       };
@@ -589,28 +586,22 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   }
   items4[9] = tmp17Result17;
   const obj25 = { fields: closure_10(c6, obj4), experimentalFields: closure_10(c6, obj26), canSave, saving, nameChanged, submit };
-  obj26 = { style: tmp.content, children: items8 };
-  const obj27 = { hasIcons: false, children: items7 };
+  obj26 = { style: tmp.content, children: items7 };
+  const obj27 = { hasIcons: false, children: stateFromStoresArray(TableCheckboxRow4, obj28) };
   const TableRowGroup5 = tmp7(tmp3[19]).TableRowGroup;
-  const obj28 = { label: intl11.string(tmp2(tmp3[13])["4liZ45"]), subLabel: intl12.string(tmp2(tmp3[13]).I5cl7p), checked: smartContext.checked, disabled: saving, onPress: handleSmartContextChange };
-  const TableCheckboxRow4 = tmp7(tmp3[20]).TableCheckboxRow;
+  obj28 = { label: intl11.string(tmp2(tmp3[13]).mpjaVm), subLabel: intl12.string(tmp2(tmp3[13])["2PxChh"]), checked: hostApproval.checked, disabled: saving, onPress: handleRequireHostApprovalChange };
+  TableCheckboxRow4 = tmp7(tmp3[20]).TableCheckboxRow;
   intl11 = tmp7(tmp3[12]).intl;
   intl12 = tmp7(tmp3[12]).intl;
-  items7 = [stateFromStoresArray(TableCheckboxRow4, obj28), ];
-  const obj29 = { label: intl13.string(tmp2(tmp3[13]).mpjaVm), subLabel: intl14.string(tmp2(tmp3[13])["2PxChh"]), checked: hostApproval.checked, disabled: saving, onPress: handleRequireHostApprovalChange };
-  const TableCheckboxRow5 = tmp7(tmp3[20]).TableCheckboxRow;
-  intl13 = tmp7(tmp3[12]).intl;
-  intl14 = tmp7(tmp3[12]).intl;
-  items7[1] = stateFromStoresArray(TableCheckboxRow5, obj29);
-  items8 = [tmp11(TableRowGroup5, obj27), , ];
-  const obj30 = { projectId };
-  items8[1] = stateFromStoresArray(require("host_approval/ConjureHostApproval").ConjureAllowedHostsSetting, obj30);
+  items7 = [stateFromStoresArray(TableRowGroup5, obj27), , ];
+  const obj29 = { projectId };
+  items7[1] = stateFromStoresArray(require("host_approval/ConjureHostApproval").ConjureAllowedHostsSetting, obj29);
   let tmp17Result18 = null;
   if (null != experimentalError) {
-    const obj31 = { accessibilityRole: "alert", children: stateFromStoresArray(require("Text/Text").Text, obj59) };
-    obj59 = { variant: "body-xs/normal", color: "text-feedback-critical", children: experimentalError };
-    tmp17Result18 = tmp17(tmp12, obj31);
+    const obj30 = { accessibilityRole: "alert", children: stateFromStoresArray(require("Text/Text").Text, obj57) };
+    obj57 = { variant: "body-xs/normal", color: "text-feedback-critical", children: experimentalError };
+    tmp17Result18 = tmp17(tmp12, obj30);
   }
-  items8[2] = tmp17Result18;
+  items7[2] = tmp17Result18;
   return obj25;
 };

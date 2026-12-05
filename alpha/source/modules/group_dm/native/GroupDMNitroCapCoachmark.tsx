@@ -1,16 +1,16 @@
-// Module ID: 14522
-// Function ID: 14523
+// Module ID: 14524
+// Function ID: 14525
 // Name: GroupDMNitroCapCoachmark
-// Dependencies: [32, 19, 17, 11972, 5064, 21, 11970, 11973, 9671, 5051, 1113, 10715, 11969, 11370, 2]
+// Dependencies: [32, 19, 17, 11973, 5064, 21, 11971, 11974, 9672, 5051, 1113, 10716, 11970, 11371, 2]
 // Exports: default
 
-// Module 14522 (GroupDMNitroCapCoachmark)
+// Module 14524 (GroupDMNitroCapCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10715 */;
-import GroupDMConstants from "GroupDMConstants" /* 11972 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10716 */;
+import GroupDMConstants from "GroupDMConstants" /* 11973 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -35,11 +35,11 @@ export default function GroupDMNitroCapCoachmark(channelId) {
   let obj = react;
   const children = channelId.children;
   const ref = react.useRef(null);
-  let obj2 = channelId(11970);
+  let obj2 = channelId(11971);
   const groupDMNitroAudience = obj2.useGroupDMNitroAudience();
-  const obj3 = _location(11973);
+  const obj3 = _location(11974);
   const enabled = obj3.useConfig({ location: _location }).enabled;
-  channelId(9671);
+  channelId(9672);
   if (enabled) {
     if ("entitled" === groupDMNitroAudience) {
       const items = [tmp2(5051).DismissibleContent.NITRO_GDM_CAP_COACHMARK];
@@ -77,7 +77,7 @@ export default function GroupDMNitroCapCoachmark(channelId) {
       intl3 = intl4.intl;
       return obj;
     }, items1);
-    const tmp2Result = channelId(11370);
+    const tmp2Result = channelId(11371);
     const coachmark = tmp2Result.useCoachmark(ref, memo);
     return <View ref={ref} collapsable={false}>{children}</View>;
   }

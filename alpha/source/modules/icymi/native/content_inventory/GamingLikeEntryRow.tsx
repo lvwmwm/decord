@@ -1,22 +1,22 @@
-// Module ID: 18985
-// Function ID: 18986
+// Module ID: 18988
+// Function ID: 18989
 // Name: GamingLikeEntryRow
-// Dependencies: [19, 17, 1389, 21, 15561, 8657, 15566, 18936, 575, 504, 6518, 9321, 7640, 8655, 9354, 9363, 8653, 18986, 2124, 8949, 8975, 18988, 1113, 18990, 5736, 5274, 9047, 11, 671, 6833, 5930, 18991, 2]
+// Dependencies: [19, 17, 1389, 21, 15562, 8658, 15567, 18939, 575, 504, 6519, 9322, 7642, 8656, 9355, 9364, 8654, 18989, 2124, 8950, 8976, 18991, 1113, 18993, 5736, 5274, 9048, 11, 671, 6835, 5930, 18994, 2]
 // Exports: default
 
-// Module 18985 (GamingLikeEntryRow)
+// Module 18988 (GamingLikeEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8653 */;
-import utils from "utils" /* 8657 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8949 */;
-import BadgesAll from "Badges" /* 15561 */;
-import TrendingType from "TrendingType" /* 15566 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8654 */;
+import utils from "utils" /* 8658 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8950 */;
+import BadgesAll from "Badges" /* 15562 */;
+import TrendingType from "TrendingType" /* 15567 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18936 */;
+import createICYMIStyles from "createICYMIStyles" /* 18939 */;
 import size_mod from "module_2" /* 2 */;
 
 let Badge, GameShareModal;
@@ -165,7 +165,7 @@ export default function GamingLikeEntryRow(content) {
   }, items2);
   const items3 = [content];
   const callback1 = react.useCallback(() => {
-    const promise = asyncRequire(18986, dependencyMap.paths);
+    const promise = asyncRequire(18989, dependencyMap.paths);
     promise.then((GameShareModal) => {
       GameShareModal = GameShareModal.GameShareModal;
       if (null != GameShareModal) {

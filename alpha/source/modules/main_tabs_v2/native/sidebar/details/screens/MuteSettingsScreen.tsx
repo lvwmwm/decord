@@ -1,15 +1,15 @@
-// Module ID: 19838
-// Function ID: 19839
+// Module ID: 19839
+// Function ID: 19840
 // Name: MuteSettingsScreen
-// Dependencies: [19, 17, 5067, 5089, 5160, 1389, 9040, 1071, 21, 5218, 575, 8238, 7588, 7583, 10810, 6824, 1188, 10812, 5736, 1113, 5832, 10813, 1505, 11409, 10809, 1506, 563, 1381, 9039, 1633, 2]
+// Dependencies: [19, 17, 5067, 5089, 5160, 1389, 9041, 1071, 21, 5218, 575, 8239, 7590, 7585, 10811, 6826, 1188, 10813, 5736, 1113, 5832, 10814, 1505, 11410, 10810, 1506, 563, 1381, 9040, 1633, 2]
 
-// Module 19838 (MuteSettingsScreen)
+// Module 19839 (MuteSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import react_native2 from "react-native" /* 9040 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10810 */;
-import threadActionSheets from "threadActionSheets" /* 11409 */;
+import react_native2 from "react-native" /* 9041 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 10811 */;
+import threadActionSheets from "threadActionSheets" /* 11410 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -52,8 +52,8 @@ function UnmuteOptions(channel) {
     obj.handleUnmutePress(channel.id, channel.guild_id);
   }, items);
   const obj2 = { icon: closure_10(Icon, obj3), label: closure_10(Text, obj4), onPress: callback, start: true, end: true };
-  const TableRow = channel(6824).TableRow;
-  obj3 = { disableColor: true, source: navigation(10812) };
+  const TableRow = channel(6826).TableRow;
+  obj3 = { disableColor: true, source: navigation(10813) };
   Icon = channel(1188).Icon;
   obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: format(prop, obj5) };
   Text = channel(5736).Text;
@@ -64,9 +64,9 @@ function UnmuteOptions(channel) {
   obj6 = channel(5832);
   items1 = [closure_10(TableRow, obj2), ];
   const obj7 = { muteConfig, type: isPrivateResult ? MuteSettingType.DM : MuteSettingType.CHANNEL };
-  const tmp7 = navigation(10813);
+  const tmp7 = navigation(10814);
   isPrivateResult = channel.isPrivate();
-  MuteSettingType = channel(10813).MuteSettingType;
+  MuteSettingType = channel(10814).MuteSettingType;
   items1[1] = closure_10(tmp7, obj7);
   return closure_11(View, obj);
 }

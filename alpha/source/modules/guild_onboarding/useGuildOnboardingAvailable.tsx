@@ -1,10 +1,10 @@
-// Module ID: 11745
-// Function ID: 11746
+// Module ID: 11746
+// Function ID: 11747
 // Name: useGuildOnboardingAvailable
 // Dependencies: [5123, 1071, 504, 2]
 // Exports: default, isGuildOnboardingAvailable
 
-// Module 11745 (useGuildOnboardingAvailable)
+// Module 11746 (useGuildOnboardingAvailable)
 import Constants from "Constants" /* 1071 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import size from "module_2" /* 2 */;

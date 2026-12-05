@@ -1,16 +1,16 @@
-// Module ID: 20527
-// Function ID: 20528
+// Module ID: 20534
+// Function ID: 20535
 // Name: UrgentSystemDMManagerBase
-// Dependencies: [5067, 5121, 1389, 20528, 1071, 7825, 7587, 2]
+// Dependencies: [5067, 5121, 1389, 20535, 1071, 7827, 7589, 2]
 
-// Module 20527 (UrgentSystemDMManagerBase)
+// Module 20534 (UrgentSystemDMManagerBase)
 import Constants from "Constants" /* 1071 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7825 */;
-import Constants2 from "Constants" /* 20528 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7827 */;
+import Constants2 from "Constants" /* 20535 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 function maybeShowUrgentMessageModal(handleShowUrgentMessageAlert) {

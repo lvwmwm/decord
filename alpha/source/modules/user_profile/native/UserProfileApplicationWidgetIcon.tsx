@@ -1,10 +1,10 @@
-// Module ID: 14885
-// Function ID: 14886
+// Module ID: 14887
+// Function ID: 14888
 // Name: UserProfileApplicationWidgetIcon
 // Dependencies: [21, 5218, 575, 5930, 2]
 // Exports: default
 
-// Module 14885 (UserProfileApplicationWidgetIcon)
+// Module 14887 (UserProfileApplicationWidgetIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5930 */;

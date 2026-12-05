@@ -1,14 +1,14 @@
-// Module ID: 8228
-// Function ID: 8229
+// Module ID: 8229
+// Function ID: 8230
 // Name: CardSection
-// Dependencies: [19, 17, 1071, 21, 5218, 5820, 575, 8229, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 5820, 575, 8230, 2]
 // Exports: default
 
-// Module 8228 (CardSection)
+// Module 8229 (CardSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8229 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8230 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

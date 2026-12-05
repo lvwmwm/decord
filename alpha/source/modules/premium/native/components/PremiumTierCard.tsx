@@ -1,10 +1,10 @@
-// Module ID: 14041
-// Function ID: 14042
+// Module ID: 14042
+// Function ID: 14043
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1391, 6015, 21, 5218, 575, 5763, 1091, 5930, 2178, 14042, 14043, 8585, 10088, 10142, 10143, 6826, 2]
+// Dependencies: [19, 17, 1391, 6015, 21, 5218, 575, 5763, 1091, 5930, 2178, 14043, 14044, 8586, 10089, 10143, 10144, 6828, 2]
 // Exports: default
 
-// Module 14041 (PremiumTierCard)
+// Module 14042 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -23,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp8;
-const Card_Card = tmp8(6826);
+const Card_Card = tmp8(6828);
 const View = react_native.View;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const getPremiumGradientColor = ColorConstants.getPremiumGradientColor;
@@ -61,11 +61,11 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14042);
-  } else if (PremiumTypes.TIER_1 === premiumType) {
     tmp5Result = tmp5(14043);
+  } else if (PremiumTypes.TIER_1 === premiumType) {
+    tmp5Result = tmp5(14044);
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = tmp5(8585);
+    tmp5Result = tmp5(8586);
   }
   const items = [metroRequire(tmp7, obj), , ];
   const items1 = [tmp.wumpusLogo, ];
@@ -80,11 +80,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, source: tmp5Result4 };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result4 = tmp5(10088);
+    tmp5Result4 = tmp5(10089);
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result4 = tmp5(10142);
-  } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result4 = tmp5(10143);
+  } else if (PremiumTypes.TIER_2 === premiumType) {
+    tmp5Result4 = tmp5(10144);
   }
   const obj5 = { children: items };
   items[1] = metroRequire(tmp5Result3, obj4);

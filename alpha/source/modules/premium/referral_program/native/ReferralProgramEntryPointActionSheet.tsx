@@ -1,17 +1,17 @@
-// Module ID: 19956
-// Function ID: 19957
+// Module ID: 19957
+// Function ID: 19958
 // Name: ReferralProgramEntryPointActionSheet
-// Dependencies: [19, 17, 5064, 21, 5218, 575, 5645, 13870, 2124, 7620, 5930, 8573, 5736, 1113, 5750, 2]
+// Dependencies: [19, 17, 5064, 21, 5218, 575, 5645, 13871, 2124, 7622, 5930, 8574, 5736, 1113, 5750, 2]
 // Exports: default
 
-// Module 19956 (ReferralProgramEntryPointActionSheet)
+// Module 19957 (ReferralProgramEntryPointActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef8573 from "module_8573" /* 8573 */;
+import _modDef8574 from "module_8574" /* 8574 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -53,16 +53,16 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(13870, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj.openLazy(asyncRequire(13871, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
   }, items1);
   let obj = { onDismiss: callback1, children: closure_7(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = markAsDismissed(7620).BottomSheet;
+  const BottomSheet = markAsDismissed(7622).BottomSheet;
   const obj3 = { source: obj4, style: tmp.image };
-  obj4 = { uri: _modDef8573 };
+  obj4 = { uri: _modDef8574 };
   const tmp4 = FastImageDefault;
   items2 = [closure_6(tmp4, obj3), , , ];
   const obj5 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: intl.string(markAsDismissed(1113).t.u1CFbS) };

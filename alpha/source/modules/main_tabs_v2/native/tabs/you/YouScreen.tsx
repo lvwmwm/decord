@@ -1,10 +1,10 @@
-// Module ID: 19743
-// Function ID: 19744
+// Module ID: 19744
+// Function ID: 19745
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 7815, 2193, 16486, 9042, 1389, 18793, 1071, 1073, 5064, 7685, 21, 1658, 10613, 5218, 1361, 575, 671, 5395, 563, 1113, 6833, 16349, 15519, 15511, 8828, 15501, 5743, 1266, 8760, 1633, 8834, 6022, 15507, 5397, 1499, 5043, 1506, 19744, 1416, 8843, 7293, 9584, 8855, 9918, 8838, 15499, 7661, 8803, 5175, 5051, 9671, 5930, 19745, 12780, 7628, 19753, 19754, 5279, 19755, 8804, 8809, 15504, 1089, 11320, 8782, 19757, 12022, 8757, 8747, 8233, 8308, 14597, 9711, 2]
+// Dependencies: [32, 19, 17, 7817, 2193, 16488, 9043, 1389, 18795, 1071, 1073, 5064, 7687, 21, 1658, 10614, 5218, 1361, 575, 671, 5395, 563, 1113, 6835, 16350, 15520, 15512, 8829, 15502, 5743, 1266, 8761, 1633, 8835, 6022, 15508, 5397, 1499, 5043, 1506, 19745, 1416, 8844, 7295, 9585, 8856, 9919, 8839, 15500, 7663, 8804, 5175, 5051, 9672, 5930, 19746, 12781, 7630, 19754, 19755, 5279, 19756, 8805, 8810, 15505, 1089, 11321, 8783, 19758, 12023, 8758, 8748, 8234, 8309, 14599, 9712, 2]
 // Exports: default
 
-// Module 19743 (YouScreen)
+// Module 19744 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -14,22 +14,22 @@ import intl4 from "intl" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9584 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10613 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15511 */;
-import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 15519 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16349 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9585 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10614 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15512 */;
+import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 15520 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16350 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16486 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16488 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9043 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouConstants from "YouConstants" /* 18793 */;
-import Constants from "Constants" /* 7685 */;
+import YouConstants from "YouConstants" /* 18795 */;
+import Constants from "Constants" /* 7687 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658_mod from "module_1658" /* 1658 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -79,7 +79,7 @@ function BackButton(paddingTop) {
   }
   const obj3 = { style: items1, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, onPress: handleBackButtonPress, children: closure_21(BackIconWithBadge.CloseIconWithBadgeOnSide, { count: stateFromStores }) };
   items1 = [tmp.backButton, { top: paddingTop }];
-  const PressableOpacity = tmp2(6833).PressableOpacity;
+  const PressableOpacity = tmp2(6835).PressableOpacity;
   return closure_21(PressableOpacity, obj3);
 }
 function OverflowMenuButton(user) {

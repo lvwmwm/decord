@@ -1,14 +1,14 @@
-// Module ID: 11592
-// Function ID: 11593
+// Module ID: 11593
+// Function ID: 11594
 // Name: EducationIcon
-// Dependencies: [19, 21, 575, 5929, 11591, 2]
+// Dependencies: [19, 21, 575, 5929, 11592, 2]
 // Exports: EducationIcon
 
-// Module 11592 (EducationIcon)
+// Module 11593 (EducationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 11591 */;
+import AssetRegistry from "AssetRegistry" /* 11592 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

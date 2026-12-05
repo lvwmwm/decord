@@ -1,11 +1,11 @@
-// Module ID: 17787
-// Function ID: 17788
+// Module ID: 17789
+// Function ID: 17790
 // Name: CollectiblesShopOpenTriggerPoint
-// Dependencies: [5635, 10169, 2]
+// Dependencies: [5635, 10170, 2]
 
-// Module 17787 (CollectiblesShopOpenTriggerPoint)
+// Module 17789 (CollectiblesShopOpenTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5635 */;
-import Helpers from "Helpers" /* 10169 */;
+import Helpers from "Helpers" /* 10170 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.COLLECTIBLES_SHOP_OPEN, { location: "collectibles shop open" });

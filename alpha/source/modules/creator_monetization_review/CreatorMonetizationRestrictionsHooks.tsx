@@ -1,13 +1,13 @@
-// Module ID: 7710
-// Function ID: 7711
+// Module ID: 7712
+// Function ID: 7713
 // Name: CreatorMonetizationRestrictionsHooks
-// Dependencies: [19, 5143, 5089, 1071, 7711, 7712, 504, 5142, 2]
+// Dependencies: [19, 5143, 5089, 1071, 7713, 7714, 504, 5142, 2]
 // Exports: useIsMonetizationReapplicationDisabled, useShouldHideGuildPurchaseEntryPoints, useShouldRestrictUpdatingCreatorMonetizationSettings
 
-// Module 7710 (CreatorMonetizationRestrictionsHooks)
+// Module 7712 (CreatorMonetizationRestrictionsHooks)
 import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5143 */;
-import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7711 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7712 */;
+import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7713 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7714 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;

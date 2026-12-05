@@ -1,19 +1,19 @@
-// Module ID: 18341
-// Function ID: 18342
+// Module ID: 18343
+// Function ID: 18344
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8950, 21, 575, 5218, 5647, 18342, 5388, 504, 14769, 8068, 1113, 2712, 7889, 5930, 5736, 2]
+// Dependencies: [19, 17, 8951, 21, 575, 5218, 5647, 18344, 5388, 504, 14771, 8069, 1113, 2712, 7890, 5930, 5736, 2]
 // Exports: default
 
-// Module 18341 (WaterwheelsDiscoverHeader)
+// Module 18343 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7889 */;
-import useGameRecordsDefault from "useGameRecords" /* 14769 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18342 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7890 */;
+import useGameRecordsDefault from "useGameRecords" /* 14771 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18344 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8950 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8951 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -114,8 +114,8 @@ export default function WaterwheelsDiscoverHeader(status) {
     tmp14Result = closure_7(closure_5, obj3);
     tmp9 = closure_7;
   } else if (0 === stateFromStoresArray.length) {
-    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2712.SCFT8N), icon: closure_7(tmp2(7889).GameControllerIcon, { size: "sm" }), onPress: openPicker };
-    const IconButton = tmp2(8068).IconButton;
+    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2712.SCFT8N), icon: closure_7(tmp2(7890).GameControllerIcon, { size: "sm" }), onPress: openPicker };
+    const IconButton = tmp2(8069).IconButton;
     intl2 = tmp2(1113).intl;
     tmp14Result = closure_7(IconButton, obj4);
     tmp9 = closure_7;

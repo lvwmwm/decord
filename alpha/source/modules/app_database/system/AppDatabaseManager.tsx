@@ -1,13 +1,13 @@
-// Module ID: 9760
-// Function ID: 9761
+// Module ID: 9761
+// Function ID: 9762
 // Name: AppDatabaseManager
-// Dependencies: [32, 502, 3, 5113, 5097, 572, 9761, 2]
+// Dependencies: [32, 502, 3, 5113, 5097, 572, 9762, 2]
 
-// Module 9760 (AppDatabaseManager)
+// Module 9761 (AppDatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5113 */;
-import actions2 from "actions" /* 9761 */;
+import actions2 from "actions" /* 9762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

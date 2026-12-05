@@ -1,10 +1,10 @@
-// Module ID: 6817
-// Function ID: 6818
+// Module ID: 6819
+// Function ID: 6820
 // Name: MarkupRulesUtils
 // Dependencies: [2]
 // Exports: isStaticRouteIconType, smartOutput
 
-// Module 6817 (MarkupRulesUtils)
+// Module 6819 (MarkupRulesUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupRulesUtils.tsx");

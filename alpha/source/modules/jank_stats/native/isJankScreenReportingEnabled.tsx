@@ -1,10 +1,10 @@
-// Module ID: 18030
-// Function ID: 18031
+// Module ID: 18032
+// Function ID: 18033
 // Name: isJankScreenReportingEnabled
 // Dependencies: [1381, 5093, 5175, 2]
 // Exports: isJankScreenReportingEnabled
 
-// Module 18030 (isJankScreenReportingEnabled)
+// Module 18032 (isJankScreenReportingEnabled)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import DeviceUtils from "DeviceUtils" /* 5175 */;
 import size from "module_2" /* 2 */;

@@ -1,21 +1,21 @@
-// Module ID: 11477
-// Function ID: 11478
+// Module ID: 11478
+// Function ID: 11479
 // Name: ChannelFollowSuccessAlert
-// Dependencies: [19, 21, 11478, 11479, 11480, 11481, 11482, 11483, 1113, 5218, 6022, 5225, 10326, 12, 5768, 5930, 5736, 2]
+// Dependencies: [19, 21, 11479, 11480, 11481, 11482, 11483, 11484, 1113, 5218, 6022, 5225, 10327, 12, 5768, 5930, 5736, 2]
 // Exports: default
 
-// Module 11477 (ChannelFollowSuccessAlert)
+// Module 11478 (ChannelFollowSuccessAlert)
 import _modDef12 from "module_12" /* 12 */;
 import intl3 from "intl" /* 1113 */;
 import AlertDefault from "Alert" /* 5768 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 11478 */;
-import AssetRegistry2 from "AssetRegistry" /* 11479 */;
-import AssetRegistry3 from "AssetRegistry" /* 11480 */;
-import AssetRegistry4 from "AssetRegistry" /* 11481 */;
-import AssetRegistry5 from "AssetRegistry" /* 11482 */;
-import AssetRegistry6 from "AssetRegistry" /* 11483 */;
+import AssetRegistry from "AssetRegistry" /* 11479 */;
+import AssetRegistry2 from "AssetRegistry" /* 11480 */;
+import AssetRegistry3 from "AssetRegistry" /* 11481 */;
+import AssetRegistry4 from "AssetRegistry" /* 11482 */;
+import AssetRegistry5 from "AssetRegistry" /* 11483 */;
+import AssetRegistry6 from "AssetRegistry" /* 11484 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -84,12 +84,12 @@ export default function ChannelFollowSuccessAlert(arg0) {
   const tmp6 = obj.isThemeDark(tmp4) ? items1 : items;
   _require = tmp6;
   items = [tmp6];
-  const tmp5Result = require("module_10326");
+  const tmp5Result = require("module_10327");
   const stableMemo = tmp5Result.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(closure_0);
   }, items);
-  const tmp5Result2 = require("module_10326");
+  const tmp5Result2 = require("module_10327");
   const stableMemo1 = tmp5Result2.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(items2);

@@ -1,26 +1,26 @@
-// Module ID: 9316
-// Function ID: 9317
+// Module ID: 9317
+// Function ID: 9318
 // Name: SecureFramesUserVerificationBottomSheet
-// Dependencies: [32, 19, 17, 5428, 1389, 9300, 1071, 21, 5218, 575, 9305, 9317, 9280, 9308, 504, 9309, 7825, 5831, 9299, 9302, 8774, 9318, 5645, 5925, 1113, 7620, 7619, 7676, 5736, 9310, 5735, 5750, 2]
+// Dependencies: [32, 19, 17, 5428, 1389, 9301, 1071, 21, 5218, 575, 9306, 9318, 9281, 9309, 504, 9310, 7827, 5831, 9300, 9303, 8775, 9319, 5645, 5925, 1113, 7622, 7621, 7678, 5736, 9311, 5735, 5750, 2]
 // Exports: default
 
-// Module 9316 (SecureFramesUserVerificationBottomSheet)
+// Module 9317 (SecureFramesUserVerificationBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import UserActionCreators from "UserActionCreators" /* 7825 */;
-import CheckmarkLargeBoldIcon2 from "CheckmarkLargeBoldIcon" /* 8774 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9299 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9302 */;
-import XLargeBoldIcon2 from "XLargeBoldIcon" /* 9318 */;
+import UserActionCreators from "UserActionCreators" /* 7827 */;
+import CheckmarkLargeBoldIcon2 from "CheckmarkLargeBoldIcon" /* 8775 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9300 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9303 */;
+import XLargeBoldIcon2 from "XLargeBoldIcon" /* 9319 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9300 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9301 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   let obj11;
   let tmp17;
   let tmp18;
-  const f97369 = () => {
+  const f97382 = () => {
     const obj = SecureFramesUtils;
     return obj.getUserVerifyStateText(memo, name);
   };
@@ -137,8 +137,8 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   const name = obj9.useName(guildId, channelId, stateFromStores2);
   const items5 = [memo, name];
   const items6 = [channelId, memo, userId];
-  [tmp17, tmp18] = _slicedToArray(fingerprintUserKey.useMemo(f97369, items5), 2);
-  const tmp16 = _slicedToArray(fingerprintUserKey.useMemo(f97369, items5), 2);
+  [tmp17, tmp18] = _slicedToArray(fingerprintUserKey.useMemo(f97382, items5), 2);
+  const tmp16 = _slicedToArray(fingerprintUserKey.useMemo(f97382, items5), 2);
   const effect1 = fingerprintUserKey.useEffect(() => {
     if (stateFromStores.OTHER_USER_ALREADY_VERIFIED !== memo) {
       if (stateFromStores.MATCH !== memo) {

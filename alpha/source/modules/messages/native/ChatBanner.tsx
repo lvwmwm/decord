@@ -1,20 +1,20 @@
-// Module ID: 11637
-// Function ID: 11638
+// Module ID: 11638
+// Function ID: 11639
 // Name: ChatBanner
-// Dependencies: [19, 17, 5790, 5411, 11638, 1071, 21, 5218, 575, 11639, 11640, 504, 11, 1258, 5599, 7582, 5736, 1113, 5750, 7743, 8238, 6833, 7579, 11642, 2]
+// Dependencies: [19, 17, 5790, 5411, 11639, 1071, 21, 5218, 575, 11640, 11641, 504, 11, 1258, 5599, 7584, 5736, 1113, 5750, 7745, 8239, 6835, 7581, 11643, 2]
 // Exports: default
 
-// Module 11637 (ChatBanner)
+// Module 11638 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
-import ChatOverlayConstants from "ChatOverlayConstants" /* 11638 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11639 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11640 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8239 */;
+import ChatOverlayConstants from "ChatOverlayConstants" /* 11639 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11640 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11641 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
@@ -115,7 +115,7 @@ function ArchivedLockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7743);
+  let obj = channel(7745);
   let canUnarchiveThread = obj.useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
@@ -178,7 +178,7 @@ function LockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7743);
+  let obj = channel(7745);
   let isThreadModerator = obj.useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
@@ -248,7 +248,7 @@ function NewMessagesChatBar(channel) {
       let obj2 = { style: tmp.newMessageBar, children: items1 };
       const obj3 = { accessibilityRole: "button", style: tmp.newMessageBarTextContainer, onPress: handleScrollToNewMessages, children: closure_12(Text, obj4) };
       const tmp8 = isEstimatedResult ? t.wvtbbG : t["BctFH/"];
-      const PressableOpacity = tmp2(6833).PressableOpacity;
+      const PressableOpacity = tmp2(6835).PressableOpacity;
       obj4 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl.format(tmp8, obj5) };
       Text = tmp2(5736).Text;
       intl = tmp2(1113).intl;
@@ -265,10 +265,10 @@ function NewMessagesChatBar(channel) {
             },
         children: closure_12(XSmallBoldIcon, obj7)
       };
-      const PressableOpacity2 = tmp2(6833).PressableOpacity;
+      const PressableOpacity2 = tmp2(6835).PressableOpacity;
       intl2 = tmp2(1113).intl;
       obj7 = { size: "sm", color: nativeDefault.colors.WHITE };
-      XSmallBoldIcon = tmp2(11642).XSmallBoldIcon;
+      XSmallBoldIcon = tmp2(11643).XSmallBoldIcon;
       items1[1] = closure_12(PressableOpacity2, obj6);
       tmp5 = closure_13(closure_4, obj2);
     }

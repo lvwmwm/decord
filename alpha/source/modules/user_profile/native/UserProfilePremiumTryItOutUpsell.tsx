@@ -1,17 +1,17 @@
-// Module ID: 16466
-// Function ID: 16467
+// Module ID: 16468
+// Function ID: 16469
 // Name: UserProfilePremiumTryItOutUpsell
-// Dependencies: [19, 7685, 21, 5218, 16396, 1633, 1658, 5747, 1113, 2]
+// Dependencies: [19, 7687, 21, 5218, 16397, 1633, 1658, 5747, 1113, 2]
 // Exports: default
 
-// Module 16466 (UserProfilePremiumTryItOutUpsell)
+// Module 16468 (UserProfilePremiumTryItOutUpsell)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import Constants from "Constants" /* 7685 */;
-import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16396 */;
+import Constants from "Constants" /* 7687 */;
+import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16397 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

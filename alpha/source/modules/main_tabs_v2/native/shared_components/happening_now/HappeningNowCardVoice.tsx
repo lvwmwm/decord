@@ -1,19 +1,19 @@
-// Module ID: 18116
-// Function ID: 18117
+// Module ID: 18118
+// Function ID: 18119
 // Name: HappeningNowCardVoice
-// Dependencies: [19, 17, 8589, 1389, 5424, 17210, 1071, 21, 5218, 1258, 12091, 2124, 18099, 17211, 6793, 15591, 18109, 8592, 504, 12, 1257, 5831, 1113, 2]
+// Dependencies: [19, 17, 8590, 1389, 5424, 17212, 1071, 21, 5218, 1258, 12092, 2124, 18101, 17213, 6795, 15592, 18111, 8593, 504, 12, 1257, 5831, 1113, 2]
 // Exports: useVoiceChannelUsers
 
-// Module 18116 (HappeningNowCardVoice)
+// Module 18118 (HappeningNowCardVoice)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17210 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17212 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import Fragment from "Fragment" /* 21 */;

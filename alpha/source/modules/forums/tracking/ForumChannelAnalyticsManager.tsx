@@ -1,9 +1,9 @@
-// Module ID: 8250
-// Function ID: 8251
+// Module ID: 8251
+// Function ID: 8252
 // Name: ForumChannelAnalyticsManager
 // Dependencies: [5067, 2]
 
-// Module 8250 (ForumChannelAnalyticsManager)
+// Module 8251 (ForumChannelAnalyticsManager)
 import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 

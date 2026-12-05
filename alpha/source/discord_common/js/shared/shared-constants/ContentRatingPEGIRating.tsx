@@ -1,9 +1,9 @@
-// Module ID: 6810
-// Function ID: 6811
+// Module ID: 6812
+// Function ID: 6813
 // Name: ContentRatingPEGIRating
 // Dependencies: [2]
 
-// Module 6810 (ContentRatingPEGIRating)
+// Module 6812 (ContentRatingPEGIRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5]), IS_ADULT_ONLY: new Set([]) };

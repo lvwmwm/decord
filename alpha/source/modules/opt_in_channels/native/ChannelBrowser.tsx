@@ -1,27 +1,27 @@
-// Module ID: 11752
-// Function ID: 11753
+// Module ID: 11753
+// Function ID: 11754
 // Name: ChannelBrowser
-// Dependencies: [32, 19, 17, 9752, 7580, 5148, 5089, 6072, 1071, 5064, 21, 1381, 6691, 10794, 6817, 5218, 575, 5736, 7320, 11753, 504, 11755, 5250, 5051, 11751, 7388, 7594, 6826, 6833, 1113, 6947, 5930, 11757, 5832, 5280, 6915, 6843, 5727, 6722, 6823, 6836, 1188, 2]
+// Dependencies: [32, 19, 17, 9753, 7582, 5148, 5089, 6072, 1071, 5064, 21, 1381, 6693, 10795, 6819, 5218, 575, 5736, 7322, 11754, 504, 11756, 5250, 5051, 11752, 7390, 7596, 6828, 6835, 1113, 6949, 5930, 11758, 5832, 5280, 6917, 6845, 5727, 6724, 6825, 6838, 1188, 2]
 // Exports: default
 
-// Module 11752 (ChannelBrowser)
+// Module 11753 (ChannelBrowser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6817 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10794 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6819 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10795 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9752 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import NewChannelsStore from "NewChannelsStore" /* 9753 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7582 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import MarkupUtils from "MarkupUtils" /* 6691 */;
+import MarkupUtils from "MarkupUtils" /* 6693 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -121,7 +121,7 @@ let closure_20 = react.memo(function CategoryRow(channel) {
     children: closure_13(tmp11, { children: items1 })
   };
   str = "text";
-  const PressableOpacity = channel(6833).PressableOpacity;
+  const PressableOpacity = channel(6835).PressableOpacity;
   if ("null" !== channel.id) {
     str = checkboxA11yNative.accessibilityRole;
   }
@@ -131,12 +131,12 @@ let closure_20 = react.memo(function CategoryRow(channel) {
   }
   items1 = [, ];
   const obj4 = { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 };
-  items1[0] = closure_12(channel(6915).TableRowGroupTitle, obj4);
+  items1[0] = closure_12(channel(6917).TableRowGroupTitle, obj4);
   let tmp10Result = null;
   tmp11 = closure_14;
   if ("null" !== channel.id) {
     const obj5 = { style: tmp.selectAllContainer, children: items2 };
-    const obj6 = { style: tmp.selectAllCheckbox, children: closure_12(channel(6843).FormCheckbox, obj7) };
+    const obj6 = { style: tmp.selectAllCheckbox, children: closure_12(channel(6845).FormCheckbox, obj7) };
     obj7 = { checked: stateFromStores };
     items2 = [closure_12(View, obj6), ];
     const obj8 = { variant: "body-xs/semibold", color: "interactive-text-default", children: intl.string(channel(1113).t.mSQwnW) };

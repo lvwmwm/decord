@@ -1,14 +1,14 @@
-// Module ID: 10998
-// Function ID: 10999
+// Module ID: 10999
+// Function ID: 11000
 // Name: NatureIcon
-// Dependencies: [19, 21, 575, 5929, 10999, 2]
+// Dependencies: [19, 21, 575, 5929, 11000, 2]
 // Exports: NatureIcon
 
-// Module 10998 (NatureIcon)
+// Module 10999 (NatureIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 10999 */;
+import AssetRegistry from "AssetRegistry" /* 11000 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

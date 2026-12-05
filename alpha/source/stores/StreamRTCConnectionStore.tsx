@@ -1,7 +1,7 @@
 // Module ID: 5792
 // Function ID: 5793
 // Name: StreamRTCConnectionStore
-// Dependencies: [2144, 502, 2136, 5601, 5428, 1071, 5793, 38, 5795, 12, 5797, 9323, 572, 5451, 1381, 504, 5907, 2]
+// Dependencies: [2144, 502, 2136, 5601, 5428, 1071, 5793, 38, 5795, 12, 5797, 9324, 572, 5451, 1381, 504, 5907, 2]
 
 // Module 5792 (StreamRTCConnectionStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -12,7 +12,7 @@ import Constants2 from "Constants" /* 5793 */;
 import StreamRTCConnectionDefault from "StreamRTCConnection" /* 5795 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
 import canSpectateDefault from "canSpectate" /* 5907 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9323 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9324 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -27,7 +27,7 @@ let c9;
 let obj2;
 let tmp;
 const BaseConnectionEvent = tmp(5451);
-const f90818 = (destroy, arg1) => {
+const f90825 = (destroy, arg1) => {
   let str = "receiver-disconnect";
   destroy = destroy.destroy;
   if (destroy.isOwner) {
@@ -206,12 +206,12 @@ if (MediaEngineStore.isSupported()) {
     CONNECTION_OPEN: function handleConnectionOpen(sessionId) {
         sessionId = sessionId.sessionId;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f90818);
+        const item = arr.forEach(closure_18, f90825);
       },
     CONNECTION_CLOSED: function handleConnectionClosed() {
         let c3 = null;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f90818);
+        const item = arr.forEach(closure_18, f90825);
       },
     RTC_CONNECTION_STATE: handleRtcAction,
     RTC_CONNECTION_PING: handleRtcAction,
@@ -314,7 +314,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
         const arr = _modDef12;
         const item = arr.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;

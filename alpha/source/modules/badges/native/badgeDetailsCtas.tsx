@@ -1,22 +1,22 @@
-// Module ID: 13841
-// Function ID: 13842
+// Module ID: 13842
+// Function ID: 13843
 // Name: badgeDetailsCtas
-// Dependencies: [1071, 1073, 5395, 1506, 8742, 1113, 5918, 8233, 8308, 7661, 9683, 6083, 9678, 10315, 2]
+// Dependencies: [1071, 1073, 5395, 1506, 8743, 1113, 5918, 8234, 8309, 7663, 9684, 6083, 9679, 10316, 2]
 // Exports: getBadgeDetailsCta
 
-// Module 13841 (badgeDetailsCtas)
+// Module 13842 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1113 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import openURLDefault from "openURL" /* 5918 */;
 import QuestContent from "QuestContent" /* 6083 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
-import BadgeId from "BadgeId" /* 8742 */;
-import QuestsEligibility from "QuestsEligibility" /* 9678 */;
-import QuestUtils from "QuestUtils" /* 9683 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
+import BadgeId from "BadgeId" /* 8743 */;
+import QuestsEligibility from "QuestsEligibility" /* 9679 */;
+import QuestUtils from "QuestUtils" /* 9684 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -25,7 +25,7 @@ let obj4;
 let obj5;
 let tmp;
 const Link = tmp(1506);
-const openUserSettings = tmp(8233);
+const openUserSettings = tmp(8234);
 const UserSettingsSections = Constants.UserSettingsSections;
 const constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 let obj = { [BadgeId.BadgeId.STAFF]: obj2, [BadgeId.BadgeId.PREMIUM_TENURE]: obj3, [BadgeId.BadgeId.GUILD_BOOSTER]: obj4, [BadgeId.BadgeId.ORB_PROFILE]: obj5 };

@@ -1,10 +1,10 @@
-// Module ID: 9463
-// Function ID: 9464
+// Module ID: 9464
+// Function ID: 9465
 // Name: GameProfileSkeletonPulse
 // Dependencies: [19, 5219, 1658, 5762, 504, 2]
 // Exports: useSkeletonPulseStyle
 
-// Module 9463 (GameProfileSkeletonPulse)
+// Module 9464 (GameProfileSkeletonPulse)
 import get_initialized from "get initialized" /* 504 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import react from "react" /* 19 */;

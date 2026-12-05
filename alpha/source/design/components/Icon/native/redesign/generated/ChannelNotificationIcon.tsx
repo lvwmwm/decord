@@ -1,14 +1,14 @@
-// Module ID: 10731
-// Function ID: 10732
+// Module ID: 10732
+// Function ID: 10733
 // Name: ChannelNotificationIcon
-// Dependencies: [19, 21, 575, 5929, 10732, 2]
+// Dependencies: [19, 21, 575, 5929, 10733, 2]
 // Exports: ChannelNotificationIcon
 
-// Module 10731 (ChannelNotificationIcon)
+// Module 10732 (ChannelNotificationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 10732 */;
+import AssetRegistry from "AssetRegistry" /* 10733 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

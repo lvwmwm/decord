@@ -1,24 +1,24 @@
-// Module ID: 19311
-// Function ID: 19312
+// Module ID: 19313
+// Function ID: 19314
 // Name: ConjureMessageRow
-// Dependencies: [19, 17, 1389, 21, 5218, 19305, 19312, 19313, 575, 19267, 7776, 19284, 19224, 19314, 19148, 504, 19322, 19323, 19324, 19317, 19262, 19202, 19084, 19315, 5736, 1113, 19321, 19325, 19326, 19327, 19328, 19329, 19339, 4370, 19346, 19348, 19349, 19210, 19350, 19399, 19137, 19400, 19266, 19402, 19434, 19445, 19334, 19447, 19449, 19450, 19451, 19453, 19276, 2]
+// Dependencies: [19, 17, 1389, 21, 5218, 19307, 19314, 19315, 575, 19269, 7778, 19286, 19226, 19316, 19150, 504, 19324, 19325, 19326, 19319, 19264, 19204, 19087, 19317, 5736, 1113, 19323, 19327, 19328, 19329, 19330, 19340, 4370, 19347, 19349, 19350, 19212, 19351, 19400, 19139, 19401, 19268, 19403, 19435, 19446, 19335, 19448, 19450, 19451, 19452, 19454, 19278, 2]
 
-// Module 19311 (ConjureMessageRow)
+// Module 19313 (ConjureMessageRow)
 import nativeDefault from "native" /* 575 */;
-import conjureChatTurns from "conjureChatTurns" /* 7776 */;
-import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 19202 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19210 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19224 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19262 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19267 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19276 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19284 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19305 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19312 */;
-import ConjureRepliedMessage from "ConjureRepliedMessage" /* 19313 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19317 */;
-import ConjureChatRestore from "ConjureChatRestore" /* 19322 */;
-import ConjureActivityBox from "ConjureActivityBox" /* 19350 */;
+import conjureChatTurns from "conjureChatTurns" /* 7778 */;
+import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 19204 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19212 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19226 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19264 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19269 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19278 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19286 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19307 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19314 */;
+import ConjureRepliedMessage from "ConjureRepliedMessage" /* 19315 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19319 */;
+import ConjureChatRestore from "ConjureChatRestore" /* 19324 */;
+import ConjureActivityBox from "ConjureActivityBox" /* 19351 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -39,24 +39,22 @@ let obj4;
 let obj5;
 let obj6;
 let obj7;
-let obj8;
 let rect;
 let rect1;
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 let Fragment = Fragment_mod;
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { row: obj2, rowGroupStart: obj3, boundaryRow: obj4, avatar: rect, spoken: obj5, avatarSpoken: rect1, avatarSpokenReplying: obj6, header: obj7, activityBox: obj8 };
+let obj = { row: obj2, rowGroupStart: obj3, avatar: rect, spoken: obj4, avatarSpoken: rect1, avatarSpokenReplying: obj5, header: obj6, activityBox: obj7 };
 obj2 = { position: "relative", paddingLeft: ConjureNativeStatusLine.MESSAGE_CONTENT_INSET, paddingRight: ConjureNativeStatusLine.MESSAGE_EDGE_INSET, paddingVertical: conjureNativeChatLayout.ROW_PAD, gap: conjureNativeChatLayout.BLOCK_GAP };
 createStyles = createStyles.createStyles;
 obj3 = { marginTop: conjureNativeChatLayout.GROUP_GAP };
-obj4 = { paddingHorizontal: ConjureNativeStatusLine.MESSAGE_EDGE_INSET, paddingVertical: conjureNativeChatLayout.ROW_PAD };
 rect = { position: "absolute", left: ConjureNativeStatusLine.MESSAGE_EDGE_INSET, top: conjureNativeChatLayout.ROW_PAD };
-obj5 = { position: "relative", gap: conjureNativeChatLayout.BLOCK_GAP };
+obj4 = { position: "relative", gap: conjureNativeChatLayout.BLOCK_GAP };
 rect1 = { left: ConjureNativeStatusLine.MESSAGE_EDGE_INSET - ConjureNativeStatusLine.MESSAGE_CONTENT_INSET, top: 0 };
-obj6 = { top: ConjureRepliedMessage.REPLY_PREVIEW_HEIGHT + conjureNativeChatLayout.BLOCK_GAP };
-obj7 = { marginBottom: -nativeDefault.space.PX_4 };
-obj8 = { marginLeft: -conjureNativeChatLayout.RAIL_INDENT };
+obj5 = { top: ConjureRepliedMessage.REPLY_PREVIEW_HEIGHT + conjureNativeChatLayout.BLOCK_GAP };
+obj6 = { marginBottom: -nativeDefault.space.PX_4 };
+obj7 = { marginLeft: -conjureNativeChatLayout.RAIL_INDENT };
 let closure_10 = createStyles(obj);
 const memoResult = react.memo(function ConjureMessageRow(projectId) {
   let StopIcon;
@@ -81,12 +79,11 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
   let obj14;
   let obj16;
   let obj18;
+  let obj19;
   let obj20;
-  let obj21;
-  let obj22;
-  let obj29;
-  let obj33;
-  let obj39;
+  let obj27;
+  let obj31;
+  let obj37;
   let obj5;
   let obj7;
   let onAnswerClarification;
@@ -271,31 +268,31 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
   if ("" === trimmed) {
     if (null == user_id) {
       if ("user" === message.role) {
-        let tmp93Result;
+        let tmp90Result;
         if ("" === trimmed) {
-          let tmp93Result2;
+          let tmp90Result2;
           if (null == memo4) {
-            tmp93Result2 = null;
+            tmp90Result2 = null;
           }
-          return tmp93Result2;
+          return tmp90Result2;
         }
         let obj3 = { style: items8, onLongPress: tmp24, accessible: false, children: items12 };
-        let tmp95 = null;
-        const tmp94 = onToggleChecklist;
+        let tmp92 = null;
+        const tmp91 = onToggleChecklist;
         if (groupStart) {
           let obj4 = { style: tmp.avatar, children: replied(tmp12(tmp13[23]).ConjureUserAvatar, obj5) };
           obj5 = { userId: message.user_id };
-          tmp95 = replied(planSuperseded, obj4);
+          tmp92 = replied(planSuperseded, obj4);
         }
-        items12 = [tmp95, , , , ];
-        let tmp98 = null;
+        items12 = [tmp92, , , , ];
+        let tmp95 = null;
         if (groupStart) {
           const obj6 = { style: tmp.header, children: replied(projectId(tmp13[23]).ConjureUserHeader, obj7) };
           obj7 = { userId: null, at: null };
-          ({ user_id: obj55.userId, created_at: obj55.at } = message);
-          tmp98 = replied(planSuperseded, obj6);
+          ({ user_id: obj53.userId, created_at: obj53.at } = message);
+          tmp95 = replied(planSuperseded, obj6);
         }
-        items12[1] = tmp98;
+        items12[1] = tmp95;
         if ("" !== trimmed) {
           let combined;
           const Text3 = tmp12(tmp13[24]).Text;
@@ -304,13 +301,13 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
             const _HermesInternal = HermesInternal;
             combined = "" + intl3.string(tmp12(tmp13[25]).t.KD6OJJ) + ": " + conjureMentionNames;
           }
-          let tmp104 = null;
+          let tmp101 = null;
           const obj8 = { variant: "body-md/normal", color: "text-default", accessibilityLabel: combined, children: items13 };
           if (null != memo4) {
             const obj9 = { label: memo4.label, variant: "body-md/medium" };
-            tmp104 = replied(tmp19(tmp13[26]), obj9);
+            tmp101 = replied(tmp19(tmp13[26]), obj9);
           }
-          items13 = [tmp104, , ];
+          items13 = [tmp101, , ];
           let str5 = null;
           if (null != memo4) {
             str5 = null;
@@ -321,57 +318,49 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
           items13[1] = str5;
           const obj10 = { text: trimmed, variant: "body-md/normal" };
           items13[2] = replied(tmp19(tmp13[27]), obj10);
-          tmp93Result = tmp93(Text3, obj8);
+          tmp90Result = tmp90(Text3, obj8);
         } else {
-          tmp93Result = null;
+          tmp90Result = null;
         }
-        items12[2] = tmp93Result;
-        let tmp107 = null;
+        items12[2] = tmp90Result;
+        let tmp104 = null;
         if (null != tmp15) {
           const obj11 = { projectId, attachments: tmp15 };
-          tmp107 = replied(tmp19(tmp13[28]), obj11);
+          tmp104 = replied(tmp19(tmp13[28]), obj11);
         }
-        items12[3] = tmp107;
-        let tmp109 = null;
+        items12[3] = tmp104;
+        let tmp106 = null;
         if (null != message.agentReaction) {
           const obj12 = { reaction: message.agentReaction };
-          tmp109 = replied(tmp19(tmp13[29]), obj12);
+          tmp106 = replied(tmp19(tmp13[29]), obj12);
         }
-        items12[4] = tmp109;
-        tmp93Result2 = tmp93(tmp94, obj3);
-      } else if ("context_boundary" === message.kind) {
-        let tmp89 = null;
-        if (null != message.contextSwitch) {
-          const obj13 = { style: tmp.boundaryRow, children: replied(tmp19(tmp13[30]), obj14) };
-          obj14 = { projectId, contextSwitch: message.contextSwitch };
-          tmp89 = replied(planSuperseded, obj13);
-        }
-        return tmp89;
+        items12[4] = tmp106;
+        tmp90Result2 = tmp90(tmp91, obj3);
       } else {
         if ("project_event" === message.kind) {
           if (null != message.projectEvent) {
-            const obj15 = { style: items8, children: replied(tmp19(tmp13[31]), obj16) };
-            obj16 = { projectId, askId: null, event: null, onInputFocusChange: tmp2 };
+            const obj13 = { style: items8, children: replied(tmp19(tmp13[30]), obj14) };
+            obj14 = { projectId, askId: null, event: null, onInputFocusChange: tmp2 };
             ({ id: obj48.askId, projectEvent: obj48.event } = message);
-            return replied(planSuperseded, obj15);
+            return replied(planSuperseded, obj13);
           }
         }
         if ("publish_notice" === message.kind) {
           if (null != message.publishNotice) {
-            const obj17 = { style: items8, children: replied(tmp19(tmp13[32]), obj18) };
-            obj18 = { projectId, notice: message.publishNotice };
-            return replied(planSuperseded, obj17);
+            const obj15 = { style: items8, children: replied(tmp19(tmp13[31]), obj16) };
+            obj16 = { projectId, notice: message.publishNotice };
+            return replied(planSuperseded, obj15);
           }
         }
         if (true === message.interrupted) {
-          const obj19 = { style: items8, children: replied(planSuperseded, obj20) };
-          obj20 = { style: tmp.activityBox, children: replied(tmp19Result, obj21) };
-          obj21 = { line: intl2.string(tmp19(tmp13[33]).oOmBdX), live: false, settled: true, inGutter: true, glyph: replied(StopIcon, obj22) };
+          const obj17 = { style: items8, children: replied(planSuperseded, obj18) };
+          obj18 = { style: tmp.activityBox, children: replied(tmp19Result, obj19) };
+          obj19 = { line: intl2.string(tmp19(tmp13[32]).oOmBdX), live: false, settled: true, inGutter: true, glyph: replied(StopIcon, obj20) };
           tmp19Result = tmp19(tmp13[5]);
           intl2 = tmp12(tmp13[25]).intl;
-          obj22 = { size: "refresh_sm", color: tmp19(tmp13[8]).colors.TEXT_MUTED };
-          StopIcon = tmp12(tmp13[34]).StopIcon;
-          return replied(planSuperseded, obj19);
+          obj20 = { size: "refresh_sm", color: tmp19(tmp13[8]).colors.TEXT_MUTED };
+          StopIcon = tmp12(tmp13[33]).StopIcon;
+          return replied(planSuperseded, obj17);
         } else {
           let provisionalTodo;
           let tmp56Result20;
@@ -408,7 +397,7 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
             tmp30 = secretRequest;
           }
           if ("open" === secretRequestStatus) {
-            const tmp12Result12 = projectId(tmp13[35]);
+            const tmp12Result12 = projectId(tmp13[34]);
             tmp12Result12.activeAwaitingUser(message, isNewest);
           }
           let tmp34 = null;
@@ -481,9 +470,9 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
               }
             }
           }
-          const obj23 = { steps: message.steps, content: trimmed, hasProposal: null != proposal, hasLiveClarification: null != clarification, hasAttachments: null != tmp15 };
-          const tmp12Result13 = projectId(tmp13[36]);
-          const turnPresentation = tmp12Result13.resolveTurnPresentation(obj23);
+          const obj21 = { steps: message.steps, content: trimmed, hasProposal: null != proposal, hasLiveClarification: null != clarification, hasAttachments: null != tmp15 };
+          const tmp12Result13 = projectId(tmp13[35]);
+          const turnPresentation = tmp12Result13.resolveTurnPresentation(obj21);
           ({ showsClosingMessage, replyKey: c23 } = turnPresentation);
           let tmp45 = memo.steps.length > 0;
           const closingContent = turnPresentation.closingContent;
@@ -523,7 +512,7 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
               }
             }
           }
-          const tmp12Result14 = projectId(tmp13[36]);
+          const tmp12Result14 = projectId(tmp13[35]);
           const turnLeadsWithStretchResult = tmp12Result14.turnLeadsWithStretch(tmp45, turnPresentation);
           c24 = turnLeadsWithStretchResult;
           const found = memo1.filter((hasWork) => hasWork.hasWork);
@@ -535,21 +524,21 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
           const tmp12Result15 = projectId(tmp13[10]);
           const tmp49 = !tmp12Result15.turnSettled(message);
           closure_26 = tmp49;
-          const obj24 = { turnActive: tmp49 };
+          const obj22 = { turnActive: tmp49 };
           const tmp12Result16 = projectId(tmp13[9]);
-          open = tmp12Result16.turnLifecycle(memo1, obj24).open;
+          open = tmp12Result16.turnLifecycle(memo1, obj22).open;
           let avatarSpokenReplying = groupStart && null != replied;
           let tmp53Result = null;
           const tmp51 = closure_9;
           if (avatarSpokenReplying) {
-            const obj25 = { replied, onJump: tmp55 };
+            const obj23 = { replied, onJump: tmp55 };
             tmp55 = undefined;
             const tmp19Result6 = tmp19(tmp13[7]);
             const tmp53 = replied;
             if (null != onJumpToReplied) {
               tmp55 = callback2;
             }
-            tmp53Result = tmp53(tmp19Result6, obj25);
+            tmp53Result = tmp53(tmp19Result6, obj23);
           }
           const items14 = [tmp53Result, , ];
           const items15 = [, , ];
@@ -557,22 +546,22 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
           if (avatarSpokenReplying) {
             avatarSpokenReplying = tmp.avatarSpokenReplying;
           }
-          const obj26 = { children: items14 };
+          const obj24 = { children: items14 };
           items15[2] = avatarSpokenReplying;
-          const obj27 = { style: items15, children: replied(projectId(tmp13[23]).ConjureAvatar, {}) };
-          items14[1] = replied(planSuperseded, obj27);
-          const obj28 = { style: tmp.header, children: replied(projectId(tmp13[23]).ConjureHeader, obj29) };
-          obj29 = { at: message.created_at };
-          items14[2] = replied(planSuperseded, obj28);
-          const tmp50Result = onJumpToReplied(tmp51, obj26);
-          const obj30 = { style: items8, onLongPress: tmp24, accessible: false, children: null };
+          const obj25 = { style: items15, children: replied(projectId(tmp13[23]).ConjureAvatar, {}) };
+          items14[1] = replied(planSuperseded, obj25);
+          const obj26 = { style: tmp.header, children: replied(projectId(tmp13[23]).ConjureHeader, obj27) };
+          obj27 = { at: message.created_at };
+          items14[2] = replied(planSuperseded, obj26);
+          const tmp50Result = onJumpToReplied(tmp51, obj24);
+          const obj28 = { style: items8, onLongPress: tmp24, accessible: false, children: null };
           let tmp56Result = null;
           const tmp59 = onToggleChecklist;
           if (turnLeadsWithStretchResult) {
             tmp56Result = null;
             if (groupStart) {
-              const obj31 = { style: tmp.spoken, children: tmp50Result };
-              tmp56Result = tmp56(tmp57, obj31);
+              const obj29 = { style: tmp.spoken, children: tmp50Result };
+              tmp56Result = tmp56(tmp57, obj29);
             }
           }
           const items16 = [
@@ -645,15 +634,15 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
                                   items16[2] = tmp50Result2;
                                   let tmp56Result16 = null;
                                   if (null != tmp32) {
-                                    const obj32 = { style: tmp.spoken, children: replied(Text2, obj33) };
-                                    obj33 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(tmp19(tmp13[33]).YR8A2v) };
+                                    const obj30 = { style: tmp.spoken, children: replied(Text2, obj31) };
+                                    obj31 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(tmp19(tmp13[32]).YR8A2v) };
                                     Text2 = tmp12(tmp13[24]).Text;
                                     intl = tmp12(tmp13[25]).intl;
-                                    tmp56Result16 = tmp56(tmp57, obj32);
+                                    tmp56Result16 = tmp56(tmp57, obj30);
                                   }
                                   items16[3] = tmp56Result16;
-                                  obj30.children = items16;
-                                  return onJumpToReplied(tmp59, obj30);
+                                  obj28.children = items16;
+                                  return onJumpToReplied(tmp59, obj28);
                                 }
                               }
                             }
@@ -667,7 +656,7 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
             }
           }
           let tmp62 = null;
-          const obj34 = { style: tmp.spoken, children: items17 };
+          const obj32 = { style: tmp.spoken, children: items17 };
           if (groupStart) {
             tmp62 = null;
             if (!turnLeadsWithStretchResult) {
@@ -677,47 +666,47 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
           items17 = [tmp62, , , , , , , , , , , , , , ];
           let tmp56Result17 = null;
           if (showsClosingMessage) {
-            const obj35 = { source: closingContent };
-            tmp56Result17 = tmp56(tmp19(tmp13[37]), obj35);
+            const obj33 = { source: closingContent };
+            tmp56Result17 = tmp56(tmp19(tmp13[36]), obj33);
           }
           items17[1] = tmp56Result17;
           let tmp56Result18 = null;
           if ("side_reply" === message.kind) {
-            const obj36 = { variant: "body-xs/normal", color: "text-muted", children: tmp12Result17.midTurnCaption(message.acknowledges) };
+            const obj34 = { variant: "body-xs/normal", color: "text-muted", children: tmp12Result17.midTurnCaption(message.acknowledges) };
             const Text = tmp12(tmp13[24]).Text;
-            tmp12Result17 = projectId(tmp13[39]);
-            tmp56Result18 = tmp56(Text, obj36);
+            tmp12Result17 = projectId(tmp13[38]);
+            tmp56Result18 = tmp56(Text, obj34);
           }
           items17[2] = tmp56Result18;
           let tmp56Result19 = null;
           if (null != tmp15) {
-            const obj37 = { projectId, attachments: tmp15 };
-            tmp56Result19 = tmp56(tmp19(tmp13[28]), obj37);
+            const obj35 = { projectId, attachments: tmp15 };
+            tmp56Result19 = tmp56(tmp19(tmp13[28]), obj35);
           }
           items17[3] = tmp56Result19;
           if (null != items18) {
-            const tmp19Result7 = tmp19(tmp13[40]);
-            const tmp19Result8 = tmp19(tmp13[41]);
+            const tmp19Result7 = tmp19(tmp13[39]);
+            const tmp19Result8 = tmp19(tmp13[40]);
             if (items18 == null) {
               items18 = [];
             }
-            const obj38 = { children: replied(tmp19Result8, obj39) };
-            obj39 = { todos: items18, provisional: provisionalTodo, agents: memo3, live: tmp12Result18.checklistLive(message), superseded: checklistSuperseded, expanded: checklistExpanded, onToggleExpanded: callback };
-            tmp12Result18 = projectId(tmp13[42]);
-            tmp56Result20 = tmp56(tmp19Result7, obj38);
+            const obj36 = { children: replied(tmp19Result8, obj37) };
+            obj37 = { todos: items18, provisional: provisionalTodo, agents: memo3, live: tmp12Result18.checklistLive(message), superseded: checklistSuperseded, expanded: checklistExpanded, onToggleExpanded: callback };
+            tmp12Result18 = projectId(tmp13[41]);
+            tmp56Result20 = tmp56(tmp19Result7, obj36);
           } else {
             tmp56Result20 = null;
           }
           items17[4] = tmp56Result20;
           let tmp56Result21 = null;
           if (null != proposal) {
-            const obj40 = { projectId, proposal, version: planVersion, superseded: planSuperseded, expanded: planExpanded, onToggleExpanded: callback1, onApprove: onApprovePlan };
-            tmp56Result21 = tmp56(tmp19(tmp13[43]), obj40);
+            const obj38 = { projectId, proposal, version: planVersion, superseded: planSuperseded, expanded: planExpanded, onToggleExpanded: callback1, onApprove: onApprovePlan };
+            tmp56Result21 = tmp56(tmp19(tmp13[42]), obj38);
           }
           items17[5] = tmp56Result21;
           let tmp56Result22 = null;
           if (null != clarification) {
-            const obj41 = {
+            const obj39 = {
               projectId,
               clarification,
               onSubmit: onAnswerClarification,
@@ -726,12 +715,12 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
                         },
               onInputFocusChange: onCardInputFocusChange
             };
-            tmp56Result22 = tmp56(tmp19(tmp13[44]), obj41);
+            tmp56Result22 = tmp56(tmp19(tmp13[43]), obj39);
           }
           items17[6] = tmp56Result22;
           let tmp56Result23 = null;
           if (null != tmp41) {
-            const obj42 = {
+            const obj40 = {
               projectId,
               request: tmp41,
               canSend,
@@ -740,38 +729,38 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
                         },
               onInputFocusChange: onCardInputFocusChange
             };
-            tmp56Result23 = tmp56(tmp19(tmp13[45]), obj42);
+            tmp56Result23 = tmp56(tmp19(tmp13[44]), obj40);
           }
           items17[7] = tmp56Result23;
           let tmp56Result24 = null;
           if (null != tmp30) {
-            const obj43 = { projectId, kind: "keys", cardId: message.render_id, request: tmp30, status: secretRequestStatus, awaiting: tmp32 };
-            tmp56Result24 = tmp56(tmp19(tmp13[46]), obj43);
+            const obj41 = { projectId, kind: "keys", cardId: message.render_id, request: tmp30, status: secretRequestStatus, awaiting: tmp32 };
+            tmp56Result24 = tmp56(tmp19(tmp13[45]), obj41);
           }
           items17[8] = tmp56Result24;
           let tmp56Result25 = null;
           if (null != tmp34) {
-            const obj44 = { projectId, kind: "settings", request: tmp34, askId: message.id, onInputFocusChange: tmp2 };
-            tmp56Result25 = tmp56(tmp19(tmp13[46]), obj44);
+            const obj42 = { projectId, kind: "settings", request: tmp34, askId: message.id, onInputFocusChange: tmp2 };
+            tmp56Result25 = tmp56(tmp19(tmp13[45]), obj42);
           }
           items17[9] = tmp56Result25;
           let tmp56Result26 = null;
           if (null != tmp28) {
-            const obj45 = { projectId, cta: tmp28 };
-            tmp56Result26 = tmp56(tmp19(tmp13[47]), obj45);
+            const obj43 = { projectId, cta: tmp28 };
+            tmp56Result26 = tmp56(tmp19(tmp13[46]), obj43);
           }
           items17[10] = tmp56Result26;
           let tmp56Result27 = null;
           if (null != ideas) {
-            const obj46 = { ideas, onPick: onPickIdea };
-            tmp56Result27 = tmp56(tmp19(tmp13[48]), obj46);
+            const obj44 = { ideas, onPick: onPickIdea };
+            tmp56Result27 = tmp56(tmp19(tmp13[47]), obj44);
           }
           items17[11] = tmp56Result27;
           let tmp56Result28 = null;
           if (null != restoreProposal) {
-            const obj47 = { proposal: restoreProposal, onRestore: fn };
+            const obj45 = { proposal: restoreProposal, onRestore: fn };
             fn = undefined;
-            const tmp19Result9 = tmp19(tmp13[49]);
+            const tmp19Result9 = tmp19(tmp13[48]);
             if (isNewest) {
               if (null != onRestoreVersion) {
                 fn = () => {
@@ -786,30 +775,30 @@ const memoResult = react.memo(function ConjureMessageRow(projectId) {
                 };
               }
             }
-            tmp56Result28 = tmp56(tmp19Result9, obj47);
+            tmp56Result28 = tmp56(tmp19Result9, obj45);
           }
           items17[12] = tmp56Result28;
           let tmp56Result29 = null;
           if (null != prop) {
-            const obj49 = { projectId, proposal: prop, current: isNewest };
-            tmp56Result29 = tmp56(tmp19(tmp13[50]), obj49);
+            const obj46 = { projectId, proposal: prop, current: isNewest };
+            tmp56Result29 = tmp56(tmp19(tmp13[49]), obj46);
           }
           items17[13] = tmp56Result29;
           let tmp56Result30 = null;
           if (null != tmp38) {
-            const obj50 = { projectId, change: tmp38, current: isNewest, onReply: fn2 };
+            const obj47 = { projectId, change: tmp38, current: isNewest, onReply: fn2 };
             fn2 = undefined;
-            const tmp19Result10 = tmp19(tmp13[51]);
+            const tmp19Result10 = tmp19(tmp13[50]);
             if (canSend) {
               fn2 = (implementation_prompt) => {
                 const obj = conjureAttachmentDrafts;
                 return obj.sendConjureCardReply(projectId, implementation_prompt);
               };
             }
-            tmp56Result30 = tmp56(tmp19Result10, obj50);
+            tmp56Result30 = tmp56(tmp19Result10, obj47);
           }
           items17[14] = tmp56Result30;
-          tmp50Result2 = tmp50(tmp57, obj34);
+          tmp50Result2 = tmp50(tmp57, obj32);
         }
       }
     }

@@ -1,21 +1,21 @@
-// Module ID: 11510
-// Function ID: 11511
+// Module ID: 11511
+// Function ID: 11512
 // Name: SummaryStore
-// Dependencies: [32, 5634, 8980, 5067, 5089, 5411, 5121, 6072, 1389, 11511, 8981, 504, 11, 1088, 11512, 572, 11513, 12, 2]
+// Dependencies: [32, 5634, 8981, 5067, 5089, 5411, 5121, 6072, 1389, 11512, 8982, 504, 11, 1088, 11513, 572, 11514, 12, 2]
 
-// Module 11510 (SummaryStore)
+// Module 11511 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _mod8981 from "module_8981" /* 8981 */;
-import SummaryConstants from "SummaryConstants" /* 11511 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11512 */;
-import Summary from "Summary" /* 11513 */;
+import _mod8982 from "module_8982" /* 8982 */;
+import SummaryConstants from "SummaryConstants" /* 11512 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11513 */;
+import Summary from "Summary" /* 11514 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5634 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8980 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 8981 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
@@ -30,7 +30,7 @@ let dependencyMap, findIndexResult, flag, id, results, startId;
 function handleQuickSwitcherUpdate() {
   results = QuickSwitcherStore.getProps().results;
   const found = results.filter((type) => {
-    const tmp = type.type === _mod8981.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
+    const tmp = type.type === _mod8982.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
     return tmp;
   });
   closure_24 = found.map((record) => record.record.id);

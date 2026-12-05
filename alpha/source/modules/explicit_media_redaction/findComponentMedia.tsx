@@ -1,68 +1,53 @@
-// Module ID: 6535
-// Function ID: 6536
+// Module ID: 6536
+// Function ID: 6537
 // Name: findComponentMedia
-// Dependencies: [2122, 6151, 2]
+// Dependencies: [2122, 6151, 6152, 2]
 
-// Module 6535 (findComponentMedia)
+// Module 6536 (findComponentMedia)
 import Server from "Server" /* 2122 */;
+import getComponentChildren from "getComponentChildren" /* 6151 */;
+import MediaTypes from "MediaTypes" /* 6152 */;
 import size from "module_2" /* 2 */;
+
+let type;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/findComponentMedia.tsx");
 function findComponentMedia(arg0) {
-  const f91918 = (type) => {
-    type = type.type;
-    if (Server.ComponentType.MEDIA_GALLERY === type) {
-      const items = type.items;
-      return items.map((media) => media.media);
-    } else if (Server.ComponentType.THUMBNAIL === type) {
-      return type.media;
-    } else if (Server.ComponentType.FILE === type) {
-      return type.file;
-    } else if (Server.ComponentType.SECTION === type) {
-      let mapped;
-      const components2 = type.components;
-      const items1 = [];
-      const arraySpreadResult = HermesBuiltin.arraySpread(items1, components2.flatMap(findComponentMedia), 0);
-      if (null != type.accessory) {
-        const accessory = type.accessory;
-        const _Array = Array;
-        let obj = accessory;
-        if (!Array.isArray(accessory)) {
-          const items2 = [accessory];
-          obj = items2;
-        }
-        const flatMapResult = obj.flatMap(f91918);
-        mapped = flatMapResult.map(f91919);
-      } else {
-        mapped = [];
-      }
-      HermesBuiltin.arraySpread(items1, mapped, arraySpreadResult);
-      return items1;
-    } else {
-      if (Server.ComponentType.ACTION_ROW !== type) {
-        if (Server.ComponentType.CONTAINER !== type) {
-          return [];
-        }
-      }
-      const components = type.components;
-      return components.flatMap(findComponentMedia);
-    }
-  };
-  const f91919 = (item) => {
-    let toUnfurledMediaItemResult = item;
-    if ("proxy_url" in item) {
-      const obj = closure_1_0(closure_1_1[1]);
-      toUnfurledMediaItemResult = obj.toUnfurledMediaItem(item);
-    }
-    return toUnfurledMediaItemResult;
-  };
   let obj = arg0;
   if (!Array.isArray(arg0)) {
     let items = [arg0];
     obj = items;
   }
-  let flatMapResult = obj.flatMap(f91918);
-  return flatMapResult.map(f91919);
+  const flatMapResult = obj.flatMap((type) => {
+    let mapped;
+    type = type.type;
+    if (Server.ComponentType.THUMBNAIL === type) {
+      const items = [type.media];
+      mapped = items;
+    } else if (Server.ComponentType.MEDIA_GALLERY === type) {
+      const items1 = type.items;
+      mapped = items1.map((media) => media.media);
+    } else if (Server.ComponentType.FILE === type) {
+      const items2 = [type.file];
+      mapped = items2;
+    } else {
+      mapped = [];
+      const type2 = type.type;
+    }
+    const items3 = [...mapped];
+    const tmp2Result = getComponentChildren;
+    const componentChildren = tmp2Result.getComponentChildren(type);
+    HermesBuiltin.arraySpread(items3, componentChildren.flatMap(findComponentMedia), tmp4);
+    return items3;
+  });
+  return flatMapResult.map((item) => {
+    let toUnfurledMediaItemResult = item;
+    if ("proxy_url" in item) {
+      const obj = MediaTypes;
+      toUnfurledMediaItemResult = obj.toUnfurledMediaItem(item);
+    }
+    return toUnfurledMediaItemResult;
+  });
 }
 
 export default findComponentMedia;

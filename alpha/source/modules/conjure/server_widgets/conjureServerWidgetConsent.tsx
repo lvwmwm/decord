@@ -1,15 +1,15 @@
-// Module ID: 15651
-// Function ID: 15652
+// Module ID: 15652
+// Function ID: 15653
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 14766, 15640, 15652, 7819, 14771, 14774, 1113, 4370, 14773, 1244, 14882, 5852, 7861, 1382, 2]
+// Dependencies: [5, 14768, 15641, 15653, 7821, 14773, 14776, 1113, 4370, 14775, 1244, 14884, 5852, 7862, 1382, 2]
 // Exports: getConjureServerWidgetConsentRequest, isTurningOnConjureServerWidget
 
-// Module 15651 (conjureServerWidgetConsent)
+// Module 15652 (conjureServerWidgetConsent)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14774 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14776 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14766 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15640 */;
+import WidgetStore from "WidgetStore" /* 14768 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15641 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

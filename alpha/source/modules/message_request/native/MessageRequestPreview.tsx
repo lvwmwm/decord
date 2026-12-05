@@ -1,9 +1,9 @@
-// Module ID: 19854
-// Function ID: 19855
+// Module ID: 19855
+// Function ID: 19856
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5160, 1071, 21, 5218, 5820, 575, 13412, 504, 1258, 1113, 8545, 6526, 1188, 2]
+// Dependencies: [19, 17, 5160, 1071, 21, 5218, 5820, 575, 13413, 504, 1258, 1113, 8546, 6527, 1188, 2]
 
-// Module 19854 (MessageRequestPreview)
+// Module 19855 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(13412);
+  let obj = channel(13413);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
@@ -91,7 +91,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
       }
       if (null != content) {
         if ("" !== message.content) {
-          const content1 = message(8545)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
+          const content1 = message(8546)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
           const _Array = Array;
           if (!Array.isArray(content1)) {
             flag = true;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
         }
       }
       if (null != message) {
-        const tmp2Result = channel(6526);
+        const tmp2Result = channel(6527);
         if (tmp2Result.getMessageStickers(message).length > 0) {
           const intl5 = tmp2(1113).intl;
           let stringResult1 = intl5.string(tmp2(1113).t["zuI+by"]);

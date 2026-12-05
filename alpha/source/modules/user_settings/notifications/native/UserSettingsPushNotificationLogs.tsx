@@ -1,15 +1,15 @@
-// Module ID: 17494
-// Function ID: 17495
+// Module ID: 17496
+// Function ID: 17497
 // Name: UserSettingsPushNotificationLogs
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5218, 575, 6958, 510, 10833, 1633, 7388, 6833, 1113, 8964, 10835, 12683, 7594, 5736, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5218, 575, 6960, 510, 10834, 1633, 7390, 6835, 1113, 8965, 10836, 12684, 7596, 5736, 2]
 // Exports: default
 
-// Module 17494 (UserSettingsPushNotificationLogs)
+// Module 17496 (UserSettingsPushNotificationLogs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import InputTypes from "InputTypes" /* 6958 */;
+import InputTypes from "InputTypes" /* 6960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -178,7 +178,7 @@ export default function UserSettingsPushNotificationLogs() {
   let obj = { style: tmp10.wrap, children: items2 };
   let obj2 = { style: tmp10.searchWrap, children: items1 };
   const bottom = first1(1633)().bottom;
-  items1 = [closure_7(defaultValue(7388).SearchBar, { size: "md", placeholder: "Filter (regex)", onChange: tmp3, defaultValue }), ];
+  items1 = [closure_7(defaultValue(7390).SearchBar, { size: "md", placeholder: "Filter (regex)", onChange: tmp3, defaultValue }), ];
   let obj3 = {
     style: tmp10.shareButton,
     accessibilityLabel: intl.string(defaultValue(1113).t.leICvh),
@@ -238,9 +238,9 @@ export default function UserSettingsPushNotificationLogs() {
         }
       }
     }),
-    children: closure_7(defaultValue(12683).ShareIcon, {})
+    children: closure_7(defaultValue(12684).ShareIcon, {})
   };
-  const PressableOpacity = defaultValue(6833).PressableOpacity;
+  const PressableOpacity = defaultValue(6835).PressableOpacity;
   intl = defaultValue(1113).intl;
   items1[1] = closure_7(PressableOpacity, obj3);
   items2 = [closure_8(View, obj2), ];
@@ -273,7 +273,7 @@ export default function UserSettingsPushNotificationLogs() {
     }
   };
   obj5 = { paddingBottom: bottom + first1(575).space.PX_16 };
-  const FlashList = defaultValue(7594).FlashList;
+  const FlashList = defaultValue(7596).FlashList;
   const merged = Object.assign(tmp10.list);
   items2[1] = closure_7(FlashList, obj4);
   return closure_8(View, obj);

@@ -1,9 +1,9 @@
-// Module ID: 15157
-// Function ID: 15158
+// Module ID: 15158
+// Function ID: 15159
 // Name: GuildThemePreviewConstants
 // Dependencies: [2]
 
-// Module 15157 (GuildThemePreviewConstants)
+// Module 15158 (GuildThemePreviewConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_themes/GuildThemePreviewConstants.tsx");

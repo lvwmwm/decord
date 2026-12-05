@@ -1,10 +1,10 @@
-// Module ID: 7620
-// Function ID: 7621
+// Module ID: 7622
+// Function ID: 7623
 // Name: Sheet/BottomSheet
-// Dependencies: [32, 19, 17, 7621, 21, 5218, 575, 1381, 1633, 5719, 7622, 6963, 6910, 5763, 1091, 1499, 1658, 7623, 5232, 7624, 5745, 1711, 7625, 7626, 7377, 5390, 7627, 7628, 5279, 2]
+// Dependencies: [32, 19, 17, 7623, 21, 5218, 575, 1381, 1633, 5719, 7624, 6965, 6912, 5763, 1091, 1499, 1658, 7625, 5232, 7626, 5745, 1711, 7627, 7628, 7379, 5390, 7629, 7630, 5279, 2]
 // Exports: BottomSheet, useBottomSheetContainerStyle, useBottomSheetWidth
 
-// Module 7620 (Sheet/BottomSheet)
+// Module 7622 (Sheet/BottomSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -12,14 +12,14 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5719 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import BottomSheetModal from "BottomSheetModal" /* 6963 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7622 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7625 */;
-import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7626 */;
+import BottomSheetModal from "BottomSheetModal" /* 6965 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7624 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7627 */;
+import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7628 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7621 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7623 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -40,9 +40,9 @@ let metroRequire;
 let tmp2;
 let tmp4;
 let unpackModuleId;
-const NavigatorConstants = tmp4(6910);
-const BottomSheetModalDefault = tmp2(6963);
-const NavScrim = tmp2(7377);
+const NavigatorConstants = tmp4(6912);
+const BottomSheetModalDefault = tmp2(6965);
+const NavScrim = tmp2(7379);
 function Background(arg0) {
   const obj = {};
   const merged = Object.assign(arg0);

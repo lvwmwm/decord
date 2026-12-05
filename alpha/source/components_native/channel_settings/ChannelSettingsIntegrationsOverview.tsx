@@ -1,19 +1,19 @@
-// Module ID: 19813
-// Function ID: 19814
+// Module ID: 19814
+// Function ID: 19815
 // Name: ChannelSettingsIntegrationsOverview
-// Dependencies: [19, 5071, 5067, 1071, 21, 1505, 7640, 6915, 1113, 6824, 9166, 5218, 575, 504, 8212, 5735, 19690, 19814, 2]
+// Dependencies: [19, 5071, 5067, 1071, 21, 1505, 7642, 6917, 1113, 6826, 9167, 5218, 575, 504, 8213, 5735, 19691, 19815, 2]
 // Exports: default
 
-// Module 19813 (ChannelSettingsIntegrationsOverview)
+// Module 19814 (ChannelSettingsIntegrationsOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9166 */;
-import WebhookIcon from "WebhookIcon" /* 19690 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19814 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9167 */;
+import WebhookIcon from "WebhookIcon" /* 19691 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19815 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,8 +36,8 @@ function LinkedLobbyFormSection(channel) {
   importDefault = obj.useNavigation();
   const linkedLobby = channel.linkedLobby;
   let application_id;
-  const useGetOrFetchApplication = channel(7640).useGetOrFetchApplication;
-  channel(7640);
+  const useGetOrFetchApplication = channel(7642).useGetOrFetchApplication;
+  channel(7642);
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
@@ -45,7 +45,7 @@ function LinkedLobbyFormSection(channel) {
   let tmp6 = null;
   if (null != getOrFetchApplication) {
     const obj2 = { title: intl.string(channel(1113).t.oAvIAg), hasIcons: true, children: closure_6(TableRow, obj3) };
-    const TableRowGroup = tmp(6915).TableRowGroup;
+    const TableRowGroup = tmp(6917).TableRowGroup;
     intl = tmp(1113).intl;
     obj3 = {
       label: getOrFetchApplication.name,
@@ -56,7 +56,7 @@ function LinkedLobbyFormSection(channel) {
           closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, obj);
         }
     };
-    TableRow = tmp(6824).TableRow;
+    TableRow = tmp(6826).TableRow;
     obj4 = { application: getOrFetchApplication };
     tmp6 = closure_6(TableRowGroup, obj2);
   }
@@ -91,12 +91,12 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
   let tmp6Result = null;
   if (null != stateFromStores) {
     const obj3 = { style: tmp4.screenContainer, children: closure_7(Stack, obj4) };
-    const Form = tmp(8212).Form;
+    const Form = tmp(8213).Form;
     obj4 = { style: obj5, spacing: nativeDefault.space.PX_24, children: items2 };
     obj5 = { paddingHorizontal: nativeDefault.space.PX_12 };
     Stack = tmp(5735).Stack;
     if (canManageWebhooks) {
-      const TableRowGroup = tmp(6915).TableRowGroup;
+      const TableRowGroup = tmp(6917).TableRowGroup;
       const obj6 = {
         label: intl.string(intl5.t.jp25Id),
         subLabel: intl2.string(intl5.t.mKIOkI),
@@ -106,7 +106,7 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
               return closure_1.push(ChannelSettingsSections.WEBHOOKS);
             }
       };
-      const TableRow = tmp(6824).TableRow;
+      const TableRow = tmp(6826).TableRow;
       intl = tmp(1113).intl;
       intl2 = tmp(1113).intl;
       const items1 = [closure_6(TableRow, obj6), ];
@@ -121,7 +121,7 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
                   return closure_1.push(ChannelSettingsSections.CHANNELS_FOLLOWED);
                 }
         };
-        const TableRow2 = tmp(6824).TableRow;
+        const TableRow2 = tmp(6826).TableRow;
         intl3 = tmp(1113).intl;
         intl4 = tmp(1113).intl;
         hasItem = tmp6(TableRow2, obj7);

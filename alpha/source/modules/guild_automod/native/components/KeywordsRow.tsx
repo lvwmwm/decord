@@ -1,10 +1,10 @@
-// Module ID: 20593
-// Function ID: 20594
+// Module ID: 20600
+// Function ID: 20601
 // Name: KeywordsRow
-// Dependencies: [19, 21, 6824, 5736, 1113, 5645, 20594, 2124, 2]
+// Dependencies: [19, 21, 6826, 5736, 1113, 5645, 20601, 2124, 2]
 // Exports: default
 
-// Module 20593 (KeywordsRow)
+// Module 20600 (KeywordsRow)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
@@ -42,7 +42,7 @@ export default function KeywordsRow(label) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const obj = { title: label, description: importDefault, keywords, onSave };
       ActionSheetActionCreatorsDefault;
-      const tmp2 = asyncRequire(20594, dependencyMap.paths);
+      const tmp2 = asyncRequire(20601, dependencyMap.paths);
       if ("regex" === dependencyMap) {
         obj3 = { type: dependencyMap };
         const obj2 = { type: dependencyMap };
@@ -53,7 +53,7 @@ export default function KeywordsRow(label) {
       openLazy(tmp2, "AutomodKeywords", obj);
     }
   };
-  const TableRow = label(6824).TableRow;
+  const TableRow = label(6826).TableRow;
   Text = label(5736).Text;
   if (keywords.length > 0) {
     const _String = String;

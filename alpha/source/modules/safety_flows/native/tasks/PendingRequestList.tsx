@@ -1,17 +1,17 @@
-// Module ID: 21057
-// Function ID: 21058
+// Module ID: 21064
+// Function ID: 21065
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1389, 21, 5218, 575, 1188, 504, 21055, 21058, 1416, 5736, 1113, 3270, 6833, 2904, 8774, 16731, 16682, 5925, 5735, 21059, 12683, 16687, 2]
+// Dependencies: [19, 17, 1389, 21, 5218, 575, 1188, 504, 21062, 21065, 1416, 5736, 1113, 3270, 6835, 2904, 8775, 16733, 16684, 5925, 5735, 21066, 12684, 16689, 2]
 // Exports: default
 
-// Module 21057 (PendingRequestList)
+// Module 21064 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2904 from "module_2904" /* 2904 */;
 import _modDef3270 from "module_3270" /* 3270 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16682 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16731 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16684 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16733 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(21055);
+    const tmp2Result = request(21062);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(21058);
+    const tmp2Result2 = request(21065);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1188).Avatar;
@@ -141,7 +141,7 @@ class PendingRequestRow {
           style: items3,
           children: tmp13Result6
         };
-        const PressableOpacity = tmp2(6833).PressableOpacity;
+        const PressableOpacity = tmp2(6835).PressableOpacity;
         intl = tmp2(1113).intl;
         items3 = [, ];
         obj11 = { name: request.parent_username };
@@ -151,7 +151,7 @@ class PendingRequestRow {
           tmp13Result6 = tmp13(closure_4, obj12);
         } else {
           const obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-          const CheckmarkLargeBoldIcon = tmp2(8774).CheckmarkLargeBoldIcon;
+          const CheckmarkLargeBoldIcon = tmp2(8775).CheckmarkLargeBoldIcon;
           tmp13Result6 = tmp13(CheckmarkLargeBoldIcon, obj13);
         }
         tmp13Result7 = tmp13(PressableOpacity, obj10);
@@ -167,7 +167,7 @@ class PendingRequestRow {
         style: items5,
         children: tmp13Result8
       };
-      const PressableOpacity2 = tmp2(6833).PressableOpacity;
+      const PressableOpacity2 = tmp2(6835).PressableOpacity;
       intl2 = tmp2(1113).intl;
       items5 = [, ];
       obj15 = { name: request.parent_username };
@@ -341,14 +341,14 @@ export default function PendingRequestList(arg0) {
   items3[1] = tmp7(c5, obj11);
   const obj14 = { style: tmp.actions, children: items6 };
   const obj15 = { accessibilityRole: "button", accessibilityLabel: intl4.string(require("intl").t.Ej3B3Y), onPress: onShare, style: items5, children: c7(require("ShareIcon").ShareIcon, obj16) };
-  const PressableOpacity = tmp5(6833).PressableOpacity;
+  const PressableOpacity = tmp5(6835).PressableOpacity;
   intl4 = tmp5(1113).intl;
   items5 = [, ];
   ({ actionButton: arr6[0], inviteShareButton: arr6[1] } = tmp);
   obj16 = { size: "sm", color: tmp.declineIcon.color };
   items6 = [c7(PressableOpacity, obj15), ];
   const obj17 = { accessibilityRole: "button", accessibilityLabel: intl5.string(_modDef3270.z9gkwZ), onPress: onInviteAnotherGuardian, style: items7, children: c7(require("QrCodeIcon").QrCodeIcon, obj18) };
-  const PressableOpacity2 = tmp5(6833).PressableOpacity;
+  const PressableOpacity2 = tmp5(6835).PressableOpacity;
   intl5 = tmp5(1113).intl;
   items7 = [, ];
   ({ actionButton: arr8[0], inviteQrButton: arr8[1] } = tmp);

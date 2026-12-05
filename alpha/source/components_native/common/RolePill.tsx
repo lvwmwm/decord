@@ -1,14 +1,14 @@
-// Module ID: 10632
-// Function ID: 10633
+// Module ID: 10633
+// Function ID: 10634
 // Name: RolePill
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 5043, 7665, 7667, 5924, 6833, 7681, 7683, 5736, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 5043, 7667, 7669, 5924, 6835, 7683, 7685, 5736, 2]
 // Exports: default
 
-// Module 10632 (RolePill)
+// Module 10633 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,7 +51,7 @@ export default function RolePill(role) {
   const disableInteraction = role.disableInteraction;
   const DeveloperMode = role(5043).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = role(7665);
+  let obj = role(7667);
   let obj2 = { guildId, roleId: role.id, size: 12 };
   const roleIconProps = obj.useRoleIconProps(obj2);
   let name = role.name;
@@ -72,7 +72,7 @@ export default function RolePill(role) {
   }
   const tmp9 = closure_8();
   let tmp11 = !setting;
-  const PressableHighlight = tmp(6833).PressableHighlight;
+  const PressableHighlight = tmp(6835).PressableHighlight;
   if (setting) {
     tmp11 = disableInteraction;
   }
@@ -92,7 +92,7 @@ export default function RolePill(role) {
   tmp12 = closure_7;
   if (undefined !== guild_connections) {
     const obj5 = { style: tmp9.verifiedContainer, roleId: role.id, guildId, roleColor: color, size: 14, displayRoleIcon: false };
-    const tmp16 = combined(7681);
+    const tmp16 = combined(7683);
     if (guildId == null) {
       guildId = closure_4;
     }
@@ -115,7 +115,7 @@ export default function RolePill(role) {
   if (null != roleIconProps) {
     const obj9 = { style: tmp9.roleIcon, children: closure_6(tmp19, obj10) };
     obj10 = {};
-    tmp19 = combined(7683);
+    tmp19 = combined(7685);
     const merged = Object.assign(roleIconProps);
     tmp10Result2 = tmp10(tmp13, obj9);
   }

@@ -1,10 +1,10 @@
-// Module ID: 13055
-// Function ID: 13056
+// Module ID: 13056
+// Function ID: 13057
 // Name: GuildOnboardingHomeActionCreators
-// Dependencies: [5, 5123, 5067, 7733, 8258, 1071, 572, 1287, 7734, 1258, 5776, 11, 2]
+// Dependencies: [5, 5123, 5067, 7735, 8259, 1071, 572, 1287, 7736, 1258, 5776, 11, 2]
 // Exports: clearNewMemberActions, completeNewMemberAction, fetchGuildHomeSettings, fetchNewMemberActions, selectHomeResourceChannel, selectNewMemberActionChannel
 
-// Module 13055 (GuildOnboardingHomeActionCreators)
+// Module 13056 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -13,8 +13,8 @@ import transitionToChannel from "transitionToChannel" /* 5776 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7733 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8258 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7735 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8259 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

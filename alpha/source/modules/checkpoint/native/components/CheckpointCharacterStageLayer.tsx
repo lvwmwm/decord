@@ -1,16 +1,16 @@
-// Module ID: 12480
-// Function ID: 12481
+// Module ID: 12481
+// Function ID: 12482
 // Name: CheckpointCharacterStageLayer
-// Dependencies: [32, 19, 17, 12440, 21, 5876, 12481, 12483, 2]
+// Dependencies: [32, 19, 17, 12441, 21, 5876, 12482, 12484, 2]
 // Exports: default
 
-// Module 12480 (CheckpointCharacterStageLayer)
+// Module 12481 (CheckpointCharacterStageLayer)
 import usePrevious from "usePrevious" /* 5876 */;
-import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12481 */;
+import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12482 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12440 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12441 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp18;
 let unpackModuleId;
-const CheckpointCharacterStageDefault = tmp18(12483);
+const CheckpointCharacterStageDefault = tmp18(12484);
 ({ StyleSheet: hasOwnProperty, View: metroRequire } = react_native);
 ({ CHECKPOINT_CHARACTER_STAGE_FADE: metroImportDefault, CHECKPOINT_CHARACTER_STAGE_HIDE: metroImportAll, CHECKPOINT_INSTANT: c9, CheckpointCharacterStageHiddenBy: c10 } = CheckpointTransitionConstants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);

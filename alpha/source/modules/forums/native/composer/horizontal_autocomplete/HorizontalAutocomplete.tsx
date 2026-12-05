@@ -1,9 +1,9 @@
-// Module ID: 11293
-// Function ID: 11294
+// Module ID: 11294
+// Function ID: 11295
 // Name: HorizontalAutocomplete
-// Dependencies: [19, 17, 5219, 5124, 5089, 5160, 1389, 1071, 21, 5218, 5820, 575, 1658, 5745, 5762, 504, 1188, 5736, 5274, 7666, 7683, 8647, 6722, 5832, 5930, 2]
+// Dependencies: [19, 17, 5219, 5124, 5089, 5160, 1389, 1071, 21, 5218, 5820, 575, 1658, 5745, 5762, 504, 1188, 5736, 5274, 7668, 7685, 8648, 6724, 5832, 5930, 2]
 
-// Module 11293 (HorizontalAutocomplete)
+// Module 11294 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -12,9 +12,9 @@ import Text_Text from "Text/Text" /* 5736 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import RoleIconUtils from "RoleIconUtils" /* 7666 */;
-import RoleIconDefault from "RoleIcon" /* 7683 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8647 */;
+import RoleIconUtils from "RoleIconUtils" /* 7668 */;
+import RoleIconDefault from "RoleIcon" /* 7685 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8648 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -184,7 +184,7 @@ let obj5 = {
     if (channel.type === constants.GUILD_CATEGORY) {
       channelIconWithGuild = AssetRegistryDefault;
     } else {
-      const tmp2Result = channel(6722);
+      const tmp2Result = channel(6724);
       channelIconWithGuild = tmp2Result.getChannelIconWithGuild(channel, tmp5);
     }
     const obj = { onPress, children: items };

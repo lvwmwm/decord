@@ -1,14 +1,14 @@
-// Module ID: 8310
-// Function ID: 8311
+// Module ID: 8311
+// Function ID: 8312
 // Name: CollectiblesCategoryRecord
-// Dependencies: [8311, 8318, 2117, 8320, 8321, 2]
+// Dependencies: [8312, 8319, 2117, 8321, 8322, 2]
 
-// Module 8310 (CollectiblesCategoryRecord)
+// Module 8311 (CollectiblesCategoryRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8311 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8318 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8321 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8322 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8312 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8319 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesCategoryRecord extends CollectiblesStoreListingRecord {

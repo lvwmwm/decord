@@ -1,15 +1,15 @@
-// Module ID: 18029
-// Function ID: 18030
+// Module ID: 18031
+// Function ID: 18032
 // Name: ChannelScreenAnimatedFrame
-// Dependencies: [19, 17, 21, 5218, 575, 1633, 1658, 9055, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1633, 1658, 9056, 2]
 // Exports: default
 
-// Module 18029 (ChannelScreenAnimatedFrame)
+// Module 18031 (ChannelScreenAnimatedFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9055 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9056 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,7 +1,7 @@
 // Module ID: 5795
 // Function ID: 5796
 // Name: StreamRTCConnection
-// Dependencies: [2143, 5445, 5616, 5796, 502, 5067, 5908, 2136, 5565, 5428, 5524, 1071, 5430, 1088, 5432, 5909, 5062, 5797, 5910, 12, 572, 5911, 5544, 5451, 5912, 1258, 5224, 15323, 5434, 5617, 15324, 15325, 15327, 5554, 2]
+// Dependencies: [2143, 5445, 5616, 5796, 502, 5067, 5908, 2136, 5565, 5428, 5524, 1071, 5430, 1088, 5432, 5909, 5062, 5797, 5910, 12, 572, 5911, 5544, 5451, 5912, 1258, 5224, 15324, 5434, 5617, 15325, 15326, 15328, 5554, 2]
 
 // Module 5795 (StreamRTCConnection)
 import _modDef12 from "module_12" /* 12 */;
@@ -18,8 +18,8 @@ import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5909
 import VideoStreamStatsDefault from "VideoStreamStats" /* 5910 */;
 import _slicedToArrayDefault from "_slicedToArray" /* 5911 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5912 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15323 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15324 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15324 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15325 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;

@@ -1,16 +1,16 @@
-// Module ID: 14537
-// Function ID: 14538
+// Module ID: 14539
+// Function ID: 14540
 // Name: ShareFooterLayout
-// Dependencies: [19, 17, 21, 5218, 575, 7320, 1658, 5747, 5753, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 7322, 1658, 5747, 5753, 5736, 2]
 // Exports: default
 
-// Module 14537 (ShareFooterLayout)
+// Module 14539 (ShareFooterLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import springPresets from "springPresets" /* 5753 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,10 +1,10 @@
-// Module ID: 15689
-// Function ID: 15690
+// Module ID: 15690
+// Function ID: 15691
 // Name: UserProfilePrivacyNotice
-// Dependencies: [32, 19, 17, 1071, 5064, 21, 5218, 575, 1197, 1113, 8302, 5043, 5051, 9671, 5736, 8233, 5947, 6833, 6908, 2]
+// Dependencies: [32, 19, 17, 1071, 5064, 21, 5218, 575, 1197, 1113, 8303, 5043, 5051, 9672, 5736, 8234, 5947, 6835, 6910, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 15689 (UserProfilePrivacyNotice)
+// Module 15690 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,9 +15,9 @@ import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import useUserIsTeen from "useUserIsTeen" /* 8302 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9671 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import useUserIsTeen from "useUserIsTeen" /* 8303 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9672 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -107,7 +107,7 @@ export default function UserProfilePrivacyNotice() {
       style: tmp.closeButton,
       children: closure_7(XSmallIcon.XSmallIcon, { size: "xs", color: "icon-feedback-info" })
     };
-    const PressableOpacity = tmp2(6833).PressableOpacity;
+    const PressableOpacity = tmp2(6835).PressableOpacity;
     intl2 = tmp2(1113).intl;
     items1[2] = closure_7(PressableOpacity, obj7);
     return closure_8(View, obj3);

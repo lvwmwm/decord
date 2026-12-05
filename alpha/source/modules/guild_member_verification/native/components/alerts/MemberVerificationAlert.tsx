@@ -1,10 +1,10 @@
-// Module ID: 6621
-// Function ID: 6622
+// Module ID: 6622
+// Function ID: 6623
 // Name: MemberVerificationAlert
 // Dependencies: [19, 17, 21, 5218, 575, 5768, 5736, 2]
 // Exports: default
 
-// Module 6621 (MemberVerificationAlert)
+// Module 6622 (MemberVerificationAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;

@@ -1,21 +1,21 @@
-// Module ID: 12316
-// Function ID: 12317
+// Module ID: 12317
+// Function ID: 12318
 // Name: TransferOwnership
-// Dependencies: [5, 32, 19, 17, 1389, 12315, 1071, 21, 5218, 575, 5727, 1505, 504, 38, 9201, 12313, 5924, 5831, 6675, 5736, 5930, 12317, 1188, 1113, 5274, 6915, 6823, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 12316, 1071, 21, 5218, 575, 5727, 1505, 504, 38, 9202, 12314, 5924, 5831, 6677, 5736, 5930, 12318, 1188, 1113, 5274, 6917, 6825, 5750, 2]
 // Exports: default
 
-// Module 12316 (TransferOwnership)
+// Module 12317 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12315 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12316 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -194,7 +194,7 @@ export default function TransferOwnership(guild) {
   let obj5 = { style: tmp5.background, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
   const obj6 = { style: { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token }, children: null };
   const obj8 = { style: tmp5.header, children: null };
-  const obj9 = { source: toUser(12317), style: tmp5.arrow };
+  const obj9 = { source: toUser(12318), style: tmp5.arrow };
   ({ paddingTop: toUser(575).space.PX_16, paddingHorizontal: token });
   let tmp15 = toUser(5930);
   const items1 = [closure_12(tmp15, obj9), , , ];
@@ -226,7 +226,7 @@ export default function TransferOwnership(guild) {
     obj8.children = items1;
     const items3 = [tmp13(tmp14, obj8), , ];
     const obj17 = { title: null, hasIcons: false, children: closure_12(TableCheckboxRow, obj18) };
-    const TableRowGroup = tmp(6915).TableRowGroup;
+    const TableRowGroup = tmp(6917).TableRowGroup;
     const string = tmp(1113).intl.string;
     class GuildWithSmallIcon {
       constructor() {
@@ -256,7 +256,7 @@ export default function TransferOwnership(guild) {
           _undefined(arg0);
         }
     };
-    TableCheckboxRow = tmp(6823).TableCheckboxRow;
+    TableCheckboxRow = tmp(6825).TableCheckboxRow;
     const intl3 = tmp(1113).intl;
     format3 = intl3.format;
     obj19 = { username: tmp3Result3.getUserTag(toUser) };

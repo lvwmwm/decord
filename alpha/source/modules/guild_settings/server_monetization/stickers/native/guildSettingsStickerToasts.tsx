@@ -1,10 +1,10 @@
-// Module ID: 20660
-// Function ID: 20661
+// Module ID: 20667
+// Function ID: 20668
 // Name: guildSettingsStickerToasts
 // Dependencies: [5925, 1113, 5947, 2]
 // Exports: showGuildSettingsStickerError, showGuildSettingsStickerSuccess
 
-// Module 20660 (guildSettingsStickerToasts)
+// Module 20667 (guildSettingsStickerToasts)
 import intl2 from "intl" /* 1113 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;

@@ -1,12 +1,12 @@
-// Module ID: 14955
-// Function ID: 14956
+// Module ID: 14957
+// Function ID: 14958
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5413, 1071, 14956, 10685, 10683, 7764, 2]
+// Dependencies: [5413, 1071, 14958, 10686, 10684, 7766, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 14955 (conjurePreviewNativeSurfaces)
+// Module 14957 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7764 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7766 */;
 import FramesStore from "FramesStore" /* 5413 */;
 import size from "module_2" /* 2 */;
 
@@ -96,7 +96,7 @@ function answerFor(cmd) {
                       return conjureDevicePermissionStatus;
                     })
           };
-          prop = tmp9(10685).CONJURE_DEVICE_PERMISSION_NAMES;
+          prop = tmp9(10686).CONJURE_DEVICE_PERMISSION_NAMES;
         }
         tmp8 = obj3;
       }
@@ -215,15 +215,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f109511 = (permission) => ({ permission, state: "denied" });
+    const f109528 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f109511) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f109511) });
+    obj = { result: { permissions: found.map(f109528) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f109528) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
@@ -247,8 +247,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: "<string:2717466897>" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: "<string:2717466897>" })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: -2130675885 }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: -2130675885 })
 };
 let closure_7 = {
   drain() {
@@ -284,8 +284,8 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
       arr = closure_8;
     }
     let tmp7 = dependencyMap;
-    let setRpcCommandInterceptor = obj2(7764).setRpcCommandInterceptor;
-    obj2(7764);
+    let setRpcCommandInterceptor = obj2(7766).setRpcCommandInterceptor;
+    obj2(7766);
     if (arr.length > 0) {
       tmp10 = answerFor;
     } else {

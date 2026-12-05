@@ -1,8 +1,8 @@
-// Module ID: 6505
-// Function ID: 6506
+// Module ID: 6506
+// Function ID: 6507
 // Dependencies: [2]
 
-// Module 6505
+// Module 6506
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/elemental.png.js");

@@ -1,18 +1,18 @@
-// Module ID: 19339
-// Function ID: 19340
+// Module ID: 19340
+// Function ID: 19341
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 19331, 19340, 19341, 5736, 1113, 19261, 8962, 19342, 4370, 5645, 19343, 2]
+// Dependencies: [19, 21, 19332, 19341, 19342, 5736, 1113, 19263, 8963, 19343, 4370, 5645, 19344, 2]
 // Exports: default
 
-// Module 19339 (ConjurePublishNoticeLine)
+// Module 19340 (ConjurePublishNoticeLine)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19331 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19340 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19341 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19342 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 19343 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19332 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19341 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19342 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19343 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 19344 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -133,7 +133,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
     const obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(19341).ConjureAutomodSettingsLink, obj2);
+    tmp10 = closure_3(tmp6(19342).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

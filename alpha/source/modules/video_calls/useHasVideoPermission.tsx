@@ -1,10 +1,10 @@
-// Module ID: 12102
-// Function ID: 12103
+// Module ID: 12103
+// Function ID: 12104
 // Name: useHasVideoPermission
 // Dependencies: [5089, 5150, 504, 5821, 2]
 // Exports: default, getVideoPermission
 
-// Module 12102 (useHasVideoPermission)
+// Module 12103 (useHasVideoPermission)
 import StreamPermissionUtils from "StreamPermissionUtils" /* 5821 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

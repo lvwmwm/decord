@@ -1,19 +1,19 @@
-// Module ID: 13216
-// Function ID: 13217
+// Module ID: 13217
+// Function ID: 13218
 // Name: ChatInputContextBar
-// Dependencies: [19, 17, 5219, 8241, 1389, 1071, 21, 1188, 5218, 575, 5727, 5736, 1113, 6833, 7288, 504, 5280, 6518, 9321, 8431, 13217, 5388, 1658, 5762, 1711, 11892, 1258, 11890, 1099, 6517, 13218, 8264, 9969, 9971, 2]
+// Dependencies: [19, 17, 5219, 8242, 1389, 1071, 21, 1188, 5218, 575, 5727, 5736, 1113, 6835, 7290, 504, 5280, 6519, 9322, 8432, 13218, 5388, 1658, 5762, 1711, 11893, 1258, 11891, 1099, 6518, 13219, 8265, 9970, 9972, 2]
 
-// Module 13216 (ChatInputContextBar)
+// Module 13217 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import DraftStore2 from "DraftStore" /* 8241 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8264 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9969 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9971 */;
+import Pressables from "Pressables" /* 6835 */;
+import DraftStore2 from "DraftStore" /* 8242 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8265 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9970 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9972 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -34,7 +34,7 @@ let hasOwnProperty;
 let map1;
 let tmp4;
 let unpackModuleId;
-const AssetRegistryDefault = tmp4(7288);
+const AssetRegistryDefault = tmp4(7290);
 function ChatInputReplyBarNoAuthor(onCancelReplying) {
   let Icon;
   let PressableOpacity;

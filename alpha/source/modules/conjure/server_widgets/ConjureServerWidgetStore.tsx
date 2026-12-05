@@ -1,9 +1,9 @@
-// Module ID: 15640
-// Function ID: 15641
+// Module ID: 15641
+// Function ID: 15642
 // Name: ConjureServerWidgetStore
 // Dependencies: [5403, 504, 572, 2]
 
-// Module 15640 (ConjureServerWidgetStore)
+// Module 15641 (ConjureServerWidgetStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;

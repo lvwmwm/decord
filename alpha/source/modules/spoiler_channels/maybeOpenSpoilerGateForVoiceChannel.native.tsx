@@ -1,14 +1,14 @@
-// Module ID: 14916
-// Function ID: 14917
+// Module ID: 14918
+// Function ID: 14919
 // Name: maybeOpenSpoilerGateForVoiceChannel
-// Dependencies: [5067, 21, 5905, 5658, 14917, 2]
+// Dependencies: [5067, 21, 5905, 5658, 14919, 2]
 // Exports: maybeOpenSpoilerGateForVoiceChannel
 
-// Module 14916 (maybeOpenSpoilerGateForVoiceChannel)
+// Module 14918 (maybeOpenSpoilerGateForVoiceChannel)
 import Fragment from "Fragment" /* 21 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5905 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14917 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14919 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 

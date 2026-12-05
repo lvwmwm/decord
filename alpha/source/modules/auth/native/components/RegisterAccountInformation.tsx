@@ -1,23 +1,23 @@
-// Module ID: 17979
-// Function ID: 17980
+// Module ID: 17981
+// Function ID: 17982
 // Name: RegisterAccountInformation
-// Dependencies: [5, 32, 19, 17, 5886, 5834, 9469, 17958, 17959, 1071, 21, 5218, 575, 1658, 7292, 17955, 504, 17980, 17982, 17965, 1113, 17974, 17957, 17973, 7314, 17983, 17984, 5750, 7289, 6670, 2]
+// Dependencies: [5, 32, 19, 17, 5886, 5834, 9470, 17960, 17961, 1071, 21, 5218, 575, 1658, 7294, 17957, 504, 17982, 17984, 17967, 1113, 17976, 17959, 17975, 7316, 17985, 17986, 5750, 7291, 6672, 2]
 // Exports: default
 
-// Module 17979 (RegisterAccountInformation)
+// Module 17981 (RegisterAccountInformation)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7292 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7294 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConsentStore_mod from "ConsentStore" /* 5886 */;
 import InviteStore from "InviteStore" /* 5834 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9469 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17958 */;
-import RegistrationConstants from "RegistrationConstants" /* 17959 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9470 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17960 */;
+import RegistrationConstants from "RegistrationConstants" /* 17961 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -36,11 +36,11 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const _modDef1658 = tmp(1658);
-const KeyboardAwareViewDefault = tmp(6670);
-const FreeFormErrorLabelDefault = tmp(7289);
-const AuthFormViewDefault = tmp(7314);
-const useInitialRegistrationStepDefault = tmp(17973);
-const useAuthFlowBackHandlerDefault = tmp(17974);
+const KeyboardAwareViewDefault = tmp(6672);
+const FreeFormErrorLabelDefault = tmp(7291);
+const AuthFormViewDefault = tmp(7316);
+const useInitialRegistrationStepDefault = tmp(17975);
+const useAuthFlowBackHandlerDefault = tmp(17976);
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 let ConsentStore = ConsentStore_mod;
 ({ setRegistrationErrors: unpackModuleId, updateRegistrationOptions: closure_12, useRegistrationUIStore: map1 } = RegistrationUIStore);
@@ -186,7 +186,7 @@ export default function RegisterAccountInformation() {
   const tmp3 = useWideAuthViewDefault();
   const tmp4 = closure_19(tmp3);
   obj = react;
-  context = react.useContext(context(17955).TrackRegistrationContext);
+  context = react.useContext(context(17957).TrackRegistrationContext);
   const tmp7 = closure_13((registrationOptions) => registrationOptions.registrationOptions);
   let tmp8 = closure_13((submitting) => submitting.submitting);
   [tmp10, importDefault] = _slicedToArray(react.useState(false), 2);
@@ -205,10 +205,10 @@ export default function RegisterAccountInformation() {
     return invite;
   });
   const ref = react.useRef(null);
-  let obj4 = context(17980);
+  let obj4 = context(17982);
   const passwordRegistrationStep = obj4.usePasswordRegistrationStep();
   ({ password, validatePassword: _slicedToArray, setPassword, passwordScore, preventSubmitPassword } = passwordRegistrationStep);
-  let obj5 = context(17982);
+  let obj5 = context(17984);
   const usernameRegistrationStep = obj5.useUsernameRegistrationStep(AuthStates.REGISTER_ACCOUNT_INFORMATION);
   ({ transitionToNextStepOrSubmit: react, username, preventSubmitUsername, validateUsername: closure_6 } = usernameRegistrationStep);
   let obj6 = { username, password, invite: code };
@@ -222,7 +222,7 @@ export default function RegisterAccountInformation() {
   const tmp5Result = context(504);
   const stateFromStores1 = tmp5Result.useStateFromStores(items2, () => ConsentStore.getAuthenticationConsentRequired());
   let obj7 = { isConsentRequired: true === stateFromStores1 };
-  const tmp5Result3 = context(17965);
+  const tmp5Result3 = context(17967);
   const result = tmp5Result3.hasAllRegistrationFieldsCompleted(obj6, obj7);
   ConsentStore = result;
   const intl = tmp5(1113).intl;
@@ -237,7 +237,7 @@ export default function RegisterAccountInformation() {
     return obj(...arguments);
   }
   const tmpResult = useAuthFlowBackHandlerDefault;
-  const tmp5Result4 = context(17957);
+  const tmp5Result4 = context(17959);
   tmpResult(tmp5Result4.getPreviousRegistrationTransitionStep(AuthStates.REGISTER_ACCOUNT_INFORMATION));
   useInitialRegistrationStepDefault(AuthStates.REGISTER_ACCOUNT_INFORMATION);
   const items3 = [context];
@@ -256,14 +256,14 @@ export default function RegisterAccountInformation() {
   intl2 = tmp5(1113).intl;
   obj9 = { style: tmp4.scrollView, contentContainerStyle: tmp4.scrollContent, keyboardShouldPersistTaps: "handled", children: items4 };
   items4 = [, , ];
-  const obj10 = { style: tmp4.container, children: closure_17(context(17983).RegisterUsernameInput, { username, setUsername, onSubmitEditing: callback, usernameStatus, submitBehavior: "submit", autoFocus: true }) };
+  const obj10 = { style: tmp4.container, children: closure_17(context(17985).RegisterUsernameInput, { username, setUsername, onSubmitEditing: callback, usernameStatus, submitBehavior: "submit", autoFocus: true }) };
   items4[0] = closure_17(closure_6, obj10);
   const obj11 = { style: tmp4.password, children: closure_17(RegisterPasswordInput, obj12) };
   const View = _modDef1658.View;
   const merged1 = Object.assign(obj);
   obj12 = { ref, password, onPasswordChange: setPassword, onSubmitEditing: handleSubmit, passwordScore, returnKeyType: str };
   str = "next";
-  RegisterPasswordInput = tmp5(17984).RegisterPasswordInput;
+  RegisterPasswordInput = tmp5(17986).RegisterPasswordInput;
   tmp30 = obj6;
   const tmp31 = obj;
   if (result) {

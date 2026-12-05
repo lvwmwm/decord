@@ -1,23 +1,23 @@
-// Module ID: 12240
-// Function ID: 12241
+// Module ID: 12241
+// Function ID: 12242
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5067, 8241, 1071, 21, 5218, 5895, 6824, 12241, 1113, 6144, 7650, 10852, 8068, 6908, 8635, 38, 504, 12243, 6576, 6547, 12244, 2122, 5643, 6551, 12245, 9940, 11305, 2023, 11304, 6549, 5735, 575, 6915, 2]
+// Dependencies: [5, 19, 17, 5067, 8242, 1071, 21, 5218, 5895, 6826, 12242, 1113, 6144, 7652, 10853, 8069, 6910, 8636, 38, 504, 12244, 6577, 6548, 12245, 2122, 5643, 6552, 12246, 9941, 11306, 2023, 11305, 6550, 5735, 575, 6917, 2]
 // Exports: default
 
-// Module 12240 (FileUploadActionComponent)
+// Module 12241 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import FileSizeUtils from "FileSizeUtils" /* 5895 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6144 */;
-import TableRow2 from "TableRow" /* 6824 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7650 */;
-import DraftStore from "DraftStore" /* 8241 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9940 */;
-import AttachmentPreview from "AttachmentPreview" /* 10852 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11304 */;
-import FileUpIcon from "FileUpIcon" /* 12241 */;
+import TableRow2 from "TableRow" /* 6826 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7652 */;
+import DraftStore from "DraftStore" /* 8242 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9941 */;
+import AttachmentPreview from "AttachmentPreview" /* 10853 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11305 */;
+import FileUpIcon from "FileUpIcon" /* 12242 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -97,7 +97,7 @@ function File(upload) {
     },
     accessibilityLabel: intl2.string(intl3.t.N86XcP)
   };
-  IconButton = tmp3(8068).IconButton;
+  IconButton = tmp3(8069).IconButton;
   intl2 = tmp3(1113).intl;
   return React4(TableRow, obj);
 }

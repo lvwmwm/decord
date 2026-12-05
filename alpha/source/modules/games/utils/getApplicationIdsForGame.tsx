@@ -1,10 +1,10 @@
-// Module ID: 9862
-// Function ID: 9863
+// Module ID: 9863
+// Function ID: 9864
 // Name: getApplicationIdsForGame
 // Dependencies: [2169, 2145, 504, 2]
 // Exports: default, useApplicationIdsForGame
 
-// Module 9862 (getApplicationIdsForGame)
+// Module 9863 (getApplicationIdsForGame)
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;

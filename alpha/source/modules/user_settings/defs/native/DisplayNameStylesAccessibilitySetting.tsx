@@ -1,17 +1,17 @@
-// Module ID: 17324
-// Function ID: 17325
+// Module ID: 17326
+// Function ID: 17327
 // Name: DisplayNameStylesAccessibilitySetting
-// Dependencies: [5219, 8444, 504, 16118, 11686, 1113, 3398, 2]
+// Dependencies: [5219, 8445, 504, 16119, 11687, 1113, 3398, 2]
 // Exports: onValueChange, useValue
 
-// Module 17324 (DisplayNameStylesAccessibilitySetting)
+// Module 17326 (DisplayNameStylesAccessibilitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3398 from "module_3398" /* 3398 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16118 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16119 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 function useValue() {

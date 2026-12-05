@@ -1,10 +1,10 @@
-// Module ID: 14187
-// Function ID: 14188
+// Module ID: 14188
+// Function ID: 14189
 // Name: FocusedControlsBottomControls
-// Dependencies: [32, 19, 17, 9877, 9878, 1071, 21, 1381, 5218, 575, 5820, 1188, 1633, 1658, 14188, 1091, 1113, 7625, 5762, 6991, 1711, 11024, 1499, 9909, 1108, 5279, 5722, 5225, 11484, 2]
+// Dependencies: [32, 19, 17, 9878, 9879, 1071, 21, 1381, 5218, 575, 5820, 1188, 1633, 1658, 14189, 1091, 1113, 7627, 5762, 6993, 1711, 11025, 1499, 9910, 1108, 5279, 5722, 5225, 11485, 2]
 // Exports: default
 
-// Module 14187 (FocusedControlsBottomControls)
+// Module 14188 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -13,13 +13,13 @@ import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import CallPTTButton from "CallPTTButton" /* 11484 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14188 */;
+import CallPTTButton from "CallPTTButton" /* 11485 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14189 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelCallStore from "ChannelCallStore" /* 9877 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9878 */;
+import ChannelCallStore from "ChannelCallStore" /* 9878 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9879 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -46,7 +46,7 @@ let rect;
 let tmp2;
 let unpackModuleId;
 const _modDef1658 = tmp2(1658);
-const ActionSheetHeaderBar = tmp2(7625);
+const ActionSheetHeaderBar = tmp2(7627);
 function FocusedControlsExpanded(availableHeight) {
   let closure_3;
   let expandedControls;

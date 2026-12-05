@@ -1,15 +1,15 @@
-// Module ID: 7695
-// Function ID: 7696
+// Module ID: 7697
+// Function ID: 7698
 // Name: NsfwGateGuild
-// Dependencies: [19, 17, 5130, 1389, 7696, 1071, 21, 5218, 575, 1113, 2192, 1258, 7697, 6664, 5930, 7699, 5736, 5750, 2]
+// Dependencies: [19, 17, 5130, 1389, 7698, 1071, 21, 5218, 575, 1113, 2192, 1258, 7699, 6666, 5930, 7701, 5736, 5750, 2]
 // Exports: default
 
-// Module 7695 (NsfwGateGuild)
+// Module 7697 (NsfwGateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 7696 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
+import Constants2 from "Constants" /* 7698 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -83,8 +83,8 @@ export default function NsfwGateGuild(guildId) {
     track(GUILD_NSFW_GATE_VIEWED, obj);
   }, items);
   const obj3 = { style: tmp.container, children: items1 };
-  items1 = [closure_10(currentUser(6664), {}), , , , , ];
-  const obj4 = { source: currentUser(7699), style: tmp.image };
+  items1 = [closure_10(currentUser(6666), {}), , , , , ];
+  const obj4 = { source: currentUser(7701), style: tmp.image };
   const tmp7 = currentUser(5930);
   items1[1] = closure_10(tmp7, obj4);
   const obj5 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult };

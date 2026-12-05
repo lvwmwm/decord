@@ -1,14 +1,14 @@
-// Module ID: 20686
-// Function ID: 20687
+// Module ID: 20693
+// Function ID: 20694
 // Name: useGuildTagBadgeCollection
-// Dependencies: [19, 9202, 8483, 8402, 504, 2]
+// Dependencies: [19, 9203, 8484, 8403, 504, 2]
 // Exports: default
 
-// Module 20686 (useGuildTagBadgeCollection)
+// Module 20693 (useGuildTagBadgeCollection)
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
-import GuildTagConstants from "GuildTagConstants" /* 8402 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8484 */;
+import GuildTagConstants from "GuildTagConstants" /* 8403 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

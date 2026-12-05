@@ -1,16 +1,16 @@
-// Module ID: 15886
-// Function ID: 15887
+// Module ID: 15887
+// Function ID: 15888
 // Name: RoleDot
-// Dependencies: [19, 17, 21, 5218, 575, 1381, 5757, 6701, 5763, 1257, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 1381, 5757, 6703, 5763, 1257, 2]
 // Exports: RoleDot
 
-// Module 15886 (RoleDot)
+// Module 15887 (RoleDot)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useFontScale from "useFontScale" /* 5757 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6701 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6703 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

@@ -1,10 +1,10 @@
-// Module ID: 8345
-// Function ID: 8346
+// Module ID: 8346
+// Function ID: 8347
 // Name: FeedBlockRecord
-// Dependencies: [8339, 2]
+// Dependencies: [8340, 2]
 
-// Module 8345 (FeedBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8339 */;
+// Module 8346 (FeedBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8340 */;
 import size from "module_2" /* 2 */;
 
 class FeedBlockRecord {

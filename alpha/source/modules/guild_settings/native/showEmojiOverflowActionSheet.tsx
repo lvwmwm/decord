@@ -1,10 +1,10 @@
-// Module ID: 20645
-// Function ID: 20646
+// Module ID: 20652
+// Function ID: 20653
 // Name: showEmojiOverflowActionSheet
-// Dependencies: [5645, 20646, 2124, 2]
+// Dependencies: [5645, 20653, 2124, 2]
 // Exports: default
 
-// Module 20645 (showEmojiOverflowActionSheet)
+// Module 20652 (showEmojiOverflowActionSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ export default function showEmojiOverflowActionSheet(arg0) {
     }
   };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(20646, dependencyMap.paths);
+  const tmp2 = asyncRequire(20653, dependencyMap.paths);
   const merged = Object.assign(arg0);
   openLazy(tmp2, "EmojiOverflowActionSheet", obj);
 };

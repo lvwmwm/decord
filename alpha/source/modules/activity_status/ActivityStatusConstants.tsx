@@ -1,9 +1,9 @@
-// Module ID: 10469
-// Function ID: 10470
+// Module ID: 10470
+// Function ID: 10471
 // Name: ActivityStatusConstants
 // Dependencies: [2]
 
-// Module 10469 (ActivityStatusConstants)
+// Module 10470 (ActivityStatusConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activity_status/ActivityStatusConstants.tsx");

@@ -1,21 +1,21 @@
-// Module ID: 11941
-// Function ID: 11942
+// Module ID: 11942
+// Function ID: 11943
 // Name: PlaintextFilePreviewModal
-// Dependencies: [32, 19, 17, 1082, 21, 5218, 575, 5783, 11940, 8650, 11942, 5922, 11944, 5736, 1113, 6669, 11945, 11953, 7603, 6852, 9990, 7884, 7878, 11954, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5218, 575, 5783, 11941, 8651, 11943, 5922, 11945, 5736, 1113, 6671, 11946, 11954, 7605, 6854, 9991, 7885, 7879, 11955, 2]
 // Exports: default
 
-// Module 11941 (PlaintextFilePreviewModal)
+// Module 11942 (PlaintextFilePreviewModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7603 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 11940 */;
-import useDownloadedFile from "useDownloadedFile" /* 11944 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7605 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 11941 */;
+import useDownloadedFile from "useDownloadedFile" /* 11945 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -103,7 +103,7 @@ export default function PlaintextFilePreviewModal(url) {
   let tmp2 = first(react.useState(true), 2);
   first = tmp2[0];
   react = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(11953).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(11954).MARKDOWN_LANGUAGES;
   const has = MARKDOWN_LANGUAGES.has;
   const parts = str.split(".");
   const hasItem = has(parts.slice(-1)[0]);
@@ -214,5 +214,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj3 = NavigatorHeader;
     return obj;
   }, items1);
-  return jsx(url(11954).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return jsx(url(11955).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

@@ -1,19 +1,19 @@
-// Module ID: 14623
-// Function ID: 14624
+// Module ID: 14625
+// Function ID: 14626
 // Name: UserProfileAboutMeCardCommand
-// Dependencies: [19, 1071, 21, 5218, 575, 5736, 5801, 12025, 1258, 5599, 5645, 12031, 8273, 8275, 2]
+// Dependencies: [19, 1071, 21, 5218, 575, 5736, 5801, 12026, 1258, 5599, 5645, 12032, 8274, 8276, 2]
 
-// Module 14623 (UserProfileAboutMeCardCommand)
+// Module 14625 (UserProfileAboutMeCardCommand)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
-import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12025 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12031 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12026 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12032 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

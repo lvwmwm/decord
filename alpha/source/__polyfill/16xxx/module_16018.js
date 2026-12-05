@@ -1,16 +1,23 @@
 // Module ID: 16018
 // Function ID: 16019
-// Dependencies: [16014]
+// Dependencies: [16019]
 
 // Module 16018
-import _mod16014 from "module_16014" /* 16014 */;
+import module_16019_mod from "module_16019" /* 16019 */;
 
-
-export default !_mod16014(() => {
-  const fn = () => {
-
+const call = prototype.call;
+let module_16019 = module_16019_mod;
+if (module_16019) {
+  const bind = prototype.bind;
+  module_16019 = bind.bind(call, call);
+}
+if (!module_16019) {
+  module_16019 = (arg0) => {
+    let closure_0 = arg0;
+    return function() {
+      return call(...arguments);
+    };
   };
-  const bindResult = fn.bind();
-  const hasOwnPropertyResult = typeof bindResult !== "function" || bindResult.hasOwnProperty("prototype");
-  return hasOwnPropertyResult;
-});
+}
+
+export default module_16019;

@@ -1,19 +1,19 @@
-// Module ID: 18892
-// Function ID: 18893
+// Module ID: 18895
+// Function ID: 18896
 // Name: NotificationCenterPermissionNudge
-// Dependencies: [32, 19, 17, 1071, 5064, 13205, 21, 5218, 575, 1258, 10729, 5736, 1113, 5750, 13206, 6833, 6908, 17400, 9671, 5051, 2]
+// Dependencies: [32, 19, 17, 1071, 5064, 13206, 21, 5218, 575, 1258, 10730, 5736, 1113, 5750, 13207, 6835, 6910, 17402, 9672, 5051, 2]
 // Exports: default
 
-// Module 18892 (NotificationCenterPermissionNudge)
+// Module 18895 (NotificationCenterPermissionNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17400 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17402 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13205 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13206 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -58,7 +58,7 @@ function NotificationCenterBannerImpl(onDismiss) {
   let obj = { style: tmp.container, children: items };
   let obj2 = { style: tmp.iconContainer, children: closure_14(BellSlashIcon, obj3) };
   obj3 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-  BellSlashIcon = onDismiss(10729).BellSlashIcon;
+  BellSlashIcon = onDismiss(10730).BellSlashIcon;
   items = [closure_14(View, obj2), , ];
   const obj4 = { style: tmp.contentContainer, children: items1 };
   const obj5 = { variant: "body-md/semibold", color: "text-default", children: intl.string(onDismiss(1113).t.G6YBna) };
@@ -97,9 +97,9 @@ function NotificationCenterBannerImpl(onDismiss) {
     hitSlop: 8,
     accessibilityRole: "button",
     accessibilityLabel: intl4.string(onDismiss(1113).t.WAI6xu),
-    children: closure_14(onDismiss(6908).XSmallIcon, { size: "sm", color: "icon-strong" })
+    children: closure_14(onDismiss(6910).XSmallIcon, { size: "sm", color: "icon-strong" })
   };
-  const PressableHighlight = onDismiss(6833).PressableHighlight;
+  const PressableHighlight = onDismiss(6835).PressableHighlight;
   intl4 = onDismiss(1113).intl;
   items[2] = closure_14(PressableHighlight, obj10);
   return closure_15(View, obj);

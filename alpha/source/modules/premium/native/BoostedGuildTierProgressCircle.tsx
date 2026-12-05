@@ -1,17 +1,17 @@
-// Module ID: 13961
-// Function ID: 13962
+// Module ID: 13962
+// Function ID: 13963
 // Name: BoostedGuildTierProgressCircle
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 13962, 13966, 13967, 13968, 8479, 5930, 8473, 13407, 5736, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 13963, 13967, 13968, 13969, 8480, 5930, 8474, 13408, 5736, 2]
 // Exports: default
 
-// Module 13961 (BoostedGuildTierProgressCircle)
+// Module 13962 (BoostedGuildTierProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8473 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8479 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13407 */;
-import Tier048Px from "Tier048Px" /* 13962 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8480 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13408 */;
+import Tier048Px from "Tier048Px" /* 13963 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -75,11 +75,11 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== hasOwnProperty.NONE) {
         const premiumTier = guild.premiumTier;
         if (hasOwnProperty.TIER_1 === premiumTier) {
-          tmp2Result4 = tmp2(13966);
-        } else if (hasOwnProperty.TIER_2 === premiumTier) {
           tmp2Result4 = tmp2(13967);
-        } else if (hasOwnProperty.TIER_3 === premiumTier) {
+        } else if (hasOwnProperty.TIER_2 === premiumTier) {
           tmp2Result4 = tmp2(13968);
+        } else if (hasOwnProperty.TIER_3 === premiumTier) {
+          tmp2Result4 = tmp2(13969);
         }
       }
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };

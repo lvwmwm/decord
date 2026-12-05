@@ -1,13 +1,13 @@
-// Module ID: 10884
-// Function ID: 10885
+// Module ID: 10885
+// Function ID: 10886
 // Name: ForumTagHooks
-// Dependencies: [19, 5067, 5150, 1082, 504, 1257, 10885, 2]
+// Dependencies: [19, 5067, 5150, 1082, 504, 1257, 10886, 2]
 // Exports: useAppliedTags, useAvailableTags, useSomeAppliedTags, useVisibleAppliedForumTags, useVisibleForumTags
 
-// Module 10884 (ForumTagHooks)
+// Module 10885 (ForumTagHooks)
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ReportToModUtils from "ReportToModUtils" /* 10885 */;
+import ReportToModUtils from "ReportToModUtils" /* 10886 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

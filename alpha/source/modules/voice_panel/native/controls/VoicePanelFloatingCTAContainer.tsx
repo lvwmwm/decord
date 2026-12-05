@@ -1,20 +1,20 @@
-// Module ID: 20195
-// Function ID: 20196
+// Module ID: 20196
+// Function ID: 20197
 // Name: VoicePanelFloatingCTAContainer
-// Dependencies: [32, 19, 5067, 11495, 11498, 1082, 21, 12975, 575, 5218, 5735, 8214, 5279, 11494, 20082, 9672, 563, 20079, 20196, 1658, 13050, 12865, 5747, 11294, 2]
+// Dependencies: [32, 19, 5067, 11496, 11499, 1082, 21, 12976, 575, 5218, 5735, 8215, 5279, 11495, 20083, 9673, 563, 20080, 20197, 1658, 13051, 12866, 5747, 11295, 2]
 // Exports: getFloatingCTATotalViewHeight, renderVoicePanelFloatingCTA
 
-// Module 20195 (VoicePanelFloatingCTAContainer)
+// Module 20196 (VoicePanelFloatingCTAContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 5279 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
-import RowButton2 from "RowButton" /* 8214 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11498 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 12975 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20079 */;
+import RowButton2 from "RowButton" /* 8215 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11496 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11499 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 12976 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20080 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

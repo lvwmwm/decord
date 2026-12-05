@@ -1,9 +1,9 @@
-// Module ID: 13033
-// Function ID: 13034
+// Module ID: 13034
+// Function ID: 13035
 // Name: ChatInputSendButton
-// Dependencies: [32, 19, 17, 5219, 9938, 12776, 21, 5218, 575, 5727, 13021, 13034, 13014, 5941, 1113, 504, 5279, 13039, 1658, 2]
+// Dependencies: [32, 19, 17, 5219, 9939, 12777, 21, 5218, 575, 5727, 13022, 13035, 13015, 5941, 1113, 504, 5279, 13040, 1658, 2]
 
-// Module 13033 (ChatInputSendButton)
+// Module 13034 (ChatInputSendButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,14 +11,14 @@ import intl2 from "intl" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import useToken from "useToken" /* 5727 */;
 import SendMessageIcon from "SendMessageIcon" /* 5941 */;
-import ChatInputConstants from "ChatInputConstants" /* 12776 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13014 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13021 */;
-import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13039 */;
+import ChatInputConstants from "ChatInputConstants" /* 12777 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13015 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13022 */;
+import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13040 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import SlowmodeStore from "SlowmodeStore" /* 9938 */;
+import SlowmodeStore from "SlowmodeStore" /* 9939 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -110,11 +110,11 @@ class ChatInputSendButton {
       const tmp19 = canSendVoiceMessage;
       if (tmp19) {
         const obj8 = { disabled: stateFromStores1, channelId: channel.id };
-        tmp15Result = tmp15(tmp3(13034), obj8);
+        tmp15Result = tmp15(tmp3(13035), obj8);
       } else {
         ({ button: obj11.style, buttonActive: obj11.activeStyle, iconActive: obj11.activeIconStyle } = tmp7);
         const obj9 = { active: true, style: null, activeStyle: null, activeIconStyle: null, IconComponent: channel(5941).SendMessageIcon, accessibilityLabel: intl.string(channel(1113).t.TXNS7S), onPress: onSendMessage, disabled: !tmp12 };
-        const tmp3Result = onSendMessage(13014);
+        const tmp3Result = onSendMessage(13015);
         intl = tmp(1113).intl;
         tmp15Result = tmp15(tmp3Result, obj9);
       }
@@ -173,7 +173,7 @@ let closure_12 = react.memo(function ChatInputSendButtonInner(type) {
   ChatInputActionButtonTransitionItemDefault;
   if (type === constants.BUTTON_SEND_VOICE_MESSAGE || type === constants.BUTTON_SEND_VOICE_MESSAGE_DISABLED) {
     const obj5 = { disabled: isOnCooldown, channelId };
-    tmp7Result = tmp7(tmp3(13034), obj5);
+    tmp7Result = tmp7(tmp3(13035), obj5);
   } else {
     ({ button: obj4.style, buttonActive: obj4.activeStyle, iconActive: obj4.activeIconStyle } = tmp5);
     const obj8 = { active: true, style: null, activeStyle: null, activeIconStyle: null, IconComponent: SendMessageIcon.SendMessageIcon, accessibilityLabel: intl.string(intl2.t.TXNS7S), onPress: onSendMessage, disabled: !sendEnabled };

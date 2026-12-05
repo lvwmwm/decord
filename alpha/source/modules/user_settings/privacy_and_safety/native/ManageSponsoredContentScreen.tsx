@@ -1,10 +1,10 @@
-// Module ID: 17866
-// Function ID: 17867
+// Module ID: 17868
+// Function ID: 17869
 // Name: ManageSponsoredContentScreen
-// Dependencies: [19, 17, 1071, 21, 1197, 2315, 5043, 7678, 1113, 5218, 575, 6915, 2192, 2]
+// Dependencies: [19, 17, 1071, 21, 1197, 2315, 5043, 7680, 1113, 5218, 575, 6917, 2192, 2]
 // Exports: default
 
-// Module 17866 (ManageSponsoredContentScreen)
+// Module 17868 (ManageSponsoredContentScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import _modDef2315 from "module_2315" /* 2315 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import TableRowGroup3 from "TableRowGroup" /* 6915 */;
+import TableRowGroup3 from "TableRowGroup" /* 6917 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -50,7 +50,7 @@ function AdTopicRow(adTopic) {
       AdTopicOptOuts2.updateSetting(items);
     }
   };
-  const TableSwitchRow = adTopic(7678).TableSwitchRow;
+  const TableSwitchRow = adTopic(7680).TableSwitchRow;
   intl = adTopic(1113).intl;
   const intl2 = adTopic(1113).intl;
   string = intl2.string;

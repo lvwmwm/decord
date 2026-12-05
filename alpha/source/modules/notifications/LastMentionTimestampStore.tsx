@@ -1,10 +1,10 @@
-// Module ID: 7584
-// Function ID: 7585
+// Module ID: 7586
+// Function ID: 7587
 // Name: LastMentionTimestampStore
 // Dependencies: [5130, 6072, 1389, 572, 504, 2]
 // Exports: trackMessageNotificationTimestamps
 
-// Module 7584 (LastMentionTimestampStore)
+// Module 7586 (LastMentionTimestampStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

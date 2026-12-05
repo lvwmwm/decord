@@ -1,17 +1,17 @@
-// Module ID: 14302
-// Function ID: 14303
+// Module ID: 14303
+// Function ID: 14304
 // Name: getXboxURIForChannel
-// Dependencies: [5089, 2136, 5160, 1389, 7900, 1071, 5832, 1113, 1287, 2]
+// Dependencies: [5089, 2136, 5160, 1389, 7901, 1071, 5832, 1113, 1287, 2]
 // Exports: default
 
-// Module 14302 (getXboxURIForChannel)
+// Module 14303 (getXboxURIForChannel)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7900 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7901 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 9947
-// Function ID: 9948
+// Module ID: 9948
+// Function ID: 9949
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1389, 1071, 1391, 21, 9948, 1113, 9949, 9950, 9951, 2178, 9952, 9953, 9954, 5644, 10025, 2124, 6026, 10064, 5801, 1258, 5645, 10095, 2]
+// Dependencies: [19, 1389, 1071, 1391, 21, 9949, 1113, 9950, 9951, 9952, 2178, 9953, 9954, 9955, 5644, 10026, 2124, 6026, 10065, 5801, 1258, 5645, 10096, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 9947 (PremiumUpsellUtils)
+// Module 9948 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl20 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,14 +12,14 @@ import asyncRequire from "asyncRequire" /* 2124 */;
 import PremiumUtils from "PremiumUtils" /* 2178 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9948 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9949 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9950 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9951 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9952 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9953 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9949 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9950 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9951 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 9952 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 9953 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 9954 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10065 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10096 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -236,7 +236,7 @@ let obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(10025, dependencyMap.paths);
+                const promise = asyncRequire(10026, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {

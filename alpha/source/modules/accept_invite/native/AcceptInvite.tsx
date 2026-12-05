@@ -1,10 +1,10 @@
-// Module ID: 13579
-// Function ID: 13580
+// Module ID: 13580
+// Function ID: 13581
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 1658, 6826, 1257, 5727, 13580, 13581, 13584, 1416, 1451, 1499, 5930, 13589, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 1658, 6828, 1257, 5727, 13581, 13582, 13585, 1416, 1451, 1499, 5930, 13590, 2]
 // Exports: default
 
-// Module 13579 (AcceptInvite)
+// Module 13580 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -13,11 +13,11 @@ import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useToken from "useToken" /* 5727 */;
-import Card_Card from "Card/Card" /* 6826 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13580 */;
-import InviteDetailsDefault from "InviteDetails" /* 13581 */;
-import InviteErrorDefault from "InviteError" /* 13584 */;
-import InviteBackgroundImage from "InviteBackgroundImage" /* 13589 */;
+import Card_Card from "Card/Card" /* 6828 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13581 */;
+import InviteDetailsDefault from "InviteDetails" /* 13582 */;
+import InviteErrorDefault from "InviteError" /* 13585 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 13590 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -170,7 +170,7 @@ export default function AcceptInvite(invite) {
   const obj5 = { style: items1, children: items2 };
   items1 = [tmp2.parentContainer, { height, width }];
   const obj6 = { style: { height, width }, children: tmp13Result };
-  const layout = tmp3(13580)().layout;
+  const layout = tmp3(13581)().layout;
   const tmp11 = metroImportDefault;
   if (null != tmp7) {
     const obj7 = { source: tmp7, style: items };

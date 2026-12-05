@@ -1,18 +1,18 @@
-// Module ID: 16840
-// Function ID: 16841
+// Module ID: 16842
+// Function ID: 16843
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5565, 1071, 9828, 1271, 9705, 9704, 6083, 16841, 9693, 6085, 9710, 1381, 9661, 9858, 16831, 16842, 5970, 5975, 2]
+// Dependencies: [5, 32, 19, 5565, 1071, 9829, 1271, 9706, 9705, 6083, 16843, 9694, 6085, 9711, 1381, 9662, 9859, 16833, 16844, 5970, 5975, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 16840 (useBountiesModalVideoAnalytics)
+// Module 16842 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
 import MetricEvents from "MetricEvents" /* 5975 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9858 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16831 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16842 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9859 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16833 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 16844 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

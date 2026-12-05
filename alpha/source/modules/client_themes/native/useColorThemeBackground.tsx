@@ -1,7 +1,7 @@
 // Module ID: 5390
 // Function ID: 5391
 // Name: useColorThemeBackground
-// Dependencies: [19, 1193, 5242, 1113, 1243, 5391, 5393, 563, 15748, 2]
+// Dependencies: [19, 1193, 5242, 1113, 1243, 5391, 5393, 563, 15749, 2]
 // Exports: default
 
 // Module 5390 (useColorThemeBackground)

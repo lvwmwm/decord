@@ -1,10 +1,10 @@
-// Module ID: 17058
-// Function ID: 17059
+// Module ID: 17060
+// Function ID: 17061
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 6022, 5240, 5727, 5215, 9686, 9811, 1113, 8715, 5736, 6833, 17059, 5763, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 6022, 5240, 5727, 5215, 9687, 9812, 1113, 8716, 5736, 6835, 17061, 5763, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17058 (QuestOrbMultiplierPerkPill)
+// Module 17060 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
@@ -12,9 +12,9 @@ import themes from "themes" /* 5240 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useTheme from "useTheme" /* 6022 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9686 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9811 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17059 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9687 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9812 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17061 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -102,7 +102,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     let tmp19 = tmp21Result;
     const tmp17 = closure_7;
     if (!tmp13) {
-      tmp19 = closure_6(tmp2(8715).NitroWheelIcon, { size: "xs", color: "white" });
+      tmp19 = closure_6(tmp2(8716).NitroWheelIcon, { size: "xs", color: "white" });
     }
     const obj13 = { children: items2 };
     items2 = [tmp19, ];
@@ -127,7 +127,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     const obj17 = { backgroundColor: tmp14 };
     items3[1] = obj17;
     const tmp16Result = closure_8(tmp17, obj13);
-    const PressableOpacity = tmp2(6833).PressableOpacity;
+    const PressableOpacity = tmp2(6835).PressableOpacity;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
       tmp21Result = tmp21(tmp6(5763), obj18);

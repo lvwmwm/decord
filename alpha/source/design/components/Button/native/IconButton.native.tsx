@@ -1,14 +1,14 @@
-// Module ID: 8068
-// Function ID: 8069
+// Module ID: 8069
+// Function ID: 8070
 // Name: IconButton
-// Dependencies: [19, 21, 5218, 575, 5758, 6829, 5736, 2]
+// Dependencies: [19, 21, 5218, 575, 5758, 6831, 5736, 2]
 // Exports: IconButton
 
-// Module 8068 (IconButton)
+// Module 8069 (IconButton)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import Button_BaseButton from "Button/BaseButton" /* 5758 */;
-import BaseIconButton3 from "BaseIconButton" /* 6829 */;
+import BaseIconButton3 from "BaseIconButton" /* 6831 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

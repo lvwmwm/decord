@@ -1,14 +1,14 @@
-// Module ID: 10005
-// Function ID: 10006
+// Module ID: 10006
+// Function ID: 10007
 // Name: NitroUpsellButton
-// Dependencies: [19, 5219, 21, 504, 5750, 8715, 575, 2]
+// Dependencies: [19, 5219, 21, 504, 5750, 8716, 575, 2]
 
-// Module 10005 (NitroUpsellButton)
+// Module 10006 (NitroUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8715 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8716 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import size from "module_2" /* 2 */;

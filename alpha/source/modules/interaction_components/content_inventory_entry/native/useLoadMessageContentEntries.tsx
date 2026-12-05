@@ -1,15 +1,15 @@
-// Module ID: 11711
-// Function ID: 11712
+// Module ID: 11712
+// Function ID: 11713
 // Name: useLoadMessageContentEntries
-// Dependencies: [32, 5, 19, 2169, 2149, 5338, 7825, 7635, 8654, 38, 7767, 2122, 8652, 6598, 2]
+// Dependencies: [32, 5, 19, 2169, 2149, 5338, 7827, 7637, 8655, 38, 7769, 2122, 8653, 6599, 2]
 // Exports: default
 
-// Module 11711 (useLoadMessageContentEntries)
+// Module 11712 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2122 */;
 import Constants from "Constants" /* 2149 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5338 */;
-import useAvatarColor from "useAvatarColor" /* 8654 */;
+import useAvatarColor from "useAvatarColor" /* 8655 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -679,7 +679,7 @@ function isMessageRenderable(message) {
     let tmp2 = nextResult;
     let tmp3 = require;
     if (nextResult.type === Server.ComponentType.CONTENT_INVENTORY_ENTRY) {
-      let tmp3Result = tmp3(8652);
+      let tmp3Result = tmp3(8653);
       obj = { component: obj2, message };
       obj2 = { contentInventoryEntry: tmp2.contentInventoryEntry };
       if (null == tmp3Result.transformToRowGeneratedContentInventoryEntryComponent(obj)) {

@@ -1,21 +1,21 @@
-// Module ID: 10263
-// Function ID: 10264
+// Module ID: 10264
+// Function ID: 10265
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9586, 1391, 1071, 9595, 10264, 5996, 8572, 10267, 10315, 7661, 8308, 8233, 2]
+// Dependencies: [9587, 1391, 1071, 9596, 10265, 5996, 8573, 10268, 10316, 7663, 8309, 8234, 2]
 // Exports: getButtonActionHandler
 
-// Module 10263 (PremiumMarketingButtonActions)
+// Module 10264 (PremiumMarketingButtonActions)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5996 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
-import ProductIds from "ProductIds" /* 8572 */;
-import cta_button from "cta_button" /* 9595 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10264 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10267 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
-import PromotionsStore from "PromotionsStore" /* 9586 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
+import ProductIds from "ProductIds" /* 8573 */;
+import cta_button from "cta_button" /* 9596 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10265 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10268 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
+import PromotionsStore from "PromotionsStore" /* 9587 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

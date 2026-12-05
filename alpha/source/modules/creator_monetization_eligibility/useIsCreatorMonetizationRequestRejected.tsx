@@ -1,12 +1,12 @@
-// Module ID: 20891
-// Function ID: 20892
+// Module ID: 20898
+// Function ID: 20899
 // Name: useIsCreatorMonetizationRequestRejected
-// Dependencies: [20837, 1113, 2]
+// Dependencies: [20844, 1113, 2]
 // Exports: default
 
-// Module 20891 (useIsCreatorMonetizationRequestRejected)
+// Module 20898 (useIsCreatorMonetizationRequestRejected)
 import intl6 from "intl" /* 1113 */;
-import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20837 */;
+import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20844 */;
 import size from "module_2" /* 2 */;
 
 const constants = CreatorMonetizationEligibilityConstants.CreatorMonetizationApplicationState;

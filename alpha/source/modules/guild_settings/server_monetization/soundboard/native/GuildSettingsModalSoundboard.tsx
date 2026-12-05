@@ -1,18 +1,18 @@
-// Module ID: 20666
-// Function ID: 20667
+// Module ID: 20673
+// Function ID: 20674
 // Name: GuildSettingsModalSoundboard
-// Dependencies: [5, 19, 17, 5427, 5089, 1389, 1071, 21, 1113, 8473, 20654, 10076, 13979, 5218, 575, 504, 6824, 7600, 12422, 6779, 5736, 1188, 5831, 6837, 5750, 20667, 1633, 11666, 7825, 9101, 20668, 7376, 20663, 20679, 2]
+// Dependencies: [5, 19, 17, 5427, 5089, 1389, 1071, 21, 1113, 8474, 20661, 10077, 13980, 5218, 575, 504, 6826, 7602, 12423, 6781, 5736, 1188, 5831, 6839, 5750, 20674, 1633, 11667, 7827, 9102, 20675, 7378, 20670, 20686, 2]
 
-// Module 20666 (GuildSettingsModalSoundboard)
+// Module 20673 (GuildSettingsModalSoundboard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8473 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12422 */;
-import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20667 */;
-import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20679 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12423 */;
+import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20674 */;
+import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20686 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -55,7 +55,7 @@ function SoundboardSoundRow(arg0) {
   if (null == sound.emojiId) {
     let tmp5Result;
     if (null == sound.emojiName) {
-      tmp5Result = tmp5(tmp2(6779).ImageIcon, { size: "lg", color: "icon-subtle" });
+      tmp5Result = tmp5(tmp2(6781).ImageIcon, { size: "lg", color: "icon-subtle" });
     }
     obj2.children = tmp5Result;
     const obj3 = { icon: closure_11(closure_6, obj2), label: closure_12(closure_6, obj8), trailing: tmp5Result2, onPress };
@@ -77,7 +77,7 @@ function SoundboardSoundRow(arg0) {
     items2[1] = tmp12Result;
     tmp5Result2 = undefined;
     if (canManage) {
-      tmp5Result2 = tmp5(tmp2(6837).TableRowArrow, {});
+      tmp5Result2 = tmp5(tmp2(6839).TableRowArrow, {});
     }
     return closure_11(tmp6, obj3);
   }

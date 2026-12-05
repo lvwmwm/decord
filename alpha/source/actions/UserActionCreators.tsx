@@ -1,10 +1,10 @@
-// Module ID: 7825
-// Function ID: 7826
+// Module ID: 7827
+// Function ID: 7828
 // Name: UserActionCreators
 // Dependencies: [5, 1408, 1389, 1071, 1072, 3, 1287, 572, 5888, 1350, 38, 5889, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 7825 (UserActionCreators)
+// Module 7827 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

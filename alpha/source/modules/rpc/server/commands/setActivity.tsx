@@ -1,9 +1,9 @@
-// Module ID: 16191
-// Function ID: 16192
+// Module ID: 16192
+// Function ID: 16193
 // Name: setActivity
-// Dependencies: [32, 109, 5, 2169, 5894, 1071, 16151, 5852, 16144, 7759, 572, 16186, 5602, 7901, 12055, 12057, 12, 1088, 7767, 1258, 2]
+// Dependencies: [32, 109, 5, 2169, 5894, 1071, 16152, 5852, 16145, 7761, 572, 16187, 5602, 7902, 12056, 12058, 12, 1088, 7769, 1258, 2]
 
-// Module 16191 (setActivity)
+// Module 16192 (setActivity)
 import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -11,7 +11,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import Constants_mod from "Constants" /* 5894 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16151 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16152 */;
 import size from "module_2" /* 2 */;
 
 let c17, c18;

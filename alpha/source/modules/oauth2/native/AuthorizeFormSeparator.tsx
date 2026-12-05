@@ -1,10 +1,10 @@
-// Module ID: 14942
-// Function ID: 14943
+// Module ID: 14944
+// Function ID: 14945
 // Name: AuthorizeFormSeparator
 // Dependencies: [17, 21, 5218, 575, 2]
 // Exports: AuthorizeFormSeparator
 
-// Module 14942 (AuthorizeFormSeparator)
+// Module 14944 (AuthorizeFormSeparator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

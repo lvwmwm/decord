@@ -1,14 +1,14 @@
-// Module ID: 13860
-// Function ID: 13861
+// Module ID: 13861
+// Function ID: 13862
 // Name: useTenureBadgeRequirementString
-// Dependencies: [1391, 13793, 7821, 1113, 2]
+// Dependencies: [1391, 13794, 7823, 1113, 2]
 // Exports: getTenureBadgeRequirementString, useTenureBadgeRequirementString
 
-// Module 13860 (useTenureBadgeRequirementString)
+// Module 13861 (useTenureBadgeRequirementString)
 import intl3 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7821 */;
-import useTenureBadging from "useTenureBadging" /* 13793 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7823 */;
+import useTenureBadging from "useTenureBadging" /* 13794 */;
 import size from "module_2" /* 2 */;
 
 const TieredTenureBadge = PremiumConstants.TieredTenureBadge;

@@ -1,11 +1,11 @@
-// Module ID: 14785
-// Function ID: 14786
+// Module ID: 14787
+// Function ID: 14788
 // Name: useGameNameAndCoverImage
-// Dependencies: [9329, 1113, 2]
+// Dependencies: [9330, 1113, 2]
 // Exports: default
 
-// Module 14785 (useGameNameAndCoverImage)
-import useGame from "useGame" /* 9329 */;
+// Module 14787 (useGameNameAndCoverImage)
+import useGame from "useGame" /* 9330 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/hooks/useGameNameAndCoverImage.tsx");

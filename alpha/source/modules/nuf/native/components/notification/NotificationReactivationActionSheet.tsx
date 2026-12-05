@@ -1,19 +1,19 @@
-// Module ID: 20474
-// Function ID: 20475
+// Module ID: 20481
+// Function ID: 20482
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13205, 1071, 21, 5218, 575, 1258, 13206, 5645, 7620, 5930, 20475, 5736, 1113, 6064, 5750, 2]
+// Dependencies: [19, 17, 13206, 1071, 21, 5218, 575, 1258, 13207, 5645, 7622, 5930, 20482, 5736, 1113, 6064, 5750, 2]
 // Exports: default
 
-// Module 20474 (NotificationReactivationActionSheet)
+// Module 20481 (NotificationReactivationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13205 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13206 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20475 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13206 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13207 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20482 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -68,7 +68,7 @@ export default function NotificationReactivationActionSheet(location) {
   }, items1);
   let obj = { children: closure_8(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = _location(7620).BottomSheet;
+  const BottomSheet = _location(7622).BottomSheet;
   let obj3 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp4 = FastImageDefault;
   items2 = [closure_7(tmp4, obj3), , , ];

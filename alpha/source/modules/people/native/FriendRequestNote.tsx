@@ -1,13 +1,13 @@
-// Module ID: 15722
-// Function ID: 15723
+// Module ID: 15723
+// Function ID: 15724
 // Name: FriendRequestNote
-// Dependencies: [32, 19, 17, 5160, 1071, 21, 5218, 575, 15723, 504, 15724, 5736, 5750, 6953, 1113, 2]
+// Dependencies: [32, 19, 17, 5160, 1071, 21, 5218, 575, 15724, 504, 15725, 5736, 5750, 6955, 1113, 2]
 // Exports: default
 
-// Module 15722 (FriendRequestNote)
+// Module 15723 (FriendRequestNote)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PeopleListTracking from "PeopleListTracking" /* 15724 */;
+import PeopleListTracking from "PeopleListTracking" /* 15725 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

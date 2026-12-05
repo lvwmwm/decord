@@ -1,10 +1,10 @@
-// Module ID: 15511
-// Function ID: 15512
+// Module ID: 15512
+// Function ID: 15513
 // Name: UserProfileOverflowMenu
-// Dependencies: [32, 19, 17, 5412, 5067, 5160, 5121, 7685, 1071, 5426, 11400, 21, 504, 11960, 15512, 12720, 11961, 11963, 11968, 15518, 15519, 8855, 7634, 7661, 8760, 15500, 13785, 15520, 15521, 15522, 7998, 5787, 15528, 1113, 5645, 15529, 7982, 5783, 15533, 2124, 15534, 2708, 11995, 7984, 5043, 7667, 5274, 5924, 2155, 5415, 12058, 12913, 15536, 1658, 9990, 15526, 8068, 7878, 575, 15537, 2]
+// Dependencies: [32, 19, 17, 5412, 5067, 5160, 5121, 7687, 1071, 5426, 11401, 21, 504, 11961, 15513, 12721, 11962, 11964, 11969, 15519, 15520, 8856, 7636, 7663, 8761, 15501, 13786, 15521, 15522, 15523, 7999, 5787, 15529, 1113, 5645, 15530, 7983, 5783, 15534, 2124, 15535, 2708, 11996, 7985, 5043, 7669, 5274, 5924, 2155, 5415, 12059, 12914, 15537, 1658, 9991, 15527, 8069, 7879, 575, 15538, 2]
 // Exports: default
 
-// Module 15511 (UserProfileOverflowMenu)
+// Module 15512 (UserProfileOverflowMenu)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
@@ -13,19 +13,19 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import Constants2 from "Constants" /* 7685 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7984 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 11960 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 11995 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 12913 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 15512 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 15522 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15526 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 15529 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 15536 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import Constants2 from "Constants" /* 7687 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7985 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11401 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 11961 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 11996 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 12914 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 15513 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 15523 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15527 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 15530 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 15537 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
@@ -335,7 +335,7 @@ export default function UserProfileOverflowMenu(user) {
               trackUserProfileAction(obj);
               const obj2 = ModalActionCreatorsDefault;
               const obj3 = { userId: id2, showUserProfile: callback1 };
-              obj2.pushLazy(asyncRequire(15533, dependencyMap.paths), obj3);
+              obj2.pushLazy(asyncRequire(15534, dependencyMap.paths), obj3);
               const obj4 = ActionSheetActionCreatorsDefault;
               obj4.hideActionSheet();
             }

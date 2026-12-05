@@ -1,10 +1,10 @@
-// Module ID: 12037
-// Function ID: 12038
+// Module ID: 12038
+// Function ID: 12039
 // Name: SummaryActionSheet
-// Dependencies: [19, 17, 5067, 6140, 11510, 1071, 21, 5645, 12037, 2124, 5218, 575, 7743, 11855, 5924, 1113, 5823, 8964, 8238, 8264, 5394, 11, 1099, 7620, 7592, 12038, 5736, 12040, 10591, 12041, 8409, 2]
+// Dependencies: [19, 17, 5067, 6140, 11511, 1071, 21, 5645, 12038, 2124, 5218, 575, 7745, 11856, 5924, 1113, 5823, 8965, 8239, 8265, 5394, 11, 1099, 7622, 7594, 12039, 5736, 12041, 10592, 12042, 8410, 2]
 // Exports: default, openSummaryDividerActionSheet
 
-// Module 12037 (SummaryActionSheet)
+// Module 12038 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,13 +15,13 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8264 */;
-import showShareActionSheet from "showShareActionSheet" /* 8964 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8239 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8265 */;
+import showShareActionSheet from "showShareActionSheet" /* 8965 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MessageStore from "MessageStore" /* 6140 */;
-import SummaryStore from "SummaryStore" /* 11510 */;
+import SummaryStore from "SummaryStore" /* 11511 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -97,7 +97,7 @@ export default function SummaryActionSheet(summary) {
       const openLazy = tmp(5645).openLazy;
       let guild_id1;
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(11855, tmp2.paths);
+      const tmp8 = asyncRequire(11856, tmp2.paths);
       if (channel != null) {
         guild_id1 = tmp4.guild_id;
       }
@@ -222,7 +222,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     ActionSheetActionCreatorsDefault;
     const obj = { summary: findSummaryResult };
-    const tmp6 = asyncRequire(12037, dependencyMap.paths);
+    const tmp6 = asyncRequire(12038, dependencyMap.paths);
     openLazy(tmp6, "SummaryDivider" + summaryId, obj);
   }
 }

@@ -1,9 +1,9 @@
-// Module ID: 15643
-// Function ID: 15644
+// Module ID: 15644
+// Function ID: 15645
 // Name: ApplicationWidgetConfigStatus
 // Dependencies: [2]
 
-// Module 15643 (ApplicationWidgetConfigStatus)
+// Module 15644 (ApplicationWidgetConfigStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetConfigStatus.tsx");

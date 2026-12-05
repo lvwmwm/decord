@@ -1,10 +1,10 @@
-// Module ID: 14019
-// Function ID: 14020
+// Module ID: 14020
+// Function ID: 14021
 // Name: OutboundPromotionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 6075, 7620, 7619, 1113, 5736, 6691, 6022, 9648, 14020, 5644, 14021, 2124, 9649, 5930, 5750, 5645, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5218, 575, 6075, 7622, 7621, 1113, 5736, 6693, 6022, 9649, 14021, 5644, 14022, 2124, 9650, 5930, 5750, 5645, 2]
 // Exports: default
 
-// Module 14019 (OutboundPromotionCard)
+// Module 14020 (OutboundPromotionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,9 +13,9 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LegacyTokens from "LegacyTokens" /* 6075 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7619 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7621 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

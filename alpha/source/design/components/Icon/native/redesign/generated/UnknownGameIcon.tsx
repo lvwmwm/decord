@@ -1,14 +1,14 @@
-// Module ID: 8182
-// Function ID: 8183
+// Module ID: 8183
+// Function ID: 8184
 // Name: UnknownGameIcon
-// Dependencies: [19, 21, 575, 5929, 8183, 2]
+// Dependencies: [19, 21, 575, 5929, 8184, 2]
 // Exports: UnknownGameIcon
 
-// Module 8182 (UnknownGameIcon)
+// Module 8183 (UnknownGameIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5929 */;
-import AssetRegistry from "AssetRegistry" /* 8183 */;
+import AssetRegistry from "AssetRegistry" /* 8184 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

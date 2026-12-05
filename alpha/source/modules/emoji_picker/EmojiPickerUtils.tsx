@@ -1,10 +1,10 @@
-// Module ID: 10930
-// Function ID: 10931
+// Module ID: 10931
+// Function ID: 10932
 // Name: EmojiPickerUtils
-// Dependencies: [19, 6090, 5089, 6069, 1389, 6093, 1071, 1392, 1229, 1391, 1271, 10931, 5599, 10923, 10926, 10927, 504, 2113, 5168, 1113, 5164, 1258, 12, 1088, 5048, 2]
+// Dependencies: [19, 6090, 5089, 6069, 1389, 6093, 1071, 1392, 1229, 1391, 1271, 10932, 5599, 10924, 10927, 10928, 504, 2113, 5168, 1113, 5164, 1258, 12, 1088, 5048, 2]
 // Exports: getAriaIdForEmojiCategory, getEmojiSubCategory, getSearchPlaceholder, getStringForEmojiCategory, getUnicodeEmojiCategories, initializeSearch, trackEmojiFavorited, trackEmojiFocus, trackEmojiSearchEmpty, trackEmojiSearchResultsViewed, trackEmojiSearchSelect, trackEmojiSearchStart, trackEmojiSelect, trackPremiumSettingsPaneOpened, useEmojiCategories, useEmojiInPriorityOrder, useEmojiSearchResults, useFavoriteEmojis, useFrequentlyUsedEmojis, useFrequentlyUsedReactionEmojis, useIsFavoriteEmoji
 
-// Module 10930 (EmojiPickerUtils)
+// Module 10931 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl13 from "intl" /* 1113 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
@@ -14,7 +14,7 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5168 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 10931 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 10932 */;
 import react_mod from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import GuildStore from "GuildStore" /* 5089 */;

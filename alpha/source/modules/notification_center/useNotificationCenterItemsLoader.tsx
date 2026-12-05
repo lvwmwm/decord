@@ -1,19 +1,19 @@
-// Module ID: 18895
-// Function ID: 18896
+// Module ID: 18898
+// Function ID: 18899
 // Name: useNotificationCenterItemsLoader
-// Dependencies: [5, 32, 19, 9043, 9045, 18894, 6073, 504, 18896, 7579, 8845, 2]
+// Dependencies: [5, 32, 19, 9044, 9046, 18897, 6073, 504, 18899, 7581, 8846, 2]
 // Exports: useNotificationCenterItemsLoader
 
-// Module 18895 (useNotificationCenterItemsLoader)
+// Module 18898 (useNotificationCenterItemsLoader)
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18896 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18899 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9043 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9045 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18894 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9044 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9046 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18897 */;
 import size from "module_2" /* 2 */;
 
 let c2, with_mentions;

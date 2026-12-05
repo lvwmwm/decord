@@ -1,20 +1,20 @@
-// Module ID: 20186
-// Function ID: 20187
+// Module ID: 20187
+// Function ID: 20188
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2136, 11495, 21, 1658, 6678, 1188, 5218, 575, 11485, 11505, 11494, 5747, 20027, 6991, 1711, 20187, 2]
+// Dependencies: [32, 19, 17, 2136, 11496, 21, 1658, 6680, 1188, 5218, 575, 11486, 11506, 11495, 5747, 20028, 6993, 1711, 20188, 2]
 // Exports: default
 
-// Module 20186 (VoicePanelPIPPushToTalkOverlay)
+// Module 20187 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11505 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11496 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -32,9 +32,9 @@ let obj2;
 let size;
 let tmp;
 let tmp4;
-const LegacyBaseButton = tmp(6991);
-const VoicePanelPIPUtils = tmp(20027);
-const AssetRegistryDefault = tmp4(20187);
+const LegacyBaseButton = tmp(6993);
+const VoicePanelPIPUtils = tmp(20028);
+const AssetRegistryDefault = tmp4(20188);
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);

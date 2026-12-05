@@ -1,9 +1,9 @@
-// Module ID: 8263
-// Function ID: 8264
+// Module ID: 8264
+// Function ID: 8265
 // Name: ThreadSummaryStore
 // Dependencies: [504, 572, 2]
 
-// Module 8263 (ThreadSummaryStore)
+// Module 8264 (ThreadSummaryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

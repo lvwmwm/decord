@@ -1,10 +1,10 @@
-// Module ID: 7894
-// Function ID: 7895
+// Module ID: 7895
+// Function ID: 7896
 // Name: TwoWayLinkStepHeader
 // Dependencies: [19, 21, 5736, 1113, 2]
 // Exports: TwoWayLinkStepHeader
 
-// Module 7894 (TwoWayLinkStepHeader)
+// Module 7895 (TwoWayLinkStepHeader)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;

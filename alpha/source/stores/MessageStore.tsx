@@ -1,7 +1,7 @@
 // Module ID: 6140
 // Function ID: 6141
 // Name: MessageStore
-// Dependencies: [32, 5123, 6141, 2193, 502, 5067, 6527, 5148, 5130, 5089, 5150, 5160, 5121, 5251, 1389, 1071, 3, 11, 6528, 5790, 6142, 1407, 12, 6533, 6517, 5162, 6536, 6595, 504, 6596, 6149, 2122, 572, 2]
+// Dependencies: [32, 5123, 6141, 2193, 502, 5067, 6528, 5148, 5130, 5089, 5150, 5160, 5121, 5251, 1389, 1071, 3, 11, 6529, 5790, 6142, 1407, 12, 6534, 6518, 5162, 6537, 6596, 504, 6597, 6149, 2122, 572, 2]
 
 // Module 6140 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -14,18 +14,18 @@ import ReactionUtils from "ReactionUtils" /* 5162 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6528 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6533 */;
-import MessageQueue from "MessageQueue" /* 6536 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6595 */;
-import canEditMessageDefault from "canEditMessage" /* 6596 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6529 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6534 */;
+import MessageQueue from "MessageQueue" /* 6537 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6596 */;
+import canEditMessageDefault from "canEditMessage" /* 6597 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6141 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import DimensionStore from "DimensionStore" /* 6527 */;
+import DimensionStore from "DimensionStore" /* 6528 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -122,7 +122,7 @@ function receiveMediaMentionMessage(item10041) {
     }
     const receiveMessageResult = orCreate.receiveMessage(obj, false);
     const mutation = receiveMessageResult.mutate({ ready: true });
-    const tmp5Result = tmp5(6528);
+    const tmp5Result = tmp5(6529);
     tmp5Result.commit(mutation);
   }
 }
@@ -854,7 +854,7 @@ let obj = {
               const obj = FlagUtils;
               return set("flags", obj.addFlag(set.flags, constants.EPHEMERAL));
             });
-            const tmp11Result = tmp11(6528);
+            const tmp11Result = tmp11(6529);
             tmp11Result.commit(updateResult);
             const result = map.set(message.id, tmp);
           }
@@ -983,7 +983,7 @@ let obj = {
     ids = ids.ids;
     let mutation;
     const channelId = ids.channelId;
-    let obj = mutation(6528);
+    let obj = mutation(6529);
     const orCreate = obj.getOrCreate(channelId);
     if (null == orCreate) {
       return false;
@@ -1008,7 +1008,7 @@ let obj = {
               }
               if (null != message_id) {
                 const removeResult = value2.remove(message_id);
-                const tmp3Result = tmp3(6528);
+                const tmp3Result = tmp3(6529);
                 tmp3Result.commit(removeResult);
               }
             }
@@ -1036,7 +1036,7 @@ let obj = {
             mutation = removeManyResult.mutate({ revealedMessageId: null });
           }
         }
-        const tmpResult2 = mutation(6528);
+        const tmpResult2 = mutation(6529);
         tmpResult2.commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
@@ -1247,7 +1247,7 @@ let obj = {
           const removeResult = orCreate.remove(messageId);
           const mergeResult = removeResult.merge(items);
           obj5.delete(messageId);
-          const tmp2Result = tmp2(6528);
+          const tmp2Result = tmp2(6529);
           tmp2Result.commit(mergeResult);
         }
       } else {

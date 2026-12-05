@@ -1,9 +1,9 @@
-// Module ID: 7297
-// Function ID: 7298
+// Module ID: 7299
+// Function ID: 7300
 // Name: NativeCeremonies
-// Dependencies: [5, 3, 5903, 5899, 1113, 1381, 7298, 7299, 1630, 2]
+// Dependencies: [5, 3, 5903, 5899, 1113, 1381, 7300, 7301, 1630, 2]
 
-// Module 7297 (NativeCeremonies)
+// Module 7299 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
 import intl2 from "intl" /* 1113 */;
 import react_nativeDefault from "react-native" /* 5903 */;

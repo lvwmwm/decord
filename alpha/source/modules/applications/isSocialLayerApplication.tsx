@@ -1,13 +1,13 @@
-// Module ID: 13416
-// Function ID: 13417
+// Module ID: 13417
+// Function ID: 13418
 // Name: isSocialLayerApplication
-// Dependencies: [1071, 7871, 5851, 2]
+// Dependencies: [1071, 7872, 5851, 2]
 // Exports: default, isSocialLayerSDKAuthorization
 
-// Module 13416 (isSocialLayerApplication)
+// Module 13417 (isSocialLayerApplication)
 import Constants from "Constants" /* 1071 */;
 import scopes2 from "scopes" /* 5851 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7871 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7872 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationFlags = Constants.ApplicationFlags;

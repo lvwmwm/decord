@@ -1,15 +1,15 @@
-// Module ID: 8512
-// Function ID: 8513
+// Module ID: 8513
+// Function ID: 8514
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6052, 5067, 5150, 1071, 1113, 2192, 8430, 11, 5825, 8432, 8434, 2]
+// Dependencies: [6052, 5067, 5150, 1071, 1113, 2192, 8431, 11, 5825, 8433, 8435, 2]
 // Exports: createStageRaiseHandSystemMessage
 
-// Module 8512 (StageRaiseHandSystemMessage)
+// Module 8513 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl5 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
@@ -84,6 +84,6 @@ export function createStageRaiseHandSystemMessage(message) {
       tmp10 = obj5;
     }
   }
-  const merged = Object.assign(tmp6(8434)(message));
+  const merged = Object.assign(tmp6(8435)(message));
   return obj3;
 }

@@ -1,93 +1,32 @@
 // Module ID: 14367
 // Function ID: 14368
-// Dependencies: [41, 42, 93, 95, 98, 19, 17, 21, 5262]
+// Dependencies: [5262, 14368, 14369, 14370, 14371]
 
 // Module 14367
-import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
 import MemoryRouter from "MemoryRouter" /* 5262 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import react from "react" /* 19 */;
+import _modDef14368 from "module_14368" /* 14368 */;
+import _modDef14369 from "module_14369" /* 14369 */;
+import _modDef14370 from "module_14370" /* 14370 */;
+import NativeRouterDefault from "NativeRouter" /* 14371 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+const MemoryRouter_export = MemoryRouter.MemoryRouter;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-const BackHandler = react_native.BackHandler;
-const jsx = Fragment.jsx;
-class BackButton {
-  constructor() {
-    let constructResult;
-    const self = this;
-    const items = [...arguments];
-    let closure_0;
-    _classCallCheck(this, BackButton);
-    const items1 = [...items];
-    const obj = _getPrototypeOf(BackButton);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, items1);
-    }
-    const tmp3Result = tmp3(self, constructResult);
-    closure_0 = tmp3Result;
-    tmp3Result.handleBack = () => {
-      let flag = 0 !== closure_0.history.index;
-      if (flag) {
-        const history = closure_0.history;
-        history.goBack();
-        flag = true;
-      }
-      return flag;
-    };
-    return tmp3Result;
-  }
-}
-_inherits(BackButton, react.Component);
-const entry = {
-  key: "componentDidMount",
-  value: function componentDidMount() {
-    const listener = BackHandler.addEventListener("hardwareBackPress", this.handleBack);
-  }
-};
-let items = [
-  entry,
-  {
-    key: "componentWillUnmount",
-    value: function componentWillUnmount() {
-      const removed = BackHandler.removeEventListener("hardwareBackPress", this.handleBack);
-    }
-  },
-  {
-    key: "render",
-    value: function render() {
-      const self = this;
-      return jsx(MemoryRouter.__HistoryContext.Consumer, {
-        children(history) {
-          self.history = history;
-          return self.props.children || null;
-        }
-      });
-    }
-  }
-];
-
-export default _createClass(BackButton, items);
+export { MemoryRouter_export as MemoryRouter };
+export const Prompt = MemoryRouter.Prompt;
+export const Redirect = MemoryRouter.Redirect;
+export const Route = MemoryRouter.Route;
+export const Router = MemoryRouter.Router;
+export const StaticRouter = MemoryRouter.StaticRouter;
+export const Switch = MemoryRouter.Switch;
+export const generatePath = MemoryRouter.generatePath;
+export const matchPath = MemoryRouter.matchPath;
+export const withRouter = MemoryRouter.withRouter;
+export const useHistory = MemoryRouter.useHistory;
+export const useLocation = MemoryRouter.useLocation;
+export const useParams = MemoryRouter.useParams;
+export const useRouteMatch = MemoryRouter.useRouteMatch;
+export const BackButton = _modDef14368;
+export const AndroidBackButton = _modDef14368;
+export const DeepLinking = _modDef14369;
+export const Link = _modDef14370;
+export const NativeRouter = NativeRouterDefault;

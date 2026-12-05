@@ -1,17 +1,17 @@
-// Module ID: 10386
-// Function ID: 10387
+// Module ID: 10387
+// Function ID: 10388
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7720, 1391, 1071, 1073, 8741, 21, 575, 5218, 9485, 8747, 10387, 10391, 7634, 7661, 1258, 5787, 10339, 10392, 5395, 5925, 1113, 8308, 13730, 5274, 5736, 13756, 13761, 2]
+// Dependencies: [5, 19, 17, 7722, 1391, 1071, 1073, 8742, 21, 575, 5218, 9486, 8748, 10388, 10392, 7636, 7663, 1258, 5787, 10340, 10393, 5395, 5925, 1113, 8309, 13731, 5274, 5736, 13757, 13762, 2]
 // Exports: PremiumGiftWishlistBanner
 
-// Module 10386 (PremiumGiftWishlistBanner)
+// Module 10387 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7720 */;
-import Constants2 from "Constants" /* 8741 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10391 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7722 */;
+import Constants2 from "Constants" /* 8742 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

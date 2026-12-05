@@ -1,11 +1,11 @@
-// Module ID: 13054
-// Function ID: 13055
+// Module ID: 13055
+// Function ID: 13056
 // Name: getNextResourceChannel
-// Dependencies: [7733, 504, 2]
+// Dependencies: [7735, 504, 2]
 // Exports: default, usePreviousAndNextResourceChannel
 
-// Module 13054 (getNextResourceChannel)
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7733 */;
+// Module 13055 (getNextResourceChannel)
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7735 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// Module ID: 18152
-// Function ID: 18153
+// Module ID: 18154
+// Function ID: 18155
 // Name: VoiceUserNameItem
-// Dependencies: [32, 19, 17, 21, 5218, 6518, 9321, 5736, 5274, 1113, 18153, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 6519, 9322, 5736, 5274, 1113, 18155, 2]
 // Exports: default
 
-// Module 18152 (VoiceUserNameItem)
+// Module 18154 (VoiceUserNameItem)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6518 */;
-import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9321 */;
-import VoiceGuildTagDefault from "VoiceGuildTag" /* 18153 */;
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6519 */;
+import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9322 */;
+import VoiceGuildTagDefault from "VoiceGuildTag" /* 18155 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

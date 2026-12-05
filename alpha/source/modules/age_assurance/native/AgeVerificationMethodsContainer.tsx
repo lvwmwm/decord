@@ -1,15 +1,15 @@
-// Module ID: 12369
-// Function ID: 12370
+// Module ID: 12370
+// Function ID: 12371
 // Name: AgeVerificationMethodsContainer
-// Dependencies: [19, 5871, 8010, 21, 5218, 575, 8009, 5970, 5975, 5735, 8065, 1113, 6915, 5736, 3594, 6064, 5750, 8008, 6824, 8004, 2]
+// Dependencies: [19, 5871, 8011, 21, 5218, 575, 8010, 5970, 5975, 5735, 8066, 1113, 6917, 5736, 3594, 6064, 5750, 8009, 6826, 8005, 2]
 // Exports: AgeVerificationMethodsContainer
 
-// Module 12369 (AgeVerificationMethodsContainer)
+// Module 12370 (AgeVerificationMethodsContainer)
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5871 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
 import MetricEvents from "MetricEvents" /* 5975 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8010 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8011 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -44,7 +44,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   const prop = ageVerificationMethods.ageVerificationMethods;
   const modalSessionId = ageVerificationMethods.modalSessionId;
   const tmp = closure_8();
-  let obj = prop(8009);
+  let obj = prop(8010);
   const isSuspendedUser = obj.useIsSuspendedUser();
   const items = [prop];
   const effect = react.useEffect(() => {
@@ -64,7 +64,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   let obj2 = { spacing: 16, style: tmp.content, children: null };
   const Stack2 = prop(5735).Stack;
   const obj3 = { type: "info", message: intl.string(prop(1113).t.El4aXl), role: "none" };
-  const InlineNotice = prop(8065).InlineNotice;
+  const InlineNotice = prop(8066).InlineNotice;
   intl = prop(1113).intl;
   const items1 = [closure_6(InlineNotice, obj3), ];
   if (null != prop) {
@@ -111,7 +111,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   items3 = [closure_6(Text, obj9), ];
   const obj10 = { style: tmp.buttonGroup, children: closure_6(Button, obj11) };
   const ButtonGroup = tmp2(6064).ButtonGroup;
-  obj11 = { variant: "primary", size: "lg", text: intl3.string(modalSessionId(3594).hDvmYP), onPress: prop(8008).getAgeVerificationMethods };
+  obj11 = { variant: "primary", size: "lg", text: intl3.string(modalSessionId(3594).hDvmYP), onPress: prop(8009).getAgeVerificationMethods };
   Button = tmp2(5750).Button;
   intl3 = tmp2(1113).intl;
   items3[1] = closure_6(ButtonGroup, obj10);

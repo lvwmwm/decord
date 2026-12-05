@@ -1,10 +1,10 @@
-// Module ID: 11700
-// Function ID: 11701
+// Module ID: 11701
+// Function ID: 11702
 // Name: useLegacyExperiments
 // Dependencies: [32, 19, 5634, 5635, 5842, 5638, 5840, 504, 2]
 // Exports: getLegacyExperiments, useLegacyExperiments
 
-// Module 11700 (useLegacyExperiments)
+// Module 11701 (useLegacyExperiments)
 import react from "react" /* 19 */;
 import ExperimentManager from "ExperimentManager" /* 5638 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

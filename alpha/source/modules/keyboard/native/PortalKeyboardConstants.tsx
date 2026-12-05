@@ -1,10 +1,10 @@
-// Module ID: 12815
-// Function ID: 12816
+// Module ID: 12816
+// Function ID: 12817
 // Name: PortalKeyboardConstants
-// Dependencies: [6963, 2]
+// Dependencies: [6965, 2]
 
-// Module 12815 (PortalKeyboardConstants)
-import BottomSheetModal from "BottomSheetModal" /* 6963 */;
+// Module 12816 (PortalKeyboardConstants)
+import BottomSheetModal from "BottomSheetModal" /* 6965 */;
 import size from "module_2" /* 2 */;
 
 const keyboardAnimationConfigs = BottomSheetModal.getKeyboardAnimationConfigs("keyboard", 250);

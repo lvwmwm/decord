@@ -1,24 +1,24 @@
-// Module ID: 12731
-// Function ID: 12732
+// Module ID: 12732
+// Function ID: 12733
 // Name: FinalizeTraitPicker
-// Dependencies: [19, 17, 21, 5218, 12732, 575, 6512, 12734, 5736, 1113, 3590, 12733, 12741, 12742, 12737, 12743, 6189, 6190, 2]
+// Dependencies: [19, 17, 21, 5218, 12733, 575, 6513, 12735, 5736, 1113, 3590, 12734, 12742, 12743, 12738, 12744, 6190, 6191, 2]
 // Exports: default
 
-// Module 12731 (FinalizeTraitPicker)
+// Module 12732 (FinalizeTraitPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef3590 from "module_3590" /* 3590 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
-import CheckpointTrait from "CheckpointTrait" /* 6190 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
-import TraitOptionList from "TraitOptionList" /* 12732 */;
-import TraitOptionItem from "TraitOptionItem" /* 12733 */;
-import TraitPicker from "TraitPicker" /* 12734 */;
-import useTraitPicker from "useTraitPicker" /* 12737 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12741 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12742 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12743 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6190 */;
+import CheckpointTrait from "CheckpointTrait" /* 6191 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6513 */;
+import TraitOptionList from "TraitOptionList" /* 12733 */;
+import TraitOptionItem from "TraitOptionItem" /* 12734 */;
+import TraitPicker from "TraitPicker" /* 12735 */;
+import useTraitPicker from "useTraitPicker" /* 12738 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12742 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12743 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12744 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

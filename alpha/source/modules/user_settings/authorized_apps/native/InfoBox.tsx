@@ -1,15 +1,15 @@
-// Module ID: 11671
-// Function ID: 11672
+// Module ID: 11672
+// Function ID: 11673
 // Name: InfoBox
-// Dependencies: [19, 17, 21, 5218, 575, 5947, 6941, 5736, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5947, 6943, 5736, 2]
 // Exports: default
 
-// Module 11671 (InfoBox)
+// Module 11672 (InfoBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import CircleInformationIcon2 from "CircleInformationIcon" /* 5947 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6941 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6943 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

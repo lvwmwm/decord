@@ -1,10 +1,10 @@
-// Module ID: 19673
-// Function ID: 19674
+// Module ID: 19674
+// Function ID: 19675
 // Name: ThreadBrowserRowSubtext
-// Dependencies: [19, 17, 5219, 5130, 1389, 8247, 1071, 1082, 21, 5218, 575, 504, 8276, 6701, 6605, 5736, 1113, 5274, 12279, 6517, 11, 1188, 8545, 8431, 2]
+// Dependencies: [19, 17, 5219, 5130, 1389, 8248, 1071, 1082, 21, 5218, 575, 504, 8277, 6703, 6606, 5736, 1113, 5274, 12280, 6518, 11, 1188, 8546, 8432, 2]
 // Exports: ThreadSubtext
 
-// Module 19673 (ThreadBrowserRowSubtext)
+// Module 19674 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,16 +13,16 @@ import Constants2 from "Constants" /* 1082 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6517 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6701 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8431 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8545 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6518 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6703 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8546 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8247 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8248 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;
@@ -52,7 +52,7 @@ function MessageContent(arg0) {
   c4 = undefined;
   let roleStyle;
   let tmp = closure_13();
-  let obj = message(12279);
+  let obj = message(12280);
   items = [message.author.id];
   const subscribeGuildMembers = obj.useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
   const items1 = [UserStore];
@@ -72,9 +72,9 @@ function MessageContent(arg0) {
   ({ nick: c2, colorString: c3, colorStrings: c4 } = tmp4);
   const obj4 = SnowflakeUtilsDefault;
   const extractTimestampResult = obj4.extractTimestamp(message.id);
-  const obj5 = message(8276);
+  const obj5 = message(8277);
   const timestampString = obj5.getTimestampString(extractTimestampResult);
-  const obj6 = message(8276);
+  const obj6 = message(8277);
   const timestampAccessibilityLabel = obj6.getTimestampAccessibilityLabel(extractTimestampResult);
   roleStyle = useHasEnhancedRoleColorsDefault(thread.guild_id, stateFromStores.id);
   const obj7 = { user: stateFromStores, timestamp: timestampString, accessibilityLabel: timestampAccessibilityLabel, children: closure_9(Text, obj8) };
@@ -304,7 +304,7 @@ export function ThreadSubtext(thread) {
   const items1 = [id];
   const obj = id(504);
   const stateFromStores = obj.useStateFromStores(items, () => ThreadMessageStore.getMostRecentMessage(id), items1);
-  const obj2 = id(8276);
+  const obj2 = id(8277);
   const lastMessageTimestamp = obj2.useLastMessageTimestamp(thread);
   if (null != stateFromStores) {
     if (!items.includes(stateFromStores.type)) {
@@ -314,9 +314,9 @@ export function ThreadSubtext(thread) {
       }
     }
   }
-  const tmpResult = id(8276);
+  const tmpResult = id(8277);
   const timestampString = tmpResult.getTimestampString(lastMessageTimestamp);
-  const tmpResult2 = id(8276);
+  const tmpResult2 = id(8277);
   const obj4 = { thread, timestamp: timestampString, accessibilityLabel: tmpResult2.getTimestampAccessibilityLabel(lastMessageTimestamp) };
   return closure_9(closure_14, obj4);
 }

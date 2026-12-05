@@ -1,15 +1,15 @@
-// Module ID: 17333
-// Function ID: 17334
+// Module ID: 17335
+// Function ID: 17336
 // Name: EnableReducedMotionSetting
-// Dependencies: [5219, 8444, 504, 16118, 11686, 1113, 2]
+// Dependencies: [5219, 8445, 504, 16119, 11687, 1113, 2]
 
-// Module 17333 (EnableReducedMotionSetting)
+// Module 17335 (EnableReducedMotionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16118 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16119 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

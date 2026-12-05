@@ -1,18 +1,18 @@
-// Module ID: 11625
-// Function ID: 11626
+// Module ID: 11626
+// Function ID: 11627
 // Name: PinotMemberNoticeBar
-// Dependencies: [19, 17, 1071, 21, 5218, 575, 11626, 11615, 5922, 2192, 5736, 1113, 3658, 6833, 6908, 2]
+// Dependencies: [19, 17, 1071, 21, 5218, 575, 11627, 11616, 5922, 2192, 5736, 1113, 3658, 6835, 6910, 2]
 // Exports: PinotMemberNoticeBar
 
-// Module 11625 (PinotMemberNoticeBar)
+// Module 11626 (PinotMemberNoticeBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import PinotAnalytics from "PinotAnalytics" /* 11615 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11626 */;
+import PinotAnalytics from "PinotAnalytics" /* 11616 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11627 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -84,9 +84,9 @@ export function PinotMemberNoticeBar(channel) {
       const result = obj.trackPinotNoticeAction(obj2, "dismiss");
       onDismiss();
     },
-    children: closure_6(channel(6908).XSmallIcon, { size: "sm", color: "icon-muted" })
+    children: closure_6(channel(6910).XSmallIcon, { size: "sm", color: "icon-muted" })
   };
-  const PressableOpacity = channel(6833).PressableOpacity;
+  const PressableOpacity = channel(6835).PressableOpacity;
   intl2 = channel(1113).intl;
   items1[1] = closure_6(PressableOpacity, obj5);
   return closure_6(View, obj);

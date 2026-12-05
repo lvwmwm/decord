@@ -1,10 +1,10 @@
-// Module ID: 9164
-// Function ID: 9165
+// Module ID: 9165
+// Function ID: 9166
 // Name: useAppChannelApplicationOptions
-// Dependencies: [19, 9165, 5415, 7635, 2]
+// Dependencies: [19, 9166, 5415, 7637, 2]
 // Exports: useAppChannelApplicationOptions
 
-// Module 9164 (useAppChannelApplicationOptions)
+// Module 9165 (useAppChannelApplicationOptions)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

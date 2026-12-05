@@ -1,15 +1,15 @@
-// Module ID: 10784
-// Function ID: 10785
+// Module ID: 10785
+// Function ID: 10786
 // Name: ChannelListLayout
-// Dependencies: [9062, 10785, 10787, 10788, 5043, 2]
+// Dependencies: [9063, 10786, 10788, 10789, 5043, 2]
 // Exports: getScaledChannelRowHeight, isLayoutCompact, isLayoutCozy, makeSizeStyle, useMessagesTabLayout
 
-// Module 10784 (ChannelListLayout)
+// Module 10785 (ChannelListLayout)
 import UserSettings from "UserSettings" /* 5043 */;
-import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 9062 */;
-import CozyDrawer from "CozyDrawer" /* 10785 */;
-import Compact from "Compact" /* 10787 */;
-import Cozy from "Cozy" /* 10788 */;
+import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 9063 */;
+import CozyDrawer from "CozyDrawer" /* 10786 */;
+import Compact from "Compact" /* 10788 */;
+import Cozy from "Cozy" /* 10789 */;
 import size_mod from "module_2" /* 2 */;
 
 function getLayoutStyles(layout, launchpad) {
@@ -26,7 +26,7 @@ function getLayoutStyles(layout, launchpad) {
     return flag ? tmpResult.CHANNEL_LIST_STYLES_COMPACT_LAUNCHPAD : tmpResult.CHANNEL_LIST_STYLES_COMPACT;
   } else {
     if (ChannelListLayoutTypes2.ChannelListLayoutTypes.MINIMAL !== layout) {
-      const COZY = tmp(9062).ChannelListLayoutTypes.COZY;
+      const COZY = tmp(9063).ChannelListLayoutTypes.COZY;
     }
     const tmpResult2 = Cozy;
     return flag ? tmpResult2.CHANNEL_LIST_STYLES_COZY_LAUNCHPAD : tmpResult2.CHANNEL_LIST_STYLES_COZY;
@@ -56,9 +56,9 @@ export function useMessagesTabLayout(panelVariant) {
   if (tmp4) {
     COZY = ChannelListLayoutTypes.COZY_DRAWER_SMOL;
   } else if (setting === ChannelListLayoutTypes.COMPACT) {
-    COZY = tmp(9062).ChannelListLayoutTypes.COMPACT;
+    COZY = tmp(9063).ChannelListLayoutTypes.COMPACT;
   } else {
-    COZY = tmp(9062).ChannelListLayoutTypes.COZY;
+    COZY = tmp(9063).ChannelListLayoutTypes.COZY;
   }
   return COZY;
 }

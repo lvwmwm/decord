@@ -1,10 +1,10 @@
-// Module ID: 13485
-// Function ID: 13486
+// Module ID: 13486
+// Function ID: 13487
 // Name: GuildWelcomeActionSheet
-// Dependencies: [19, 17, 6090, 5067, 5089, 5150, 13482, 13486, 1071, 1392, 1082, 21, 5218, 575, 5820, 504, 5832, 1099, 5645, 5930, 1416, 5164, 5736, 1188, 12130, 8212, 13484, 1258, 7675, 13487, 1113, 2]
+// Dependencies: [19, 17, 6090, 5067, 5089, 5150, 13483, 13487, 1071, 1392, 1082, 21, 5218, 575, 5820, 504, 5832, 1099, 5645, 5930, 1416, 5164, 5736, 1188, 12131, 8213, 13485, 1258, 7677, 13488, 1113, 2]
 // Exports: default
 
-// Module 13485 (GuildWelcomeActionSheet)
+// Module 13486 (GuildWelcomeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -12,9 +12,9 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import WelcomeScreenStore2 from "WelcomeScreenStore" /* 13482 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13484 */;
-import WelcomeScreenConstants from "WelcomeScreenConstants" /* 13486 */;
+import WelcomeScreenStore2 from "WelcomeScreenStore" /* 13483 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13485 */;
+import WelcomeScreenConstants from "WelcomeScreenConstants" /* 13487 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
@@ -235,9 +235,9 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: closure_18(hasError, obj4) };
       obj4 = { contentContainerStyle: tmp.container, children: items9 };
-      const ActionSheet = tmp2(7675).ActionSheet;
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13487).Sizes.MEDIUM, textScale: 2 };
-      const tmp17 = onHide(13487);
+      const ActionSheet = tmp2(7677).ActionSheet;
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13488).Sizes.MEDIUM, textScale: 2 };
+      const tmp17 = onHide(13488);
       items9 = [closure_17(tmp17, obj5), , , , ];
       const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: intl.format(guildId(1113).t["0aydCN"], obj7) };
       const Text = tmp2(5736).Text;

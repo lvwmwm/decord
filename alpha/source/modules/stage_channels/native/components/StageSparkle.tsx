@@ -1,15 +1,15 @@
-// Module ID: 9246
-// Function ID: 9247
+// Module ID: 9247
+// Function ID: 9248
 // Name: StageSparkle
-// Dependencies: [19, 17, 21, 5218, 575, 9247, 5930, 9248, 5279, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 9248, 5930, 9249, 5279, 2]
 // Exports: default
 
-// Module 9246 (StageSparkle)
+// Module 9247 (StageSparkle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5279 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9247 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9248 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -46,7 +46,7 @@ function StageSparkleInner(style) {
     tmp10 = importDefault;
   }
   items1 = [React3(View, obj2), ];
-  const obj5 = { style: tmp3.sparkles, source: tmp10(9248) };
+  const obj5 = { style: tmp3.sparkles, source: tmp10(9249) };
   const tmp10Result = tmp10(5930);
   items1[1] = React3(tmp10Result, obj5);
   return tmp4(View, obj);

@@ -1,10 +1,10 @@
-// Module ID: 19215
-// Function ID: 19216
+// Module ID: 19217
+// Function ID: 19218
 // Name: useConjureDebugAccess
 // Dependencies: [5043, 2]
 // Exports: canOpenConjureDebugPane, useConjureDebugPaneEnabled, useConjureTraceTabEnabled
 
-// Module 19215 (useConjureDebugAccess)
+// Module 19217 (useConjureDebugAccess)
 import UserSettings from "UserSettings" /* 5043 */;
 import size from "module_2" /* 2 */;
 

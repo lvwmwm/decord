@@ -1,16 +1,16 @@
-// Module ID: 16298
-// Function ID: 16299
+// Module ID: 16299
+// Function ID: 16300
 // Name: ThemedStatusBar
-// Dependencies: [19, 1193, 502, 21, 504, 5394, 5225, 14179, 9892, 2]
+// Dependencies: [19, 1193, 502, 21, 504, 5394, 5225, 14180, 9893, 2]
 // Exports: default
 
-// Module 16298 (ThemedStatusBar)
+// Module 16299 (ThemedStatusBar)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import shared from "shared" /* 5225 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import StatusBarDefault from "StatusBar" /* 9892 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14179 */;
+import StatusBarDefault from "StatusBar" /* 9893 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14180 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

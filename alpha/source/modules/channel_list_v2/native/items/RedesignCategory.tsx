@@ -1,24 +1,24 @@
-// Module ID: 18134
-// Function ID: 18135
+// Module ID: 18136
+// Function ID: 18137
 // Name: RedesignCategory
-// Dependencies: [19, 17, 9751, 7586, 6072, 5773, 21, 5218, 1381, 575, 5736, 13622, 6833, 12745, 11754, 10519, 504, 5832, 13660, 18135, 18136, 7582, 1113, 7673, 11755, 6947, 2]
+// Dependencies: [19, 17, 9752, 7588, 6072, 5773, 21, 5218, 575, 1381, 5736, 13623, 6835, 12746, 11755, 10520, 504, 5832, 13661, 18137, 18138, 7584, 1113, 7675, 11756, 6949, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
-// Module 18134 (RedesignCategory)
+// Module 18136 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import CircleXIcon from "CircleXIcon" /* 6947 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7673 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13660 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18135 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18136 */;
+import CircleXIcon from "CircleXIcon" /* 6949 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7675 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13661 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18137 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18138 */;
 import react from "react" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9751 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7586 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9752 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7588 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5773 */;
 import Fragment from "Fragment" /* 21 */;
@@ -35,18 +35,17 @@ let metroImportAll;
 let unpackModuleId;
 function renderCategoryItem(muted) {
   let PressableOpacity;
-  let accessibilityState;
   let handleAccessibilityAction;
   let icon;
-  let label;
+  let items4;
   let note;
   let noteAlignment;
-  let obj5;
+  let num;
   let obj6;
+  let obj7;
   let onLongPress;
   let onPress;
-  let tmp26Result;
-  let tmp31;
+  let tmp30;
   let trailingAction;
   let withMarginTop;
   ({ name, icon, note, noteAlignment } = muted);
@@ -57,123 +56,143 @@ function renderCategoryItem(muted) {
   if (flag === undefined) {
     flag = false;
   }
-  ({ onPress, onLongPress, styles, trailingAction } = muted);
+  ({ onPress, onLongPress, withMarginTop, styles, trailingAction } = muted);
   const longPressAction = muted.longPressAction;
-  let tmp = null != onPress;
-  ({ withMarginTop, accessibilityState } = muted);
-  if (!tmp) {
-    tmp = null != onLongPress;
-  }
-  const items = [styles.categoryWrapper, ];
-  let num = 0;
+  let items = [styles.categoryWrapper, ];
+  let obj = { paddingLeft: longPressAction(575).space.PX_16, marginTop: num, marginBottom };
+  const accessibilityState = muted.accessibilityState;
+  num = 0;
+  const tmp = longPressAction;
   if (withMarginTop) {
     num = closure_9;
   }
-  let obj = { paddingLeft: 16, marginTop: num, marginBottom };
   items[1] = obj;
-  let tmp32Result = name;
+  let tmp33Result = name;
+  const tmp3 = marginBottom;
   if (typeof name === "string") {
     let str = "text-subtle";
     const Text = trailingAction(5736).Text;
-    const tmp32 = closure_12;
+    const tmp33 = closure_12;
     if (flag) {
       str = "text-muted";
     }
     obj2 = { experimental_useNativeText: true, variant: "body-sm/semibold", color: str, lineClamp: 1, style: styles.categoryText, children: name };
-    tmp32Result = tmp32(Text, obj2);
+    tmp33Result = tmp33(Text, obj2);
   }
-  let tmp3 = null;
+  let tmp5 = null;
   if (null != icon) {
     obj3 = { style: styles.iconWrapperStyles, children: icon };
-    tmp3 = closure_12(View, obj3);
+    tmp5 = closure_12(View, obj3);
   }
   let Icon;
   if (trailingAction != null) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13622).PlusMediumIcon;
+    Icon = trailingAction(13623).PlusMediumIcon;
   }
-  let tmp10Result = null;
+  let tmp11Result = null;
   if (null != trailingAction) {
-    const obj4 = { style: styles.endAlignedWrapper, children: closure_12(PressableOpacity, obj5) };
-    obj5 = { accessible: !tmp, accessibilityRole: "button", accessibilityLabel: label, onPress: trailingAction.perform, hitSlop, androidRippleConfig, children: closure_12(Icon, obj6) };
-    PressableOpacity = trailingAction(6833).PressableOpacity;
-    label = undefined;
-    const tmp11 = View;
-    if (!tmp) {
-      label = trailingAction.label;
-    }
-    const colors = longPressAction(575).colors;
-    obj6 = { size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
-    tmp10Result = tmp10(tmp11, obj4);
+    const obj4 = { style: styles.endAlignedWrapper, children: closure_12(PressableOpacity, obj6) };
+    ({ label: obj5.accessibilityLabel, perform: obj5.onPress } = trailingAction);
+    obj6 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, hitSlop, androidRippleConfig, children: closure_12(Icon, obj7) };
+    PressableOpacity = trailingAction(6835).PressableOpacity;
+    const colors = tmp(575).colors;
+    obj7 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
+    tmp11Result = tmp11(View, obj4);
   }
-  const items1 = [tmp32Result, , , ];
-  let tmp20 = null;
-  const tmp18 = closure_14;
-  const tmp19 = closure_13;
+  const items1 = [tmp33Result, , ];
+  let tmp18 = null;
+  const tmp17 = closure_13;
   if (null != note) {
-    const obj7 = { style: "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper, children: note };
-    tmp20 = closure_12(View, obj7);
+    const obj8 = { style: "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper, children: note };
+    tmp18 = closure_12(View, obj8);
   }
-  items1[1] = tmp20;
-  items1[2] = tmp3;
-  items1[3] = tmp10Result;
-  const tmp18Result = tmp18(tmp19, { children: items1 });
+  items1[1] = tmp18;
+  items1[2] = tmp5;
+  const tmp16Result = closure_14(tmp17, { children: items1 });
   const items2 = [];
   if (null != trailingAction) {
-    const obj8 = { name, label: trailingAction.label };
-    items2.push(obj8);
-  }
-  if (null != longPressAction) {
-    const obj9 = { name: name2, label: longPressAction.label };
+    const obj9 = { name, label: trailingAction.label };
     items2.push(obj9);
   }
-  if (tmp) {
-    const obj10 = { accessibilityRole: "header", accessibilityState, accessibilityActions: tmp31, onAccessibilityAction: handleAccessibilityAction, onPress, onLongPress, style: items, children: tmp18Result };
-    tmp31 = undefined;
-    const PressableHighlight = trailingAction(6833).PressableHighlight;
-    if (items2.length > 0) {
-      tmp31 = items2;
-    }
-    handleAccessibilityAction = undefined;
-    if (items2.length > 0) {
-      handleAccessibilityAction = function handleAccessibilityAction(nativeEvent) {
-        const actionName = nativeEvent.nativeEvent.actionName;
-        if (c18 === actionName) {
-          obj2 = trailingAction;
-          if (trailingAction != null) {
-            obj2.perform();
-          }
-        } else if (c19 === actionName) {
-          const obj = longPressAction;
-          if (longPressAction != null) {
-            obj.perform();
-          }
-        }
-      };
-    }
-    tmp26Result = tmp26(PressableHighlight, obj10);
-  } else {
-    const obj11 = { accessibilityRole: "header", style: items, children: tmp18Result };
-    tmp26Result = tmp26(View, obj11);
+  if (null != longPressAction) {
+    const obj10 = { name: name2, label: longPressAction.label };
+    items2.push(obj10);
   }
-  return tmp26Result;
+  if (null == onPress) {
+    let tmp29Result;
+    if (null == onLongPress) {
+      let categoryMain = items;
+      const tmp26 = closure_12;
+      const tmp27 = View;
+      if (null != tmp11Result) {
+        categoryMain = styles.categoryMain;
+      }
+      const obj11 = { accessibilityRole: "header", style: categoryMain, children: tmp16Result };
+      tmp29Result = tmp26(tmp27, obj11);
+    }
+    let tmp16Result2 = tmp29Result;
+    if (null != tmp11Result) {
+      const items3 = [styles.categoryRow, ];
+      let num2 = 0;
+      const tmp32 = View;
+      if (withMarginTop) {
+        num2 = closure_9;
+      }
+      const obj12 = { style: items3, children: items4 };
+      const obj13 = { marginTop: num2, marginBottom: tmp3 };
+      items3[1] = obj13;
+      items4 = [tmp29Result, tmp11Result];
+      tmp16Result2 = tmp16(tmp32, obj12);
+    }
+    return tmp16Result2;
+  }
+  const obj25 = { accessibilityRole: "header", accessibilityState, accessibilityActions: tmp30, onAccessibilityAction: handleAccessibilityAction, onPress, onLongPress, style: items, children: tmp16Result };
+  tmp30 = undefined;
+  const PressableHighlight = trailingAction(6835).PressableHighlight;
+  const tmp29 = closure_12;
+  if (items2.length > 0) {
+    tmp30 = items2;
+  }
+  handleAccessibilityAction = undefined;
+  if (items2.length > 0) {
+    handleAccessibilityAction = function handleAccessibilityAction(nativeEvent) {
+      const actionName = nativeEvent.nativeEvent.actionName;
+      if (c18 === actionName) {
+        obj2 = trailingAction;
+        if (trailingAction != null) {
+          obj2.perform();
+        }
+      } else if (c19 === actionName) {
+        const obj = longPressAction;
+        if (longPressAction != null) {
+          obj.perform();
+        }
+      }
+    };
+  }
+  if (null != tmp11Result) {
+    items = styles.categoryMain;
+  }
+  tmp29Result = tmp29(PressableHighlight, obj25);
 }
 const View = react_native.View;
 ({ CATEGORY_MARGIN_BOTTOM: metroImportAll, CATEGORY_MARGIN_TOP: c9, CATEGORY_NAME_LINE_HEIGHT: c10, CATEGORY_VERTICAL_PADDING: unpackModuleId } = RedesignChannelListConstants);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = Fragment);
 const styles = createStyles.createStyles(() => {
   let obj4;
-  const obj = { categoryWrapper: obj2, categoryText: obj4, noteWrapper: { marginLeft: 4 }, iconWrapperStyles: { marginLeft: 4 }, endAlignedWrapper: { paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto" } };
+  const obj = { categoryWrapper: { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical: unpackModuleId, paddingRight: nativeDefault.space.PX_16 }, categoryText: obj4, noteWrapper: { marginLeft: 4 }, iconWrapperStyles: { marginLeft: 4 }, endAlignedWrapper: { paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto", alignSelf: "center" }, categoryRow: { flexDirection: "row", alignItems: "stretch", paddingRight: nativeDefault.space.PX_16 }, categoryMain: { flex: 1, flexDirection: "row", alignItems: "center", alignSelf: "stretch", paddingLeft: nativeDefault.space.PX_16, paddingVertical: tmp } };
+  ({ display: "flex", flexDirection: "row", alignItems: "center", paddingVertical: unpackModuleId, paddingRight: nativeDefault.space.PX_16 });
   let num = 0;
-  obj2 = { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical: unpackModuleId, paddingRight: 16 };
   obj3 = PlatformUtils;
   if (obj3.isAndroid()) {
     num = -1;
   }
   obj4 = { flexShrink: 1, marginTop: num, lineHeight };
-  ({ paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto" });
+  ({ paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto", alignSelf: "center" });
+  ({ flexDirection: "row", alignItems: "stretch", paddingRight: nativeDefault.space.PX_16 });
+  ({ flex: 1, flexDirection: "row", alignItems: "center", alignSelf: "stretch", paddingLeft: nativeDefault.space.PX_16, paddingVertical: unpackModuleId });
   return obj;
 });
 const hitSlop = { top: 16, bottom: 16, left: 16, right: 16 };
@@ -266,7 +285,7 @@ export function CategoryChannel(channel) {
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted2 = merged.muted;
   const colors = nativeDefault.colors;
-  const obj7 = { icon: closure_12(channel(12745).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
+  const obj7 = { icon: closure_12(channel(12746).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
   tmp16 = muted2 ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp17 = collapsed2 ? obj2 : obj3;
   const merged1 = Object.assign(merged);
@@ -294,7 +313,7 @@ export function RecentlyActiveCategory(guildId) {
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted = merged.muted;
   const colors = stateFromStores(575).colors;
-  obj3 = { icon: closure_12(guildId(12745).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
+  obj3 = { icon: closure_12(guildId(12746).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
   tmp7 = muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp8 = collapsed ? obj2 : obj3;
   const merged1 = Object.assign(merged);

@@ -1,10 +1,10 @@
-// Module ID: 20088
-// Function ID: 20089
+// Module ID: 20089
+// Function ID: 20090
 // Name: useVoicePanelParticipants
-// Dependencies: [32, 19, 5412, 6054, 502, 5067, 5428, 5424, 5429, 11495, 1071, 11462, 18881, 504, 18262, 11494, 11497, 2]
+// Dependencies: [32, 19, 5412, 6054, 502, 5067, 5428, 5424, 5429, 11496, 1071, 11463, 18884, 504, 18264, 11495, 11498, 2]
 // Exports: default, useChunkedParticipants
 
-// Module 20088 (useVoicePanelParticipants)
+// Module 20089 (useVoicePanelParticipants)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -15,7 +15,7 @@ import ChannelStore from "ChannelStore" /* 5067 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11495 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11496 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

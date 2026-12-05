@@ -1,10 +1,10 @@
-// Module ID: 6836
-// Function ID: 6837
+// Module ID: 6838
+// Function ID: 6839
 // Name: TableRowIcon
 // Dependencies: [109, 19, 17, 21, 5218, 575, 5752, 2]
 // Exports: TableRowIcon
 
-// Module 6836 (TableRowIcon)
+// Module 6838 (TableRowIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

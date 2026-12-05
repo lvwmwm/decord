@@ -1,16 +1,16 @@
-// Module ID: 19051
-// Function ID: 19052
+// Module ID: 19054
+// Function ID: 19055
 // Name: OnboardingHomeResourcesSheet
-// Dependencies: [19, 19049, 21, 5727, 575, 19050, 13055, 5645, 7675, 7677, 1416, 5930, 2]
+// Dependencies: [19, 19052, 21, 5727, 575, 19053, 13056, 5645, 7677, 7679, 1416, 5930, 2]
 // Exports: default
 
-// Module 19051 (OnboardingHomeResourcesSheet)
+// Module 19054 (OnboardingHomeResourcesSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13055 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19049 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19050 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13056 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19052 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19053 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export default function OnboardingHomeResourcesSheet(guildId) {
   let obj = guildId(5727);
   importDefault = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
   const arr = useResourceChannelsDefault(guildId);
-  const ActionSheet = guildId(7675).ActionSheet;
+  const ActionSheet = guildId(7677).ActionSheet;
   let obj3 = {
     hasIcons: true,
     children: arr.map((label) => {
@@ -52,6 +52,6 @@ export default function OnboardingHomeResourcesSheet(guildId) {
       }} arrow />;
     })
   };
-  const Group = guildId(7677).ActionSheetRow.Group;
+  const Group = guildId(7679).ActionSheetRow.Group;
   return <ActionSheet>{null}</ActionSheet>;
 };

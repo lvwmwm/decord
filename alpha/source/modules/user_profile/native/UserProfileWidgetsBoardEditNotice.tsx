@@ -1,18 +1,18 @@
-// Module ID: 15670
-// Function ID: 15671
+// Module ID: 15671
+// Function ID: 15672
 // Name: UserProfileWidgetsBoardEditNotice
-// Dependencies: [19, 17, 5064, 21, 5218, 575, 8836, 11294, 5051, 5947, 5736, 1113, 6833, 6908, 2]
+// Dependencies: [19, 17, 5064, 21, 5218, 575, 8837, 11295, 5051, 5947, 5736, 1113, 6835, 6910, 2]
 // Exports: default
 
-// Module 15670 (UserProfileWidgetsBoardEditNotice)
+// Module 15671 (UserProfileWidgetsBoardEditNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11294 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8837 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11295 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -70,7 +70,7 @@ export default function UserProfileWidgetsBoardEditNotice() {
           style: closure_0.closeButton,
           children: hasOwnProperty(XSmallIcon.XSmallIcon, { size: "sm" })
         };
-        const PressableOpacity = tmp(6833).PressableOpacity;
+        const PressableOpacity = tmp(6835).PressableOpacity;
         intl2 = tmp(1113).intl;
         items1[2] = hasOwnProperty(PressableOpacity, obj5);
         tmp3 = metroRequire(View, obj);

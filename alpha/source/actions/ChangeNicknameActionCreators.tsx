@@ -1,9 +1,9 @@
-// Module ID: 9935
-// Function ID: 9936
+// Module ID: 9936
+// Function ID: 9937
 // Name: ChangeNicknameActionCreators
 // Dependencies: [1071, 1287, 6035, 1113, 2]
 
-// Module 9935 (ChangeNicknameActionCreators)
+// Module 9936 (ChangeNicknameActionCreators)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;

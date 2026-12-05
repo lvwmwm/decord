@@ -1,9 +1,9 @@
-// Module ID: 10671
-// Function ID: 10672
+// Module ID: 10672
+// Function ID: 10673
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10671 (ConjureWebSocket)
+// Module 10672 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -443,34 +443,6 @@ class ConjureWebSocket {
         const tmp2 = flag ? { settle_pending: true } : {};
         const merged = Object.assign(tmp2);
         send(stringify(obj));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
-  sendUndoContextSwitch(id) {
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        const socket = self.socket;
-        const _JSON = JSON;
-        const obj = { type: "undo_context_switch", id };
-        socket.send(JSON.stringify(obj));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
-  sendSmartContext(enabled) {
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        const socket = self.socket;
-        const _JSON = JSON;
-        const obj = { type: "set_smart_context", enabled };
-        socket.send(JSON.stringify(obj));
       }
     }
     const error = new Error("WebSocket not open");

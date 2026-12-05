@@ -1,10 +1,10 @@
-// Module ID: 8693
-// Function ID: 8694
+// Module ID: 8694
+// Function ID: 8695
 // Name: StorefrontCollectiblesTypes
-// Dependencies: [2, 8694]
+// Dependencies: [2, 8695]
 
-// Module 8693 (StorefrontCollectiblesTypes)
-import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 8694 */;
+// Module 8694 (StorefrontCollectiblesTypes)
+import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 8695 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/storefront/collectibles/StorefrontCollectiblesTypes.tsx");

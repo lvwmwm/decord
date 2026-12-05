@@ -1,18 +1,18 @@
-// Module ID: 16904
-// Function ID: 16905
+// Module ID: 16906
+// Function ID: 16907
 // Name: HexagonCampaignQuestHomeHeader
-// Dependencies: [19, 17, 5243, 1071, 21, 5218, 575, 5279, 5249, 5727, 671, 9693, 6085, 9704, 6081, 9710, 16905, 16921, 5763, 16924, 5736, 1113, 16927, 5735, 4754, 16432, 5750, 5225, 2]
+// Dependencies: [19, 17, 5243, 1071, 21, 5218, 575, 5279, 5249, 5727, 671, 9694, 6085, 9705, 6081, 9711, 16907, 16923, 5763, 16926, 5736, 1113, 16929, 5735, 4754, 16433, 5750, 5225, 2]
 // Exports: default
 
-// Module 16904 (HexagonCampaignQuestHomeHeader)
+// Module 16906 (HexagonCampaignQuestHomeHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9710 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9711 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -104,11 +104,11 @@ export default function HexagonCampaignQuestHomeHeader() {
     const obj4 = { style: tmp.container, children: items3 };
     const obj5 = { style: tmp.banner, children: items2 };
     const obj6 = { style: tmp.bannerImage, resizeMode: "cover", accessible: false };
-    items2 = [closure_8(tmp2(16921).HexagonCampaignHeroBackgroundImage, obj6), , , ];
+    items2 = [closure_8(tmp2(16923).HexagonCampaignHeroBackgroundImage, obj6), , , ];
     const obj7 = { colors: memo, locations: [0.716, 0.823, 1], style: absoluteFill.absoluteFill, pointerEvents: "none" };
     items2[1] = closure_8(token(5763), obj7);
     const obj8 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    items2[2] = closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16924).HexagonCampaignLogoImage, obj8);
+    items2[2] = closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16926).HexagonCampaignLogoImage, obj8);
     const obj9 = { style: tmp.sponsoredTag, children: closure_8(Text, obj10) };
     obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl.string(isHexagonCampaignQuestHomeHeaderEnabled(1113).t.OJjFi5) };
     Text = tmp2(5736).Text;
@@ -117,7 +117,7 @@ export default function HexagonCampaignQuestHomeHeader() {
     items3 = [closure_9(closure_5, obj5), ];
     const obj11 = { style: tmp.cardShadow, children: closure_9(closure_5, obj12) };
     obj12 = { style: tmp.card, children: items4 };
-    const obj13 = { style: tmp.cardArt, children: closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16927).BundleAbstractUI, { accessible: false }) };
+    const obj13 = { style: tmp.cardArt, children: closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16929).BundleAbstractUI, { accessible: false }) };
     items4 = [closure_8(closure_5, obj13), ];
     const obj14 = { direction: "vertical", spacing: token(575).space.PX_12, style: tmp.cardContent, children: items7 };
     const Stack = tmp2(5735).Stack;

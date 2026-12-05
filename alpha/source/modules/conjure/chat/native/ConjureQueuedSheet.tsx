@@ -1,20 +1,20 @@
-// Module ID: 19464
-// Function ID: 19465
+// Module ID: 19465
+// Function ID: 19466
 // Name: ConjureQueuedSheet
-// Dependencies: [32, 19, 17, 7775, 21, 5218, 575, 504, 19262, 5645, 7675, 7619, 1113, 4370, 5736, 5750, 2]
+// Dependencies: [32, 19, 17, 7777, 21, 5218, 575, 504, 19264, 5645, 7677, 7621, 1113, 4370, 5736, 5750, 2]
 // Exports: default
 
-// Module 19464 (ConjureQueuedSheet)
+// Module 19465 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19262 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19264 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -133,9 +133,9 @@ export default function ConjureQueuedSheet(projectId) {
   let tmp7 = null;
   if (0 !== memo.length) {
     const obj2 = { header: closure_8(BottomSheetTitleHeader, obj3), children: closure_8(closure_5, obj4) };
-    const ActionSheet = tmp2(7675).ActionSheet;
+    const ActionSheet = tmp2(7677).ActionSheet;
     obj3 = { title: intl.string(stateFromStores(4370).hzgPbZ) };
-    BottomSheetTitleHeader = tmp2(7619).BottomSheetTitleHeader;
+    BottomSheetTitleHeader = tmp2(7621).BottomSheetTitleHeader;
     intl = tmp2(1113).intl;
     obj4 = {
       style: tmp.scroller,

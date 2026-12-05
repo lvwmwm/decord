@@ -1,10 +1,10 @@
-// Module ID: 15828
-// Function ID: 15829
+// Module ID: 15829
+// Function ID: 15830
 // Name: WindowsMediaFoundationGpuEncodeIntel
 // Dependencies: [1454, 2]
 // Exports: getWmfGpuEncodeIntel
 
-// Module 15828 (WindowsMediaFoundationGpuEncodeIntel)
+// Module 15829 (WindowsMediaFoundationGpuEncodeIntel)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

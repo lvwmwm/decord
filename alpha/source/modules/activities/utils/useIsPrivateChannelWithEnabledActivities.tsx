@@ -1,10 +1,10 @@
-// Module ID: 9914
-// Function ID: 9915
+// Module ID: 9915
+// Function ID: 9916
 // Name: useIsPrivateChannelWithEnabledActivities
 // Dependencies: [5067, 563, 2]
 // Exports: default, isPrivateChannelWithEnabledActivities
 
-// Module 9914 (useIsPrivateChannelWithEnabledActivities)
+// Module 9915 (useIsPrivateChannelWithEnabledActivities)
 import ChannelStore from "ChannelStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 

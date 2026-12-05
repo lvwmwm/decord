@@ -1,19 +1,19 @@
-// Module ID: 11492
-// Function ID: 11493
+// Module ID: 11493
+// Function ID: 11494
 // Name: ChannelSpoiler
-// Dependencies: [32, 19, 17, 5412, 5067, 5089, 11493, 21, 5218, 575, 504, 5832, 11494, 5779, 6605, 5395, 6722, 5736, 1113, 5735, 6691, 6833, 11491, 5872, 2]
+// Dependencies: [32, 19, 17, 5412, 5067, 5089, 11494, 21, 5218, 575, 504, 5832, 11495, 5779, 6606, 5395, 6724, 5736, 1113, 5735, 6693, 6835, 11492, 5872, 2]
 // Exports: default
 
-// Module 11492 (ChannelSpoiler)
+// Module 11493 (ChannelSpoiler)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import GatedContentDefault from "GatedContent" /* 11491 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11493 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import GatedContentDefault from "GatedContent" /* 11492 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11494 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
@@ -75,7 +75,7 @@ export default function ChannelSpoiler(channelId) {
     isVocalResult = stateFromStores1.isVocal();
   }
   dependencyMap = isVocalResult;
-  setControlsMode = obj4.useContext(tmp7(11494)).setControlsMode;
+  setControlsMode = obj4.useContext(tmp7(11495)).setControlsMode;
   const items2 = [, , , ];
   ({ guildId: arr3[0], channelId: arr3[1] } = channelId);
   items2[2] = setControlsMode;
@@ -108,7 +108,7 @@ export default function ChannelSpoiler(channelId) {
     }
   }, items3);
   if (null != stateFromStores1) {
-    const tmpResult = tmp(6722);
+    const tmpResult = tmp(6724);
     channelIconComponent = tmpResult.getChannelIconComponent(stateFromStores1);
   }
   if (null != channelIconComponent) {
@@ -148,7 +148,7 @@ export default function ChannelSpoiler(channelId) {
       const tmp26 = View;
       if (first) {
         const obj12 = { onPress: callback2, accessibilityRole: "button", children: closure_10(Text, obj13) };
-        const PressableHighlight = tmp(6833).PressableHighlight;
+        const PressableHighlight = tmp(6835).PressableHighlight;
         obj13 = { variant: "body-sm/medium", color: "text-brand", style: { textDecorationLine: "underline" }, children: intl2.string(tmp(1113).t["/QvRak"]) };
         Text = tmp(5736).Text;
         intl2 = tmp(1113).intl;

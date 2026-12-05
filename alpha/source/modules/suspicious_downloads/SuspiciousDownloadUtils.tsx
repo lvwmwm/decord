@@ -1,18 +1,18 @@
-// Module ID: 8650
-// Function ID: 8651
+// Module ID: 8651
+// Function ID: 8652
 // Name: SuspiciousDownloadUtils
-// Dependencies: [8651, 1382, 2]
+// Dependencies: [8652, 1382, 2]
 // Exports: isSuspiciousDownload
 
-// Module 8650 (SuspiciousDownloadUtils)
+// Module 8651 (SuspiciousDownloadUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import _modDef8651 from "module_8651" /* 8651 */;
+import _modDef8652 from "module_8652" /* 8652 */;
 import size from "module_2" /* 2 */;
 
 let regExp;
 let regExp1;
 let regExp2;
-const set = new Set(_modDef8651);
+const set = new Set(_modDef8652);
 let obj = { "github.com": regExp, "bitbucket.org": regExp1, "gitlab.com": regExp2 };
 regExp = new RegExp("/releases\\S*/download|archive/refs/\\S*|/i/raw/i/\\S*|/user-attachments\\S*");
 regExp1 = new RegExp("/downloads\\S*/[^/]*");

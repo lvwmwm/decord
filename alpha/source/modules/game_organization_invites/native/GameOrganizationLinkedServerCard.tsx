@@ -1,18 +1,18 @@
-// Module ID: 12166
-// Function ID: 12167
+// Module ID: 12167
+// Function ID: 12168
 // Name: GameOrganizationLinkedServerCard
-// Dependencies: [19, 17, 21, 6675, 5218, 575, 1416, 6826, 5735, 5736, 1113, 2]
+// Dependencies: [19, 17, 21, 6677, 5218, 575, 1416, 6828, 5735, 5736, 1113, 2]
 // Exports: default
 
-// Module 12166 (GameOrganizationLinkedServerCard)
+// Module 12167 (GameOrganizationLinkedServerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import Card_Card from "Card/Card" /* 6826 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import Card_Card from "Card/Card" /* 6828 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;

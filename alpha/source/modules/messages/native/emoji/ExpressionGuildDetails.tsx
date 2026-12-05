@@ -1,16 +1,16 @@
-// Module ID: 10989
-// Function ID: 10990
+// Module ID: 10990
+// Function ID: 10991
 // Name: ExpressionGuildDetails
-// Dependencies: [19, 17, 6676, 21, 5218, 575, 6675, 1416, 5930, 5736, 1113, 6833, 10988, 6679, 1188, 2]
+// Dependencies: [19, 17, 6678, 21, 5218, 575, 6677, 1416, 5930, 5736, 1113, 6835, 10989, 6681, 1188, 2]
 
-// Module 10989 (ExpressionGuildDetails)
+// Module 10990 (ExpressionGuildDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6676 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 10988 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6678 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 10989 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -23,7 +23,7 @@ let obj2;
 let size;
 let size1;
 let tmp10;
-const GuildBadgeDefault = tmp10(6679);
+const GuildBadgeDefault = tmp10(6681);
 const View = react_native.View;
 const React3 = ExpressionSourceRecord.ExpressionSourceGuildRecord;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -102,7 +102,7 @@ class ExpressionGuildDetails {
                           },
                 children: tmp9(Text3, obj17)
               };
-              const PressableOpacity = tmp16(6833).PressableOpacity;
+              const PressableOpacity = tmp16(6835).PressableOpacity;
               obj17 = { variant: "body-xs/medium", color: "text-default", children: intl3.string(guild(1113).t.riu2R5) };
               Text3 = tmp16(5736).Text;
               intl3 = tmp16(1113).intl;
@@ -131,7 +131,7 @@ class ExpressionGuildDetails {
       intl = tmp16(1113).intl;
       tmp9Result1 = tmp9(Text, obj20);
     }
-    const obj21 = { style: tmp.guildIcon, guild: fromGuildType, size: guild(6675).GuildIconSizes.XLARGE, animate: true };
+    const obj21 = { style: tmp.guildIcon, guild: fromGuildType, size: guild(6677).GuildIconSizes.XLARGE, animate: true };
     const tmp13 = GuildIconDefault;
     tmp7 = closure_5(tmp13, obj21);
     tmp9 = closure_5;

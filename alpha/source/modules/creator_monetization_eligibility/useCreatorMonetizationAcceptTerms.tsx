@@ -1,10 +1,10 @@
-// Module ID: 20839
-// Function ID: 20840
+// Module ID: 20846
+// Function ID: 20847
 // Name: useCreatorMonetizationAcceptTerms
-// Dependencies: [5, 32, 19, 5085, 5089, 1389, 504, 7718, 20840, 5890, 2]
+// Dependencies: [5, 32, 19, 5085, 5089, 1389, 504, 7720, 20847, 5890, 2]
 // Exports: default
 
-// Module 20839 (useCreatorMonetizationAcceptTerms)
+// Module 20846 (useCreatorMonetizationAcceptTerms)
 import GuildRecord from "GuildRecord" /* 5085 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

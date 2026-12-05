@@ -1,14 +1,14 @@
-// Module ID: 17277
-// Function ID: 17278
+// Module ID: 17279
+// Function ID: 17280
 // Name: CustomTypingIndicatorAnimationPickerSheet
-// Dependencies: [32, 19, 17, 21, 5218, 575, 6826, 5736, 1402, 1113, 4372, 7675, 12794, 5735, 2]
+// Dependencies: [32, 19, 17, 21, 5218, 575, 6828, 5736, 1402, 1113, 4372, 7677, 12795, 5735, 2]
 // Exports: default
 
-// Module 17277 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17279 (CustomTypingIndicatorAnimationPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Card_Card from "Card/Card" /* 6826 */;
+import Card_Card from "Card/Card" /* 6828 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -90,12 +90,12 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   intl4 = onChange(1113).intl;
   items[3] = obj4;
   const obj5 = { contentStyles: tmp.content, dismissAccessibilityLabel: intl5.string(animation(4372)["q+qHax"]), children: items1 };
-  const ActionSheet = onChange(7675).ActionSheet;
+  const ActionSheet = onChange(7677).ActionSheet;
   intl5 = onChange(1113).intl;
   const obj6 = { style: tmp.previewRow, children: closure_6(tmp4, obj7) };
   obj7 = { config: obj8, size: 54 };
   obj8 = { emojis, animation, typingSuggestion: onChange(1402).TypingSuggestion.UNSPECIFIED };
-  tmp4 = animation(12794);
+  tmp4 = animation(12795);
   items1 = [closure_6(View, obj6), ];
   const obj9 = {
     spacing: 8,

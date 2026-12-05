@@ -1,17 +1,17 @@
-// Module ID: 18248
-// Function ID: 18249
+// Module ID: 18250
+// Function ID: 18251
 // Name: TextChannel
-// Dependencies: [19, 17, 5066, 5122, 5067, 5150, 5411, 6072, 5773, 21, 5218, 575, 18145, 6767, 6722, 13164, 504, 6705, 7982, 18249, 5776, 1111, 10519, 18144, 12086, 13684, 18251, 10799, 5832, 9212, 5736, 6678, 13165, 9118, 18253, 18254, 2]
+// Dependencies: [19, 17, 5066, 5122, 5067, 5150, 5411, 6072, 5773, 21, 5218, 575, 18147, 6769, 6724, 13165, 504, 6707, 7983, 18251, 5776, 1111, 10520, 18146, 12087, 13685, 18253, 10800, 5832, 9213, 5736, 6680, 13166, 9119, 18255, 18256, 2]
 
-// Module 18248 (TextChannel)
+// Module 18250 (TextChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1111 */;
 import transitionToChannel2 from "transitionToChannel" /* 5776 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6705 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18249 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6707 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10520 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18251 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import GatedChannelStore from "GatedChannelStore" /* 5122 */;

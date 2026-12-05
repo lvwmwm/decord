@@ -1,18 +1,18 @@
-// Module ID: 10558
-// Function ID: 10559
+// Module ID: 10559
+// Function ID: 10560
 // Name: InstantInviteCode
-// Dependencies: [19, 17, 5071, 5160, 1389, 21, 5218, 575, 6722, 6772, 5735, 5736, 5832, 5952, 1113, 10546, 2]
+// Dependencies: [19, 17, 5071, 5160, 1389, 21, 5218, 575, 6724, 6774, 5735, 5736, 5832, 5952, 1113, 10547, 2]
 // Exports: default
 
-// Module 10558 (InstantInviteCode)
+// Module 10559 (InstantInviteCode)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import ClockIcon from "ClockIcon" /* 5952 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import CountDownDefault from "CountDown" /* 10546 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import CountDownDefault from "CountDown" /* 10547 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -36,7 +36,7 @@ class InstantInviteDetails {
     const obj = utils_ChannelUtils;
     let TextIcon = obj.getSimpleChannelIconComponent(channel);
     if (TextIcon == null) {
-      TextIcon = tmp2(6772).TextIcon;
+      TextIcon = tmp2(6774).TextIcon;
     }
     const Stack = tmp2(5735).Stack;
     const obj2 = { direction: "horizontal", align: "center", children: items };

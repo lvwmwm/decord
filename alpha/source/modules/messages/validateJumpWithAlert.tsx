@@ -1,14 +1,14 @@
-// Module ID: 11435
-// Function ID: 11436
+// Module ID: 11436
+// Function ID: 11437
 // Name: validateJumpWithAlert
-// Dependencies: [5067, 5150, 5160, 1071, 5643, 1113, 9742, 2]
+// Dependencies: [5067, 5150, 5160, 1071, 5643, 1113, 9743, 2]
 // Exports: default
 
-// Module 11435 (validateJumpWithAlert)
+// Module 11436 (validateJumpWithAlert)
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import isSpam from "isSpam" /* 9742 */;
+import isSpam from "isSpam" /* 9743 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;

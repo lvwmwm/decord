@@ -1,18 +1,18 @@
-// Module ID: 11067
-// Function ID: 11068
+// Module ID: 11068
+// Function ID: 11069
 // Name: StickerPickerEmptyState
-// Dependencies: [32, 19, 17, 6131, 5046, 1071, 1391, 21, 5218, 11039, 10821, 7634, 7661, 504, 1258, 5736, 1113, 6833, 5647, 5648, 5750, 5930, 10062, 11061, 2]
+// Dependencies: [32, 19, 17, 6131, 5046, 1071, 1391, 21, 5218, 11040, 10822, 7636, 7663, 504, 1258, 5736, 1113, 6835, 5647, 5648, 5750, 5930, 10063, 11062, 2]
 // Exports: default
 
-// Module 11067 (StickerPickerEmptyState)
+// Module 11068 (StickerPickerEmptyState)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import StickersConstants from "StickersConstants" /* 5046 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import StickerDefault from "Sticker" /* 10821 */;
-import StickersHooks from "StickersHooks" /* 11039 */;
+import StickerDefault from "Sticker" /* 10822 */;
+import StickersHooks from "StickersHooks" /* 11040 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6131 */;
@@ -64,8 +64,8 @@ export default function _default() {
   _require = tmp;
   let obj = require("StickersHooks");
   const fetchStickerPacks = obj.useFetchStickerPacks();
-  const tmp3 = analyticsLocations(7634);
-  analyticsLocations = tmp3(analyticsLocations(7661).EMPTY_STATE).analyticsLocations;
+  const tmp3 = analyticsLocations(7636);
+  analyticsLocations = tmp3(analyticsLocations(7663).EMPTY_STATE).analyticsLocations;
   let obj2 = require("get initialized");
   const items = [StickersStore];
   const stateFromStoresArray = obj2.useStateFromStoresArray(items, () => {
@@ -129,7 +129,7 @@ export default function _default() {
     }
   };
   Button = require("components/Button/Button").Button;
-  obj9 = { source: analyticsLocations(10062), style: tmp.nitroWheel, resizeMode: "contain" };
+  obj9 = { source: analyticsLocations(10063), style: tmp.nitroWheel, resizeMode: "contain" };
   tmp6 = analyticsLocations(5930);
   intl3 = require("intl").intl;
   items2[3] = closure_11(View, obj7);

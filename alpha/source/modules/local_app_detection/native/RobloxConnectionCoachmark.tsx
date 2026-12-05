@@ -1,10 +1,10 @@
-// Module ID: 19923
-// Function ID: 19924
+// Module ID: 19924
+// Function ID: 19925
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7443, 1389, 15443, 1071, 5064, 21, 5218, 575, 5279, 1633, 5645, 7620, 7619, 7676, 5735, 7878, 5736, 1113, 5750, 14531, 7880, 8233, 5240, 7445, 1416, 1188, 504, 15444, 7657, 5250, 5051, 2]
+// Dependencies: [32, 19, 17, 7445, 1389, 15444, 1071, 5064, 21, 5218, 575, 5279, 1633, 5645, 7622, 7621, 7678, 5735, 7879, 5736, 1113, 5750, 14533, 7881, 8234, 5240, 7447, 1416, 1188, 504, 15445, 7659, 5250, 5051, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 19923 (RobloxConnectionCoachmark)
+// Module 19924 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,14 +16,14 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5064 */
 import themes from "themes" /* 5240 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7657 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7659 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15443 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15444 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -40,7 +40,7 @@ let size;
 let size1;
 let tmp;
 let unpackModuleId;
-const authorizeConnectionDefault = tmp(7880);
+const authorizeConnectionDefault = tmp(7881);
 function RobloxIcon(theme) {
   let Icon;
   let items;
@@ -129,16 +129,16 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
     },
     children: closure_14(Stack, obj4)
   };
-  const BottomSheet = markAsDismissed(7620).BottomSheet;
-  obj3 = { title: null, leading: closure_13(markAsDismissed(7676).ActionSheetCloseButton, { onPress: handleCancel }) };
-  BottomSheetTitleHeader = markAsDismissed(7619).BottomSheetTitleHeader;
+  const BottomSheet = markAsDismissed(7622).BottomSheet;
+  obj3 = { title: null, leading: closure_13(markAsDismissed(7678).ActionSheetCloseButton, { onPress: handleCancel }) };
+  BottomSheetTitleHeader = markAsDismissed(7621).BottomSheetTitleHeader;
   obj4 = { spacing: 24, style: { paddingBottom: bottom }, children: items1 };
   Stack = markAsDismissed(5735).Stack;
   const obj5 = { justify: "center", align: "center", direction: "horizontal", children: items };
   const Stack2 = markAsDismissed(5735).Stack;
   items = [closure_13(RobloxIcon, { theme }), , ];
   const obj6 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const MoreHorizontalIcon = markAsDismissed(7878).MoreHorizontalIcon;
+  const MoreHorizontalIcon = markAsDismissed(7879).MoreHorizontalIcon;
   items[1] = closure_13(MoreHorizontalIcon, obj6);
   items[2] = closure_13(UserIcon, {});
   items1 = [closure_14(Stack2, obj5), , ];
@@ -176,7 +176,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const Button = markAsDismissed(5750).Button;
   intl3 = markAsDismissed(1113).intl;
   obj12 = { size: "sm", color: nativeDefault.colors.WHITE };
-  WindowLaunchIcon = markAsDismissed(14531).WindowLaunchIcon;
+  WindowLaunchIcon = markAsDismissed(14533).WindowLaunchIcon;
   items3 = [closure_13(Button, obj11), ];
   const obj13 = { text: intl4.string(markAsDismissed(1113).t.DiGJy3), variant: "secondary", size: "lg", onPress: handleCancel };
   const Button2 = markAsDismissed(5750).Button;

@@ -1,12 +1,12 @@
-// Module ID: 9756
-// Function ID: 9757
+// Module ID: 9757
+// Function ID: 9758
 // Name: useRecentlyActiveChannelsEnabled
-// Dependencies: [6855, 6854, 2]
+// Dependencies: [6857, 6856, 2]
 // Exports: isRecentlyActiveChannelsEnabled, useRecentlyActiveChannelsEnabled
 
-// Module 9756 (useRecentlyActiveChannelsEnabled)
-import useDesignToggleDefault from "useDesignToggle" /* 6854 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 6855 */;
+// Module 9757 (useRecentlyActiveChannelsEnabled)
+import useDesignToggleDefault from "useDesignToggle" /* 6856 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 6857 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/useRecentlyActiveChannelsEnabled.tsx");

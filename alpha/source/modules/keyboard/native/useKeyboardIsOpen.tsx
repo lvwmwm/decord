@@ -1,10 +1,10 @@
-// Module ID: 6961
-// Function ID: 6962
+// Module ID: 6963
+// Function ID: 6964
 // Name: useKeyboardIsOpen
 // Dependencies: [1501, 1502, 1503, 1631, 2]
 // Exports: default, getKeyboardIsOpen, subscribeToKeyboardIsOpen
 
-// Module 6961 (useKeyboardIsOpen)
+// Module 6963 (useKeyboardIsOpen)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
 import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1503 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;

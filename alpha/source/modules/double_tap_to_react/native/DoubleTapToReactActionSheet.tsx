@@ -1,10 +1,10 @@
-// Module ID: 13167
-// Function ID: 13168
+// Module ID: 13168
+// Function ID: 13169
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5219, 6090, 1071, 1392, 21, 5218, 1381, 575, 1658, 5762, 5745, 504, 5747, 5043, 5164, 8438, 1416, 7600, 1258, 7661, 11367, 1711, 5645, 7675, 5736, 1113, 13061, 13168, 5750, 2]
+// Dependencies: [5, 32, 19, 17, 5219, 6090, 1071, 1392, 21, 5218, 1381, 575, 1658, 5762, 5745, 504, 5747, 5043, 5164, 8439, 1416, 7602, 1258, 7663, 11368, 1711, 5645, 7677, 5736, 1113, 13062, 13169, 5750, 2]
 // Exports: default
 
-// Module 13167 (DoubleTapToReactActionSheet)
+// Module 13168 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -40,7 +40,7 @@ let obj7;
 let obj8;
 let tmp;
 let unpackModuleId;
-const DoubleTapToReactUtils = tmp(8438);
+const DoubleTapToReactUtils = tmp(8439);
 function EmojiConfetti(arg0) {
   let bottom;
   let emojiComponent;

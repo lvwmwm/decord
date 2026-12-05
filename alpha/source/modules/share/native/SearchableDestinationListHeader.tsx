@@ -1,17 +1,17 @@
-// Module ID: 9038
-// Function ID: 9039
+// Module ID: 9039
+// Function ID: 9040
 // Name: SearchableDestinationListHeader
-// Dependencies: [19, 21, 5218, 575, 1633, 1506, 1381, 6859, 9039, 6852, 2]
+// Dependencies: [19, 21, 5218, 575, 1633, 1506, 1381, 6861, 9040, 6854, 2]
 // Exports: default
 
-// Module 9038 (SearchableDestinationListHeader)
+// Module 9039 (SearchableDestinationListHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Link from "Link" /* 1506 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import HeaderShared from "HeaderShared" /* 9039 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import HeaderShared from "HeaderShared" /* 9040 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -67,7 +67,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight
   };
   headerCloseButton = undefined;
-  const Header = tmp4(6859).Header;
+  const Header = tmp4(6861).Header;
   const tmp9 = jsx;
   if (null != onClose) {
     const tmp4Result = NavigatorHeader;

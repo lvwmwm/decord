@@ -1,10 +1,10 @@
-// Module ID: 10400
-// Function ID: 10401
+// Module ID: 10401
+// Function ID: 10402
 // Name: NativeCheckoutStoreProvider
-// Dependencies: [5, 32, 19, 17, 5998, 1071, 5960, 1082, 21, 5218, 6686, 10067, 572, 6008, 6011, 6669, 1271, 1244, 5745, 10168, 1258, 10401, 2]
+// Dependencies: [5, 32, 19, 17, 5998, 1071, 5960, 1082, 21, 5218, 6688, 10068, 572, 6008, 6011, 6671, 1271, 1244, 5745, 10169, 1258, 10402, 2]
 // Exports: default
 
-// Module 10400 (NativeCheckoutStoreProvider)
+// Module 10401 (NativeCheckoutStoreProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PaymentConstants from "PaymentConstants" /* 5960 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10168 */;
-import OrderUtils from "OrderUtils" /* 10401 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10169 */;
+import OrderUtils from "OrderUtils" /* 10402 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -39,7 +39,7 @@ function NativeCheckoutStoreProvider(children) {
   ({ checkoutInitParameters: require, order } = children);
   ({ paymentGateway: dependencyMap, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react, checkoutAnalyticsFields: View, analyticsInitialStep: closure_7 } = children);
   children = children.children;
-  const contextMetadata = order(6686)(() => {
+  const contextMetadata = order(6688)(() => {
     let id;
     if (order != null) {
       id = order.id;
@@ -54,7 +54,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj4 = { loadId: id, startTime: Date.now() };
     return obj4;
   });
-  redux = order(6686)(() => {
+  redux = order(6688)(() => {
     const obj = { load_id: contextMetadata.loadId, payment_gateway };
     const merged = Object.assign(View);
     return obj;

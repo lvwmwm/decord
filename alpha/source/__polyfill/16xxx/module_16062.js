@@ -1,18 +1,18 @@
 // Module ID: 16062
 // Function ID: 16063
-// Dependencies: [16035]
+// Dependencies: [16060]
 
 // Module 16062
-import _mod16035 from "module_16035" /* 16035 */;
+import _mod16060 from "module_16060" /* 16060 */;
 
 
-export default function(arg0) {
-  if (_mod16035(arg0)) {
-    return arg0;
+export default (arg0, arg1) => {
+  let tmp3;
+  const tmp = _mod16060(arg0);
+  if (tmp < 0) {
+    tmp3 = max(tmp + arg1, 0);
   } else {
-    const self = this;
-    const self2 = this;
-    const tmp3 = new TypeError(String(arg0) + " is not an object");
-    throw tmp3;
+    tmp3 = min(tmp, arg1);
   }
+  return tmp3;
 };

@@ -1,10 +1,10 @@
-// Module ID: 17016
-// Function ID: 17017
+// Module ID: 17018
+// Function ID: 17019
 // Name: QuestDockCreativeContext
 // Dependencies: [19, 21, 6085, 2]
 // Exports: QuestDockBountyProvider, QuestDockPlayableProvider, QuestDockQuestProvider, useBountyCreative, usePlayableCreative, useQuestCreative, useQuestDockBounty, useQuestDockCreative, useQuestDockPlayable, useQuestDockQuest
 
-// Module 17016 (QuestDockCreativeContext)
+// Module 17018 (QuestDockCreativeContext)
 import Fragment from "Fragment" /* 21 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
 import react from "react" /* 19 */;

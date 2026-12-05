@@ -1,14 +1,14 @@
-// Module ID: 20122
-// Function ID: 20123
+// Module ID: 20123
+// Function ID: 20124
 // Name: VoiceChannelAppHeaderButtons
-// Dependencies: [19, 21, 20123, 20063, 17735, 6727, 1113, 4468, 13658, 13655, 2]
+// Dependencies: [19, 21, 20124, 20064, 17737, 6729, 1113, 4468, 13659, 13656, 2]
 // Exports: default
 
-// Module 20122 (VoiceChannelAppHeaderButtons)
+// Module 20123 (VoiceChannelAppHeaderButtons)
 import _modDef4468 from "module_4468" /* 4468 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13655 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13658 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20063 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13656 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13659 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20064 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -27,17 +27,17 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
   let string;
   ({ channel, inCall } = arg0);
   let id;
-  let obj = id(20123);
+  let obj = id(20124);
   const voiceChannelAppAvailable = obj.useVoiceChannelAppAvailable(channel, inCall);
-  const obj2 = id(20123);
+  const obj2 = id(20124);
   const voiceChannelAppOpen = obj2.useVoiceChannelAppOpen(channel, inCall);
-  const obj3 = id(20123);
+  const obj3 = id(20124);
   const voiceChannelAppVisible = obj3.useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
     const obj4 = {
-      icon: importDefault(voiceChannelAppVisible ? 17735 : 6727),
+      icon: importDefault(voiceChannelAppVisible ? 17737 : 6729),
       accessibilityLabel: string(ZtYyOx),
       onPress() {
           const obj = VoiceChannelAppActionCreators;

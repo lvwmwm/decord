@@ -1,15 +1,15 @@
-// Module ID: 11540
-// Function ID: 11541
+// Module ID: 11541
+// Function ID: 11542
 // Name: useInappropriateConversationBannerForChannel
-// Dependencies: [10521, 11541, 11542, 11539, 11538, 2]
+// Dependencies: [10522, 11542, 11543, 11540, 11539, 2]
 // Exports: useInappropriateConversationBannerForChannel
 
-// Module 11540 (useInappropriateConversationBannerForChannel)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10521 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11538 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11539 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11541 */;
-import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 11542 */;
+// Module 11541 (useInappropriateConversationBannerForChannel)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10522 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11539 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11540 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11542 */;
+import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 11543 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

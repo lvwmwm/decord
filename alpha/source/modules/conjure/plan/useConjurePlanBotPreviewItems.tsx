@@ -1,15 +1,15 @@
-// Module ID: 19417
-// Function ID: 19418
+// Module ID: 19418
+// Function ID: 19419
 // Name: useConjurePlanBotPreviewItems
-// Dependencies: [19, 2169, 5071, 1408, 1389, 5402, 1071, 504, 7825, 6142, 11089, 6149, 19418, 1113, 4370, 5274, 2]
+// Dependencies: [19, 2169, 5071, 1408, 1389, 5402, 1071, 504, 7827, 6142, 11090, 6149, 19419, 1113, 4370, 5274, 2]
 // Exports: useConjurePlanBotExchanges, useConjurePlanBotPreviewItems, useConjurePlanCommandExchanges
 
-// Module 19417 (useConjurePlanBotPreviewItems)
+// Module 19418 (useConjurePlanBotPreviewItems)
 import intl4 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import UserActionCreators from "UserActionCreators" /* 7825 */;
-import conjurePlanBot from "conjurePlanBot" /* 19418 */;
+import UserActionCreators from "UserActionCreators" /* 7827 */;
+import conjurePlanBot from "conjurePlanBot" /* 19419 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import UserRecord from "UserRecord" /* 1408 */;

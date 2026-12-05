@@ -1,13 +1,13 @@
-// Module ID: 17237
-// Function ID: 17238
+// Module ID: 17239
+// Function ID: 17240
 // Name: ExactSearchResultCountsSetting
-// Dependencies: [8444, 1113, 11686, 5043, 2]
+// Dependencies: [8445, 1113, 11687, 5043, 2]
 
-// Module 17237 (ExactSearchResultCountsSetting)
+// Module 17239 (ExactSearchResultCountsSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

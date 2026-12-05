@@ -1,14 +1,14 @@
-// Module ID: 11393
-// Function ID: 11394
+// Module ID: 11394
+// Function ID: 11395
 // Name: computeScrollData
-// Dependencies: [5219, 8374, 11394, 6530, 2]
+// Dependencies: [5219, 8375, 11395, 6531, 2]
 // Exports: default, findMessageRowIndex
 
-// Module 11393 (computeScrollData)
-import flow_Client from "flow/Client" /* 6530 */;
-import NativeChatUtils from "NativeChatUtils" /* 11394 */;
+// Module 11394 (computeScrollData)
+import flow_Client from "flow/Client" /* 6531 */;
+import NativeChatUtils from "NativeChatUtils" /* 11395 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8374 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8375 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -36,7 +36,7 @@ export default function computeScrollData(shouldInitialScroll) {
         tmp3 = findIndexResult;
       }
       if (null != tmp3) {
-        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11394).ChatScrollPosition.TOP };
+        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11395).ChatScrollPosition.TOP };
         tmp16 = require;
         if (animated) {
           animated = !AccessibilityStore.useReducedMotion;
@@ -59,7 +59,7 @@ export default function computeScrollData(shouldInitialScroll) {
       const obj = { type: NativeChatUtils.ChatScrollType.SCROLL, index: scrollToRowIndexOverride, animate: !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT, highlight: scrollToMessageId === jumpTargetId, position: scrollPosition };
       !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT;
       if (scrollPosition == null) {
-        scrollPosition = tmp7(11394).ChatScrollPosition.TOP;
+        scrollPosition = tmp7(11395).ChatScrollPosition.TOP;
       }
       tmp4 = obj;
     }

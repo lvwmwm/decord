@@ -1,15 +1,15 @@
-// Module ID: 12736
-// Function ID: 12737
+// Module ID: 12737
+// Function ID: 12738
 // Name: RarityBadge
-// Dependencies: [32, 19, 17, 6145, 21, 5218, 575, 6146, 8070, 6512, 5736, 1113, 8715, 2]
+// Dependencies: [32, 19, 17, 6145, 21, 5218, 575, 6146, 8071, 6513, 5736, 1113, 8716, 2]
 // Exports: default
 
-// Module 12736 (RarityBadge)
+// Module 12737 (RarityBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6146 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
-import inlineStylesDefault from "inlineStyles" /* 8070 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6513 */;
+import inlineStylesDefault from "inlineStyles" /* 8071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
@@ -90,7 +90,7 @@ export default function RarityBadge(rarity) {
     ({ width: obj2.width, height: obj2.height } = size);
     obj3 = { points: tmp3Result.getChamferedRectPoints(size.width, size.height, 6), fill: metroRequire[rarity] };
     const tmp10 = inlineStylesDefault;
-    Polygon = tmp3(8070).Polygon;
+    Polygon = tmp3(8071).Polygon;
     tmp3Result = CheckpointCustomizationUtils;
     tmp7 = metroImportAll(tmp10, size1);
   }
@@ -104,7 +104,7 @@ export default function RarityBadge(rarity) {
   const tmp13 = metroImportAll;
   if (tmp13Result) {
     const obj6 = { size: "xxs", color: nativeDefault.colors.BLACK };
-    const NitroWheelIcon = tmp3(8715).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(8716).NitroWheelIcon;
     tmp13Result = tmp13(NitroWheelIcon, obj6);
   }
   items2[1] = tmp13Result;

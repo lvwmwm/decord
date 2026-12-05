@@ -1,24 +1,24 @@
-// Module ID: 10449
-// Function ID: 10450
+// Module ID: 10450
+// Function ID: 10451
 // Name: useUserListData
-// Dependencies: [109, 32, 19, 9775, 9773, 8589, 1408, 5160, 1389, 1071, 5145, 9772, 8984, 572, 9774, 6604, 12, 1113, 10450, 2]
+// Dependencies: [109, 32, 19, 9776, 9774, 8590, 1408, 5160, 1389, 1071, 5145, 9773, 8985, 572, 9775, 6605, 12, 1113, 10451, 2]
 // Exports: default
 
-// Module 10449 (useUserListData)
+// Module 10450 (useUserListData)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
-import GuildUtilsDefault from "GuildUtils" /* 6604 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
-import UserSearchItemsDefault from "UserSearchItems" /* 9772 */;
-import UserSearchUtils from "UserSearchUtils" /* 9774 */;
+import GuildUtilsDefault from "GuildUtils" /* 6605 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8985 */;
+import UserSearchItemsDefault from "UserSearchItems" /* 9773 */;
+import UserSearchUtils from "UserSearchUtils" /* 9775 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9775 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9773 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9776 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9774 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -131,7 +131,7 @@ function parseUserSearchResults(affinitySuggestionsLimit) {
   let withFriendSuggestions;
   let withFriends;
   let withGuildMembers;
-  const f99699 = (items) => items.items;
+  const f99712 = (items) => items.items;
   ({ data, withFriends, excludeCurrentUser } = affinitySuggestionsLimit);
   ({ withGuildMembers, withAffinitySuggestions, withFriendSuggestions, withFriendRequests, withFriendRequestsIncoming, withFriendRequestsOutgoing, withFriendRequestsSpam } = affinitySuggestionsLimit);
   if (excludeCurrentUser === undefined) {
@@ -198,8 +198,8 @@ function parseUserSearchResults(affinitySuggestionsLimit) {
   } else {
     items11 = [];
   }
-  let items9 = [{ title: null, items: items11.flatMap(f99699) }];
-  const obj = { title: null, items: items11.flatMap(f99699) };
+  let items9 = [{ title: null, items: items11.flatMap(f99712) }];
+  const obj = { title: null, items: items11.flatMap(f99712) };
   const obj2 = { title: intl.string(intl6.t.HbJ7eD), items: valueResult2 };
   intl = intl6.intl;
   if (withAffinitySuggestions) {
@@ -712,7 +712,7 @@ class UserSearch {
       if ("" !== self.currentQuery) {
         nick = isMatch(names, self.currentQuery, { contains: true });
       }
-      const tmp12Result = tmp12(9774);
+      const tmp12Result = tmp12(9775);
       const relationshipType = tmp12Result.getRelationshipType(user.id);
       if (relationshipType !== RelationshipTypes.FRIEND) {
         const gameFriendsForUser = GameRelationshipStore.getGameFriendsForUser(id);

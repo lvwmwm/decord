@@ -1,9 +1,9 @@
-// Module ID: 8237
-// Function ID: 8238
+// Module ID: 8238
+// Function ID: 8239
 // Name: ChannelSettingsStore
-// Dependencies: [5071, 7955, 1408, 5067, 1071, 1112, 5162, 5164, 5076, 5077, 1287, 572, 12, 5081, 2173, 504, 2]
+// Dependencies: [5071, 7956, 1408, 5067, 1071, 1112, 5162, 5164, 5076, 5077, 1287, 572, 12, 5081, 2173, 504, 2]
 
-// Module 8237 (ChannelSettingsStore)
+// Module 8238 (ChannelSettingsStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,7 +16,7 @@ import ForumLayout from "ForumLayout" /* 5077 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
 import ReactionUtils from "ReactionUtils" /* 5162 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import InviteRecord from "InviteRecord" /* 7955 */;
+import InviteRecord from "InviteRecord" /* 7956 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import Constants from "Constants" /* 1071 */;
@@ -29,13 +29,13 @@ let FormStates;
 let closure_14;
 let closure_15;
 let map1;
-const f94993 = (body) => {
+const f95005 = (body) => {
   c21 = false;
   const obj = DispatcherDefault;
   const obj2 = { type: "CHANNEL_SETTINGS_LOADED_INVITES", invites: body.body };
   obj.dispatch(obj2);
 };
-const f94994 = () => {
+const f95006 = () => {
   c21 = false;
   return false;
 };
@@ -303,7 +303,7 @@ invites = {
         let obj2 = { url: closure_15.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };
         const get = HTTP.get;
         const value = get(obj2);
-        value.then(f94993, f94994);
+        value.then(f95005, f95006);
       }
       return true;
     }
@@ -470,7 +470,7 @@ invites = {
       const get = HTTP.get;
       const obj = { url: closure_15.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };
       const value = get(obj);
-      value.then(f94993, f94994);
+      value.then(f95005, f95006);
     }
   },
   CHANNEL_SETTINGS_LOADED_INVITES: function handleLoadedInvites(invites) {

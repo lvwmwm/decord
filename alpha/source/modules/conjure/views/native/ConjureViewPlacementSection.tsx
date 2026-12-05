@@ -1,18 +1,18 @@
-// Module ID: 19123
-// Function ID: 19124
+// Module ID: 19126
+// Function ID: 19127
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4370, 5750, 9522, 6847, 9990, 15014, 6937, 7795, 8068, 5950, 2]
+// Dependencies: [19, 17, 21, 5218, 575, 5736, 1113, 4370, 5750, 9523, 6849, 9991, 15015, 6939, 7797, 8069, 5950, 2]
 // Exports: default
 
-// Module 19123 (ConjureViewPlacementSection)
+// Module 19126 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import TrashIcon from "TrashIcon" /* 5950 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6937 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7795 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6939 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7797 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -31,7 +31,7 @@ let obj6;
 let obj7;
 let obj8;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15014);
+const ChevronLargeDownIcon = tmp2(15015);
 function ViewPicker(label) {
   let items1;
   label = label.label;
@@ -98,7 +98,7 @@ function ViewPicker(label) {
       return hasOwnProperty(Button, obj);
     }
   };
-  items1[1] = label(tmp6(9990).ContextMenu, obj3);
+  items1[1] = label(tmp6(9991).ContextMenu, obj3);
   return tmp3(tmp4, obj);
 }
 function AppChannel(row) {
@@ -157,7 +157,7 @@ function AppChannel(row) {
       return placement.removeAppChannel(row.key);
     }
   };
-  const IconButton = tmp12(8068).IconButton;
+  const IconButton = tmp12(8069).IconButton;
   intl4 = tmp12(1113).intl;
   items2[1] = hasOwnProperty(IconButton, obj6);
   items1[1] = metroRequire(View, obj3);
@@ -255,7 +255,7 @@ export default function ConjureViewPlacementSection(placement) {
     }
     items3[3] = tmp4Result7;
     const obj13 = { style: tmp.addRow, children: items4 };
-    const obj14 = { variant: "secondary", size: "sm", text: intl8.string(disabled(4370)["3g7BVY"]), icon: closure_5(placement(9522).PlusSmallIcon, { size: "xs" }), disabled, onPress: placement.addAppChannel };
+    const obj14 = { variant: "secondary", size: "sm", text: intl8.string(disabled(4370)["3g7BVY"]), icon: closure_5(placement(9523).PlusSmallIcon, { size: "xs" }), disabled, onPress: placement.addAppChannel };
     const Button = tmp5(5750).Button;
     intl8 = tmp5(1113).intl;
     if (!disabled) {

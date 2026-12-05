@@ -1,14 +1,14 @@
-// Module ID: 15093
-// Function ID: 15094
+// Module ID: 15094
+// Function ID: 15095
 // Name: MidjourneyOnboardingUtils
-// Dependencies: [5089, 5251, 15094, 504, 2]
+// Dependencies: [5089, 5251, 15095, 504, 2]
 // Exports: hasRedirectedToGuild, isEligibleForMidjourneyRedirect, isMidjourneyOnboardingFlow, useIsMidjourneyOnboardingFlow
 
-// Module 15093 (MidjourneyOnboardingUtils)
+// Module 15094 (MidjourneyOnboardingUtils)
 import get_initialized from "get initialized" /* 504 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15094 */;
+import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15095 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

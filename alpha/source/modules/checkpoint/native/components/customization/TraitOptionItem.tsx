@@ -1,21 +1,21 @@
-// Module ID: 12733
-// Function ID: 12734
+// Module ID: 12734
+// Function ID: 12735
 // Name: TraitOptionItem
-// Dependencies: [17, 6145, 21, 575, 6512, 5218, 6146, 8715, 8070, 6191, 5930, 5280, 2]
+// Dependencies: [17, 6145, 21, 575, 6513, 5218, 6146, 8716, 8071, 6192, 5930, 5280, 2]
 // Exports: default
 
-// Module 12733 (TraitOptionItem)
+// Module 12734 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5280 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6146 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6191 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6192 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
 import react_native2 from "react-native" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import Fragment from "Fragment" /* 21 */;
 import "CheckpointCustomizationUtils";
-import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6512 */;
+import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6513 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let metroImportDefault;
 let metroRequire;
 let obj4;
 let tmp2;
-const NitroWheelIcon = tmp2(8715);
+const NitroWheelIcon = tmp2(8716);
 function RarityIndicator(rarity) {
   let tmp4Result;
   rarity = rarity.rarity;
@@ -120,14 +120,14 @@ function AssetShape(arg0) {
   num = 1;
   const Polygon = inlineStyles.Polygon;
   if (isSelected) {
-    num = tmp14(6512).TRAIT_OPTION_STROKE_WIDTH;
+    num = tmp14(6513).TRAIT_OPTION_STROKE_WIDTH;
   }
   items1[1] = metroImportAll(Polygon, obj5);
   let tmp13Result = !isNoneOption;
   if (tmp13Result) {
     const _HermesInternal = HermesInternal;
     const obj6 = { points: obj2[size], fill: "url(#" + checkpointTraitGradient + ")" };
-    const Polygon2 = tmp14(8070).Polygon;
+    const Polygon2 = tmp14(8071).Polygon;
     tmp13Result = tmp13(Polygon2, obj6);
   }
   items1[2] = tmp13Result;

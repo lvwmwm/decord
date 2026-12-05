@@ -1,13 +1,13 @@
-// Module ID: 14237
-// Function ID: 14238
+// Module ID: 14238
+// Function ID: 14239
 // Name: CameraLottie
-// Dependencies: [19, 21, 10291, 14238, 2]
+// Dependencies: [19, 21, 10292, 14239, 2]
 // Exports: CameraLottie
 
-// Module 14237 (CameraLottie)
+// Module 14238 (CameraLottie)
 import Fragment from "Fragment" /* 21 */;
-import LottieIcon2 from "LottieIcon" /* 10291 */;
-import AssetRegistry from "AssetRegistry" /* 14238 */;
+import LottieIcon2 from "LottieIcon" /* 10292 */;
+import AssetRegistry from "AssetRegistry" /* 14239 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

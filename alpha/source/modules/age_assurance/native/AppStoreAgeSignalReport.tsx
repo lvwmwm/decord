@@ -1,13 +1,13 @@
-// Module ID: 8186
-// Function ID: 8187
+// Module ID: 8187
+// Function ID: 8188
 // Name: AppStoreAgeSignalReport
-// Dependencies: [32, 5, 1389, 2123, 1071, 8187, 8043, 1244, 1381, 8191, 8192, 8198, 8199, 8202, 5875, 5434, 2]
+// Dependencies: [32, 5, 1389, 2123, 1071, 8188, 8044, 1244, 1381, 8192, 8193, 8199, 8200, 8203, 5875, 5434, 2]
 // Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, settleAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
 
-// Module 8186 (AppStoreAgeSignalReport)
+// Module 8187 (AppStoreAgeSignalReport)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8043 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8044 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;

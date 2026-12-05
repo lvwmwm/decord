@@ -1,10 +1,10 @@
-// Module ID: 8734
-// Function ID: 8735
+// Module ID: 8735
+// Function ID: 8736
 // Name: WishlistButton
-// Dependencies: [5, 32, 19, 17, 502, 1389, 1073, 1082, 21, 1658, 5755, 5218, 575, 5279, 6956, 5225, 5232, 5925, 1113, 5762, 1711, 5747, 5753, 8735, 8737, 504, 8739, 8821, 8822, 8824, 2]
+// Dependencies: [5, 32, 19, 17, 502, 1389, 1073, 1082, 21, 1658, 5755, 5218, 575, 5279, 6958, 5225, 5232, 5925, 1113, 5762, 1711, 5747, 5753, 8736, 8738, 504, 8740, 8822, 8823, 8825, 2]
 // Exports: default
 
-// Module 8734 (WishlistButton)
+// Module 8735 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1082 */;
@@ -13,8 +13,8 @@ import _mod1658 from "module_1658" /* 1658 */;
 import native from "native" /* 5279 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8822 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8824 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8823 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8825 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

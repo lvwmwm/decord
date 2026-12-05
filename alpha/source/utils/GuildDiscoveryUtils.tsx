@@ -1,10 +1,10 @@
-// Module ID: 8961
-// Function ID: 8962
+// Module ID: 8962
+// Function ID: 8963
 // Name: GuildDiscoveryUtils
-// Dependencies: [5, 5151, 5600, 5089, 1071, 1099, 8962, 7700, 6605, 1258, 1287, 1492, 2]
+// Dependencies: [5, 5151, 5600, 5089, 1071, 1099, 8963, 7702, 6606, 1258, 1287, 1492, 2]
 // Exports: fetchPublicDiscoveryGuild, getDiscoverableGuild, startLurking, trackDiscoveryExited, trackGuildDiscoveryGetFeaturedGuildsFailed, trackGuildDiscoverySearchStart, trackGuildJoinClicked, trackSearchClosed, trackSearchFailed, trackSearchResultsViewed, trackSearchStarted
 
-// Module 8961 (GuildDiscoveryUtils)
+// Module 8962 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef1492 from "module_1492" /* 1492 */;

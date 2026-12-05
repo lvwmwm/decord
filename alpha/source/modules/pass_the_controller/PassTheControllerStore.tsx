@@ -1,7 +1,7 @@
 // Module ID: 5791
 // Function ID: 5792
 // Name: PassTheControllerStore
-// Dependencies: [2144, 502, 5428, 5792, 15329, 1071, 5793, 5430, 5797, 1407, 5451, 15330, 15337, 572, 15338, 15341, 504, 2]
+// Dependencies: [2144, 502, 5428, 5792, 15330, 1071, 5793, 5430, 5797, 1407, 5451, 15331, 15338, 572, 15339, 15342, 504, 2]
 
 // Module 5791 (PassTheControllerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -10,10 +10,10 @@ import Constants2 from "Constants" /* 5430 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
 import Constants3 from "Constants" /* 5793 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import Constants4 from "Constants" /* 15329 */;
-import InputEvent from "InputEvent" /* 15337 */;
-import InputHostDefault from "InputHost" /* 15338 */;
-import InputGuestDefault from "InputGuest" /* 15341 */;
+import Constants4 from "Constants" /* 15330 */;
+import InputEvent from "InputEvent" /* 15338 */;
+import InputHostDefault from "InputHost" /* 15339 */;
+import InputGuestDefault from "InputGuest" /* 15342 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
@@ -237,9 +237,9 @@ let obj = {
                 if (null != rTCConnection) {
                   const self5 = this;
                   const self6 = this;
-                  const inputConnection = new inputConnection1(15330).InputConnection(rTCConnection, AuthenticationStore.getId());
+                  const inputConnection = new inputConnection1(15331).InputConnection(rTCConnection, AuthenticationStore.getId());
                   h = h2;
-                  inputConnection.on(inputConnection1(15337).InputEvent.Disconnect, h);
+                  inputConnection.on(inputConnection1(15338).InputEvent.Disconnect, h);
                   inputConnection.connect();
                   inputConnection1 = inputConnection;
                   tmp44 = inputConnection;
@@ -293,9 +293,9 @@ let obj = {
           if (null != rTCConnection2) {
             const self = this;
             const self2 = this;
-            inputConnection1 = new inputConnection1(15330).InputConnection(rTCConnection2, AuthenticationStore.getId());
+            inputConnection1 = new inputConnection1(15331).InputConnection(rTCConnection2, AuthenticationStore.getId());
             h = h2;
-            inputConnection1.on(inputConnection1(15337).InputEvent.Disconnect, h);
+            inputConnection1.on(inputConnection1(15338).InputEvent.Disconnect, h);
             inputConnection1.connect();
             tmp13 = inputConnection1;
           }

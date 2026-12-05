@@ -1,10 +1,10 @@
-// Module ID: 20459
-// Function ID: 20460
+// Module ID: 20466
+// Function ID: 20467
 // Name: InterestGuildsAPI
-// Dependencies: [5, 1071, 20460, 1287, 1258, 2]
+// Dependencies: [5, 1071, 20467, 1287, 1258, 2]
 // Exports: createInterestGuildsResource
 
-// Module 20459 (InterestGuildsAPI)
+// Module 20466 (InterestGuildsAPI)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

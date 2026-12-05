@@ -1,19 +1,19 @@
-// Module ID: 16642
-// Function ID: 16643
+// Module ID: 16644
+// Function ID: 16645
 // Name: AndroidViewNsfwDmCommandsSetting
-// Dependencies: [8444, 7697, 5878, 7698, 5862, 1381, 8004, 5872, 5043, 11686, 1113, 2]
+// Dependencies: [8445, 7699, 5878, 7700, 5862, 1381, 8005, 5872, 5043, 11687, 1113, 2]
 
-// Module 16642 (AndroidViewNsfwDmCommandsSetting)
+// Module 16644 (AndroidViewNsfwDmCommandsSetting)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7698 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7700 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

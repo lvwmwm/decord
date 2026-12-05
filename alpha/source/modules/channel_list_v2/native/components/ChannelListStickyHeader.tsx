@@ -1,18 +1,18 @@
-// Module ID: 18161
-// Function ID: 18162
+// Module ID: 18163
+// Function ID: 18164
 // Name: ChannelListStickyHeader
-// Dependencies: [19, 17, 1071, 21, 1658, 5218, 575, 18132, 5092, 1113, 18162, 15149, 18160, 9342, 6835, 5727, 9843, 5736, 9344, 1188, 7686, 18176, 13067, 18180, 18181, 2]
+// Dependencies: [19, 17, 1071, 21, 1658, 5218, 575, 18134, 5092, 1113, 18164, 15150, 18162, 9343, 6837, 5727, 9844, 5736, 9345, 1188, 7688, 18178, 13068, 18182, 18183, 2]
 // Exports: default
 
-// Module 18161 (ChannelListStickyHeader)
+// Module 18163 (ChannelListStickyHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9344 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15149 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18132 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18160 */;
-import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18162 */;
-import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18180 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9345 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15150 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18134 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18162 */;
+import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18164 */;
+import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18182 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -111,9 +111,9 @@ export default function ChannelListStickyHeader(guild) {
     }
   }, items);
   const tmp10 = useStickyServerHeaderSubtitleDefault(guild);
-  const tmp6Result = guild(9342);
+  const tmp6Result = guild(9343);
   const isDiscoverableGuildResult = tmp6Result.isDiscoverableGuild(guild);
-  const tmp6Result5 = guild(6835);
+  const tmp6Result5 = guild(6837);
   const iOSPressEffects = tmp6Result5.useIOSPressEffects(4);
   ({ onPressIn, onPressOut, pressableStyles } = iOSPressEffects);
   const tmp6Result6 = guild(5092);
@@ -150,7 +150,7 @@ export default function ChannelListStickyHeader(guild) {
   const obj4 = { style: tmp.header, children: items2 };
   if (isFavoritesGuildIdResult) {
     const obj5 = { style: tmp.headerIcon, size: "sm", color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
-    const StarIcon = tmp6(9843).StarIcon;
+    const StarIcon = tmp6(9844).StarIcon;
     tmp23 = closure_6(StarIcon, obj5);
   }
   items2 = [tmp23, , , ];
@@ -162,7 +162,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result = null;
   if (flag2) {
     const obj8 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE, style: tmp.chevron };
-    const ChevronSmallRightIcon = tmp6(7686).ChevronSmallRightIcon;
+    const ChevronSmallRightIcon = tmp6(7688).ChevronSmallRightIcon;
     tmp25Result = tmp25(ChevronSmallRightIcon, obj8);
   }
   items2[3] = tmp25Result;
@@ -201,14 +201,14 @@ export default function ChannelListStickyHeader(guild) {
   items6 = [tmp16Result2, ];
   let tmp25Result5 = null;
   if (isFavoritesGuildIdResult) {
-    tmp25Result5 = tmp25(tmp6(18176).FavoritesGuildHeaderActionButton, {});
+    tmp25Result5 = tmp25(tmp6(18178).FavoritesGuildHeaderActionButton, {});
   }
   items6[1] = tmp25Result5;
   items7 = [closure_7(closure_4, obj15), , , , ];
   let tmp25Result6 = null;
   if (flag) {
     const obj16 = { guild, useButtonComponent: true, useEventsButton: true };
-    tmp25Result6 = tmp25(tmp2(13067), obj16);
+    tmp25Result6 = tmp25(tmp2(13068), obj16);
   }
   items7[1] = tmp25Result6;
   if (tmp25Result7) {
@@ -222,7 +222,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result8 = null;
   if (flag3) {
     const obj20 = { targetRef: ref, guild };
-    tmp25Result8 = tmp25(tmp2(18181), obj20);
+    tmp25Result8 = tmp25(tmp2(18183), obj20);
   }
   items7[4] = tmp25Result8;
   return closure_7(closure_4, obj14);

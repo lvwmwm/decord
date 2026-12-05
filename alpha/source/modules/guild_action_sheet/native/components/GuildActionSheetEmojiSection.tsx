@@ -1,10 +1,10 @@
-// Module ID: 15236
-// Function ID: 15237
+// Module ID: 15237
+// Function ID: 15238
 // Name: GuildActionSheetEmojiSection
-// Dependencies: [32, 19, 17, 6090, 1193, 1389, 1071, 21, 5218, 575, 504, 1499, 5727, 2178, 7634, 7661, 5645, 9947, 5225, 15237, 1113, 6833, 1188, 15238, 5647, 5648, 5924, 5930, 7601, 7602, 1416, 2]
+// Dependencies: [32, 19, 17, 6090, 1193, 1389, 1071, 21, 5218, 575, 504, 1499, 5727, 2178, 7636, 7663, 5645, 9948, 5225, 15238, 1113, 6835, 1188, 15239, 5647, 5648, 5924, 5930, 7603, 7604, 1416, 2]
 // Exports: default
 
-// Module 15236 (GuildActionSheetEmojiSection)
+// Module 15237 (GuildActionSheetEmojiSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6090 */;

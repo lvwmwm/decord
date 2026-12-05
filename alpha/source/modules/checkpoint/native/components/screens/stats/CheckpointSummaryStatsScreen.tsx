@@ -1,10 +1,10 @@
-// Module ID: 12724
-// Function ID: 12725
+// Module ID: 12725
+// Function ID: 12726
 // Name: CheckpointSummaryStatsScreen
-// Dependencies: [19, 17, 5219, 12429, 6145, 21, 575, 5218, 1361, 12672, 504, 12662, 6169, 8828, 12725, 12664, 1113, 3590, 1499, 1416, 8182, 3558, 6675, 5736, 6515, 11006, 12700, 5164, 7600, 5930, 12694, 12663, 2]
+// Dependencies: [19, 17, 5219, 12430, 6145, 21, 575, 5218, 1361, 12673, 504, 12663, 6170, 8829, 12726, 12665, 1113, 3590, 1499, 1416, 8183, 3558, 6677, 5736, 6516, 11007, 12701, 5164, 7602, 5930, 12695, 12664, 2]
 // Exports: default
 
-// Module 12724 (CheckpointSummaryStatsScreen)
+// Module 12725 (CheckpointSummaryStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,22 +12,22 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import _modDef3590 from "module_3590" /* 3590 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6169 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
-import FlagIcon from "FlagIcon" /* 11006 */;
-import CheckpointScreen from "CheckpointScreen" /* 12662 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12663 */;
-import CheckpointTextDefault from "CheckpointText" /* 12664 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12672 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12694 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12700 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 12725 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6170 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6516 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8829 */;
+import FlagIcon from "FlagIcon" /* 11007 */;
+import CheckpointScreen from "CheckpointScreen" /* 12663 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12664 */;
+import CheckpointTextDefault from "CheckpointText" /* 12665 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12673 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12695 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12701 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 12726 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import CheckpointStore from "CheckpointStore" /* 12429 */;
+import CheckpointStore from "CheckpointStore" /* 12430 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5218 */;
@@ -202,14 +202,14 @@ function UserSummaryStats(stats) {
     let num2 = 240;
     const _Math = Math;
     if (1 < num) {
-      num2 = tmp5(12725).CARD_HEIGHT * num;
+      num2 = tmp5(12726).CARD_HEIGHT * num;
     }
     minResult = min(num2, checkpointScreenContentHeight);
   }
   if (null != diff) {
     const _Math2 = Math;
     const _Math3 = Math;
-    map1 = PX_24 + Math.min(Math.max(diff - tmp5(12725).CARD_HEIGHT * num, 0), PX_48 - PX_24);
+    map1 = PX_24 + Math.min(Math.max(diff - tmp5(12726).CARD_HEIGHT * num, 0), PX_48 - PX_24);
   } else {
     map1 = PX_24;
   }
@@ -246,7 +246,7 @@ function UserSummaryStats(stats) {
     const tmp2Result6 = AvatarUtilsDefault;
     applicationIconURL = tmp2Result6.getApplicationIconURL(obj3);
   }
-  let tmp28Result6 = metroImportAll(tmp5(8182).UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
+  let tmp28Result6 = metroImportAll(tmp5(8183).UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
   const intl = tmp5(1113).intl;
   const stringResult = intl.string(_modDef3590.s4qVni);
   const toLocaleUpperCaseResult = stringResult.toLocaleUpperCase();
@@ -305,9 +305,9 @@ function UserSummaryStats(stats) {
     let tmp39 = tmp4;
     if (tmp39) {
       let CARD_HEIGHT = minResult;
-      const CARD_WIDTH = tmp5(12725).CARD_WIDTH;
+      const CARD_WIDTH = tmp5(12726).CARD_WIDTH;
       if (minResult == null) {
-        CARD_HEIGHT = tmp5(12725).CARD_HEIGHT;
+        CARD_HEIGHT = tmp5(12726).CARD_HEIGHT;
       }
       const obj12 = { width: result / CheckpointRecapCard.CARD_HEIGHT };
       result = CARD_WIDTH * CARD_HEIGHT;

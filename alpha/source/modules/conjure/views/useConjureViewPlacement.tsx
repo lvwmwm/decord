@@ -1,14 +1,14 @@
-// Module ID: 19112
-// Function ID: 19113
+// Module ID: 19115
+// Function ID: 19116
 // Name: useConjureViewPlacement
-// Dependencies: [32, 19, 5067, 10696, 504, 19100, 1113, 4370, 7795, 2]
+// Dependencies: [32, 19, 5067, 10697, 504, 19103, 1113, 4370, 7797, 2]
 // Exports: default
 
-// Module 19112 (useConjureViewPlacement)
+// Module 19115 (useConjureViewPlacement)
 import intl5 from "intl" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7795 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19100 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7797 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19103 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -102,7 +102,7 @@ export default function useConjureViewPlacement(install_scope, views) {
     if (null != views) {
       const obj4 = { personal: "user" === install_scope.install_scope, live: isConjureLiveResult, channelName, buildAppChannels: previewAppChannels };
       previewAppChannels = undefined;
-      let initialConjureViewPlacement = tmp6(19100).initialConjureViewPlacement;
+      let initialConjureViewPlacement = tmp6(19103).initialConjureViewPlacement;
       require("conjureViewPlacement");
       if (views != null) {
         previewAppChannels = views.previewAppChannels;
@@ -251,12 +251,12 @@ export default function useConjureViewPlacement(install_scope, views) {
               removeAppChannel(key) {
                           let closure_0 = key;
                           return closure_11((appChannels) => {
-                            const f143722 = () => null;
+                            const f143754 = () => null;
                             const obj = {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f143724(key);
+                                  let items = f143756(key);
                                   if (items == null) {
                                     items = [];
                                   }
@@ -274,8 +274,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                           let closure_0 = key;
                           let closure_1 = arg1;
                           return closure_11((appChannels) => {
-                            const f143723 = (arg0) => {
-                              const obj = { name: f143723 };
+                            const f143755 = (arg0) => {
+                              const obj = { name: f143755 };
                               const merged = Object.assign(arg0);
                               return obj;
                             };
@@ -283,7 +283,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f143724(key);
+                                  let items = f143756(key);
                                   if (items == null) {
                                     items = [];
                                   }
@@ -301,8 +301,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                           let closure_0 = key;
                           let closure_1 = arg1;
                           return closure_11((appChannels) => {
-                            const f143724 = (arg0) => {
-                              const obj = { view: f143724 };
+                            const f143756 = (arg0) => {
+                              const obj = { view: f143756 };
                               const merged = Object.assign(arg0);
                               return obj;
                             };
@@ -310,7 +310,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f143724(key);
+                                  let items = f143756(key);
                                   if (items == null) {
                                     items = [];
                                   }
@@ -354,7 +354,7 @@ export default function useConjureViewPlacement(install_scope, views) {
               blocked: memo.blocked,
               wire: tmp6Result4.conjureViewPlacementToSend(draft, first1, obj9)
             };
-            conjureViewRows = tmp6(19100).conjureViewRows;
+            conjureViewRows = tmp6(19103).conjureViewRows;
             require("conjureViewPlacement");
             if (appChannels1 == null) {
               appChannels1 = [];
@@ -364,7 +364,7 @@ export default function useConjureViewPlacement(install_scope, views) {
               tmp21 = views1.length > 0;
             }
             if (tmp21) {
-              tmp21 = draft.appChannels.length < tmp6(7795).CONJURE_MAX_VIEW_APP_CHANNELS;
+              tmp21 = draft.appChannels.length < tmp6(7797).CONJURE_MAX_VIEW_APP_CHANNELS;
             }
             appChannels = draft.appChannels;
             let intl = tmp6(1113).intl;

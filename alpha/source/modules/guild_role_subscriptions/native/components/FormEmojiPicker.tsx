@@ -1,13 +1,13 @@
-// Module ID: 20935
-// Function ID: 20936
+// Module ID: 20942
+// Function ID: 20943
 // Name: FormEmojiPicker
-// Dependencies: [19, 1392, 21, 5164, 17154, 5168, 1113, 17153, 6824, 9478, 5736, 11364, 2]
+// Dependencies: [19, 1392, 21, 5164, 17156, 5168, 1113, 17155, 6826, 9479, 5736, 11365, 2]
 // Exports: default
 
-// Module 20935 (FormEmojiPicker)
+// Module 20942 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11364 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11365 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ export default function FormEmojiPicker(emoji) {
     }
     emojiId = convertSurrogateToName(emojiName, false);
   }
-  let obj = guildId(17154);
+  let obj = guildId(17156);
   const emojiByIdOrName = obj.useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
@@ -42,12 +42,12 @@ export default function FormEmojiPicker(emoji) {
   const intl = tmp4(1113).intl;
   const stringResult = intl.string(guildId(1113).t.gXAN3P);
   if (null != emojiId) {
-    tmp10 = jsx(onChange(17153), { guildId, id: emojiId });
+    tmp10 = jsx(onChange(17155), { guildId, id: emojiId });
     tmp9 = jsx;
   } else {
     tmp9 = jsx;
-    const Icon = tmp4(6824).TableRow.Icon;
-    tmp10 = <Icon IconComponent={guildId(9478).ReactionIcon} />;
+    const Icon = tmp4(6826).TableRow.Icon;
+    tmp10 = <Icon IconComponent={guildId(9479).ReactionIcon} />;
   }
   const obj4 = {
     icon: tmp10,
@@ -75,7 +75,7 @@ export default function FormEmojiPicker(emoji) {
       const result = obj.openEmojiPickerActionSheet(obj2);
     }
   };
-  const TableRow = tmp4(6824).TableRow;
+  const TableRow = tmp4(6826).TableRow;
   if (allEmojiNamesString == null) {
     const obj5 = { variant: "body-md/medium", color: "text-muted", children: stringResult };
     allEmojiNamesString = tmp9(tmp4(5736).Text, obj5);

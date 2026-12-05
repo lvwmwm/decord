@@ -1,10 +1,10 @@
-// Module ID: 12333
-// Function ID: 12334
+// Module ID: 12334
+// Function ID: 12335
 // Name: showBanConfirmModal
-// Dependencies: [5645, 5783, 12334, 2124, 2]
+// Dependencies: [5645, 5783, 12335, 2124, 2]
 // Exports: default
 
-// Module 12333 (showBanConfirmModal)
+// Module 12334 (showBanConfirmModal)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
@@ -16,5 +16,5 @@ export default function showBanConfirmModal(merged) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(12334, dependencyMap.paths), merged);
+  obj2.pushLazy(asyncRequire(12335, dependencyMap.paths), merged);
 };

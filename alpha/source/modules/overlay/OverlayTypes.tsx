@@ -1,9 +1,9 @@
-// Module ID: 15762
-// Function ID: 15763
+// Module ID: 15763
+// Function ID: 15764
 // Name: OverlayTypes
 // Dependencies: [2]
 
-// Module 15762 (OverlayTypes)
+// Module 15763 (OverlayTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/overlay/OverlayTypes.tsx");

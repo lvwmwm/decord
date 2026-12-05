@@ -1,25 +1,27 @@
 // Module ID: 16051
 // Function ID: 16052
-// Dependencies: [16017, 16038, 16052, 16062, 16063]
+// Dependencies: [16052, 16065, 16013, 16034]
 
 // Module 16051
-import _mod16017 from "module_16017" /* 16017 */;
-import _mod16038 from "module_16038" /* 16038 */;
-import f2 from "f" /* 16052 */;
-import _mod16062 from "module_16062" /* 16062 */;
-import _mod16063 from "module_16063" /* 16063 */;
+import _mod16034 from "module_16034" /* 16034 */;
+import _mod16052 from "module_16052" /* 16052 */;
+import defineProperty2 from "defineProperty2" /* 16065 */;
 
-function ownKeys(arg0) {
-  const obj = f2;
-  const fResult = obj.f(_mod16062(arg0));
-  const f = _mod16063.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+
+export default (arg0, arg1, arg2) => {
+  let num;
+  const arr = _mod16052(arg1);
+  const f = defineProperty2.f;
+  for (let num = 0; num < arr.length; num = num + 1) {
+    let tmp2 = arr[num];
+    let tmp3 = require;
+    let tmp5 = _mod16034(arg0, tmp2);
+    if (!tmp5) {
+      let tmp7 = arg2 && tmp3(16034)(arg2, tmp2);
+      tmp5 = tmp7;
+    }
+    if (!tmp5) {
+      let fResult = f(arg0, tmp2, tmp(arg1, tmp2));
+    }
   }
-  return tmp2;
-}
-let closure_2 = _mod16017([].concat);
-_mod16038("Reflect", "ownKeys") || ownKeys;
-
-export default _mod16038("Reflect", "ownKeys") || ownKeys;
+};

@@ -1,23 +1,23 @@
-// Module ID: 11755
-// Function ID: 11756
+// Module ID: 11756
+// Function ID: 11757
 // Name: OptInChannelsUtils
-// Dependencies: [19, 5067, 7580, 5411, 5160, 1389, 1071, 5074, 9754, 6073, 7732, 6602, 5832, 7581, 9748, 11756, 7579, 1099, 5250, 5051, 504, 1113, 2173, 11, 2]
+// Dependencies: [19, 5067, 7582, 5411, 5160, 1389, 1071, 5074, 9755, 6073, 7734, 6603, 5832, 7583, 9749, 11757, 7581, 1099, 5250, 5051, 504, 1113, 2173, 11, 2]
 // Exports: clearRecentChannels, getActiveAgoTimestamp, getFirstRouteFor, useChannelBrowserChannelCount, useChannelBrowserSections, useFilterCategoriesByQuery
 
-// Module 11755 (OptInChannelsUtils)
+// Module 11756 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import ReadStateConstants from "ReadStateConstants" /* 6073 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6602 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import ChannelListState from "ChannelListState" /* 9748 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9754 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 11756 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6603 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import ChannelListState from "ChannelListState" /* 9749 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9755 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 11757 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7582 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;

@@ -1,15 +1,15 @@
-// Module ID: 19979
-// Function ID: 19980
+// Module ID: 19980
+// Function ID: 19981
 // Name: LaunchPadWrapper
-// Dependencies: [32, 19, 17, 11682, 1071, 21, 5218, 575, 14372, 1108, 5394, 19980, 8873, 1258, 19981, 5647, 5730, 6677, 1658, 19982, 5716, 1113, 5687, 19984, 2]
+// Dependencies: [32, 19, 17, 11683, 1071, 21, 5218, 575, 14373, 1108, 5394, 19981, 8874, 1258, 19982, 5647, 5730, 6679, 1658, 19983, 5716, 1113, 5687, 19985, 2]
 // Exports: default
 
-// Module 19979 (LaunchPadWrapper)
+// Module 19980 (LaunchPadWrapper)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11682 */;
-import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 19981 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11683 */;
+import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 19982 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

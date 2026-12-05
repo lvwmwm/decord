@@ -1,16 +1,16 @@
-// Module ID: 6925
-// Function ID: 6926
+// Module ID: 6927
+// Function ID: 6928
 // Name: ResendEmail
-// Dependencies: [32, 19, 17, 5061, 1389, 1071, 21, 5218, 1505, 504, 38, 6926, 6849, 6927, 5736, 1113, 5750, 5884, 5925, 2]
+// Dependencies: [32, 19, 17, 5061, 1389, 1071, 21, 5218, 1505, 504, 38, 6928, 6851, 6929, 5736, 1113, 5750, 5884, 5925, 2]
 // Exports: default
 
-// Module 6925 (ResendEmail)
+// Module 6927 (ResendEmail)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6851 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
@@ -58,7 +58,7 @@ export default function ResendEmail() {
   const items1 = [UserRequiredActionStore];
   const obj3 = navigation(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => action.getAction());
-  const obj4 = verified(6926);
+  const obj4 = verified(6928);
   const result = obj4.isEmailReverification(stateFromStores1);
   let tmp16Result = !result;
   [tmp10, dependencyMap] = react.useState(false);
@@ -80,7 +80,7 @@ export default function ResendEmail() {
   const callback = react.useCallback(() => {
     navigation.push(VerificationModalScenes.ENTER_EMAIL);
   }, items3);
-  items4 = [closure_9(navigation(6927).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
+  items4 = [closure_9(navigation(6929).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1113).t.fUtddV) };
   const Text = navigation(5736).Text;
   intl = navigation(1113).intl;

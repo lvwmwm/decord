@@ -1,20 +1,20 @@
-// Module ID: 12983
-// Function ID: 12984
+// Module ID: 12984
+// Function ID: 12985
 // Name: AppLauncherViewAllScreen
-// Dependencies: [19, 17, 1504, 21, 5218, 575, 12912, 1633, 12028, 12830, 8275, 6833, 1113, 6856, 5736, 1188, 12875, 12835, 12910, 12880, 12883, 12884, 12831, 12029, 2]
+// Dependencies: [19, 17, 1504, 21, 5218, 575, 12913, 1633, 12029, 12831, 8276, 6835, 1113, 6858, 5736, 1188, 12876, 12836, 12911, 12881, 12884, 12885, 12832, 12030, 2]
 // Exports: default
 
-// Module 12983 (AppLauncherViewAllScreen)
+// Module 12984 (AppLauncherViewAllScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 6856 */;
-import AppLauncherContext from "AppLauncherContext" /* 12028 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12830 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 12912 */;
+import Pressables from "Pressables" /* 6835 */;
+import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 6858 */;
+import AppLauncherContext from "AppLauncherContext" /* 12029 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12831 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 12913 */;
 import react from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const ApplicationCommandTypes = tmp(8275);
+const ApplicationCommandTypes = tmp(8276);
 const View = react_native.View;
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;

@@ -1,10 +1,10 @@
-// Module ID: 20082
-// Function ID: 20083
+// Module ID: 20083
+// Function ID: 20084
 // Name: useChannelFloatingCTAContent
-// Dependencies: [19, 2136, 5428, 563, 14286, 5051, 2]
+// Dependencies: [19, 2136, 5428, 563, 14287, 18862, 5051, 2]
 // Exports: default
 
-// Module 20082 (useChannelFloatingCTAContent)
+// Module 20083 (useChannelFloatingCTAContent)
 import dismissible_content from "dismissible_content" /* 5051 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -22,18 +22,24 @@ export default function useChannelFloatingCTAContent(arg0) {
   let closure_1;
   let stateFromStores;
   _require = arg0;
+  let tmp = _require;
+  let tmp2 = stateFromStores;
   let items = [RTCConnectionStore];
   const obj = require("useStateFromStores");
   stateFromStores = obj.useStateFromStores(items, () => {
     const tmp2 = null != closure_0 && RTCConnectionStore.getChannelId() === tmp;
     return tmp2;
   });
-  let tmp2 = require("useGameConsoleAccounts")();
-  importDefault = tmp2;
+  const tmp4 = require("useGameConsoleAccounts")();
+  importDefault = tmp4;
+  const obj2 = require("SoundboardMobileNUXExperiment");
+  if (stateFromStores) {
+    stateFromStores = !obj2.useSoundboardMobileNUXConfig({ location: "useChannelFloatingCTAContent" }).enabled;
+  }
   const items1 = [MediaEngineStore];
-  const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items1, () => anyLocalVideoAutoDisabled.isAnyLocalVideoAutoDisabled());
-  const items2 = [stateFromStores1, tmp2, stateFromStores];
+  const tmpResult = tmp(tmp2[3]);
+  const stateFromStores1 = tmpResult.useStateFromStores(items1, () => anyLocalVideoAutoDisabled.isAnyLocalVideoAutoDisabled());
+  const items2 = [stateFromStores1, tmp4, stateFromStores];
   return stateFromStores1.useMemo(() => {
     const items = [];
     const tmp = stateFromStores1;

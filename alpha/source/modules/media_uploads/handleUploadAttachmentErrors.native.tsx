@@ -1,16 +1,16 @@
-// Module ID: 9942
-// Function ID: 9943
+// Module ID: 9943
+// Function ID: 9944
 // Name: handleUploadAttachmentErrors
-// Dependencies: [1071, 6547, 9943, 6576, 5643, 1113, 14048, 2]
+// Dependencies: [1071, 6548, 9944, 6577, 5643, 1113, 14049, 2]
 // Exports: handleUploadMessageAttachmentsErrors
 
-// Module 9942 (handleUploadAttachmentErrors)
+// Module 9943 (handleUploadAttachmentErrors)
 import intl7 from "intl" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import FileUtils from "FileUtils" /* 6547 */;
-import UploadLimits from "UploadLimits" /* 6576 */;
-import showUploadFileSizeErrorDefault from "showUploadFileSizeError" /* 9943 */;
-import getAttachmentUploadAbortAlert from "getAttachmentUploadAbortAlert" /* 14048 */;
+import FileUtils from "FileUtils" /* 6548 */;
+import UploadLimits from "UploadLimits" /* 6577 */;
+import showUploadFileSizeErrorDefault from "showUploadFileSizeError" /* 9944 */;
+import getAttachmentUploadAbortAlert from "getAttachmentUploadAbortAlert" /* 14049 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
