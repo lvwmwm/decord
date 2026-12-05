@@ -2757,19 +2757,19 @@
         "width": 24,
         "height": 24
     },
-    "guild_identity_education_dark": {
-        "file": "app/modules/guild_identity/images/guild_identity_education_dark.png",
-        "hash": "977038e35a08043eb799ac3c20093988",
+    "guild_identity_education_dark_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/guild_identity_education_dark_placeholder.png",
+        "hash": "d849be3343bd13ecc6405a2544d4a09d",
         "scales": [],
-        "width": 295,
-        "height": 190
+        "width": 104,
+        "height": 67
     },
-    "guild_identity_education_light": {
-        "file": "app/modules/guild_identity/images/guild_identity_education_light.png",
-        "hash": "af6f5b1f2e3f6f41820436ec96e0f065",
+    "guild_identity_education_light_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/guild_identity_education_light_placeholder.png",
+        "hash": "6b0bea3ba4b9356ff5e7a2d1cf0e443b",
         "scales": [],
-        "width": 303,
-        "height": 198
+        "width": 101,
+        "height": 66
     },
     "guild_subscription_no_guilds_dark": {
         "file": "app/images/native/premium/guild_boosting/guild_subscription_no_guilds_dark.png",
@@ -5138,11 +5138,11 @@
         "height": 80
     },
     "img_boost_activated_border": {
-        "file": "app/images/native/premium/activated/img_boost_activated_border.png",
-        "hash": "80b2b0d70a370a3545b5c6b85cfa62d7",
+        "file": "app/modules/premium/native/images/placeholders/img_boost_activated_border.png",
+        "hash": "8de5ce9c587f0a397bdb9714bca3eed9",
         "scales": [],
-        "width": 277,
-        "height": 44
+        "width": 88,
+        "height": 14
     },
     "img_boost_error_mobile": {
         "file": "app/images/native/premium/illustrations/img_boost_error_mobile.png",
@@ -5152,11 +5152,11 @@
         "height": 36
     },
     "img_boost_hands": {
-        "file": "app/images/native/premium/illustrations/img_boost_hands.png",
-        "hash": "26fec1ac0e2aea05499090830fe99884",
+        "file": "app/modules/premium/native/images/placeholders/img_boost_hands.png",
+        "hash": "940610cdad1ed9f7ee1a85ef3551f8a2",
         "scales": [],
-        "width": 140.5,
-        "height": 89.5
+        "width": 44,
+        "height": 28
     },
     "img_boost_mobile": {
         "file": "app/images/native/premium/illustrations/img_boost_mobile.png",
@@ -5173,39 +5173,39 @@
         "height": 36
     },
     "img_boost_subheader_error_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_boost_subheader_error_mobile.png",
-        "hash": "9bb60b01d276e09f678fc61b96446517",
+        "file": "app/modules/premium/native/images/placeholders/img_boost_subheader_error_mobile.png",
+        "hash": "90f58a944d79c8183034b1fb47a96ae9",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_boost_subheader_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_boost_subheader_mobile.png",
-        "hash": "1d763efda0bb805b92a463188135a32f",
+        "file": "app/modules/premium/native/images/placeholders/img_boost_subheader_mobile.png",
+        "hash": "4928eacfa94f4b2efd4e3243ec079a77",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_boost_subheader_resub_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_boost_subheader_resub_mobile.png",
-        "hash": "a7a629f03005b09b581ccdee10e4a92d",
+        "file": "app/modules/premium/native/images/placeholders/img_boost_subheader_resub_mobile.png",
+        "hash": "1dd9193f58f521c2cace376181e83cab",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_bundle_banner": {
-        "file": "app/images/native/premium/illustrations/img_bundle_banner.png",
-        "hash": "055143aab1e4ce106d248b3615fa3d2c",
+        "file": "app/modules/premium/native/images/placeholders/img_bundle_banner.png",
+        "hash": "cb3d3924118f51cec8790d040d8b878e",
         "scales": [],
-        "width": 91,
-        "height": 90
+        "width": 30,
+        "height": 30
     },
     "img_bundle_mobile": {
-        "file": "app/images/native/premium/illustrations/img_bundle_mobile.png",
-        "hash": "5dd914546a21d2f37ba762b2209e8ec8",
+        "file": "app/modules/premium/native/images/placeholders/img_bundle_mobile.png",
+        "hash": "e6743b5e1e1fb0fb427081bccc6a6bd3",
         "scales": [],
-        "width": 52,
-        "height": 46
+        "width": 17,
+        "height": 15
     },
     "img_bundle_subheader_mobile": {
         "file": "app/images/native/premium/backgrounds/img_bundle_subheader_mobile.png",
@@ -5257,11 +5257,11 @@
         "height": 36
     },
     "img_classic_subheader_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_classic_subheader_mobile.png",
-        "hash": "68fc474265691715b1946d199d680a26",
+        "file": "app/modules/premium/native/images/placeholders/img_classic_subheader_mobile.png",
+        "hash": "d8cda9dffc9a0229780923e8bbe9ed9f",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_clouds_header_tier_0": {
         "file": "app/images/native/premium/illustrations/img_clouds_header_tier_0.png",
@@ -5327,11 +5327,11 @@
         "height": 122
     },
     "img_discord_nitro_logo_left_light": {
-        "file": "app/images/native/premium/logos/img_discord_nitro_logo_left_light.png",
-        "hash": "fdaf8ab7fb8f1ab3047aef93e706bcc1",
+        "file": "app/modules/premium/native/images/placeholders/img_discord_nitro_logo_left_light.png",
+        "hash": "1466c5d45b64c1139f4846b856a16516",
         "scales": [],
-        "width": 605.5,
-        "height": 244.5
+        "width": 32,
+        "height": 13
     },
     "img_domain_dark": {
         "file": "app/images/platforms/img_domain_dark.png",
@@ -5382,19 +5382,19 @@
         "width": 88,
         "height": 40
     },
-    "img_guild_cap_upsell_dark": {
-        "file": "app/images/native/premium/upsell/img_guild_cap_upsell_dark.png",
-        "hash": "99a0c83db7ec93ecc4f9138bd68cba05",
+    "img_guild_cap_upsell_dark_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_guild_cap_upsell_dark_placeholder.png",
+        "hash": "261541f40a8f8f89dd0df998e0672650",
         "scales": [],
-        "width": 240,
-        "height": 152
+        "width": 90,
+        "height": 57
     },
-    "img_guild_cap_upsell_light": {
-        "file": "app/images/native/premium/upsell/img_guild_cap_upsell_light.png",
-        "hash": "1c56c6a8d7541177ea8c3d88699db89c",
+    "img_guild_cap_upsell_light_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_guild_cap_upsell_light_placeholder.png",
+        "hash": "f9e27956a7f58077efd37d5efdd696e1",
         "scales": [],
-        "width": 240,
-        "height": 152
+        "width": 90,
+        "height": 57
     },
     "img_guild_folder": {
         "file": "app/images/native/guild_sidebar/img_guild_folder.png",
@@ -5488,18 +5488,18 @@
         "height": 18
     },
     "img_logo_bundle_horizontal": {
-        "file": "app/images/native/premium/logos/img_logo_bundle_horizontal.png",
-        "hash": "e0f9d218f8abae1fb9b3c6aeee68fd32",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_bundle_horizontal.png",
+        "hash": "1533a367e393d67870a037175a9f83d1",
         "scales": [],
-        "width": 185,
-        "height": 32
+        "width": 58,
+        "height": 10
     },
     "img_logo_bundle_horizontal_black": {
-        "file": "app/images/native/premium/logos/img_logo_bundle_horizontal_black.png",
-        "hash": "ed5b973480dda2a9e5ec5c3384729f7b",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_bundle_horizontal_black.png",
+        "hash": "47d01ceecabf7d10c0bef7efc9429707",
         "scales": [],
-        "width": 179,
-        "height": 32
+        "width": 67,
+        "height": 12
     },
     "img_logo_discord": {
         "file": "app/images/native/premium/logos/img_logo_discord.png",
@@ -5516,25 +5516,25 @@
         "height": 30
     },
     "img_logo_nitro_classic": {
-        "file": "app/images/native/premium/logos/img_logo_nitro_classic.png",
-        "hash": "894749452230f66f12adff4cbc7b37d2",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_nitro_classic.png",
+        "hash": "e0211a5634dfc353777a093bc9a2dd7a",
         "scales": [],
-        "width": 179.5,
-        "height": 70
+        "width": 28,
+        "height": 11
     },
     "img_logo_nitro_classic_horizontal": {
-        "file": "app/images/native/premium/logos/img_logo_nitro_classic_horizontal.png",
-        "hash": "cda787d6a3bd0c9bbee693bc4f7f0975",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_nitro_classic_horizontal.png",
+        "hash": "3282b3d339376df54cc14d1a1bf8f414",
         "scales": [],
-        "width": 155.5,
-        "height": 16
+        "width": 58,
+        "height": 6
     },
     "img_logo_nitro_classic_horizontal_light": {
-        "file": "app/images/native/premium/logos/img_logo_nitro_classic_horizontal_light.png",
-        "hash": "f1a4755bd0ec77fe9aa6ee1c38735df7",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_nitro_classic_horizontal_light.png",
+        "hash": "8e6451f4b0e76a3d29c8e0c1aa233148",
         "scales": [],
-        "width": 155,
-        "height": 16
+        "width": 58,
+        "height": 6
     },
     "img_logo_nitro_classic_stacked": {
         "file": "app/images/native/premium/logos/img_logo_nitro_classic_stacked.png",
@@ -5565,11 +5565,11 @@
         "height": 12
     },
     "img_logo_nitro_tier_0": {
-        "file": "app/images/native/premium/logos/img_logo_nitro_tier_0.png",
-        "hash": "c5de68623f46517bfe4474ddbdb02f66",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_nitro_tier_0.png",
+        "hash": "7d750c75a89dcec9dfb1f1fa305270e6",
         "scales": [],
-        "width": 449.5,
-        "height": 245
+        "width": 33,
+        "height": 18
     },
     "img_logo_nitro_tier_0_horizontal_dark": {
         "file": "app/images/native/premium/logos/img_logo_nitro_tier_0_horizontal_dark.png",
@@ -5579,11 +5579,11 @@
         "height": 20
     },
     "img_logo_nitro_tier_0_light": {
-        "file": "app/images/native/premium/logos/img_logo_nitro_tier_0_light.png",
-        "hash": "ee35a42e9eee806c9e4a6146b7529edb",
+        "file": "app/modules/premium/native/images/placeholders/img_logo_nitro_tier_0_light.png",
+        "hash": "b1551f21769ae5d1d30b5d2951900759",
         "scales": [],
-        "width": 449.5,
-        "height": 245
+        "width": 33,
+        "height": 18
     },
     "img_logo_nitro_tier_2_horizontal_dark": {
         "file": "app/images/native/premium/logos/img_logo_nitro_tier_2_horizontal_dark.png",
@@ -5648,12 +5648,12 @@
         "width": 120,
         "height": 80
     },
-    "img_nitro_animated_emoji": {
-        "file": "app/images/native/premium/upsell/img_nitro_animated_emoji.png",
-        "hash": "8c6e7658ce5157dd6c415ee437c71c87",
+    "img_nitro_animated_emoji_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_nitro_animated_emoji_placeholder.png",
+        "hash": "37e231ed6900e98419a11f2cbabb2d97",
         "scales": [],
-        "width": 120,
-        "height": 80
+        "width": 39,
+        "height": 26
     },
     "img_nitro_badge": {
         "file": "app/images/native/premium/upsell/img_nitro_badge.png",
@@ -5676,12 +5676,12 @@
         "width": 80,
         "height": 80
     },
-    "img_nitro_file_upload": {
-        "file": "app/images/native/premium/upsell/img_nitro_file_upload.png",
-        "hash": "17353b23aadfbe0d3f7b9982ef6491bf",
+    "img_nitro_file_upload_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_nitro_file_upload_placeholder.png",
+        "hash": "e64f423a4d75034a41d898109c00a8da",
         "scales": [],
-        "width": 120,
-        "height": 80
+        "width": 39,
+        "height": 26
     },
     "img_nitro_global_emoji": {
         "file": "app/images/native/premium/upsell/img_nitro_global_emoji.png",
@@ -5704,19 +5704,19 @@
         "width": 16,
         "height": 16
     },
-    "img_nitro_longer_message_upsell_dark": {
-        "file": "app/images/native/premium/upsell/img_nitro_longer_message_upsell_dark.png",
-        "hash": "2e477535efb98674ba22b5552594b6ab",
+    "img_nitro_longer_message_upsell_dark_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_nitro_longer_message_upsell_dark_placeholder.png",
+        "hash": "77f78b003c3c6848672955ffd1e2d941",
         "scales": [],
-        "width": 261.5,
-        "height": 152
+        "width": 98,
+        "height": 57
     },
-    "img_nitro_longer_message_upsell_light": {
-        "file": "app/images/native/premium/upsell/img_nitro_longer_message_upsell_light.png",
-        "hash": "5691c33dd2c3544121435e1c3a569b50",
+    "img_nitro_longer_message_upsell_light_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_nitro_longer_message_upsell_light_placeholder.png",
+        "hash": "2f284b385aa97be07f8671d22a2baac8",
         "scales": [],
-        "width": 261.5,
-        "height": 152
+        "width": 98,
+        "height": 57
     },
     "img_nitro_misc_perks_20px": {
         "file": "app/images/native/premium/perks/img_nitro_misc_perks_20px.png",
@@ -5740,11 +5740,11 @@
         "height": 24
     },
     "img_nitro_subheader_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_nitro_subheader_mobile.png",
-        "hash": "44a779cd60ac7d5dac850e6fc886896f",
+        "file": "app/modules/premium/native/images/placeholders/img_nitro_subheader_mobile.png",
+        "hash": "d5204607c3acbe261abaacdaba3fc686",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_nitro_ticket_bg": {
         "file": "app/images/native/premium/backgrounds/img_nitro_ticket_bg.png",
@@ -5754,18 +5754,18 @@
         "height": 95
     },
     "img_nitro_tier_0_activated_dark": {
-        "file": "app/images/native/premium/activated/img_nitro_tier_0_activated_dark.png",
-        "hash": "6fb4e1fb24dfc4b551fb510bb467f897",
+        "file": "app/modules/premium/native/images/placeholders/img_nitro_tier_0_activated_dark.png",
+        "hash": "1669747d6bcb98baec7c7291febac584",
         "scales": [],
-        "width": 278.5,
-        "height": 48
+        "width": 87,
+        "height": 15
     },
     "img_nitro_tier_0_activated_light": {
-        "file": "app/images/native/premium/activated/img_nitro_tier_0_activated_light.png",
-        "hash": "fd5849efd39a217c9ef72fb828af8485",
+        "file": "app/modules/premium/native/images/placeholders/img_nitro_tier_0_activated_light.png",
+        "hash": "e79329eacba337a1de8ead05eff88420",
         "scales": [],
-        "width": 278.5,
-        "height": 48
+        "width": 87,
+        "height": 15
     },
     "img_nitro_tier_0_icon_80px": {
         "file": "app/images/native/img_nitro_tier_0_icon_80px.png",
@@ -5789,18 +5789,18 @@
         "height": 48
     },
     "img_nitro_tier_2_activated_dark": {
-        "file": "app/images/native/premium/activated/img_nitro_tier_2_activated_dark.png",
-        "hash": "ad7c8b7fe5cb5b3227b2fba22a45cc38",
+        "file": "app/modules/premium/native/images/placeholders/img_nitro_tier_2_activated_dark.png",
+        "hash": "960699465bf26df06aac11b740b9d4d5",
         "scales": [],
-        "width": 275,
-        "height": 42
+        "width": 85,
+        "height": 13
     },
     "img_nitro_tier_2_activated_light": {
-        "file": "app/images/native/premium/activated/img_nitro_tier_2_activated_light.png",
-        "hash": "e03e83c5ddeddb7941bbe7457ccf1a98",
+        "file": "app/modules/premium/native/images/placeholders/img_nitro_tier_2_activated_light.png",
+        "hash": "ff407bfdf8fc51b19b2707c1f87e24a5",
         "scales": [],
-        "width": 279,
-        "height": 48
+        "width": 87,
+        "height": 15
     },
     "img_no_results": {
         "file": "app/images/native/img_no_results.png",
@@ -5866,18 +5866,18 @@
         "height": 125
     },
     "img_plan_activated": {
-        "file": "app/images/native/premium/activated/img_plan_activated.png",
-        "hash": "180afb9edd1653ca63d752893222f1c8",
+        "file": "app/modules/premium/native/images/placeholders/img_plan_activated.png",
+        "hash": "7dd95597c84e7c965383854117effd6e",
         "scales": [],
-        "width": 302,
-        "height": 42
+        "width": 108,
+        "height": 15
     },
     "img_plan_activated_light": {
-        "file": "app/images/native/premium/activated/img_plan_activated_light.png",
-        "hash": "2192040384b5c0bcacd48b43d2555bec",
+        "file": "app/modules/premium/native/images/placeholders/img_plan_activated_light.png",
+        "hash": "3828716fdbb92877b2f545d27be17349",
         "scales": [],
-        "width": 302,
-        "height": 42
+        "width": 108,
+        "height": 15
     },
     "img_poop_dark": {
         "file": "app/images/native/img_poop_dark.png",
@@ -5963,12 +5963,12 @@
         "width": 310,
         "height": 124
     },
-    "img_profile_upsell": {
-        "file": "app/images/native/premium/upsell/img_profile_upsell.png",
-        "hash": "ea30e86096b674f657e18d24dc0df08d",
+    "img_profile_upsell_placeholder": {
+        "file": "app/modules/premium/roadblocks/native/images/img_profile_upsell_placeholder.png",
+        "hash": "e8716845d3706e4a82de1e274191189c",
         "scales": [],
-        "width": 247.5,
-        "height": 194
+        "width": 83,
+        "height": 65
     },
     "img_roblox_dark": {
         "file": "app/images/platforms/img_roblox_dark.png",
@@ -6041,11 +6041,11 @@
         "height": 48
     },
     "img_subheader_error_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_subheader_error_mobile.png",
-        "hash": "1e7b4b86ff7b632a5724a01e406c1753",
+        "file": "app/modules/premium/native/images/placeholders/img_subheader_error_mobile.png",
+        "hash": "5b27988d542be06b1a8869d24dc44774",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_subheader_error_mobile_v2": {
         "file": "app/images/native/premium/backgrounds/img_subheader_error_mobile_v2.png",
@@ -6062,11 +6062,11 @@
         "height": 100
     },
     "img_subheader_resub_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_subheader_resub_mobile.png",
-        "hash": "f6149fc51c6f815b5a58a1e50a88555c",
+        "file": "app/modules/premium/native/images/placeholders/img_subheader_resub_mobile.png",
+        "hash": "9816cb5020945efc31865343d16f3c18",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_subscription_activated_dark": {
         "file": "app/images/native/premium/activated/img_subscription_activated_dark.png",
@@ -6104,11 +6104,11 @@
         "height": 33
     },
     "img_tier_0_mobile": {
-        "file": "app/images/native/premium/illustrations/img_tier_0_mobile.png",
-        "hash": "acbb98adccf298ebfe7faeca9c938eda",
+        "file": "app/modules/premium/native/images/placeholders/img_tier_0_mobile.png",
+        "hash": "82f22624bda24d3fcdda49ec7ee08d4a",
         "scales": [],
-        "width": 88,
-        "height": 106
+        "width": 29,
+        "height": 35
     },
     "img_tier_0_resubscribe_mobile": {
         "file": "app/images/native/premium/illustrations/img_tier_0_resubscribe_mobile.png",
@@ -6118,11 +6118,11 @@
         "height": 33
     },
     "img_tier_0_subheader_mobile": {
-        "file": "app/images/native/premium/backgrounds/img_tier_0_subheader_mobile.png",
-        "hash": "d8c3e4c6e3c94e3724597aef8c906754",
+        "file": "app/modules/premium/native/images/placeholders/img_tier_0_subheader_mobile.png",
+        "hash": "20267e5920697eb01e468fd53211ef20",
         "scales": [],
-        "width": 411,
-        "height": 134
+        "width": 138,
+        "height": 45
     },
     "img_tier_2_clouds": {
         "file": "app/images/native/premium/illustrations/img_tier_2_clouds.png",
@@ -6237,11 +6237,11 @@
         "height": 119
     },
     "img_wumpus_lightro": {
-        "file": "app/images/native/premium/illustrations/img_wumpus_lightro.png",
-        "hash": "fea63c35d752daa1f371f2069e1b5793",
+        "file": "app/modules/premium/native/images/placeholders/img_wumpus_lightro.png",
+        "hash": "b43d05287a43a4a18c5b1731e54263d2",
         "scales": [],
-        "width": 87,
-        "height": 100
+        "width": 27,
+        "height": 31
     },
     "img_wumpus_nitro": {
         "file": "app/images/native/premium/plan_selection/img_wumpus_nitro.png",
@@ -6272,11 +6272,11 @@
         "height": 64
     },
     "img_wumpus_nitro_rev": {
-        "file": "app/images/native/premium/illustrations/img_wumpus_nitro_rev.png",
-        "hash": "f9a535d371ee710b8f1909e45896c667",
+        "file": "app/modules/premium/native/images/placeholders/img_wumpus_nitro_rev.png",
+        "hash": "9b45fa100afb08194e675fc72b2f5192",
         "scales": [],
-        "width": 106,
-        "height": 80
+        "width": 37,
+        "height": 28
     },
     "img_wumpus_nitro_tier_0": {
         "file": "app/images/native/premium/plan_selection/img_wumpus_nitro_tier_0.png",
@@ -6778,6 +6778,13 @@
     "MicrophoneSlashIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/MicrophoneSlashIcon.png",
         "hash": "9c9eaf9e089e1e9ddafb13abb59b28d7",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "MicrophoneWarningIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/MicrophoneWarningIcon.png",
+        "hash": "89d237fdf862200d99fb24cb491e0f2f",
         "scales": [],
         "width": 24,
         "height": 24
