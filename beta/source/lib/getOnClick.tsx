@@ -337,7 +337,7 @@ export default function getOnClick(assetURL) {
         openURLDefault(assetURL);
         return true;
       }
-      result = { applicationId: code, skuId: "t" };
+      result = { applicationId: code, skuId: "isArray" };
     };
   }
   if (null != findCodedLinkResult) {

@@ -154,7 +154,7 @@ export function getActionFromState(index, initialRouteName) {
         }
         let tmp22 = substr1[substr1.length - 1];
         let _Object3 = Object;
-        let merged1 = Object.assign(obj5, { initial: "color", screen: "color", params: "status", state: "setTimeout" });
+        let merged1 = Object.assign(obj5, { initial: "formatToPlainString", screen: "backgroundColor", params: "__packager_asset", state: "View" });
         if (1 === substr1.length) {
           if (undefined === substr1[0].key) {
             let params;

@@ -5,7 +5,7 @@
 // Exports: default
 
 // Module 79 (insetsDiffer)
-let closure_0 = { top: "color", left: "color", right: "status", bottom: "setTimeout" };
+let closure_0 = { top: "formatToPlainString", left: "backgroundColor", right: "__packager_asset", bottom: "View" };
 
 export default function insetsDiffer(arg0, arg1) {
   const rect = arg0 || closure_0;

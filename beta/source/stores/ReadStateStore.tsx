@@ -3698,7 +3698,7 @@ obj = {
     const item = found.forEach((messageId) => {
       messageId = messageId.messageId;
       const value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "WALLET_BALANCE_UPDATE", trackAnalytics: null });
+      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: true, trackAnalytics: "/assets/intl/messages" });
     });
     if (context === closure_42) {
       const push = navigation.push;

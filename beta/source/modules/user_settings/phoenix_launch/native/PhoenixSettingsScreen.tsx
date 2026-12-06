@@ -1,10 +1,11 @@
 // Module ID: 17456
 // Function ID: 17457
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1388, 1071, 1390, 21, 5101, 575, 9159, 6438, 9754, 1112, 4787, 1380, 5699, 9697, 1630, 17451, 504, 2110, 17453, 17457, 6173, 6217, 17281, 5692, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 1071, 1390, 21, 5101, 575, 9159, 6438, 9754, 1112, 4787, 1380, 5699, 14370, 9697, 1630, 17451, 504, 2110, 17453, 17457, 6173, 5692, 2]
 // Exports: default
 
 // Module 17456 (PhoenixSettingsScreen)
+import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
@@ -15,7 +16,6 @@ import switchToPhoenix from "switchToPhoenix" /* 17457 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5101 */;
@@ -25,9 +25,7 @@ const require = globalThis.__r;
 const switchToPhoenixDefault = switchToPhoenix;
 let _require, c2, c5, closure_0, closure_3;
 
-let closure_12;
-let metroImportDefault;
-let metroRequire;
+let c10;
 let obj2;
 let unpackModuleId;
 function openNitroUpgrade() {
@@ -40,17 +38,17 @@ function openNitroUpgrade() {
   items[0] = AnalyticsLocationDefault.USER_SETTINGS;
   tmp(obj);
 }
-({ ScrollView: metroRequire, View: metroImportDefault } = react_native);
+const ScrollView = react_native.ScrollView;
 const AnalyticsSections = Constants.AnalyticsSections;
 const PremiumTypes = PremiumConstants.PremiumTypes;
-({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
-let obj = { container: { flex: 1 }, content: obj2, badge: { alignSelf: "flex-start" }, heading: { maxWidth: 281 } };
+({ jsx: c10, jsxs: unpackModuleId } = Fragment);
+let obj = { container: { flex: 1 }, content: obj2, heading: { maxWidth: 281 } };
 obj2 = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 };
-let closure_13 = createStyles.createStyles(obj);
+let closure_12 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixSettingsScreen.tsx");
 
 export default function PhoenixSettingsScreen() {
-  let Badge;
+  let FireIcon;
   let Stack;
   let TIER_2;
   let action;
@@ -62,19 +60,17 @@ export default function PhoenixSettingsScreen() {
   let intl5;
   let intl6;
   let intl7;
-  let intl8;
   let items4;
   let items5;
   let items6;
   let note;
-  let obj11;
-  let obj13;
-  let obj14;
+  let obj12;
+  let obj9;
   let title;
   let tmp10;
   let tmp16;
   let tmp18;
-  const tmp = closure_13();
+  const tmp = closure_12();
   _require = tmp;
   const tmp3 = dependencyMap;
   bottom = bottom(1630)().bottom;
@@ -90,7 +86,7 @@ export default function PhoenixSettingsScreen() {
   let obj3 = require("get initialized");
   const items1 = [UserStore];
   const stateFromStores = obj3.useStateFromStores(items1, () => {
-    const obj = closure_0(dependencyMap[21]);
+    const obj = closure_0(dependencyMap[22]);
     return obj.isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2);
   });
   let obj4 = require("PhoenixLaunchState");
@@ -189,59 +185,55 @@ export default function PhoenixSettingsScreen() {
     const tmp5Result = require("PlatformUtils");
     const isAndroidResult = tmp5Result.isAndroid();
     const tmp2Result2 = bottom(4787);
-    obj6.note = string2(isAndroidResult ? tmp2Result2.IJohaD : tmp2Result2.sDKQNC);
+    obj6.note = string2(isAndroidResult ? tmp2Result2.EbZ9Ec : tmp2Result2.sDKQNC);
     const Button2 = tmp5(5699).Button;
     if (shouldLaunchPhoenix) {
       const obj7 = { variant: "secondary", text: intl6.string(bottom(4787).TUZMAM), loading: tmp10, onPress: callback2 };
       intl6 = tmp5(1112).intl;
       obj8 = obj7;
     } else {
-      obj8 = { variant: "primary", text: intl5.string(tmp2(4787).vVxb4Y), loading: tmp10, onPress: callback1 };
+      obj8 = { variant: "primary", icon: tmp21(FireIcon, obj9), text: intl5.string(tmp2(4787).vVxb4Y), loading: tmp10, onPress: callback1 };
+      obj9 = { size: "sm", color: bottom(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
+      FireIcon = tmp5(14370).FireIcon;
       intl5 = tmp5(1112).intl;
     }
-    obj6.action = closure_11(Button2, obj8);
+    obj6.action = closure_10(Button2, obj8);
     tmp16 = tmp21;
     tmp18 = obj6;
   } else {
     obj6.title = string(tmp2Result.y9iUhJ);
     const intl2 = tmp5(1112).intl;
     obj6.body = intl2.string(bottom(4787)["4AA4MK"]);
-    tmp16 = closure_11;
-    const obj9 = { variant: "expressive", icon: bottom(9697), text: intl3.string(bottom(4787).SdwcaZ), onPress: openNitroUpgrade };
+    tmp16 = closure_10;
+    const obj10 = { variant: "expressive", icon: bottom(9697), text: intl3.string(bottom(4787).SdwcaZ), onPress: openNitroUpgrade };
     const Button = tmp5(5699).Button;
     intl3 = tmp5(1112).intl;
-    obj6.action = closure_11(Button, obj9);
+    obj6.action = closure_10(Button, obj10);
     tmp18 = obj6;
   }
   ({ body, note } = tmp18);
-  const obj10 = { style: tmp.container, contentContainerStyle: memo, children: tmp23(Stack, obj11) };
+  const obj11 = { style: tmp.container, contentContainerStyle: memo, children: tmp23(Stack, obj12) };
   ({ title, action } = tmp18);
-  obj11 = { spacing: bottom(575).space.PX_16, children: items4 };
+  obj12 = { spacing: bottom(575).space.PX_16, children: items5 };
   Stack = tmp5(6173).Stack;
-  const obj12 = { style: tmp.badge, children: tmp16(Badge, obj13) };
-  obj13 = { type: obj14, variant: "primary", icon: require("BeakerIcon").BeakerIcon };
-  obj14 = { text: intl7.string(bottom(4787)["V9mMV+"]) };
-  Badge = tmp5(6217).Badge;
-  intl7 = tmp5(1112).intl;
-  items4 = [tmp16(closure_7, obj12), , ];
-  const obj15 = { spacing: bottom(575).space.PX_8, children: items5 };
+  const obj13 = { spacing: bottom(575).space.PX_8, children: items4 };
   const Stack2 = tmp5(6173).Stack;
-  items5 = [, , ];
-  const obj16 = { variant: "display-sm", style: tmp.heading, children: title };
-  items5[0] = tmp16(require("Text/Text").Heading, obj16);
-  const obj17 = { variant: "body-sm/medium", color: "text-subtle", children: intl8.string(bottom(4787).yfoIbN) };
+  items4 = [, , ];
+  const obj14 = { variant: "display-sm", style: tmp.heading, children: title };
+  items4[0] = tmp16(require("Text/Text").Heading, obj14);
+  const obj15 = { variant: "body-sm/medium", color: "text-subtle", children: intl7.string(bottom(4787).Ej7Ybg) };
   const Text = tmp5(5692).Text;
-  intl8 = tmp5(1112).intl;
-  items5[1] = tmp16(Text, obj17);
+  intl7 = tmp5(1112).intl;
+  items4[1] = tmp16(Text, obj15);
   let tmp16Result = null;
-  const tmp22 = closure_6;
+  const tmp22 = ScrollView;
   if (null != body) {
-    const obj18 = { variant: "body-sm/medium", color: "text-subtle", children: body };
-    tmp16Result = tmp16(tmp5(5692).Text, obj18);
+    const obj16 = { variant: "body-sm/medium", color: "text-subtle", children: body };
+    tmp16Result = tmp16(tmp5(5692).Text, obj16);
   }
-  items5[2] = tmp16Result;
-  items4[1] = closure_12(Stack2, obj15);
-  const obj19 = { spacing: bottom(575).space.PX_12, children: items6 };
+  items4[2] = tmp16Result;
+  items5 = [tmp23(Stack2, obj13), ];
+  const obj17 = { spacing: bottom(575).space.PX_12, children: items6 };
   const Stack3 = tmp5(6173).Stack;
   let tmp25 = null;
   if (!isPhoenixRolloutForced) {
@@ -250,10 +242,10 @@ export default function PhoenixSettingsScreen() {
   items6 = [tmp25, ];
   let tmp16Result2 = null;
   if (null != note) {
-    const obj20 = { variant: "body-xs/normal", color: "text-subtle", children: note };
-    tmp16Result2 = tmp16(tmp5(5692).Text, obj20);
+    const obj18 = { variant: "body-xs/normal", color: "text-subtle", children: note };
+    tmp16Result2 = tmp16(tmp5(5692).Text, obj18);
   }
   items6[1] = tmp16Result2;
-  items4[2] = closure_12(Stack3, obj19);
-  return tmp16(tmp22, obj10);
+  items5[1] = closure_11(Stack3, obj17);
+  return tmp16(tmp22, obj11);
 };

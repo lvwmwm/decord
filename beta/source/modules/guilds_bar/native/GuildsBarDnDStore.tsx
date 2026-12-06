@@ -77,7 +77,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "backgroundColor" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
