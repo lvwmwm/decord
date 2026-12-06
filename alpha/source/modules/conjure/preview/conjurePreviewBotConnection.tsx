@@ -38,7 +38,7 @@ let obj = function _refreshAfterConjurePreviewBotReady() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -78,7 +78,7 @@ let obj = function _refreshAfterConjurePreviewBotReady() {
           }
           closure_130_4(closure_0);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         if (0 === c3) {

@@ -1,15 +1,15 @@
-// Module ID: 19405
-// Function ID: 19406
+// Module ID: 19406
+// Function ID: 19407
 // Name: SmartSearchResults
-// Dependencies: [19, 17, 13171, 21, 13197, 13192, 19406, 19407, 19414, 2]
+// Dependencies: [19, 17, 13171, 21, 13197, 13192, 19407, 19408, 19415, 2]
 // Exports: SmartSearchResults
 
-// Module 19405 (SmartSearchResults)
+// Module 19406 (SmartSearchResults)
 import react_native from "react-native" /* 17 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13171 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13192 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13197 */;
-import SmartSearchCitation from "SmartSearchCitation" /* 19407 */;
+import SmartSearchCitation from "SmartSearchCitation" /* 19408 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

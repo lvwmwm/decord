@@ -1,10 +1,10 @@
-// Module ID: 18985
-// Function ID: 18986
+// Module ID: 18986
+// Function ID: 18987
 // Name: useConjureDebugAccess
 // Dependencies: [5011, 2]
 // Exports: canOpenConjureDebugPane, useConjureDebugPaneEnabled, useConjureTraceTabEnabled
 
-// Module 18985 (useConjureDebugAccess)
+// Module 18986 (useConjureDebugAccess)
 import UserSettings from "UserSettings" /* 5011 */;
 import size from "module_2" /* 2 */;
 

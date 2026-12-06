@@ -1,10 +1,10 @@
-// Module ID: 20105
-// Function ID: 20106
+// Module ID: 20106
+// Function ID: 20107
 // Name: DeclarativeSystemNotifPermissionManager
-// Dependencies: [18018, 7562, 2]
+// Dependencies: [18019, 7562, 2]
 
-// Module 20105 (DeclarativeSystemNotifPermissionManager)
-import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18018 */;
+// Module 20106 (DeclarativeSystemNotifPermissionManager)
+import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18019 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 

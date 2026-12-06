@@ -1,10 +1,10 @@
-// Module ID: 20187
-// Function ID: 20188
+// Module ID: 20188
+// Function ID: 20189
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5035, 11751, 20188, 12910, 8729, 2]
+// Dependencies: [5, 5035, 11751, 20189, 12910, 8729, 2]
 // Exports: default
 
-// Module 20187 (resolveUserProfileCodedLink)
+// Module 20188 (resolveUserProfileCodedLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +61,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -98,7 +98,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
               c2 = 0;
             }
             c0 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           if (0 === c2) {

@@ -1,11 +1,11 @@
-// Module ID: 18123
-// Function ID: 18124
+// Module ID: 18124
+// Function ID: 18125
 // Name: YouBarStackNavigator
-// Dependencies: [19, 17, 5089, 5219, 10329, 21, 10582, 18124, 18656, 18704, 504, 18777, 8927, 7311, 7603, 2]
+// Dependencies: [19, 17, 5089, 5219, 10329, 21, 10582, 18125, 18657, 18705, 504, 18778, 8927, 7311, 7603, 2]
 
-// Module 18123 (YouBarStackNavigator)
+// Module 18124 (YouBarStackNavigator)
 import MainTabsConstants from "MainTabsConstants" /* 10329 */;
-import Notifications from "Notifications" /* 18656 */;
+import Notifications from "Notifications" /* 18657 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;

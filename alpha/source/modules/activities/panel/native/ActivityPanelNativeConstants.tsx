@@ -1,9 +1,9 @@
-// Module ID: 19656
-// Function ID: 19657
+// Module ID: 19657
+// Function ID: 19658
 // Name: ActivityPanelNativeConstants
 // Dependencies: [5384, 2]
 
-// Module 19656 (ActivityPanelNativeConstants)
+// Module 19657 (ActivityPanelNativeConstants)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
 import size from "module_2" /* 2 */;
 

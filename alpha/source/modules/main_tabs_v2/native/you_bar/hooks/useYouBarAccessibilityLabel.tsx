@@ -1,10 +1,10 @@
-// Module ID: 18560
-// Function ID: 18561
+// Module ID: 18561
+// Function ID: 18562
 // Name: useYouBarAccessibilityLabel
 // Dependencies: [5767, 5035, 5118, 5569, 5128, 7743, 5392, 1071, 5242, 5011, 10523, 8644, 504, 10521, 10522, 10529, 1113, 5570, 10532, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18560 (useYouBarAccessibilityLabel)
+// Module 18561 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5242 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10521 */;

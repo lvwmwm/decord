@@ -1,10 +1,10 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18201
+// Function ID: 18202
 // Name: HappeningNowCardVoice
-// Dependencies: [19, 17, 8561, 1389, 5392, 17290, 1071, 21, 5186, 1258, 12144, 2124, 18183, 17291, 6768, 15662, 18193, 8564, 504, 12, 1257, 5802, 1113, 2]
+// Dependencies: [19, 17, 8561, 1389, 5392, 17290, 1071, 21, 5186, 1258, 12144, 2124, 18184, 17291, 6768, 15662, 18194, 8564, 504, 12, 1257, 5802, 1113, 2]
 // Exports: useVoiceChannelUsers
 
-// Module 18200 (HappeningNowCardVoice)
+// Module 18201 (HappeningNowCardVoice)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;

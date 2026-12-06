@@ -98,11 +98,11 @@ let closure_54;
 let closure_55;
 let tmp;
 const isOptInEnabled = tmp(9021);
-const f89143 = () => {
+const f89149 = () => {
   obj = DispatcherDefault;
   obj.dispatch({ type: "DECAY_READ_STATES" });
 };
-const f89146 = (type) => {
+const f89152 = (type) => {
   let last_pin_timestamp;
   if (closure_1_18(type.type)) {
     const value = closure_1_83.get(type.id);
@@ -142,7 +142,7 @@ function setDecayedReadStateTimer() {
   const timestamp1 = Date.now();
   closure_74 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
   clearTimeout(timeout);
-  timeout = setTimeout(f89143, DurationsDefault.Millis.HOUR);
+  timeout = setTimeout(f89149, DurationsDefault.Millis.HOUR);
 }
 function parseTimestamp(arg0) {
   if (null == arg0) {
@@ -194,7 +194,7 @@ let obj = function _processBulkAckQueue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -243,7 +243,7 @@ let obj = function _processBulkAckQueue() {
           closure_130_67.length = 0;
           c68 = false;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } else if (2 === c5) {
           if (arg0 === 1) {
             c6 = 3;
@@ -255,7 +255,7 @@ let obj = function _processBulkAckQueue() {
           } else {
             closure_130_79(closure_0);
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -744,7 +744,7 @@ function handleMessageDelete(channelId) {
 }
 function handleLoadArchivedThreadsSuccess(threads) {
   threads = threads.threads;
-  const item = threads.forEach(f89146);
+  const item = threads.forEach(f89152);
 }
 function handleSearchMessagesSuccess(data) {
   data = data.data;
@@ -755,9 +755,9 @@ function handleSearchMessagesSuccess(data) {
     item = messages.forEach((arr) => {
       const mapped = arr.map((thread) => thread.thread);
       const found = mapped.filter(closure_1_0(closure_1_2[56]).isNotNullish);
-      const item = found.forEach(f89146);
+      const item = found.forEach(f89152);
     });
-    const item1 = threads.forEach(f89146);
+    const item1 = threads.forEach(f89152);
   });
 }
 function handleChannelDelete(channel) {
@@ -2905,7 +2905,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_74 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f89143, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f89149, DurationsDefault.Millis.HOUR);
     token = null;
     const tmp5 = channelId !== selectedChannelId && null != channelId;
     if (tmp5) {
@@ -2935,7 +2935,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_74 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f89143, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f89149, DurationsDefault.Millis.HOUR);
     const item = readStates.forEach(function(type) {
       let CHANNEL = type.type;
       if (CHANNEL == null) {
@@ -3041,7 +3041,7 @@ obj = {
     }
     const mapped = messages.map((thread) => thread.thread);
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const item = found.forEach(f89146);
+    const item = found.forEach(f89152);
   },
   MESSAGE_CREATE: function handleIncomingMessage(isPushNotification) {
     let channelId2;
@@ -3298,7 +3298,7 @@ obj = {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     const value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "external-pip", isExplicitUserAction: "Suomi", trackAnalytics: "Finnish" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "auto.db.supabase.auth", isExplicitUserAction: "Suomi", trackAnalytics: "Finnish" });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(timestamp) {
     timestamp = timestamp.timestamp;
@@ -3698,7 +3698,7 @@ obj = {
     const item = found.forEach((messageId) => {
       messageId = messageId.messageId;
       const value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: true, trackAnalytics: "/assets/design/components/Icon/native/redesign/generated/images" });
+      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "BLURPLE_29", trackAnalytics: 1 });
     });
     if (context === closure_42) {
       const push = navigation.push;

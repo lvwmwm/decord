@@ -1,9 +1,9 @@
-// Module ID: 17805
-// Function ID: 17806
+// Module ID: 17806
+// Function ID: 17807
 // Name: DesignSystemsAlertModalSetting
-// Dependencies: [8416, 1071, 11739, 17806, 2]
+// Dependencies: [8416, 1071, 11739, 17807, 2]
 
-// Module 17805 (DesignSystemsAlertModalSetting)
+// Module 17806 (DesignSystemsAlertModalSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

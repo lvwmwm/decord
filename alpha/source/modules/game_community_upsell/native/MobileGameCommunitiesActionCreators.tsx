@@ -1,10 +1,10 @@
-// Module ID: 18389
-// Function ID: 18390
+// Module ID: 18390
+// Function ID: 18391
 // Name: MobileGameCommunitiesActionCreators
 // Dependencies: [5, 15513, 17628, 1071, 15514, 17629, 1287, 1492, 572, 504, 1088, 2]
 // Exports: dismissGuild
 
-// Module 18389 (MobileGameCommunitiesActionCreators)
+// Module 18390 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -43,7 +43,7 @@ let obj = function _fetchDetectedGameCommunities() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -87,7 +87,7 @@ let obj = function _fetchDetectedGameCommunities() {
           const obj7 = { type: "MOBILE_GAME_COMMUNITIES_FETCH_SUCCESS", guilds, gameIds };
           obj.dispatch(obj7);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         c3 = 3;
@@ -130,7 +130,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -162,7 +162,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c0 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp7) {
       c0 = 3;
       throw tmp7;

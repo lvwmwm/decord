@@ -1,9 +1,9 @@
-// Module ID: 18626
-// Function ID: 18627
+// Module ID: 18627
+// Function ID: 18628
 // Name: VoicePanelDockControls
-// Dependencies: [19, 17, 5035, 2136, 7940, 11572, 1071, 21, 5186, 575, 504, 13296, 13297, 5698, 5618, 8038, 1113, 9247, 9249, 12507, 6019, 9041, 5727, 18627, 13399, 8748, 11547, 18623, 18629, 18650, 18653, 2]
+// Dependencies: [19, 17, 5035, 2136, 7940, 11572, 1071, 21, 5186, 575, 504, 13296, 13297, 5698, 5618, 8038, 1113, 9247, 9249, 12507, 6019, 9041, 5727, 18628, 13399, 8748, 11547, 18624, 18630, 18651, 18654, 2]
 
-// Module 18626 (VoicePanelDockControls)
+// Module 18627 (VoicePanelDockControls)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 575 */;
@@ -17,10 +17,10 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11572 */;
 import VoiceActionUtils from "VoiceActionUtils" /* 13296 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 13399 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18623 */;
-import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18627 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18629 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18653 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18624 */;
+import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18628 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18630 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18654 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function VoicePanelDockControls(measureGlowOffset)
   const tmp8 = authStore;
   if (obj.useStateFromStores(items, () => mode.getMode() === constants.PUSH_TO_TALK)) {
     const obj3 = { measureGlowOffset };
-    tmp10Result = tmp10(tmp2(18650), obj3);
+    tmp10Result = tmp10(tmp2(18651), obj3);
     tmp14 = tmp10;
   } else {
     const obj4 = { measureGlowOffset, hideWhilePressed: true, style: items1, children: React4(DockMuteButton, obj6) };

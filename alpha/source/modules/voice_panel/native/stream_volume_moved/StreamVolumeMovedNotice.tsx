@@ -1,10 +1,10 @@
-// Module ID: 20015
-// Function ID: 20016
+// Module ID: 20016
+// Function ID: 20017
 // Name: StreamVolumeMovedNotice
 // Dependencies: [32, 19, 5767, 502, 15668, 11546, 5032, 21, 11547, 504, 9643, 5019, 5768, 6890, 1113, 6799, 2]
 // Exports: default
 
-// Module 20015 (StreamVolumeMovedNotice)
+// Module 20016 (StreamVolumeMovedNotice)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;

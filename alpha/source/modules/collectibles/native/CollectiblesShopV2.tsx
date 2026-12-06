@@ -1,9 +1,9 @@
-// Module ID: 17871
-// Function ID: 17872
+// Module ID: 17872
+// Function ID: 17873
 // Name: CollectiblesShopV2
-// Dependencies: [32, 19, 17, 5710, 1193, 1389, 8281, 8323, 8317, 1073, 1071, 21, 5186, 7636, 13953, 17872, 8659, 8660, 504, 6661, 1271, 10386, 17873, 17875, 17876, 9506, 1381, 9475, 10058, 8657, 8719, 5193, 7609, 1505, 17878, 2192, 17880, 1258, 8333, 8729, 17881, 17882, 17884, 17920, 1244, 8673, 10461, 9492, 17923, 17924, 17893, 17925, 17927, 5944, 1630, 2]
+// Dependencies: [32, 19, 17, 5710, 1193, 1389, 8281, 8323, 8317, 1073, 1071, 21, 5186, 7636, 13953, 17873, 8659, 8660, 504, 6661, 1271, 10386, 17874, 17876, 17877, 9506, 1381, 9475, 10058, 8657, 8719, 5193, 7609, 1505, 17879, 2192, 17881, 1258, 8333, 8729, 17882, 17883, 17885, 17921, 1244, 8673, 10461, 9492, 17924, 17925, 17894, 17926, 17928, 5944, 1630, 2]
 
-// Module 17871 (CollectiblesShopV2)
+// Module 17872 (CollectiblesShopV2)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2192 */;
@@ -14,9 +14,9 @@ import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9
 import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9492 */;
 import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9506 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 10058 */;
-import takeWhileDefault from "takeWhile" /* 17878 */;
-import ShopCategory from "ShopCategory" /* 17882 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 17884 */;
+import takeWhileDefault from "takeWhile" /* 17879 */;
+import ShopCategory from "ShopCategory" /* 17883 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 17885 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

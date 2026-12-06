@@ -1,10 +1,10 @@
-// Module ID: 18964
-// Function ID: 18965
+// Module ID: 18965
+// Function ID: 18966
 // Name: conjureExternalConnectionRequests
-// Dependencies: [5, 15034, 18965, 2]
+// Dependencies: [5, 15034, 18966, 2]
 // Exports: fetchProjectMcpConnection, formatMcpConnectionExpiry, requestExternalAuthorizeUrl
 
-// Module 18964 (conjureExternalConnectionRequests)
+// Module 18965 (conjureExternalConnectionRequests)
 import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let obj = function _fetchProjectMcpConnection() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -152,7 +152,7 @@ obj = function _requestExternalAuthorizeUrl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

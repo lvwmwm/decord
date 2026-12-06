@@ -1,10 +1,10 @@
-// Module ID: 19491
-// Function ID: 19492
+// Module ID: 19492
+// Function ID: 19493
 // Name: AddFriendsScreen
-// Dependencies: [32, 5, 19, 17, 9745, 5128, 1389, 13582, 1071, 13560, 21, 5186, 575, 13558, 7923, 5897, 1113, 10615, 13562, 1381, 7609, 7636, 7362, 19492, 5716, 1258, 5758, 563, 12, 5242, 18157, 7615, 10509, 10640, 6644, 10506, 6799, 5901, 6757, 19493, 19494, 19496, 19497, 2]
+// Dependencies: [32, 5, 19, 17, 9745, 5128, 1389, 13582, 1071, 13560, 21, 5186, 575, 13558, 7923, 5897, 1113, 10615, 13562, 1381, 7609, 7636, 7362, 19493, 5716, 1258, 5758, 563, 12, 5242, 18158, 7615, 10509, 10640, 6644, 10506, 6799, 5901, 6757, 19494, 19495, 19497, 19498, 2]
 // Exports: default
 
-// Module 19491 (AddFriendsScreen)
+// Module 19492 (AddFriendsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -13,8 +13,8 @@ import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 
 import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13558 */;
 import ContactSyncConstants from "ContactSyncConstants" /* 13560 */;
 import FriendsScreenConstants from "FriendsScreenConstants" /* 13582 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 19494 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19496 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 19495 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19497 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -65,7 +65,7 @@ let props = function _handleShare() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -118,7 +118,7 @@ let props = function _handleShare() {
           PJf9P9 = closure_130_0(closure_130_2[16]).t.PJf9P9;
           closure_0(obj7);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         let closure_3 = tmp19;
@@ -134,12 +134,12 @@ let props = function _handleShare() {
   return obj(...arguments);
 };
 function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
-  const f119078 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
+  const f119085 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f119078);
-    const tmp2 = arr.length === arg1.length && arr.every(f119078);
+    tmp = arr.length === arg1.length && arr.every(f119085);
+    const tmp2 = arr.length === arg1.length && arr.every(f119085);
   }
   return tmp;
 }

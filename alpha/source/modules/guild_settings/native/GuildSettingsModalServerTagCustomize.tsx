@@ -1,10 +1,10 @@
-// Module ID: 20452
-// Function ID: 20453
+// Module ID: 20454
+// Function ID: 20455
 // Name: GuildSettingsModalServerTagCustomize
-// Dependencies: [32, 19, 17, 9144, 9175, 8374, 21, 575, 5186, 9177, 1499, 9145, 504, 9146, 9174, 5616, 20453, 2124, 7351, 14507, 8182, 5706, 6912, 1113, 5920, 5707, 20454, 20458, 2]
+// Dependencies: [32, 19, 17, 9144, 9175, 8374, 21, 575, 5186, 9177, 1499, 9145, 504, 9146, 9174, 5616, 20455, 2124, 7351, 14507, 8182, 5706, 6912, 1113, 5920, 5707, 20456, 20460, 2]
 // Exports: default
 
-// Module 20452 (GuildSettingsModalServerTagCustomize)
+// Module 20454 (GuildSettingsModalServerTagCustomize)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;

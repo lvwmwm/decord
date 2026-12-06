@@ -1,10 +1,10 @@
-// Module ID: 18196
-// Function ID: 18197
+// Module ID: 18197
+// Function ID: 18198
 // Name: HappeningNowAvatarStack
-// Dependencies: [32, 19, 17, 2195, 15389, 21, 5186, 575, 1188, 1658, 563, 5718, 1711, 8765, 5707, 2030, 18197, 2]
+// Dependencies: [32, 19, 17, 2195, 15389, 21, 5186, 575, 1188, 1658, 563, 5718, 1711, 8765, 5707, 2030, 18198, 2]
 // Exports: HappeningNowAvatarStack
 
-// Module 18196 (HappeningNowAvatarStack)
+// Module 18197 (HappeningNowAvatarStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

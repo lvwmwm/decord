@@ -1,10 +1,10 @@
-// Module ID: 18905
-// Function ID: 18906
+// Module ID: 18906
+// Function ID: 18907
 // Name: openConjureUnpublishUserAppAlert
 // Dependencies: [5, 32, 19, 2170, 21, 504, 10743, 1113, 4338, 5898, 5633, 5707, 5629, 2]
 // Exports: default
 
-// Module 18905 (openConjureUnpublishUserAppAlert)
+// Module 18906 (openConjureUnpublishUserAppAlert)
 import useAlertStore from "useAlertStore" /* 5629 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -50,7 +50,7 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ function ConjureUnpublishUserAppAlert(project) {
             obj7 = { app: closure_129_2 };
             open("CONJURE_USER_APP_UNPUBLISHED", obj);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             const intl = tmp(c2[7]).intl;
             tmp = intl.string(tmp4(c2[8])["rE/0SD"]);

@@ -1,9 +1,9 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20302
+// Function ID: 20303
 // Name: UserSettingsManager
 // Dependencies: [7562, 5011, 2]
 
-// Module 20300 (UserSettingsManager)
+// Module 20302 (UserSettingsManager)
 import UserSettings from "UserSettings" /* 5011 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;

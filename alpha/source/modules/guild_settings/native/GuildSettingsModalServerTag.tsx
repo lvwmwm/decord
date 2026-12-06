@@ -1,10 +1,10 @@
-// Module ID: 20450
-// Function ID: 20451
+// Module ID: 20452
+// Function ID: 20453
 // Name: GuildSettingsModalServerTag
-// Dependencies: [5, 32, 19, 17, 9144, 5057, 9175, 1071, 8374, 21, 5186, 575, 1505, 9177, 504, 9145, 8644, 9146, 9174, 5897, 1113, 13351, 8375, 6827, 7854, 1506, 5615, 1188, 7351, 14507, 5707, 6890, 7653, 6799, 5706, 15232, 8182, 15229, 20451, 2]
+// Dependencies: [5, 32, 19, 17, 9144, 5057, 9175, 1071, 8374, 21, 5186, 575, 1505, 9177, 504, 9145, 8644, 9146, 9174, 5897, 1113, 13351, 8375, 6827, 7854, 1506, 5615, 1188, 7351, 14507, 5707, 6890, 7653, 6799, 5706, 15232, 8182, 15229, 20453, 2]
 // Exports: default
 
-// Module 20450 (GuildSettingsModalServerTag)
+// Module 20452 (GuildSettingsModalServerTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -197,7 +197,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -264,7 +264,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp27) {
         c3 = 3;
         throw tmp27;
@@ -457,7 +457,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           tmp41 = obj16;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp33(tmp40(20451), obj20), tmp32Result2];
+          const items15 = [tmp33(tmp40(20453), obj20), tmp32Result2];
           obj16.children = items15;
           tmp41 = obj16;
         }

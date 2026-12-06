@@ -1,9 +1,9 @@
-// Module ID: 18783
-// Function ID: 18784
+// Module ID: 18784
+// Function ID: 18785
 // Name: MainTabsChannelScreenStack
-// Dependencies: [32, 19, 17, 18784, 9013, 1071, 1082, 21, 5186, 1658, 1711, 18785, 18787, 5716, 5995, 5365, 5367, 18788, 5247, 5658, 18789, 11761, 18790, 1506, 18110, 5772, 11574, 6966, 5358, 18107, 19468, 18109, 572, 5773, 2]
+// Dependencies: [32, 19, 17, 18785, 9013, 1071, 1082, 21, 5186, 1658, 1711, 18786, 18788, 5716, 5995, 5365, 5367, 18789, 5247, 5658, 18790, 11761, 18791, 1506, 18111, 5772, 11574, 6966, 5358, 18108, 19469, 18110, 572, 5773, 2]
 
-// Module 18783 (MainTabsChannelScreenStack)
+// Module 18784 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import Link from "Link" /* 1506 */;
@@ -16,14 +16,14 @@ import useThemeDefault from "useTheme" /* 5995 */;
 import react_native from "react-native" /* 9013 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11574 */;
 import reactDefault from "react" /* 11761 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18107 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18109 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18110 */;
-import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 18784 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 18785 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 18787 */;
-import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 18788 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 18790 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18108 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18110 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18111 */;
+import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 18785 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 18786 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 18788 */;
+import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 18789 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 18791 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -52,8 +52,8 @@ const _mod1711 = tmp4(1711);
 const react2 = tmp6(5658);
 const LegacyBaseButton = tmp5(6966);
 const MainTabsNavigatorPanelContext = tmp5(11574);
-const ChannelScreenFrameContainer = tmp5(18789);
-const ChannelScreenFrameContainerDefault = tmp(18789);
+const ChannelScreenFrameContainer = tmp5(18790);
+const ChannelScreenFrameContainerDefault = tmp(18790);
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   let alwaysVisible;
   let highestFullyRenderedScreenIndex;

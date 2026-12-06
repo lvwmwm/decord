@@ -1,16 +1,16 @@
-// Module ID: 19792
-// Function ID: 19793
+// Module ID: 19793
+// Function ID: 19794
 // Name: ExternalPipViewVideo
-// Dependencies: [32, 19, 17, 5035, 1389, 21, 5186, 575, 5920, 5707, 1113, 504, 9863, 19793, 5734, 1188, 5520, 5504, 5698, 19794, 14141, 19795, 2]
+// Dependencies: [32, 19, 17, 5035, 1389, 21, 5186, 575, 5920, 5707, 1113, 504, 9863, 19794, 5734, 1188, 5520, 5504, 5698, 19795, 14141, 19796, 2]
 
-// Module 19792 (ExternalPipViewVideo)
+// Module 19793 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import ExternalPipDefault from "ExternalPip" /* 5504 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import VideoActionCreators from "VideoActionCreators" /* 19794 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19795 */;
+import VideoActionCreators from "VideoActionCreators" /* 19795 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19796 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -77,7 +77,7 @@ function ExternalPipViewVideoUser(userId) {
   const avatarDecoration = obj4.useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: avatarURL, location: "ExternalPipViewVideo-native" };
   avatarURL = undefined;
-  const tmp7 = channelId(19793);
+  const tmp7 = channelId(19794);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);

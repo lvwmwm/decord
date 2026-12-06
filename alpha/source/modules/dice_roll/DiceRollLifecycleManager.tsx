@@ -1,9 +1,9 @@
-// Module ID: 20108
-// Function ID: 20109
+// Module ID: 20109
+// Function ID: 20110
 // Name: DiceRollLifecycleManager
 // Dependencies: [5035, 5089, 12826, 9904, 5191, 7562, 1113, 6008, 8573, 2]
 
-// Module 20108 (DiceRollLifecycleManager)
+// Module 20109 (DiceRollLifecycleManager)
 import intl3 from "intl" /* 1113 */;
 import MessageConstants from "MessageConstants" /* 5191 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;

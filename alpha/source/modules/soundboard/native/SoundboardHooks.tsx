@@ -1,16 +1,16 @@
-// Module ID: 18641
-// Function ID: 18642
+// Module ID: 18642
+// Function ID: 18643
 // Name: SoundboardHooks
-// Dependencies: [5, 19, 5187, 1193, 18634, 7595, 504, 5193, 5306, 5016, 11719, 2]
+// Dependencies: [5, 19, 5187, 1193, 18635, 7595, 504, 5193, 5306, 5016, 11719, 2]
 // Exports: useMaybeFetchSoundboardSounds, useSoundButtonStyleConfig
 
-// Module 18641 (SoundboardHooks)
+// Module 18642 (SoundboardHooks)
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18634 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18635 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -60,7 +60,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -96,7 +96,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
               return obj;
             }
             c0 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp8) {
             c0 = 3;
             throw tmp8;

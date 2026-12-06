@@ -1,10 +1,10 @@
-// Module ID: 19241
-// Function ID: 19242
+// Module ID: 19242
+// Function ID: 19243
 // Name: ConjureChatActionCreators
 // Dependencies: [572, 2]
 // Exports: setComposerDraft
 
-// Module 19241 (ConjureChatActionCreators)
+// Module 19242 (ConjureChatActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

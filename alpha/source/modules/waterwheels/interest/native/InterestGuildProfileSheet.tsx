@@ -1,10 +1,10 @@
-// Module ID: 18408
-// Function ID: 18409
+// Module ID: 18409
+// Function ID: 18410
 // Name: InterestGuildProfileSheet
-// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 5995, 5698, 8649, 1499, 1633, 18409, 671, 9307, 18410, 18411, 7595, 5734, 6938, 7600, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 5995, 5698, 8649, 1499, 1633, 18410, 671, 9307, 18411, 18412, 7595, 5734, 6938, 7600, 2]
 // Exports: default
 
-// Module 18408 (InterestGuildProfileSheet)
+// Module 18409 (InterestGuildProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -16,8 +16,8 @@ import useThemeDefault from "useTheme" /* 5995 */;
 import BottomSheetModal from "BottomSheetModal" /* 6938 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7600 */;
-import InterestGuildProfileBannerDefault from "InterestGuildProfileBanner" /* 18410 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18411 */;
+import InterestGuildProfileBannerDefault from "InterestGuildProfileBanner" /* 18411 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18412 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -84,8 +84,8 @@ export default function InterestGuildProfileSheet(guildId) {
   [tmp9, c10] = _slicedToArray(react.useState(0), 2);
   let obj5 = { windowHeight: height, contentHeight: tmp7, footerHeight: sum, safeAreaBottom: bottom };
   const tmp8 = _slicedToArray(react.useState(0), 2);
-  const getInterestGuildProfileSheetLayout = guildId(18409).getInterestGuildProfileSheetLayout;
-  guildId(18409);
+  const getInterestGuildProfileSheetLayout = guildId(18410).getInterestGuildProfileSheetLayout;
+  guildId(18410);
   if (sum <= 0) {
     sum = nativeDefault.space.PX_48 + nativeDefault.space.PX_32;
   }

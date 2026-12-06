@@ -116,7 +116,7 @@ obj = function _getCategories() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ obj = function _getCategories() {
           obj.dispatch(obj8);
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         c3 = 3;
         throw tmp17;
@@ -456,7 +456,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -534,7 +534,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp32) {
         if (0 === c3) {
           c5 = 3;
@@ -565,7 +565,7 @@ let result = size.fileFinishedImporting("modules/global_discovery_apps/Applicati
 export function getEmbedApplication(applicationId) {
   let c1;
   let closure_3;
-  const f103897 = async (arg0, value) => {
+  const f103903 = async (arg0, value) => {
     let obj7;
     let tmp;
     let tmp2;
@@ -593,7 +593,7 @@ export function getEmbedApplication(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -647,7 +647,7 @@ export function getEmbedApplication(applicationId) {
             if (closure_129_3 !== closure_1_20) {
               let num5 = 3;
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               status = undefined;
               if (tmp15 != null) {
@@ -702,7 +702,7 @@ export function getEmbedApplication(applicationId) {
               c3 = 0;
               let num2 = 3;
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               let tmp9 = tmp;
               let tmp10 = isInvalidApplication;
@@ -715,7 +715,7 @@ export function getEmbedApplication(applicationId) {
           }
           let num6 = 3;
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp42) {
           let tmp43 = tmp42;
           isInvalidApplication = tmp42;
@@ -749,7 +749,7 @@ export function getEmbedApplication(applicationId) {
         obj3.dispatch(obj4);
         _asyncToGenerator = closure_20;
         const obj5 = require("codedLinkQueue");
-        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f103897));
+        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f103903));
       }
     }
   }

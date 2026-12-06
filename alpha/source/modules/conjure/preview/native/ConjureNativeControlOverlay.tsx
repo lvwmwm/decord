@@ -1,16 +1,16 @@
-// Module ID: 19011
-// Function ID: 19012
+// Module ID: 19012
+// Function ID: 19013
 // Name: ConjureNativeControlOverlay
-// Dependencies: [19, 17, 5187, 21, 5186, 575, 19012, 15025, 504, 1658, 5718, 5724, 5733, 1113, 4338, 15322, 17834, 5707, 5721, 2]
+// Dependencies: [19, 17, 5187, 21, 5186, 575, 19013, 15025, 504, 1658, 5718, 5724, 5733, 1113, 4338, 15322, 17835, 5707, 5721, 2]
 // Exports: default
 
-// Module 19011 (ConjureNativeControlOverlay)
+// Module 19012 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5718 */;
 import springPresets from "springPresets" /* 5724 */;
 import timing_timing from "timing/timing" /* 5733 */;
-import useConjureControlBar from "useConjureControlBar" /* 19012 */;
+import useConjureControlBar from "useConjureControlBar" /* 19013 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -89,9 +89,9 @@ export default function ConjureNativeControlOverlay(arg0) {
   ({ active, children } = arg0);
   let tmp = closure_9();
   let tmp2 = conjureControlPhase;
-  let obj = conjureControlPhase(19012);
+  let obj = conjureControlPhase(19013);
   conjureControlPhase = obj.useConjureControlPhase(active);
-  let obj2 = conjureControlPhase(19012);
+  let obj2 = conjureControlPhase(19013);
   const conjureControlStop = obj2.useConjureControlStop(projectId);
   ({ stop, stopping } = conjureControlStop);
   const obj3 = conjureControlPhase(15025);
@@ -264,7 +264,7 @@ export default function ConjureNativeControlOverlay(arg0) {
         tmp44Result = tmp44(tmp2(15322).AILoader, { size: 12, color: "text-overlay-light" });
       } else {
         const obj8 = { size: "sm", color: tmp28(575).colors.TEXT_OVERLAY_LIGHT };
-        const SparklesIcon = tmp2(17834).SparklesIcon;
+        const SparklesIcon = tmp2(17835).SparklesIcon;
         tmp44Result = tmp44(SparklesIcon, obj8);
       }
       items11 = [tmp44Result, , ];

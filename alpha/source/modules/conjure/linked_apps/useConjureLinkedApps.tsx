@@ -1,10 +1,10 @@
-// Module ID: 18936
-// Function ID: 18937
+// Module ID: 18937
+// Function ID: 18938
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5370, 504, 7755, 18937, 1113, 4338, 2]
+// Dependencies: [5, 32, 19, 5370, 504, 7755, 18938, 1113, 4338, 2]
 // Exports: default
 
-// Module 18936 (useConjureLinkedApps)
+// Module 18937 (useConjureLinkedApps)
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -98,10 +98,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f135863 = (id) => id.id;
+    const f135871 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f135863))];
-    new Set(items.map(f135863));
+    const items1 = [...new Set(items.map(f135871))];
+    new Set(items.map(f135871));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -125,7 +125,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -172,11 +172,11 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 } else {
                   c2 = 0;
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp15) {
             if (0 === c2) {
@@ -217,7 +217,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -262,7 +262,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp15) {
             if (0 === c2) {
@@ -341,7 +341,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -395,7 +395,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
               }));
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           if (0 === c4) {
@@ -427,7 +427,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -476,7 +476,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c3((arr) => arr.filter((project_id) => project_id.project_id !== closure_1_0));
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         if (0 === c3) {

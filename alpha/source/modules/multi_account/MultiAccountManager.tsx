@@ -1,9 +1,9 @@
-// Module ID: 20197
-// Function ID: 20198
+// Module ID: 20198
+// Function ID: 20199
 // Name: MultiAccountManager
 // Dependencies: [5035, 1389, 13268, 15207, 7562, 572, 15413, 5747, 2]
 
-// Module 20197 (MultiAccountManager)
+// Module 20198 (MultiAccountManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import transitionToChannel from "transitionToChannel" /* 5747 */;
 import GatewaySocket from "GatewaySocket" /* 15413 */;

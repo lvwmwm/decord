@@ -1,13 +1,13 @@
-// Module ID: 20888
-// Function ID: 20889
+// Module ID: 20890
+// Function ID: 20891
 // Name: SelectVoiceChannel
-// Dependencies: [5035, 5396, 20881, 6019, 9052, 5747, 2]
+// Dependencies: [5035, 5396, 20883, 6019, 9052, 5747, 2]
 
-// Module 20888 (SelectVoiceChannel)
+// Module 20890 (SelectVoiceChannel)
 import transitionToChannel from "transitionToChannel" /* 5747 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9052 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20881 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20883 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import size from "module_2" /* 2 */;

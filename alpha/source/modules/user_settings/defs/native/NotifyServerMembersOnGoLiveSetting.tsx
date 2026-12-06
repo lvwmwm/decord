@@ -1,14 +1,14 @@
-// Module ID: 18006
-// Function ID: 18007
+// Module ID: 18007
+// Function ID: 18008
 // Name: NotifyServerMembersOnGoLiveSetting
-// Dependencies: [8416, 11739, 1113, 3110, 5011, 18007, 2]
+// Dependencies: [8416, 11739, 1113, 3110, 5011, 18008, 2]
 
-// Module 18006 (NotifyServerMembersOnGoLiveSetting)
+// Module 18007 (NotifyServerMembersOnGoLiveSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3110 from "module_3110" /* 3110 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
-import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18007 */;
+import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18008 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 

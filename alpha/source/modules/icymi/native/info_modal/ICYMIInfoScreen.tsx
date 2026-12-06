@@ -1,10 +1,10 @@
-// Module ID: 18723
-// Function ID: 18724
+// Module ID: 18724
+// Function ID: 18725
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5186, 575, 6885, 1633, 5995, 1505, 16185, 18724, 5754, 9012, 9027, 1113, 5903, 18726, 18727, 18728, 18729, 5707, 10687, 15633, 7625, 5616, 18730, 2124, 5721, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5186, 575, 6885, 1633, 5995, 1505, 16185, 18725, 5754, 9012, 9027, 1113, 5903, 18727, 18728, 18729, 18730, 5707, 10687, 15633, 7625, 5616, 18731, 2124, 5721, 2]
 // Exports: default
 
-// Module 18723 (ICYMIInfoScreen)
+// Module 18724 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import NavigatorConstants from "NavigatorConstants" /* 6885 */;
@@ -104,7 +104,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -148,7 +148,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
           }, 100);
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         c2 = 3;
         throw tmp17;
@@ -181,7 +181,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj4 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: bottom }];
   let obj5 = { source: obj6, style: tmp.bgImage };
-  obj6 = { uri: navigation(18726) };
+  obj6 = { uri: navigation(18727) };
   const tmp17 = navigation(5903);
   items5 = [closure_9(tmp17, obj5), ];
   const obj7 = { style: items6, children: items8 };
@@ -192,14 +192,14 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const tmp16 = closure_7;
   const tmp18 = navigation(5903);
   if (tmp5 === ThemeTypes.LIGHT) {
-    tmp2Result = tmp2(18727);
-  } else {
     tmp2Result = tmp2(18728);
+  } else {
+    tmp2Result = tmp2(18729);
   }
   items7 = [, , , ];
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   items7[0] = closure_9(tmp18, obj10);
-  const obj11 = { source: navigation(18729), style: tmp.flashIcon };
+  const obj11 = { source: navigation(18730), style: tmp.flashIcon };
   const tmp2Result2 = navigation(5903);
   items7[1] = closure_9(tmp2Result2, obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(extendedOnboarding(1113).t["jnXV/V"]) };

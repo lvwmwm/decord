@@ -1,9 +1,9 @@
-// Module ID: 17966
-// Function ID: 17967
+// Module ID: 17967
+// Function ID: 17968
 // Name: SafetyGuildSettingDirectMessages
-// Dependencies: [5057, 17958, 8416, 11740, 16693, 17961, 5011, 5614, 1113, 5739, 7307, 17967, 11739, 2]
+// Dependencies: [5057, 17959, 8416, 11740, 16693, 17962, 5011, 5614, 1113, 5739, 7307, 17968, 11739, 2]
 
-// Module 17966 (SafetyGuildSettingDirectMessages)
+// Module 17967 (SafetyGuildSettingDirectMessages)
 import intl5 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
@@ -11,10 +11,10 @@ import AlertDefault from "Alert" /* 5739 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingRendererConstants from "SettingRendererConstants" /* 11740 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17961 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17967 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17962 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17968 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17958 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17959 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 

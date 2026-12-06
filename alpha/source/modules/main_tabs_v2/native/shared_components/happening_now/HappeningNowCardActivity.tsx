@@ -1,9 +1,9 @@
-// Module ID: 18187
-// Function ID: 18188
+// Module ID: 18188
+// Function ID: 18189
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 5040, 1389, 17290, 1071, 1082, 21, 18188, 18189, 5186, 575, 7609, 504, 7615, 5570, 1258, 12144, 2124, 5758, 18183, 5802, 18190, 17291, 18184, 1188, 18193, 10535, 18194, 10531, 15553, 9358, 6764, 7859, 1113, 5183, 1381, 14413, 5903, 18185, 18196, 14416, 7740, 18198, 8816, 2]
+// Dependencies: [19, 17, 5040, 1389, 17290, 1071, 1082, 21, 18189, 18190, 5186, 575, 7609, 504, 7615, 5570, 1258, 12144, 2124, 5758, 18184, 5802, 18191, 17291, 18185, 1188, 18194, 10535, 18195, 10531, 15553, 9358, 6764, 7859, 1113, 5183, 1381, 14413, 5903, 18186, 18197, 14416, 7740, 18199, 8816, 2]
 
-// Module 18187 (HappeningNowCardActivity)
+// Module 18188 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -17,10 +17,10 @@ import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10535 */;
 import StreamPreviewDefault from "StreamPreview" /* 14413 */;
 import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14416 */;
 import isOnXboxDefault from "isOnXbox" /* 15553 */;
-import useLiveStageData from "useLiveStageData" /* 18185 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18188 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18189 */;
-import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18196 */;
+import useLiveStageData from "useLiveStageData" /* 18186 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18189 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18190 */;
+import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18197 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
@@ -157,7 +157,7 @@ function IconOrPreview(arg0) {
       const substr = userId.slice(-1);
       tmp2Result = items[substr.charCodeAt(substr, 0) % items.length];
     } else {
-      tmp2Result = tmp2(18198);
+      tmp2Result = tmp2(18199);
     }
     assetImage = tmp2Result;
   }

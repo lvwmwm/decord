@@ -1,9 +1,9 @@
-// Module ID: 20157
-// Function ID: 20158
+// Module ID: 20158
+// Function ID: 20159
 // Name: MessageSessionMetadataManager
 // Dependencies: [1071, 7562, 1258, 2]
 
-// Module 20157 (MessageSessionMetadataManager)
+// Module 20158 (MessageSessionMetadataManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;

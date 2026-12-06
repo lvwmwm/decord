@@ -1,10 +1,10 @@
-// Module ID: 18731
-// Function ID: 18732
+// Module ID: 18732
+// Function ID: 18733
 // Name: ICYMITopicsScreen
-// Dependencies: [5, 32, 19, 17, 18725, 18732, 21, 7859, 10526, 6755, 18733, 10531, 6742, 17256, 12460, 11989, 12264, 11051, 18734, 11053, 11393, 5186, 575, 5248, 5721, 1633, 1505, 18736, 2124, 8921, 5898, 1113, 504, 16185, 5707, 2]
+// Dependencies: [5, 32, 19, 17, 18726, 18733, 21, 7859, 10526, 6755, 18734, 10531, 6742, 17256, 12460, 11989, 12264, 11051, 18735, 11053, 11393, 5186, 575, 5248, 5721, 1633, 1505, 18737, 2124, 8921, 5898, 1113, 504, 16185, 5707, 2]
 // Exports: default
 
-// Module 18731 (ICYMITopicsScreen)
+// Module 18732 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import react_native from "react-native" /* 5248 */;
@@ -21,14 +21,14 @@ import MedalIcon from "MedalIcon" /* 12264 */;
 import PiggyBankIcon from "PiggyBankIcon" /* 12460 */;
 import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16185 */;
 import PaintPaletteIcon from "PaintPaletteIcon" /* 17256 */;
-import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18732 */;
-import ScienceIcon from "ScienceIcon" /* 18733 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18734 */;
+import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18733 */;
+import ScienceIcon from "ScienceIcon" /* 18734 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18725 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18726 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -167,7 +167,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function ICYMITopicsScreen() {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => v2(false), 500);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         c3 = 3;

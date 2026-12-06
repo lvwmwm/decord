@@ -1,10 +1,10 @@
-// Module ID: 19972
-// Function ID: 19973
+// Module ID: 19973
+// Function ID: 19974
 // Name: VoicePanelAnimatedButtonWrapper
-// Dependencies: [19, 17, 11548, 21, 5186, 575, 1658, 19867, 1381, 5718, 5733, 2]
+// Dependencies: [19, 17, 11548, 21, 5186, 575, 1658, 19868, 1381, 5718, 5733, 2]
 // Exports: default
 
-// Module 19972 (VoicePanelAnimatedButtonWrapper)
+// Module 19973 (VoicePanelAnimatedButtonWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,9 +1,9 @@
-// Module ID: 17993
-// Function ID: 17994
+// Module ID: 17994
+// Function ID: 17995
 // Name: ParentalControlsUseDataToCustomizeDiscordSetting
 // Dependencies: [8276, 8416, 1071, 16693, 16698, 8278, 11739, 1113, 2]
 
-// Module 17993 (ParentalControlsUseDataToCustomizeDiscordSetting)
+// Module 17994 (ParentalControlsUseDataToCustomizeDiscordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8278 */;

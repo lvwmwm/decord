@@ -1,10 +1,10 @@
-// Module ID: 18453
-// Function ID: 18454
+// Module ID: 18454
+// Function ID: 18455
 // Name: DiscoverFeedSkeleton
 // Dependencies: [32, 19, 17, 5187, 21, 5186, 575, 5698, 504, 1658, 5733, 1113, 2682, 6867, 5734, 2]
 // Exports: default
 
-// Module 18453 (DiscoverFeedSkeleton)
+// Module 18454 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;

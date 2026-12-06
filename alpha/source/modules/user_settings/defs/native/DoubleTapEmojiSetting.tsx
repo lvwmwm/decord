@@ -1,9 +1,9 @@
-// Module ID: 17979
-// Function ID: 17980
+// Module ID: 17980
+// Function ID: 17981
 // Name: DoubleTapEmojiSetting
 // Dependencies: [5, 19, 8416, 1071, 1392, 21, 5186, 575, 5011, 8410, 1416, 7575, 11415, 1258, 7636, 11418, 11739, 1113, 2]
 
-// Module 17979 (DoubleTapEmojiSetting)
+// Module 17980 (DoubleTapEmojiSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -102,7 +102,7 @@ let obj3 = {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -141,7 +141,7 @@ let obj3 = {
               const obj = emoji(closure_2[15]);
               const result = obj.showDoubleTapEmojiUpdatedToast(obj16);
               constants = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp11) {
             constants = 3;

@@ -1,10 +1,10 @@
-// Module ID: 18962
-// Function ID: 18963
+// Module ID: 18963
+// Function ID: 18964
 // Name: ConjureConnectToolSheet
-// Dependencies: [19, 17, 21, 5186, 575, 18963, 7642, 5897, 5633, 1113, 4338, 7650, 7594, 5707, 6801, 5721, 18964, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 18964, 7642, 5897, 5633, 1113, 4338, 7650, 7594, 5707, 6801, 5721, 18965, 2]
 // Exports: default
 
-// Module 18962 (ConjureConnectToolSheet)
+// Module 18963 (ConjureConnectToolSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
@@ -69,7 +69,7 @@ export default function ConjureConnectToolSheet(projectId) {
   mint = undefined;
   projectId = projectId.projectId;
   let tmp = closure_7();
-  let obj = connection(18963);
+  let obj = connection(18964);
   const mcpConnectionPanel = obj.useMcpConnectionPanel(projectId);
   connection = mcpConnectionPanel.connection;
   ({ loading, mint } = mcpConnectionPanel);
@@ -142,7 +142,7 @@ export default function ConjureConnectToolSheet(projectId) {
     format = intl7.format;
     obj16 = { time: tmp2Result.formatMcpConnectionExpiry(connection) };
     EQ8k1i = tmp8(4338).EQ8k1i;
-    tmp2Result = connection(18964);
+    tmp2Result = connection(18965);
     items3[3] = closure_5(Text4, obj15);
     tmp7Result = tmp9(tmp10, obj6);
   } else {

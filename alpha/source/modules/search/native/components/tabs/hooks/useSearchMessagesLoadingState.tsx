@@ -1,14 +1,14 @@
-// Module ID: 19430
-// Function ID: 19431
+// Module ID: 19431
+// Function ID: 19432
 // Name: useSearchMessagesLoadingState
-// Dependencies: [8239, 13184, 9034, 19362, 504, 13177, 2]
+// Dependencies: [8239, 13184, 9034, 19363, 504, 13177, 2]
 // Exports: useSearchMessagesLoadingState
 
-// Module 19430 (useSearchMessagesLoadingState)
+// Module 19431 (useSearchMessagesLoadingState)
 import get_initialized from "get initialized" /* 504 */;
 import SearchConstants from "SearchConstants" /* 9034 */;
 import SearchUtils from "SearchUtils" /* 13177 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19362 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19363 */;
 import SearchMessageStore from "SearchMessageStore" /* 8239 */;
 import SearchQueryStore from "SearchQueryStore" /* 13184 */;
 import size from "module_2" /* 2 */;

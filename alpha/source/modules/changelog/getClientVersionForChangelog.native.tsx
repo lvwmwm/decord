@@ -1,11 +1,11 @@
-// Module ID: 20088
-// Function ID: 20089
+// Module ID: 20089
+// Function ID: 20090
 // Name: react-native
-// Dependencies: [20089, 2]
+// Dependencies: [20090, 2]
 // Exports: getClientVersionForChangelog
 
-// Module 20088 (react-native)
-import react_native from "react-native" /* 20089 */;
+// Module 20089 (react-native)
+import react_native from "react-native" /* 20090 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/changelog/getClientVersionForChangelog.native.tsx");

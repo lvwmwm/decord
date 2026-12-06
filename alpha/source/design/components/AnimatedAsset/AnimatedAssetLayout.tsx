@@ -1,10 +1,10 @@
-// Module ID: 17855
-// Function ID: 17856
+// Module ID: 17856
+// Function ID: 17857
 // Name: AnimatedAssetLayout
 // Dependencies: [2]
 // Exports: getAnimatedAssetLayout, getMediaWidthScale
 
-// Module 17855 (AnimatedAssetLayout)
+// Module 17856 (AnimatedAssetLayout)
 import size_mod from "module_2" /* 2 */;
 
 function getAnimatedAssetBox(usePlainPoster) {

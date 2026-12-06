@@ -1,15 +1,15 @@
-// Module ID: 19067
-// Function ID: 19068
+// Module ID: 19068
+// Function ID: 19069
 // Name: useConjureTipContext
-// Dependencies: [19, 1389, 7764, 7812, 10731, 504, 19068, 10754, 10753, 10749, 10747, 19069, 7821, 19044, 19066, 19064, 2]
+// Dependencies: [19, 1389, 7764, 7812, 10731, 504, 19069, 10754, 10753, 10749, 10747, 19070, 7821, 19045, 19067, 19065, 2]
 // Exports: default
 
-// Module 19067 (useConjureTipContext)
+// Module 19068 (useConjureTipContext)
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10731 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10747 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19064 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19066 */;
-import conjureTipTurn from "conjureTipTurn" /* 19068 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19065 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19067 */;
+import conjureTipTurn from "conjureTipTurn" /* 19069 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, currentUser, dependencyMap, importDefault;
 
 let tmp;
-const useConjureRemixSettingsRequestDefault = tmp(19069);
+const useConjureRemixSettingsRequestDefault = tmp(19070);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
 
 export default function useConjureTipContext(projectId, arr, draftHasText, onAskForIdeas, memo) {

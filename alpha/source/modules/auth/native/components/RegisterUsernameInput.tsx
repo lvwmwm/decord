@@ -1,10 +1,10 @@
-// Module ID: 18068
-// Function ID: 18069
+// Module ID: 18069
+// Function ID: 18070
 // Name: RegisterUsernameInput
-// Dependencies: [109, 32, 19, 18043, 21, 5186, 1658, 16576, 5706, 6916, 575, 5707, 1113, 15385, 6912, 1381, 2]
+// Dependencies: [109, 32, 19, 18044, 21, 5186, 1658, 16576, 5706, 6916, 575, 5707, 1113, 15385, 6912, 1381, 2]
 // Exports: RegisterUsernameInput
 
-// Module 18068 (RegisterUsernameInput)
+// Module 18069 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -14,7 +14,7 @@ import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16576 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18043 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18044 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

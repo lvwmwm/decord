@@ -1,17 +1,17 @@
-// Module ID: 18080
-// Function ID: 18081
+// Module ID: 18081
+// Function ID: 18082
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5856, 18043, 1071, 21, 5186, 5707, 1113, 5248, 6818, 8182, 18081, 2]
+// Dependencies: [19, 17, 5856, 18044, 1071, 21, 5186, 5707, 1113, 5248, 6818, 8182, 18082, 2]
 // Exports: default
 
-// Module 18080 (PrivacyHint)
+// Module 18081 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import react_native from "react-native" /* 5248 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5856 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18043 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18081 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18044 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18082 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

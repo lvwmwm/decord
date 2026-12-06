@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let closure_6, timestamps;
 
-const f109812 = (item) => {
+const f109818 = (item) => {
   const tmp = false !== closure_2_9(item) || closure_0;
   closure_0 = tmp;
 };
@@ -210,14 +210,14 @@ let obj = {
     let item = guilds.forEach((presences) => {
       presences = presences.presences;
       let closure_0 = false;
-      const item = presences.forEach(f109812);
+      const item = presences.forEach(f109818);
       const tmp2 = closure_0;
       if (tmp2) {
         c0 = true;
       }
     });
     let c0 = false;
-    const item1 = presences.forEach(f109812);
+    const item1 = presences.forEach(f109818);
     const tmp3 = c0;
     if (tmp3) {
       c0 = true;
@@ -235,7 +235,7 @@ let obj = {
   PRESENCES_REPLACE: function handlePresencesReplace(presences) {
     presences = presences.presences;
     let c0 = false;
-    const item = presences.forEach(f109812);
+    const item = presences.forEach(f109818);
     return c0;
   }
 };

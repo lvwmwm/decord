@@ -1,24 +1,24 @@
-// Module ID: 19081
-// Function ID: 19082
+// Module ID: 19082
+// Function ID: 19083
 // Name: ConjureMessageRow
-// Dependencies: [19, 17, 1389, 21, 5186, 19075, 19082, 19083, 575, 19037, 7749, 19054, 18994, 19084, 18918, 504, 19092, 19093, 19094, 19087, 19032, 18972, 18855, 19085, 5707, 1113, 19091, 19095, 19096, 19097, 19098, 19108, 4338, 19115, 19117, 19118, 18980, 19119, 19168, 18907, 19169, 19036, 19171, 19203, 19214, 19103, 19216, 19218, 19219, 19220, 19222, 19046, 2]
+// Dependencies: [19, 17, 1389, 21, 5186, 19076, 19083, 19084, 575, 19038, 7749, 19055, 18995, 19085, 18919, 504, 19093, 19094, 19095, 19088, 19033, 18973, 18856, 19086, 5707, 1113, 19092, 19096, 19097, 19098, 19099, 19109, 4338, 19116, 19118, 19119, 18981, 19120, 19169, 18908, 19170, 19037, 19172, 19204, 19215, 19104, 19217, 19219, 19220, 19221, 19223, 19047, 2]
 
-// Module 19081 (ConjureMessageRow)
+// Module 19082 (ConjureMessageRow)
 import nativeDefault from "native" /* 575 */;
 import conjureChatTurns from "conjureChatTurns" /* 7749 */;
-import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 18972 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 18980 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18994 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19032 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19037 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19046 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19054 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19075 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19082 */;
-import ConjureRepliedMessage from "ConjureRepliedMessage" /* 19083 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19087 */;
-import ConjureChatRestore from "ConjureChatRestore" /* 19092 */;
-import ConjureActivityBox from "ConjureActivityBox" /* 19119 */;
+import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 18973 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 18981 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18995 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19033 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19038 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19047 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19055 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19076 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19083 */;
+import ConjureRepliedMessage from "ConjureRepliedMessage" /* 19084 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19088 */;
+import ConjureChatRestore from "ConjureChatRestore" /* 19093 */;
+import ConjureActivityBox from "ConjureActivityBox" /* 19120 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;

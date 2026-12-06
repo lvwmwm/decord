@@ -1,15 +1,15 @@
-// Module ID: 18635
-// Function ID: 18636
+// Module ID: 18636
+// Function ID: 18637
 // Name: useSoundGrid
-// Dependencies: [32, 19, 5035, 5057, 5118, 5089, 1389, 5395, 6687, 1391, 6689, 8445, 18636, 504, 2179, 18637, 9074, 5716, 18638, 2]
+// Dependencies: [32, 19, 5035, 5057, 5118, 5089, 1389, 5395, 6687, 1391, 6689, 8445, 18637, 504, 2179, 18638, 9074, 5716, 18639, 2]
 // Exports: addNitroPremiumSoundsSection, default, useSearchCategories
 
-// Module 18635 (useSoundGrid)
+// Module 18636 (useSoundGrid)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import SoundboardTypes from "SoundboardTypes" /* 6689 */;
 import useManageResourcePermissions from "useManageResourcePermissions" /* 9074 */;
-import useSoundOrganizer from "useSoundOrganizer" /* 18636 */;
-import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18638 */;
+import useSoundOrganizer from "useSoundOrganizer" /* 18637 */;
+import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18639 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -402,7 +402,7 @@ export default function useSoundGrid(guild_id) {
               })
         };
         obj11 = { type: tmp10(6689).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate = tmp10(18636).sortSoundsOldestToNewestCreationDate;
+        const sortSoundsOldestToNewestCreationDate = tmp10(18637).sortSoundsOldestToNewestCreationDate;
         result1 = value7;
         if (null != sortSoundsOldestToNewestCreationDate) {
           result1 = sortSoundsOldestToNewestCreationDate(value7);
@@ -430,7 +430,7 @@ export default function useSoundGrid(guild_id) {
               })
         };
         obj14 = { type: tmp10(6689).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate2 = tmp10(18636).sortSoundsOldestToNewestCreationDate;
+        const sortSoundsOldestToNewestCreationDate2 = tmp10(18637).sortSoundsOldestToNewestCreationDate;
         result2 = value8;
         if (null != sortSoundsOldestToNewestCreationDate2) {
           result2 = sortSoundsOldestToNewestCreationDate2(value8);
@@ -456,7 +456,7 @@ export default function useSoundGrid(guild_id) {
 };
 export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
   let obj2;
-  const f116355 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
+  const f116362 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
   if (0 === arr2.length) {
     return arr;
   } else {
@@ -474,15 +474,15 @@ export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
     const tmp16 = require;
     if (arg2) {
       const FREQUENTLY_USED = SoundboardSoundGridSectionType.FREQUENTLY_USED;
-      let found = arr.find(f116355);
+      let found = arr.find(f116362);
       if (found == null) {
         const FAVORITES = tmp16(6689).SoundboardSoundGridSectionType.FAVORITES;
-        found = arr.find(f116355);
+        found = arr.find(f116362);
       }
       found1 = found;
     } else {
       const DEFAULTS = SoundboardSoundGridSectionType.DEFAULTS;
-      found1 = arr.find(f116355);
+      found1 = arr.find(f116362);
     }
     if (null == found1) {
       let tmp11 = arr;

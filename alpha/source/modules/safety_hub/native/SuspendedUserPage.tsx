@@ -1,10 +1,10 @@
-// Module ID: 19654
-// Function ID: 19655
+// Module ID: 19655
+// Function ID: 19656
 // Name: SuspendedUserPage
 // Dependencies: [19, 17, 8006, 7980, 21, 5186, 575, 504, 5754, 572, 7567, 8038, 1113, 5855, 7855, 5707, 5895, 16612, 2]
 // Exports: default
 
-// Module 19654 (SuspendedUserPage)
+// Module 19655 (SuspendedUserPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

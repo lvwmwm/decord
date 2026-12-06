@@ -1,10 +1,10 @@
-// Module ID: 19306
-// Function ID: 19307
+// Module ID: 19307
+// Function ID: 19308
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5186, 575, 6741, 9987, 14465, 19307, 9201, 19309, 10687, 19311, 12163, 10852, 7625, 8036, 6922, 17780, 17782, 19313, 19301, 5707, 5248, 5633, 5706, 6818, 5721, 10874, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 6741, 9987, 14465, 19308, 9201, 19310, 10687, 19312, 12163, 10852, 7625, 8036, 6922, 17781, 17783, 19314, 19302, 5707, 5248, 5633, 5706, 6818, 5721, 10874, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19306 (ConjureDebugGitSection)
+// Module 19307 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import AlertModal from "AlertModal" /* 5633 */;
 import FolderIcon from "FolderIcon" /* 6741 */;
@@ -17,13 +17,13 @@ import ServerIcon from "ServerIcon" /* 10687 */;
 import FileIcon from "FileIcon" /* 10852 */;
 import SpeedometerIcon from "SpeedometerIcon" /* 12163 */;
 import CloudIcon from "CloudIcon" /* 14465 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17780 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17782 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19301 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19307 */;
-import SaveIcon from "SaveIcon" /* 19309 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19311 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19313 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17781 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17783 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19302 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19308 */;
+import SaveIcon from "SaveIcon" /* 19310 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19312 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19314 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -23,7 +23,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f89651 = (party) => {
+const f89657 = (party) => {
   party = party.party;
   let id;
   const application_id = party.application_id;
@@ -188,7 +188,7 @@ function flattenPresence(id) {
           const self = this;
           const self2 = this;
           const items1 = [];
-          map = new Map(reversed.map(f89651));
+          map = new Map(reversed.map(f89657));
           HermesBuiltin.arraySpread(items1, map.values(), 0);
           tmp7 = items1;
         }
@@ -217,7 +217,7 @@ function flattenPresence(id) {
       const self3 = this;
       const self4 = this;
       const items3 = [];
-      map1 = new Map(reversed1.map(f89651));
+      map1 = new Map(reversed1.map(f89657));
       HermesBuiltin.arraySpread(items3, map1.values(), 0);
       tmp19 = items3;
     }
@@ -299,7 +299,7 @@ function updatePresence(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f89651));
+        map = new Map(reversed.map(f89657));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
@@ -360,7 +360,7 @@ function updatePresenceInConnectionOpen(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f89651));
+        map = new Map(reversed.map(f89657));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
@@ -455,7 +455,7 @@ class PresenceStore extends Store {
     }
   }
   getActivities(arg0) {
-    const f89645 = (item) => {
+    const f89651 = (item) => {
       const obj = conjurePresenceActivity;
       return !obj.isConjurePresenceActivity(item);
     };
@@ -477,7 +477,7 @@ class PresenceStore extends Store {
           let value = weakMap.get(arr);
           const obj4 = weakMap;
           if (null == value) {
-            const found = arr.filter(f89645);
+            const found = arr.filter(f89651);
             const result = obj4.set(arr, found);
             value = found;
           }
@@ -503,7 +503,7 @@ class PresenceStore extends Store {
               let value2 = weakMap.get(arr2);
               const obj2 = weakMap;
               if (null == value2) {
-                const found1 = arr2.filter(f89645);
+                const found1 = arr2.filter(f89651);
                 const result1 = obj2.set(arr2, found1);
                 value2 = found1;
               }

@@ -1,10 +1,10 @@
-// Module ID: 18757
-// Function ID: 18758
+// Module ID: 18758
+// Function ID: 18759
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5035, 1071, 8951, 5191, 21, 5186, 575, 9190, 1113, 18758, 5898, 7295, 14602, 14614, 5721, 5754, 8952, 1257, 8573, 6008, 1633, 1499, 1381, 9011, 13725, 2]
+// Dependencies: [32, 5, 19, 17, 5035, 1071, 8951, 5191, 21, 5186, 575, 9190, 1113, 18759, 5898, 7295, 14602, 14614, 5721, 5754, 8952, 1257, 8573, 6008, 1633, 1499, 1381, 9011, 13725, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 18757 (ICYMIShareModal)
+// Module 18758 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -119,7 +119,7 @@ class ICYMIShareModal {
               let obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -167,7 +167,7 @@ class ICYMIShareModal {
                         const obj3 = { value, done: true };
                         return obj3;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -213,7 +213,7 @@ class ICYMIShareModal {
                           return obj;
                         }
                         c1 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       } catch (tmp16) {
                         c1 = 3;
                         throw tmp16;
@@ -228,7 +228,7 @@ class ICYMIShareModal {
                 const arr3 = tmp2(closure_2[19]);
                 arr3.pop();
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp6) {
               c4 = 3;
@@ -334,7 +334,7 @@ export function GameShareModal(content) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -392,7 +392,7 @@ export function GameShareModal(content) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         closure_3 = tmp32;

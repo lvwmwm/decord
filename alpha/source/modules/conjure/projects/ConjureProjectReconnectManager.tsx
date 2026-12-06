@@ -1,9 +1,9 @@
-// Module ID: 20101
-// Function ID: 20102
+// Module ID: 20102
+// Function ID: 20103
 // Name: ConjureProjectReconnectManager
 // Dependencies: [5370, 7562, 5573, 7755, 2]
 
-// Module 20101 (ConjureProjectReconnectManager)
+// Module 20102 (ConjureProjectReconnectManager)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;

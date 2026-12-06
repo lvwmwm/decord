@@ -1,9 +1,9 @@
-// Module ID: 17994
-// Function ID: 17995
+// Module ID: 17995
+// Function ID: 17996
 // Name: ParentalControlsUseDataForQuestsSetting
 // Dependencies: [8276, 8416, 16694, 16698, 1113, 2874, 11739, 2]
 
-// Module 17994 (ParentalControlsUseDataForQuestsSetting)
+// Module 17995 (ParentalControlsUseDataForQuestsSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

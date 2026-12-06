@@ -1,10 +1,10 @@
-// Module ID: 18325
-// Function ID: 18326
+// Module ID: 18326
+// Function ID: 18327
 // Name: GuildPowerupsChannelRow
-// Dependencies: [19, 17, 5744, 21, 13367, 6916, 575, 1188, 5186, 18276, 18122, 7604, 13363, 13378, 13224, 13351, 7636, 7603, 1113, 2906, 18326, 13121, 2]
+// Dependencies: [19, 17, 5744, 21, 13367, 6916, 575, 1188, 5186, 18277, 18123, 7604, 13363, 13378, 13224, 13351, 7636, 7603, 1113, 2906, 18327, 13121, 2]
 // Exports: default
 
-// Module 18325 (GuildPowerupsChannelRow)
+// Module 18326 (GuildPowerupsChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -12,8 +12,8 @@ import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
 import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13351 */;
 import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13367 */;
-import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 18122 */;
-import useGuildPowerupsCoachmarkDefault from "useGuildPowerupsCoachmark" /* 18276 */;
+import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 18123 */;
+import useGuildPowerupsCoachmarkDefault from "useGuildPowerupsCoachmark" /* 18277 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -143,7 +143,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   obj5 = { name: intl2.string(dismissNewBadgeIfShown(2906).yv3DJJ), mode: DEFAULT };
   BaseChannelName = tmp14(13224).BaseChannelName;
   intl2 = tmp14(1113).intl;
-  obj6 = { mode: DEFAULT, IconComponent: tmp14(18326).BoostTier2Icon };
+  obj6 = { mode: DEFAULT, IconComponent: tmp14(18327).BoostTier2Icon };
   BaseChannelIcon = tmp14(13224).BaseChannelIcon;
   if (showNewBadgeOnRow) {
     tmp16Result = tmp16(tmp14(13121).NewBadge, {});

@@ -1,16 +1,16 @@
-// Module ID: 19220
-// Function ID: 19221
+// Module ID: 19221
+// Function ID: 19222
 // Name: ConjurePublishScheduleProposalCard
-// Dependencies: [19, 21, 19221, 18907, 5706, 5707, 1113, 4338, 5721, 2]
+// Dependencies: [19, 21, 19222, 18908, 5706, 5707, 1113, 4338, 5721, 2]
 // Exports: default
 
-// Module 19220 (ConjurePublishScheduleProposalCard)
+// Module 19221 (ConjurePublishScheduleProposalCard)
 import intl5 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import Stack_Stack from "Stack/Stack" /* 5706 */;
 import Text_Text from "Text/Text" /* 5707 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18907 */;
-import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19221 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18908 */;
+import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19222 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

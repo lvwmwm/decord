@@ -1,9 +1,9 @@
-// Module ID: 19578
-// Function ID: 19579
+// Module ID: 19579
+// Function ID: 19580
 // Name: ChannelSettingsPermissionsOverrideCheckbox
-// Dependencies: [19, 17, 21, 575, 5186, 5123, 1113, 11623, 8746, 19579, 5248, 2]
+// Dependencies: [19, 17, 21, 575, 5186, 5123, 1113, 11623, 8746, 19580, 5248, 2]
 
-// Module 19578 (ChannelSettingsPermissionsOverrideCheckbox)
+// Module 19579 (ChannelSettingsPermissionsOverrideCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PermissionUtils from "PermissionUtils" /* 5123 */;

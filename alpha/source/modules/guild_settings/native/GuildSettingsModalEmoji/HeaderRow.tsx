@@ -1,10 +1,10 @@
-// Module ID: 20417
-// Function ID: 20418
+// Module ID: 20419
+// Function ID: 20420
 // Name: HeaderRow
-// Dependencies: [5, 32, 19, 17, 20411, 1071, 1392, 21, 5186, 575, 9074, 11034, 1258, 1113, 1271, 6525, 5721, 5707, 504, 2]
+// Dependencies: [5, 32, 19, 17, 20413, 1071, 1392, 21, 5186, 575, 9074, 11034, 1258, 1113, 1271, 6525, 5721, 5707, 504, 2]
 // Exports: ConnectedHeaderRow
 
-// Module 20417 (HeaderRow)
+// Module 20419 (HeaderRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5707 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20411 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20413 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -81,7 +81,7 @@ function HeaderRow(guild) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -205,7 +205,7 @@ function HeaderRow(guild) {
             c5 = 0;
             closure_132_4(false);
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp28) {
           upload_id = tmp28;

@@ -142,11 +142,11 @@ function pruneNewChannels() {
   const obj = SnowflakeUtilsDefault;
   const keys = obj.keys(closure_16);
   const item = keys.forEach((item) => {
-    const f129006 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
+    const f129014 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
     let closure_0 = item;
     const items = [...closure_16[item]];
-    closure_16[item] = new Set(items.filter(f129006));
-    new Set(items.filter(f129006));
+    closure_16[item] = new Set(items.filter(f129014));
+    new Set(items.filter(f129014));
   });
 }
 let closure_7 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;

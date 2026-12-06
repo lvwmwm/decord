@@ -1,20 +1,20 @@
-// Module ID: 18502
-// Function ID: 18503
+// Module ID: 18503
+// Function ID: 18504
 // Name: HomeDrawerGuildRow
-// Dependencies: [19, 17, 5120, 5039, 5035, 5116, 9015, 5057, 5379, 5128, 6045, 1389, 1071, 6046, 21, 5186, 504, 15819, 5365, 11493, 10780, 5707, 18503, 18504, 5803, 11, 18505, 18506, 12327, 18507, 18508, 18509, 18511, 18512, 18494, 2]
+// Dependencies: [19, 17, 5120, 5039, 5035, 5116, 9015, 5057, 5379, 5128, 6045, 1389, 1071, 6046, 21, 5186, 504, 15819, 5365, 11493, 10780, 5707, 18504, 18505, 5803, 11, 18506, 18507, 12327, 18508, 18509, 18510, 18512, 18513, 18495, 2]
 // Exports: default
 
-// Module 18502 (HomeDrawerGuildRow)
+// Module 18503 (HomeDrawerGuildRow)
 import react_native from "react-native" /* 17 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import useChannelName from "useChannelName" /* 5803 */;
 import ReadStateConstants from "ReadStateConstants" /* 6046 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18507 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18508 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18509 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18511 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18512 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18508 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18509 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18510 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18512 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18513 */;
 import react_mod from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

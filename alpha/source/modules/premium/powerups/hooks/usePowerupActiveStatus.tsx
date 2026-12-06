@@ -19,8 +19,8 @@ let closure_4;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f105251 = () => GuildStore.getGuild(closure_0);
-const f105252 = () => GuildPowerupsStore.getStateForGuild(closure_0);
+const f105257 = () => GuildStore.getGuild(closure_0);
+const f105258 = () => GuildPowerupsStore.getStateForGuild(closure_0);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: metroRequire, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = Constants.GuildFeatures;
 let closure_9 = GameServerConstants.GAME_SERVER_POWERUP_SKU_ID;
@@ -41,10 +41,10 @@ export default function usePowerupActiveStatus(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   const items1 = [unlockedPowerups];
-  stateFromStores = obj.useStateFromStores(items1, f105251);
+  stateFromStores = obj.useStateFromStores(items1, f105257);
   let obj2 = require("get initialized");
   const items2 = [flag];
-  unlockedPowerups = obj2.useStateFromStores(items2, f105252);
+  unlockedPowerups = obj2.useStateFromStores(items2, f105258);
   flag = undefined;
   if (stateFromStores != null) {
     let features = stateFromStores.features;
@@ -140,7 +140,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
     return obj3;
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "state" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "string" };
     let tmp4 = constants;
     first = obj3;
   } else {
@@ -157,10 +157,10 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
   _require = guildId;
   const items = [closure_2];
   const obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f105251);
+  stateFromStores = obj.useStateFromStores(items, f105257);
   const items1 = [flag];
   const obj2 = require("get initialized");
-  closure_2 = obj2.useStateFromStores(items1, f105252);
+  closure_2 = obj2.useStateFromStores(items1, f105258);
   flag = undefined;
   if (stateFromStores != null) {
     const features = stateFromStores.features;

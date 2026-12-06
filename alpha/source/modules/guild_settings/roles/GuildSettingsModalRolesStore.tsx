@@ -1,9 +1,9 @@
-// Module ID: 20501
-// Function ID: 20502
+// Module ID: 20503
+// Function ID: 20504
 // Name: GuildSettingsModalRolesStore
 // Dependencies: [5092, 5057, 1071, 13271, 5193, 1113, 1083, 504, 572, 2]
 
-// Module 20501 (GuildSettingsModalRolesStore)
+// Module 20503 (GuildSettingsModalRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,12 +17,12 @@ import size from "module_2" /* 2 */;
 
 let _null2;
 
-const f121974 = (id) => id.id;
+const f121982 = (id) => id.id;
 function handleGuildRoleCreateOrUpdate(arg0) {
   const tmp2 = c8;
   if (tmp2) {
     const sortedRoles = GuildRoleStore.getSortedRoles(tmp);
-    let c9 = sortedRoles.map(f121974);
+    let c9 = sortedRoles.map(f121982);
   }
 }
 const FormStates = Constants.FormStates;
@@ -106,7 +106,7 @@ let obj = {
     guildId = guildId.guildId;
     c8 = true;
     const sortedRoles = GuildRoleStore.getSortedRoles(guildId);
-    let c9 = sortedRoles.map(f121974);
+    let c9 = sortedRoles.map(f121982);
     const guild = GuildStore.getGuild(guildId);
     clearTimeout(closure_15);
   },

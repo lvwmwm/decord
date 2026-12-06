@@ -1,7 +1,7 @@
 // Module ID: 17763
 // Function ID: 17764
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1260, 17764, 17765, 1265, 2]
+// Dependencies: [5, 19, 3, 1260, 17764, 17765, 1265, 17766, 2]
 // Exports: resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
 
 // Module 17763 (PhoenixLaunchState)
@@ -45,7 +45,7 @@ let obj = function _getPhoenixLaunchNativeState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -143,7 +143,7 @@ obj = function _refreshPhoenixLaunchState() {
       let tmp11 = closure_129_0;
       obj = closure_129_0(closure_129_2[6]);
       obj.batchUpdates(() => {
-        let tmp15;
+        let obj4;
         let tmp3 = null != closure_1_0;
         setState = setState.setState;
         obj = { hasPhoenix: closure_1_2.hasPhoenix };
@@ -159,10 +159,9 @@ obj = function _refreshPhoenixLaunchState() {
         let tmp13 = null;
         const tmp11 = null != closure_1_1 && tmp10 === closure_2_8.rollout;
         if (tmp11) {
-          const rollout = closure_1_2.rollout;
-          const obj3 = { isRolloutForced: tmp15 };
+          const obj3 = { isRolloutForced: obj4.isRolloutForced(closure_1_2.rollout) };
           tmp13 = obj3;
-          tmp15 = null != rollout.ownerId && null != rollout.client;
+          obj4 = closure_0(c2[7]);
         }
         const merged1 = Object.assign(tmp13);
         return setState(obj);
@@ -184,7 +183,7 @@ obj = function _readPhoenixLaunchState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -226,7 +225,7 @@ obj = function _readPhoenixLaunchState() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         closure_2 = tmp13;
@@ -259,7 +258,7 @@ obj = function _storeLaunchClient() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -334,7 +333,7 @@ obj = function _storePhoenixRollout() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -467,7 +466,7 @@ obj = function _resetPhoenixRollout() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -536,7 +535,7 @@ obj = function _setShouldLaunchPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -584,7 +583,7 @@ obj = function _setShouldLaunchPhoenix() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         closure_3 = tmp16;

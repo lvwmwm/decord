@@ -27,7 +27,7 @@ class ICYMIManager extends LifecycleManager {
   }
   handlePostConnectionOpen() {
     let timeout;
-    const f111174 = () => {
+    const f111180 = () => {
       let timeout;
       const obj = WaterwheelsDiscoverExperiment;
       if (!obj.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
@@ -39,7 +39,7 @@ class ICYMIManager extends LifecycleManager {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
       }
-      timeout = setTimeout(f111174, 15 * require("Durations").Millis.MINUTE);
+      timeout = setTimeout(f111180, 15 * require("Durations").Millis.MINUTE);
     };
     const tmp = require;
     let obj = ICYMIExperiment;
@@ -55,7 +55,7 @@ class ICYMIManager extends LifecycleManager {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f111174, 15 * DurationsDefault.Millis.MINUTE);
+      timeout = setTimeout(f111180, 15 * DurationsDefault.Millis.MINUTE);
       const tmpResult2 = WaterwheelsDiscoverExperiment;
       if (!tmpResult2.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
         const tmp11Result = ICYMIActionCreatorsDefault;

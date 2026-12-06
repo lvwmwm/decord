@@ -1,10 +1,10 @@
-// Module ID: 17810
-// Function ID: 17811
+// Module ID: 17811
+// Function ID: 17812
 // Name: UserSettingsDesignSystemSegmentedControl
 // Dependencies: [32, 19, 17, 21, 5186, 575, 5707, 8800, 9209, 5706, 9210, 13498, 5721, 5195, 2]
 // Exports: default
 
-// Module 17810 (UserSettingsDesignSystemSegmentedControl)
+// Module 17811 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;

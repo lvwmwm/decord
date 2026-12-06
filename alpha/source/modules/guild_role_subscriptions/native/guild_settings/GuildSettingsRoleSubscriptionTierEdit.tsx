@@ -1,10 +1,10 @@
-// Module ID: 20720
-// Function ID: 20721
+// Module ID: 20722
+// Function ID: 20723
 // Name: GuildSettingsRoleSubscriptionTierEdit
-// Dependencies: [32, 19, 17, 5111, 20678, 17199, 1071, 5032, 21, 5186, 575, 1505, 20689, 20685, 7683, 6890, 5707, 5721, 5923, 7567, 20716, 20714, 20692, 17206, 20674, 13057, 20721, 1113, 17219, 5897, 6827, 7854, 9209, 5019, 20722, 2124, 11345, 11346, 9210, 2]
+// Dependencies: [32, 19, 17, 5111, 20680, 17199, 1071, 5032, 21, 5186, 575, 1505, 20691, 20687, 7683, 6890, 5707, 5721, 5923, 7567, 20718, 20716, 20694, 17206, 20676, 13057, 20723, 1113, 17219, 5897, 6827, 7854, 9209, 5019, 20724, 2124, 11345, 11346, 9210, 2]
 // Exports: default
 
-// Module 20720 (GuildSettingsRoleSubscriptionTierEdit)
+// Module 20722 (GuildSettingsRoleSubscriptionTierEdit)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
@@ -22,17 +22,17 @@ import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestriction
 import ErrorBlockDefault from "ErrorBlock" /* 13057 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17199 */;
 import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20674 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20685 */;
-import EditStateContextProvider2 from "EditStateContextProvider" /* 20689 */;
-import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20692 */;
-import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20714 */;
-import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20716 */;
-import ActionableNoticeDefault from "ActionableNotice" /* 20721 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20676 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20687 */;
+import EditStateContextProvider2 from "EditStateContextProvider" /* 20691 */;
+import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20694 */;
+import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20716 */;
+import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20718 */;
+import ActionableNoticeDefault from "ActionableNotice" /* 20723 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20678 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20680 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -226,7 +226,7 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
   let obj7;
   let obj8;
   let tmp17;
-  const f122432 = (currentScene) => {
+  const f122440 = (currentScene) => {
     let DETAILS = currentScene.currentScene;
     if (DETAILS == null) {
       DETAILS = handleCreateOrUpdateFromEditState.DETAILS;
@@ -306,9 +306,9 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
       presentError(anyErrorMessage);
     }
   }, items1);
-  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f122432), 2);
+  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f122440), 2);
   const items2 = [navigation, hasChanges, first1, loading, callback];
-  _slicedToArray(loading.useRoleTierEditStore(f122432), 2);
+  _slicedToArray(loading.useRoleTierEditStore(f122440), 2);
   const layoutEffect1 = obj.useLayoutEffect(() => {
     let onPress;
     let title;

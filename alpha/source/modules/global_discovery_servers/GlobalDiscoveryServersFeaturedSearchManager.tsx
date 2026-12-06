@@ -1,9 +1,9 @@
-// Module ID: 20772
-// Function ID: 20773
+// Module ID: 20774
+// Function ID: 20775
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15507, 9176, 1071, 7562, 20773, 572, 1287, 1492, 20774, 8934, 2]
+// Dependencies: [5, 15507, 9176, 1071, 7562, 20775, 572, 1287, 1492, 20776, 8934, 2]
 
-// Module 20772 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20774 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9176 */;
 import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15507 */;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {

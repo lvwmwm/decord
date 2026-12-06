@@ -61,7 +61,7 @@ let obj = function _launchPlayable() {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let frameId;
@@ -106,7 +106,7 @@ let obj = function _launchPlayable() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -280,7 +280,7 @@ let obj = function _launchPlayable() {
               cleanUpFrame();
               c11 = false;
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               logger.error("Playable launch failed", closure_11);
               cleanUpFrame();
@@ -326,7 +326,7 @@ let obj = function _launchPlayable() {
                 const tmp44 = cleanUpFrame();
                 c11 = false;
                 c8 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else if (4 === tmp4) {
               frameId = 4;
@@ -359,7 +359,7 @@ let obj = function _launchPlayable() {
             c11 = false;
           }
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp80) {
           user = tmp80;
           if (0 === frameId) {

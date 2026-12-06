@@ -1,9 +1,9 @@
-// Module ID: 18147
-// Function ID: 18148
+// Module ID: 18148
+// Function ID: 18149
 // Name: MessagesItemChannelContent
-// Dependencies: [19, 17, 5379, 6046, 21, 5186, 575, 1188, 11620, 6927, 10863, 10768, 5208, 5995, 504, 17312, 2174, 7919, 18148, 11, 5803, 18149, 5698, 10358, 10359, 5707, 9305, 9224, 10830, 9035, 10519, 1113, 18151, 2]
+// Dependencies: [19, 17, 5379, 6046, 21, 5186, 575, 1188, 11620, 6927, 10863, 10768, 5208, 5995, 504, 17312, 2174, 7919, 18149, 11, 5803, 18150, 5698, 10358, 10359, 5707, 9305, 9224, 10830, 9035, 10519, 1113, 18152, 2]
 
-// Module 18147 (MessagesItemChannelContent)
+// Module 18148 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,7 +21,7 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 10768 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 10863 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 11620 */;
 import useMessagePreviewsDefault from "useMessagePreviews" /* 17312 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18149 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18150 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import Fragment from "Fragment" /* 21 */;
@@ -171,8 +171,8 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   if (tmp12) {
     tmp12 = !tmp3(7919)(channel.id);
   }
-  const useRelativeTimestamp = channel(18148).useRelativeTimestamp;
-  channel(18148);
+  const useRelativeTimestamp = channel(18149).useRelativeTimestamp;
+  channel(18149);
   let id = stateFromStores;
   const extractTimestamp = SnowflakeUtilsDefault.extractTimestamp;
   SnowflakeUtilsDefault;
@@ -318,7 +318,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       const tmp43 = closure_8;
       if (waveShouldShow) {
         const obj23 = { wavePressed, hasNameplate };
-        tmp22Result8 = tmp22(tmp3(18151), obj23);
+        tmp22Result8 = tmp22(tmp3(18152), obj23);
       }
       const obj24 = { children: items9 };
       items9[1] = tmp22Result8;

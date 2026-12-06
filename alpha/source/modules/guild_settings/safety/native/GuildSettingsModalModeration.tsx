@@ -1,10 +1,10 @@
-// Module ID: 20337
-// Function ID: 20338
+// Module ID: 20339
+// Function ID: 20340
 // Name: GuildSettingsModalModeration
 // Dependencies: [19, 5053, 5057, 5118, 9175, 1071, 21, 5186, 575, 504, 11542, 9174, 5706, 6890, 1113, 2194, 7653, 8035, 5247, 6827, 7854, 6888, 16714, 6891, 5707, 8182, 7352, 1505, 2]
 // Exports: default
 
-// Module 20337 (GuildSettingsModalModeration)
+// Module 20339 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;

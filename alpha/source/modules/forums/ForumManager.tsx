@@ -1,9 +1,9 @@
-// Module ID: 20146
-// Function ID: 20147
+// Module ID: 20147
+// Function ID: 20148
 // Name: ForumManager
 // Dependencies: [5035, 5042, 7562, 11462, 2]
 
-// Module 20146 (ForumManager)
+// Module 20147 (ForumManager)
 import ChannelConstants from "ChannelConstants" /* 5042 */;
 import ForumPostDataLoader from "ForumPostDataLoader" /* 11462 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

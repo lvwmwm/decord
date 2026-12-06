@@ -1,10 +1,10 @@
-// Module ID: 19689
-// Function ID: 19690
+// Module ID: 19690
+// Function ID: 19691
 // Name: AppIconsCoachmark
-// Dependencies: [19, 17, 1389, 5032, 21, 5186, 575, 504, 2179, 5616, 7595, 5903, 19690, 1188, 10002, 5707, 1113, 5721, 13951, 2]
+// Dependencies: [19, 17, 1389, 5032, 21, 5186, 575, 504, 2179, 5616, 7595, 5903, 19691, 1188, 10002, 5707, 1113, 5721, 13951, 2]
 // Exports: default
 
-// Module 19689 (AppIconsCoachmark)
+// Module 19690 (AppIconsCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
@@ -13,7 +13,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616
 import FastImageDefault from "FastImage" /* 5903 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10002 */;
 import AppIconUtils from "AppIconUtils" /* 13951 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19690 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19691 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;

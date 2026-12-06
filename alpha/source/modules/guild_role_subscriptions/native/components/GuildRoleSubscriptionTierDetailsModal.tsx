@@ -1,21 +1,21 @@
-// Module ID: 20716
-// Function ID: 20717
+// Module ID: 20718
+// Function ID: 20719
 // Name: GuildRoleSubscriptionTierDetailsModal
-// Dependencies: [32, 19, 17, 17199, 1071, 21, 20679, 20689, 17219, 17206, 20674, 6890, 1113, 20680, 6912, 7397, 20717, 20681, 2]
+// Dependencies: [32, 19, 17, 17199, 1071, 21, 20681, 20691, 17219, 17206, 20676, 6890, 1113, 20682, 6912, 7397, 20719, 20683, 2]
 // Exports: default
 
-// Module 20716 (GuildRoleSubscriptionTierDetailsModal)
+// Module 20718 (GuildRoleSubscriptionTierDetailsModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1113 */;
 import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20674 */;
-import FormStylesDefault from "FormStyles" /* 20679 */;
-import FormImagePicker from "FormImagePicker" /* 20680 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20681 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20689 */;
-import FormPriceTierDefault from "FormPriceTier" /* 20717 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20676 */;
+import FormStylesDefault from "FormStyles" /* 20681 */;
+import FormImagePicker from "FormImagePicker" /* 20682 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20683 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20691 */;
+import FormPriceTierDefault from "FormPriceTier" /* 20719 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17199 */;

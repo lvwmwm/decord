@@ -1,9 +1,9 @@
-// Module ID: 18897
-// Function ID: 18898
+// Module ID: 18898
+// Function ID: 18899
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7799, 7808, 5370, 21, 4338, 5186, 575, 5616, 8800, 504, 18898, 18909, 18936, 18938, 5721, 1113, 7650, 7594, 18914, 7651, 5707, 7567, 5706, 18939, 18942, 18949, 18950, 6644, 9209, 13495, 9210, 2]
+// Dependencies: [5, 32, 19, 17, 7799, 7808, 5370, 21, 4338, 5186, 575, 5616, 8800, 504, 18899, 18910, 18937, 18939, 5721, 1113, 7650, 7594, 18915, 7651, 5707, 7567, 5706, 18940, 18943, 18950, 18951, 6644, 9209, 13495, 9210, 2]
 
-// Module 18897 (ConjureSettingsSheet)
+// Module 18898 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
@@ -221,7 +221,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -314,7 +314,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

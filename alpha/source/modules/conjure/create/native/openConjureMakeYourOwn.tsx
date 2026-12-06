@@ -17,7 +17,7 @@ export default function openConjureMakeYourOwn(arg0) {
   const tmp3 = conjureMakeYourOwnServerIdDefault(arg0);
   if (null != tmp3) {
     const obj = openConjureProject;
-    obj.openConjureProject(tmp3);
+    obj.openConjureProject(tmp3, undefined, { navigationReplace: false });
   } else {
     openConjureHomeScreenDefault();
   }

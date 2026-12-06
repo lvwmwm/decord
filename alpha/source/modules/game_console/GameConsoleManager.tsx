@@ -1,9 +1,9 @@
-// Module ID: 20148
-// Function ID: 20149
+// Module ID: 20149
+// Function ID: 20150
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2136, 5396, 5391, 5392, 5390, 7870, 5398, 3, 38, 5548, 14352, 7562, 5030, 14354, 1257, 5614, 1113, 20149, 14358, 2]
+// Dependencies: [5, 502, 2136, 5396, 5391, 5392, 5390, 7870, 5398, 3, 38, 5548, 14352, 7562, 5030, 14354, 1257, 5614, 1113, 20150, 14358, 2]
 
-// Module 20148 (GameConsoleManager)
+// Module 20149 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import Constants from "Constants" /* 5398 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
 import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14354 */;
 import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14358 */;
-import _modDef20149 from "module_20149" /* 20149 */;
+import _modDef20150 from "module_20150" /* 20150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -47,7 +47,7 @@ let obj = function _syncLocalState() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let obj = function _syncLocalState() {
           obj2.toggleSelfDeaf({ syncRemote: false });
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         c4 = 3;
         throw tmp15;
@@ -270,7 +270,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               str2 = "";
             }
             let device = getDevice(type, str2);
-            const tmp8 = _modDef20149;
+            const tmp8 = _modDef20150;
             if (device == null) {
               obj = { id: "id", platform: intl.string(intl3.t["UQMV/E"]), name: intl2.string(intl3.t["UQMV/E"]) };
               intl = intl3.intl;

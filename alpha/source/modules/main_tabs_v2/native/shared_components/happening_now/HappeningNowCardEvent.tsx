@@ -1,9 +1,9 @@
-// Module ID: 18201
-// Function ID: 18202
+// Module ID: 18202
+// Function ID: 18203
 // Name: HappeningNowCardEvent
 // Dependencies: [19, 17, 2195, 1389, 17290, 1071, 21, 5186, 575, 1188, 8765, 504, 12332, 9069, 9196, 1258, 9206, 1416, 9195, 17291, 6756, 5707, 2030, 5903, 1113, 2]
 
-// Module 18201 (HappeningNowCardEvent)
+// Module 18202 (HappeningNowCardEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

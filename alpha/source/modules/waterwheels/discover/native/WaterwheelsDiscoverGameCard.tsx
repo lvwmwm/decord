@@ -1,10 +1,10 @@
-// Module ID: 18416
-// Function ID: 18417
+// Module ID: 18417
+// Function ID: 18418
 // Name: WaterwheelsDiscoverGameCard
-// Dependencies: [32, 19, 17, 2145, 21, 8738, 9514, 7283, 9358, 9516, 9518, 9348, 5186, 575, 1381, 9521, 9545, 9548, 1113, 2682, 5903, 1416, 10687, 5707, 504, 2162, 18417, 5698, 9369, 8924, 7859, 18418, 5734, 671, 9373, 2]
+// Dependencies: [32, 19, 17, 2145, 21, 8738, 9514, 7283, 9358, 9516, 9518, 9348, 5186, 575, 1381, 9521, 9545, 9548, 1113, 2682, 5903, 1416, 10687, 5707, 504, 2162, 18418, 5698, 9369, 8924, 7859, 18419, 5734, 671, 9373, 2]
 // Exports: default
 
-// Module 18416 (WaterwheelsDiscoverGameCard)
+// Module 18417 (WaterwheelsDiscoverGameCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -22,8 +22,8 @@ import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9516 */;
 import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9518 */;
 import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9521 */;
 import ServerIcon2 from "ServerIcon" /* 10687 */;
-import useCoverColorDefault from "useCoverColor" /* 18417 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18418 */;
+import useCoverColorDefault from "useCoverColor" /* 18418 */;
+import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18419 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

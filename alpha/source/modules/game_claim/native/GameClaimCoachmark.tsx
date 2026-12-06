@@ -1,18 +1,18 @@
-// Module ID: 18296
-// Function ID: 18297
+// Module ID: 18297
+// Function ID: 18298
 // Name: GameClaimCoachmark
-// Dependencies: [5, 19, 17, 1071, 5032, 21, 575, 18297, 5745, 5726, 5186, 18298, 14851, 1113, 6801, 6808, 6883, 5707, 5721, 12345, 9536, 9540, 2]
+// Dependencies: [5, 19, 17, 1071, 5032, 21, 575, 18298, 5745, 5726, 5186, 18299, 14851, 1113, 6801, 6808, 6883, 5707, 5721, 12345, 9536, 9540, 2]
 // Exports: getScaledGameClaimNoticeHeight
 
-// Module 18296 (GameClaimCoachmark)
+// Module 18297 (GameClaimCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
 import ButtonConstants from "ButtonConstants" /* 5726 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14851 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18297 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18298 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18298 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18299 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -40,7 +40,7 @@ const Card_Card = tmp2(6801);
 const Pressables = tmp2(6808);
 const XSmallIcon = tmp2(6883);
 const LinkExternalSmallIcon = tmp2(12345);
-const GameClaimCardStackDefault = tmp5(18297);
+const GameClaimCardStackDefault = tmp5(18298);
 const View = react_native.View;
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: metroRequire } = Constants);
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function GameClaimCoachmark(arg0) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -165,7 +165,7 @@ const memoResult = react.memo(function GameClaimCoachmark(arg0) {
                 return obj;
               } else {
                 c0 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp11) {
               c0 = 3;

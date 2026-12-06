@@ -1,9 +1,9 @@
-// Module ID: 17955
-// Function ID: 17956
+// Module ID: 17956
+// Function ID: 17957
 // Name: ContentAndSocialSetting
-// Dependencies: [1071, 11739, 1113, 5901, 17956, 2]
+// Dependencies: [1071, 11739, 1113, 5901, 17957, 2]
 
-// Module 17955 (ContentAndSocialSetting)
+// Module 17956 (ContentAndSocialSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FriendsIcon from "FriendsIcon" /* 5901 */;

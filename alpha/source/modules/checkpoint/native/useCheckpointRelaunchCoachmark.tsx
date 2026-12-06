@@ -1,12 +1,12 @@
-// Module ID: 18552
-// Function ID: 18553
+// Module ID: 18553
+// Function ID: 18554
 // Name: useCheckpointRelaunchCoachmark
-// Dependencies: [5, 19, 5032, 1113, 3558, 5019, 12487, 18553, 2]
+// Dependencies: [5, 19, 5032, 1113, 3558, 5019, 12487, 18554, 2]
 // Exports: useCheckpointRelaunchCoachmarkProps
 
-// Module 18552 (useCheckpointRelaunchCoachmark)
+// Module 18553 (useCheckpointRelaunchCoachmark)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 18553 */;
+import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 18554 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -56,7 +56,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               c1(constants.TAKE_ACTION);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = 3;

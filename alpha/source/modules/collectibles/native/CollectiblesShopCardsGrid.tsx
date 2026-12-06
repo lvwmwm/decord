@@ -1,10 +1,10 @@
-// Module ID: 17910
-// Function ID: 17911
+// Module ID: 17911
+// Function ID: 17912
 // Name: CollectiblesShopCardsGrid
-// Dependencies: [19, 17, 8281, 21, 5186, 9458, 8673, 17909, 12, 2]
+// Dependencies: [19, 17, 8281, 21, 5186, 9458, 8673, 17910, 12, 2]
 // Exports: default
 
-// Module 17910 (CollectiblesShopCardsGrid)
+// Module 17911 (CollectiblesShopCardsGrid)
 import _modDef12 from "module_12" /* 12 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8673 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9458 */;
@@ -68,7 +68,7 @@ export default function CollectiblesShopCardsGrid(products) {
   ({ disableBundleStaticBackground: react, muteBundleStaticBackground: closure_4 } = products);
   ({ onScroll, paddingTop, paddingBottom, header } = products);
   const rowContainer = closure_9();
-  let obj = products(17909);
+  let obj = products(17910);
   const cardLayout = obj.useCardLayout();
   const columns = cardLayout.columns;
   const cardWidth = cardLayout.cardWidth;

@@ -1,10 +1,10 @@
-// Module ID: 17943
-// Function ID: 17944
+// Module ID: 17944
+// Function ID: 17945
 // Name: useAdPersonalizationTogglesDisabled
 // Dependencies: [15473, 504, 2]
 // Exports: useAdPersonalizationTogglesDisabled
 
-// Module 17943 (useAdPersonalizationTogglesDisabled)
+// Module 17944 (useAdPersonalizationTogglesDisabled)
 import get_initialized from "get initialized" /* 504 */;
 import AdPersonalizationStore from "AdPersonalizationStore" /* 15473 */;
 import size from "module_2" /* 2 */;

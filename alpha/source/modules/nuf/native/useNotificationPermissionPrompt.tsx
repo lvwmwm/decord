@@ -1,10 +1,10 @@
-// Module ID: 18777
-// Function ID: 18778
+// Module ID: 18778
+// Function ID: 18779
 // Name: useNotificationPermissionPrompt
-// Dependencies: [19, 5028, 5761, 5029, 13260, 504, 5031, 13273, 18778, 18780, 2]
+// Dependencies: [19, 5028, 5761, 5029, 13260, 504, 5031, 13273, 18779, 18781, 2]
 // Exports: default
 
-// Module 18777 (useNotificationPermissionPrompt)
+// Module 18778 (useNotificationPermissionPrompt)
 import NotificationUtilsDefault from "NotificationUtils" /* 13273 */;
 import react from "react" /* 19 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5028 */;
@@ -39,8 +39,8 @@ export default function useNotificationPermissionPrompt() {
       }
     }
   }, items2);
-  const obj3 = stateFromStores(18778);
+  const obj3 = stateFromStores(18779);
   const guildOpenNudge = obj3.useGuildOpenNudge();
-  const obj4 = stateFromStores(18780);
+  const obj4 = stateFromStores(18781);
   const postCallDisconnectNudge = obj4.usePostCallDisconnectNudge();
 };

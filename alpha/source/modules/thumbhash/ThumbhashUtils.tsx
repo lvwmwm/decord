@@ -1,10 +1,10 @@
-// Module ID: 18753
-// Function ID: 18754
+// Module ID: 18754
+// Function ID: 18755
 // Name: ThumbhashUtils
 // Dependencies: [17170, 2]
 // Exports: createThumbhashImageFromPlaceholder
 
-// Module 18753 (ThumbhashUtils)
+// Module 18754 (ThumbhashUtils)
 import _slicedToArray from "_slicedToArray" /* 17170 */;
 import size from "module_2" /* 2 */;
 

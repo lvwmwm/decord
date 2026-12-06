@@ -1,10 +1,10 @@
-// Module ID: 19470
-// Function ID: 19471
+// Module ID: 19471
+// Function ID: 19472
 // Name: FavoritesEmptyState
 // Dependencies: [19, 17, 21, 5186, 575, 13721, 10698, 5706, 5707, 1113, 3920, 5721, 13682, 2]
 // Exports: default
 
-// Module 19470 (FavoritesEmptyState)
+// Module 19471 (FavoritesEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;

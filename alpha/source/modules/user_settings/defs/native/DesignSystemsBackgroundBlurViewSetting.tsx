@@ -1,9 +1,9 @@
-// Module ID: 17807
-// Function ID: 17808
+// Module ID: 17808
+// Function ID: 17809
 // Name: DesignSystemsBackgroundBlurViewSetting
-// Dependencies: [8416, 1071, 11739, 17806, 2]
+// Dependencies: [8416, 1071, 11739, 17807, 2]
 
-// Module 17807 (DesignSystemsBackgroundBlurViewSetting)
+// Module 17808 (DesignSystemsBackgroundBlurViewSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

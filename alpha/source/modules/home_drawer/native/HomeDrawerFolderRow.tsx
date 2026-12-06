@@ -1,10 +1,10 @@
-// Module ID: 18493
-// Function ID: 18494
+// Module ID: 18494
+// Function ID: 18495
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 9015, 5057, 6042, 6045, 5392, 1071, 21, 5186, 504, 10780, 5707, 1113, 18494, 15819, 5365, 2]
+// Dependencies: [19, 17, 9015, 5057, 6042, 6045, 5392, 1071, 21, 5186, 504, 10780, 5707, 1113, 18495, 15819, 5365, 2]
 // Exports: default
 
-// Module 18493 (HomeDrawerFolderRow)
+// Module 18494 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;

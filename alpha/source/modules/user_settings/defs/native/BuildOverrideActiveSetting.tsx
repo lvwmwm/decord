@@ -1,9 +1,9 @@
-// Module ID: 17784
-// Function ID: 17785
+// Module ID: 17785
+// Function ID: 17786
 // Name: BuildOverrideActiveSetting
-// Dependencies: [19, 11697, 21, 17590, 504, 12185, 16719, 5706, 17778, 1113, 2383, 5721, 8038, 10638, 11739, 13775, 2]
+// Dependencies: [19, 11697, 21, 17590, 504, 12185, 16719, 5706, 17779, 1113, 2383, 5721, 8038, 10638, 11739, 13775, 2]
 
-// Module 17784 (BuildOverrideActiveSetting)
+// Module 17785 (BuildOverrideActiveSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2383 from "module_2383" /* 2383 */;
@@ -20,7 +20,7 @@ import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
-const f114252 = () => {
+const f114258 = () => {
   const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
   let tmp;
   if (overrides != null) {
@@ -45,14 +45,14 @@ let obj = {
     let intl2;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f114252);
+    const stateFromStores = obj.useStateFromStores(items, f114258);
     const obj2 = useIsStaffOrDeveloperSettingPredicate;
     const staffOrDeveloperSettingPredicate = obj2.useStaffOrDeveloperSettingPredicate();
     let tmp6Result;
     if (null != stateFromStores) {
       const Stack = tmp(5706).Stack;
       const obj3 = { label: "" + intl.string(_modDef2383.d11XdP) + " ", value: stateFromStores.id };
-      const DevToolsContentSubLabel = tmp(17778).DevToolsContentSubLabel;
+      const DevToolsContentSubLabel = tmp(17779).DevToolsContentSubLabel;
       intl = tmp(1113).intl;
       const _HermesInternal = HermesInternal;
       const items1 = [React3(DevToolsContentSubLabel, obj3), ];
@@ -79,7 +79,7 @@ let obj = {
     let currentBuildOverride;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    return null != obj.useStateFromStores(items, f114252);
+    return null != obj.useStateFromStores(items, f114258);
   }
 };
 const createStaticResult = SettingBuilders.createStatic(obj);

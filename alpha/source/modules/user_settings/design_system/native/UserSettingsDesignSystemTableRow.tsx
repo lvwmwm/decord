@@ -1,10 +1,10 @@
-// Module ID: 17804
-// Function ID: 17805
+// Module ID: 17805
+// Function ID: 17806
 // Name: UserSettingsDesignSystemTableRow
 // Dependencies: [32, 19, 17, 5219, 1389, 1071, 21, 6799, 10638, 504, 1633, 5706, 6890, 5707, 5903, 1416, 1188, 7653, 6798, 6888, 6891, 6811, 15950, 15947, 15948, 15949, 8184, 5734, 2]
 // Exports: default
 
-// Module 17804 (UserSettingsDesignSystemTableRow)
+// Module 17805 (UserSettingsDesignSystemTableRow)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;

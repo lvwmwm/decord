@@ -1,11 +1,11 @@
-// Module ID: 19411
-// Function ID: 19412
+// Module ID: 19412
+// Function ID: 19413
 // Name: snowballStemmer
-// Dependencies: [19412, 2]
+// Dependencies: [19413, 2]
 // Exports: snowballStem
 
-// Module 19411 (snowballStemmer)
-import stem from "stem" /* 19412 */;
+// Module 19412 (snowballStemmer)
+import stem from "stem" /* 19413 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/search/snowballStemmer.tsx");

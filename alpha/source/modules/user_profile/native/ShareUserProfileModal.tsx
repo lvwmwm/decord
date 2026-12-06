@@ -108,7 +108,7 @@ export default function ShareUserProfileModal(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -189,7 +189,7 @@ export default function ShareUserProfileModal(userId) {
               open("SHARE_USER_PROFILE_SUCCESS", obj12);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           _undefined = 3;
           c3 = 1;

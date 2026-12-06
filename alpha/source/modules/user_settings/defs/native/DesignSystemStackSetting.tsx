@@ -1,9 +1,9 @@
-// Module ID: 17826
-// Function ID: 17827
+// Module ID: 17827
+// Function ID: 17828
 // Name: DesignSystemStackSetting
-// Dependencies: [8416, 1071, 11739, 17827, 2]
+// Dependencies: [8416, 1071, 11739, 17828, 2]
 
-// Module 17826 (DesignSystemStackSetting)
+// Module 17827 (DesignSystemStackSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

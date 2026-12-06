@@ -1,15 +1,15 @@
-// Module ID: 18464
-// Function ID: 18465
+// Module ID: 18465
+// Function ID: 18466
 // Name: ChannelAffinitiesV2Store
-// Dependencies: [18465, 504, 572, 2]
+// Dependencies: [18466, 504, 572, 2]
 
-// Module 18464 (ChannelAffinitiesV2Store)
+// Module 18465 (ChannelAffinitiesV2Store)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelAffinitiesV2Constants from "ChannelAffinitiesV2Constants" /* 18465 */;
+import ChannelAffinitiesV2Constants from "ChannelAffinitiesV2Constants" /* 18466 */;
 import size from "module_2" /* 2 */;
 
-const f115911 = (channelId) => {
+const f115918 = (channelId) => {
   const items = [channelId.channelId, channelId];
   return items;
 };
@@ -29,7 +29,7 @@ class ChannelAffinitiesV2Store extends PersistedStore {
       channelAffinities = obj.channelAffinities;
       const self = this;
       const self2 = this;
-      new Map(channelAffinities.map(f115911));
+      new Map(channelAffinities.map(f115918));
     }
   }
   shouldFetch() {
@@ -87,7 +87,7 @@ const obj2 = {
     c2 = false;
     obj.channelAffinities = affineChannels;
     const channelAffinities = obj.channelAffinities;
-    map = new Map(channelAffinities.map(f115911));
+    map = new Map(channelAffinities.map(f115918));
   },
   LOAD_CHANNEL_AFFINITIES_V2_FAILURE: function handleLoadChannelAffinitiesFailure() {
     c2 = false;

@@ -1,10 +1,10 @@
-// Module ID: 19780
-// Function ID: 19781
+// Module ID: 19781
+// Function ID: 19782
 // Name: FramePool
-// Dependencies: [32, 19, 17, 5381, 5382, 21, 5186, 1499, 504, 16305, 14214, 14188, 9837, 19781, 2]
+// Dependencies: [32, 19, 17, 5381, 5382, 21, 5186, 1499, 504, 16305, 14214, 14188, 9837, 19782, 2]
 // Exports: default
 
-// Module 19780 (FramePool)
+// Module 19781 (FramePool)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -29,7 +29,7 @@ function PooledFrame(frame) {
   let _undefined;
   let tmp2;
   let tmp3;
-  const f119976 = () => {
+  const f119983 = () => {
     const obj = { iframeId: makeIframeIdDefault(), proxyTicket };
     return obj;
   };
@@ -38,9 +38,9 @@ function PooledFrame(frame) {
   const id = frame.id;
   const proxyTicket = frame.data.proxyTicket;
   let obj = react;
-  [tmp2, tmp3] = iframeId(react.useState(f119976), 2);
+  [tmp2, tmp3] = iframeId(react.useState(f119983), 2);
   dependencyMap = tmp3;
-  const tmp = iframeId(react.useState(f119976), 2);
+  const tmp = iframeId(react.useState(f119983), 2);
   if (tmp2.proxyTicket !== proxyTicket) {
     let obj2 = { iframeId: proxyTicket(14188)(), proxyTicket };
     tmp3(obj2);
@@ -75,7 +75,7 @@ function PooledFrame(frame) {
   });
   const obj3 = { frame, iframeId, onActivityCrash: callback, presentation: syncExternalStore };
   const tmp11 = jsx;
-  const tmp12 = proxyTicket(19781);
+  const tmp12 = proxyTicket(19782);
   if (syncExternalStore == null) {
     syncExternalStore = { layoutMode: constants.FOCUSED };
     const obj4 = { layoutMode: constants.FOCUSED };

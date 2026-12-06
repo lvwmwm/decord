@@ -1,10 +1,10 @@
-// Module ID: 17909
-// Function ID: 17910
+// Module ID: 17910
+// Function ID: 17911
 // Name: useCardLayout
 // Dependencies: [32, 19, 9458, 1499, 2]
 // Exports: useCardLayout
 
-// Module 17909 (useCardLayout)
+// Module 17910 (useCardLayout)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ export function useCardLayout() {
   let ref;
   let result4;
   let tmp3;
-  const f114539 = () => {
+  const f114545 = () => {
     const obj = ref(dependencyMap[3]);
     return obj.getWindowDimensions().width;
   };
@@ -34,8 +34,8 @@ export function useCardLayout() {
     }
     tmp.current = nativeScrollRef;
   }, []);
-  [tmp3, dependencyMap] = _slicedToArray(react.useState(f114539), 2);
-  const tmp2 = _slicedToArray(react.useState(f114539), 2);
+  [tmp3, dependencyMap] = _slicedToArray(react.useState(f114545), 2);
+  const tmp2 = _slicedToArray(react.useState(f114545), 2);
   const layoutEffect = react.useLayoutEffect(() => {
     const current = ref.current;
     if (current != null) {
@@ -57,7 +57,7 @@ export function useCardLayout() {
     num = 2;
   }
   if (num < 2) {
-    return { columns: num, cardWidth: "isArray", rowWidth: "colors", ref: callback, onLayout: callback1 };
+    return { columns: num, cardWidth: "isArray", rowWidth: "backgroundColor", ref: callback, onLayout: callback1 };
   } else {
     let bound;
     let num2 = 2;

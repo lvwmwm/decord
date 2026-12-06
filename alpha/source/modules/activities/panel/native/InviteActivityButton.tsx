@@ -1,9 +1,9 @@
-// Module ID: 19823
-// Function ID: 19824
+// Module ID: 19824
+// Function ID: 19825
 // Name: InviteActivityButton
-// Dependencies: [19, 7744, 7743, 21, 5616, 19824, 2124, 504, 12109, 5721, 10766, 1113, 2]
+// Dependencies: [19, 7744, 7743, 21, 5616, 19825, 2124, 504, 12109, 5721, 10766, 1113, 2]
 
-// Module 19823 (InviteActivityButton)
+// Module 19824 (InviteActivityButton)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
@@ -31,7 +31,7 @@ const memoResult = react.memo(function InviteActivityButton(applicationId) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activity: stateFromStores };
-      const tmp2 = asyncRequire(19824, dependencyMap.paths);
+      const tmp2 = asyncRequire(19825, dependencyMap.paths);
       openLazy(tmp2, "ActivityInviteSheet-" + stateFromStores.session_id, obj);
     }} icon={stateFromStores(10766)} text={intl.string(tmp(1113).t["OzOM/q"])} accessibilityLabel={intl2.string(tmp(1113).t["OzOM/q"])} variant="secondary-overlay" size="sm" shrink maxFontSizeMultiplier={1} />;
   }

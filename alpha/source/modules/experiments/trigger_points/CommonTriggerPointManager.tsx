@@ -1,11 +1,11 @@
-// Module ID: 20095
-// Function ID: 20096
+// Module ID: 20096
+// Function ID: 20097
 // Name: CommonTriggerPointManager
-// Dependencies: [7562, 20096, 19650, 2]
+// Dependencies: [7562, 20097, 19651, 2]
 
-// Module 20095 (CommonTriggerPointManager)
-import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19650 */;
-import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20096 */;
+// Module 20096 (CommonTriggerPointManager)
+import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19651 */;
+import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20097 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 

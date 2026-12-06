@@ -51,7 +51,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -86,7 +86,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
                 c3(closure_0);
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp19) {
             c4 = 3;

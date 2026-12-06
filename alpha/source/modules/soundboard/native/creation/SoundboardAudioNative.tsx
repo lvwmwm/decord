@@ -1,10 +1,10 @@
-// Module ID: 20437
-// Function ID: 20438
+// Module ID: 20439
+// Function ID: 20440
 // Name: SoundboardAudioNative
 // Dependencies: [32, 5, 19, 17, 1381, 5143, 2]
 // Exports: loadSoundboardAudioPreview, trimSoundboardAudio, useIsSoundboardSoundCreationSupported
 
-// Module 20437 (SoundboardAudioNative)
+// Module 20439 (SoundboardAudioNative)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -37,7 +37,7 @@ let obj = function _checkOpusEncoderAvailable() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -113,7 +113,7 @@ obj = function _isSoundboardSoundCreationSupported() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -215,7 +215,7 @@ export function useIsSoundboardSoundCreationSupported() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -251,7 +251,7 @@ export function useIsSoundboardSoundCreationSupported() {
                 tmp(tmp);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp12) {
             c3 = 3;

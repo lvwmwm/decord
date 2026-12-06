@@ -1,10 +1,10 @@
-// Module ID: 20476
-// Function ID: 20477
+// Module ID: 20478
+// Function ID: 20479
 // Name: useCommandPermissionList
 // Dependencies: [32, 19, 502, 5092, 1389, 5802, 11, 504, 8243, 8245, 8244, 6579, 1113, 2]
 // Exports: default, getCommandPermissionEntryRestrictions
 
-// Module 20476 (useCommandPermissionList)
+// Module 20478 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl6 from "intl" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;

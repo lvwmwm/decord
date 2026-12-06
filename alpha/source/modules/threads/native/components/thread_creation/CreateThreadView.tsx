@@ -1,9 +1,9 @@
-// Module ID: 19314
-// Function ID: 19315
+// Module ID: 19315
+// Function ID: 19316
 // Name: CreateThreadView
-// Dependencies: [5, 32, 19, 17, 8211, 9910, 1071, 21, 5186, 575, 9909, 8234, 7609, 7636, 1633, 7295, 10509, 6740, 19315, 7653, 1113, 19317, 7603, 12850, 12825, 13528, 11582, 1506, 1258, 5567, 5756, 1099, 10940, 19316, 5772, 2]
+// Dependencies: [5, 32, 19, 17, 8211, 9910, 1071, 21, 5186, 575, 9909, 8234, 7609, 7636, 1633, 7295, 10509, 6740, 19316, 7653, 1113, 19318, 7603, 12850, 12825, 13528, 11582, 1506, 1258, 5567, 5756, 1099, 10940, 19317, 5772, 2]
 
-// Module 19314 (CreateThreadView)
+// Module 19315 (CreateThreadView)
 import nativeDefault from "native" /* 575 */;
 import DraftStore from "DraftStore" /* 8211 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8234 */;
@@ -141,7 +141,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -168,7 +168,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
                   ref.current = false;
                   c5 = 0;
                   c7 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
                 v1 = 2;
                 c7 = 1;
@@ -230,7 +230,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
             ref.current = false;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp59) {
           if (0 === c5) {
             c7 = 3;
@@ -269,7 +269,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
   obj9 = { style: tmp.options, children: items7 };
   let obj10 = { style: tmp.optionsInner, children: items6 };
   const obj11 = { style: tmp.threadIconContainer, children: closure_13(tmp2(6740).ThreadIcon, { size: "lg" }) };
-  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19315), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
+  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19316), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
   let tmp23Result = null;
   const tmp25 = closure_7;
   if (!isForumLikeChannelResult) {
@@ -310,7 +310,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
     const obj15 = { style: tmp.border };
     items8 = [tmp23(tmp24, obj15), ];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(threadSettingsDraft(19317).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(threadSettingsDraft(19318).ThreadCreationStarterMessage, obj16);
     tmp22Result = tmp22(tmp24, obj14);
   }
   items7[1] = tmp22Result;

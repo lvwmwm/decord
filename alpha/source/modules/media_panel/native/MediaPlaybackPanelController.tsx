@@ -1,10 +1,10 @@
-// Module ID: 20018
-// Function ID: 20019
+// Module ID: 20019
+// Function ID: 20020
 // Name: MediaPlaybackPanelController
-// Dependencies: [32, 19, 5187, 5034, 7940, 16334, 5384, 11549, 21, 1658, 1633, 19799, 16333, 504, 20019, 2]
+// Dependencies: [32, 19, 5187, 5034, 7940, 16334, 5384, 11549, 21, 1658, 1633, 19800, 16333, 504, 20020, 2]
 // Exports: default
 
-// Module 20018 (MediaPlaybackPanelController)
+// Module 20019 (MediaPlaybackPanelController)
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11549 */;

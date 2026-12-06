@@ -1,9 +1,9 @@
-// Module ID: 19928
-// Function ID: 19929
+// Module ID: 19929
+// Function ID: 19930
 // Name: VoicePanelPreJoinContent
-// Dependencies: [5, 32, 19, 17, 5034, 5390, 15531, 5767, 502, 5035, 2136, 5118, 5391, 1389, 5392, 5397, 11548, 11551, 1071, 15535, 5398, 21, 5186, 11554, 575, 11547, 504, 5849, 7938, 6019, 11870, 5768, 6653, 5707, 1113, 15661, 7615, 5107, 19918, 1499, 1658, 1711, 14179, 14182, 12890, 6808, 19916, 5721, 5714, 1266, 6916, 9239, 5802, 6799, 12925, 11692, 7609, 7636, 1258, 19867, 18616, 19929, 5718, 5247, 5724, 18652, 19931, 2]
+// Dependencies: [5, 32, 19, 17, 5034, 5390, 15531, 5767, 502, 5035, 2136, 5118, 5391, 1389, 5392, 5397, 11548, 11551, 1071, 15535, 5398, 21, 5186, 11554, 575, 11547, 504, 5849, 7938, 6019, 11870, 5768, 6653, 5707, 1113, 15661, 7615, 5107, 19919, 1499, 1658, 1711, 14179, 14182, 12890, 6808, 19917, 5721, 5714, 1266, 6916, 9239, 5802, 6799, 12925, 11692, 7609, 7636, 1258, 19868, 18617, 19930, 5718, 5247, 5724, 18653, 19932, 2]
 
-// Module 19928 (VoicePanelPreJoinContent)
+// Module 19929 (VoicePanelPreJoinContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
@@ -152,7 +152,7 @@ function ActivityInfo(activity) {
   let tmp14;
   let tmp15;
   let tmp8;
-  const f120382 = () => {
+  const f120389 = () => {
     const obj = activity(first[39]);
     return obj.getWindowDimensions().width - 2 * (EDGE_GUTTER + 16);
   };
@@ -172,8 +172,8 @@ function ActivityInfo(activity) {
   const context = react.useContext(analyticsLocations(application[25]));
   const channelId = context.channelId;
   const windowDimensions = context.windowDimensions;
-  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f120382), 2);
-  embeddedActivityJoinability(react.useState(f120382), 2);
+  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f120389), 2);
+  embeddedActivityJoinability(react.useState(f120389), 2);
   const items1 = [closure_31, windowDimensions];
   let c0;
   [tmp10, tmp11] = items1;
@@ -235,7 +235,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -273,7 +273,7 @@ function ActivityInfo(activity) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           c0 = 3;
           throw tmp15;
@@ -829,7 +829,7 @@ const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
   const context = react.useContext(guildId(11547));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18652)(channelId);
+  const tmp2 = guildId(18653)(channelId);
   dependencyMap = tmp2;
   let obj = channelId(504);
   let items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
@@ -874,7 +874,7 @@ const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(19931).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(19932).areVoicePanelPreJoinContentPropsEqual);
   const obj2 = { item: stateFromStores, renderItem };
   return closure_25(channelId(5247).TransitionItem, obj2);
 });

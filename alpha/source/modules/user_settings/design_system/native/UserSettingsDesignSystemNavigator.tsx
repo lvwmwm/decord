@@ -1,10 +1,10 @@
-// Module ID: 17833
-// Function ID: 17834
+// Module ID: 17834
+// Function ID: 17835
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5186, 575, 7984, 5707, 7982, 6890, 6799, 6834, 12207, 15386, 6037, 5721, 7311, 6827, 5754, 17834, 7854, 5706, 6888, 6891, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 7984, 5707, 7982, 6890, 6799, 6834, 12207, 15386, 6037, 5721, 7311, 6827, 5754, 17835, 7854, 5706, 6888, 6891, 2]
 // Exports: default
 
-// Module 17833 (UserSettingsDesignSystemNavigator)
+// Module 17834 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;

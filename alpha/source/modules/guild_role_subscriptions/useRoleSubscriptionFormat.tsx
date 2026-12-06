@@ -1,10 +1,10 @@
-// Module ID: 20670
-// Function ID: 20671
+// Module ID: 20672
+// Function ID: 20673
 // Name: useRoleSubscriptionFormat
 // Dependencies: [19, 5093, 5092, 5057, 17199, 1071, 504, 2]
 // Exports: default
 
-// Module 20670 (useRoleSubscriptionFormat)
+// Module 20672 (useRoleSubscriptionFormat)
 import Constants from "Constants" /* 1071 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17199 */;

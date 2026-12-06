@@ -1,10 +1,10 @@
-// Module ID: 19478
-// Function ID: 19479
+// Module ID: 19479
+// Function ID: 19480
 // Name: getGamePlatform
 // Dependencies: [5570, 15553, 7871, 2]
 // Exports: default
 
-// Module 19478 (getGamePlatform)
+// Module 19479 (getGamePlatform)
 import ActivityTypes from "ActivityTypes" /* 5570 */;
 import isOnXboxDefault from "isOnXbox" /* 15553 */;
 import size from "module_2" /* 2 */;

@@ -22,7 +22,7 @@ let _require, c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f90603 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f90609 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -61,7 +61,7 @@ function getOrderSigningConstraintsError(status) {
                   prop = [];
                 }
                 let orderSigningError = null;
-                if (prop.some(f90603)) {
+                if (prop.some(f90609)) {
                   obj = OrderSigningErrors;
                   orderSigningError = obj.getOrderSigningError(body2);
                 }
@@ -126,7 +126,7 @@ let obj = function _signOrder() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -261,7 +261,7 @@ obj = function _getOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -339,7 +339,7 @@ obj = function _fetchOrderEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -417,7 +417,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c9;
@@ -470,7 +470,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -523,7 +523,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     } else {
                       length = value;
                       c3 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp13) {
                     c3 = 3;
@@ -655,7 +655,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
       prop = [];
     }
     let orderSigningError = null;
-    if (prop.some(f90603)) {
+    if (prop.some(f90609)) {
       let tmp2 = require;
       let tmp3 = dependencyMap;
       obj = OrderSigningErrors;

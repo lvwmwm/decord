@@ -1,16 +1,16 @@
-// Module ID: 19608
-// Function ID: 19609
+// Module ID: 19609
+// Function ID: 19610
 // Name: ChannelSecondaryViewChatNavigator
-// Dependencies: [19, 21, 10582, 5186, 575, 9012, 1381, 10789, 11537, 19018, 5358, 7311, 14581, 9031, 5247, 2]
+// Dependencies: [19, 21, 10582, 5186, 575, 9012, 1381, 10789, 11537, 19019, 5358, 7311, 14581, 9031, 5247, 2]
 // Exports: default
 
-// Module 19608 (ChannelSecondaryViewChatNavigator)
+// Module 19609 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import HeaderShared from "HeaderShared" /* 9012 */;
 import ChannelContainer2 from "ChannelContainer" /* 10789 */;
 import ChatViewDefault from "ChatView" /* 11537 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19018 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19019 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10582 */;

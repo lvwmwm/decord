@@ -1,10 +1,10 @@
-// Module ID: 17886
-// Function ID: 17887
+// Module ID: 17887
+// Function ID: 17888
 // Name: HeroBlock
-// Dependencies: [19, 17, 8281, 1073, 21, 5186, 575, 9500, 9458, 16889, 17887, 17890, 17893, 504, 9650, 17894, 17895, 16974, 7609, 7636, 8673, 17905, 17907, 7603, 17908, 1113, 7569, 2]
+// Dependencies: [19, 17, 8281, 1073, 21, 5186, 575, 9500, 9458, 16889, 17888, 17891, 17894, 504, 9650, 17895, 17896, 16974, 7609, 7636, 8673, 17906, 17908, 7603, 17909, 1113, 7569, 2]
 // Exports: default
 
-// Module 17886 (HeroBlock)
+// Module 17887 (HeroBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp2;
-const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(17905);
+const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(17906);
 function SkeletonLoading(accessibilityLabel) {
   let arr;
   let obj = {
@@ -48,10 +48,10 @@ function OrbsExclusiveHeroHeader(heroBlock) {
   const OrbsArcadeExperiment = OrbsArcadeExperiment2.OrbsArcadeExperiment;
   if (OrbsArcadeExperiment.useConfig({ location: "HeroBlock" }).enabled) {
     const obj2 = { productsTitle: heroBlock.mobileProductsTitle };
-    tmp2Result = tmp2(tmp3(17890), obj2);
+    tmp2Result = tmp2(tmp3(17891), obj2);
   } else {
     const obj = { heroBlock, category };
-    tmp2Result = tmp2(tmp3(17887), obj);
+    tmp2Result = tmp2(tmp3(17888), obj);
   }
   return tmp2Result;
 }

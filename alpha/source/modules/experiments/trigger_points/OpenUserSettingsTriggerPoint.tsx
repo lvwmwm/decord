@@ -1,9 +1,9 @@
-// Module ID: 19650
-// Function ID: 19651
+// Module ID: 19651
+// Function ID: 19652
 // Name: OpenUserSettingsTriggerPoint
 // Dependencies: [5606, 10231, 2]
 
-// Module 19650 (OpenUserSettingsTriggerPoint)
+// Module 19651 (OpenUserSettingsTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5606 */;
 import Helpers from "Helpers" /* 10231 */;
 import size from "module_2" /* 2 */;

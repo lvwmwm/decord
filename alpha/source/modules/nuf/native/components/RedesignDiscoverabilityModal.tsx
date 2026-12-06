@@ -1,9 +1,9 @@
-// Module ID: 20232
-// Function ID: 20233
+// Module ID: 20233
+// Function ID: 20234
 // Name: RedesignDiscoverabilityModal
-// Dependencies: [19, 17, 13559, 1389, 1071, 21, 5186, 575, 6885, 1505, 504, 13566, 1091, 20233, 13587, 13580, 1266, 13579, 7311, 1113, 2]
+// Dependencies: [19, 17, 13559, 1389, 1071, 21, 5186, 575, 6885, 1505, 504, 13566, 1091, 20234, 13587, 13580, 1266, 13579, 7311, 1113, 2]
 
-// Module 20232 (RedesignDiscoverabilityModal)
+// Module 20233 (RedesignDiscoverabilityModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

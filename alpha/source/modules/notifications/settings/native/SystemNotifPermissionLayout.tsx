@@ -1,10 +1,10 @@
-// Module ID: 18014
-// Function ID: 18015
+// Module ID: 18015
+// Function ID: 18016
 // Name: SystemNotifPermissionLayout
-// Dependencies: [5, 32, 19, 13260, 18015, 1071, 6526, 13265, 21, 3270, 5186, 575, 13274, 17480, 504, 1381, 1258, 13266, 13264, 5706, 6801, 10780, 5707, 1113, 5721, 18018, 6540, 13267, 18019, 2]
+// Dependencies: [5, 32, 19, 13260, 18016, 1071, 6526, 13265, 21, 3270, 5186, 575, 13274, 17480, 504, 1381, 1258, 13266, 13264, 5706, 6801, 10780, 5707, 1113, 5721, 18019, 6540, 13267, 18020, 2]
 // Exports: default
 
-// Module 18014 (SystemNotifPermissionLayout)
+// Module 18015 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef3270 from "module_3270" /* 3270 */;
@@ -14,7 +14,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13260 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18015 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18016 */;
 import Constants from "Constants" /* 1071 */;
 import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13265 */;
 import Fragment from "Fragment" /* 21 */;
@@ -207,7 +207,7 @@ export default function SystemNotifPermissionLayout(node) {
             obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -260,11 +260,11 @@ export default function SystemNotifPermissionLayout(node) {
                 } else {
                   c2 = 0;
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp24) {
             if (0 === c2) {

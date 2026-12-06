@@ -1,7 +1,7 @@
 // Module ID: 17760
 // Function ID: 17761
 // Name: PhoenixSetting
-// Dependencies: [1071, 21, 17761, 6815, 8687, 17762, 11739, 1113, 4818, 14502, 17766, 2]
+// Dependencies: [1071, 21, 17761, 6815, 8687, 17762, 11739, 1113, 4818, 14502, 17767, 2]
 
 // Module 17760 (PhoenixSetting)
 import Fragment from "Fragment" /* 21 */;

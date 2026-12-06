@@ -1,10 +1,10 @@
-// Module ID: 20078
-// Function ID: 20079
+// Module ID: 20079
+// Function ID: 20080
 // Name: VoicePermissionManager
-// Dependencies: [6027, 5393, 502, 5035, 2136, 5396, 1071, 6526, 6533, 20079, 5796, 7562, 2]
+// Dependencies: [6027, 5393, 502, 5035, 2136, 5396, 1071, 6526, 6533, 20080, 5796, 7562, 2]
 // Exports: shouldImmediatelyRequestVoicePermissions
 
-// Module 20078 (VoicePermissionManager)
+// Module 20079 (VoicePermissionManager)
 import Constants from "Constants" /* 1071 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6526 */;
@@ -41,7 +41,7 @@ class VoicePermissionManager extends AutomaticLifecycleManager {
     voiceStates = voiceStates.voiceStates;
     const item = voiceStates.forEach(function(item) {
       let userId;
-      const f120789 = (result) => {
+      const f120796 = (result) => {
         const tmp = result;
         if (tmp) {
           closure_1_1(closure_1_2[9])(true);
@@ -64,7 +64,7 @@ class VoicePermissionManager extends AutomaticLifecycleManager {
               if (isSpeakerResult) {
                 const obj4 = NativePermissionUtilsDefault;
                 const permission = obj4.requestPermission(constants2.AUDIO);
-                permission.then(f120789);
+                permission.then(f120796);
                 const tmp17 = importDefault;
                 const tmp18 = dependencyMap;
                 const tmp19 = constants2;
@@ -81,7 +81,7 @@ class VoicePermissionManager extends AutomaticLifecycleManager {
                 if (audienceRequestToSpeakState === useAudienceRequestToSpeakState.RequestToSpeakStates.REQUESTED_TO_SPEAK_AND_AWAITING_USER_ACK) {
                   const obj2 = NativePermissionUtilsDefault;
                   const permission2 = obj2.requestPermission(constants2.AUDIO);
-                  permission2.then(f120789);
+                  permission2.then(f120796);
                   const tmp11 = importDefault;
                   const tmp12 = constants2;
                   if (MediaEngineStore.getMode() === constants.PUSH_TO_TALK) {

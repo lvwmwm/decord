@@ -1,10 +1,10 @@
-// Module ID: 20220
-// Function ID: 20221
+// Module ID: 20221
+// Function ID: 20222
 // Name: NewUserUtils
-// Dependencies: [5, 18054, 7418, 1389, 5760, 13588, 13265, 1071, 13560, 6526, 18102, 13562, 1381, 6540, 18103, 13266, 1244, 18429, 8919, 10616, 572, 1506, 13565, 5754, 20219, 18431, 1099, 13675, 2]
+// Dependencies: [5, 18055, 7418, 1389, 5760, 13588, 13265, 1071, 13560, 6526, 18103, 13562, 1381, 6540, 18104, 13266, 1244, 18430, 8919, 10616, 572, 1506, 13565, 5754, 20220, 18432, 1099, 13675, 2]
 // Exports: continueToNextStep, getKeyForOnboardingStep
 
-// Module 20220 (NewUserUtils)
+// Module 20221 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -18,12 +18,12 @@ import ContactSyncConstants from "ContactSyncConstants" /* 13560 */;
 import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13565 */;
 import NUFConstants from "NUFConstants" /* 13588 */;
 import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13675 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18102 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18429 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18431 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20219 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18103 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18430 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18432 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20220 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18054 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18055 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
 import UserStore from "UserStore" /* 1389 */;
 import NewUserStore from "NewUserStore" /* 5760 */;
@@ -55,7 +55,7 @@ let obj = function _shouldSkipContactSyncStep() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ obj = function _getNextOnboardingStep() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -322,7 +322,7 @@ let closure_18 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     let c3;
@@ -411,7 +411,7 @@ let closure_18 = _asyncToGenerator(async (arg0, value) => {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
           }
@@ -459,7 +459,7 @@ let closure_19 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

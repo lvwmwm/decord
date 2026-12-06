@@ -1,10 +1,10 @@
-// Module ID: 20681
-// Function ID: 20682
+// Module ID: 20683
+// Function ID: 20684
 // Name: GuildRoleSubscriptionTierEditStep
 // Dependencies: [19, 17, 21, 5186, 575, 7567, 5707, 17211, 1113, 1633, 5721, 1505, 2]
 // Exports: default
 
-// Module 20681 (GuildRoleSubscriptionTierEditStep)
+// Module 20683 (GuildRoleSubscriptionTierEditStep)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;

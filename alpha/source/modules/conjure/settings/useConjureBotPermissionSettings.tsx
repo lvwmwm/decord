@@ -1,10 +1,10 @@
-// Module ID: 18938
-// Function ID: 18939
+// Module ID: 18939
+// Function ID: 18940
 // Name: useConjureBotPermissionSettings
 // Dependencies: [32, 5, 19, 5053, 5092, 5057, 5118, 5370, 1071, 504, 7785, 7755, 1083, 7797, 2]
 // Exports: default
 
-// Module 18938 (useConjureBotPermissionSettings)
+// Module 18939 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildRecord from "GuildRecord" /* 5053 */;
@@ -135,7 +135,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -172,7 +172,7 @@ export default function useConjureBotPermissionSettings(arg0) {
                 c2 = 0;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp7) {
             if (0 === c2) {
@@ -259,7 +259,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -316,7 +316,7 @@ export default function useConjureBotPermissionSettings(arg0) {
           c5 = 0;
           closure_1_7(null);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         closure_4 = tmp19;

@@ -1,10 +1,10 @@
-// Module ID: 20737
-// Function ID: 20738
+// Module ID: 20739
+// Function ID: 20740
 // Name: NotificationSettingsModal
-// Dependencies: [109, 19, 17, 5039, 5035, 7555, 5568, 5057, 20305, 5128, 6045, 1389, 1071, 6046, 1081, 21, 5186, 575, 5247, 5567, 5616, 10860, 2124, 7563, 7558, 10859, 6888, 1113, 6891, 6890, 7653, 5707, 1188, 5895, 2194, 6799, 10864, 6811, 13682, 5121, 6697, 5803, 8182, 5706, 10865, 1505, 504, 7556, 7352, 6827, 20738, 10858, 7311, 2]
+// Dependencies: [109, 19, 17, 5039, 5035, 7555, 5568, 5057, 20307, 5128, 6045, 1389, 1071, 6046, 1081, 21, 5186, 575, 5247, 5567, 5616, 10860, 2124, 7563, 7558, 10859, 6888, 1113, 6891, 6890, 7653, 5707, 1188, 5895, 2194, 6799, 10864, 6811, 13682, 5121, 6697, 5803, 8182, 5706, 10865, 1505, 504, 7556, 7352, 6827, 20740, 10858, 7311, 2]
 // Exports: default
 
-// Module 20737 (NotificationSettingsModal)
+// Module 20739 (NotificationSettingsModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -41,7 +41,7 @@ import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7555 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20305 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20307 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import UserStore from "UserStore" /* 1389 */;

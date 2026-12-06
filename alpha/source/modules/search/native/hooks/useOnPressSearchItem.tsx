@@ -1,10 +1,10 @@
-// Module ID: 19358
-// Function ID: 19359
+// Module ID: 19359
+// Function ID: 19360
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8372, 5035, 13184, 9034, 19359, 9033, 1071, 5042, 13169, 13198, 1382, 5897, 1113, 7915, 5895, 1505, 13290, 19360, 13172, 11837, 11845, 1108, 5878, 8837, 7952, 5747, 9052, 2124, 5849, 14987, 6680, 6726, 6627, 1099, 13191, 2]
+// Dependencies: [5, 19, 8372, 5035, 13184, 9034, 19360, 9033, 1071, 5042, 13169, 13198, 1382, 5897, 1113, 7915, 5895, 1505, 13290, 19361, 13172, 11837, 11845, 1108, 5878, 8837, 7952, 5747, 9052, 2124, 5849, 14987, 6680, 6726, 6627, 1099, 13191, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 19358 (useOnPressSearchItem)
+// Module 19359 (useOnPressSearchItem)
 import intl2 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
@@ -15,7 +15,7 @@ import TrackingConstants from "TrackingConstants" /* 9033 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13169 */;
 import TrackingDefault from "Tracking" /* 13191 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13198 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19359 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19360 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationPreviewStore from "ConversationPreviewStore" /* 8372 */;
@@ -66,7 +66,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else {
           value.openGuildVoiceModal(closure_0, "Channel List");
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -234,7 +234,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -301,7 +301,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp9) {
@@ -538,7 +538,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -583,7 +583,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c3 = 3;

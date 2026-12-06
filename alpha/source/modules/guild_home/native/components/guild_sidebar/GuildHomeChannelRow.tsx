@@ -1,10 +1,10 @@
-// Module ID: 18313
-// Function ID: 18314
+// Module ID: 18314
+// Function ID: 18315
 // Name: GuildHomeChannelRow
 // Dependencies: [19, 1071, 5042, 5744, 21, 5186, 575, 1099, 13224, 1113, 15805, 2]
 // Exports: default
 
-// Module 18313 (GuildHomeChannelRow)
+// Module 18314 (GuildHomeChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

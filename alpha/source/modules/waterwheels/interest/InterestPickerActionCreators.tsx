@@ -1,10 +1,10 @@
-// Module ID: 18421
-// Function ID: 18422
+// Module ID: 18422
+// Function ID: 18423
 // Name: InterestPickerActionCreators
 // Dependencies: [572, 2]
-// Exports: markInterestPickerSeen, setInterestPickerOpen, setInterestPickerPicks
+// Exports: setInterestPickerOpen, setInterestPickerPicks
 
-// Module 18421 (InterestPickerActionCreators)
+// Module 18422 (InterestPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -14,10 +14,6 @@ export function setInterestPickerPicks(items) {
   const obj = DispatcherDefault;
   const obj2 = { type: "WATERWHEELS_INTEREST_PICKER_SET_PICKS", gameIds: items };
   obj.dispatch(obj2);
-}
-export function markInterestPickerSeen() {
-  const obj = DispatcherDefault;
-  obj.dispatch({ type: "WATERWHEELS_INTEREST_PICKER_SEEN" });
 }
 export function setInterestPickerOpen(open) {
   const obj = DispatcherDefault;

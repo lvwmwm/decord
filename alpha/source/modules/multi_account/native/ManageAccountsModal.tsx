@@ -1,9 +1,9 @@
-// Module ID: 18567
-// Function ID: 18568
+// Module ID: 18568
+// Function ID: 18569
 // Name: ManageAccountsModal
-// Dependencies: [32, 5, 19, 17, 502, 5243, 1389, 13268, 13269, 18568, 1071, 21, 10582, 5186, 575, 504, 1188, 5615, 1113, 13272, 6808, 17307, 15208, 1658, 5733, 5847, 1258, 7567, 18569, 15216, 13278, 18570, 6805, 8182, 12976, 7311, 9012, 10592, 18073, 5855, 7265, 18072, 2]
+// Dependencies: [32, 5, 19, 17, 502, 5243, 1389, 13268, 13269, 18569, 1071, 21, 10582, 5186, 575, 504, 1188, 5615, 1113, 13272, 6808, 17307, 15208, 1658, 5733, 5847, 1258, 7567, 18570, 15216, 13278, 18571, 6805, 8182, 12976, 7311, 9012, 10592, 18074, 5855, 7265, 18073, 2]
 
-// Module 18567 (ManageAccountsModal)
+// Module 18568 (ManageAccountsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import HeaderShared from "HeaderShared" /* 9012 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10592 */;
 import MultiAccountStore from "MultiAccountStore" /* 13268 */;
 import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13272 */;
-import ManageAccountsConstants from "ManageAccountsConstants" /* 18568 */;
+import ManageAccountsConstants from "ManageAccountsConstants" /* 18569 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -68,7 +68,7 @@ function RemoveMultiAccountUserButton(user) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ function RemoveMultiAccountUserButton(user) {
               obj.removeAccount(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = 3;

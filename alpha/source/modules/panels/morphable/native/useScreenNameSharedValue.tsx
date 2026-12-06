@@ -1,10 +1,10 @@
-// Module ID: 19800
-// Function ID: 19801
+// Module ID: 19801
+// Function ID: 19802
 // Name: useScreenNameSharedValue
 // Dependencies: [19, 5363, 1658, 2]
 // Exports: default
 
-// Module 19800 (useScreenNameSharedValue)
+// Module 19801 (useScreenNameSharedValue)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18598
+// Function ID: 18599
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [109, 19, 1071, 11547, 13781, 18598, 14297, 18599, 18600, 18601, 9889, 6024, 1108, 18603, 1113, 5906, 18604, 18606, 3494, 15672, 10831, 18608, 6738, 10638, 18610, 2]
+// Dependencies: [109, 19, 1071, 11547, 13781, 18599, 14297, 18600, 18601, 18602, 9889, 6024, 1108, 18604, 1113, 5906, 18605, 18607, 3494, 15672, 10831, 18609, 6738, 10638, 18611, 2]
 // Exports: default
 
-// Module 18597 (useVoicePanelDockContextMenuItems)
+// Module 18598 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl6 from "intl" /* 1113 */;
@@ -12,8 +12,8 @@ import _modDef3494 from "module_3494" /* 3494 */;
 import UserPlusIcon from "UserPlusIcon" /* 5906 */;
 import ChatIcon from "ChatIcon" /* 6738 */;
 import SettingsIcon from "SettingsIcon" /* 10638 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18603 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18608 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18604 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18609 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -97,9 +97,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const obj2 = { label: closure_7.text, IconComponent: MobilePhoneShareIcon, action: tmp14.onPress };
       tmp14 = closure_7;
       if (closure_7.isActive) {
-        MobilePhoneShareIcon = tmp15(18604).MobilePhoneXIcon;
+        MobilePhoneShareIcon = tmp15(18605).MobilePhoneXIcon;
       } else {
-        MobilePhoneShareIcon = tmp15(18606).MobilePhoneShareIcon;
+        MobilePhoneShareIcon = tmp15(18607).MobilePhoneShareIcon;
       }
       push2(obj2);
     }

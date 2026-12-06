@@ -1,10 +1,10 @@
-// Module ID: 18204
-// Function ID: 18205
+// Module ID: 18205
+// Function ID: 18206
 // Name: HappeningNowActions
-// Dependencies: [19, 17, 5116, 5057, 5089, 17290, 1071, 21, 5186, 575, 1258, 9131, 18205, 1113, 9174, 18206, 10616, 18207, 13138, 13702, 17291, 5903, 5707, 2]
+// Dependencies: [19, 17, 5116, 5057, 5089, 17290, 1071, 21, 5186, 575, 1258, 9131, 18206, 1113, 9174, 18207, 10616, 18208, 13138, 13702, 17291, 5903, 5707, 2]
 // Exports: HappeningNowCardCreateChannel, HappeningNowCardCustomizeGuild, HappeningNowCardInvite, HappeningNowStudentHubAddServer
 
-// Module 18204 (HappeningNowActions)
+// Module 18205 (HappeningNowActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -16,9 +16,9 @@ import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13138 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13702 */;
 import HappeningNowCardDefault from "HappeningNowCard" /* 17291 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18205 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18206 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18207 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18206 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18207 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18208 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;

@@ -1,10 +1,10 @@
-// Module ID: 19741
-// Function ID: 19742
+// Module ID: 19742
+// Function ID: 19743
 // Name: useHexagonCampaignExpirySheetEligibility
 // Dependencies: [32, 19, 5210, 5761, 1193, 1389, 16180, 5211, 1196, 5214, 5217, 504, 13951, 5245, 16996, 5218, 5019, 16990, 2]
 // Exports: useHexagonCampaignExpirySheetEligibility
 
-// Module 19741 (useHexagonCampaignExpirySheetEligibility)
+// Module 19742 (useHexagonCampaignExpirySheetEligibility)
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 16996 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

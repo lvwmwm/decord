@@ -10,7 +10,7 @@ let fn = () => {
   let handler = function r(arg0, arg1, arg2) {
     let fn;
     let tmp2;
-    const f138867 = function(arg0) {
+    const f138874 = function(arg0) {
       closure_0 = tmp2;
       if (!closure_1[closure_0[closure_0][1][arg0] || arg0]) {
         let _exports;
@@ -19,7 +19,7 @@ let fn = () => {
           closure_1[closure_0[closure_0][1][arg0] || arg0] = obj;
           const first = tmp[tmp2][0];
           const _exports2 = obj.exports;
-          const fn = f138867;
+          const fn = f138874;
           const _exports3 = obj.exports;
           first.call(_exports2, fn, obj, _exports3, closure_0, closure_0, closure_1, closure_2);
         } else {
@@ -64,7 +64,7 @@ let fn = () => {
             arg1[tmp2] = obj;
             let first = arg0[tmp2][0];
             let _exports = obj.exports;
-            fn = f138867;
+            fn = f138874;
             let _exports2 = obj.exports;
             let tmp10 = closure_0;
             let callResult = first.call(_exports, fn, obj, _exports2, tmp10, arg0, arg1, arg2);
@@ -107,7 +107,7 @@ let fn = () => {
           tmp[arg0] = obj;
           let first = tmp2[arg0][0];
           let _exports = obj.exports;
-          fn = f138867;
+          fn = f138874;
           let _exports2 = obj.exports;
           first.call(_exports, fn, obj, _exports2, closure_0, tmp2, tmp, closure_2);
         } else {
@@ -675,7 +675,7 @@ let fn = () => {
           }
           arr2 = this._events[global];
           if (arr2) {
-            item = arr2.forEach(function() { /* body not rendered: F143773 */ });
+            item = arr2.forEach(function() { /* body not rendered: F143781 */ });
           }
           return;
         }
@@ -713,7 +713,7 @@ let fn = () => {
             obj = ExtendedPromise;
             self2 = this;
             self3 = this;
-            promise1 = new ExtendedPromise.Promise(function() { /* body not rendered: F143774 */ });
+            promise1 = new ExtendedPromise.Promise(function() { /* body not rendered: F143782 */ });
             tmp2 = promise1;
             self._promise = promise1;
             tmp3 = global || {};
@@ -721,7 +721,7 @@ let fn = () => {
             self._onReject = tmp3.onReject || obj.defaultOnReject;
             if (obj.shouldCatchExceptions(tmp3)) {
               _promise = self._promise;
-              catchPromise = _promise.catch(function() { /* body not rendered: F143775 */ });
+              catchPromise = _promise.catch(function() { /* body not rendered: F143783 */ });
             }
             _resetStateResult = self._resetState();
           } else {
@@ -814,9 +814,9 @@ let fn = () => {
             tmp2 = ExtendedPromise;
             _Promise = ExtendedPromise.Promise;
             resolveResult = _Promise.resolve();
-            nextPromise = resolveResult.then(function() { /* body not rendered: F143776 */ });
-            nextPromise1 = nextPromise.then(function() { /* body not rendered: F143777 */ });
-            catchPromise = nextPromise1.catch(function() { /* body not rendered: F143778 */ });
+            nextPromise = resolveResult.then(function() { /* body not rendered: F143784 */ });
+            nextPromise1 = nextPromise.then(function() { /* body not rendered: F143785 */ });
+            catchPromise = nextPromise1.catch(function() { /* body not rendered: F143786 */ });
           }
           return self;
         }
@@ -829,9 +829,9 @@ let fn = () => {
             tmp2 = ExtendedPromise;
             _Promise = ExtendedPromise.Promise;
             resolveResult = _Promise.resolve();
-            nextPromise = resolveResult.then(function() { /* body not rendered: F143779 */ });
-            nextPromise1 = nextPromise.then(function() { /* body not rendered: F143780 */ });
-            catchPromise = nextPromise1.catch(function() { /* body not rendered: F143781 */ });
+            nextPromise = resolveResult.then(function() { /* body not rendered: F143787 */ });
+            nextPromise1 = nextPromise.then(function() { /* body not rendered: F143788 */ });
+            catchPromise = nextPromise1.catch(function() { /* body not rendered: F143789 */ });
           }
           return self;
         }
@@ -1268,7 +1268,7 @@ let fn = () => {
         arg0.loadAxo = function loadAxo(arg0) {
           closure_0 = arg0;
           let self = this;
-          const f143792 = function() {
+          const f143800 = function() {
             function sent() {
               if (1 & closure_1_4[0]) {
                 throw closure_1_4[1];
@@ -1276,12 +1276,12 @@ let fn = () => {
                 return closure_1_4[1];
               }
             }
-            const f143786 = function() {
+            const f143794 = function() {
               return this;
             };
             let btSdkVersion = this;
             let minified = function(label) {
-              const f1437892 = function() {
+              const f1437972 = function() {
                 let braintree = this;
                 let VERSION1 = function(arg0) {
                   let combined3;
@@ -1802,7 +1802,7 @@ let fn = () => {
                 let c0 = 2;
                 if (typeof Symbol === "function") {
                   const _Symbol = Symbol;
-                  obj[Symbol.iterator] = f143786;
+                  obj[Symbol.iterator] = f143794;
                 }
                 return obj;
               };
@@ -1888,7 +1888,7 @@ let fn = () => {
                   if (undefined === minified) {
                     c2 = true;
                   }
-                  let f143789 = f1437892;
+                  let f143797 = f1437972;
                   const self7 = this;
                   const self8 = this;
                   let promise = new Promise(function(fn, arg1) {
@@ -1896,7 +1896,7 @@ let fn = () => {
                     let closure_1 = arg1;
                     function fulfilled(result) {
                       try {
-                        step(f143789.next(result));
+                        step(f143797.next(result));
                       } catch (tmp5) {
                         closure_1(tmp5);
                       }
@@ -1904,7 +1904,7 @@ let fn = () => {
                     let iter = fulfilled;
                     function rejected(arg0) {
                       try {
-                        step(f143789.throw(arg0));
+                        step(f143797.throw(arg0));
                       } catch (tmp5) {
                         closure_1(tmp5);
                       }
@@ -1964,7 +1964,7 @@ let fn = () => {
                           let flag = true;
                           c2 = true;
                         }
-                        f143789 = f1437892;
+                        f143797 = f1437972;
                         let self3 = this;
                         let self4 = this;
                         const promise3 = new Promise(function(fn, arg1) {
@@ -1972,7 +1972,7 @@ let fn = () => {
                           let closure_1 = arg1;
                           function fulfilled(result) {
                             try {
-                              step(f143789.next(result));
+                              step(f143797.next(result));
                             } catch (tmp5) {
                               closure_1(tmp5);
                             }
@@ -1980,7 +1980,7 @@ let fn = () => {
                           let iter = fulfilled;
                           function rejected(arg0) {
                             try {
-                              step(f143789.throw(arg0));
+                              step(f143797.throw(arg0));
                             } catch (tmp5) {
                               closure_1(tmp5);
                             }
@@ -2030,7 +2030,7 @@ let fn = () => {
                         if (undefined === minified) {
                           c2 = true;
                         }
-                        f143789 = f1437892;
+                        f143797 = f1437972;
                         let self5 = this;
                         let self6 = this;
                         const promise4 = new Promise(function(fn, arg1) {
@@ -2038,7 +2038,7 @@ let fn = () => {
                           let closure_1 = arg1;
                           function fulfilled(result) {
                             try {
-                              step(f143789.next(result));
+                              step(f143797.next(result));
                             } catch (tmp5) {
                               closure_1(tmp5);
                             }
@@ -2046,7 +2046,7 @@ let fn = () => {
                           let iter = fulfilled;
                           function rejected(arg0) {
                             try {
-                              step(f143789.throw(arg0));
+                              step(f143797.throw(arg0));
                             } catch (tmp5) {
                               closure_1(tmp5);
                             }
@@ -2542,7 +2542,7 @@ let fn = () => {
             let c0 = 2;
             if (typeof Symbol === "function") {
               let _Symbol = Symbol;
-              obj[Symbol.iterator] = f143786;
+              obj[Symbol.iterator] = f143794;
             }
             return obj;
           };
@@ -2551,7 +2551,7 @@ let fn = () => {
             let closure_1 = arg1;
             function fulfilled(result) {
               try {
-                step(f143789.next(result));
+                step(f143797.next(result));
               } catch (tmp5) {
                 closure_1(tmp5);
               }
@@ -2559,7 +2559,7 @@ let fn = () => {
             let iter = fulfilled;
             function rejected(arg0) {
               try {
-                step(f143789.throw(arg0));
+                step(f143797.throw(arg0));
               } catch (tmp5) {
                 closure_1(tmp5);
               }
@@ -3031,7 +3031,7 @@ let fn = () => {
               if (flag) {
                 if (self.limitBroadcastToFramesArray) {
                   result = self.targetFramesAsWindows();
-                  item = result.forEach(function() { /* body not rendered: F143795 */ });
+                  item = result.forEach(function() { /* body not rendered: F143803 */ });
                   flag = true;
                 } else {
                   obj1 = { origin: null, frame: null };
@@ -3057,7 +3057,7 @@ let fn = () => {
           closure_0 = fn;
           closure_1 = arg1;
           self = this;
-          promise = new Framebus.Promise(function() { /* body not rendered: F143796 */ });
+          promise = new Framebus.Promise(function() { /* body not rendered: F143804 */ });
           return promise;
         }
         on(arg0, arg1) {
@@ -3076,7 +3076,7 @@ let fn = () => {
             if (flag) {
               fn = arg1;
               if (self.hasAdditionalChecksForOnListeners) {
-                fn = function d() { /* body not rendered: F143797 */ };
+                fn = function d() { /* body not rendered: F143805 */ };
               }
               listeners = self.listeners;
               obj = { eventName: null, handler: null, originalHandler: null };
@@ -3193,8 +3193,8 @@ let fn = () => {
         targetFramesAsWindows() {
           if (this.limitBroadcastToFramesArray) {
             targetFrames = this.targetFrames;
-            mapped = targetFrames.map(function() { /* body not rendered: F143798 */ });
-            found = mapped.filter(function() { /* body not rendered: F143799 */ });
+            mapped = targetFrames.map(function() { /* body not rendered: F143806 */ });
+            found = mapped.filter(function() { /* body not rendered: F143807 */ });
           } else {
             found = [];
           }
@@ -3207,7 +3207,7 @@ let fn = () => {
             result = self.targetFramesAsWindows();
             tmp = globalThis;
             _Boolean = Boolean;
-            return Boolean(result.find(function() { /* body not rendered: F143800 */ }));
+            return Boolean(result.find(function() { /* body not rendered: F143808 */ }));
           } else {
             flag = true;
             return true;
@@ -3911,7 +3911,7 @@ let fn = () => {
             obj4 = { method: "get", endpoint: "payment_methods/amex_rewards_balance", data: null };
             obj4.data = tmp9;
             requestResult = _client.request(obj4);
-            catchPromise = requestResult.catch(function() { /* body not rendered: F138930 */ });
+            catchPromise = requestResult.catch(function() { /* body not rendered: F138937 */ });
           } else {
             tmp = globalThis;
             _Promise = Promise;
@@ -3942,7 +3942,7 @@ let fn = () => {
             obj4.paymentMethodNonce = global.nonce;
             obj1.data = obj4;
             requestResult = _client.request(obj1);
-            catchPromise = requestResult.catch(function() { /* body not rendered: F138931 */ });
+            catchPromise = requestResult.catch(function() { /* body not rendered: F138938 */ });
           } else {
             tmp = globalThis;
             _Promise = Promise;
@@ -4031,7 +4031,7 @@ let fn = () => {
             resolved = Promise.resolve();
           } else {
             _createPromise = self._createPromise;
-            fn = function() { /* body not rendered: F138934 */ };
+            fn = function() { /* body not rendered: F138941 */ };
             resolved = _createPromise.then(fn.bind(self));
           }
           return resolved;
@@ -4056,7 +4056,7 @@ let fn = () => {
             result = self._createPaymentRequestSynchronously(global);
           } else {
             _waitForClientResult = self._waitForClient();
-            fn = function() { /* body not rendered: F138935 */ };
+            fn = function() { /* body not rendered: F138942 */ };
             result = _waitForClientResult.then(fn.bind(self));
           }
           return result;
@@ -4068,7 +4068,7 @@ let fn = () => {
           tmp = applePayWeb.merchantCapabilities || ["supports3DS"];
           obj.merchantCapabilities = tmp;
           supportedNetworks = applePayWeb.supportedNetworks;
-          obj.supportedNetworks = supportedNetworks.map(function() { /* body not rendered: F138936 */ });
+          obj.supportedNetworks = supportedNetworks.map(function() { /* body not rendered: F138943 */ });
           return Object.assign({}, obj, global);
         }
         performValidation(arg0) {
@@ -4078,9 +4078,9 @@ let fn = () => {
           if (global) {
             if (global.validationURL) {
               _waitForClientResult = self._waitForClient();
-              nextPromise = _waitForClientResult.then(function() { /* body not rendered: F138937 */ });
-              nextPromise1 = nextPromise.then(function() { /* body not rendered: F138938 */ });
-              catchPromise = nextPromise1.catch(function() { /* body not rendered: F138939 */ });
+              nextPromise = _waitForClientResult.then(function() { /* body not rendered: F138944 */ });
+              nextPromise1 = nextPromise.then(function() { /* body not rendered: F138945 */ });
+              catchPromise = nextPromise1.catch(function() { /* body not rendered: F138946 */ });
             }
             return catchPromise;
           }
@@ -4095,9 +4095,9 @@ let fn = () => {
           self = this;
           if (global.token) {
             _waitForClientResult = self._waitForClient();
-            nextPromise = _waitForClientResult.then(function() { /* body not rendered: F138940 */ });
-            nextPromise1 = nextPromise.then(function() { /* body not rendered: F138941 */ });
-            catchPromise = nextPromise1.catch(function() { /* body not rendered: F138942 */ });
+            nextPromise = _waitForClientResult.then(function() { /* body not rendered: F138947 */ });
+            nextPromise1 = nextPromise.then(function() { /* body not rendered: F138948 */ });
+            catchPromise = nextPromise1.catch(function() { /* body not rendered: F138949 */ });
           } else {
             tmp = globalThis;
             _Promise = Promise;
@@ -4382,7 +4382,7 @@ let fn = () => {
               if ("api" in tmp) {
                 str5 = tmp.api;
               }
-              let obj = { method: tmp.method, graphQL: str5._graphQL, timeout: tmp.timeout, metadata: str5._configuration.analyticsMetadata, url: _clientApiBaseUrl + tmp.endpoint, sendAnalyticsEvent() { /* body not rendered: F143803 */ } };
+              let obj = { method: tmp.method, graphQL: str5._graphQL, timeout: tmp.timeout, metadata: str5._configuration.analyticsMetadata, url: _clientApiBaseUrl + tmp.endpoint, sendAnalyticsEvent() { /* body not rendered: F143811 */ } };
               let obj2 = str5;
               if ("clientApi" === str5) {
                 _clientApiBaseUrl = obj2._clientApiBaseUrl;
@@ -4405,7 +4405,7 @@ let fn = () => {
                 const obj7 = { Authorization: `Bearer ${_configuration.authorizationFingerprint || _configuration.authorization}`, "Braintree-Version": endpoint };
                 obj.headers = obj7;
               }
-              obj2._request(obj, function() { /* body not rendered: F143804 */ });
+              obj2._request(obj, function() { /* body not rendered: F143812 */ });
             }
           });
           tmp = promise;
@@ -4804,7 +4804,7 @@ let fn = () => {
         let supportedCardBrands3;
         let supportedCardBrands4;
         let supportedFeatures;
-        const f138960 = (arr, item) => {
+        const f138967 = (arr, item) => {
           let combined = arr;
           const tmp = closure_0;
           if (closure_0.hasOwnProperty(item)) {
@@ -4833,7 +4833,7 @@ let fn = () => {
               obj.applePayWeb = clientConfiguration.applePayWeb;
               const supportedCardBrands = clientConfiguration.applePayWeb.supportedCardBrands;
               closure_0 = closure_3;
-              obj.applePayWeb.supportedNetworks = supportedCardBrands.reduce(f138960, []);
+              obj.applePayWeb.supportedNetworks = supportedCardBrands.reduce(f138967, []);
               delete obj.applePayWeb["supportedCardBrands"];
             }
             if (clientConfiguration.fastlane) {
@@ -4849,7 +4849,7 @@ let fn = () => {
             if (clientConfiguration.creditCard) {
               const challenges = clientConfiguration.creditCard.challenges;
               obj.challenges = challenges.map((item) => item.toLowerCase());
-              const obj5 = { supportedCardTypes: supportedCardBrands1.reduce(f138960, []) };
+              const obj5 = { supportedCardTypes: supportedCardBrands1.reduce(f138967, []) };
               supportedCardBrands1 = clientConfiguration.creditCard.supportedCardBrands;
               closure_0 = closure_2;
               obj.creditCards = obj5;
@@ -4862,7 +4862,7 @@ let fn = () => {
               obj.threeDSecureEnabled = false;
             }
             if (clientConfiguration.googlePay) {
-              const obj7 = { displayName: clientConfiguration.googlePay.displayName, enabled: true, environment: str2.toLowerCase(), googleAuthorizationFingerprint: clientConfiguration.googlePay.googleAuthorization, paypalClientId: clientConfiguration.googlePay.paypalClientId, supportedNetworks: supportedCardBrands2.reduce(f138960, []) };
+              const obj7 = { displayName: clientConfiguration.googlePay.displayName, enabled: true, environment: str2.toLowerCase(), googleAuthorizationFingerprint: clientConfiguration.googlePay.googleAuthorization, paypalClientId: clientConfiguration.googlePay.paypalClientId, supportedNetworks: supportedCardBrands2.reduce(f138967, []) };
               supportedCardBrands2 = clientConfiguration.googlePay.supportedCardBrands;
               closure_0 = closure_5;
               str2 = clientConfiguration.googlePay.environment;
@@ -4888,13 +4888,13 @@ let fn = () => {
               obj.unionPay = obj9;
             }
             if (clientConfiguration.visaCheckout) {
-              const obj10 = { apikey: clientConfiguration.visaCheckout.apiKey, encryptionKey: clientConfiguration.visaCheckout.encryptionKey, externalClientId: clientConfiguration.visaCheckout.externalClientId, supportedCardTypes: supportedCardBrands3.reduce(f138960, []) };
+              const obj10 = { apikey: clientConfiguration.visaCheckout.apiKey, encryptionKey: clientConfiguration.visaCheckout.encryptionKey, externalClientId: clientConfiguration.visaCheckout.externalClientId, supportedCardTypes: supportedCardBrands3.reduce(f138967, []) };
               supportedCardBrands3 = clientConfiguration.visaCheckout.supportedCardBrands;
               closure_0 = closure_4;
               obj.visaCheckout = obj10;
             }
             if (clientConfiguration.masterpass) {
-              const obj11 = { merchantCheckoutId: clientConfiguration.masterpass.merchantCheckoutId, supportedNetworks: supportedCardBrands4.reduce(f138960, []) };
+              const obj11 = { merchantCheckoutId: clientConfiguration.masterpass.merchantCheckoutId, supportedNetworks: supportedCardBrands4.reduce(f138967, []) };
               supportedCardBrands4 = clientConfiguration.masterpass.supportedCardBrands;
               closure_0 = closure_6;
               obj.masterpass = obj11;
@@ -5055,14 +5055,14 @@ let fn = () => {
   obj[101] = items100;
   const items101 = [
     (arg0, arg1, arg2) => {
-      const f138961 = (field) => {
+      const f138968 = (field) => {
 
       };
       function addFieldError(arr, message, fieldErrors) {
         let obj2;
         const first = arr[0];
         if (1 !== arr.length) {
-          const item = fieldErrors.forEach(f138961);
+          const item = fieldErrors.forEach(f138968);
           const tmp5 = obj2;
           if (!tmp5) {
             obj2 = { field: first, fieldErrors: [] };
@@ -5091,7 +5091,7 @@ let fn = () => {
               let obj2;
               const first = substr[0];
               if (1 !== substr.length) {
-                const item = arr3.forEach(f138961);
+                const item = arr3.forEach(f138968);
                 const tmp6 = obj2;
                 if (!tmp6) {
                   obj2 = { field: first, fieldErrors: [] };
@@ -5102,7 +5102,7 @@ let fn = () => {
                 let obj3;
                 const first1 = substr1[0];
                 if (1 !== substr1.length) {
-                  const item1 = fieldErrors.forEach(f138961);
+                  const item1 = fieldErrors.forEach(f138968);
                   const tmp14 = obj3;
                   if (!tmp14) {
                     obj3 = { field: first1, fieldErrors: [] };
@@ -5374,8 +5374,8 @@ let fn = () => {
             features = this._config.features;
             closure_0 = module;
             tmp7 = closure_1;
-            someResult = features.some(function() { /* body not rendered: F138962 */ });
-            someResult1 = closure_1.some(function() { /* body not rendered: F143812 */ });
+            someResult = features.some(function() { /* body not rendered: F138969 */ });
+            someResult1 = closure_1.some(function() { /* body not rendered: F143820 */ });
             tmp9 = !someResult1 && someResult;
             tmp4 = tmp9;
           }
@@ -5436,7 +5436,7 @@ let fn = () => {
               obj = {};
               const _Object = Object;
               const keys = Object.keys(tmp6);
-              item = keys.forEach(f138963);
+              item = keys.forEach(f138970);
               obj[tmp] = obj;
             } else if (typeof _data[item] === "number") {
               const _String = String;
@@ -7593,7 +7593,7 @@ let fn = () => {
             resolved = Promise.resolve();
           } else {
             _createPromise = self._createPromise;
-            fn = function() { /* body not rendered: F138977 */ };
+            fn = function() { /* body not rendered: F138984 */ };
             resolved = _createPromise.then(fn.bind(self));
           }
           return resolved;
@@ -7622,7 +7622,7 @@ let fn = () => {
           closure_0 = _getDefaultConfigResult;
           if (global.allowedPaymentMethods) {
             prop = global.allowedPaymentMethods;
-            item = prop.forEach(function() { /* body not rendered: F138978 */ });
+            item = prop.forEach(function() { /* body not rendered: F138985 */ });
           }
           return assign({}, _getDefaultConfigResult, global);
         }
@@ -7631,7 +7631,7 @@ let fn = () => {
           closure_0 = global;
           if (this._useDeferredClient) {
             _waitForClientResult = self._waitForClient();
-            fn = function() { /* body not rendered: F138979 */ };
+            fn = function() { /* body not rendered: F138986 */ };
             nextPromise = _waitForClientResult.then(fn.bind(self));
           } else {
             nextPromise = self._createPaymentDataRequestSyncronously(global);
@@ -7658,8 +7658,8 @@ let fn = () => {
           closure_0 = global;
           self = this;
           resolved = Promise.resolve();
-          nextPromise = resolved.then(function() { /* body not rendered: F138980 */ });
-          return nextPromise.catch(function() { /* body not rendered: F138981 */ });
+          nextPromise = resolved.then(function() { /* body not rendered: F138987 */ });
+          return nextPromise.catch(function() { /* body not rendered: F138988 */ });
         }
         teardown() {
           tmp = closure_2(this, closure_7(GooglePayment.prototype));
@@ -8032,7 +8032,7 @@ let fn = () => {
               tmp15 = tmp14;
               self._bus = tmp14;
               _destructor = self._destructor;
-              result = _destructor.registerFunctionForTeardown(function() { /* body not rendered: F138986 */ });
+              result = _destructor.registerFunctionForTeardown(function() { /* body not rendered: F138993 */ });
               tmp17 = closure_19;
               sendEvent = closure_19.sendEvent;
               _clientPromise = self._clientPromise;
@@ -8045,46 +8045,46 @@ let fn = () => {
               }
               _Object2 = Object;
               keys = Object.keys(global.fields);
-              fn = function() { /* body not rendered: F138987 */ };
+              fn = function() { /* body not rendered: F138994 */ };
               item = keys.forEach(fn.bind(self));
               if (self._merchantConfigurationOptions.styles) {
                 _Object3 = Object;
                 keys1 = Object.keys(self._merchantConfigurationOptions.styles);
-                item1 = keys1.forEach(function() { /* body not rendered: F138988 */ });
+                item1 = keys1.forEach(function() { /* body not rendered: F138995 */ });
               }
               _bus = self._bus;
               tmp22 = events;
-              onResult = _bus.on(events.REMOVE_FOCUS_INTERCEPTS, function() { /* body not rendered: F138989 */ });
+              onResult = _bus.on(events.REMOVE_FOCUS_INTERCEPTS, function() { /* body not rendered: F138996 */ });
               _bus2 = self._bus;
               tmp24 = closure_28;
               obj10 = { onRemoveFocusIntercepts: null, onTriggerInputFocus: null };
-              obj10.onRemoveFocusIntercepts = function onRemoveFocusIntercepts() { /* body not rendered: F138990 */ };
-              obj10.onTriggerInputFocus = function onTriggerInputFocus() { /* body not rendered: F138991 */ };
+              obj10.onRemoveFocusIntercepts = function onRemoveFocusIntercepts() { /* body not rendered: F138997 */ };
+              obj10.onTriggerInputFocus = function onTriggerInputFocus() { /* body not rendered: F138998 */ };
               onResult1 = _bus2.on(events.TRIGGER_FOCUS_CHANGE, closure_28.createFocusChangeHandler(tmp, obj10));
               _bus3 = self._bus;
-              onResult2 = _bus3.on(events.READY_FOR_CLIENT, function() { /* body not rendered: F138992 */ });
+              onResult2 = _bus3.on(events.READY_FOR_CLIENT, function() { /* body not rendered: F138999 */ });
               _bus4 = self._bus;
-              onResult3 = _bus4.on(events.CARD_FORM_ENTRY_HAS_BEGUN, function() { /* body not rendered: F138993 */ });
+              onResult3 = _bus4.on(events.CARD_FORM_ENTRY_HAS_BEGUN, function() { /* body not rendered: F139000 */ });
               _bus5 = self._bus;
-              onResult4 = _bus5.on(events.BIN_AVAILABLE, function() { /* body not rendered: F138994 */ });
+              onResult4 = _bus5.on(events.BIN_AVAILABLE, function() { /* body not rendered: F139001 */ });
               _setTimeout = setTimeout;
               tmp29 = INTEGRATION_TIMEOUT_MS;
-              closure_1 = setTimeout(function() { /* body not rendered: F138995 */ }, INTEGRATION_TIMEOUT_MS);
+              closure_1 = setTimeout(function() { /* body not rendered: F139002 */ }, INTEGRATION_TIMEOUT_MS);
               _Promise = Promise;
               allPromises = Promise.all(items);
-              nextPromise = allPromises.then(function() { /* body not rendered: F138996 */ });
+              nextPromise = allPromises.then(function() { /* body not rendered: F139003 */ });
               _bus6 = self._bus;
-              onResult5 = _bus6.on(events.FRAME_READY, function() { /* body not rendered: F138997 */ });
+              onResult5 = _bus6.on(events.FRAME_READY, function() { /* body not rendered: F139004 */ });
               _bus7 = self._bus;
               closure_0 = obj;
-              fn2 = function() { /* body not rendered: F143822 */ };
+              fn2 = function() { /* body not rendered: F143830 */ };
               onResult6 = _bus7.on(events.INPUT_EVENT, fn2.bind(self));
               _destructor2 = self._destructor;
-              result1 = _destructor2.registerFunctionForTeardown(function() { /* body not rendered: F138998 */ });
+              result1 = _destructor2.registerFunctionForTeardown(function() { /* body not rendered: F139005 */ });
               _destructor3 = self._destructor;
-              result2 = _destructor3.registerFunctionForTeardown(function() { /* body not rendered: F138999 */ });
+              result2 = _destructor3.registerFunctionForTeardown(function() { /* body not rendered: F139006 */ });
               _destructor4 = self._destructor;
-              result3 = _destructor4.registerFunctionForTeardown(function() { /* body not rendered: F139000 */ });
+              result3 = _destructor4.registerFunctionForTeardown(function() { /* body not rendered: F139007 */ });
               return;
             }
           }
@@ -8094,7 +8094,7 @@ let fn = () => {
         }
         _setupLabelFocus(arg0, arg1) {
           closure_0 = global;
-          triggerFocus = function triggerFocus() { /* body not rendered: F139001 */ };
+          triggerFocus = function triggerFocus() { /* body not rendered: F139008 */ };
           self = this;
           obj = closure_23(module);
           if (null != module.id) {
@@ -8119,7 +8119,7 @@ let fn = () => {
             str = "label";
             combined1 = obj3.concat(closure_14(module, "label"));
             closure_1 = combined1;
-            found = combined1.filter(function() { /* body not rendered: F139002 */ });
+            found = combined1.filter(function() { /* body not rendered: F139009 */ });
             closure_1 = found;
             num = 0;
             closure_2 = 0;
@@ -8137,14 +8137,14 @@ let fn = () => {
               } while (sum < length);
             }
             _destructor = this._destructor;
-            result = _destructor.registerFunctionForTeardown(function() { /* body not rendered: F139003 */ });
+            result = _destructor.registerFunctionForTeardown(function() { /* body not rendered: F139010 */ });
           }
           return;
         }
         _getAnyFieldContainer() {
           self = this;
           keys = Object.keys(this._fields);
-          return keys.reduce(function() { /* body not rendered: F139004 */ }, null);
+          return keys.reduce(function() { /* body not rendered: F139011 */ }, null);
         }
         _cleanUpFocusIntercepts() {
           self = this;
@@ -8158,7 +8158,7 @@ let fn = () => {
             first = closure_14(self._getAnyFieldContainer(), "form")[0];
             if (first) {
               tmp5 = closure_28;
-              fn = function() { /* body not rendered: F139005 */ };
+              fn = function() { /* body not rendered: F139012 */ };
               result = closure_28.removeExtraFocusElements(first, fn.bind(self));
             } else {
               _bus = self._bus;
@@ -8179,22 +8179,22 @@ let fn = () => {
             self = this;
             global.details.invalidFields = {};
             invalidFieldKeys = global.details.invalidFieldKeys;
-            fn = function() { /* body not rendered: F139006 */ };
+            fn = function() { /* body not rendered: F139013 */ };
             item = invalidFieldKeys.forEach(fn.bind(this));
           }
           return;
         }
         getChallenges() {
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(function() { /* body not rendered: F139007 */ });
+          return _clientPromise.then(function() { /* body not rendered: F139014 */ });
         }
         getSupportedCardTypes() {
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(function() { /* body not rendered: F139008 */ });
+          return _clientPromise.then(function() { /* body not rendered: F139015 */ });
         }
         teardown() {
           self = this;
-          promise = new Promise(function() { /* body not rendered: F139009 */ });
+          promise = new Promise(function() { /* body not rendered: F139016 */ });
           return promise;
         }
         tokenize(arg0) {
@@ -8203,7 +8203,7 @@ let fn = () => {
           if (!global) {
             closure_0 = {};
           }
-          promise = new Promise(function() { /* body not rendered: F139010 */ });
+          promise = new Promise(function() { /* body not rendered: F139017 */ });
           return promise;
         }
         addClass(arg0, arg1) {
@@ -8380,7 +8380,7 @@ let fn = () => {
           } else {
             self = this;
             self2 = this;
-            rejectResult = new _Promise(function() { /* body not rendered: F139011 */ });
+            rejectResult = new _Promise(function() { /* body not rendered: F139018 */ });
           }
           return rejectResult;
         }
@@ -8509,7 +8509,7 @@ let fn = () => {
                 tmp13 = globalThis;
                 _setTimeout = setTimeout;
                 num = 5;
-                timerId = setTimeout(function() { /* body not rendered: F139012 */ }, 5);
+                timerId = setTimeout(function() { /* body not rendered: F139019 */ }, 5);
               }
             } else {
               tmp6 = closure_7;
@@ -9159,7 +9159,7 @@ let fn = () => {
     (arg0, arg1, arg2) => {
       module.exports = function camelCaseToSnakeCase(arr) {
         let reduced;
-        const f139020 = (arr) => {
+        const f139027 = (arr) => {
           let closure_0 = arr;
           reduced = undefined;
           let tmp = reduced;
@@ -9171,20 +9171,20 @@ let fn = () => {
             let _Array = Array;
             if (Array.isArray(arr)) {
               let items = [];
-              let item = arr.forEach(f139020);
+              let item = arr.forEach(f139027);
               reduced = items;
             } else {
               reduced = arr;
               if (typeof arr === "object") {
                 let _Object = Object;
                 let keys = Object.keys(arr);
-                reduced = keys.reduce(f139021, {});
+                reduced = keys.reduce(f139028, {});
               }
             }
           }
           arr = push(reduced);
         };
-        const f139021 = (acc, item) => {
+        const f139028 = (acc, item) => {
           let str = item.replace(/([a-z\d])([A-Z])/g, "$1_$2");
           let str2 = str.replace(/([A-Z]+)([A-Z][a-z\d]+)/g, "$1_$2");
           let formatted = str2.toLowerCase();
@@ -9200,14 +9200,14 @@ let fn = () => {
               let _Array = Array;
               if (Array.isArray(arr)) {
                 let items = [];
-                item = arr.forEach(f139020);
+                item = arr.forEach(f139027);
                 reduced = items;
               } else {
                 reduced = arr;
                 if (typeof arr === "object") {
                   let _Object = Object;
                   let keys = Object.keys(arr);
-                  reduced = keys.reduce(f139021, {});
+                  reduced = keys.reduce(f139028, {});
                 }
               }
             }
@@ -9224,14 +9224,14 @@ let fn = () => {
           const _Array = Array;
           if (Array.isArray(arr)) {
             const items = [];
-            const item = arr.forEach(f139020);
+            const item = arr.forEach(f139027);
             reduced = items;
           } else {
             reduced = arr;
             if (typeof arr === "object") {
               const _Object = Object;
               const keys = Object.keys(arr);
-              reduced = keys.reduce(f139021, {});
+              reduced = keys.reduce(f139028, {});
             }
           }
         }
@@ -9428,7 +9428,7 @@ let fn = () => {
             flag = true;
             self._isTearingDown = true;
             tmp = closure_0;
-            fn = function() { /* body not rendered: F139026 */ };
+            fn = function() { /* body not rendered: F139033 */ };
             tmp2 = closure_0(self._teardownRegistry, fn.bind(self));
           }
           return;
@@ -10585,8 +10585,8 @@ let fn = () => {
         _initialize() {
           self = this;
           _client = this._client;
-          closure_2 = setTimeout(function() { /* body not rendered: F139042 */ }, INTEGRATION_TIMEOUT_MS);
-          promise = new Promise(function() { /* body not rendered: F139043 */ });
+          closure_2 = setTimeout(function() { /* body not rendered: F139049 */ }, INTEGRATION_TIMEOUT_MS);
+          promise = new Promise(function() { /* body not rendered: F139050 */ });
           return promise;
         }
         startPayment(arg0) {
@@ -10954,7 +10954,7 @@ let fn = () => {
               _isRedirectFlow = self._isRedirectFlow;
             }
             if (!_isRedirectFlow) {
-              self._startPaymentCallback = self._createStartPaymentCallback(function() { /* body not rendered: F139044 */ }, function() { /* body not rendered: F139045 */ });
+              self._startPaymentCallback = self._createStartPaymentCallback(function() { /* body not rendered: F139051 */ }, function() { /* body not rendered: F139052 */ });
               _frameService = self._frameService;
               num15 = size.width;
               open = _frameService.open;
@@ -10970,8 +10970,8 @@ let fn = () => {
             obj21 = { method: "post", endpoint: "local_payments/create", data: null };
             obj21.data = obj1;
             requestResult = _client.request(obj21);
-            nextPromise = requestResult.then(function() { /* body not rendered: F139046 */ });
-            catchPromise = nextPromise.catch(function() { /* body not rendered: F139047 */ });
+            nextPromise = requestResult.then(function() { /* body not rendered: F139053 */ });
+            catchPromise = nextPromise.catch(function() { /* body not rendered: F139054 */ });
             rejectResult = tmp62;
           }
           return rejectResult;
@@ -11017,8 +11017,8 @@ let fn = () => {
                 request = _client.request;
                 obj.data = self._formatTokenizeData(queryItems);
                 requestResult = request(obj);
-                nextPromise = requestResult.then(function() { /* body not rendered: F139048 */ });
-                rejectResult = nextPromise.catch(function() { /* body not rendered: F139049 */ });
+                nextPromise = requestResult.then(function() { /* body not rendered: F139055 */ });
+                rejectResult = nextPromise.catch(function() { /* body not rendered: F139056 */ });
               }
             }
             return rejectResult;
@@ -11052,7 +11052,7 @@ let fn = () => {
           closure_1 = module;
           self = this;
           _client = this._client;
-          return function() { /* body not rendered: F139050 */ };
+          return function() { /* body not rendered: F139057 */ };
         }
         _formatTokenizePayload(arg0) {
           first = {};
@@ -11235,7 +11235,7 @@ let fn = () => {
         }
         _initialize() {
           self = this;
-          promise = new Promise(function() { /* body not rendered: F139053 */ });
+          promise = new Promise(function() { /* body not rendered: F139060 */ });
           return promise;
         }
         tokenize(arg0) {
@@ -11274,7 +11274,7 @@ let fn = () => {
               } else {
                 self = this;
                 self2 = this;
-                rejectResult = new _Promise(function() { /* body not rendered: F139054 */ });
+                rejectResult = new _Promise(function() { /* body not rendered: F139061 */ });
               }
             }
             return rejectResult;
@@ -11295,14 +11295,14 @@ let fn = () => {
           obj1.requestToken = obj4;
           obj.data = obj1;
           requestResult = _client.request(obj);
-          nextPromise = requestResult.then(function() { /* body not rendered: F139055 */ });
-          return nextPromise.catch(function() { /* body not rendered: F139056 */ });
+          nextPromise = requestResult.then(function() { /* body not rendered: F139062 */ });
+          return nextPromise.catch(function() { /* body not rendered: F139063 */ });
         }
         _createFrameOpenHandler(arg0, arg1) {
           closure_0 = global;
           closure_1 = module;
           self = this;
-          return window.popupBridge ? (function() { /* body not rendered: F139057 */ }) : (function() { /* body not rendered: F139058 */ });
+          return window.popupBridge ? (function() { /* body not rendered: F139064 */ }) : (function() { /* body not rendered: F139065 */ });
         }
         _tokenizeMasterpass(arg0) {
           self = this;
@@ -11325,7 +11325,7 @@ let fn = () => {
           } else {
             items = [, , ];
             ({ oauth_verifier: arr[0], oauth_token: arr[1], checkout_resource_url: arr[2] } = global);
-            if (items.some(function() { /* body not rendered: F143840 */ })) {
+            if (items.some(function() { /* body not rendered: F143848 */ })) {
               tmp2 = closure_4;
               str = "masterpass.tokenization.closed.missing-payload";
               sendEventResult1 = closure_4.sendEvent(self._client, "masterpass.tokenization.closed.missing-payload");
@@ -11349,8 +11349,8 @@ let fn = () => {
               obj1.masterpassCard = obj4;
               obj.data = obj1;
               requestResult = _client.request(obj);
-              nextPromise = requestResult.then(function() { /* body not rendered: F139059 */ });
-              reject2Result = nextPromise.catch(function() { /* body not rendered: F139060 */ });
+              nextPromise = requestResult.then(function() { /* body not rendered: F139066 */ });
+              reject2Result = nextPromise.catch(function() { /* body not rendered: F139067 */ });
             }
           }
           return reject2Result;
@@ -11363,7 +11363,7 @@ let fn = () => {
         }
         teardown() {
           self = this;
-          promise = new Promise(function() { /* body not rendered: F139061 */ });
+          promise = new Promise(function() { /* body not rendered: F139068 */ });
           return promise;
         }
       }
@@ -11495,7 +11495,7 @@ let fn = () => {
           self._googleMerchantId = "18278000977346790994";
           self._supportedPaymentMethods = self._constructDefaultSupportedPaymentMethods();
           keys = Object.keys(self._supportedPaymentMethods);
-          fn = function() { /* body not rendered: F139065 */ };
+          fn = function() { /* body not rendered: F139072 */ };
           self._defaultSupportedPaymentMethods = keys.map(fn.bind(self));
           obj1 = { channel: self._componentId };
           tmp2 = new closure_2(obj1);
@@ -11518,7 +11518,7 @@ let fn = () => {
             obj1 = { supportedMethods: "basic-card", data: null };
             obj5 = { supportedNetworks: null };
             supportedCardTypes = creditCards.supportedCardTypes;
-            obj5.supportedNetworks = supportedCardTypes.reduce(function() { /* body not rendered: F139066 */ }, []);
+            obj5.supportedNetworks = supportedCardTypes.reduce(function() { /* body not rendered: F139073 */ }, []);
             obj1.data = obj5;
             obj.basicCard = obj1;
           }
@@ -11552,7 +11552,7 @@ let fn = () => {
             _Promise = Promise;
             self = this;
             self2 = this;
-            rejectResult = new Promise(function() { /* body not rendered: F139067 */ });
+            rejectResult = new Promise(function() { /* body not rendered: F139074 */ });
           }
           return rejectResult;
         }
@@ -11587,7 +11587,7 @@ let fn = () => {
         tokenize(arg0) {
           closure_0 = global;
           self = this;
-          promise = new Promise(function() { /* body not rendered: F139068 */ });
+          promise = new Promise(function() { /* body not rendered: F139075 */ });
           return promise;
         }
         canMakePayment(arg0) {
@@ -11596,7 +11596,7 @@ let fn = () => {
           if (window.PaymentRequest) {
             if (global.supportedPaymentMethods) {
               prop = global.supportedPaymentMethods;
-              item = prop.forEach(function() { /* body not rendered: F139069 */ });
+              item = prop.forEach(function() { /* body not rendered: F139076 */ });
               tmp6 = supportedMethods;
               if (tmp6) {
                 _Promise3 = Promise;
@@ -11621,7 +11621,7 @@ let fn = () => {
             _Promise2 = Promise;
             self = this;
             self2 = this;
-            rejectResult = new Promise(function() { /* body not rendered: F139070 */ });
+            rejectResult = new Promise(function() { /* body not rendered: F139077 */ });
           } else {
             tmp2 = closure_0;
             str = "payment-request.can-make-payment.not-available";
@@ -11920,11 +11920,11 @@ let fn = () => {
           }
           obj4 = { authorization: global.authorization, client: global.client, debug: global.debug, assetsUrl: closure_3.create(global.authorization), name: "PayPal Checkout" };
           obj5 = closure_2.create(obj4);
-          fn = function() { /* body not rendered: F139074 */ };
+          fn = function() { /* body not rendered: F139081 */ };
           self._clientPromise = obj5.then(fn.bind(self));
           if (global.client) {
             _clientPromise = self._clientPromise;
-            fn2 = function() { /* body not rendered: F139075 */ };
+            fn2 = function() { /* body not rendered: F139082 */ };
             nextPromise = _clientPromise.then(fn2.bind(self));
           } else {
             tmp4 = globalThis;
@@ -11939,12 +11939,12 @@ let fn = () => {
           tmp = new closure_4();
           closure_1 = tmp;
           configuration = global.getConfiguration();
-          closure_2 = setTimeout(function() { /* body not rendered: F139076 */ }, INTEGRATION_TIMEOUT_MS);
+          closure_2 = setTimeout(function() { /* body not rendered: F139083 */ }, INTEGRATION_TIMEOUT_MS);
           obj._assetsUrl = `${tmp2.gatewayConfiguration.paypal.assetsUrl}/web/3.112.1`;
           obj._isDebug = configuration.isDebug;
           obj._loadingFrameUrl = `${`${obj._assetsUrl}/html/paypal-landing-frame`}${closure_12(obj._isDebug)}.html`;
           obj1 = { name: "braintreepaypallanding", dispatchFrameUrl: `${`${obj._assetsUrl}/html/dispatch-frame`}${closure_12(obj._isDebug)}.html`, openFrameUrl: obj._loadingFrameUrl };
-          fn = function() { /* body not rendered: F139077 */ };
+          fn = function() { /* body not rendered: F139084 */ };
           obj3 = closure_9.create(obj1, fn.bind(obj));
           return tmp;
         }
@@ -11959,7 +11959,7 @@ let fn = () => {
               str = "paypal-checkout.createPayment";
               sendEventResult = closure_0.sendEvent(this._clientPromise, "paypal-checkout.createPayment");
               result = this._createPaymentResource(global);
-              nextPromise = result.then(function() { /* body not rendered: F139078 */ });
+              nextPromise = result.then(function() { /* body not rendered: F139085 */ });
             }
             return nextPromise;
           }
@@ -11987,8 +11987,8 @@ let fn = () => {
             sendEventResult = closure_0.sendEvent(self._clientPromise, "paypal-checkout.credit.offered");
           }
           _clientPromise = self._clientPromise;
-          nextPromise = _clientPromise.then(function() { /* body not rendered: F139079 */ });
-          return nextPromise.catch(function() { /* body not rendered: F139080 */ });
+          nextPromise = _clientPromise.then(function() { /* body not rendered: F139086 */ });
+          return nextPromise.catch(function() { /* body not rendered: F139087 */ });
         }
         updatePayment(arg0) {
           self = this;
@@ -12004,8 +12004,8 @@ let fn = () => {
                 str3 = "paypal-checkout.updatePayment";
                 sendEventResult = sendEvent(_clientPromise, "paypal-checkout.updatePayment");
                 _clientPromise1 = self._clientPromise;
-                nextPromise = _clientPromise1.then(function() { /* body not rendered: F139081 */ });
-                catchPromise = nextPromise.catch(function() { /* body not rendered: F139082 */ });
+                nextPromise = _clientPromise1.then(function() { /* body not rendered: F139088 */ });
+                catchPromise = nextPromise.catch(function() { /* body not rendered: F139089 */ });
               } else {
                 str = "paypal-checkout.updatePayment.inconsistent-currencies";
                 sendEventResult1 = sendEvent(_clientPromise, "paypal-checkout.updatePayment.inconsistent-currencies");
@@ -12063,7 +12063,7 @@ let fn = () => {
             reject2Result = reject2(tmp21);
           } else {
             tmp = closure_17;
-            item = closure_17.forEach(function() { /* body not rendered: F139083 */ });
+            item = closure_17.forEach(function() { /* body not rendered: F139090 */ });
             tmp3 = assign;
             if (tmp3) {
               tmp9 = globalThis;
@@ -12094,9 +12094,9 @@ let fn = () => {
               str = "paypal-checkout.startVaultInitiatedCheckout.started";
               sendEventResult1 = closure_0.sendEvent(self._clientPromise, "paypal-checkout.startVaultInitiatedCheckout.started");
               result = self._waitForVaultInitiatedCheckoutDependencies();
-              nextPromise = result.then(function() { /* body not rendered: F139084 */ });
-              catchPromise = nextPromise.catch(function() { /* body not rendered: F139085 */ });
-              reject2Result = catchPromise.then(function() { /* body not rendered: F139086 */ });
+              nextPromise = result.then(function() { /* body not rendered: F139091 */ });
+              catchPromise = nextPromise.catch(function() { /* body not rendered: F139092 */ });
+              reject2Result = catchPromise.then(function() { /* body not rendered: F139093 */ });
             }
           }
           return reject2Result;
@@ -12127,7 +12127,7 @@ let fn = () => {
               str5 = "0.7";
               self._modalBackdrop.style.opacity = "0.7";
               _modalBackdrop2 = self._modalBackdrop;
-              fn = function() { /* body not rendered: F139087 */ };
+              fn = function() { /* body not rendered: F139094 */ };
               str6 = "click";
               listener = _modalBackdrop2.addEventListener("click", fn.bind(self));
             }
@@ -12155,23 +12155,23 @@ let fn = () => {
             sendEventResult = closure_0.sendEvent(self._clientPromise, "paypal-checkout.startVaultInitiatedCheckout.canceled.by-merchant");
           }
           result = self._waitForVaultInitiatedCheckoutDependencies();
-          fn = function() { /* body not rendered: F139088 */ };
+          fn = function() { /* body not rendered: F139095 */ };
           return result.then(fn.bind(self));
         }
         focusVaultInitiatedCheckoutWindow() {
           result = this._waitForVaultInitiatedCheckoutDependencies();
-          fn = function() { /* body not rendered: F139089 */ };
+          fn = function() { /* body not rendered: F139096 */ };
           return result.then(fn.bind(this));
         }
         _createFrameServiceCallback(arg0) {
           closure_0 = global;
           self = this;
-          return function() { /* body not rendered: F139090 */ };
+          return function() { /* body not rendered: F139097 */ };
         }
         _waitForVaultInitiatedCheckoutDependencies() {
           self = this;
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(function() { /* body not rendered: F139091 */ });
+          return _clientPromise.then(function() { /* body not rendered: F139098 */ });
         }
         _constructVaultCheckutUrl(arg0) {
           text = `${this._assetsUrl}/html/${global}`;
@@ -12190,13 +12190,13 @@ let fn = () => {
           obj.vault = flag;
           sendEventResult = closure_0.sendEvent(self._clientPromise, "paypal-checkout.tokenization.started");
           _clientPromise = self._clientPromise;
-          nextPromise = _clientPromise.then(function() { /* body not rendered: F139092 */ });
-          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139093 */ });
-          return nextPromise1.catch(function() { /* body not rendered: F139094 */ });
+          nextPromise = _clientPromise.then(function() { /* body not rendered: F139099 */ });
+          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139100 */ });
+          return nextPromise1.catch(function() { /* body not rendered: F139101 */ });
         }
         getClientId() {
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(function() { /* body not rendered: F139095 */ });
+          return _clientPromise.then(function() { /* body not rendered: F139102 */ });
         }
         loadPayPalSDK(arg0) {
           closure_0 = global;
@@ -12238,9 +12238,9 @@ let fn = () => {
             tmp3.intent = str3 || "authorize";
             tmp3.currency = tmp3.currency || "USD";
           }
-          self._paypalScript.onload = function onload() { /* body not rendered: F139096 */ };
+          self._paypalScript.onload = function onload() { /* body not rendered: F139103 */ };
           keys = Object.keys(tmp);
-          fn = function() { /* body not rendered: F139097 */ };
+          fn = function() { /* body not rendered: F139104 */ };
           item = keys.forEach(fn.bind(self));
           if (tmp3["client-id"]) {
             _Promise = Promise;
@@ -12248,9 +12248,9 @@ let fn = () => {
           } else {
             resolved = self.getClientId();
           }
-          fn2 = function() { /* body not rendered: F139098 */ };
+          fn2 = function() { /* body not rendered: F139105 */ };
           nextPromise = resolved.then(fn2.bind(self));
-          fn3 = function() { /* body not rendered: F139099 */ };
+          fn3 = function() { /* body not rendered: F139106 */ };
           return promise.then(fn3.bind(self));
         }
         _attachPreloadPixel(arg0) {
@@ -12361,7 +12361,7 @@ let fn = () => {
           everyResult = !currency;
           if (currency) {
             shippingOptions = global.shippingOptions;
-            everyResult = shippingOptions.every(function() { /* body not rendered: F139100 */ });
+            everyResult = shippingOptions.every(function() { /* body not rendered: F139107 */ });
           }
           return everyResult;
         }
@@ -12505,8 +12505,8 @@ let fn = () => {
             removeChildResult = parentNode.removeChild(self._paypalScript);
           }
           _frameServicePromise = self._frameServicePromise;
-          catchPromise = _frameServicePromise.catch(function() { /* body not rendered: F139101 */ });
-          return catchPromise.then(function() { /* body not rendered: F139102 */ });
+          catchPromise = _frameServicePromise.catch(function() { /* body not rendered: F139108 */ });
+          return catchPromise.then(function() { /* body not rendered: F139109 */ });
         }
       }
       handler = global("../lib/analytics");
@@ -12555,7 +12555,7 @@ let fn = () => {
           promise = new Promise((arg0) => {
             _self = arg0;
             const obj = { name: constants.LANDING_FRAME_NAME, dispatchFrameUrl: `${`${closure_0._assetsUrl}/html/dispatch-frame`}${closure_1_3(closure_0._isDebug)}.html`, openFrameUrl: _self._loadingFrameUrl };
-            self.create(obj, function() { /* body not rendered: F143849 */ });
+            self.create(obj, function() { /* body not rendered: F143857 */ });
           });
           return promise;
         }
@@ -13004,16 +13004,16 @@ let fn = () => {
           self = this;
           obj = { authorization: global.authorization, client: global.client, debug: global.debug, assetsUrl: closure_1.create(global.authorization), name: "PreferredPaymentMethods" };
           obj1 = closure_2.create(obj);
-          this._clientPromise = obj1.catch(function() { /* body not rendered: F139117 */ });
+          this._clientPromise = obj1.catch(function() { /* body not rendered: F139124 */ });
           sendEventResult = closure_0.sendEvent(this._clientPromise, "preferred-payment-methods.initialized");
           return Promise.resolve(this);
         }
         fetchPreferredPaymentMethods() {
           self = this;
           _clientPromise = this._clientPromise;
-          nextPromise = _clientPromise.then(function() { /* body not rendered: F139118 */ });
-          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139119 */ });
-          return nextPromise1.catch(function() { /* body not rendered: F139120 */ });
+          nextPromise = _clientPromise.then(function() { /* body not rendered: F139125 */ });
+          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139126 */ });
+          return nextPromise1.catch(function() { /* body not rendered: F139127 */ });
         }
       }
       const globalResult = global("@braintree/wrap-promise");
@@ -13231,15 +13231,15 @@ let fn = () => {
               if (MANDATE_TYPE_ENUM.includes(global.mandateType)) {
                 tmp12 = closure_3;
                 mandate = closure_3.createMandate(self._client, tmp);
-                nextPromise = mandate.then(function() { /* body not rendered: F139130 */ });
+                nextPromise = mandate.then(function() { /* body not rendered: F139137 */ });
                 if (self._isRedirectFlow) {
                   tmp14 = globalThis;
                   _Promise2 = Promise;
                   resolved = Promise.resolve();
                 } else {
-                  nextPromise1 = nextPromise.then(function() { /* body not rendered: F139131 */ });
-                  nextPromise2 = nextPromise1.then(function() { /* body not rendered: F139132 */ });
-                  resolved = nextPromise2.catch(function() { /* body not rendered: F139133 */ });
+                  nextPromise1 = nextPromise.then(function() { /* body not rendered: F139138 */ });
+                  nextPromise2 = nextPromise1.then(function() { /* body not rendered: F139139 */ });
+                  resolved = nextPromise2.catch(function() { /* body not rendered: F139140 */ });
                 }
                 rejectResult = resolved;
               } else {
@@ -13403,7 +13403,7 @@ let fn = () => {
             resolved = Promise.resolve();
           } else {
             _createPromise = self._createPromise;
-            fn = function() { /* body not rendered: F139137 */ };
+            fn = function() { /* body not rendered: F139144 */ };
             resolved = _createPromise.then(fn.bind(self));
           }
           return resolved;
@@ -13430,11 +13430,11 @@ let fn = () => {
             result1 = self._formatVerifyCardOptions(global);
             closure_0 = result1;
             _formatLookupDataResult = self._formatLookupData(result1);
-            nextPromise = _formatLookupDataResult.then(function() { /* body not rendered: F139138 */ });
-            nextPromise1 = nextPromise.then(function() { /* body not rendered: F139139 */ });
-            nextPromise2 = nextPromise1.then(function() { /* body not rendered: F139140 */ });
-            nextPromise3 = nextPromise2.then(function() { /* body not rendered: F139141 */ });
-            rejectResult = nextPromise3.catch(function() { /* body not rendered: F139142 */ });
+            nextPromise = _formatLookupDataResult.then(function() { /* body not rendered: F139145 */ });
+            nextPromise1 = nextPromise.then(function() { /* body not rendered: F139146 */ });
+            nextPromise2 = nextPromise1.then(function() { /* body not rendered: F139147 */ });
+            nextPromise3 = nextPromise2.then(function() { /* body not rendered: F139148 */ });
+            rejectResult = nextPromise3.catch(function() { /* body not rendered: F139149 */ });
           }
           return rejectResult;
         }
@@ -13462,7 +13462,7 @@ let fn = () => {
           self = this;
           closure_2 = `payment_methods/${global}/three_d_secure/lookup`;
           _waitForClientResult = this._waitForClient();
-          return _waitForClientResult.then(function() { /* body not rendered: F139143 */ });
+          return _waitForClientResult.then(function() { /* body not rendered: F139150 */ });
         }
         _existsAndIsNumeric(arg0) {
           isArray = null == global;
@@ -13546,7 +13546,7 @@ let fn = () => {
           self._verifyCardPromisePlus = _verifyCardPromisePlus;
           result = self._handleLookupResponse(global, obj);
           prop = self._verifyCardPromisePlus;
-          return prop.then(function() { /* body not rendered: F139144 */ });
+          return prop.then(function() { /* body not rendered: F139151 */ });
         }
         _handleLookupResponse(arg0, arg1) {
           acsUrl = global.lookup;
@@ -13689,7 +13689,7 @@ let fn = () => {
           obj = { channel: tmp, verifyDomain: lookupResponse };
           obj2 = new closure_8(obj);
           closure_4 = `${`${this._assetsUrl}/html/three-d-secure-authentication-complete-frame.html?channel=`}${encodeURIComponent(tmp)}&`;
-          onResult = obj2.on(closure_13, function() { /* body not rendered: F139145 */ });
+          onResult = obj2.on(closure_13, function() { /* body not rendered: F139152 */ });
           onResult1 = obj2.on(closure_11.AUTHENTICATION_COMPLETE, global.handleAuthResponse);
           return obj2;
         }
@@ -13847,7 +13847,7 @@ let fn = () => {
           closure_0 = global;
           setUpEventListeners = closure_0.prototype.setUpEventListeners;
           callResult = setUpEventListeners.call(self, global);
-          onResult = self.on(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, function() { /* body not rendered: F139146 */ });
+          onResult = self.on(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, function() { /* body not rendered: F139153 */ });
           return;
         }
         _createCardinalConfigurationOptions(arg0) {
@@ -13858,7 +13858,7 @@ let fn = () => {
         }
         _addV1IframeToPage() {
           obj = { element: this._v1Modal };
-          _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, function() { /* body not rendered: F139147 */ });
+          _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, function() { /* body not rendered: F139154 */ });
           return;
         }
         _setupFrameworkSpecificListeners() {
@@ -13918,7 +13918,7 @@ let fn = () => {
                 tmp13 = InlineIframeFramework;
                 obj = { element: null };
                 obj.element = element;
-                _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, function() { /* body not rendered: F139148 */ });
+                _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, function() { /* body not rendered: F139155 */ });
               }
             }
           }
@@ -13963,7 +13963,7 @@ let fn = () => {
         _createIframe(arg0) {
           closure_0 = global;
           self = this;
-          obj = { nonce: global.nonce, lookupResponse: global.lookupResponse, showLoader: global.showLoader, handleAuthResponse() { /* body not rendered: F139149 */ } };
+          obj = { nonce: global.nonce, lookupResponse: global.lookupResponse, showLoader: global.showLoader, handleAuthResponse() { /* body not rendered: F139156 */ } };
           _setupV1ElementsResult = this._setupV1Elements(obj);
           return this._v1Iframe;
         }
@@ -13972,7 +13972,7 @@ let fn = () => {
           _v1Bus = this._v1Bus;
           teardownResult = _v1Bus.teardown();
           removeFrameResult = module.removeFrame();
-          fn = function() { /* body not rendered: F139150 */ };
+          fn = function() { /* body not rendered: F139157 */ };
           tmp3 = closure_1(fn.bind(this))();
           return;
         }
@@ -13998,7 +13998,7 @@ let fn = () => {
           self = this;
           _formatLookupData = closure_0.prototype._formatLookupData;
           callResult = _formatLookupData.call(this, global);
-          return callResult.then(function() { /* body not rendered: F139151 */ });
+          return callResult.then(function() { /* body not rendered: F139158 */ });
         }
         _presentChallenge(arg0, arg1) {
           obj = { showLoader: module.showLoader, lookupResponse: global.lookup, nonce: global.paymentMethod.nonce, removeFrame: module.removeFrame };
@@ -14035,13 +14035,13 @@ let fn = () => {
         }
         setUpEventListeners(arg0) {
           closure_0 = global;
-          onResult = this.on(SongbirdFramework.events.LOOKUP_COMPLETE, function() { /* body not rendered: F139152 */ });
-          onResult1 = this.on(SongbirdFramework.events.CUSTOMER_CANCELED, function() { /* body not rendered: F139153 */ });
-          onResult2 = this.on(SongbirdFramework.events["UI.CLOSE"], function() { /* body not rendered: F139154 */ });
-          onResult3 = this.on(SongbirdFramework.events["UI.RENDER"], function() { /* body not rendered: F139155 */ });
-          onResult4 = this.on(SongbirdFramework.events["UI.RENDERHIDDEN"], function() { /* body not rendered: F139156 */ });
-          onResult5 = this.on(SongbirdFramework.events["UI.LOADING.CLOSE"], function() { /* body not rendered: F139157 */ });
-          onResult6 = this.on(SongbirdFramework.events["UI.LOADING.RENDER"], function() { /* body not rendered: F139158 */ });
+          onResult = this.on(SongbirdFramework.events.LOOKUP_COMPLETE, function() { /* body not rendered: F139159 */ });
+          onResult1 = this.on(SongbirdFramework.events.CUSTOMER_CANCELED, function() { /* body not rendered: F139160 */ });
+          onResult2 = this.on(SongbirdFramework.events["UI.CLOSE"], function() { /* body not rendered: F139161 */ });
+          onResult3 = this.on(SongbirdFramework.events["UI.RENDER"], function() { /* body not rendered: F139162 */ });
+          onResult4 = this.on(SongbirdFramework.events["UI.RENDERHIDDEN"], function() { /* body not rendered: F139163 */ });
+          onResult5 = this.on(SongbirdFramework.events["UI.LOADING.CLOSE"], function() { /* body not rendered: F139164 */ });
+          onResult6 = this.on(SongbirdFramework.events["UI.LOADING.RENDER"], function() { /* body not rendered: F139165 */ });
           return;
         }
         prepareLookup(arg0) {
@@ -14049,17 +14049,17 @@ let fn = () => {
           closure_1 = assign({}, global);
           self = this;
           dfReferenceId = this.getDfReferenceId();
-          nextPromise = dfReferenceId.then(function() { /* body not rendered: F139159 */ });
-          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139160 */ });
-          catchPromise = nextPromise1.catch(function() { /* body not rendered: F139161 */ });
-          nextPromise2 = catchPromise.then(function() { /* body not rendered: F139162 */ });
-          return nextPromise2.then(function() { /* body not rendered: F139163 */ });
+          nextPromise = dfReferenceId.then(function() { /* body not rendered: F139166 */ });
+          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139167 */ });
+          catchPromise = nextPromise1.catch(function() { /* body not rendered: F139168 */ });
+          nextPromise2 = catchPromise.then(function() { /* body not rendered: F139169 */ });
+          return nextPromise2.then(function() { /* body not rendered: F139170 */ });
         }
         initializeChallengeWithLookupResponse(arg0, arg1) {
           closure_0 = global;
           closure_1 = module;
           setupSongbirdResult = this.setupSongbird();
-          fn = function() { /* body not rendered: F139164 */ };
+          fn = function() { /* body not rendered: F139171 */ };
           return setupSongbirdResult.then(fn.bind(this));
         }
         handleSongbirdError(arg0) {
@@ -14077,7 +14077,7 @@ let fn = () => {
           closure_1 = Date.now();
           Cardinal = window.Cardinal;
           triggerResult = Cardinal.trigger("bin.process", global);
-          return triggerResult.then(function() { /* body not rendered: F139165 */ });
+          return triggerResult.then(function() { /* body not rendered: F139172 */ });
         }
         transformBillingAddress(arg0, arg1) {
           tmp = module;
@@ -14102,13 +14102,13 @@ let fn = () => {
           return element;
         }
         _createV1IframeModal(arg0) {
-          closeHandler = function closeHandler() { /* body not rendered: F139166 */ };
+          closeHandler = function closeHandler() { /* body not rendered: F139173 */ };
           result = this._createV1IframeModalElement(global);
           closure_0 = result;
           element = result.querySelector("[data-braintree-v1-fallback-close-button]");
           element1 = result.querySelector("[data-braintree-v1-fallback-backdrop]");
           self = this;
-          this._onV1Keyup = function _onV1Keyup() { /* body not rendered: F139167 */ };
+          this._onV1Keyup = function _onV1Keyup() { /* body not rendered: F139174 */ };
           if (element) {
             str = "click";
             listener = element.addEventListener("click", closeHandler);
@@ -14145,8 +14145,8 @@ let fn = () => {
             str = "reason-unknown";
             self._v2SetupFailureReason = "reason-unknown";
             _loadCardinalScriptResult = self._loadCardinalScript(obj);
-            nextPromise = _loadCardinalScriptResult.then(function() { /* body not rendered: F139168 */ });
-            catchPromise = nextPromise.catch(function() { /* body not rendered: F139169 */ });
+            nextPromise = _loadCardinalScriptResult.then(function() { /* body not rendered: F139175 */ });
+            catchPromise = nextPromise.catch(function() { /* body not rendered: F139176 */ });
           }
           return self._songbirdPromise;
         }
@@ -14154,9 +14154,9 @@ let fn = () => {
           closure_0 = global;
           self = this;
           _waitForClientResult = this._waitForClient();
-          nextPromise = _waitForClientResult.then(function() { /* body not rendered: F139170 */ });
-          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139171 */ });
-          return nextPromise1.catch(function() { /* body not rendered: F139172 */ });
+          nextPromise = _waitForClientResult.then(function() { /* body not rendered: F139177 */ });
+          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139178 */ });
+          return nextPromise1.catch(function() { /* body not rendered: F139179 */ });
         }
         setCardinalListener(arg0, arg1) {
           _cardinalEvents = this._cardinalEvents;
@@ -14188,8 +14188,8 @@ let fn = () => {
           closure_0 = global;
           self = this;
           _waitForClientResult = this._waitForClient();
-          nextPromise = _waitForClientResult.then(function() { /* body not rendered: F139173 */ });
-          return nextPromise.catch(function() { /* body not rendered: F139174 */ });
+          nextPromise = _waitForClientResult.then(function() { /* body not rendered: F139180 */ });
+          return nextPromise.catch(function() { /* body not rendered: F139181 */ });
         }
         _getCardinalScriptSource() {
           _client = this._client;
@@ -14207,7 +14207,7 @@ let fn = () => {
         }
         _createPaymentsSetupCompleteCallback() {
           self = this;
-          return function() { /* body not rendered: F139175 */ };
+          return function() { /* body not rendered: F139182 */ };
         }
         getDfReferenceId() {
           return this._getDfReferenceIdPromisePlus;
@@ -14232,13 +14232,13 @@ let fn = () => {
           }
           sendEventResult1 = closure_5.sendEvent(self._createPromise, "three-d-secure.verification-flow.upgrade-payment-method.started");
           _waitForClientResult = self._waitForClient();
-          nextPromise = _waitForClientResult.then(function() { /* body not rendered: F139176 */ });
-          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139177 */ });
-          return nextPromise1.catch(function() { /* body not rendered: F139178 */ });
+          nextPromise = _waitForClientResult.then(function() { /* body not rendered: F139183 */ });
+          nextPromise1 = nextPromise.then(function() { /* body not rendered: F139184 */ });
+          return nextPromise1.catch(function() { /* body not rendered: F139185 */ });
         }
         _createPaymentsValidatedCallback() {
           self = this;
-          return function() { /* body not rendered: F139179 */ };
+          return function() { /* body not rendered: F139186 */ };
         }
         _checkForVerifyCardError(arg0, arg1) {
           if (global.bin) {
@@ -14295,7 +14295,7 @@ let fn = () => {
           self = this;
           _onLookupComplete = closure_0.prototype._onLookupComplete;
           callResult = _onLookupComplete.call(this, global);
-          return callResult.then(function() { /* body not rendered: F139180 */ });
+          return callResult.then(function() { /* body not rendered: F139187 */ });
         }
         _presentChallenge(arg0) {
           tmp = !this._songbirdInitFailed && global.lookup.transactionId;
@@ -14320,18 +14320,18 @@ let fn = () => {
           self = this;
           _formatLookupData = closure_0.prototype._formatLookupData;
           callResult = _formatLookupData.call(this, global);
-          return callResult.then(function() { /* body not rendered: F139181 */ });
+          return callResult.then(function() { /* body not rendered: F139188 */ });
         }
         cancelVerifyCard(arg0) {
           closure_0 = global;
           self = this;
           cancelVerifyCard = closure_0.prototype.cancelVerifyCard;
           callResult = cancelVerifyCard.call(this);
-          return callResult.then(function() { /* body not rendered: F139182 */ });
+          return callResult.then(function() { /* body not rendered: F139189 */ });
         }
         _removeSongbirdListeners() {
           _cardinalEvents = this._cardinalEvents;
-          item = _cardinalEvents.forEach(function() { /* body not rendered: F139183 */ });
+          item = _cardinalEvents.forEach(function() { /* body not rendered: F139190 */ });
           this._cardinalEvents = [];
           return;
         }
@@ -14347,7 +14347,7 @@ let fn = () => {
           self = this;
           closure_1 = Date.now();
           teardownResult = this.teardown();
-          return teardownResult.then(function() { /* body not rendered: F139184 */ });
+          return teardownResult.then(function() { /* body not rendered: F139191 */ });
         }
       }
       const globalResult = global("./base");
@@ -14387,7 +14387,7 @@ let fn = () => {
           tmp1 = new tmp(global);
           self._framework = tmp1;
           _framework = self._framework;
-          setUpEventListenersResult = _framework.setUpEventListeners(function() { /* body not rendered: F139185 */ });
+          setUpEventListenersResult = _framework.setUpEventListeners(function() { /* body not rendered: F139192 */ });
           return;
         }
         verifyCard(arg0) {
@@ -14411,7 +14411,7 @@ let fn = () => {
         prepareLookup(arg0) {
           _framework = this._framework;
           prepareLookupResult = _framework.prepareLookup(global);
-          return prepareLookupResult.then(function() { /* body not rendered: F139186 */ });
+          return prepareLookupResult.then(function() { /* body not rendered: F139193 */ });
         }
         cancelVerifyCard() {
           _framework = this._framework;
@@ -14658,12 +14658,12 @@ let fn = () => {
             obj1.creditCard = obj4;
             obj.data = obj1;
             requestResult = client.request(obj);
-            nextPromise = requestResult.then(function() { /* body not rendered: F139190 */ });
-            reject3Result = nextPromise.catch(function() { /* body not rendered: F139191 */ });
+            nextPromise = requestResult.then(function() { /* body not rendered: F139197 */ });
+            reject3Result = nextPromise.catch(function() { /* body not rendered: F139198 */ });
           } else if (hostedFields) {
             if (hostedFields._bus) {
               result = self._initializeHostedFields();
-              nextPromise1 = result.then(function() { /* body not rendered: F139192 */ });
+              nextPromise1 = result.then(function() { /* body not rendered: F139199 */ });
             } else {
               tmp8 = globalThis;
               _Promise2 = Promise;
@@ -14713,7 +14713,7 @@ let fn = () => {
                 } else {
                   self9 = this;
                   self10 = this;
-                  reject5Result = new _Promise4(function() { /* body not rendered: F139193 */ });
+                  reject5Result = new _Promise4(function() { /* body not rendered: F139200 */ });
                 }
                 reject4Result = reject5Result;
               } else {
@@ -14758,8 +14758,8 @@ let fn = () => {
                   obj4 = { method: "post", endpoint: "union_pay_enrollments", data: null };
                   obj4.data = obj;
                   requestResult = client.request(obj4);
-                  nextPromise = requestResult.then(function() { /* body not rendered: F139194 */ });
-                  return nextPromise.catch(function() { /* body not rendered: F139195 */ });
+                  nextPromise = requestResult.then(function() { /* body not rendered: F139201 */ });
+                  return nextPromise.catch(function() { /* body not rendered: F139202 */ });
                 }
               }
               tmp6 = globalThis;
@@ -14834,8 +14834,8 @@ let fn = () => {
             obj8 = { method: "post", endpoint: "payment_methods/credit_cards", data: null };
             obj8.data = obj;
             requestResult = client.request(obj8);
-            nextPromise = requestResult.then(function() { /* body not rendered: F139196 */ });
-            reject3Result = nextPromise.catch(function() { /* body not rendered: F139197 */ });
+            nextPromise = requestResult.then(function() { /* body not rendered: F139203 */ });
+            reject3Result = nextPromise.catch(function() { /* body not rendered: F139204 */ });
           } else {
             tmp = globalThis;
             if (hostedFields) {
@@ -14843,7 +14843,7 @@ let fn = () => {
               if (hostedFields._bus) {
                 self5 = this;
                 self6 = this;
-                _Promise21 = new _Promise2(function() { /* body not rendered: F139198 */ });
+                _Promise21 = new _Promise2(function() { /* body not rendered: F139205 */ });
               } else {
                 tmp7 = self;
                 tmp8 = closure_7;
@@ -14889,7 +14889,7 @@ let fn = () => {
             _Promise = Promise;
             self2 = this;
             self3 = this;
-            promise = new Promise(function() { /* body not rendered: F139199 */ });
+            promise = new Promise(function() { /* body not rendered: F139206 */ });
             tmp3 = promise;
             self._hostedFieldsInitializePromise = promise;
           }
@@ -15067,8 +15067,8 @@ let fn = () => {
           obj9.variables = obj10;
           obj8.data = obj9;
           requestResult = _client.request(obj8);
-          nextPromise = requestResult.then(function() { /* body not rendered: F139204 */ });
-          return nextPromise.catch(function() { /* body not rendered: F139205 */ });
+          nextPromise = requestResult.then(function() { /* body not rendered: F139211 */ });
+          return nextPromise.catch(function() { /* body not rendered: F139212 */ });
         }
         _tokenizeBankLogin(arg0) {
           self = this;
@@ -15096,7 +15096,7 @@ let fn = () => {
                 _Promise3 = Promise;
                 self6 = this;
                 self7 = this;
-                reject3Result = new Promise(function() { /* body not rendered: F139206 */ });
+                reject3Result = new Promise(function() { /* body not rendered: F139213 */ });
               }
               reject2Result = reject3Result;
             } else {
@@ -15143,9 +15143,9 @@ let fn = () => {
             if (element) {
               closure_0 = element;
               closure_1 = tmp;
-              loadHandler2 = function loadHandler() { /* body not rendered: F139202 */ };
+              loadHandler2 = function loadHandler() { /* body not rendered: F139209 */ };
               loadHandler = loadHandler2;
-              errorHandler2 = function errorHandler() { /* body not rendered: F139203 */ };
+              errorHandler2 = function errorHandler() { /* body not rendered: F139210 */ };
               errorHandler = errorHandler2;
               str7 = "error";
               listener = element.addEventListener("error", errorHandler2);
@@ -15163,8 +15163,8 @@ let fn = () => {
               element1.async = true;
               closure_0 = element1;
               closure_1 = tmp;
-              loadHandler = function loadHandler() { /* body not rendered: F139202 */ };
-              errorHandler = function errorHandler() { /* body not rendered: F139203 */ };
+              loadHandler = function loadHandler() { /* body not rendered: F139209 */ };
+              errorHandler = function errorHandler() { /* body not rendered: F139210 */ };
               str4 = "error";
               listener3 = element1.addEventListener("error", errorHandler);
               str5 = "load";
@@ -15283,8 +15283,8 @@ let fn = () => {
               obj3 = { input: obj4 };
               obj4 = { singleUseTokenId };
               const requestResult = getConfiguration.request(obj);
-              const nextPromise = requestResult.then(function() { /* body not rendered: F143866 */ });
-              catchPromise = nextPromise.catch(function() { /* body not rendered: F143867 */ });
+              const nextPromise = requestResult.then(function() { /* body not rendered: F143874 */ });
+              catchPromise = nextPromise.catch(function() { /* body not rendered: F143875 */ });
             } else {
               let tmp3 = constants;
               let self = this;
@@ -15663,7 +15663,7 @@ let fn = () => {
                     const promise = new self.Promise((arg0, arg1) => {
                       let closure_0 = arg0;
                       closure_1 = arg1;
-                      const timerId = setTimeout(function() { /* body not rendered: F145526 */ }, 1000);
+                      const timerId = setTimeout(function() { /* body not rendered: F145532 */ }, 1000);
                     });
                     return promise;
                   }
@@ -16207,7 +16207,7 @@ let fn = () => {
   obj[244] = items243;
   const items244 = [
     (arg0, arg1, arg2) => {
-      const f139239 = (acc, item) => {
+      const f139246 = (acc, item) => {
         const parts = item.split("=");
         const str = decodeURIComponent(parts[0]);
         const tmp2 = closure_1_14(str.replace(/\W/g, ""));
@@ -16254,7 +16254,7 @@ let fn = () => {
               let str;
               _self = getConfiguration;
               const gatewayConfiguration = getConfiguration.getConfiguration().gatewayConfiguration;
-              let obj = { url: `${gatewayConfiguration.assetsUrl}/web/${closure_1_18}/html/venmo-desktop-frame.html`, environment: str, profileId: _self._profileId || gatewayConfiguration.payWithVenmo.merchantId, paymentMethodUsage: null, displayName: null, Promise: Promise, apiRequest() { /* body not rendered: F143887 */ }, sendEvent() { /* body not rendered: F143888 */ }, verifyDomain };
+              let obj = { url: `${gatewayConfiguration.assetsUrl}/web/${closure_1_18}/html/venmo-desktop-frame.html`, environment: str, profileId: _self._profileId || gatewayConfiguration.payWithVenmo.merchantId, paymentMethodUsage: null, displayName: null, Promise: Promise, apiRequest() { /* body not rendered: F143895 */ }, sendEvent() { /* body not rendered: F143896 */ }, verifyDomain };
               str = "SANDBOX";
               const tmp = closure_1_16;
               if ("production" === gatewayConfiguration.environment) {
@@ -16262,8 +16262,8 @@ let fn = () => {
               }
               ({ _paymentMethodUsage: obj.paymentMethodUsage, _displayName: obj.displayName } = _self);
               const tmpResult = tmp(obj);
-              const nextPromise = tmpResult.then(function() { /* body not rendered: F143889 */ });
-              return nextPromise.catch(function() { /* body not rendered: F143890 */ });
+              const nextPromise = tmpResult.then(function() { /* body not rendered: F143897 */ });
+              return nextPromise.catch(function() { /* body not rendered: F143898 */ });
             });
           } else if (self._shouldCreateVenmoPaymentContext) {
             num = 250;
@@ -16282,16 +16282,16 @@ let fn = () => {
               const obj2 = { assetsUrl: configuration.gatewayConfiguration.assetsUrl, debug: configuration.isDebug };
               const setupDesktopWebLoginResult = closure_1_13.setupDesktopWebLogin(obj2);
               const str2 = configuration.gatewayConfiguration.environment;
-              const nextPromise = setupDesktopWebLoginResult.then(function() { /* body not rendered: F143891 */ });
-              const catchPromise = nextPromise.catch(function() { /* body not rendered: F143892 */ });
+              const nextPromise = setupDesktopWebLoginResult.then(function() { /* body not rendered: F143899 */ });
+              const catchPromise = nextPromise.catch(function() { /* body not rendered: F143900 */ });
               obj._mobilePollingContextEnvironment = str2.toUpperCase();
               const result = obj._createVenmoPaymentContext(getConfiguration);
               const items = [catchPromise, ];
-              const nextPromise1 = result.then(function() { /* body not rendered: F143893 */ });
-              items[1] = nextPromise1.catch(function() { /* body not rendered: F143894 */ });
+              const nextPromise1 = result.then(function() { /* body not rendered: F143901 */ });
+              items[1] = nextPromise1.catch(function() { /* body not rendered: F143902 */ });
               const allResult = globalResult1.all(items);
-              const nextPromise2 = allResult.then(function() { /* body not rendered: F143895 */ });
-              return nextPromise2.catch(function() { /* body not rendered: F143896 */ });
+              const nextPromise2 = allResult.then(function() { /* body not rendered: F143903 */ });
+              return nextPromise2.catch(function() { /* body not rendered: F143904 */ });
             });
           }
           return;
@@ -16376,7 +16376,7 @@ let fn = () => {
               let result = 0.6666 * (date - new Date(expiresAt.createdAt));
               new Date(expiresAt.createdAt);
               clearTimeout(self._refreshPaymentContextTimeout);
-              self._refreshPaymentContextTimeout = setTimeout(function() { /* body not rendered: F143897 */ }, result);
+              self._refreshPaymentContextTimeout = setTimeout(function() { /* body not rendered: F143905 */ }, result);
               const tmp6 = closure_1 && self._tokenizationInProgress;
               if (!tmp6) {
                 ({ status: tmp4._venmoPaymentContextStatus, id: tmp4._venmoPaymentContextId } = expiresAt);
@@ -16503,7 +16503,7 @@ let fn = () => {
             str = str2.substring(1);
           }
           const parts = str.split("&");
-          const reduced = parts.reduce(f139239, {});
+          const reduced = parts.reduce(f139246, {});
           if (reduced.resourceId) {
             reduced.id = reduced.resourceId;
           }
@@ -16553,14 +16553,14 @@ let fn = () => {
             nextPromise = result.then((result) => {
               _self = result;
               const _createPromise = _self._createPromise;
-              const nextPromise = _createPromise.then(function() { /* body not rendered: F143898 */ });
-              return nextPromise.then(function() { /* body not rendered: F143899 */ });
+              const nextPromise = _createPromise.then(function() { /* body not rendered: F143906 */ });
+              return nextPromise.then(function() { /* body not rendered: F143907 */ });
             });
             rejectResult = nextPromise.catch((error) => {
               _self = error;
               const _createPromise = _self._createPromise;
-              const nextPromise = _createPromise.then(function() { /* body not rendered: F143900 */ });
-              return nextPromise.then(function() { /* body not rendered: F143901 */ });
+              const nextPromise = _createPromise.then(function() { /* body not rendered: F143908 */ });
+              return nextPromise.then(function() { /* body not rendered: F143909 */ });
             });
           }
           return rejectResult;
@@ -16603,8 +16603,8 @@ let fn = () => {
             _checkPaymentContextStatus = self._checkPaymentContextStatus;
             _checkPaymentContextStatusAndProcessResult = self._checkPaymentContextStatusAndProcessResult;
             const runWebLoginResult = runWebLogin(obj);
-            const nextPromise = runWebLoginResult.then(function() { /* body not rendered: F143902 */ });
-            nextPromise.catch(function() { /* body not rendered: F143903 */ });
+            const nextPromise = runWebLoginResult.then(function() { /* body not rendered: F143910 */ });
+            nextPromise.catch(function() { /* body not rendered: F143911 */ });
             return self._tokenizePromise;
           });
         }
@@ -16647,7 +16647,7 @@ let fn = () => {
                 return reject(tmp8);
               }
             }
-            const promise = new Promise(function() { /* body not rendered: F143904 */ });
+            const promise = new Promise(function() { /* body not rendered: F143912 */ });
             return promise;
           });
         }
@@ -16701,7 +16701,7 @@ let fn = () => {
                 const tmp9 = new closure_9(constants["VENMO_MOBILE_POLLING_TOKENIZATION_" + status.status]);
                 return reject(tmp9);
               }
-              const promise = new Promise(function() { /* body not rendered: F143905 */ });
+              const promise = new Promise(function() { /* body not rendered: F143913 */ });
               return promise;
             });
           }
@@ -16743,8 +16743,8 @@ let fn = () => {
           closure_0 = global;
           completeFlow = function completeFlow(arg0) {
             const result = self.processHashChangeFlowResults(arg0);
-            const catchPromise = result.catch(f143906);
-            catchPromise.then(function() { /* body not rendered: F143907 */ });
+            const catchPromise = result.catch(f143914);
+            catchPromise.then(function() { /* body not rendered: F143915 */ });
           };
           self = this;
           if (this.hasTokenizationResult()) {
@@ -16772,8 +16772,8 @@ let fn = () => {
                 clearTimeout(closure_2);
                 let c0;
                 let result = obj.processHashChangeFlowResults(tmp);
-                const catchPromise = result.catch(f143906);
-                catchPromise.then(function() { /* body not rendered: F143907 */ });
+                const catchPromise = result.catch(f143914);
+                catchPromise.then(function() { /* body not rendered: F143915 */ });
               }
             };
             _window2 = window;
@@ -16791,7 +16791,7 @@ let fn = () => {
             url = self.getUrl();
             return url.then((result) => {
               self.appSwitch(result);
-              const timerId = setTimeout(function() { /* body not rendered: F143908 */ }, constants.DOCUMENT_VISIBILITY_CHANGE_EVENT_DELAY);
+              const timerId = setTimeout(function() { /* body not rendered: F143916 */ }, constants.DOCUMENT_VISIBILITY_CHANGE_EVENT_DELAY);
               return self._tokenizePromise;
             });
           }
@@ -16965,8 +16965,8 @@ let fn = () => {
               }
             } else {
               const _pollForStatusChangeResult = obj._pollForStatusChange();
-              const nextPromise = _pollForStatusChangeResult.then(function() { /* body not rendered: F143909 */ });
-              nextPromise.catch(function() { /* body not rendered: F143910 */ });
+              const nextPromise = _pollForStatusChangeResult.then(function() { /* body not rendered: F143917 */ });
+              nextPromise.catch(function() { /* body not rendered: F143918 */ });
             }
             const result = obj._clearFragmentParameters();
           });
@@ -17094,7 +17094,7 @@ let fn = () => {
             settings.payment = payment;
             if (!tmp6.settings.payment.cardBrands) {
               supportedCardTypes = gatewayConfiguration.visaCheckout.supportedCardTypes;
-              tmp6.settings.payment.cardBrands = supportedCardTypes.reduce(function() { /* body not rendered: F143911 */ }, []);
+              tmp6.settings.payment.cardBrands = supportedCardTypes.reduce(function() { /* body not rendered: F143919 */ }, []);
             }
             return tmp6;
           } else {
@@ -17121,8 +17121,8 @@ let fn = () => {
                 obj1.visaCheckoutCard = obj4;
                 obj.data = obj1;
                 requestResult = _client.request(obj);
-                nextPromise = requestResult.then(function() { /* body not rendered: F139272 */ });
-                catchPromise = nextPromise.catch(function() { /* body not rendered: F139273 */ });
+                nextPromise = requestResult.then(function() { /* body not rendered: F139279 */ });
+                catchPromise = nextPromise.catch(function() { /* body not rendered: F139280 */ });
               }
               return catchPromise;
             }

@@ -1,9 +1,9 @@
-// Module ID: 19369
-// Function ID: 19370
+// Module ID: 19370
+// Function ID: 19371
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5035, 5379, 1389, 9034, 21, 5186, 575, 13198, 6808, 6883, 19358, 13191, 19352, 5707, 7364, 563, 19368, 7796, 7952, 19367, 19370, 19383, 1113, 2]
+// Dependencies: [5, 19, 17, 5035, 5379, 1389, 9034, 21, 5186, 575, 13198, 6808, 6883, 19359, 13191, 19353, 5707, 7364, 563, 19369, 7796, 7952, 19368, 19371, 19384, 1113, 2]
 
-// Module 19369 (SearchHistoryRow)
+// Module 19370 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(19358);
+  let obj = searchContext(19359);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(19352).SearchListRow;
+  const SearchListRow = searchContext(19353).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {
@@ -153,7 +153,7 @@ function SearchHistoryDMRow(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ function SearchHistoryDMRow(searchContext) {
             const result = obj6.trackSearchHistoryClicked(obj7);
             tmp4(searchContext, channelId);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c4 = 3;

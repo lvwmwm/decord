@@ -1,10 +1,10 @@
-// Module ID: 18902
-// Function ID: 18903
+// Module ID: 18903
+// Function ID: 18904
 // Name: ConjureRoleIds
 // Dependencies: [2]
 // Exports: haveSameRoleIds
 
-// Module 18902 (ConjureRoleIds)
+// Module 18903 (ConjureRoleIds)
 import size from "module_2" /* 2 */;
 
 let set;

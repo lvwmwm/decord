@@ -1,13 +1,13 @@
-// Module ID: 18660
-// Function ID: 18661
+// Module ID: 18661
+// Function ID: 18662
 // Name: NotificationCenterActionSheet
-// Dependencies: [19, 9016, 1071, 21, 504, 18661, 5616, 11470, 9967, 8203, 7650, 7594, 1113, 7652, 6757, 13277, 9192, 18662, 11483, 11471, 5925, 9984, 10638, 2]
+// Dependencies: [19, 9016, 1071, 21, 504, 18662, 5616, 11470, 9967, 8203, 7650, 7594, 1113, 7652, 6757, 13277, 9192, 18663, 11483, 11471, 5925, 9984, 10638, 2]
 // Exports: default
 
-// Module 18660 (NotificationCenterActionSheet)
+// Module 18661 (NotificationCenterActionSheet)
 import Constants from "Constants" /* 1071 */;
 import SavedMessagesTypes from "SavedMessagesTypes" /* 11471 */;
-import MentionActionCreatorsDefault from "MentionActionCreators" /* 18661 */;
+import MentionActionCreatorsDefault from "MentionActionCreators" /* 18662 */;
 import react_mod from "react" /* 19 */;
 import RecentMentionsStore from "RecentMentionsStore" /* 9016 */;
 import Fragment from "Fragment" /* 21 */;
@@ -117,7 +117,7 @@ export default function NotificationCenterActionSheet() {
   const ActionSheetSwitchRow2 = roleFilter(7652).ActionSheetSwitchRow;
   intl3 = roleFilter(1113).intl;
   intl4 = roleFilter(1113).intl;
-  obj8 = { IconComponent: roleFilter(9192).BellIcon, source: everyoneFilter(18662) };
+  obj8 = { IconComponent: roleFilter(9192).BellIcon, source: everyoneFilter(18663) };
   Icon2 = roleFilter(7652).ActionSheetRow.Icon;
   items2[1] = closure_6(ActionSheetSwitchRow2, obj7);
   items3 = [closure_7(Group, obj4), ];

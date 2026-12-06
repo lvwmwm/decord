@@ -1,10 +1,10 @@
-// Module ID: 19883
-// Function ID: 19884
+// Module ID: 19884
+// Function ID: 19885
 // Name: ConsoleVoiceUpsellStore
 // Dependencies: [560, 1265, 2]
 // Exports: setShowConsoleVoiceSparkles, setVoiceUpsellDismissed
 
-// Module 19883 (ConsoleVoiceUpsellStore)
+// Module 19884 (ConsoleVoiceUpsellStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

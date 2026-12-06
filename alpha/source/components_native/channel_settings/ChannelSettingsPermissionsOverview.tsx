@@ -1,10 +1,10 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19572
+// Function ID: 19573
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5093, 5035, 5092, 5057, 5128, 1389, 1071, 21, 5186, 575, 5614, 1113, 5803, 5123, 12044, 9130, 8206, 12, 6890, 6799, 13775, 1505, 13682, 10966, 17307, 504, 2122, 10611, 19572, 13640, 9012, 7952, 1658, 2]
+// Dependencies: [32, 5, 19, 17, 5093, 5035, 5092, 5057, 5128, 1389, 1071, 21, 5186, 575, 5614, 1113, 5803, 5123, 12044, 9130, 8206, 12, 6890, 6799, 13775, 1505, 13682, 10966, 17307, 504, 2122, 10611, 19573, 13640, 9012, 7952, 1658, 2]
 // Exports: default
 
-// Module 19571 (ChannelSettingsPermissionsOverview)
+// Module 19572 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10611 */;
 import RoleLabel from "RoleLabel" /* 10966 */;
 import CircleMinusIcon2 from "CircleMinusIcon" /* 17307 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19572 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19573 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -96,7 +96,7 @@ function ChannelPermissionSyncModule(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ function ChannelPermissionSyncModule(channel) {
               saveChannel(id, obj);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c3 = 3;

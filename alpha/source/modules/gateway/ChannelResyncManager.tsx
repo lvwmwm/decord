@@ -1,9 +1,9 @@
-// Module ID: 20092
-// Function ID: 20093
+// Module ID: 20093
+// Function ID: 20094
 // Name: ChannelResyncManager
 // Dependencies: [5, 502, 5035, 6044, 5057, 5761, 1071, 5042, 3, 1088, 7562, 1258, 572, 9739, 1407, 2]
 
-// Module 20092 (ChannelResyncManager)
+// Module 20093 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -141,7 +141,7 @@ let obj = function _scheduleGuildResyncs() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -289,7 +289,7 @@ let obj = function _scheduleGuildResyncs() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c4 = 3;
@@ -312,7 +312,7 @@ obj = function _getResyncGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

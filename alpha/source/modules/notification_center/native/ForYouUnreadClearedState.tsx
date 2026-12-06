@@ -1,10 +1,10 @@
-// Module ID: 18697
-// Function ID: 18698
+// Module ID: 18698
+// Function ID: 18699
 // Name: ForYouUnreadClearedState
 // Dependencies: [19, 17, 21, 5186, 575, 1188, 11372, 5707, 1113, 2]
 // Exports: ForYouUnreadClearedState
 
-// Module 18697 (ForYouUnreadClearedState)
+// Module 18698 (ForYouUnreadClearedState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

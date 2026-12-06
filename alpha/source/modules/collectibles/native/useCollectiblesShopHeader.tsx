@@ -1,10 +1,10 @@
-// Module ID: 17920
-// Function ID: 17921
+// Module ID: 17921
+// Function ID: 17922
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1389, 1073, 1071, 6051, 8713, 21, 5186, 575, 12983, 5707, 1113, 504, 9480, 9650, 16875, 8280, 7636, 7578, 1258, 5616, 9655, 6054, 5754, 5758, 10337, 8038, 8709, 9988, 17921, 1505, 2]
+// Dependencies: [19, 17, 1389, 1073, 1071, 6051, 8713, 21, 5186, 575, 12983, 5707, 1113, 504, 9480, 9650, 16875, 8280, 7636, 7578, 1258, 5616, 9655, 6054, 5754, 5758, 10337, 8038, 8709, 9988, 17922, 1505, 2]
 // Exports: default
 
-// Module 17920 (useCollectiblesShopHeader)
+// Module 17921 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;

@@ -1,9 +1,9 @@
-// Module ID: 19942
-// Function ID: 19943
+// Module ID: 19943
+// Function ID: 19944
 // Name: VoicePanelDockPIPOverlay
-// Dependencies: [32, 19, 17, 5187, 1389, 5398, 21, 1658, 5186, 575, 5726, 6653, 14376, 5419, 5558, 19943, 6768, 14320, 1113, 11547, 5733, 1711, 11558, 8845, 504, 1188, 8792, 19832, 6884, 12167, 6707, 16939, 3494, 2]
+// Dependencies: [32, 19, 17, 5187, 1389, 5398, 21, 1658, 5186, 575, 5726, 6653, 14376, 5419, 5558, 19944, 6768, 14320, 1113, 11547, 5733, 1711, 11558, 8845, 504, 1188, 8792, 19833, 6884, 12167, 6707, 16939, 3494, 2]
 
-// Module 19942 (VoicePanelDockPIPOverlay)
+// Module 19943 (VoicePanelDockPIPOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -60,7 +60,7 @@ function StreamVolumeSlider(stacked) {
   handleVolumeChange = tmp4Result.handleVolumeChange;
   const items = [handleVolumeChange];
   const effectiveVolume = tmp4Result.effectiveVolume;
-  let obj = { Icon: handleVolumeChange(19943).VoiceLowIcon };
+  let obj = { Icon: handleVolumeChange(19944).VoiceLowIcon };
   const callback = react.useCallback((arg0) => {
     const obj = PerceptualVolumeUtils;
     return handleVolumeChange(obj.perceptualToAmplitude(arg0));
@@ -313,7 +313,7 @@ const memoResult = react.memo(function VoicePanelDockPIPOverlay(ownerId) {
       const obj9 = { pointerEvents: "none", children: tmp29Result4 };
       items10 = [closure_9(tmp2Result8, obj9), ];
       const obj10 = { icon: tmp2("video" === kind ? 6884 : 12167), onPress: onStopWatching, accessibilityLabel: stringResult };
-      const tmp2Result9 = tmp2(19832);
+      const tmp2Result9 = tmp2(19833);
       const intl = tmp12(1113).intl;
       const string = intl.string;
       const t = tmp12(1113).t;
@@ -336,14 +336,14 @@ const memoResult = react.memo(function VoicePanelDockPIPOverlay(ownerId) {
       let tmp29Result5 = null;
       if ("video" !== kind) {
         const obj12 = { icon: tmp2(6707), onPress: onToggleVolume, accessibilityLabel: intl2.string(ownerId(1113).t.pEAl4b) };
-        const tmp2Result11 = tmp2(19832);
+        const tmp2Result11 = tmp2(19833);
         intl2 = tmp12(1113).intl;
         tmp29Result5 = tmp29(tmp2Result11, obj12);
       }
       items13 = [tmp29Result5, ];
       const obj13 = { children: items11 };
       const obj14 = { icon: tmp2(16939), onPress: onOpenCall, accessibilityLabel: intl3.string(tmp2(3494).MPtef8) };
-      const tmp2Result12 = tmp2(19832);
+      const tmp2Result12 = tmp2(19833);
       intl3 = tmp12(1113).intl;
       items13[1] = closure_9(tmp2Result12, obj14);
       items11[1] = closure_10(tmp2Result10, obj11);

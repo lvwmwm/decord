@@ -189,7 +189,7 @@ export default function createChannelStream(roleStyle) {
     let tmp88;
     let tmp9;
     let tmp99;
-    const f130905 = (message) => {
+    const f130913 = (message) => {
       obj = { message, updateMessageIds, forceRender };
       return chatManager.determineChangeType(obj, false) !== constants.NOOP;
     };
@@ -345,8 +345,8 @@ export default function createChannelStream(roleStyle) {
         obj17.changeType = determineChangeType(message);
         let tmp148 = obj17.changeType === constants.NOOP;
         if (tmp148) {
-          tmp148 = null != length && tmp149 !== message.length || items.some(f130905);
-          null != length && tmp149 !== message.length || items.some(f130905);
+          tmp148 = null != length && tmp149 !== message.length || items.some(f130913);
+          null != length && tmp149 !== message.length || items.some(f130913);
         }
         if (tmp148) {
           obj17.changeType = constants.UPDATE;

@@ -1,9 +1,9 @@
-// Module ID: 18579
-// Function ID: 18580
+// Module ID: 18580
+// Function ID: 18581
 // Name: YouBarAvatar
 // Dependencies: [5, 32, 19, 17, 5187, 7743, 1389, 17067, 1071, 21, 5186, 575, 504, 1188, 5247, 1658, 9863, 8765, 5718, 1711, 5698, 8764, 8636, 5618, 8203, 2124, 6966, 2]
 
-// Module 18579 (YouBarAvatar)
+// Module 18580 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
@@ -540,7 +540,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -572,7 +572,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
           value.openUserSettings();
           closure_128_2(false);
           _undefined = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         _undefined = 3;

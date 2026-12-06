@@ -1,9 +1,9 @@
-// Module ID: 17868
-// Function ID: 17869
+// Module ID: 17869
+// Function ID: 17870
 // Name: CollectiblesShopSetting
-// Dependencies: [1071, 11739, 1113, 12983, 17869, 8280, 7636, 2]
+// Dependencies: [1071, 11739, 1113, 12983, 17870, 8280, 7636, 2]
 
-// Module 17868 (CollectiblesShopSetting)
+// Module 17869 (CollectiblesShopSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;

@@ -1,10 +1,10 @@
-// Module ID: 19641
-// Function ID: 19642
+// Module ID: 19642
+// Function ID: 19643
 // Name: RestrictedMessagePreviewHeader
-// Dependencies: [19, 17, 13311, 21, 5186, 575, 7609, 5242, 5758, 7642, 5897, 5616, 13481, 2124, 8828, 8935, 5754, 6808, 1113, 1188, 5707, 19624, 6650, 19642, 2]
+// Dependencies: [19, 17, 13311, 21, 5186, 575, 7609, 5242, 5758, 7642, 5897, 5616, 13481, 2124, 8828, 8935, 5754, 6808, 1113, 1188, 5707, 19625, 6650, 19643, 2]
 // Exports: default
 
-// Module 19641 (RestrictedMessagePreviewHeader)
+// Module 19642 (RestrictedMessagePreviewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;

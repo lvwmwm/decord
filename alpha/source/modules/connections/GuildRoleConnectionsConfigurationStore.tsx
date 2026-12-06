@@ -1,9 +1,9 @@
-// Module ID: 20508
-// Function ID: 20509
+// Module ID: 20510
+// Function ID: 20511
 // Name: GuildRoleConnectionsConfigurationStore
 // Dependencies: [5057, 504, 572, 2]
 
-// Module 20508 (GuildRoleConnectionsConfigurationStore)
+// Module 20510 (GuildRoleConnectionsConfigurationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildStore from "GuildStore" /* 5057 */;

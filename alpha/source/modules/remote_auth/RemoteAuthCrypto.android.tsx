@@ -1,10 +1,10 @@
-// Module ID: 18088
-// Function ID: 18089
+// Module ID: 18089
+// Function ID: 18090
 // Name: RemoteAuthCrypto
-// Dependencies: [5, 18089, 2]
+// Dependencies: [5, 18090, 2]
 
-// Module 18088 (RemoteAuthCrypto)
-import react_nativeDefault from "react-native" /* 18089 */;
+// Module 18089 (RemoteAuthCrypto)
+import react_nativeDefault from "react-native" /* 18090 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ class AndroidRemoteAuthCrypto {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -106,7 +106,7 @@ class AndroidRemoteAuthCrypto {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

@@ -1,10 +1,10 @@
-// Module ID: 18972
-// Function ID: 18973
+// Module ID: 18973
+// Function ID: 18974
 // Name: ConjureVersionRestoreConfirm
 // Dependencies: [32, 19, 21, 5633, 1113, 4338, 6890, 6798, 5629, 2]
 // Exports: confirmRestoreVersion
 
-// Module 18972 (ConjureVersionRestoreConfirm)
+// Module 18973 (ConjureVersionRestoreConfirm)
 import intl7 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import useAlertStore from "useAlertStore" /* 5629 */;

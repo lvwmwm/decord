@@ -1,10 +1,10 @@
-// Module ID: 19111
-// Function ID: 19112
+// Module ID: 19112
+// Function ID: 19113
 // Name: useConjurePatchNotesLink
 // Dependencies: [19, 5370, 7764, 1071, 10731, 504, 1099, 2]
 // Exports: conjurePatchNotesEditorProps, default, openConjureSentPatchNotes
 
-// Module 19111 (useConjurePatchNotesLink)
+// Module 19112 (useConjurePatchNotesLink)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;

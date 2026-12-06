@@ -9,7 +9,7 @@ import uniqueIdDefault from "uniqueId" /* 5715 */;
 import reactDefault from "react" /* 6661 */;
 import size from "module_2" /* 2 */;
 
-const f98206 = () => uniqueIdDefault("uid_");
+const f98212 = () => uniqueIdDefault("uid_");
 const result = size.fileFinishedImporting("modules/core/web/UID.tsx");
 
 export function uid() {
@@ -20,8 +20,8 @@ export function uid() {
   return uniqueIdDefault(str);
 }
 export function useUID() {
-  return reactDefault(f98206);
+  return reactDefault(f98212);
 }
 export function UID(children) {
-  return children.children(reactDefault(f98206));
+  return children.children(reactDefault(f98212));
 }

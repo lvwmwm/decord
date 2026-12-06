@@ -1,9 +1,9 @@
-// Module ID: 19882
-// Function ID: 19883
+// Module ID: 19883
+// Function ID: 19884
 // Name: VoicePanelHeaderSpeaker
-// Dependencies: [109, 19, 17, 19883, 5390, 5414, 19884, 5035, 5391, 1071, 21, 19885, 19867, 9228, 14308, 14246, 563, 14520, 14351, 19889, 1381, 9235, 5415, 1113, 9232, 9234, 19890, 14519, 5218, 5019, 6653, 19832, 15321, 2]
+// Dependencies: [109, 19, 17, 19884, 5390, 5414, 19885, 5035, 5391, 1071, 21, 19886, 19868, 9228, 14308, 14246, 563, 14520, 14351, 19890, 1381, 9235, 5415, 1113, 9232, 9234, 19891, 14519, 5218, 5019, 6653, 19833, 15321, 2]
 
-// Module 19882 (VoicePanelHeaderSpeaker)
+// Module 19883 (VoicePanelHeaderSpeaker)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,14 +12,14 @@ import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
 import NativeViewDefault from "NativeView" /* 6653 */;
 import getConsoleIconDefault from "getConsoleIcon" /* 14520 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19832 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 19883 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 19885 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19833 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 19884 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 19886 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
 import AudioRouteStore from "AudioRouteStore" /* 5414 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 19884 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 19885 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SessionsStore from "SessionsStore" /* 5391 */;
 import Fragment from "Fragment" /* 21 */;

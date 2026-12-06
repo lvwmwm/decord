@@ -1,10 +1,10 @@
-// Module ID: 20020
-// Function ID: 20021
+// Module ID: 20021
+// Function ID: 20022
 // Name: MediaPlaybackPanelUI
-// Dependencies: [32, 19, 14235, 16334, 11549, 11548, 21, 5186, 575, 1633, 1499, 20019, 1658, 9878, 11552, 19816, 5733, 6638, 5718, 19818, 7603, 6966, 20021, 2]
+// Dependencies: [32, 19, 14235, 16334, 11549, 11548, 21, 5186, 575, 1633, 1499, 20020, 1658, 9878, 11552, 19817, 5733, 6638, 5718, 19819, 7603, 6966, 20022, 2]
 // Exports: default
 
-// Module 20020 (MediaPlaybackPanelUI)
+// Module 20021 (MediaPlaybackPanelUI)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11548 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11549 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20019 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20020 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14235 */;
 import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16334 */;
@@ -38,9 +38,9 @@ const LegacyBaseButton = tmp7(6966);
 const LayerScope2 = tmp7(7603);
 const cheapWorkletShallowEqual = tmp7(9878);
 const updateSharedValueIfChangedDefault = tmp3(11552);
-const MorphablePanelUtils = tmp7(19816);
-const useMorphablePanelGesture = tmp7(19818);
-const useMorphablePanelGestureDefault = tmp3(19818);
+const MorphablePanelUtils = tmp7(19817);
+const useMorphablePanelGesture = tmp7(19819);
+const useMorphablePanelGestureDefault = tmp3(19819);
 const useContext = react2.useContext;
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: metroImportAll } = MediaPlaybackPanelConstants);
 const IS_IOS = MorphablePanelConstants.IS_IOS;

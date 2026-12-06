@@ -1,10 +1,10 @@
-// Module ID: 18674
-// Function ID: 18675
+// Module ID: 18675
+// Function ID: 18676
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 32, 19, 17, 5035, 1389, 1071, 21, 5186, 1108, 1658, 1711, 5733, 5706, 5721, 1113, 5707, 563, 8417, 18155, 5931, 5967, 10514, 9019, 7952, 7955, 5898, 11945, 1258, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 1389, 1071, 21, 5186, 1108, 1658, 1711, 5733, 5706, 5721, 1113, 5707, 563, 8417, 18156, 5931, 5967, 10514, 9019, 7952, 7955, 5898, 11945, 1258, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 18674 (ForYouItemActionButtons)
+// Module 18675 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -19,7 +19,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9019 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10514 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18155 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18156 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -586,7 +586,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -621,7 +621,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         closure_128_1();
         focusChatInput(closure_128_0.message_channel_id);
         navigation = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         navigation = 3;
         throw tmp17;

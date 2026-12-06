@@ -1,9 +1,9 @@
-// Module ID: 17928
-// Function ID: 17929
+// Module ID: 17929
+// Function ID: 17930
 // Name: CollectiblesShopViewAllCategoryItemsSetting
-// Dependencies: [1071, 11739, 16719, 17929, 2]
+// Dependencies: [1071, 11739, 16719, 17930, 2]
 
-// Module 17928 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 17929 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16719 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

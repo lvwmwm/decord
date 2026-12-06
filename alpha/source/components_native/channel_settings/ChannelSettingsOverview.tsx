@@ -1,10 +1,10 @@
-// Module ID: 19545
-// Function ID: 19546
+// Module ID: 19546
+// Function ID: 19547
 // Name: ChannelSettingsOverview
-// Dependencies: [5, 19, 17, 5120, 5039, 5053, 8207, 5035, 5116, 5057, 5118, 5379, 19546, 5128, 1389, 19547, 1071, 5042, 8223, 1112, 1082, 21, 5186, 575, 504, 10767, 19548, 1113, 5247, 12, 19549, 5567, 6827, 9012, 8206, 5898, 9134, 9135, 5132, 1407, 5193, 9130, 5615, 5707, 9174, 5803, 5739, 7678, 12372, 19550, 5860, 5363, 19552, 6912, 7397, 1381, 6890, 7653, 5849, 15365, 19553, 9911, 5125, 9136, 19554, 19555, 6888, 6891, 5044, 5046, 2194, 5794, 6799, 7716, 9158, 9192, 11460, 5912, 5045, 19561, 7405, 10600, 19562, 10765, 8208, 5925, 10541, 6762, 10769, 5910, 5923, 5706, 11399, 8038, 9495, 6808, 18263, 8182, 1505, 2]
+// Dependencies: [5, 19, 17, 5120, 5039, 5053, 8207, 5035, 5116, 5057, 5118, 5379, 19547, 5128, 1389, 19548, 1071, 5042, 8223, 1112, 1082, 21, 5186, 575, 504, 10767, 19549, 1113, 5247, 12, 19550, 5567, 6827, 9012, 8206, 5898, 9134, 9135, 5132, 1407, 5193, 9130, 5615, 5707, 9174, 5803, 5739, 7678, 12372, 19551, 5860, 5363, 19553, 6912, 7397, 1381, 6890, 7653, 5849, 15365, 19554, 9911, 5125, 9136, 19555, 19556, 6888, 6891, 5044, 5046, 2194, 5794, 6799, 7716, 9158, 9192, 11460, 5912, 5045, 19562, 7405, 10600, 19563, 10765, 8208, 5925, 10541, 6762, 10769, 5910, 5923, 5706, 11399, 8038, 9495, 6808, 18264, 8182, 1505, 2]
 // Exports: default
 
-// Module 19545 (ChannelSettingsOverview)
+// Module 19546 (ChannelSettingsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -50,12 +50,12 @@ import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10769 */;
 import AvailableForumTagDefault from "AvailableForumTag" /* 11399 */;
 import threadActionSheets from "threadActionSheets" /* 11460 */;
 import TableSliderRow2 from "TableSliderRow" /* 15365 */;
-import ChannelSettingsConstants from "ChannelSettingsConstants" /* 19547 */;
-import SecondsSliderUtils from "SecondsSliderUtils" /* 19548 */;
-import RegionActionCreatorsDefault from "RegionActionCreators" /* 19549 */;
-import ChannelSettingsUtils from "ChannelSettingsUtils" /* 19552 */;
-import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 19553 */;
-import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 19555 */;
+import ChannelSettingsConstants from "ChannelSettingsConstants" /* 19548 */;
+import SecondsSliderUtils from "SecondsSliderUtils" /* 19549 */;
+import RegionActionCreatorsDefault from "RegionActionCreators" /* 19550 */;
+import ChannelSettingsUtils from "ChannelSettingsUtils" /* 19553 */;
+import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 19554 */;
+import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 19556 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
@@ -66,7 +66,7 @@ import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import RegionStore from "RegionStore" /* 19546 */;
+import RegionStore from "RegionStore" /* 19547 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -435,7 +435,7 @@ class ChannelSettingsOverview extends PureComponent {
             show2(obj9);
           }
           let c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       }
       if (null != user) {
@@ -538,7 +538,7 @@ class ChannelSettingsOverview extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -596,7 +596,7 @@ class ChannelSettingsOverview extends PureComponent {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp30) {
           closure_3 = tmp30;
@@ -925,7 +925,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp5 = tmp;
         }
         const obj = { title: intl2.string(tmp5(1113).t.FGjMZS), description: stringResult, selected: autoArchiveDuration, channel, onSelectDuration: this.handleAutoArchiveDurationChange };
-        const AutoArchiveDurationOptions = tmp5(19553).AutoArchiveDurationOptions;
+        const AutoArchiveDurationOptions = tmp5(19554).AutoArchiveDurationOptions;
         intl2 = tmp5(1113).intl;
         const threadMetadata = channel.threadMetadata;
         autoArchiveDuration = undefined;
@@ -1010,7 +1010,7 @@ class ChannelSettingsOverview extends PureComponent {
         const tmp6 = importDefault;
         const tmp8 = AppChannelApplicationSelectorDefault;
         if (!canManageChannels) {
-          tmp9 = tmp6(19554)(channel);
+          tmp9 = tmp6(19555)(channel);
         }
         return tmp5(tmp8, obj);
       }
@@ -1461,7 +1461,7 @@ class ChannelSettingsOverview extends PureComponent {
       }
       obj3 = { text: stringResult };
       if (channel.defaultForumLayout === self(5045).ForumLayout.GRID) {
-        tmp2Result = tmp2(tmp3(19561).GridSquareIcon, {});
+        tmp2Result = tmp2(tmp3(19562).GridSquareIcon, {});
       } else {
         tmp2Result = tmp2(tmp3(7405).ListViewIcon, {});
       }
@@ -1890,7 +1890,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp7 = self;
         }
         const TableRowGroup = tmp7(6890).TableRowGroup;
-        const obj2 = { icon: closure_47(tmp7(18263).FolderPlusIcon, {}), label: intl2.string(tmp7(1113).t.vHCZwr), trailing: closure_47(tmp7(6799).TableRow.TrailingText, obj3), arrow: canManageParent, onPress: fn };
+        const obj2 = { icon: closure_47(tmp7(18264).FolderPlusIcon, {}), label: intl2.string(tmp7(1113).t.vHCZwr), trailing: closure_47(tmp7(6799).TableRow.TrailingText, obj3), arrow: canManageParent, onPress: fn };
         const TableRow = tmp7(6799).TableRow;
         intl2 = tmp7(1113).intl;
         fn = undefined;

@@ -1,10 +1,10 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19508
+// Function ID: 19509
 // Name: ClearAllIncomingRequestsAlertModal
 // Dependencies: [5, 19, 21, 7955, 5633, 1113, 5633, 2]
 // Exports: default
 
-// Module 19507 (ClearAllIncomingRequestsAlertModal)
+// Module 19508 (ClearAllIncomingRequestsAlertModal)
 import intl5 from "intl" /* 1113 */;
 import AlertModal2 from "AlertModal" /* 5633 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
@@ -33,7 +33,7 @@ let obj = function _handleConfirm() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ let obj = function _handleConfirm() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         c0 = 3;

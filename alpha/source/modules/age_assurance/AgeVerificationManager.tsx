@@ -1,9 +1,9 @@
-// Module ID: 20070
-// Function ID: 20071
+// Module ID: 20071
+// Function ID: 20072
 // Name: AgeVerificationManager
 // Dependencies: [5, 8238, 5035, 6113, 5089, 1389, 1071, 3, 1093, 12445, 8177, 6008, 11462, 5016, 7562, 5833, 5846, 8270, 6502, 2]
 
-// Module 20070 (AgeVerificationManager)
+// Module 20071 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1389 */;
@@ -82,7 +82,7 @@ let actions = function _handleReloadSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -124,7 +124,7 @@ let actions = function _handleReloadSettings() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         closure_2 = tmp14;

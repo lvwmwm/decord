@@ -1,10 +1,10 @@
-// Module ID: 17812
-// Function ID: 17813
+// Module ID: 17813
+// Function ID: 17814
 // Name: UserSettingsDesignSystemTabs
 // Dependencies: [32, 19, 17, 21, 5186, 575, 5707, 5698, 5183, 8800, 9209, 5706, 13495, 13689, 13498, 5721, 7653, 2]
 // Exports: default
 
-// Module 17812 (UserSettingsDesignSystemTabs)
+// Module 17813 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

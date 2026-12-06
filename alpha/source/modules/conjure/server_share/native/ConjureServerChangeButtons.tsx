@@ -1,12 +1,12 @@
-// Module ID: 19222
-// Function ID: 19223
+// Module ID: 19223
+// Function ID: 19224
 // Name: ConjureServerChangeButtons
-// Dependencies: [19, 21, 19223, 5706, 5721, 19224, 19227, 5707, 2]
+// Dependencies: [19, 21, 19224, 5706, 5721, 19225, 19228, 5707, 2]
 // Exports: default
 
-// Module 19222 (ConjureServerChangeButtons)
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19224 */;
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19227 */;
+// Module 19223 (ConjureServerChangeButtons)
+import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19225 */;
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19228 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ export default function ConjureServerChangeButtons(projectId) {
   dependencyMap = undefined;
   action = undefined;
   const tmp = dependencyMap;
-  const iter = onReply(19223)(projectId, change);
+  const iter = onReply(19224)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;

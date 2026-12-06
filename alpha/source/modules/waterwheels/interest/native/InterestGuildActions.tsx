@@ -1,10 +1,10 @@
-// Module ID: 18412
-// Function ID: 18413
+// Module ID: 18413
+// Function ID: 18414
 // Name: InterestGuildActions
 // Dependencies: [5, 5220, 5037, 1071, 5222, 6579, 6583, 5897, 1113, 2682, 2]
 // Exports: getInterestGuildJoinsInFlight, joinInterestGuild
 
-// Module 18412 (InterestGuildActions)
+// Module 18413 (InterestGuildActions)
 import Constants from "Constants" /* 1071 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
@@ -32,7 +32,7 @@ let obj = function _joinInterestGuild() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -183,7 +183,7 @@ let obj = function _joinInterestGuild() {
           }
         }
         c8 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp110) {
         closure_5 = tmp110;
         if (0 === c6) {

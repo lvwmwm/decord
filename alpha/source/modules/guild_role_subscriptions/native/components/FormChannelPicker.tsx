@@ -1,10 +1,10 @@
-// Module ID: 20701
-// Function ID: 20702
+// Module ID: 20703
+// Function ID: 20704
 // Name: FormChannelPicker
-// Dependencies: [19, 5035, 21, 504, 5803, 17236, 6747, 6799, 5707, 1113, 5616, 20702, 2124, 2]
+// Dependencies: [19, 5035, 21, 504, 5803, 17236, 6747, 6799, 5707, 1113, 5616, 20704, 2124, 2]
 // Exports: default
 
-// Module 20701 (FormChannelPicker)
+// Module 20703 (FormChannelPicker)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
@@ -49,7 +49,7 @@ export default function FormChannelPicker(channelId) {
     const obj = { guildId: importDefault, selectedChannelId: id, onChannelSelected: dependencyMap };
     id = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(20702, dependencyMap.paths);
+    const tmp2 = asyncRequire(20704, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }

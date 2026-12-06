@@ -1,9 +1,9 @@
-// Module ID: 17821
-// Function ID: 17822
+// Module ID: 17822
+// Function ID: 17823
 // Name: DesignSystemsTooltipSetting
-// Dependencies: [8416, 1071, 11739, 17822, 2]
+// Dependencies: [8416, 1071, 11739, 17823, 2]
 
-// Module 17821 (DesignSystemsTooltipSetting)
+// Module 17822 (DesignSystemsTooltipSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

@@ -1,9 +1,9 @@
-// Module ID: 17995
-// Function ID: 17996
+// Module ID: 17996
+// Function ID: 17997
 // Name: ParentalControlsUseDataForQuests3PSetting
 // Dependencies: [8276, 8416, 8339, 16694, 16698, 11739, 1113, 2]
 
-// Module 17995 (ParentalControlsUseDataForQuests3PSetting)
+// Module 17996 (ParentalControlsUseDataForQuests3PSetting)
 import intl2 from "intl" /* 1113 */;
 import useSelectedTeen from "useSelectedTeen" /* 8339 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

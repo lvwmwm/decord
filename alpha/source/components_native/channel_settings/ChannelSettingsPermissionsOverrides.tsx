@@ -1,21 +1,21 @@
-// Module ID: 19575
-// Function ID: 19576
+// Module ID: 19576
+// Function ID: 19577
 // Name: ChannelSettingsPermissionsOverrides
-// Dependencies: [32, 5, 19, 17, 19576, 5053, 5035, 5092, 5057, 5118, 5128, 1389, 1071, 21, 5186, 575, 504, 19578, 1505, 1633, 7679, 12044, 19577, 19581, 5123, 9130, 1083, 2122, 5242, 5614, 1113, 5895, 2194, 5043, 19191, 9012, 5707, 5803, 10611, 6799, 8035, 6890, 19195, 1381, 2]
+// Dependencies: [32, 5, 19, 17, 19577, 5053, 5035, 5092, 5057, 5118, 5128, 1389, 1071, 21, 5186, 575, 504, 19579, 1505, 1633, 7679, 12044, 19578, 19582, 5123, 9130, 1083, 2122, 5242, 5614, 1113, 5895, 2194, 5043, 19192, 9012, 5707, 5803, 10611, 6799, 8035, 6890, 19196, 1381, 2]
 // Exports: default
 
-// Module 19575 (ChannelSettingsPermissionsOverrides)
+// Module 19576 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5043 */;
 import GuildRecord from "GuildRecord" /* 5053 */;
 import TableRowGroup2 from "TableRowGroup" /* 6890 */;
 import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12044 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19191 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19192 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19576 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19577 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -167,7 +167,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {

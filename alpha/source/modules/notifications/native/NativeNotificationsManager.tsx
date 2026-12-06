@@ -1,9 +1,9 @@
-// Module ID: 20753
-// Function ID: 20754
+// Module ID: 20755
+// Function ID: 20756
 // Name: NativeNotificationsManager
 // Dependencies: [5, 9015, 1071, 3, 7562, 1381, 13261, 13263, 8779, 1258, 2]
 
-// Module 20753 (NativeNotificationsManager)
+// Module 20755 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -48,7 +48,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c8;
@@ -101,7 +101,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -228,7 +228,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
                   if (null == client_throttled) {
                     c8 = 0;
                     c10 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } else {
                     const _Map = Map;
                     const self = this;
@@ -348,7 +348,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
               return obj13;
             }
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp77) {
           closure_7 = tmp77;

@@ -1,10 +1,10 @@
-// Module ID: 18823
-// Function ID: 18824
+// Module ID: 18824
+// Function ID: 18825
 // Name: HomeWelcomeMessage
 // Dependencies: [19, 17, 5057, 1389, 7706, 21, 5186, 575, 563, 8732, 8806, 12332, 8729, 5242, 5247, 1089, 8824, 1188, 14660, 5707, 5802, 9159, 2]
 // Exports: default
 
-// Module 18823 (HomeWelcomeMessage)
+// Module 18824 (HomeWelcomeMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;

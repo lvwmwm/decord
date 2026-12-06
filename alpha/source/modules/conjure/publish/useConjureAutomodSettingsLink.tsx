@@ -1,10 +1,10 @@
-// Module ID: 19110
-// Function ID: 19111
+// Module ID: 19111
+// Function ID: 19112
 // Name: useConjureAutomodSettingsLink
 // Dependencies: [19, 5057, 5118, 5370, 7764, 1071, 21, 504, 5371, 1113, 4338, 9174, 2]
 // Exports: ConjureAutomodSettingsLink, default
 
-// Module 19110 (useConjureAutomodSettingsLink)
+// Module 19111 (useConjureAutomodSettingsLink)
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;

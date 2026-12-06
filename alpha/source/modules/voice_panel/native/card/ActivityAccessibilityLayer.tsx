@@ -1,10 +1,10 @@
-// Module ID: 19913
-// Function ID: 19914
+// Module ID: 19914
+// Function ID: 19915
 // Name: ActivityAccessibilityLayer
 // Dependencies: [32, 19, 17, 11548, 21, 5186, 5700, 1113, 5687, 5690, 2]
 // Exports: default
 
-// Module 19913 (ActivityAccessibilityLayer)
+// Module 19914 (ActivityAccessibilityLayer)
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5690 */;
 import react_native from "react-native" /* 5700 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11548 */;

@@ -1,9 +1,9 @@
-// Module ID: 17987
-// Function ID: 17988
+// Module ID: 17988
+// Function ID: 17989
 // Name: ParentalControlsFriendRequestsMutualGuildsSetting
 // Dependencies: [19, 8276, 8416, 1071, 8339, 16694, 7307, 16698, 1407, 11739, 1113, 2]
 
-// Module 17987 (ParentalControlsFriendRequestsMutualGuildsSetting)
+// Module 17988 (ParentalControlsFriendRequestsMutualGuildsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;

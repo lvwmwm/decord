@@ -1,9 +1,9 @@
-// Module ID: 20301
-// Function ID: 20302
+// Module ID: 20303
+// Function ID: 20304
 // Name: UserOfferManager
 // Dependencies: [1389, 6002, 1082, 7562, 1381, 2113, 8553, 2]
 
-// Module 20301 (UserOfferManager)
+// Module 20303 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;

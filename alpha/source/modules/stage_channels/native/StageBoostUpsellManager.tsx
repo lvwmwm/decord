@@ -1,9 +1,9 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20286
+// Function ID: 20287
 // Name: StageBoostUpsellManager
 // Dependencies: [5617, 5035, 5118, 5089, 6022, 7562, 5616, 6024, 9231, 5043, 6034, 2124, 2]
 
-// Module 20284 (StageBoostUpsellManager)
+// Module 20286 (StageBoostUpsellManager)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5043 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;

@@ -1,10 +1,10 @@
-// Module ID: 18895
-// Function ID: 18896
+// Module ID: 18896
+// Function ID: 18897
 // Name: ConjurePublishRemixRow
 // Dependencies: [19, 17, 21, 5186, 575, 1113, 4338, 6822, 5707, 9988, 5721, 15084, 2]
 // Exports: default
 
-// Module 18895 (ConjurePublishRemixRow)
+// Module 18896 (ConjurePublishRemixRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;

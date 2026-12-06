@@ -1,16 +1,16 @@
-// Module ID: 20299
-// Function ID: 20300
+// Module ID: 20301
+// Function ID: 20302
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5038, 18308, 1071, 10690, 5060, 7562, 2]
+// Dependencies: [5, 502, 5038, 18309, 1071, 10690, 5060, 7562, 2]
 
-// Module 20299 (FavoriteManager)
+// Module 20301 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10690 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18308 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18309 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 

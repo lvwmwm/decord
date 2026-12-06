@@ -1,10 +1,10 @@
-// Module ID: 20685
-// Function ID: 20686
+// Module ID: 20687
+// Function ID: 20688
 // Name: useArchiveOrDelete
 // Dependencies: [5, 32, 19, 17206, 17219, 1113, 5615, 1188, 38, 5897, 2]
 // Exports: default
 
-// Module 20685 (useArchiveOrDelete)
+// Module 20687 (useArchiveOrDelete)
 import intl13 from "intl" /* 1113 */;
 import ToastUtilsAll from "ToastUtils" /* 5897 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
@@ -52,7 +52,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
               closure_128_3.goBack();
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp30) {
           c2 = 3;

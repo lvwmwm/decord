@@ -1,9 +1,9 @@
-// Module ID: 18365
-// Function ID: 18366
+// Module ID: 18366
+// Function ID: 18367
 // Name: ChannelsEmpty
-// Dependencies: [19, 17, 5118, 1071, 21, 5186, 5707, 575, 563, 9174, 9131, 17070, 8184, 1188, 18366, 1113, 5903, 18367, 5722, 2]
+// Dependencies: [19, 17, 5118, 1071, 21, 5186, 5707, 575, 563, 9174, 9131, 17070, 8184, 1188, 18367, 1113, 5903, 18368, 5722, 2]
 
-// Module 18365 (ChannelsEmpty)
+// Module 18366 (ChannelsEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,8 +11,8 @@ import Text_Text from "Text/Text" /* 5707 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9131 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18366 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18367 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18367 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18368 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import Fragment from "Fragment" /* 21 */;

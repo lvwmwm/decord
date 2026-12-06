@@ -1,16 +1,16 @@
-// Module ID: 18405
-// Function ID: 18406
+// Module ID: 18406
+// Function ID: 18407
 // Name: useWaterwheelsDiscoverAnalytics
-// Dependencies: [32, 19, 17, 502, 5219, 1071, 18403, 1506, 18406, 18407, 8924, 18394, 572, 2]
+// Dependencies: [32, 19, 17, 502, 5219, 1071, 18404, 1506, 18407, 18408, 8924, 18395, 572, 2]
 // Exports: default
 
-// Module 18405 (useWaterwheelsDiscoverAnalytics)
+// Module 18406 (useWaterwheelsDiscoverAnalytics)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18403 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18407 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18404 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18408 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 let _require, closure_4, navigation;
 
 let tmp;
-const WaterwheelsDiscoverJoinAttribution = tmp(18394);
+const WaterwheelsDiscoverJoinAttribution = tmp(18395);
 function toAnalyticsItems(arg0) {
   const items = [];
   const iter = arg0[Symbol.iterator]();

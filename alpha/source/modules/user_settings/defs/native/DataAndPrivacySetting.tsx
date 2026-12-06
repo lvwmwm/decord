@@ -1,9 +1,9 @@
-// Module ID: 17953
-// Function ID: 17954
+// Module ID: 17954
+// Function ID: 17955
 // Name: DataAndPrivacySetting
-// Dependencies: [19, 1071, 16732, 16735, 11739, 1113, 14517, 17954, 2]
+// Dependencies: [19, 1071, 16732, 16735, 11739, 1113, 14517, 17955, 2]
 
-// Module 17953 (DataAndPrivacySetting)
+// Module 17954 (DataAndPrivacySetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import ShieldLockIcon from "ShieldLockIcon" /* 14517 */;

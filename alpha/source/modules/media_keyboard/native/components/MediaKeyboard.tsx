@@ -1,9 +1,9 @@
-// Module ID: 19020
-// Function ID: 19021
+// Module ID: 19021
+// Function ID: 19022
 // Name: MediaKeyboard
-// Dependencies: [19, 8211, 8218, 1629, 1071, 1504, 12868, 21, 1258, 1658, 5774, 1631, 19021, 5698, 575, 12139, 19022, 12296, 11355, 6525, 5772, 6514, 1381, 6513, 11353, 13045, 1113, 6773, 6740, 11358, 9981, 6754, 11360, 19023, 19024, 11362, 19025, 11363, 2]
+// Dependencies: [19, 8211, 8218, 1629, 1071, 1504, 12868, 21, 1258, 1658, 5774, 1631, 19022, 5698, 575, 12139, 19023, 12296, 11355, 6525, 5772, 6514, 1381, 6513, 11353, 13045, 1113, 6773, 6740, 11358, 9981, 6754, 11360, 19024, 19025, 11362, 19026, 11363, 2]
 
-// Module 19020 (MediaKeyboard)
+// Module 19021 (MediaKeyboard)
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
@@ -20,8 +20,8 @@ import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomShee
 import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11362 */;
 import PortalKeyboardConstants from "PortalKeyboardConstants" /* 12868 */;
 import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13045 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19023 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19024 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19024 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19025 */;
 import react from "react" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;

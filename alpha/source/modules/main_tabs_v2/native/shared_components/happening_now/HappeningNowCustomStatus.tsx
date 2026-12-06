@@ -1,10 +1,10 @@
-// Module ID: 18190
-// Function ID: 18191
+// Module ID: 18191
+// Function ID: 18192
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 5569, 17290, 1082, 21, 5186, 575, 563, 6492, 9294, 18191, 18192, 10523, 9185, 17291, 1381, 5903, 10539, 1188, 5707, 2]
+// Dependencies: [5, 32, 19, 17, 5569, 17290, 1082, 21, 5186, 575, 563, 6492, 9294, 18192, 18193, 10523, 9185, 17291, 1381, 5903, 10539, 1188, 5707, 2]
 // Exports: CustomStatusActivityCard
 
-// Module 18190 (HappeningNowCustomStatus)
+// Module 18191 (HappeningNowCustomStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -150,7 +150,7 @@ export function CustomStatusActivityCard(user) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -213,7 +213,7 @@ export function CustomStatusActivityCard(user) {
               closure_1_5(emojiSource);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp27) {
             c3 = 3;
             throw tmp27;

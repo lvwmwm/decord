@@ -1,9 +1,9 @@
-// Module ID: 18184
-// Function ID: 18185
+// Module ID: 18185
+// Function ID: 18186
 // Name: HappeningNowCardLiveStage
-// Dependencies: [19, 17, 17290, 1071, 21, 5186, 575, 1258, 12144, 2124, 18185, 18186, 18187, 17291, 6764, 1188, 18196, 5803, 1113, 5802, 2]
+// Dependencies: [19, 17, 17290, 1071, 21, 5186, 575, 1258, 12144, 2124, 18186, 18187, 18188, 17291, 6764, 1188, 18197, 5803, 1113, 5802, 2]
 
-// Module 18184 (HappeningNowCardLiveStage)
+// Module 18185 (HappeningNowCardLiveStage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2124 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
 import useChannelNameDefault from "useChannelName" /* 5803 */;
 import HappeningNowCard from "HappeningNowCard" /* 17291 */;
-import useLiveStageData from "useLiveStageData" /* 18185 */;
+import useLiveStageData from "useLiveStageData" /* 18186 */;
 import react from "react" /* 19 */;
 import HappeningNowConstants from "HappeningNowConstants" /* 17290 */;
 import Fragment from "Fragment" /* 21 */;

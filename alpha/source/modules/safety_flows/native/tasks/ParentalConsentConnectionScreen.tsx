@@ -1,10 +1,10 @@
-// Module ID: 20823
-// Function ID: 20824
+// Module ID: 20825
+// Function ID: 20826
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8276, 1389, 8277, 21, 5186, 575, 20814, 20813, 12452, 5716, 20256, 16760, 8275, 504, 16758, 20824, 20809, 5898, 1113, 3238, 5616, 16759, 2124, 20817, 12207, 5706, 20825, 13736, 20826, 5707, 2874, 16761, 2]
+// Dependencies: [5, 32, 19, 17, 8276, 1389, 8277, 21, 5186, 575, 20816, 20815, 12452, 5716, 20257, 16760, 8275, 504, 16758, 20826, 20811, 5898, 1113, 3238, 5616, 16759, 2124, 20819, 12207, 5706, 20827, 13736, 20828, 5707, 2874, 16761, 2]
 // Exports: default
 
-// Module 20823 (ParentalConsentConnectionScreen)
+// Module 20825 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -169,7 +169,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -219,7 +219,7 @@ export default function ParentalConsentConnectionScreen() {
           c3 = 0;
           closure_128_5(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp30) {
         closure_2 = tmp30;

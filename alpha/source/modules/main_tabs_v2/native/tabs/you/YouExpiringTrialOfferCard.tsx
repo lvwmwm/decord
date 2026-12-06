@@ -1,10 +1,10 @@
-// Module ID: 19540
-// Function ID: 19541
+// Module ID: 19541
+// Function ID: 19542
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15521, 1071, 5988, 1391, 21, 1088, 5186, 575, 19541, 1258, 1113, 2174, 563, 5999, 5996, 19539, 2194, 5707, 2179, 6808, 1188, 8687, 5734, 7659, 2]
+// Dependencies: [19, 17, 15521, 1071, 5988, 1391, 21, 1088, 5186, 575, 19542, 1258, 1113, 2174, 563, 5999, 5996, 19540, 2194, 5707, 2179, 6808, 1188, 8687, 5734, 7659, 2]
 // Exports: default
 
-// Module 19540 (YouExpiringTrialOfferCard)
+// Module 19541 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -14,7 +14,7 @@ import _modDef2174 from "module_2174" /* 2174 */;
 import LinearGradientDefault from "LinearGradient" /* 5734 */;
 import ColorConstants from "ColorConstants" /* 5988 */;
 import useCountdownDefault from "useCountdown" /* 5996 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19541 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19542 */;
 import react from "react" /* 19 */;
 import NoticeStore from "NoticeStore" /* 15521 */;
 import Constants from "Constants" /* 1071 */;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(19539);
+  const tmp4Result = tmp4(19540);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {

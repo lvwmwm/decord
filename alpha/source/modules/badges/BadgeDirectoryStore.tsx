@@ -205,7 +205,7 @@ let obj = {
     let badges;
     let closure_129_0;
     let userId;
-    const f95174 = (badge_id) => {
+    const f95180 = (badge_id) => {
       const acks = _undefined.acks;
       const value = acks.get(badge_id.badge_id);
       let value2 = null;
@@ -240,10 +240,10 @@ let obj = {
       map1 = new Map();
     }
     c1 = peekResult;
-    peekResult.badges = new Map(badges.map(f95174));
+    peekResult.badges = new Map(badges.map(f95180));
     peekResult.catalogFetched = true;
     peekResult.fetchError = false;
-    new Map(badges.map(f95174));
+    new Map(badges.map(f95180));
     peekResult.fetchedAt = Date.now();
     const result = obj.set(userId, peekResult);
   },

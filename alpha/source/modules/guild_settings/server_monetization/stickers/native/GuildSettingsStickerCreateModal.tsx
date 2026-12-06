@@ -1,14 +1,14 @@
-// Module ID: 20427
-// Function ID: 20428
+// Module ID: 20429
+// Function ID: 20430
 // Name: GuildSettingsStickerCreateModal
-// Dependencies: [19, 21, 10578, 1506, 5701, 10581, 1113, 20428, 2]
+// Dependencies: [19, 21, 10578, 1506, 5701, 10581, 1113, 20430, 2]
 // Exports: default
 
-// Module 20427 (GuildSettingsStickerCreateModal)
+// Module 20429 (GuildSettingsStickerCreateModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20428 */;
+import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20430 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

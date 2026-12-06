@@ -1,9 +1,9 @@
-// Module ID: 18105
-// Function ID: 18106
+// Module ID: 18106
+// Function ID: 18107
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5186, 575, 5358, 9030, 11844, 5698, 5247, 10509, 18106, 19471, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5358, 9030, 11844, 5698, 5247, 10509, 18107, 19472, 2]
 
-// Module 18105 (MainTabs)
+// Module 18106 (MainTabs)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5247 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5358 */;
@@ -11,7 +11,7 @@ import useToken from "useToken" /* 5698 */;
 import useActiveTheme from "useActiveTheme" /* 9030 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
 import useAppFrameDefault from "useAppFrame" /* 11844 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18106 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18107 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -85,7 +85,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroRequire(ThemeContextProvider, obj4), ];
   let tmp12Result2 = null;
   if (null != styles.container) {
-    tmp12Result2 = tmp12(tmp(19471), {});
+    tmp12Result2 = tmp12(tmp(19472), {});
   }
   items6[1] = tmp12Result2;
   return metroRequire(React3, obj3);

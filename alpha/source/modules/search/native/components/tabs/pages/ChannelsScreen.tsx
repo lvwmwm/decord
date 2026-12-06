@@ -1,9 +1,9 @@
-// Module ID: 19427
-// Function ID: 19428
+// Module ID: 19428
+// Function ID: 19429
 // Name: ChannelsScreen
-// Dependencies: [19, 5397, 13200, 13184, 9034, 9033, 21, 13177, 504, 18349, 19358, 1113, 5195, 19362, 13191, 19420, 19353, 19366, 2]
+// Dependencies: [19, 5397, 13200, 13184, 9034, 9033, 21, 13177, 504, 18350, 19359, 1113, 5195, 19363, 13191, 19421, 19354, 19367, 2]
 
-// Module 19427 (ChannelsScreen)
+// Module 19428 (ChannelsScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;

@@ -1,10 +1,10 @@
-// Module ID: 19997
-// Function ID: 19998
+// Module ID: 19998
+// Function ID: 19999
 // Name: openStageAudienceSheet
 // Dependencies: [6022, 5616, 14277, 2124, 2]
 // Exports: default
 
-// Module 19997 (openStageAudienceSheet)
+// Module 19998 (openStageAudienceSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6022 */;

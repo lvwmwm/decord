@@ -1,9 +1,9 @@
-// Module ID: 17985
-// Function ID: 17986
+// Module ID: 17986
+// Function ID: 17987
 // Name: ParentalControlsFriendRequestsEveryoneSetting
 // Dependencies: [19, 8276, 8416, 1071, 8339, 16694, 7307, 16698, 11739, 1113, 2]
 
-// Module 17985 (ParentalControlsFriendRequestsEveryoneSetting)
+// Module 17986 (ParentalControlsFriendRequestsEveryoneSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

@@ -1,10 +1,10 @@
-// Module ID: 20678
-// Function ID: 20679
+// Module ID: 20680
+// Function ID: 20681
 // Name: RoleTierEditStore
 // Dependencies: [32, 5, 1265, 1260, 7686, 5101, 5716, 17206, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20678 (RoleTierEditStore)
+// Module 20680 (RoleTierEditStore)
 import react_native from "react-native" /* 1265 */;
 import _slicedToArray2 from "_slicedToArray" /* 5101 */;
 import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7686 */;
@@ -90,7 +90,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -146,7 +146,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp21) {
             if (0 === c2) {

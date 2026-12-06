@@ -1,10 +1,10 @@
-// Module ID: 17818
-// Function ID: 17819
+// Module ID: 17819
+// Function ID: 17820
 // Name: UserSettingsDesignSystemToast
 // Dependencies: [19, 17, 21, 5186, 575, 6801, 5706, 5707, 5721, 5899, 5898, 5920, 5916, 5136, 15375, 2]
 // Exports: default
 
-// Module 17818 (UserSettingsDesignSystemToast)
+// Module 17819 (UserSettingsDesignSystemToast)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiUtils from "EmojiUtils" /* 5136 */;

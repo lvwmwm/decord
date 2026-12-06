@@ -1,9 +1,9 @@
-// Module ID: 18580
-// Function ID: 18581
+// Module ID: 18581
+// Function ID: 18582
 // Name: YouBarName
-// Dependencies: [19, 17, 5767, 5035, 5118, 5569, 5128, 7743, 5392, 21, 5186, 575, 10358, 9305, 12798, 504, 8809, 10523, 5570, 10521, 10522, 18581, 10519, 10539, 5707, 5242, 2]
+// Dependencies: [19, 17, 5767, 5035, 5118, 5569, 5128, 7743, 5392, 21, 5186, 575, 10358, 9305, 12798, 504, 8809, 10523, 5570, 10521, 10522, 18582, 10519, 10539, 5707, 5242, 2]
 
-// Module 18580 (YouBarName)
+// Module 18581 (YouBarName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 9305 */;
@@ -11,7 +11,7 @@ import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10358 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10521 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10522 */;
 import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12798 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18581 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18582 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

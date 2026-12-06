@@ -1,10 +1,10 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19031
+// Function ID: 19032
 // Name: useConjureRemixNotice
 // Dependencies: [19, 7811, 504, 10713, 1113, 4338, 2]
 // Exports: default, useConjureRemixStartedAt
 
-// Module 19030 (useConjureRemixNotice)
+// Module 19031 (useConjureRemixNotice)
 import _modDef4338 from "module_4338" /* 4338 */;
 import conjureRemixConnection from "conjureRemixConnection" /* 10713 */;
 import react from "react" /* 19 */;

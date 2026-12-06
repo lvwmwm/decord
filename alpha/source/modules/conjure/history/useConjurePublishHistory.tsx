@@ -1,14 +1,14 @@
-// Module ID: 18978
-// Function ID: 18979
+// Module ID: 18979
+// Function ID: 18980
 // Name: useConjurePublishHistory
-// Dependencies: [32, 19, 1113, 4338, 2174, 18979, 18973, 2]
+// Dependencies: [32, 19, 1113, 4338, 2174, 18980, 18974, 2]
 // Exports: publishHistoryTitle, useConjurePublishHistory, useConjurePublishHistoryNotes
 
-// Module 18978 (useConjurePublishHistory)
+// Module 18979 (useConjurePublishHistory)
 import intl2 from "intl" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 18979 */;
+import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 18980 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 18374
-// Function ID: 18375
+// Module ID: 18375
+// Function ID: 18376
 // Name: GameServerTabAlwaysOnExperiment
 // Dependencies: [1454, 2]
 // Exports: useIsGameServerTabAlwaysOnEnabled
 
-// Module 18374 (GameServerTabAlwaysOnExperiment)
+// Module 18375 (GameServerTabAlwaysOnExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

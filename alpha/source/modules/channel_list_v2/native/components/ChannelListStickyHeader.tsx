@@ -1,18 +1,18 @@
-// Module ID: 18245
-// Function ID: 18246
+// Module ID: 18246
+// Function ID: 18247
 // Name: ChannelListStickyHeader
-// Dependencies: [19, 17, 1071, 21, 1658, 5186, 575, 18216, 5060, 1113, 18246, 15219, 18244, 9315, 6810, 5698, 9815, 5707, 9317, 1188, 7661, 18260, 13127, 18264, 18265, 2]
+// Dependencies: [19, 17, 1071, 21, 1658, 5186, 575, 18217, 5060, 1113, 18247, 15219, 18245, 9315, 6810, 5698, 9815, 5707, 9317, 1188, 7661, 18261, 13127, 18265, 18266, 2]
 // Exports: default
 
-// Module 18245 (ChannelListStickyHeader)
+// Module 18246 (ChannelListStickyHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9317 */;
 import openGuildActionSheetDefault from "openGuildActionSheet" /* 15219 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18216 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18244 */;
-import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18246 */;
-import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18264 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18217 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18245 */;
+import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18247 */;
+import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18265 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -201,7 +201,7 @@ export default function ChannelListStickyHeader(guild) {
   items6 = [tmp16Result2, ];
   let tmp25Result5 = null;
   if (isFavoritesGuildIdResult) {
-    tmp25Result5 = tmp25(tmp6(18260).FavoritesGuildHeaderActionButton, {});
+    tmp25Result5 = tmp25(tmp6(18261).FavoritesGuildHeaderActionButton, {});
   }
   items6[1] = tmp25Result5;
   items7 = [closure_7(closure_4, obj15), , , , ];
@@ -222,7 +222,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result8 = null;
   if (flag3) {
     const obj20 = { targetRef: ref, guild };
-    tmp25Result8 = tmp25(tmp2(18265), obj20);
+    tmp25Result8 = tmp25(tmp2(18266), obj20);
   }
   items7[4] = tmp25Result8;
   return closure_7(closure_4, obj14);

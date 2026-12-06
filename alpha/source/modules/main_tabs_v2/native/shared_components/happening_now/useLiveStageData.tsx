@@ -1,10 +1,10 @@
-// Module ID: 18185
-// Function ID: 18186
+// Module ID: 18186
+// Function ID: 18187
 // Name: useLiveStageData
 // Dependencies: [19, 6025, 5035, 563, 6029, 12, 2]
 // Exports: useLiveStageData
 
-// Module 18185 (useLiveStageData)
+// Module 18186 (useLiveStageData)
 import _modDef12 from "module_12" /* 12 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6029 */;
 import react from "react" /* 19 */;

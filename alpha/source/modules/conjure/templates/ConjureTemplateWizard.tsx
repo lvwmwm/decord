@@ -1,14 +1,14 @@
-// Module ID: 19275
-// Function ID: 19276
+// Module ID: 19276
+// Function ID: 19277
 // Name: ConjureTemplateWizard
-// Dependencies: [5, 7799, 1113, 4338, 19276, 7678, 2]
+// Dependencies: [5, 7799, 1113, 4338, 19277, 7678, 2]
 // Exports: canLeaveConjureWizardQuestion, conjureTemplateWizardGuilds, conjureTemplateWizardSteps, conjureWizardIntro, conjureWizardQuestions, conjureWizardServerCopy, conjureWizardServerStep, formatConjureWizardAnswers, isConjureWizardComplete, latestConjureIntake, startConjureTemplateWizard
 
-// Module 19275 (ConjureTemplateWizard)
+// Module 19276 (ConjureTemplateWizard)
 import intl3 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureUtils from "ConjureUtils" /* 7678 */;
-import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19276 */;
+import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19277 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj = function _startConjureTemplateWizard() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

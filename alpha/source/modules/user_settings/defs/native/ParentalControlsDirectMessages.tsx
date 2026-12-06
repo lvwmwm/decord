@@ -1,9 +1,9 @@
-// Module ID: 17983
-// Function ID: 17984
+// Module ID: 17984
+// Function ID: 17985
 // Name: ParentalControlsDirectMessages
 // Dependencies: [8276, 8416, 16693, 16698, 16694, 11739, 1113, 2]
 
-// Module 17983 (ParentalControlsDirectMessages)
+// Module 17984 (ParentalControlsDirectMessages)
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

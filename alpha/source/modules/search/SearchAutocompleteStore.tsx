@@ -1,9 +1,9 @@
-// Module ID: 19457
-// Function ID: 19458
+// Module ID: 19458
+// Function ID: 19459
 // Name: SearchAutocompleteStore
 // Dependencies: [5035, 5098, 5057, 5089, 5243, 1389, 13180, 1071, 6574, 13177, 8957, 5242, 1412, 6578, 6049, 13181, 13178, 504, 572, 2]
 
-// Module 19457 (SearchAutocompleteStore)
+// Module 19458 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1412 */;

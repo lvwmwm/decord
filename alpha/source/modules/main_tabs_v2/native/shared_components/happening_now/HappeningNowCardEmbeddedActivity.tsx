@@ -1,10 +1,10 @@
-// Module ID: 18199
-// Function ID: 18200
+// Module ID: 18200
+// Function ID: 18201
 // Name: HappeningNowCardEmbeddedActivity
-// Dependencies: [32, 19, 17, 1389, 17290, 1071, 21, 5186, 575, 563, 18200, 7615, 1258, 7636, 12144, 2124, 18172, 1658, 1711, 5714, 1266, 18183, 17291, 6773, 5903, 18196, 2]
+// Dependencies: [32, 19, 17, 1389, 17290, 1071, 21, 5186, 575, 563, 18201, 7615, 1258, 7636, 12144, 2124, 18173, 1658, 1711, 5714, 1266, 18184, 17291, 6773, 5903, 18197, 2]
 // Exports: default
 
-// Module 18199 (HappeningNowCardEmbeddedActivity)
+// Module 18200 (HappeningNowCardEmbeddedActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

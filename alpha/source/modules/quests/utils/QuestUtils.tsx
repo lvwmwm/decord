@@ -114,13 +114,13 @@ export function isQuestFeaturedByHero(questHomeHero, id) {
 }
 export function shouldShowBountiesGivenFilters(filters) {
   let constants2;
-  const f97556 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
+  const f97562 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
   const found = filters.filter((group) => "task" === group.group);
   const found1 = filters.filter((group) => "reward" === group.group);
   let tmp = 0 === found.length || found.some((item) => item.filter === constants2.VIDEO);
   if (tmp) {
-    tmp = 0 === found1.length || found1.some(f97556);
-    0 === found1.length || found1.some(f97556);
+    tmp = 0 === found1.length || found1.some(f97562);
+    0 === found1.length || found1.some(f97562);
   }
   return tmp;
 }

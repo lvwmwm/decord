@@ -1,10 +1,10 @@
-// Module ID: 18276
-// Function ID: 18277
+// Module ID: 18277
+// Function ID: 18278
 // Name: useGuildPowerupsCoachmark
-// Dependencies: [19, 5187, 5057, 8456, 1071, 5032, 1082, 21, 5186, 575, 504, 5995, 8451, 13381, 13367, 18277, 13351, 13391, 1113, 2906, 13393, 18278, 13390, 8375, 18279, 18280, 18281, 13424, 18282, 11421, 2]
+// Dependencies: [19, 5187, 5057, 8456, 1071, 5032, 1082, 21, 5186, 575, 504, 5995, 8451, 13381, 13367, 18278, 13351, 13391, 1113, 2906, 13393, 18279, 13390, 8375, 18280, 18281, 18282, 13424, 18283, 11421, 2]
 // Exports: default
 
-// Module 18276 (useGuildPowerupsCoachmark)
+// Module 18277 (useGuildPowerupsCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -29,8 +29,8 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const _modDef18278 = tmp2(18278);
 const _modDef18279 = tmp2(18279);
+const _modDef18280 = tmp2(18280);
 let react = react_mod;
 ({ GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET: metroRequire, GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET: metroImportDefault, GuildPowerupType: metroImportAll } = GuildPowerupsConstants);
 ({ AnalyticsPages: c9, AnalyticsSections: c10 } = Constants);
@@ -229,7 +229,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp4 = GuildPowerupsImageDefault;
                     if (powerups.length > 1) {
-                      str = _modDef18278;
+                      str = _modDef18279;
                     } else {
                       const obj = useGetGuildPowerupBannerImage;
                       str = obj.getGuildPowerupBannerImage(arr[0], stateFromStores1, true);
@@ -299,7 +299,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp5 = stateFromStores1;
                     if (guildPowerupBannerImage == null) {
-                      guildPowerupBannerImage = _modDef18279;
+                      guildPowerupBannerImage = _modDef18280;
                     }
                     const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !tmp5, style: items };
                     items = [, ];

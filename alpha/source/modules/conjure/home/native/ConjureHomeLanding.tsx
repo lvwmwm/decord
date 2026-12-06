@@ -1,13 +1,13 @@
-// Module ID: 19244
-// Function ID: 19245
+// Module ID: 19245
+// Function ID: 19246
 // Name: ConjureHomeLanding
-// Dependencies: [5, 32, 19, 17, 7748, 7799, 21, 575, 5186, 19245, 1505, 1633, 18851, 1658, 19258, 18959, 19241, 19259, 19260, 19209, 7755, 1506, 18856, 1113, 4338, 7759, 5898, 19262, 6815, 5707, 19263, 19239, 19265, 2]
+// Dependencies: [5, 32, 19, 17, 7748, 7799, 21, 575, 5186, 19246, 1505, 1633, 18852, 1658, 19259, 18960, 19242, 19260, 19261, 19210, 7755, 1506, 18857, 1113, 4338, 7759, 5898, 19263, 6815, 5707, 19264, 19240, 19266, 2]
 // Exports: default
 
-// Module 19244 (ConjureHomeLanding)
+// Module 19245 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
-import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19245 */;
+import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19246 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -180,12 +180,12 @@ export default function ConjureHomeLanding(focusRequest) {
     function whenFirstPromptShown(value) {
       closure_0 = value;
       const promise = new Promise((fn) => {
-        const f145672 = (role) => "user" === role.role;
+        const f145678 = (role) => "user" === role.role;
         closure_0 = fn;
         function check() {
           const messages = ref.getMessages(closure_0);
           const obj = ref;
-          if (messages.some(f145672)) {
+          if (messages.some(f145678)) {
             obj.removeChangeListener(check);
             const _clearTimeout = clearTimeout;
             clearTimeout(timerId);
@@ -200,7 +200,7 @@ export default function ConjureHomeLanding(focusRequest) {
         let obj = closure_1_8;
         closure_1_8.addChangeListener(check);
         let messages = closure_1_8.getMessages(closure_0);
-        if (messages.some(f145672)) {
+        if (messages.some(f145678)) {
           obj.removeChangeListener(check);
           let _clearTimeout = clearTimeout;
           clearTimeout(timerId);
@@ -221,7 +221,7 @@ export default function ConjureHomeLanding(focusRequest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

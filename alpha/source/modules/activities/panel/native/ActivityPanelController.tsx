@@ -1,10 +1,10 @@
-// Module ID: 19809
-// Function ID: 19810
+// Module ID: 19810
+// Function ID: 19811
 // Name: ActivityPanelController
-// Dependencies: [32, 19, 2170, 8867, 14235, 5035, 5034, 2149, 5384, 21, 2166, 2150, 19808, 1658, 1711, 8906, 19810, 1633, 1499, 19799, 19811, 9854, 14181, 11512, 19812, 6833, 14184, 5772, 504, 5107, 11694, 6019, 5747, 19813, 9894, 2]
+// Dependencies: [32, 19, 2170, 8867, 14235, 5035, 5034, 2149, 5384, 21, 2166, 2150, 19809, 1658, 1711, 8906, 19811, 1633, 1499, 19800, 19812, 9854, 14181, 11512, 19813, 6833, 14184, 5772, 504, 5107, 11694, 6019, 5747, 19814, 9894, 2]
 // Exports: default
 
-// Module 19809 (ActivityPanelController)
+// Module 19810 (ActivityPanelController)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 2149 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
@@ -332,6 +332,6 @@ export default function ActivityPanelController(children) {
       }
     }
   }, items1);
-  return <BaseActivityPanelController context={connectedActivityInTextChannelId(19813)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children}</BaseActivityPanelController>;
+  return <BaseActivityPanelController context={connectedActivityInTextChannelId(19814)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children}</BaseActivityPanelController>;
 };
 export { BaseActivityPanelController };

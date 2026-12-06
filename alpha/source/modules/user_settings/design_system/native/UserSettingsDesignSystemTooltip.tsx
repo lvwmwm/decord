@@ -1,10 +1,10 @@
-// Module ID: 17822
-// Function ID: 17823
+// Module ID: 17823
+// Function ID: 17824
 // Name: UserSettingsDesignSystemTooltip
 // Dependencies: [32, 19, 17, 21, 5186, 8906, 8679, 5721, 7653, 6888, 6891, 5707, 7567, 7603, 2]
 // Exports: default, useCanRotate
 
-// Module 17822 (UserSettingsDesignSystemTooltip)
+// Module 17823 (UserSettingsDesignSystemTooltip)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;

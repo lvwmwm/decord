@@ -1,9 +1,9 @@
-// Module ID: 19417
-// Function ID: 19418
+// Module ID: 19418
+// Function ID: 19419
 // Name: SmartSearchExpandButton
-// Dependencies: [19, 17, 21, 575, 5186, 19416, 12798, 13839, 5618, 1113, 4562, 2]
+// Dependencies: [19, 17, 21, 575, 5186, 19417, 12798, 13839, 5618, 1113, 4562, 2]
 
-// Module 19417 (SmartSearchExpandButton)
+// Module 19418 (SmartSearchExpandButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef4562 from "module_4562" /* 4562 */;
 import HapticUtils from "HapticUtils" /* 5618 */;
@@ -42,7 +42,7 @@ const memoResult = react.memo(function SmartSearchExpandButton(arg0) {
   let tmp7;
   let tmp8;
   ({ isCollapsed, onPress } = arg0);
-  let obj = onPress(19416);
+  let obj = onPress(19417);
   const tmp3 = closure_10(obj.useSearchHostSurfaceColor());
   if (isCollapsed) {
     ChevronSmallUpIcon = tmp(12798).ChevronSmallDownIcon;

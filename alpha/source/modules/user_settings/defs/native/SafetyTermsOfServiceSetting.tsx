@@ -1,9 +1,9 @@
-// Module ID: 17964
-// Function ID: 17965
+// Module ID: 17965
+// Function ID: 17966
 // Name: SafetyTermsOfServiceSetting
 // Dependencies: [8416, 1071, 5895, 11739, 1113, 2]
 
-// Module 17964 (SafetyTermsOfServiceSetting)
+// Module 17965 (SafetyTermsOfServiceSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import LinkingDefault from "Linking" /* 5895 */;

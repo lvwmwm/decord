@@ -1,26 +1,26 @@
-// Module ID: 19987
-// Function ID: 19988
+// Module ID: 19988
+// Function ID: 19989
 // Name: SpeakerSpotIllustration
-// Dependencies: [19, 21, 19988, 19989, 19990, 6899, 5903, 2]
+// Dependencies: [19, 21, 19989, 19990, 19991, 6899, 5903, 2]
 // Exports: SpeakerSpotIllustration
 
-// Module 19987 (SpeakerSpotIllustration)
+// Module 19988 (SpeakerSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6899 */;
-import _modDef19988 from "module_19988" /* 19988 */;
 import _modDef19989 from "module_19989" /* 19989 */;
 import _modDef19990 from "module_19990" /* 19990 */;
+import _modDef19991 from "module_19991" /* 19991 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19988 };
+let obj2 = { uri: _modDef19989 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19989 };
+let obj3 = { uri: _modDef19990 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19990 };
-({ uri: _modDef19990 });
+obj[3] = { uri: _modDef19991 };
+({ uri: _modDef19991 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpeakerSpotIllustration.native.tsx");
 

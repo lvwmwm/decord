@@ -1,10 +1,10 @@
-// Module ID: 20541
-// Function ID: 20542
+// Module ID: 20543
+// Function ID: 20544
 // Name: GuildSettingsModalVanityURL
-// Dependencies: [19, 17, 20542, 5057, 9175, 1071, 21, 5186, 575, 6827, 7854, 1113, 20543, 10615, 5707, 20320, 6912, 5903, 20544, 1505, 504, 7352, 2]
+// Dependencies: [19, 17, 20544, 5057, 9175, 1071, 21, 5186, 575, 6827, 7854, 1113, 20545, 10615, 5707, 20322, 6912, 5903, 20546, 1505, 504, 7352, 2]
 // Exports: default
 
-// Module 20541 (GuildSettingsModalVanityURL)
+// Module 20543 (GuildSettingsModalVanityURL)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,11 +14,11 @@ import FastImageDefault from "FastImage" /* 5903 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 6912 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7854 */;
 import getInviteURLDefault from "getInviteURL" /* 10615 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20320 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20543 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20544 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20322 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20545 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20546 */;
 import react from "react" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20542 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20544 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9175 */;
 import Fragment from "Fragment" /* 21 */;

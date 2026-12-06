@@ -1,9 +1,9 @@
-// Module ID: 19880
-// Function ID: 19881
+// Module ID: 19881
+// Function ID: 19882
 // Name: VoicePanelTitleButton
-// Dependencies: [19, 17, 2170, 5040, 5035, 5394, 21, 5186, 575, 14517, 1113, 5722, 7587, 504, 5803, 9253, 9091, 11547, 5802, 19881, 5706, 6702, 19828, 19878, 6035, 6029, 12507, 5707, 6756, 11513, 14281, 6706, 8845, 1092, 19877, 18610, 2]
+// Dependencies: [19, 17, 2170, 5040, 5035, 5394, 21, 5186, 575, 14517, 1113, 5722, 7587, 504, 5803, 9253, 9091, 11547, 5802, 19882, 5706, 6702, 19829, 19879, 6035, 6029, 12507, 5707, 6756, 11513, 14281, 6706, 8845, 1092, 19878, 18611, 2]
 
-// Module 19880 (VoicePanelTitleButton)
+// Module 19881 (VoicePanelTitleButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -22,10 +22,10 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import MicrophoneIcon2 from "MicrophoneIcon" /* 12507 */;
 import useStageSummaryDefault from "useStageSummary" /* 14281 */;
 import ShieldLockIcon2 from "ShieldLockIcon" /* 14517 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18610 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 19828 */;
-import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19878 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19881 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18611 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 19829 */;
+import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19879 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19882 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
@@ -239,7 +239,7 @@ const memoResult = react.memo(function VoicePanelTitleButton() {
     return id;
   });
   const GUILD_STAGE_VOICE = guildId(1092).ChannelTypes.GUILD_STAGE_VOICE;
-  const tmp3 = channelId(19877)(derivedStateFromSharedValue, channelId, guildId);
+  const tmp3 = channelId(19878)(derivedStateFromSharedValue, channelId, guildId);
   const items = [guildId, channelId];
   const onPress = react.useCallback(() => {
     const obj = VoicePanelSettingsActionCreators;

@@ -1,27 +1,27 @@
-// Module ID: 19153
-// Function ID: 19154
+// Module ID: 19154
+// Function ID: 19155
 // Name: SpiderIllocon
-// Dependencies: [19, 21, 19154, 19155, 19156, 6899, 5903, 2]
+// Dependencies: [19, 21, 19155, 19156, 19157, 6899, 5903, 2]
 // Exports: SpiderIllocon
 
-// Module 19153 (SpiderIllocon)
+// Module 19154 (SpiderIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import react_native from "react-native" /* 6899 */;
-import _modDef19154 from "module_19154" /* 19154 */;
 import _modDef19155 from "module_19155" /* 19155 */;
 import _modDef19156 from "module_19156" /* 19156 */;
+import _modDef19157 from "module_19157" /* 19157 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19154 };
+let obj2 = { uri: _modDef19155 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19155 };
-({ uri: _modDef19155 });
-obj[3] = { uri: _modDef19156 };
+obj[2] = { uri: _modDef19156 };
 ({ uri: _modDef19156 });
+obj[3] = { uri: _modDef19157 };
+({ uri: _modDef19157 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpiderIllocon.native.tsx");
 

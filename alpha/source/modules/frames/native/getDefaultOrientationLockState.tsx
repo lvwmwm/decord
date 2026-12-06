@@ -1,10 +1,10 @@
-// Module ID: 19783
-// Function ID: 19784
+// Module ID: 19784
+// Function ID: 19785
 // Name: frames/getDefaultOrientationLockState
 // Dependencies: [14181, 572, 2]
 // Exports: setOrientationLockState
 
-// Module 19783 (frames/getDefaultOrientationLockState)
+// Module 19784 (frames/getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getDefaultOrientationLockState from "getDefaultOrientationLockState" /* 14181 */;
 import size from "module_2" /* 2 */;

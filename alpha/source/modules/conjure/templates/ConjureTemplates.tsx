@@ -1,10 +1,10 @@
-// Module ID: 19271
-// Function ID: 19272
+// Module ID: 19272
+// Function ID: 19273
 // Name: ConjureTemplates
 // Dependencies: [7799, 1113, 4338, 2]
 // Exports: conjureTemplates, startConjureTemplateProject, templateImportMessage
 
-// Module 19271 (ConjureTemplates)
+// Module 19272 (ConjureTemplates)
 import intl7 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;

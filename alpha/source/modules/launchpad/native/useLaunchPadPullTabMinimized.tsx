@@ -1,10 +1,10 @@
-// Module ID: 19752
-// Function ID: 19753
+// Module ID: 19753
+// Function ID: 19754
 // Name: useLaunchPadPullTabMinimized
 // Dependencies: [19, 17, 1658, 11512, 2]
 // Exports: default
 
-// Module 19752 (useLaunchPadPullTabMinimized)
+// Module 19753 (useLaunchPadPullTabMinimized)
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

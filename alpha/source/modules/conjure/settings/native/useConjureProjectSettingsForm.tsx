@@ -1,10 +1,10 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18899
+// Function ID: 18900
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 5092, 1071, 21, 5186, 575, 504, 5371, 5616, 1113, 4338, 7650, 5707, 7594, 9109, 7363, 6890, 6798, 18899, 18879, 18888, 18890, 6799, 13770, 2124, 13770, 18903, 15366, 18904, 18906, 2]
+// Dependencies: [5, 32, 19, 17, 5092, 1071, 21, 5186, 575, 504, 5371, 5616, 1113, 4338, 7650, 5707, 7594, 9109, 7363, 6890, 6798, 18900, 18880, 18889, 18891, 6799, 13770, 2124, 13770, 18904, 15366, 18905, 18907, 2]
 // Exports: default
 
-// Module 18898 (useConjureProjectSettingsForm)
+// Module 18899 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -381,7 +381,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -407,7 +407,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp4) {
           sharingOptions = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -437,11 +437,11 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             showActionSheet(obj);
           } else {
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp20) {
         if (0 === sharingOptions) {
           c4 = 3;

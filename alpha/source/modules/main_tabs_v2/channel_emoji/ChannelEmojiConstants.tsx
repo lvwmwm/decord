@@ -1,9 +1,9 @@
-// Module ID: 19767
-// Function ID: 19768
+// Module ID: 19768
+// Function ID: 19769
 // Name: ChannelEmojiConstants
 // Dependencies: [2]
 
-// Module 19767 (ChannelEmojiConstants)
+// Module 19768 (ChannelEmojiConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/channel_emoji/ChannelEmojiConstants.tsx");

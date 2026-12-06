@@ -1,10 +1,10 @@
-// Module ID: 20557
-// Function ID: 20558
+// Module ID: 20559
+// Function ID: 20560
 // Name: GuildSettingsModalCommunity
-// Dependencies: [19, 5035, 5116, 5118, 5128, 1389, 9175, 18732, 1071, 21, 5186, 575, 5698, 1505, 504, 9174, 1113, 7854, 6827, 5803, 5616, 9101, 2124, 8182, 5706, 6890, 6799, 2]
+// Dependencies: [19, 5035, 5116, 5118, 5128, 1389, 9175, 18733, 1071, 21, 5186, 575, 5698, 1505, 504, 9174, 1113, 7854, 6827, 5803, 5616, 9101, 2124, 8182, 5706, 6890, 6799, 2]
 // Exports: default
 
-// Module 20557 (GuildSettingsModalCommunity)
+// Module 20559 (GuildSettingsModalCommunity)
 import nativeDefault from "native" /* 575 */;
 import intl15 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
@@ -12,7 +12,7 @@ import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7854 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18732 */;
+import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18733 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

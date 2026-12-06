@@ -1,11 +1,11 @@
-// Module ID: 20845
-// Function ID: 20846
+// Module ID: 20847
+// Function ID: 20848
 // Name: DeepLinkEventMapping
-// Dependencies: [20842, 2]
+// Dependencies: [20844, 2]
 // Exports: mapDeepLinkEvent
 
-// Module 20845 (DeepLinkEventMapping)
-import DeepLinkTypes from "DeepLinkTypes" /* 20842 */;
+// Module 20847 (DeepLinkEventMapping)
+import DeepLinkTypes from "DeepLinkTypes" /* 20844 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/native/DeepLinkProcessor/DeepLinkEventMapping.tsx");
@@ -18,12 +18,12 @@ export function mapDeepLinkEvent(url, arg1, arg2) {
   let AppsFlyer = DeepLinkTypes.DeeplinkSource.OS;
   if ("appsflyer" === url.source) {
     const isDeferred = url.isDeferred;
-    const DeeplinkSource = tmp3(20842).DeeplinkSource;
+    const DeeplinkSource = tmp3(20844).DeeplinkSource;
     AppsFlyer = isDeferred ? DeeplinkSource.AppsFlyerDeferred : DeeplinkSource.AppsFlyer;
   } else {
     const tmp5 = arg2;
     if (tmp5) {
-      AppsFlyer = tmp3(20842).DeeplinkSource.AppsFlyer;
+      AppsFlyer = tmp3(20844).DeeplinkSource.AppsFlyer;
     }
   }
   return { deeplink: { url: url.url, source: AppsFlyer }, isColdStart: tmp };

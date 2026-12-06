@@ -1,14 +1,14 @@
-// Module ID: 20386
-// Function ID: 20387
+// Module ID: 20388
+// Function ID: 20389
 // Name: HomeIcon
-// Dependencies: [19, 21, 575, 5902, 20387, 2]
+// Dependencies: [19, 21, 575, 5902, 20389, 2]
 // Exports: HomeIcon
 
-// Module 20386 (HomeIcon)
+// Module 20388 (HomeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 20387 */;
+import AssetRegistry from "AssetRegistry" /* 20389 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

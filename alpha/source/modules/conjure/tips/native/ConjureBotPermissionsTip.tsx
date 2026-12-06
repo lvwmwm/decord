@@ -1,14 +1,14 @@
-// Module ID: 19072
-// Function ID: 19073
+// Module ID: 19073
+// Function ID: 19074
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 19073, 10761, 1113, 4338, 7797, 18859, 5898, 19063, 2]
+// Dependencies: [5, 19, 21, 19074, 10761, 1113, 4338, 7797, 18860, 5898, 19064, 2]
 
-// Module 19072 (ConjureBotPermissionsTip)
+// Module 19073 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import ShieldIcon from "ShieldIcon" /* 10761 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19063 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19064 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ function BotPermissionsHint(arg0) {
   let tmp = null;
   if (null != pendingBotPermissions) {
     const tmp3 = pendingBotPermissions;
-    pendingBotPermissions(19073);
+    pendingBotPermissions(19074);
     let intl = intl2.intl;
     const format = intl.format;
     let obj2 = {
@@ -51,7 +51,7 @@ function BotPermissionsHint(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -101,7 +101,7 @@ function BotPermissionsHint(arg0) {
             closure_128_3.current = false;
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp28) {
           closure_2 = tmp28;
           if (0 === c3) {

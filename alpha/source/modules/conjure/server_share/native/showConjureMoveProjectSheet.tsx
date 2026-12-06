@@ -1,10 +1,10 @@
-// Module ID: 18956
-// Function ID: 18957
+// Module ID: 18957
+// Function ID: 18958
 // Name: showConjureMoveProjectSheet
-// Dependencies: [5, 19, 17, 21, 5186, 575, 18957, 1113, 4338, 5616, 5898, 6811, 12276, 6650, 7650, 7594, 5707, 6890, 6799, 10727, 5721, 2]
+// Dependencies: [5, 19, 17, 21, 5186, 575, 18958, 1113, 4338, 5616, 5898, 6811, 12276, 6650, 7650, 7594, 5707, 6890, 6799, 10727, 5721, 2]
 // Exports: default
 
-// Module 18956 (showConjureMoveProjectSheet)
+// Module 18957 (showConjureMoveProjectSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
@@ -63,7 +63,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
               const timerId = setTimeout(tmp.open, 300);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c3 = 3;

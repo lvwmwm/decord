@@ -1,9 +1,9 @@
-// Module ID: 18203
-// Function ID: 18204
+// Module ID: 18204
+// Function ID: 18205
 // Name: HappeningNowCardUser
 // Dependencies: [19, 17, 5569, 1389, 17290, 1071, 21, 1188, 5186, 7609, 504, 1258, 5758, 2124, 5242, 9185, 17291, 8826, 2]
 
-// Module 18203 (HappeningNowCardUser)
+// Module 18204 (HappeningNowCardUser)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

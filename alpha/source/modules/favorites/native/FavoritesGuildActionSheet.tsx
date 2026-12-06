@@ -1,16 +1,16 @@
-// Module ID: 18247
-// Function ID: 18248
+// Module ID: 18248
+// Function ID: 18249
 // Name: FavoritesGuildActionSheet
-// Dependencies: [19, 5038, 21, 18248, 18249, 504, 7650, 7594, 1113, 7652, 3920, 6740, 5754, 18250, 2124, 12999, 18252, 6926, 5923, 2]
+// Dependencies: [19, 5038, 21, 18249, 18250, 504, 7650, 7594, 1113, 7652, 3920, 6740, 5754, 18251, 2124, 12999, 18253, 6926, 5923, 2]
 // Exports: default
 
-// Module 18247 (FavoritesGuildActionSheet)
+// Module 18248 (FavoritesGuildActionSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import _modDef3920 from "module_3920" /* 3920 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18248 */;
-import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18249 */;
-import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18252 */;
+import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18249 */;
+import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18250 */;
+import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18253 */;
 import react from "react" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     onPress() {
       onClose();
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(18250, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
+      obj.pushLazy(asyncRequire(18251, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
     }
   };
   ActionSheetRow = onClose(7652).ActionSheetRow;

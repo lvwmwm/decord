@@ -456,10 +456,10 @@ export function useCollectiblesShopProducts(resolvedSkuIds, arg1) {
   }, items6);
   const items7 = [memo1];
   const memo2 = memo.useMemo(() => {
-    const f128769 = (item) => "" !== item;
+    const f128777 = (item) => "" !== item;
     const values = Object.values(memo1);
-    const items = [...new Set(values.filter(f128769))];
-    new Set(values.filter(f128769));
+    const items = [...new Set(values.filter(f128777))];
+    new Set(values.filter(f128777));
     return items;
   }, items7);
   const items8 = [flag, memo2.join(",")];

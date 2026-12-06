@@ -1,9 +1,9 @@
-// Module ID: 17795
-// Function ID: 17796
+// Module ID: 17796
+// Function ID: 17797
 // Name: DesignSystemsLegacyButtonSetting
-// Dependencies: [8416, 1071, 11739, 17796, 2]
+// Dependencies: [8416, 1071, 11739, 17797, 2]
 
-// Module 17795 (DesignSystemsLegacyButtonSetting)
+// Module 17796 (DesignSystemsLegacyButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

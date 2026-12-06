@@ -1,9 +1,9 @@
-// Module ID: 18650
-// Function ID: 18651
+// Module ID: 18651
+// Function ID: 18652
 // Name: VoicePanelDockPTTButton
-// Dependencies: [19, 17, 5035, 2136, 11572, 21, 575, 5186, 11547, 1658, 18623, 504, 13296, 13297, 14377, 5733, 5718, 5618, 11536, 18651, 7287, 6966, 1711, 18653, 8038, 1113, 12508, 5779, 18654, 2]
+// Dependencies: [19, 17, 5035, 2136, 11572, 21, 575, 5186, 11547, 1658, 18624, 504, 13296, 13297, 14377, 5733, 5718, 5618, 11536, 18652, 7287, 6966, 1711, 18654, 8038, 1113, 12508, 5779, 18655, 2]
 
-// Module 18650 (VoicePanelDockPTTButton)
+// Module 18651 (VoicePanelDockPTTButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;

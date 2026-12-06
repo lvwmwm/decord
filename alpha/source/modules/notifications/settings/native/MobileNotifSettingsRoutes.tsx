@@ -1,9 +1,9 @@
-// Module ID: 18010
-// Function ID: 18011
+// Module ID: 18011
+// Function ID: 18012
 // Name: MobileNotifSettingsRoutes
-// Dependencies: [11739, 1113, 9192, 16203, 18011, 18012, 3270, 17485, 18021, 18022, 18023, 18024, 18025, 15456, 16200, 18026, 2]
+// Dependencies: [11739, 1113, 9192, 16203, 18012, 18013, 3270, 17485, 18022, 18023, 18024, 18025, 18026, 15456, 16200, 18027, 2]
 
-// Module 18010 (MobileNotifSettingsRoutes)
+// Module 18011 (MobileNotifSettingsRoutes)
 import intl4 from "intl" /* 1113 */;
 import _modDef3270 from "module_3270" /* 3270 */;
 import BellIcon from "BellIcon" /* 9192 */;
@@ -11,7 +11,7 @@ import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15456 *
 import NotifSettings from "NotifSettings" /* 16200 */;
 import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16203 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17485 */;
-import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18011 */;
+import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18012 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 

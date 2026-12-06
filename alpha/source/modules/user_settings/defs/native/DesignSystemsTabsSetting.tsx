@@ -1,9 +1,9 @@
-// Module ID: 17811
-// Function ID: 17812
+// Module ID: 17812
+// Function ID: 17813
 // Name: DesignSystemsTabsSetting
-// Dependencies: [8416, 1071, 11739, 17812, 2]
+// Dependencies: [8416, 1071, 11739, 17813, 2]
 
-// Module 17811 (DesignSystemsTabsSetting)
+// Module 17812 (DesignSystemsTabsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

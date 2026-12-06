@@ -1,9 +1,9 @@
-// Module ID: 19367
-// Function ID: 19368
+// Module ID: 19368
+// Function ID: 19369
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 5187, 5569, 5128, 1071, 21, 5186, 575, 5707, 5242, 10519, 504, 9224, 1188, 9159, 14020, 19352, 2]
+// Dependencies: [5, 32, 19, 17, 5187, 5569, 5128, 1071, 21, 5186, 575, 5707, 5242, 10519, 504, 9224, 1188, 9159, 14020, 19353, 2]
 
-// Module 19367 (DMRow)
+// Module 19368 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import UserUtils from "UserUtils" /* 5242 */;
@@ -117,7 +117,7 @@ const memoResult = react.memo(function DMRow(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -157,7 +157,7 @@ const memoResult = react.memo(function DMRow(user) {
           c3 = 0;
           closure_128_8(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         closure_2 = tmp20;

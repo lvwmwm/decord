@@ -1,10 +1,10 @@
-// Module ID: 19535
-// Function ID: 19536
+// Module ID: 19536
+// Function ID: 19537
 // Name: useIsNitroBadgeAutoUnhidden
 // Dependencies: [1389, 8829, 504, 8714, 2]
 // Exports: default
 
-// Module 19535 (useIsNitroBadgeAutoUnhidden)
+// Module 19536 (useIsNitroBadgeAutoUnhidden)
 import get_initialized from "get initialized" /* 504 */;
 import BadgeId from "BadgeId" /* 8714 */;
 import UserStore from "UserStore" /* 1389 */;

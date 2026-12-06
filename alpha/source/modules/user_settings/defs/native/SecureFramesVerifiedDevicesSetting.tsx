@@ -1,9 +1,9 @@
-// Module ID: 17940
-// Function ID: 17941
+// Module ID: 17941
+// Function ID: 17942
 // Name: SecureFramesVerifiedDevicesSetting
-// Dependencies: [8416, 1071, 11739, 1113, 17941, 2]
+// Dependencies: [8416, 1071, 11739, 1113, 17942, 2]
 
-// Module 17940 (SecureFramesVerifiedDevicesSetting)
+// Module 17941 (SecureFramesVerifiedDevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

@@ -1,9 +1,9 @@
-// Module ID: 18533
-// Function ID: 18534
+// Module ID: 18534
+// Function ID: 18535
 // Name: GuildsBarGeoRestrictedBadge
 // Dependencies: [19, 17, 21, 5186, 575, 6048, 5903, 16845, 2]
 
-// Module 18533 (GuildsBarGeoRestrictedBadge)
+// Module 18534 (GuildsBarGeoRestrictedBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

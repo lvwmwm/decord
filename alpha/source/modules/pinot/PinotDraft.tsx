@@ -13,11 +13,11 @@ const result = size.fileFinishedImporting("modules/pinot/PinotDraft.tsx");
 
 export function draftFromFeature(enabled) {
   let found;
-  const f101495 = (channelId) => channelId.channelId;
+  const f101501 = (channelId) => channelId.channelId;
   const channels = enabled.channels;
-  const obj = { enabled: enabled.enabled, includedChannelIds: new Set(found.map(f101495)) };
+  const obj = { enabled: enabled.enabled, includedChannelIds: new Set(found.map(f101501)) };
   found = channels.filter((included) => included.included);
-  new Set(found.map(f101495));
+  new Set(found.map(f101501));
   return obj;
 }
 export function isDraftDirty(enabled, enabled2) {

@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 let closure_6, closure_7, integrations;
 
-const f92544 = (type) => {
+const f92550 = (type) => {
   const hasItem = set.has(type.type);
   let isSupportedResult = !hasItem;
   if (isSupportedResult) {
@@ -24,7 +24,7 @@ const f92544 = (type) => {
   }
   return isSupportedResult;
 };
-const f92545 = (type) => set.has(type.type);
+const f92551 = (type) => set.has(type.type);
 const items = [Constants.PlatformTypes.CONTACTS];
 const set = new Set(items);
 let c5 = true;
@@ -82,8 +82,8 @@ let obj = {
       const tmp = new ConnectedAccountRecord(item);
       return tmp;
     });
-    closure_6 = mapped.filter(f92544);
-    closure_7 = mapped.filter(f92545);
+    closure_6 = mapped.filter(f92550);
+    closure_7 = mapped.filter(f92551);
     c5 = false;
   },
   USER_CONNECTIONS_UPDATE: function handleConnectionsUpdate(local) {
@@ -109,8 +109,8 @@ let obj = {
           const tmp2 = new ConnectedAccountRecord(obj);
           return tmp2;
         });
-        closure_6 = mapped.filter(f92544);
-        closure_7 = mapped.filter(f92545);
+        closure_6 = mapped.filter(f92550);
+        closure_7 = mapped.filter(f92551);
         c5 = false;
       }
     }

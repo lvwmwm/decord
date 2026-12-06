@@ -1,17 +1,17 @@
-// Module ID: 20468
-// Function ID: 20469
+// Module ID: 20470
+// Function ID: 20471
 // Name: GuildSettingsModalIntegrationCommandPermissions
-// Dependencies: [5, 32, 19, 20469, 1071, 21, 1505, 504, 20470, 20472, 20471, 5861, 6827, 20473, 7854, 1113, 5706, 575, 20474, 12079, 5707, 8035, 20475, 20489, 2]
+// Dependencies: [5, 32, 19, 20471, 1071, 21, 1505, 504, 20472, 20474, 20473, 5861, 6827, 20475, 7854, 1113, 5706, 575, 20476, 12079, 5707, 8035, 20477, 20491, 2]
 // Exports: default
 
-// Module 20468 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 20470 (GuildSettingsModalIntegrationCommandPermissions)
 import Constants from "Constants" /* 1071 */;
 import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20472 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20474 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20469 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20471 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -102,7 +102,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           closure_129_5(false);
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp31) {
         if (0 === hasChanges) {
           c5 = 3;

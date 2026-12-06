@@ -1,10 +1,10 @@
-// Module ID: 17798
-// Function ID: 17799
+// Module ID: 17799
+// Function ID: 17800
 // Name: UserSettingsDesignSystemButtonGroup
 // Dependencies: [19, 17, 21, 5186, 5706, 5707, 6037, 5721, 8038, 10639, 2]
 // Exports: default
 
-// Module 17798 (UserSettingsDesignSystemButtonGroup)
+// Module 17799 (UserSettingsDesignSystemButtonGroup)
 import Stack_Stack from "Stack/Stack" /* 5706 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;

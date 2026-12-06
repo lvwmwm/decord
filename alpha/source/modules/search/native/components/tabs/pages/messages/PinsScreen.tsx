@@ -1,16 +1,16 @@
-// Module ID: 19448
-// Function ID: 19449
+// Module ID: 19449
+// Function ID: 19450
 // Name: messages/PinsScreen
-// Dependencies: [19, 11951, 8239, 13184, 9034, 9033, 1071, 21, 504, 19362, 11950, 19358, 13191, 19422, 19366, 19365, 19445, 2]
+// Dependencies: [19, 11951, 8239, 13184, 9034, 9033, 1071, 21, 504, 19363, 11950, 19359, 13191, 19423, 19367, 19366, 19446, 2]
 
-// Module 19448 (messages/PinsScreen)
+// Module 19449 (messages/PinsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import TrackingConstants from "TrackingConstants" /* 9033 */;
 import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 11950 */;
 import ChannelPinsStore2 from "ChannelPinsStore" /* 11951 */;
 import TrackingDefault from "Tracking" /* 13191 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19445 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19446 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8239 */;
 import SearchQueryStore from "SearchQueryStore" /* 13184 */;

@@ -1,10 +1,10 @@
-// Module ID: 17969
-// Function ID: 17970
+// Module ID: 17970
+// Function ID: 17971
 // Name: useShouldDisableMessageRequestSettings
 // Dependencies: [5833, 5846, 8270, 2]
 // Exports: useShouldDisableMessageRequestSettings
 
-// Module 17969 (useShouldDisableMessageRequestSettings)
+// Module 17970 (useShouldDisableMessageRequestSettings)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5833 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5846 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8270 */;

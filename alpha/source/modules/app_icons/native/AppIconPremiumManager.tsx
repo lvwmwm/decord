@@ -1,9 +1,9 @@
-// Module ID: 20072
-// Function ID: 20073
+// Module ID: 20073
+// Function ID: 20074
 // Name: AppIconPremiumManager
 // Dependencies: [5, 16180, 1389, 10024, 1071, 5211, 3, 5212, 7562, 1381, 13951, 5214, 5216, 5218, 5019, 2179, 1258, 2]
 
-// Module 20072 (AppIconPremiumManager)
+// Module 20073 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -69,7 +69,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
                     id = _undefined2.id;
                   } else {
                     c7 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 }
               }
@@ -191,7 +191,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp88) {
           c7 = 3;

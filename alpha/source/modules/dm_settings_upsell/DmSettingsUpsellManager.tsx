@@ -1,13 +1,13 @@
-// Module ID: 20109
-// Function ID: 20110
+// Module ID: 20110
+// Function ID: 20111
 // Name: DmSettingsUpsellManager
-// Dependencies: [1071, 7562, 20110, 1287, 2]
+// Dependencies: [1071, 7562, 20111, 1287, 2]
 // Exports: acknowledgeDmSettingsUpsell
 
-// Module 20109 (DmSettingsUpsellManager)
+// Module 20110 (DmSettingsUpsellManager)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import DmSettingsUpsellActionCreatorsDefault from "DmSettingsUpsellActionCreators" /* 20110 */;
+import DmSettingsUpsellActionCreatorsDefault from "DmSettingsUpsellActionCreators" /* 20111 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 20155
-// Function ID: 20156
+// Module ID: 20156
+// Function ID: 20157
 // Name: GuildVerificationManager
 // Dependencies: [1071, 14989, 1407, 7937, 14990, 7562, 2]
 
-// Module 20155 (GuildVerificationManager)
+// Module 20156 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 7937 */;

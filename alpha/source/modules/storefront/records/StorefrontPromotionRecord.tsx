@@ -149,7 +149,7 @@ class StorefrontPromotionRecord extends Record {
     let tmp33;
     let tmp6;
     let type;
-    const f94917 = (heroUrl) => ({ heroUrl: heroUrl.hero_url });
+    const f94923 = (heroUrl) => ({ heroUrl: heroUrl.hero_url });
     ({ id, application_id, name } = display_name);
     if (name == null) {
       name = null;
@@ -248,7 +248,7 @@ class StorefrontPromotionRecord extends Record {
             const reward_states = target.shop_home.reward_states;
             obj7 = { title: target.shop_home.title, description: target.shop_home.description, rewardStates: obj8, style: tmp32 };
             obj8 = { inProgress: obj10, earned: obj11, consumed: obj12 };
-            obj10 = { progressSteps: progress_steps.map(f94917) };
+            obj10 = { progressSteps: progress_steps.map(f94923) };
             progress_steps = reward_states.in_progress.progress_steps;
             tmp32 = undefined;
             obj11 = { heroUrl: reward_states.earned.hero_url };
@@ -260,7 +260,7 @@ class StorefrontPromotionRecord extends Record {
             const reward_states2 = target.index_page.reward_states;
             obj14 = { description: target.index_page.description, rewardStates: obj15, style: tmp33 };
             obj15 = { inProgress: obj16, earned: obj17, consumed: type };
-            obj16 = { progressSteps: progress_steps1.map(f94917) };
+            obj16 = { progressSteps: progress_steps1.map(f94923) };
             progress_steps1 = reward_states2.in_progress.progress_steps;
             type = { heroUrl: hero_url };
             hero_url = reward_states2.consumed.hero_url;

@@ -1,13 +1,13 @@
-// Module ID: 20789
-// Function ID: 20790
+// Module ID: 20791
+// Function ID: 20792
 // Name: AVErrorStreamReconnecting
-// Dependencies: [1071, 5593, 20779, 5768, 2]
+// Dependencies: [1071, 5593, 20781, 5768, 2]
 
-// Module 20789 (AVErrorStreamReconnecting)
+// Module 20791 (AVErrorStreamReconnecting)
 import Constants from "Constants" /* 1071 */;
 import AVError from "AVError" /* 5593 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import AVErrorContext from "AVErrorContext" /* 20779 */;
+import AVErrorContext from "AVErrorContext" /* 20781 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamStates = Constants.ApplicationStreamStates;

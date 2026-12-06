@@ -1,9 +1,9 @@
-// Module ID: 18578
-// Function ID: 18579
+// Module ID: 18579
+// Function ID: 18580
 // Name: YouBarAvatarDefault
 // Dependencies: [19, 17, 17067, 1071, 21, 5186, 575, 5698, 1188, 8765, 9451, 2]
 
-// Module 18578 (YouBarAvatarDefault)
+// Module 18579 (YouBarAvatarDefault)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

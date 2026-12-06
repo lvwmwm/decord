@@ -1,10 +1,10 @@
-// Module ID: 18180
-// Function ID: 18181
+// Module ID: 18181
+// Function ID: 18182
 // Name: useActiveChannels
 // Dependencies: [5039, 5035, 5118, 6045, 15508, 1071, 5042, 1257, 2]
 // Exports: getActiveTextChannels
 
-// Module 18180 (useActiveChannels)
+// Module 18181 (useActiveChannels)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;

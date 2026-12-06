@@ -44,7 +44,7 @@ export default function InAppReportModal(initialReportId) {
   let menu;
   let name;
   let screens;
-  const f127885 = (fn) => fn();
+  const f127893 = (fn) => fn();
   ({ reportType: require, menu } = initialReportId);
   ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, isEligibleForFeedback: _slicedToArray } = initialReportId);
   react = undefined;
@@ -72,7 +72,7 @@ export default function InAppReportModal(initialReportId) {
     const result = obj.trackCloseReportModalAnalytics(require, c13, first);
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined2.forEach(f127885);
+    const item = _undefined2.forEach(f127893);
     const tmp3 = require;
     const tmp4 = first;
     const tmp8 = _slicedToArray;
@@ -115,7 +115,7 @@ export default function InAppReportModal(initialReportId) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -165,7 +165,7 @@ export default function InAppReportModal(initialReportId) {
                   closure_1_17(closure_2);
                 }
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp36) {
               c4 = 3;
@@ -183,7 +183,7 @@ export default function InAppReportModal(initialReportId) {
       let result = obj.trackCloseReportModalAnalytics(obj, c13, first);
       const obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined2.forEach(f127885);
+      const item = _undefined2.forEach(f127893);
       const tmp12 = closure_4;
       const tmp5 = obj;
       const tmp7 = first;

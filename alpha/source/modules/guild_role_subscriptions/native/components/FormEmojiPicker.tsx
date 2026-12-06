@@ -1,10 +1,10 @@
-// Module ID: 20704
-// Function ID: 20705
+// Module ID: 20706
+// Function ID: 20707
 // Name: FormEmojiPicker
 // Dependencies: [19, 1392, 21, 5132, 17234, 5136, 1113, 17233, 6799, 9451, 5707, 11415, 2]
 // Exports: default
 
-// Module 20704 (FormEmojiPicker)
+// Module 20706 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11415 */;

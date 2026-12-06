@@ -1,10 +1,10 @@
-// Module ID: 18795
-// Function ID: 18796
+// Module ID: 18796
+// Function ID: 18797
 // Name: NavigationTTIRegionDebugOverlay
-// Dependencies: [32, 19, 17, 21, 5186, 575, 12069, 12070, 18793, 12072, 5707, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 12069, 12070, 18794, 12072, 5707, 2]
 // Exports: NavigationTTIRegionDebugOverlay
 
-// Module 18795 (NavigationTTIRegionDebugOverlay)
+// Module 18796 (NavigationTTIRegionDebugOverlay)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12070 */;

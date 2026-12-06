@@ -1,18 +1,18 @@
-// Module ID: 19894
-// Function ID: 19895
+// Module ID: 19895
+// Function ID: 19896
 // Name: VoicePanelHeaderChatButton
-// Dependencies: [19, 1071, 21, 5186, 575, 1108, 19895, 6653, 19832, 6738, 1113, 2]
+// Dependencies: [19, 1071, 21, 5186, 575, 1108, 19896, 6653, 19833, 6738, 1113, 2]
 // Exports: default
 
-// Module 19894 (VoicePanelHeaderChatButton)
+// Module 19895 (VoicePanelHeaderChatButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl2 from "intl" /* 1113 */;
 import NativeViewDefault from "NativeView" /* 6653 */;
 import ChatIcon2 from "ChatIcon" /* 6738 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19832 */;
-import useChatBadgeDefault from "useChatBadge" /* 19895 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19833 */;
+import useChatBadgeDefault from "useChatBadge" /* 19896 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;

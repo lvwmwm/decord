@@ -1,9 +1,9 @@
-// Module ID: 17776
-// Function ID: 17777
+// Module ID: 17777
+// Function ID: 17778
 // Name: InternalBuildUpdateSetting
 // Dependencies: [16179, 21, 15218, 504, 2174, 16719, 5918, 13775, 11739, 2]
 
-// Module 17776 (InternalBuildUpdateSetting)
+// Module 17777 (InternalBuildUpdateSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef2174 from "module_2174" /* 2174 */;

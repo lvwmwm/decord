@@ -1,10 +1,10 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18480
+// Function ID: 18481
 // Name: RoleColorPickerActionSheet
 // Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 16390, 9050, 5616, 16388, 7595, 7594, 1113, 5721, 17346, 2]
 // Exports: default
 
-// Module 18479 (RoleColorPickerActionSheet)
+// Module 18480 (RoleColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16388 */;

@@ -1,10 +1,10 @@
-// Module ID: 17989
-// Function ID: 17990
+// Module ID: 17990
+// Function ID: 17991
 // Name: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting
 // Dependencies: [8276, 8416, 16693, 8596, 16697, 1113, 16703, 1197, 11739, 2]
 // Exports: onObscuredContentNonFriendsDmOnPress, useObscuredContentNonFriendsDmSettingValue
 
-// Module 17989 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
+// Module 17990 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

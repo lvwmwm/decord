@@ -1,10 +1,10 @@
-// Module ID: 17961
-// Function ID: 17962
+// Module ID: 17962
+// Function ID: 17963
 // Name: DefultGuildsRestrictedSetting
 // Dependencies: [5011, 2]
 // Exports: useDefaultGuildsRestricted
 
-// Module 17961 (DefultGuildsRestrictedSetting)
+// Module 17962 (DefultGuildsRestrictedSetting)
 import UserSettings from "UserSettings" /* 5011 */;
 import size from "module_2" /* 2 */;
 

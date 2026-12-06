@@ -1,9 +1,9 @@
-// Module ID: 18653
-// Function ID: 18654
+// Module ID: 18654
+// Function ID: 18655
 // Name: VoicePanelDockButtonRim
 // Dependencies: [32, 19, 17, 11572, 21, 5698, 575, 8040, 1658, 5733, 13293, 2]
 
-// Module 18653 (VoicePanelDockButtonRim)
+// Module 18654 (VoicePanelDockButtonRim)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5698 */;
 import timing_timing from "timing/timing" /* 5733 */;

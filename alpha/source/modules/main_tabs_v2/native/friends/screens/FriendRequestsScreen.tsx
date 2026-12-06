@@ -1,10 +1,10 @@
-// Module ID: 19506
-// Function ID: 19507
+// Module ID: 19507
+// Function ID: 19508
 // Name: FriendRequestsScreen
-// Dependencies: [32, 19, 17, 9018, 5128, 1389, 8951, 1071, 10517, 21, 5186, 575, 19507, 2124, 5629, 563, 9019, 5011, 18667, 9020, 11, 7609, 7636, 1258, 15687, 7615, 19508, 1346, 5758, 1113, 1505, 6890, 6799, 5707, 9209, 10509, 9210, 6808, 13204, 17086, 10506, 2]
+// Dependencies: [32, 19, 17, 9018, 5128, 1389, 8951, 1071, 10517, 21, 5186, 575, 19508, 2124, 5629, 563, 9019, 5011, 18668, 9020, 11, 7609, 7636, 1258, 15687, 7615, 19509, 1346, 5758, 1113, 1505, 6890, 6799, 5707, 9209, 10509, 9210, 6808, 13204, 17086, 10506, 2]
 // Exports: default
 
-// Module 19506 (FriendRequestsScreen)
+// Module 19507 (FriendRequestsScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import useAlertStore from "useAlertStore" /* 5629 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
 import UserRowConstants from "UserRowConstants" /* 8951 */;
 import Constants2 from "Constants" /* 10517 */;
-import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19508 */;
+import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19509 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9018 */;

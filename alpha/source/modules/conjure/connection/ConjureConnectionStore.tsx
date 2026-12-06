@@ -434,7 +434,7 @@ let obj = function _openWithFreshTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -485,7 +485,7 @@ let obj = function _openWithFreshTicket() {
               let closure_7 = closure_6;
               if (closure_1.disposed) {
                 c9 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 mintWorkerTicketResult = undefined;
                 if (closure_7 != null) {
@@ -555,7 +555,7 @@ let obj = function _openWithFreshTicket() {
               if (closure_1.disposed) {
                 c7 = 0;
                 c9 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 const ws = closure_1.ws;
                 mintWorkerTicketResult = ws.open;
@@ -590,7 +590,7 @@ let obj = function _openWithFreshTicket() {
               }
             }
             c9 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp87) {
           closure_6 = tmp87;

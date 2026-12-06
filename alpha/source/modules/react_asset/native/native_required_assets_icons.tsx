@@ -1,9 +1,9 @@
-// Module ID: 20857
-// Function ID: 20858
+// Module ID: 20859
+// Function ID: 20860
 // Name: native_required_assets_icons
-// Dependencies: [6705, 6702, 11980, 9010, 6832, 20858, 9982, 11494, 10068, 15808, 6823, 13334, 7579, 12799, 6813, 20859, 20860, 17054, 16851, 12381, 20861, 20862, 18592, 18590, 5919, 6929, 6927, 7860, 8579, 6703, 11515, 20387, 20863, 6721, 6722, 5913, 6735, 10764, 10929, 12821, 14275, 12508, 9250, 7849, 8587, 14558, 8854, 8408, 9039, 9041, 10768, 7902, 9517, 11359, 9452, 13776, 11990, 9515, 10762, 15806, 12080, 18195, 6706, 10834, 10066, 6699, 17202, 12092, 8566, 10575, 6707, 12781, 8037, 14598, 13760, 6884, 9359, 2]
+// Dependencies: [6705, 6702, 11980, 9010, 6832, 20860, 9982, 11494, 10068, 15808, 6823, 13334, 7579, 12799, 6813, 20861, 20862, 17054, 16851, 12381, 20863, 20864, 18593, 18591, 5919, 6929, 6927, 7860, 8579, 6703, 11515, 20389, 20865, 6721, 6722, 5913, 6735, 10764, 10929, 12821, 14275, 12508, 9250, 7849, 8587, 14558, 8854, 8408, 9039, 9041, 10768, 7902, 9517, 11359, 9452, 13776, 11990, 9515, 10762, 15806, 12080, 18196, 6706, 10834, 10066, 6699, 17202, 12092, 8566, 10575, 6707, 12781, 8037, 14598, 13760, 6884, 9359, 2]
 
-// Module 20857 (native_required_assets_icons)
+// Module 20859 (native_required_assets_icons)
 import AssetRegistryDefault from "AssetRegistry" /* 5913 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 5919 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 6699 */;
@@ -71,16 +71,16 @@ import AssetRegistryDefault64 from "AssetRegistry" /* 15808 */;
 import AssetRegistryDefault65 from "AssetRegistry" /* 16851 */;
 import AssetRegistryDefault66 from "AssetRegistry" /* 17054 */;
 import AssetRegistryDefault67 from "AssetRegistry" /* 17202 */;
-import AssetRegistryDefault68 from "AssetRegistry" /* 18195 */;
-import AssetRegistryDefault69 from "AssetRegistry" /* 18590 */;
-import AssetRegistryDefault70 from "AssetRegistry" /* 18592 */;
-import AssetRegistryDefault71 from "AssetRegistry" /* 20387 */;
-import AssetRegistryDefault72 from "AssetRegistry" /* 20858 */;
-import AssetRegistryDefault73 from "AssetRegistry" /* 20859 */;
-import AssetRegistryDefault74 from "AssetRegistry" /* 20860 */;
-import AssetRegistryDefault75 from "AssetRegistry" /* 20861 */;
-import AssetRegistryDefault76 from "AssetRegistry" /* 20862 */;
-import AssetRegistryDefault77 from "AssetRegistry" /* 20863 */;
+import AssetRegistryDefault68 from "AssetRegistry" /* 18196 */;
+import AssetRegistryDefault69 from "AssetRegistry" /* 18591 */;
+import AssetRegistryDefault70 from "AssetRegistry" /* 18593 */;
+import AssetRegistryDefault71 from "AssetRegistry" /* 20389 */;
+import AssetRegistryDefault72 from "AssetRegistry" /* 20860 */;
+import AssetRegistryDefault73 from "AssetRegistry" /* 20861 */;
+import AssetRegistryDefault74 from "AssetRegistry" /* 20862 */;
+import AssetRegistryDefault75 from "AssetRegistry" /* 20863 */;
+import AssetRegistryDefault76 from "AssetRegistry" /* 20864 */;
+import AssetRegistryDefault77 from "AssetRegistry" /* 20865 */;
 import size from "module_2" /* 2 */;
 
 const obj = { AnnouncementsIcon: AssetRegistryDefault6, AppsIcon: AssetRegistryDefault4, ArrowAngleLeftUpIcon: AssetRegistryDefault48, ArrowAngleRightUpIcon: AssetRegistryDefault28, ArrowLargeLeftIcon: AssetRegistryDefault14, ArrowLargeRightIcon: AssetRegistryDefault72, AttachmentIcon: AssetRegistryDefault36, BellZIcon: AssetRegistryDefault46, BoostGemIcon: AssetRegistryDefault38, ChannelListMagnifyingGlassIcon: AssetRegistryDefault64, CheckmarkLargeIcon: AssetRegistryDefault13, ChatXIcon: AssetRegistryDefault57, CheckmarkSmallIcon: AssetRegistryDefault18, ChevronSmallDownIcon: AssetRegistryDefault55, ChevronSmallRightIcon: AssetRegistryDefault12, CircleErrorIcon: AssetRegistryDefault73, CircleInformationIcon: AssetRegistryDefault74, CircleQuestionIcon: AssetRegistryDefault66, ClipsIcon: AssetRegistryDefault65, ClockWarningIcon: AssetRegistryDefault52, ConnectionAverageIcon: AssetRegistryDefault75, ConnectionBadIcon: AssetRegistryDefault76, ConnectionFineIcon: AssetRegistryDefault70, ConnectionUnknownIcon: AssetRegistryDefault69, DownloadIcon: AssetRegistryDefault2, EyeIcon: AssetRegistryDefault17, EyeSlashIcon: AssetRegistryDefault16, GameControllerIcon: AssetRegistryDefault20, GifIcon: AssetRegistryDefault25, GroupIcon: AssetRegistryDefault5, HandRequestSpeakIcon: AssetRegistryDefault47, HomeIcon: AssetRegistryDefault71, ImageBrokenIcon: AssetRegistryDefault77, ImageIcon: AssetRegistryDefault9, ImageWarningIcon: AssetRegistryDefault10, LinkIcon: AssetRegistryDefault, LockIcon: AssetRegistryDefault11, MagicWandIcon: AssetRegistryDefault41, LockUnlockedIcon: AssetRegistryDefault44, MaximizeIcon: AssetRegistryDefault56, MicrophoneArrowRightIcon: AssetRegistryDefault60, MicrophoneIcon: AssetRegistryDefault53, MicrophoneSlashIcon: AssetRegistryDefault31, MoreHorizontalIcon: AssetRegistryDefault19, MusicIcon: AssetRegistryDefault26, PaperIcon: AssetRegistryDefault61, PauseIcon: AssetRegistryDefault27, PencilIcon: AssetRegistryDefault23, PhoneCallIcon: AssetRegistryDefault29, PhoneHangUpIcon: AssetRegistryDefault30, PinIcon: AssetRegistryDefault42, PlayIcon: AssetRegistryDefault21, PlaystationNeutralIcon: AssetRegistryDefault35, PollsIcon: AssetRegistryDefault45, ReactionIcon: AssetRegistryDefault33, RefreshIcon: AssetRegistryDefault59, RobotIcon: AssetRegistryDefault49, ScreenIcon: AssetRegistryDefault34, ShieldIcon: AssetRegistryDefault40, SignPostIcon: AssetRegistryDefault63, SlashBoxIcon: AssetRegistryDefault50, SpotifyNeutralIcon: AssetRegistryDefault68, StageIcon: AssetRegistryDefault7, StickerIcon: AssetRegistryDefault43, SuperReactionIcon: AssetRegistryDefault37, ThreadIcon: AssetRegistryDefault3, TicketIcon: AssetRegistryDefault67, TopicsIcon: AssetRegistryDefault51, UserCheckIcon: AssetRegistryDefault24, UserCircleIcon: AssetRegistryDefault39, VoiceNormalIcon: AssetRegistryDefault8, VoiceXIcon: AssetRegistryDefault54, WarningIcon: AssetRegistryDefault22, WindowLaunchIcon: AssetRegistryDefault62, WindowTopIcon: AssetRegistryDefault58, XSmallIcon: AssetRegistryDefault15, XboxNeutralIcon: AssetRegistryDefault32 };

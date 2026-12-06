@@ -1,10 +1,10 @@
-// Module ID: 19114
-// Function ID: 19115
+// Module ID: 19115
+// Function ID: 19116
 // Name: ConjurePatchNotesChannel
 // Dependencies: [1113, 4338, 510, 2]
 // Exports: formatPlaySuffix, lastPatchNotesChannel, rememberPatchNotesChannel
 
-// Module 19114 (ConjurePatchNotesChannel)
+// Module 19115 (ConjurePatchNotesChannel)
 import Storage3 from "Storage" /* 510 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;

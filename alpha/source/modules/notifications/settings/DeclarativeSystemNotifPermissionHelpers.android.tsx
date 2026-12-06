@@ -1,10 +1,10 @@
-// Module ID: 18016
-// Function ID: 18017
+// Module ID: 18017
+// Function ID: 18018
 // Name: DeclarativeSystemNotifPermissionHelpers
 // Dependencies: [17, 16199, 16200, 16206, 16203, 5143, 1380, 6542, 2]
 // Exports: openSystemNotifSettings, refreshSystemNotifPermissions
 
-// Module 18016 (DeclarativeSystemNotifPermissionHelpers)
+// Module 18017 (DeclarativeSystemNotifPermissionHelpers)
 import react_native from "react-native" /* 17 */;
 import react_nativeAll from "react-native" /* 1380 */;
 import DeviceUtils from "DeviceUtils" /* 5143 */;

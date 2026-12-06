@@ -1,12 +1,12 @@
-// Module ID: 20280
-// Function ID: 20281
+// Module ID: 20282
+// Function ID: 20283
 // Name: SharedSpacesWarningManager
-// Dependencies: [5035, 5396, 5128, 15533, 15531, 20281, 1091, 15534, 7562, 2]
+// Dependencies: [5035, 5396, 5128, 15533, 15531, 20283, 1091, 15534, 7562, 2]
 
-// Module 20280 (SharedSpacesWarningManager)
+// Module 20282 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 15534 */;
-import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20281 */;
+import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20283 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

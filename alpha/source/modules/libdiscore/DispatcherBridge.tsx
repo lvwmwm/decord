@@ -1,9 +1,9 @@
-// Module ID: 20872
-// Function ID: 20873
+// Module ID: 20874
+// Function ID: 20875
 // Name: DispatcherBridge
 // Dependencies: [5710, 6064, 6105, 15538, 502, 5092, 5057, 1071, 3, 5063, 5061, 1258, 572, 2123, 1244, 2]
 
-// Module 20872 (DispatcherBridge)
+// Module 20874 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;

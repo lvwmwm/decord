@@ -1,10 +1,10 @@
-// Module ID: 18149
-// Function ID: 18150
+// Module ID: 18150
+// Function ID: 18151
 // Name: usePrivateChannelWave
-// Dependencies: [5, 32, 19, 1071, 5191, 13104, 1099, 6008, 5898, 1113, 18150, 2]
+// Dependencies: [5, 32, 19, 1071, 5191, 13104, 1099, 6008, 5898, 1113, 18151, 2]
 // Exports: default
 
-// Module 18149 (usePrivateChannelWave)
+// Module 18150 (usePrivateChannelWave)
 import MessageConstants from "MessageConstants" /* 5191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -43,7 +43,7 @@ export default function usePrivateChannelWave(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -102,7 +102,7 @@ export default function usePrivateChannelWave(id, arg1) {
           closure_129_2(false);
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp39) {
         closure_2 = tmp39;
         if (0 === c3) {

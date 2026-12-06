@@ -1,10 +1,10 @@
-// Module ID: 18002
-// Function ID: 18003
+// Module ID: 18003
+// Function ID: 18004
 // Name: NotifyFriendsOnCustomStatusUpdateUtils
 // Dependencies: [5131, 1071, 5011, 1258, 2]
 // Exports: onNotifyFriendsOnCustomStatusUpdateSettingsChanged
 
-// Module 18002 (NotifyFriendsOnCustomStatusUpdateUtils)
+// Module 18003 (NotifyFriendsOnCustomStatusUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5011 */;

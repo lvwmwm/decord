@@ -201,7 +201,7 @@ export default function ShareScreen(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -307,7 +307,7 @@ export default function ShareScreen(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: "JSON" };
+                                    return { value: "JSON", done: null };
                                   }
                                 } else {
                                   try {
@@ -441,7 +441,7 @@ export default function ShareScreen(appEntryKey) {
                 closure_129_9(false);
                 closure_129_10.current = false;
                 stateFromStores = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
             ref = stateFromStores.lazy(() => closure_1_0(paths[30])(paths[29], paths.paths));
@@ -483,7 +483,7 @@ export default function ShareScreen(appEntryKey) {
           return obj20;
         }
         stateFromStores = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {

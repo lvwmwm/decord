@@ -1,10 +1,10 @@
-// Module ID: 18183
-// Function ID: 18184
+// Module ID: 18184
+// Function ID: 18185
 // Name: HappeningNowCardPlaceholder
 // Dependencies: [19, 17, 17290, 21, 5186, 575, 1658, 1711, 5733, 17291, 2]
 // Exports: HappeningNowCardPlaceholder
 
-// Module 18183 (HappeningNowCardPlaceholder)
+// Module 18184 (HappeningNowCardPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;

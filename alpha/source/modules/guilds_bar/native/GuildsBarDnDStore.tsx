@@ -1,10 +1,10 @@
-// Module ID: 18473
-// Function ID: 18474
+// Module ID: 18474
+// Function ID: 18475
 // Name: GuildsBarDnDStore
 // Dependencies: [6042, 1260, 1658, 1265, 1244, 5101, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18473 (GuildsBarDnDStore)
+// Module 18474 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1265 */;
 import _slicedToArray from "_slicedToArray" /* 5101 */;
@@ -77,7 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "state" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "string" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;

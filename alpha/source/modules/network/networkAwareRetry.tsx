@@ -27,7 +27,7 @@ let maxAttempts = function _waitUntilOnline() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -116,7 +116,7 @@ let maxAttempts = function _waitUntilOnline() {
           }
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp28) {
         closure_4 = tmp28;
         if (0 === c5) {
@@ -219,7 +219,7 @@ export default function networkAwareRetry(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -273,7 +273,7 @@ export default function networkAwareRetry(arg0) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         c4 = 3;

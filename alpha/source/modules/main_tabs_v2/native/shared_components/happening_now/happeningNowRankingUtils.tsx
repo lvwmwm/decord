@@ -1,10 +1,10 @@
-// Module ID: 18181
-// Function ID: 18182
+// Module ID: 18182
+// Function ID: 18183
 // Name: happeningNowRankingUtils
 // Dependencies: [5128, 5392, 17290, 1257, 12, 2]
 // Exports: cardSize, filterHappeningNowCards, sortHappeningNowCards
 
-// Module 18181 (happeningNowRankingUtils)
+// Module 18182 (happeningNowRankingUtils)
 import _mod12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -87,7 +87,7 @@ export const HAPPENING_NOW_OFFLINE_PENALTY = -1000;
 export function filterHappeningNowCards(arr) {
   return arr.filter((voiceState) => {
     let blockedOrIgnored;
-    const f142371 = (discoverable) => false === discoverable.discoverable;
+    const f142378 = (discoverable) => false === discoverable.discoverable;
     let flag = false;
     if ("voiceState" in voiceState) {
       flag = false;
@@ -97,8 +97,8 @@ export function filterHappeningNowCards(arr) {
         if (null != channelId) {
           const _Object = Object;
           const values = Object.values(VoiceStateStore.getVoiceStatesForChannel(channelId));
-          flag = values.length > 0 && values.every(f142371);
-          const everyResult = values.length > 0 && values.every(f142371);
+          flag = values.length > 0 && values.every(f142378);
+          const everyResult = values.length > 0 && values.every(f142378);
         }
       }
     }

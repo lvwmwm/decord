@@ -1,10 +1,10 @@
-// Module ID: 18322
-// Function ID: 18323
+// Module ID: 18323
+// Function ID: 18324
 // Name: ConjureChannelRow
-// Dependencies: [19, 17, 1071, 5042, 5744, 21, 5186, 575, 1099, 18323, 13224, 1113, 4338, 10763, 18324, 2]
+// Dependencies: [19, 17, 1071, 5042, 5744, 21, 5186, 575, 1099, 18324, 13224, 1113, 4338, 10763, 18325, 2]
 // Exports: default
 
-// Module 18322 (ConjureChannelRow)
+// Module 18323 (ConjureChannelRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import _modDef4338 from "module_4338" /* 4338 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13224 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18323 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18324 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

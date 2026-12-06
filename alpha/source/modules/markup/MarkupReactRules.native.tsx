@@ -77,7 +77,7 @@ class MarkupText {
     let tmp = null;
     const merged = Object.assign(color, Object.assign({ children: 0, color: 0, variant: 0 }));
     if (react.useContext(Spoiler.SpoilerHiddenContext)) {
-      const obj = { style: items, onPress: "color", onLongPress: "find", accessibilityRole: "TypeError" };
+      const obj = { style: items, onPress: "JSON", onLongPress: "backgroundColor", accessibilityRole: "JSON" };
       items = [merged.style, obj.spoilerHiddenText];
       tmp = obj;
     }

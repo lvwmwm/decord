@@ -1,10 +1,10 @@
-// Module ID: 20202
-// Function ID: 20203
+// Module ID: 20203
+// Function ID: 20204
 // Name: AddAvatarModalActionCreators
-// Dependencies: [20203, 1071, 1258, 7298, 5614, 1113, 8643, 8645, 5754, 20204, 2124, 13587, 2]
+// Dependencies: [20204, 1071, 1258, 7298, 5614, 1113, 8643, 8645, 5754, 20205, 2124, 13587, 2]
 // Exports: handlePressNext, openAddAvatarModal, showSkipAvatarModal
 
-// Module 20202 (AddAvatarModalActionCreators)
+// Module 20203 (AddAvatarModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
@@ -14,7 +14,7 @@ import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8643 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8645 */;
 import NUFActionCreators from "NUFActionCreators" /* 13587 */;
-import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20203 */;
+import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,5 +83,5 @@ export function showSkipAvatarModal(arg0) {
 }
 export function openAddAvatarModal() {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(20204, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
+  obj.pushLazy(asyncRequire(20205, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
 }

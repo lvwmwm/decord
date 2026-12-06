@@ -1,10 +1,10 @@
-// Module ID: 18633
-// Function ID: 18634
+// Module ID: 18634
+// Function ID: 18635
 // Name: ExpressionPickerStore
 // Dependencies: [1229, 5715, 1260, 5777, 1265, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18633 (ExpressionPickerStore)
+// Module 18634 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import uniqueIdDefault from "uniqueId" /* 5715 */;
 import module_1260_mod from "module_1260" /* 1260 */;

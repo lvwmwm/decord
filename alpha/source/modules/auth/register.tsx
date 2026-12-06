@@ -1,10 +1,10 @@
-// Module ID: 18053
-// Function ID: 18054
+// Module ID: 18054
+// Function ID: 18055
 // Name: register
-// Dependencies: [5, 18054, 502, 1071, 1096, 2174, 1258, 5859, 1266, 5861, 5941, 572, 18055, 18056, 18057, 2]
+// Dependencies: [5, 18055, 502, 1071, 1096, 2174, 1258, 5859, 1266, 5861, 5941, 572, 18056, 18057, 18058, 2]
 // Exports: default, registerPhone, scorePassword
 
-// Module 18053 (register)
+// Module 18054 (register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -12,10 +12,10 @@ import _modDef2174 from "module_2174" /* 2174 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
 import APIErrorDefault from "APIError" /* 5861 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5941 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18055 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18057 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18056 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18058 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18054 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18055 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
@@ -45,7 +45,7 @@ let obj = function _scorePassword() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ obj = function _registerPhone() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -273,7 +273,7 @@ function registerFull(giftCodeSKUId) {
   const post = tmp4Result4.post;
   tmp9 = undefined;
   if (null != birthday) {
-    tmp9 = tmp4(18056)(birthday);
+    tmp9 = tmp4(18057)(birthday);
   }
   checked = undefined;
   if (promoEmailConsent != null) {

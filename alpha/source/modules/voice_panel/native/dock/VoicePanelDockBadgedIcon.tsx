@@ -1,17 +1,17 @@
-// Module ID: 18624
-// Function ID: 18625
+// Module ID: 18625
+// Function ID: 18626
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 11572, 21, 1188, 18516, 5186, 5247, 5733, 1711, 1658, 8765, 2]
+// Dependencies: [19, 17, 11572, 21, 1188, 18517, 5186, 5247, 5733, 1711, 1658, 8765, 2]
 // Exports: default
 
-// Module 18624 (VoicePanelDockBadgedIcon)
+// Module 18625 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
 import native2 from "native" /* 5247 */;
 import react from "react" /* 19 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11572 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18516 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18517 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 

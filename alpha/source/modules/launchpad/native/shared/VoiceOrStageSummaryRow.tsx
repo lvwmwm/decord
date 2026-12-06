@@ -1,14 +1,14 @@
-// Module ID: 19772
-// Function ID: 19773
+// Module ID: 19773
+// Function ID: 19774
 // Name: VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5186, 575, 19378, 5707, 1188, 19373, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19379, 5707, 1188, 19374, 2]
 
-// Module 19772 (VoiceOrStageSummaryRow)
+// Module 19773 (VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5707 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19378 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19379 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -19,7 +19,7 @@ let dependencyMap;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const AssetRegistryDefault = tmp(19373);
+const AssetRegistryDefault = tmp(19374);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles((height) => {

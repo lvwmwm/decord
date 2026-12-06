@@ -1,10 +1,10 @@
-// Module ID: 19268
-// Function ID: 19269
+// Module ID: 19269
+// Function ID: 19270
 // Name: useConjureOtherOwnProjects
 // Dependencies: [5370, 504, 5372, 2]
 // Exports: default
 
-// Module 19268 (useConjureOtherOwnProjects)
+// Module 19269 (useConjureOtherOwnProjects)
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 

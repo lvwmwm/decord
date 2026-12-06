@@ -1,10 +1,10 @@
-// Module ID: 18314
-// Function ID: 18315
+// Module ID: 18315
+// Function ID: 18316
 // Name: GuildActionRows
 // Dependencies: [19, 17, 9724, 5379, 5744, 7408, 6046, 21, 5186, 575, 11799, 5218, 5019, 563, 9720, 5754, 11798, 2124, 13224, 13121, 1113, 15807, 2]
 // Exports: GuildRolesAndChannelsRow
 
-// Module 18314 (GuildActionRows)
+// Module 18315 (GuildActionRows)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

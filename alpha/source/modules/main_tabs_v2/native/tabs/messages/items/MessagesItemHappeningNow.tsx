@@ -1,10 +1,10 @@
-// Module ID: 18171
-// Function ID: 18172
+// Module ID: 18172
+// Function ID: 18173
 // Name: MessagesItemHappeningNow
-// Dependencies: [19, 17, 17290, 21, 13035, 575, 5186, 5698, 8766, 18172, 2]
+// Dependencies: [19, 17, 17290, 21, 13035, 575, 5186, 5698, 8766, 18173, 2]
 // Exports: getMessagesItemHappeningNowHeight
 
-// Module 18171 (MessagesItemHappeningNow)
+// Module 18172 (MessagesItemHappeningNow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

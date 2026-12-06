@@ -1,26 +1,26 @@
-// Module ID: 20042
-// Function ID: 20043
+// Module ID: 20043
+// Function ID: 20044
 // Name: DisguiseSpotIllustration
-// Dependencies: [19, 21, 20043, 20044, 20045, 6899, 5903, 2]
+// Dependencies: [19, 21, 20044, 20045, 20046, 6899, 5903, 2]
 // Exports: DisguiseSpotIllustration
 
-// Module 20042 (DisguiseSpotIllustration)
+// Module 20043 (DisguiseSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6899 */;
-import _modDef20043 from "module_20043" /* 20043 */;
 import _modDef20044 from "module_20044" /* 20044 */;
 import _modDef20045 from "module_20045" /* 20045 */;
+import _modDef20046 from "module_20046" /* 20046 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20043 };
+let obj2 = { uri: _modDef20044 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20044 };
+let obj3 = { uri: _modDef20045 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20045 };
-({ uri: _modDef20045 });
+obj[3] = { uri: _modDef20046 };
+({ uri: _modDef20046 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisguiseSpotIllustration.native.tsx");
 

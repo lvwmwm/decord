@@ -1,9 +1,9 @@
-// Module ID: 17830
-// Function ID: 17831
+// Module ID: 17831
+// Function ID: 17832
 // Name: DesignSystemsModalSetting
-// Dependencies: [8416, 1071, 11739, 17831, 2]
+// Dependencies: [8416, 1071, 11739, 17832, 2]
 
-// Module 17830 (DesignSystemsModalSetting)
+// Module 17831 (DesignSystemsModalSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

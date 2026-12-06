@@ -1,10 +1,10 @@
-// Module ID: 18193
-// Function ID: 18194
+// Module ID: 18194
+// Function ID: 18195
 // Name: HappeningNowCardActivitySubtitle
 // Dependencies: [19, 17, 5035, 21, 5186, 504, 5803, 17291, 9185, 5570, 1113, 8826, 10535, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
-// Module 18193 (HappeningNowCardActivitySubtitle)
+// Module 18194 (HappeningNowCardActivitySubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;

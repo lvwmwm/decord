@@ -1,14 +1,14 @@
-// Module ID: 18335
-// Function ID: 18336
+// Module ID: 18336
+// Function ID: 18337
 // Name: WaveformSlashIcon
-// Dependencies: [19, 21, 575, 5902, 18336, 2]
+// Dependencies: [19, 21, 575, 5902, 18337, 2]
 // Exports: WaveformSlashIcon
 
-// Module 18335 (WaveformSlashIcon)
+// Module 18336 (WaveformSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 18336 */;
+import AssetRegistry from "AssetRegistry" /* 18337 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

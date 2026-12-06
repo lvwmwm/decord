@@ -1,10 +1,10 @@
-// Module ID: 19318
-// Function ID: 19319
+// Module ID: 19319
+// Function ID: 19320
 // Name: AppChannel
-// Dependencies: [19, 17, 19319, 21, 5186, 575, 2026, 7295, 19009, 19320, 16298, 19008, 19010, 7678, 5747, 19013, 16307, 19323, 7827, 19324, 19327, 1113, 7610, 5903, 1416, 11673, 5721, 5383, 19328, 9037, 10805, 19329, 11538, 2]
+// Dependencies: [19, 17, 19320, 21, 5186, 575, 2026, 7295, 19010, 19321, 16298, 19009, 19011, 7678, 5747, 19014, 16307, 19324, 7827, 19325, 19328, 1113, 7610, 5903, 1416, 11673, 5721, 5383, 19329, 9037, 10805, 19330, 11538, 2]
 // Exports: default
 
-// Module 19318 (AppChannel)
+// Module 19319 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
@@ -18,11 +18,11 @@ import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9037 
 import conjureDMAppChannel from "conjureDMAppChannel" /* 10805 */;
 import useChannelContentGate from "useChannelContentGate" /* 11538 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11673 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19009 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19319 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19327 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19328 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19329 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19010 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19320 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19328 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19329 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19330 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -250,7 +250,7 @@ export default function ConnectedAppChannel(channel) {
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
     const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(19327).FrameSurfaceExplanation;
+    const FrameSurfaceExplanation = tmp(19328).FrameSurfaceExplanation;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     result = metroRequire(FrameSurfaceExplanation, obj2);

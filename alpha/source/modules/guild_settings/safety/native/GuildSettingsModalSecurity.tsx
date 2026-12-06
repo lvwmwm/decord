@@ -1,10 +1,10 @@
-// Module ID: 20499
-// Function ID: 20500
+// Module ID: 20501
+// Function ID: 20502
 // Name: GuildSettingsModalSecurity
 // Dependencies: [19, 17, 5053, 5057, 1389, 9175, 1071, 21, 5186, 575, 504, 9174, 5707, 1113, 5721, 5903, 16639, 7352, 2]
 // Exports: default
 
-// Module 20499 (GuildSettingsModalSecurity)
+// Module 20501 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
 import GuildRecord from "GuildRecord" /* 5053 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;

@@ -1,9 +1,9 @@
-// Module ID: 18368
-// Function ID: 18369
+// Module ID: 18369
+// Function ID: 18370
 // Name: ChannelListLegendList
-// Dependencies: [19, 21, 18369, 1658, 1711, 7385, 13787, 2]
+// Dependencies: [19, 21, 18370, 1658, 1711, 7385, 13787, 2]
 
-// Module 18368 (ChannelListLegendList)
+// Module 18369 (ChannelListLegendList)
 import FastList from "FastList" /* 7385 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

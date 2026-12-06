@@ -1,9 +1,9 @@
-// Module ID: 19595
-// Function ID: 19596
+// Module ID: 19596
+// Function ID: 19597
 // Name: IconLabelBlock
 // Dependencies: [109, 19, 17, 21, 5186, 575, 5247, 1188, 5707, 10595, 5903, 5193, 2]
 
-// Module 19595 (IconLabelBlock)
+// Module 19596 (IconLabelBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

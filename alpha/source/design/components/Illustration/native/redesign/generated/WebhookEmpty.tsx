@@ -1,10 +1,10 @@
-// Module ID: 19590
-// Function ID: 19591
+// Module ID: 19591
+// Function ID: 19592
 // Name: WebhookEmpty
-// Dependencies: [19, 21, 9167, 19591, 19592, 19593, 5193, 5903, 2]
+// Dependencies: [19, 21, 9167, 19592, 19593, 19594, 5193, 5903, 2]
 // Exports: WebhookEmpty, getWebhookEmptySource, useWebhookEmptySource
 
-// Module 19590 (WebhookEmpty)
+// Module 19591 (WebhookEmpty)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5193 */;
 import FastImageDefault from "FastImage" /* 5903 */;

@@ -1,17 +1,17 @@
-// Module ID: 18399
-// Function ID: 18400
+// Module ID: 18400
+// Function ID: 18401
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7418, 13260, 1071, 6526, 21, 5186, 575, 8924, 504, 18400, 5903, 5707, 18401, 5721, 6654, 1113, 7661, 2]
+// Dependencies: [19, 17, 7418, 13260, 1071, 6526, 21, 5186, 575, 8924, 504, 18401, 5903, 5707, 18402, 5721, 6654, 1113, 7661, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
-// Module 18399 (WaterwheelsCard)
+// Module 18400 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6526 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18400 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18401 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
@@ -164,7 +164,7 @@ function WaterwheelsCardContent(card) {
         type = action.type;
       }
       if (type === tmp2(8924).WaterwheelsActionType.OPEN_CONNECTION) {
-        const obj12 = { style: tmp.card, children: closure_10(onAction(18401), obj13) };
+        const obj12 = { style: tmp.card, children: closure_10(onAction(18402), obj13) };
         obj13 = { post: layout, action, onAction: handleAction };
         tmp26Result = closure_10(closure_5, obj12);
       } else {

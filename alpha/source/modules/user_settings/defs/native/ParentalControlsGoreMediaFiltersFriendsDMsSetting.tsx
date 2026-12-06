@@ -1,9 +1,9 @@
-// Module ID: 17990
-// Function ID: 17991
+// Module ID: 17991
+// Function ID: 17992
 // Name: ParentalControlsGoreMediaFiltersFriendsDMsSetting
 // Dependencies: [8276, 8416, 16693, 8596, 16697, 16703, 1113, 1197, 11739, 2]
 
-// Module 17990 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
+// Module 17991 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

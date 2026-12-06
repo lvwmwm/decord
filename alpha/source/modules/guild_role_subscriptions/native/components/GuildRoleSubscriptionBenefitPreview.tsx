@@ -1,10 +1,10 @@
-// Module ID: 20713
-// Function ID: 20714
+// Module ID: 20715
+// Function ID: 20716
 // Name: GuildRoleSubscriptionBenefitPreview
 // Dependencies: [19, 17, 17199, 21, 5186, 17233, 7661, 5707, 17236, 17225, 5803, 1113, 2]
 // Exports: GuildRoleSubscriptionBenefitPreview
 
-// Module 20713 (GuildRoleSubscriptionBenefitPreview)
+// Module 20715 (GuildRoleSubscriptionBenefitPreview)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;

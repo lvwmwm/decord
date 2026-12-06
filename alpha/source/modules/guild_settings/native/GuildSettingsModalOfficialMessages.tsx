@@ -1,10 +1,10 @@
-// Module ID: 20735
-// Function ID: 20736
+// Module ID: 20737
+// Function ID: 20738
 // Name: GuildSettingsModalOfficialMessages
-// Dependencies: [32, 19, 17, 6797, 5187, 5057, 9175, 5191, 1082, 21, 5186, 575, 1113, 17263, 11507, 17265, 1505, 504, 9174, 6827, 7854, 5616, 18479, 2124, 8800, 9209, 1658, 1711, 6799, 16390, 1089, 5707, 9210, 5008, 7714, 671, 1188, 17278, 2]
+// Dependencies: [32, 19, 17, 6797, 5187, 5057, 9175, 5191, 1082, 21, 5186, 575, 1113, 17263, 11507, 17265, 1505, 504, 9174, 6827, 7854, 5616, 18480, 2124, 8800, 9209, 1658, 1711, 6799, 16390, 1089, 5707, 9210, 5008, 7714, 671, 1188, 17278, 2]
 // Exports: default
 
-// Module 20735 (GuildSettingsModalOfficialMessages)
+// Module 20737 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
@@ -234,7 +234,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
       }
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(18479, dependencyMap.paths);
+    const tmp2 = asyncRequire(18480, dependencyMap.paths);
     intl = intl4.intl;
     openLazy(tmp2, "RoleColorPicker", obj);
   }, items5);

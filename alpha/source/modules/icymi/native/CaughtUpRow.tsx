@@ -1,10 +1,10 @@
-// Module ID: 18768
-// Function ID: 18769
+// Module ID: 18769
+// Function ID: 18770
 // Name: CaughtUpRow
-// Dependencies: [5, 32, 19, 17, 21, 1658, 5707, 18707, 575, 8921, 18724, 18720, 5363, 5733, 5698, 15635, 1113, 5721, 18746, 5734, 1091, 671, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1658, 5707, 18708, 575, 8921, 18725, 18721, 5363, 5733, 5698, 15635, 1113, 5721, 18747, 5734, 1091, 671, 2]
 // Exports: default
 
-// Module 18768 (CaughtUpRow)
+// Module 18769 (CaughtUpRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createICYMIStyles from "createICYMIStyles" /* 18707 */;
+import createICYMIStyles from "createICYMIStyles" /* 18708 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -101,7 +101,7 @@ export default function ExploreServersRow(visible) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ export default function ExploreServersRow(visible) {
             }, 500);
           }, 100);
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c2 = 3;
@@ -292,7 +292,7 @@ export default function ExploreServersRow(visible) {
   intl4 = tmp2(1113).intl;
   items12[1] = closure_7(Button2, obj11);
   items11[1] = closure_8(View, obj9);
-  items13 = [closure_8(View, obj3), closure_7(tmp2(18746).Separator, {}), ];
+  items13 = [closure_8(View, obj3), closure_7(tmp2(18747).Separator, {}), ];
   const obj12 = { style: tmp.gradient, start: tmp2(1091).VerticalGradient.START, end: tmp2(1091).VerticalGradient.END, colors: items14, pointerEvents: "none" };
   const tmp33 = sharedValue(5734);
   items14 = [, ];

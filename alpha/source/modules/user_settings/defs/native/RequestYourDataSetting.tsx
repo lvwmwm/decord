@@ -26,15 +26,15 @@ let UserSettingsSections;
 let hasOwnProperty;
 let tmp;
 const HarvesterUtils = tmp(16736);
-const f111947 = () => currentUser.getCurrentUser();
-const f111948 = (harvestRequest) => harvestRequest.harvestRequest;
-const f111949 = (isRequesting) => isRequesting.isRequesting;
+const f111953 = () => currentUser.getCurrentUser();
+const f111954 = (harvestRequest) => harvestRequest.harvestRequest;
+const f111955 = (isRequesting) => isRequesting.isRequesting;
 function useIsHarvestRequestDisabled() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f111947);
-  const tmp4 = closure_7(f111948, _slicedToArray.shallow);
-  let harvestDisabledResult = closure_7(f111949, _slicedToArray.shallow);
+  const stateFromStores = obj.useStateFromStores(items, f111953);
+  const tmp4 = closure_7(f111954, _slicedToArray.shallow);
+  let harvestDisabledResult = closure_7(f111955, _slicedToArray.shallow);
   let tmp6 = null == stateFromStores;
   if (!tmp6) {
     if (!harvestDisabledResult) {
@@ -92,9 +92,9 @@ let obj = {
     let currentUser;
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f111947);
-    const tmp4 = closure_7(f111948, _slicedToArray.shallow);
-    let harvestDisabledResult = closure_7(f111949, _slicedToArray.shallow);
+    const stateFromStores = obj.useStateFromStores(items, f111953);
+    const tmp4 = closure_7(f111954, _slicedToArray.shallow);
+    let harvestDisabledResult = closure_7(f111955, _slicedToArray.shallow);
     let tmp6 = null == stateFromStores;
     if (!tmp6) {
       if (!harvestDisabledResult) {

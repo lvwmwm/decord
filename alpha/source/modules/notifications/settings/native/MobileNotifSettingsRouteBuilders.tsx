@@ -1,10 +1,10 @@
-// Module ID: 18013
-// Function ID: 18014
+// Module ID: 18014
+// Function ID: 18015
 // Name: MobileNotifSettingsRouteBuilders
 // Dependencies: [1113, 3270, 17485, 2]
 // Exports: buildCategoryCallsMessagesSettingsSection, buildCategoryDiscoveryHighlightsSettingsSection, buildCategoryFriendsActivitySettingsSection, buildCategoryServersSettingsSection, buildFriendActivityTitleSettingsSection, buildOverviewCategoriesSection, buildReactionsChoiceSettingsSection
 
-// Module 18013 (MobileNotifSettingsRouteBuilders)
+// Module 18014 (MobileNotifSettingsRouteBuilders)
 import intl2 from "intl" /* 1113 */;
 import _modDef3270 from "module_3270" /* 3270 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17485 */;

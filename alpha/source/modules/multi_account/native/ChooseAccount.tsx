@@ -1,10 +1,10 @@
-// Module ID: 18048
-// Function ID: 18049
+// Module ID: 18049
+// Function ID: 18050
 // Name: ChooseAccount
-// Dependencies: [5, 19, 17, 13268, 13269, 1071, 21, 5186, 575, 1505, 15208, 1258, 13272, 5615, 1113, 1188, 5616, 7647, 7289, 5707, 6636, 15216, 6808, 9217, 8182, 18049, 2]
+// Dependencies: [5, 19, 17, 13268, 13269, 1071, 21, 5186, 575, 1505, 15208, 1258, 13272, 5615, 1113, 1188, 5616, 7647, 7289, 5707, 6636, 15216, 6808, 9217, 8182, 18050, 2]
 // Exports: default
 
-// Module 18048 (ChooseAccount)
+// Module 18049 (ChooseAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -78,7 +78,7 @@ export default function ChooseAccount() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ export default function ChooseAccount() {
               obj2.removeAccount(closure_0.id);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           c4 = 3;
@@ -250,7 +250,7 @@ export default function ChooseAccount() {
     }
   };
   const FormRow = require("module_8182").FormRow;
-  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18049) };
+  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18050) };
   Icon = require("module_8182").FormRow.Icon;
   intl3 = require("intl").intl;
   items[1] = closure_11(FormRow, obj6);

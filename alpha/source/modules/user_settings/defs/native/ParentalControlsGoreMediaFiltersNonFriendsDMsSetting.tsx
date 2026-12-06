@@ -1,10 +1,10 @@
-// Module ID: 17991
-// Function ID: 17992
+// Module ID: 17992
+// Function ID: 17993
 // Name: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting
 // Dependencies: [8276, 8416, 16693, 8596, 16697, 16703, 1113, 1197, 11739, 2]
 // Exports: onGoreContentNonFriendsDmOnPress, useGoreContentNonFriendsDmSettingValue
 
-// Module 17991 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
+// Module 17992 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

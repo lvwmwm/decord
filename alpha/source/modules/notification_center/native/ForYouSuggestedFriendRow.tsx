@@ -1,10 +1,10 @@
-// Module ID: 18690
-// Function ID: 18691
+// Module ID: 18691
+// Function ID: 18692
 // Name: ForYouSuggestedFriendRow
-// Dependencies: [19, 17, 5187, 5128, 1071, 21, 5186, 10835, 575, 1381, 7609, 5728, 563, 5758, 2124, 5242, 18154, 1113, 1658, 18691, 6808, 18692, 1188, 5707, 18693, 18694, 1258, 2]
+// Dependencies: [19, 17, 5187, 5128, 1071, 21, 5186, 10835, 575, 1381, 7609, 5728, 563, 5758, 2124, 5242, 18155, 1113, 1658, 18692, 6808, 18693, 1188, 5707, 18694, 18695, 1258, 2]
 // Exports: default
 
-// Module 18690 (ForYouSuggestedFriendRow)
+// Module 18691 (ForYouSuggestedFriendRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -90,7 +90,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
     if (suggestedFriend.friendSuggestionName.length > 0) {
       friendSuggestionName = suggestedFriend.friendSuggestionName;
     }
-    const tmpResult = tmp(18154);
+    const tmpResult = tmp(18155);
     const suggestedContactNameForSuggestion = tmpResult.getSuggestedContactNameForSuggestion(friendSuggestionName, suggestedFriend);
     let str2 = "";
     if (null != suggestedContactNameForSuggestion) {
@@ -120,11 +120,11 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       items4 = [tmp4.pressable, ];
       const obj8 = { borderRadius: layoutStyles.container.borderRadius };
       items4[1] = obj8;
-      const renderChannelPressableWrapper = tmp(18691).renderChannelPressableWrapper;
+      const renderChannelPressableWrapper = tmp(18692).renderChannelPressableWrapper;
       const PressableHighlight = tmp(6808).PressableHighlight;
       const obj9 = { style: tmp4.avatar, children: closure_9(tmp(1188).Avatar, obj10) };
       obj10 = { user: suggestedFriend.user, guildId: "isArray", size: layoutStyles.icon.avatarSize, animate: !stateFromStoresObject };
-      renderChannelWrapper = tmp(18692).renderChannelWrapper;
+      renderChannelWrapper = tmp(18693).renderChannelWrapper;
       const items5 = [closure_9(sharedValue, obj9), , ];
       const obj11 = { style: tmp4.textContainer, children: items6 };
       const obj12 = { lineClamp: 1, variant: layoutStyles.channelName.text.variant, color: "text-default", style: tmp4.nameText, children: friendSuggestionName };
@@ -137,7 +137,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       }
       const obj13 = { style: obj14, children: closure_9(ActionStatusSubLabel, obj15) };
       obj14 = { marginTop: num3 };
-      ActionStatusSubLabel = tmp(18693).ActionStatusSubLabel;
+      ActionStatusSubLabel = tmp(18694).ActionStatusSubLabel;
       const height = layoutStyles.messagePreview.height;
       let num4 = 0;
       const tmpResult13 = tmp(1381);
@@ -164,7 +164,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
             },
         animate: !stateFromStoresObject
       };
-      const ContactSuggestionActions = tmp(18694).ContactSuggestionActions;
+      const ContactSuggestionActions = tmp(18695).ContactSuggestionActions;
       str4 = "sm";
       const tmpResult14 = tmp(10835);
       if (tmpResult14.isLayoutCozy(messagesTabLayout)) {

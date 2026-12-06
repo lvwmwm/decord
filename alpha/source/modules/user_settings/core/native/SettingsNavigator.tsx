@@ -1,9 +1,9 @@
-// Module ID: 19648
-// Function ID: 19649
+// Module ID: 19649
+// Function ID: 19650
 // Name: SettingsNavigator
-// Dependencies: [19, 17, 2195, 16560, 1071, 21, 10582, 5186, 575, 19649, 1188, 5707, 1506, 13953, 19650, 7307, 563, 7609, 7636, 16562, 9683, 16563, 7311, 15383, 5698, 16420, 19651, 16374, 1113, 19652, 38, 2]
+// Dependencies: [19, 17, 2195, 16560, 1071, 21, 10582, 5186, 575, 19650, 1188, 5707, 1506, 13953, 19651, 7307, 563, 7609, 7636, 16562, 9683, 16563, 7311, 15383, 5698, 16420, 19652, 16374, 1113, 19653, 38, 2]
 
-// Module 19648 (SettingsNavigator)
+// Module 19649 (SettingsNavigator)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
 import SettingRendererUtils from "SettingRendererUtils" /* 16562 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 19649 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 19650 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16560 */;

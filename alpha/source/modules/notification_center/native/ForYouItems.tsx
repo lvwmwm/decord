@@ -1,9 +1,9 @@
-// Module ID: 18671
-// Function ID: 18672
+// Module ID: 18672
+// Function ID: 18673
 // Name: ForYouItems
-// Dependencies: [5, 32, 19, 17, 5187, 2170, 5035, 5057, 1389, 18665, 1071, 5858, 21, 5186, 5707, 575, 5740, 18670, 1113, 1407, 8532, 8385, 11395, 11126, 8179, 504, 8517, 1188, 13513, 18672, 1505, 5931, 5967, 9019, 1258, 14751, 11047, 11906, 5898, 11929, 2124, 5616, 18673, 5923, 18667, 7647, 18674, 18675, 11, 6808, 1381, 18676, 9020, 15794, 1506, 5011, 9035, 18686, 18687, 18688, 18689, 18690, 18696, 674, 18697, 18698, 1257, 18669, 8800, 11571, 7569, 18699, 2]
+// Dependencies: [5, 32, 19, 17, 5187, 2170, 5035, 5057, 1389, 18666, 1071, 5858, 21, 5186, 5707, 575, 5740, 18671, 1113, 1407, 8532, 8385, 11395, 11126, 8179, 504, 8517, 1188, 13513, 18673, 1505, 5931, 5967, 9019, 1258, 14751, 11047, 11906, 5898, 11929, 2124, 5616, 18674, 5923, 18668, 5195, 7647, 18675, 18676, 11, 6808, 1381, 18677, 9020, 15794, 1506, 5011, 9035, 18687, 18688, 18689, 18690, 18691, 18697, 674, 18698, 18699, 1257, 18670, 8800, 11571, 7569, 18700, 2]
 
-// Module 18671 (ForYouItems)
+// Module 18672 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -16,16 +16,16 @@ import parseURLDefault from "parseURL" /* 5931 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 5967 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9019 */;
 import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13513 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18669 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18670 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18686 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18687 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18688 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18689 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18690 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 18696 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18697 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 18698 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18670 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18671 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18687 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18688 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18689 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18690 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18691 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 18697 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18698 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 18699 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -35,7 +35,7 @@ import ApplicationStore from "ApplicationStore" /* 2170 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18665 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18666 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -558,7 +558,7 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
       const unshift = items.unshift;
       intl3 = tmp2(tmp3[18]).intl;
       item = navigation(function*(arg0, value) {
-        let intl;
+        let intl2;
         let obj3;
         if (c4 === 2) {
           c4 = 3;
@@ -570,7 +570,7 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -595,10 +595,10 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
             } else {
               if (1 === tmp4) {
                 c3 = 0;
-                const obj6 = { text: intl.string(tmp(notificationCenterItemAcked[18]).t.WDxhvB) };
+                const obj6 = { text: intl2.string(tmp(notificationCenterItemAcked[18]).t.WDxhvB) };
                 const open = rowIndex(notificationCenterItemAcked[38]).open;
-                const tmp9 = rowIndex(notificationCenterItemAcked[38]);
-                intl = tmp(notificationCenterItemAcked[18]).intl;
+                const tmp17 = rowIndex(notificationCenterItemAcked[38]);
+                intl2 = tmp(notificationCenterItemAcked[18]).intl;
                 open("REMOVE_NOTIFICATION_ERROR", obj6);
               } else if (arg0 === 1) {
                 c4 = 3;
@@ -609,16 +609,20 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
                 const obj = { value, done: true };
                 return obj;
               } else {
+                const AccessibilityAnnouncer = tmp(notificationCenterItemAcked[45]).AccessibilityAnnouncer;
+                const announce = AccessibilityAnnouncer.announce;
+                const intl = tmp(notificationCenterItemAcked[18]).intl;
+                announce(intl.string(tmp(notificationCenterItemAcked[18]).t["4ZT33b"]));
                 c3 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
-          } catch (tmp18) {
-            let closure_2 = tmp18;
+          } catch (tmp26) {
+            let closure_2 = tmp26;
             if (0 === c3) {
               c4 = 3;
-              throw tmp18;
+              throw tmp26;
             } else {
               c1 = 1;
             }
@@ -627,12 +631,12 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
       });
       unshift(obj3);
     }
-    const tmp2Result = item(tmp3[45]);
+    const tmp2Result = item(tmp3[46]);
     let result = tmp2Result.showSimpleActionSheet({ key: "ForYouItemLongPress", options: items, hasIcons: true });
   }, items2);
-  let tmp9 = callback(str2.useState(undefined), 2);
-  [tmp10, tmp11] = tmp9;
-  const tmp2Result6 = tmp2(tmp3[46]);
+  [tmp10, tmp11] = callback(str2.useState(undefined), 2);
+  const tmp9 = callback(str2.useState(undefined), 2);
+  const tmp2Result6 = tmp2(tmp3[47]);
   const itemActionButtonPropsV2 = tmp2Result6.useItemActionButtonPropsV2(item, callback, navigation, forceHoistItem, isForceHoisted, onSoftAckItem, tmp11, compactMode, isSoftAcked);
   const actionsNode = itemActionButtonPropsV2.actionsNode;
   ({ actionButtons, accessibilityActions, onAccessibilityAction } = itemActionButtonPropsV2);
@@ -649,7 +653,7 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
     let tmp18 = closure_21;
     let obj2 = { "aria-hidden": !tmp16, accessibilityLabel: str, item, rowIndex, onSoftAckItem, actionButtons, actionsNode, compactMode };
     str = "";
-    const ForYouItemActionButtons = tmp2(tmp3[46]).ForYouItemActionButtons;
+    const ForYouItemActionButtons = tmp2(tmp3[47]).ForYouItemActionButtons;
     tmp18Result = tmp18(ForYouItemActionButtons, obj2);
   }
   str2 = "body-md/semibold";
@@ -665,16 +669,16 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
           return closure_21(ApplicationName, obj);
         }
     };
-    tmp10 = rowIndex(tmp3[47])(obj3);
+    tmp10 = rowIndex(tmp3[48])(obj3);
   }
   let tmp20 = rowIndex;
-  const obj8 = rowIndex(tmp3[48]);
+  const obj8 = rowIndex(tmp3[49]);
   const extractTimestampResult = obj8.extractTimestamp(item.id);
   let tmp22 = closure_22;
   let isAndroidResult = !tmp16;
-  const PressableHighlight = tmp2(tmp3[49]).PressableHighlight;
+  const PressableHighlight = tmp2(tmp3[50]).PressableHighlight;
   if (null != actionsNode) {
-    const tmp2Result7 = tmp2(tmp3[50]);
+    const tmp2Result7 = tmp2(tmp3[51]);
     isAndroidResult = tmp2Result7.isAndroid();
   }
   let obj6 = { accessible: isAndroidResult, importantForAccessibility: str3, accessibilityRole: "button", accessibilityActions, onAccessibilityAction, style: items3, onPress: callback1, onAccessibilityTap: callback1, onLongPress: callback2, underlayColor: tmp.rowActive.backgroundColor, children: items5 };
@@ -689,8 +693,8 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
     if (!isSoftAcked) {
       const items4 = [tmp.unreadIndicatorV2, ];
       let unreadIndicatorCompactV2 = compactMode;
-      const tmp25 = closure_21;
       const tmp26 = closure_7;
+      const tmp25 = closure_21;
       if (unreadIndicatorCompactV2) {
         unreadIndicatorCompactV2 = tmp.unreadIndicatorCompactV2;
       }
@@ -700,7 +704,7 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
     }
   }
   items5 = [tmp25Result, , ];
-  const obj9 = { style: tmp.itemV2, "aria-hidden": null != actionsNode, children: closure_21(tmp2(tmp3[51]).ForYouItemImage, { item, compactMode }) };
+  const obj9 = { style: tmp.itemV2, "aria-hidden": null != actionsNode, children: closure_21(tmp2(tmp3[52]).ForYouItemImage, { item, compactMode }) };
   items5[1] = closure_21(closure_7, obj9);
   const obj10 = { style: { flex: 1, flexDirection: "row" }, children: tmp22(closure_7, obj11) };
   const obj12 = { style: items6, accessible: null != actionsNode, accessibilityRole: str5, accessibilityActions: tmp29, onAccessibilityAction: tmp30, onAccessibilityTap: tmp31, children: items8 };
@@ -713,7 +717,7 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
   }
   tmp29 = undefined;
   if (null != actionsNode) {
-    const tmp2Result8 = tmp2(tmp3[50]);
+    const tmp2Result8 = tmp2(tmp3[51]);
     if (tmp2Result8.isAndroid()) {
       tmp29 = items;
     }
@@ -749,8 +753,8 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
   }
   items9[2] = rowBodyAcked2;
   const obj14 = { variant: "body-xs/medium", style: items9, color: "text-default", accessibilityLabel: tmp2Result9.getRelativeTimestamp(extractTimestampResult, false), children: tmp2Result10.getRelativeTimestamp(extractTimestampResult) };
-  tmp2Result9 = tmp2(tmp3[52]);
-  tmp2Result10 = tmp2(tmp3[52]);
+  tmp2Result9 = tmp2(tmp3[53]);
+  tmp2Result10 = tmp2(tmp3[53]);
   items8[1] = closure_21(Text2, obj14);
   items10 = [tmp22(tmp28, obj12), , , , ];
   let tmp27Result = item.type === tmp2(tmp3[33]).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS;
@@ -758,7 +762,7 @@ let closure_36 = react.memo(function ForYouRowWrapped(item) {
     const other_user = item.other_user;
     const obj15 = { styles: tmp.friendRequestNoteContainer, backgroundColor: tmp.friendRequestNoteContainer.backgroundColor, userId: id, analyticsLocation: "Notifications Tab" };
     id = undefined;
-    const tmp20Result = tmp20(tmp3[53]);
+    const tmp20Result = tmp20(tmp3[54]);
     if (other_user != null) {
       id = other_user.id;
     }
@@ -815,7 +819,7 @@ const memoResult = react.memo(function ForYouItemsWrapped(loadMore) {
   let chatDockHeight;
   let tmp = closure_29();
   let closure_9 = tmp;
-  const NotificationCenterAckedBeforeId = loadMore(onSoftAckItem[55]).NotificationCenterAckedBeforeId;
+  const NotificationCenterAckedBeforeId = loadMore(onSoftAckItem[56]).NotificationCenterAckedBeforeId;
   const setting = NotificationCenterAckedBeforeId.useSetting();
   let obj = loadMore(onSoftAckItem[25]);
   const items1 = [closure_9];
@@ -823,9 +827,9 @@ const memoResult = react.memo(function ForYouItemsWrapped(loadMore) {
   let obj2 = loadMore(onSoftAckItem[25]);
   const items2 = [onPressLoad];
   const stateFromStores1 = obj2.useStateFromStores(items2, () => callback.isRefreshing());
-  const ChannelListLayoutSetting = loadMore(onSoftAckItem[55]).ChannelListLayoutSetting;
+  const ChannelListLayoutSetting = loadMore(onSoftAckItem[56]).ChannelListLayoutSetting;
   const setting1 = ChannelListLayoutSetting.useSetting();
-  const tmp8 = setting1 === loadMore(onSoftAckItem[56]).ChannelListLayoutTypes.COMPACT;
+  const tmp8 = setting1 === loadMore(onSoftAckItem[57]).ChannelListLayoutTypes.COMPACT;
   const compactMode = tmp8;
   let obj3 = suggestedFriendAdded;
   const items3 = [loadMore];
@@ -917,14 +921,14 @@ const memoResult = react.memo(function ForYouItemsWrapped(loadMore) {
       obj.refreshNotifications();
     }
   }, items6);
-  const tmp14 = shouldScrollToTop(onSoftAckItem[68])();
+  const tmp14 = shouldScrollToTop(onSoftAckItem[69])();
   const height = tmp14.height;
   let num = 0;
   ({ ref, onLayout } = tmp14);
   if (undefined !== height) {
     num = height;
   }
-  const tmp2Result = loadMore(onSoftAckItem[69]);
+  const tmp2Result = loadMore(onSoftAckItem[70]);
   chatDockHeight = tmp2Result.useChatDockHeight();
   const items7 = [chatDockHeight];
   let obj4 = { style: tmp.container, ref, onLayout, children: items8 };
@@ -937,8 +941,8 @@ const memoResult = react.memo(function ForYouItemsWrapped(loadMore) {
     tmp19 = closure_21(ScrollToTopRef, obj5);
   }
   items8 = [tmp19, ];
-  let obj6 = { ref: ref1, data: items, ListEmptyComponent: closure_21(tmp2(tmp3[71]).ForYouEmptyState, { height: num }), onScroll, refreshControl: closure_21(flag, obj7), keyExtractor: extractKey, renderItem: callback1, extraData: setting, onEndReached: loadMore, onEndReachedThreshold: 0.8, ListFooterComponent: closure_21(ForYouFooter, { loading: loadingMore }), viewabilityConfig, contentContainerStyle: memo };
-  const FlashList = tmp2(tmp3[70]).FlashList;
+  let obj6 = { ref: ref1, data: items, ListEmptyComponent: closure_21(tmp2(tmp3[72]).ForYouEmptyState, { height: num }), onScroll, refreshControl: closure_21(flag, obj7), keyExtractor: extractKey, renderItem: callback1, extraData: setting, onEndReached: loadMore, onEndReachedThreshold: 0.8, ListFooterComponent: closure_21(ForYouFooter, { loading: loadingMore }), viewabilityConfig, contentContainerStyle: memo };
+  const FlashList = tmp2(tmp3[71]).FlashList;
   obj7 = { onRefresh: callback2, refreshing: stateFromStores1, tintColor: tmp.refreshSpinner.color };
   items8[1] = closure_21(FlashList, obj6);
   return tmp17(tmp18, obj4);

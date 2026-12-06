@@ -1,10 +1,10 @@
-// Module ID: 18824
-// Function ID: 18825
+// Module ID: 18825
+// Function ID: 18826
 // Name: GuildOnboardingNewMemberActions
-// Dependencies: [19, 17, 6063, 5035, 5098, 5057, 5118, 7706, 8228, 1071, 1392, 5104, 21, 5186, 575, 5248, 504, 5803, 1416, 13115, 5903, 5132, 5707, 1188, 12183, 6808, 1113, 13119, 18825, 1407, 18826, 2]
+// Dependencies: [19, 17, 6063, 5035, 5098, 5057, 5118, 7706, 8228, 1071, 1392, 5104, 21, 5186, 575, 5248, 504, 5803, 1416, 13115, 5903, 5132, 5707, 1188, 12183, 6808, 1113, 13119, 18826, 1407, 18827, 2]
 // Exports: default
 
-// Module 18824 (GuildOnboardingNewMemberActions)
+// Module 18825 (GuildOnboardingNewMemberActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

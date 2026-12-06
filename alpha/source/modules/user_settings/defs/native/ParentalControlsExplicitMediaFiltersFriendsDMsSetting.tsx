@@ -1,9 +1,9 @@
-// Module ID: 17988
-// Function ID: 17989
+// Module ID: 17989
+// Function ID: 17990
 // Name: ParentalControlsExplicitMediaFiltersFriendsDMsSetting
 // Dependencies: [8276, 8416, 16693, 8596, 16697, 1113, 16703, 1197, 11739, 2]
 
-// Module 17988 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
+// Module 17989 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

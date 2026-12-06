@@ -1,10 +1,10 @@
-// Module ID: 19377
-// Function ID: 19378
+// Module ID: 19378
+// Function ID: 19379
 // Name: renderChannelItem
-// Dependencies: [19, 17, 5057, 5128, 1389, 6046, 21, 9185, 1113, 5186, 575, 19378, 504, 6650, 13039, 9020, 19379, 9975, 19381, 5803, 2]
+// Dependencies: [19, 17, 5057, 5128, 1389, 6046, 21, 9185, 1113, 5186, 575, 19379, 504, 6650, 13039, 9020, 19380, 9975, 19382, 5803, 2]
 // Exports: default, getChannelAccessibilityProps
 
-// Module 19377 (renderChannelItem)
+// Module 19378 (renderChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -13,9 +13,9 @@ import ReadStateConstants from "ReadStateConstants" /* 6046 */;
 import GuildIconDefault from "GuildIcon" /* 6650 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9020 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9185 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19378 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19379 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19381 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19379 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19380 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19382 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

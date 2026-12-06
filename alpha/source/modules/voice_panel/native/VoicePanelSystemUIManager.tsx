@@ -1,9 +1,9 @@
-// Module ID: 19935
-// Function ID: 19936
+// Module ID: 19936
+// Function ID: 19937
 // Name: VoicePanelSystemUIManager
 // Dependencies: [32, 19, 5380, 11548, 11546, 5394, 21, 11547, 1265, 1381, 551, 1658, 9878, 1711, 9864, 9866, 2]
 
-// Module 19935 (VoicePanelSystemUIManager)
+// Module 19936 (VoicePanelSystemUIManager)
 import react_native from "react-native" /* 1265 */;
 import CallConstants from "CallConstants" /* 5394 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11546 */;

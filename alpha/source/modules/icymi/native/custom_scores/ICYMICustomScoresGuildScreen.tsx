@@ -1,10 +1,10 @@
-// Module ID: 18712
-// Function ID: 18713
+// Module ID: 18713
+// Function ID: 18714
 // Name: ICYMICustomScoresGuildScreen
-// Dependencies: [32, 19, 17, 9718, 5035, 5057, 6045, 8909, 21, 5186, 575, 504, 5803, 8920, 1113, 5616, 18713, 2124, 6697, 6799, 1188, 10863, 5707, 9720, 1633, 18714, 12798, 7569, 2]
+// Dependencies: [32, 19, 17, 9718, 5035, 5057, 6045, 8909, 21, 5186, 575, 504, 5803, 8920, 1113, 5616, 18714, 2124, 6697, 6799, 1188, 10863, 5707, 9720, 1633, 18715, 12798, 7569, 2]
 // Exports: default
 
-// Module 18712 (ICYMICustomScoresGuildScreen)
+// Module 18713 (ICYMICustomScoresGuildScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5707 */;
 import ICYMIUtils from "ICYMIUtils" /* 8920 */;
 import ChannelListState from "ChannelListState" /* 9720 */;
 import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 12798 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18714 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18715 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelListStore from "ChannelListStore" /* 9718 */;

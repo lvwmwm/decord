@@ -1,10 +1,10 @@
-// Module ID: 18132
-// Function ID: 18133
+// Module ID: 18133
+// Function ID: 18134
 // Name: NativeFreezeScreens
 // Dependencies: [32, 19, 17, 21, 38, 5635, 5186, 2]
 // Exports: NativeFreezeScreens
 
-// Module 18132 (NativeFreezeScreens)
+// Module 18133 (NativeFreezeScreens)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import enableScreens from "enableScreens" /* 5635 */;

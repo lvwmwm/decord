@@ -1,10 +1,10 @@
-// Module ID: 18274
-// Function ID: 18275
+// Module ID: 18275
+// Function ID: 18276
 // Name: BoostProgressBarCoachmark
 // Dependencies: [19, 17, 5032, 21, 5186, 9174, 1113, 2906, 5311, 11421, 2]
 // Exports: default
 
-// Module 18274 (BoostProgressBarCoachmark)
+// Module 18275 (BoostProgressBarCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;

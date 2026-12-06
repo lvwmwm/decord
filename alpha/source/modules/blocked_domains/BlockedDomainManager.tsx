@@ -1,9 +1,9 @@
-// Module ID: 20083
-// Function ID: 20084
+// Module ID: 20084
+// Function ID: 20085
 // Name: BlockedDomainManager
 // Dependencies: [7562, 1257, 1367, 2]
 
-// Module 20083 (BlockedDomainManager)
+// Module 20084 (BlockedDomainManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import shim from "shim" /* 1367 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;

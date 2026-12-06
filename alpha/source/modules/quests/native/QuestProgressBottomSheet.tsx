@@ -1,10 +1,10 @@
-// Module ID: 19831
-// Function ID: 19832
+// Module ID: 19832
+// Function ID: 19833
 // Name: QuestProgressBottomSheet
 // Dependencies: [5, 19, 17, 5381, 9625, 6051, 5384, 21, 5186, 575, 504, 14454, 6054, 8038, 7849, 1113, 9890, 7615, 9673, 12890, 9658, 14451, 17097, 9837, 5616, 9655, 8937, 9785, 7595, 5903, 5734, 1091, 14447, 9191, 17125, 5706, 5707, 5721, 17092, 2]
 // Exports: default
 
-// Module 19831 (QuestProgressBottomSheet)
+// Module 19832 (QuestProgressBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
@@ -119,7 +119,7 @@ function QuestProgressBottomSheet(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ function QuestProgressBottomSheet(quest) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c3 = 3;

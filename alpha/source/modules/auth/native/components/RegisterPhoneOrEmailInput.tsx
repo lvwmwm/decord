@@ -1,16 +1,16 @@
-// Module ID: 18060
-// Function ID: 18061
+// Module ID: 18061
+// Function ID: 18062
 // Name: RegisterPhoneOrEmailInput
-// Dependencies: [19, 7266, 18043, 21, 1505, 15385, 504, 7286, 1091, 1113, 7285, 2]
+// Dependencies: [19, 7266, 18044, 21, 1505, 15385, 504, 7286, 1091, 1113, 7285, 2]
 // Exports: RegisterPhoneOrEmailInput
 
-// Module 18060 (RegisterPhoneOrEmailInput)
+// Module 18061 (RegisterPhoneOrEmailInput)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7286 */;
 import react from "react" /* 19 */;
 import PhoneStore from "PhoneStore" /* 7266 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18043 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

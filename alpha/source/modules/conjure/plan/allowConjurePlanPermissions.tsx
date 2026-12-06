@@ -1,10 +1,10 @@
-// Module ID: 19202
-// Function ID: 19203
+// Module ID: 19203
+// Function ID: 19204
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5057, 5370, 1071, 4, 7797, 1083, 19181, 7785, 7755, 2]
+// Dependencies: [5, 5057, 5370, 1071, 4, 7797, 1083, 19182, 7785, 7755, 2]
 // Exports: default
 
-// Module 19202 (allowConjurePlanPermissions)
+// Module 19203 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
@@ -109,7 +109,7 @@ let obj = function _allowConjurePlanPermissions() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -156,7 +156,7 @@ let obj = function _allowConjurePlanPermissions() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp17) {
           guild = tmp17;
           if (0 === c5) {

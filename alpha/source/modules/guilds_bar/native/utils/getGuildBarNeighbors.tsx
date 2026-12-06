@@ -1,10 +1,10 @@
-// Module ID: 18522
-// Function ID: 18523
+// Module ID: 18523
+// Function ID: 18524
 // Name: getGuildBarNeighbors
 // Dependencies: [6042, 6047, 2]
 // Exports: default
 
-// Module 18522 (getGuildBarNeighbors)
+// Module 18523 (getGuildBarNeighbors)
 import GuildsTree from "GuildsTree" /* 6047 */;
 import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 import size from "module_2" /* 2 */;

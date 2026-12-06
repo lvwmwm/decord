@@ -1,13 +1,13 @@
-// Module ID: 19404
-// Function ID: 19405
+// Module ID: 19405
+// Function ID: 19406
 // Name: SmartSearchSkeleton
-// Dependencies: [19, 17, 15323, 21, 4562, 5186, 575, 5200, 1113, 15322, 15326, 19392, 2]
+// Dependencies: [19, 17, 15323, 21, 4562, 5186, 575, 5200, 1113, 15322, 15326, 19393, 2]
 
-// Module 19404 (SmartSearchSkeleton)
+// Module 19405 (SmartSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4562 from "module_4562" /* 4562 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19392 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19393 */;
 import react from "react" /* 19 */;
 import AILoaderConstants from "AILoaderConstants" /* 15323 */;
 import Fragment from "Fragment" /* 21 */;

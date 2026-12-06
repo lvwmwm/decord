@@ -1,10 +1,10 @@
-// Module ID: 18451
-// Function ID: 18452
+// Module ID: 18452
+// Function ID: 18453
 // Name: DiscoverIntro
 // Dependencies: [19, 17, 21, 5186, 575, 5707, 1113, 2682, 2]
 // Exports: default
 
-// Module 18451 (DiscoverIntro)
+// Module 18452 (DiscoverIntro)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

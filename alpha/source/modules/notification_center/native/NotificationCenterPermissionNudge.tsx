@@ -1,10 +1,10 @@
-// Module ID: 18663
-// Function ID: 18664
+// Module ID: 18664
+// Function ID: 18665
 // Name: NotificationCenterPermissionNudge
 // Dependencies: [32, 19, 17, 1071, 5032, 13265, 21, 5186, 575, 1258, 10780, 5707, 1113, 5721, 13266, 6808, 6883, 17480, 9643, 5019, 2]
 // Exports: default
 
-// Module 18663 (NotificationCenterPermissionNudge)
+// Module 18664 (NotificationCenterPermissionNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

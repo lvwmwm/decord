@@ -1,9 +1,9 @@
-// Module ID: 18575
-// Function ID: 18576
+// Module ID: 18576
+// Function ID: 18577
 // Name: YouBarBackground
 // Dependencies: [19, 17, 17067, 21, 5186, 575, 6867, 5734, 671, 5698, 17154, 1658, 5718, 2]
 
-// Module 18575 (YouBarBackground)
+// Module 18576 (YouBarBackground)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;

@@ -1,9 +1,9 @@
-// Module ID: 20302
-// Function ID: 20303
+// Module ID: 20304
+// Function ID: 20305
 // Name: VoiceChannelSettingsManager
 // Dependencies: [502, 15841, 5035, 5089, 15842, 1071, 572, 7562, 2]
 
-// Module 20302 (VoiceChannelSettingsManager)
+// Module 20304 (VoiceChannelSettingsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

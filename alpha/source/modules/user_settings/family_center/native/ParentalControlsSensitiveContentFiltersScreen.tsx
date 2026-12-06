@@ -1,10 +1,10 @@
-// Module ID: 17982
-// Function ID: 17983
+// Module ID: 17983
+// Function ID: 17984
 // Name: ParentalControlsSensitiveContentFiltersScreen
 // Dependencies: [19, 8416, 21, 1113, 11739, 16558, 2]
 // Exports: default
 
-// Module 17982 (ParentalControlsSensitiveContentFiltersScreen)
+// Module 17983 (ParentalControlsSensitiveContentFiltersScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

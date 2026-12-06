@@ -1,9 +1,9 @@
-// Module ID: 17981
-// Function ID: 17982
+// Module ID: 17982
+// Function ID: 17983
 // Name: ParentalControlsSensitiveContentFilterSetting
-// Dependencies: [8416, 1071, 11739, 1113, 6748, 17982, 2]
+// Dependencies: [8416, 1071, 11739, 1113, 6748, 17983, 2]
 
-// Module 17981 (ParentalControlsSensitiveContentFilterSetting)
+// Module 17982 (ParentalControlsSensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6748 */;

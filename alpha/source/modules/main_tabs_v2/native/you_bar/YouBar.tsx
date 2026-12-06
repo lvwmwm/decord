@@ -1,9 +1,9 @@
-// Module ID: 18550
-// Function ID: 18551
+// Module ID: 18551
+// Function ID: 18552
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5210, 5219, 1389, 17067, 1071, 5032, 21, 5186, 575, 17058, 12831, 11571, 11580, 11762, 17066, 17071, 1658, 5718, 8919, 8927, 9651, 18551, 16587, 504, 10543, 18560, 5363, 5618, 1257, 12, 18561, 2124, 5362, 12085, 8935, 5019, 1113, 8203, 11574, 6966, 1711, 1188, 18575, 18576, 18577, 18582, 18584, 18586, 13292, 5247, 18587, 18588, 2]
+// Dependencies: [5, 19, 17, 5210, 5219, 1389, 17067, 1071, 5032, 21, 5186, 575, 17058, 12831, 11571, 11580, 11762, 17066, 17071, 1658, 5718, 8919, 8927, 9651, 18552, 16587, 504, 10543, 18561, 5363, 5618, 1257, 12, 18562, 2124, 5362, 12085, 8935, 5019, 1113, 8203, 11574, 6966, 1711, 1188, 18576, 18577, 18578, 18583, 18585, 18587, 13292, 5247, 18588, 18589, 2]
 
-// Module 18550 (YouBar)
+// Module 18551 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,8 +18,8 @@ import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import openUserSettings from "openUserSettings" /* 8203 */;
 import transitionToGuild from "transitionToGuild" /* 8935 */;
 import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12085 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18587 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18588 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18588 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18589 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -278,7 +278,7 @@ let closure_26 = react.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -314,7 +314,7 @@ let closure_26 = react.memo(function YouBar() {
           const result1 = tmp.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c3 = 3;

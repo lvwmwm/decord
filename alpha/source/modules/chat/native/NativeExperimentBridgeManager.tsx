@@ -1,15 +1,15 @@
-// Module ID: 20764
-// Function ID: 20765
+// Module ID: 20766
+// Function ID: 20767
 // Name: NativeExperimentBridgeManager
-// Dependencies: [17, 2195, 502, 8878, 1381, 11517, 9761, 1258, 20765, 1287, 7562, 2]
+// Dependencies: [17, 2195, 502, 8878, 1381, 11517, 9761, 1258, 20767, 1287, 7562, 2]
 
-// Module 20764 (NativeExperimentBridgeManager)
+// Module 20766 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9761 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20765 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20767 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8878 */;

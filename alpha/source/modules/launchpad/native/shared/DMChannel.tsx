@@ -1,9 +1,9 @@
-// Module ID: 19770
-// Function ID: 19771
+// Module ID: 19771
+// Function ID: 19772
 // Name: shared/DMChannel
-// Dependencies: [19, 6046, 21, 5747, 10570, 5186, 575, 19378, 18527, 17312, 11, 5728, 19762, 6808, 19377, 19763, 10830, 9035, 5803, 2]
+// Dependencies: [19, 6046, 21, 5747, 10570, 5186, 575, 19379, 18528, 17312, 11, 5728, 19763, 6808, 19378, 19764, 10830, 9035, 5803, 2]
 
-// Module 19770 (shared/DMChannel)
+// Module 19771 (shared/DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5747 */;
@@ -36,8 +36,8 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(19378)();
-  let obj = channel(18527);
+  const tmp4 = flag(19379)();
+  let obj = channel(18528);
   const baseChannelUnreadBadgeState = obj.useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
   const tmp7 = flag(17312)(channel, { unread });
@@ -56,7 +56,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const tmp5Result = channel(5728);
   const fontScale = tmp5Result.useFontScale();
   const items = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
-  const tmp2Result3 = flag(19762);
+  const tmp2Result3 = flag(19763);
   const obj3 = {
     onPress: react.useCallback(() => {
       const obj = transitionToChannel;
@@ -74,7 +74,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const merged = Object.assign(obj3);
   const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(5803)(channel), fontScale };
   tmp11Result = null != tmp7;
-  const tmp2Result4 = flag(19377);
+  const tmp2Result4 = flag(19378);
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9035).ChannelListLayoutTypes.COMPACT };
     const ChannelRowPreview = tmp5(10830).ChannelRowPreview;

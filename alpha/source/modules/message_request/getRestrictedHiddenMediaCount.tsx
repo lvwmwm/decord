@@ -1,10 +1,10 @@
-// Module ID: 19645
-// Function ID: 19646
+// Module ID: 19646
+// Function ID: 19647
 // Name: getRestrictedHiddenMediaCount
 // Dependencies: [8396, 6500, 2]
 // Exports: default
 
-// Module 19645 (getRestrictedHiddenMediaCount)
+// Module 19646 (getRestrictedHiddenMediaCount)
 import formatMessageForwards from "formatMessageForwards" /* 8396 */;
 import size from "module_2" /* 2 */;
 

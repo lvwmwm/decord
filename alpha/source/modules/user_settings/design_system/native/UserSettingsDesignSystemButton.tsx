@@ -1,10 +1,10 @@
-// Module ID: 17791
-// Function ID: 17792
+// Module ID: 17792
+// Function ID: 17793
 // Name: UserSettingsDesignSystemButton
-// Dependencies: [32, 19, 17, 1071, 1242, 21, 17792, 5721, 17793, 8038, 10639, 10675, 15362, 8381, 15364, 10781, 15363, 9250, 5186, 575, 1505, 5616, 17794, 2124, 5706, 5707, 11372, 10665, 10671, 10673, 10672, 10670, 10669, 6037, 5247, 1089, 5734, 6801, 10509, 9098, 2]
+// Dependencies: [32, 19, 17, 1071, 1242, 21, 17793, 5721, 17794, 8038, 10639, 10675, 15362, 8381, 15364, 10781, 15363, 9250, 5186, 575, 1505, 5616, 17795, 2124, 5706, 5707, 11372, 10665, 10671, 10673, 10672, 10670, 10669, 6037, 5247, 1089, 5734, 6801, 10509, 9098, 2]
 // Exports: default
 
-// Module 17791 (UserSettingsDesignSystemButton)
+// Module 17792 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;
@@ -24,7 +24,7 @@ import AssetRegistryDefault11 from "AssetRegistry" /* 11372 */;
 import ToggleButton2 from "ToggleButton" /* 15362 */;
 import useToggleButtonProps from "useToggleButtonProps" /* 15363 */;
 import ToggleIconButton2 from "ToggleIconButton" /* 15364 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 17792 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 17793 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -49,7 +49,7 @@ let obj5;
 let tmp;
 let unpackModuleId;
 const AssetRegistryDefault3 = tmp(10639);
-const AssetRegistryDefault12 = tmp(17793);
+const AssetRegistryDefault12 = tmp(17794);
 function ExampleButton(arg0) {
   let buttonScale;
   let buttonSize;

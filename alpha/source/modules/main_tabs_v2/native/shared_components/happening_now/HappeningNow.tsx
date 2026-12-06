@@ -1,9 +1,9 @@
-// Module ID: 18172
-// Function ID: 18173
+// Module ID: 18173
+// Function ID: 18174
 // Name: HappeningNow
-// Dependencies: [32, 19, 17, 17290, 1071, 21, 7386, 5186, 575, 6966, 7287, 18173, 1258, 5716, 1506, 18174, 7609, 7636, 18181, 18182, 1658, 11552, 12, 7569, 1113, 18183, 18184, 18201, 18202, 18203, 18187, 18200, 18204, 18199, 18186, 1257, 2]
+// Dependencies: [32, 19, 17, 17290, 1071, 21, 7386, 5186, 575, 6966, 7287, 18174, 1258, 5716, 1506, 18175, 7609, 7636, 18182, 18183, 1658, 11552, 12, 7569, 1113, 18184, 18185, 18202, 18203, 18204, 18188, 18201, 18205, 18200, 18187, 1257, 2]
 
-// Module 18172 (HappeningNow)
+// Module 18173 (HappeningNow)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,17 +11,17 @@ import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11552 */;
-import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18181 */;
-import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18183 */;
-import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18184 */;
-import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18186 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18187 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18199 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18200 */;
-import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18201 */;
-import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18202 */;
-import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18203 */;
-import HappeningNowActions from "HappeningNowActions" /* 18204 */;
+import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18182 */;
+import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18184 */;
+import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18185 */;
+import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18187 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18188 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18200 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18201 */;
+import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18202 */;
+import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18203 */;
+import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18204 */;
+import HappeningNowActions from "HappeningNowActions" /* 18205 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -277,7 +277,7 @@ const memoResult = react.memo(function HappeningNow(listRef) {
   let tmp3 = data;
   let obj = listRef(data[14]);
   const isFocused1 = obj.useIsFocused();
-  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "appState", isFocused: isFocused1 };
+  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "guild_settings_record", isFocused: isFocused1 };
   const tmp7 = _slicedToArray(isFocused1(data[15])(cards, obj2), 2);
   data = tmp7[0];
   const tmp6 = _slicedToArray;

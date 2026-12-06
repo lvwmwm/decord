@@ -1,7 +1,7 @@
 // Module ID: 16373
 // Function ID: 16374
 // Name: DevToolsNavigator
-// Dependencies: [19, 17, 21, 10582, 7311, 16374, 9012, 17778, 12384, 5707, 575, 17588, 16562, 5616, 5754, 5756, 2]
+// Dependencies: [19, 17, 21, 10582, 7311, 16374, 9012, 17779, 12384, 5707, 575, 17588, 16562, 5616, 5754, 5756, 2]
 // Exports: navigateToDevTools
 
 // Module 16373 (DevToolsNavigator)
@@ -23,7 +23,7 @@ let closure_4;
 let hasOwnProperty;
 let metroRequire;
 let tmp6;
-const DevToolsContentDefault = tmp6(17778);
+const DevToolsContentDefault = tmp6(17779);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();

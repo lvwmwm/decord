@@ -1,16 +1,16 @@
-// Module ID: 19799
-// Function ID: 19800
+// Module ID: 19800
+// Function ID: 19801
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [1658, 18851, 19800, 9878, 19671, 19801, 11552, 2]
+// Dependencies: [1658, 18852, 19801, 9878, 19672, 19802, 11552, 2]
 // Exports: default
 
-// Module 19799 (usePIPAvoidanceSpecs)
+// Module 19800 (usePIPAvoidanceSpecs)
 import _mod1658 from "module_1658" /* 1658 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11552 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18851 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19671 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19800 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19801 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18852 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19672 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19801 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19802 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

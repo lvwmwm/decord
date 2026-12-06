@@ -1,17 +1,17 @@
-// Module ID: 18338
-// Function ID: 18339
+// Module ID: 18339
+// Function ID: 18340
 // Name: ChannelInfo
-// Dependencies: [19, 9724, 5057, 5118, 5379, 5392, 1071, 21, 5186, 504, 12892, 9043, 18339, 18340, 5795, 1188, 18342, 18343, 18230, 6024, 13124, 18231, 18344, 15632, 2]
+// Dependencies: [19, 9724, 5057, 5118, 5379, 5392, 1071, 21, 5186, 504, 12892, 9043, 18340, 18341, 5795, 1188, 18343, 18344, 18231, 6024, 13124, 18232, 18345, 15632, 2]
 // Exports: default
 
-// Module 18338 (ChannelInfo)
+// Module 18339 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
 import StageMediaHooks from "StageMediaHooks" /* 6024 */;
 import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12892 */;
 import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13124 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18339 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18340 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18344 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18340 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18341 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18345 */;
 import react from "react" /* 19 */;
 import NewChannelsStore from "NewChannelsStore" /* 9724 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -58,7 +58,7 @@ function LimitAndDurationInfo(channel) {
   }
   if (tmp4(obj2)) {
     const obj3 = { userCount: voiceStatesCount, video: hasVideo, channel };
-    const ConnectedUserLimit = tmp(18231).ConnectedUserLimit;
+    const ConnectedUserLimit = tmp(18232).ConnectedUserLimit;
     if (!hasVideo) {
       hasVideo = hasMedia;
     }
@@ -142,16 +142,16 @@ export default function ChannelInfo(channel) {
     }
     if (null != enableActivities) {
       if (enableActivities) {
-        const tmpResult2 = channel(18342);
+        const tmpResult2 = channel(18343);
         if (tmpResult2.showChannelItemEmbeddedActivities(tmp5)) {
-          tmp11Result = jsx(tmp4(18343), { embeddedApps: tmp5, muted });
+          tmp11Result = jsx(tmp4(18344), { embeddedApps: tmp5, muted });
         }
       }
     }
     if (null != isSubscriptionGated) {
       if (null != needSubscriptionToAccess) {
         if (isSubscriptionGated) {
-          tmp11Result = jsx(tmp4(18230), { locked: needSubscriptionToAccess });
+          tmp11Result = jsx(tmp4(18231), { locked: needSubscriptionToAccess });
         }
       }
     }

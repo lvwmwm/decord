@@ -51,7 +51,7 @@ let previewAddBotPromptFrameHandlers = function _answerIfBotReady() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -101,7 +101,7 @@ let previewAddBotPromptFrameHandlers = function _answerIfBotReady() {
               obj2.dispatch(obj7);
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp31) {
           if (0 === c4) {

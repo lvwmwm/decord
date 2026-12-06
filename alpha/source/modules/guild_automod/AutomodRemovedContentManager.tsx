@@ -1,10 +1,10 @@
-// Module ID: 20073
-// Function ID: 20074
+// Module ID: 20074
+// Function ID: 20075
 // Name: AutomodRemovedContentManager
-// Dependencies: [6113, 5089, 20074, 7562, 2]
+// Dependencies: [6113, 5089, 20075, 7562, 2]
 
-// Module 20073 (AutomodRemovedContentManager)
-import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20074 */;
+// Module 20074 (AutomodRemovedContentManager)
+import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20075 */;
 import MessageStore from "MessageStore" /* 6113 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;

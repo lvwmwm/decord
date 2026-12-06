@@ -1,9 +1,9 @@
-// Module ID: 20061
-// Function ID: 20062
+// Module ID: 20062
+// Function ID: 20063
 // Name: AgeGateManager
-// Dependencies: [5, 5035, 5089, 5219, 1096, 1071, 7562, 5849, 5754, 20062, 2124, 20066, 1091, 2]
+// Dependencies: [5, 5035, 5089, 5219, 1096, 1071, 7562, 5849, 5754, 20063, 2124, 20067, 1091, 2]
 
-// Module 20061 (AgeGateManager)
+// Module 20062 (AgeGateManager)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import AgeGateUtils from "AgeGateUtils" /* 5849 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -71,7 +71,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

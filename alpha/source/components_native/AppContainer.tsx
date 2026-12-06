@@ -1,7 +1,7 @@
 // Module ID: 16350
 // Function ID: 16351
 // Name: AppContainer
-// Dependencies: [32, 19, 17, 10802, 5035, 5089, 5219, 1071, 5042, 21, 5186, 575, 1658, 9890, 16351, 5757, 1108, 1245, 5363, 5364, 10803, 5635, 7348, 16353, 5362, 1099, 5995, 5704, 1258, 16354, 7354, 1506, 1257, 16355, 1711, 1381, 11779, 16356, 16364, 5303, 16366, 1502, 14214, 14431, 14437, 16367, 5779, 16368, 16370, 16371, 16372, 18036, 1244, 2]
+// Dependencies: [32, 19, 17, 10802, 5035, 5089, 5219, 1071, 5042, 21, 5186, 575, 1658, 9890, 16351, 5757, 1108, 1245, 5363, 5364, 10803, 5635, 7348, 16353, 5362, 1099, 5995, 5704, 1258, 16354, 7354, 1506, 1257, 16355, 1711, 1381, 11779, 16356, 16364, 5303, 16366, 1502, 14214, 14431, 14437, 16367, 5779, 16368, 16370, 16371, 16372, 18037, 1244, 2]
 
 // Module 16350 (AppContainer)
 import react_native from "react-native" /* 17 */;
@@ -291,7 +291,7 @@ const result1 = SentryUtils.profiledRootComponent(function AppContainer(children
       SplashScreenManager2.hideSplashScreen();
     }
   }, []);
-  let obj2 = appEntryKey(18036);
+  let obj2 = appEntryKey(18037);
   const riveAppStatePlaybackExperiment = obj2.useRiveAppStatePlaybackExperiment("AppContainer");
   let items = [riveAppStatePlaybackExperiment];
   const memo = react.useMemo(() => {

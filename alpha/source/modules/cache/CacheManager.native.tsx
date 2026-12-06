@@ -1,9 +1,9 @@
-// Module ID: 20086
-// Function ID: 20087
+// Module ID: 20087
+// Function ID: 20088
 // Name: CacheManager
 // Dependencies: [5761, 9684, 3, 1088, 7562, 9741, 17580, 1381, 1091, 2]
 
-// Module 20086 (CacheManager)
+// Module 20087 (CacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

@@ -77,7 +77,7 @@ class VoiceNotificationManager {
     let createAction;
     obj = Object.create(new.target.prototype);
     obj.voiceServiceHandlerId = 9000;
-    obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "not_verified", isPushToTalk: "softball", embeddedActivity: "tennis", isStreaming: "volleyball" };
+    obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "rate_limited", isPushToTalk: null, embeddedActivity: "ultra-thin", isStreaming: "dark" };
     obj.handleVoiceStateChange = handleVoiceStateChange;
     obj.handleMediaEngineStateChange = function handleMediaEngineStateChange() {
       const tmp = MediaEngineStore.isSelfMute() || MediaEngineStore.isSelfMutedTemporarily();
@@ -274,7 +274,7 @@ class VoiceNotificationManager {
 const prototype = VoiceNotificationManager.prototype;
 let obj = Object.create(VoiceNotificationManager.prototype);
 obj.voiceServiceHandlerId = 9000;
-obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "not_verified", isPushToTalk: "softball", embeddedActivity: "tennis", isStreaming: "volleyball" };
+obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "rate_limited", isPushToTalk: null, embeddedActivity: "ultra-thin", isStreaming: "dark" };
 obj.handleVoiceStateChange = handleVoiceStateChange;
 obj.handleMediaEngineStateChange = function handleMediaEngineStateChange() {
   const tmp = MediaEngineStore.isSelfMute() || MediaEngineStore.isSelfMutedTemporarily();

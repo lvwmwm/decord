@@ -1,17 +1,17 @@
-// Module ID: 18778
-// Function ID: 18779
+// Module ID: 18779
+// Function ID: 18780
 // Name: GuildOpenNotificationNudge
-// Dependencies: [32, 19, 5098, 5057, 5219, 6045, 13260, 13265, 1071, 21, 504, 18779, 1113, 17480, 13266, 7417, 5237, 9643, 5019, 13267, 5616, 18778, 2124, 2]
+// Dependencies: [32, 19, 5098, 5057, 5219, 6045, 13260, 13265, 1071, 21, 504, 18780, 1113, 17480, 13266, 7417, 5237, 9643, 5019, 13267, 5616, 18779, 2124, 2]
 // Exports: default, useGuildOpenNudge
 
-// Module 18778 (GuildOpenNotificationNudge)
+// Module 18779 (GuildOpenNotificationNudge)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7417 */;
 import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13260 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13267 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18779 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18780 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
@@ -194,7 +194,7 @@ export function useGuildOpenNudge() {
       const result = obj.setPushPermissionReactivationSeen(PermissionPromptType.GUILD_OPEN_BOTTOM_SHEET);
       const obj3 = { guildId: tmp, markAsDismissed };
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(18778, dependencyMap.paths), c16, obj3);
+      obj2.openLazy(asyncRequire(18779, dependencyMap.paths), c16, obj3);
     }
   }, items6);
 }

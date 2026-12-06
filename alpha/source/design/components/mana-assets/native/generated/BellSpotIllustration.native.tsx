@@ -1,26 +1,26 @@
-// Module ID: 18098
-// Function ID: 18099
+// Module ID: 18099
+// Function ID: 18100
 // Name: BellSpotIllustration
-// Dependencies: [19, 21, 18099, 18100, 18101, 6899, 5903, 2]
+// Dependencies: [19, 21, 18100, 18101, 18102, 6899, 5903, 2]
 // Exports: BellSpotIllustration
 
-// Module 18098 (BellSpotIllustration)
+// Module 18099 (BellSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6899 */;
-import _modDef18099 from "module_18099" /* 18099 */;
 import _modDef18100 from "module_18100" /* 18100 */;
 import _modDef18101 from "module_18101" /* 18101 */;
+import _modDef18102 from "module_18102" /* 18102 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18099 };
+let obj2 = { uri: _modDef18100 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18100 };
+let obj3 = { uri: _modDef18101 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18101 };
-({ uri: _modDef18101 });
+obj[3] = { uri: _modDef18102 };
+({ uri: _modDef18102 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BellSpotIllustration.native.tsx");
 

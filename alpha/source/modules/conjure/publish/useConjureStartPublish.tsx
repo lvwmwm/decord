@@ -1,15 +1,15 @@
-// Module ID: 18869
-// Function ID: 18870
+// Module ID: 18870
+// Function ID: 18871
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5057, 5370, 7764, 10731, 7785, 18870, 18871, 18873, 2]
+// Dependencies: [5, 19, 5057, 5370, 7764, 10731, 7785, 18871, 18872, 18874, 2]
 // Exports: default
 
-// Module 18869 (useConjureStartPublish)
+// Module 18870 (useConjureStartPublish)
 import conjureAppInServer from "conjureAppInServer" /* 7785 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10731 */;
-import conjurePublishReview from "conjurePublishReview" /* 18870 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18871 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18873 */;
+import conjurePublishReview from "conjurePublishReview" /* 18871 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18872 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18874 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -36,7 +36,7 @@ let obj = function _publishNow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -73,7 +73,7 @@ let obj = function _publishNow() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;

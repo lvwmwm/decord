@@ -1,9 +1,9 @@
-// Module ID: 17968
-// Function ID: 17969
+// Module ID: 17969
+// Function ID: 17970
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [5057, 17958, 8416, 11740, 17969, 16693, 5011, 5614, 1113, 5739, 17970, 7974, 5843, 7307, 17961, 11739, 2]
+// Dependencies: [5057, 17959, 8416, 11740, 17970, 16693, 5011, 5614, 1113, 5739, 17971, 7974, 5843, 7307, 17962, 11739, 2]
 
-// Module 17968 (SafetyGuildSettingMessageRequests)
+// Module 17969 (SafetyGuildSettingMessageRequests)
 import intl5 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
@@ -13,11 +13,11 @@ import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators"
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingRendererConstants from "SettingRendererConstants" /* 11740 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17961 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 17969 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17970 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17962 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 17970 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17971 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17958 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17959 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 

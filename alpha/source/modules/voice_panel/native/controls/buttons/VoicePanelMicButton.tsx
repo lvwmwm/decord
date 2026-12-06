@@ -1,10 +1,10 @@
-// Module ID: 19970
-// Function ID: 19971
+// Module ID: 19971
+// Function ID: 19972
 // Name: VoicePanelMicButton
-// Dependencies: [32, 19, 5390, 5091, 502, 5035, 2136, 5118, 1389, 5392, 21, 3, 5186, 504, 13297, 13296, 14377, 11547, 1658, 19867, 5618, 11536, 6966, 1711, 19971, 19972, 1113, 12507, 5707, 9247, 14348, 2]
+// Dependencies: [32, 19, 5390, 5091, 502, 5035, 2136, 5118, 1389, 5392, 21, 3, 5186, 504, 13297, 13296, 14377, 11547, 1658, 19868, 5618, 11536, 6966, 1711, 19972, 19973, 1113, 12507, 5707, 9247, 14348, 2]
 // Exports: MicButton, PTTButton
 
-// Module 19970 (VoicePanelMicButton)
+// Module 19971 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import HapticUtils from "HapticUtils" /* 5618 */;

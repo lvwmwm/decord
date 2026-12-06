@@ -1,10 +1,10 @@
-// Module ID: 20718
-// Function ID: 20719
+// Module ID: 20720
+// Function ID: 20721
 // Name: StepsIndicator
 // Dependencies: [19, 17, 5187, 21, 5186, 575, 1658, 5733, 5707, 504, 2]
 // Exports: default
 
-// Module 20718 (StepsIndicator)
+// Module 20720 (StepsIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

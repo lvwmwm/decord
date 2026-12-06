@@ -1,9 +1,9 @@
-// Module ID: 17997
-// Function ID: 17998
+// Module ID: 17998
+// Function ID: 17999
 // Name: ActivityPrivacyDefaultSharingSetting
-// Dependencies: [19, 8416, 1197, 1113, 5011, 16728, 5616, 17998, 2124, 11739, 2]
+// Dependencies: [19, 8416, 1197, 1113, 5011, 16728, 5616, 17999, 2124, 11739, 2]
 
-// Module 17997 (ActivityPrivacyDefaultSharingSetting)
+// Module 17998 (ActivityPrivacyDefaultSharingSetting)
 import intl6 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
@@ -62,7 +62,7 @@ let obj = {
       const obj2 = { direction: null, affectedGuildIds: null, settingName: activityRestrictionSettingName };
       ({ direction: obj4.direction, affectedGuildIds: obj4.affectedGuildIds } = affectedGuilds);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17998, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
+      obj3.openLazy(asyncRequire(17999, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
     }
   }
 };

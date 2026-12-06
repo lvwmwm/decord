@@ -1,9 +1,9 @@
-// Module ID: 19803
-// Function ID: 19804
+// Module ID: 19804
+// Function ID: 19805
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5381, 5057, 1071, 19656, 5382, 11549, 21, 5143, 5186, 575, 19802, 7736, 504, 6650, 5707, 14561, 12780, 6768, 7615, 13746, 19804, 16303, 1658, 13716, 5618, 6966, 1711, 5733, 5718, 1113, 4338, 5247, 19013, 16307, 2]
+// Dependencies: [19, 17, 5381, 5057, 1071, 19657, 5382, 11549, 21, 5143, 5186, 575, 19803, 7736, 504, 6650, 5707, 14561, 12780, 6768, 7615, 13746, 19805, 16303, 1658, 13716, 5618, 6966, 1711, 5733, 5718, 1113, 4338, 5247, 19014, 16307, 2]
 
-// Module 19803 (ConjureAppPictureInPicture)
+// Module 19804 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,9 +11,9 @@ import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7736 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11549 */;
 import conjureFrameSound from "conjureFrameSound" /* 14561 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19656 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19802 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 19804 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19657 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19803 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 19805 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import GuildStore from "GuildStore" /* 5057 */;

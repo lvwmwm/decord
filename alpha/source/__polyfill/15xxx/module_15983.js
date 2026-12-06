@@ -41,7 +41,7 @@ function addLikelySubtags(locale) {
           obj3 = obj2;
           tmpResult8 = module_1160;
         } else {
-          obj3 = { lang: "und", script: "t", region: "state", variants };
+          obj3 = { lang: "und", script: "t", region: "string", variants };
         }
         parseUnicodeLocaleIdResult.lang = obj3;
         return _mod16049.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
@@ -434,7 +434,7 @@ let tmp2 = (() => {
                 lang = "und";
               }
               const obj4 = { lang: obj5 };
-              obj5 = { lang, script: "t", region: "state", variants };
+              obj5 = { lang, script: "t", region: "string", variants };
               emitUnicodeLocaleId3Result = emitUnicodeLocaleId3(__assign4(__assignResult, obj4));
             } else {
               if (region) {

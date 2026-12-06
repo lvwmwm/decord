@@ -1,10 +1,10 @@
-// Module ID: 19277
-// Function ID: 19278
+// Module ID: 19278
+// Function ID: 19279
 // Name: useConjureTemplatePrepare
 // Dependencies: [19, 7799, 2]
 // Exports: default
 
-// Module 19277 (useConjureTemplatePrepare)
+// Module 19278 (useConjureTemplatePrepare)
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

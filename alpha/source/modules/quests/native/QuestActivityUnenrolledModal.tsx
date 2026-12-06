@@ -1,10 +1,10 @@
-// Module ID: 19830
-// Function ID: 19831
+// Module ID: 19831
+// Function ID: 19832
 // Name: QuestActivityUnenrolledModal
-// Dependencies: [5, 32, 19, 17, 9625, 19829, 6051, 21, 5186, 575, 1361, 5995, 5208, 504, 7615, 9673, 9658, 14451, 6054, 1416, 9661, 9676, 5754, 5248, 16982, 17092, 5706, 5903, 14447, 5707, 1113, 5721, 6818, 7854, 7855, 14454, 12007, 2]
+// Dependencies: [5, 32, 19, 17, 9625, 19830, 6051, 21, 5186, 575, 1361, 5995, 5208, 504, 7615, 9673, 9658, 14451, 6054, 1416, 9661, 9676, 5754, 5248, 16982, 17092, 5706, 5903, 14447, 5707, 1113, 5721, 6818, 7854, 7855, 14454, 12007, 2]
 // Exports: default
 
-// Module 19830 (QuestActivityUnenrolledModal)
+// Module 19831 (QuestActivityUnenrolledModal)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import QuestStore from "QuestStore" /* 9625 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19829 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19830 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -104,7 +104,7 @@ function QuestActivityUnenrolledModalInner(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -138,7 +138,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           const arr = checked(c2[22]);
           arr.pop();
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c2 = 3;

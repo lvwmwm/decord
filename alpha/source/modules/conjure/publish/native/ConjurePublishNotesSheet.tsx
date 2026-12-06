@@ -1,17 +1,17 @@
-// Module ID: 19112
-// Function ID: 19113
+// Module ID: 19113
+// Function ID: 19114
 // Name: ConjurePublishNotesSheet
-// Dependencies: [5, 32, 19, 17, 5057, 5128, 1389, 21, 5186, 575, 19113, 5616, 11525, 1113, 4338, 7650, 7594, 7397, 5707, 5803, 5721, 2]
+// Dependencies: [5, 32, 19, 17, 5057, 5128, 1389, 21, 5186, 575, 19114, 5616, 11525, 1113, 4338, 7650, 7594, 7397, 5707, 5803, 5721, 2]
 // Exports: default
 
-// Module 19112 (ConjurePublishNotesSheet)
+// Module 19113 (ConjurePublishNotesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11525 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19113 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19114 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -136,7 +136,7 @@ export default function ConjurePublishNotesSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -171,7 +171,7 @@ export default function ConjurePublishNotesSheet(guildId) {
             closure_128_2(true);
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         c2 = 3;

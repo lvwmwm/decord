@@ -1,9 +1,9 @@
-// Module ID: 19025
-// Function ID: 19026
+// Module ID: 19026
+// Function ID: 19027
 // Name: MediaKeyboardBottomSheet
 // Dependencies: [32, 19, 17, 1629, 1071, 21, 1630, 1381, 5186, 575, 1113, 12921, 5247, 5358, 6938, 1658, 5618, 5619, 1258, 5690, 5700, 1711, 5716, 1633, 5687, 5772, 2]
 
-// Module 19025 (MediaKeyboardBottomSheet)
+// Module 19026 (MediaKeyboardBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

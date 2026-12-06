@@ -1,10 +1,10 @@
-// Module ID: 19955
-// Function ID: 19956
+// Module ID: 19956
+// Function ID: 19957
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2136, 11548, 21, 1658, 6653, 1188, 5186, 575, 11536, 11558, 11547, 5718, 19796, 6966, 1711, 19956, 2]
+// Dependencies: [32, 19, 17, 2136, 11548, 21, 1658, 6653, 1188, 5186, 575, 11536, 11558, 11547, 5718, 19797, 6966, 1711, 19957, 2]
 // Exports: default
 
-// Module 19955 (VoicePanelPIPPushToTalkOverlay)
+// Module 19956 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -33,8 +33,8 @@ let size;
 let tmp;
 let tmp4;
 const LegacyBaseButton = tmp(6966);
-const VoicePanelPIPUtils = tmp(19796);
-const AssetRegistryDefault = tmp4(19956);
+const VoicePanelPIPUtils = tmp(19797);
+const AssetRegistryDefault = tmp4(19957);
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);

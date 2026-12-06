@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 
 let closure_4;
 
-const f97836 = function(contact_names) {
+const f97842 = function(contact_names) {
   let name;
   let tmp7;
   if (null != contact_names.contact_names) {
@@ -37,7 +37,7 @@ const f97836 = function(contact_names) {
     return obj;
   }
 };
-const f97837 = (key) => key.key;
+const f97843 = (key) => key.key;
 const React3 = {};
 let friendSuggestionCount = 0;
 let c6 = false;
@@ -121,8 +121,8 @@ let obj = {
     suggestions = suggestions.suggestions;
     let obj = _modDef12;
     const chainResult = obj.chain(suggestions);
-    const mapped = chainResult.map(f97836);
-    const iter = mapped.keyBy(f97837);
+    const mapped = chainResult.map(f97842);
+    const iter = mapped.keyBy(f97843);
     closure_4 = iter.value();
     const obj3 = _modDef12;
     friendSuggestionCount = obj3.keys(closure_4).length;
@@ -139,7 +139,7 @@ export default friendSuggestionStore;
 export function transformFriendSuggestions(arg0) {
   const obj = _modDef12;
   const chainResult = obj.chain(arg0);
-  const mapped = chainResult.map(f97836);
-  const iter = mapped.keyBy(f97837);
+  const mapped = chainResult.map(f97842);
+  const iter = mapped.keyBy(f97843);
   return iter.value();
 }

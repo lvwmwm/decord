@@ -1,10 +1,10 @@
-// Module ID: 18754
-// Function ID: 18755
+// Module ID: 18755
+// Function ID: 18756
 // Name: ICYMICardInteractionRow
-// Dependencies: [32, 19, 17, 8217, 5035, 6021, 5118, 1071, 1392, 21, 5130, 8387, 5186, 575, 1381, 5183, 504, 7952, 6008, 11415, 6808, 1113, 9451, 5707, 11427, 1089, 5011, 1416, 11402, 5903, 10539, 11467, 9008, 11979, 18746, 6738, 8388, 8413, 11937, 8921, 8946, 11945, 5698, 5734, 671, 7661, 2]
+// Dependencies: [32, 19, 17, 8217, 5035, 6021, 5118, 1071, 1392, 21, 5130, 8387, 5186, 575, 1381, 5183, 504, 7952, 6008, 11415, 6808, 1113, 9451, 5707, 11427, 1089, 5011, 1416, 11402, 5903, 10539, 11467, 9008, 11979, 18747, 6738, 8388, 8413, 11937, 8921, 8946, 11945, 5698, 5734, 671, 7661, 2]
 // Exports: default, onAddReaction, useThread
 
-// Module 18754 (ICYMICardInteractionRow)
+// Module 18755 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -22,7 +22,7 @@ import messages_MessagesUtils from "messages/MessagesUtils" /* 11402 */;
 import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11415 */;
 import PendingReplyActionCreators from "PendingReplyActionCreators" /* 11945 */;
 import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 11979 */;
-import ICYMIShared from "ICYMIShared" /* 18746 */;
+import ICYMIShared from "ICYMIShared" /* 18747 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

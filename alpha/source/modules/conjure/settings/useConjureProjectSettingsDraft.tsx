@@ -1,10 +1,10 @@
-// Module ID: 18899
-// Function ID: 18900
+// Module ID: 18900
+// Function ID: 18901
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5370, 504, 18900, 18877, 7821, 13765, 13764, 5371, 7678, 18902, 7797, 7785, 10731, 1113, 4338, 18882, 7755, 2]
+// Dependencies: [5, 32, 19, 5370, 504, 18901, 18878, 7821, 13765, 13764, 5371, 7678, 18903, 7797, 7785, 10731, 1113, 4338, 18883, 7755, 2]
 // Exports: default
 
-// Module 18899 (useConjureProjectSettingsDraft)
+// Module 18900 (useConjureProjectSettingsDraft)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -319,7 +319,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -465,7 +465,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -524,7 +524,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           c3 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp13) {
         tmp14 = c3;
         if (0 === c3) {
@@ -563,7 +563,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

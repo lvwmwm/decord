@@ -1,10 +1,10 @@
-// Module ID: 18811
-// Function ID: 18812
+// Module ID: 18812
+// Function ID: 18813
 // Name: ChangeSubscriptionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 5707, 1633, 17219, 2174, 7595, 1113, 1188, 18804, 5754, 18812, 2124, 5616, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 5707, 1633, 17219, 2174, 7595, 1113, 1188, 18805, 5754, 18813, 2124, 5616, 2]
 // Exports: default
 
-// Module 18811 (ChangeSubscriptionCard)
+// Module 18812 (ChangeSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -88,12 +88,12 @@ export default function ChangeSubscriptionCard(activeSubscription) {
       onPress: function handleCancelSubscription() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { subscriptionId: activeSubscription.id };
-          obj.pushLazy(asyncRequire(18812, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(18813, dependencyMap.paths), obj2);
           const obj3 = ActionSheetActionCreatorsDefault;
           obj3.hideActionSheet();
         }
     };
-    const ArrowButton = tmp7(18804).ArrowButton;
+    const ArrowButton = tmp7(18805).ArrowButton;
     intl4 = tmp7(1113).intl;
     items3[1] = closure_7(ArrowButton, obj11);
     tmp8Result = tmp8(closure_9, obj10);

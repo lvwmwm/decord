@@ -1,10 +1,10 @@
-// Module ID: 19472
-// Function ID: 19473
+// Module ID: 19473
+// Function ID: 19474
 // Name: AutoAnalytics
-// Dependencies: [19, 5380, 5761, 5817, 5040, 5035, 5098, 5057, 2136, 5533, 5396, 5089, 5219, 7743, 6045, 1389, 1071, 5042, 21, 8225, 8229, 5567, 19473, 19474, 5060, 19475, 1258, 1257, 19476, 504, 5570, 19477, 19478, 2]
+// Dependencies: [19, 5380, 5761, 5817, 5040, 5035, 5098, 5057, 2136, 5533, 5396, 5089, 5219, 7743, 6045, 1389, 1071, 5042, 21, 8225, 8229, 5567, 19474, 19475, 5060, 19476, 1258, 1257, 19477, 504, 5570, 19478, 19479, 2]
 // Exports: default
 
-// Module 19472 (AutoAnalytics)
+// Module 19473 (AutoAnalytics)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -13,9 +13,9 @@ import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
 import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8225 */;
 import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8229 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19473 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19474 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19476 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19474 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19475 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19477 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
@@ -89,7 +89,7 @@ class AutoAnalytics extends PureComponent {
       const obj8 = FavoritesUtils;
       const tmp14 = importDefault;
       if (obj8.isFavoritesGuildId(selectedGuildId)) {
-        tmp14(19475)();
+        tmp14(19476)();
       }
     }
   }
@@ -272,7 +272,7 @@ class AutoAnalytics extends PureComponent {
         const obj19 = FavoritesUtils;
         const tmp70 = importDefault;
         if (obj19.isFavoritesGuildId(selectedGuildId)) {
-          tmp70(19475)();
+          tmp70(19476)();
         }
       }
     }

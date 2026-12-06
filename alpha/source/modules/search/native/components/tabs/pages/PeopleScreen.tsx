@@ -1,9 +1,9 @@
-// Module ID: 19419
-// Function ID: 19420
+// Module ID: 19420
+// Function ID: 19421
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 13202, 13184, 9034, 9033, 21, 13177, 504, 19362, 19358, 7952, 13191, 19420, 19353, 19366, 2]
+// Dependencies: [5, 32, 19, 13202, 13184, 9034, 9033, 21, 13177, 504, 19363, 19359, 7952, 13191, 19421, 19354, 19367, 2]
 
-// Module 19419 (PeopleScreen)
+// Module 19420 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
 import TrackingConstants from "TrackingConstants" /* 9033 */;
 import TrackingDefault from "Tracking" /* 13191 */;
@@ -81,7 +81,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
             const result = obj6.trackSearchResultClicked(obj7);
             closure_1_6(userId, channelId);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c5 = 3;

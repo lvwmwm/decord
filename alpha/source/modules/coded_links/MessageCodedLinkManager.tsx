@@ -1,12 +1,12 @@
-// Module ID: 20186
-// Function ID: 20187
+// Module ID: 20187
+// Function ID: 20188
 // Name: MessageCodedLinkManager
-// Dependencies: [5, 6011, 5805, 1082, 5804, 5808, 12910, 7923, 7971, 20187, 11456, 20189, 12238, 20190, 20191, 7562, 20192, 2]
+// Dependencies: [5, 6011, 5805, 1082, 5804, 5808, 12910, 7923, 7971, 20188, 11456, 20190, 12238, 20191, 20192, 7562, 20193, 2]
 
-// Module 20186 (MessageCodedLinkManager)
+// Module 20187 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
 import findCodedLinksDefault from "findCodedLinks" /* 5804 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20192 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20193 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
 import InviteStore from "InviteStore" /* 5805 */;
@@ -49,7 +49,7 @@ function resolveMessageCodedLinks(content) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -81,7 +81,7 @@ function resolveMessageCodedLinks(content) {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp9) {
               c0 = 3;
               throw tmp9;
@@ -103,7 +103,7 @@ function resolveMessageCodedLinks(content) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -135,7 +135,7 @@ function resolveMessageCodedLinks(content) {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp9) {
               c0 = 3;
               throw tmp9;
@@ -179,7 +179,7 @@ function resolveMessageCodedLinks(content) {
                                                     const obj2 = { value, done: true };
                                                     return obj2;
                                                   } else {
-                                                    return { value: "JSON", done: "JSON" };
+                                                    return { value: "JSON", done: null };
                                                   }
                                                 } else {
                                                   try {
@@ -211,7 +211,7 @@ function resolveMessageCodedLinks(content) {
                                                       const promise = c1(c2[12])(closure_128_0);
                                                       promise.catch(closure_1_6);
                                                       c2 = 3;
-                                                      return { value: "JSON", done: "JSON" };
+                                                      return { value: "JSON", done: null };
                                                     }
                                                   } catch (tmp13) {
                                                     c2 = 3;
@@ -284,7 +284,7 @@ function resolveMessageCodedLinks(content) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -316,7 +316,7 @@ function resolveMessageCodedLinks(content) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } catch (tmp9) {
                   c0 = 3;
                   throw tmp9;
@@ -338,7 +338,7 @@ function resolveMessageCodedLinks(content) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -370,7 +370,7 @@ function resolveMessageCodedLinks(content) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } catch (tmp9) {
                   c0 = 3;
                   throw tmp9;
@@ -414,7 +414,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj2 = { value, done: true };
                                                         return obj2;
                                                       } else {
-                                                        return { value: "JSON", done: "JSON" };
+                                                        return { value: "JSON", done: null };
                                                       }
                                                     } else {
                                                       try {
@@ -446,7 +446,7 @@ function resolveMessageCodedLinks(content) {
                                                           const promise = c1(c2[12])(closure_128_0);
                                                           promise.catch(closure_1_6);
                                                           c2 = 3;
-                                                          return { value: "JSON", done: "JSON" };
+                                                          return { value: "JSON", done: null };
                                                         }
                                                       } catch (tmp13) {
                                                         c2 = 3;

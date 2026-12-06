@@ -1,10 +1,10 @@
-// Module ID: 19033
-// Function ID: 19034
+// Module ID: 19034
+// Function ID: 19035
 // Name: ConjureChatEmptyState
 // Dependencies: [2]
 // Exports: chatEmptyState
 
-// Module 19033 (ConjureChatEmptyState)
+// Module 19034 (ConjureChatEmptyState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureChatEmptyState.tsx");

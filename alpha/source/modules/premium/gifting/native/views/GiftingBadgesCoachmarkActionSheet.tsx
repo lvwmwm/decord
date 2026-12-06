@@ -1,10 +1,10 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19704
+// Function ID: 19705
 // Name: GiftingBadgesCoachmarkActionSheet
-// Dependencies: [19, 17, 8829, 5032, 21, 5186, 575, 10393, 5616, 5363, 7595, 10394, 5707, 1113, 2970, 5721, 10366, 7636, 5903, 19704, 12459, 504, 8714, 2]
+// Dependencies: [19, 17, 8829, 5032, 21, 5186, 575, 10393, 5616, 5363, 7595, 10394, 5707, 1113, 2970, 5721, 10366, 7636, 5903, 19705, 12459, 504, 8714, 2]
 // Exports: default
 
-// Module 19703 (GiftingBadgesCoachmarkActionSheet)
+// Module 19704 (GiftingBadgesCoachmarkActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
 import BadgeId from "BadgeId" /* 8714 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10366 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10394 */;
-import _modDef19704 from "module_19704" /* 19704 */;
+import _modDef19705 from "module_19705" /* 19705 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
 import Fragment from "Fragment" /* 21 */;
@@ -140,7 +140,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj3 = { style: tmp.graphicContainer, children: closure_7(tmp4, obj4) };
   const BottomSheet = markAsDismissed(7595).BottomSheet;
   obj4 = { source: obj5, style: tmp.newBadgeImage };
-  obj5 = { uri: _modDef19704 };
+  obj5 = { uri: _modDef19705 };
   tmp4 = FastImageDefault;
   items2 = [closure_7(View, obj3), , ];
   const obj6 = { style: tmp.textContainer, children: items3 };

@@ -1,10 +1,10 @@
-// Module ID: 17954
-// Function ID: 17955
+// Module ID: 17955
+// Function ID: 17956
 // Name: DataAndPrivacyScreen
-// Dependencies: [19, 5857, 8416, 1071, 21, 17946, 16692, 1113, 2194, 16690, 9272, 1505, 16732, 16735, 11739, 16688, 16558, 2]
+// Dependencies: [19, 5857, 8416, 1071, 21, 17947, 16692, 1113, 2194, 16690, 9272, 1505, 16732, 16735, 11739, 16688, 16558, 2]
 // Exports: default
 
-// Module 17954 (DataAndPrivacyScreen)
+// Module 17955 (DataAndPrivacyScreen)
 import intl8 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9272 */;
@@ -64,7 +64,7 @@ export default function DataAndPrivacySettings() {
   const tmp3 = dependencyMap;
   let obj = stackNavigation(1505);
   stackNavigation = obj.useStackNavigation();
-  let obj2 = stackNavigation(17946);
+  let obj2 = stackNavigation(17947);
   const pinotDataPrivacySections = obj2.usePinotDataPrivacySections();
   let obj3 = stackNavigation(16692);
   let obj4 = { settings: items, subLabel: format(prop, obj5) };

@@ -1,9 +1,9 @@
-// Module ID: 19696
-// Function ID: 19697
+// Module ID: 19697
+// Function ID: 19698
 // Name: PremiumDiscountOfferActionSheetContent
 // Dependencies: [19, 17, 1391, 21, 5186, 575, 12276, 1113, 15011, 6741, 6517, 2179, 17704, 5707, 17708, 5721, 8687, 2]
 
-// Module 19696 (PremiumDiscountOfferActionSheetContent)
+// Module 19697 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;

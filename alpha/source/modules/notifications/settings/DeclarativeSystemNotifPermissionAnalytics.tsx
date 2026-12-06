@@ -1,10 +1,10 @@
-// Module ID: 18017
-// Function ID: 18018
+// Module ID: 18018
+// Function ID: 18019
 // Name: DeclarativeSystemNotifPermissionAnalytics
 // Dependencies: [16199, 1071, 16203, 16201, 1258, 2]
 // Exports: trackSystemNotifSettingsOpened, trackSystemNotifSettingsReenabled
 
-// Module 18017 (DeclarativeSystemNotifPermissionAnalytics)
+// Module 18018 (DeclarativeSystemNotifPermissionAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16199 */;

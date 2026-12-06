@@ -1,9 +1,9 @@
-// Module ID: 18345
-// Function ID: 18346
+// Module ID: 18346
+// Function ID: 18347
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9719, 5118, 5379, 6045, 5397, 5744, 1071, 21, 575, 6726, 6627, 2124, 9052, 9066, 18344, 18346, 9853, 504, 18337, 10523, 6666, 8383, 9185, 1258, 18338, 18228, 10570, 1113, 5794, 18240, 18233, 12892, 2]
+// Dependencies: [5, 19, 17, 9719, 5118, 5379, 6045, 5397, 5744, 1071, 21, 575, 6726, 6627, 2124, 9052, 9066, 18345, 18347, 9853, 504, 18338, 10523, 6666, 8383, 9185, 1258, 18339, 18229, 10570, 1113, 5794, 18241, 18234, 12892, 2]
 
-// Module 18345 (VoiceChannel)
+// Module 18346 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

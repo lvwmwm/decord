@@ -1,10 +1,10 @@
-// Module ID: 20876
-// Function ID: 20877
+// Module ID: 20878
+// Function ID: 20879
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6016, 16181, 502, 1071, 13269, 21, 504, 5855, 1381, 6540, 16187, 13272, 9683, 1258, 5716, 5615, 16350, 15206, 1630, 8938, 7351, 19669, 19742, 5633, 2]
+// Dependencies: [32, 19, 17, 6016, 16181, 502, 1071, 13269, 21, 504, 5855, 1381, 6540, 16187, 13272, 9683, 1258, 5716, 5615, 16350, 15206, 1630, 8938, 7351, 19670, 19743, 5633, 2]
 // Exports: default
 
-// Module 20876 (AppShare)
+// Module 20878 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -16,7 +16,7 @@ import Constants2 from "Constants" /* 13269 */;
 import ShareScreenDefault from "ShareScreen" /* 15206 */;
 import AccessibilityManagerDefault from "AccessibilityManager" /* 16187 */;
 import AppContainerDefault from "AppContainer" /* 16350 */;
-import AppToastContainerDefault from "AppToastContainer" /* 19742 */;
+import AppToastContainerDefault from "AppToastContainer" /* 19743 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6016 */;

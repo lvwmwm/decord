@@ -1,10 +1,10 @@
-// Module ID: 17766
-// Function ID: 17767
+// Module ID: 17767
+// Function ID: 17768
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 1391, 21, 5186, 575, 10174, 7636, 10055, 1113, 4818, 1381, 5721, 14502, 8541, 1633, 17761, 504, 2113, 17763, 17767, 5706, 5707, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 1391, 21, 5186, 575, 10174, 7636, 10055, 1113, 4818, 1381, 5721, 14502, 8541, 1633, 17761, 504, 2113, 17763, 17768, 5706, 5707, 2]
 // Exports: default
 
-// Module 17766 (PhoenixSettingsScreen)
+// Module 17767 (PhoenixSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10055 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10174 */;
-import switchToPhoenix from "switchToPhoenix" /* 17767 */;
+import switchToPhoenix from "switchToPhoenix" /* 17768 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -109,7 +109,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -149,7 +149,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           c2(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         closure_3 = tmp19;

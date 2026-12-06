@@ -1,9 +1,9 @@
-// Module ID: 19461
-// Function ID: 19462
+// Module ID: 19462
+// Function ID: 19463
 // Name: ChannelDetailsNavigationBar
-// Dependencies: [19, 17, 5119, 5120, 5035, 6045, 9032, 10573, 1071, 9033, 21, 5186, 13215, 575, 5698, 504, 1505, 8038, 1113, 10781, 8381, 13129, 13191, 5849, 7365, 10570, 8206, 10639, 19462, 5247, 1658, 5733, 1711, 19334, 6638, 12045, 6808, 6831, 2]
+// Dependencies: [19, 17, 5119, 5120, 5035, 6045, 9032, 10573, 1071, 9033, 21, 5186, 13215, 575, 5698, 504, 1505, 8038, 1113, 10781, 8381, 13129, 13191, 5849, 7365, 10570, 8206, 10639, 19463, 5247, 1658, 5733, 1711, 19335, 6638, 12045, 6808, 6831, 2]
 
-// Module 19461 (ChannelDetailsNavigationBar)
+// Module 19462 (ChannelDetailsNavigationBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,7 +19,7 @@ import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12045 */;
 import useSearchContext from "useSearchContext" /* 13129 */;
 import TrackingDefault from "Tracking" /* 13191 */;
 import SearchButton2 from "SearchButton" /* 13215 */;
-import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19334 */;
+import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19335 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;

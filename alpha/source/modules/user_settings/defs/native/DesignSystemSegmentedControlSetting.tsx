@@ -1,9 +1,9 @@
-// Module ID: 17809
-// Function ID: 17810
+// Module ID: 17810
+// Function ID: 17811
 // Name: DesignSystemSegmentedControlSetting
-// Dependencies: [8416, 1071, 11739, 17810, 2]
+// Dependencies: [8416, 1071, 11739, 17811, 2]
 
-// Module 17809 (DesignSystemSegmentedControlSetting)
+// Module 17810 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

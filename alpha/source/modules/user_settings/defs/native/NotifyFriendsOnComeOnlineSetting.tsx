@@ -1,9 +1,9 @@
-// Module ID: 18000
-// Function ID: 18001
+// Module ID: 18001
+// Function ID: 18002
 // Name: NotifyFriendsOnComeOnlineSetting
 // Dependencies: [8416, 11739, 1113, 3110, 5011, 17516, 2]
 
-// Module 18000 (NotifyFriendsOnComeOnlineSetting)
+// Module 18001 (NotifyFriendsOnComeOnlineSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3110 from "module_3110" /* 3110 */;
 import UserSettings from "UserSettings" /* 5011 */;

@@ -1,12 +1,12 @@
-// Module ID: 19042
-// Function ID: 19043
+// Module ID: 19043
+// Function ID: 19044
 // Name: conjureSettingsSummary
-// Dependencies: [1113, 4338, 18912, 15040, 2]
+// Dependencies: [1113, 4338, 18913, 15040, 2]
 // Exports: conjureSavedKeysSummary, conjureSettingsSummary
 
-// Module 19042 (conjureSettingsSummary)
+// Module 19043 (conjureSettingsSummary)
 import _modDef4338 from "module_4338" /* 4338 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18912 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 18913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

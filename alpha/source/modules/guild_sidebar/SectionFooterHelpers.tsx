@@ -1,10 +1,10 @@
-// Module ID: 18352
-// Function ID: 18353
+// Module ID: 18353
+// Function ID: 18354
 // Name: SectionFooterHelpers
 // Dependencies: [7561, 5118, 9726, 1071, 9720, 5060, 2]
 // Exports: getSectionFooterActiveVoiceChannels, getSectionFooterConfig, isSectionFooterWithActiveVoiceChannels
 
-// Module 18352 (SectionFooterHelpers)
+// Module 18353 (SectionFooterHelpers)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import ChannelListState from "ChannelListState" /* 9720 */;

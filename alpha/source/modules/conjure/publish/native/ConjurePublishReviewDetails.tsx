@@ -1,10 +1,10 @@
-// Module ID: 18885
-// Function ID: 18886
+// Module ID: 18886
+// Function ID: 18887
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9514, 6768, 6773, 5371, 11989, 18608, 18886, 10761, 13759, 5186, 575, 5898, 6772, 12343, 1113, 4338, 18888, 18890, 6912, 7397, 5903, 5707, 18894, 18870, 18895, 5248, 6808, 6818, 6815, 2]
+// Dependencies: [19, 17, 21, 9514, 6768, 6773, 5371, 11989, 18609, 18887, 10761, 13759, 5186, 575, 5898, 6772, 12343, 1113, 4338, 18889, 18891, 6912, 7397, 5903, 5707, 18895, 18871, 18896, 5248, 6808, 6818, 6815, 2]
 // Exports: default
 
-// Module 18885 (ConjurePublishReviewDetails)
+// Module 18886 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
@@ -21,8 +21,8 @@ import ScreenIcon from "ScreenIcon" /* 9514 */;
 import ShieldIcon from "ShieldIcon" /* 10761 */;
 import RobotIcon from "RobotIcon" /* 11989 */;
 import WindowTopIcon from "WindowTopIcon" /* 13759 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18608 */;
-import BadgeIcon from "BadgeIcon" /* 18886 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18609 */;
+import BadgeIcon from "BadgeIcon" /* 18887 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -211,7 +211,7 @@ export default function ConjurePublishReviewDetails(review) {
   let tmp12 = null;
   if (review.managedCopy) {
     obj2 = { projectId: review.projectId };
-    tmp12 = closure_4(appChannelsPrivate(18888), obj2);
+    tmp12 = closure_4(appChannelsPrivate(18889), obj2);
   }
   const items = [tmp12, , , , , , , , ];
   const obj3 = { children: null };
@@ -231,7 +231,7 @@ export default function ConjurePublishReviewDetails(review) {
         },
       onConjure: onConjureIcon
     };
-    const items1 = [closure_4(appChannelsPrivate(18890).ConjureAppIconTile, obj4), , ];
+    const items1 = [closure_4(appChannelsPrivate(18891).ConjureAppIconTile, obj4), , ];
     const obj5 = { label: intl2.string(appChannelsPrivate(4338).knevPu), value: null, onChange: null, maxLength: appChannelsPrivate(5371).MAX_PROJECT_NAME_LENGTH, disabled: null, errorMessage: nameError };
     const TextInput = appChannelsPrivate(6912).TextInput;
     intl2 = appChannelsPrivate(1113).intl;
@@ -277,7 +277,7 @@ export default function ConjurePublishReviewDetails(review) {
   if (null != review.placement) {
     const obj15 = { placement: null, disabled: null };
     ({ placement: obj12.placement, saving: obj12.disabled } = review);
-    tmp21Result2 = tmp21(appChannelsPrivate(18894), obj15);
+    tmp21Result2 = tmp21(appChannelsPrivate(18895), obj15);
   }
   items[2] = tmp21Result2;
   let tmp33 = null;
@@ -317,6 +317,6 @@ export default function ConjurePublishReviewDetails(review) {
   devicePermissions = review.devicePermissions;
   items[7] = tmp21(RowSection, obj34);
   const obj35 = { remix: review.remix, disabled: review.saving };
-  items[8] = tmp21(appChannelsPrivate(18895), obj35);
+  items[8] = tmp21(appChannelsPrivate(18896), obj35);
   return closure_6(closure_5, obj17);
 };

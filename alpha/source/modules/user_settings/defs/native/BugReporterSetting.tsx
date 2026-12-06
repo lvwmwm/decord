@@ -1,15 +1,15 @@
-// Module ID: 17772
-// Function ID: 17773
+// Module ID: 17773
+// Function ID: 17774
 // Name: BugReporterSetting
-// Dependencies: [10878, 5754, 10879, 2124, 10920, 11739, 1113, 17773, 2]
+// Dependencies: [10878, 5754, 10879, 2124, 10920, 11739, 1113, 17774, 2]
 // Exports: useBugReporterExperimentSettingPredicate
 
-// Module 17772 (BugReporterSetting)
+// Module 17773 (BugReporterSetting)
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import BugReporterExperimentDefault from "BugReporterExperiment" /* 10920 */;
-import BugIcon from "BugIcon" /* 17773 */;
+import BugIcon from "BugIcon" /* 17774 */;
 import BugReportStore from "BugReportStore" /* 10878 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;

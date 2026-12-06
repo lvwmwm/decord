@@ -1,16 +1,16 @@
-// Module ID: 19757
-// Function ID: 19758
+// Module ID: 19758
+// Function ID: 19759
 // Name: SimpleGuildContainer
-// Dependencies: [19, 17, 21, 5186, 9024, 18516, 575, 19756, 5698, 19758, 1658, 5718, 2]
+// Dependencies: [19, 17, 21, 5186, 9024, 18517, 575, 19757, 5698, 19759, 1658, 5718, 2]
 // Exports: SimpleGuildContainer, SimpleGuildContainerAnimated
 
-// Module 19757 (SimpleGuildContainer)
+// Module 19758 (SimpleGuildContainer)
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5718 */;
 import MaskedBadgeDefault from "MaskedBadge" /* 9024 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18516 */;
-import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 19756 */;
-import CutoutImageDefault from "CutoutImage" /* 19758 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18517 */;
+import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 19757 */;
+import CutoutImageDefault from "CutoutImage" /* 19759 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

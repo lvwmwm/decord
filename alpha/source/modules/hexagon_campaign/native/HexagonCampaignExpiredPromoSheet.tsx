@@ -1,10 +1,10 @@
-// Module ID: 19732
-// Function ID: 19733
+// Module ID: 19733
+// Function ID: 19734
 // Name: HexagonCampaignExpiredPromoSheet
 // Dependencies: [5, 32, 19, 5032, 21, 16412, 6054, 16996, 5716, 5898, 1113, 9676, 16504, 10696, 17009, 4722, 5707, 5721, 2]
 // Exports: default
 
-// Module 19732 (HexagonCampaignExpiredPromoSheet)
+// Module 19733 (HexagonCampaignExpiredPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef4722 from "module_4722" /* 4722 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
@@ -54,7 +54,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -182,7 +182,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
           open("HEXAGON_CAMPAIGN_RESTORE_ERROR", obj);
         }
         ref = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp14) {
         ref = 3;
         throw tmp14;

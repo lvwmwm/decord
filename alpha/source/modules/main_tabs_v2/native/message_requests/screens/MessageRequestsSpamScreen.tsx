@@ -1,12 +1,12 @@
-// Module ID: 19638
-// Function ID: 19639
+// Module ID: 19639
+// Function ID: 19640
 // Name: MessageRequestsSpamScreen
-// Dependencies: [19, 21, 19636, 2]
+// Dependencies: [19, 21, 19637, 2]
 // Exports: default
 
-// Module 19638 (MessageRequestsSpamScreen)
+// Module 19639 (MessageRequestsSpamScreen)
 import Fragment from "Fragment" /* 21 */;
-import SpamMessageListDefault from "SpamMessageList" /* 19636 */;
+import SpamMessageListDefault from "SpamMessageList" /* 19637 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

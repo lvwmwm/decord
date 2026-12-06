@@ -1,10 +1,10 @@
-// Module ID: 19567
-// Function ID: 19568
+// Module ID: 19568
+// Function ID: 19569
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19568, 5035, 5098, 5092, 5057, 5118, 5128, 1389, 7947, 1071, 21, 5186, 575, 1505, 12044, 504, 9128, 9129, 9130, 1113, 5803, 5614, 9157, 5123, 5706, 6890, 7653, 8035, 6799, 12976, 12042, 6833, 5567, 9209, 9210, 19569, 19571, 2]
+// Dependencies: [32, 5, 19, 17, 19569, 5035, 5098, 5092, 5057, 5118, 5128, 1389, 7947, 1071, 21, 5186, 575, 1505, 12044, 504, 9128, 9129, 9130, 1113, 5803, 5614, 9157, 5123, 5706, 6890, 7653, 8035, 6799, 12976, 12042, 6833, 5567, 9209, 9210, 19570, 19572, 2]
 // Exports: default
 
-// Module 19567 (EasyChannelPermissionSettings)
+// Module 19568 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
@@ -17,7 +17,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19568 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19569 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
@@ -82,7 +82,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           const items = [tmp];
           c2 = 2;
@@ -170,7 +170,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             return obj;
           } else if (!value) {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           const intl = title(c3[23]).intl;
           const string = intl.string;
@@ -255,7 +255,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           intl4 = title(c3[23]).intl;
           show(obj9);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp54) {
           c3 = 3;
           throw tmp54;

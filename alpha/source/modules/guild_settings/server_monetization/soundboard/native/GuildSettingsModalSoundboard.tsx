@@ -1,9 +1,9 @@
-// Module ID: 20435
-// Function ID: 20436
+// Module ID: 20437
+// Function ID: 20438
 // Name: GuildSettingsModalSoundboard
-// Dependencies: [5, 19, 17, 5395, 5057, 1389, 1071, 21, 1113, 8445, 20423, 10067, 14043, 5186, 575, 504, 6799, 7575, 12475, 6754, 5707, 1188, 5802, 6812, 5721, 20436, 1633, 11719, 7796, 9074, 20437, 7351, 20432, 20448, 2]
+// Dependencies: [5, 19, 17, 5395, 5057, 1389, 1071, 21, 1113, 8445, 20425, 10067, 14043, 5186, 575, 504, 6799, 7575, 12475, 6754, 5707, 1188, 5802, 6812, 5721, 20438, 1633, 11719, 7796, 9074, 20439, 7351, 20434, 20450, 2]
 
-// Module 20435 (GuildSettingsModalSoundboard)
+// Module 20437 (GuildSettingsModalSoundboard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
@@ -11,8 +11,8 @@ import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
 import EmojiDefault from "Emoji" /* 7575 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8445 */;
 import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12475 */;
-import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20436 */;
-import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20448 */;
+import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20438 */;
+import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20450 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -201,7 +201,7 @@ const memoResult = react.memo(function GuildSettingsModalSoundboard(guildId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -238,7 +238,7 @@ const memoResult = react.memo(function GuildSettingsModalSoundboard(guildId) {
                 c3 = 0;
               }
               c1 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp7) {
             if (0 === c3) {

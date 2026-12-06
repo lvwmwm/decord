@@ -1,9 +1,9 @@
-// Module ID: 18228
-// Function ID: 18229
+// Module ID: 18229
+// Function ID: 18230
 // Name: ChannelItem
-// Dependencies: [109, 19, 17, 5569, 5128, 1389, 1071, 5042, 6046, 21, 5186, 575, 6048, 13224, 1416, 5903, 18229, 6742, 6697, 504, 1188, 6680, 18230, 5803, 1099, 2]
+// Dependencies: [109, 19, 17, 5569, 5128, 1389, 1071, 5042, 6046, 21, 5186, 575, 6048, 13224, 1416, 5903, 18230, 6742, 6697, 504, 1188, 6680, 18231, 5803, 1099, 2]
 
-// Module 18228 (ChannelItem)
+// Module 18229 (ChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -14,7 +14,7 @@ import LegacyTokens from "LegacyTokens" /* 6048 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
 import BookCheckIcon2 from "BookCheckIcon" /* 6742 */;
 import BaseChannelItem from "BaseChannelItem" /* 13224 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18229 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18230 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5569 */;

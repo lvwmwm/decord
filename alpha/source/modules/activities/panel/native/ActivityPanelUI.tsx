@@ -1,14 +1,14 @@
-// Module ID: 19814
-// Function ID: 19815
+// Module ID: 19815
+// Function ID: 19816
 // Name: ActivityPanelUI
-// Dependencies: [19, 17, 5384, 21, 19815, 19820, 18652, 7603, 5247, 19833, 19813, 2]
+// Dependencies: [19, 17, 5384, 21, 19816, 19821, 18653, 7603, 5247, 19834, 19814, 2]
 // Exports: default
 
-// Module 19814 (ActivityPanelUI)
+// Module 19815 (ActivityPanelUI)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18652 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19813 */;
-import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 19833 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18653 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19814 */;
+import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 19834 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,9 +25,9 @@ function renderActivityOrPIP(arg0, arg1, transitionState, transitionCleanUp) {
   const tmp = metroImportDefault;
   const tmp2 = importDefault;
   if ("pip" === arg1) {
-    tmp4 = 19815;
+    tmp4 = 19816;
   } else {
-    tmp4 = 19820;
+    tmp4 = 19821;
   }
   const obj = { transitionState, transitionCleanUp };
   return tmp(tmp2(tmp4), obj, arg0);

@@ -1,10 +1,10 @@
-// Module ID: 20238
-// Function ID: 20239
+// Module ID: 20239
+// Function ID: 20240
 // Name: ConnectGuardianModal
-// Dependencies: [19, 17, 1071, 8277, 21, 5186, 575, 1633, 20239, 1258, 6644, 5707, 1113, 2874, 16761, 5721, 2]
+// Dependencies: [19, 17, 1071, 8277, 21, 5186, 575, 1633, 20240, 1258, 6644, 5707, 1113, 2874, 16761, 5721, 2]
 // Exports: default
 
-// Module 20238 (ConnectGuardianModal)
+// Module 20239 (ConnectGuardianModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -61,7 +61,7 @@ export default function ConnectGuardianModal(route) {
   const onComplete = route.route.params.onComplete;
   const tmp = closure_9();
   const bottom = connectGuardianGate(1633)().bottom;
-  let obj = onComplete(20239);
+  let obj = onComplete(20240);
   connectGuardianGate = obj.useConnectGuardianGate();
   dependencyMap = react.useRef(false);
   const items = [connectGuardianGate.state, onComplete];

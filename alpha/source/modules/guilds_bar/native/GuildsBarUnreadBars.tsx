@@ -1,9 +1,9 @@
-// Module ID: 18541
-// Function ID: 18542
+// Module ID: 18542
+// Function ID: 18543
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9015, 5219, 6042, 18470, 17067, 21, 5186, 7385, 1633, 17058, 17070, 551, 558, 504, 1658, 1711, 18542, 2]
+// Dependencies: [32, 19, 17, 9015, 5219, 6042, 18471, 17067, 21, 5186, 7385, 1633, 17058, 17070, 551, 558, 504, 1658, 1711, 18543, 2]
 
-// Module 18541 (GuildsBarUnreadBars)
+// Module 18542 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -14,7 +14,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9015 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18470 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18471 */;
 import YouBarConstants from "YouBarConstants" /* 17067 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -245,7 +245,7 @@ const GuildsNodeType = SortedGuildStore2.GuildsNodeType;
 const jsx = Fragment.jsx;
 let obj = { wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } };
 let closure_15 = createStyles.createStyles(obj);
-let closure_17 = { beforeItem: "JSON", afterItem: "String" };
+let closure_17 = { beforeItem: "find", afterItem: "AnalyticEvents" };
 let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };

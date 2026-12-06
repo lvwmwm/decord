@@ -1,10 +1,10 @@
-// Module ID: 17949
-// Function ID: 17950
+// Module ID: 17950
+// Function ID: 17951
 // Name: SponsoredContentPreferencesScreen
 // Dependencies: [19, 8416, 1071, 21, 1113, 2194, 11739, 16558, 2]
 // Exports: default
 
-// Module 17949 (SponsoredContentPreferencesScreen)
+// Module 17950 (SponsoredContentPreferencesScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;

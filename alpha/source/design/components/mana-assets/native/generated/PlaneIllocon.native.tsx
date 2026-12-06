@@ -1,27 +1,27 @@
-// Module ID: 20828
-// Function ID: 20829
+// Module ID: 20830
+// Function ID: 20831
 // Name: PlaneIllocon
-// Dependencies: [19, 21, 20829, 13350, 20830, 6899, 5903, 2]
+// Dependencies: [19, 21, 20831, 13350, 20832, 6899, 5903, 2]
 // Exports: PlaneIllocon
 
-// Module 20828 (PlaneIllocon)
+// Module 20830 (PlaneIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import react_native from "react-native" /* 6899 */;
 import _modDef13350 from "module_13350" /* 13350 */;
-import _modDef20829 from "module_20829" /* 20829 */;
-import _modDef20830 from "module_20830" /* 20830 */;
+import _modDef20831 from "module_20831" /* 20831 */;
+import _modDef20832 from "module_20832" /* 20832 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20829 };
+let obj2 = { uri: _modDef20831 };
 obj[1] = obj2;
 obj[2] = { uri: _modDef13350 };
 ({ uri: _modDef13350 });
-obj[3] = { uri: _modDef20830 };
-({ uri: _modDef20830 });
+obj[3] = { uri: _modDef20832 };
+({ uri: _modDef20832 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PlaneIllocon.native.tsx");
 

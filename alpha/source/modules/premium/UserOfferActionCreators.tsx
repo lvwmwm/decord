@@ -57,7 +57,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c11;
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "JSON", paymentGatewayOverride: "String" };
+                obj5 = { offerId: "find", paymentGatewayOverride: "AnalyticEvents" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;

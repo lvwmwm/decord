@@ -1,10 +1,10 @@
-// Module ID: 20451
-// Function ID: 20452
+// Module ID: 20453
+// Function ID: 20454
 // Name: GuildSettingsServerTagUpsellCard
-// Dependencies: [19, 17, 8455, 1071, 21, 5186, 575, 504, 8375, 13390, 13360, 5247, 5734, 5706, 13393, 5707, 1113, 5721, 18326, 2]
+// Dependencies: [19, 17, 8455, 1071, 21, 5186, 575, 504, 8375, 13390, 13360, 5247, 5734, 5706, 13393, 5707, 1113, 5721, 18327, 2]
 // Exports: default
 
-// Module 20451 (GuildSettingsServerTagUpsellCard)
+// Module 20453 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5734 */;
@@ -103,7 +103,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   intl2 = tmp2(1113).intl;
   items6[1] = closure_7(Text2, obj12);
   items5[1] = closure_8(Stack2, obj10);
-  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1113).t.kMRDWs), icon: closure_7(tmp2(18326).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
+  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1113).t.kMRDWs), icon: closure_7(tmp2(18327).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
   const Button = tmp2(5721).Button;
   intl3 = tmp2(1113).intl;
   items5[2] = closure_7(Button, obj13);

@@ -1,10 +1,10 @@
-// Module ID: 17837
-// Function ID: 17838
+// Module ID: 17838
+// Function ID: 17839
 // Name: UserSettingsDesignSystemPile
 // Dependencies: [19, 17, 21, 5186, 1188, 6650, 5706, 6801, 5707, 15387, 1419, 15391, 13500, 13501, 13503, 8765, 2]
 // Exports: default
 
-// Module 17837 (UserSettingsDesignSystemPile)
+// Module 17838 (UserSettingsDesignSystemPile)
 import native from "native" /* 1188 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
 import Stack_Stack from "Stack/Stack" /* 5706 */;

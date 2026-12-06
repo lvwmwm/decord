@@ -1,15 +1,15 @@
-// Module ID: 18995
-// Function ID: 18996
+// Module ID: 18996
+// Function ID: 18997
 // Name: conjureChatMoreSections
-// Dependencies: [5370, 1113, 4338, 10638, 12736, 18996, 13775, 9192, 7758, 5925, 10874, 7281, 9009, 5912, 18998, 5918, 12294, 17773, 13778, 11349, 6926, 18905, 18991, 19000, 5923, 2]
+// Dependencies: [5370, 1113, 4338, 10638, 12736, 18997, 13775, 9192, 7758, 5925, 10874, 7281, 9009, 5912, 18999, 5918, 12294, 17774, 13778, 11349, 6926, 18906, 18992, 19001, 5923, 2]
 // Exports: conjureChatMoreSections
 
-// Module 18995 (conjureChatMoreSections)
+// Module 18996 (conjureChatMoreSections)
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import conjureProjectMute from "conjureProjectMute" /* 7758 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18905 */;
-import conjureProjectActions from "conjureProjectActions" /* 18998 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19000 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18906 */;
+import conjureProjectActions from "conjureProjectActions" /* 18999 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19001 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

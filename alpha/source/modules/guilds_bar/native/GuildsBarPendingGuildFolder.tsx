@@ -1,14 +1,14 @@
-// Module ID: 18495
-// Function ID: 18496
+// Module ID: 18496
+// Function ID: 18497
 // Name: GuildsBarPendingGuildFolder
-// Dependencies: [19, 5219, 1071, 21, 18482, 12240, 504, 18475, 1658, 5618, 6579, 1113, 18481, 14952, 2]
+// Dependencies: [19, 5219, 1071, 21, 18483, 12240, 504, 18476, 1658, 5618, 6579, 1113, 18482, 14952, 2]
 
-// Module 18495 (GuildsBarPendingGuildFolder)
+// Module 18496 (GuildsBarPendingGuildFolder)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12240 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18475 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18482 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18476 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18483 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   let onAccessibilityAction;
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18482);
+  let obj = id(18483);
   const guildsBarAnimatedWrapperStyles = obj.useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
   importDefault = usePendingFolderGuildIdsDefault();
   let obj2 = id(504);
@@ -77,7 +77,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   const tmp = id;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = tmp8(tmp(18481).GuildsBarGuildFolderBG, obj5);
+    tmp8Result = tmp8(tmp(18482).GuildsBarGuildFolderBG, obj5);
   }
   return <tmp9 id={"" + id} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} selected={stateFromStores} unread={false} circle={false} styles={guildsBarAnimatedWrapperStyles} label={intl.string(id(1113).t["scsU+l"])} sharedId={sharedValue} cutouts="JSON" overState="Array" preventClipping="Take Screenshot" config={memo1} externalChildren={tmp8Result}>{"CIColorMonochrome"}</tmp9>;
 });

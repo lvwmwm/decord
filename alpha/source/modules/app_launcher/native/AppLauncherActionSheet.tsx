@@ -1,10 +1,10 @@
-// Module ID: 19021
-// Function ID: 19022
+// Module ID: 19022
+// Function ID: 19023
 // Name: AppLauncherActionSheet
 // Dependencies: [32, 19, 1504, 21, 1658, 12081, 12082, 12083, 7595, 12923, 13044, 7598, 2]
 // Exports: useAppLauncherActionSheet
 
-// Module 19021 (AppLauncherActionSheet)
+// Module 19022 (AppLauncherActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
 import _mod1658 from "module_1658" /* 1658 */;

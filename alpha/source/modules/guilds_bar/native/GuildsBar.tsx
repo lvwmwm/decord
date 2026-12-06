@@ -1,15 +1,15 @@
-// Module ID: 18471
-// Function ID: 18472
+// Module ID: 18472
+// Function ID: 18473
 // Name: GuildsBar
-// Dependencies: [19, 21, 5186, 1381, 5504, 18472, 18480, 18286, 11779, 6966, 6653, 7385, 18547, 2]
+// Dependencies: [19, 21, 5186, 1381, 5504, 18473, 18481, 18287, 11779, 6966, 6653, 7385, 18548, 2]
 
-// Module 18471 (GuildsBar)
+// Module 18472 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6653 */;
 import FastListDefault from "FastList" /* 7385 */;
 import StartupProfilerDefault from "StartupProfiler" /* 11779 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18286 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18472 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18480 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18287 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18473 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18481 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const GuildsBarDragPreviewDefault = tmp2(18547);
+const GuildsBarDragPreviewDefault = tmp2(18548);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const memoResult = react.memo(function GuildsBar(enableHome) {

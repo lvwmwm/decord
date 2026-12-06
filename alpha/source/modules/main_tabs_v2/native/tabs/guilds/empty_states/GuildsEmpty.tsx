@@ -1,9 +1,9 @@
-// Module ID: 18454
-// Function ID: 18455
+// Module ID: 18455
+// Function ID: 18456
 // Name: GuildsEmpty
-// Dependencies: [32, 19, 17, 5053, 502, 5057, 5219, 1071, 21, 5186, 575, 5707, 13591, 18455, 1113, 5706, 5721, 1506, 563, 5714, 1266, 5060, 5364, 9890, 17070, 2]
+// Dependencies: [32, 19, 17, 5053, 502, 5057, 5219, 1071, 21, 5186, 575, 5707, 13591, 18456, 1113, 5706, 5721, 1506, 563, 5714, 1266, 5060, 5364, 9890, 17070, 2]
 
-// Module 18454 (GuildsEmpty)
+// Module 18455 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import GuildRecord from "GuildRecord" /* 5053 */;
@@ -12,7 +12,7 @@ import Stack_Stack from "Stack/Stack" /* 5706 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;
 import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13591 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18455 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18456 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

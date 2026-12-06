@@ -1,10 +1,10 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 19664
+// Function ID: 19665
 // Name: PlayableFrameBanner
 // Dependencies: [5, 32, 19, 17059, 1071, 21, 3, 575, 5186, 1633, 504, 9800, 5927, 1108, 572, 9789, 9802, 6058, 9676, 6054, 16945, 16944, 2]
 // Exports: default
 
-// Module 19663 (PlayableFrameBanner)
+// Module 19664 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -111,7 +111,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -178,7 +178,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp35) {
         if (0 === ref) {
           c6 = 3;

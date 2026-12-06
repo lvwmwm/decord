@@ -1,10 +1,10 @@
-// Module ID: 18880
-// Function ID: 18881
+// Module ID: 18881
+// Function ID: 18882
 // Name: useConjurePreviewDevicePermissions
 // Dependencies: [7764, 504, 2]
 // Exports: default
 
-// Module 18880 (useConjurePreviewDevicePermissions)
+// Module 18881 (useConjurePreviewDevicePermissions)
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 import size from "module_2" /* 2 */;
 
