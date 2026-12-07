@@ -1211,11 +1211,11 @@
         "height": 60
     },
     "client_theme": {
-        "file": "app/modules/premium/native/images/perks/client_theme.png",
-        "hash": "034593f3dac51b7d85899e7191ac5a9f",
+        "file": "app/modules/premium/native/images/placeholders/perks/client_theme.png",
+        "hash": "8da33be452bb0d007e36f3e40b539d9f",
         "scales": [],
-        "width": 300.5,
-        "height": 175
+        "width": 103,
+        "height": 60
     },
     "ClipboardCheckIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ClipboardCheckIcon.png",
@@ -1512,25 +1512,25 @@
         "height": 40
     },
     "custom_icons": {
-        "file": "app/modules/premium/native/images/perks/custom_icons.png",
-        "hash": "fe4737c3dd5ab570ff8c05c7dd4152ca",
+        "file": "app/modules/premium/native/images/placeholders/perks/custom_icons.png",
+        "hash": "c9acc34dc3d3f4451aa8bdff207ec216",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "custom_profile": {
-        "file": "app/modules/premium/native/images/perks/custom_profile.png",
-        "hash": "c407143bbf75b6a7311c87db68c9cbca",
+        "file": "app/modules/premium/native/images/placeholders/perks/custom_profile.png",
+        "hash": "4d1adeccb542449860e67b9c540e0035",
         "scales": [],
-        "width": 300.5,
-        "height": 175
+        "width": 103,
+        "height": 60
     },
     "custom_sounds": {
-        "file": "app/modules/premium/native/images/perks/custom_sounds.png",
-        "hash": "67d5ffa8705bc838eb19bd17c2eff4ab",
+        "file": "app/modules/premium/native/images/placeholders/perks/custom_sounds.png",
+        "hash": "8a6b2571cd054a83fd82836394262cf4",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "customize_empty": {
         "file": "app/images/native/community/customize_empty.png",
@@ -1707,6 +1707,62 @@
         "width": 320,
         "height": 320
     },
+    "defaultAvatar1": {
+        "file": "app/modules/avatar/images/defaultAvatar1.png",
+        "hash": "d948a3cfd4198d4aa24b28c4ffd71c62",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar2": {
+        "file": "app/modules/avatar/images/defaultAvatar2.png",
+        "hash": "b225c92c2deab096557ce9aefaa47ba0",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar3": {
+        "file": "app/modules/avatar/images/defaultAvatar3.png",
+        "hash": "c27445f9c06d864fa415e9097c696c6c",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar4": {
+        "file": "app/modules/avatar/images/defaultAvatar4.png",
+        "hash": "42a54bbc03a73a6540cba6a75e91c891",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar5": {
+        "file": "app/modules/avatar/images/defaultAvatar5.png",
+        "hash": "34e1dc2f2706bcc8a14663faf86f9d17",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar6": {
+        "file": "app/modules/avatar/images/defaultAvatar6.png",
+        "hash": "7bb2601441fb930627b88284ebc28012",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar7": {
+        "file": "app/modules/avatar/images/defaultAvatar7.png",
+        "hash": "6ddb8a3145abb60d9fdb294ddee3b83e",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
+    "defaultAvatar8": {
+        "file": "app/modules/avatar/images/defaultAvatar8.png",
+        "hash": "fa0aaae3edbbde006938c94f1c8a8c4f",
+        "scales": [],
+        "width": 1024,
+        "height": 1024
+    },
     "DenyIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/DenyIcon.png",
         "hash": "be0ebbe0444cf9ea073becdc22f65ec9",
@@ -1792,11 +1848,11 @@
         "height": 24
     },
     "early_access": {
-        "file": "app/modules/premium/native/images/perks/early_access.png",
-        "hash": "d422ef91f74da1b3cc395d635485063d",
+        "file": "app/modules/premium/native/images/placeholders/perks/early_access.png",
+        "hash": "82f8ff9192fc8b9ee9f0a78f1217e176",
         "scales": [],
-        "width": 320.5,
-        "height": 175
+        "width": 108,
+        "height": 59
     },
     "EducationIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/EducationIcon.png",
@@ -2113,12 +2169,12 @@
         "width": 70,
         "height": 47
     },
-    "entrace_sounds": {
-        "file": "app/modules/premium/native/images/perks/entrace_sounds.png",
-        "hash": "cb2a2e3b1b856419d08252c8139a8321",
+    "entrance_sounds": {
+        "file": "app/modules/premium/native/images/placeholders/perks/entrance_sounds.png",
+        "hash": "53d03ec38cd7b25428cb2a98eb28b7ec",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "EnvelopeIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/EnvelopeIcon.png",
@@ -2702,18 +2758,18 @@
         "height": 161
     },
     "grey_badge": {
-        "file": "app/modules/premium/native/images/perks/grey_badge.png",
-        "hash": "69d07b73ba14be901804955fa84a0ead",
+        "file": "app/modules/premium/native/images/placeholders/perks/grey_badge.png",
+        "hash": "620741e06563cc0243b4df14137f9f12",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "grey_server_boosts": {
-        "file": "app/modules/premium/native/images/perks/grey_server_boosts.png",
-        "hash": "cd214b5502d42e0d86b5bf4c01260ed5",
+        "file": "app/modules/premium/native/images/placeholders/perks/grey_server_boosts.png",
+        "hash": "f27b8099de845a6379d1594a82dbe644",
         "scales": [],
-        "width": 300.5,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "grid": {
         "file": "app/modules/video_calls/native/images/grid.png",
@@ -2849,11 +2905,11 @@
         "height": 24
     },
     "hd_video": {
-        "file": "app/modules/premium/native/images/perks/hd_video.png",
-        "hash": "b10c11253ea31418fc5b5f03e59f065a",
+        "file": "app/modules/premium/native/images/placeholders/perks/hd_video.png",
+        "hash": "9d5e760cd232763e47b802c9babf4584",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "header_arrow_right": {
         "file": "app/images/native/icons/header_arrow_right.png",
@@ -6426,11 +6482,11 @@
         "height": 24
     },
     "large_uploads": {
-        "file": "app/modules/premium/native/images/perks/large_uploads.png",
-        "hash": "9fd167b3326279649df94a86f059e292",
+        "file": "app/modules/premium/native/images/placeholders/perks/large_uploads.png",
+        "hash": "b67a07ce1152a2b8d9c91b4aea4a3a46",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "LettersIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/LettersIcon.png",
@@ -6692,11 +6748,11 @@
         "height": 30
     },
     "member_pricing": {
-        "file": "app/modules/premium/native/images/perks/member_pricing.png",
-        "hash": "f171afff980c8e21add7808b4b6646ed",
+        "file": "app/modules/premium/native/images/placeholders/perks/member_pricing.png",
+        "hash": "493a089d3afbc9bf4285cb1063b54028",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "MenuIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/MenuIcon.png",
@@ -7426,13 +7482,6 @@
         "width": 375,
         "height": 460
     },
-    "premium_role_unavailable": {
-        "file": "app/modules/guild_role_subscriptions/native/images/premium_role_unavailable.png",
-        "hash": "020c495593a12ad5f00af9becbc3507d",
-        "scales": [],
-        "width": 311,
-        "height": 205.5
-    },
     "PremiumGroupEmbedImage": {
         "file": "app/modules/premium/premium_group/images/PremiumGroupEmbedImage.png",
         "hash": "a5d02f8d3612a7fc7609c190b11244f3",
@@ -7784,11 +7833,11 @@
         "height": 16
     },
     "server_boosts": {
-        "file": "app/modules/premium/native/images/perks/server_boosts.png",
-        "hash": "767971903774f3e283939a2d77b5c958",
+        "file": "app/modules/premium/native/images/placeholders/perks/server_boosts.png",
+        "hash": "1b332b62dccda9954b201a96422f3a3a",
         "scales": [],
-        "width": 300.5,
-        "height": 175
+        "width": 103,
+        "height": 60
     },
     "server-error": {
         "file": "app/images/native/server-error.png",
@@ -7940,6 +7989,20 @@
     "SoundboardIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/SoundboardIcon.png",
         "hash": "220c71f96225f35f4c52e38db6b8734b",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "SoundboardNewIcon-primary": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/SoundboardNewIcon-primary.png",
+        "hash": "341401c9f234b8aff9bd7d65825d3b0f",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "SoundboardNewIcon-secondary": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/SoundboardNewIcon-secondary.png",
+        "hash": "0c80e190da09dbb25fd3ac991f01fe49",
         "scales": [],
         "width": 24,
         "height": 24
@@ -8295,11 +8358,11 @@
         "height": 60
     },
     "super_reaction": {
-        "file": "app/modules/premium/native/images/perks/super_reaction.png",
-        "hash": "7e68c2960201e89a20761843ca26d40b",
+        "file": "app/modules/premium/native/images/placeholders/perks/super_reaction.png",
+        "hash": "c930a68c402c5d415573ea59711e0fe8",
         "scales": [],
-        "width": 300,
-        "height": 175
+        "width": 96,
+        "height": 56
     },
     "SuperReactionIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/SuperReactionIcon.png",
