@@ -1,16 +1,16 @@
-// Module ID: 8567
-// Function ID: 8568
+// Module ID: 8568
+// Function ID: 8569
 // Name: GiftIntentSystemMessage
-// Dependencies: [5186, 575, 8568, 8406, 8580, 8378, 8381, 2]
+// Dependencies: [5186, 575, 8569, 8407, 8581, 8379, 8382, 2]
 // Exports: createGiftIntentSystemMessage
 
-// Module 8567 (GiftIntentSystemMessage)
+// Module 8568 (GiftIntentSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8381 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
-import GiftIntentEmbed from "GiftIntentEmbed" /* 8568 */;
-import EphemeralIndication from "EphemeralIndication" /* 8580 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8382 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
+import GiftIntentEmbed from "GiftIntentEmbed" /* 8569 */;
+import EphemeralIndication from "EphemeralIndication" /* 8581 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 

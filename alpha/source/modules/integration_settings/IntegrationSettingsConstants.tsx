@@ -1,9 +1,9 @@
-// Module ID: 20400
-// Function ID: 20401
+// Module ID: 20450
+// Function ID: 20451
 // Name: IntegrationSettingsConstants
 // Dependencies: [2]
 
-// Module 20400 (IntegrationSettingsConstants)
+// Module 20450 (IntegrationSettingsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/IntegrationSettingsConstants.tsx");

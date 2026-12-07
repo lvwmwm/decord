@@ -1,9 +1,9 @@
-// Module ID: 19775
-// Function ID: 19776
+// Module ID: 19825
+// Function ID: 19826
 // Name: LaunchPadMembers
-// Dependencies: [19, 17, 5035, 5089, 21, 5186, 563, 13034, 19424, 12009, 5707, 1113, 2]
+// Dependencies: [19, 17, 5035, 5089, 21, 5186, 563, 13077, 19469, 12046, 5708, 1113, 2]
 
-// Module 19775 (LaunchPadMembers)
+// Module 19825 (LaunchPadMembers)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "color", type: "marginTop" };
+    return { channelId: "color", type: "USER_ACCOUNT_EMAIL_CHANGE_WARNING_CONTINUE" };
   });
   if ("private" === stateFromStoresObject.type) {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
   } else {
     ({ style: tmp.emptyText, variant: "body-md/semibold", children: intl.string(intl2.t["+7wtJq"]) });
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     intl = tmp2(1113).intl;
     tmp8 = <View style={tmp.emptyWrapper}>{null}</View>;
   }

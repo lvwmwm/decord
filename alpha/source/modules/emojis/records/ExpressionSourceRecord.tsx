@@ -1,9 +1,9 @@
-// Module ID: 6651
-// Function ID: 6652
+// Module ID: 6652
+// Function ID: 6653
 // Name: ExpressionSourceRecord
 // Dependencies: [5, 1409, 1071, 1287, 1416, 5052, 5049, 2]
 
-// Module 6651 (ExpressionSourceRecord)
+// Module 6652 (ExpressionSourceRecord)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;

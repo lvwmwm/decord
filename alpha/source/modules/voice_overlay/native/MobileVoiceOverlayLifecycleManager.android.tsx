@@ -1,31 +1,31 @@
-// Module ID: 16319
-// Function ID: 16320
+// Module ID: 16376
+// Function ID: 16377
 // Name: MobileVoiceOverlayLifecycleManager
-// Dependencies: [5035, 5116, 5057, 2136, 5118, 5396, 5128, 6026, 1389, 5392, 14311, 1071, 16320, 16321, 16322, 16323, 7855, 14542, 16324, 16325, 8202, 1113, 16326, 14332, 10944, 5803, 6049, 1258, 5567, 2126, 2]
+// Dependencies: [5035, 5116, 5057, 2136, 5118, 5396, 5128, 6027, 1389, 5392, 14355, 1071, 16377, 16378, 16379, 16380, 7856, 14586, 16381, 16382, 8203, 1113, 16383, 14376, 10981, 5804, 6050, 1258, 5567, 2126, 2]
 
-// Module 16319 (MobileVoiceOverlayLifecycleManager)
+// Module 16376 (MobileVoiceOverlayLifecycleManager)
 import intl12 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6049 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10944 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14332 */;
-import react_nativeDefault from "react-native" /* 16326 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10981 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14376 */;
+import react_nativeDefault from "react-native" /* 16383 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14311 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14355 */;
 import Constants from "Constants" /* 1071 */;
 import "AssetRegistry";
-import AssetRegistry from "AssetRegistry" /* 8202 */;
+import AssetRegistry from "AssetRegistry" /* 8203 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 

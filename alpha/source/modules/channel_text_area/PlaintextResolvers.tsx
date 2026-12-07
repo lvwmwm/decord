@@ -1,21 +1,21 @@
-// Module ID: 11135
-// Function ID: 11136
+// Module ID: 11172
+// Function ID: 11173
 // Name: PlaintextResolvers
-// Dependencies: [32, 6063, 6109, 5035, 5116, 5098, 5092, 5057, 5118, 5128, 1389, 1071, 1392, 11136, 5803, 11, 6049, 5132, 8576, 5136, 2]
+// Dependencies: [32, 6064, 6110, 5035, 5116, 5098, 5092, 5057, 5118, 5128, 1389, 1071, 1392, 11173, 5804, 11, 6050, 5132, 8577, 5136, 2]
 // Exports: resolveApplicationCommandOption
 
-// Module 11135 (PlaintextResolvers)
+// Module 11172 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6049 */;
-import SlateUtils from "SlateUtils" /* 11136 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6050 */;
+import SlateUtils from "SlateUtils" /* 11173 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
@@ -208,7 +208,7 @@ function resolvePlaintextInlineVoid(text, id5, id, arg3) {
     if (null != match) {
       const tmp8 = match[1];
       const disambiguatedEmojiContext = EmojiStore.getDisambiguatedEmojiContext(id5);
-      let tmp11 = tmp4(8576)(disambiguatedEmojiContext, tmp8);
+      let tmp11 = tmp4(8577)(disambiguatedEmojiContext, tmp8);
       let channel = null;
       if (null != id) {
         let tmp13 = ChannelStore;

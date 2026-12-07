@@ -1,23 +1,23 @@
-// Module ID: 11809
-// Function ID: 11810
+// Module ID: 11846
+// Function ID: 11847
 // Name: OptInChannelsUtils
-// Dependencies: [19, 5035, 7555, 5379, 5128, 1389, 1071, 5042, 9726, 6046, 7705, 6576, 5803, 7556, 9720, 11810, 7554, 1099, 5218, 5019, 504, 1113, 2174, 11, 2]
+// Dependencies: [19, 5035, 7556, 5379, 5128, 1389, 1071, 5042, 9727, 6047, 7706, 6577, 5804, 7557, 9721, 11847, 7555, 1099, 5218, 5019, 504, 1113, 2174, 11, 2]
 // Exports: clearRecentChannels, getActiveAgoTimestamp, getFirstRouteFor, useChannelBrowserChannelCount, useChannelBrowserSections, useFilterCategoriesByQuery
 
-// Module 11809 (OptInChannelsUtils)
+// Module 11846 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import ReadStateConstants from "ReadStateConstants" /* 6046 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6576 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
-import ChannelListState from "ChannelListState" /* 9720 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9726 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 11810 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
+import ChannelListState from "ChannelListState" /* 9721 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9727 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 11847 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7555 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7556 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;

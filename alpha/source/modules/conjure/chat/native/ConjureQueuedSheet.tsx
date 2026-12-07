@@ -1,20 +1,20 @@
-// Module ID: 19234
-// Function ID: 19235
+// Module ID: 19279
+// Function ID: 19280
 // Name: ConjureQueuedSheet
-// Dependencies: [32, 19, 17, 7748, 21, 5186, 575, 504, 19033, 5616, 7650, 7594, 1113, 4338, 5707, 5721, 2]
+// Dependencies: [32, 19, 17, 7749, 21, 5186, 575, 504, 19078, 5617, 7651, 7595, 1113, 4338, 5708, 5722, 2]
 // Exports: default
 
-// Module 19234 (ConjureQueuedSheet)
+// Module 19279 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19033 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19078 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -74,7 +74,7 @@ function ConjureQueuedRow(content) {
     items2 = [React4(metroRequire, obj5), ];
     let tmp19Result = null;
     if (tmp5) {
-      const Button = tmp20(5721).Button;
+      const Button = tmp20(5722).Button;
       const intl = tmp20(1113).intl;
       const string = intl.string;
       const tmp10 = _modDef4338;
@@ -133,9 +133,9 @@ export default function ConjureQueuedSheet(projectId) {
   let tmp7 = null;
   if (0 !== memo.length) {
     const obj2 = { header: closure_8(BottomSheetTitleHeader, obj3), children: closure_8(closure_5, obj4) };
-    const ActionSheet = tmp2(7650).ActionSheet;
+    const ActionSheet = tmp2(7651).ActionSheet;
     obj3 = { title: intl.string(stateFromStores(4338).hzgPbZ) };
-    BottomSheetTitleHeader = tmp2(7594).BottomSheetTitleHeader;
+    BottomSheetTitleHeader = tmp2(7595).BottomSheetTitleHeader;
     intl = tmp2(1113).intl;
     obj4 = {
       style: tmp.scroller,

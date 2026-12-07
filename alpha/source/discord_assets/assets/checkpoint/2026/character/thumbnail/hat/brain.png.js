@@ -1,8 +1,8 @@
-// Module ID: 6422
-// Function ID: 6423
+// Module ID: 6423
+// Function ID: 6424
 // Dependencies: [2]
 
-// Module 6422
+// Module 6423
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/brain.png.js");

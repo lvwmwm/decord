@@ -1,14 +1,14 @@
-// Module ID: 9746
-// Function ID: 9747
+// Module ID: 9747
+// Function ID: 9748
 // Name: UserSearchUtils
-// Dependencies: [9747, 5098, 5128, 1071, 2158, 5242, 2]
+// Dependencies: [9748, 5098, 5128, 1071, 2158, 5242, 2]
 // Exports: cleanString, getNames, getRelationshipType
 
-// Module 9746 (UserSearchUtils)
+// Module 9747 (UserSearchUtils)
 import Constants from "Constants" /* 1071 */;
 import StringUtils from "StringUtils" /* 2158 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9747 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9748 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;

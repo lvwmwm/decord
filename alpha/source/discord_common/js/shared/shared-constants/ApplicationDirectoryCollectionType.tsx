@@ -1,9 +1,9 @@
-// Module ID: 12964
-// Function ID: 12965
+// Module ID: 13007
+// Function ID: 13008
 // Name: ApplicationDirectoryCollectionType
 // Dependencies: [2]
 
-// Module 12964 (ApplicationDirectoryCollectionType)
+// Module 13007 (ApplicationDirectoryCollectionType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6, 7]), APPLICATION_DIRECTORY: new Set([1, 2, 3]), APP_LAUNCHER_IN_TEXT: new Set([4, 5, 6]), APP_LAUNCHER_IN_VOICE_BANNER: new Set([7]) };

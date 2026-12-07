@@ -1,14 +1,14 @@
-// Module ID: 12334
-// Function ID: 12335
+// Module ID: 12370
+// Function ID: 12371
 // Name: useNativeForumPostContent
-// Dependencies: [1071, 5186, 1113, 6571, 6500, 2]
+// Dependencies: [1071, 5186, 1113, 6572, 6501, 2]
 // Exports: default
 
-// Module 12334 (useNativeForumPostContent)
+// Module 12370 (useNativeForumPostContent)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
-import StickersUtils from "StickersUtils" /* 6500 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
+import StickersUtils from "StickersUtils" /* 6501 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6572 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 

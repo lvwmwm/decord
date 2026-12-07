@@ -1,10 +1,10 @@
-// Module ID: 17295
-// Function ID: 17296
+// Module ID: 17344
+// Function ID: 17345
 // Name: SettingsAppearancePickerUtils
-// Dependencies: [19, 1082, 15820, 1243, 5184, 5183, 575, 1232, 5698, 1113, 2]
+// Dependencies: [19, 1082, 15876, 1243, 5184, 5183, 575, 1232, 5699, 1113, 2]
 // Exports: convertThemesToAnimatedThemes, useLaunchWelcomeSystemTheme
 
-// Module 17295 (SettingsAppearancePickerUtils)
+// Module 17344 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import utils_ColorDefault from "utils/Color" /* 5184 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15820 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15876 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -239,7 +239,7 @@ export function useLaunchWelcomeSystemTheme() {
   let token;
   let tmp = importDefault;
   const tmp4 = getSystemThemeDefault() === ThemeTypes.LIGHT ? ThemeTypes.LIGHT : ThemeTypes.DARK;
-  let obj = token(5698);
+  let obj = token(5699);
   token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW, tmp4);
   let items = [token];
   return react.useMemo(() => {

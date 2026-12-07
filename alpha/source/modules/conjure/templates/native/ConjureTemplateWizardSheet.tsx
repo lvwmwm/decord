@@ -1,28 +1,28 @@
-// Module ID: 19273
-// Function ID: 19274
+// Module ID: 19318
+// Function ID: 19319
 // Name: ConjureTemplateWizardSheet
-// Dependencies: [5, 32, 19, 17, 5057, 5118, 7748, 7799, 21, 5186, 575, 19274, 12384, 6756, 504, 19276, 7755, 7759, 19278, 5616, 5707, 6644, 7650, 7594, 1113, 4338, 6888, 6891, 7397, 5721, 2]
+// Dependencies: [5, 32, 19, 17, 5057, 5118, 7749, 7800, 21, 5186, 575, 19319, 12428, 6757, 504, 19321, 7756, 7760, 19323, 5617, 5708, 6645, 7651, 7595, 1113, 4338, 6889, 6892, 7398, 5722, 2]
 // Exports: default
 
-// Module 19273 (ConjureTemplateWizardSheet)
+// Module 19318 (ConjureTemplateWizardSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GroupIcon from "GroupIcon" /* 6756 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7759 */;
-import HammerIcon from "HammerIcon" /* 12384 */;
-import ChatShieldIcon from "ChatShieldIcon" /* 19274 */;
-import ConjureTemplateWizard from "ConjureTemplateWizard" /* 19276 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GroupIcon from "GroupIcon" /* 6757 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7760 */;
+import HammerIcon from "HammerIcon" /* 12428 */;
+import ChatShieldIcon from "ChatShieldIcon" /* 19319 */;
+import ConjureTemplateWizard from "ConjureTemplateWizard" /* 19321 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -234,7 +234,7 @@ export default function ConjureTemplateWizardSheet(template) {
   }, items4);
   let tmp26 = null == tmp12;
   let id = template.id;
-  const tmp25 = guildId(19278);
+  const tmp25 = guildId(19323);
   if (tmp26) {
     tmp26 = null != stateFromStores1;
   }
@@ -258,13 +258,13 @@ export default function ConjureTemplateWizardSheet(template) {
       tmp9(tmp10, current);
     }
   }, items5);
-  const tmp2Result7 = tmp2(19276);
+  const tmp2Result7 = tmp2(19321);
   const conjureWizardIntroResult = tmp2Result7.conjureWizardIntro(tmp22);
-  const tmp2Result8 = tmp2(19276);
+  const tmp2Result8 = tmp2(19321);
   let result = tmp2Result8.conjureWizardServerCopy(tmp22);
-  const tmp2Result9 = tmp2(19276);
+  const tmp2Result9 = tmp2(19321);
   result1 = tmp2Result9.conjureWizardQuestions(tmp22);
-  const tmp2Result10 = tmp2(19276);
+  const tmp2Result10 = tmp2(19321);
   const result2 = tmp2Result10.conjureTemplateWizardSteps(result1, first1);
   const tmp32 = result2[Math.min(Math, tmp5, result2.length - 1)];
   length = result2.length;
@@ -413,15 +413,15 @@ export default function ConjureTemplateWizardSheet(template) {
   }
   if (null != tmp18) {
     let obj4 = { variant: "body-sm/normal", color: "text-feedback-critical", children: tmp18 };
-    tmp44Result3 = closure_13(tmp2(5707).Text, obj4);
+    tmp44Result3 = closure_13(tmp2(5708).Text, obj4);
     tmp40 = closure_13;
   } else {
     tmp40 = closure_13;
-    let obj5 = { style: tmp.loading, children: closure_13(tmp2(6644).ActivityIndicator, {}) };
+    let obj5 = { style: tmp.loading, children: closure_13(tmp2(6645).ActivityIndicator, {}) };
     tmp44Result3 = closure_13(c6, obj5);
   }
-  let obj6 = { startExpanded: true, keyboardShouldPersistTaps: "handled", onDismiss: callback, header: tmp40(tmp2(7594).BottomSheetTitleHeader, { title: name }), children: tmp44(tmp45, obj7) };
-  const ActionSheet = tmp2(7650).ActionSheet;
+  let obj6 = { startExpanded: true, keyboardShouldPersistTaps: "handled", onDismiss: callback, header: tmp40(tmp2(7595).BottomSheetTitleHeader, { title: name }), children: tmp44(tmp45, obj7) };
+  const ActionSheet = tmp2(7651).ActionSheet;
   obj7 = { style: tmp.content, children: items8 };
   let tmp46 = null;
   if ("about" === tmp32) {
@@ -429,7 +429,7 @@ export default function ConjureTemplateWizardSheet(template) {
     if (null != conjureWizardIntroResult) {
       obj8 = { children: items7 };
       let obj9 = { variant: "body-md/medium", color: "text-default", children: conjureWizardIntroResult.lead };
-      items7 = [tmp40(tmp2(5707).Text, obj9), ];
+      items7 = [tmp40(tmp2(5708).Text, obj9), ];
       const points = conjureWizardIntroResult.points;
       items7[1] = points.map((children, index) => {
         let items;
@@ -466,12 +466,12 @@ export default function ConjureTemplateWizardSheet(template) {
     let tmp44Result2;
     if (0 === stateFromStores.length) {
       let obj10 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(tmp24(4338)["6ys5dn"]) };
-      const Text = tmp2(5707).Text;
+      const Text = tmp2(5708).Text;
       intl2 = tmp2(1113).intl;
       tmp44Result2 = tmp40(Text, obj10);
     } else {
       let str4 = first;
-      const TableRadioGroup = tmp2(6888).TableRadioGroup;
+      const TableRadioGroup = tmp2(6889).TableRadioGroup;
       const tmp58 = closure_15;
       if (first == null) {
         str4 = "";
@@ -492,7 +492,7 @@ export default function ConjureTemplateWizardSheet(template) {
       intl = tmp2(1113).intl;
       items9 = [tmp40(TableRadioGroup, obj12), ];
       const obj13 = { variant: "body-sm/normal", color: "text-muted", children: result.hint };
-      items9[1] = tmp40(tmp2(5707).Text, obj13);
+      items9[1] = tmp40(tmp2(5708).Text, obj13);
       tmp44Result2 = tmp44(tmp58, obj11);
     }
     tmp50 = tmp44Result2;
@@ -517,17 +517,17 @@ export default function ConjureTemplateWizardSheet(template) {
             },
         disabled: first4
       };
-      items10 = [tmp40(tmp2(7397).TextArea, obj15), , ];
+      items10 = [tmp40(tmp2(7398).TextArea, obj15), , ];
       let tmp40Result4 = null;
       if (null != tmp33.hint) {
         const obj16 = { variant: "body-sm/normal", color: "text-muted", children: tmp33.hint };
-        tmp40Result4 = tmp40(tmp2(5707).Text, obj16);
+        tmp40Result4 = tmp40(tmp2(5708).Text, obj16);
       }
       items10[1] = tmp40Result4;
       let tmp40Result5 = null;
       if (null != tmp18) {
         const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp18 };
-        tmp40Result5 = tmp40(tmp2(5707).Text, obj17);
+        tmp40Result5 = tmp40(tmp2(5708).Text, obj17);
       }
       items10[2] = tmp40Result5;
       tmp44Result3 = tmp44(tmp45, obj14, tmp33.id);
@@ -537,7 +537,7 @@ export default function ConjureTemplateWizardSheet(template) {
   items8[2] = tmp52;
   const obj18 = { style: tmp.actions, children: items11 };
   const obj19 = { style: tmp.action, children: tmp40(Button, obj21) };
-  Button = tmp2(5721).Button;
+  Button = tmp2(5722).Button;
   if (0 === tmp5) {
     const obj20 = { variant: "secondary", text: intl4.string(tmp2(1113).t["ETE/oC"]), disabled: first4, onPress: callback1 };
     intl4 = tmp2(1113).intl;
@@ -557,7 +557,7 @@ export default function ConjureTemplateWizardSheet(template) {
   let tmp40Result6 = null;
   if ("none" !== first1) {
     const obj22 = { style: tmp.action, children: tmp40(Button2, obj24) };
-    Button2 = tmp2(5721).Button;
+    Button2 = tmp2(5722).Button;
     if (tmp5 === length - 1) {
       const obj23 = {
         variant: "primary",
@@ -574,7 +574,7 @@ export default function ConjureTemplateWizardSheet(template) {
       intl5 = tmp2(1113).intl;
       tmp57 = null == first2 || null == first;
       if (!tmp57) {
-        const tmp2Result11 = tmp2(19276);
+        const tmp2Result11 = tmp2(19321);
         tmp57 = !tmp2Result11.isConjureWizardComplete(result1, first3);
       }
       obj24 = obj23;
@@ -596,7 +596,7 @@ export default function ConjureTemplateWizardSheet(template) {
       if (!tmp49) {
         let tmp56 = typeof tmp32 === "object";
         if (typeof tmp32 === "object") {
-          const tmp2Result12 = tmp2(19276);
+          const tmp2Result12 = tmp2(19321);
           tmp56 = !tmp2Result12.canLeaveConjureWizardQuestion(tmp33, str);
         }
         tmp49 = tmp56;

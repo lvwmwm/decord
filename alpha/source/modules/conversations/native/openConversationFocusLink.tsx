@@ -1,10 +1,10 @@
-// Module ID: 11835
-// Function ID: 11836
+// Module ID: 11872
+// Function ID: 11873
 // Name: openConversationFocusLink
-// Dependencies: [5, 11836, 11842, 2124, 2]
+// Dependencies: [5, 11873, 11879, 2124, 2]
 // Exports: default
 
-// Module 11835 (openConversationFocusLink)
+// Module 11872 (openConversationFocusLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 15728
-// Function ID: 15729
+// Module ID: 15784
+// Function ID: 15785
 // Name: UserProfileApplicationWidgetPreview
-// Dependencies: [32, 19, 17, 502, 21, 575, 5186, 504, 14941, 14928, 14887, 14889, 14933, 14936, 5903, 2]
+// Dependencies: [32, 19, 17, 502, 21, 575, 5186, 504, 14985, 14972, 14931, 14933, 14977, 14980, 5904, 2]
 // Exports: default
 
-// Module 15728 (UserProfileApplicationWidgetPreview)
+// Module 15784 (UserProfileApplicationWidgetPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 14941 */;
+import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 14985 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -101,7 +101,7 @@ export default function UserProfileApplicationWidgetPreview(applicationId) {
     layout = tmp13.layout;
   }
   const tmp15 = layout === require("ApplicationWidgetLayoutName").ApplicationWidgetLayoutName.ADD_WIDGET_PREVIEW_HERO;
-  const tmp8Result = require("module_14889");
+  const tmp8Result = require("module_14933");
   const result = tmp8Result.bindResolveFieldValue(resolutionContext);
   if (tmp15) {
     let hero_image;
@@ -116,7 +116,7 @@ export default function UserProfileApplicationWidgetPreview(applicationId) {
   if (contained_image != null) {
     image = contained_image.fields.image;
   }
-  const items1 = [require("module_14889").ResolvedValueType.MEDIA];
+  const items1 = [require("module_14933").ResolvedValueType.MEDIA];
   const resultResult = result(image, items1);
   const obj2 = { style: tmp.preview, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: items6 };
   const obj3 = { style: tmp.contentColumn, children: closure_8(View, obj4) };
@@ -154,7 +154,7 @@ export default function UserProfileApplicationWidgetPreview(applicationId) {
     }
     if (tmp23Result) {
       const obj16 = { style: tmp.imageSkeleton };
-      tmp23Result = tmp23(tmp8(14933).ImageSkeleton, obj16);
+      tmp23Result = tmp23(tmp8(14977).ImageSkeleton, obj16);
     }
     const items7 = [tmp23Result, ];
     let tmp23Result5 = null != resultResult;
@@ -162,7 +162,7 @@ export default function UserProfileApplicationWidgetPreview(applicationId) {
       const obj17 = { style: tmp.heroImage, onLayout: callback, children: tmp23Result4 };
       if (tmp23Result4) {
         size = { media: resultResult.media, width: tmp3, height: tmp5, fillContainer: true };
-        tmp23Result4 = tmp23(tmp11(14936), size);
+        tmp23Result4 = tmp23(tmp11(14980), size);
       }
       tmp23Result5 = tmp23(tmp22, obj17);
     }
@@ -174,10 +174,10 @@ export default function UserProfileApplicationWidgetPreview(applicationId) {
     if (null != resultResult) {
       const obj20 = { source: obj21, style: tmp.containedImage, resizeMode: "contain" };
       obj21 = { uri: resultResult.media.url };
-      tmp23Result6 = tmp23(tmp11(5903), obj20);
+      tmp23Result6 = tmp23(tmp11(5904), obj20);
     } else {
       const obj22 = { style: tmp.containedImageSkeleton };
-      tmp23Result6 = tmp23(tmp8(14933).ImageSkeleton, obj22);
+      tmp23Result6 = tmp23(tmp8(14977).ImageSkeleton, obj22);
     }
     tmp23Result7 = tmp23(tmp22, obj19);
   }

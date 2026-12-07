@@ -1,16 +1,16 @@
-// Module ID: 9789
-// Function ID: 9790
+// Module ID: 9790
+// Function ID: 9791
 // Name: PlayableTypes
-// Dependencies: [9775, 2]
+// Dependencies: [9776, 2]
 // Exports: playableCtaFromServer, playableFromServer
 
-// Module 9789 (PlayableTypes)
-import AssetUtils from "AssetUtils" /* 9775 */;
+// Module 9790 (PlayableTypes)
+import AssetUtils from "AssetUtils" /* 9776 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/PlayableTypes.tsx");
 
-export const PlayableTimerPauseReason = { COACHMARK: "COACHMARK", EXTERNAL_LINK: "EXTERNAL_LINK" };
+export const PlayableTimerPauseReason = { COACHMARK: "COACHMARK", EXTERNAL_LINK: "EXTERNAL_LINK", LOADING: "LOADING" };
 export function playableCtaFromServer(url) {
   let tmp;
   let tmp2;

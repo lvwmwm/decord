@@ -1,11 +1,11 @@
-// Module ID: 16230
-// Function ID: 16231
+// Module ID: 16286
+// Function ID: 16287
 // Name: unavailableCommand
-// Dependencies: [1071, 7732, 2]
+// Dependencies: [1071, 7733, 2]
 
-// Module 16230 (unavailableCommand)
+// Module 16286 (unavailableCommand)
 import Constants from "Constants" /* 1071 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
 import size from "module_2" /* 2 */;
 
 const RPCErrors = Constants.RPCErrors;

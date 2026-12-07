@@ -1,17 +1,17 @@
-// Module ID: 16261
-// Function ID: 16262
+// Module ID: 16318
+// Function ID: 16319
 // Name: providers
-// Dependencies: [5, 7418, 5865, 1071, 2149, 1082, 7632, 7732, 14201, 14204, 7420, 572, 1108, 7850, 2]
+// Dependencies: [5, 7419, 5866, 1071, 2149, 1082, 7633, 7733, 14245, 14248, 7421, 16297, 572, 1108, 7851, 2]
 
-// Module 16261 (providers)
+// Module 16318 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7632 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14201 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7633 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
-import Constants_mod from "Constants" /* 5865 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import Constants_mod from "Constants" /* 5866 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2149 */;
 import Constants_mod4 from "Constants" /* 1082 */;
@@ -130,11 +130,12 @@ obj2 = {
     ({ signal: require, socket, args } = arg0);
     const provider = args.provider;
     const connection_redirect = args.connection_redirect;
-    let tmp = connection_redirect;
+    let tmp2 = connection_redirect;
+    let tmp = require;
     let obj = require("RPCHelpers");
     let result = obj.validatePostMessageTransport(socket.transport);
     let obj2 = require("RPCHelpers");
-    const tmp4 = provider;
+    const tmp5 = provider;
     const validateApplicationResult = obj2.validateApplication(socket.application);
     let obj3 = provider(connection_redirect[10]);
     value = obj3.get(provider);
@@ -144,22 +145,24 @@ obj2 = {
       const self7 = this;
       const self8 = this;
       const obj4 = { errorCode: constants.INVALID_PROVIDER };
-      const tmp4Result = tmp4(tmp[7]);
-      const tmp4Result1 = new tmp4Result(obj4, "Platform not found for provider \"" + provider + "\"");
-      throw tmp4Result1;
+      const tmp5Result = tmp5(tmp2[7]);
+      const tmp5Result1 = new tmp5Result(obj4, "Platform not found for provider \"" + provider + "\"");
+      throw tmp5Result1;
     } else if (provider !== constants2.AMAZON_MUSIC) {
       const self5 = this;
       const str2 = "Command not available for this application";
       const self6 = this;
       const obj5 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
-      const tmp16 = new tmp4(tmp[7])(obj5, "Command not available for this application");
-      throw tmp16;
+      const tmp18 = new tmp5(tmp2[7])(obj5, "Command not available for this application");
+      throw tmp18;
     } else if (set.has(validateApplicationResult)) {
       let promise;
       const account = ConnectedAccountsStore.getAccount(null, provider);
       if (null != account) {
         promise = refreshProviderAccessToken(value.type, account.id);
       } else {
+        const tmpResult = tmp(tmp2[11]);
+        const result1 = tmpResult.validateSocketFrameVisible(socket);
         const self3 = this;
         const self4 = this;
         promise = new Promise((arg0, arg1) => {
@@ -213,24 +216,24 @@ obj2 = {
           } else {
             let tmp = provider;
             let tmp2 = connection_redirect;
-            let obj2 = provider(connection_redirect[11]);
+            let obj2 = provider(connection_redirect[12]);
             const subscription = obj2.subscribe("USER_CONNECTIONS_UPDATE", handleConnectionsUpdate);
             let ComponentDispatch = require("ComponentDispatchUtils").ComponentDispatch;
             const subscription1 = ComponentDispatch.subscribe(constants2.CONNECTIONS_CALLBACK_ERROR, handleConnectionsCallbackError);
             const listener = obj.addEventListener("abort", handleSocketDisconnected, { once: true });
             const obj3 = { platformType: handleConnectionsCallbackError.type, location: constants.ACTIVITY_RPC, successRedirect: handleConnectionsUpdate };
-            provider(connection_redirect[13])(obj3);
+            provider(connection_redirect[14])(obj3);
           }
         });
       }
       return promise;
     } else {
+      const obj6 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
       const self = this;
       const str = "Command not available for this application";
       const self2 = this;
-      const obj6 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
-      const tmp8 = new tmp4(tmp[7])(obj6, "Command not available for this application");
-      throw tmp8;
+      const tmp9 = new tmp5(tmp2[7])(obj6, "Command not available for this application");
+      throw tmp9;
     }
   }
 };

@@ -1,11 +1,11 @@
-// Module ID: 9399
-// Function ID: 9400
+// Module ID: 9400
+// Function ID: 9401
 // Name: useGameProfileSummaryExpansion
-// Dependencies: [32, 19, 9336, 2]
+// Dependencies: [32, 19, 9337, 2]
 // Exports: useGameProfileSummaryExpansion
 
-// Module 9399 (useGameProfileSummaryExpansion)
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
+// Module 9400 (useGameProfileSummaryExpansion)
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

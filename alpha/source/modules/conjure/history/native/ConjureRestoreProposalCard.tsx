@@ -1,16 +1,16 @@
-// Module ID: 19220
-// Function ID: 19221
+// Module ID: 19265
+// Function ID: 19266
 // Name: ConjureRestoreProposalCard
-// Dependencies: [19, 21, 18969, 18908, 5706, 5707, 1113, 4338, 5721, 2]
+// Dependencies: [19, 21, 19014, 18953, 5707, 5708, 1113, 4338, 5722, 2]
 // Exports: default
 
-// Module 19220 (ConjureRestoreProposalCard)
+// Module 19265 (ConjureRestoreProposalCard)
 import intl3 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18908 */;
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 18969 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18953 */;
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19014 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -41,14 +41,14 @@ export default function ConjureRestoreProposalCard(arg0) {
   let tmp3Result = null;
   if (null != relative) {
     const obj4 = { variant: "body-sm/normal", color: "text-muted", children: relative };
-    tmp3Result = tmp3(tmp(5707).Text, obj4);
+    tmp3Result = tmp3(tmp(5708).Text, obj4);
   }
   items1[1] = tmp3Result;
   items[1] = React3(Stack2, { direction: "vertical", spacing: 4, children: items1 });
   let tmp3Result2 = null;
   if (null != onRestore) {
     const obj5 = { text: intl2.string(_modDef4338.H8Jfhu), variant: "secondary", onPress: onRestore };
-    const Button = tmp(5721).Button;
+    const Button = tmp(5722).Button;
     intl2 = tmp(1113).intl;
     tmp3Result2 = tmp3(Button, obj5);
   }

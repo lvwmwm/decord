@@ -1,9 +1,9 @@
-// Module ID: 10959
-// Function ID: 10960
+// Module ID: 10996
+// Function ID: 10997
 // Name: ApplicationCommandsConstants
 // Dependencies: [1381, 2]
 
-// Module 10959 (ApplicationCommandsConstants)
+// Module 10996 (ApplicationCommandsConstants)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

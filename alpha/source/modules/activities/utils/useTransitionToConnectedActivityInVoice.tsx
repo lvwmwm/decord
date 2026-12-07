@@ -1,10 +1,10 @@
-// Module ID: 19846
-// Function ID: 19847
+// Module ID: 19896
+// Function ID: 19897
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5035, 5089, 1071, 5107, 11694, 12138, 9848, 1108, 2]
+// Dependencies: [5, 19, 5035, 5089, 1071, 5107, 11731, 12175, 9849, 1108, 2]
 // Exports: default
 
-// Module 19846 (useTransitionToConnectedActivityInVoice)
+// Module 19896 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

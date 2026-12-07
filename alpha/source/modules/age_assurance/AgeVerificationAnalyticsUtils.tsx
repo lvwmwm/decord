@@ -1,13 +1,13 @@
-// Module ID: 5843
-// Function ID: 5844
+// Module ID: 5844
+// Function ID: 5845
 // Name: AgeVerificationAnalyticsUtils
-// Dependencies: [5035, 1071, 1258, 2, 5844]
+// Dependencies: [5035, 1071, 1258, 2, 5845]
 // Exports: trackAgeVerificationDmClicked, trackAgeVerificationModalClicked, trackAgeVerificationModalViewed, trackAgeVerificationToastViewed, trackNsfwSpaceWarningModalClicked, trackNsfwSpaceWarningModalViewed
 
-// Module 5843 (AgeVerificationAnalyticsUtils)
+// Module 5844 (AgeVerificationAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NsfwSpaceWarningModalType from "NsfwSpaceWarningModalType" /* 5844 */;
+import NsfwSpaceWarningModalType from "NsfwSpaceWarningModalType" /* 5845 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 

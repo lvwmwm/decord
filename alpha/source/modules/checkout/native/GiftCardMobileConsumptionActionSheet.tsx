@@ -1,16 +1,16 @@
-// Module ID: 13958
-// Function ID: 13959
+// Module ID: 14002
+// Function ID: 14003
 // Name: GiftCardMobileConsumptionActionSheet
-// Dependencies: [19, 17, 5032, 21, 5186, 575, 1633, 5616, 7595, 5706, 13959, 5707, 1113, 2512, 5721, 2]
+// Dependencies: [19, 17, 5032, 21, 5186, 575, 1633, 5617, 7596, 5707, 14003, 5708, 1113, 2512, 5722, 2]
 // Exports: default
 
-// Module 13958 (GiftCardMobileConsumptionActionSheet)
+// Module 14002 (GiftCardMobileConsumptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef2512 from "module_2512" /* 2512 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -84,14 +84,14 @@ export default function GiftCardMobileConsumptionActionSheet(markAsDismissed) {
   };
   obj2 = { style: items2, children: closure_7(Stack, obj3) };
   items2 = [tmp.container, { paddingBottom: bottom }];
-  const BottomSheet = markAsDismissed(7595).BottomSheet;
+  const BottomSheet = markAsDismissed(7596).BottomSheet;
   obj3 = { spacing: nativeDefault.space.PX_16, children: items3 };
-  Stack = markAsDismissed(5706).Stack;
+  Stack = markAsDismissed(5707).Stack;
   items3 = [, , ];
-  const obj4 = { style: tmp.illustration, children: closure_6(markAsDismissed(13959).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }) };
+  const obj4 = { style: tmp.illustration, children: closure_6(markAsDismissed(14003).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }) };
   items3[0] = closure_6(View, obj4);
   const obj5 = { variant: "body-md/medium", color: "text-default", style: tmp.body, children: intl.string(_modDef2512.V3DI1E) };
-  const Text = markAsDismissed(5707).Text;
+  const Text = markAsDismissed(5708).Text;
   intl = markAsDismissed(1113).intl;
   items3[1] = closure_6(Text, obj5);
   const obj6 = {
@@ -103,7 +103,7 @@ export default function GiftCardMobileConsumptionActionSheet(markAsDismissed) {
       return closure_3(ContentDismissActionType.USER_DISMISS);
     }
   };
-  const Button = markAsDismissed(5721).Button;
+  const Button = markAsDismissed(5722).Button;
   intl2 = markAsDismissed(1113).intl;
   items3[2] = closure_6(Button, obj6);
   return closure_6(BottomSheet, obj);

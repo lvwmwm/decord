@@ -1,0 +1,10 @@
+// Module ID: 10513
+// Function ID: 10514
+// Name: AssetRegistry
+// Dependencies: [1119]
+
+// Module 10513 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1119 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest", scales: [1], hash: "1544f0c7c52bc2fc38b95f623748782c", name: "chest-idle", type: "lottiejson" });

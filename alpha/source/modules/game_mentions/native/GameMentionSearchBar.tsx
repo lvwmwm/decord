@@ -1,15 +1,15 @@
-// Module ID: 13253
-// Function ID: 13254
+// Module ID: 13297
+// Function ID: 13298
 // Name: GameMentionSearchBar
-// Dependencies: [19, 17, 21, 5186, 575, 13239, 7859, 5707, 1113, 8182, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 13282, 7860, 5708, 1113, 8183, 2]
 
-// Module 13253 (GameMentionSearchBar)
+// Module 13297 (GameMentionSearchBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GameControllerIcon from "GameControllerIcon" /* 7859 */;
-import _mod8182 from "module_8182" /* 8182 */;
-import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13239 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GameControllerIcon from "GameControllerIcon" /* 7860 */;
+import _mod8183 from "module_8183" /* 8183 */;
+import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13282 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -61,7 +61,7 @@ const memoResult = react.memo(function GameMentionSearchBar(error) {
   items1[1] = _false(Text2, obj5);
   items2 = [React3(View, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = _false(_mod8182.FormDivider, obj7);
+  items2[1] = _false(_mod8183.FormDivider, obj7);
   return React3(View, obj);
 });
 const result = size.fileFinishedImporting("modules/game_mentions/native/GameMentionSearchBar.tsx");

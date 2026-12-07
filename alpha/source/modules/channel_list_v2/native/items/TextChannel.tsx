@@ -1,25 +1,25 @@
-// Module ID: 18333
-// Function ID: 18334
+// Module ID: 18373
+// Function ID: 18374
 // Name: TextChannel
-// Dependencies: [19, 17, 5034, 5090, 5035, 5118, 5379, 6045, 5744, 21, 5186, 575, 18230, 6742, 6697, 13224, 504, 6680, 7952, 18334, 5747, 1111, 10570, 18229, 12139, 13744, 18336, 10850, 5803, 9185, 5707, 6653, 13225, 9091, 18338, 18339, 2]
+// Dependencies: [19, 17, 5034, 5090, 5035, 5118, 5379, 6046, 5745, 21, 5186, 575, 18270, 6743, 6698, 13267, 504, 6681, 7953, 18374, 5748, 1111, 10606, 18269, 12176, 13788, 18376, 10886, 5804, 9186, 5708, 6654, 13268, 9092, 18378, 18379, 2]
 
-// Module 18333 (TextChannel)
+// Module 18373 (TextChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1111 */;
-import transitionToChannel2 from "transitionToChannel" /* 5747 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6680 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18334 */;
+import transitionToChannel2 from "transitionToChannel" /* 5748 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6681 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18374 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import GatedChannelStore from "GatedChannelStore" /* 5090 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

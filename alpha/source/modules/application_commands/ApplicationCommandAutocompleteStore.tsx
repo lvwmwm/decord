@@ -1,15 +1,15 @@
-// Module ID: 8236
-// Function ID: 8237
+// Module ID: 8237
+// Function ID: 8238
 // Name: ApplicationCommandAutocompleteStore
-// Dependencies: [8237, 1071, 1381, 2122, 5567, 504, 572, 2]
+// Dependencies: [8238, 1071, 1381, 2122, 5567, 504, 572, 2]
 
-// Module 8236 (ApplicationCommandAutocompleteStore)
+// Module 8237 (ApplicationCommandAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8237 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8238 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

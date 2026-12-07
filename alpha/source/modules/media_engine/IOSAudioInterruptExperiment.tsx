@@ -1,10 +1,10 @@
-// Module ID: 15910
-// Function ID: 15911
+// Module ID: 15966
+// Function ID: 15967
 // Name: IOSAudioInterruptExperiment
 // Dependencies: [1454, 2]
 // Exports: getIOSAudioInterruptExperimentConfig
 
-// Module 15910 (IOSAudioInterruptExperiment)
+// Module 15966 (IOSAudioInterruptExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

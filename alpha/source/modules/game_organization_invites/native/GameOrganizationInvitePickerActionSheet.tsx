@@ -1,21 +1,21 @@
-// Module ID: 12049
-// Function ID: 12050
+// Module ID: 12086
+// Function ID: 12087
 // Name: GameOrganizationInvitePickerActionSheet
-// Dependencies: [19, 17, 11451, 21, 5186, 575, 5706, 5903, 7623, 5707, 6890, 12050, 12061, 5714, 1266, 1113, 2678, 7650, 5242, 2]
+// Dependencies: [19, 17, 11488, 21, 5186, 575, 5707, 5904, 7624, 5708, 6891, 12087, 12098, 5715, 1266, 1113, 2678, 7651, 5242, 2]
 // Exports: default
 
-// Module 12049 (GameOrganizationInvitePickerActionSheet)
+// Module 12086 (GameOrganizationInvitePickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2678 from "module_2678" /* 2678 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5714 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11451 */;
-import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12050 */;
-import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12061 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5715 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11488 */;
+import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12087 */;
+import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12098 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -30,7 +30,7 @@ let obj3;
 let obj4;
 let size;
 let tmp5;
-const AssetRegistryDefault = tmp5(7623);
+const AssetRegistryDefault = tmp5(7624);
 function GameSection(arg0) {
   let gameOrganizations;
   let group;
@@ -68,7 +68,7 @@ function GameSection(arg0) {
     })
   };
   gameOrganizations = group.gameOrganizations;
-  const TableRowGroup = tmp3(6890).TableRowGroup;
+  const TableRowGroup = tmp3(6891).TableRowGroup;
   items1[1] = closure_5(TableRowGroup, obj6);
   return closure_6(Stack, obj);
 }
@@ -123,7 +123,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       const obj2 = { variant: "body-sm/medium", color: "text-muted", style: items, children: intl2.string(userId(1113).t.fEptJP) };
       items = [, ];
       ({ centeredText: arr2[0], status: arr2[1] } = tmp);
-      const Text2 = tmp6(5707).Text;
+      const Text2 = tmp6(5708).Text;
       intl2 = tmp6(1113).intl;
       tmp13 = closure_5(Text2, obj2);
       tmp11 = closure_5;
@@ -138,7 +138,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     const obj4 = { variant: "body-sm/medium", color: "text-muted", style: items1, children: intl.string(_modDef2678.v7A3HG) };
     items1 = [, ];
     ({ centeredText: arr[0], status: arr[1] } = tmp);
-    const Text = tmp6(5707).Text;
+    const Text = tmp6(5708).Text;
     intl = tmp6(1113).intl;
     tmp9 = closure_5(Text, obj4);
     tmp8 = closure_5;
@@ -152,20 +152,20 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
           return hasOwnProperty(GameSection, obj, group.application.id);
         })
     };
-    const Stack = tmp6(5706).Stack;
+    const Stack = tmp6(5707).Stack;
     tmp9 = closure_5(Stack, obj5);
   }
   const obj6 = { scrollable: true, dismissAccessibilityLabel: intl3.string(userId(1113).t.cpT0Cq), header: tmp15(Stack2, obj7), children: tmp9 };
-  const ActionSheet = tmp6(7650).ActionSheet;
+  const ActionSheet = tmp6(7651).ActionSheet;
   intl3 = tmp6(1113).intl;
   obj7 = { spacing: nativeDefault.space.PX_4, style: tmp.header, children: items2 };
-  Stack2 = tmp6(5706).Stack;
+  Stack2 = tmp6(5707).Stack;
   const obj8 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl4.string(_modDef2678["v5/qxX"]) };
-  const Heading = tmp6(5707).Heading;
+  const Heading = tmp6(5708).Heading;
   intl4 = tmp6(1113).intl;
   items2 = [tmp8(Heading, obj8), ];
   const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: formatToPlainString(txHfjn, obj10) };
-  const Text3 = tmp6(5707).Text;
+  const Text3 = tmp6(5708).Text;
   const intl5 = tmp6(1113).intl;
   formatToPlainString = intl5.formatToPlainString;
   txHfjn = tmp2(2678).txHfjn;

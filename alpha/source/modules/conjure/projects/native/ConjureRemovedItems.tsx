@@ -1,23 +1,23 @@
-// Module ID: 12374
-// Function ID: 12375
+// Module ID: 12418
+// Function ID: 12419
 // Name: ConjureRemovedItems
-// Dependencies: [19, 17, 21, 5186, 575, 1113, 9224, 6773, 11989, 6741, 5706, 5707, 5248, 6818, 4338, 6890, 6798, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1113, 9225, 6774, 12026, 6742, 5707, 5708, 5248, 6819, 4338, 6891, 6799, 2]
 // Exports: ConjureRemoveEverythingField, default, formatWithAppTag
 
-// Module 12374 (ConjureRemovedItems)
+// Module 12418 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import react_native from "react-native" /* 5248 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FolderIcon from "FolderIcon" /* 6741 */;
-import AppsIcon from "AppsIcon" /* 6773 */;
-import TableCheckboxRow2 from "TableCheckboxRow" /* 6798 */;
-import FormCheckbox from "FormCheckbox" /* 6818 */;
-import TableRowGroup2 from "TableRowGroup" /* 6890 */;
-import BotTagDefault from "BotTag" /* 9224 */;
-import RobotIcon from "RobotIcon" /* 11989 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FolderIcon from "FolderIcon" /* 6742 */;
+import AppsIcon from "AppsIcon" /* 6774 */;
+import TableCheckboxRow2 from "TableCheckboxRow" /* 6799 */;
+import FormCheckbox from "FormCheckbox" /* 6819 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import BotTagDefault from "BotTag" /* 9225 */;
+import RobotIcon from "RobotIcon" /* 12026 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -109,7 +109,7 @@ function OptionalItemRow(arg0) {
   }
   obj3 = { direction: "horizontal", spacing: 8, align: "center", children: items };
   const obj4 = { kind: item.kind };
-  Stack = tmp2(5706).Stack;
+  Stack = tmp2(5707).Stack;
   items = [metroRequire(ItemIcon, obj4), , ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.optionalLabel, children: item.label };
   items[1] = metroRequire(Text_Text.Text, obj5);

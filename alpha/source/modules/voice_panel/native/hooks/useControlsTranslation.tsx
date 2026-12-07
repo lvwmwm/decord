@@ -1,15 +1,15 @@
-// Module ID: 19968
-// Function ID: 19969
+// Module ID: 20018
+// Function ID: 20019
 // Name: useControlsTranslation
-// Dependencies: [19, 11548, 11551, 11547, 1658, 5718, 2]
+// Dependencies: [19, 11585, 11588, 11584, 1658, 5719, 2]
 // Exports: default
 
-// Module 19968 (useControlsTranslation)
+// Module 20018 (useControlsTranslation)
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11548 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11551 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11588 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

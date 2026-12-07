@@ -1,15 +1,15 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14544
+// Function ID: 14545
 // Name: GameIcon
-// Dependencies: [19, 17, 21, 5186, 575, 1416, 14501, 6808, 5903, 14502, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1416, 14545, 6809, 5904, 14546, 2]
 // Exports: default
 
-// Module 14500 (GameIcon)
+// Module 14544 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ClanGameplayActivity from "ClanGameplayActivity" /* 14501 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ClanGameplayActivity from "ClanGameplayActivity" /* 14545 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -69,7 +69,7 @@ export default function GameIcon(arg0) {
     if (null != onPress) {
       const obj2 = { style: items1, onPress: callback, children: items2 };
       items1 = [style, tmp.gameIcon];
-      const PressableHighlight = tmp7(6808).PressableHighlight;
+      const PressableHighlight = tmp7(6809).PressableHighlight;
       const obj3 = { style: tmp.gameIconImage, source };
       items2 = [hasOwnProperty(FastImageDefault, obj3), ];
       const tmp13 = metroRequire;
@@ -77,7 +77,7 @@ export default function GameIcon(arg0) {
       if (tmp14Result) {
         const obj4 = { style: tmp.gameIconMask, children: hasOwnProperty(FireIcon2, obj5) };
         obj5 = { style: tmp.fireIcon, color: tmp15(575).unsafe_rawColors.ORANGE_260 };
-        FireIcon2 = tmp7(14502).FireIcon;
+        FireIcon2 = tmp7(14546).FireIcon;
         tmp14Result = tmp14(View, obj4);
       }
       items2[1] = tmp14Result;
@@ -93,7 +93,7 @@ export default function GameIcon(arg0) {
       if (tmp19Result) {
         const obj8 = { style: tmp.gameIconMask, children: hasOwnProperty(FireIcon, obj9) };
         obj9 = { style: tmp.fireIcon, color: tmp20(575).unsafe_rawColors.ORANGE_330 };
-        FireIcon = tmp7(14502).FireIcon;
+        FireIcon = tmp7(14546).FireIcon;
         tmp19Result = tmp19(tmp18, obj8);
       }
       items4[1] = tmp19Result;

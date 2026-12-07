@@ -1,11 +1,11 @@
-// Module ID: 9334
-// Function ID: 9335
+// Module ID: 9335
+// Function ID: 9336
 // Name: useOpenExternalUrlFromGameProfile
-// Dependencies: [32, 5, 19, 7723, 9335, 5891, 2]
+// Dependencies: [32, 5, 19, 7724, 9336, 5892, 2]
 // Exports: default
 
-// Module 9334 (useOpenExternalUrlFromGameProfile)
-import GameUtilsDefault from "GameUtils" /* 7723 */;
+// Module 9335 (useOpenExternalUrlFromGameProfile)
+import GameUtilsDefault from "GameUtils" /* 7724 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

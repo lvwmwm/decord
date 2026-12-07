@@ -1,10 +1,10 @@
-// Module ID: 18927
-// Function ID: 18928
+// Module ID: 18972
+// Function ID: 18973
 // Name: conjureLinkifyBareDomains
 // Dependencies: [2]
 // Exports: linkifyBareDomains
 
-// Module 18927 (conjureLinkifyBareDomains)
+// Module 18972 (conjureLinkifyBareDomains)
 import size from "module_2" /* 2 */;
 
 function linkifyToken(arg0) {

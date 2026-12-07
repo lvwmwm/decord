@@ -1,10 +1,10 @@
-// Module ID: 18871
-// Function ID: 18872
+// Module ID: 18916
+// Function ID: 18917
 // Name: conjurePublishReview
-// Dependencies: [5371, 4338, 1113, 10747, 2]
+// Dependencies: [5371, 4338, 1113, 10783, 2]
 // Exports: conjureAddedSurfaces, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 18871 (conjurePublishReview)
+// Module 18916 (conjurePublishReview)
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
@@ -90,7 +90,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
     tmp = null;
     if (true !== publishStatus.safetyHold) {
       let str2 = "first_publish";
-      const obj = _Set1(10747);
+      const obj = _Set1(10783);
       if (obj.isConjureLive(publishStatus.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;

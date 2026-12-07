@@ -1,9 +1,9 @@
-// Module ID: 15155
-// Function ID: 15156
+// Module ID: 15199
+// Function ID: 15200
 // Name: PremiumOrbsDeliveredModalExperiment
 // Dependencies: [1454, 2]
 
-// Module 15155 (PremiumOrbsDeliveredModalExperiment)
+// Module 15199 (PremiumOrbsDeliveredModalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 17900
+// Function ID: 17901
 // Name: UserSettingsDesignSystemAnimatedAsset
-// Dependencies: [32, 19, 17, 21, 17852, 575, 5186, 5707, 5200, 5706, 5721, 6890, 6799, 5616, 17860, 2124, 7653, 1361, 17855, 17856, 6888, 6891, 2]
+// Dependencies: [32, 19, 17, 21, 17901, 575, 5186, 5708, 5200, 5707, 5722, 6891, 6800, 5617, 17909, 2124, 7654, 1361, 17904, 17905, 6889, 6892, 2]
 // Exports: default
 
-// Module 17851 (UserSettingsDesignSystemAnimatedAsset)
+// Module 17900 (UserSettingsDesignSystemAnimatedAsset)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6888 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import valuesAll from "values" /* 17852 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6889 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import valuesAll from "values" /* 17901 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -272,7 +272,7 @@ function AnimationPlayground(arg0) {
           closure_1_0(arg0);
         }
       };
-      const tmp2 = asyncRequire(17860, dependencyMap.paths);
+      const tmp2 = asyncRequire(17909, dependencyMap.paths);
       openLazy(tmp2, UserSettingsDesignSystemAnimatedAssetPicker, obj);
     }
   };
@@ -345,9 +345,9 @@ let c10 = "Asset default";
 const UserSettingsDesignSystemAnimatedAssetPicker = "UserSettingsDesignSystemAnimatedAssetPicker";
 let closure_12 = { "100%": "100%", "75%": "75%", "50%": "50%" };
 let closure_13 = { "Fill the width": {}, "Width 50%": { width: "50%" }, "Width 200": { width: 200 }, "Height 120": { height: 120 }, "300 \u00d7 300": { width: 300, height: 300 }, "340 \u00d7 120": { width: 340, height: 120 } };
-let closure_14 = { "Asset's own": "colors", "1/1": -230553037, "16/9": -1627389152, "4/3": 1358955143, "9/16": 1359040162 };
+let closure_14 = { "Asset's own": "colors", "1/1": "16/9", "16/9": "VOICE_STATE_CREATE", "4/3": "SUBSCRIPTIONS", "9/16": "useQuestDockQuest" };
 let items = ["Asset default", "center", "top", "bottom", "left", "right", "top-left", "top-right", "bottom-left", "bottom-right"];
-let obj = { "Asset default": "colors", Transparent: "#5865f2", "Opaque #5865f2": "hasMentions", "Translucent #5865f280": "ZodPromise", "Translucent red #ff000080": "Warning", "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
+let obj = { "Asset default": "colors", Transparent: null, "Opaque #5865f2": null, "Translucent #5865f280": null, "Translucent red #ff000080": null, "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
 let createStyles = createStyles_mod;
 let obj2 = { container: obj3, stage: obj4, greyStage: obj5, measure: { alignItems: "flex-start" }, boxEdge: rect };
 obj3 = { padding: nativeDefault.space.PX_16 };

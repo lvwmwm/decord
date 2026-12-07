@@ -1,19 +1,19 @@
-// Module ID: 8487
-// Function ID: 8488
+// Module ID: 8488
+// Function ID: 8489
 // Name: GuildAlertModeSystemMessage
-// Dependencies: [5035, 5186, 575, 8395, 8402, 8404, 1113, 8488, 8406, 1419, 1416, 2]
+// Dependencies: [5035, 5186, 575, 8396, 8403, 8405, 1113, 8489, 8407, 1419, 1416, 2]
 // Exports: createGuildAlertModeDisabledSystemMessage, createGuildAlertModeEnabledSystemMessage
 
-// Module 8487 (GuildAlertModeSystemMessage)
+// Module 8488 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8395 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8488 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8396 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8489 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ export function createGuildAlertModeEnabledSystemMessage(roleStyle) {
   }
   const obj3 = { content: intl.formatToParts(intl3.t.ig55n6, obj2), username: intl2.string(intl3.t.hG1StD), usernameColor: automodUsernameColor, avatarURL: ensureAvatarSource(makeSource(tmp5Result4.getAutomodAvatarURL())).uri };
   const tmp10 = getTagPropertiesDefault({ message, channel, isSystemDM: true, colors: tmp3 });
-  const merged = Object.assign(tmp(8406)(roleStyle));
+  const merged = Object.assign(tmp(8407)(roleStyle));
   intl = tmp5(1113).intl;
   intl2 = tmp5(1113).intl;
   if (automodUsernameColor == null) {

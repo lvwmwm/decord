@@ -1,14 +1,14 @@
-// Module ID: 17102
-// Function ID: 17103
+// Module ID: 17151
+// Function ID: 17152
 // Name: QuestModalContentCloudBackground
-// Dependencies: [19, 17, 21, 5186, 5208, 5995, 5734, 5903, 17103, 17104, 2]
+// Dependencies: [19, 17, 21, 5186, 5208, 5996, 5735, 5904, 17152, 17153, 2]
 // Exports: default
 
-// Module 17102 (QuestModalContentCloudBackground)
+// Module 17151 (QuestModalContentCloudBackground)
 import themes from "themes" /* 5208 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useTheme from "useTheme" /* 5995 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useTheme from "useTheme" /* 5996 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -92,7 +92,7 @@ export default function QuestModalContentCloudBackground(align) {
     tmp9 = tmp7;
   }
   items1 = [tmp7Result, ];
-  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17103 : 17104), resizeMode: str2 };
+  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17152 : 17153), resizeMode: str2 };
   items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
   const tmp12 = FastImageDefault;
   items1[1] = tmp9(tmp12, obj5);

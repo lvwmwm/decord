@@ -1,20 +1,20 @@
-// Module ID: 7398
-// Function ID: 7399
+// Module ID: 7399
+// Function ID: 7400
 // Name: TextAreaField
-// Dependencies: [19, 17, 21, 5186, 575, 5698, 5745, 6932, 6920, 5351, 7399, 1113, 6935, 7260, 5707, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5699, 5746, 6933, 6921, 5351, 7400, 1113, 6936, 7261, 5708, 2]
 // Exports: TextAreaField
 
-// Module 7398 (TextAreaField)
+// Module 7399 (TextAreaField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 5351 */;
-import useToken from "useToken" /* 5698 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
-import useTextField from "useTextField" /* 6920 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 6932 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 7260 */;
-import useCharacterLimitAnnouncement2 from "useCharacterLimitAnnouncement" /* 7399 */;
+import useToken from "useToken" /* 5699 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import useTextField from "useTextField" /* 6921 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 6933 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 7261 */;
+import useCharacterLimitAnnouncement2 from "useCharacterLimitAnnouncement" /* 7400 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -81,10 +81,10 @@ export function TextAreaField(ref) {
   intl = tmp2(1113).intl;
   const characterLimitAnnouncement = useCharacterLimitAnnouncement(obj3);
   const obj4 = { isFocused, children: items1 };
-  const InputFieldContainer = tmp2(6932).InputFieldContainer;
+  const InputFieldContainer = tmp2(6933).InputFieldContainer;
   const merged1 = Object.assign(merged);
   const obj5 = { ref: innerRef, style: items, placeholderTextColor: inputStyles.placeholderText.color, multiline: true };
-  const NativeTextInput = tmp2(6935).NativeTextInput;
+  const NativeTextInput = tmp2(6936).NativeTextInput;
   const propsForNativeTextInput = _objectWithoutProperties.propsForNativeTextInput;
   _objectWithoutProperties;
   const tmp2Result14 = native;
@@ -99,7 +99,7 @@ export function TextAreaField(ref) {
     let str3 = "text-muted";
     let str = "text-muted";
     const obj6 = { style: tmp6.maxLengthIndicator, children: React3(Text, obj7) };
-    Text = tmp2(5707).Text;
+    Text = tmp2(5708).Text;
     const tmp20 = View;
     if (null != maxLength) {
       str = str3;

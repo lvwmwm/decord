@@ -1,14 +1,14 @@
-// Module ID: 20498
-// Function ID: 20499
+// Module ID: 20548
+// Function ID: 20549
 // Name: GuildSettingsModalIntegrationBotPermissions
-// Dependencies: [19, 21, 5186, 575, 20494, 20490, 1113, 1505, 20468, 6827, 8182, 5706, 7352, 2]
+// Dependencies: [19, 21, 5186, 575, 20544, 20540, 1113, 1505, 20518, 6828, 8183, 5707, 7353, 2]
 // Exports: default
 
-// Module 20498 (GuildSettingsModalIntegrationBotPermissions)
+// Module 20548 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20490 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20494 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20540 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20544 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -67,9 +67,9 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   const tmp = closure_7();
   let obj = navigation(1505);
   navigation = obj.useNavigation();
-  ({ guild, integration } = name(20468)(applicationId));
+  ({ guild, integration } = name(20518)(applicationId));
   let application;
-  name(20468)(applicationId);
+  name(20518)(applicationId);
   const tmp5 = name;
   if (integration != null) {
     application = integration.application;
@@ -99,11 +99,11 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj2 = { children: items2 };
       const obj3 = { style: tmp.form, contentContainerStyle: items1, children: closure_4(Stack, obj4) };
       items1 = [tmp.formContent, contentContainerStyle];
-      const Form = tmp2(8182).Form;
+      const Form = tmp2(8183).Form;
       obj4 = { spacing: tmp5(575).space.PX_24, children: closure_4(BotPermissions, obj5) };
-      Stack = tmp2(5706).Stack;
+      Stack = tmp2(5707).Stack;
       obj5 = { guild, application };
-      items2 = [closure_4(Form, obj3), closure_4(navigation(7352).NavScrim, {})];
+      items2 = [closure_4(Form, obj3), closure_4(navigation(7353).NavScrim, {})];
       tmp10 = closure_6(closure_5, obj2);
     }
   }

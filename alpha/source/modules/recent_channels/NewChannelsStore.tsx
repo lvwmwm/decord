@@ -1,24 +1,24 @@
-// Module ID: 9724
-// Function ID: 9725
+// Module ID: 9725
+// Function ID: 9726
 // Name: NewChannelsStore
-// Dependencies: [1233, 502, 5035, 5116, 5098, 5057, 5379, 6045, 1071, 1088, 8240, 7554, 11, 504, 5877, 572, 2]
+// Dependencies: [1233, 502, 5035, 5116, 5098, 5057, 5379, 6046, 1071, 1088, 8241, 7555, 11, 504, 5878, 572, 2]
 
-// Module 9724 (NewChannelsStore)
+// Module 9725 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import NSFWContentGate from "NSFWContentGate" /* 5877 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8240 */;
+import NSFWContentGate from "NSFWContentGate" /* 5878 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8241 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -142,11 +142,11 @@ function pruneNewChannels() {
   const obj = SnowflakeUtilsDefault;
   const keys = obj.keys(closure_16);
   const item = keys.forEach((item) => {
-    const f129014 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
+    const f129121 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
     let closure_0 = item;
     const items = [...closure_16[item]];
-    closure_16[item] = new Set(items.filter(f129014));
-    new Set(items.filter(f129014));
+    closure_16[item] = new Set(items.filter(f129121));
+    new Set(items.filter(f129121));
   });
 }
 let closure_7 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;

@@ -1,16 +1,16 @@
-// Module ID: 5732
-// Function ID: 5733
+// Module ID: 5733
+// Function ID: 5734
 // Name: ButtonShine
-// Dependencies: [32, 19, 21, 5727, 671, 5193, 1658, 5733, 5186, 2]
+// Dependencies: [32, 19, 21, 5728, 671, 5193, 1658, 5734, 5186, 2]
 // Exports: ButtonShine
 
-// Module 5732 (ButtonShine)
+// Module 5733 (ButtonShine)
 import Fragment from "Fragment" /* 21 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import shared from "shared" /* 5193 */;
-import ButtonHooks from "ButtonHooks" /* 5727 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import ButtonHooks from "ButtonHooks" /* 5728 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;

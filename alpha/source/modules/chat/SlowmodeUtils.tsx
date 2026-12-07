@@ -1,10 +1,10 @@
-// Module ID: 8971
-// Function ID: 8972
+// Module ID: 8972
+// Function ID: 8973
 // Name: SlowmodeUtils
 // Dependencies: [5118, 1071, 504, 1113, 1088, 2174, 2]
 // Exports: canBypassSlowmode, canBypassSlowmodeHelper, getSlowmodeDescription, getSlowmodeIndicatorText, getSlowmodeTooltipLabel, useCanBypassSlowmode
 
-// Module 8971 (SlowmodeUtils)
+// Module 8972 (SlowmodeUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1113 */;

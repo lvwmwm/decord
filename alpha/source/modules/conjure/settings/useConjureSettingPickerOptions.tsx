@@ -1,16 +1,13 @@
-// Module ID: 18911
-// Function ID: 18912
+// Module ID: 18956
+// Function ID: 18957
 // Name: useConjureSettingPickerOptions
-// Dependencies: [32, 19, 5116, 5057, 5128, 5243, 1389, 5370, 504, 7678, 5371, 1113, 4338, 12, 18912, 5803, 5802, 2]
-// Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, useConjureSettingsServers, withPickCap, withSavedPicks
+// Dependencies: [19, 5116, 5128, 5243, 1389, 5370, 504, 7679, 18957, 5804, 5803, 2]
+// Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 18911 (useConjureSettingPickerOptions)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import ConjureUtils from "ConjureUtils" /* 7678 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+// Module 18956 (useConjureSettingPickerOptions)
+import ConjureUtils from "ConjureUtils" /* 7679 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5057 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import StreamerModeStore from "StreamerModeStore" /* 5243 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -18,21 +15,21 @@ import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, guild, project;
+let _require, dependencyMap;
 
-let closure_11 = [];
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureSettingPickerOptions.tsx");
 
 export default function useConjureSettingPickerOptions(arg0, type) {
   let closure_0;
-  let stateFromStores;
+  let conjureGuildRoles;
   let stateFromStores1;
   _require = arg0;
+  dependencyMap = type;
   const tmp = _require;
   let obj = require("get initialized");
-  const items = [stateFromStores1];
+  const items = [conjureGuildRoles];
   const items1 = [arg0, type.type];
-  stateFromStores = obj.useStateFromStores(items, () => {
+  const stateFromStores = obj.useStateFromStores(items, () => {
     let channels = null;
     if (null != closure_0) {
       channels = null;
@@ -48,24 +45,24 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   if ("role" === type.type) {
     tmp5 = arg0;
   }
-  const conjureGuildRoles = useConjureGuildRoles(tmp5);
+  conjureGuildRoles = useConjureGuildRoles(tmp5);
   let tmp8 = null;
-  const useConjureGuildMemberUsers = tmp(tmp2[14]).useConjureGuildMemberUsers;
-  tmp(stateFromStores[14]);
+  const useConjureGuildMemberUsers = tmp(18957).useConjureGuildMemberUsers;
+  tmp(18957);
   if ("user" === type.type) {
     tmp8 = arg0;
   }
   const conjureGuildMemberUsers = useConjureGuildMemberUsers(tmp8);
-  const items2 = [StreamerModeStore];
-  const tmpResult2 = tmp(stateFromStores[8]);
-  stateFromStores1 = tmpResult2.useStateFromStores(items2, () => StreamerModeStore.hidePersonalInformation);
+  const items2 = [stateFromStores1];
+  const tmpResult2 = tmp(504);
+  stateFromStores1 = tmpResult2.useStateFromStores(items2, () => stateFromStores1.hidePersonalInformation);
   const items3 = [stateFromStores, , , , , , ];
   ({ channel_filter: arr4[1], type: arr4[2] } = type);
   items3[3] = arg0;
   items3[4] = stateFromStores1;
   items3[5] = conjureGuildRoles;
   items3[6] = conjureGuildMemberUsers;
-  return conjureGuildMemberUsers.useMemo(() => {
+  return stateFromStores.useMemo(() => {
     type = type.type;
     if ("channel" === type) {
       let mapped = null;
@@ -74,8 +71,8 @@ export default function useConjureSettingPickerOptions(arg0, type) {
         let result = obj.conjureSettingChannels(tmp4, tmp.channel_filter);
         mapped = result.map((id) => {
           let obj2;
-          const obj = { id: id.id, label: obj2.computeChannelName(id, closure_1_9, closure_1_7) };
-          obj2 = closure_1_0(stateFromStores[15]);
+          const obj = { id: id.id, label: obj2.computeChannelName(id, closure_1_6, conjureGuildMemberUsers) };
+          obj2 = closure_1_0(type[9]);
           return obj;
         });
       }
@@ -86,10 +83,10 @@ export default function useConjureSettingPickerOptions(arg0, type) {
       return conjureGuildMemberUsers.map((id) => {
         let obj3;
         let obj4;
-        const obj = closure_0(stateFromStores[14]);
+        const obj = closure_0(type[8]);
         const result = obj.conjureMemberUsername(id, stateFromStores1);
         const obj2 = { id: id.id, label: obj3.getName(closure_1_0, null, id) };
-        obj3 = closure_0(stateFromStores[16]);
+        obj3 = closure_0(type[10]);
         if ("" === result) {
           obj4 = {};
         } else {
@@ -174,73 +171,12 @@ export function withPickCap(items1, first1) {
 }
 export function useConjureSettingsGuildId(projectId, flag) {
   _require = projectId;
-  let closure_1 = flag;
+  dependencyMap = flag;
+  let obj = require("get initialized");
   const items = [ConjureProjectStore];
   const items1 = [flag, projectId];
-  const obj = require("get initialized");
   return obj.useStateFromStores(items, () => {
-    const obj = projectId(dependencyMap[9]);
-    return obj.conjureSettingsGuildId(project.getProject(projectId), closure_1);
+    const obj = ConjureUtils;
+    return obj.conjureSettingsGuildId(ConjureProjectStore.getProject(projectId), flag);
   }, items1);
-}
-export function useConjureSettingsServers(projectId, flag) {
-  _require = projectId;
-  let obj = require("get initialized");
-  const items = [ConjureProjectStore, GuildStore];
-  const items1 = [projectId];
-  const stateFromStores = obj.useStateFromStores(items, () => {
-    let mapped;
-    project = ConjureProjectStore.getProject(projectId);
-    if (null == project) {
-      mapped = closure_11;
-    } else {
-      let obj = ConjureProjectTypes;
-      const result = obj.conjureProjectServerIds(project);
-      mapped = result.map((guildId) => {
-        let name;
-        const obj = { guildId, name };
-        guild = guild.getGuild(guildId);
-        name = undefined;
-        if (guild != null) {
-          name = guild.name;
-        }
-        if (name == null) {
-          const intl = projectId(closure_1_2[11]).intl;
-          name = intl.string(stateFromStores(closure_1_2[12])["6bhivN"]);
-        }
-        return obj;
-      });
-    }
-    return mapped;
-  }, items1, require("module_12").isEqual);
-  _require = projectId;
-  let closure_1 = flag;
-  const items2 = [ConjureProjectStore];
-  const items3 = [flag, projectId];
-  const obj2 = require("get initialized");
-  const stateFromStores1 = obj2.useStateFromStores(items2, () => {
-    const obj = projectId(dependencyMap[9]);
-    return obj.conjureSettingsGuildId(project.getProject(projectId), closure_1);
-  }, items3);
-  const tmp3 = _slicedToArray(react.useState(null), 2);
-  const items4 = [tmp3[0], stateFromStores1];
-  const tmp4 = tmp3[1];
-  let found = items4.find((item) => {
-    let closure_0 = item;
-    const someResult = null != item && stateFromStores.some((guildId) => guildId.guildId === closure_0);
-    return someResult;
-  });
-  const obj3 = { servers: stateFromStores, serverId: found, setServerId: tmp4 };
-  if (found == null) {
-    const first = stateFromStores[0];
-    let guildId;
-    if (first != null) {
-      guildId = first.guildId;
-    }
-    found = guildId;
-  }
-  if (found == null) {
-    found = null;
-  }
-  return obj3;
 }

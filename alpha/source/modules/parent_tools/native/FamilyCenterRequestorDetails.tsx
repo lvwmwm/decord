@@ -1,16 +1,16 @@
-// Module ID: 16803
-// Function ID: 16804
+// Module ID: 16852
+// Function ID: 16853
 // Name: FamilyCenterRequestorDetails
-// Dependencies: [19, 17, 21, 5186, 1188, 575, 8275, 16772, 5707, 2]
+// Dependencies: [19, 17, 21, 5186, 1188, 575, 8276, 16821, 5708, 2]
 // Exports: default
 
-// Module 16803 (FamilyCenterRequestorDetails)
+// Module 16852 (FamilyCenterRequestorDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useUserLinks from "useUserLinks" /* 8275 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16772 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useUserLinks from "useUserLinks" /* 8276 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16821 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;

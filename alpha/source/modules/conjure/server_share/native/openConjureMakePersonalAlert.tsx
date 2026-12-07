@@ -1,11 +1,11 @@
-// Module ID: 19225
-// Function ID: 19226
+// Module ID: 19270
+// Function ID: 19271
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19226, 5616, 5898, 5633, 1113, 4338, 5706, 19227, 5707, 5629, 2]
+// Dependencies: [5, 19, 21, 19271, 5617, 5899, 5634, 1113, 4338, 5707, 19272, 5708, 5630, 2]
 // Exports: default
 
-// Module 19225 (openConjureMakePersonalAlert)
-import useAlertStore from "useAlertStore" /* 5629 */;
+// Module 19270 (openConjureMakePersonalAlert)
+import useAlertStore from "useAlertStore" /* 5630 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -98,7 +98,7 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19226)(project.project);
+  const tmp3 = obj(19271)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
@@ -107,17 +107,17 @@ function ConjureMakePersonalAlert(project) {
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19227), { rows }), , ];
+  items = [closure_4(obj(19272), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = tmp4(tmp5(5707).Text, obj2);
+    tmp4Result = tmp4(tmp5(5708).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = tmp4(tmp5(5707).Text, obj3);
+    tmp4Result2 = tmp4(tmp5(5708).Text, obj3);
   }
   items[2] = tmp4Result2;
   obj4 = { children: items1 };
@@ -128,11 +128,11 @@ function ConjureMakePersonalAlert(project) {
       return obj(...arguments);
     }
   };
-  const AlertActionButton = tmp5(5633).AlertActionButton;
+  const AlertActionButton = tmp5(5634).AlertActionButton;
   intl2 = tmp5(1113).intl;
   items1 = [tmp4(AlertActionButton, obj5), ];
   let obj6 = { variant: "secondary", text: intl3.string(tmp5(1113).t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5633).AlertActionButton;
+  const AlertActionButton2 = tmp5(5634).AlertActionButton;
   intl3 = tmp5(1113).intl;
   items1[1] = tmp4(AlertActionButton2, obj6);
   return tmp4(AlertModal, obj);

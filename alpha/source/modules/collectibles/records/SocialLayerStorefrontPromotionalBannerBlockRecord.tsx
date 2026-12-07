@@ -1,10 +1,10 @@
-// Module ID: 8321
-// Function ID: 8322
+// Module ID: 8322
+// Function ID: 8323
 // Name: SocialLayerStorefrontPromotionalBannerBlockRecord
-// Dependencies: [8311, 2]
+// Dependencies: [8312, 2]
 
-// Module 8321 (SocialLayerStorefrontPromotionalBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8311 */;
+// Module 8322 (SocialLayerStorefrontPromotionalBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8312 */;
 import size from "module_2" /* 2 */;
 
 class SocialLayerStorefrontPromotionalBannerBlockRecord {

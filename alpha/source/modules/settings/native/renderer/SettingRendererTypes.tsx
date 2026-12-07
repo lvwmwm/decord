@@ -1,9 +1,9 @@
-// Module ID: 19650
-// Function ID: 19651
+// Module ID: 19695
+// Function ID: 19696
 // Name: SettingRendererTypes
 // Dependencies: [2]
 
-// Module 19650 (SettingRendererTypes)
+// Module 19695 (SettingRendererTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/settings/native/renderer/SettingRendererTypes.tsx");

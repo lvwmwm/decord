@@ -1,21 +1,21 @@
-// Module ID: 9343
-// Function ID: 9344
+// Module ID: 9344
+// Function ID: 9345
 // Name: getGameProfileStoreWebsiteData
-// Dependencies: [19, 21, 9339, 9344, 9336, 1113, 9346, 9348, 9350, 9352, 9354, 9358, 2]
+// Dependencies: [19, 21, 9340, 9345, 9337, 1113, 9347, 9349, 9351, 9353, 9355, 9359, 2]
 // Exports: default
 
-// Module 9343 (getGameProfileStoreWebsiteData)
+// Module 9344 (getGameProfileStoreWebsiteData)
 import Fragment from "Fragment" /* 21 */;
 import intl8 from "intl" /* 1113 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9339 */;
-import SteamNeutralIcon from "SteamNeutralIcon" /* 9344 */;
-import EpicGamesNeutralIcon from "EpicGamesNeutralIcon" /* 9346 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9348 */;
-import BattlenetNeutralIcon from "BattlenetNeutralIcon" /* 9350 */;
-import RiotGamesNeutralIcon from "RiotGamesNeutralIcon" /* 9352 */;
-import MinecraftNeutralIcon from "MinecraftNeutralIcon" /* 9354 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9358 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9340 */;
+import SteamNeutralIcon from "SteamNeutralIcon" /* 9345 */;
+import EpicGamesNeutralIcon from "EpicGamesNeutralIcon" /* 9347 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9349 */;
+import BattlenetNeutralIcon from "BattlenetNeutralIcon" /* 9351 */;
+import RiotGamesNeutralIcon from "RiotGamesNeutralIcon" /* 9353 */;
+import MinecraftNeutralIcon from "MinecraftNeutralIcon" /* 9355 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9359 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

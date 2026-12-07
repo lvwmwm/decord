@@ -1,31 +1,31 @@
-// Module ID: 20083
-// Function ID: 20084
+// Module ID: 20133
+// Function ID: 20134
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 5039, 5035, 5379, 2123, 9687, 1071, 6104, 6063, 5057, 3, 1088, 510, 10943, 1381, 572, 1244, 1258, 5064, 1287, 5065, 11, 12, 9740, 9743, 9741, 17580, 9685, 1257, 9695, 2]
+// Dependencies: [32, 5, 5039, 5035, 5379, 2123, 9688, 1071, 6105, 6064, 5057, 3, 1088, 510, 10980, 1381, 572, 1244, 1258, 5064, 1287, 5065, 11, 12, 9741, 9744, 9742, 17629, 9686, 1257, 9696, 2]
 // Exports: backgroundSync
 
-// Module 20083 (background_sync/BackgroundSync)
+// Module 20133 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
-import modules_Messages from "modules/Messages" /* 9685 */;
-import GuildVersionsDefault from "GuildVersions" /* 9740 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9741 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9743 */;
+import modules_Messages from "modules/Messages" /* 9686 */;
+import GuildVersionsDefault from "GuildVersions" /* 9741 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9742 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import FileSystemStore from "FileSystemStore" /* 9687 */;
+import FileSystemStore from "FileSystemStore" /* 9688 */;
 import Constants from "Constants" /* 1071 */;
-import StickersStore from "StickersStore" /* 6104 */;
+import StickersStore from "StickersStore" /* 6105 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 

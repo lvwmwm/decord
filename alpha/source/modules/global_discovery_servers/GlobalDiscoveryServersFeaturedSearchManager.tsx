@@ -1,14 +1,14 @@
-// Module ID: 20774
-// Function ID: 20775
+// Module ID: 20824
+// Function ID: 20825
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15507, 9176, 1071, 7562, 20775, 572, 1287, 1492, 20776, 8934, 2]
+// Dependencies: [5, 15552, 9177, 1071, 7563, 20825, 572, 1287, 1492, 20826, 8935, 2]
 
-// Module 20774 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20824 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9176 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15507 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9177 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let categoryId, closure_1, closure_4, constants;

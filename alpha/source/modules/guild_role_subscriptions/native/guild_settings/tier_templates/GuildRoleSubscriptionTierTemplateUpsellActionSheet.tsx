@@ -1,21 +1,21 @@
-// Module ID: 18362
-// Function ID: 18363
+// Module ID: 18404
+// Function ID: 18405
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5187, 1071, 5032, 21, 5186, 575, 9890, 563, 7595, 1113, 8876, 5707, 5706, 5721, 9174, 5616, 2]
+// Dependencies: [32, 19, 17, 5187, 1071, 5032, 21, 5186, 575, 9891, 563, 7596, 1113, 8877, 5708, 5707, 5722, 9175, 5617, 2]
 // Exports: default
 
-// Module 18362 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 18404 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 9890 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9891 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -98,7 +98,7 @@ export default function GuildRoleSubscriptionTierTemplateUpsellActionSheet(arg0)
     },
     children: items2
   };
-  const obj5 = { accessibilityRole: "image", accessibilityLabel: intl.string(intl6.t.gCgirr), children: closure_10(markAsDismissed(8876), size) };
+  const obj5 = { accessibilityRole: "image", accessibilityLabel: intl.string(intl6.t.gCgirr), children: closure_10(markAsDismissed(8877), size) };
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
   intl = intl6.intl;
   size = { style: tmp.videoContainer, src, width: tmp3, height: tmp3 / 1.7289156626506024, muted: true, paused: stateFromStores, ariaHidden: true };

@@ -1,20 +1,20 @@
-// Module ID: 17304
-// Function ID: 17305
+// Module ID: 17353
+// Function ID: 17354
 // Name: SyncThemeSetting
-// Dependencies: [5210, 1194, 1193, 1233, 8416, 1071, 504, 1113, 17305, 5576, 11739, 2]
+// Dependencies: [5210, 1194, 1193, 1233, 8417, 1071, 504, 1113, 17354, 5576, 11776, 2]
 
-// Module 17304 (SyncThemeSetting)
+// Module 17353 (SyncThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5576 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 17305 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 17354 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

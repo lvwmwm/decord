@@ -1,9 +1,9 @@
-// Module ID: 16193
-// Function ID: 16194
+// Module ID: 16249
+// Function ID: 16250
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5761, 5039, 502, 5035, 2136, 5396, 5128, 5089, 1389, 5392, 5397, 1071, 5398, 3, 16194, 572, 16195, 1258, 5567, 7636, 6019, 11, 7954, 5548, 10945, 1271, 16196, 5803, 7952, 1381, 2126, 2]
+// Dependencies: [5, 32, 17, 5762, 5039, 502, 5035, 2136, 5396, 5128, 5089, 1389, 5392, 5397, 1071, 5398, 3, 16250, 572, 16251, 1258, 5567, 7637, 6020, 11, 7955, 5548, 10982, 1271, 16252, 5804, 7953, 1381, 2126, 2]
 
-// Module 16193 (SystemTelecomManager)
+// Module 16249 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -14,17 +14,17 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7954 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10945 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16195 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16196 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7955 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10982 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16251 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16252 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -36,7 +36,7 @@ import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 5398 */;
-import react_native2 from "react-native" /* 16194 */;
+import react_native2 from "react-native" /* 16250 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 

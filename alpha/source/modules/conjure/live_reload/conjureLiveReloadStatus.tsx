@@ -1,10 +1,10 @@
-// Module ID: 18902
-// Function ID: 18903
+// Module ID: 18947
+// Function ID: 18948
 // Name: conjureLiveReloadStatus
 // Dependencies: [4338, 1113, 2]
 // Exports: liveReloadDescription, liveReloadDirection, liveReloadSettledDirection
 
-// Module 18902 (conjureLiveReloadStatus)
+// Module 18947 (conjureLiveReloadStatus)
 import intl4 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import size from "module_2" /* 2 */;
@@ -106,16 +106,28 @@ export { liveReloadProgress };
 export function liveReloadDescription(stateFromStores) {
   const intl = intl4.intl;
   const stringResult = intl.string(_modDef4338.xjblZt);
-  if ("error" !== stateFromStores.phase) {
+  if ("error" === stateFromStores.phase) {
+    const intl3 = tmp(1113).intl;
+    const formatToPlainString = intl3.formatToPlainString;
+    const enabled = stateFromStores.enabled;
+    const tmp3Result = _modDef4338;
+    let str6 = stateFromStores.error;
+    const tmp9 = enabled ? tmp3Result["9YJAIN"] : tmp3Result.JUqlqE;
+    if (str6 == null) {
+      str6 = "";
+    }
+    obj = { error: str6 };
+    return formatToPlainString(tmp9, obj);
+  } else {
     let combined;
-    const tmp6 = liveReloadProgress(stateFromStores.phase, stateFromStores.step);
-    if (null != tmp6) {
+    const tmp12 = liveReloadProgress(stateFromStores.phase, stateFromStores.step);
+    if (null != tmp12) {
       let title;
-      if (null == tmp6.stepLabel) {
-        title = tmp6.title;
+      if (null == tmp12.stepLabel) {
+        title = tmp12.title;
       } else {
         const _HermesInternal2 = HermesInternal;
-        title = "" + tmp6.title + " \u00B7 " + tmp6.stepLabel;
+        title = "" + tmp12.title + " \u00B7 " + tmp12.stepLabel;
       }
       combined = title;
     } else {
@@ -131,14 +143,4 @@ export function liveReloadDescription(stateFromStores) {
     }
     return combined;
   }
-  const intl3 = tmp(1113).intl;
-  const formatToPlainString = intl3.formatToPlainString;
-  const enabled = stateFromStores.enabled;
-  const tmp3Result = _modDef4338;
-  let error = stateFromStores.error;
-  const tmp11 = enabled ? tmp3Result["9YJAIN"] : tmp3Result.JUqlqE;
-  if (error == null) {
-    error = "";
-  }
-  return formatToPlainString(tmp11, { error });
 }

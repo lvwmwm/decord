@@ -1,27 +1,27 @@
-// Module ID: 17623
-// Function ID: 17624
+// Module ID: 17672
+// Function ID: 17673
 // Name: DevToolsDismissableContentsScreen
-// Dependencies: [32, 19, 17, 5022, 21, 5186, 575, 5019, 17624, 7653, 6890, 10706, 6799, 5016, 5923, 6812, 17625, 7363, 5707, 11011, 6576, 1633, 14291, 504, 7569, 2]
+// Dependencies: [32, 19, 17, 5022, 21, 5186, 575, 5019, 17673, 7654, 6891, 10742, 6800, 5016, 5924, 6813, 17674, 7364, 5708, 11048, 6577, 1633, 14335, 504, 7570, 2]
 // Exports: default
 
-// Module 17623 (DevToolsDismissableContentsScreen)
+// Module 17672 (DevToolsDismissableContentsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TrashIcon from "TrashIcon" /* 5923 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6576 */;
-import TableRow4 from "TableRow" /* 6799 */;
-import TableRowArrow from "TableRowArrow" /* 6812 */;
-import TableRowGroup3 from "TableRowGroup" /* 6890 */;
-import SearchBar from "SearchBar" /* 7363 */;
-import TableSwitchRow3 from "TableSwitchRow" /* 7653 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10706 */;
-import SearchEmpty from "SearchEmpty" /* 11011 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17624 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17625 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TrashIcon from "TrashIcon" /* 5924 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
+import TableRow4 from "TableRow" /* 6800 */;
+import TableRowArrow from "TableRowArrow" /* 6813 */;
+import TableRowGroup3 from "TableRowGroup" /* 6891 */;
+import SearchBar from "SearchBar" /* 7364 */;
+import TableSwitchRow3 from "TableSwitchRow" /* 7654 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10742 */;
+import SearchEmpty from "SearchEmpty" /* 11048 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17673 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17674 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5022 */;
@@ -130,12 +130,12 @@ export default function DevToolsDismissableContentsScreen() {
   let items4;
   let obj4;
   let tmp5;
-  const f113772 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
+  const f113875 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
   let tmp = callback1();
   let tmp2 = useSafeAreaInsetsDefault();
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
-  let obj = ref(14291);
+  let obj = ref(14335);
   let tmp4 = _slicedToArray(obj.useLocalStorageState("devtools-dc-search", ""), 2);
   [dependencyMap, tmp5] = tmp4;
   _slicedToArray = tmp5;
@@ -173,7 +173,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f113772);
+    const sorted = items.sort(f113875);
     return items;
   });
   let items = [closure_6];
@@ -219,7 +219,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f113772);
+    const sorted = items.sort(f113875);
     tmp2(items);
     callback();
   }, items1);
@@ -256,7 +256,7 @@ export default function DevToolsDismissableContentsScreen() {
   };
   items4 = [tmp.contentContainer, ];
   const obj5 = { paddingBottom: tmp2.bottom + nativeDefault.space.PX_16 };
-  FlashList = ref(7569).FlashList;
+  FlashList = ref(7570).FlashList;
   items4[1] = obj5;
   return dailyCapOverridden(first1, obj3);
 };

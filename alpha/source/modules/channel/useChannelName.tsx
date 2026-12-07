@@ -1,14 +1,14 @@
-// Module ID: 5803
-// Function ID: 5804
+// Module ID: 5804
+// Function ID: 5805
 // Name: useChannelName
-// Dependencies: [32, 5605, 5128, 1389, 1071, 1257, 5242, 1113, 504, 2]
+// Dependencies: [32, 5606, 5128, 1389, 1071, 1257, 5242, 1113, 504, 2]
 // Exports: computeDefaultGroupDmName, computeDefaultGroupDmNameFromUserIds, computeGroupDmName, default, escapeChannelName, unescapeChannelName, useComputedGroupDmName
 
-// Module 5803 (useChannelName)
+// Module 5804 (useChannelName)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,7 +19,7 @@ let _require, nickname;
 
 let metroImportAll;
 let metroImportDefault;
-const f90048 = (id) => {
+const f90139 = (id) => {
   nickname = nickname.getNickname(id.id);
   if (nickname == null) {
     const obj = closure_2_1(closure_2_2[6]);
@@ -86,7 +86,7 @@ function computeChannelName(channel, UserStore, RelationshipStore, flag, arg4) {
         _require = RelationshipStore;
         const mapped1 = recipients1.map(UserStore.getUser);
         const found = mapped1.filter(require("GlobalUtils").isNotNullish);
-        const mapped2 = found.map(f90048);
+        const mapped2 = found.map(f90139);
         if (mapped2.length > 0) {
           joined = mapped2.join(", ");
         } else {
@@ -199,7 +199,7 @@ export function computeDefaultGroupDmNameFromUserIds(arr, getUser, arg2) {
   _require = arg2;
   const mapped = arr.map(getUser.getUser);
   const found = mapped.filter(require("GlobalUtils").isNotNullish);
-  const mapped1 = found.map(f90048);
+  const mapped1 = found.map(f90139);
   if (mapped1.length > 0) {
     joined = mapped1.join(", ");
   } else {
@@ -220,7 +220,7 @@ export function computeDefaultGroupDmName(recipients, getUser, arg2) {
   _require = arg2;
   const mapped = recipients.map(getUser.getUser);
   const found = mapped.filter(require("GlobalUtils").isNotNullish);
-  const mapped1 = found.map(f90048);
+  const mapped1 = found.map(f90139);
   if (mapped1.length > 0) {
     joined = mapped1.join(", ");
   } else {
@@ -249,7 +249,7 @@ export function useComputedGroupDmName(stateFromStores) {
         closure_0 = RelationshipStore;
         const mapped = recipients.map(UserStore.getUser);
         const found = mapped.filter(GlobalUtils.isNotNullish);
-        const mapped1 = found.map(f90048);
+        const mapped1 = found.map(f90139);
         const obj2 = UserStore;
         if (mapped1.length > 0) {
           joined = mapped1.join(", ");

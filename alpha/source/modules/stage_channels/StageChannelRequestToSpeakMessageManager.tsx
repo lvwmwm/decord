@@ -1,18 +1,18 @@
-// Module ID: 20287
-// Function ID: 20288
+// Module ID: 20337
+// Function ID: 20338
 // Name: StageChannelRequestToSpeakMessageManager
-// Dependencies: [502, 5035, 6113, 5118, 5089, 1389, 1071, 7562, 5043, 20288, 1087, 6008, 2]
+// Dependencies: [502, 5035, 6114, 5118, 5089, 1389, 1071, 7563, 5043, 20338, 1087, 6009, 2]
 
-// Module 20287 (StageChannelRequestToSpeakMessageManager)
+// Module 20337 (StageChannelRequestToSpeakMessageManager)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let can, messages, requestToSpeakTimestamp, user;

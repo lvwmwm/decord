@@ -1,15 +1,15 @@
-// Module ID: 6807
-// Function ID: 6808
+// Module ID: 6808
+// Function ID: 6809
 // Name: AnimatedPressableHighlight
-// Dependencies: [19, 17, 21, 1658, 6808, 6810, 5698, 575, 1381, 2]
+// Dependencies: [19, 17, 21, 1658, 6809, 6811, 5699, 575, 1381, 2]
 
-// Module 6807 (AnimatedPressableHighlight)
+// Module 6808 (AnimatedPressableHighlight)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5698 */;
-import Pressables from "Pressables" /* 6808 */;
-import useIOSPressEffects from "useIOSPressEffects" /* 6810 */;
+import useToken from "useToken" /* 5699 */;
+import Pressables from "Pressables" /* 6809 */;
+import useIOSPressEffects from "useIOSPressEffects" /* 6811 */;
 import react from "react" /* 19 */;
 import module_1658 from "module_1658" /* 1658 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

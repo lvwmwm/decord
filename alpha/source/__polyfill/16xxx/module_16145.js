@@ -1,19 +1,23 @@
 // Module ID: 16145
 // Function ID: 16146
-// Dependencies: [16097, 16104]
+// Dependencies: [16146]
 
 // Module 16145
-import _mod16097 from "module_16097" /* 16097 */;
-import _mod16104 from "module_16104" /* 16104 */;
+import module_16146_mod from "module_16146" /* 16146 */;
 
-let closure_2 = _mod16097("keys");
+const call = prototype.call;
+let module_16146 = module_16146_mod;
+if (module_16146) {
+  const bind = prototype.bind;
+  module_16146 = bind.bind(call, call);
+}
+if (!module_16146) {
+  module_16146 = (arg0) => {
+    let closure_0 = arg0;
+    return function() {
+      return call(...arguments);
+    };
+  };
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = _mod16104(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default module_16146;

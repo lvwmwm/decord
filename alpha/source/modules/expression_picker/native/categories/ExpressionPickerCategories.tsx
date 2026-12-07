@@ -1,14 +1,14 @@
-// Module ID: 11060
-// Function ID: 11061
+// Module ID: 11097
+// Function ID: 11098
 // Name: ExpressionPickerCategories
-// Dependencies: [19, 17, 21, 5186, 575, 5779, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5780, 2]
 // Exports: default
 
-// Module 11060 (ExpressionPickerCategories)
+// Module 11097 (ExpressionPickerCategories)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Portal2 from "Portal" /* 5779 */;
+import Portal2 from "Portal" /* 5780 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

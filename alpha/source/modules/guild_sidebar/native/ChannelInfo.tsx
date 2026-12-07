@@ -1,19 +1,19 @@
-// Module ID: 18339
-// Function ID: 18340
+// Module ID: 18379
+// Function ID: 18380
 // Name: ChannelInfo
-// Dependencies: [19, 9724, 5057, 5118, 5379, 5392, 1071, 21, 5186, 504, 12892, 9043, 18340, 18341, 5795, 1188, 18343, 18344, 18231, 6024, 13124, 18232, 18345, 15632, 2]
+// Dependencies: [19, 9725, 5057, 5118, 5379, 5392, 1071, 21, 5186, 504, 12935, 9044, 18380, 18381, 5796, 1188, 18383, 18384, 18271, 6025, 13167, 18272, 18385, 15688, 2]
 // Exports: default
 
-// Module 18339 (ChannelInfo)
+// Module 18379 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
-import StageMediaHooks from "StageMediaHooks" /* 6024 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12892 */;
-import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13124 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18340 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18341 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18345 */;
+import StageMediaHooks from "StageMediaHooks" /* 6025 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12935 */;
+import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13167 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18380 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18381 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18385 */;
 import react from "react" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9724 */;
+import NewChannelsStore from "NewChannelsStore" /* 9725 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
@@ -26,7 +26,7 @@ let Fonts;
 let c9;
 let metroImportAll;
 let tmp2;
-const Badges = tmp2(15632);
+const Badges = tmp2(15688);
 function LimitAndDurationInfo(channel) {
   let hasMedia;
   let hasVideo;
@@ -58,7 +58,7 @@ function LimitAndDurationInfo(channel) {
   }
   if (tmp4(obj2)) {
     const obj3 = { userCount: voiceStatesCount, video: hasVideo, channel };
-    const ConnectedUserLimit = tmp(18232).ConnectedUserLimit;
+    const ConnectedUserLimit = tmp(18272).ConnectedUserLimit;
     if (!hasVideo) {
       hasVideo = hasMedia;
     }
@@ -113,7 +113,7 @@ export default function ChannelInfo(channel) {
   ({ guild, mentionsCount, isNewChannel } = stateFromStoresObject);
   const isMentionLowImportance = stateFromStoresObject.isMentionLowImportance;
   const tmp5 = useEmbeddedAppsForChannelDefault(channel);
-  const obj2 = channel(9043);
+  const obj2 = channel(9044);
   const postsWithUnreadsCount = obj2.useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   if (showChannelBadgeDefault({ mentionsCount, isNewChannel, postsWithUnreadsCount, muted })) {
     const obj3 = { mentionCount: mentionsCount, isMentionLowImportance, isNewChannel, postsWithUnreadsCount: tmp18, muted };
@@ -133,7 +133,7 @@ export default function ChannelInfo(channel) {
           hasItem = features.has(constants.COMMUNITY);
         }
         if (hasItem) {
-          const tmpResult = channel(5795);
+          const tmpResult = channel(5796);
           if (tmpResult.hasStream(voiceStates)) {
             tmp11Result = jsx(tmp(1188).LiveTag, {});
           }
@@ -142,16 +142,16 @@ export default function ChannelInfo(channel) {
     }
     if (null != enableActivities) {
       if (enableActivities) {
-        const tmpResult2 = channel(18343);
+        const tmpResult2 = channel(18383);
         if (tmpResult2.showChannelItemEmbeddedActivities(tmp5)) {
-          tmp11Result = jsx(tmp4(18344), { embeddedApps: tmp5, muted });
+          tmp11Result = jsx(tmp4(18384), { embeddedApps: tmp5, muted });
         }
       }
     }
     if (null != isSubscriptionGated) {
       if (null != needSubscriptionToAccess) {
         if (isSubscriptionGated) {
-          tmp11Result = jsx(tmp4(18231), { locked: needSubscriptionToAccess });
+          tmp11Result = jsx(tmp4(18271), { locked: needSubscriptionToAccess });
         }
       }
     }

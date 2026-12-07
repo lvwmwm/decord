@@ -1,24 +1,13 @@
 // Module ID: 8008
 // Function ID: 8009
 // Name: createAggregator
-// Dependencies: [514, 8009, 8010, 583]
+// Dependencies: [8009, 667]
 
 // Module 8008 (createAggregator)
-import _mod514 from "module_514" /* 514 */;
-import baseIteratee from "baseIteratee" /* 583 */;
+import baseAssignValue from "baseAssignValue" /* 667 */;
+import createAggregator from "createAggregator" /* 8009 */;
 
 
-export default function createAggregator(arg0, arg1) {
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  return (arg0, arg1) => {
-    let tmpResult;
-    if (_mod514(arg0)) {
-      tmpResult = tmp(8009);
-    } else {
-      tmpResult = tmp(8010);
-    }
-    const tmp4 = closure_1 ? closure_1() : {};
-    return tmpResult(arg0, closure_0, baseIteratee(arg1, 2), tmp4);
-  };
-};
+export default createAggregator((arg0, arg1, arg2) => {
+  baseAssignValue(arg0, arg2, arg1);
+});

@@ -1,18 +1,18 @@
-// Module ID: 15759
-// Function ID: 15760
+// Module ID: 15815
+// Function ID: 15816
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 5022, 1248, 502, 1389, 8713, 5988, 5032, 21, 5186, 575, 1506, 5019, 15760, 15761, 504, 8827, 2179, 11345, 1188, 5707, 1113, 6808, 6883, 5721, 8687, 12983, 2]
+// Dependencies: [19, 17, 5022, 1248, 502, 1389, 8714, 5989, 5032, 21, 5186, 575, 1506, 5019, 15816, 15817, 504, 8828, 2179, 11382, 1188, 5708, 1113, 6809, 6884, 5722, 8688, 13026, 2]
 // Exports: default
 
-// Module 15759 (UserProfileDismissibleUpsells)
+// Module 15815 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1506 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import ColorConstants from "ColorConstants" /* 5988 */;
-import Constants from "Constants" /* 8713 */;
-import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 15760 */;
+import ColorConstants from "ColorConstants" /* 5989 */;
+import Constants from "Constants" /* 8714 */;
+import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 15816 */;
 import react_mod from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5022 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
@@ -115,7 +115,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let colors;
   let tmp2 = dependencyMap;
   let tmp = navigateToPremium;
-  let obj = navigateToPremium(15761);
+  let obj = navigateToPremium(15817);
   const dismissOnNavigation = obj.useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
   let obj2 = navigateToShop(504);
   let items = [shouldAutoDismissRef, didDismissRef];
@@ -138,7 +138,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   }, items1);
   didDismissRef = obj3.useRef(false);
   currentUser = closure_14();
-  const tmp3Result = navigateToShop(8827);
+  const tmp3Result = navigateToShop(8828);
   trackUserProfileAction = tmp3Result.useUserProfileAnalyticsContext().trackUserProfileAction;
   let items2 = [currentUser];
   const tmp3Result3 = navigateToShop(504);
@@ -239,7 +239,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         }
     };
     items6 = [];
-    const tmpResult = tmp(11345);
+    const tmpResult = tmp(11382);
     items6[0] = navigateToShop(5019).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS;
     tmp8 = onPress(tmpResult, obj4);
   }

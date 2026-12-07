@@ -1,10 +1,10 @@
-// Module ID: 8764
-// Function ID: 8765
+// Module ID: 8765
+// Function ID: 8766
 // Name: CutoutableAvatarDecoration
-// Dependencies: [19, 5187, 21, 563, 1416, 8765, 5903, 2]
+// Dependencies: [19, 5187, 21, 563, 1416, 8766, 5904, 2]
 // Exports: default
 
-// Module 8764 (CutoutableAvatarDecoration)
+// Module 8765 (CutoutableAvatarDecoration)
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import react from "react" /* 19 */;

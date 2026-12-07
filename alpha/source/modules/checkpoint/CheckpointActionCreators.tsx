@@ -1,17 +1,17 @@
-// Module ID: 12490
-// Function ID: 12491
+// Module ID: 12534
+// Function ID: 12535
 // Name: CheckpointActionCreators
-// Dependencies: [5, 5035, 12482, 1071, 572, 12480, 6489, 12483, 1287, 7952, 8573, 6008, 8952, 1257, 2]
+// Dependencies: [5, 5035, 12526, 1071, 572, 12524, 6490, 12527, 1287, 7953, 8574, 6009, 8953, 1257, 2]
 // Exports: completeCheckpoint, fetchCheckpointData, resetCheckpoint, saveCheckpointProgress, selectCharacterTrait, sendCheckpointCard, sendSidekickMessage, setVolume, toggleMute
 
-// Module 12490 (CheckpointActionCreators)
+// Module 12534 (CheckpointActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import formatResults from "formatResults" /* 8952 */;
-import Tracking from "Tracking" /* 12480 */;
-import CheckpointStore2 from "CheckpointStore" /* 12482 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import formatResults from "formatResults" /* 8953 */;
+import Tracking from "Tracking" /* 12524 */;
+import CheckpointStore2 from "CheckpointStore" /* 12526 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;

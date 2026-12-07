@@ -1,11 +1,11 @@
-// Module ID: 5842
-// Function ID: 5843
+// Module ID: 5843
+// Function ID: 5844
 // Name: AgeVerificationConstants
-// Dependencies: [5843, 3562, 2]
+// Dependencies: [5844, 3562, 2]
 
-// Module 5842 (AgeVerificationConstants)
+// Module 5843 (AgeVerificationConstants)
 import _modDef3562 from "module_3562" /* 3562 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
 import size from "module_2" /* 2 */;
 
 const items = [AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.NSFW_GUILD];

@@ -1,26 +1,19 @@
 // Module ID: 7332
 // Function ID: 7333
-// Dependencies: []
-// Exports: getInvertedMultiplier
+// Dependencies: [7333]
+// Exports: getDistanceForDirection
 
 // Module 7332
+import _mod7333 from "module_7333" /* 7333 */;
 
-export function getInvertedMultiplier(gestureDirection, arg1) {
-  if ("vertical" === gestureDirection) {
-    return 1;
-  } else if ("vertical-inverted" === gestureDirection) {
-    return -1;
-  } else if ("horizontal" === gestureDirection) {
-    let num2 = 1;
-    if (arg1) {
-      num2 = -1;
+
+export function getDistanceForDirection(layout, gestureDirection, arg2) {
+  const obj = _mod7333;
+  const invertedMultiplier = obj.getInvertedMultiplier(gestureDirection, arg2);
+  if ("vertical" !== gestureDirection) {
+    if ("vertical-inverted" !== gestureDirection) {
+      return layout.width * invertedMultiplier;
     }
-    return num2;
-  } else if ("horizontal-inverted" === gestureDirection) {
-    let num = -1;
-    if (arg1) {
-      num = 1;
-    }
-    return num;
   }
+  return layout.height * invertedMultiplier;
 }

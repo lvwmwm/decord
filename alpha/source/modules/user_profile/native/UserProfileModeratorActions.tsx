@@ -1,10 +1,10 @@
-// Module ID: 15674
-// Function ID: 15675
+// Module ID: 15730
+// Function ID: 15731
 // Name: UserProfileModeratorActions
-// Dependencies: [19, 6027, 5035, 5116, 5098, 5057, 5118, 5392, 1071, 5104, 21, 5186, 575, 6799, 8827, 5616, 10522, 504, 7716, 12355, 5043, 12356, 5803, 5796, 5794, 5123, 1113, 14272, 7944, 14274, 8182, 6768, 11525, 2124, 6579, 10638, 5754, 12357, 1407, 11983, 5105, 12380, 12361, 9249, 12507, 9245, 13400, 9040, 5910, 12382, 12384, 12386, 15675, 13504, 8208, 7659, 6890, 2]
+// Dependencies: [19, 6028, 5035, 5116, 5098, 5057, 5118, 5392, 1071, 5104, 21, 5186, 575, 6800, 8828, 5617, 10558, 504, 7717, 12399, 5043, 12400, 5804, 5797, 5795, 5123, 1113, 14316, 7945, 14318, 8183, 6769, 11562, 2124, 6580, 10674, 5755, 12401, 1407, 12020, 5105, 12424, 12405, 9250, 12551, 9246, 13444, 9041, 5911, 12426, 12428, 12430, 15731, 13548, 8209, 7660, 6891, 2]
 // Exports: default
 
-// Module 15674 (UserProfileModeratorActions)
+// Module 15730 (UserProfileModeratorActions)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1113 */;
@@ -12,18 +12,18 @@ import FlagUtils from "FlagUtils" /* 1407 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
-import TableRow2 from "TableRow" /* 6799 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7944 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12355 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12361 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 12382 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 12386 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13504 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import TableRow2 from "TableRow" /* 6800 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7945 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 12399 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12405 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 12426 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 12430 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13548 */;
 import react from "react" /* 19 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6027 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -373,7 +373,7 @@ export default function UserProfileModeratorActions(user) {
                 selectedChannel: null
               };
               obj2 = { title: intl.string(intl18.t.r2ptsz) };
-              const tmp3 = asyncRequire(11525, dependencyMap.paths);
+              const tmp3 = asyncRequire(11562, dependencyMap.paths);
               intl = intl18.intl;
               openLazy(tmp3, "ChannelPicker", obj, "stack");
             }
@@ -408,7 +408,7 @@ export default function UserProfileModeratorActions(user) {
             arr.pop();
           }
         };
-        obj.pushLazy(asyncRequire(12357, dependencyMap.paths), obj2);
+        obj.pushLazy(asyncRequire(12401, dependencyMap.paths), obj2);
       }} />);
     }
     const features = stateFromStores.features;

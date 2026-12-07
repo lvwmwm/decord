@@ -1,12 +1,12 @@
-// Module ID: 20491
-// Function ID: 20492
+// Module ID: 20541
+// Function ID: 20542
 // Name: CommandList
-// Dependencies: [19, 21, 5186, 20492, 20408, 1113, 5706, 575, 6890, 7363, 6799, 2122, 12079, 14557, 8244, 6814, 2]
+// Dependencies: [19, 21, 5186, 20542, 20458, 1113, 5707, 575, 6891, 7364, 6800, 2122, 12116, 14601, 8245, 6815, 2]
 // Exports: default
 
-// Module 20491 (CommandList)
+// Module 20541 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20408 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20458 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -29,7 +29,7 @@ export default function CommandList(onPressCommand) {
   const tmp2 = onPressCommand;
   const tmp3 = dependencyMap;
   const tmp = closure_5();
-  let obj = onPressCommand(20492);
+  let obj = onPressCommand(20542);
   const integrationPermissionCommandSearch = obj.useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
@@ -37,13 +37,13 @@ export default function CommandList(onPressCommand) {
     if (0 !== tmp6) {
       let tmp13Result;
       let obj2 = { spacing: nativeDefault.space.PX_8, children: items };
-      const Stack = tmp2(5706).Stack;
+      const Stack = tmp2(5707).Stack;
       const obj3 = { title: intl2.string(tmp2(1113).t["0hKkS+"]), style: tmp.title };
-      const TableRowGroupTitle = tmp2(6890).TableRowGroupTitle;
+      const TableRowGroupTitle = tmp2(6891).TableRowGroupTitle;
       intl2 = tmp2(1113).intl;
       items = [closure_3(TableRowGroupTitle, obj3), , ];
       const obj4 = { size: "md", accessibilityLabel: intl3.string(tmp2(1113).t["5h0QOP"]), onChange: tmp5 };
-      const SearchBar = tmp2(7363).SearchBar;
+      const SearchBar = tmp2(7364).SearchBar;
       intl3 = tmp2(1113).intl;
       items[1] = closure_3(SearchBar, obj4);
       const tmp11 = closure_4;
@@ -89,11 +89,11 @@ export default function CommandList(onPressCommand) {
                   return closure_1_3(TableRow, obj, type.id);
                 })
         };
-        const TableRowGroup = tmp2(6890).TableRowGroup;
+        const TableRowGroup = tmp2(6891).TableRowGroup;
         tmp13Result = tmp13(TableRowGroup, obj5);
       } else {
         const obj6 = { text: intl4.string(tmp2(1113).t["Xe+fJM"]) };
-        const tmp12Result = tmp12(20408);
+        const tmp12Result = tmp12(20458);
         intl4 = tmp2(1113).intl;
         tmp13Result = tmp13(tmp12Result, obj6);
       }

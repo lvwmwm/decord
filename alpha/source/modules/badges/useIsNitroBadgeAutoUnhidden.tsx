@@ -1,14 +1,14 @@
-// Module ID: 19536
-// Function ID: 19537
+// Module ID: 19581
+// Function ID: 19582
 // Name: useIsNitroBadgeAutoUnhidden
-// Dependencies: [1389, 8829, 504, 8714, 2]
+// Dependencies: [1389, 8830, 504, 8715, 2]
 // Exports: default
 
-// Module 19536 (useIsNitroBadgeAutoUnhidden)
+// Module 19581 (useIsNitroBadgeAutoUnhidden)
 import get_initialized from "get initialized" /* 504 */;
-import BadgeId from "BadgeId" /* 8714 */;
+import BadgeId from "BadgeId" /* 8715 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
 import size from "module_2" /* 2 */;
 
 let badgeById, currentUser;

@@ -1,11 +1,11 @@
-// Module ID: 14797
-// Function ID: 14798
+// Module ID: 14841
+// Function ID: 14842
 // Name: SpotifyApplicationRecord
-// Dependencies: [2147, 7420, 2]
+// Dependencies: [2147, 7421, 2]
 
-// Module 14797 (SpotifyApplicationRecord)
+// Module 14841 (SpotifyApplicationRecord)
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import Platforms from "Platforms" /* 7420 */;
+import Platforms from "Platforms" /* 7421 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

@@ -1,27 +1,27 @@
-// Module ID: 19472
-// Function ID: 19473
+// Module ID: 19517
+// Function ID: 19518
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1408, 5243, 1389, 13268, 15207, 13269, 1071, 21, 575, 5186, 5248, 5242, 1113, 5903, 1416, 7578, 5920, 1633, 5698, 15208, 504, 18567, 1258, 7636, 13272, 5906, 10638, 9988, 2]
+// Dependencies: [19, 17, 1408, 5243, 1389, 13312, 15251, 13313, 1071, 21, 575, 5186, 5248, 5242, 1113, 5904, 1416, 7579, 5921, 1633, 5699, 15252, 504, 18609, 1258, 7637, 13316, 5907, 10674, 9991, 2]
 
-// Module 19472 (AccountSwitcherRail)
+// Module 19517 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import SettingsIcon2 from "SettingsIcon" /* 10638 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13268 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13272 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18567 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import SettingsIcon2 from "SettingsIcon" /* 10674 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13312 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13316 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18609 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import StreamerModeStore from "StreamerModeStore" /* 5243 */;
 import UserStore from "UserStore" /* 1389 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15207 */;
-import Constants_mod from "Constants" /* 13269 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15251 */;
+import Constants_mod from "Constants" /* 13313 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -125,11 +125,11 @@ function AccountButton(user) {
         items2[1] = tmp12;
         if (selected) {
           const obj4 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT, accessible: false };
-          const CheckmarkSmallIcon = tmp13(7578).CheckmarkSmallIcon;
+          const CheckmarkSmallIcon = tmp13(7579).CheckmarkSmallIcon;
           tmp3Result = tmp3(CheckmarkSmallIcon, obj4);
         } else {
           const obj5 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessible: false };
-          const CircleInformationIcon = tmp13(5920).CircleInformationIcon;
+          const CircleInformationIcon = tmp13(5921).CircleInformationIcon;
           tmp3Result = tmp3(CircleInformationIcon, obj5);
         }
         tmp3Result2 = tmp3(tmp4, obj3);

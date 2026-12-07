@@ -1,10 +1,10 @@
-// Module ID: 17204
-// Function ID: 17205
+// Module ID: 17253
+// Function ID: 17254
 // Name: useRestorePurchases
-// Dependencies: [5, 32, 19, 3, 10182, 2]
+// Dependencies: [5, 32, 19, 3, 10185, 2]
 // Exports: default
 
-// Module 17204 (useRestorePurchases)
+// Module 17253 (useRestorePurchases)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

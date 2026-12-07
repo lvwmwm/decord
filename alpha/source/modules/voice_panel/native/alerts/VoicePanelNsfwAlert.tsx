@@ -1,12 +1,12 @@
-// Module ID: 19979
-// Function ID: 19980
+// Module ID: 20029
+// Function ID: 20030
 // Name: VoicePanelNsfwAlert
-// Dependencies: [19, 5053, 5057, 21, 5633, 5633, 1113, 6579, 2]
+// Dependencies: [19, 5053, 5057, 21, 5634, 5634, 1113, 6580, 2]
 // Exports: default
 
-// Module 19979 (VoicePanelNsfwAlert)
+// Module 20029 (VoicePanelNsfwAlert)
 import GuildRecord from "GuildRecord" /* 5053 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,10 +31,10 @@ export default function VoicePanelNsfwAlert(guildId) {
   let stringResult;
   guildId = guildId.guildId;
   const onConnect = guildId.onConnect;
-  let obj = guildId(5633);
+  let obj = guildId(5634);
   dependencyMap = obj.useDismissModalCallback();
   const tmp3 = isGuildNSFW(GuildStore.getGuild(guildId));
-  const AlertModal = guildId(5633).AlertModal;
+  const AlertModal = guildId(5634).AlertModal;
   const intl = guildId(1113).intl;
   const string = intl.string;
   const t = guildId(1113).t;
@@ -53,7 +53,7 @@ export default function VoicePanelNsfwAlert(guildId) {
     string2Result = string2(t2.E4Cd5I);
   }
   obj3 = { children: items };
-  AlertActions = tmp(5633).AlertActions;
+  AlertActions = tmp(5634).AlertActions;
   const obj4 = {
     variant: "primary",
     onPress: function handleAgree() {
@@ -64,7 +64,7 @@ export default function VoicePanelNsfwAlert(guildId) {
     },
     text: intl3.string(guildId(1113).t.wVq7uo)
   };
-  const AlertActionButton = tmp(5633).AlertActionButton;
+  const AlertActionButton = tmp(5634).AlertActionButton;
   intl3 = tmp(1113).intl;
   items = [closure_5(AlertActionButton, obj4, "confirm"), ];
   const obj5 = {
@@ -76,7 +76,7 @@ export default function VoicePanelNsfwAlert(guildId) {
     },
     text: intl4.string(guildId(1113).t["/g10LC"])
   };
-  const AlertActionButton2 = tmp(5633).AlertActionButton;
+  const AlertActionButton2 = tmp(5634).AlertActionButton;
   intl4 = tmp(1113).intl;
   items[1] = closure_5(AlertActionButton2, obj5, "add-profile-picture");
   return closure_5(AlertModal, obj2);

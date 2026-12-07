@@ -1,22 +1,22 @@
-// Module ID: 14782
-// Function ID: 14783
+// Module ID: 14826
+// Function ID: 14827
 // Name: BuildOverrideEmbed
-// Dependencies: [17, 11697, 5818, 8376, 12185, 14783, 1380, 1113, 8349, 575, 5193, 12248, 12249, 14781, 2]
+// Dependencies: [17, 11734, 5819, 8377, 12222, 14827, 1380, 1113, 8350, 575, 5193, 12284, 12285, 14825, 2]
 // Exports: createBuildOverrideEmbed
 
-// Module 14782 (BuildOverrideEmbed)
+// Module 14826 (BuildOverrideEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import react_nativeAll from "react-native" /* 1380 */;
 import shared from "shared" /* 5193 */;
-import Constants from "Constants" /* 5818 */;
-import react_native2 from "react-native" /* 8349 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 11697 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12185 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14781 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 14783 */;
+import Constants from "Constants" /* 5819 */;
+import react_native2 from "react-native" /* 8350 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 11734 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12222 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14825 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 14827 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -142,9 +142,9 @@ export function createBuildOverrideEmbed(code, arg1) {
     resolveAssetSource = Image.resolveAssetSource;
     const tmp20Result = shared;
     if (tmp20Result.isThemeDark(arg1)) {
-      tmpResult2 = tmp(12248);
+      tmpResult2 = tmp(12284);
     } else {
-      tmpResult2 = tmp(12249);
+      tmpResult2 = tmp(12285);
     }
   }
 }

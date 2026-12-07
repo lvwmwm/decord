@@ -1,19 +1,19 @@
-// Module ID: 11586
-// Function ID: 11587
+// Module ID: 11623
+// Function ID: 11624
 // Name: ChatViewStickyHeader
-// Dependencies: [32, 19, 11587, 21, 11588, 11593, 11597, 11598, 11616, 11625, 11649, 11652, 11683, 11687, 11690, 2]
+// Dependencies: [32, 19, 11624, 21, 11625, 11630, 11634, 11635, 11653, 11662, 11686, 11689, 11720, 11724, 11727, 2]
 
-// Module 11586 (ChatViewStickyHeader)
-import Constants from "Constants" /* 11587 */;
-import useStrangerDangerWarning from "useStrangerDangerWarning" /* 11588 */;
-import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 11593 */;
-import useLikelyAtoWarning from "useLikelyAtoWarning" /* 11597 */;
-import LikelyAtoWarningBannerDefault from "LikelyAtoWarningBanner" /* 11598 */;
-import StrangerDangerWarningBannerDefault from "StrangerDangerWarningBanner" /* 11616 */;
-import InappropriateConversationWarningBannerDefault from "InappropriateConversationWarningBanner" /* 11625 */;
-import useUnreadSettingNoticeDefault from "useUnreadSettingNotice" /* 11649 */;
-import PinotLazy from "PinotLazy" /* 11652 */;
-import ChatBannerDefault from "ChatBanner" /* 11690 */;
+// Module 11623 (ChatViewStickyHeader)
+import Constants from "Constants" /* 11624 */;
+import useStrangerDangerWarning from "useStrangerDangerWarning" /* 11625 */;
+import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 11630 */;
+import useLikelyAtoWarning from "useLikelyAtoWarning" /* 11634 */;
+import LikelyAtoWarningBannerDefault from "LikelyAtoWarningBanner" /* 11635 */;
+import StrangerDangerWarningBannerDefault from "StrangerDangerWarningBanner" /* 11653 */;
+import InappropriateConversationWarningBannerDefault from "InappropriateConversationWarningBanner" /* 11662 */;
+import useUnreadSettingNoticeDefault from "useUnreadSettingNotice" /* 11686 */;
+import PinotLazy from "PinotLazy" /* 11689 */;
+import ChatBannerDefault from "ChatBanner" /* 11727 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function StickyHeader(channel) {
     tmp13 = null;
     if (first) {
       const obj3 = { channel };
-      tmp13 = metroRequire(tmp3(11683), obj3);
+      tmp13 = metroRequire(tmp3(11720), obj3);
     }
   }
   items[1] = tmp13;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function StickyHeader(channel) {
   let tmp18 = null;
   if (showUnreadsNotice) {
     const obj5 = { channel, clearUnreadsNotice };
-    tmp18 = metroRequire(tmp3(11687), obj5);
+    tmp18 = metroRequire(tmp3(11724), obj5);
   }
   const obj6 = { children: items };
   items[3] = tmp18;

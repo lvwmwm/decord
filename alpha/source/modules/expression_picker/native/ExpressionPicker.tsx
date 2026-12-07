@@ -1,16 +1,16 @@
-// Module ID: 10972
-// Function ID: 10973
+// Module ID: 11009
+// Function ID: 11010
 // Name: ExpressionPicker
-// Dependencies: [19, 17, 1229, 1071, 1392, 21, 5186, 575, 10973, 10974, 9209, 1503, 1631, 5567, 10976, 10979, 5690, 9210, 10980, 11065, 11089, 2]
+// Dependencies: [19, 17, 1229, 1071, 1392, 21, 5186, 575, 11010, 11011, 9210, 1503, 1631, 5567, 11013, 11016, 5691, 9211, 11017, 11102, 11126, 2]
 
-// Module 10972 (ExpressionPicker)
+// Module 11009 (ExpressionPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 10974 */;
-import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 10976 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11011 */;
+import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 11013 */;
 import react from "react" /* 19 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import Fragment from "Fragment" /* 21 */;

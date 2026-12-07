@@ -1,18 +1,18 @@
-// Module ID: 19215
-// Function ID: 19216
+// Module ID: 19260
+// Function ID: 19261
 // Name: ConjureAppBuildRequestCard
-// Dependencies: [19, 17, 21, 5186, 575, 19051, 1113, 4338, 18908, 5707, 8038, 6883, 6890, 6799, 5616, 19216, 7397, 5721, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19096, 1113, 4338, 18953, 5708, 8039, 6884, 6891, 6800, 5617, 19261, 7398, 5722, 2]
 // Exports: default
 
-// Module 19215 (ConjureAppBuildRequestCard)
+// Module 19260 (ConjureAppBuildRequestCard)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import IconButton2 from "IconButton" /* 8038 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19051 */;
-import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19216 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import IconButton2 from "IconButton" /* 8039 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19096 */;
+import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19261 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -28,10 +28,10 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const components_Button_Button = tmp2(5721);
-const TableRow2 = tmp2(6799);
-const TableRowGroup2 = tmp2(6890);
-const TextArea2 = tmp2(7397);
+const components_Button_Button = tmp2(5722);
+const TableRow2 = tmp2(6800);
+const TableRowGroup2 = tmp2(6891);
+const TextArea2 = tmp2(7398);
 ({ Keyboard: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
@@ -82,7 +82,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
   const obj3 = { style: tmp.header, children: items };
   const obj4 = { style: tmp.heading, children: closure_5(Text_Text.Text, obj5) };
   obj5 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", children: request.summary };
-  const tmp8 = conjureAppBuildRequestForm(18908);
+  const tmp8 = conjureAppBuildRequestForm(18953);
   items = [closure_5(closure_4, obj4), ];
   const obj6 = { variant: "tertiary", size: "sm", icon: closure_5(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: conjureAppBuildRequestForm.dismiss, accessibilityLabel: intl2.string(conjureAppBuildRequestForm(4338).KQUuAZ) };
   const IconButton = IconButton2.IconButton;

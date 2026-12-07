@@ -1,23 +1,23 @@
-// Module ID: 16256
-// Function ID: 16257
+// Module ID: 16313
+// Function ID: 16314
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5035, 1389, 5034, 8951, 5191, 21, 5186, 575, 504, 8952, 12973, 16255, 7615, 1257, 16257, 6008, 8573, 5898, 1113, 7642, 5897, 1499, 1381, 9011, 7854, 5912, 10509, 13725, 13735, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 1389, 5034, 8952, 5191, 21, 5186, 575, 504, 8953, 13016, 16312, 7616, 1257, 16314, 6009, 8574, 5899, 1113, 7643, 5898, 1499, 1381, 9012, 7855, 5913, 10545, 13769, 13779, 2]
 // Exports: default
 
-// Module 16256 (ActivityShareLinkModal)
+// Module 16313 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MessageConstants from "MessageConstants" /* 5191 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7854 */;
-import UserRowConstants from "UserRowConstants" /* 8951 */;
-import formatResults from "formatResults" /* 8952 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 12973 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16255 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7855 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import formatResults from "formatResults" /* 8953 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13016 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16312 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

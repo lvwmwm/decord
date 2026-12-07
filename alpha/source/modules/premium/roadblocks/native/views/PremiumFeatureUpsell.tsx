@@ -1,21 +1,21 @@
-// Module ID: 11022
-// Function ID: 11023
+// Module ID: 11059
+// Function ID: 11060
 // Name: PremiumFeatureUpsell
-// Dependencies: [19, 17, 5396, 1391, 1071, 5988, 21, 9956, 2179, 1113, 5186, 575, 9919, 10019, 1258, 9953, 10000, 1188, 11023, 10002, 5707, 8687, 5734, 1091, 5718, 5724, 7609, 11024, 8845, 1658, 8684, 2]
+// Dependencies: [19, 17, 5396, 1391, 1071, 5989, 21, 9959, 2179, 1113, 5186, 575, 9920, 10022, 1258, 9956, 10003, 1188, 11060, 10005, 5708, 8688, 5735, 1091, 5719, 5725, 7610, 11061, 8846, 1658, 8685, 2]
 // Exports: default
 
-// Module 11022 (PremiumFeatureUpsell)
+// Module 11059 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import ColorConstants from "ColorConstants" /* 5988 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9953 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9956 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import ColorConstants from "ColorConstants" /* 5989 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9956 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
@@ -147,7 +147,7 @@ function PremiumFeatureUpsellPill(featureName) {
       let tmpResult;
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: items };
-        const NitroWheelIcon = tmp2(8687).NitroWheelIcon;
+        const NitroWheelIcon = tmp2(8688).NitroWheelIcon;
         items = [closure_3.nitroWheelIcon, loading && closure_3.nitroWheelDisabled];
         tmpResult = tmp(NitroWheelIcon, obj2);
       } else {

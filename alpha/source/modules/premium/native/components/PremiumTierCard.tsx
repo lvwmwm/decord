@@ -1,19 +1,19 @@
-// Module ID: 14105
-// Function ID: 14106
+// Module ID: 14149
+// Function ID: 14150
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1391, 5988, 21, 5186, 575, 5734, 1091, 5903, 2179, 14106, 14107, 8557, 10080, 10079, 6801, 2]
+// Dependencies: [19, 17, 1391, 5989, 21, 5186, 575, 5735, 1091, 5904, 2179, 14150, 14151, 8558, 10083, 10082, 6802, 2]
 // Exports: default
 
-// Module 14105 (PremiumTierCard)
+// Module 14149 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ColorConstants from "ColorConstants" /* 5988 */;
-import Card_Card from "Card/Card" /* 6801 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ColorConstants from "ColorConstants" /* 5989 */;
+import Card_Card from "Card/Card" /* 6802 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -60,15 +60,15 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14106);
+    tmp5Result = tmp5(14150);
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = tmp5(14107);
+    tmp5Result = tmp5(14151);
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = tmp5(8557);
+    tmp5Result = tmp5(8558);
   }
   const items = [metroRequire(tmp7, obj), , ];
   const items1 = [tmp.wumpusLogo, ];
-  const PremiumImage = tmp8(10080).PremiumImage;
+  const PremiumImage = tmp8(10083).PremiumImage;
   if (PremiumTypes.TIER_0 === premiumType) {
     wumpusLogoTier2 = tmp.wumpusLogoTier0;
   } else if (PremiumTypes.TIER_1 === premiumType) {
@@ -79,11 +79,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, image: tier2Wumpus };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    tier2Wumpus = tmp8(10079).PremiumImages.tier0Wumpus;
+    tier2Wumpus = tmp8(10082).PremiumImages.tier0Wumpus;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tier2Wumpus = tmp8(10079).PremiumImages.tier1Wumpus;
+    tier2Wumpus = tmp8(10082).PremiumImages.tier1Wumpus;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tier2Wumpus = tmp8(10079).PremiumImages.tier2Wumpus;
+    tier2Wumpus = tmp8(10082).PremiumImages.tier2Wumpus;
   }
   const obj5 = { children: items };
   items[1] = metroRequire(PremiumImage, obj4);

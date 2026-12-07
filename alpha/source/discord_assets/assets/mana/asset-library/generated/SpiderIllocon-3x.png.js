@@ -1,8 +1,8 @@
-// Module ID: 19157
-// Function ID: 19158
+// Module ID: 19202
+// Function ID: 19203
 // Dependencies: [2]
 
-// Module 19157
+// Module 19202
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SpiderIllocon-3x.png.js");

@@ -1,25 +1,25 @@
-// Module ID: 20010
-// Function ID: 20011
+// Module ID: 20060
+// Function ID: 20061
 // Name: ChannelCallUtils
-// Dependencies: [19, 5763, 1071, 21, 1113, 20011, 8203, 5616, 5750, 5615, 20008, 2124, 20012, 5768, 20013, 10616, 12022, 14346, 8250, 7, 5898, 8937, 2]
+// Dependencies: [19, 5764, 1071, 21, 1113, 20061, 8204, 5617, 5751, 5616, 20058, 2124, 20062, 5769, 20063, 10652, 12059, 14390, 8251, 7, 5899, 8938, 2]
 // Exports: invite, openHideSelfStreamAndVideoConfirmDialog, reportStreamIssue, rtcDebugPanel, selfVideoHidden, shareActivityLogs, videoParticipantsHidden, voiceSettings
 
-// Module 20010 (ChannelCallUtils)
+// Module 20060 (ChannelCallUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8250 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10616 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12022 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14346 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 20011 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 20012 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8251 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12059 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14390 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 20061 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 20062 */;
 import react from "react" /* 19 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -77,7 +77,7 @@ export function openHideSelfStreamAndVideoConfirmDialog(arg0, arg1) {
     importer() {
       let onConfirm;
       let type;
-      const promise = asyncRequire(20008, dependencyMap.paths);
+      const promise = asyncRequire(20058, dependencyMap.paths);
       return promise.then((result) => {
         closure_0 = result.default;
         return (arg0) => {
@@ -121,7 +121,7 @@ export function reportStreamIssue(stream) {
       const merged = Object.assign(videoStats);
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
-      const tmp7 = asyncRequire(20013, tmp2.paths);
+      const tmp7 = asyncRequire(20063, tmp2.paths);
       openLazy(tmp7, "StreamReportProblem" + stream.ownerId, { stream, analyticsData: obj3 });
     }
   };

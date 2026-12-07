@@ -1,16 +1,16 @@
-// Module ID: 9270
-// Function ID: 9271
+// Module ID: 9271
+// Function ID: 9272
 // Name: KeySerialization
-// Dependencies: [9271, 2]
+// Dependencies: [9272, 2]
 // Exports: serializeKey
 
-// Module 9270 (KeySerialization)
-import _modDef9271 from "module_9271" /* 9271 */;
+// Module 9271 (KeySerialization)
+import _modDef9272 from "module_9272" /* 9272 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdave/package/src/KeySerialization.ts");
 
 export function serializeKey(uint8Array) {
-  const obj = _modDef9271;
+  const obj = _modDef9272;
   return obj.fromByteArray(uint8Array);
 }

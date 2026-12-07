@@ -1,10 +1,10 @@
-// Module ID: 6553
-// Function ID: 6554
+// Module ID: 6554
+// Function ID: 6555
 // Name: MobileLosslessImageUploadV2Experiment
 // Dependencies: [1454, 2]
 // Exports: useMobileLosslessImageUploadV2Experiment
 
-// Module 6553 (MobileLosslessImageUploadV2Experiment)
+// Module 6554 (MobileLosslessImageUploadV2Experiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

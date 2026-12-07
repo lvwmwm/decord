@@ -1,10 +1,10 @@
-// Module ID: 6625
-// Function ID: 6626
+// Module ID: 6626
+// Function ID: 6627
 // Name: WindowIdUtils
 // Dependencies: [12, 2]
 // Exports: getMainWindowId, getWindowId, setupWindowId
 
-// Module 6625 (WindowIdUtils)
+// Module 6626 (WindowIdUtils)
 import _mod12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

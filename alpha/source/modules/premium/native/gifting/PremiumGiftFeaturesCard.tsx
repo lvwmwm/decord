@@ -1,31 +1,31 @@
-// Module ID: 10395
-// Function ID: 10396
+// Module ID: 10431
+// Function ID: 10432
 // Name: PremiumGiftFeaturesCard
-// Dependencies: [19, 17, 9558, 1391, 1082, 21, 575, 5186, 5791, 504, 9562, 10062, 10396, 10397, 10074, 10078, 10076, 5707, 1113, 10173, 5721, 10398, 10388, 10399, 5247, 5734, 10400, 10401, 5925, 2158, 2]
+// Dependencies: [19, 17, 9559, 1391, 1082, 21, 575, 5186, 5792, 504, 9563, 10065, 10432, 10433, 10077, 10081, 10079, 5708, 1113, 10176, 5722, 10434, 10424, 10435, 5247, 5735, 10436, 10437, 5926, 2158, 2]
 
-// Module 10395 (PremiumGiftFeaturesCard)
+// Module 10431 (PremiumGiftFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import StringUtils from "StringUtils" /* 2158 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import TextStylesDefault from "TextStyles" /* 5791 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9562 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10062 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10074 */;
-import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10076 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10078 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10173 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10388 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10396 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10397 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 10398 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10399 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10400 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10401 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import TextStylesDefault from "TextStyles" /* 5792 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9563 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10065 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10077 */;
+import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10079 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10081 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10176 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10424 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10432 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10433 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 10434 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10435 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10436 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10437 */;
 import react from "react" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9558 */;
+import PromotionsStore from "PromotionsStore" /* 9559 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
@@ -90,7 +90,7 @@ function PremiumGiftPlanSelectPromotionDetails(config) {
     const obj6 = { text: tickingFormattedLimitedOfferTimeLeft, icon: React4(ClockIcon, obj7), style: tmp.countdownBadge };
     obj7 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
     const tmp11Result = PremiumGiftCountdownBadgeDefault;
-    ClockIcon = tmp2(5925).ClockIcon;
+    ClockIcon = tmp2(5926).ClockIcon;
     tmp9Result = tmp9(tmp11Result, obj6);
   }
   const tmp2Result = StringUtils;
@@ -110,7 +110,7 @@ function PremiumGiftPlanSelectPromotionDetails(config) {
   }
   items1 = [React4(tmp13, obj5), ];
   const obj9 = { variant: "primary-overlay", text: intl3.string(intl5.t.Ve9Ge6), onPress };
-  const Button = tmp2(5721).Button;
+  const Button = tmp2(5722).Button;
   intl3 = tmp2(1113).intl;
   items1[1] = React4(Button, obj9);
   return React4(ThemeContextProvider, obj3);
@@ -204,12 +204,12 @@ const memoResult = react.memo(function PremiumGiftFeaturesCard(variant) {
   items3[1] = React4(PremiumFeaturesLogoDefault, obj4);
   const obj5 = { style: items4, variant: "body-sm/medium", color: "text-overlay-light", children: intl.format(intl5.t.Ob6fwp, { monthlyPrice: tmp9, yearlyPrice: tmp10 }) };
   items4 = [tmp6.pricing, obj8[str]];
-  const Text = tmp2(5707).Text;
+  const Text = tmp2(5708).Text;
   intl = tmp2(1113).intl;
   items3[2] = React4(Text, obj5);
   const obj6 = { style: items5, variant: "heading-xs/semibold", color: "text-overlay-light", children: intl2.string(intl5.t.JgsVht) };
   items5 = [tmp6.featureTitle, obj4[str]];
-  const Text2 = tmp2(5707).Text;
+  const Text2 = tmp2(5708).Text;
   intl2 = tmp2(1113).intl;
   items3[3] = React4(Text2, obj6);
   const obj7 = { style: tmp6.features, features: tmp8, iconStyle: tmp6.featureIcon, labelStyle: tmp6.featureText, rowStyle: obj[str] };
@@ -231,7 +231,7 @@ const memoResult = react.memo(function PremiumGiftFeaturesCard(variant) {
   }
   const obj9 = { style: items6, children: React4(Button, { variant: "primary-overlay", text: stringResult, onPress }) };
   items6 = [tmp6.button, obj12[str]];
-  Button = tmp2(5721).Button;
+  Button = tmp2(5722).Button;
   if (premiumType === hasOwnProperty.TIER_0) {
     const intl4 = tmp2(1113).intl;
     stringResult = intl4.string(tmp2(1113).t.rk4Uu8);

@@ -1,10 +1,10 @@
-// Module ID: 7412
-// Function ID: 7413
+// Module ID: 7413
+// Function ID: 7414
 // Name: GuildOnboardingPromptsConstants
 // Dependencies: [32, 109, 1071, 1346, 1113, 2158, 2]
 // Exports: clientPromptToServerPrompt, getConnectionIdentifier, getDefaultPrompt, getEmptyPrompt, isDefaultPrompt, isEmojiEmpty, parseConnectionIdentifier, serverApiResponseToClientState, validateOnboardingConnections
 
-// Module 7412 (GuildOnboardingPromptsConstants)
+// Module 7413 (GuildOnboardingPromptsConstants)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef1346 from "module_1346" /* 1346 */;

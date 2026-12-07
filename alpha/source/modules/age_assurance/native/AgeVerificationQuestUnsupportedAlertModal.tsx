@@ -1,15 +1,15 @@
-// Module ID: 8001
-// Function ID: 8002
+// Module ID: 8002
+// Function ID: 8003
 // Name: AgeVerificationQuestUnsupportedAlertModal
-// Dependencies: [19, 21, 5633, 1113, 3562, 5633, 1266, 2]
+// Dependencies: [19, 21, 5634, 1113, 3562, 5634, 1266, 2]
 // Exports: default
 
-// Module 8001 (AgeVerificationQuestUnsupportedAlertModal)
+// Module 8002 (AgeVerificationQuestUnsupportedAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef3562 from "module_3562" /* 3562 */;
-import AlertModal2 from "AlertModal" /* 5633 */;
+import AlertModal2 from "AlertModal" /* 5634 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

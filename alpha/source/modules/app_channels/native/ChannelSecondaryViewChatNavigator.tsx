@@ -1,19 +1,19 @@
-// Module ID: 19609
-// Function ID: 19610
+// Module ID: 19654
+// Function ID: 19655
 // Name: ChannelSecondaryViewChatNavigator
-// Dependencies: [19, 21, 10582, 5186, 575, 9012, 1381, 10789, 11537, 19019, 5358, 7311, 14581, 9031, 5247, 2]
+// Dependencies: [19, 21, 10618, 5186, 575, 9013, 1381, 10825, 11574, 19064, 5358, 7312, 14625, 9032, 5247, 2]
 // Exports: default
 
-// Module 19609 (ChannelSecondaryViewChatNavigator)
+// Module 19654 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HeaderShared from "HeaderShared" /* 9012 */;
-import ChannelContainer2 from "ChannelContainer" /* 10789 */;
-import ChatViewDefault from "ChatView" /* 11537 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19019 */;
+import HeaderShared from "HeaderShared" /* 9013 */;
+import ChannelContainer2 from "ChannelContainer" /* 10825 */;
+import ChatViewDefault from "ChatView" /* 11574 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19064 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10582 */;
+import NativeStackView from "NativeStackView" /* 10618 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
   const tmp = closure_7();
   dependencyMap = tmp;
   const tmp2 = params(5358)();
-  let obj = navigation(7311);
+  let obj = navigation(7312);
   const accessibilityNativeStackOptions = obj.useAccessibilityNativeStackOptions();
   const channelId = params.channelId;
   const items = [channelId, tmp, navigation, accessibilityNativeStackOptions];

@@ -1,18 +1,18 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18943
+// Function ID: 18944
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7799, 7808, 5370, 21, 4338, 5186, 575, 5616, 8800, 504, 18899, 18910, 18937, 18939, 5721, 1113, 7650, 7594, 18915, 7651, 5707, 7567, 5706, 18940, 18943, 18950, 18951, 6644, 9209, 13495, 9210, 2]
+// Dependencies: [5, 32, 19, 17, 7800, 7809, 5370, 21, 4338, 5186, 575, 5617, 8801, 504, 18944, 18955, 18982, 18984, 5722, 1113, 7651, 7595, 18960, 7652, 5708, 7568, 5707, 18985, 18988, 18995, 18996, 6645, 9210, 13539, 9211, 2]
 
-// Module 18898 (ConjureSettingsSheet)
+// Module 18943 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7809 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5370 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -103,14 +103,7 @@ class ConjureSettingsSheet {
     let obj3 = projectId(tmp2[13]);
     const items2 = [closure_8];
     const items3 = [projectId];
-    stateFromStores1 = obj3.useStateFromStores(items2, () => {
-      const modelSettings = ConjureModelSettingsStore.getModelSettings(projectId);
-      let tierSettings;
-      if (modelSettings != null) {
-        tierSettings = modelSettings.tierSettings;
-      }
-      return null != tierSettings;
-    }, items3);
+    stateFromStores1 = obj3.useStateFromStores(items2, () => null != ConjureModelSettingsStore.getModelSettings(projectId), items3);
     let obj4 = projectId(tmp2[13]);
     const items4 = [closure_7];
     const items5 = [projectId];

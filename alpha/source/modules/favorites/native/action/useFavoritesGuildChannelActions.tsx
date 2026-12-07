@@ -1,10 +1,10 @@
-// Module ID: 11463
-// Function ID: 11464
+// Module ID: 11500
+// Function ID: 11501
 // Name: useFavoritesGuildChannelActions
-// Dependencies: [502, 5098, 5038, 5060, 504, 10691, 2]
+// Dependencies: [502, 5098, 5038, 5060, 504, 10727, 2]
 // Exports: default
 
-// Module 11463 (useFavoritesGuildChannelActions)
+// Module 11500 (useFavoritesGuildChannelActions)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;

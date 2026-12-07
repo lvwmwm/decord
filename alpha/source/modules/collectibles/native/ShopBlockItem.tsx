@@ -1,16 +1,16 @@
-// Module ID: 17886
-// Function ID: 17887
+// Module ID: 17935
+// Function ID: 17936
 // Name: ShopBlockItem
-// Dependencies: [19, 17, 8281, 21, 5186, 575, 504, 8311, 8673, 17887, 17912, 17914, 17920, 2]
+// Dependencies: [19, 17, 8282, 21, 5186, 575, 504, 8312, 8674, 17936, 17952, 17954, 17960, 2]
 // Exports: default
 
-// Module 17886 (ShopBlockItem)
+// Module 17935 (ShopBlockItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ShopBlockType from "ShopBlockType" /* 8311 */;
+import ShopBlockType from "ShopBlockType" /* 8312 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 

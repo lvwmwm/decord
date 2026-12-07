@@ -1,10 +1,10 @@
-// Module ID: 17520
-// Function ID: 17521
+// Module ID: 17569
+// Function ID: 17570
 // Name: ProfileUpdatesNotificationUtils
 // Dependencies: [5131, 1071, 5011, 1258, 2]
 // Exports: onProfileUpdatesNotificationSettingsChanged
 
-// Module 17520 (ProfileUpdatesNotificationUtils)
+// Module 17569 (ProfileUpdatesNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5011 */;

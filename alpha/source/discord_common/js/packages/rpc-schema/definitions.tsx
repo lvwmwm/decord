@@ -1,25 +1,25 @@
-// Module ID: 16224
-// Function ID: 16225
+// Module ID: 16280
+// Function ID: 16281
 // Name: definitions
-// Dependencies: [1082, 12121, 7871, 14200, 1092, 5383, 2178, 5823, 2150, 16225, 16221, 16226, 5819, 5570, 10533, 16227, 2]
+// Dependencies: [1082, 12158, 7872, 14244, 1092, 5383, 2178, 5824, 2150, 16281, 16277, 16282, 5820, 5570, 10569, 16283, 2]
 
-// Module 16224 (definitions)
+// Module 16280 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2150 */;
 import EntitlementTypes from "EntitlementTypes" /* 2178 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5819 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7871 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10533 */;
-import ActivityPlatform from "ActivityPlatform" /* 14200 */;
-import ThermalStates from "ThermalStates" /* 16221 */;
-import SKUTypes from "SKUTypes" /* 16225 */;
-import discord_common_helpers from "discord_common/helpers" /* 16226 */;
-import contextMenuIcons from "contextMenuIcons" /* 16227 */;
-import Constants from "Constants" /* 12121 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7872 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10569 */;
+import ActivityPlatform from "ActivityPlatform" /* 14244 */;
+import ThermalStates from "ThermalStates" /* 16277 */;
+import SKUTypes from "SKUTypes" /* 16281 */;
+import discord_common_helpers from "discord_common/helpers" /* 16282 */;
+import contextMenuIcons from "contextMenuIcons" /* 16283 */;
+import Constants from "Constants" /* 12158 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;

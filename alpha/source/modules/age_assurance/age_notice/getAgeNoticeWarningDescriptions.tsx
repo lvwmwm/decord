@@ -1,14 +1,14 @@
-// Module ID: 5851
-// Function ID: 5852
+// Module ID: 5852
+// Function ID: 5853
 // Name: getAgeNoticeWarningDescriptions
-// Dependencies: [5852, 1113, 5853, 3594, 2]
+// Dependencies: [5853, 1113, 5854, 3594, 2]
 // Exports: getAgeNoticeServerDescriptions, getAgeNoticeWarningDescriptions
 
-// Module 5851 (getAgeNoticeWarningDescriptions)
+// Module 5852 (getAgeNoticeWarningDescriptions)
 import intl6 from "intl" /* 1113 */;
 import _modDef3594 from "module_3594" /* 3594 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5853 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5852 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5854 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5853 */;
 import size from "module_2" /* 2 */;
 
 let c3;

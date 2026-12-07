@@ -1,10 +1,10 @@
-// Module ID: 13705
-// Function ID: 13706
+// Module ID: 13749
+// Function ID: 13750
 // Name: useIsViewingPremiumMemberships
 // Dependencies: [1071, 5042, 5230, 5237, 2]
 // Exports: default
 
-// Module 13705 (useIsViewingPremiumMemberships)
+// Module 13749 (useIsViewingPremiumMemberships)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
 import MemoryRouter from "MemoryRouter" /* 5230 */;

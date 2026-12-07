@@ -1,14 +1,14 @@
-// Module ID: 19379
-// Function ID: 19380
+// Module ID: 19424
+// Function ID: 19425
 // Name: getLayoutStyles
-// Dependencies: [575, 1188, 6650, 7619, 2]
+// Dependencies: [575, 1188, 6651, 7620, 2]
 // Exports: default
 
-// Module 19379 (getLayoutStyles)
+// Module 19424 (getLayoutStyles)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import GameIcon from "GameIcon" /* 7619 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import GameIcon from "GameIcon" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let items;

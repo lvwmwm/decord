@@ -1,14 +1,14 @@
-// Module ID: 9350
-// Function ID: 9351
+// Module ID: 9351
+// Function ID: 9352
 // Name: BattlenetNeutralIcon
-// Dependencies: [19, 21, 575, 5902, 9351, 2]
+// Dependencies: [19, 21, 575, 5903, 9352, 2]
 // Exports: BattlenetNeutralIcon
 
-// Module 9350 (BattlenetNeutralIcon)
+// Module 9351 (BattlenetNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 9351 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 9352 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

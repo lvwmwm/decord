@@ -1,31 +1,34 @@
-// Module ID: 20206
-// Function ID: 20207
+// Module ID: 20256
+// Function ID: 20257
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 20207, 20208, 20209, 20210, 20211, 20212, 20213, 20214, 1113, 5186, 575, 5707, 6808, 5903, 2]
-// Exports: default
+// Dependencies: [19, 17, 21, 20257, 20258, 20259, 20260, 20261, 20262, 20263, 20264, 1149, 1113, 5186, 575, 5708, 6809, 5904, 2]
+// Exports: default, getDefaultAvatar
 
-// Module 20206 (PresetAvatarSelect)
-import react_native from "react-native" /* 17 */;
+// Module 20256 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Pressables from "Pressables" /* 6808 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 20207 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 20208 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 20209 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 20210 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 20211 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 20212 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 20213 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 20214 */;
+import react_nativeDefault from "react-native" /* 1149 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Pressables from "Pressables" /* 6809 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20257 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 20258 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 20259 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 20260 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 20261 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 20262 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 20263 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 20264 */;
 import react from "react" /* 19 */;
+import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
+let c3;
 let closure_4;
 let hasOwnProperty;
+let metroRequire;
 let size;
 function label() {
   const intl = intl2.intl;
@@ -51,24 +54,25 @@ function DefaultAvatarButton(selected) {
   let source;
   selected = selected.selected;
   ({ source, onSelect, accessibilityLabel } = selected);
-  const tmp = closure_7();
-  const items = [tmp.defaultAvatarContainer, ];
+  const tmp = closure_10();
+  items = [tmp.defaultAvatarContainer, ];
   let prop;
   const PressableOpacity = Pressables.PressableOpacity;
   if (selected) {
     prop = tmp.defaultAvatarSelected;
   }
   items[1] = prop;
-  const obj = { style: items, accessibilityRole: "button", accessibilityLabel, accessibilityState: { selected }, accessibilityHint: intl.string(intl2.t.vw2RsD), onPress: onSelect, children: React3(FastImageDefault, obj2) };
+  const obj = { style: items, accessibilityRole: "button", accessibilityLabel, accessibilityState: { selected }, accessibilityHint: intl.string(intl2.t.vw2RsD), onPress: onSelect, children: hasOwnProperty(FastImageDefault, obj2) };
   intl = tmp3(1113).intl;
-  obj2 = { style: tmp.defaultAvatarButton, source: { uri: source } };
-  return React3(PressableOpacity, obj);
+  obj2 = { style: tmp.defaultAvatarButton, source };
+  return hasOwnProperty(PressableOpacity, obj);
 }
-const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-let items = [defaultAvatar1Default, defaultAvatar2Default, defaultAvatar3Default, defaultAvatar4Default, defaultAvatar5Default, defaultAvatar6Default, defaultAvatar7Default, defaultAvatar8Default];
+({ Image: c3, View: closure_4 } = react_native);
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+let items = [AssetRegistryDefault, AssetRegistryDefault2, AssetRegistryDefault3, AssetRegistryDefault4, AssetRegistryDefault5, AssetRegistryDefault6, AssetRegistryDefault7, AssetRegistryDefault8];
+let closure_8 = {};
 let obj = {
-  avatar: defaultAvatar1Default,
+  avatar: AssetRegistryDefault,
   label() {
     const intl = intl2.intl;
     return intl.string(intl2.t["u/VENK"]);
@@ -76,7 +80,7 @@ let obj = {
 };
 let items1 = [obj, , , , , , , ];
 let obj2 = {
-  avatar: defaultAvatar2Default,
+  avatar: AssetRegistryDefault2,
   label() {
     const intl = intl2.intl;
     return intl.string(intl2.t["pBx+d8"]);
@@ -84,7 +88,7 @@ let obj2 = {
 };
 items1[1] = obj2;
 let obj3 = {
-  avatar: defaultAvatar3Default,
+  avatar: AssetRegistryDefault3,
   label() {
     const intl = intl2.intl;
     return intl.string(intl2.t.vbERmz);
@@ -92,41 +96,40 @@ let obj3 = {
 };
 items1[2] = obj3;
 let obj4 = {
-  avatar: defaultAvatar4Default,
+  avatar: AssetRegistryDefault4,
   label() {
     const intl = intl2.intl;
     return intl.string(intl2.t.Ecxz3Z);
   }
 };
 items1[3] = obj4;
-items1[4] = { avatar: defaultAvatar5Default, label };
-({ avatar: defaultAvatar5Default, label });
-items1[5] = { avatar: defaultAvatar6Default, label: label2 };
-({ avatar: defaultAvatar6Default, label: label2 });
-items1[6] = { avatar: defaultAvatar7Default, label: label3 };
-({ avatar: defaultAvatar7Default, label: label3 });
-items1[7] = { avatar: defaultAvatar8Default, label: label4 };
-({ avatar: defaultAvatar8Default, label: label4 });
+items1[4] = { avatar: AssetRegistryDefault5, label };
+({ avatar: AssetRegistryDefault5, label });
+items1[5] = { avatar: AssetRegistryDefault6, label: label2 };
+({ avatar: AssetRegistryDefault6, label: label2 });
+items1[6] = { avatar: AssetRegistryDefault7, label: label3 };
+({ avatar: AssetRegistryDefault7, label: label3 });
+items1[7] = { avatar: AssetRegistryDefault8, label: label4 };
+({ avatar: AssetRegistryDefault8, label: label4 });
 let createStyles = createStyles_mod;
 const obj9 = { container: { display: "flex", alignItems: "center", flex: 1 }, buttonsContainer: { display: "flex", flexDirection: "row", marginTop: 20, justifyContent: "space-between" }, defaultAvatarButton: size, defaultAvatarContainer: { marginHorizontal: 8, width: 56, height: 56, padding: 2, borderWidth: 2, borderRadius: 28, borderColor: "transparent", display: "flex", alignItems: "center", justifyContent: "center" }, defaultAvatarSelected: { borderColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE } };
 size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xl };
 createStyles = createStyles.createStyles;
 ({ borderColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE });
-let closure_7 = createStyles(obj9);
+let closure_10 = createStyles(obj9);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/avatar/native/components/PresetAvatarSelect.tsx");
 
 export default function PresetAvatarSelect(arg0) {
   let intl;
-  let items;
   let items2;
   ({ onAvatarSelect: require, selectedAvatar: importDefault } = arg0);
-  const tmp = closure_7();
+  const tmp = closure_10();
   let obj = { style: tmp.container, accessibilityRole: "list", children: items };
   let obj2 = { variant: "body-sm/medium", color: "text-default", children: intl.string(intl2.t.yP28YL) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
-  items = [closure_4(Text, obj2), , ];
+  items = [closure_5(Text, obj2), , ];
   const obj3 = {
     style: tmp.buttonsContainer,
     children: items1.map((item) => {
@@ -147,11 +150,11 @@ export default function PresetAvatarSelect(arg0) {
       formatToPlainString = intl.formatToPlainString;
       obj2 = { index: item + 1, description: label() };
       v1K8jaQ = intl2.t["1K8jaQ"];
-      return closure_1_4(DefaultAvatarButton, obj, item);
+      return closure_1_5(DefaultAvatarButton, obj, item);
     })
   };
   items1 = [0, 1, 2, 3];
-  items[1] = closure_4(View, obj3);
+  items[1] = closure_5(closure_4, obj3);
   const obj4 = {
     style: tmp.buttonsContainer,
     children: items2.map((item) => {
@@ -172,12 +175,25 @@ export default function PresetAvatarSelect(arg0) {
       formatToPlainString = intl.formatToPlainString;
       obj2 = { index: item + 1, description: label() };
       v1K8jaQ = intl2.t["1K8jaQ"];
-      return closure_1_4(DefaultAvatarButton, obj, item);
+      return closure_1_5(DefaultAvatarButton, obj, item);
     })
   };
   items2 = [4, 5, 6, 7];
-  items[2] = closure_4(View, obj4);
-  return closure_5(View, obj);
+  items[2] = closure_5(closure_4, obj4);
+  return closure_6(closure_4, obj);
 };
 export const DEFAULT_AVATARS = items;
+export function getDefaultAvatar(arg0) {
+  if (null != arg0) {
+    if (null == closure_8[arg0]) {
+      const obj = react_nativeDefault;
+      const assetSync = obj.readAssetSync(_false.resolveAssetSource(items[arg0]).uri, "base64");
+      if (null != assetSync) {
+        const _HermesInternal = HermesInternal;
+        closure_8[arg0] = "data:image/png;base64," + assetSync;
+      }
+    }
+    return { source: items[arg0], dataUri: closure_8[arg0] };
+  }
+}
 export const DEFAULT_AVATARS_WITH_LABELS = items1;

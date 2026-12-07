@@ -1,21 +1,21 @@
-// Module ID: 18313
-// Function ID: 18314
+// Module ID: 18353
+// Function ID: 18354
 // Name: GuildRoleSubscriptionsChannelLongPressActionSheet
-// Dependencies: [19, 17, 5042, 21, 5186, 575, 7650, 7594, 1188, 13708, 1113, 8182, 18213, 10769, 2]
+// Dependencies: [19, 17, 5042, 21, 5186, 575, 7651, 7595, 1188, 13752, 1113, 8183, 18253, 10805, 2]
 // Exports: default
 
-// Module 18313 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 18353 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7594 */;
-import ActionSheet2 from "ActionSheet" /* 7650 */;
-import _mod8182 from "module_8182" /* 8182 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10769 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13708 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18213 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet2 from "ActionSheet" /* 7651 */;
+import _mod8183 from "module_8183" /* 8183 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10805 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13752 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18253 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -64,11 +64,11 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
       const result = obj.copyGuildChannelOrThreadLink(require, StaticChannelRoute.ROLE_SUBSCRIPTIONS);
     }
   };
-  const FormRow = _mod8182.FormRow;
+  const FormRow = _mod8183.FormRow;
   obj6 = { source: AssetRegistryDefault2 };
   Icon2 = native.Icon;
   obj7 = { text: intl2.string(intl3.t.WqhZss) };
-  FormLabel = _mod8182.FormLabel;
+  FormLabel = _mod8183.FormLabel;
   intl2 = intl3.intl;
   items[1] = closure_5(FormRow, obj5);
   return closure_6(ActionSheet, obj);

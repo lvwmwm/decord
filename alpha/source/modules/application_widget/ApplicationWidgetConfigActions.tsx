@@ -1,15 +1,15 @@
-// Module ID: 10744
-// Function ID: 10745
+// Module ID: 10780
+// Function ID: 10781
 // Name: ApplicationWidgetConfigActions
-// Dependencies: [5, 10745, 1071, 5306, 559, 1088, 572, 1287, 1244, 2]
+// Dependencies: [5, 10781, 1071, 5306, 559, 1088, 572, 1287, 1244, 2]
 // Exports: fetchDeveloperWidgetConfigs, fetchFeaturedWidgetConfigs, fetchWidgetConfigs
 
-// Module 10744 (ApplicationWidgetConfigActions)
+// Module 10780 (ApplicationWidgetConfigActions)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5306 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10745 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10781 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;

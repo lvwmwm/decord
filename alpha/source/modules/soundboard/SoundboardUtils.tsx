@@ -1,10 +1,10 @@
-// Module ID: 14324
-// Function ID: 14325
+// Module ID: 14368
+// Function ID: 14369
 // Name: SoundboardUtils
-// Dependencies: [5, 1233, 5039, 5118, 1389, 5395, 6687, 1071, 1229, 5011, 6690, 2179, 13297, 11719, 14325, 572, 14328, 14329, 14330, 563, 5242, 5019, 5016, 6689, 1258, 5567, 2]
+// Dependencies: [5, 1233, 5039, 5118, 1389, 5395, 6688, 1071, 1229, 5011, 6691, 2179, 13341, 11756, 14369, 572, 14372, 14373, 14374, 563, 5242, 5019, 5016, 6690, 1258, 5567, 2]
 // Exports: getAmplitudinalSoundboardVolume, hasSetAnyCustomJoinSound, isLockedNitroPremiumSound, maybePlayCustomJoinSound, playEcho, playSound, removeCustomJoinSound, trackCustomCallSoundExternallyDeleted, trackSoundFavorited, updateCustomJoinSound, useSoundBoardDismissContentTypes
 
-// Module 14324 (SoundboardUtils)
+// Module 14368 (SoundboardUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
@@ -15,18 +15,18 @@ import dismissible_content from "dismissible_content" /* 5019 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import UserUtils from "UserUtils" /* 5242 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import SoundboardTypes from "SoundboardTypes" /* 6689 */;
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6690 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11719 */;
-import useMuteStates from "useMuteStates" /* 13297 */;
-import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14325 */;
-import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14328 */;
+import SoundboardTypes from "SoundboardTypes" /* 6690 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6691 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11756 */;
+import useMuteStates from "useMuteStates" /* 13341 */;
+import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14369 */;
+import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14372 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
 import SoundboardStore from "SoundboardStore" /* 5395 */;
-import SoundboardConstants from "SoundboardConstants" /* 6687 */;
+import SoundboardConstants from "SoundboardConstants" /* 6688 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let c10;
 let c9;
 let closure_12;
 let unpackModuleId;
-const f107034 = (joinSound) => null != joinSound.joinSound;
+const f107149 = (joinSound) => null != joinSound.joinSound;
 function hasPermissionToPlaySound(guildId, guild_id) {
   guild_id = undefined;
   if (guild_id != null) {
@@ -287,7 +287,7 @@ export function hasSetAnyCustomJoinSound() {
     obj = {};
   }
   const values = Object.values(obj);
-  return values.some(f107034);
+  return values.some(f107149);
 }
 export function maybePlayCustomJoinSound() {
   return obj(...arguments);
@@ -313,7 +313,7 @@ export function useSoundBoardDismissContentTypes(isSoundboardButtonDisabled) {
     }
     const _Object = Object;
     const values = Object.values(obj2);
-    if (!values.some(f107034)) {
+    if (!values.some(f107149)) {
       const tmpResult = UserUtils;
       const result = tmpResult.ageEligibleForPremiumUpsell(stateFromStores);
       const obj5 = PremiumUtilsDefault;
@@ -368,12 +368,12 @@ export function updateCustomJoinSound(guildId, arg1, location_stack) {
       tmp6 = tmp3;
     }
     if (null != joinSound.joinSound) {
-      ADDED = tmp6(6689).AnalyticsChangeType.UPDATED;
+      ADDED = tmp6(6690).AnalyticsChangeType.UPDATED;
     } else {
-      ADDED = tmp6(6689).AnalyticsChangeType.ADDED;
+      ADDED = tmp6(6690).AnalyticsChangeType.ADDED;
     }
     joinSound.joinSound = { soundId: guildId.soundId, guildId: guildId.guildId === authStore ? React4 : guildId.guildId };
-    const ENTRY = tmp6(6689).AnalyticsSoundType.ENTRY;
+    const ENTRY = tmp6(6690).AnalyticsSoundType.ENTRY;
     obj = { location_stack, guild_id: num, change_type: ADDED, sound_type: ENTRY, sound_source: CUSTOM };
     num = 0;
     const track = AnalyticsUtilsDefault.track;

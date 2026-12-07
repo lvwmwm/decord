@@ -1,13 +1,13 @@
-// Module ID: 19640
-// Function ID: 19641
+// Module ID: 19685
+// Function ID: 19686
 // Name: MessageRequestsPreviewScreen
-// Dependencies: [19, 5379, 1071, 21, 13309, 8974, 10789, 19641, 11537, 2]
+// Dependencies: [19, 5379, 1071, 21, 13353, 8975, 10825, 19686, 11574, 2]
 // Exports: default
 
-// Module 19640 (MessageRequestsPreviewScreen)
+// Module 19685 (MessageRequestsPreviewScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MessageManagerDefault from "MessageManager" /* 8974 */;
+import MessageManagerDefault from "MessageManager" /* 8975 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ export default function MessageRequestsScreen(route) {
   let tmp5Result;
   const channelId = route.route.params.channelId;
   const ref = react.useRef(null);
-  let obj = channelId(13309);
+  let obj = channelId(13353);
   const items = [channelId];
   const isMessageRequestRestrictedViewer = obj.useIsMessageRequestRestrictedViewer();
   const effect = react.useEffect(() => {
@@ -28,13 +28,13 @@ export default function MessageRequestsScreen(route) {
     const obj2 = { channelId, messageId: ReadStateStore.lastMessageId(channelId) };
     const messages = obj.fetchMessages(obj2);
   }, items);
-  const ChannelContainer = channelId(10789).ChannelContainer;
+  const ChannelContainer = channelId(10825).ChannelContainer;
   if (isMessageRequestRestrictedViewer) {
     const obj3 = { channelId };
-    tmp5Result = tmp5(tmp7(19641), obj3);
+    tmp5Result = tmp5(tmp7(19686), obj3);
   } else {
     const obj4 = { guildId: tmp6, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, screenIndex: "message-request" };
-    tmp5Result = tmp5(tmp7(11537), obj4);
+    tmp5Result = tmp5(tmp7(11574), obj4);
   }
   return <ChannelContainer guildId={ME} channelId={channelId}>{tmp5Result}</ChannelContainer>;
 };

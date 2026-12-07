@@ -1,10 +1,10 @@
-// Module ID: 17119
-// Function ID: 17120
+// Module ID: 17168
+// Function ID: 17169
 // Name: useVideoQuestCaptions
-// Dependencies: [32, 19, 9775, 1287, 17120, 2]
+// Dependencies: [32, 19, 9776, 1287, 17169, 2]
 // Exports: useVideoQuestCaptions
 
-// Module 17119 (useVideoQuestCaptions)
+// Module 17168 (useVideoQuestCaptions)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -18,8 +18,8 @@ export const useVideoQuestCaptions = (quest) => {
   let closure_2;
   let tmp4;
   let url;
-  let obj = url(9775);
-  const questAsset = obj.getQuestAsset(quest, url(9775).QuestAssetType.VIDEO_PLAYER_CAPTION, undefined, true);
+  let obj = url(9776);
+  const questAsset = obj.getQuestAsset(quest, url(9776).QuestAssetType.VIDEO_PLAYER_CAPTION, undefined, true);
   url = undefined;
   if (questAsset != null) {
     url = questAsset.url;

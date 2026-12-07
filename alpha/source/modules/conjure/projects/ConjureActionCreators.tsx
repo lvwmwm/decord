@@ -1,29 +1,29 @@
-// Module ID: 7755
-// Function ID: 7756
+// Module ID: 7756
+// Function ID: 7757
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 5057, 5379, 1389, 7756, 5370, 1071, 6046, 4, 572, 1287, 7757, 5402, 7759, 559, 7760, 7761, 7763, 7781, 7767, 5383, 5371, 7610, 7782, 7785, 1083, 7796, 2]
+// Dependencies: [109, 5, 5057, 5379, 1389, 7757, 5370, 1071, 6047, 4, 572, 1287, 7758, 5402, 7760, 559, 7761, 7762, 7764, 7782, 7768, 5383, 5371, 7611, 7783, 7786, 1083, 7797, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7755 (ConjureActionCreators)
+// Module 7756 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import ReadStateConstants from "ReadStateConstants" /* 6046 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7761 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7763 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7767 */;
-import createProxyTicket from "createProxyTicket" /* 7781 */;
-import conjureAppInServer from "conjureAppInServer" /* 7785 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7762 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7764 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+import createProxyTicket from "createProxyTicket" /* 7782 */;
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7756 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7757 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
@@ -1142,12 +1142,12 @@ obj = function _updateProjectSettings() {
     let value = tmp;
     let closure_0 = closure_1;
     project = project.getProject(closure_0);
-    const tmp35 = closure_0;
-    const tmp36 = closure_1;
+    const tmp33 = closure_0;
+    const tmp34 = closure_1;
     if (project != null) {
       prop = project.preview_application_id;
     }
-    value = await patchProject(tmp35, tmp36);
+    value = await patchProject(tmp33, tmp34);
     const preview_application_id = value.body.preview_application_id;
     const tmp8 = null != prop && prop !== preview_application_id;
     if (tmp8) {
@@ -1155,7 +1155,7 @@ obj = function _updateProjectSettings() {
     }
     let tmp17 = null == preview_application_id;
     if (!tmp17) {
-      const tmp20 = null == closure_0.name && null == closure_0.icon && null == closure_0.description && !("cover_image" in closure_0) && null == closure_0.uses_preview_app;
+      const tmp20 = null == closure_0.name && null == closure_0.icon && null == closure_0.description && !("cover_image" in closure_0);
       tmp17 = tmp20;
     }
     if (!tmp17) {

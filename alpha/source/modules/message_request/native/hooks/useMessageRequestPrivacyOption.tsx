@@ -1,13 +1,13 @@
-// Module ID: 15221
-// Function ID: 15222
+// Module ID: 15265
+// Function ID: 15266
 // Name: useMessageRequestPrivacyOption
-// Dependencies: [19, 21, 5011, 7307, 7652, 1113, 13313, 2]
+// Dependencies: [19, 21, 5011, 7308, 7653, 1113, 13357, 2]
 // Exports: useMessageRequestPrivacyOption
 
-// Module 15221 (useMessageRequestPrivacyOption)
+// Module 15265 (useMessageRequestPrivacyOption)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13313 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13357 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function MessageRequestRestrictedGuildPrivacyOption(guild) {
     MessageRequestRestrictedGuildIds.updateSetting(Array.from(sanitizedMessageRequestRestrictedGuilds));
   }, items);
   let obj = { label: intl.string(id(1113).t["7UgSGP"]), subLabel: intl2.string(id(1113).t.INRaYb), value: !hasItem1 && !hasItem, onValueChange: callback, disabled: hasItem1 };
-  const ActionSheetSwitchRow = id(7652).ActionSheetSwitchRow;
+  const ActionSheetSwitchRow = id(7653).ActionSheetSwitchRow;
   intl = id(1113).intl;
   intl2 = id(1113).intl;
   return jsx(ActionSheetSwitchRow, obj);

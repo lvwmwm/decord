@@ -1,14 +1,14 @@
-// Module ID: 7701
-// Function ID: 7702
+// Module ID: 7702
+// Function ID: 7703
 // Name: OrbCheckoutUtils
-// Dependencies: [1071, 1073, 1113, 5862, 5982, 2]
+// Dependencies: [1071, 1073, 1113, 5863, 5983, 2]
 // Exports: getOrbCheckoutDisclaimerMessage, getOrbPriceFromPrices, resolveOrbCheckoutErrorMessage
 
-// Module 7701 (OrbCheckoutUtils)
+// Module 7702 (OrbCheckoutUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl6 from "intl" /* 1113 */;
-import BillingError from "BillingError" /* 5862 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5982 */;
+import BillingError from "BillingError" /* 5863 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5983 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

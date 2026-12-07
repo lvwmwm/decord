@@ -1,17 +1,17 @@
-// Module ID: 17187
-// Function ID: 17188
+// Module ID: 17236
+// Function ID: 17237
 // Name: QuestDockBountyHeader
-// Dependencies: [19, 17, 6051, 17064, 21, 575, 5186, 17096, 17065, 1658, 5718, 8845, 17182, 17061, 17083, 6054, 9676, 17168, 17163, 1381, 5903, 5707, 6808, 1113, 2]
+// Dependencies: [19, 17, 6052, 17113, 21, 575, 5186, 17145, 17114, 1658, 5719, 8846, 17231, 17110, 17132, 6055, 9677, 17217, 17212, 1381, 5904, 5708, 6809, 1113, 2]
 
-// Module 17187 (QuestDockBountyHeader)
+// Module 17236 (QuestDockBountyHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
-import QuestTypes from "QuestTypes" /* 6054 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17083 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17132 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockConstants from "QuestDockConstants" /* 17064 */;
+import QuestDockConstants from "QuestDockConstants" /* 17113 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;

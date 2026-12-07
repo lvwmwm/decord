@@ -1,17 +1,17 @@
-// Module ID: 12125
-// Function ID: 12126
+// Module ID: 12162
+// Function ID: 12163
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5034, 5380, 5035, 5569, 1071, 5382, 9298, 12110, 12122, 12126, 5107, 12141, 2156, 5383, 12147, 12149, 9837, 9859, 12150, 12151, 7952, 2]
+// Dependencies: [5, 5034, 5380, 5035, 5569, 1071, 5382, 9299, 12147, 12159, 12163, 5107, 12178, 2156, 5383, 12184, 12186, 9838, 9860, 12187, 12188, 7953, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12125 (tryJoinAsFrame)
+// Module 12162 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5382 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12110 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12122 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12126 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12151 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12147 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12159 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12163 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12188 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;

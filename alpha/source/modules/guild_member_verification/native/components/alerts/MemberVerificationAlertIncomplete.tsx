@@ -1,13 +1,13 @@
-// Module ID: 7404
-// Function ID: 7405
+// Module ID: 7405
+// Function ID: 7406
 // Name: MemberVerificationAlertIncomplete
-// Dependencies: [19, 5220, 21, 563, 6627, 6585, 1113, 6595, 7405, 5721, 2]
+// Dependencies: [19, 5220, 21, 563, 6628, 6586, 1113, 6596, 7406, 5722, 2]
 // Exports: default
 
-// Module 7404 (MemberVerificationAlertIncomplete)
+// Module 7405 (MemberVerificationAlertIncomplete)
 import intl5 from "intl" /* 1113 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6586 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6628 */;
 import react from "react" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
 import Fragment from "Fragment" /* 21 */;
@@ -66,16 +66,16 @@ export default function MemberVerificationAlertIncomplete(guildId) {
     let intl = tmp2(1113).intl;
     formatToPlainStringResult = intl.string(tmp2(1113).t["0sTyEb"]);
   }
-  const obj3 = { icon: guildId(7405).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
-  const tmp9 = onClose(6595);
+  const obj3 = { icon: guildId(7406).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
+  const tmp9 = onClose(6596);
   const merged1 = Object.assign(merged);
   obj4 = { children: items4 };
   const obj5 = { variant: "secondary", text: intl3.string(guildId(1113).t.h3aGmv), onPress: callback };
-  const Button = tmp2(5721).Button;
+  const Button = tmp2(5722).Button;
   intl3 = tmp2(1113).intl;
   items4 = [closure_5(Button, obj5), ];
   const obj6 = { text: intl4.string(guildId(1113).t.OQFlFD), variant: "destructive", onPress: callback1 };
-  const Button2 = tmp2(5721).Button;
+  const Button2 = tmp2(5722).Button;
   intl4 = tmp2(1113).intl;
   items4[1] = closure_5(Button2, obj6);
   return closure_5(tmp9, obj3);

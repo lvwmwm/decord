@@ -1,12 +1,12 @@
-// Module ID: 14997
-// Function ID: 14998
+// Module ID: 15041
+// Function ID: 15042
 // Name: openConjureAppProfileSheet
-// Dependencies: [5616, 14998, 2124, 2]
+// Dependencies: [5617, 15042, 2124, 2]
 // Exports: default
 
-// Module 14997 (openConjureAppProfileSheet)
+// Module 15041 (openConjureAppProfileSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import size from "module_2" /* 2 */;
 
 const ConjureAppProfileSheet = "ConjureAppProfileSheet";
@@ -15,6 +15,6 @@ const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native
 export default function openConjureAppProfileSheet(applicationId, guildId, ticket) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { applicationId, guildId, ticket };
-  obj.openLazy(asyncRequire(14998, dependencyMap.paths), ConjureAppProfileSheet, obj2);
+  obj.openLazy(asyncRequire(15042, dependencyMap.paths), ConjureAppProfileSheet, obj2);
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

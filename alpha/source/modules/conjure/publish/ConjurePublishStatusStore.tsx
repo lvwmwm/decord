@@ -1,13 +1,13 @@
-// Module ID: 7764
-// Function ID: 7765
+// Module ID: 7765
+// Function ID: 7766
 // Name: ConjurePublishStatusStore
-// Dependencies: [5370, 504, 558, 7765, 572, 2]
+// Dependencies: [5370, 504, 558, 7766, 572, 2]
 
-// Module 7764 (ConjurePublishStatusStore)
+// Module 7765 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7765 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7766 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 

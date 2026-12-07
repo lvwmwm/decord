@@ -1,19 +1,19 @@
-// Module ID: 18226
-// Function ID: 18227
+// Module ID: 18266
+// Function ID: 18267
 // Name: ThreadChannel
-// Dependencies: [19, 17, 5120, 5035, 5118, 5379, 5089, 1389, 5392, 5397, 5744, 1071, 6046, 1112, 21, 5186, 575, 8040, 5728, 504, 13124, 5747, 10926, 18227, 18229, 9185, 18232, 1188, 18234, 18241, 5794, 2]
+// Dependencies: [19, 17, 5120, 5035, 5118, 5379, 5089, 1389, 5392, 5397, 5745, 1071, 6047, 1112, 21, 5186, 575, 8041, 5729, 504, 13167, 5748, 10963, 18267, 18269, 9186, 18272, 1188, 18274, 18281, 5795, 2]
 // Exports: default
 
-// Module 18226 (ThreadChannel)
+// Module 18266 (ThreadChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import ReadStateConstants from "ReadStateConstants" /* 6046 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10926 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18227 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10963 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18267 */;
 import react_mod from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -23,7 +23,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;

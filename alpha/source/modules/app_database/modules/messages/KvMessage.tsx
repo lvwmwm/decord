@@ -1,9 +1,9 @@
-// Module ID: 9695
-// Function ID: 9696
+// Module ID: 9696
+// Function ID: 9697
 // Name: KvMessage
 // Dependencies: [32, 5098, 1389, 1071, 2]
 
-// Module 9695 (KvMessage)
+// Module 9696 (KvMessage)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;

@@ -1,25 +1,25 @@
-// Module ID: 9915
-// Function ID: 9916
+// Module ID: 9916
+// Function ID: 9917
 // Name: showUploadFileSizeError
-// Dependencies: [1195, 1389, 1071, 5191, 1391, 2113, 9916, 5567, 9917, 9918, 6517, 6525, 9919, 1091, 7636, 1113, 5866, 6516, 5614, 2]
+// Dependencies: [1195, 1389, 1071, 5191, 1391, 2113, 9917, 5567, 9918, 9919, 6518, 6526, 9920, 1091, 7637, 1113, 5867, 6517, 5615, 2]
 // Exports: default
 
-// Module 9915 (showUploadFileSizeError)
+// Module 9916 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
 import MessageConstants from "MessageConstants" /* 5191 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import FileSizeUtils from "FileSizeUtils" /* 5866 */;
-import UploadUtils from "UploadUtils" /* 6516 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6517 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6525 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9916 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9917 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9918 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9919 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import FileSizeUtils from "FileSizeUtils" /* 5867 */;
+import UploadUtils from "UploadUtils" /* 6517 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6518 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6526 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9917 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9918 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9919 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9920 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

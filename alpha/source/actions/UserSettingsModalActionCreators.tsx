@@ -1,9 +1,9 @@
-// Module ID: 7303
-// Function ID: 7304
+// Module ID: 7304
+// Function ID: 7305
 // Name: UserSettingsModalActionCreators
 // Dependencies: [572, 2]
 
-// Module 7303 (UserSettingsModalActionCreators)
+// Module 7304 (UserSettingsModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

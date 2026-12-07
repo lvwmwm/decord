@@ -1,14 +1,14 @@
-// Module ID: 11743
-// Function ID: 11744
+// Module ID: 11780
+// Function ID: 11781
 // Name: ActivitiesActionCreators
-// Dependencies: [5, 5035, 1071, 5191, 572, 1287, 8573, 6008, 5567, 5570, 7952, 2]
+// Dependencies: [5, 5035, 1071, 5191, 572, 1287, 8574, 6009, 5567, 5570, 7953, 2]
 
-// Module 11743 (ActivitiesActionCreators)
+// Module 11780 (ActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageConstants from "MessageConstants" /* 5191 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import Constants from "Constants" /* 1071 */;

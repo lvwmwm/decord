@@ -1,26 +1,26 @@
-// Module ID: 16662
-// Function ID: 16663
+// Module ID: 16711
+// Function ID: 16712
 // Name: SecurityKeySpotIllustration
-// Dependencies: [19, 21, 16663, 16664, 16665, 6899, 5903, 2]
+// Dependencies: [19, 21, 16712, 16713, 16714, 6900, 5904, 2]
 // Exports: SecurityKeySpotIllustration
 
-// Module 16662 (SecurityKeySpotIllustration)
+// Module 16711 (SecurityKeySpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6899 */;
-import _modDef16663 from "module_16663" /* 16663 */;
-import _modDef16664 from "module_16664" /* 16664 */;
-import _modDef16665 from "module_16665" /* 16665 */;
+import react_native from "react-native" /* 6900 */;
+import _modDef16712 from "module_16712" /* 16712 */;
+import _modDef16713 from "module_16713" /* 16713 */;
+import _modDef16714 from "module_16714" /* 16714 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef16663 };
+let obj2 = { uri: _modDef16712 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef16664 };
+let obj3 = { uri: _modDef16713 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef16665 };
-({ uri: _modDef16665 });
+obj[3] = { uri: _modDef16714 };
+({ uri: _modDef16714 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SecurityKeySpotIllustration.native.tsx");
 

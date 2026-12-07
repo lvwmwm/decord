@@ -1,10 +1,10 @@
-// Module ID: 8880
-// Function ID: 8881
+// Module ID: 8881
+// Function ID: 8882
 // Name: NativeVideo
-// Dependencies: [109, 32, 19, 17, 21, 5186, 81, 8881, 5903, 2]
+// Dependencies: [109, 32, 19, 17, 21, 5186, 81, 8882, 5904, 2]
 // Exports: default
 
-// Module 8880 (NativeVideo)
+// Module 8881 (NativeVideo)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -48,7 +48,7 @@ export default function NativeVideo(ref) {
   let tmp21;
   let tmp6;
   let type;
-  const f95303 = (item) => {
+  const f95392 = (item) => {
     let tmp;
     let tmp2;
     [tmp, tmp2] = item;
@@ -95,7 +95,7 @@ export default function NativeVideo(ref) {
   }
   const tmp4Result = str(obj.useState(() => {
     let entries;
-    const obj = { id: String(c10), uri: str, headersKey: json, headers: entries.map(f95303) };
+    const obj = { id: String(c10), uri: str, headersKey: json, headers: entries.map(f95392) };
     c10 = c10 + 1;
     const parsed = JSON.parse(json);
     entries = Object.entries(parsed);
@@ -109,7 +109,7 @@ export default function NativeVideo(ref) {
   }
   if (!tmp15) {
     const _JSON2 = JSON;
-    let obj4 = { id: String(sum), uri: str, headersKey: json, headers: entries.map(f95303) };
+    let obj4 = { id: String(sum), uri: str, headersKey: json, headers: entries.map(f95392) };
     const _String = String;
     sum = closure_10 + 1;
     closure_10 = sum;
@@ -358,7 +358,7 @@ export default function NativeVideo(ref) {
   const tmp24 = closure_9;
   const tmp25 = c7;
   const tmp27 = ref1;
-  const tmp29 = ref1(8881);
+  const tmp29 = ref1(8882);
   if (selectedTextTrack != null) {
     type = selectedTextTrack.type;
   }
@@ -369,7 +369,7 @@ export default function NativeVideo(ref) {
     let obj8 = { accessible: false, style: tmp2.content, source: obj9, resizeMode: str2 };
     obj9 = { uri: obj2.poster };
     str2 = "center";
-    const tmp27Result = tmp27(5903);
+    const tmp27Result = tmp27(5904);
     if ("none" !== obj2.posterResizeMode) {
       let str4 = obj2.posterResizeMode;
       if (str4 == null) {

@@ -1,11 +1,11 @@
-// Module ID: 9281
-// Function ID: 9282
+// Module ID: 9282
+// Function ID: 9283
 // Name: useIsPersistentSecureFramesFingerprint
-// Dependencies: [5, 32, 19, 9273, 9272, 2]
+// Dependencies: [5, 32, 19, 9274, 9273, 2]
 // Exports: useIsPersistentSecureFramesFingerprint
 
-// Module 9281 (useIsPersistentSecureFramesFingerprint)
-import SecureFramesConstants from "SecureFramesConstants" /* 9273 */;
+// Module 9282 (useIsPersistentSecureFramesFingerprint)
+import SecureFramesConstants from "SecureFramesConstants" /* 9274 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

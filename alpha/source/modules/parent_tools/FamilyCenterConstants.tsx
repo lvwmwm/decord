@@ -1,10 +1,10 @@
-// Module ID: 8277
-// Function ID: 8278
+// Module ID: 8278
+// Function ID: 8279
 // Name: FamilyCenterConstants
 // Dependencies: [1088, 1080, 1113, 2874, 2]
 // Exports: ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER, FAMILY_CENTER_REQUEST_QR_CODE_URL, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER
 
-// Module 8277 (FamilyCenterConstants)
+// Module 8278 (FamilyCenterConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;

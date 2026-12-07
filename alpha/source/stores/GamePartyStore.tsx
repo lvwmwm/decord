@@ -1,15 +1,15 @@
-// Module ID: 14798
-// Function ID: 14799
+// Module ID: 14842
+// Function ID: 14843
 // Name: GamePartyStore
-// Dependencies: [502, 5128, 7743, 1071, 12, 504, 572, 2]
+// Dependencies: [502, 5128, 7744, 1071, 12, 504, 572, 2]
 
-// Module 14798 (GamePartyStore)
+// Module 14842 (GamePartyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

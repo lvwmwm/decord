@@ -1,14 +1,14 @@
-// Module ID: 16812
-// Function ID: 16813
+// Module ID: 16861
+// Function ID: 16862
 // Name: FamilyCenterSettingParentalControlsSetting
-// Dependencies: [8416, 1071, 11739, 1113, 2874, 16813, 2]
+// Dependencies: [8417, 1071, 11776, 1113, 2874, 16862, 2]
 
-// Module 16812 (FamilyCenterSettingParentalControlsSetting)
+// Module 16861 (FamilyCenterSettingParentalControlsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,25 +1,25 @@
-// Module ID: 19337
-// Function ID: 19338
+// Module ID: 19382
+// Function ID: 19383
 // Name: SearchBar
-// Dependencies: [19, 17, 5035, 5057, 5128, 1389, 13184, 9034, 9033, 1071, 21, 5186, 1113, 5803, 504, 19334, 5728, 13169, 13198, 5195, 13191, 13178, 9161, 19338, 2]
+// Dependencies: [19, 17, 5035, 5057, 5128, 1389, 13227, 9035, 9034, 1071, 21, 5186, 1113, 5804, 504, 19379, 5729, 13212, 13241, 5195, 13234, 13221, 9162, 19383, 2]
 
-// Module 19337 (SearchBar)
+// Module 19382 (SearchBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import TrackingConstants from "TrackingConstants" /* 9033 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13169 */;
-import TrackingDefault from "Tracking" /* 13191 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13198 */;
+import TrackingConstants from "TrackingConstants" /* 9034 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13212 */;
+import TrackingDefault from "Tracking" /* 13234 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13241 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchQueryStore from "SearchQueryStore" /* 13184 */;
-import SearchConstants from "SearchConstants" /* 9034 */;
+import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchConstants from "SearchConstants" /* 9035 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
@@ -218,7 +218,7 @@ const memoResult = react.memo(function SearchBarWithRef(searchContext) {
       const tmp2 = importDefault;
       if (!SearchQueryStore.isAutocompleteVisible(searchContext)) {
         const isInitialSearchQueryResult = SearchQueryStore.isInitialSearchQuery(searchContext);
-        const tmp2Result = tmp2(13169);
+        const tmp2Result = tmp2(13212);
         if (isInitialSearchQueryResult) {
           const initialMessages = tmp2Result.fetchInitialMessages(tmp);
         } else {
@@ -256,7 +256,7 @@ const memoResult = react.memo(function SearchBarWithRef(searchContext) {
       const searchResultsQuery = SearchQueryStore.getSearchResultsQuery(searchContext);
       const tmp6 = importDefault;
       if (queryString !== searchResultsQuery) {
-        const tmp6Result = tmp6(13169);
+        const tmp6Result = tmp6(13212);
         if (tmp11) {
           const initialMessages = tmp6Result.fetchInitialMessages(tmp);
         } else {

@@ -1,25 +1,25 @@
-// Module ID: 6525
-// Function ID: 6526
+// Module ID: 6526
+// Function ID: 6527
 // Name: utils/UploadUtils
-// Dependencies: [109, 5, 17, 1195, 5533, 1389, 1071, 6526, 3, 6527, 6533, 6516, 6544, 1381, 5897, 1113, 1446, 2179, 6515, 1149, 6547, 6549, 6550, 6521, 5143, 38, 6551, 6552, 6553, 1257, 6554, 6555, 6556, 6125, 6557, 2]
+// Dependencies: [109, 5, 17, 1195, 5533, 1389, 1071, 6527, 3, 6528, 6534, 6517, 6545, 1381, 5898, 1113, 1446, 2179, 6516, 1149, 6548, 6550, 6551, 6522, 5143, 38, 6552, 6553, 6554, 1257, 6555, 6556, 6557, 6126, 6558, 2]
 // Exports: cancelGetFileInfo, getAppDir, getCaptionLabel, getFileFromUploadItem, getFileInfo, getFileSize, getImageCompressionQuality, getImageDimensionsIfMissing, getType, openImagePicker, resolveModeToVideoQualityForFreeUser, resolveModeToVideoQualityForUserWithFeature, shouldResolveToMediaFilePath
 
-// Module 6525 (utils/UploadUtils)
+// Module 6526 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1149 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_nativeDefault2 from "react-native" /* 1446 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import UploadPlatform from "UploadPlatform" /* 6515 */;
-import FileUtils from "FileUtils" /* 6521 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6526 */;
-import ImagePickerDefault from "ImagePicker" /* 6527 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6533 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6547 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6549 */;
-import UploadLimits from "UploadLimits" /* 6550 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6557 */;
+import UploadPlatform from "UploadPlatform" /* 6516 */;
+import FileUtils from "FileUtils" /* 6522 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
+import ImagePickerDefault from "ImagePicker" /* 6528 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6534 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6548 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6550 */;
+import UploadLimits from "UploadLimits" /* 6551 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6558 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -42,7 +42,7 @@ let metroImportAll;
 let metroImportDefault;
 let tmp;
 const DeviceUtils = tmp(5143);
-const UploadUtils = tmp(6516);
+const UploadUtils = tmp(6517);
 function openImagePickerUnhandled() {
   return obj(...arguments);
 }
@@ -1324,7 +1324,7 @@ function convertVideo(videoMetadata) {
               } else {
                 isVideo = null != str3.match(/^assets-library:\/\/.+&ext=(mov|qt)$/i);
                 if (isVideo) {
-                  const obj4 = { uri: require, overrideType: "isArray" };
+                  const obj4 = { uri: require, overrideType: "t" };
                   const tmp12Result8 = UploadUtils;
                   isVideo = tmp12Result8.getFile(obj4).isVideo;
                 }
@@ -1350,7 +1350,7 @@ function convertVideo(videoMetadata) {
                 } else {
                   isVideo2 = null != str3.match(/^assets-library:\/\/.+&ext=mp4$/i);
                   if (isVideo2) {
-                    obj6 = { uri: require, overrideType: "isArray" };
+                    obj6 = { uri: require, overrideType: "t" };
                     const tmp12Result11 = UploadUtils;
                     isVideo2 = tmp12Result11.getFile(obj6).isVideo;
                   }

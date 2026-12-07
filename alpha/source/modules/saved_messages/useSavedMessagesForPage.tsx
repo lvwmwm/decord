@@ -1,17 +1,17 @@
-// Module ID: 11476
-// Function ID: 11477
+// Module ID: 11513
+// Function ID: 11514
 // Name: useSavedMessagesForPage
-// Dependencies: [32, 19, 11475, 11471, 11477, 11479, 504, 1257, 2]
+// Dependencies: [32, 19, 11512, 11508, 11514, 11516, 504, 1257, 2]
 // Exports: default
 
-// Module 11476 (useSavedMessagesForPage)
+// Module 11513 (useSavedMessagesForPage)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11471 */;
-import useRefreshSavedMessagesDefault from "useRefreshSavedMessages" /* 11477 */;
-import useBookmarksPaginationDefault from "useBookmarksPagination" /* 11479 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11508 */;
+import useRefreshSavedMessagesDefault from "useRefreshSavedMessages" /* 11514 */;
+import useBookmarksPaginationDefault from "useBookmarksPagination" /* 11516 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11475 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11512 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, map;
@@ -35,12 +35,12 @@ export default function useSavedMessagesForPage() {
   let closure_3;
   let items1;
   let obj2;
-  const f101158 = (saveData) => saveData.saveData;
+  const f101255 = (saveData) => saveData.saveData;
   let ALL = arg0;
   if (arg0 === undefined) {
     let tmp = ALL;
     let tmp2 = dependencyMap;
-    ALL = ALL(11471).SavedMessageSortTypes.ALL;
+    ALL = ALL(11508).SavedMessageSortTypes.ALL;
   }
   importDefault = undefined;
   dependencyMap = undefined;
@@ -55,7 +55,7 @@ export default function useSavedMessagesForPage() {
     } else {
       messageBookmarks = SavedMessagesStore.getSavedMessages();
     }
-    return messageBookmarks.map(f101158);
+    return messageBookmarks.map(f101255);
   }), 2);
   [c1, c2] = tmp3;
   _slicedToArray = react.useRef(SavedMessagesStore.getIsStale());
@@ -75,12 +75,12 @@ export default function useSavedMessagesForPage() {
             const tmp4 = require;
             if (SavedMessagesTypes.SavedMessageSortTypes.BOOKMARK === ALL) {
               messageBookmarks = obj.getMessageBookmarks();
-            } else if (tmp4(11471).SavedMessageSortTypes.REMINDER === tmp3) {
+            } else if (tmp4(11508).SavedMessageSortTypes.REMINDER === tmp3) {
               messageBookmarks = obj.getMessageReminders();
             } else {
               messageBookmarks = obj.getSavedMessages();
             }
-            tmp2(messageBookmarks.map(f101158));
+            tmp2(messageBookmarks.map(f101255));
           }
         }
         c2((arg0) => {
@@ -126,7 +126,7 @@ export default function useSavedMessagesForPage() {
     })
   };
   items1 = [SavedMessagesStore];
-  const tmp6Result = tmp6(ALL !== ALL(11471).SavedMessageSortTypes.REMINDER);
+  const tmp6Result = tmp6(ALL !== ALL(11508).SavedMessageSortTypes.REMINDER);
   obj2 = ALL(504);
   const merged = Object.assign(tmp6Result);
   return obj;

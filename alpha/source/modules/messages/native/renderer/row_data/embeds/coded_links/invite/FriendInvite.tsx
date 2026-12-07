@@ -1,16 +1,16 @@
-// Module ID: 14773
-// Function ID: 14774
+// Module ID: 14817
+// Function ID: 14818
 // Name: FriendInvite
-// Dependencies: [17, 5128, 5818, 8376, 1113, 5242, 1416, 2]
+// Dependencies: [17, 5128, 5819, 8377, 1113, 5242, 1416, 2]
 // Exports: createFriendInvite
 
-// Module 14773 (FriendInvite)
+// Module 14817 (FriendInvite)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Constants from "Constants" /* 5818 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
+import Constants from "Constants" /* 5819 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 

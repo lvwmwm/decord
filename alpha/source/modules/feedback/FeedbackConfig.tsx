@@ -1,12 +1,12 @@
-// Module ID: 20133
-// Function ID: 20134
+// Module ID: 20183
+// Function ID: 20184
 // Name: FeedbackConfig
-// Dependencies: [5396, 11909, 7665, 2]
+// Dependencies: [5396, 11946, 7666, 2]
 
-// Module 20133 (FeedbackConfig)
-import HotspotStore from "HotspotStore" /* 7665 */;
+// Module 20183 (FeedbackConfig)
+import HotspotStore from "HotspotStore" /* 7666 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import Constants from "Constants" /* 11909 */;
+import Constants from "Constants" /* 11946 */;
 import size from "module_2" /* 2 */;
 
 let FeedbackGroup;

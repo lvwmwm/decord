@@ -1,14 +1,14 @@
-// Module ID: 9022
-// Function ID: 9023
+// Module ID: 9023
+// Function ID: 9024
 // Name: PressableNavigatorButtonWrapper
-// Dependencies: [17, 9013, 21, 5186, 575, 2]
+// Dependencies: [17, 9014, 21, 5186, 575, 2]
 // Exports: default
 
-// Module 9022 (PressableNavigatorButtonWrapper)
+// Module 9023 (PressableNavigatorButtonWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 9013 */;
+import react_native2 from "react-native" /* 9014 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 

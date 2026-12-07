@@ -1,15 +1,15 @@
-// Module ID: 17688
-// Function ID: 17689
+// Module ID: 17737
+// Function ID: 17738
 // Name: BackupScreen
-// Dependencies: [5, 32, 19, 21, 17686, 5707, 1113, 7267, 17681, 17687, 17684, 2]
+// Dependencies: [5, 32, 19, 21, 17735, 5708, 1113, 7268, 17730, 17736, 17733, 2]
 // Exports: default
 
-// Module 17688 (BackupScreen)
+// Module 17737 (BackupScreen)
 import intl10 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7267 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 17681 */;
-import MFA from "MFA" /* 17686 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7268 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 17730 */;
+import MFA from "MFA" /* 17735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -22,8 +22,8 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const buttonDefault = tmp(17684);
-const ClipboardCopyInputDefault = tmp(17687);
+const buttonDefault = tmp(17733);
+const ClipboardCopyInputDefault = tmp(17736);
 function isValidClipboardCode(arg0) {
   let tmp3 = arg0.length >= MFA.BACKUP_CODE_MIN_LENGTH;
   if (tmp3) {
@@ -202,7 +202,7 @@ export default function BackupScreen(finish) {
     label: intl5.string(tmp16(1113).t["C/ZAw/"]),
     placeholder: intl6.string(tmp16(1113).t.fZSi1D),
     isValidClipboardCode,
-    maxLength: tmp16(17686).BACKUP_CODE_MAX_LENGTH,
+    maxLength: tmp16(17735).BACKUP_CODE_MAX_LENGTH,
     onChangeCode(arg0) {
       closure_3(arg0);
       _undefined(undefined);
@@ -232,7 +232,7 @@ export default function BackupScreen(finish) {
     tmp5 = tmp10;
   }
   if (!tmp5) {
-    tmp5 = first.length < tmp16(17686).BACKUP_CODE_MIN_LENGTH;
+    tmp5 = first.length < tmp16(17735).BACKUP_CODE_MIN_LENGTH;
   }
   if (!tmp5) {
     tmp5 = first1 > 0;

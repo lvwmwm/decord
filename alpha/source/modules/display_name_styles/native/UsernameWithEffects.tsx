@@ -1,9 +1,9 @@
-// Module ID: 10358
-// Function ID: 10359
+// Module ID: 10394
+// Function ID: 10395
 // Name: UsernameWithEffects
-// Dependencies: [19, 17, 1398, 21, 1400, 5186, 575, 1361, 10359, 6492, 6493, 9294, 5698, 10360, 1397, 5707, 5352, 10363, 1257, 2]
+// Dependencies: [19, 17, 1398, 21, 1400, 5186, 575, 1361, 10395, 6493, 6494, 9295, 5699, 10396, 1397, 5708, 5352, 10399, 1257, 2]
 
-// Module 10358 (UsernameWithEffects)
+// Module 10394 (UsernameWithEffects)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
@@ -120,7 +120,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10359).EffectDisplayType.STATIC;
+    STATIC = userName(10395).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -128,15 +128,15 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   }
   const merged = Object.assign(userName, Object.assign({ userId: 0, guildId: 0, userName: 0, effectDisplayType: 0, pendingDisplayNameStyles: 0, defaultColor: 0, containerStyle: 0, ignoreDisabledStylesSetting: 0 }));
   let num2;
-  const tmp7 = num2(6492)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
-  let obj = userName(6493);
+  const tmp7 = num2(6493)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
+  let obj = userName(6494);
   const displayNameStylesEnabled = obj.useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
-  const obj2 = userName(9294);
+  const obj2 = userName(9295);
   const displayNameStylesFont = obj2.useDisplayNameStylesFont({ displayNameStyles: tmp7, ignoreDisabledStylesSetting });
   let tmp11;
   if (null != displayNameStylesFont) {
-    tmp11 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
-    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
+    tmp11 = { fontFamily: displayNameStylesFont, lineHeight: "t" };
+    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "t" };
   }
   let num = merged.lineClamp;
   if (num == null) {
@@ -151,11 +151,11 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
     }
     tmp12 = tmp13;
   }
-  const tmp8Result = userName(5698);
+  const tmp8Result = userName(5699);
   const token = tmp8Result.useToken(tmp5(575).colors.BACKGROUND_BASE_LOW);
-  const tmp8Result6 = userName(5698);
+  const tmp8Result6 = userName(5699);
   const token1 = tmp8Result6.useToken(tmp5(575).colors.WHITE);
-  const tmp8Result7 = userName(10360);
+  const tmp8Result7 = userName(10396);
   const displayNameStylesAccessibleColors = tmp8Result7.useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp7, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
@@ -173,7 +173,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
     const tmp8Result8 = userName(1397);
     colorVariants = tmp8Result8.generateColorVariants(first);
   }
-  const tmp19 = userName(5707).TextStyleSheet[merged.variant];
+  const tmp19 = userName(5708).TextStyleSheet[merged.variant];
   const flattenResult = closure_7.flatten(merged.style);
   num2 = undefined;
   if (flattenResult != null) {
@@ -230,7 +230,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const tmp27Result = tmp27(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp7) {
-      if (STATIC !== userName(10359).EffectDisplayType.PLAIN) {
+      if (STATIC !== userName(10395).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           let layoutImpact;
           const items1 = [merged.style, tmp12];
@@ -239,7 +239,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
             layoutImpact = tmp27Result.layoutImpact;
           }
           if (effectId === userName(1400).DisplayNameEffect.GUMMY) {
-            const tmp5Result = num2(10363);
+            const tmp5Result = num2(10399);
             const tmp8Result10 = userName(5352);
             let str3 = tmp8Result10.getNodeText(userName);
             const tmp65 = closure_9;
@@ -293,7 +293,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
                     const obj7 = { style: items4, children: items6 };
                     items4 = [tmp27Result.popContainer, layoutImpact, containerStyle];
                     const obj8 = { textStrokeWidth: sum, textStrokeColor: tmp47, style: items5, children: userName };
-                    const Text = tmp8(5707).Text;
+                    const Text = tmp8(5708).Text;
                     const merged2 = Object.assign(merged);
                     tmp47 = undefined;
                     const tmp41 = closure_10;
@@ -304,7 +304,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
                     items5 = [items1, tmp27Result.popBackLayer];
                     items6 = [closure_9(Text, obj8), ];
                     const obj9 = { textStrokeWidth: sum, textStrokeColor: tmp51, style: items7, children: userName };
-                    const Text2 = tmp8(5707).Text;
+                    const Text2 = tmp8(5708).Text;
                     const merged3 = Object.assign(merged);
                     tmp51 = undefined;
                     if (null != tmp36Result) {
@@ -337,7 +337,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
                 }
               }
               const obj11 = { gradientColors: tmp32, gradientLength: bound, gradientMode: "clamp", style: items10, gradientAngle: num5, textStrokeWidth: tmp31, textStrokeColor: tmp30, children: userName };
-              const Text3 = tmp8(5707).Text;
+              const Text3 = tmp8(5708).Text;
               const merged4 = Object.assign(merged);
               return closure_9(Text3, obj11);
             }
@@ -368,14 +368,14 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
         }
       }
       const obj12 = { style: items12, color: defaultColor, children: userName };
-      const Text4 = tmp8(5707).Text;
+      const Text4 = tmp8(5708).Text;
       const merged5 = Object.assign(merged);
       items12 = [merged.style, tmp11];
       return closure_9(Text4, obj12);
     }
   }
   const obj13 = { color: defaultColor, children: userName };
-  const Text5 = tmp8(5707).Text;
+  const Text5 = tmp8(5708).Text;
   const merged6 = Object.assign(merged);
   return closure_9(Text5, obj13);
 });

@@ -1,9 +1,9 @@
-// Module ID: 10023
-// Function ID: 10024
+// Module ID: 10026
+// Function ID: 10027
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10024, 21, 5186, 575, 5903, 6899, 5247, 5707, 5999, 1113, 2179, 9920, 9921, 5995, 5193, 9908, 504, 7653, 5576, 9919, 1499, 7609, 7636, 5716, 1258, 10051, 5866, 5739, 1188, 10053, 10054, 2]
+// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10027, 21, 5186, 575, 5904, 6900, 5247, 5708, 6000, 1113, 2179, 9923, 9924, 5996, 5193, 9909, 504, 7654, 5576, 9920, 1499, 7610, 7637, 5717, 1258, 10054, 5740, 1188, 10055, 2]
 
-// Module 10023 (PremiumUpsellAlert)
+// Module 10026 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,15 +13,15 @@ import PremiumUtils from "PremiumUtils" /* 2179 */;
 import shared from "shared" /* 5193 */;
 import native from "native" /* 5247 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5576 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5999 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9908 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9920 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9921 */;
-import AppIconConstants from "AppIconConstants" /* 10024 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10053 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6000 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9909 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9923 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9924 */;
+import AppIconConstants from "AppIconConstants" /* 10027 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10055 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -43,7 +43,7 @@ let obj3;
 let size;
 let tmp;
 let unpackModuleId;
-const react_native2 = tmp(6899);
+const react_native2 = tmp(6900);
 function UpsellImage(image) {
   let tmpResult;
   const source = image.image;
@@ -289,7 +289,7 @@ function UploadUpsell(arg0) {
           const result = obj.updatedUnsyncedSettings(obj2);
         }
     };
-    const TableSwitchRow = tmp(7653).TableSwitchRow;
+    const TableSwitchRow = tmp(7654).TableSwitchRow;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     tmp7Result = tmp7(TableSwitchRow, obj2);
@@ -307,15 +307,14 @@ class PremiumUpsellAlert {
     let getNitroText;
     let imageSource;
     let intl;
-    let intl4;
-    let intl5;
+    let intl2;
+    let intl3;
     let onClose;
     let onViewAllPerks;
-    let tmp11Result;
+    let sorted;
+    let tmp12Result;
     let tmpResult;
-    let tmpResult5;
-    let tmpResult7;
-    let tmpResult8;
+    let tmpResult4;
     initialUpsellKey = initialUpsellKey.initialUpsellKey;
     const analyticsLocation = initialUpsellKey.analyticsLocation;
     let legacyClassComponentStyles;
@@ -330,24 +329,15 @@ class PremiumUpsellAlert {
     let obj2 = initialUpsellKey(legacyClassComponentStyles[23]);
     const items = [UserStore];
     const stateFromStores = obj2.useStateFromStores(items, () => currentUser.getCurrentUser());
-    const obj3 = initialUpsellKey(legacyClassComponentStyles[26]);
-    const upsellItems = obj3.getUpsellItems();
-    const sorted = upsellItems.sort((key) => {
-      let num = 1;
-      if (key.key === initialUpsellKey) {
-        num = -1;
-      }
-      return num;
-    });
-    const tmp6 = analyticsLocation(legacyClassComponentStyles[28]);
-    const analyticsLocations2 = tmp6(analyticsLocations, analyticsLocation(legacyClassComponentStyles[29]).PREMIUM_UPSELL_ALERT).analyticsLocations;
+    const tmp7 = analyticsLocation(legacyClassComponentStyles[28]);
+    const analyticsLocations2 = tmp7(analyticsLocations, analyticsLocation(legacyClassComponentStyles[29]).PREMIUM_UPSELL_ALERT).analyticsLocations;
     analyticsLocation(legacyClassComponentStyles[30])(() => {
       const obj = AnalyticsUtilsDefault;
       const obj2 = { type: "Nitro Upsell", location: analyticsLocation };
       obj.track(constants.OPEN_MODAL, obj2);
     });
-    const obj5 = initialUpsellKey(legacyClassComponentStyles[26]);
-    const premiumUpsellConfig = obj5.usePremiumUpsellConfig(initialUpsellKey, analyticsLocations2, analyticsLocation);
+    const obj3 = initialUpsellKey(legacyClassComponentStyles[26]);
+    const premiumUpsellConfig = obj3.usePremiumUpsellConfig(initialUpsellKey, analyticsLocations2, analyticsLocation);
     const useTier0UpsellContent = premiumUpsellConfig.useTier0UpsellContent;
     const obj4 = { analyticsLocation, analyticsProperties, useTier0UpsellContent };
     ({ getNitroText, onViewAllPerks } = premiumUpsellConfig);
@@ -367,8 +357,8 @@ class PremiumUpsellAlert {
       const merged = Object.assign(analyticsProperties);
       track(PREMIUM_UPSELL_VIEWED, obj);
     }, items1);
-    const obj6 = {
-      confirmColor: initialUpsellKey(legacyClassComponentStyles[35]).ButtonColors.GREEN,
+    const obj5 = {
+      confirmColor: initialUpsellKey(legacyClassComponentStyles[34]).ButtonColors.GREEN,
       confirmText: getNitroText,
       renderConfirmIcon() {
         const obj = { source: AssetRegistryDefault2, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
@@ -390,71 +380,74 @@ class PremiumUpsellAlert {
       cancelText: intl.string(initialUpsellKey(legacyClassComponentStyles[16]).t.cpT0Cq),
       onClose,
       onConfirm: onViewAllPerks,
-      children: tmp11Result
+      children: tmp12Result
     };
-    const tmp12 = analyticsLocation(legacyClassComponentStyles[34]);
+    const tmp13 = analyticsLocation(legacyClassComponentStyles[33]);
     intl = initialUpsellKey(legacyClassComponentStyles[16]).intl;
-    const obj7 = {
-      style: legacyClassComponentStyles.carousel,
-      width: diff,
-      pageIndicatorStyle: legacyClassComponentStyles.pageIndicatorStyle,
-      children: sorted.map((key) => {
-        const obj = { isInitial: initialUpsellKey === key.key, upsellItem: key, alertWidth };
-        return map1(UpsellItem, obj, key.key);
-      })
-    };
-    const tmp13 = analyticsLocation(legacyClassComponentStyles[37]);
-    tmp11Result = closure_13(tmp13, obj7);
+    const tmp4 = analyticsLocation;
     if (constants2.GLOBAL_EMOJI === initialUpsellKey) {
-      const obj8 = { alertWidth: diff, useTier0Description: useTier0UpsellContent };
-      tmp11Result = tmp11(GlobalEmojiUpsell, obj8);
+      const obj6 = { alertWidth: diff, useTier0Description: useTier0UpsellContent };
+      tmp12Result = tmp12(GlobalEmojiUpsell, obj6);
     } else if (constants2.ANIMATED_EMOJI === initialUpsellKey) {
-      const obj9 = { alertWidth: diff, useTier0Description: useTier0UpsellContent };
-      tmp11Result = tmp11(AnimatedEmojiUpsell, obj9);
+      const obj7 = { alertWidth: diff, useTier0Description: useTier0UpsellContent };
+      tmp12Result = tmp12(AnimatedEmojiUpsell, obj7);
     } else if (constants2.CUSTOM_PROFILES === initialUpsellKey) {
-      const obj10 = { alertWidth: diff };
-      tmp11Result = tmp11(CustomProfilesUpsell, obj10);
+      const obj8 = { alertWidth: diff };
+      tmp12Result = tmp12(CustomProfilesUpsell, obj8);
     } else if (constants2.APP_ICONS === initialUpsellKey) {
-      const obj11 = { alertWidth: diff, imageSource };
-      tmp11Result = tmp11(CustomAppIconsUpsell, obj11);
+      const obj9 = { alertWidth: diff, imageSource };
+      tmp12Result = tmp12(CustomAppIconsUpsell, obj9);
     } else if (constants2.PREMIUM_GUILD_PROFILE === initialUpsellKey) {
-      const obj12 = { alertWidth: diff };
-      tmp11Result = tmp11(PremiumGuildIdentityUpsell, obj12);
+      const obj10 = { alertWidth: diff };
+      tmp12Result = tmp12(PremiumGuildIdentityUpsell, obj10);
     } else if (constants2.LONGER_MESSAGE === initialUpsellKey) {
-      const obj13 = { alertWidth: diff };
-      tmp11Result = tmp11(LongerMessageUpsell, obj13);
+      const obj11 = { alertWidth: diff };
+      tmp12Result = tmp12(LongerMessageUpsell, obj11);
     } else if (constants2.GUILD_CAP === initialUpsellKey) {
-      const obj14 = { alertWidth: diff };
-      tmp11Result = tmp11(GuildCapUpsell, obj14);
+      const obj12 = { alertWidth: diff };
+      tmp12Result = tmp12(GuildCapUpsell, obj12);
     } else if (constants2.UPLOAD === initialUpsellKey) {
-      const obj15 = { key: constants2.UPLOAD, image: tmp(tmp2[19]).FILE_UPLOAD_UPSELL_IMAGE, activeTitle: intl4.string(tmp(tmp2[16]).t["1EOZqw"]), passiveTitle: intl5.string(tmp(tmp2[16]).t.tB51W4), description: formatToPlainStringResult };
-      intl4 = tmp(tmp2[16]).intl;
-      intl5 = tmp(tmp2[16]).intl;
-      const tmp28 = UploadUpsell;
+      const obj13 = { key: constants2.UPLOAD, image: tmp(tmp2[19]).FILE_UPLOAD_UPSELL_IMAGE, activeTitle: intl2.string(tmp(tmp2[16]).t["1EOZqw"]), passiveTitle: intl3.string(tmp(tmp2[16]).t.tB51W4), description: formatToPlainStringResult };
+      intl2 = tmp(tmp2[16]).intl;
+      intl3 = tmp(tmp2[16]).intl;
+      const tmp15 = UploadUpsell;
       if (useTier0UpsellContent) {
-        const intl3 = tmp(tmp2[16]).intl;
-        const formatToPlainString = intl3.formatToPlainString;
-        const obj16 = { premiumPlan: tmpResult.getPremiumTypeDisplayName(closure_9.TIER_0), premiumMaxSize: tmpResult5.getMaxFileSizeForPremiumType(closure_9.TIER_0) };
+        const intl4 = tmp(tmp2[16]).intl;
+        const formatToPlainString = intl4.formatToPlainString;
+        const obj14 = { premiumPlan: tmpResult.getPremiumTypeDisplayName(closure_9.TIER_0), premiumMaxSize: tmpResult4.getMaxFileSizeForPremiumType(closure_9.TIER_0) };
         const Z7Xb7H = tmp(tmp2[16]).t.Z7Xb7H;
         tmpResult = tmp(tmp2[17]);
-        tmpResult5 = tmp(tmp2[17]);
-        formatToPlainStringResult = formatToPlainString(Z7Xb7H, obj16);
+        tmpResult4 = tmp(tmp2[17]);
+        formatToPlainStringResult = formatToPlainString(Z7Xb7H, obj14);
       } else {
-        const tmpResult6 = tmp(tmp2[32]);
-        const userMaxFileSize = tmpResult6.getUserMaxFileSize(stateFromStores);
-        const result = userMaxFileSize / tmp(tmp2[33]).BYTE_IN_KB;
-        const intl2 = tmp(tmp2[16]).intl;
-        const format = intl2.format;
-        const obj17 = { maxUploadStandard: tmpResult7.formatSize(result, { useKibibytes: true }), maxUploadPremium: tmpResult8.getMaxFileSizeForPremiumType(closure_9.TIER_2) };
-        const DUT5IC = tmp(tmp2[16]).t.DUT5IC;
-        tmpResult7 = tmp(tmp2[33]);
-        tmpResult8 = tmp(tmp2[17]);
-        formatToPlainStringResult = format(DUT5IC, obj17);
+        const tmpResult5 = tmp(tmp2[26]);
+        formatToPlainStringResult = tmpResult5.getUploadUpsellDescription(stateFromStores);
       }
-      const obj18 = { item: obj15, alertWidth: diff };
-      tmp11Result = tmp11(tmp28, obj18);
+      const obj15 = { item: obj13, alertWidth: diff };
+      tmp12Result = tmp12(tmp15, obj15);
+    } else {
+      const obj16 = {
+        style: legacyClassComponentStyles.carousel,
+        width: diff,
+        pageIndicatorStyle: legacyClassComponentStyles.pageIndicatorStyle,
+        children: sorted.map((key) => {
+            const obj = { isInitial: initialUpsellKey === key.key, upsellItem: key, alertWidth };
+            return map1(UpsellItem, obj, key.key);
+          })
+      };
+      const tmp4Result = tmp4(tmp2[32]);
+      const tmpResult6 = tmp(tmp2[26]);
+      const upsellItems = tmpResult6.getUpsellItems(stateFromStores);
+      sorted = upsellItems.sort((key) => {
+        let num = 1;
+        if (key.key === initialUpsellKey) {
+          num = -1;
+        }
+        return num;
+      });
+      tmp12Result = tmp12(tmp4Result, obj16);
     }
-    return closure_13(tmp12, obj6);
+    return closure_13(tmp13, obj5);
   }
 }
 const View = react_native.View;

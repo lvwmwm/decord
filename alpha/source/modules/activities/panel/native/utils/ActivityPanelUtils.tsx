@@ -1,14 +1,14 @@
-// Module ID: 19809
-// Function ID: 19810
+// Module ID: 19859
+// Function ID: 19860
 // Name: ActivityPanelUtils
-// Dependencies: [5035, 5089, 5034, 5384, 5107, 11694, 1092, 504, 2]
+// Dependencies: [5035, 5089, 5034, 5384, 5107, 11731, 1092, 504, 2]
 // Exports: isActivityPanelFullscreen, isConnectedToActivityInText, useIsActivityPanelFullscreen, useIsConnectedToActivityInText
 
-// Module 19809 (ActivityPanelUtils)
+// Module 19859 (ActivityPanelUtils)
 import get_initialized from "get initialized" /* 504 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11694 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11731 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;

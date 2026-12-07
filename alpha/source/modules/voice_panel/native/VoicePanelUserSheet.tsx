@@ -1,16 +1,16 @@
-// Module ID: 19902
-// Function ID: 19903
+// Module ID: 19952
+// Function ID: 19953
 // Name: VoicePanelUserSheet
-// Dependencies: [19, 17, 5035, 5128, 1389, 1071, 21, 5186, 575, 7609, 7636, 15591, 8827, 504, 12773, 5011, 15589, 5758, 1113, 15605, 7952, 1658, 9988, 7848, 5802, 15663, 19901, 8792, 7595, 1188, 5903, 5707, 15618, 15666, 2]
+// Dependencies: [19, 17, 5035, 5128, 1389, 1071, 21, 5186, 575, 7610, 7637, 15647, 8828, 504, 12817, 5011, 15645, 5759, 1113, 15661, 7953, 1658, 9991, 7849, 5803, 15719, 19951, 8793, 7596, 1188, 5904, 5708, 15674, 15722, 2]
 // Exports: default
 
-// Module 19902 (VoicePanelUserSheet)
+// Module 19952 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import UserProfileActivity from "UserProfileActivity" /* 15618 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19901 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import UserProfileActivity from "UserProfileActivity" /* 15674 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19951 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -198,9 +198,9 @@ export default function VoicePanelUserSheet(userId) {
   const items2 = [UserStore];
   const obj4 = channelId(504);
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const obj5 = channelId(5802);
+  const obj5 = channelId(5803);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(15663)(userId).live;
+  const live = userId(15719)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores.useEffect(() => {
@@ -217,27 +217,27 @@ export default function VoicePanelUserSheet(userId) {
         let tmp11Result;
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const tmp2Result = channelId(8792);
+          const tmp2Result = channelId(8793);
           cachedSourceFromURI = tmp2Result.getCachedSourceFromURI(avatarURL);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: items6 };
         const obj6 = { style: tmp.header, children: items5 };
         const obj7 = { style: tmp.user, children: items4 };
-        const BottomSheet = tmp2(7595).BottomSheet;
+        const BottomSheet = tmp2(7596).BottomSheet;
         if (null != avatarDecoration) {
           const obj8 = { source: cachedSourceFromURI, size: channelId(1188).AvatarSizes.LARGE_48, avatarDecoration };
           const Avatar = tmp2(1188).Avatar;
           tmp11Result = tmp11(Avatar, obj8);
         } else {
           size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 48, height: 48, style: tmp.avatar };
-          const tmp7Result = userId(5903);
+          const tmp7Result = userId(5904);
           tmp11Result = tmp11(tmp7Result, size);
         }
         items4 = [tmp11Result, ];
         const obj10 = { variant: "body-md/semibold", style: tmp.username, lineClamp: 1, children: name };
         const obj9 = { children: closure_11(stateFromStores2, obj2) };
-        items4[1] = closure_10(channelId(5707).Text, obj10);
+        items4[1] = closure_10(channelId(5708).Text, obj10);
         items5 = [closure_11(stateFromStores2, obj7), ];
         const obj11 = { userId: stateFromStores.id, currentUserId: stateFromStores2.id, channelId, guildId };
         items5[1] = closure_10(OverflowMenu, obj11);
@@ -256,7 +256,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_10(userId(15666), obj12);
+        items6[2] = closure_10(userId(15722), obj12);
         return closure_10(BottomSheet, obj9);
       }
     }

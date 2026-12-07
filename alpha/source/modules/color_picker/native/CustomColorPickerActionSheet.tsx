@@ -1,18 +1,18 @@
-// Module ID: 16389
-// Function ID: 16390
+// Module ID: 12385
+// Function ID: 12386
 // Name: CustomColorPickerActionSheet
-// Dependencies: [32, 19, 17, 21, 5186, 575, 16390, 1089, 1658, 16391, 5183, 671, 5616, 7595, 7594, 1113, 5721, 6912, 12, 16392, 1711, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 12386, 1089, 1658, 12387, 5183, 671, 5617, 7596, 7595, 1113, 5722, 6913, 12, 12388, 1711, 2]
 // Exports: default
 
-// Module 16389 (CustomColorPickerActionSheet)
+// Module 12385 (CustomColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 16391 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12387 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -84,6 +84,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   let obj17;
   let obj7;
   let obj9;
+  let onDismiss;
   let onSelect;
   let s;
   let suggestedColors;
@@ -91,13 +92,13 @@ export default function CustomColorPickerActionSheet(arg0) {
   let tmp14;
   let v;
   ({ color, onSelect } = arg0);
-  ({ suggestedColors, actionButtonVariant } = arg0);
+  ({ onDismiss, suggestedColors, actionButtonVariant } = arg0);
   if (actionButtonVariant === undefined) {
     actionButtonVariant = "secondary";
   }
   let memo;
   let sharedValue;
-  let onDismiss;
+  let callback;
   function updateInputHexValueFromHsv(h) {
     const obj = ColorPickerUtils;
     const hsvToRgbWorkletResult = obj.hsvToRgbWorklet(h);
@@ -144,7 +145,7 @@ export default function CustomColorPickerActionSheet(arg0) {
     combined = mapped.concat(color);
   }
   const items1 = [sharedValue, sharedValue1, sharedValue2, onSelect, memo, value];
-  onDismiss = obj3.useCallback(() => {
+  callback = obj3.useCallback(() => {
     if (null != first) {
       const obj = ColorUtils;
       if (null != obj.hex2rgb2hsv(tmp)) {
@@ -158,19 +159,22 @@ export default function CustomColorPickerActionSheet(arg0) {
     const hsvResult = hsv(value, value2, sharedValue2.get());
     onSelect(hsvResult.num());
   }, items1);
-  const items2 = [onDismiss];
+  const items2 = [callback];
   const callback1 = obj3.useCallback(() => {
     callback();
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items2);
+  const BottomSheet = tmp2(7596).BottomSheet;
+  if (onDismiss == null) {
+    onDismiss = callback;
+  }
   const obj5 = { onDismiss, startExpanded: true, header: sharedValue2(BottomSheetTitleHeader, obj7), children: tmp13(tmp14, obj10) };
-  const BottomSheet = tmp2(7595).BottomSheet;
   obj7 = { title: intl.string(onSelect(1113).t.WTqQ5e), trailing: sharedValue2(Button, obj9) };
-  BottomSheetTitleHeader = tmp2(7594).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp2(7595).BottomSheetTitleHeader;
   intl = tmp2(1113).intl;
   obj9 = { variant: actionButtonVariant, size: "sm", text: intl2.string(onSelect(1113).t.XqMe3N), onPress: callback1 };
-  Button = tmp2(5721).Button;
+  Button = tmp2(5722).Button;
   intl2 = tmp2(1113).intl;
   obj10 = { style: tmp.container, children: items3 };
   const obj11 = {
@@ -193,7 +197,7 @@ export default function CustomColorPickerActionSheet(arg0) {
     },
     maxLength: 7
   };
-  const TextInput = tmp2(6912).TextInput;
+  const TextInput = tmp2(6913).TextInput;
   intl3 = tmp2(1113).intl;
   items3 = [sharedValue2(TextInput, obj11), , ];
   const obj12 = {
@@ -235,6 +239,6 @@ export default function CustomColorPickerActionSheet(arg0) {
       obj.scheduleOnRN(updateInputHexValueFromHsv, obj2);
     }
   };
-  items3[2] = sharedValue2(tmp16(16392), obj13);
+  items3[2] = sharedValue2(tmp16(12388), obj13);
   return sharedValue2(BottomSheet, obj5);
 };

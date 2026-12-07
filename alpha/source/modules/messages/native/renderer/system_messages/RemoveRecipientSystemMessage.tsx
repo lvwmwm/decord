@@ -1,13 +1,13 @@
-// Module ID: 8421
-// Function ID: 8422
+// Module ID: 8422
+// Function ID: 8423
 // Name: RemoveRecipientSystemMessage
-// Dependencies: [5039, 5035, 1389, 8402, 8404, 1113, 8406, 2]
+// Dependencies: [5039, 5035, 1389, 8403, 8405, 1113, 8407, 2]
 // Exports: createRemoveRecipientSystemMessage
 
-// Module 8421 (RemoveRecipientSystemMessage)
+// Module 8422 (RemoveRecipientSystemMessage)
 import ChannelRecord from "ChannelRecord" /* 5039 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export function createRemoveRecipientSystemMessage(message) {
       formatToPartsResult = formatToParts(t["Qn5+Lf"], obj2);
     }
     const obj3 = { content: formatToPartsResult };
-    const merged = Object.assign(tmp8(8406)(message));
+    const merged = Object.assign(tmp8(8407)(message));
     return obj3;
   } else {
     let formatToParts2Result;
@@ -56,7 +56,7 @@ export function createRemoveRecipientSystemMessage(message) {
       formatToParts2Result = formatToParts2(t2.QtZ0RD, obj4);
     }
     const obj6 = { content: formatToParts2Result };
-    const merged2 = Object.assign(tmp8(8406)(message));
+    const merged2 = Object.assign(tmp8(8407)(message));
     return obj6;
   }
 }

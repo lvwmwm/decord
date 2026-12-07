@@ -1,24 +1,24 @@
-// Module ID: 17969
-// Function ID: 17970
+// Module ID: 18009
+// Function ID: 18010
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [5057, 17959, 8416, 11740, 17970, 16693, 5011, 5614, 1113, 5739, 17971, 7974, 5843, 7307, 17962, 11739, 2]
+// Dependencies: [5057, 17999, 8417, 11777, 18010, 16742, 5011, 5615, 1113, 5740, 18011, 7975, 5844, 7308, 18002, 11776, 2]
 
-// Module 17969 (SafetyGuildSettingMessageRequests)
+// Module 18009 (SafetyGuildSettingMessageRequests)
 import intl5 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import AlertDefault from "Alert" /* 5739 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11740 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17962 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 17970 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17971 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import AlertDefault from "Alert" /* 5740 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11777 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16742 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18002 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18010 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18011 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17959 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17999 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -168,7 +168,7 @@ let obj = {
       const obj = DefaultDMSettingsExperiment;
       const tmp2 = require;
       if (obj.shouldAgeVerifyForDMDefaultOff()) {
-        const obj2 = { entryPoint: tmp2(5843).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
+        const obj2 = { entryPoint: tmp2(5844).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
         const showAgeVerificationGetStartedModal = AgeVerificationActionCreatorsDefault.showAgeVerificationGetStartedModal;
         AgeVerificationActionCreatorsDefault;
         const result = showAgeVerificationGetStartedModal(obj2);

@@ -1,10 +1,10 @@
-// Module ID: 19674
-// Function ID: 19675
+// Module ID: 19719
+// Function ID: 19720
 // Name: BurstReactionAnimationContainer
-// Dependencies: [32, 19, 17, 5032, 21, 5186, 575, 5144, 5618, 5619, 572, 1658, 5733, 1711, 11345, 5019, 1188, 11436, 5707, 1113, 5247, 2]
+// Dependencies: [32, 19, 17, 5032, 21, 5186, 575, 5144, 5619, 5620, 572, 1658, 5734, 1711, 11382, 5019, 1188, 11473, 5708, 1113, 5247, 2]
 // Exports: default
 
-// Module 19674 (BurstReactionAnimationContainer)
+// Module 19719 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
@@ -208,7 +208,7 @@ function BurstReactionAnimationContainerInner() {
         }
     };
     items2 = [];
-    const tmp19 = first(11345);
+    const tmp19 = first(11382);
     items2[0] = tmp6(5019).DismissibleContent.SUPER_REACTIONS_MOBILE_FULLSCREEN_TAP_TO_DISMISS;
     tmp16 = closure_8(tmp19, obj);
   }

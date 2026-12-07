@@ -1,15 +1,15 @@
-// Module ID: 11705
-// Function ID: 11706
+// Module ID: 11742
+// Function ID: 11743
 // Name: GiftCodeStore
-// Dependencies: [10370, 502, 1071, 5030, 2174, 5935, 11706, 504, 572, 2]
+// Dependencies: [10406, 502, 1071, 5030, 2174, 5936, 11743, 504, 572, 2]
 
-// Module 11705 (GiftCodeStore)
+// Module 11742 (GiftCodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5935 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11706 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10370 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5936 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11743 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10406 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 function updateGiftCode(giftCode) {
-  const f101616 = () => {
+  const f101713 = () => {
     let closure_0 = code;
     const value = map.get(code);
     const obj = map;
@@ -38,7 +38,7 @@ function updateGiftCode(giftCode) {
           giftCodeStore.emitChange();
         } else if (null != closure_9[code]) {
           const _Math = Math;
-          closure_9[code].start(Math.min(metroRequire, diff), f101616);
+          closure_9[code].start(Math.min(metroRequire, diff), f101713);
         }
       }
     }
@@ -76,7 +76,7 @@ function updateGiftCode(giftCode) {
             let obj3 = tmp11[code];
             if (null != obj3) {
               let _Math = Math;
-              obj3.start(Math.min(closure_6, diff), f101616);
+              obj3.start(Math.min(closure_6, diff), f101713);
             }
           }
         }

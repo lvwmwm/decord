@@ -1,20 +1,20 @@
-// Module ID: 19611
-// Function ID: 19612
+// Module ID: 19656
+// Function ID: 19657
 // Name: SearchNavigatorScreen
-// Dependencies: [19, 17, 21, 5186, 575, 19334, 5367, 19612, 6808, 1113, 6831, 10509, 18550, 19336, 19345, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19379, 5367, 19657, 6809, 1113, 6832, 10545, 18592, 19381, 19390, 2]
 // Exports: default
 
-// Module 19611 (SearchNavigatorScreen)
+// Module 19656 (SearchNavigatorScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5367 */;
-import Pressables from "Pressables" /* 6808 */;
-import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 6831 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
-import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19336 */;
-import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19345 */;
-import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 19612 */;
+import Pressables from "Pressables" /* 6809 */;
+import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 6832 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
+import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19381 */;
+import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19390 */;
+import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 19657 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -53,7 +53,7 @@ export default function SearchNavigatorScreen(navigation) {
   const searchContext = navigation.route.params.searchContext;
   const tmp = closure_8();
   importDefault = tmp;
-  let obj = navigation(19334);
+  let obj = navigation(19379);
   const searchSuggestionsGesture = obj.useSearchSuggestionsGesture(searchContext);
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
   const width = useBaseAppContainerDimensionsDefault().width;
@@ -76,11 +76,11 @@ export default function SearchNavigatorScreen(navigation) {
   }, items);
   items1 = [closure_5(ThemedGradientDefault, { absolute: true, wide: true, tall: true }), ];
   let obj3 = { value: suggestionsContext, children: closure_5(NonCollapsableGestureDetector, obj4) };
-  const SearchSuggestionsProvider = navigation(19334).SearchSuggestionsProvider;
+  const SearchSuggestionsProvider = navigation(19379).SearchSuggestionsProvider;
   obj4 = { gesture, children: closure_6(View, obj5) };
   obj5 = { ref: detectorRef, style: items2, children: items3 };
   items2 = [tmp.wrapper, { paddingTop: tmp3 }];
-  NonCollapsableGestureDetector = navigation(18550).NonCollapsableGestureDetector;
+  NonCollapsableGestureDetector = navigation(18592).NonCollapsableGestureDetector;
   items3 = [closure_5(SearchScreenSearchBarDefault, { searchContext, backButton: memo }), ];
   const obj6 = { style: tmp.tabs, children: closure_5(SearchScreenLayoutDefault, { searchContext, width }) };
   items3[1] = closure_5(View, obj6);

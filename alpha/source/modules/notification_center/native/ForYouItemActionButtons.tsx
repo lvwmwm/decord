@@ -1,25 +1,25 @@
-// Module ID: 18675
-// Function ID: 18676
+// Module ID: 18720
+// Function ID: 18721
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 32, 19, 17, 5035, 1389, 1071, 21, 5186, 1108, 1658, 1711, 5733, 5706, 5721, 1113, 5707, 563, 8417, 18156, 5931, 5967, 10514, 9019, 7952, 7955, 5898, 11945, 1258, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 1389, 1071, 21, 5186, 1108, 1658, 1711, 5734, 5707, 5722, 1113, 5708, 563, 8418, 18196, 5932, 5968, 10550, 9020, 7953, 7956, 5899, 11982, 1258, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 18675 (ForYouItemActionButtons)
+// Module 18720 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import parseURLDefault from "parseURL" /* 5931 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 5967 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9019 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10514 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18156 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import parseURLDefault from "parseURL" /* 5932 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 5968 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9020 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10550 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18196 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -318,9 +318,9 @@ class IncomingFriendRequestActions {
       },
       children: map1(Button, obj3, "accept_friend_request")
     };
-    Stack = tmp5(5706).Stack;
+    Stack = tmp5(5707).Stack;
     obj3 = { text: intl.string(intl20.t.zf5jU5), variant: "primary", size: str2, onPress: onAccept };
-    Button = tmp5(5721).Button;
+    Button = tmp5(5722).Button;
     intl = tmp5(1113).intl;
     let str = "md";
     str2 = "md";
@@ -329,7 +329,7 @@ class IncomingFriendRequestActions {
     }
     const items15 = [map1(View2, obj2), ];
     const obj4 = { text: intl2.string(intl20.t.EBN847), variant: "secondary", size: str3, onPress: onIgnore };
-    const Button2 = tmp5(5721).Button;
+    const Button2 = tmp5(5722).Button;
     intl2 = tmp5(1113).intl;
     str3 = str;
     if (compactMode) {
@@ -349,7 +349,7 @@ class IncomingFriendRequestActions {
     View2 = tmp50(1658).View;
     const merged = Object.assign(animatedProps);
     obj7 = { variant: "secondary", text: intl3.string(intl20.t.n8nU4W), icon: map1(View3, obj8), size: str, onPress: onWavePress };
-    Button3 = tmp5(5721).Button;
+    Button3 = tmp5(5722).Button;
     intl3 = tmp5(1113).intl;
     obj8 = { style: animatedStyle1, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: map1(View4, obj9) };
     View3 = tmp50(1658).View;
@@ -648,10 +648,10 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
     let obj3 = { actionButtons: [] };
     return obj3;
   } else {
-    if (other_user.type !== tmp2(9019).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
-      if (other_user.type !== tmp2(9019).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-        if (other_user.type !== tmp2(9019).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
-          if (other_user.type === tmp2(9019).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
+    if (other_user.type !== tmp2(9020).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
+      if (other_user.type !== tmp2(9020).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+        if (other_user.type !== tmp2(9020).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
+          if (other_user.type === tmp2(9020).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
             let obj4 = { actionButtons: items9, accessibilityActions: items10, onAccessibilityAction: callback3 };
             let obj5 = { id: "view_friend_requests", text: intl15.string(tmp2(1113).t["lMR96+"]), variant: "secondary", size: "md", onPress: callback3 };
             intl15 = tmp2(1113).intl;
@@ -660,7 +660,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
             intl16 = tmp2(1113).intl;
             items10 = [obj6];
             return obj4;
-          } else if (other_user.type === tmp2(9019).NotificationCenterItems.GO_LIVE_PUSH) {
+          } else if (other_user.type === tmp2(9020).NotificationCenterItems.GO_LIVE_PUSH) {
             const obj7 = { actionButtons: items11, accessibilityActions: items12, onAccessibilityAction: callback };
             const obj8 = { id: "join_stream", text: intl13.string(tmp2(1113).t["Pqj7h+"]), variant: "secondary", size: "md", onPress: callback };
             intl13 = tmp2(1113).intl;
@@ -670,11 +670,11 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
             items12 = [obj9];
             return obj7;
           } else {
-            if (other_user.type !== tmp2(9019).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-              if (other_user.type !== tmp2(9019).NotificationCenterItems.DM_FRIEND_NUDGE) {
-                if (other_user.type !== tmp2(9019).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
-                  if (other_user.type !== tmp2(9019).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
-                    if (other_user.type === tmp2(9019).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
+            if (other_user.type !== tmp2(9020).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+              if (other_user.type !== tmp2(9020).NotificationCenterItems.DM_FRIEND_NUDGE) {
+                if (other_user.type !== tmp2(9020).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
+                  if (other_user.type !== tmp2(9020).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
+                    if (other_user.type === tmp2(9020).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
                       const obj10 = { actionButtons: items13, accessibilityActions: items14, onAccessibilityAction: callback5 };
                       const obj11 = { id: "add_friend", text: intl9.string(tmp2(1113).t["boL/YX"]), variant: "secondary", size: "md", onPress: callback5 };
                       intl9 = tmp2(1113).intl;
@@ -683,7 +683,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       intl10 = tmp2(1113).intl;
                       items14 = [obj12];
                       return obj10;
-                    } else if (other_user.type === tmp2(9019).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
+                    } else if (other_user.type === tmp2(9020).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
                       const obj13 = { actionButtons: items15, accessibilityActions: items16, onAccessibilityAction: callback };
                       const obj14 = { id: "join_event", text: intl7.string(tmp2(1113).t.hRKdcn), variant: "secondary", size: "md", onPress: callback };
                       intl7 = tmp2(1113).intl;
@@ -692,26 +692,26 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       intl8 = tmp2(1113).intl;
                       items16 = [obj15];
                       return obj13;
-                    } else if (other_user.type === tmp2(9019).NotificationCenterItems.LIFECYCLE_ITEM) {
+                    } else if (other_user.type === tmp2(9020).NotificationCenterItems.LIFECYCLE_ITEM) {
                       let stringResult;
                       let str2;
                       const item_enum = other_user.item_enum;
-                      if (tmp2(9019).ItemEnum.UPDATE_PROFILE === item_enum) {
+                      if (tmp2(9020).ItemEnum.UPDATE_PROFILE === item_enum) {
                         const intl6 = tmp2(1113).intl;
                         stringResult = intl6.string(tmp2(1113).t.zMRcWL);
                         str2 = "update_profile";
-                      } else if (tmp2(9019).ItemEnum.FIND_FRIENDS === item_enum) {
+                      } else if (tmp2(9020).ItemEnum.FIND_FRIENDS === item_enum) {
                         const intl5 = tmp2(1113).intl;
                         stringResult = intl5.string(tmp2(1113).t["vwL/4s"]);
                         str2 = "find_friends";
-                      } else if (tmp2(9019).ItemEnum.ADD_FRIEND === item_enum) {
+                      } else if (tmp2(9020).ItemEnum.ADD_FRIEND === item_enum) {
                         const intl4 = tmp2(1113).intl;
                         stringResult = intl4.string(tmp2(1113).t["boL/YX"]);
                         str2 = "add_friend";
                       } else {
                         str2 = null;
                         stringResult = null;
-                        if (tmp2(9019).ItemEnum.FIRST_MESSAGE === item_enum) {
+                        if (tmp2(9020).ItemEnum.FIRST_MESSAGE === item_enum) {
                           const intl19 = tmp2(1113).intl;
                           stringResult = intl19.string(tmp2(1113).t["GuUH7/"]);
                           str2 = "send_message";
@@ -731,9 +731,9 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       obj16 = { actionButtons: [] };
                       const obj19 = { actionButtons: [] };
                     } else {
-                      if (other_user.type !== tmp2(9019).NotificationCenterItems.RECENT_MENTION) {
-                        if (other_user.type !== tmp2(9019).NotificationCenterItems.REPLY_MENTION) {
-                          if (other_user.type === tmp2(9019).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER) {
+                      if (other_user.type !== tmp2(9020).NotificationCenterItems.RECENT_MENTION) {
+                        if (other_user.type !== tmp2(9020).NotificationCenterItems.REPLY_MENTION) {
+                          if (other_user.type === tmp2(9020).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER) {
                             const intl3 = tmp2(1113).intl;
                             const stringResult1 = intl3.string(tmp2(1113).t.TI8qgg);
                             const obj20 = { id: "share_trials", text: stringResult1, variant: str, size: "md", onPress: callback };
@@ -748,7 +748,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                             return obj21;
                           } else {
                             let obj26;
-                            if (other_user.type === tmp2(9019).NotificationCenterItems.TRENDING_CONTENT) {
+                            if (other_user.type === tmp2(9020).NotificationCenterItems.TRENDING_CONTENT) {
                               const obj23 = { actionButtons: items21, accessibilityActions: items22, onAccessibilityAction: callback7 };
                               const obj24 = { id: "read_summary", text: intl.string(tmp2(1113).t.k0Q31F), variant: "secondary", size: "md", onPress: callback7 };
                               intl = tmp2(1113).intl;

@@ -1,9 +1,9 @@
-// Module ID: 15538
-// Function ID: 15539
+// Module ID: 15594
+// Function ID: 15595
 // Name: NoteStore
 // Dependencies: [5050, 5058, 5061, 2]
 
-// Module 15538 (NoteStore)
+// Module 15594 (NoteStore)
 import LibdiscoreStore2 from "LibdiscoreStore" /* 5058 */;
 import libdiscoreExperiments from "libdiscoreExperiments" /* 5061 */;
 import PlainRecord from "PlainRecord" /* 5050 */;

@@ -1,13 +1,13 @@
-// Module ID: 9913
-// Function ID: 9914
+// Module ID: 9914
+// Function ID: 9915
 // Name: imagePreConvert
-// Dependencies: [32, 5, 6515, 6560, 6568, 2124, 6545, 2]
+// Dependencies: [32, 5, 6516, 6561, 6569, 2124, 6546, 2]
 // Exports: itemNeedsImagePreConversion, maybePreConvertImageItem
 
-// Module 9913 (imagePreConvert)
+// Module 9914 (imagePreConvert)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import UploadPlatform from "UploadPlatform" /* 6515 */;
-import imageFilename from "imageFilename" /* 6560 */;
+import UploadPlatform from "UploadPlatform" /* 6516 */;
+import imageFilename from "imageFilename" /* 6561 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;

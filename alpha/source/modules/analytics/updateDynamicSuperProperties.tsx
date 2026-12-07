@@ -1,13 +1,13 @@
-// Module ID: 20033
-// Function ID: 20034
+// Module ID: 20083
+// Function ID: 20084
 // Name: updateDynamicSuperProperties
-// Dependencies: [6017, 1266, 9791, 2]
+// Dependencies: [6018, 1266, 9792, 2]
 // Exports: updateDynamicSuperProperties
 
-// Module 20033 (updateDynamicSuperProperties)
+// Module 20083 (updateDynamicSuperProperties)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6017 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9791 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6018 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9792 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/analytics/updateDynamicSuperProperties.tsx");

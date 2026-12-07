@@ -1,9 +1,9 @@
-// Module ID: 6010
-// Function ID: 6011
+// Module ID: 6011
+// Function ID: 6012
 // Name: GuildJoinRequestStore
 // Dependencies: [1389, 5220, 2174, 5222, 5113, 5221, 1088, 504, 572, 2]
 
-// Module 6010 (GuildJoinRequestStore)
+// Module 6011 (GuildJoinRequestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

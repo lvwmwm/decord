@@ -1,21 +1,21 @@
-// Module ID: 16693
-// Function ID: 16694
+// Module ID: 16742
+// Function ID: 16743
 // Name: useParentalControlSettings
-// Dependencies: [5, 19, 8279, 7945, 8339, 16694, 16697, 1197, 8273, 7307, 8275, 504, 8278, 7950, 2]
+// Dependencies: [5, 19, 8280, 7946, 8340, 16743, 16746, 1197, 8274, 7308, 8276, 504, 8279, 7951, 2]
 // Exports: useAllowFriendsFromMutualGuildsOnlyForTeen, useDefaultGuildsRestricted, useIsParentallyControlled, useParentalControlledConsent, useParentalControlledExplicitContentSettings, useParentalControlledGoreContentSettings
 
-// Module 16693 (useParentalControlSettings)
+// Module 16742 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import Constants from "Constants" /* 7945 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8273 */;
-import useUserLinks from "useUserLinks" /* 8275 */;
-import useSelectedTeen from "useSelectedTeen" /* 8339 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16697 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import Constants from "Constants" /* 7946 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8274 */;
+import useUserLinks from "useUserLinks" /* 8276 */;
+import useSelectedTeen from "useSelectedTeen" /* 8340 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16743 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16746 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8279 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8280 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -124,9 +124,9 @@ export function useDefaultGuildsRestricted() {
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
   let controlledSetting;
-  let obj = controlledSetting(8339);
+  let obj = controlledSetting(8340);
   const selectedTeen = obj.useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(16694).ParentalControlledFriendSourceFlags;
+  const ParentalControlledFriendSourceFlags = controlledSetting(16743).ParentalControlledFriendSourceFlags;
   let id;
   const useControlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting;
   if (selectedTeen != null) {

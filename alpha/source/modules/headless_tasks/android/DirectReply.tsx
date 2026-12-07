@@ -1,9 +1,9 @@
-// Module ID: 20889
-// Function ID: 20890
+// Module ID: 20940
+// Function ID: 20941
 // Name: DirectReply
-// Dependencies: [5, 17, 5191, 3, 20883, 6008, 2]
+// Dependencies: [5, 17, 5191, 3, 20934, 6009, 2]
 
-// Module 20889 (DirectReply)
+// Module 20940 (DirectReply)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import MessageConstants from "MessageConstants" /* 5191 */;

@@ -1,16 +1,16 @@
-// Module ID: 6020
-// Function ID: 6021
+// Module ID: 6021
+// Function ID: 6022
 // Name: SelectedChannelActionCreatorsAdditional
-// Dependencies: [5035, 5057, 6021, 5118, 5089, 5219, 1389, 5392, 6022, 5794, 6023, 5897, 5793, 6024, 5616, 6034, 2124, 5560, 15125, 1271, 572, 2]
+// Dependencies: [5035, 5057, 6022, 5118, 5089, 5219, 1389, 5392, 6023, 5795, 6024, 5898, 5794, 6025, 5617, 6035, 2124, 5560, 15169, 1271, 572, 2]
 // Exports: getChannelSelectionOrigin, selectVoiceChannelAdditional
 
-// Module 6020 (SelectedChannelActionCreatorsAdditional)
+// Module 6021 (SelectedChannelActionCreatorsAdditional)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1271 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6022 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6023 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;

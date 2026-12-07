@@ -1,26 +1,26 @@
-// Module ID: 18128
-// Function ID: 18129
+// Module ID: 18168
+// Function ID: 18169
 // Name: MainChannels
-// Dependencies: [32, 19, 17, 18129, 1071, 18118, 21, 18131, 6652, 5186, 575, 11844, 5365, 1633, 18132, 18133, 18134, 18216, 7603, 18470, 1658, 18135, 18115, 18120, 18117, 18550, 15819, 11779, 2]
+// Dependencies: [32, 19, 17, 18169, 1071, 18158, 21, 18171, 6653, 5186, 575, 11881, 5365, 1633, 18172, 18173, 18174, 18256, 7604, 18512, 1658, 18175, 18155, 18160, 18157, 18592, 15875, 11816, 2]
 
-// Module 18128 (MainChannels)
+// Module 18168 (MainChannels)
 import nativeDefault from "native" /* 575 */;
-import StartupProfiler from "StartupProfiler" /* 11779 */;
-import useAppFrameDefault from "useAppFrame" /* 11844 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15819 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18115 */;
-import getJankScreenName from "getJankScreenName" /* 18117 */;
-import JankScreenConstants from "JankScreenConstants" /* 18118 */;
-import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 18120 */;
-import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18131 */;
-import messages_MessagesDefault from "messages/Messages" /* 18134 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18135 */;
-import RedesignChannelListDefault from "RedesignChannelList" /* 18216 */;
-import HomePanelContent from "HomePanelContent" /* 18470 */;
+import StartupProfiler from "StartupProfiler" /* 11816 */;
+import useAppFrameDefault from "useAppFrame" /* 11881 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15875 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18155 */;
+import getJankScreenName from "getJankScreenName" /* 18157 */;
+import JankScreenConstants from "JankScreenConstants" /* 18158 */;
+import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 18160 */;
+import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18171 */;
+import messages_MessagesDefault from "messages/Messages" /* 18174 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18175 */;
+import RedesignChannelListDefault from "RedesignChannelList" /* 18256 */;
+import HomePanelContent from "HomePanelContent" /* 18512 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18129 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18169 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -57,7 +57,7 @@ function LeftPanelContent(panelStyles) {
   const effect = react.useEffect(() => {
     ref.current = current;
   }, items);
-  let tmp12 = tmp(6652)(ref);
+  let tmp12 = tmp(6653)(ref);
   if (null != first && first !== React4) {
     tmp12 = first;
   }
@@ -75,9 +75,9 @@ function LeftPanelContent(panelStyles) {
     const items = [closure_0.side, isChatBesideChannelList && closure_0.sideTablet];
     return items;
   }, items2);
-  const sum = metroImportAll + tmp(18132)();
+  const sum = metroImportAll + tmp(18172)();
   let num = 0;
-  const NativeFreezeScreens = tmp4(18133).NativeFreezeScreens;
+  const NativeFreezeScreens = tmp4(18173).NativeFreezeScreens;
   if (null != first && first !== React4) {
     num = 1;
   }
@@ -99,7 +99,7 @@ function LeftPanelContent(panelStyles) {
   }
   items5[1] = { width: tmp23 };
   const obj5 = { style: items5, children: authStore2(LayerScope, { children: items6 }) };
-  LayerScope = tmp4(7603).LayerScope;
+  LayerScope = tmp4(7604).LayerScope;
   items6 = [unpackModuleId(HomePanelContent.HomePanelContent, {}), ];
   if (null == panelStyles) {
     const obj6 = { style: memo, pointerEvents: "box-none", nativeID: "messages-parent-view", children: tmp16Result };
@@ -142,7 +142,7 @@ function LeftPanelHomeDrawerContainer() {
   }
   items = [tmp7, ];
   const obj5 = { gesture, children: unpackModuleId(LeftPanelContent, { panelStyles }) };
-  const NonCollapsableGestureDetector = tmp(18550).NonCollapsableGestureDetector;
+  const NonCollapsableGestureDetector = tmp(18592).NonCollapsableGestureDetector;
   items[1] = unpackModuleId(NonCollapsableGestureDetector, obj5);
   return tmp6(Provider, obj2);
 }

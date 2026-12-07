@@ -1,15 +1,16 @@
-// Module ID: 12270
-// Function ID: 12271
+// Module ID: 12306
+// Function ID: 12307
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5035, 5089, 7596, 21, 5186, 575, 7594, 1113, 5721, 9161, 5248, 6799, 6818, 9225, 7295, 5195, 1633, 1499, 6885, 504, 5616, 7595, 7569, 2]
+// Dependencies: [19, 17, 5035, 5089, 7597, 21, 5186, 575, 7595, 1113, 5722, 9162, 5248, 6800, 6819, 9226, 7296, 5195, 1633, 1499, 6886, 504, 5617, 7596, 7570, 2]
 // Exports: default
 
-// Module 12270 (SelectComponentActionSheet)
+// Module 12306 (SelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
+import intl4 from "intl" /* 1113 */;
 import react_native2 from "react-native" /* 5248 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7596 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
@@ -63,7 +64,7 @@ function SelectionHeader(renderIcon) {
     return mapped;
   }, items);
   let label;
-  const BottomSheetTitleHeader = renderIcon(7594).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = renderIcon(7595).BottomSheetTitleHeader;
   const tmp3 = closure_10;
   const tmp4 = closure_9;
   if (labelComponent != null) {
@@ -88,7 +89,7 @@ function SelectionHeader(renderIcon) {
   tmp5Result = undefined;
   if (tmp2) {
     let str = "primary";
-    const Button = tmp6(5721).Button;
+    const Button = tmp6(5722).Button;
     if (selectButtonDisabled) {
       str = "secondary";
     }
@@ -128,7 +129,7 @@ function SelectionHeader(renderIcon) {
             }
       };
       tmp5Result3 = undefined;
-      const tmp13 = selectedOptions(9161);
+      const tmp13 = selectedOptions(9162);
       if (tmp2) {
         if (0 !== memo.length) {
           tmp5Result3 = tmp5(onQueryChange, {});
@@ -143,15 +144,17 @@ function SelectionHeader(renderIcon) {
 function SelectionOptionItem(item) {
   let clearable;
   let closure_129_1;
-  let closure_129_2;
   let disabled;
   let end;
   let iconContainerStyle;
+  let index;
+  let intl;
   let itemAccessibilityLabel;
   let items;
   let items1;
   let multi;
-  let obj3;
+  let obj2;
+  let obj4;
   let renderDescription;
   let renderDescriptionResult;
   let renderIcon;
@@ -164,9 +167,11 @@ function SelectionOptionItem(item) {
   let tmp14;
   let tmp8Result;
   let tmp8Result2;
+  let total;
   item = item.item;
-  ({ onPressOptionItem: closure_129_1, selected, disabled, index: closure_129_2, itemAccessibilityLabel, renderDescription, renderOptionSuffix } = item);
-  ({ clearable, start, end, iconContainerStyle, skipIcon, multi, renderIcon } = item);
+  ({ onPressOptionItem: closure_129_1, selected, disabled, index } = item);
+  ({ itemAccessibilityLabel, renderDescription, renderOptionSuffix } = item);
+  ({ clearable, total, start, end, iconContainerStyle, skipIcon, multi, renderIcon } = item);
   let flag = selected;
   const tmp = closure_11();
   const useCheckboxA11yNative = react_native2.useCheckboxA11yNative;
@@ -188,6 +193,7 @@ function SelectionOptionItem(item) {
   const obj = {
     accessibilityRole: radioA11yNative.accessibilityRole,
     accessibilityLabel: result,
+    accessibilityHint: intl.formatToPlainString(intl4.t["kEJnd+"], obj2),
     accessibilityState: radioA11yNative.accessibilityState,
     start,
     end,
@@ -198,27 +204,29 @@ function SelectionOptionItem(item) {
     subLabel: renderDescriptionResult,
     subLabelLineClamp: 1,
     onPress() {
-      return closure_1_1(closure_1_2, item);
+      return closure_1_1(index, item);
     },
-    trailing: tmp13(tmp14, obj3)
+    trailing: tmp13(tmp14, obj4)
   };
   result = undefined;
-  const TableRow = tmp2(6799).TableRow;
+  const TableRow = tmp2(6800).TableRow;
   if (itemAccessibilityLabel != null) {
     result = itemAccessibilityLabel(item);
   }
+  intl = tmp2(1113).intl;
   tmp8Result = null;
+  obj2 = { index: index + 1, total };
   if (!skipIcon) {
-    const obj2 = { style: items, children: renderIcon(item) };
+    const obj3 = { style: items, children: renderIcon(item) };
     items = [tmp.selectionOptionItemIconWrapper, iconContainerStyle];
-    tmp8Result = tmp8(View, obj2);
+    tmp8Result = tmp8(View, obj3);
   }
   renderDescriptionResult = undefined;
   if (renderDescription != null) {
     renderDescriptionResult = renderDescription(item);
   }
   let renderOptionSuffixResult;
-  obj3 = { style: { flexDirection: "row" }, children: items1 };
+  obj4 = { style: { flexDirection: "row" }, children: items1 };
   tmp13 = authStore;
   tmp14 = View;
   if (renderOptionSuffix != null) {
@@ -226,16 +234,16 @@ function SelectionOptionItem(item) {
   }
   items1 = [renderOptionSuffixResult, ];
   if (clearable) {
-    const FormCheckbox = tmp2(6818).FormCheckbox;
+    const FormCheckbox = tmp2(6819).FormCheckbox;
     if (!selected) {
       selected = false;
     }
-    const obj4 = { checked: selected };
-    tmp8Result2 = tmp8(FormCheckbox, obj4);
+    const obj5 = { checked: selected };
+    tmp8Result2 = tmp8(FormCheckbox, obj5);
   } else {
     tmp8Result2 = null;
     if (true === selected) {
-      tmp8Result2 = tmp8(tmp2(9225).CheckmarkSmallBoldIcon, { color: "text-brand" });
+      tmp8Result2 = tmp8(tmp2(9226).CheckmarkSmallBoldIcon, { color: "text-brand" });
     }
   }
   items1[1] = tmp8Result2;
@@ -335,7 +343,7 @@ export default function SelectComponentActionSheet(selectionActionComponent) {
     let tmp6;
     ({ item, index } = arg0);
     const tmp = isSelected(item, index);
-    const obj = { itemStyle, item, index, start: 0 === index, end: index === options.length - 1, clearable: tmp5, selected: tmp, disabled: tmp6, onPressOptionItem, iconContainerStyle, skipIcon, renderDescription, renderIcon, renderOptionSuffix, itemAccessibilityLabel, multi: memo1 };
+    const obj = { itemStyle, item, index, total: options.length, start: 0 === index, end: index === options.length - 1, clearable: tmp5, selected: tmp, disabled: tmp6, onPressOptionItem, iconContainerStyle, skipIcon, renderDescription, renderIcon, renderOptionSuffix, itemAccessibilityLabel, multi: memo1 };
     tmp5 = memo1;
     const tmp2 = metroImportAll;
     const tmp3 = SelectionOptionItem;

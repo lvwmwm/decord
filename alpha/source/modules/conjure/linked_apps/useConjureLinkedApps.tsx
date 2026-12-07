@@ -1,11 +1,11 @@
-// Module ID: 18937
-// Function ID: 18938
+// Module ID: 18982
+// Function ID: 18983
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5370, 504, 7755, 18938, 1113, 4338, 2]
+// Dependencies: [5, 32, 19, 5370, 504, 7756, 18983, 1113, 4338, 2]
 // Exports: default
 
-// Module 18937 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+// Module 18982 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -98,10 +98,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f135871 = (id) => id.id;
+    const f135980 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f135871))];
-    new Set(items.map(f135871));
+    const items1 = [...new Set(items.map(f135980))];
+    new Set(items.map(f135980));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -166,7 +166,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 const tmp22 = closure_129_0;
                 if (tmp22) {
                   c3(closure_0.callers);
-                  obj = { live: true === closure_0.live, hasPreview: false !== closure_0.has_preview };
+                  obj = { live: true === closure_0.live, hasPreview: closure_0.has_preview };
                   closure_1_6(obj);
                   c2 = 0;
                 } else {

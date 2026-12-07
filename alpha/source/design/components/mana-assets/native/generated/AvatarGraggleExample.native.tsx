@@ -1,26 +1,26 @@
-// Module ID: 20640
-// Function ID: 20641
+// Module ID: 20690
+// Function ID: 20691
 // Name: AvatarGraggleExample
-// Dependencies: [19, 21, 20641, 20642, 20643, 6899, 5903, 2]
+// Dependencies: [19, 21, 20691, 20692, 20693, 6900, 5904, 2]
 // Exports: AvatarGraggleExample
 
-// Module 20640 (AvatarGraggleExample)
+// Module 20690 (AvatarGraggleExample)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6899 */;
-import _modDef20641 from "module_20641" /* 20641 */;
-import _modDef20642 from "module_20642" /* 20642 */;
-import _modDef20643 from "module_20643" /* 20643 */;
+import react_native from "react-native" /* 6900 */;
+import _modDef20691 from "module_20691" /* 20691 */;
+import _modDef20692 from "module_20692" /* 20692 */;
+import _modDef20693 from "module_20693" /* 20693 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20641 };
+let obj2 = { uri: _modDef20691 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20642 };
+let obj3 = { uri: _modDef20692 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20643 };
-({ uri: _modDef20643 });
+obj[3] = { uri: _modDef20693 };
+({ uri: _modDef20693 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarGraggleExample.native.tsx");
 

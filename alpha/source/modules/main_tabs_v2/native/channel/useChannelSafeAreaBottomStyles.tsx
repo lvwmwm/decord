@@ -1,15 +1,15 @@
-// Module ID: 11581
-// Function ID: 11582
+// Module ID: 11618
+// Function ID: 11619
 // Name: useChannelSafeAreaBottomStyles
-// Dependencies: [19, 5761, 5119, 5035, 2136, 5396, 1071, 5042, 5186, 575, 11582, 6680, 5774, 563, 1631, 1381, 5698, 9028, 2]
+// Dependencies: [19, 5762, 5119, 5035, 2136, 5396, 1071, 5042, 5186, 575, 11619, 6681, 5775, 563, 1631, 1381, 5699, 9029, 2]
 // Exports: default
 
-// Module 11581 (useChannelSafeAreaBottomStyles)
+// Module 11618 (useChannelSafeAreaBottomStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

@@ -1,14 +1,14 @@
-// Module ID: 18915
-// Function ID: 18916
+// Module ID: 18960
+// Function ID: 18961
 // Name: conjureSetupForm
-// Dependencies: [18913, 15040, 1113, 4338, 2]
+// Dependencies: [18958, 15084, 1113, 4338, 2]
 // Exports: conjureSettingDraftError, conjureSetupFieldErrorText, conjureSetupItems, conjureSetupNeededText, conjureSetupStatusText, conjureSetupTitle
 
-// Module 18915 (conjureSetupForm)
+// Module 18960 (conjureSetupForm)
 import intl5 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import conjureSettingValues from "conjureSettingValues" /* 15040 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18913 */;
+import conjureSettingValues from "conjureSettingValues" /* 15084 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 18958 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSetupForm.tsx");
@@ -18,7 +18,7 @@ export function conjureSetupItems(found1, stateFromStores, arg2) {
   let closure_1 = arg2;
   return found1.flatMap((key) => {
     let label;
-    let tmpResult6;
+    let tmpResult4;
     const obj = conjureSettingsRequest;
     const result = obj.conjureSettingsRequestEntry(key, stateFromStores);
     const tmp3 = stateFromStores;
@@ -46,31 +46,28 @@ export function conjureSetupItems(found1, stateFromStores, arg2) {
       return items;
     } else {
       const def2 = result.def;
-      const values = closure_1.values;
-      const tmpResult = conjureSettingValues;
-      const tmp11 = values[tmpResult.conjureSettingDraftKey(tmpResult, def2, closure_1.serverId)];
       let result1;
-      if (undefined !== tmp11) {
-        const tmpResult4 = conjureSettingValues;
-        result1 = tmpResult4.conjureSettingSubmitValue(def2, tmp11);
+      if (undefined !== closure_1.values[key]) {
+        const tmpResult = conjureSettingValues;
+        result1 = tmpResult.conjureSettingSubmitValue(def2, tmp11);
       }
       if (undefined === result1) {
-        const tmpResult5 = conjureSettingValues;
-        result1 = tmpResult5.conjureSettingAnyStoredValue(tmp3, def2);
+        const tmpResult3 = conjureSettingValues;
+        result1 = tmpResult3.conjureSettingFilledValue(tmp3, def2);
       }
-      const obj3 = { key, label: def2.label, filled: null != result1 && "" !== result1, needed: tmpResult6.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1) };
-      tmpResult6 = conjureSettingsRequest;
+      const obj3 = { key, label: def2.label, filled: null != result1 && "" !== result1, needed: tmpResult4.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1) };
+      tmpResult4 = conjureSettingsRequest;
       const items1 = [obj3];
-      tmpResult6.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1);
+      tmpResult4.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1);
       return items1;
     }
   });
 }
-export function conjureSettingDraftError(type, values) {
+export function conjureSettingDraftError(type, arg1) {
   if ("number" === type.type) {
-    if (undefined !== values) {
+    if (undefined !== arg1) {
       const obj3 = conjureSettingValues;
-      const result = obj3.conjureSettingSubmitValue(type, values);
+      const result = obj3.conjureSettingSubmitValue(type, arg1);
       let tmp2 = null;
       if (null !== result) {
         let obj2;

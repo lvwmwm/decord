@@ -1,14 +1,14 @@
-// Module ID: 10683
-// Function ID: 10684
+// Module ID: 10719
+// Function ID: 10720
 // Name: RolePill
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 5011, 7640, 7642, 5897, 6808, 7656, 7658, 5707, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 5011, 7641, 7643, 5898, 6809, 7657, 7659, 5708, 2]
 // Exports: default
 
-// Module 10683 (RolePill)
+// Module 10719 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,7 +51,7 @@ export default function RolePill(role) {
   const disableInteraction = role.disableInteraction;
   const DeveloperMode = role(5011).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = role(7640);
+  let obj = role(7641);
   let obj2 = { guildId, roleId: role.id, size: 12 };
   const roleIconProps = obj.useRoleIconProps(obj2);
   let name = role.name;
@@ -72,7 +72,7 @@ export default function RolePill(role) {
   }
   const tmp9 = closure_8();
   let tmp11 = !setting;
-  const PressableHighlight = tmp(6808).PressableHighlight;
+  const PressableHighlight = tmp(6809).PressableHighlight;
   if (setting) {
     tmp11 = disableInteraction;
   }
@@ -92,7 +92,7 @@ export default function RolePill(role) {
   tmp12 = closure_7;
   if (undefined !== guild_connections) {
     const obj5 = { style: tmp9.verifiedContainer, roleId: role.id, guildId, roleColor: color, size: 14, displayRoleIcon: false };
-    const tmp16 = combined(7656);
+    const tmp16 = combined(7657);
     if (guildId == null) {
       guildId = closure_4;
     }
@@ -115,11 +115,11 @@ export default function RolePill(role) {
   if (null != roleIconProps) {
     const obj9 = { style: tmp9.roleIcon, children: closure_6(tmp19, obj10) };
     obj10 = {};
-    tmp19 = combined(7658);
+    tmp19 = combined(7659);
     const merged = Object.assign(roleIconProps);
     tmp10Result2 = tmp10(tmp13, obj9);
   }
   items1[1] = tmp10Result2;
-  items1[2] = closure_6(role(5707).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
+  items1[2] = closure_6(role(5708).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
   return closure_6(PressableHighlight, obj3);
 };

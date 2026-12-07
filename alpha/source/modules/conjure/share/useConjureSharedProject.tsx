@@ -1,16 +1,16 @@
-// Module ID: 14999
-// Function ID: 15000
+// Module ID: 15043
+// Function ID: 15044
 // Name: useConjureSharedProject
-// Dependencies: [19, 2170, 1389, 5370, 11772, 504, 5573, 11775, 2]
+// Dependencies: [19, 2170, 1389, 5370, 11809, 504, 5573, 11812, 2]
 // Exports: default
 
-// Module 14999 (useConjureSharedProject)
+// Module 15043 (useConjureSharedProject)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11775 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11812 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11772 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11809 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

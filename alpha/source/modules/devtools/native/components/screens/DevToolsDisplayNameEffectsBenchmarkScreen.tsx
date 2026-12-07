@@ -1,21 +1,21 @@
-// Module ID: 17750
-// Function ID: 17751
+// Module ID: 17799
+// Function ID: 17800
 // Name: DevToolsDisplayNameEffectsBenchmarkScreen
-// Dependencies: [32, 19, 17, 1389, 1398, 21, 1400, 10365, 1113, 10361, 3366, 5186, 575, 5706, 5707, 5721, 10358, 10359, 504, 17751, 6890, 6799, 12343, 6494, 2]
+// Dependencies: [32, 19, 17, 1389, 1398, 21, 1400, 10401, 1113, 10397, 3366, 5186, 575, 5707, 5708, 5722, 10394, 10395, 504, 17800, 6891, 6800, 12379, 6495, 2]
 // Exports: default
 
-// Module 17750 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 17799 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
 import _modDef3366 from "module_3366" /* 3366 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10358 */;
-import types from "types" /* 10359 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10361 */;
-import _mod10365 from "module_10365" /* 10365 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10394 */;
+import types from "types" /* 10395 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10397 */;
+import _mod10401 from "module_10401" /* 10401 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -169,7 +169,7 @@ export default function DevToolsDisplayNameEffectsBenchmarkScreen() {
   const memo = first1.useMemo(() => items.find((key) => key.key === first2).name, items2);
   const items3 = [memo];
   const memo1 = first1.useMemo(() => {
-    const obj = _mod10365;
+    const obj = _mod10401;
     return obj.splitGraphemes(memo).length;
   }, items3);
   const items4 = [first];
@@ -296,7 +296,7 @@ export default function DevToolsDisplayNameEffectsBenchmarkScreen() {
               const length = String(Math.max(run.params.rowCount - 1, 0)).length;
               const StringResult = String(arg1);
               const padStartResult = StringResult.padStart(length, "0");
-              const obj3 = _mod10365;
+              const obj3 = _mod10401;
               const splitGraphemesResult = obj3.splitGraphemes(name);
               sum = padStartResult;
               const tmp = metroImportAll;

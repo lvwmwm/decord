@@ -1,22 +1,22 @@
-// Module ID: 16425
-// Function ID: 16426
+// Module ID: 16475
+// Function ID: 16476
 // Name: ProfileSelectorActionSheet
-// Dependencies: [32, 19, 17, 5057, 6042, 16424, 21, 5186, 575, 6891, 1113, 10457, 6650, 504, 6049, 7295, 5630, 5195, 5616, 7595, 7594, 7363, 5707, 7569, 2]
+// Dependencies: [32, 19, 17, 5057, 6043, 16474, 21, 5186, 575, 6892, 1113, 10493, 6651, 504, 6050, 7296, 5631, 5195, 5617, 7596, 7595, 7364, 5708, 7570, 2]
 // Exports: default
 
-// Module 16425 (ProfileSelectorActionSheet)
+// Module 16475 (ProfileSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import TableRadioRow2 from "TableRadioRow" /* 6891 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16424 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import TableRadioRow2 from "TableRadioRow" /* 6892 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16474 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -78,7 +78,7 @@ let closure_13 = react.memo(function ProfileOptionRow(option) {
   }
   if ("main" === option.type) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp2(10457).ClydeIcon;
+    const ClydeIcon = tmp2(10493).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj2);
   } else {
     const obj3 = { guild: option.guild, size: GuildIcon.GuildIconSizes.XSMALL };

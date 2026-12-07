@@ -1,25 +1,35 @@
-// Module ID: 9580
-// Function ID: 9581
+// Module ID: 9581
+// Function ID: 9582
 // Name: gift_reminder_nagbar
-// Dependencies: [32, 1198, 9565, 2]
+// Dependencies: [32, 1198, 9566, 9567, 2]
 
-// Module 9580 (gift_reminder_nagbar)
+// Module 9581 (gift_reminder_nagbar)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9565 */;
+import localized_string from "localized_string" /* 9566 */;
+import help_article from "help_article" /* 9567 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let internalBinaryWrite;
+const require = globalThis.__r;
+let internalBinaryWrite, internalBinaryWrite2;
 
 let tmp;
-function T() {
-  return localized_string.LocalizedString;
-}
+const T2 = function T() {
+  return require("help_article").HelpArticle;
+};
 const MessageType = _mod1198.MessageType;
 class GiftReminderNagbar$Type extends MessageType {
   constructor() {
-    const items = [{ no: 1, name: "body", kind: "scalar", T: 9 }, { no: 2, name: "body_localized", kind: "message", T }];
-    const tmp2 = new tmp("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, new.target);
+    const items = [{ no: 1, name: "body", kind: "scalar", T: 9 }, , ];
+    const obj = { no: 2, name: "body_localized", kind: "message", T };
+    class T {
+      constructor() {
+        return closure_1_0(closure_1_1[2]).LocalizedString;
+      }
+    }
+    items[1] = obj;
+    items[2] = { no: 3, name: "help_article", kind: "message", T: T2 };
+    const tmp2 = new tmp("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, T);
     return tmp2;
   }
   create(partialSettings) {
@@ -51,6 +61,9 @@ class GiftReminderNagbar$Type extends MessageType {
         } else if (2 === tmp5) {
           let LocalizedString = localized_string.LocalizedString;
           obj.bodyLocalized = LocalizedString.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.bodyLocalized);
+        } else if (3 === tmp5) {
+          let HelpArticle = help_article.HelpArticle;
+          obj.helpArticle = HelpArticle.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.helpArticle);
         } else {
           let onRead = readUnknownField.readUnknownField;
           if ("throw" === onRead) {
@@ -91,6 +104,14 @@ class GiftReminderNagbar$Type extends MessageType {
       const internalBinaryWriteResult = internalBinaryWrite(bodyLocalized, tagResult1.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
+    if (body.helpArticle) {
+      const HelpArticle = help_article.HelpArticle;
+      internalBinaryWrite2 = HelpArticle.internalBinaryWrite;
+      const helpArticle = body.helpArticle;
+      const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+      const internalBinaryWrite2Result = internalBinaryWrite2(helpArticle, tagResult2.fork(), writeUnknownFields);
+      const joined1 = internalBinaryWrite2Result.join();
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -103,8 +124,16 @@ class GiftReminderNagbar$Type extends MessageType {
   }
 }
 const prototype = GiftReminderNagbar$Type.prototype;
-let items = [{ no: 1, name: "body", kind: "scalar", T: 9 }, { no: 2, name: "body_localized", kind: "message", T }];
-const prototype1 = new prototype("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, tmp, GiftReminderNagbar$Type, prototype, items, require);
+let items = [{ no: 1, name: "body", kind: "scalar", T: 9 }, , ];
+let obj = { no: 2, name: "body_localized", kind: "message", T };
+class T {
+  constructor() {
+    return require("localized_string").LocalizedString;
+  }
+}
+items[1] = obj;
+items[2] = { no: 3, name: "help_article", kind: "message", T: T2 };
+const prototype1 = new prototype("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, tmp, T, GiftReminderNagbar$Type, prototype, items);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/premium_marketing/v1/gift_reminder_nagbar.tsx");
 
 export const GiftReminderNagbar = prototype1;

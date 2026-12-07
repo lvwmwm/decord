@@ -1,21 +1,21 @@
-// Module ID: 17967
-// Function ID: 17968
+// Module ID: 18007
+// Function ID: 18008
 // Name: SafetyGuildSettingDirectMessages
-// Dependencies: [5057, 17959, 8416, 11740, 16693, 17962, 5011, 5614, 1113, 5739, 7307, 17968, 11739, 2]
+// Dependencies: [5057, 17999, 8417, 11777, 16742, 18002, 5011, 5615, 1113, 5740, 7308, 18008, 11776, 2]
 
-// Module 17967 (SafetyGuildSettingDirectMessages)
+// Module 18007 (SafetyGuildSettingDirectMessages)
 import intl5 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import AlertDefault from "Alert" /* 5739 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11740 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17962 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17968 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import AlertDefault from "Alert" /* 5740 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11777 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16742 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18002 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18008 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17959 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17999 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

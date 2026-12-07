@@ -1,13 +1,13 @@
-// Module ID: 12021
-// Function ID: 12022
+// Module ID: 12058
+// Function ID: 12059
 // Name: getInvitableGameOrganizationsFullState
-// Dependencies: [32, 11459, 1113, 2678, 2]
+// Dependencies: [32, 11496, 1113, 2678, 2]
 // Exports: default, getGameOrganizationFullSubLabel, getInvitableGameOrganizationsFullSubLabel
 
-// Module 12021 (getInvitableGameOrganizationsFullState)
+// Module 12058 (getInvitableGameOrganizationsFullState)
 import intl3 from "intl" /* 1113 */;
 import _modDef2678 from "module_2678" /* 2678 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11459 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

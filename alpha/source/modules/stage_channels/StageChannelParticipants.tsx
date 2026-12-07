@@ -1,25 +1,25 @@
-// Module ID: 6029
-// Function ID: 6030
+// Module ID: 6030
+// Function ID: 6031
 // Name: StageChannelParticipants
-// Dependencies: [5767, 5035, 6030, 5098, 5128, 1389, 5392, 5397, 6027, 5040, 6032, 5796, 5113, 5802, 6033, 5768, 2]
+// Dependencies: [5768, 5035, 6031, 5098, 5128, 1389, 5392, 5397, 6028, 5040, 6033, 5797, 5113, 5803, 6034, 5769, 2]
 // Exports: isRequestedToSpeakAll
 
-// Module 6029 (StageChannelParticipants)
+// Module 6030 (StageChannelParticipants)
 import SecondaryIndexMap from "SecondaryIndexMap" /* 5113 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6032 */;
-import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6033 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6033 */;
+import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6034 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6030 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6031 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6027 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import size from "module_2" /* 2 */;
 

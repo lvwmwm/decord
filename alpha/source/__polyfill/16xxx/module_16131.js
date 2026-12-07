@@ -1,18 +1,7 @@
 // Module ID: 16131
 // Function ID: 16132
-// Dependencies: [16132]
+// Dependencies: []
 
 // Module 16131
-import _mod16132 from "module_16132" /* 16132 */;
 
-
-export default (arg0) => {
-  let num = 0;
-  {
-    num = 0;
-    if (0 !== +arg0) {
-      num = _mod16132(tmp);
-    }
-  }
-  return num;
-};
+export const units = ["degree", "acre", "hectare", "percent", "bit", "byte", "gigabit", "gigabyte", "kilobit", "kilobyte", "megabit", "megabyte", "petabyte", "terabit", "terabyte", "day", "hour", "millisecond", "minute", "month", "second", "week", "year", "centimeter", "foot", "inch", "kilometer", "meter", "mile-scandinavian", "mile", "millimeter", "yard", "gram", "kilogram", "ounce", "pound", "stone", "celsius", "fahrenheit", "fluid-ounce", "gallon", "liter", "milliliter"];

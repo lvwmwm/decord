@@ -1,21 +1,21 @@
-// Module ID: 19677
-// Function ID: 19678
+// Module ID: 19722
+// Function ID: 19723
 // Name: Alerts
-// Dependencies: [19, 17, 5187, 15554, 16182, 11793, 21, 19678, 19679, 19683, 5186, 575, 504, 1658, 5247, 5733, 1711, 5718, 5724, 5615, 5701, 5686, 6645, 5634, 558, 19684, 2]
+// Dependencies: [19, 17, 5187, 15610, 16238, 11830, 21, 19723, 19724, 19728, 5186, 575, 504, 1658, 5247, 5734, 1711, 5719, 5725, 5616, 5702, 5687, 6646, 5635, 558, 19729, 2]
 
-// Module 19677 (Alerts)
+// Module 19722 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5247 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import OverlayViewDefault from "OverlayView" /* 5634 */;
-import ModalRegistryDefault from "ModalRegistry" /* 19678 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import OverlayViewDefault from "OverlayView" /* 5635 */;
+import ModalRegistryDefault from "ModalRegistry" /* 19723 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15554 */;
-import PermissionVADStore from "PermissionVADStore" /* 16182 */;
-import AlertStore from "AlertStore" /* 11793 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15610 */;
+import PermissionVADStore from "PermissionVADStore" /* 16238 */;
+import AlertStore from "AlertStore" /* 11830 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "color", props: "test" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "backgroundColor", props: "radii" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "t", renderKey: "color", props: "test" };
+        return { renderAlert: "t", renderKey: "backgroundColor", props: "radii" };
       }
     }
   });

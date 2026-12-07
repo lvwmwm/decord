@@ -1,19 +1,19 @@
-// Module ID: 13088
-// Function ID: 13089
+// Module ID: 13131
+// Function ID: 13132
 // Name: chat_input/ChatInputNativeComponent
-// Dependencies: [19, 5210, 21, 5186, 575, 1113, 5995, 5193, 5183, 1381, 12863, 13089, 13090, 12857, 2]
+// Dependencies: [19, 5210, 21, 5186, 575, 1113, 5996, 5193, 5183, 1381, 12906, 13132, 13133, 12900, 2]
 
-// Module 13088 (chat_input/ChatInputNativeComponent)
+// Module 13131 (chat_input/ChatInputNativeComponent)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import shared from "shared" /* 5193 */;
-import useTheme from "useTheme" /* 5995 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12857 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13089 */;
-import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13090 */;
+import useTheme from "useTheme" /* 5996 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12900 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13132 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13133 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -90,7 +90,7 @@ class ChatInputNativeComponent {
     if (isThemeDarkResult) {
       num2 = 1;
     }
-    const tmp14 = tmp10(12863)(onMaxHeightChanged);
+    const tmp14 = tmp10(12906)(onMaxHeightChanged);
     const tmp4Result7 = MobileMarkdownFormatMenuExperiment;
     const isMobileMarkdownFormatMenuEnabled = tmp4Result7.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
     const tmp4Result8 = MobileMarkdownPreviewExperiment;

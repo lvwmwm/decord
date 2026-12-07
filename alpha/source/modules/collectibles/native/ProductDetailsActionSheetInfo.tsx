@@ -1,19 +1,19 @@
-// Module ID: 14696
-// Function ID: 14697
+// Module ID: 14740
+// Function ID: 14741
 // Name: ProductDetailsActionSheetInfo
-// Dependencies: [17, 21, 5186, 575, 14697, 5707, 8293, 8794, 1113, 14698, 2117, 2]
+// Dependencies: [17, 21, 5186, 575, 14741, 5708, 8294, 8795, 1113, 14742, 2117, 2]
 // Exports: default
 
-// Module 14696 (ProductDetailsActionSheetInfo)
+// Module 14740 (ProductDetailsActionSheetInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8794 */;
-import useProductDescription from "useProductDescription" /* 14697 */;
-import InlinePriceTagDefault from "InlinePriceTag" /* 14698 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8795 */;
+import useProductDescription from "useProductDescription" /* 14741 */;
+import InlinePriceTagDefault from "InlinePriceTag" /* 14742 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -47,12 +47,12 @@ function ProductPurchaseStatus(product) {
   const tmp7 = View;
   if (productPurchaseState.isPurchased) {
     const obj3 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl2.string(intl3.t["6cfuDj"]) };
-    const Text2 = tmp(5707).Text;
+    const Text2 = tmp(5708).Text;
     intl2 = tmp(1113).intl;
     children = tmp6(Text2, obj3);
   } else if (tmp5) {
     const obj4 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl.string(intl3.t.BEjTij) };
-    const Text = tmp(5707).Text;
+    const Text = tmp(5708).Text;
     intl = tmp(1113).intl;
     children = tmp6(Text, obj4);
   } else {

@@ -1,10 +1,10 @@
-// Module ID: 8641
-// Function ID: 8642
+// Module ID: 8642
+// Function ID: 8643
 // Name: BioMaxLengthExperiment
 // Dependencies: [1071, 1454, 2]
 // Exports: getBioMaxLength, useBioMaxLength
 
-// Module 8641 (BioMaxLengthExperiment)
+// Module 8642 (BioMaxLengthExperiment)
 import Constants from "Constants" /* 1071 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

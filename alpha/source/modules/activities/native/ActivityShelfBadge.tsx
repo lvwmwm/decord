@@ -1,10 +1,10 @@
-// Module ID: 12928
-// Function ID: 12929
+// Module ID: 12971
+// Function ID: 12972
 // Name: ActivityShelfBadge
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 1188, 2122, 5707, 1113, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 1188, 2122, 5708, 1113, 2]
 // Exports: default
 
-// Module 12928 (ActivityShelfBadge)
+// Module 12971 (ActivityShelfBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -48,7 +48,7 @@ export default function ActivityShelfBadge(arg0) {
     const items = [replacementStyles, , ];
     ({ newBadge: arr[1], elevationShadow: arr[2] } = tmp);
     ({ variant: "body-xs/semibold", style: tmp.badgeText, color: "text-overlay-light", children: intl.string(intl3.t.y2b7CA) });
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     intl = tmp2(1113).intl;
     tmp6 = <View style={items}>{null}</View>;
   } else {
@@ -57,7 +57,7 @@ export default function ActivityShelfBadge(arg0) {
       const items1 = [replacementStyles, , ];
       ({ updatedBadge: arr2[1], elevationShadow: arr2[2] } = tmp);
       ({ variant: "body-xs/semibold", style: tmp.badgeText, color: "text-overlay-light", children: intl2.string(intl3.t["/qdhkk"]) });
-      const Text2 = tmp2(5707).Text;
+      const Text2 = tmp2(5708).Text;
       intl2 = tmp2(1113).intl;
       tmp6 = <View style={items1}>{null}</View>;
     }

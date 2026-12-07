@@ -1,10 +1,10 @@
-// Module ID: 12834
-// Function ID: 12835
+// Module ID: 12877
+// Function ID: 12878
 // Name: CustomTypingIndicatorUtils
-// Dependencies: [5710, 6063, 8639, 5035, 6042, 1389, 1071, 1392, 1402, 4340, 5132, 5136, 1411, 1083, 5123, 504, 2]
+// Dependencies: [5711, 6064, 8640, 5035, 6043, 1389, 1071, 1392, 1402, 4340, 5132, 5136, 1411, 1083, 5123, 504, 2]
 // Exports: getCustomTypingIndicatorSuggestionMessage, getCustomTypingIndicatorSuggestionPresets, getCustomTypingIndicatorSuggestionWithNameMessage, getRandomCustomTypingIndicatorAnimation, getRandomCustomTypingIndicatorSuggestion, getSurpriseMeEmojiPool, getViewableCustomTypingIndicatorConfig, pickRandomCustomTypingIndicatorEmojis, useCurrentCustomTypingIndicatorConfig, useIsPreviewingOwnTypingIndicator
 
-// Module 12834 (CustomTypingIndicatorUtils)
+// Module 12877 (CustomTypingIndicatorUtils)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -14,11 +14,11 @@ import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import DevSettingsStore from "DevSettingsStore" /* 5710 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import UserStore from "UserStore" /* 1389 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -113,8 +113,8 @@ export function getRandomCustomTypingIndicatorAnimation() {
 export function getCustomTypingIndicatorSuggestionPresets(enabled) {
   return enabled ? items2 : items;
 }
-export function getCustomTypingIndicatorSuggestionMessage(typingSuggestion) {
-  let tmp2 = obj[typingSuggestion];
+export function getCustomTypingIndicatorSuggestionMessage(KEYSMASHING) {
+  let tmp2 = obj[KEYSMASHING];
   if (tmp2 == null) {
     tmp2 = tmp[user2.TypingSuggestion.UNSPECIFIED];
   }
@@ -175,13 +175,14 @@ export function getViewableCustomTypingIndicatorConfig(customTypingIndicatorConf
   }
   return customTypingIndicatorConfig;
 }
-export function useCurrentCustomTypingIndicatorConfig(isTryItOut) {
-  _require = isTryItOut;
+export function useCurrentCustomTypingIndicatorConfig(arg0) {
+  let closure_0;
+  _require = arg0;
   obj = require("get initialized");
   items = [UserProfileSettingsStore, UserStore];
-  const items1 = [isTryItOut];
+  const items1 = [arg0];
   return obj.useStateFromStores(items, () => {
-    if (isTryItOut) {
+    if (closure_0) {
       let EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG2 = obj.getTryItOutChanges().tryItOutCustomTypingIndicatorStyle;
       if (EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG2 == null) {
         EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG2 = CustomTypingIndicatorTypes.EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG;

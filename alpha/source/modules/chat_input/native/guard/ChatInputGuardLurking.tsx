@@ -1,18 +1,18 @@
-// Module ID: 13323
-// Function ID: 13324
+// Module ID: 13367
+// Function ID: 13368
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 5119, 5035, 12829, 1071, 21, 504, 1099, 5567, 11520, 10626, 1197, 8934, 6579, 6583, 13316, 1113, 2]
+// Dependencies: [19, 5119, 5035, 12873, 1071, 21, 504, 1099, 5567, 11557, 10662, 1197, 8935, 6580, 6584, 13360, 1113, 2]
 
-// Module 13323 (ChatInputGuardLurking)
+// Module 13367 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6583 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8934 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10626 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11520 */;
-import ChatInputConstants from "ChatInputConstants" /* 12829 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6584 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8935 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10662 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11557 */;
+import ChatInputConstants from "ChatInputConstants" /* 12873 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(13316);
+    guildId(13360);
     const intl9 = tmp2(1113).intl;
     const intl10 = tmp2(1113).intl;
     const intl11 = tmp2(1113).intl;
@@ -107,7 +107,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(13316);
+    const tmp17 = guildId(13360);
     if (null != channel.pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: intl6.string(tmp2(1113).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1113).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1113).t.RLch70), buttonPrimaryOnPress: callback2 };
       intl6 = tmp2(1113).intl;

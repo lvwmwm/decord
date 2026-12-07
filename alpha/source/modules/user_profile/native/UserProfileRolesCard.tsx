@@ -1,18 +1,18 @@
-// Module ID: 7639
-// Function ID: 7640
+// Module ID: 7640
+// Function ID: 7641
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5098, 5092, 1071, 21, 5186, 575, 7640, 5011, 7642, 5897, 1113, 7641, 7647, 7656, 5707, 7658, 6808, 504, 5096, 7659, 2]
+// Dependencies: [19, 17, 5098, 5092, 1071, 21, 5186, 575, 7641, 5011, 7643, 5898, 1113, 7642, 7648, 7657, 5708, 7659, 6809, 504, 5096, 7660, 2]
 // Exports: default
 
-// Module 7639 (UserProfileRolesCard)
+// Module 7640 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildRoleUtils from "GuildRoleUtils" /* 5096 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7656 */;
-import RoleIconDefault from "RoleIcon" /* 7658 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7657 */;
+import RoleIconDefault from "RoleIcon" /* 7659 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
@@ -186,7 +186,7 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1113).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7659);
+    const tmp7 = guildId(7660);
     intl = tmp(1113).intl;
     obj3 = { guildId, guildMemberRoleIds: roles };
     tmp4 = closure_9(tmp7, obj2);

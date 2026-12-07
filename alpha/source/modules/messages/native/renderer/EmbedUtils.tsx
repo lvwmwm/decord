@@ -1,10 +1,10 @@
-// Module ID: 8378
-// Function ID: 8379
+// Module ID: 8379
+// Function ID: 8380
 // Name: renderer/EmbedUtils
 // Dependencies: [17, 1071, 2]
 // Exports: getAssetUriForEmbed, isWebviewVideo
 
-// Module 8378 (renderer/EmbedUtils)
+// Module 8379 (renderer/EmbedUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -13,8 +13,8 @@ const Image = react_native.Image;
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/EmbedUtils.tsx");
 
-export function getAssetUriForEmbed(Image) {
-  return Image.resolveAssetSource(Image).uri;
+export function getAssetUriForEmbed(avatarSource) {
+  return Image.resolveAssetSource(avatarSource).uri;
 }
 export function isWebviewVideo(video) {
   video = video.video;

@@ -1,17 +1,17 @@
-// Module ID: 10174
-// Function ID: 10175
+// Module ID: 10177
+// Function ID: 10178
 // Name: openPremiumModal
-// Dependencies: [5754, 10175, 2124, 2]
+// Dependencies: [5755, 10178, 2124, 2]
 // Exports: default
 
-// Module 10174 (openPremiumModal)
+// Module 10177 (openPremiumModal)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/openPremiumModal.tsx");
 
 export default function openPremiumModal(merged) {
   const obj = ModalActionCreatorsDefault;
-  return obj.pushLazy(asyncRequire(10175, dependencyMap.paths), merged, "PREMIUM_KEY", { presentation: "modal" });
+  return obj.pushLazy(asyncRequire(10178, dependencyMap.paths), merged, "PREMIUM_KEY", { presentation: "modal" });
 };

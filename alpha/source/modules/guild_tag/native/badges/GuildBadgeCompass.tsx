@@ -1,12 +1,12 @@
-// Module ID: 15244
-// Function ID: 15245
+// Module ID: 15288
+// Function ID: 15289
 // Name: GuildBadgeCompass
-// Dependencies: [19, 21, 15234, 8040, 2]
+// Dependencies: [19, 21, 15278, 8041, 2]
 // Exports: GuildBadgeCompass
 
-// Module 15244 (GuildBadgeCompass)
-import inlineStyles from "inlineStyles" /* 8040 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15234 */;
+// Module 15288 (GuildBadgeCompass)
+import inlineStyles from "inlineStyles" /* 8041 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15278 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

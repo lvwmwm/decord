@@ -1,9 +1,9 @@
-// Module ID: 6112
-// Function ID: 6113
+// Module ID: 6113
+// Function ID: 6114
 // Name: FrecencyStore
 // Dependencies: [1233, 5035, 5057, 5089, 5219, 1071, 1081, 5410, 12, 504, 572, 2]
 
-// Module 6112 (FrecencyStore)
+// Module 6113 (FrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

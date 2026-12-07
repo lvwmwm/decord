@@ -1,10 +1,10 @@
-// Module ID: 8771
-// Function ID: 8772
+// Module ID: 8772
+// Function ID: 8773
 // Name: NameplateUtils
 // Dependencies: [2111, 2]
 // Exports: getNameplateAssets
 
-// Module 8771 (NameplateUtils)
+// Module 8772 (NameplateUtils)
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2111 */;
 import size from "module_2" /* 2 */;
 

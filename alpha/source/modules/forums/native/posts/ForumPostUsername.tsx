@@ -1,18 +1,18 @@
-// Module ID: 12310
-// Function ID: 12311
+// Module ID: 12346
+// Function ID: 12347
 // Name: ForumPostUsername
-// Dependencies: [19, 17, 5187, 12306, 21, 5186, 9043, 5045, 11760, 12311, 504, 8403, 1188, 5707, 2]
+// Dependencies: [19, 17, 5187, 12342, 21, 5186, 9044, 5045, 11797, 12347, 504, 8404, 1188, 5708, 2]
 // Exports: ForumPostAuthor, ForumPostMessageAuthor
 
-// Module 12310 (ForumPostUsername)
+// Module 12346 (ForumPostUsername)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1188 */;
 import ForumLayout from "ForumLayout" /* 5045 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8403 */;
-import ForumHooks from "ForumHooks" /* 9043 */;
-import useChatWidthDefault from "useChatWidth" /* 11760 */;
-import ForumChannelStore from "ForumChannelStore" /* 12306 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8404 */;
+import ForumHooks from "ForumHooks" /* 9044 */;
+import useChatWidthDefault from "useChatWidth" /* 11797 */;
+import ForumChannelStore from "ForumChannelStore" /* 12342 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,7 +47,7 @@ function ForumPostUsername(arg0) {
     num = 72;
   }
   const tmp4 = useChatWidthDefault();
-  const diff = tmp4 - tmp2(12311).GRID_HORIZONTAL_PADDING - num;
+  const diff = tmp4 - tmp2(12347).GRID_HORIZONTAL_PADDING - num;
   const items = [AccessibilityStore];
   const tmp2Result = get_initialized;
   const stateFromStores = tmp2Result.useStateFromStores(items, () => roleStyle.roleStyle);
@@ -68,12 +68,12 @@ function ForumPostUsername(arg0) {
       if (tmp24) {
         const obj4 = { style: items2, children: metroRequire(native.RoleDot, obj5) };
         items2 = [tmp.roleDotContainer, roleDotStyle];
-        obj5 = { size: "small", color: authorColor, colors: authorColors };
+        obj5 = { size: "small", guildId: thread.guild_id, color: authorColor, colors: authorColors };
         tmp24 = metroRequire(tmp21, obj4);
       }
       items3 = [tmp24, ];
       let tmp26;
-      const Text = tmp2(5707).Text;
+      const Text = tmp2(5708).Text;
       if (tmp18) {
         tmp26 = processColorStringsArray;
       }

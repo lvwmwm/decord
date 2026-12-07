@@ -1,24 +1,24 @@
-// Module ID: 6140
-// Function ID: 6141
+// Module ID: 6141
+// Function ID: 6142
 // Name: checkpoint/CheckpointMessageComponentUtils
-// Dependencies: [109, 6118, 5402, 11, 6141, 6142, 6143, 2027, 6163, 6485, 1113, 3558, 6128, 5132, 6489, 6490, 3526, 2122, 2]
+// Dependencies: [109, 6119, 5402, 11, 6142, 6143, 6144, 2027, 6164, 6486, 1113, 3558, 6129, 5132, 6490, 6491, 3526, 2122, 2]
 // Exports: formatCheckpoint2026PowerLevel, getCharacterLayerUrls, getCheckpoint2026PowerBarUnits, getCheckpointDataFromMessage, getCheckpointLabel, getFullSizeCharacterLayerUrls, toCheckpointMessageComponentData, transformCheckpoint2026CardComponent, transformCheckpoint2026CardToRowGeneratedComponent
 
-// Module 6140 (checkpoint/CheckpointMessageComponentUtils)
+// Module 6141 (checkpoint/CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl18 from "intl" /* 1113 */;
 import Server from "Server" /* 2122 */;
 import _modDef3526 from "module_3526" /* 3526 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import TimeUtils from "TimeUtils" /* 5402 */;
-import CheckpointUtils from "CheckpointUtils" /* 6128 */;
-import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6141 */;
-import CheckpointCardTypes from "CheckpointCardTypes" /* 6142 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6143 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6163 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6489 */;
+import CheckpointUtils from "CheckpointUtils" /* 6129 */;
+import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6142 */;
+import CheckpointCardTypes from "CheckpointCardTypes" /* 6143 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6144 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6164 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6490 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

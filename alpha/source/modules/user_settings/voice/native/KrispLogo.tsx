@@ -1,16 +1,16 @@
-// Module ID: 14338
-// Function ID: 14339
+// Module ID: 14382
+// Function ID: 14383
 // Name: KrispLogo
-// Dependencies: [19, 17, 1193, 1071, 21, 2194, 1258, 1113, 5895, 504, 5193, 14339, 14340, 5903, 5707, 2]
+// Dependencies: [19, 17, 1193, 1071, 21, 2194, 1258, 1113, 5896, 504, 5193, 14383, 14384, 5904, 5708, 2]
 // Exports: default
 
-// Module 14338 (KrispLogo)
+// Module 14382 (KrispLogo)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import shared from "shared" /* 5193 */;
-import LinkingDefault from "Linking" /* 5895 */;
+import LinkingDefault from "Linking" /* 5896 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
@@ -62,21 +62,21 @@ export default function KrispLogo() {
   const stateFromStores = obj.useStateFromStores(items, () => theme.theme);
   const obj2 = shared;
   if (obj2.isThemeLight(stateFromStores)) {
-    tmp4Result = tmp4(14339);
+    tmp4Result = tmp4(14383);
     tmp6 = tmp4;
   } else {
-    tmp4Result = tmp4(14340);
+    tmp4Result = tmp4(14384);
     tmp6 = tmp4;
   }
   const obj3 = { style: closure_12.detailsView, children: items1 };
   const obj4 = { style: closure_12.logo, source: tmp4Result, accessibilityLabel: intl.string(intl4.t.vFiCSx) };
-  const tmp6Result = tmp6(5903);
+  const tmp6Result = tmp6(5904);
   intl = tmp(1113).intl;
   items1 = [authStore(tmp6Result, obj4), ];
   const obj5 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl4.t.hvVgAZ), onPress: handleKrispLinkPressed, children: authStore(Text, obj6) };
   intl2 = tmp(1113).intl;
   obj6 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl4.t.hvVgAZ) };
-  Text = tmp(5707).Text;
+  Text = tmp(5708).Text;
   intl3 = tmp(1113).intl;
   items1[1] = authStore(React3, obj5);
   return unpackModuleId(_false, obj3);

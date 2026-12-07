@@ -1,14 +1,14 @@
-// Module ID: 15003
-// Function ID: 15004
+// Module ID: 15047
+// Function ID: 15048
 // Name: URLCallout
-// Dependencies: [19, 17, 21, 5186, 575, 15004, 5707, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 15048, 5708, 2]
 // Exports: URLCallout
 
-// Module 15003 (URLCallout)
+// Module 15047 (URLCallout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import SharedStateUtils from "SharedStateUtils" /* 15004 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import SharedStateUtils from "SharedStateUtils" /* 15048 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;

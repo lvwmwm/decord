@@ -1,10 +1,10 @@
-// Module ID: 9538
-// Function ID: 9539
+// Module ID: 9539
+// Function ID: 9540
 // Name: SimpleLoadingModalUI
-// Dependencies: [19, 17, 21, 5186, 6644, 2]
+// Dependencies: [19, 17, 21, 5186, 6645, 2]
 // Exports: default
 
-// Module 9538 (SimpleLoadingModalUI)
+// Module 9539 (SimpleLoadingModalUI)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

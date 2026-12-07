@@ -1,9 +1,9 @@
-// Module ID: 9735
-// Function ID: 9736
+// Module ID: 9736
+// Function ID: 9737
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5761, 5039, 502, 5035, 5098, 5092, 5057, 5118, 5036, 3, 5064, 9736, 11, 5105, 5123, 1083, 5127, 2]
+// Dependencies: [32, 5, 5762, 5039, 502, 5035, 5098, 5092, 5057, 5118, 5036, 3, 5064, 9737, 11, 5105, 5123, 1083, 5127, 2]
 
-// Module 9735 (GuildBasicChannels)
+// Module 9736 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -15,7 +15,7 @@ import PermissionUtils from "PermissionUtils" /* 5123 */;
 import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5127 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;

@@ -1,10 +1,10 @@
-// Module ID: 7841
-// Function ID: 7842
+// Module ID: 7842
+// Function ID: 7843
 // Name: ApplicationFlagUtils
 // Dependencies: [2147, 1083, 2]
 // Exports: hasApplicationFlag
 
-// Module 7841 (ApplicationFlagUtils)
+// Module 7842 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import size from "module_2" /* 2 */;

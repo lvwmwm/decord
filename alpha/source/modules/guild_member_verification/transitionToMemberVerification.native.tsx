@@ -1,14 +1,14 @@
-// Module ID: 6584
-// Function ID: 6585
+// Module ID: 6585
+// Function ID: 6586
 // Name: transitionToMemberVerification
-// Dependencies: [5057, 5220, 1099, 5222, 6585, 6627, 2]
+// Dependencies: [5057, 5220, 1099, 5222, 6586, 6628, 2]
 // Exports: transitionToMemberVerification
 
-// Module 6584 (transitionToMemberVerification)
+// Module 6585 (transitionToMemberVerification)
 import router_utils from "router_utils" /* 1099 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6586 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6628 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
 import size from "module_2" /* 2 */;

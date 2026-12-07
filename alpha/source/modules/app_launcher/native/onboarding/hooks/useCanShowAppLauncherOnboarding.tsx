@@ -1,19 +1,19 @@
-// Module ID: 12875
-// Function ID: 12876
+// Module ID: 12918
+// Function ID: 12919
 // Name: useCanShowAppLauncherOnboarding
-// Dependencies: [32, 5035, 5568, 1389, 12876, 12877, 6672, 1088, 504, 11, 5019, 9643, 5218, 2]
+// Dependencies: [32, 5035, 5568, 1389, 12919, 12920, 6673, 1088, 504, 11, 5019, 9644, 5218, 2]
 // Exports: default
 
-// Module 12875 (useCanShowAppLauncherOnboarding)
+// Module 12918 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12876 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 12877 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12919 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 12920 */;
 import size from "module_2" /* 2 */;
 
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -70,7 +70,7 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
   if (!tmp16) {
     items4.push(channelId(5019).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
-  const tmp2Result11 = channelId(9643);
+  const tmp2Result11 = channelId(9644);
   const first = _slicedToArray(tmp2Result11.useSelectedDismissibleContent(items4), 1)[0];
   const APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING = tmp2(5019).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING;
   const items5 = [AppLauncherOnboardingStore];

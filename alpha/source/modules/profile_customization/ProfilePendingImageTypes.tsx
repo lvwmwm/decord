@@ -1,9 +1,9 @@
-// Module ID: 7302
-// Function ID: 7303
+// Module ID: 7303
+// Function ID: 7304
 // Name: ProfilePendingImageTypes
 // Dependencies: [2]
 
-// Module 7302 (ProfilePendingImageTypes)
+// Module 7303 (ProfilePendingImageTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/profile_customization/ProfilePendingImageTypes.tsx");

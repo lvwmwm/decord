@@ -1,9 +1,9 @@
-// Module ID: 16198
-// Function ID: 16199
+// Module ID: 16254
+// Function ID: 16255
 // Name: NotificationTokenManager
-// Dependencies: [17, 1248, 13268, 15207, 502, 16199, 1071, 2126, 1381, 16202, 572, 13261, 16205, 1244, 1113, 3270, 16206, 1258, 13267, 2]
+// Dependencies: [17, 1248, 13312, 15251, 502, 16255, 1071, 2126, 1381, 16258, 572, 13305, 16261, 1244, 1113, 3270, 16262, 1258, 13311, 2]
 
-// Module 16198 (NotificationTokenManager)
+// Module 16254 (NotificationTokenManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,14 +12,14 @@ import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef3270 from "module_3270" /* 3270 */;
-import PushNotificationDefault from "PushNotification" /* 13261 */;
-import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13267 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16199 */;
-import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16205 */;
-import react_nativeDefault from "react-native" /* 16206 */;
+import PushNotificationDefault from "PushNotification" /* 13305 */;
+import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13311 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16255 */;
+import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16261 */;
+import react_nativeDefault from "react-native" /* 16262 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import MultiAccountStore from "MultiAccountStore" /* 13268 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15207 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
@@ -111,7 +111,7 @@ class NotificationTokenManager extends LifecycleManager {
     const obj = self(1381);
     const tmp = self;
     if (obj.isAndroid()) {
-      const tmpResult = tmp(16202);
+      const tmpResult = tmp(16258);
       self._denylistUnsubscribe = tmpResult.initializeClientNotifDenylist();
     }
     if (null != self.token) {

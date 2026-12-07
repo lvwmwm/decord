@@ -1,9 +1,9 @@
-// Module ID: 18289
-// Function ID: 18290
+// Module ID: 18329
+// Function ID: 18330
 // Name: ChannelsUnreadBar
-// Dependencies: [32, 19, 17, 5744, 1071, 21, 1658, 5186, 575, 1381, 9029, 5728, 5745, 5567, 17070, 1711, 5718, 5724, 6757, 17783, 17781, 5707, 1113, 2]
+// Dependencies: [32, 19, 17, 5745, 1071, 21, 1658, 5186, 575, 1381, 9030, 5729, 5746, 5567, 17119, 1711, 5719, 5725, 6758, 17832, 17830, 5708, 1113, 2]
 
-// Module 18289 (ChannelsUnreadBar)
+// Module 18329 (ChannelsUnreadBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,7 +11,7 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
 import createStyles from "createStyles" /* 5186 */;

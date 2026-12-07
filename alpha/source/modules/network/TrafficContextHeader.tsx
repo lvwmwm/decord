@@ -1,11 +1,11 @@
-// Module ID: 20035
-// Function ID: 20036
+// Module ID: 20085
+// Function ID: 20086
 // Name: TrafficContextHeader
-// Dependencies: [20036, 2]
+// Dependencies: [20086, 2]
 // Exports: getTrafficContextHeaderValue
 
-// Module 20035 (TrafficContextHeader)
-import TrafficContextExperiments from "TrafficContextExperiments" /* 20036 */;
+// Module 20085 (TrafficContextHeader)
+import TrafficContextExperiments from "TrafficContextExperiments" /* 20086 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/network/TrafficContextHeader.tsx");

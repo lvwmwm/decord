@@ -1,11 +1,11 @@
-// Module ID: 7794
-// Function ID: 7795
+// Module ID: 7795
+// Function ID: 7796
 // Name: ProfileReadStateUtils
-// Dependencies: [7795, 2]
+// Dependencies: [7796, 2]
 // Exports: getWishlistUpdatedAtTimestamp, hasWishlistBeenUpdatedSinceAcked, isWishlistItemNew, mergeProfileReadState, parseProfileReadState, shouldAckWishlist
 
-// Module 7794 (ProfileReadStateUtils)
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7795 */;
+// Module 7795 (ProfileReadStateUtils)
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7796 */;
 import size from "module_2" /* 2 */;
 
 function parseTimestamp(arg0) {

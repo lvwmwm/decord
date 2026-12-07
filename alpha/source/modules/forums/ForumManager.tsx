@@ -1,13 +1,13 @@
-// Module ID: 20147
-// Function ID: 20148
+// Module ID: 20197
+// Function ID: 20198
 // Name: ForumManager
-// Dependencies: [5035, 5042, 7562, 11462, 2]
+// Dependencies: [5035, 5042, 7563, 11499, 2]
 
-// Module 20147 (ForumManager)
+// Module 20197 (ForumManager)
 import ChannelConstants from "ChannelConstants" /* 5042 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11462 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11499 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;

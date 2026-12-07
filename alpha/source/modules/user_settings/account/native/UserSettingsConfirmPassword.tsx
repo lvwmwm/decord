@@ -1,17 +1,17 @@
-// Module ID: 7305
-// Function ID: 7306
+// Module ID: 7306
+// Function ID: 7307
 // Name: UserSettingsConfirmPassword
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5186, 575, 7306, 504, 7307, 5860, 1244, 1113, 7309, 5707, 6912, 7264, 5721, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5186, 575, 7307, 504, 7308, 5861, 1244, 1113, 7310, 5708, 6913, 7265, 5722, 2]
 // Exports: UserSettingsConfirmPasswordWrapped
 
-// Module 7305 (UserSettingsConfirmPassword)
+// Module 7306 (UserSettingsConfirmPassword)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7264 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7306 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7309 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7265 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7307 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -32,9 +32,9 @@ let obj3;
 let tmp3;
 let unpackModuleId;
 const intl5 = tmp3(1113);
-const Text_Text = tmp3(5707);
-const components_Button_Button = tmp3(5721);
-const TextInput_TextInput = tmp3(6912);
+const Text_Text = tmp3(5708);
+const components_Button_Button = tmp3(5722);
+const TextInput_TextInput = tmp3(6913);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 const UserSettingsSections = Constants.UserSettingsSections;

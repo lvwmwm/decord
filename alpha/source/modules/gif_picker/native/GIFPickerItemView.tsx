@@ -1,18 +1,18 @@
-// Module ID: 11082
-// Function ID: 11083
+// Module ID: 11119
+// Function ID: 11120
 // Name: GIFPickerItemView
-// Dependencies: [19, 17, 21, 5186, 11072, 575, 2023, 5616, 11083, 2124, 1113, 6808, 5903, 2]
+// Dependencies: [19, 17, 21, 5186, 11109, 575, 2023, 5617, 11120, 2124, 1113, 6809, 5904, 2]
 // Exports: default
 
-// Module 11082 (GIFPickerItemView)
+// Module 11119 (GIFPickerItemView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11072 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11109 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -51,7 +51,7 @@ export default function GIFPickerItemView(onPressGIF) {
   const callback1 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { item };
-    obj.openLazy(asyncRequire(11083, dependencyMap.paths), "GIFPickerItemActionSheet", obj2, "stack");
+    obj.openLazy(asyncRequire(11120, dependencyMap.paths), "GIFPickerItemActionSheet", obj2, "stack");
     const obj3 = KeyboardManagerUtils;
     const result = obj3.dismissGlobalKeyboard();
   }, items1);

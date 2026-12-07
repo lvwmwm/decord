@@ -1,20 +1,20 @@
-// Module ID: 8035
-// Function ID: 8036
+// Module ID: 8036
+// Function ID: 8037
 // Name: InlineNotice
-// Dependencies: [19, 17, 21, 6916, 575, 2230, 8036, 5920, 7625, 5708, 5186, 5707, 5728, 1113, 5250, 1361, 5195, 5721, 8038, 6883, 2]
+// Dependencies: [19, 17, 21, 6917, 575, 2230, 8037, 5921, 7626, 5709, 5186, 5708, 5729, 1113, 5250, 1361, 5195, 5722, 8039, 6884, 2]
 // Exports: InlineNotice
 
-// Module 8035 (InlineNotice)
+// Module 8036 (InlineNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import _modDef2230 from "module_2230" /* 2230 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TextVariants from "TextVariants" /* 5708 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7625 */;
-import WarningIcon from "WarningIcon" /* 8036 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TextVariants from "TextVariants" /* 5709 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7626 */;
+import WarningIcon from "WarningIcon" /* 8037 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -43,7 +43,7 @@ function NoticeMessageList(color) {
   const tmp = closure_10();
   dependencyMap = tmp;
   obj = { style: tmp.stack, children: items1 };
-  items1 = [closure_5(variant(5707).Text, { variant, color, children: intro }), ];
+  items1 = [closure_5(variant(5708).Text, { variant, color, children: intro }), ];
   let obj2 = {
     accessibilityRole: "list",
     style: tmp.stack,

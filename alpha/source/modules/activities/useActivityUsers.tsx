@@ -1,10 +1,10 @@
-// Module ID: 19919
-// Function ID: 19920
+// Module ID: 19969
+// Function ID: 19970
 // Name: useActivityUsers
 // Dependencies: [1389, 5034, 563, 2]
 // Exports: default
 
-// Module 19919 (useActivityUsers)
+// Module 19969 (useActivityUsers)
 import UserStore from "UserStore" /* 1389 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import size from "module_2" /* 2 */;

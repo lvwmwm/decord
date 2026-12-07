@@ -47,9 +47,9 @@ let frameId = null;
 let muted = false;
 const Store = get_initializedDefault.Store;
 class FramesStoreClass extends Store {
-  isPageLoaded(arg0, arg1) {
-    const value = map.get(arg0);
-    const pageLoaded = metroImportDefault(value) && value.data.iframeId === arg1 && value.data.pageLoaded;
+  isPageLoaded(frameId, iframeId) {
+    const value = map.get(frameId);
+    const pageLoaded = metroImportDefault(value) && value.data.iframeId === iframeId && value.data.pageLoaded;
     return pageLoaded;
   }
   getFrame(frameId) {
@@ -62,8 +62,8 @@ class FramesStoreClass extends Store {
     const tmp2 = metroImportDefault(value) && "unpooled" !== value.data.poolVisibility;
     return tmp2;
   }
-  isFrameVisible(frameId) {
-    const value = map.get(frameId);
+  isFrameVisible(id) {
+    const value = map.get(id);
     const tmp2 = metroImportDefault(value);
     let tmp3 = !tmp2;
     if (tmp2) {

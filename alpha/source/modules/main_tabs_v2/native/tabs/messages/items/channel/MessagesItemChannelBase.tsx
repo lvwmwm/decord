@@ -1,21 +1,21 @@
-// Module ID: 18144
-// Function ID: 18145
+// Module ID: 18184
+// Function ID: 18185
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5569, 5379, 5128, 5089, 6045, 1389, 21, 5186, 575, 504, 18145, 10543, 1381, 7952, 5747, 10570, 6808, 9185, 1113, 8770, 18146, 9035, 8766, 18147, 8826, 18148, 5570, 2]
+// Dependencies: [19, 17, 5569, 5379, 5128, 5089, 6046, 1389, 21, 5186, 575, 504, 18185, 10579, 1381, 7953, 5748, 10606, 6809, 9186, 1113, 8771, 18186, 9036, 8767, 18187, 8827, 18188, 5570, 2]
 
-// Module 18144 (MessagesItemChannelBase)
+// Module 18184 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "find", activities: "AnalyticEvents" };
+      obj3 = { status: "text", activities: "pos" };
     }
     return obj3;
   });

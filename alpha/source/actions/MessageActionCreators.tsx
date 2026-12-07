@@ -1,9 +1,9 @@
-// Module ID: 6008
-// Function ID: 6009
+// Module ID: 6009
+// Function ID: 6010
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 6009, 5761, 6010, 6011, 6014, 15132, 11703, 8368, 6104, 5767, 502, 5035, 11704, 5057, 5805, 6113, 5118, 5569, 5379, 9910, 1389, 1071, 11454, 6012, 5191, 17, 3, 5804, 14760, 5808, 15134, 15135, 5567, 9670, 6056, 9665, 1258, 5806, 5816, 9296, 5935, 15140, 1113, 2194, 6516, 572, 11140, 5960, 10714, 8596, 1287, 6115, 8390, 9, 9696, 6502, 11, 5064, 5084, 9685, 15141, 10943, 10615, 15142, 2179, 8575, 1407, 7714, 8385, 15143, 6510, 12101, 15147, 9916, 9972, 10005, 6600, 1088, 8352, 2122, 8208, 5193, 10389, 5614, 2]
+// Dependencies: [32, 5, 6010, 5762, 6011, 6012, 6015, 15176, 11740, 8369, 6105, 5768, 502, 5035, 11741, 5057, 5806, 6114, 5118, 5569, 5379, 9911, 1389, 1071, 11491, 6013, 5191, 17, 3, 5805, 14804, 5809, 15178, 15179, 5567, 9671, 6057, 9666, 1258, 5807, 5817, 9297, 5936, 15184, 1113, 2194, 6517, 572, 11177, 5961, 10750, 8597, 1287, 6116, 8391, 9, 9697, 6503, 11, 5064, 5084, 9686, 15185, 10980, 10651, 15186, 2179, 8576, 1407, 7715, 8386, 15187, 6511, 12138, 15191, 9917, 9975, 10008, 6601, 1088, 8353, 2122, 8209, 5193, 10425, 5615, 2]
 
-// Module 6008 (MessageActionCreators)
+// Module 6009 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -13,40 +13,40 @@ import FlagUtils from "FlagUtils" /* 1407 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5806 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5816 */;
-import merged5 from "merged5" /* 5960 */;
-import useClipMessageNoticeStore from "useClipMessageNoticeStore" /* 6009 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6012 */;
-import UploadUtils from "UploadUtils" /* 6516 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8368 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8596 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9296 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9696 */;
-import SlowmodeStore from "SlowmodeStore" /* 9910 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10389 */;
-import getInviteURLDefault from "getInviteURL" /* 10615 */;
-import createNonce from "createNonce" /* 10714 */;
-import createMessage from "createMessage" /* 11140 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 11454 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15135 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15142 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5807 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5817 */;
+import merged5 from "merged5" /* 5961 */;
+import useClipMessageNoticeStore from "useClipMessageNoticeStore" /* 6010 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6013 */;
+import UploadUtils from "UploadUtils" /* 6517 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8369 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8597 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9297 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9697 */;
+import SlowmodeStore from "SlowmodeStore" /* 9911 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10425 */;
+import getInviteURLDefault from "getInviteURL" /* 10651 */;
+import createNonce from "createNonce" /* 10750 */;
+import createMessage from "createMessage" /* 11177 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 11491 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15179 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15186 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6010 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
-import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6014 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15132 */;
-import PendingReplyStore from "PendingReplyStore" /* 11703 */;
-import StickersStore from "StickersStore" /* 6104 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6011 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6012 */;
+import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6015 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15176 */;
+import PendingReplyStore from "PendingReplyStore" /* 11740 */;
+import StickersStore from "StickersStore" /* 6105 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import EditMessageStore from "EditMessageStore" /* 11704 */;
+import EditMessageStore from "EditMessageStore" /* 11741 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import InviteStore from "InviteStore" /* 5805 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import InviteStore from "InviteStore" /* 5806 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f90666 = () => {
+    const f90757 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f90666));
-      withResult1.otherwise(f90666);
+      ({ message, messageName } = withResult1.otherwise(f90757));
+      withResult1.otherwise(f90757);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -2690,9 +2690,9 @@ let obj17 = {
         const obj = id(c3[47]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f143978);
+        dispatchResult.then(f144087);
       }
-      const f143978 = () => {
+      const f144087 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[83]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[44]).intl;
@@ -2753,7 +2753,7 @@ let obj17 = {
               const obj = id(c3[47]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f143978);
+              dispatchResult.then(f144087);
             });
           }
           c3 = 3;

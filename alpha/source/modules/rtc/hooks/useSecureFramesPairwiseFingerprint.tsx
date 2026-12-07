@@ -1,11 +1,11 @@
-// Module ID: 9278
-// Function ID: 9279
+// Module ID: 9279
+// Function ID: 9280
 // Name: useSecureFramesPairwiseFingerprint
-// Dependencies: [32, 19, 502, 5396, 504, 38, 9279, 2]
+// Dependencies: [32, 19, 502, 5396, 504, 38, 9280, 2]
 // Exports: useSecureFramesPairwiseFingerprint
 
-// Module 9278 (useSecureFramesPairwiseFingerprint)
-import SecureFramesBoundPairwiseFingerprint from "SecureFramesBoundPairwiseFingerprint" /* 9279 */;
+// Module 9279 (useSecureFramesPairwiseFingerprint)
+import SecureFramesBoundPairwiseFingerprint from "SecureFramesBoundPairwiseFingerprint" /* 9280 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

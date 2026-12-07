@@ -1,13 +1,13 @@
-// Module ID: 8414
-// Function ID: 8415
+// Module ID: 8415
+// Function ID: 8416
 // Name: DoubleTapErrorToast
-// Dependencies: [1392, 1113, 5898, 2]
+// Dependencies: [1392, 1113, 5899, 2]
 // Exports: showDoubleTapErrorToast
 
-// Module 8414 (DoubleTapErrorToast)
+// Module 8415 (DoubleTapErrorToast)
 import intl4 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
 import size from "module_2" /* 2 */;
 
 const EmojiDisabledReasons = EmojiConstants.EmojiDisabledReasons;

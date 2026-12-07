@@ -1,11 +1,11 @@
-// Module ID: 10799
-// Function ID: 10800
+// Module ID: 10835
+// Function ID: 10836
 // Name: ChannelVisibilityUtils
-// Dependencies: [8238, 5089, 5219, 2]
+// Dependencies: [8239, 5089, 5219, 2]
 // Exports: isChannelCurrentlyVisible
 
-// Module 10799 (ChannelVisibilityUtils)
-import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+// Module 10835 (ChannelVisibilityUtils)
+import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import size from "module_2" /* 2 */;

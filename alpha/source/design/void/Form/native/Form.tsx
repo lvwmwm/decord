@@ -1,14 +1,14 @@
-// Module ID: 7583
-// Function ID: 7584
+// Module ID: 7584
+// Function ID: 7585
 // Name: Form
-// Dependencies: [19, 17, 21, 5186, 7295, 6889, 2]
+// Dependencies: [19, 17, 21, 5186, 7296, 6890, 2]
 // Exports: default
 
-// Module 7583 (Form)
+// Module 7584 (Form)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import RedesignCompat from "RedesignCompat" /* 6889 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
+import RedesignCompat from "RedesignCompat" /* 6890 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

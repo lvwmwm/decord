@@ -1,13 +1,13 @@
-// Module ID: 15643
-// Function ID: 15644
+// Module ID: 15699
+// Function ID: 15700
 // Name: getActivityPlatformDisplayName
-// Dependencies: [1071, 1113, 15642, 2]
+// Dependencies: [1071, 1113, 15698, 2]
 // Exports: default
 
-// Module 15643 (getActivityPlatformDisplayName)
+// Module 15699 (getActivityPlatformDisplayName)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 15642 */;
+import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 15698 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

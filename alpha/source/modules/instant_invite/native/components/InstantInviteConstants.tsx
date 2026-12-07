@@ -1,39 +1,39 @@
-// Module ID: 10641
-// Function ID: 10642
+// Module ID: 10677
+// Function ID: 10678
 // Name: components/InstantInviteConstants
-// Dependencies: [17, 10621, 1071, 10642, 9191, 575, 1113, 10616, 10608, 5913, 10645, 1630, 10646, 5616, 10647, 2124, 10615, 1381, 10665, 10666, 5889, 6008, 5615, 10667, 10668, 10669, 10670, 10671, 10672, 10673, 10674, 2]
+// Dependencies: [17, 10657, 1071, 10678, 9192, 575, 1113, 10652, 10644, 5914, 10681, 1630, 10682, 5617, 10683, 2124, 10651, 1381, 10701, 10702, 5890, 6009, 5616, 10703, 10704, 10705, 10706, 10707, 10708, 10709, 10710, 2]
 
-// Module 10641 (components/InstantInviteConstants)
+// Module 10677 (components/InstantInviteConstants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5913 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9191 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10608 */;
-import getInviteURLDefault from "getInviteURL" /* 10615 */;
-import ShareDefault from "Share" /* 10642 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10645 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10646 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10665 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10666 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10667 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10668 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10669 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10670 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10671 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10672 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10673 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 10674 */;
-import InstantInviteConstants from "InstantInviteConstants" /* 10621 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5914 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9192 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10644 */;
+import getInviteURLDefault from "getInviteURL" /* 10651 */;
+import ShareDefault from "Share" /* 10678 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10681 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10682 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10701 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10702 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10703 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10704 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10705 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10706 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10707 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10708 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10709 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10710 */;
+import InstantInviteConstants from "InstantInviteConstants" /* 10657 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils_mod from "MetaQuestUtils" /* 1630 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import DCDSendUtils_mod from "DCDSendUtils" /* 5889 */;
-import InstantInviteUtils_mod from "instant_invite/InstantInviteUtils" /* 10616 */;
+import DCDSendUtils_mod from "DCDSendUtils" /* 5890 */;
+import InstantInviteUtils_mod from "instant_invite/InstantInviteUtils" /* 10652 */;
 import size from "module_2" /* 2 */;
 
 let DCDSendUtils;
@@ -108,7 +108,7 @@ const obj4 = {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { link: getInviteURLDefault(code), location: _location, channel };
-    const tmp2 = asyncRequire(10647, dependencyMap.paths);
+    const tmp2 = asyncRequire(10683, dependencyMap.paths);
     const combined = "InstantInviteQRCodeActionSheet-" + code;
     openLazy(tmp2, combined, obj, "stack");
   }
@@ -132,14 +132,14 @@ const obj5 = {
     const code = channel.code;
     ({ message, location: _location } = channel);
     let tmp = channel;
-    let obj = channel(10616);
+    let obj = channel(10652);
     obj.trackOptionClicked(code, channel, constants.SMS, _location);
     let obj2 = channel(1381);
     if (obj2.isIOS()) {
-      let obj3 = code(5616);
+      let obj3 = code(5617);
       obj3.hideActionSheet();
     }
-    const tmpResult = tmp(5889);
+    const tmpResult = tmp(5890);
     tmpResult.sendSMS({ body: message }, (arg0, arg1, arg2) => {
       let id;
       let intl;
@@ -198,14 +198,14 @@ const obj6 = {
     const code = channel.code;
     ({ message, location: _location } = channel);
     let tmp = channel;
-    let obj = channel(10616);
+    let obj = channel(10652);
     obj.trackOptionClicked(code, channel, constants.EMAIL, _location);
     let obj2 = channel(1381);
     if (obj2.isIOS()) {
-      let obj3 = code(5616);
+      let obj3 = code(5617);
       obj3.hideActionSheet();
     }
-    const tmpResult = tmp(5889);
+    const tmpResult = tmp(5890);
     tmpResult.sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
       let id;
       let intl;

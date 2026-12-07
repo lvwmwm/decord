@@ -1,28 +1,28 @@
-// Module ID: 8828
-// Function ID: 8829
+// Module ID: 8829
+// Function ID: 8830
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [8829, 7551, 8561, 5767, 5098, 5569, 5128, 1389, 7786, 8713, 1071, 1082, 1416, 5570, 8732, 1258, 5567, 8835, 2]
+// Dependencies: [8830, 7552, 8562, 5768, 5098, 5569, 5128, 1389, 7787, 8714, 1071, 1082, 1416, 5570, 8733, 1258, 5567, 8836, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
-// Module 8828 (UserProfileAnalyticsUtils)
+// Module 8829 (UserProfileAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7551 */;
-import Constants3 from "Constants" /* 8713 */;
-import useDisplayProfile from "useDisplayProfile" /* 8732 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8835 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7552 */;
+import Constants3 from "Constants" /* 8714 */;
+import useDisplayProfile from "useDisplayProfile" /* 8733 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8836 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;

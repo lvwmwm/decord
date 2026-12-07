@@ -1,31 +1,31 @@
-// Module ID: 13169
-// Function ID: 13170
+// Module ID: 13212
+// Function ID: 13213
 // Name: SearchPlatformUtils
-// Dependencies: [13170, 8239, 13184, 9034, 13186, 1071, 13171, 13177, 8843, 1407, 6936, 1381, 2023, 5912, 1382, 10457, 575, 5011, 13191, 13198, 13208, 13192, 13213, 12, 13172, 13214, 558, 2]
+// Dependencies: [13213, 8240, 13227, 9035, 13229, 1071, 13214, 13220, 8844, 1407, 6937, 1381, 2023, 5913, 1382, 10493, 575, 5011, 13234, 13241, 13251, 13235, 13256, 12, 13215, 13257, 558, 2]
 // Exports: delayUntilNavigationComplete, getFiles, getGridItemSpacingStyles, getLinks, getMedia, getMediaGridItemStyles, getUrlIcon, performKeyboardAwareNavigation, toSearchBarTag
 
-// Module 13169 (SearchPlatformUtils)
+// Module 13212 (SearchPlatformUtils)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6936 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8843 */;
-import ClydeIcon from "ClydeIcon" /* 10457 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13171 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13172 */;
-import SearchUtils from "SearchUtils" /* 13177 */;
-import TrackingDefault from "Tracking" /* 13191 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13198 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 13208 */;
-import SmartSearchActionCreatorsAll from "SmartSearchActionCreators" /* 13213 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13170 */;
-import SearchMessageStore from "SearchMessageStore" /* 8239 */;
-import SearchQueryStore from "SearchQueryStore" /* 13184 */;
-import SearchConstants from "SearchConstants" /* 9034 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13186 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6937 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8844 */;
+import ClydeIcon from "ClydeIcon" /* 10493 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13214 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13215 */;
+import SearchUtils from "SearchUtils" /* 13220 */;
+import TrackingDefault from "Tracking" /* 13234 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13241 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 13251 */;
+import SmartSearchActionCreatorsAll from "SmartSearchActionCreators" /* 13256 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13213 */;
+import SearchMessageStore from "SearchMessageStore" /* 8240 */;
+import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchConstants from "SearchConstants" /* 9035 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13229 */;
 import Constants from "Constants" /* 1071 */;
 import "module_12";
 import module_12_mod from "module_12" /* 12 */;
@@ -49,7 +49,7 @@ let metroImportDefault;
 let module_12;
 let tmp6;
 let unpackModuleId;
-const SuggestedSearchActionCreators = tmp6(13214);
+const SuggestedSearchActionCreators = tmp6(13257);
 function performKeyboardAwareNavigation(fn) {
   let closure_0 = fn;
   const obj = useKeyboardIsOpen;
@@ -210,10 +210,10 @@ function fetchInitialMessages(searchContext) {
   const searchTabFetchId = obj.getSearchTabFetchId(searchContext, tmp3[0], queryString);
   const obj2 = SearchMessageStore;
   if (!SearchMessageStore.getIsFetching(searchTabFetchId)) {
-    const obj3 = queryString(13208);
+    const obj3 = queryString(13251);
     const result = obj3.clearAllSearchMesssages();
     const obj5 = { searchContext };
-    const obj4 = queryString(13191);
+    const obj4 = queryString(13234);
     obj4.trackSearchStarted(obj5);
     const obj6 = {
       searchContext,
@@ -229,10 +229,10 @@ function fetchInitialMessages(searchContext) {
       pagination: obj7,
       trackExactTotalHits: SearchResultExactCountEnabled.getSetting(),
       searchMode: constants5.NEWEST,
-      searchAnalyticsIds: tmp5Result.getSearchAnalyticsIds(searchContext, queryString(13192))
+      searchAnalyticsIds: tmp5Result.getSearchAnalyticsIds(searchContext, queryString(13235))
     };
-    const fetchTabMessages = queryString(13208).fetchTabMessages;
-    queryString(13208);
+    const fetchTabMessages = queryString(13251).fetchTabMessages;
+    queryString(13251);
     let cursor = obj2.getCursor(searchTabFetchId);
     if (cursor == null) {
       cursor = null;
@@ -241,7 +241,7 @@ function fetchInitialMessages(searchContext) {
     SearchResultExactCountEnabled = require("UserSettings").SearchResultExactCountEnabled;
     tmp5Result = require("SearchUtils");
     const tabMessages = fetchTabMessages(obj6);
-    const obj8 = { searchContext, searchQueryString: queryString, SearchSessionAnalyticsManager: queryString(13192) };
+    const obj8 = { searchContext, searchQueryString: queryString, SearchSessionAnalyticsManager: queryString(13235) };
     const fetchAnswer = SmartSearchActionCreatorsAll.fetchAnswer;
     SmartSearchActionCreatorsAll;
     const answer = fetchAnswer(obj8);
@@ -322,11 +322,11 @@ let obj = {
         pagination: obj5,
         trackExactTotalHits: SearchResultExactCountEnabled2.getSetting(),
         searchMode: constants5.NEWEST,
-        searchAnalyticsIds: tmp2Result.getSearchAnalyticsIds(searchContext, tmp17(13192))
+        searchAnalyticsIds: tmp2Result.getSearchAnalyticsIds(searchContext, tmp17(13235))
       };
       items = [tab];
-      const fetchTabMessages = queryString(13208).fetchTabMessages;
-      queryString(13208);
+      const fetchTabMessages = queryString(13251).fetchTabMessages;
+      queryString(13251);
       let cursor1 = obj3.getCursor(searchTabFetchId);
       tmp17 = queryString;
       if (cursor1 == null) {
@@ -353,9 +353,9 @@ let obj = {
       const hasSuggestionsResult = SuggestedSearchStore.hasSuggestions(smartSearchQuery);
       const tmp6Result = SuggestedSearchActionCreators;
       if (hasSuggestionsResult) {
-        const result2 = tmp6Result.advanceSuggestedSearches(smartSearchQuery, tmp(13192), closure_19);
+        const result2 = tmp6Result.advanceSuggestedSearches(smartSearchQuery, tmp(13235), closure_19);
       } else {
-        const initialSuggestedSearches = tmp6Result.fetchInitialSuggestedSearches(smartSearchQuery, tmp(13192));
+        const initialSuggestedSearches = tmp6Result.fetchInitialSuggestedSearches(smartSearchQuery, tmp(13235));
       }
     }
     const obj4 = { searchContext };
@@ -367,10 +367,10 @@ let obj = {
     let closure_2 = fn2;
     let tmp = arg3;
     function callback() {
-      const tmp = f104571(SearchQueryStore.getManager(searchContext));
+      const tmp = f104685(SearchQueryStore.getManager(searchContext));
       if (null == closure_3) {
         closure_3 = tmp;
-        f104572(tmp, closure_3);
+        f104686(tmp, closure_3);
       }
     }
     const tmp2 = fn(SearchQueryStore.getManager(searchContext));
@@ -388,11 +388,11 @@ let obj = {
   subscribeTextInputValue(searchContext, debounceResult, arg2) {
     let flag = arg2;
     let closure_0 = searchContext;
-    const f104571 = (getTextInputValue) => {
+    const f104685 = (getTextInputValue) => {
       const obj = { textInputValue: getTextInputValue.getTextInputValue(), textInputChangedFromInput: getTextInputValue.getTextValueChangedFromInput() };
       return obj;
     };
-    const f104572 = (textInputValue, textInputValue2) => {
+    const f104686 = (textInputValue, textInputValue2) => {
       let textInputValue1;
       textInputValue = textInputValue.textInputValue;
       const tmp = closure_0;
@@ -402,10 +402,10 @@ let obj = {
       tmp(textInputValue, textInputValue1, textInputValue.textInputChangedFromInput);
     };
     function callback() {
-      const tmp = f104571(SearchQueryStore.getManager(searchContext));
+      const tmp = f104685(SearchQueryStore.getManager(searchContext));
       if (null == closure_3) {
         closure_3 = tmp;
-        f104572(tmp, closure_3);
+        f104686(tmp, closure_3);
       }
     }
     let obj = SearchQueryStore;
@@ -428,7 +428,7 @@ let result = size.fileFinishedImporting("modules/search/native/SearchPlatformUti
 export default obj;
 export function getMedia(searchContext, items1) {
   let guildIdFromSearchContext;
-  let obj = guildIdFromSearchContext(13177);
+  let obj = guildIdFromSearchContext(13220);
   guildIdFromSearchContext = obj.getGuildIdFromSearchContext(searchContext);
   const items = [];
   let item = items1.forEach((getContentMessage) => {

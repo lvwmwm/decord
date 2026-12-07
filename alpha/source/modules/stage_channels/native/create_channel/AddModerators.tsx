@@ -1,14 +1,14 @@
-// Module ID: 9170
-// Function ID: 9171
+// Module ID: 9171
+// Function ID: 9172
 // Name: AddModerators
-// Dependencies: [32, 19, 17, 5057, 7947, 21, 5186, 575, 1505, 38, 9126, 6023, 2122, 1113, 6827, 7854, 5707, 8035, 9171, 5043, 2]
+// Dependencies: [32, 19, 17, 5057, 7948, 21, 5186, 575, 1505, 38, 9127, 6024, 2122, 1113, 6828, 7855, 5708, 8036, 9172, 5043, 2]
 // Exports: default
 
-// Module 9170 (AddModerators)
+// Module 9171 (AddModerators)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import HeaderActionButton from "HeaderActionButton" /* 7854 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7947 */;
+import HeaderActionButton from "HeaderActionButton" /* 7855 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7948 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;

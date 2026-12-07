@@ -1,13 +1,13 @@
-// Module ID: 16837
-// Function ID: 16838
+// Module ID: 16886
+// Function ID: 16887
 // Name: AuthorizedAppPermissionsSetting
-// Dependencies: [8416, 1071, 11739, 1113, 16838, 2]
+// Dependencies: [8417, 1071, 11776, 1113, 16887, 2]
 
-// Module 16837 (AuthorizedAppPermissionsSetting)
+// Module 16886 (AuthorizedAppPermissionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

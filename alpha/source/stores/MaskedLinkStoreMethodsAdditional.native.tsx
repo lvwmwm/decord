@@ -1,10 +1,10 @@
-// Module ID: 7918
-// Function ID: 7919
+// Module ID: 7919
+// Function ID: 7920
 // Name: MaskedLinkStoreMethodsAdditional
 // Dependencies: [2]
 // Exports: getHostname, getProtocol
 
-// Module 7918 (MaskedLinkStoreMethodsAdditional)
+// Module 7919 (MaskedLinkStoreMethodsAdditional)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("stores/MaskedLinkStoreMethodsAdditional.native.tsx");

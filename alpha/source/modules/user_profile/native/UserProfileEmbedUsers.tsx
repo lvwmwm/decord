@@ -1,12 +1,12 @@
-// Module ID: 11749
-// Function ID: 11750
+// Module ID: 11786
+// Function ID: 11787
 // Name: UserProfileEmbedUsers
-// Dependencies: [32, 5808, 11750, 2]
+// Dependencies: [32, 5809, 11787, 2]
 // Exports: areUserProfileEmbedUsersEqual, collectUserProfileEmbedUserIds, getUserProfileEmbedUsers
 
-// Module 11749 (UserProfileEmbedUsers)
-import CodedLink from "CodedLink" /* 5808 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11750 */;
+// Module 11786 (UserProfileEmbedUsers)
+import CodedLink from "CodedLink" /* 5809 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

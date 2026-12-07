@@ -1,12 +1,12 @@
-// Module ID: 7274
-// Function ID: 7275
+// Module ID: 7275
+// Function ID: 7276
 // Name: MFAUtils
-// Dependencies: [1630, 7275, 1244, 2]
+// Dependencies: [1630, 7276, 1244, 2]
 // Exports: captureWebAuthnException, encodeTotpSecret, encodeTotpSecretAsUrl, generateTotpSecret
 
-// Module 7274 (MFAUtils)
+// Module 7275 (MFAUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import encodeDefault from "encode" /* 7275 */;
+import encodeDefault from "encode" /* 7276 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 18743
-// Function ID: 18744
+// Module ID: 18788
+// Function ID: 18789
 // Name: useICYMIReloadHandler
-// Dependencies: [5, 19, 16185, 8921, 2]
+// Dependencies: [5, 19, 16241, 8922, 2]
 // Exports: useICYMIReloadHandler
 
-// Module 18743 (useICYMIReloadHandler)
+// Module 18788 (useICYMIReloadHandler)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

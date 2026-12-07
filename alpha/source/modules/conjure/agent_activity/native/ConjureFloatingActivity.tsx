@@ -1,17 +1,17 @@
-// Module ID: 19231
-// Function ID: 19232
+// Module ID: 19276
+// Function ID: 19277
 // Name: ConjureFloatingActivity
-// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 5733, 19170, 6808, 1113, 4338, 10763, 5707, 15364, 6597, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 5734, 19215, 6809, 1113, 4338, 10799, 5708, 15408, 6598, 2]
 // Exports: default
 
-// Module 19231 (ConjureFloatingActivity)
+// Module 19276 (ConjureFloatingActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6597 */;
-import ConjureTodoListDefault from "ConjureTodoList" /* 19170 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6598 */;
+import ConjureTodoListDefault from "ConjureTodoList" /* 19215 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -117,19 +117,19 @@ export default function ConjureFloatingActivity(agents) {
   items4 = [tmp14, ];
   const obj7 = { style: tmp.pill, children: items6 };
   const obj8 = { style: tmp.pillMain, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4338.xuQfOT, { activity: line }), hitSlop: 8, onPress: onJumpToActivity, children: items5 };
-  const PressableOpacity = tmp2(6808).PressableOpacity;
+  const PressableOpacity = tmp2(6809).PressableOpacity;
   intl = tmp2(1113).intl;
   const obj9 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const MagicWandIcon = tmp2(10763).MagicWandIcon;
+  const MagicWandIcon = tmp2(10799).MagicWandIcon;
   items5 = [closure_6(MagicWandIcon, obj9), ];
-  const obj10 = { style: tmp.label, children: closure_6(sharedValue(5707).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
+  const obj10 = { style: tmp.label, children: closure_6(sharedValue(5708).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
   items5[1] = closure_6(View, obj10);
   items6 = [closure_7(PressableOpacity, obj8), ];
   let tmp18Result = null;
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: closure_6(ToggleIconButton, obj12) };
     obj12 = { variant: "default", size: "sm", icon: AssetRegistryDefault, pressed: tmp10, accessibilityLabel: intl2.string(_modDef4338.Qp2isI), onPress: callback };
-    ToggleIconButton = tmp2(15364).ToggleIconButton;
+    ToggleIconButton = tmp2(15408).ToggleIconButton;
     intl2 = tmp2(1113).intl;
     tmp18Result = tmp18(tmp17, obj11);
   }

@@ -1,14 +1,14 @@
-// Module ID: 13333
-// Function ID: 13334
+// Module ID: 13377
+// Function ID: 13378
 // Name: ChatXIcon
-// Dependencies: [19, 21, 575, 5902, 13334, 2]
+// Dependencies: [19, 21, 575, 5903, 13378, 2]
 // Exports: ChatXIcon
 
-// Module 13333 (ChatXIcon)
+// Module 13377 (ChatXIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 13334 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 13378 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

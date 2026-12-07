@@ -23,7 +23,14 @@ function isProjectOwner(project) {
 }
 function hasCollaboratorProjectAccess(guild_id) {
   obj = ConjureProjectTypes;
-  const result = obj.isProjectGuildCollaborationEnabled(guild_id) && null != guild_id.guild_id && null != guild_id.guild_ids;
+  let result = obj.isProjectGuildCollaborationEnabled(guild_id);
+  if (result) {
+    result = null != guild_id.guild_id;
+  }
+  if (result) {
+    const tmpResult = ConjureProjectTypes;
+    result = tmpResult.isFullConjureProjectRecord(guild_id);
+  }
   return result;
 }
 function isRailProject(owner_user_id) {
@@ -153,8 +160,14 @@ class ConjureProjectStore extends Store {
       let tmp4 = owner_user_id !== id;
       if (tmp4) {
         obj = ConjureProjectTypes;
-        tmp4 = obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
-        obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
+        let result = obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id;
+        const tmp5 = require;
+        const tmp6 = dependencyMap;
+        if (result) {
+          const tmp5Result = tmp5(tmp6[2]);
+          result = tmp5Result.isFullConjureProjectRecord(owner_user_id);
+        }
+        tmp4 = result;
       }
       return tmp4;
     });
@@ -286,8 +299,8 @@ obj = {
     let projects;
     let tmp3;
     let tmp8;
-    function syncRunning(found) {
-      const iter = found[Symbol.iterator]();
+    function syncRunning(projects) {
+      const iter = projects[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp2 = nextResult;
@@ -319,8 +332,7 @@ obj = {
       }
     }
     ({ projects, guildId } = arg0);
-    const found = projects.filter((view_only) => true !== view_only.view_only);
-    set = new Set(found.map((id) => id.id));
+    set = new Set(projects.map((id) => id.id));
     let tmp2 = map[Symbol.iterator]();
     while (tmp2 !== undefined) {
       let tmp4 = _slicedToArray;
@@ -349,12 +361,12 @@ obj = {
       }
       continue;
     }
-    for (const item10053 of found) {
-      let result = map.set(item10053.id, item10053);
-      let deleteResult2 = set1.delete(item10053.id);
+    for (const item10050 of projects) {
+      let result = map.set(item10050.id, item10050);
+      let deleteResult2 = set1.delete(item10050.id);
       continue;
     }
-    syncRunning(found);
+    syncRunning(projects);
     pruneProjectScopedState();
     if (null != guildId) {
       let addResult = set4.add(guildId);
@@ -576,8 +588,13 @@ export function canPublishProject(project) {
   let tmp3 = owner_user_id === id;
   if (!tmp3) {
     obj = ConjureProjectTypes;
-    tmp3 = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
-    obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    const tmp4 = require;
+    if (result) {
+      const tmp4Result = tmp4(5371);
+      result = tmp4Result.isFullConjureProjectRecord(project);
+    }
+    tmp3 = result;
   }
   return tmp3;
 }
@@ -591,12 +608,17 @@ export function canRemixProject(project) {
   let isProjectPublicResult = owner_user_id === id;
   if (!isProjectPublicResult) {
     obj = ConjureProjectTypes;
-    isProjectPublicResult = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
-    obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    const tmp4 = require;
+    if (result) {
+      const tmp4Result = tmp4(5371);
+      result = tmp4Result.isFullConjureProjectRecord(project);
+    }
+    isProjectPublicResult = result;
   }
   if (!isProjectPublicResult) {
-    const obj2 = ConjureProjectTypes;
-    isProjectPublicResult = obj2.isProjectPublic(project);
+    const obj3 = ConjureProjectTypes;
+    isProjectPublicResult = obj3.isProjectPublic(project);
   }
   return isProjectPublicResult;
 }

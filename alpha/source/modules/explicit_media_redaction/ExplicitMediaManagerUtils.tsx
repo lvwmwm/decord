@@ -1,10 +1,11 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20176
+// Function ID: 20177
 // Name: ExplicitMediaManagerUtils
-// Dependencies: [2]
-// Exports: hasAttachmentsEmbedsComponentsOrSnapshots
+// Dependencies: [8217, 2]
+// Exports: hasAttachmentsEmbedsComponentsOrSnapshots, shouldJitterMessageScan
 
-// Module 20126 (ExplicitMediaManagerUtils)
+// Module 20176 (ExplicitMediaManagerUtils)
+import ThreadMembersStore from "ThreadMembersStore" /* 8217 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");
@@ -56,5 +57,20 @@ export function hasAttachmentsEmbedsComponentsOrSnapshots(message) {
       tmp = tmp4;
     }
     return tmp;
+  }
+}
+export function shouldJitterMessageScan(channel) {
+  if (null == channel) {
+    return true;
+  } else if (null == channel.getGuildId()) {
+    return false;
+  } else if (channel.isThread()) {
+    let memberCount = ThreadMembersStore.getMemberCount(channel.id);
+    if (memberCount == null) {
+      memberCount = channel.memberCount;
+    }
+    return null == memberCount || memberCount >= 50;
+  } else {
+    return true;
   }
 }

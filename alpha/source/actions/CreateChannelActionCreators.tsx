@@ -1,18 +1,18 @@
-// Module ID: 9127
-// Function ID: 9128
+// Module ID: 9128
+// Function ID: 9129
 // Name: CreateChannelActionCreators
-// Dependencies: [6045, 1071, 1081, 572, 5859, 1266, 5047, 1287, 7563, 7558, 7970, 2]
+// Dependencies: [6046, 1071, 1081, 572, 5860, 1266, 5047, 1287, 7564, 7559, 7971, 2]
 
-// Module 9127 (CreateChannelActionCreators)
+// Module 9128 (CreateChannelActionCreators)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import TypeUtils from "TypeUtils" /* 5047 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7558 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7563 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7970 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7971 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -95,7 +95,7 @@ let obj = {
         obj2.application_id = applicationId;
       }
     }
-    const tmpResult = tmp(5859);
+    const tmpResult = tmp(5860);
     const request = { url: closure_6.GUILD_CHANNELS(guildId), body: obj2, oldFormErrors: true, trackedActionData: obj3, rejectWithError: obj5.rejectWithMigratedError() };
     const post = tmpResult.post;
     obj3 = {

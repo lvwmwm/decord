@@ -1,19 +1,19 @@
-// Module ID: 17506
-// Function ID: 17507
+// Module ID: 17555
+// Function ID: 17556
 // Name: UserSettingsHighlightNotifications
-// Dependencies: [19, 5057, 6042, 6045, 1071, 21, 7563, 7558, 504, 6650, 7653, 8182, 2]
+// Dependencies: [19, 5057, 6043, 6046, 1071, 21, 7564, 7559, 504, 6651, 7654, 8183, 2]
 // Exports: default
 
-// Module 17506 (UserSettingsHighlightNotifications)
+// Module 17555 (UserSettingsHighlightNotifications)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7558 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7563 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import size from "module_2" /* 2 */;
 
 function Row(guildId) {
@@ -54,7 +54,7 @@ function Row(guildId) {
     }
     const tmp7 = !muted;
     jsx(GuildIconDefault, { guild });
-    return jsx(tmp2(7653).TableSwitchRow, { label: name, icon: jsx(GuildIconDefault, { guild }), value: tmp7, onValueChange: callback, start: isStart, end: isEnd });
+    return jsx(tmp2(7654).TableSwitchRow, { label: name, icon: jsx(GuildIconDefault, { guild }), value: tmp7, onValueChange: callback, start: isStart, end: isEnd });
   }
 }
 const HighlightSettings = Constants.HighlightSettings;
@@ -71,7 +71,7 @@ export default function UserSettingsHighlightNotifications() {
   [][0] = stateFromStoresArray;
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
-    tmp4 = jsx(tmp(8182).Form, { children: tmp3 });
+    tmp4 = jsx(tmp(8183).Form, { children: tmp3 });
   }
   return tmp4;
 };

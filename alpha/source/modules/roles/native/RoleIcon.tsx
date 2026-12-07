@@ -1,19 +1,19 @@
-// Module ID: 7658
-// Function ID: 7659
+// Module ID: 7659
+// Function ID: 7660
 // Name: RoleIcon
-// Dependencies: [19, 17, 21, 1381, 5903, 5707, 2]
+// Dependencies: [19, 17, 21, 1381, 5904, 5708, 2]
 // Exports: default
 
-// Module 7658 (RoleIcon)
+// Module 7659 (RoleIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp;
-const Text_Text = tmp(5707);
+const Text_Text = tmp(5708);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let num = 0.9375;

@@ -1,20 +1,20 @@
-// Module ID: 6030
-// Function ID: 6031
+// Module ID: 6031
+// Function ID: 6032
 // Name: GuildMemberRequesterStore
-// Dependencies: [5035, 5098, 5089, 6031, 572, 5106, 1087, 504, 2]
+// Dependencies: [5035, 5098, 5089, 6032, 572, 5106, 1087, 504, 2]
 
-// Module 6030 (GuildMemberRequesterStore)
+// Module 6031 (GuildMemberRequesterStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5106 */;
-import GuildMemberRequesterDefault from "GuildMemberRequester" /* 6031 */;
+import GuildMemberRequesterDefault from "GuildMemberRequester" /* 6032 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
-const f39493 = (arg0, userIds) => {
+const f39543 = (arg0, userIds) => {
   let items;
   const obj2 = { type: "GUILD_MEMBERS_REQUEST", guildIds: items, userIds };
   items = [arg0];
@@ -107,8 +107,8 @@ function handleLoadSearchResults(arg0) {
     return false;
   }
 }
-const metroRequire = new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39493);
-new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39493);
+const metroRequire = new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39543);
+new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39543);
 const Store = get_initializedDefault.Store;
 class GuildMemberRequesterStore extends Store {
   initialize() {

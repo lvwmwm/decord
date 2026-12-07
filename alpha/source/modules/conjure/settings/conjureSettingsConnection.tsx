@@ -1,16 +1,16 @@
-// Module ID: 15039
-// Function ID: 15040
+// Module ID: 15083
+// Function ID: 15084
 // Name: conjureSettingsConnection
-// Dependencies: [5, 7812, 572, 7827, 15034, 559, 15040, 2]
+// Dependencies: [5, 7813, 572, 7828, 15078, 559, 15084, 2]
 // Exports: requestProjectRebuild, retryFailedOverlayProjectSettings, submitProjectSettings
 
-// Module 15039 (conjureSettingsConnection)
+// Module 15083 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7827 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7828 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7812 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7813 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2, closure_5, closure_6, importDefault, rebuild_required, secrets, set, values;
@@ -64,14 +64,14 @@ let obj = function _fetchProjectSettings() {
               values = undefined;
               value = map.get(projectId);
               c1 = value;
-              const tmp60 = projectId;
+              const tmp59 = projectId;
               if (value == null) {
                 c1 = 0;
               }
               closure_1 = c1;
               c7 = 1;
               c8 = 1;
-              const obj4 = { value: obj8.fetchConjureWorker(tmp60, "/agent/settings"), done: false };
+              const obj4 = { value: obj8.fetchConjureWorker(tmp59, "/agent/settings"), done: false };
               obj8 = conjureWorkerFetch;
               return obj4;
             }
@@ -121,7 +121,7 @@ let obj = function _fetchProjectSettings() {
               if (isArray(schema)) {
                 if (0 !== values.schema.length) {
                   const obj9 = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj10 };
-                  obj10 = { schema: values.schema, values, server_values: values.server_values, secrets, connections: values.connections };
+                  obj10 = { schema: values.schema, values, secrets, connections: values.connections };
                   values = values.values;
                   const dispatch = closure_134_1(closure_134_2[2]).dispatch;
                   closure_134_1(closure_134_2[2]);
@@ -139,9 +139,9 @@ let obj = function _fetchProjectSettings() {
             c8 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp47) {
+        } catch (tmp46) {
           c8 = 3;
-          throw tmp47;
+          throw tmp46;
         }
       }
     })();
@@ -228,9 +228,8 @@ obj = function _submitProjectSettings() {
     let c4 = 0;
     return (async function(arg0, value) {
       let obj11;
-      let obj12;
       let obj4;
-      let obj7;
+      let obj9;
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -243,8 +242,8 @@ obj = function _submitProjectSettings() {
           return { value: "JSON", done: null };
         }
       } else {
+        let c4;
         try {
-          let settings;
           c6 = 2;
           if (0 === c5) {
             if (arg0 === 1) {
@@ -256,12 +255,12 @@ obj = function _submitProjectSettings() {
             } else {
               closure_2 = undefined;
               rebuild_required = undefined;
-              settings = undefined;
+              values = undefined;
               c5 = 1;
               c6 = 1;
               const obj5 = { method: "PUT", json };
-              const obj6 = { value: obj12.fetchConjureWorker(projectId, "/agent/settings", obj5), done: false };
-              obj12 = conjureWorkerFetch;
+              const obj6 = { value: obj9.fetchConjureWorker(projectId, "/agent/settings", obj5), done: false };
+              obj9 = conjureWorkerFetch;
               return obj6;
             }
           } else if (1 === c5) {
@@ -278,8 +277,8 @@ obj = function _submitProjectSettings() {
                 c4 = 1;
                 c5 = 3;
                 c6 = 1;
-                const obj9 = { value: closure_2.json(), done: false };
-                return obj9;
+                const obj8 = { value: closure_2.json(), done: false };
+                return obj8;
               } else {
                 const _Error = Error;
                 const _HermesInternal = HermesInternal;
@@ -304,28 +303,15 @@ obj = function _submitProjectSettings() {
               c4 = 0;
             }
             closure_131_6(projectId);
-            settings = closure_131_4.getSettings(projectId);
-            let tmp14 = null == settings;
-            if (!tmp14) {
-              tmp14 = null == json.values && null == json.server_values;
-              const tmp17 = null == json.values && null == json.server_values;
-            }
-            if (!tmp14) {
-              let obj14;
+            values = closure_131_4.getSettings(projectId);
+            const tmp14 = null != values && null != json.values;
+            if (tmp14) {
               const obj10 = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj11 };
-              obj11 = { values: obj4.mergeSubmittedSettingValues(settings.values, json.values) };
+              obj11 = { values: obj4.mergeSubmittedSettingValues(values.values, json.values) };
               const dispatch = closure_131_1(closure_131_2[2]).dispatch;
               closure_131_1(closure_131_2[2]);
-              const merged = Object.assign(settings);
+              const merged = Object.assign(values);
               obj4 = closure_131_0(closure_131_2[6]);
-              if (null != json.server_values) {
-                const obj13 = { server_values: obj7.mergeSubmittedServerValues(settings.server_values, json.server_values) };
-                obj14 = obj13;
-                obj7 = closure_131_0(closure_131_2[6]);
-              } else {
-                obj14 = {};
-              }
-              const merged1 = Object.assign(obj14);
               dispatch(obj10);
             }
             rebuild_required = undefined;
@@ -335,10 +321,10 @@ obj = function _submitProjectSettings() {
             c6 = 3;
             return { value: { rebuildRequired: true === rebuild_required }, done: true };
           }
-        } catch (tmp54) {
+        } catch (tmp41) {
           if (0 === c4) {
             c6 = 3;
-            throw tmp54;
+            throw tmp41;
           } else {
             c5 = 2;
           }
@@ -351,8 +337,6 @@ obj = function _submitProjectSettings() {
 const map = new Map();
 obj = {
   settings(schema, projectId) {
-    let obj4;
-    let server_values;
     projectId = projectId.projectId;
     set = map.set;
     let num = map.get(projectId);
@@ -360,21 +344,9 @@ obj = {
       num = 0;
     }
     const result = set(projectId, num + 1);
-    obj = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj4 };
-    obj4 = { schema: schema.schema, values: schema.values, server_values, secrets: null, connections: null };
-    server_values = schema.server_values;
-    const dispatch = DispatcherDefault.dispatch;
-    DispatcherDefault;
-    if (server_values == null) {
-      const settings = ConjureSettingsStore.getSettings(projectId);
-      let server_values1;
-      if (settings != null) {
-        server_values1 = settings.server_values;
-      }
-      server_values = server_values1;
-    }
-    ({ secrets: obj2.secrets, connections: obj2.connections } = schema);
-    dispatch(obj);
+    obj = DispatcherDefault;
+    const obj2 = { type: "CONJURE_SETTINGS_SET", projectId, settings: { schema: schema.schema, values: schema.values, secrets: schema.secrets, connections: schema.connections } };
+    obj.dispatch(obj2);
     if (true === schema.values_changed) {
       const obj3 = ConjurePreviewActionCreators;
       const result1 = obj3.reloadConjureProjectFrames(projectId);

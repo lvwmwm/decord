@@ -1,16 +1,16 @@
-// Module ID: 19181
-// Function ID: 19182
+// Module ID: 19226
+// Function ID: 19227
 // Name: conjurePlanCommandText
-// Dependencies: [19, 19182, 5239, 2]
+// Dependencies: [19, 19227, 5239, 2]
 // Exports: conjurePlanCommandPattern, conjurePlanSlashCommandNames, conjurePlanTextMentionsCommand, splitConjurePlanCommandText, useConjurePlanCommandPattern, useConjurePlanSlashCommandNames
 
-// Module 19181 (conjurePlanCommandText)
+// Module 19226 (conjurePlanCommandText)
 import escapeRegExpDefault from "escapeRegExp" /* 5239 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f118137 = (name) => name.name;
-const f118138 = (arg0, arg1) => arg1.length - arg0.length;
+const f118233 = (name) => name.name;
+const f118234 = (arg0, arg1) => arg1.length - arg0.length;
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanCommandText.tsx");
 
 export function conjurePlanSlashCommandNames(arr) {
@@ -18,7 +18,7 @@ export function conjurePlanSlashCommandNames(arr) {
     const obj = commands(closure_1_2[1]);
     return "/" === obj.conjurePlanCommandPrefix(item);
   });
-  return found.map(f118137);
+  return found.map(f118233);
 }
 export function useConjurePlanSlashCommandNames(commands) {
   const items = [commands];
@@ -27,7 +27,7 @@ export function useConjurePlanSlashCommandNames(commands) {
       const obj = commands(closure_1_2[1]);
       return "/" === obj.conjurePlanCommandPrefix(item);
     });
-    return found.map(f118137);
+    return found.map(f118233);
   }, items);
 }
 export function conjurePlanCommandPattern(arg0) {
@@ -36,7 +36,7 @@ export function conjurePlanCommandPattern(arg0) {
   } else {
     const items = [];
     HermesBuiltin.arraySpread(items, arg0, 0);
-    const sorted = items.sort(f118138);
+    const sorted = items.sort(f118234);
     const mapped = sorted.map(escapeRegExpDefault);
     const _RegExp = RegExp;
     const _HermesInternal = HermesInternal;
@@ -66,7 +66,7 @@ export function useConjurePlanCommandPattern(commandNames) {
     if (0 !== commandNames.length) {
       const items = [];
       HermesBuiltin.arraySpread(items, commandNames, 0);
-      const sorted = items.sort(f118138);
+      const sorted = items.sort(f118234);
       const mapped = sorted.map(escapeRegExpDefault);
       const _RegExp = RegExp;
       const _HermesInternal = HermesInternal;

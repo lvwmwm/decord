@@ -1,14 +1,14 @@
-// Module ID: 13723
-// Function ID: 13724
+// Module ID: 13767
+// Function ID: 13768
 // Name: useFavoritesGuildChannelFilter
-// Dependencies: [19, 5035, 5118, 5038, 1071, 504, 8954, 5060, 1257, 2]
+// Dependencies: [19, 5035, 5118, 5038, 1071, 504, 8955, 5060, 1257, 2]
 // Exports: default
 
-// Module 13723 (useFavoritesGuildChannelFilter)
+// Module 13767 (useFavoritesGuildChannelFilter)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import _mod8954 from "module_8954" /* 8954 */;
+import _mod8955 from "module_8955" /* 8955 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
@@ -29,7 +29,7 @@ export default function useFavoritesGuildChannelFilter() {
   const items1 = [stateFromStores];
   return react.useCallback((type, arg1) => {
     type = type.type;
-    if (_mod8954.AutocompleterResultTypes.USER === type) {
+    if (_mod8955.AutocompleterResultTypes.USER === type) {
       const dMChannelFromUserId = ChannelStore.getDMChannelFromUserId(type.record.id);
       let tmp15 = !(!arg1 && null == dMChannelFromUserId);
       const tmp13 = !arg1 && null == dMChannelFromUserId;
@@ -38,11 +38,11 @@ export default function useFavoritesGuildChannelFilter() {
         const tmp17 = null == dMChannelFromUserId || null == stateFromStores[dMChannelFromUserId.id];
       }
       return tmp15;
-    } else if (_mod8954.AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (_mod8955.AutocompleterResultTypes.GROUP_DM === type) {
       return null == stateFromStores[type.record.id];
     } else {
-      if (_mod8954.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (_mod8954.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (_mod8955.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (_mod8955.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           const tmpResult = GlobalUtils;
           return tmpResult.assertNever(type);
         }

@@ -1,11 +1,11 @@
-// Module ID: 11674
-// Function ID: 11675
+// Module ID: 11711
+// Function ID: 11712
 // Name: useConjureDefaultAppIcon
-// Dependencies: [19, 5698, 575, 11675, 2]
+// Dependencies: [19, 5699, 575, 11712, 2]
 // Exports: default
 
-// Module 11674 (useConjureDefaultAppIcon)
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11675 */;
+// Module 11711 (useConjureDefaultAppIcon)
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11712 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

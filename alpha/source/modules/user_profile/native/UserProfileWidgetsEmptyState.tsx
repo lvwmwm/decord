@@ -1,20 +1,20 @@
-// Module ID: 15724
-// Function ID: 15725
+// Module ID: 15780
+// Function ID: 15781
 // Name: UserProfileWidgetsEmptyState
-// Dependencies: [32, 19, 17, 502, 8713, 7660, 21, 575, 5186, 15725, 504, 15715, 15729, 15732, 15734, 15735, 9653, 5707, 1113, 15736, 5721, 8828, 5616, 15738, 2124, 2]
+// Dependencies: [32, 19, 17, 502, 8714, 7661, 21, 575, 5186, 15781, 504, 15771, 15785, 15788, 15790, 15791, 9654, 5708, 1113, 15792, 5722, 8829, 5617, 15794, 2124, 2]
 // Exports: default
 
-// Module 15724 (UserProfileWidgetsEmptyState)
+// Module 15780 (UserProfileWidgetsEmptyState)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Constants from "Constants" /* 7660 */;
-import Constants2 from "Constants" /* 8713 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8828 */;
-import useAddableWidgetsDefault from "useAddableWidgets" /* 15715 */;
-import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 15725 */;
-import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 15729 */;
-import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 15732 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Constants from "Constants" /* 7661 */;
+import Constants2 from "Constants" /* 8714 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8829 */;
+import useAddableWidgetsDefault from "useAddableWidgets" /* 15771 */;
+import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 15781 */;
+import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 15785 */;
+import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 15788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -96,7 +96,7 @@ export default function UserProfileWidgetsEmptyState() {
   const callback = obj2.useCallback((nativeEvent) => {
     _slicedToArray(nativeEvent.nativeEvent.layout.width);
   }, []);
-  id = tmp4(15734)();
+  id = tmp4(15790)();
   const tmp2Result = require("ConjureCustomWidget");
   const canConjureCustomWidget = tmp2Result.useCanConjureCustomWidget(UserProfileWidgetsEmptyState_str);
   const tmp2Result2 = require("ConjureMobileExperiment");
@@ -104,11 +104,11 @@ export default function UserProfileWidgetsEmptyState() {
   let obj3 = { style: tmp.container, onLayout: callback, children: items3 };
   const obj4 = { style: tmp.textContainer, children: items2 };
   const obj5 = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centeredText, children: intl.string(require("intl").t["oqalC+"]) };
-  const Heading = tmp2(5707).Heading;
+  const Heading = tmp2(5708).Heading;
   intl = tmp2(1113).intl;
   items2 = [closure_10(Heading, obj5), ];
   const obj6 = { variant: "body-sm/normal", color: "text-default", style: tmp.centeredText, children: intl2.string(require("intl").t.O9SQ1c) };
-  const Text = tmp2(5707).Text;
+  const Text = tmp2(5708).Text;
   intl2 = tmp2(1113).intl;
   items2[1] = closure_10(Text, obj6);
   items3 = [closure_11(width, obj4), , ];
@@ -139,7 +139,7 @@ export default function UserProfileWidgetsEmptyState() {
     const tmp20 = compact;
     if (isConjureMobileEnabled) {
       const obj8 = { width: result, padding: PX_16 };
-      isConjureMobileEnabled = tmp18(tmp4(15736), obj8);
+      isConjureMobileEnabled = tmp18(tmp4(15792), obj8);
     }
     items4[1] = isConjureMobileEnabled;
     tmp16Result = tmp16(tmp20, obj7);
@@ -153,10 +153,10 @@ export default function UserProfileWidgetsEmptyState() {
       const obj2 = { userId, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15738, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(15794, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
-  const Button = tmp2(5721).Button;
+  const Button = tmp2(5722).Button;
   intl4 = tmp2(1113).intl;
   items3[2] = closure_10(Button, obj10);
   return closure_11(tmp17, obj3);

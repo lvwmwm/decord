@@ -1,9 +1,9 @@
-// Module ID: 6631
-// Function ID: 6632
+// Module ID: 6632
+// Function ID: 6633
 // Name: MemberVerificationFormStore
 // Dependencies: [504, 12, 5222, 572, 2]
 
-// Module 6631 (MemberVerificationFormStore)
+// Module 6632 (MemberVerificationFormStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

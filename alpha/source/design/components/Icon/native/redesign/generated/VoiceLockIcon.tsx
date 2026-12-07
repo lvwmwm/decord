@@ -1,14 +1,14 @@
-// Module ID: 6765
-// Function ID: 6766
+// Module ID: 6766
+// Function ID: 6767
 // Name: VoiceLockIcon
-// Dependencies: [19, 21, 575, 5902, 6709, 2]
+// Dependencies: [19, 21, 575, 5903, 6710, 2]
 // Exports: VoiceLockIcon
 
-// Module 6765 (VoiceLockIcon)
+// Module 6766 (VoiceLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 6709 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 6710 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

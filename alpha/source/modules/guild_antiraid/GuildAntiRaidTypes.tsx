@@ -1,9 +1,9 @@
-// Module ID: 8471
-// Function ID: 8472
+// Module ID: 8472
+// Function ID: 8473
 // Name: GuildAntiRaidTypes
 // Dependencies: [2]
 
-// Module 8471 (GuildAntiRaidTypes)
+// Module 8472 (GuildAntiRaidTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_antiraid/GuildAntiRaidTypes.tsx");

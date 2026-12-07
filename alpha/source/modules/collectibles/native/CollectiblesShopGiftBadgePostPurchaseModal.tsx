@@ -1,21 +1,21 @@
-// Module ID: 13813
-// Function ID: 13814
+// Module ID: 13857
+// Function ID: 13858
 // Name: CollectiblesShopGiftBadgePostPurchaseModal
-// Dependencies: [19, 17, 21, 5186, 575, 1633, 5754, 8280, 7636, 7982, 1113, 6883, 5707, 2970, 13814, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1633, 5755, 8281, 7637, 7983, 1113, 6884, 5708, 2970, 13858, 2]
 // Exports: default
 
-// Module 13813 (CollectiblesShopGiftBadgePostPurchaseModal)
+// Module 13857 (CollectiblesShopGiftBadgePostPurchaseModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef2970 from "module_2970" /* 2970 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import ModalScreen2 from "ModalScreen" /* 7982 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13814 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import ModalScreen2 from "ModalScreen" /* 7983 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13858 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

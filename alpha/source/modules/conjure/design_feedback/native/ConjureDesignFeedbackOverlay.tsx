@@ -1,13 +1,13 @@
-// Module ID: 19016
-// Function ID: 19017
+// Module ID: 19061
+// Function ID: 19062
 // Name: ConjureDesignFeedbackOverlay
-// Dependencies: [32, 19, 17, 21, 5186, 575, 5616, 19017, 7829, 15024, 1113, 4338, 5707, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5617, 19062, 7830, 15068, 1113, 4338, 5708, 2]
 // Exports: default
 
-// Module 19016 (ConjureDesignFeedbackOverlay)
+// Module 19061 (ConjureDesignFeedbackOverlay)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19017 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19062 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -238,7 +238,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     tmp24Result2 = tmp24(tmp27, obj6);
   }
   items6[1] = tmp24Result2;
-  const obj7 = { style: tmp.hint, accessibilityLiveRegion: "polite", children: closure_8(projectId(5707).Text, obj8) };
+  const obj7 = { style: tmp.hint, accessibilityLiveRegion: "polite", children: closure_8(projectId(5708).Text, obj8) };
   obj8 = { variant: "body-sm/medium", color: "text-default", style: tmp.hintText, children: stringResult };
   items6[2] = closure_8(first2, obj7);
   return closure_8(tmp25, obj);

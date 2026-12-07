@@ -1,20 +1,20 @@
-// Module ID: 9676
-// Function ID: 9677
+// Module ID: 9677
+// Function ID: 9678
 // Name: AnalyticsTypes
-// Dependencies: [6054, 2]
+// Dependencies: [6055, 2]
 // Exports: getContentProperties, getQuestContentName, getQuestStatus
 
-// Module 9676 (AnalyticsTypes)
-import QuestTypes from "QuestTypes" /* 6054 */;
+// Module 9677 (AnalyticsTypes)
+import QuestTypes from "QuestTypes" /* 6055 */;
 import size from "module_2" /* 2 */;
 
-const f97570 = (item) => QuestTypes.QuestContent[item] === questContent;
+const f97661 = (item) => QuestTypes.QuestContent[item] === questContent;
 let closure_2 = Object.keys(QuestTypes.QuestContent);
 const result = size.fileFinishedImporting("modules/quests/lib/analytics/AnalyticsTypes.tsx");
 
 export function getQuestContentName(questContent) {
   let closure_0 = questContent;
-  let str = closure_2.find(f97570);
+  let str = closure_2.find(f97661);
   if (str == null) {
     str = "";
   }
@@ -54,7 +54,7 @@ export function getContentProperties(questContent, questContentPosition, questCo
   let str;
   let closure_0 = questContent;
   const obj = { content_id: questContent, content_name: str, content_position: questContentPosition, row_index: questContentRowIndex };
-  str = closure_2.find(f97570);
+  str = closure_2.find(f97661);
   if (str == null) {
     str = "";
   }

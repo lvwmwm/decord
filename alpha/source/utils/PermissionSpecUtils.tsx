@@ -1,21 +1,21 @@
-// Module ID: 19192
-// Function ID: 19193
+// Module ID: 19237
+// Function ID: 19238
 // Name: PermissionSpecUtils
-// Dependencies: [5039, 5057, 1071, 7947, 19193, 7681, 6685, 19194, 1113, 2194, 7716, 6024, 19195, 7715, 19196, 9174, 8210, 2]
+// Dependencies: [5039, 5057, 1071, 7948, 19238, 7682, 6686, 19239, 1113, 2194, 7717, 6025, 19240, 7716, 19241, 9175, 8211, 2]
 
-// Module 19192 (PermissionSpecUtils)
+// Module 19237 (PermissionSpecUtils)
 import intl34 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6685 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7681 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7715 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7947 */;
-import Tracking from "Tracking" /* 8210 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19193 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19194 */;
-import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19196 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6686 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7682 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7716 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7948 */;
+import Tracking from "Tracking" /* 8211 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19238 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19239 */;
+import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19241 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -79,9 +79,9 @@ let obj = {
     const VoiceInThreadsExperiment = require("ThreadHooks").VoiceInThreadsExperiment;
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
     const enabled = VoiceInThreadsExperiment.getCurrentConfig(obj2).enabled && set.has(stateFromStores.type);
-    const tmp4Result = tmp4(6024);
+    const tmp4Result = tmp4(6025);
     const isStageVideoEnabledResult = tmp4Result.isStageVideoEnabled(guild_id);
-    const tmp4Result2 = tmp4(19195);
+    const tmp4Result2 = tmp4(19240);
     let result = tmp4Result2.canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
@@ -219,7 +219,7 @@ let obj = {
       }
       const obj9 = { sectionDescription: formatResult1, inSoundmojiExperiment };
       items4[5] = generateChannelVoiceChatSection(tmp3, stringResult1, obj9);
-      const generateChannelAppsSection2 = tmp33(19196).generateChannelAppsSection;
+      const generateChannelAppsSection2 = tmp33(19241).generateChannelAppsSection;
       permissions_PermissionUtilsAll;
       const intl15 = tmp4(1113).intl;
       items4[6] = generateChannelAppsSection2(tmp3, intl15.string(tmp4(1113).t["rrh/W6"]), { showActivities: false });
@@ -248,7 +248,7 @@ let obj = {
           const intl33 = tmp4(1113).intl;
           items5[3] = generateChannelAppsSection5(tmp3, intl33.string(tmp4(1113).t["rrh/W6"]));
           if (enabled) {
-            const generateChannelVoiceSection = tmp64(19196).generateChannelVoiceSection;
+            const generateChannelVoiceSection = tmp64(19241).generateChannelVoiceSection;
             permissions_PermissionUtilsAll;
             const intl = tmp4(1113).intl;
             const items6 = [generateChannelVoiceSection(tmp3, intl.string(tmp4(1113).t["46Ra1b"]))];

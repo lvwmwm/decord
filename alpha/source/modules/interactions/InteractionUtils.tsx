@@ -1,20 +1,20 @@
-// Module ID: 8610
-// Function ID: 8611
+// Module ID: 8611
+// Function ID: 8612
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8365, 1071, 11, 8208, 8611, 6122, 1287, 2122, 6008, 8612, 572, 6123, 2, 6120]
+// Dependencies: [5, 502, 8366, 1071, 11, 8209, 8612, 6123, 1287, 2122, 6009, 8613, 572, 6124, 2, 6121]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
-// Module 8610 (InteractionUtils)
+// Module 8611 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6120 */;
-import InteractionTypes from "InteractionTypes" /* 6122 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8611 */;
-import _slicedToArray from "_slicedToArray" /* 8612 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6121 */;
+import InteractionTypes from "InteractionTypes" /* 6123 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8612 */;
+import _slicedToArray from "_slicedToArray" /* 8613 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8365 */;
+import InteractionStore from "InteractionStore" /* 8366 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -148,21 +148,23 @@ function mapMessageComponentLocalStateForAPI(type) {
         if (Server.ComponentType.RADIO_GROUP !== type) {
           if (Server.ComponentType.CHECKBOX_GROUP !== type) {
             if (Server.ComponentType.CHECKBOX !== type) {
-              if (Server.ComponentType.STRING_SELECT === type) {
-                return type;
-              } else {
-                if (Server.ComponentType.USER_SELECT !== type) {
-                  if (Server.ComponentType.ROLE_SELECT !== type) {
-                    if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
-                      if (Server.ComponentType.CHANNEL_SELECT !== type) {
-                        return null;
+              if (Server.ComponentType.COLOR_PICKER !== type) {
+                if (Server.ComponentType.STRING_SELECT === type) {
+                  return type;
+                } else {
+                  if (Server.ComponentType.USER_SELECT !== type) {
+                    if (Server.ComponentType.ROLE_SELECT !== type) {
+                      if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
+                        if (Server.ComponentType.CHANNEL_SELECT !== type) {
+                          return null;
+                        }
                       }
                     }
                   }
+                  const selectedOptions = type.selectedOptions;
+                  obj = { type: type.type, values: selectedOptions.map((value) => value.value) };
+                  return obj;
                 }
-                const selectedOptions = type.selectedOptions;
-                obj = { type: type.type, values: selectedOptions.map((value) => value.value) };
-                return obj;
               }
             }
           }
@@ -203,7 +205,7 @@ function handleInteractionResponse(nonce, ok, applicationId, channelId, guildId)
                   dispatch2(obj2);
                 }
                 let message;
-                const setFailed2 = tmp26(8611).setFailed;
+                const setFailed2 = tmp26(8612).setFailed;
                 InteractionActionCreators;
                 if (firstSkemaError != null) {
                   message = firstSkemaError.message;

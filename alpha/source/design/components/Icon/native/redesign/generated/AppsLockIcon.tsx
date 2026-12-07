@@ -1,14 +1,14 @@
-// Module ID: 6772
-// Function ID: 6773
+// Module ID: 6773
+// Function ID: 6774
 // Name: AppsLockIcon
-// Dependencies: [19, 21, 575, 5902, 6736, 2]
+// Dependencies: [19, 21, 575, 5903, 6737, 2]
 // Exports: AppsLockIcon
 
-// Module 6772 (AppsLockIcon)
+// Module 6773 (AppsLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 6736 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 6737 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

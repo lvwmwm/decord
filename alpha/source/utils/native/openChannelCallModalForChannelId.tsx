@@ -1,12 +1,12 @@
-// Module ID: 12144
-// Function ID: 12145
+// Module ID: 12181
+// Function ID: 12182
 // Name: openChannelCallModalForChannelId
-// Dependencies: [5035, 7938, 9052, 2]
+// Dependencies: [5035, 7939, 9053, 2]
 // Exports: default
 
-// Module 12144 (openChannelCallModalForChannelId)
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7938 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9052 */;
+// Module 12181 (openChannelCallModalForChannelId)
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7939 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 

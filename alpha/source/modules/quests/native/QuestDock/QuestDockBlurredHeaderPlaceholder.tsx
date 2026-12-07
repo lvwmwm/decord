@@ -1,16 +1,16 @@
-// Module ID: 17169
-// Function ID: 17170
+// Module ID: 17218
+// Function ID: 17219
 // Name: QuestDockBlurredHeaderPlaceholder
-// Dependencies: [19, 17, 6051, 17064, 21, 5186, 17065, 17170, 1658, 5903, 2]
+// Dependencies: [19, 17, 6052, 17113, 21, 5186, 17114, 17219, 1658, 5904, 2]
 
-// Module 17169 (QuestDockBlurredHeaderPlaceholder)
+// Module 17218 (QuestDockBlurredHeaderPlaceholder)
 import react_native from "react-native" /* 17 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
-import _slicedToArray from "_slicedToArray" /* 17170 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import _slicedToArray from "_slicedToArray" /* 17219 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 17064 */;
+import QuestDockConstants from "QuestDockConstants" /* 17113 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ const memoResult = react.memo(function QuestDockBlurredHeaderPlaceholder(arg0) {
   let tmp9;
   ({ opacityAnimatedStyle, placeholder } = arg0);
   ({ layoutAnimation, layoutAnimatedStyle } = arg0);
-  const context = react.useContext(placeholder(17065).QuestDockGestureContext);
+  const context = react.useContext(placeholder(17114).QuestDockGestureContext);
   const items = [placeholder];
   ({ questDockWrapperSpecs, activeQuestDockMode } = context);
   const memo = react.useMemo(() => {

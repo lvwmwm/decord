@@ -1,26 +1,24 @@
 // Module ID: 16154
 // Function ID: 16155
-// Dependencies: [16155, 16159, 16162]
+// Dependencies: [16138, 16139, 16155]
 
 // Module 16154
+import _mod16138 from "module_16138" /* 16138 */;
+import _mod16139 from "module_16139" /* 16139 */;
 import _mod16155 from "module_16155" /* 16155 */;
-import _mod16159 from "module_16159" /* 16159 */;
-import _mod16162 from "module_16162" /* 16162 */;
 
-const obj = {};
-const _URL = _mod16155.URL;
-_URL.install(obj);
-const _URLSearchParams = _mod16155.URLSearchParams;
-_URLSearchParams.install(obj);
-({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
+const prop = _mod16138["__core-js_shared__"] || _mod16139("__core-js_shared__", {});
+let versions = prop.versions;
+if (!versions) {
+  const items = [];
+  prop.versions = items;
+  versions = items;
+}
+const push = versions.push;
+let str2 = "global";
+if (_mod16155) {
+  str2 = "pure";
+}
+push({ version: "3.41.0", mode: str2, copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)", license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE", source: "https://github.com/zloirock/core-js" });
 
-export const parseURL = _mod16159.parseURL;
-export const basicURLParse = _mod16159.basicURLParse;
-export const serializeURL = _mod16159.serializeURL;
-export const serializeHost = _mod16159.serializeHost;
-export const serializeInteger = _mod16159.serializeInteger;
-export const serializeURLOrigin = _mod16159.serializeURLOrigin;
-export const setTheUsername = _mod16159.setTheUsername;
-export const setThePassword = _mod16159.setThePassword;
-export const cannotHaveAUsernamePasswordPort = _mod16159.cannotHaveAUsernamePasswordPort;
-export const percentDecode = _mod16162.percentDecode;
+export default prop;

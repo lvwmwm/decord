@@ -1,16 +1,30 @@
 // Module ID: 16130
 // Function ID: 16131
-// Dependencies: [16131]
+// Dependencies: [16041, 16131]
+// Exports: getSupportedUnits
 
 // Module 16130
-import _mod16131 from "module_16131" /* 16131 */;
+const require = globalThis.__r;
+let _require;
 
 
-export default (arg0) => {
-  const tmp = _mod16131(arg0);
-  let num = 0;
-  if (tmp > 0) {
-    num = min(tmp, 9007199254740991);
-  }
-  return num;
-};
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("module_16131").units;
+  return units.filter((item) => {
+    function isSupported(unit, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { style: "unit", unit };
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+        return memoizedNumberFormat.resolvedOptions().unit === unit;
+      } catch (err) {
+        return false;
+      }
+    }
+    return isSupported(item, locale);
+  });
+}

@@ -1,13 +1,13 @@
-// Module ID: 10464
-// Function ID: 10465
+// Module ID: 10500
+// Function ID: 10501
 // Name: UnsupportedFeatureModal
-// Dependencies: [19, 17, 21, 7311, 6827, 5754, 5707, 1113, 2]
+// Dependencies: [19, 17, 21, 7312, 6828, 5755, 5708, 1113, 2]
 // Exports: default
 
-// Module 10464 (UnsupportedFeatureModal)
+// Module 10500 (UnsupportedFeatureModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ export default function UnsupportedFeatureModal(onDismiss) {
       return <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24 }}>{null}</View>;
     }
   };
-  const Navigator = onDismiss(7311).Navigator;
-  obj4 = onDismiss(6827);
+  const Navigator = onDismiss(7312).Navigator;
+  obj4 = onDismiss(6828);
   return <Navigator initialRouteName="Unsupported" screens={obj2} />;
 };

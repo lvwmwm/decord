@@ -1,16 +1,16 @@
-// Module ID: 14205
-// Function ID: 14206
+// Module ID: 14249
+// Function ID: 14250
 // Name: transformMessage
-// Dependencies: [1408, 5035, 5128, 1389, 1071, 14206, 2122, 1257, 6666, 6491, 7730, 2]
+// Dependencies: [1408, 5035, 5128, 1389, 1071, 14250, 2122, 1257, 6667, 6492, 7731, 2]
 // Exports: transformMessageRecord, transformServerMessage
 
-// Module 14205 (transformMessage)
+// Module 14249 (transformMessage)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
-import useMessageAuthor from "useMessageAuthor" /* 6491 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
-import transformUserDefault from "transformUser" /* 7730 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14206 */;
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import transformUserDefault from "transformUser" /* 7731 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14250 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -21,7 +21,7 @@ let images, results;
 
 let tmp;
 const GlobalUtils = tmp(1257);
-const f106832 = (emoji) => {
+const f106947 = (emoji) => {
   let id;
   let obj2;
   const obj = { emoji: obj2 };
@@ -148,7 +148,7 @@ function transformComponent(type) {
             ({ type: obj13.type, id: obj13.id, content: obj13.content } = type);
             return obj51;
           } else if (Server.ComponentType.THUMBNAIL === type) {
-            const obj52 = { type: null, id: null, media: size, description: null, spoiler: spoiler2 };
+            const obj52 = { type: null, id: null, media: size, description: null, spoiler: spoiler2, size: type.size };
             ({ type: obj11.type, id: obj11.id, media } = type);
             size = { url: null, proxy_url: null, loading_state: null, height: null, width: null, placeholder: null, placeholder_version: null, content_type: null, original_content_type: null, flags: null };
             ({ url: obj12.url, proxyUrl: obj12.proxy_url, loadingState: obj12.loading_state, height: obj12.height, width: obj12.width, placeholder: obj12.placeholder, placeholderVersion: obj12.placeholder_version, contentType: obj12.content_type, originalContentType: obj12.original_content_type, flags: obj12.flags } = media);
@@ -423,7 +423,7 @@ export function transformMessageRecord(id) {
       return items;
     }),
     components: found1,
-    reactions: mapped2.map(f106832),
+    reactions: mapped2.map(f106947),
     nonce: null,
     pinned: null,
     webhook_id: null,
@@ -666,7 +666,7 @@ export function transformServerMessage(message) {
   mapped1 = undefined;
   if (null != message.reactions) {
     const reactions = message.reactions;
-    mapped1 = reactions.map(f106832);
+    mapped1 = reactions.map(f106947);
   }
   ({ nonce: obj.nonce, pinned: obj.pinned, webhook_id: obj.webhook_id, type: obj.type, activity: obj.activity, application: obj.application, application_id: obj.application_id, message_reference: obj.message_reference, flags: obj.flags, sticker_items: obj.sticker_items, poll: obj.poll } = message);
   tmp12 = undefined;

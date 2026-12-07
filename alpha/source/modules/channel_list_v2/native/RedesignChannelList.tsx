@@ -1,29 +1,29 @@
-// Module ID: 18216
-// Function ID: 18217
+// Module ID: 18256
+// Function ID: 18257
 // Name: RedesignChannelList
-// Dependencies: [32, 19, 17, 5187, 9718, 18129, 5057, 5089, 5397, 1071, 9726, 21, 1508, 5362, 12085, 18217, 18218, 18243, 18286, 18287, 17068, 18135, 18288, 18244, 18290, 9728, 504, 9021, 18291, 18295, 9720, 18296, 12925, 18113, 17070, 11779, 7603, 18163, 18354, 18366, 18369, 18371, 18373, 18127, 18374, 9653, 18376, 18380, 18393, 18455, 5060, 18460, 10989, 18469, 12075, 2]
+// Dependencies: [32, 19, 17, 5187, 9719, 18169, 5057, 5089, 5397, 1071, 9727, 21, 1508, 5362, 12122, 18257, 18258, 18283, 18326, 18327, 17117, 18175, 18328, 18284, 18330, 9729, 504, 9022, 18331, 18335, 9721, 18336, 12968, 18153, 17119, 11816, 7604, 18203, 18394, 18408, 18411, 18413, 18415, 18167, 18416, 9654, 18418, 18422, 18435, 18497, 5060, 18502, 11026, 18511, 12112, 2]
 
-// Module 18216 (RedesignChannelList)
+// Module 18256 (RedesignChannelList)
 import react_native from "react-native" /* 17 */;
-import ChannelListState from "ChannelListState" /* 9720 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9726 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
-import GuildsRenderExperiment2 from "GuildsRenderExperiment" /* 18127 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18135 */;
-import RedesignGuildHeaderDefault from "RedesignGuildHeader" /* 18244 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18287 */;
-import ChannelsUnreadBarsDefault from "ChannelsUnreadBars" /* 18288 */;
-import renderRedesignChannelListItem from "renderRedesignChannelListItem" /* 18296 */;
-import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18373 */;
-import GuildUpsellChannelListDefault from "GuildUpsellChannelList" /* 18380 */;
-import WaterwheelsDiscoverPanelDefault from "WaterwheelsDiscoverPanel" /* 18393 */;
-import GuildsEmptyDefault from "GuildsEmpty" /* 18455 */;
-import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18469 */;
+import ChannelListState from "ChannelListState" /* 9721 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9727 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12968 */;
+import GuildsRenderExperiment2 from "GuildsRenderExperiment" /* 18167 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18175 */;
+import RedesignGuildHeaderDefault from "RedesignGuildHeader" /* 18284 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18327 */;
+import ChannelsUnreadBarsDefault from "ChannelsUnreadBars" /* 18328 */;
+import renderRedesignChannelListItem from "renderRedesignChannelListItem" /* 18336 */;
+import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18415 */;
+import GuildUpsellChannelListDefault from "GuildUpsellChannelList" /* 18422 */;
+import WaterwheelsDiscoverPanelDefault from "WaterwheelsDiscoverPanel" /* 18435 */;
+import GuildsEmptyDefault from "GuildsEmpty" /* 18497 */;
+import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18511 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import ChannelListStore from "ChannelListStore" /* 9718 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18129 */;
+import ChannelListStore from "ChannelListStore" /* 9719 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18169 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
@@ -40,7 +40,7 @@ let closure_17;
 let closure_18;
 let map1;
 let tmp;
-const TTIFirstContentfulPaint = tmp(12075);
+const TTIFirstContentfulPaint = tmp(12112);
 function GuildChannels(arg0) {
   let tmp2;
   const obj = useShouldRenderChannelList;
@@ -66,10 +66,10 @@ function GuildChannelsList(shouldRender) {
   const merged = Object.assign(shouldRender, Object.assign({ shouldRender: 0 }));
   let found1;
   dependencyMap = undefined;
-  const arr = found1(18374)(merged.guild);
-  const found = arr.filter(merged(18296).isMobileGuildActionRow);
+  const arr = found1(18416)(merged.guild);
+  const found = arr.filter(merged(18336).isMobileGuildActionRow);
   const hasItem = found.includes(ChannelListGuildActionRow.GUILD_CONJURE);
-  merged(9653);
+  merged(9654);
   found1 = found;
   const tmp4 = merged;
   if (hasItem) {
@@ -78,8 +78,8 @@ function GuildChannelsList(shouldRender) {
       found1 = found.filter((item) => item !== constants.GUILD_CONJURE);
     }
   }
-  ({ rows: c2, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = found1(18376)(merged.guild));
-  found1(18376)(merged.guild);
+  ({ rows: c2, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = found1(18418)(merged.guild));
+  found1(18418)(merged.guild);
   const items = [ChannelListStore];
   const tmp4Result = tmp4(504);
   const stateFromStoresObject = tmp4Result.useStateFromStoresObject(items, () => {
@@ -117,12 +117,12 @@ function ChannelsWrapper(selectedGuildId) {
         const tmp2Result = selectedGuildId(5060);
         if (tmp2Result.isFavoritesGuildId(selectedGuildId)) {
           const obj5 = { guild: stateFromStores, selectedChannelId, selectedVoiceChannelId: stateFromStores1 };
-          const _default = selectedGuildId(18460).default;
+          const _default = selectedGuildId(18502).default;
           const merged1 = Object.assign(merged);
           return closure_16(_default, obj5);
         } else {
           let tmp6Result;
-          const tmp2Result2 = selectedGuildId(10989);
+          const tmp2Result2 = selectedGuildId(11026);
           if (tmp2Result2.shouldNSFWGateGuild(selectedGuildId)) {
             const obj6 = { style: merged.style, guildId: selectedGuildId };
             tmp6Result = tmp6(NsfwGateGuildSidebarDefault, obj6);

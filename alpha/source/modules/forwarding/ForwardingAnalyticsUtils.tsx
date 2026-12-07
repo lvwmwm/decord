@@ -1,10 +1,10 @@
-// Module ID: 8947
-// Function ID: 8948
+// Module ID: 8948
+// Function ID: 8949
 // Name: ForwardingAnalyticsUtils
 // Dependencies: [19, 5035, 1071, 1258, 5567, 12, 2]
 // Exports: trackForwardCancel, trackForwardCopyLink, trackForwardSent, trackForwardStart, useTrackForwardAddRecipientOnce, useTrackForwardEditContextMessageOnce, useTrackForwardEditSearchOnce
 
-// Module 8947 (ForwardingAnalyticsUtils)
+// Module 8948 (ForwardingAnalyticsUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

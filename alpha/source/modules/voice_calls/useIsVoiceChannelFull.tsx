@@ -1,12 +1,12 @@
-// Module ID: 14297
-// Function ID: 14298
+// Module ID: 14341
+// Function ID: 14342
 // Name: useIsVoiceChannelFull
-// Dependencies: [5057, 5118, 5392, 1082, 504, 5794, 2]
+// Dependencies: [5057, 5118, 5392, 1082, 504, 5795, 2]
 // Exports: default, useIsVoiceChannelLocked
 
-// Module 14297 (useIsVoiceChannelFull)
+// Module 14341 (useIsVoiceChannelFull)
 import Constants from "Constants" /* 1082 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;

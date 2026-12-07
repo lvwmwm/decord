@@ -1,18 +1,18 @@
-// Module ID: 16728
-// Function ID: 16729
+// Module ID: 16777
+// Function ID: 16778
 // Name: ActivityPrivacyUpsellUtils
-// Dependencies: [6112, 5568, 5057, 6042, 1197, 7307, 1113, 5011, 2]
+// Dependencies: [6113, 5568, 5057, 6043, 1197, 7308, 1113, 5011, 2]
 // Exports: applyBulkGuildRestrictionChange, computeProfileToActivityUpsell, getActivityRestrictionSettingName, getPermissiveness, getProfileToActivityUpsellStrings, getUpsellStrings, profileVisibilityToActivityRestriction, sortGuildIdsByFrecency
 
-// Module 16728 (ActivityPrivacyUpsellUtils)
+// Module 16777 (ActivityPrivacyUpsellUtils)
 import intl5 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import FrecencyStore from "FrecencyStore" /* 6112 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import FrecencyStore from "FrecencyStore" /* 6113 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -55,7 +55,7 @@ function computeAffectedGuilds(setting, ACTIVITY_STATUS_OFF) {
           const tmp = obj;
           EXPANDING = obj.EXPANDING;
         }
-        const tmp8Result = tmp8(7307);
+        const tmp8Result = tmp8(7308);
         dependencyMap = tmp8Result.getSanitizedActivityRestrictedGuilds();
         const flattenedGuildIds = SortedGuildStore.getFlattenedGuildIds();
         if (setting !== tmp8(1197).GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_OFF) {

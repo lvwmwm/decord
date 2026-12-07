@@ -1,15 +1,15 @@
-// Module ID: 11383
-// Function ID: 11384
+// Module ID: 11420
+// Function ID: 11421
 // Name: useSetMediaPostThumbnail
-// Dependencies: [19, 8211, 8218, 563, 6515, 9912, 5616, 2]
+// Dependencies: [19, 8212, 8219, 563, 6516, 9913, 5617, 2]
 // Exports: default
 
-// Module 11383 (useSetMediaPostThumbnail)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import DraftStore from "DraftStore" /* 8211 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
+// Module 11420 (useSetMediaPostThumbnail)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

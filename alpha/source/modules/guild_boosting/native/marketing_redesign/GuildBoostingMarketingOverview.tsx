@@ -1,13 +1,13 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15108
+// Function ID: 15109
 // Name: GuildBoostingMarketingOverview
-// Dependencies: [32, 19, 17, 5057, 1389, 1071, 21, 5186, 13955, 504, 1505, 7609, 6661, 8328, 1402, 13640, 1258, 7687, 5938, 15065, 15066, 15073, 15078, 1658, 15088, 15093, 15097, 2]
+// Dependencies: [32, 19, 17, 5057, 1389, 1071, 21, 5186, 13999, 504, 1505, 7610, 6662, 8329, 1402, 13684, 1258, 7688, 5939, 15109, 15110, 15117, 15122, 1658, 15132, 15137, 15141, 2]
 // Exports: default
 
-// Module 15064 (GuildBoostingMarketingOverview)
+// Module 15108 (GuildBoostingMarketingOverview)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildBoostingMarketingPersistentCta from "GuildBoostingMarketingPersistentCta" /* 15065 */;
+import GuildBoostingMarketingPersistentCta from "GuildBoostingMarketingPersistentCta" /* 15109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;

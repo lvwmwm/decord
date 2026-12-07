@@ -1,18 +1,18 @@
-// Module ID: 5701
-// Function ID: 5702
+// Module ID: 5702
+// Function ID: 5703
 // Name: useBackPressHandler
-// Dependencies: [19, 17, 5702, 1381, 5704, 2]
+// Dependencies: [19, 17, 5703, 1381, 5705, 2]
 // Exports: default, subscribeToBackPress
 
-// Module 5701 (useBackPressHandler)
+// Module 5702 (useBackPressHandler)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import KeyCommands from "KeyCommands" /* 5702 */;
+import KeyCommands from "KeyCommands" /* 5703 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const BackPressTracking = tmp(5704);
+const BackPressTracking = tmp(5705);
 let react = react_mod;
 const NativeModules = react_native.NativeModules;
 let obj = {
@@ -49,7 +49,7 @@ export default function useBackPressHandler(set) {
       const obj2 = PlatformUtils;
       const tmp2 = require;
       if (!obj2.isIOS()) {
-        const tmp2Result = tmp2(5704);
+        const tmp2Result = tmp2(5705);
         let closure_1 = tmp2Result.addBackPressListener(fn);
         fn2 = () => {
           closure_1.remove();

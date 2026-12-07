@@ -1,9 +1,9 @@
-// Module ID: 5619
-// Function ID: 5620
+// Module ID: 5620
+// Function ID: 5621
 // Name: haptics/HapticFeedbackTypes
 // Dependencies: [2]
 
-// Module 5619 (haptics/HapticFeedbackTypes)
+// Module 5620 (haptics/HapticFeedbackTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/haptics/HapticFeedbackTypes.tsx");

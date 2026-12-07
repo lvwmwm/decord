@@ -1,10 +1,10 @@
-// Module ID: 12724
-// Function ID: 12725
+// Module ID: 12768
+// Function ID: 12769
 // Name: CheckpointWelcomeScreen
-// Dependencies: [17, 1389, 6118, 21, 575, 5186, 1499, 504, 5242, 1113, 3526, 12725, 12715, 12726, 12737, 3558, 12738, 2]
+// Dependencies: [17, 1389, 6119, 21, 575, 5186, 1499, 504, 5242, 1113, 3526, 12769, 12759, 12770, 12781, 3558, 12782, 2]
 // Exports: default
 
-// Module 12724 (CheckpointWelcomeScreen)
+// Module 12768 (CheckpointWelcomeScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,13 +13,13 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _modDef3526 from "module_3526" /* 3526 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import UserUtils from "UserUtils" /* 5242 */;
-import CheckpointScreen from "CheckpointScreen" /* 12715 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12725 */;
-import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12726 */;
-import TextWritingAnimation from "TextWritingAnimation" /* 12737 */;
-import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12738 */;
+import CheckpointScreen from "CheckpointScreen" /* 12759 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12769 */;
+import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12770 */;
+import TextWritingAnimation from "TextWritingAnimation" /* 12781 */;
+import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12782 */;
 import UserStore from "UserStore" /* 1389 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

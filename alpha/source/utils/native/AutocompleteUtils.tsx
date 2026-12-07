@@ -1,9 +1,9 @@
-// Module ID: 6575
-// Function ID: 6576
+// Module ID: 6576
+// Function ID: 6577
 // Name: utils/AutocompleteUtils
 // Dependencies: [1071, 1113, 2]
 
-// Module 6575 (utils/AutocompleteUtils)
+// Module 6576 (utils/AutocompleteUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;

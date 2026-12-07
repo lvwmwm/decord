@@ -1,16 +1,16 @@
-// Module ID: 5821
-// Function ID: 5822
+// Module ID: 5822
+// Function ID: 5823
 // Name: Authorize
-// Dependencies: [5035, 5219, 1071, 5822, 5823, 5824, 5123, 1083, 5807, 2]
+// Dependencies: [5035, 5219, 1071, 5823, 5824, 5825, 5123, 1083, 5808, 2]
 // Exports: filterScopes, parseOAuth2AuthorizeProps
 
-// Module 5821 (Authorize)
+// Module 5822 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import QueryStringUtils from "QueryStringUtils" /* 5807 */;
-import scopes from "scopes" /* 5822 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import _mod5824 from "module_5824" /* 5824 */;
+import QueryStringUtils from "QueryStringUtils" /* 5808 */;
+import scopes from "scopes" /* 5823 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import _mod5825 from "module_5825" /* 5825 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import Constants from "Constants" /* 1071 */;
@@ -27,7 +27,7 @@ export function filterScopes(items) {
     const RemovedScopes = scopes.RemovedScopes;
     return !RemovedScopes.includes(item);
   });
-  const hasItem = found.includes(OAuth2Scopes.OAuth2Scopes.BOT) && !found.includes(tmp(5823).OAuth2Scopes.APPLICATIONS_COMMANDS);
+  const hasItem = found.includes(OAuth2Scopes.OAuth2Scopes.BOT) && !found.includes(tmp(5824).OAuth2Scopes.APPLICATIONS_COMMANDS);
   if (hasItem) {
     found.push(OAuth2Scopes.OAuth2Scopes.APPLICATIONS_COMMANDS);
   }
@@ -43,7 +43,7 @@ export function parseOAuth2AuthorizeProps(query) {
       return guild_id;
     }
   }
-  const obj = _mod5824;
+  const obj = _mod5825;
   const parsed = obj.parse(query, { arrayFormat: "bracket" });
   let NONE = PermissionUtilsAll.NONE;
   try {
@@ -73,7 +73,7 @@ export function parseOAuth2AuthorizeProps(query) {
   }
   const scope = parsed.scope;
   const tmp11 = sanitizeOAuthGuild(guild_id);
-  const getFirstQueryStringValue = tmp(5807).getFirstQueryStringValue;
+  const getFirstQueryStringValue = tmp(5808).getFirstQueryStringValue;
   QueryStringUtils;
   let str4 = getFirstQueryStringValue(scope);
   if (str4 == null) {

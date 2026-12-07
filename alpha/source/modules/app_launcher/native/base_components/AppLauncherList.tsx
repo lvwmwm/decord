@@ -1,17 +1,17 @@
-// Module ID: 13015
-// Function ID: 13016
+// Module ID: 13058
+// Function ID: 13059
 // Name: AppLauncherList
-// Dependencies: [19, 17, 21, 5186, 1633, 12944, 5353, 1188, 13016, 1113, 7363, 2]
+// Dependencies: [19, 17, 21, 5186, 1633, 12987, 5353, 1188, 13059, 1113, 7364, 2]
 // Exports: AppLauncherList, AppLauncherListEmptyState, AppLauncherListSearchBar
 
-// Module 13015 (AppLauncherList)
+// Module 13058 (AppLauncherList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import mergeProps from "mergeProps" /* 5353 */;
-import SearchBar2 from "SearchBar" /* 7363 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13016 */;
+import SearchBar2 from "SearchBar" /* 7364 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13059 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export function AppLauncherList(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   let appLauncherFlashListProps;
   const bottom = appLauncherFlashListProps(1633)().bottom;
-  let obj = ref(12944);
+  let obj = ref(12987);
   appLauncherFlashListProps = obj.useAppLauncherFlashListProps();
   const items = [appLauncherFlashListProps.scrollerRef, ref];
   const memo = react.useMemo(() => {
@@ -34,7 +34,7 @@ export function AppLauncherList(ref) {
     return obj.mergeRefs(appLauncherFlashListProps.scrollerRef, ref);
   }, items);
   const items1 = [{ paddingBottom: bottom }, merged.contentContainerStyle];
-  appLauncherFlashListProps(12944);
+  appLauncherFlashListProps(12987);
   const merged1 = Object.assign(merged);
   ({ onScroll: obj2.animatedOnScroll, gestureRef: obj2.simultaneousHandlers, animatedProps: obj2.animatedProps } = appLauncherFlashListProps);
   return <tmp4 contentContainerStyle={items1} scrollIndicatorInsets={{ bottom }} ref={memo} />;

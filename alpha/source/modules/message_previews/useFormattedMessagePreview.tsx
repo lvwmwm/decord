@@ -1,17 +1,17 @@
-// Module ID: 10809
-// Function ID: 10810
+// Module ID: 10845
+// Function ID: 10846
 // Name: useFormattedMessagePreview
-// Dependencies: [502, 5128, 1389, 1071, 1087, 504, 8424, 6491, 1113, 5799, 6572, 12, 8429, 8560, 2]
+// Dependencies: [502, 5128, 1389, 1071, 1087, 504, 8425, 6492, 1113, 5800, 6573, 12, 8430, 8561, 2]
 // Exports: isMessageContentPreviewable, useFormattedMessagePreview
 
-// Module 10809 (useFormattedMessagePreview)
+// Module 10845 (useFormattedMessagePreview)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import intl31 from "intl" /* 1113 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6491 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6572 */;
-import useIsCallActiveDefault from "useIsCallActive" /* 8424 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8429 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6492 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
+import useIsCallActiveDefault from "useIsCallActive" /* 8425 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8430 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -415,7 +415,7 @@ function formatMessagePreview(type, isBlocked) {
                         } else if (type.type === tmp4(1087).MessageTypes.VOICE_SESSION) {
                           const obj57 = { type: "text", text: tmp4Result.getVoiceSessionMessageContent(type) };
                           tmp21 = obj57;
-                          tmp4Result = tmp4(8560);
+                          tmp4Result = tmp4(8561);
                         }
                       }
                     }
@@ -495,12 +495,12 @@ export function useFormattedMessagePreview(message, channel) {
     }
     return user;
   });
-  const tmpResult3 = tmp(6491);
+  const tmpResult3 = tmp(6492);
   const nick2 = tmpResult3.useNullableUserAuthor(stateFromStores1, channel).nick;
   const obj3 = { message, channel, currentUserId: stateFromStores, authorNick: stringResult, actorNick: nick1, otherUser: stateFromStores1, otherUserNick: nick2, isBlocked, isIgnored, isCallActive: tmp4 };
   nick1 = undefined;
   const tmp8 = formatMessagePreview;
-  const tmpResult4 = tmp(6491);
+  const tmpResult4 = tmp(6492);
   if (null != message.actor) {
     nick1 = tmpResult4.useNullableUserAuthor(message.actor, channel).nick;
   }

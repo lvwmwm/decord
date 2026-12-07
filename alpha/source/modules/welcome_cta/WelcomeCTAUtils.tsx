@@ -1,15 +1,15 @@
-// Module ID: 8440
-// Function ID: 8441
+// Module ID: 8441
+// Function ID: 8442
 // Name: WelcomeCTAUtils
-// Dependencies: [1389, 8441, 1071, 11, 6008, 1258, 2]
+// Dependencies: [1389, 8442, 1071, 11, 6009, 1258, 2]
 // Exports: handleWelcomeCtaClicked, pickHelloSticker, pickWelcomeSticker
 
-// Module 8440 (WelcomeCTAUtils)
+// Module 8441 (WelcomeCTAUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
-import WelcomeCTAConstants from "WelcomeCTAConstants" /* 8441 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import WelcomeCTAConstants from "WelcomeCTAConstants" /* 8442 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

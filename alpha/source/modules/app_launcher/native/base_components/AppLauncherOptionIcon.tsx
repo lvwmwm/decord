@@ -1,10 +1,10 @@
-// Module ID: 13027
-// Function ID: 13028
+// Module ID: 13070
+// Function ID: 13071
 // Name: AppLauncherOptionIcon
 // Dependencies: [19, 17, 21, 5186, 575, 2]
 // Exports: default
 
-// Module 13027 (AppLauncherOptionIcon)
+// Module 13070 (AppLauncherOptionIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

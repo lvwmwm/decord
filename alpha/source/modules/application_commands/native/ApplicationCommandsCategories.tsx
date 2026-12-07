@@ -1,20 +1,20 @@
-// Module ID: 13249
-// Function ID: 13250
+// Module ID: 13293
+// Function ID: 13294
 // Name: ApplicationCommandsCategories
-// Dependencies: [19, 17, 5098, 13246, 21, 5186, 575, 504, 13066, 5903, 6808, 1113, 5618, 5619, 7569, 2]
+// Dependencies: [19, 17, 5098, 13290, 21, 5186, 575, 504, 13109, 5904, 6809, 1113, 5619, 5620, 7570, 2]
 // Exports: default
 
-// Module 13249 (ApplicationCommandsCategories)
+// Module 13293 (ApplicationCommandsCategories)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13066 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13109 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13246 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13290 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -64,7 +64,7 @@ let closure_9 = react.memo(function CategoryItem(section) {
     return obj.getApplicationCommandsIconSource(section, stateFromStores);
   }, items1);
   null != memo && jsx(FastImageDefault, { style: tmp.categoryImage, source: memo });
-  const PressableOpacity = tmp2(6808).PressableOpacity;
+  const PressableOpacity = tmp2(6809).PressableOpacity;
   const intl = tmp2(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   const t = tmp2(1113).t;

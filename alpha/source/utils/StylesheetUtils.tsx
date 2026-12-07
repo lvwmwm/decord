@@ -1,10 +1,10 @@
-// Module ID: 15923
-// Function ID: 15924
+// Module ID: 15979
+// Function ID: 15980
 // Name: StylesheetUtils
 // Dependencies: [2158, 2]
 // Exports: getClass
 
-// Module 15923 (StylesheetUtils)
+// Module 15979 (StylesheetUtils)
 import StringUtils from "StringUtils" /* 2158 */;
 import size from "module_2" /* 2 */;
 

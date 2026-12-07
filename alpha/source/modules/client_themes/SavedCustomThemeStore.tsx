@@ -1,9 +1,9 @@
-// Module ID: 15821
-// Function ID: 15822
+// Module ID: 15877
+// Function ID: 15878
 // Name: SavedCustomThemeStore
 // Dependencies: [1196, 1244, 504, 572, 2]
 
-// Module 15821 (SavedCustomThemeStore)
+// Module 15877 (SavedCustomThemeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;

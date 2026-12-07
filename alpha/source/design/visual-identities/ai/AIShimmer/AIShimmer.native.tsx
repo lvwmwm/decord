@@ -1,16 +1,16 @@
-// Module ID: 15326
-// Function ID: 15327
+// Module ID: 15370
+// Function ID: 15371
 // Name: AIShimmer
-// Dependencies: [32, 19, 17, 21, 5186, 15327, 5247, 5707, 15328, 1658, 15329, 15330, 1711, 15324, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 15371, 5247, 5708, 15372, 1658, 15373, 15374, 1711, 15368, 2]
 
-// Module 15326 (AIShimmer)
+// Module 15370 (AIShimmer)
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import AIGlyphText from "AIGlyphText" /* 15324 */;
-import AIShimmerTypes from "AIShimmerTypes" /* 15327 */;
-import waveTransition2 from "waveTransition" /* 15328 */;
-import createWaveTransition2 from "createWaveTransition" /* 15330 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import AIGlyphText from "AIGlyphText" /* 15368 */;
+import AIShimmerTypes from "AIShimmerTypes" /* 15371 */;
+import waveTransition2 from "waveTransition" /* 15372 */;
+import createWaveTransition2 from "createWaveTransition" /* 15374 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -222,11 +222,11 @@ function ShimmerLayers(pass) {
   let items = [closure_24, animationProgress2, , , , , ];
   const useDerivedValue = pass(1658).useDerivedValue;
   pass(1658);
-  items[2] = pass(15328).bandEdgesAt;
+  items[2] = pass(15372).bandEdgesAt;
   items[3] = animationWidth2;
   items[4] = overshoot2;
-  items[5] = pass(15328).glyphLayerOpacityAt;
-  items[6] = pass(15328).easeTail;
+  items[5] = pass(15372).glyphLayerOpacityAt;
+  items[6] = pass(15372).easeTail;
   let c0;
   let c1;
   let c2;

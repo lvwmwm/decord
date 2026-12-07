@@ -1,19 +1,19 @@
-// Module ID: 17168
-// Function ID: 17169
+// Module ID: 17217
+// Function ID: 17218
 // Name: QuestDockBackgroundBlurHeader
-// Dependencies: [32, 19, 17, 6051, 17064, 21, 5186, 575, 5718, 17065, 1361, 5698, 17154, 1658, 6808, 5707, 1113, 10353, 17169, 17134, 17171, 7848, 2]
+// Dependencies: [32, 19, 17, 6052, 17113, 21, 5186, 575, 5719, 17114, 1361, 5699, 17203, 1658, 6809, 5708, 1113, 10389, 17218, 17183, 17220, 7849, 2]
 
-// Module 17168 (QuestDockBackgroundBlurHeader)
+// Module 17217 (QuestDockBackgroundBlurHeader)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17154 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17203 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockConstants from "QuestDockConstants" /* 17064 */;
+import QuestDockConstants from "QuestDockConstants" /* 17113 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -250,7 +250,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
   const items2 = [closure_18, , , , ];
   const useAnimatedStyle2 = tmp(1658).useAnimatedStyle;
   tmp(1658);
-  items2[1] = tmp(5718).withSpring;
+  items2[1] = tmp(5719).withSpring;
   items2[2] = activeQuestDockMode;
   items2[3] = QuestDockMode;
   items2[4] = QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED;
@@ -298,7 +298,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
   const items6 = [closure_20, , , , ];
   const useAnimatedStyle3 = tmp(1658).useAnimatedStyle;
   tmp(1658);
-  items6[1] = tmp(5718).withSpring;
+  items6[1] = tmp(5719).withSpring;
   items6[2] = activeQuestDockMode;
   items6[3] = QuestDockMode;
   items6[4] = QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED;
@@ -366,7 +366,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
   const items12 = [closure_23, activeQuestDockMode, tmp11, tmp12, token, , , , ];
   const useAnimatedStyle4 = tmp(1658).useAnimatedStyle;
   tmp(1658);
-  items12[5] = tmp(5718).withSpring;
+  items12[5] = tmp(5719).withSpring;
   items12[6] = tmp9;
   items12[7] = QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED;
   items12[8] = questDockWrapperSpecs;
@@ -405,7 +405,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
   const items14 = [closure_24, , , , ];
   const useAnimatedStyle5 = tmp(1658).useAnimatedStyle;
   tmp(1658);
-  items14[1] = tmp(5718).withSpring;
+  items14[1] = tmp(5719).withSpring;
   items14[2] = activeQuestDockMode;
   items14[3] = QuestDockMode;
   items14[4] = QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED;
@@ -439,13 +439,13 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
     items16 = [, ];
     ({ actionDisclosures: arr18[0], tertiaryContent: arr18[1] } = tmp72);
     obj3 = { children: items17 };
-    const PressableOpacity = tmp(6808).PressableOpacity;
+    const PressableOpacity = tmp(6809).PressableOpacity;
     const obj4 = { color: "interactive-text-active", variant: "body-sm/medium", children: intl2.string(tmp(1113).t.o6FLcF) };
-    const Text2 = tmp(5707).Text;
+    const Text2 = tmp(5708).Text;
     intl2 = tmp(1113).intl;
     items17 = [closure_12(Text2, obj4), ];
     const obj5 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, style: tmp72.actionDisclosuresIcon };
-    const CircleQuestionIcon = tmp(10353).CircleQuestionIcon;
+    const CircleQuestionIcon = tmp(10389).CircleQuestionIcon;
     items17[1] = closure_12(CircleQuestionIcon, obj5);
     tmp73Result = tmp73(PressableOpacity, obj2);
     tmp76 = tmp73;
@@ -454,7 +454,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
     items18 = [, ];
     ({ actionDisclosures: arr17[0], tertiaryContent: arr17[1] } = tmp72);
     obj7 = { color: "text-default", variant: "body-sm/medium", children: intl.string(tmp(1113).t.o6FLcF) };
-    Text = tmp(5707).Text;
+    Text = tmp(5708).Text;
     intl = tmp(1113).intl;
     tmp73Result = tmp73(closure_6, obj6);
     tmp76 = tmp73;
@@ -467,7 +467,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
     let tmp76Result;
     if (null != blurHash) {
       const obj9 = { placeholder: blurHash, layoutAnimatedStyle: animatedStyle41, opacityAnimatedStyle: animatedStyle5, layoutAnimation: questDockHeaderLayoutAnimation };
-      tmp76Result = tmp76(tmp7(17169), obj9);
+      tmp76Result = tmp76(tmp7(17218), obj9);
     }
     const items20 = [tmp76Result, , ];
     let tmp76Result2 = children;
@@ -517,15 +517,15 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
     View4 = tmp7(1658).View;
     if (!flag2) {
       const obj18 = { children: items28 };
-      items28 = [tmp73Result, tmp76(tmp7(17171), {})];
+      items28 = [tmp73Result, tmp76(tmp7(17220), {})];
       tmp79Result = tmp79(closure_13, obj18);
     }
     items29 = [tmp79Result, ];
     const obj19 = { accessibilityRole: "button", accessibilityLabel: intl3.string(tmp(1113).t.PdRCRg), onPress: onSubmenuPress, style: tmp72.tertiaryContent, children: tmp76(MoreHorizontalIcon, obj20) };
-    const PressableOpacity2 = tmp(6808).PressableOpacity;
+    const PressableOpacity2 = tmp(6809).PressableOpacity;
     intl3 = tmp(1113).intl;
     obj20 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
-    MoreHorizontalIcon = tmp(7848).MoreHorizontalIcon;
+    MoreHorizontalIcon = tmp(7849).MoreHorizontalIcon;
     items29[1] = tmp76(PressableOpacity2, obj19);
     items25[1] = tmp76(View3, obj16);
     class QuestDockBackgroundBlurHeaderTsx2 {
@@ -569,7 +569,7 @@ const memoResult = react.memo(function QuestDockBackgroundBlurHeader(collapsedCo
     obj8.children = items20;
     return closure_14(View, obj8);
   }
-  tmp76Result = tmp76(tmp7(17134), { layoutAnimatedStyle: animatedStyle41, opacityAnimatedStyle: animatedStyle5, layoutAnimation: tmp80 });
+  tmp76Result = tmp76(tmp7(17183), { layoutAnimatedStyle: animatedStyle41, opacityAnimatedStyle: animatedStyle5, layoutAnimation: tmp80 });
 });
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockBackgroundBlurHeader.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 14440
-// Function ID: 14441
+// Module ID: 14484
+// Function ID: 14485
 // Name: conjureRouteRewriter
 // Dependencies: [1071, 5042, 5237, 5224, 2]
 // Exports: default
 
-// Module 14440 (conjureRouteRewriter)
+// Module 14484 (conjureRouteRewriter)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
 import matchPathCompat from "matchPathCompat" /* 5224 */;

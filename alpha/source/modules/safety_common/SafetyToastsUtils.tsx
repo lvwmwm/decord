@@ -1,17 +1,17 @@
-// Module ID: 7951
-// Function ID: 7952
+// Module ID: 7952
+// Function ID: 7953
 // Name: SafetyToastsUtils
-// Dependencies: [5035, 1389, 7945, 5802, 5242, 1113, 3562, 3076, 2874, 2]
+// Dependencies: [5035, 1389, 7946, 5803, 5242, 1113, 3562, 3076, 2874, 2]
 // Exports: getSafetyToastTypeContent
 
-// Module 7951 (SafetyToastsUtils)
+// Module 7952 (SafetyToastsUtils)
 import intl21 from "intl" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
 import _modDef3076 from "module_3076" /* 3076 */;
 import _modDef3562 from "module_3562" /* 3562 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import Constants from "Constants" /* 7945 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import Constants from "Constants" /* 7946 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

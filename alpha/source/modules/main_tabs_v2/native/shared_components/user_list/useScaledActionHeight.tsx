@@ -1,13 +1,13 @@
-// Module ID: 10505
-// Function ID: 10506
+// Module ID: 10541
+// Function ID: 10542
 // Name: useScaledActionHeight
-// Dependencies: [5728, 5698, 575, 2]
+// Dependencies: [5729, 5699, 575, 2]
 // Exports: default
 
-// Module 10505 (useScaledActionHeight)
+// Module 10541 (useScaledActionHeight)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5698 */;
-import useFontScale from "useFontScale" /* 5728 */;
+import useToken from "useToken" /* 5699 */;
+import useFontScale from "useFontScale" /* 5729 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useScaledActionHeight.tsx");

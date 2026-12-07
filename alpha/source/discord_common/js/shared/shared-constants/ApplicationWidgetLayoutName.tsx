@@ -1,9 +1,9 @@
-// Module ID: 14887
-// Function ID: 14888
+// Module ID: 14931
+// Function ID: 14932
 // Name: ApplicationWidgetLayoutName
 // Dependencies: [2]
 
-// Module 14887 (ApplicationWidgetLayoutName)
+// Module 14931 (ApplicationWidgetLayoutName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetLayoutName.tsx");

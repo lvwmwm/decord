@@ -1,13 +1,13 @@
-// Module ID: 12513
-// Function ID: 12514
+// Module ID: 12557
+// Function ID: 12558
 // Name: useCheckpointStepAnalytics
-// Dependencies: [19, 12481, 12480, 5716, 2]
+// Dependencies: [19, 12525, 12524, 5717, 2]
 // Exports: useCheckpointCloseAnalytics, useCheckpointStepAnalytics
 
-// Module 12513 (useCheckpointStepAnalytics)
-import useMountEffect from "useMountEffect" /* 5716 */;
-import Tracking from "Tracking" /* 12480 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12481 */;
+// Module 12557 (useCheckpointStepAnalytics)
+import useMountEffect from "useMountEffect" /* 5717 */;
+import Tracking from "Tracking" /* 12524 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12525 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

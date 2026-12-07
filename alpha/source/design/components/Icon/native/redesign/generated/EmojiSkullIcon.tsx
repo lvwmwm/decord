@@ -1,14 +1,14 @@
-// Module ID: 17385
-// Function ID: 17386
+// Module ID: 17434
+// Function ID: 17435
 // Name: EmojiSkullIcon
-// Dependencies: [19, 21, 575, 5902, 17386, 2]
+// Dependencies: [19, 21, 575, 5903, 17435, 2]
 // Exports: EmojiSkullIcon
 
-// Module 17385 (EmojiSkullIcon)
+// Module 17434 (EmojiSkullIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 17386 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 17435 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

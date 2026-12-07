@@ -1,18 +1,18 @@
-// Module ID: 8198
-// Function ID: 8199
+// Module ID: 8199
+// Function ID: 8200
 // Name: CardSection
-// Dependencies: [19, 17, 1071, 21, 5186, 5791, 575, 8199, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 5792, 575, 8200, 2]
 // Exports: default
 
-// Module 8198 (CardSection)
+// Module 8199 (CardSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8199 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8200 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
-import TextStyles_mod from "TextStyles" /* 5791 */;
+import TextStyles_mod from "TextStyles" /* 5792 */;
 import size from "module_2" /* 2 */;
 
 let DISPLAY_EXTRABOLD;

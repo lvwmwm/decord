@@ -1,29 +1,29 @@
-// Module ID: 18349
-// Function ID: 18350
+// Module ID: 18389
+// Function ID: 18390
 // Name: StageVoiceChannel
-// Dependencies: [19, 17, 9719, 5118, 5379, 6045, 5397, 5040, 1071, 5744, 21, 1113, 5186, 575, 504, 6024, 18350, 6035, 6029, 6726, 6627, 2023, 9052, 10570, 5803, 9853, 18229, 18339, 18234, 2]
+// Dependencies: [19, 17, 9720, 5118, 5379, 6046, 5397, 5040, 1071, 5745, 21, 1113, 5186, 575, 504, 6025, 18390, 6036, 6030, 6727, 6628, 2023, 9053, 10606, 5804, 9854, 18269, 18379, 18274, 2]
 
-// Module 18349 (StageVoiceChannel)
+// Module 18389 (StageVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5397 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5744 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import StageMediaHooks from "StageMediaHooks" /* 6024 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6726 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9052 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
-import ChannelItemDefault from "ChannelItem" /* 18229 */;
-import ChannelInfoDefault from "ChannelInfo" /* 18339 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18350 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import StageMediaHooks from "StageMediaHooks" /* 6025 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6628 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6727 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
+import ChannelItemDefault from "ChannelItem" /* 18269 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18379 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18390 */;
 import react from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9719 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9720 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -71,8 +71,8 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
   if (arr3 == null) {
     arr3 = NO_VOICE_STATES;
   }
-  const tmp2Result = channel(6035);
-  const stageParticipantsCount = tmp2Result.useStageParticipantsCount(channel.id, tmp2(6029).StageChannelParticipantNamedIndex.AUDIENCE);
+  const tmp2Result = channel(6036);
+  const stageParticipantsCount = tmp2Result.useStageParticipantsCount(channel.id, tmp2(6030).StageChannelParticipantNamedIndex.AUDIENCE);
   const sum = stageParticipantsCount + arr3.length;
   const items2 = [channel];
   const items3 = [channel.id];
@@ -96,7 +96,7 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
     const result = obj.openChannelLongPressActionSheet(channel.id);
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
-  const tmp2Result2 = channel(9853);
+  const tmp2Result2 = channel(9854);
   const isConnectedToVoiceChannel = tmp2Result2.useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     topic = stageInstance.topic;

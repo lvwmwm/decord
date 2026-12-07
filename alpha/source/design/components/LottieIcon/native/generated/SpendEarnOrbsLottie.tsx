@@ -1,13 +1,13 @@
-// Module ID: 10344
-// Function ID: 10345
+// Module ID: 10380
+// Function ID: 10381
 // Name: SpendEarnOrbsLottie
-// Dependencies: [19, 21, 10342, 10345, 2]
+// Dependencies: [19, 21, 10378, 10381, 2]
 // Exports: SpendEarnOrbsLottie
 
-// Module 10344 (SpendEarnOrbsLottie)
+// Module 10380 (SpendEarnOrbsLottie)
 import Fragment from "Fragment" /* 21 */;
-import LottieIcon2 from "LottieIcon" /* 10342 */;
-import AssetRegistry from "AssetRegistry" /* 10345 */;
+import LottieIcon2 from "LottieIcon" /* 10378 */;
+import AssetRegistry from "AssetRegistry" /* 10381 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

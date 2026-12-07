@@ -1,21 +1,21 @@
-// Module ID: 18758
-// Function ID: 18759
+// Module ID: 18803
+// Function ID: 18804
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5035, 1071, 8951, 5191, 21, 5186, 575, 9190, 1113, 18759, 5898, 7295, 14602, 14614, 5721, 5754, 8952, 1257, 8573, 6008, 1633, 1499, 1381, 9011, 13725, 2]
+// Dependencies: [32, 5, 19, 17, 5035, 1071, 8952, 5191, 21, 5186, 575, 9191, 1113, 18804, 5899, 7296, 14646, 14658, 5722, 5755, 8953, 1257, 8574, 6009, 1633, 1499, 1381, 9012, 13769, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 18758 (ICYMIShareModal)
+// Module 18803 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MessageConstants from "MessageConstants" /* 5191 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
-import UserRowConstants from "UserRowConstants" /* 8951 */;
-import ShareEventUtils from "ShareEventUtils" /* 9190 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14602 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import ShareEventUtils from "ShareEventUtils" /* 9191 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14646 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -31,7 +31,7 @@ let closure_12;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const ShareChatInputDefault = tmp5(14614);
+const ShareChatInputDefault = tmp5(14658);
 function GravityShareFooter(arg0) {
   let count;
   let handleMessageBlur;
@@ -73,7 +73,7 @@ function GravityShareFooter(arg0) {
     items2 = [unpackModuleId(ShareChatInputDefault, obj4), ];
     const obj5 = { variant: "primary", size: "md", text: stringResult, disabled: 0 === count, onPress: tmp17, loading: isSending };
     tmp17 = undefined;
-    const Button = tmp7(5721).Button;
+    const Button = tmp7(5722).Button;
     const tmp14 = authStore2;
     const tmp15 = View;
     const tmp16 = unpackModuleId;

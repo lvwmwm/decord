@@ -1,9 +1,9 @@
-// Module ID: 5852
-// Function ID: 5853
+// Module ID: 5853
+// Function ID: 5854
 // Name: AgeNoticeConstants
 // Dependencies: [2]
 
-// Module 5852 (AgeNoticeConstants)
+// Module 5853 (AgeNoticeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/AgeNoticeConstants.tsx");

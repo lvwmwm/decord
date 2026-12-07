@@ -1,13 +1,13 @@
-// Module ID: 13432
-// Function ID: 13433
+// Module ID: 13476
+// Function ID: 13477
 // Name: useGameServerGetExpiringEntitlements
-// Dependencies: [19, 8452, 504, 13365, 2]
+// Dependencies: [19, 8453, 504, 13409, 2]
 // Exports: default
 
-// Module 13432 (useGameServerGetExpiringEntitlements)
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13365 */;
+// Module 13476 (useGameServerGetExpiringEntitlements)
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13409 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8452 */;
+import GameServerStore from "GameServerStore" /* 8453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

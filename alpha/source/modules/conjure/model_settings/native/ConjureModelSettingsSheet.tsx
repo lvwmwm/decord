@@ -1,23 +1,23 @@
-// Module ID: 18951
-// Function ID: 18952
+// Module ID: 18996
+// Function ID: 18997
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 7799, 7808, 21, 504, 7825, 18952, 5706, 575, 18953, 5707, 1113, 4338, 7650, 7594, 2]
+// Dependencies: [32, 19, 17, 7800, 7809, 21, 504, 7826, 18997, 5707, 575, 18998, 5708, 1113, 4338, 7651, 7595, 2]
 // Exports: default
 
-// Module 18951 (ConjureModelSettingsSheet)
+// Module 18996 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7594 */;
-import ActionSheet2 from "ActionSheet" /* 7650 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7825 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 18952 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 18953 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet2 from "ActionSheet" /* 7651 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7826 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 18997 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 18998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7809 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,16 +30,12 @@ class ConjureModelSettingsContent {
     const items1 = [projectId];
     const obj = projectId(504);
     const stateFromStores = obj.useStateFromStores(items, () => ConjureModelSettingsStore.getModelSettings(projectId), items1);
-    let tierSettings;
-    if (stateFromStores != null) {
-      tierSettings = stateFromStores.tierSettings;
-    }
-    let tmp3 = null;
-    if (null != tierSettings) {
+    let tmp2 = null;
+    if (null != stateFromStores) {
       const obj2 = { projectId, modelSettings: stateFromStores, tierSettings: stateFromStores.tierSettings };
-      tmp3 = closure_8(ModelSettingsPicker, obj2);
+      tmp2 = closure_8(ModelSettingsPicker, obj2);
     }
-    return tmp3;
+    return tmp2;
   }
 }
 function ModelSettingsPicker(projectId) {
@@ -62,11 +58,11 @@ function ModelSettingsPicker(projectId) {
   [tmp4, tmp5] = useConjureModelSettingsDraftDefault(tierSettings, callback);
   const obj2 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: items3 };
   _slicedToArray(useConjureModelSettingsDraftDefault(tierSettings, callback), 2);
-  const Stack = projectId(5706).Stack;
+  const Stack = projectId(5707).Stack;
   items3 = [, ];
   const obj3 = { settings: tmp4, tiers: modelSettings.tiers, choices: modelSettings.choices, disabled: tmp, onChange: tmp5 };
   items3[0] = closure_8(ConjureEffortPickerDefault, obj3);
-  const Text = projectId(5707).Text;
+  const Text = projectId(5708).Text;
   const intl = projectId(1113).intl;
   const string = intl.string;
   const tmp8 = _modDef4338;

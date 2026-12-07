@@ -1,16 +1,16 @@
-// Module ID: 13417
-// Function ID: 13418
+// Module ID: 13461
+// Function ID: 13462
 // Name: useGuildPowerupConfigureCallback
-// Dependencies: [19, 1071, 5616, 13385, 8375, 9174, 9177, 38, 2]
+// Dependencies: [19, 1071, 5617, 13429, 8376, 9175, 9178, 38, 2]
 // Exports: default
 
-// Module 13417 (useGuildPowerupConfigureCallback)
+// Module 13461 (useGuildPowerupConfigureCallback)
 import _modDef38 from "module_38" /* 38 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Powerups from "Powerups" /* 8375 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9177 */;
-import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13385 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Powerups from "Powerups" /* 8376 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9178 */;
+import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13429 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

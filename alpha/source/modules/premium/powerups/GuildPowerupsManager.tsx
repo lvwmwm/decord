@@ -1,20 +1,20 @@
-// Module ID: 20154
-// Function ID: 20155
+// Module ID: 20204
+// Function ID: 20205
 // Name: GuildPowerupsManager
-// Dependencies: [5057, 5118, 5219, 8455, 7562, 5060, 7713, 13381, 18274, 5598, 13360, 8448, 2]
+// Dependencies: [5057, 5118, 5219, 8456, 7563, 5060, 7714, 13425, 18314, 5599, 13404, 8449, 2]
 
-// Module 20154 (GuildPowerupsManager)
+// Module 20204 (GuildPowerupsManager)
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5598 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8448 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13360 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13381 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18274 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5599 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8449 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13404 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13425 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18314 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -41,14 +41,14 @@ class GuildPowerupsManager extends AutomaticLifecycleManager {
       if (!obj6.isFavoritesGuildId(guildId)) {
         const guild = GuildStore.getGuild(guildId);
         if (null != guild) {
-          const GameServerExperiment = tmp7(7713).GameServerExperiment;
+          const GameServerExperiment = tmp7(7714).GameServerExperiment;
           const obj = { guildId: guild.id, location: "GuildPowerupsManager" };
           GameServerExperiment.trackExposure(obj);
           const tmp7Result = useHasAllocateBoostPermission;
           if (!tmp7Result.getHasAllocateBoostPermission(PermissionStore, guild)) {
             const tmp7Result5 = useIsCurrentUserEligibleForPowerupUpsells;
             let isCurrentUserEligibleForPowerupUpsells = tmp7Result5.getIsCurrentUserEligibleForPowerupUpsells();
-            let isMobile = tmp7(5598).isMobile;
+            let isMobile = tmp7(5599).isMobile;
             if (isMobile) {
               const tmp7Result6 = useIsCurrentUserEligibleForPowerupUpsells;
               isMobile = tmp7Result6.getIsCurrentUserEligibleForPowerupUpsells();

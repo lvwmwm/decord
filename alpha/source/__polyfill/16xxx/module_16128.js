@@ -1,55 +1,30 @@
 // Module ID: 16128
 // Function ID: 16129
-// Dependencies: [16087, 16129, 16133]
+// Dependencies: [16041, 16129]
+// Exports: getSupportedTimeZones
 
 // Module 16128
-import _mod16087 from "module_16087" /* 16087 */;
-import _mod16129 from "module_16129" /* 16129 */;
+const require = globalThis.__r;
+let _require;
 
-let tmp;
-const _mod16133 = tmp(16133);
-const f110721 = (arg0, arg1, arg2) => {
-  const tmp3 = _mod16087(arg0);
-  const tmp4 = _mod16129(tmp3);
-  if (0 === tmp4) {
-    return !c0 && -1;
-  } else {
-    let sum = _mod16133(arg2, tmp4);
-    const tmp16 = c0;
-    if (tmp16) {
-      if (arg1 != arg1) {
-        if (tmp4 > sum) {
-          while (tmp3[+sum] == tmp3[+sum]) {
-            sum = tmp7 + 1;
-          }
-          return true;
-        }
-      }
-      return !c0 && -1;
-    }
-    let sum1 = sum;
-    if (tmp4 > sum) {
-      let num;
-      while (true) {
-        num = c0;
-        if (c0) {
-          if (tmp3[sum1] === arg1) {
-            break;
-          }
-        }
-        sum1 = sum1 + 1;
-      }
-      if (!num) {
-        num = sum1;
-      }
-      if (!num) {
-        num = 0;
-      }
-      return num;
-    }
-  }
-};
-let c0 = false;
-const obj = { includes: f110721, indexOf: f110721 };
 
-export default obj;
+export function getSupportedTimeZones(locale) {
+  _require = locale;
+  const timezones = require("module_16129").timezones;
+  return timezones.filter((item) => {
+    function isSupported(timeZone, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { timeZone };
+        const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
+        return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+      } catch (err) {
+        return false;
+      }
+    }
+    return isSupported(item, locale);
+  });
+}

@@ -1,13 +1,13 @@
-// Module ID: 19171
-// Function ID: 19172
+// Module ID: 19216
+// Function ID: 19217
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [19, 17, 21, 5186, 575, 5707, 12798, 7661, 9091, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5708, 12842, 7662, 9092, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 19171 (ConjureNativeCollapsibleSection)
+// Module 19216 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -61,10 +61,10 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   ({ hideLabel, children } = showHeader);
   const tmp = closure_6();
   if (flag3) {
-    ChevronSmallRightIcon = tmp2(12798).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp2(12842).ChevronSmallDownIcon;
     tmp4 = tmp2;
   } else {
-    ChevronSmallRightIcon = tmp2(7661).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp2(7662).ChevronSmallRightIcon;
     tmp4 = tmp2;
   }
   let tmp6Result = null;
@@ -72,7 +72,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (flag) {
     const obj2 = { style: tmp.header, children: items };
     const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: title };
-    items = [React3(tmp4(5707).Text, obj3), ];
+    items = [React3(tmp4(5708).Text, obj3), ];
     const obj4 = { style: tmp.headerTrailing, children: items1 };
     items1 = [meta, ];
     let tmp9Result = null;
@@ -81,7 +81,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       if (null != onToggleExpanded) {
         const obj5 = { scaleAmountInPx: 4, hitSlop: PX_8, accessibilityState: obj6, accessibilityLabel: showLabel, onPress: onToggleExpanded, children: React3(ChevronSmallRightIcon, obj7) };
         obj6 = { expanded: flag3 };
-        const PressableScale = tmp4(9091).PressableScale;
+        const PressableScale = tmp4(9092).PressableScale;
         if (flag3) {
           showLabel = hideLabel;
         }

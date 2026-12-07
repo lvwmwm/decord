@@ -1,12 +1,12 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 14015
+// Function ID: 14016
 // Name: IconButton/IconButton
-// Dependencies: [19, 21, 5186, 575, 6048, 6808, 1188, 2]
+// Dependencies: [19, 21, 5186, 575, 6049, 6809, 1188, 2]
 
-// Module 13971 (IconButton/IconButton)
+// Module 14015 (IconButton/IconButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyTokens from "LegacyTokens" /* 6048 */;
+import LegacyTokens from "LegacyTokens" /* 6049 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ class SquareIconButton {
       }
     }, items);
     let tmp6;
-    const PressableOpacity = size(6808).PressableOpacity;
+    const PressableOpacity = size(6809).PressableOpacity;
     if (!accessibilityHidden) {
       tmp6 = accessibilityLabel;
     }

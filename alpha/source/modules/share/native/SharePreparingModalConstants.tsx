@@ -1,9 +1,9 @@
-// Module ID: 8940
-// Function ID: 8941
+// Module ID: 8941
+// Function ID: 8942
 // Name: SharePreparingModalConstants
 // Dependencies: [2]
 
-// Module 8940 (SharePreparingModalConstants)
+// Module 8941 (SharePreparingModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/SharePreparingModalConstants.tsx");

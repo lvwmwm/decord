@@ -1,10 +1,10 @@
-// Module ID: 5880
-// Function ID: 5881
+// Module ID: 5881
+// Function ID: 5882
 // Name: canSpectate
 // Dependencies: [5398, 2]
 // Exports: default
 
-// Module 5880 (canSpectate)
+// Module 5881 (canSpectate)
 import Constants from "Constants" /* 5398 */;
 import size from "module_2" /* 2 */;
 

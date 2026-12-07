@@ -1,14 +1,14 @@
-// Module ID: 20111
-// Function ID: 20112
+// Module ID: 20161
+// Function ID: 20162
 // Name: DmSettingsUpsellActionCreators
-// Dependencies: [20112, 510, 5616, 20113, 2124, 20114, 2]
+// Dependencies: [20162, 510, 5617, 20163, 2124, 20164, 2]
 
-// Module 20111 (DmSettingsUpsellActionCreators)
+// Module 20161 (DmSettingsUpsellActionCreators)
 import Storage3 from "Storage" /* 510 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20114 */;
-import DmSettingsUpsellConstants from "DmSettingsUpsellConstants" /* 20112 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20164 */;
+import DmSettingsUpsellConstants from "DmSettingsUpsellConstants" /* 20162 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -29,7 +29,7 @@ let obj = {
     }
     const obj = { guildId };
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(20113, tmp2.paths), "dm_settings_upsell_modal", obj);
+    obj2.openLazy(asyncRequire(20163, tmp2.paths), "dm_settings_upsell_modal", obj);
     const Storage2 = tmp(510).Storage;
     const result = Storage2.set(tmp3, timestamp);
   }

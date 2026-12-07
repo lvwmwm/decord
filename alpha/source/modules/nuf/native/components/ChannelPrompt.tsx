@@ -1,13 +1,13 @@
-// Module ID: 13674
-// Function ID: 13675
+// Module ID: 13718
+// Function ID: 13719
 // Name: ChannelPrompt
-// Dependencies: [5, 32, 19, 17, 5116, 5057, 21, 5186, 6885, 504, 1505, 6827, 1113, 7952, 5860, 7567, 6650, 1416, 5707, 6911, 5721, 7264, 2]
+// Dependencies: [5, 32, 19, 17, 5116, 5057, 21, 5186, 6886, 504, 1505, 6828, 1113, 7953, 5861, 7568, 6651, 1416, 5708, 6912, 5722, 7265, 2]
 // Exports: default
 
-// Module 13674 (ChannelPrompt)
+// Module 13718 (ChannelPrompt)
 import intl5 from "intl" /* 1113 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import NavigatorConstants from "NavigatorConstants" /* 6885 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import NavigatorConstants from "NavigatorConstants" /* 6886 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

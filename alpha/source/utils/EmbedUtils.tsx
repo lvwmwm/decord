@@ -1,16 +1,16 @@
-// Module ID: 6498
-// Function ID: 6499
+// Module ID: 6499
+// Function ID: 6500
 // Name: EmbedUtils
-// Dependencies: [1071, 6499, 11, 1407, 12, 2174, 6117, 2]
+// Dependencies: [1071, 6500, 11, 1407, 12, 2174, 6118, 2]
 // Exports: canEmbedLinks, getMaxEmbedMediaSize, isCollectiblesShopArticleEmbed, isEmbedInline, isGameProfileArticleEmbed, isServerShopArticleEmbed, isSocialLayerStorefrontArticleEmbed, isUserProfileArticleEmbed, mergeEmbedsOnURL, sanitizeEmbed, shouldStripEmbeds
 
-// Module 6498 (EmbedUtils)
+// Module 6499 (EmbedUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6117 */;
-import EmbedConstants from "EmbedConstants" /* 6499 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6118 */;
+import EmbedConstants from "EmbedConstants" /* 6500 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,26 +1,26 @@
-// Module ID: 10056
-// Function ID: 10057
+// Module ID: 10057
+// Function ID: 10058
 // Name: PremiumFeaturesCard
-// Dependencies: [32, 19, 17, 5187, 2183, 2184, 1071, 1391, 1082, 21, 5186, 575, 5791, 10057, 2179, 5975, 5707, 1113, 8539, 3754, 1402, 38, 5999, 8551, 8549, 8328, 5998, 10021, 7609, 504, 10062, 1630, 10071, 10072, 5994, 10074, 10075, 10076, 10078, 10173, 5721, 8687, 5969, 2]
+// Dependencies: [32, 19, 17, 5187, 2183, 2184, 1071, 1391, 1082, 21, 5186, 575, 5792, 10058, 2179, 5976, 5708, 1113, 8540, 3754, 1402, 38, 6000, 8552, 10063, 8329, 5999, 10024, 7610, 504, 10065, 1630, 10074, 10075, 5995, 10077, 10078, 10079, 10081, 10176, 5722, 8688, 5970, 2]
 // Exports: default
 
-// Module 10056 (PremiumFeaturesCard)
+// Module 10057 (PremiumFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl8 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5969 */;
-import PriceUtils from "PriceUtils" /* 5975 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8328 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8539 */;
-import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10057 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10062 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10074 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10078 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10173 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5970 */;
+import PriceUtils from "PriceUtils" /* 5976 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8329 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8540 */;
+import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10058 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10065 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10077 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10081 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10176 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -30,7 +30,7 @@ import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
-import TextStyles_mod from "TextStyles" /* 5791 */;
+import TextStyles_mod from "TextStyles" /* 5792 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -121,7 +121,7 @@ function PriceText(fractionalPremiumInfo) {
   if (null != discountedPriceString) {
     if (null != discountOffer) {
       const obj2 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.discountPriceText, children: format6(sJTwHQ, obj3) };
-      const Text4 = tmp7(5707).Text;
+      const Text4 = tmp7(5708).Text;
       const intl7 = tmp7(1113).intl;
       format6 = intl7.format;
       const discount = discountOffer.discount;
@@ -244,7 +244,7 @@ function PriceText(fractionalPremiumInfo) {
     let tmp12Result;
     if (premiumType === gesture[subscriptionTrial.skuId]) {
       const obj9 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.discountPriceText, children: format(prop1, obj11) };
-      const Text3 = tmp7(5707).Text;
+      const Text3 = tmp7(5708).Text;
       const intl = tmp7(1113).intl;
       format = intl.format;
       prop1 = tmp7(1113).t["xOX9/9"];
@@ -274,7 +274,7 @@ function PriceText(fractionalPremiumInfo) {
   }
   let priceString3;
   const obj12 = { accessible: true, style: tmp.priceContainer, children: items };
-  const Text = tmp7(5707).Text;
+  const Text = tmp7(5708).Text;
   const tmp12 = closure_21;
   const tmp13 = View;
   if (tmp4 != null) {
@@ -285,7 +285,7 @@ function PriceText(fractionalPremiumInfo) {
   }
   items = [closure_20(Text, { variant: "body-md/semibold", color: "text-overlay-light", children: priceString3 }), ];
   const obj13 = { variant: "body-md/normal", color: "text-overlay-light", children: " / " + intervalStringAsNoun };
-  const Text2 = tmp7(5707).Text;
+  const Text2 = tmp7(5708).Text;
   items[1] = closure_20(Text2, obj13);
   tmp12Result = tmp12(tmp13, obj12);
 }
@@ -317,9 +317,9 @@ export default function PremiumFeaturesCard(premiumType) {
   let str;
   let str2;
   let style;
-  let tmp27;
-  let tmp44Result;
-  let tmp44Result6;
+  let tmp26;
+  let tmp43Result;
+  let tmp43Result6;
   premiumType = premiumType.premiumType;
   ({ applicationId: importDefault, onPaymentSuccess: dependencyMap, onPaymentDismiss: _slicedToArray, hideButton } = premiumType);
   ({ style, onLayout } = premiumType);
@@ -350,15 +350,15 @@ export default function PremiumFeaturesCard(premiumType) {
   const tmp3 = closure_23();
   const tmp6 = _modDef38;
   tmp6(set.has(premiumType), "only Tier 0 and Tier 2 are supported");
-  let obj = premiumType(5999);
+  let obj = premiumType(6000);
   const premiumTrialOffer = obj.usePremiumTrialOffer();
-  const obj2 = premiumType(8551);
+  const obj2 = premiumType(8552);
   const premiumDiscountOffer = obj2.usePremiumDiscountOffer();
-  const obj3 = premiumType(8549);
-  const activeDiscountInfo = obj3.useActiveDiscountInfo();
+  const obj3 = premiumType(10063);
+  const discountInfo = obj3.useActiveDiscountState().discountInfo;
   let subscriptionTrial;
-  const tmp12 = useFractionalPremiumInfoDefault();
-  const obj4 = premiumType(5998);
+  const tmp11 = useFractionalPremiumInfoDefault();
+  const obj4 = premiumType(5999);
   const premiumTrialOfferPremiumType = obj4.usePremiumTrialOfferPremiumType();
   if (premiumTrialOffer != null) {
     subscriptionTrial = premiumTrialOffer.subscriptionTrial;
@@ -374,13 +374,13 @@ export default function PremiumFeaturesCard(premiumType) {
   if (subscriptionTrial != null) {
     intervalCount = subscriptionTrial.intervalCount;
   }
-  let tmp44Result8 = premiumType === premiumTrialOfferPremiumType;
+  let tmp43Result8 = premiumType === premiumTrialOfferPremiumType;
   let trialCtaOverride = null;
   const result = formatIntervalDuration(obj5);
-  if (tmp44Result8) {
+  if (tmp43Result8) {
     let TIER_2;
-    const getTrialCtaOverride = premiumType(10021).getTrialCtaOverride;
-    premiumType(10021);
+    const getTrialCtaOverride = premiumType(10024).getTrialCtaOverride;
+    premiumType(10024);
     if (premiumType === PremiumTypes.TIER_0) {
       TIER_2 = closure_13.TIER_0;
     } else {
@@ -392,10 +392,10 @@ export default function PremiumFeaturesCard(premiumType) {
     const intl = tmp8(1113).intl;
     trialCtaOverride = intl.string(tmp8(1113).t.J61px0);
   }
-  analyticsLocations = tmp4(7609)().analyticsLocations;
+  analyticsLocations = tmp4(7610)().analyticsLocations;
   let items = [premiumBundleWithPredicate];
   const tmp8Result10 = premiumType(504);
-  [first, tmp27] = tmp8Result10.useStateFromStoresArray(items, () => {
+  [first, tmp26] = tmp8Result10.useStateFromStoresArray(items, () => {
     const items = [premiumBundleWithPredicate.getPremiumTypeSubscription(), premiumBundleWithPredicate.hasFetchedSubscriptions()];
     return items;
   });
@@ -410,7 +410,7 @@ export default function PremiumFeaturesCard(premiumType) {
   const tmp8Result12 = premiumType(504);
   const stateFromStores1 = tmp8Result12.useStateFromStores(items2, () => useReducedMotion.useReducedMotion);
   let isBoostOnly = null != first;
-  const tmp30 = usePremiumFeaturesDefault(premiumType, flag, UNSPECIFIED);
+  const tmp29 = usePremiumFeaturesDefault(premiumType, flag, UNSPECIFIED);
   if (isBoostOnly) {
     isBoostOnly = first.isBoostOnly;
   }
@@ -418,21 +418,21 @@ export default function PremiumFeaturesCard(premiumType) {
     const tmp8Result13 = premiumType(1630);
     isBoostOnly = tmp8Result13.isMetaQuest();
   }
-  let tmp32 = null;
+  let tmp31 = null;
   if (null != first) {
-    tmp32 = null;
+    tmp31 = null;
     if (undefined !== first.planIdFromItems) {
-      tmp32 = closure_18[first.planIdFromItems];
+      tmp31 = closure_18[first.planIdFromItems];
     }
   }
   interval1 = undefined;
-  if (tmp32 != null) {
-    interval1 = tmp32.interval;
+  if (tmp31 != null) {
+    interval1 = tmp31.interval;
   }
   if (interval1 == null) {
     interval1 = constants.MONTH;
   }
-  const tmp8Result14 = premiumType(10071);
+  const tmp8Result14 = premiumType(10074);
   premiumBundleWithPredicate = tmp8Result14.getPremiumBundleWithPredicate((additionalPlans) => {
     let interval;
     let numPremiumGuild;
@@ -455,62 +455,62 @@ export default function PremiumFeaturesCard(premiumType) {
   });
   _modDef38(null != premiumBundleWithPredicate, "could not find a premium item");
   const items3 = [premiumBundleWithPredicate];
-  const tmp8Result15 = premiumType(10072);
+  const tmp8Result15 = premiumType(10075);
   const discountedPriceString = tmp8Result15.useDiscountedPremiumProductInfo(premiumDiscountOffer, items3).discountedPriceString;
-  let tmp39 = tmp31;
-  if (tmp39) {
+  let tmp38 = tmp30;
+  if (tmp38) {
     let flag4 = false;
     if (null != first) {
       const planIdFromItems = first.planIdFromItems;
-      let tmp40 = null != planIdFromItems;
-      if (tmp40) {
+      let tmp39 = null != planIdFromItems;
+      if (tmp39) {
         const tmp8Result16 = premiumType(2179);
-        tmp40 = tmp8Result16.getPremiumType(planIdFromItems) === premiumType;
+        tmp39 = tmp8Result16.getPremiumType(planIdFromItems) === premiumType;
       }
-      flag4 = tmp40;
+      flag4 = tmp39;
     }
-    tmp39 = flag4;
+    tmp38 = flag4;
   }
-  const tmp41 = usePremiumPlanPriceDefault(premiumBundleWithPredicate.basePlanId);
+  const tmp40 = usePremiumPlanPriceDefault(premiumBundleWithPredicate.basePlanId);
   const obj6 = { style: tmp3.containerWrapper, onLayout, children: items4 };
   items4 = [, ];
-  const obj7 = { style: tmp3.pill, discountOffer: premiumDiscountOffer, isActiveDiscount: null != activeDiscountInfo, shouldShowDiscountUpsell: null != premiumDiscountOffer && null != discountedPriceString, premiumType, trialOffer: premiumTrialOffer };
-  items4[0] = closure_20(premiumType(5994).PremiumPill, obj7);
-  const obj10 = { style: tmp3.logoContainer, children: tmp44Result };
+  const obj7 = { style: tmp3.pill, discountOffer: premiumDiscountOffer, isActiveDiscount: null != discountInfo, shouldShowDiscountUpsell: null != premiumDiscountOffer && null != discountedPriceString, premiumType, trialOffer: premiumTrialOffer };
+  items4[0] = closure_20(premiumType(5995).PremiumPill, obj7);
+  const obj10 = { style: tmp3.logoContainer, children: tmp43Result };
   const obj8 = { premiumType, style, children: items6 };
   const obj9 = { style: tmp3.card, children: items5 };
   const tmp4Result = PremiumFeaturesBackgroundDefault;
   if (flag3) {
-    tmp44Result = tmp44(tmp4(10075), { width: 185, height: 20, alwaysWhite: true });
+    tmp43Result = tmp43(tmp4(10078), { width: 185, height: 20, alwaysWhite: true });
   } else {
     const obj11 = { premiumType, style: tmp3.logo };
-    tmp44Result = tmp44(tmp4(10076), obj11);
+    tmp43Result = tmp43(tmp4(10079), obj11);
   }
   items5 = [closure_20(analyticsLocations, obj10), closure_20(PremiumFeaturesWumpusDefault, { premiumType }), , , ];
   if (flag3) {
-    flag3 = null == activeDiscountInfo;
+    flag3 = null == discountInfo;
   }
-  let tmp44Result5 = !flag3 && !flag && !flag2;
-  if (tmp44Result5) {
-    const obj12 = { premiumItem: premiumBundleWithPredicate, discountedPriceString, discountOffer: premiumDiscountOffer, activeDiscountInfo, subscriptionTrial, premiumType, premiumSubscription: first, fractionalPremiumInfo: tmp12 };
-    tmp44Result5 = tmp44(PriceText, obj12);
+  let tmp43Result5 = !flag3 && !flag && !flag2;
+  if (tmp43Result5) {
+    const obj12 = { premiumItem: premiumBundleWithPredicate, discountedPriceString, discountOffer: premiumDiscountOffer, activeDiscountInfo: discountInfo, subscriptionTrial, premiumType, premiumSubscription: first, fractionalPremiumInfo: tmp11 };
+    tmp43Result5 = tmp43(PriceText, obj12);
   }
-  items5[2] = tmp44Result5;
-  const obj13 = { style: tmp3.featureList, features: tmp30, iconStyle: tmp3.featureIcon, labelStyle: tmp3.featureLabel, rowStyle: tmp3.featureRow };
+  items5[2] = tmp43Result5;
+  const obj13 = { style: tmp3.featureList, features: tmp29, iconStyle: tmp3.featureIcon, labelStyle: tmp3.featureLabel, rowStyle: tmp3.featureRow };
   items5[3] = closure_20(PremiumFeatureListDefault, obj13);
-  let tmp44Result7 = !hideButton;
-  if (tmp44Result7) {
+  let tmp43Result7 = !hideButton;
+  if (tmp43Result7) {
     let obj16;
-    if (tmp39) {
+    if (tmp38) {
       const obj14 = { style: tmp3.currentPlanLabel, accessible: true, accessibilityRole: "text", children: closure_20(Text, obj15) };
       obj15 = { variant: "body-md/semibold", color: "text-overlay-light", children: intl5.string(premiumType(1113).t["j+wlhy"]) };
-      Text = tmp8(5707).Text;
+      Text = tmp8(5708).Text;
       intl5 = tmp8(1113).intl;
       obj16 = obj14;
     } else {
       obj16 = { style: tmp3.button, children: closure_20(Button, obj18) };
-      Button = tmp8(5721).Button;
-      if (!tmp44Result8) {
+      Button = tmp8(5722).Button;
+      if (!tmp43Result8) {
         let formatToPlainStringResult;
         if (null != premiumDiscountOffer && null != discountedPriceString) {
           const intl4 = tmp8(1113).intl;
@@ -527,13 +527,13 @@ export default function PremiumFeaturesCard(premiumType) {
       }
       obj18 = {
         text: trialCtaOverride,
-        icon: tmp44Result6,
+        icon: tmp43Result6,
         iconPosition: str,
         variant: str2,
         size: "md",
         grow: true,
         shiny: !stateFromStores1,
-        disabled: null != first && stateFromStores && tmp27 && !isBoostOnly,
+        disabled: null != first && stateFromStores && tmp26 && !isBoostOnly,
         onPress() {
               const obj = { analyticsLocation, analyticsLocations, premiumType: premiumBundleWithPredicate.premiumTier, applicationId: importDefault, onPaymentSuccess: dependencyMap, onPaymentDismiss: _slicedToArray };
               return openPremiumPlanSelectionActionSheetDefault(obj);
@@ -541,8 +541,8 @@ export default function PremiumFeaturesCard(premiumType) {
       };
       if (null != premiumDiscountOffer) {
         const obj19 = { style: tmp3.buttonIcon, color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT, size: "sm" };
-        const NitroWheelIcon = tmp8(8687).NitroWheelIcon;
-        tmp44Result6 = closure_20(NitroWheelIcon, obj19);
+        const NitroWheelIcon = tmp8(8688).NitroWheelIcon;
+        tmp43Result6 = closure_20(NitroWheelIcon, obj19);
       }
       str = undefined;
       if (null != premiumDiscountOffer && null != discountedPriceString) {
@@ -554,28 +554,28 @@ export default function PremiumFeaturesCard(premiumType) {
         str2 = "experimental_premium-secondary";
       }
     }
-    tmp44Result7 = tmp44(tmp43, obj16);
+    tmp43Result7 = tmp43(tmp42, obj16);
   }
-  items5[4] = tmp44Result7;
+  items5[4] = tmp43Result7;
   items6 = [closure_21(analyticsLocations, obj9), ];
-  if (tmp44Result8) {
+  if (tmp43Result8) {
     const obj20 = { accessible: true, style: tmp3.trialSubTextContainer, children: closure_20(Text2, obj21) };
     obj21 = { variant: "body-md/normal", style: tmp3.trialSubText, children: format(pC4tcv, obj22) };
-    Text2 = tmp8(5707).Text;
+    Text2 = tmp8(5708).Text;
     const intl6 = tmp8(1113).intl;
     format = intl6.format;
     obj22 = { trialPeriod: result, price: priceString };
     priceString = undefined;
     pC4tcv = tmp8(1113).t.pC4tcv;
-    if (tmp41 != null) {
-      priceString = tmp41.priceString;
+    if (tmp40 != null) {
+      priceString = tmp40.priceString;
     }
     if (priceString == null) {
       priceString = closure_12;
     }
-    tmp44Result8 = tmp44(tmp43, obj20);
+    tmp43Result8 = tmp43(tmp42, obj20);
   }
-  items6[1] = tmp44Result8;
+  items6[1] = tmp43Result8;
   items4[1] = closure_21(tmp4Result, obj8);
   return closure_21(analyticsLocations, obj6);
 };

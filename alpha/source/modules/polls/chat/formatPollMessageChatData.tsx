@@ -1,10 +1,10 @@
-// Module ID: 11963
-// Function ID: 11964
+// Module ID: 12000
+// Function ID: 12001
 // Name: formatPollMessageChatData
-// Dependencies: [5187, 6063, 5035, 5098, 6113, 1389, 11701, 1071, 1082, 5960, 5132, 5136, 1416, 9447, 5124, 5105, 11964, 1113, 8385, 11966, 1381, 11967, 11968, 2]
+// Dependencies: [5187, 6064, 5035, 5098, 6114, 1389, 11738, 1071, 1082, 5961, 5132, 5136, 1416, 9448, 5124, 5105, 12001, 1113, 8386, 12003, 1381, 12004, 12005, 2]
 // Exports: default, isPollMessageDirectlyInteractive
 
-// Module 11963 (formatPollMessageChatData)
+// Module 12000 (formatPollMessageChatData)
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -12,15 +12,15 @@ import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5124 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
-import merged5 from "merged5" /* 5960 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9447 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11701 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 11966 */;
+import merged5 from "merged5" /* 5961 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9448 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11738 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12003 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

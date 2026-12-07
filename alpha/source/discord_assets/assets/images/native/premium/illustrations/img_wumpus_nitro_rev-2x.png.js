@@ -1,8 +1,8 @@
-// Module ID: 10166
-// Function ID: 10167
+// Module ID: 10169
+// Function ID: 10170
 // Dependencies: [2]
 
-// Module 10166
+// Module 10169
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_wumpus_nitro_rev-2x.png.js");

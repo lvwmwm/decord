@@ -1,14 +1,14 @@
-// Module ID: 10531
-// Function ID: 10532
+// Module ID: 10567
+// Function ID: 10568
 // Name: MusicIcon
-// Dependencies: [19, 21, 575, 5902, 8587, 2]
+// Dependencies: [19, 21, 575, 5903, 8588, 2]
 // Exports: MusicIcon
 
-// Module 10531 (MusicIcon)
+// Module 10567 (MusicIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 8587 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 8588 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

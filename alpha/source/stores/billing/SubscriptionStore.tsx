@@ -271,7 +271,7 @@ obj = {
     });
   },
   BILLING_SUBSCRIPTION_UPDATE_SUCCESS: function handleSubscriptionUpdate(subscription) {
-    const f85151 = (id) => id.id === result1.id;
+    const f85243 = (id) => id.id === result1.id;
     subscription = subscription.subscription;
     if (subscription.user_id === AuthenticationStore.getId()) {
       let activeDiscount;
@@ -317,7 +317,7 @@ obj = {
       const tmp13 = null != items3 && result1.type === hasOwnProperty.GUILD;
       if (tmp13) {
         let tmp21;
-        const findIndexResult = items3.findIndex(f85151);
+        const findIndexResult = items3.findIndex(f85243);
         if (-1 === findIndexResult) {
           const items = [result1];
           HermesBuiltin.arraySpread(items, items3, 1);
@@ -339,7 +339,7 @@ obj = {
       const tmp26 = null != _null && result1.type === hasOwnProperty.APPLICATION;
       if (tmp26) {
         let tmp34;
-        const findIndexResult1 = _null.findIndex(f85151);
+        const findIndexResult1 = _null.findIndex(f85243);
         if (-1 === findIndexResult1) {
           const items2 = [result1];
           HermesBuiltin.arraySpread(items2, _null, 1);

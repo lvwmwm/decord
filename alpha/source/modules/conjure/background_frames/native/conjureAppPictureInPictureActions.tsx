@@ -1,17 +1,17 @@
-// Module ID: 19805
-// Function ID: 19806
+// Module ID: 19855
+// Function ID: 19856
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5381, 5370, 5382, 7767, 16298, 10724, 1113, 4338, 14597, 13713, 13714, 13716, 7648, 13746, 2]
+// Dependencies: [5381, 5370, 5382, 7768, 16355, 10760, 1113, 4338, 14641, 13757, 13758, 13760, 7649, 13790, 2]
 // Exports: openConjureAppPictureInPictureFrame, showConjureAppPictureInPictureActions
 
-// Module 19805 (conjureAppPictureInPictureActions)
+// Module 19855 (conjureAppPictureInPictureActions)
 import _modDef4338 from "module_4338" /* 4338 */;
 import FramesConstants from "FramesConstants" /* 5382 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7648 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7767 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10724 */;
-import closeFrameDefault from "closeFrame" /* 13716 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13746 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7649 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10760 */;
+import closeFrameDefault from "closeFrame" /* 13760 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13790 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
@@ -21,8 +21,8 @@ let _require;
 
 let tmp;
 let tmp3;
-const getConjureAppSoundButtonDefault = tmp3(13713);
-const conjureBackgroundFrames = tmp(16298);
+const getConjureAppSoundButtonDefault = tmp3(13757);
+const conjureBackgroundFrames = tmp(16355);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;
@@ -56,7 +56,7 @@ function getConjureAppPictureInPictureActions(id, appName, arg2) {
   const push = items.push;
   const obj3 = {
     label: intl2.string(tmp(1113).t.VkMnR2),
-    IconComponent: tmp(13714).DoorExitIcon,
+    IconComponent: tmp(13758).DoorExitIcon,
     isDestructive: true,
     onPress() {
       return closeFrameDefault(id.id);

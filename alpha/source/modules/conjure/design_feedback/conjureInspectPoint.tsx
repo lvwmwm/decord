@@ -1,11 +1,11 @@
-// Module ID: 15024
-// Function ID: 15025
+// Module ID: 15068
+// Function ID: 15069
 // Name: conjureInspectPoint
-// Dependencies: [15023, 2]
+// Dependencies: [15067, 2]
 // Exports: inspectPreviewPointRequest, inspectResultFromResponse
 
-// Module 15024 (conjureInspectPoint)
-import conjurePreviewCall from "conjurePreviewCall" /* 15023 */;
+// Module 15068 (conjureInspectPoint)
+import conjurePreviewCall from "conjurePreviewCall" /* 15067 */;
 import size_mod from "module_2" /* 2 */;
 
 function targetFromPreviewElement(element) {

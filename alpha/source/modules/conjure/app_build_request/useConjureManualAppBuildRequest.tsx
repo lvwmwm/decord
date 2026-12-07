@@ -1,13 +1,13 @@
-// Module ID: 19050
-// Function ID: 19051
+// Module ID: 19095
+// Function ID: 19096
 // Name: useConjureManualAppBuildRequest
-// Dependencies: [32, 19, 1113, 4338, 19051, 2]
+// Dependencies: [32, 19, 1113, 4338, 19096, 2]
 // Exports: default
 
-// Module 19050 (useConjureManualAppBuildRequest)
+// Module 19095 (useConjureManualAppBuildRequest)
 import intl2 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19051 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19096 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

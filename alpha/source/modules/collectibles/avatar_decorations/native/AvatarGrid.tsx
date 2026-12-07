@@ -1,10 +1,10 @@
-// Module ID: 14739
-// Function ID: 14740
+// Module ID: 14783
+// Function ID: 14784
 // Name: AvatarGrid
-// Dependencies: [19, 17, 5187, 5569, 21, 5186, 575, 504, 1188, 8815, 2]
+// Dependencies: [19, 17, 5187, 5569, 21, 5186, 575, 504, 1188, 8816, 2]
 // Exports: default
 
-// Module 14739 (AvatarGrid)
+// Module 14783 (AvatarGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -49,7 +49,7 @@ function GridAvatar(user) {
   const tmp7 = closure_5;
   if (undefined !== pendingAvatarSrc) {
     const obj4 = { source: tmp2Result.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores1) };
-    tmp2Result = user(8815);
+    tmp2Result = user(8816);
     const merged = Object.assign(obj3);
     obj5 = obj4;
   } else {

@@ -1,13 +1,13 @@
-// Module ID: 19239
-// Function ID: 19240
+// Module ID: 19284
+// Function ID: 19285
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5186, 575, 19106, 18908, 5707, 1113, 4338, 5721, 8038, 6883, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19151, 18953, 5708, 1113, 4338, 5722, 8039, 6884, 2]
 // Exports: default
 
-// Module 19239 (ConjureSetupAskBar)
+// Module 19284 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19106 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19151 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -44,22 +44,22 @@ export default function ConjureSetupAskBar(projectId) {
   const obj = { style: tmp.bar, children: items2 };
   const obj2 = { style: tmp.label, children: items1 };
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4338).DLw3tf) };
-  const tmp3 = ask(18908);
-  const Text = projectId(5707).Text;
+  const tmp3 = ask(18953);
+  const Text = projectId(5708).Text;
   intl = projectId(1113).intl;
   items1 = [closure_5(Text, obj3), ];
   const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl2.formatToPlainString(ask(4338).GCBZ4y, obj5) };
-  const Text2 = projectId(5707).Text;
+  const Text2 = projectId(5708).Text;
   intl2 = projectId(1113).intl;
   obj5 = { count: ask.needed };
   items1[1] = closure_5(Text2, obj4);
   items2 = [closure_6(View, obj2), , ];
   const obj6 = { variant: "primary", size: "sm", text: intl3.string(ask(4338).OCzOAI), onPress: callback };
-  const Button = projectId(5721).Button;
+  const Button = projectId(5722).Button;
   intl3 = projectId(1113).intl;
   items2[1] = closure_5(Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6883).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4338)["920tul"]) };
-  const IconButton = projectId(8038).IconButton;
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6884).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4338)["920tul"]) };
+  const IconButton = projectId(8039).IconButton;
   intl4 = projectId(1113).intl;
   items2[2] = closure_5(IconButton, obj7);
   return closure_6(tmp3, obj);

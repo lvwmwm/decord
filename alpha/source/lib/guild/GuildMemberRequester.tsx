@@ -1,9 +1,9 @@
-// Module ID: 6031
-// Function ID: 6032
+// Module ID: 6032
+// Function ID: 6033
 // Name: GuildMemberRequester
 // Dependencies: [5030, 12, 2]
 
-// Module 6031 (GuildMemberRequester)
+// Module 6032 (GuildMemberRequester)
 import _modDef12 from "module_12" /* 12 */;
 import Timers from "Timers" /* 5030 */;
 import size from "module_2" /* 2 */;

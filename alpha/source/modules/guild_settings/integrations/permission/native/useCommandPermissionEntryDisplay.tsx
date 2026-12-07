@@ -1,24 +1,24 @@
-// Module ID: 20479
-// Function ID: 20480
+// Module ID: 20529
+// Function ID: 20530
 // Name: useCommandPermissionEntryDisplay
-// Dependencies: [19, 1071, 21, 20480, 6697, 6799, 6747, 1113, 7640, 7658, 9158, 1188, 5242, 2]
+// Dependencies: [19, 1071, 21, 20530, 6698, 6800, 6748, 1113, 7641, 7659, 9159, 1188, 5242, 2]
 // Exports: useChannelEntryDisplay, useRoleEntryDisplay, useUserEntryDisplay
 
-// Module 20479 (useCommandPermissionEntryDisplay)
+// Module 20529 (useCommandPermissionEntryDisplay)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import TextIcon from "TextIcon" /* 6747 */;
-import useRoleIconProps from "useRoleIconProps" /* 7640 */;
-import RoleIconDefault from "RoleIcon" /* 7658 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20480 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import TextIcon from "TextIcon" /* 6748 */;
+import useRoleIconProps from "useRoleIconProps" /* 7641 */;
+import RoleIconDefault from "RoleIcon" /* 7659 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20530 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ShieldUserIcon2 = tmp(9158);
+const ShieldUserIcon2 = tmp(9159);
 const DEFAULT_ROLE_COLOR_HEX = Constants.DEFAULT_ROLE_COLOR_HEX;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/native/useCommandPermissionEntryDisplay.tsx");
@@ -34,7 +34,7 @@ export function useChannelEntryDisplay(guild, id) {
   if (commandPermissionChannel.isAllChannels) {
     const obj2 = { icon: null, label: intl.string(intl2.t["7YqSGx"]) };
     ({ IconComponent: TextIcon.TextIcon });
-    const Icon = tmp(6799).TableRow.Icon;
+    const Icon = tmp(6800).TableRow.Icon;
     intl = tmp(1113).intl;
     tmp6 = obj2;
   } else {

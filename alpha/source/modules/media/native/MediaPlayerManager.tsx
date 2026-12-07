@@ -1,10 +1,10 @@
-// Module ID: 16333
-// Function ID: 16334
+// Module ID: 16390
+// Function ID: 16391
 // Name: MediaPlayerManager
-// Dependencies: [17, 5034, 7940, 5035, 6113, 5118, 2123, 1071, 5384, 16334, 1082, 3, 560, 1265, 2126, 5363, 572, 1381, 558, 6008, 10801, 2]
+// Dependencies: [17, 5034, 7941, 5035, 6114, 5118, 2123, 1071, 5384, 16391, 1082, 3, 560, 1265, 2126, 5363, 572, 1381, 558, 6009, 10837, 2]
 // Exports: isPlaybackComplete
 
-// Module 16333 (MediaPlayerManager)
+// Module 16390 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,15 +13,15 @@ import Constants2 from "Constants" /* 1082 */;
 import react_native from "react-native" /* 1265 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
 import react_native2 from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import VoicePanelStore from "VoicePanelStore" /* 7940 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16334 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16391 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: 2540,
+    showPip: "arrow_upper_right",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 2543
+    currentlyDisplayedChannelId: "message"
   };
   return obj;
 });
@@ -320,7 +320,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "response" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "santa" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

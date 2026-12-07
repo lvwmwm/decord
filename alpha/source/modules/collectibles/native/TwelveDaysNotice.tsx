@@ -1,19 +1,19 @@
-// Module ID: 17926
-// Function ID: 17927
+// Module ID: 17966
+// Function ID: 17967
 // Name: TwelveDaysNotice
-// Dependencies: [32, 19, 17, 1071, 5032, 21, 5708, 5186, 575, 5019, 8673, 7609, 5714, 1266, 5734, 1091, 1505, 17927, 9643, 6808, 1113, 8797, 5707, 8038, 6883, 2]
+// Dependencies: [32, 19, 17, 1071, 5032, 21, 5709, 5186, 575, 5019, 8674, 7610, 5715, 1266, 5735, 1091, 1505, 17967, 9644, 6809, 1113, 8798, 5708, 8039, 6884, 2]
 // Exports: TwelveDaysHomeNagbar, TwelveDaysIndexNotice
 
-// Module 17926 (TwelveDaysNotice)
+// Module 17966 (TwelveDaysNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import TextVariants from "TextVariants" /* 5708 */;
-import useTrackImpression from "useTrackImpression" /* 5714 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import TextVariants from "TextVariants" /* 5709 */;
+import useTrackImpression from "useTrackImpression" /* 5715 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

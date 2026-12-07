@@ -1,18 +1,18 @@
-// Module ID: 11992
-// Function ID: 11993
+// Module ID: 12029
+// Function ID: 12030
 // Name: contentHandlers
-// Dependencies: [5, 11932, 9005, 7920, 5895, 11993, 11795, 5758, 7636, 5616, 12008, 2124, 11, 5011, 1113, 7642, 5897, 5614, 11026, 2]
+// Dependencies: [5, 11969, 9006, 7921, 5896, 12030, 11832, 5759, 7637, 5617, 12045, 2124, 11, 5011, 1113, 7643, 5898, 5615, 11063, 2]
 
-// Module 11992 (contentHandlers)
+// Module 12029 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11026 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11932 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11063 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11969 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = {
     let roleId;
     let roleName;
     let userId;
-    let obj = parsedUserId(11795);
+    let obj = parsedUserId(11832);
     const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
     ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
     ({ roleId, guildId } = nativeSyntheticEventData);
@@ -64,7 +64,7 @@ let obj = {
         if (null != guildId) {
           const obj3 = { guildId, roleId, channelId };
           const obj7 = ActionSheetActionCreatorsDefault;
-          obj7.openLazy(parsedUserId(2124)(12008, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+          obj7.openLazy(parsedUserId(2124)(12045, dependencyMap.paths), "RoleMembersActionSheet", obj3);
         }
       }
       if ("@everyone" === roleName) {
@@ -72,7 +72,7 @@ let obj = {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj4 = { guildId, roleId: obj6.castGuildIdAsEveryoneGuildRoleId(guildId), channelId };
           ActionSheetActionCreatorsDefault;
-          const tmp12 = parsedUserId(2124)(12008, dependencyMap.paths);
+          const tmp12 = parsedUserId(2124)(12045, dependencyMap.paths);
           obj6 = SnowflakeUtilsDefault;
           openLazy(tmp12, "RoleMembersActionSheet", obj4);
         }

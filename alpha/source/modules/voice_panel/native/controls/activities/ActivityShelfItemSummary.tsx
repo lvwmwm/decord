@@ -1,18 +1,18 @@
-// Module ID: 19918
-// Function ID: 19919
+// Module ID: 19968
+// Function ID: 19969
 // Name: ActivityShelfItemSummary
-// Dependencies: [32, 19, 17, 21, 5186, 575, 5183, 19919, 11824, 1188, 5731, 5707, 1658, 5738, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5183, 19969, 11861, 1188, 5732, 5708, 1658, 5739, 2]
 // Exports: default
 
-// Module 19918 (ActivityShelfItemSummary)
+// Module 19968 (ActivityShelfItemSummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ButtonPill from "ButtonPill" /* 5731 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 11824 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19919 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ButtonPill from "ButtonPill" /* 5732 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 11861 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19969 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -26,7 +26,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const ButtonEllipsis = tmp2(5738);
+const ButtonEllipsis = tmp2(5739);
 function ParticipantsSummary(arg0) {
   let applicationId;
   let channelId;

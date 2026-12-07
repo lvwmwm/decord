@@ -1,24 +1,24 @@
-// Module ID: 18194
-// Function ID: 18195
+// Module ID: 18234
+// Function ID: 18235
 // Name: HappeningNowCardActivitySubtitle
-// Dependencies: [19, 17, 5035, 21, 5186, 504, 5803, 17291, 9185, 5570, 1113, 8826, 10535, 2]
+// Dependencies: [19, 17, 5035, 21, 5186, 504, 5804, 17340, 9186, 5570, 1113, 8827, 10571, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
-// Module 18194 (HappeningNowCardActivitySubtitle)
+// Module 18234 (HappeningNowCardActivitySubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import isStreamingDefault from "isStreaming" /* 8826 */;
-import HappeningNowCard from "HappeningNowCard" /* 17291 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import isStreamingDefault from "isStreaming" /* 8827 */;
+import HappeningNowCard from "HappeningNowCard" /* 17340 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const getChannelA11yLabelDefault = tmp4(9185);
+const getChannelA11yLabelDefault = tmp4(9186);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ cardDetails: { marginTop: 2, flexDirection: "row", alignItems: "center" } });
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
   const obj = voiceState(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(voiceState.channelId));
   useChannelNameDefault(stateFromStores);
-  const HappeningNowCardSubtitle = voiceState(17291).HappeningNowCardSubtitle;
+  const HappeningNowCardSubtitle = voiceState(17340).HappeningNowCardSubtitle;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
     getChannelA11yLabelDefault(obj3);
@@ -82,7 +82,7 @@ export function HappeningNowActivityCardSubtitle(activity) {
         }
         name2 = activity.name;
       } else {
-        if (tmp5(10535)(activity)) {
+        if (tmp5(10571)(activity)) {
           if (null != activity.details) {
             if (null != activity.state) {
               const _HermesInternal = HermesInternal;

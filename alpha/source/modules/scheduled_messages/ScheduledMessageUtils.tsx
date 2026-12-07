@@ -1,10 +1,10 @@
-// Module ID: 9968
-// Function ID: 9969
+// Module ID: 9971
+// Function ID: 9972
 // Name: ScheduledMessageUtils
-// Dependencies: [32, 5118, 1389, 1071, 1391, 9955, 3, 8575, 1407, 1258, 504, 2174, 1113, 11, 2113, 6115, 9969, 1257, 2]
+// Dependencies: [32, 5118, 1389, 1071, 1391, 9958, 3, 8576, 1407, 1258, 504, 2174, 1113, 11, 2113, 6116, 9972, 1257, 2]
 // Exports: canSendScheduledMessagesInChannel, convertServerScheduledMessageCreateArgs, convertServerScheduledMessageSend, getDefaultScheduledTime, getEarliestScheduledTime, getLatestScheduledTime, getMessageForState, getPresetScheduledTimes, getScheduledMessagesLimit, getScheduledTimeError, parseContentAndFlagsForSilentMessage, trackScheduledMessageTimePickerOpened, unparseContentAndFlagsForSilentMessage, useCanSendScheduledMessagesInChannel, useScheduledMessagesLimit
 
-// Module 9968 (ScheduledMessageUtils)
+// Module 9971 (ScheduledMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -15,14 +15,14 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
-import parseContentForSuppressNotificationsDefault from "parseContentForSuppressNotifications" /* 8575 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9969 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import parseContentForSuppressNotificationsDefault from "parseContentForSuppressNotifications" /* 8576 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9972 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9955 */;
+import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9958 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const parseContentForSuppressNotifications = tmp(8575);
+const parseContentForSuppressNotifications = tmp(8576);
 ({ AnalyticEvents: metroRequire, MessageFlags: metroImportDefault, Permissions: metroImportAll } = Constants);
 const PremiumTypes = PremiumConstants.PremiumTypes;
 ({ MAX_SCHEDULE_TIME_AFTER_CREATION_SECONDS: c10, MAX_SCHEDULE_TIME_INTO_FUTURE_SECONDS: unpackModuleId, MAX_SCHEDULED_MESSAGES_PER_USER: closure_12, MAX_SCHEDULED_MESSAGES_PER_USER_WITHOUT_NITRO: map1, MIN_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_14 } = ScheduledMessagesConstants);

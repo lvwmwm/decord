@@ -1,14 +1,14 @@
-// Module ID: 10384
-// Function ID: 10385
+// Module ID: 10420
+// Function ID: 10421
 // Name: createOrReuseGiftOrder
-// Dependencies: [5, 19, 5933, 1391, 1082, 3, 1381, 8658, 10058, 5981, 2174, 4998, 2]
+// Dependencies: [5, 19, 5934, 1391, 1082, 3, 1381, 8659, 10059, 5982, 2174, 4998, 2]
 // Exports: useCreateOrReuseGiftOrder
 
-// Module 10384 (createOrReuseGiftOrder)
+// Module 10420 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PaymentConstants from "PaymentConstants" /* 5933 */;
+import PaymentConstants from "PaymentConstants" /* 5934 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let result = size.fileFinishedImporting("modules/payments/native/utils/createOrR
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
   let mobileStoreFront;
-  let obj = mobileStoreFront(10058);
+  let obj = mobileStoreFront(10059);
   mobileStoreFront = obj.useMobileStoreFront();
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async function(arg0, value) {

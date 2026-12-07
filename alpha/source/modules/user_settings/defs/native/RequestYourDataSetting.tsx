@@ -1,10 +1,10 @@
-// Module ID: 16735
-// Function ID: 16736
+// Module ID: 16784
+// Function ID: 16785
 // Name: RequestYourDataSetting
-// Dependencies: [17, 1389, 8416, 1071, 21, 1260, 7298, 1265, 504, 5101, 16736, 1113, 2174, 11739, 16738, 2]
+// Dependencies: [17, 1389, 8417, 1071, 21, 1260, 7299, 1265, 504, 5101, 16785, 1113, 2174, 11776, 16787, 2]
 // Exports: fetchHarvestStatus, useIsHarvestRequestDisabled
 
-// Module 16735 (RequestYourDataSetting)
+// Module 16784 (RequestYourDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -12,12 +12,12 @@ import intl3 from "intl" /* 1113 */;
 import react_native2 from "react-native" /* 1265 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import _slicedToArray from "_slicedToArray" /* 5101 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7298 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7299 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import module_1260 from "module_1260" /* 1260 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,16 +25,16 @@ const require = globalThis.__r;
 let UserSettingsSections;
 let hasOwnProperty;
 let tmp;
-const HarvesterUtils = tmp(16736);
-const f111953 = () => currentUser.getCurrentUser();
-const f111954 = (harvestRequest) => harvestRequest.harvestRequest;
-const f111955 = (isRequesting) => isRequesting.isRequesting;
+const HarvesterUtils = tmp(16785);
+const f112056 = () => currentUser.getCurrentUser();
+const f112057 = (harvestRequest) => harvestRequest.harvestRequest;
+const f112058 = (isRequesting) => isRequesting.isRequesting;
 function useIsHarvestRequestDisabled() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f111953);
-  const tmp4 = closure_7(f111954, _slicedToArray.shallow);
-  let harvestDisabledResult = closure_7(f111955, _slicedToArray.shallow);
+  const stateFromStores = obj.useStateFromStores(items, f112056);
+  const tmp4 = closure_7(f112057, _slicedToArray.shallow);
+  let harvestDisabledResult = closure_7(f112058, _slicedToArray.shallow);
   let tmp6 = null == stateFromStores;
   if (!tmp6) {
     if (!harvestDisabledResult) {
@@ -92,9 +92,9 @@ let obj = {
     let currentUser;
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f111953);
-    const tmp4 = closure_7(f111954, _slicedToArray.shallow);
-    let harvestDisabledResult = closure_7(f111955, _slicedToArray.shallow);
+    const stateFromStores = obj.useStateFromStores(items, f112056);
+    const tmp4 = closure_7(f112057, _slicedToArray.shallow);
+    let harvestDisabledResult = closure_7(f112058, _slicedToArray.shallow);
     let tmp6 = null == stateFromStores;
     if (!tmp6) {
       if (!harvestDisabledResult) {

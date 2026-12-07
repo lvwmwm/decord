@@ -1,10 +1,10 @@
-// Module ID: 8850
-// Function ID: 8851
+// Module ID: 8851
+// Function ID: 8852
 // Name: MediaSlider
-// Dependencies: [32, 19, 17, 21, 5186, 1381, 8851, 6661, 12, 671, 6557, 1113, 8852, 6808, 7901, 8853, 5707, 8855, 8864, 575, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 1381, 8852, 6662, 12, 671, 6558, 1113, 8853, 6809, 7902, 8854, 5708, 8856, 8865, 575, 2]
 // Exports: default
 
-// Module 8850 (MediaSlider)
+// Module 8851 (MediaSlider)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

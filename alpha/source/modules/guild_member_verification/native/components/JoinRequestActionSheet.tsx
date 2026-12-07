@@ -1,14 +1,14 @@
-// Module ID: 18843
-// Function ID: 18844
+// Module ID: 18888
+// Function ID: 18889
 // Name: JoinRequestActionSheet
-// Dependencies: [19, 17, 5187, 1408, 1389, 1071, 21, 5186, 504, 8732, 8649, 1658, 8806, 5995, 7638, 5698, 575, 1089, 8718, 6600, 5087, 8729, 7595, 1188, 11431, 1113, 5247, 6938, 18844, 7600, 2]
+// Dependencies: [19, 17, 5187, 1408, 1389, 1071, 21, 5186, 504, 8733, 8650, 1658, 8807, 5996, 7639, 5699, 575, 1089, 8719, 6601, 5087, 8730, 7596, 1188, 11468, 1113, 5247, 6939, 18889, 7601, 2]
 
-// Module 18843 (JoinRequestActionSheet)
+// Module 18888 (JoinRequestActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import isChangelogUserDefault from "isChangelogUser" /* 5087 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6600 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6601 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8730 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;

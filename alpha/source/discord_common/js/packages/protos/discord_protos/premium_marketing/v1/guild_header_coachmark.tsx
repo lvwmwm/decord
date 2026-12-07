@@ -1,14 +1,14 @@
-// Module ID: 9589
-// Function ID: 9590
+// Module ID: 9590
+// Function ID: 9591
 // Name: guild_header_coachmark
-// Dependencies: [32, 1198, 9569, 9567, 9566, 9565, 2]
+// Dependencies: [32, 1198, 9570, 9568, 9567, 9566, 2]
 
-// Module 9589 (guild_header_coachmark)
+// Module 9590 (guild_header_coachmark)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9565 */;
-import help_article from "help_article" /* 9566 */;
-import cta_button from "cta_button" /* 9567 */;
-import theme_aware_asset from "theme_aware_asset" /* 9569 */;
+import localized_string from "localized_string" /* 9566 */;
+import help_article from "help_article" /* 9567 */;
+import cta_button from "cta_button" /* 9568 */;
+import theme_aware_asset from "theme_aware_asset" /* 9570 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

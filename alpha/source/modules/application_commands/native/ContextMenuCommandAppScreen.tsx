@@ -1,10 +1,10 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19661
+// Function ID: 19662
 // Name: ContextMenuCommandAppScreen
-// Dependencies: [19, 21, 5186, 575, 7295, 7362, 19615, 7368, 2]
+// Dependencies: [19, 21, 5186, 575, 7296, 7363, 19660, 7369, 2]
 // Exports: default
 
-// Module 19616 (ContextMenuCommandAppScreen)
+// Module 19661 (ContextMenuCommandAppScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

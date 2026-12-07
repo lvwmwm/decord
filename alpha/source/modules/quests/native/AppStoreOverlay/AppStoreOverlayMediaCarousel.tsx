@@ -1,15 +1,15 @@
-// Module ID: 9817
-// Function ID: 9818
+// Module ID: 9818
+// Function ID: 9819
 // Name: AppStoreOverlayMediaCarousel
-// Dependencies: [32, 19, 17, 5187, 1082, 21, 575, 5186, 9818, 9819, 1113, 5903, 504, 8876, 9378, 9665, 9676, 6966, 2]
+// Dependencies: [32, 19, 17, 5187, 1082, 21, 575, 5186, 9819, 9820, 1113, 5904, 504, 8877, 9379, 9666, 9677, 6967, 2]
 // Exports: default
 
-// Module 9817 (AppStoreOverlayMediaCarousel)
+// Module 9818 (AppStoreOverlayMediaCarousel)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import AnalyticsActions from "AnalyticsActions" /* 9665 */;
-import AppStoreOverlayMediaSize from "AppStoreOverlayMediaSize" /* 9818 */;
-import openAppStoreOverlayMediaModal from "openAppStoreOverlayMediaModal" /* 9819 */;
+import AnalyticsActions from "AnalyticsActions" /* 9666 */;
+import AppStoreOverlayMediaSize from "AppStoreOverlayMediaSize" /* 9819 */;
+import openAppStoreOverlayMediaModal from "openAppStoreOverlayMediaModal" /* 9820 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -307,9 +307,9 @@ export default function AppStoreOverlayMediaCarousel(media) {
           if (num5 !== current) {
             const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.MEDIA, scrollingDirection: LEFT, carouselPosition: num5, carouselSize: tmp15 };
             if (num5 > current) {
-              LEFT = tmp12(9676).HorizontalScrollingDirection.RIGHT;
+              LEFT = tmp12(9677).HorizontalScrollingDirection.RIGHT;
             } else {
-              LEFT = tmp12(9676).HorizontalScrollingDirection.LEFT;
+              LEFT = tmp12(9677).HorizontalScrollingDirection.LEFT;
             }
             tmp(obj);
             tmp11.current = num5;

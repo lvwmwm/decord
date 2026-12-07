@@ -1,10 +1,10 @@
-// Module ID: 14497
-// Function ID: 14498
+// Module ID: 14541
+// Function ID: 14542
 // Name: MobileShopButtonCoachmark
-// Dependencies: [19, 5032, 21, 5186, 575, 5903, 1113, 11421, 2]
+// Dependencies: [19, 5032, 21, 5186, 575, 5904, 1113, 11458, 2]
 // Exports: default
 
-// Module 14497 (MobileShopButtonCoachmark)
+// Module 14541 (MobileShopButtonCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

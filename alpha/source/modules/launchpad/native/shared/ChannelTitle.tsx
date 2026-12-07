@@ -1,12 +1,12 @@
-// Module ID: 19383
-// Function ID: 19384
+// Module ID: 19428
+// Function ID: 19429
 // Name: ChannelTitle
-// Dependencies: [19, 6046, 21, 5186, 575, 19379, 5707, 2]
+// Dependencies: [19, 6047, 21, 5186, 575, 19424, 5708, 2]
 
-// Module 19383 (ChannelTitle)
+// Module 19428 (ChannelTitle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

@@ -1,13 +1,13 @@
-// Module ID: 17328
-// Function ID: 17329
+// Module ID: 17377
+// Function ID: 17378
 // Name: DisplayNameStylesRouteSetting
-// Dependencies: [1071, 11739, 1113, 3366, 17329, 2]
+// Dependencies: [1071, 11776, 1113, 3366, 17378, 2]
 
-// Module 17328 (DisplayNameStylesRouteSetting)
+// Module 17377 (DisplayNameStylesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3366 from "module_3366" /* 3366 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

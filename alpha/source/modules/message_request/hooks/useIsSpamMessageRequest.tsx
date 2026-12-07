@@ -1,10 +1,10 @@
-// Module ID: 11589
-// Function ID: 11590
+// Module ID: 11626
+// Function ID: 11627
 // Name: useIsSpamMessageRequest
 // Dependencies: [5378, 504, 2]
 // Exports: useIsSpamMessageRequest
 
-// Module 11589 (useIsSpamMessageRequest)
+// Module 11626 (useIsSpamMessageRequest)
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
 import size from "module_2" /* 2 */;
 

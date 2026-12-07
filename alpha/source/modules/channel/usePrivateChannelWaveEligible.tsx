@@ -1,13 +1,13 @@
-// Module ID: 18151
-// Function ID: 18152
+// Module ID: 18191
+// Function ID: 18192
 // Name: usePrivateChannelWaveEligible
-// Dependencies: [6113, 5128, 5042, 1071, 504, 11, 5008, 2174, 11588, 2]
+// Dependencies: [6114, 5128, 5042, 1071, 504, 11, 5008, 2174, 11625, 2]
 // Exports: usePrivateChannelWaveEligible
 
-// Module 18151 (usePrivateChannelWaveEligible)
+// Module 18191 (usePrivateChannelWaveEligible)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 

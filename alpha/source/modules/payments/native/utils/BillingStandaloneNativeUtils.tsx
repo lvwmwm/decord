@@ -1,15 +1,15 @@
-// Module ID: 10278
-// Function ID: 10279
+// Module ID: 10281
+// Function ID: 10282
 // Name: BillingStandaloneNativeUtils
-// Dependencies: [5933, 1071, 3, 5963, 10279, 1630, 1091, 5895, 2]
+// Dependencies: [5934, 1071, 3, 5964, 10282, 1630, 1091, 5896, 2]
 // Exports: goToStandaloneGuildBoostCheckoutFromMobileApp, goToStandaloneNitroManagementFromMobileApp, goToStandalonePremiumCheckoutFromMobileApp
 
-// Module 10278 (BillingStandaloneNativeUtils)
+// Module 10281 (BillingStandaloneNativeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import PaymentConstants from "PaymentConstants" /* 5933 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5963 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import PaymentConstants from "PaymentConstants" /* 5934 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5964 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

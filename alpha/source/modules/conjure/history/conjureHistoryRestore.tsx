@@ -1,12 +1,12 @@
-// Module ID: 18970
-// Function ID: 18971
+// Module ID: 19015
+// Function ID: 19016
 // Name: conjureHistoryRestore
-// Dependencies: [5, 18971, 18967, 1113, 4338, 2]
+// Dependencies: [5, 19016, 19012, 1113, 4338, 2]
 // Exports: rewindDataAfterVersionRestore
 
-// Module 18970 (conjureHistoryRestore)
-import conjureHistoryRequests from "conjureHistoryRequests" /* 18967 */;
-import conjureDatabaseLock from "conjureDatabaseLock" /* 18971 */;
+// Module 19015 (conjureHistoryRestore)
+import conjureHistoryRequests from "conjureHistoryRequests" /* 19012 */;
+import conjureDatabaseLock from "conjureDatabaseLock" /* 19016 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

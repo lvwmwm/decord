@@ -1,12 +1,12 @@
-// Module ID: 6935
-// Function ID: 6936
+// Module ID: 6936
+// Function ID: 6937
 // Name: NativeTextInput
-// Dependencies: [19, 17, 1501, 1071, 21, 6936, 5716, 5690, 6937, 5247, 5351, 2]
+// Dependencies: [19, 17, 1501, 1071, 21, 6937, 5717, 5691, 6938, 5247, 5351, 2]
 // Exports: NativeTextInput, useKeyboardBlurring
 
-// Module 6935 (NativeTextInput)
+// Module 6936 (NativeTextInput)
 import Constants from "Constants" /* 1071 */;
-import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6937 */;
+import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6938 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
@@ -80,7 +80,7 @@ export const NativeTextInput = function TextInput(ref) {
       setNativeProps(obj);
     }
   }, items1);
-  let obj = ref1(5716);
+  let obj = ref1(5717);
   const mountLayoutEffect = obj.useMountLayoutEffect(() => {
     const current = ref1.current;
     if (current != null) {
@@ -89,7 +89,7 @@ export const NativeTextInput = function TextInput(ref) {
     }
   });
   const items2 = [ref1];
-  const obj2 = ref1(5690);
+  const obj2 = ref1(5691);
   const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   const callback = react.useCallback(() => {
     const current = ref1.current;
@@ -106,7 +106,7 @@ export const NativeTextInput = function TextInput(ref) {
   }
   const obj3 = { ref: tmp6Result4.mergeRefs(ref1, ref) };
   const tmp6Result3 = ref1(5351);
-  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "find", defaultValue: "AnalyticEvents" }));
+  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "text", defaultValue: "pos" }));
   tmp6Result4 = ref1(5351);
   const tmp15 = closure_10(closure_5, obj3);
   let tmp17Result = tmp15;

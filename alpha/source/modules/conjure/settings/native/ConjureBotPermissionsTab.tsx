@@ -1,10 +1,10 @@
-// Module ID: 18950
-// Function ID: 18951
+// Module ID: 18995
+// Function ID: 18996
 // Name: ConjureBotPermissionsTab
-// Dependencies: [19, 17, 21, 5186, 575, 5707, 1113, 4338, 6890, 7653, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5708, 1113, 4338, 6891, 7654, 2]
 // Exports: default
 
-// Module 18950 (ConjureBotPermissionsTab)
+// Module 18995 (ConjureBotPermissionsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
@@ -48,7 +48,7 @@ export default function ConjureBotPermissionsTab(permissions) {
   const tmp4 = canChange;
   const tmp5 = dependencyMap;
   let tmp = closure_5;
-  const Text = canChange(5707).Text;
+  const Text = canChange(5708).Text;
   let intl = canChange(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   const tmp7 = _modDef4338;
@@ -64,7 +64,7 @@ export default function ConjureBotPermissionsTab(permissions) {
   items[0] = tmp3(Text, obj2);
   if (0 === settings.length) {
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(tmp9(4338)["5z/H7v"]) };
-    const Text2 = tmp4(5707).Text;
+    const Text2 = tmp4(5708).Text;
     intl2 = tmp4(1113).intl;
     tmp3Result = tmp3(Text2, obj3);
   } else {
@@ -110,7 +110,7 @@ export default function ConjureBotPermissionsTab(permissions) {
           stringResult1 = stringResult2;
         })
     };
-    const TableRowGroup = tmp4(6890).TableRowGroup;
+    const TableRowGroup = tmp4(6891).TableRowGroup;
     tmp3Result = tmp3(TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
@@ -118,7 +118,7 @@ export default function ConjureBotPermissionsTab(permissions) {
   if (failed) {
     const obj5 = { accessibilityRole: "alert", children: tmp3(Text3, obj6) };
     obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp9(4338)["e/Ront"]) };
-    Text3 = tmp4(5707).Text;
+    Text3 = tmp4(5708).Text;
     intl3 = tmp4(1113).intl;
     tmp3Result2 = tmp3(tmp2, obj5);
   }

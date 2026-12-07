@@ -1,12 +1,12 @@
-// Module ID: 10716
-// Function ID: 10717
+// Module ID: 10752
+// Function ID: 10753
 // Name: useConjureRemixPermissions
-// Dependencies: [5, 32, 19, 2170, 5370, 504, 10717, 7610, 7755, 7797, 2]
+// Dependencies: [5, 32, 19, 2170, 5370, 504, 10753, 7611, 7756, 7798, 2]
 // Exports: default
 
-// Module 10716 (useConjureRemixPermissions)
-import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10717 */;
+// Module 10752 (useConjureRemixPermissions)
+import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10753 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

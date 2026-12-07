@@ -1,15 +1,15 @@
-// Module ID: 17063
-// Function ID: 17064
+// Module ID: 17112
+// Function ID: 17113
 // Name: QuestDockUtils
-// Dependencies: [17, 6051, 17064, 1088, 5718, 2]
+// Dependencies: [17, 6052, 17113, 1088, 5719, 2]
 // Exports: dimensionsLayoutTransition, getQuestDockClosedWidth, getQuestDockCollapsedWidth, getQuestDockExpandedHeightLimits, getQuestDockExpandedWidth, isQuestDockBillableVisible, isSoftDismissed, roundToNearestPixel
 
-// Module 17063 (QuestDockUtils)
+// Module 17112 (QuestDockUtils)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
-import QuestDockConstants from "QuestDockConstants" /* 17064 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestDockConstants from "QuestDockConstants" /* 17113 */;
 import size_mod from "module_2" /* 2 */;
 
 let QUEST_DOCK_COLLAPSED_HEIGHT;

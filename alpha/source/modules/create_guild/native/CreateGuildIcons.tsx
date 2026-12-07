@@ -1,23 +1,23 @@
-// Module ID: 13594
-// Function ID: 13595
+// Module ID: 13638
+// Function ID: 13639
 // Name: CreateGuildIcons
-// Dependencies: [13156, 13160, 13158, 13159, 13161, 13162, 13157, 13595, 13598, 13602, 13606, 13610, 13614, 13618, 2]
+// Dependencies: [13199, 13203, 13201, 13202, 13204, 13205, 13200, 13639, 13642, 13646, 13650, 13654, 13658, 13662, 2]
 
-// Module 13594 (CreateGuildIcons)
-import AssetRegistryDefault from "AssetRegistry" /* 13156 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13157 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13158 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13159 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 13160 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13161 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 13162 */;
-import PencilIllocon from "PencilIllocon" /* 13595 */;
-import ControllerIllocon from "ControllerIllocon" /* 13598 */;
-import HeartIllocon from "HeartIllocon" /* 13602 */;
-import AppleIllocon from "AppleIllocon" /* 13606 */;
-import BookIllocon from "BookIllocon" /* 13610 */;
-import PaintIllocon from "PaintIllocon" /* 13614 */;
-import LeafIllocon from "LeafIllocon" /* 13618 */;
+// Module 13638 (CreateGuildIcons)
+import AssetRegistryDefault from "AssetRegistry" /* 13199 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13200 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13201 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 13202 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 13203 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13204 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 13205 */;
+import PencilIllocon from "PencilIllocon" /* 13639 */;
+import ControllerIllocon from "ControllerIllocon" /* 13642 */;
+import HeartIllocon from "HeartIllocon" /* 13646 */;
+import AppleIllocon from "AppleIllocon" /* 13650 */;
+import BookIllocon from "BookIllocon" /* 13654 */;
+import PaintIllocon from "PaintIllocon" /* 13658 */;
+import LeafIllocon from "LeafIllocon" /* 13662 */;
 import size from "module_2" /* 2 */;
 
 const obj = { CREATE: AssetRegistryDefault, GAMING: AssetRegistryDefault5, FRIENDS: AssetRegistryDefault3, STUDY: AssetRegistryDefault4, CLUBS: AssetRegistryDefault6, CREATORS: AssetRegistryDefault7, LOCAL_COMMUNITY: AssetRegistryDefault2, SCHOOL_CLUB: AssetRegistryDefault6 };

@@ -1,14 +1,14 @@
-// Module ID: 15686
-// Function ID: 15687
+// Module ID: 15742
+// Function ID: 15743
 // Name: UserProfileGameFriendActionSheet
-// Dependencies: [5, 32, 19, 17, 5128, 1071, 21, 5186, 575, 13504, 7652, 6883, 1188, 5707, 15687, 7615, 5802, 7955, 5897, 5616, 7650, 7594, 1113, 2]
+// Dependencies: [5, 32, 19, 17, 5128, 1071, 21, 5186, 575, 13548, 7653, 6884, 1188, 5708, 15743, 7616, 5803, 7956, 5898, 5617, 7651, 7595, 1113, 2]
 // Exports: default
 
-// Module 15686 (UserProfileGameFriendActionSheet)
+// Module 15742 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13504 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13548 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

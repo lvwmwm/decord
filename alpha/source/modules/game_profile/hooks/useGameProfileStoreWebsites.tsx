@@ -1,12 +1,12 @@
-// Module ID: 9338
-// Function ID: 9339
+// Module ID: 9339
+// Function ID: 9340
 // Name: useGameProfileStoreWebsites
-// Dependencies: [19, 9339, 9340, 9342, 9341, 2]
+// Dependencies: [19, 9340, 9341, 9343, 9342, 2]
 // Exports: useGameProfileStoreWebsites
 
-// Module 9338 (useGameProfileStoreWebsites)
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9339 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9341 */;
+// Module 9339 (useGameProfileStoreWebsites)
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9340 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9342 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

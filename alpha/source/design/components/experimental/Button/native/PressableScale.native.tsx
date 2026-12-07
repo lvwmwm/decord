@@ -1,14 +1,14 @@
-// Module ID: 9096
-// Function ID: 9097
+// Module ID: 9097
+// Function ID: 9098
 // Name: PressableScale
-// Dependencies: [109, 19, 17, 21, 1658, 5727, 2]
+// Dependencies: [109, 19, 17, 21, 1658, 5728, 2]
 // Exports: PressableScale
 
-// Module 9096 (PressableScale)
+// Module 9097 (PressableScale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import ButtonHooks from "ButtonHooks" /* 5727 */;
+import ButtonHooks from "ButtonHooks" /* 5728 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

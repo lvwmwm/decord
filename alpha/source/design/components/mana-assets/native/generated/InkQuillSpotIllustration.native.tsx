@@ -1,26 +1,26 @@
-// Module ID: 13659
-// Function ID: 13660
+// Module ID: 13703
+// Function ID: 13704
 // Name: InkQuillSpotIllustration
-// Dependencies: [19, 21, 13660, 13661, 13662, 6899, 5903, 2]
+// Dependencies: [19, 21, 13704, 13705, 13706, 6900, 5904, 2]
 // Exports: InkQuillSpotIllustration
 
-// Module 13659 (InkQuillSpotIllustration)
+// Module 13703 (InkQuillSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6899 */;
-import _modDef13660 from "module_13660" /* 13660 */;
-import _modDef13661 from "module_13661" /* 13661 */;
-import _modDef13662 from "module_13662" /* 13662 */;
+import react_native from "react-native" /* 6900 */;
+import _modDef13704 from "module_13704" /* 13704 */;
+import _modDef13705 from "module_13705" /* 13705 */;
+import _modDef13706 from "module_13706" /* 13706 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13660 };
+let obj2 = { uri: _modDef13704 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13661 };
+let obj3 = { uri: _modDef13705 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13662 };
-({ uri: _modDef13662 });
+obj[3] = { uri: _modDef13706 };
+({ uri: _modDef13706 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/InkQuillSpotIllustration.native.tsx");
 

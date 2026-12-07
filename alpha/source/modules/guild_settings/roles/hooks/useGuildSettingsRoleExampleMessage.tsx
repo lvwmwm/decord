@@ -1,15 +1,15 @@
-// Module ID: 20530
-// Function ID: 20531
+// Module ID: 20580
+// Function ID: 20581
 // Name: useGuildSettingsRoleExampleMessage
-// Dependencies: [19, 1408, 1071, 6115, 11140, 1113, 7796, 11505, 2]
+// Dependencies: [19, 1408, 1071, 6116, 11177, 1113, 7797, 11542, 2]
 // Exports: useGuildSettingsRoleExampleMessage
 
-// Module 20530 (useGuildSettingsRoleExampleMessage)
+// Module 20580 (useGuildSettingsRoleExampleMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7796 */;
-import createMessageDefault from "createMessage" /* 11140 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7797 */;
+import createMessageDefault from "createMessage" /* 11177 */;
 import react from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;

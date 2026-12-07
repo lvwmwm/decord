@@ -1,7 +1,7 @@
 // Module ID: 5400
 // Function ID: 5401
 // Name: RTCConnection
-// Dependencies: [5, 5401, 5411, 5412, 5413, 5414, 502, 5035, 5057, 2136, 5396, 5417, 5492, 1389, 5392, 1071, 5493, 5494, 5398, 5495, 559, 5402, 5422, 1244, 3, 5496, 5497, 5498, 1271, 5500, 5509, 5503, 5510, 1482, 1381, 4996, 1382, 572, 2135, 1407, 5512, 14, 5513, 5514, 5515, 5516, 5517, 5518, 5519, 5520, 5521, 1258, 5192, 5522, 5466, 5523, 5525, 5538, 5534, 5539, 5540, 5541, 2179, 5542, 5544, 5545, 5546, 5419, 5547, 5590, 5591, 5593, 5594, 5595, 5597, 5600, 5602, 5613, 5614, 1113, 551, 5555, 15810, 1253, 2]
+// Dependencies: [5, 5401, 5411, 5412, 5413, 5414, 502, 5035, 5057, 2136, 5396, 5417, 5492, 1389, 5392, 1071, 5493, 5494, 5398, 5495, 559, 5402, 5422, 1244, 3, 5496, 5497, 5498, 1271, 5500, 5509, 5503, 5510, 1482, 1381, 4996, 1382, 572, 2135, 1407, 5512, 14, 5513, 5514, 5515, 5516, 5517, 5518, 5519, 5520, 5521, 1258, 5192, 5522, 5466, 5523, 5525, 5538, 5534, 5539, 5540, 5541, 2179, 5542, 5544, 5545, 5546, 5419, 5547, 5590, 5591, 5594, 5595, 5596, 5598, 5601, 5603, 5614, 5615, 1113, 551, 5555, 15866, 1253, 2]
 
 // Module 5400 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
@@ -37,14 +37,14 @@ import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5545 */;
 import NativeMuteManagerDefault from "NativeMuteManager" /* 5547 */;
 import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5555 */;
 import VoiceDurationDefault from "VoiceDuration" /* 5590 */;
-import AVError from "AVError" /* 5593 */;
-import VideoQuality from "VideoQuality" /* 5595 */;
-import VideoHealthManager from "VideoHealthManager" /* 5597 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5600 */;
-import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5602 */;
-import DaveMessageValidator from "DaveMessageValidator" /* 5613 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15810 */;
+import AVError from "AVError" /* 5594 */;
+import VideoQuality from "VideoQuality" /* 5596 */;
+import VideoHealthManager from "VideoHealthManager" /* 5598 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5601 */;
+import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5603 */;
+import DaveMessageValidator from "DaveMessageValidator" /* 5614 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15866 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5401 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5411 */;
@@ -2980,7 +2980,7 @@ class RTCConnection extends TypedEventEmitter {
             const self2 = this;
             const self3 = this;
             let tmp = windowLength;
-            const videoHealthManager = new tmp8(5597).VideoHealthManager(windowLength, allowedPoorFpsRatio, fpsThreshold, backoffTimeSec);
+            const videoHealthManager = new tmp8(5598).VideoHealthManager(windowLength, allowedPoorFpsRatio, fpsThreshold, backoffTimeSec);
             self._videoHealthManager = videoHealthManager;
           }
           if (null != self._localMediaSinkWantsManager) {

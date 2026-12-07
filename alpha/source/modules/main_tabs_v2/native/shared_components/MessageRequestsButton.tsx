@@ -1,16 +1,16 @@
-// Module ID: 18141
-// Function ID: 18142
+// Module ID: 18181
+// Function ID: 18182
 // Name: MessageRequestsButton
-// Dependencies: [19, 17, 5377, 5378, 21, 5186, 504, 18142, 5721, 1113, 8038, 14563, 10668, 2]
+// Dependencies: [19, 17, 5377, 5378, 21, 5186, 504, 18182, 5722, 1113, 8039, 14607, 10704, 2]
 // Exports: default
 
-// Module 18141 (MessageRequestsButton)
+// Module 18181 (MessageRequestsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10668 */;
-import IconActionButton from "IconActionButton" /* 14563 */;
-import _mod18142 from "module_18142" /* 18142 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10704 */;
+import IconActionButton from "IconActionButton" /* 14607 */;
+import _mod18182 from "module_18182" /* 18182 */;
 import react from "react" /* 19 */;
 import MessageRequestStore from "MessageRequestStore" /* 5377 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
@@ -22,17 +22,17 @@ const IconActionButtonDefault = IconActionButton;
 
 let metroImportAll;
 let metroImportDefault;
-const f114983 = () => messageRequestsCount.getMessageRequestsCount();
-const f114984 = () => spamChannelsCount.getSpamChannelsCount();
+const f115086 = () => messageRequestsCount.getMessageRequestsCount();
+const f115087 = () => spamChannelsCount.getSpamChannelsCount();
 function MessageRequestAnimation(color) {
   color = color.color;
   const ref = react.useRef(null);
   const items = [MessageRequestStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f114983);
+  const stateFromStores = obj.useStateFromStores(items, f115086);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
-  const stateFromStores1 = obj2.useStateFromStores(items1, f114984);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f115087);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (stateFromStores > 0) {
@@ -44,7 +44,7 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18142.MessageRequestLottie, { ref, color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18182.MessageRequestLottie, { ref, color, size: "sm", autoPlay: true });
 }
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -67,11 +67,11 @@ export default function MessageRequestsButton(alternateVariant) {
   const items = [MessageRequestStore];
   const tmp2 = closure_9();
   const obj = get_initialized;
-  const str = obj.useStateFromStores(items, f114983);
+  const str = obj.useStateFromStores(items, f115086);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
   if (0 === str) {
-    if (0 === obj2.useStateFromStores(items1, f114984)) {
+    if (0 === obj2.useStateFromStores(items1, f115087)) {
       return null;
     }
   }
@@ -87,7 +87,7 @@ export default function MessageRequestsButton(alternateVariant) {
     const tmp15 = View;
     if (null != str1) {
       const obj4 = { icon: metroImportDefault(MessageRequestAnimation, {}), variant: "secondary", text: str1, size: "sm", accessibilityLabel: intl3.string(intl4.t.e7GWjQ) };
-      const Button = tmp3(5721).Button;
+      const Button = tmp3(5722).Button;
       intl3 = tmp3(1113).intl;
       const merged1 = Object.assign(merged);
       tmp21 = metroImportDefault(Button, obj4);
@@ -95,7 +95,7 @@ export default function MessageRequestsButton(alternateVariant) {
     } else {
       tmp16 = metroImportDefault;
       const obj5 = { variant: "secondary", size: "sm", icon: metroImportDefault(MessageRequestAnimation, {}), accessibilityLabel: intl2.string(intl4.t.e7GWjQ) };
-      const IconButton = tmp3(8038).IconButton;
+      const IconButton = tmp3(8039).IconButton;
       intl2 = tmp3(1113).intl;
       const merged2 = Object.assign(merged);
       tmp21 = metroImportDefault(IconButton, obj5);

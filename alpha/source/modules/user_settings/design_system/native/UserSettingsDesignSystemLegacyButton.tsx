@@ -1,16 +1,16 @@
-// Module ID: 17797
-// Function ID: 17798
+// Module ID: 17846
+// Function ID: 17847
 // Name: UserSettingsDesignSystemLegacyButton
-// Dependencies: [19, 17, 21, 1188, 5707, 5721, 5186, 575, 5706, 8182, 2]
+// Dependencies: [19, 17, 21, 1188, 5708, 5722, 5186, 575, 5707, 8183, 2]
 // Exports: default
 
-// Module 17797 (UserSettingsDesignSystemLegacyButton)
+// Module 17846 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import _mod8182 from "module_8182" /* 8182 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import _mod8183 from "module_8183" /* 8183 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -43,7 +43,7 @@ function ComparisonRow(entry) {
   const tmp9 = hasItem && tmp.darkBg;
   items[1] = tmp9;
   let str = "text-muted";
-  const Text = tmp4(5707).Text;
+  const Text = tmp4(5708).Text;
   if (hasItem) {
     str = "text-default";
   }
@@ -326,7 +326,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_8, obj, index);
       })
     };
-    const FormSection = _mod8182.FormSection;
+    const FormSection = _mod8183.FormSection;
     return closure_1_5(FormSection, obj, "cmp-" + tmp);
   });
   const obj4 = { spacing: 4, style: tmp.header, children: items2 };
@@ -345,7 +345,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_9, obj, index);
       })
     };
-    const FormSection = _mod8182.FormSection;
+    const FormSection = _mod8183.FormSection;
     return closure_1_5(FormSection, obj, tmp);
   });
   return React3(React2, obj2);

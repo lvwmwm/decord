@@ -1,18 +1,18 @@
-// Module ID: 18391
-// Function ID: 18392
+// Module ID: 18433
+// Function ID: 18434
 // Name: GuildUpsellList
-// Dependencies: [5, 32, 19, 17, 17628, 21, 5186, 575, 5714, 1266, 1506, 504, 7609, 7636, 18392, 7569, 2]
+// Dependencies: [5, 32, 19, 17, 17677, 21, 5186, 575, 5715, 1266, 1506, 504, 7610, 7637, 18434, 7570, 2]
 // Exports: GuildUpsellList
 
-// Module 18391 (GuildUpsellList)
+// Module 18433 (GuildUpsellList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18392 */;
+import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18434 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17628 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17677 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
-// Module ID: 15206
-// Function ID: 15207
+// Module ID: 15250
+// Function ID: 15251
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13268, 15207, 5039, 5035, 5118, 1389, 1071, 8950, 8951, 21, 5186, 575, 1113, 504, 15208, 15209, 8952, 15210, 15211, 1258, 8974, 5747, 1381, 8938, 9914, 14616, 2124, 5629, 15212, 15213, 6834, 9011, 6808, 15214, 1188, 1630, 13725, 7351, 15217, 2]
+// Dependencies: [5, 32, 19, 17, 13312, 15251, 5039, 5035, 5118, 1389, 1071, 8951, 8952, 21, 5186, 575, 1113, 504, 15252, 15253, 8953, 15254, 15255, 1258, 8975, 5748, 1381, 8939, 9915, 14660, 2124, 5630, 15256, 15257, 6835, 9012, 6809, 15258, 1188, 1630, 13769, 7352, 15261, 2]
 // Exports: default
 
-// Module 15206 (ShareScreen)
+// Module 15250 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6808 */;
-import ForwardConstants from "ForwardConstants" /* 8950 */;
-import UserRowConstants from "UserRowConstants" /* 8951 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15212 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15213 */;
+import Pressables from "Pressables" /* 6809 */;
+import ForwardConstants from "ForwardConstants" /* 8951 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15256 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15257 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13268 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15207 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15251 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

@@ -1,32 +1,31 @@
-// Module ID: 18798
-// Function ID: 18799
+// Module ID: 18843
+// Function ID: 18844
 // Name: UnavailableNotice
-// Dependencies: [19, 17, 21, 5186, 575, 5903, 18356, 5707, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 18396, 5708, 2]
 // Exports: default
 
-// Module 18798 (UnavailableNotice)
+// Module 18843 (UnavailableNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18356 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18396 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
+let c3;
 let closure_4;
-let hasOwnProperty;
 let obj2;
 let obj3;
 const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
+({ jsx: c3, jsxs: closure_4 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, brightTitle: obj3, unavailableContainer: { justifyContent: "center" }, unavailableInfo: { alignItems: "center", justifyContent: "center" }, unavailableDescription: { marginTop: 8, marginHorizontal: 16, textAlign: "center" }, joinCtaTitle: { alignSelf: "center", marginTop: 16, paddingHorizontal: 24, textAlign: "center" } };
 obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 createStyles = createStyles.createStyles;
 obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
-let closure_6 = createStyles(obj);
+let closure_5 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/UnavailableNotice.tsx");
 
 export default function UnavailableNotice(brightTitle) {
@@ -38,23 +37,21 @@ export default function UnavailableNotice(brightTitle) {
   let tmp4;
   brightTitle = brightTitle.brightTitle;
   ({ title, description } = brightTitle);
-  const tmp = closure_6();
+  const tmp = closure_5();
   const obj = { style: items, children: tmp4(View, obj2) };
   items = [, ];
   ({ container: arr[0], unavailableContainer: arr[1] } = tmp);
   obj2 = { style: tmp.unavailableInfo, children: items1 };
-  const obj3 = { source: AssetRegistryDefault };
-  const tmp6 = FastImageDefault;
-  items1 = [React3(tmp6, obj3), , ];
+  items1 = [_false(PremiumRoleUnavailableImage.PremiumRoleUnavailableImage, {}), , ];
   const items2 = [tmp.joinCtaTitle, ];
   const Text = Text_Text.Text;
-  tmp4 = hasOwnProperty;
+  tmp4 = React3;
   if (brightTitle) {
     brightTitle = tmp.brightTitle;
   }
   items2[1] = brightTitle;
-  items1[1] = React3(Text, { variant: "heading-lg/semibold", color: "text-default", style: items2, children: title });
-  const obj4 = { style: tmp.unavailableDescription, variant: "body-sm/medium", color: "text-default", children: description };
-  items1[2] = React3(Text_Text.Text, obj4);
-  return React3(View, obj);
+  items1[1] = _false(Text, { variant: "heading-lg/semibold", color: "text-default", style: items2, children: title });
+  const obj3 = { style: tmp.unavailableDescription, variant: "body-sm/medium", color: "text-default", children: description };
+  items1[2] = _false(Text_Text.Text, obj3);
+  return _false(View, obj);
 };

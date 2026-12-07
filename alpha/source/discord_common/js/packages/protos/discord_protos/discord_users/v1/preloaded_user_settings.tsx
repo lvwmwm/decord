@@ -3883,7 +3883,7 @@ const notificationSettingsType = new NotificationSettings$Type();
 const MessageType20 = _mod1198.MessageType;
 class PrivacySettings$Type extends MessageType20 {
   constructor() {
-    let items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ];
+    let items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ];
     const obj = {
       no: 1,
       name: "allow_activity_party_privacy_friends",
@@ -4107,16 +4107,24 @@ class PrivacySettings$Type extends MessageType20 {
         return items;
       }
     };
-    const obj2 = { no: 35, name: "swp_message_promotion_opted_out", kind: "message", T };
+    items[32] = {
+      no: 35,
+      name: "swp_message_promotion_opted_out",
+      kind: "message",
+      T() {
+        return require("wrappers").BoolValue;
+      }
+    };
+    const obj2 = { no: 36, name: "personal_access_opted_out", kind: "message", T };
     class T {
       constructor() {
         return require("wrappers").BoolValue;
       }
     }
-    items[32] = obj2;
-    items[33] = {
-      no: 36,
-      name: "personal_access_opted_out",
+    items[33] = obj2;
+    items[34] = {
+      no: 37,
+      name: "dm_friends_only",
       kind: "message",
       T() {
         return require("wrappers").BoolValue;
@@ -4422,6 +4430,14 @@ class PrivacySettings$Type extends MessageType20 {
       const tagResult33 = tag.tag(36, _mod1198.WireType.LengthDelimited);
       const result12 = internalBinaryWrite22(personalAccessOptedOut, tagResult33.fork(), writeUnknownFields);
       const joined26 = result12.join();
+    }
+    if (allowActivityPartyPrivacyFriends.dmFriendsOnly) {
+      const BoolValue21 = wrappers.BoolValue;
+      internalBinaryWrite23 = BoolValue21.internalBinaryWrite;
+      const dmFriendsOnly = allowActivityPartyPrivacyFriends.dmFriendsOnly;
+      const tagResult34 = tag.tag(37, _mod1198.WireType.LengthDelimited);
+      const result13 = internalBinaryWrite23(dmFriendsOnly, tagResult34.fork(), writeUnknownFields);
+      const joined27 = result13.join();
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {

@@ -1,14 +1,54 @@
 // Module ID: 16105
 // Function ID: 16106
-// Dependencies: [16089, 16106]
+// Dependencies: [16106, 16107, 16109, 1160, 16111, 16110]
+// Exports: getCanonicalLocales
 
 // Module 16105
-import _mod16089 from "module_16089" /* 16089 */;
-import _mod16106 from "module_16106" /* 16106 */;
+import emitUnicodeLanguageId from "emitUnicodeLanguageId" /* 16106 */;
+import canonicalizeUnicodeLanguageId from "canonicalizeUnicodeLanguageId" /* 16107 */;
+import likelySubtags from "likelySubtags" /* 16110 */;
+import _mod16111 from "module_16111" /* 16111 */;
+import module_1160_mod from "module_1160" /* 1160 */;
 
-let closure_2 = _mod16089({}.hasOwnProperty);
-const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
-  return closure_2(_mod16106(arg0), arg1);
-});
+const require = globalThis.__r;
 
-export default tmp;
+let module_1160 = module_1160_mod;
+module_1160.__exportStar(emitUnicodeLanguageId, exports);
+module_1160 = module_1160_mod;
+module_1160.__exportStar(_mod16111, exports);
+module_1160 = module_1160_mod;
+module_1160.__exportStar(likelySubtags, exports);
+
+export function getCanonicalLocales(items) {
+  if (undefined === items) {
+    items = [];
+  } else {
+    let arr3 = items;
+    if (typeof items === "string") {
+      const items1 = [items];
+      arr3 = items1;
+    }
+    const items2 = [];
+    let num3 = 0;
+    items = items2;
+    if (0 < arr3.length) {
+      do {
+        let tmp = arr3[num3];
+        let emitUnicodeLocaleId = emitUnicodeLanguageId.emitUnicodeLocaleId;
+        let emitUnicodeLocaleIdResult = emitUnicodeLocaleId(canonicalizeUnicodeLanguageId.CanonicalizeUnicodeLocaleId(require("SEPARATOR").parseUnicodeLocaleId(tmp)));
+        if (items2.indexOf(emitUnicodeLocaleIdResult) < 0) {
+          let arr = items2.push(emitUnicodeLocaleIdResult);
+        }
+        num3 = num3 + 1;
+        items = items2;
+      } while (num3 < arr3.length);
+    }
+  }
+  return items;
+}
+export const isStructurallyValidLanguageTag = require("SEPARATOR").isStructurallyValidLanguageTag;
+export const isUnicodeLanguageSubtag = require("SEPARATOR").isUnicodeLanguageSubtag;
+export const isUnicodeRegionSubtag = require("SEPARATOR").isUnicodeRegionSubtag;
+export const isUnicodeScriptSubtag = require("SEPARATOR").isUnicodeScriptSubtag;
+export const parseUnicodeLanguageId = require("SEPARATOR").parseUnicodeLanguageId;
+export const parseUnicodeLocaleId = require("SEPARATOR").parseUnicodeLocaleId;

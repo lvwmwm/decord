@@ -1,10 +1,10 @@
-// Module ID: 5794
-// Function ID: 5795
+// Module ID: 5795
+// Function ID: 5796
 // Name: ChannelUtils
-// Dependencies: [5039, 5035, 5116, 5118, 5089, 5397, 1071, 1391, 5123, 1083, 2122, 5795, 5796, 1113, 5242, 5797, 11, 2, 5831]
+// Dependencies: [5039, 5035, 5116, 5118, 5089, 5397, 1071, 1391, 5123, 1083, 2122, 5796, 5797, 1113, 5242, 5798, 11, 2, 5832]
 // Exports: channelTypeString, computeSummarizedVoiceStates, computeSummarizedVoiceUsers, denyChannelAccessForNonPaidUsers, getBitrateLimit, getChannelAnalyticsPage, getChannelLinkToCopy, getChannelPermalink, getChannelThreadPermalink, getMentionIconType, getPrivateChannelUserTagsString, isAnyVoiceStateStage, isChannelFull, permissionOverwriteForRole, permissionOverwriteForUser, permissionOverwritesForAnnouncement, permissionOverwritesForRoles, previousTextChannelRouteForGuild
 
-// Module 5794 (ChannelUtils)
+// Module 5795 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl14 from "intl" /* 1113 */;
@@ -12,10 +12,10 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Server from "Server" /* 2122 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import ChannelListUtils from "ChannelListUtils" /* 5795 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5797 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5831 */;
+import ChannelListUtils from "ChannelListUtils" /* 5796 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5798 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5832 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;

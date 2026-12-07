@@ -1,10 +1,10 @@
-// Module ID: 15578
-// Function ID: 15579
+// Module ID: 15634
+// Function ID: 15635
 // Name: useUserProfileOverscrollStyles
 // Dependencies: [32, 19, 5187, 1499, 504, 1658, 1711, 2]
 // Exports: default
 
-// Module 15578 (useUserProfileOverscrollStyles)
+// Module 15634 (useUserProfileOverscrollStyles)
 import get_initialized from "get initialized" /* 504 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;

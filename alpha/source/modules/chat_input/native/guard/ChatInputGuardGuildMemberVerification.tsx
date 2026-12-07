@@ -1,26 +1,26 @@
-// Module ID: 13324
-// Function ID: 13325
+// Module ID: 13368
+// Function ID: 13369
 // Name: ChatInputGuardGuildMemberVerification
-// Dependencies: [19, 5187, 12829, 1071, 21, 5186, 6602, 5222, 13325, 1113, 5567, 6585, 13326, 6883, 6627, 504, 13316, 5903, 6587, 13327, 2]
+// Dependencies: [19, 5187, 12873, 1071, 21, 5186, 6603, 5222, 13369, 1113, 5567, 6586, 13370, 6884, 6628, 504, 13360, 5904, 6588, 13371, 2]
 
-// Module 13324 (ChatInputGuardGuildMemberVerification)
+// Module 13368 (ChatInputGuardGuildMemberVerification)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
-import ChatInputConstants from "ChatInputConstants" /* 12829 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13316 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13325 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13326 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6586 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6628 */;
+import ChatInputConstants from "ChatInputConstants" /* 12873 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13360 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13369 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13370 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp15;
-const LottieAnimationViewDefault = tmp15(6587);
+const LottieAnimationViewDefault = tmp15(6588);
 const TextAreaCta = ChatInputConstants.TextAreaCta;
 const AnalyticEvents = Constants.AnalyticEvents;
 const jsx = Fragment.jsx;
@@ -34,7 +34,7 @@ const memoResult = react.memo(function ChatInputGuardGuildMemberVerification(gui
   guildId = guildId.guildId;
   const tmp = closure_7();
   const tmp2 = guildId;
-  let obj = guildId(6602);
+  let obj = guildId(6603);
   const currentUserGuildJoinRequest = obj.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
@@ -56,7 +56,7 @@ const memoResult = react.memo(function ChatInputGuardGuildMemberVerification(gui
     }
   } else if (tmp2(5222).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
     tmp8 = AssetRegistryDefault2;
-    tmp7 = jsx(tmp2(6883).XSmallIcon, {});
+    tmp7 = jsx(tmp2(6884).XSmallIcon, {});
     const intl2 = tmp2(1113).intl;
     class I {
       constructor() {

@@ -1,13 +1,13 @@
-// Module ID: 13786
-// Function ID: 13787
+// Module ID: 13830
+// Function ID: 13831
 // Name: UsersLegendList
-// Dependencies: [32, 19, 17, 21, 5186, 6938, 1658, 1711, 1499, 7377, 13787, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 6939, 1658, 1711, 1499, 7378, 13831, 2]
 
-// Module 13786 (UsersLegendList)
+// Module 13830 (UsersLegendList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import BottomSheetModal from "BottomSheetModal" /* 6938 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7377 */;
+import BottomSheetModal from "BottomSheetModal" /* 6939 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7378 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;

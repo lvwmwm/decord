@@ -1,16 +1,16 @@
-// Module ID: 18913
-// Function ID: 18914
+// Module ID: 18958
+// Function ID: 18959
 // Name: conjureSettingsRequest
-// Dependencies: [15040, 2]
+// Dependencies: [15084, 2]
 // Exports: conjureSettingsRequestEntry, conjureSettingsRequestKeys, conjureSettingsRequestMissingKeys, conjureSettingsRequestNamedKeys, conjureSettingsRequestNeeded, conjureSettingsRequestPresentation, conjureSettingsRequestSections
 
-// Module 18913 (conjureSettingsRequest)
-import conjureSettingValues from "conjureSettingValues" /* 15040 */;
+// Module 18958 (conjureSettingsRequest)
+import conjureSettingValues from "conjureSettingValues" /* 15084 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f117370 = (item) => {
+const f117466 = (item) => {
   let obj2;
   closure_0 = item;
   const schema = closure_0.schema;
@@ -27,7 +27,7 @@ const f117370 = (item) => {
     if ("secret" !== type) {
       tmp5 = null;
       if (null != found) {
-        const obj = { kind: "value", filled: null != obj2.conjureSettingAnyStoredValue(tmp, found), def: found };
+        const obj = { kind: "value", filled: null != obj2.conjureSettingFilledValue(tmp, found), def: found };
         tmp5 = obj;
         obj2 = closure_0(dependencyMap[0]);
       }
@@ -45,11 +45,7 @@ const f117370 = (item) => {
   tmp5 = { kind: "secret", filled: true === set, def: found };
 };
 function conjureSettingsEntryRequired(kind) {
-  let tmp = "secret" === kind.kind;
-  if (!tmp) {
-    tmp = true === kind.def.required && true !== kind.def.per_server;
-  }
-  return tmp;
+  return "secret" === kind.kind || true === kind.def.required;
 }
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsRequest.tsx");
 
@@ -69,7 +65,7 @@ export function conjureSettingsRequestEntry(key, schema) {
     if ("secret" !== type) {
       tmp4 = null;
       if (null != found) {
-        const obj = { kind: "value", filled: null != obj2.conjureSettingAnyStoredValue(schema, found), def: found };
+        const obj = { kind: "value", filled: null != obj2.conjureSettingFilledValue(schema, found), def: found };
         tmp4 = obj;
         obj2 = conjureSettingValues;
       }
@@ -100,7 +96,7 @@ export function conjureSettingsRequestSections(found1, stateFromStores) {
       if ("secret" !== type) {
         tmp5 = null;
         if (null != found) {
-          const obj = { kind: "value", filled: null != obj2.conjureSettingAnyStoredValue(tmp, found), def: found };
+          const obj = { kind: "value", filled: null != obj2.conjureSettingFilledValue(tmp, found), def: found };
           tmp5 = obj;
           obj2 = conjureSettingValues;
         }
@@ -134,7 +130,7 @@ export function conjureSettingsRequestSections(found1, stateFromStores) {
       if ("secret" !== type) {
         tmp5 = null;
         if (null != found) {
-          const obj = { kind: "value", filled: null != obj2.conjureSettingAnyStoredValue(tmp, found), def: found };
+          const obj = { kind: "value", filled: null != obj2.conjureSettingFilledValue(tmp, found), def: found };
           tmp5 = obj;
           obj2 = conjureSettingValues;
         }
@@ -196,7 +192,7 @@ export function conjureSettingsRequestPresentation(request2, settings) {
         if ("secret" !== type) {
           items = null;
           if (null != found) {
-            const obj = { kind: "value", filled: null != obj2.conjureSettingAnyStoredValue(tmp, found), def: found };
+            const obj = { kind: "value", filled: null != obj2.conjureSettingFilledValue(tmp, found), def: found };
             items = obj;
             obj2 = conjureSettingValues;
           }
@@ -237,7 +233,7 @@ export function conjureSettingsRequestMissingKeys(items, arg1) {
     const _Set1 = new _Set(keys);
     const items1 = [];
     HermesBuiltin.arraySpread(items1, _Set1, 0);
-    items = items1.filter(f117370);
+    items = items1.filter(f117466);
   }
   return items;
 }
@@ -275,7 +271,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
         if ("secret" !== type) {
           items = null;
           if (null != found) {
-            const obj = { kind: "value", filled: null != obj2.conjureSettingAnyStoredValue(tmp, found), def: found };
+            const obj = { kind: "value", filled: null != obj2.conjureSettingFilledValue(tmp, found), def: found };
             items = obj;
             obj2 = conjureSettingValues;
           }
@@ -311,7 +307,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
           const _Set1 = new _Set(keys1);
           const items2 = [];
           HermesBuiltin.arraySpread(items2, _Set1, 0);
-          items1 = items2.filter(f117370);
+          items1 = items2.filter(f117466);
         }
         num3 = 0;
         if (0 !== items1.length) {

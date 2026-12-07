@@ -1,12 +1,12 @@
-// Module ID: 20758
-// Function ID: 20759
+// Module ID: 20808
+// Function ID: 20809
 // Name: InappropriateConversationsManager
-// Dependencies: [10818, 5488, 7562, 2]
+// Dependencies: [10854, 5488, 7563, 2]
 
-// Module 20758 (InappropriateConversationsManager)
+// Module 20808 (InappropriateConversationsManager)
 import clampDefault from "clamp" /* 5488 */;
-import SoundUtils from "SoundUtils" /* 10818 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import SoundUtils from "SoundUtils" /* 10854 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 function fadeIn() {

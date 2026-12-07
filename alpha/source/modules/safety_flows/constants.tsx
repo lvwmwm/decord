@@ -1,9 +1,9 @@
-// Module ID: 20308
-// Function ID: 20309
+// Module ID: 20358
+// Function ID: 20359
 // Name: constants
 // Dependencies: [2]
 
-// Module 20308 (constants)
+// Module 20358 (constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_flows/constants.tsx");

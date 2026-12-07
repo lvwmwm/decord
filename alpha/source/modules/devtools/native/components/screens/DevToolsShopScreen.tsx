@@ -1,24 +1,24 @@
-// Module ID: 17736
-// Function ID: 17737
+// Module ID: 17785
+// Function ID: 17786
 // Name: DevToolsShopScreen
-// Dependencies: [19, 17, 5710, 21, 5186, 575, 7295, 504, 17624, 5019, 5706, 6890, 6799, 7654, 17709, 7653, 2]
+// Dependencies: [19, 17, 5711, 21, 5186, 575, 7296, 504, 17673, 5019, 5707, 6891, 6800, 7655, 17758, 7654, 2]
 // Exports: default
 
-// Module 17736 (DevToolsShopScreen)
+// Module 17785 (DevToolsShopScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import TableRow5 from "TableRow" /* 6799 */;
-import TableRowGroup2 from "TableRowGroup" /* 6890 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
-import TableSwitchRow from "TableSwitchRow" /* 7653 */;
-import FormSwitch from "FormSwitch" /* 7654 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17624 */;
-import DevSettingsActions from "DevSettingsActions" /* 17709 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import TableRow5 from "TableRow" /* 6800 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
+import TableSwitchRow from "TableSwitchRow" /* 7654 */;
+import FormSwitch from "FormSwitch" /* 7655 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17673 */;
+import DevSettingsActions from "DevSettingsActions" /* 17758 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

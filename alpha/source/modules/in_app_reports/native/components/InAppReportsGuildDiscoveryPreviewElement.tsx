@@ -1,18 +1,18 @@
-// Module ID: 14960
-// Function ID: 14961
+// Module ID: 15004
+// Function ID: 15005
 // Name: InAppReportsGuildDiscoveryPreviewElement
-// Dependencies: [19, 17, 5187, 21, 5186, 575, 504, 5183, 5707, 1113, 6650, 5049, 2]
+// Dependencies: [19, 17, 5187, 21, 5186, 575, 504, 5183, 5708, 1113, 6651, 5049, 2]
 // Exports: default
 
-// Module 14960 (InAppReportsGuildDiscoveryPreviewElement)
+// Module 15004 (InAppReportsGuildDiscoveryPreviewElement)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;

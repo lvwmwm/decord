@@ -1,19 +1,19 @@
-// Module ID: 20053
-// Function ID: 20054
+// Module ID: 20103
+// Function ID: 20104
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1389, 21, 5186, 575, 6644, 1633, 20054, 504, 1658, 5733, 1113, 2874, 7982, 5903, 20055, 5345, 5707, 7311, 20056, 5855, 20052, 5701, 12007, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5186, 575, 6645, 1633, 20104, 504, 1658, 5734, 1113, 2874, 7983, 5904, 20105, 5345, 5708, 7312, 20106, 5856, 20102, 5702, 12044, 2]
 // Exports: default
 
-// Module 20053 (RestrictedHoursModal)
+// Module 20103 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5701 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20052 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20056 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5702 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5856 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20102 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20106 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

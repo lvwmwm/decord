@@ -1,13 +1,13 @@
-// Module ID: 7839
-// Function ID: 7840
+// Module ID: 7840
+// Function ID: 7841
 // Name: Utils
-// Dependencies: [1071, 7840, 1113, 6779, 2]
+// Dependencies: [1071, 7841, 1113, 6780, 2]
 // Exports: getApplicationDetailsText, isContentClassificationRestricted
 
-// Module 7839 (Utils)
+// Module 7840 (Utils)
 import Constants from "Constants" /* 1071 */;
-import utils from "utils" /* 6779 */;
-import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 7840 */;
+import utils from "utils" /* 6780 */;
+import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 7841 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

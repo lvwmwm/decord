@@ -1,13 +1,13 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19075
+// Function ID: 19076
 // Name: useConjureSpendLimitNotice
-// Dependencies: [7813, 504, 2194, 1113, 4338, 2]
+// Dependencies: [7814, 504, 2194, 1113, 4338, 2]
 // Exports: default
 
-// Module 19030 (useConjureSpendLimitNotice)
+// Module 19075 (useConjureSpendLimitNotice)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7813 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7814 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

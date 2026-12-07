@@ -1,16 +1,16 @@
-// Module ID: 12713
-// Function ID: 12714
+// Module ID: 12757
+// Function ID: 12758
 // Name: CheckpointIntroScreen
-// Dependencies: [32, 19, 17, 5187, 6118, 21, 575, 5186, 1633, 12714, 504, 1658, 5733, 12715, 1499, 12716, 12718, 12717, 1113, 3558, 2]
+// Dependencies: [32, 19, 17, 5187, 6119, 21, 575, 5186, 1633, 12758, 504, 1658, 5734, 12759, 1499, 12760, 12762, 12761, 1113, 3558, 2]
 // Exports: default
 
-// Module 12713 (CheckpointIntroScreen)
+// Module 12757 (CheckpointIntroScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -62,7 +62,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp18;
   let tmp19;
   let useReducedMotion;
-  const f103537 = () => useReducedMotion.useReducedMotion;
+  const f103651 = () => useReducedMotion.useReducedMotion;
   const _require = onCharacterBottomInsetChange.onCharacterBottomInsetChange;
   let landscapeContainer;
   let ref;
@@ -78,8 +78,8 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   const tmp8 = landscapeContainer(ref[9])();
   let obj = require("get initialized");
   let items = [AccessibilityStore];
-  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f103537));
-  _slicedToArray(react.useState(obj.useStateFromStores(items, f103537)), 2);
+  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f103651));
+  _slicedToArray(react.useState(obj.useStateFromStores(items, f103651)), 2);
   const effect = react.useEffect(() => {
     const timeout = setTimeout(() => closure_1_3(true), closure_1_9);
     return () => clearTimeout(closure_0);

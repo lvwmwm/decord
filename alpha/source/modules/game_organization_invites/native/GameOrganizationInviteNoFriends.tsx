@@ -1,17 +1,17 @@
-// Module ID: 15284
-// Function ID: 15285
+// Module ID: 15328
+// Function ID: 15329
 // Name: GameOrganizationInviteNoFriends
-// Dependencies: [19, 21, 5186, 575, 5616, 5363, 5706, 5707, 1113, 2678, 5721, 2]
+// Dependencies: [19, 21, 5186, 575, 5617, 5363, 5707, 5708, 1113, 2678, 5722, 2]
 // Exports: default
 
-// Module 15284 (GameOrganizationInviteNoFriends)
+// Module 15328 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2678 from "module_2678" /* 2678 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -64,7 +64,7 @@ export default function GameOrganizationInviteNoFriends(displayNoun) {
   items[1] = _false(Text, obj4);
   items1 = [React3(Stack2, obj2), ];
   const obj5 = { text: intl3.string(_modDef2678.kdLF2T), onPress: handleAddFriends };
-  const Button = tmp3(5721).Button;
+  const Button = tmp3(5722).Button;
   intl3 = tmp3(1113).intl;
   items1[1] = _false(Button, obj5);
   return React3(Stack, obj);

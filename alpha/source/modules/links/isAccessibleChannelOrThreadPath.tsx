@@ -1,10 +1,10 @@
-// Module ID: 7677
-// Function ID: 7678
+// Module ID: 7678
+// Function ID: 7679
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5375, 5035, 5092, 5057, 1071, 5042, 7678, 7680, 7689, 7692, 7702, 7704, 7705, 7710, 7712, 7713, 7714, 10548, 1257, 10705, 7952, 15057, 2]
+// Dependencies: [5, 5375, 5035, 5092, 5057, 1071, 5042, 7679, 7681, 7690, 7693, 7703, 7705, 7706, 7711, 7713, 7714, 7715, 10584, 1257, 10741, 7953, 15101, 2]
 // Exports: default
 
-// Module 7677 (isAccessibleChannelOrThreadPath)
+// Module 7678 (isAccessibleChannelOrThreadPath)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildOnboardingStore from "GuildOnboardingStore" /* 5375 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

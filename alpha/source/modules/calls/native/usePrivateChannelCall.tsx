@@ -1,12 +1,12 @@
-// Module ID: 15801
-// Function ID: 15802
+// Module ID: 15857
+// Function ID: 15858
 // Name: usePrivateChannelCall
-// Dependencies: [5, 19, 5035, 504, 1113, 10513, 7952, 2]
+// Dependencies: [5, 19, 5035, 504, 1113, 10549, 7953, 2]
 // Exports: default
 
-// Module 15801 (usePrivateChannelCall)
+// Module 15857 (usePrivateChannelCall)
 import intl3 from "intl" /* 1113 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10513 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10549 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

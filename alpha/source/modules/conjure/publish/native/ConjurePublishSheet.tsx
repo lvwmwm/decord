@@ -1,19 +1,19 @@
-// Module ID: 18876
-// Function ID: 18877
+// Module ID: 18921
+// Function ID: 18922
 // Name: ConjurePublishSheet
-// Dependencies: [5, 19, 17, 5370, 21, 5186, 575, 5616, 18875, 10731, 504, 8800, 18877, 5701, 7598, 5898, 1113, 4338, 18885, 7650, 7567, 5721, 18886, 6650, 1188, 5707, 2]
+// Dependencies: [5, 19, 17, 5370, 21, 5186, 575, 5617, 18920, 10767, 504, 8801, 18922, 5702, 7599, 5899, 1113, 4338, 18930, 7651, 7568, 5722, 18931, 6651, 1188, 5708, 2]
 // Exports: default
 
-// Module 18876 (ConjurePublishSheet)
+// Module 18921 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10731 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 18875 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10767 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 18920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
@@ -396,9 +396,9 @@ function PublishDestination(destination) {
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4338.XHjO6t) };
-  const Text = tmp8(5707).Text;
+  const Text = tmp8(5708).Text;
   intl2 = tmp8(1113).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5707).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5708).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = metroImportAll(View, obj4);
   return metroImportAll(View, obj);
 }

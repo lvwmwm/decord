@@ -1,17 +1,17 @@
-// Module ID: 19619
-// Function ID: 19620
+// Module ID: 19664
+// Function ID: 19665
 // Name: MessageRequestsNavigator
-// Dependencies: [19, 21, 10582, 5186, 575, 7311, 9683, 11843, 9012, 1113, 10592, 19620, 19639, 19640, 2]
+// Dependencies: [19, 21, 10618, 5186, 575, 7312, 9684, 11880, 9013, 1113, 10628, 19665, 19684, 19685, 2]
 // Exports: default
 
-// Module 19619 (MessageRequestsNavigator)
+// Module 19664 (MessageRequestsNavigator)
 import nativeDefault from "native" /* 575 */;
-import HeaderShared from "HeaderShared" /* 9012 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10592 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11843 */;
+import HeaderShared from "HeaderShared" /* 9013 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10628 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11880 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10582 */;
+import NativeStackView from "NativeStackView" /* 10618 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 

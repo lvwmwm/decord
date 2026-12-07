@@ -1,15 +1,15 @@
-// Module ID: 19755
-// Function ID: 19756
+// Module ID: 19805
+// Function ID: 19806
 // Name: LaunchPadUnreadServers
-// Dependencies: [19, 17, 5035, 5379, 1389, 1071, 21, 5186, 575, 8935, 19756, 504, 1188, 9975, 5903, 14772, 7952, 5747, 9024, 18219, 1499, 19761, 1113, 7385, 2]
+// Dependencies: [19, 17, 5035, 5379, 1389, 1071, 21, 5186, 575, 8936, 19806, 504, 1188, 9978, 5904, 14816, 7953, 5748, 9025, 18259, 1499, 19811, 1113, 7386, 2]
 
-// Module 19755 (LaunchPadUnreadServers)
+// Module 19805 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import transitionToGuild from "transitionToGuild" /* 8935 */;
-import isGuildSelectableDefault from "isGuildSelectable" /* 19761 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
+import isGuildSelectableDefault from "isGuildSelectable" /* 19811 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -55,7 +55,7 @@ let closure_13 = react.memo(function GuildItemInner(guildId) {
   const callback = react.useCallback(() => {
     onGuildSelect(guildId);
   }, items);
-  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19756), obj2) };
+  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19806), obj2) };
   const callback1 = react.useCallback(() => {
     const obj = transitionToGuild;
     obj.transitionToGuild(guildId);

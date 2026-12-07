@@ -1,16 +1,16 @@
-// Module ID: 19339
-// Function ID: 19340
+// Module ID: 19384
+// Function ID: 19385
 // Name: SearchFilterSuggestions
-// Dependencies: [32, 19, 17, 9033, 21, 5186, 575, 19340, 6799, 5707, 1658, 5718, 5724, 5247, 1711, 19334, 19343, 13169, 2]
+// Dependencies: [32, 19, 17, 9034, 21, 5186, 575, 19385, 6800, 5708, 1658, 5719, 5725, 5247, 1711, 19379, 19388, 13212, 2]
 
-// Module 19339 (SearchFilterSuggestions)
+// Module 19384 (SearchFilterSuggestions)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5247 */;
-import TrackingConstants from "TrackingConstants" /* 9033 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13169 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19340 */;
+import TrackingConstants from "TrackingConstants" /* 9034 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13212 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19385 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -19,7 +19,7 @@ import size from "module_2" /* 2 */;
 let dependencyMap, set, token;
 
 let obj2;
-const f118634 = (text) => text.text;
+const f118730 = (text) => text.text;
 function SearchFilterPrefixRow(text) {
   text = text.text;
   const require = text;
@@ -50,7 +50,7 @@ function SearchFilterPrefixRow(text) {
   return <TableRow icon={memo} onPress={callback} label={null} subLabel={memo1} />;
 }
 function getSuggestionsKey(arr) {
-  const mapped = arr.map(f118634);
+  const mapped = arr.map(f118730);
   return mapped.join(" ");
 }
 function AnimatedEnterExitContainer(state) {
@@ -73,9 +73,9 @@ function AnimatedEnterExitContainer(state) {
   const tmp3 = state(1658);
   let items = [closure_12, , , , , , , , ];
   const useAnimatedStyle = tmp3.useAnimatedStyle;
-  items[1] = state(5718).withSpring;
+  items[1] = state(5719).withSpring;
   items[2] = sharedValue;
-  items[3] = state(5724).springStandard;
+  items[3] = state(5725).springStandard;
   items[4] = closure_11;
   items[5] = state;
   items[6] = state(5247).TransitionStates;
@@ -183,12 +183,12 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
   let tmp = memo();
   dependencyMap = tmp;
   let tmp2 = searchContext;
-  let obj = searchContext(19334);
+  let obj = searchContext(19379);
   const searchSuggestionsContext = obj.useSearchSuggestionsContext();
   const suggestionsRef = searchSuggestionsContext.suggestionsRef;
   const suggestionsMounted = searchSuggestionsContext.suggestionsMounted;
   const dismissed = searchSuggestionsContext.dismissed;
-  let obj2 = searchContext(19343);
+  let obj2 = searchContext(19388);
   const validFilterTokens = obj2.useValidFilterTokens(searchContext);
   const tmp6 = suggestionsRef(suggestionsMounted.useState([]), 2);
   const first = tmp6[0];
@@ -222,10 +222,10 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
               }
             });
             closure_7((arr) => {
-              const mapped = arr.map(f118634);
+              const mapped = arr.map(f118730);
               let tmp2 = closure_1;
               const joined = mapped.join(" ");
-              const mapped1 = closure_1.map(f118634);
+              const mapped1 = closure_1.map(f118730);
               if (joined === mapped1.join(" ")) {
                 tmp2 = arr;
               }

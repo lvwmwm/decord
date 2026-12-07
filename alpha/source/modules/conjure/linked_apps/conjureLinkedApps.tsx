@@ -1,11 +1,11 @@
-// Module ID: 18938
-// Function ID: 18939
+// Module ID: 18983
+// Function ID: 18984
 // Name: conjureLinkedApps
-// Dependencies: [5, 15034, 2]
+// Dependencies: [5, 15078, 2]
 // Exports: fetchLinkedAppStart, fetchLinkedAppTargets, linkConjureApp, unlinkConjureApp
 
-// Module 18938 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
+// Module 18983 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -133,7 +133,7 @@ obj = function _fetchLinkedAppStart() {
     const live = closure_1.live;
     const has_preview = closure_1.has_preview;
     const tmp3 = callers.find((project_id) => project_id.project_id === closure_1_0);
-    const obj6 = { live: true === live, hasPreview: false !== has_preview, build: str, purpose, flow };
+    const obj6 = { live: true === live, hasPreview: has_preview, build: str, purpose, flow };
     if (tmp3 != null) {
       build = tmp3.build;
     }

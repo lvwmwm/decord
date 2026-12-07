@@ -1,10 +1,10 @@
-// Module ID: 18257
-// Function ID: 18258
+// Module ID: 18297
+// Function ID: 18298
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 5035, 5057, 5118, 5128, 1389, 18255, 1071, 21, 5186, 5791, 575, 5060, 5247, 1113, 5193, 1089, 8182, 1188, 18258, 504, 6697, 5803, 6808, 1633, 5721, 7647, 9131, 9495, 7854, 5123, 13742, 18259, 7352, 8206, 18260, 18256, 12183, 17293, 10690, 12044, 6579, 5614, 1505, 38, 5728, 2]
+// Dependencies: [19, 17, 5035, 5057, 5118, 5128, 1389, 18295, 1071, 21, 5186, 5792, 575, 5060, 5247, 1113, 5193, 1089, 8183, 1188, 18298, 504, 6698, 5804, 6809, 1633, 5722, 7648, 9132, 9496, 7855, 5123, 13786, 18299, 7353, 8207, 18300, 18296, 12220, 17342, 10726, 12081, 6580, 5615, 1505, 38, 5729, 2]
 // Exports: default
 
-// Module 18257 (GuildSettingsModalChannels)
+// Module 18297 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -15,20 +15,20 @@ import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import shared from "shared" /* 5193 */;
 import native2 from "native" /* 5247 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import useFontScale from "useFontScale" /* 5728 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
-import Pressables from "Pressables" /* 6808 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7647 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7854 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8206 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10690 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12183 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13742 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17293 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18256 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18260 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import Pressables from "Pressables" /* 6809 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7648 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7855 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8207 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10726 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12220 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13786 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17342 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18296 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18300 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -36,11 +36,11 @@ import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18255 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18295 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
-import TextStyles_mod from "TextStyles" /* 5791 */;
+import TextStyles_mod from "TextStyles" /* 5792 */;
 import size from "module_2" /* 2 */;
 
 let _require, currentUser, dependencyMap, navigation;
@@ -104,9 +104,9 @@ function ChannelItem(isFavoritesGuild) {
     }
     return tmp;
   }, items1);
-  const tmpResult = tmp(6697);
+  const tmpResult = tmp(6698);
   const channelIcon = tmpResult.getChannelIcon(channel);
-  const tmpResult5 = tmp(6697);
+  const tmpResult5 = tmp(6698);
   const channelIconComponent = tmpResult5.getChannelIconComponent(channel);
   const tmpResult6 = tmp(5193);
   const isThemeDarkResult = tmpResult6.isThemeDark(theme);
@@ -132,18 +132,18 @@ function ChannelItem(isFavoritesGuild) {
     }
   }
   obj6 = { style: obj5, children: closure_16(FormRow, obj9) };
-  FormRow = tmp(8182).FormRow;
+  FormRow = tmp(8183).FormRow;
   if (null != channelIconComponent) {
     const obj7 = { style: channelIconStyle, size: "sm" };
     tmp7Result = tmp7(channelIconComponent, obj7);
   } else {
     const obj8 = { size: tmp(1188).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
-    const Icon = tmp(8182).FormRow.Icon;
+    const Icon = tmp(8183).FormRow.Icon;
     tmp7Result = tmp7(Icon, obj8);
   }
   obj9 = { leading: tmp7Result, style: legacyClassComponentStyles.formRowStyle, label: tmpResult8.computeChannelName(channel, UserStore, RelationshipStore), onPress: fn, trailing: tmp7Result2, numberOfLines: num3 };
   fn = undefined;
-  tmpResult8 = tmp(5803);
+  tmpResult8 = tmp(5804);
   if (!sortingEnabled) {
     fn = () => importAll(channel.id);
   }
@@ -151,8 +151,8 @@ function ChannelItem(isFavoritesGuild) {
   if (stateFromStores) {
     tmp7Result2 = null;
     if (sortingEnabled) {
-      const obj10 = { source: tmp13(18258), style: actionIconStyle };
-      const Icon2 = tmp(8182).FormRow.Icon;
+      const obj10 = { source: tmp13(18298), style: actionIconStyle };
+      const Icon2 = tmp(8183).FormRow.Icon;
       tmp7Result2 = tmp7(Icon2, obj10);
     }
   }
@@ -213,9 +213,9 @@ function CreateButton(guild) {
           items[1] = obj4;
           const result = showSimpleActionSheet(obj);
         },
-      icon: closure_16(tmp(9495).PlusSmallIcon, { color: "white" })
+      icon: closure_16(tmp(9496).PlusSmallIcon, { color: "white" })
     };
-    Button = tmp(5721).Button;
+    Button = tmp(5722).Button;
     intl = tmp(1113).intl;
     tmp5 = closure_16(closure_5, obj2);
   }
@@ -300,7 +300,7 @@ class Category extends PureComponent {
     const obj4 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: items1, icon: tmp3Result };
     items1 = [tmp.categoryView, ];
     let sortingCategoryView = null;
-    const FormTitle = tmp5(8182).FormTitle;
+    const FormTitle = tmp5(8183).FormTitle;
     tmp13 = hasOwnProperty;
     if (sortingEnabled) {
       sortingCategoryView = tmp.sortingCategoryView;
@@ -317,7 +317,7 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj6 = { source: tmp11(18258), style: actionIconStyle };
+        const obj6 = { source: tmp11(18298), style: actionIconStyle };
         const Icon = tmp5(1188).Icon;
         tmp3Result = tmp3(Icon, obj6);
       }

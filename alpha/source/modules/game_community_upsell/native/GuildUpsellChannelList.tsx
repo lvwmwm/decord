@@ -1,21 +1,21 @@
-// Module ID: 18380
-// Function ID: 18381
+// Module ID: 18422
+// Function ID: 18423
 // Name: GuildUpsellChannelList
-// Dependencies: [19, 17, 15513, 5857, 18381, 1071, 21, 5186, 575, 1113, 15609, 18382, 18386, 5365, 504, 18390, 1258, 13591, 6801, 5707, 5721, 17070, 18391, 2]
+// Dependencies: [19, 17, 15569, 5858, 18423, 1071, 21, 5186, 575, 1113, 15665, 18424, 18428, 5365, 504, 18432, 1258, 13635, 6802, 5708, 5722, 17119, 18433, 2]
 // Exports: default
 
-// Module 18380 (GuildUpsellChannelList)
+// Module 18422 (GuildUpsellChannelList)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15609 */;
-import MobileGameCommunitiesConstants from "MobileGameCommunitiesConstants" /* 18381 */;
-import ChatControllersSpotIllustration from "ChatControllersSpotIllustration" /* 18382 */;
-import MiniaturesSpotIllustration from "MiniaturesSpotIllustration" /* 18386 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15665 */;
+import MobileGameCommunitiesConstants from "MobileGameCommunitiesConstants" /* 18423 */;
+import ChatControllersSpotIllustration from "ChatControllersSpotIllustration" /* 18424 */;
+import MiniaturesSpotIllustration from "MiniaturesSpotIllustration" /* 18428 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15513 */;
-import ConsentStore from "ConsentStore" /* 5857 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15569 */;
+import ConsentStore from "ConsentStore" /* 5858 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -212,11 +212,11 @@ export default function GuildUpsellChannelList(style) {
     const obj7 = { style: items2, children: items3 };
     items2[1] = buttonGroupWide;
     const obj8 = { variant: "primary", size: "md", text: intl3.string(intl7.t.B44MTm), onPress: callback1, grow: true };
-    const Button = tmp6(5721).Button;
+    const Button = tmp6(5722).Button;
     intl3 = tmp6(1113).intl;
     items3 = [tmp5(Button, obj8), ];
     const obj9 = { variant: "secondary", size: "md", text: intl4.string(intl7.t.wKy7MA), onPress: callback2, grow: true };
-    const Button2 = tmp6(5721).Button;
+    const Button2 = tmp6(5722).Button;
     intl4 = tmp6(1113).intl;
     items3[1] = tmp5(Button2, obj9);
     items[3] = tmp2(tmp3, obj7);
@@ -224,11 +224,11 @@ export default function GuildUpsellChannelList(style) {
     if (tmp2Result) {
       const obj10 = { style: tmp4.joinSection, children: items4 };
       const obj11 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl5.string(intl7.t.rJRote) };
-      const Text3 = tmp6(5707).Text;
+      const Text3 = tmp6(5708).Text;
       intl5 = tmp6(1113).intl;
       items4 = [tmp5(Text3, obj11), ];
       const obj21 = { variant: "body-sm/medium", color: "text-subtle", style: tmp4.descriptionSpacing, children: intl6.string(intl7.t.pJT2DK) };
-      const Text4 = tmp6(5707).Text;
+      const Text4 = tmp6(5708).Text;
       intl6 = tmp6(1113).intl;
       items4[1] = tmp5(Text4, obj21);
       tmp2Result = tmp2(tmp3, obj10);

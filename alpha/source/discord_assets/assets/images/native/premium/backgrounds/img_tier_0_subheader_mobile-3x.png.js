@@ -1,8 +1,8 @@
-// Module ID: 10128
-// Function ID: 10129
+// Module ID: 10131
+// Function ID: 10132
 // Dependencies: [2]
 
-// Module 10128
+// Module 10131
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_tier_0_subheader_mobile-3x.png.js");

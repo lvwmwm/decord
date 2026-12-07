@@ -1,18 +1,18 @@
-// Module ID: 14868
-// Function ID: 14869
+// Module ID: 14912
+// Function ID: 14913
 // Name: UserProfileWidgetReorderList
-// Dependencies: [19, 17, 21, 5186, 1658, 5733, 6638, 14866, 1711, 5618, 6966, 1113, 5195, 7287, 2]
+// Dependencies: [19, 17, 21, 5186, 1658, 5734, 6639, 14910, 1711, 5619, 6967, 1113, 5195, 7288, 2]
 // Exports: default
 
-// Module 14868 (UserProfileWidgetReorderList)
+// Module 14912 (UserProfileWidgetReorderList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import timingPresets from "timingPresets" /* 6638 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14866 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import timingPresets from "timingPresets" /* 6639 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14910 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -428,7 +428,7 @@ let closure_27 = react.memo(function ReorderableListItem(id) {
     handleChange.__closure = items3;
     handleChange.__workletHash = 3076468378271;
     handleChange.__initData = tmp30;
-    const items4 = [closure_17, tmp3, autoScrollSpeed, tmp9, orderShared, id, sharedValue5, sharedValue3, tmp7(5733).withTiming, getItemTop, heights, gap, tmp7(6638).timingStandard, closure_16, sharedValue4, tmp2, tmp, tmp7(1711).scheduleOnRN, tmp7(5618).triggerHapticFeedback, tmp7(5618).HapticFeedbackTypes, sharedValue2, onMove];
+    const items4 = [closure_17, tmp3, autoScrollSpeed, tmp9, orderShared, id, sharedValue5, sharedValue3, tmp7(5734).withTiming, getItemTop, heights, gap, tmp7(6639).timingStandard, closure_16, sharedValue4, tmp2, tmp, tmp7(1711).scheduleOnRN, tmp7(5619).triggerHapticFeedback, tmp7(5619).HapticFeedbackTypes, sharedValue2, onMove];
     let c0;
     let c1;
     let c2;
@@ -497,7 +497,7 @@ let closure_27 = react.memo(function ReorderableListItem(id) {
     handleFinalize.__closure = items5;
     handleFinalize.__workletHash = 4004504548788;
     handleFinalize.__initData = tmp37;
-    const Gesture = tmp7(6966).Gesture;
+    const Gesture = tmp7(6967).Gesture;
     const PanResult = Gesture.Pan();
     const items6 = [closure_18];
     [tmp60] = items6;
@@ -551,7 +551,7 @@ let closure_27 = react.memo(function ReorderableListItem(id) {
     UserProfileWidgetReorderListTsx15.__workletHash = 7229531652673;
     UserProfileWidgetReorderListTsx15.__initData = tmp65;
     const onFinalizeResult = onChangeResult.onFinalize(UserProfileWidgetReorderListTsx15);
-    const Gesture2 = tmp7(6966).Gesture;
+    const Gesture2 = tmp7(6967).Gesture;
     const PanResult1 = Gesture2.Pan();
     let result = PanResult1.activateAfterLongPress(100);
     let result1 = result.requireExternalGestureToFail(tmp59);

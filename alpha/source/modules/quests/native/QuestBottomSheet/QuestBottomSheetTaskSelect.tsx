@@ -1,11 +1,11 @@
-// Module ID: 17135
-// Function ID: 17136
+// Module ID: 17184
+// Function ID: 17185
 // Name: QuestBottomSheetTaskSelect
-// Dependencies: [19, 6051, 21, 6890, 6799, 9514, 1113, 7859, 2]
+// Dependencies: [19, 6052, 21, 6891, 6800, 9515, 1113, 7860, 2]
 // Exports: default
 
-// Module 17135 (QuestBottomSheetTaskSelect)
-import QuestConstants from "QuestConstants" /* 6051 */;
+// Module 17184 (QuestBottomSheetTaskSelect)
+import QuestConstants from "QuestConstants" /* 6052 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -22,10 +22,10 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   let items;
   onTaskSelect = onTaskSelect.onTaskSelect;
   const obj = { hasIcons: true, children: items };
-  const TableRowGroup = onTaskSelect(6890).TableRowGroup;
+  const TableRowGroup = onTaskSelect(6891).TableRowGroup;
   const obj2 = {
     arrow: true,
-    icon: closure_3(onTaskSelect(9514).ScreenIcon, {}),
+    icon: closure_3(onTaskSelect(9515).ScreenIcon, {}),
     label: intl.string(onTaskSelect(1113).t["QXc01+"]),
     onPress() {
       let tmpResult;
@@ -35,12 +35,12 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
       return tmpResult;
     }
   };
-  const TableRow = onTaskSelect(6799).TableRow;
+  const TableRow = onTaskSelect(6800).TableRow;
   intl = onTaskSelect(1113).intl;
   items = [closure_3(TableRow, obj2), ];
   const obj3 = {
     arrow: true,
-    icon: closure_3(onTaskSelect(7859).GameControllerIcon, {}),
+    icon: closure_3(onTaskSelect(7860).GameControllerIcon, {}),
     label: intl2.string(onTaskSelect(1113).t["8lAfuB"]),
     onPress() {
       let tmpResult;
@@ -50,7 +50,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
       return tmpResult;
     }
   };
-  const TableRow2 = onTaskSelect(6799).TableRow;
+  const TableRow2 = onTaskSelect(6800).TableRow;
   intl2 = onTaskSelect(1113).intl;
   items[1] = closure_3(TableRow2, obj3);
   return closure_4(TableRowGroup, obj);

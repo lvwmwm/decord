@@ -1,13 +1,13 @@
-// Module ID: 18905
-// Function ID: 18906
+// Module ID: 18950
+// Function ID: 18951
 // Name: ConjureProjectServer
-// Dependencies: [19, 5057, 5370, 21, 504, 5372, 6890, 1113, 4338, 6799, 18906, 2]
+// Dependencies: [19, 5057, 5370, 21, 504, 5372, 6891, 1113, 4338, 6800, 18951, 2]
 // Exports: default
 
-// Module 18905 (ConjureProjectServer)
+// Module 18950 (ConjureProjectServer)
 import Fragment from "Fragment" /* 21 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18906 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18951 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
@@ -52,7 +52,7 @@ export default function ConjureProjectServer(projectId) {
       tmp9Result = null;
       if ("guild" === stateFromStores.install_scope) {
         const obj4 = { title: intl3.string(stateFromStores(4338).n431L5), description: formatToPlainString(prop, obj5), hasIcons: false, children: null };
-        const TableRowGroup = tmp(6890).TableRowGroup;
+        const TableRowGroup = tmp(6891).TableRowGroup;
         intl3 = tmp(1113).intl;
         const intl4 = tmp(1113).intl;
         formatToPlainString = intl4.formatToPlainString;
@@ -70,7 +70,7 @@ export default function ConjureProjectServer(projectId) {
                   return openConjureUnpublishUserAppAlertDefault(stateFromStores);
                 }
         });
-        const TableRow = tmp(6799).TableRow;
+        const TableRow = tmp(6800).TableRow;
         intl2 = tmp(1113).intl;
         tmp9Result = tmp9(TableRowGroup, obj4);
       }

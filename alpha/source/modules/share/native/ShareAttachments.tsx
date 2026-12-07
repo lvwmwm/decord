@@ -1,17 +1,17 @@
-// Module ID: 15212
-// Function ID: 15213
+// Module ID: 15256
+// Function ID: 15257
 // Name: ShareAttachments
-// Dependencies: [19, 17, 21, 1658, 5734, 1188, 5186, 575, 5733, 5183, 1113, 10903, 6525, 2]
+// Dependencies: [19, 17, 21, 1658, 5735, 1188, 5186, 575, 5734, 5183, 1113, 10940, 6526, 2]
 // Exports: default
 
-// Module 15212 (ShareAttachments)
+// Module 15256 (ShareAttachments)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6525 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10903 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6526 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10940 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;

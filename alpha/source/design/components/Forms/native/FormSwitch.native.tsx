@@ -1,18 +1,18 @@
-// Module ID: 7654
-// Function ID: 7655
+// Module ID: 7655
+// Function ID: 7656
 // Name: FormSwitch
-// Dependencies: [32, 19, 17, 21, 1658, 5186, 575, 5723, 5200, 5718, 5724, 5698, 6819, 7655, 5618, 5619, 2]
+// Dependencies: [32, 19, 17, 21, 1658, 5186, 575, 5724, 5200, 5719, 5725, 5699, 6820, 7656, 5619, 5620, 2]
 // Exports: FormSwitch
 
-// Module 7654 (FormSwitch)
+// Module 7655 (FormSwitch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import IconDefault from "Icon" /* 5723 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import IconDefault from "Icon" /* 5724 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -26,7 +26,7 @@ let obj3;
 let size;
 let size1;
 let tmp3;
-const springPresets = tmp3(5724);
+const springPresets = tmp3(5725);
 const Pressable = react_native.Pressable;
 const jsx = Fragment.jsx;
 let module_1658 = module_1658_mod;

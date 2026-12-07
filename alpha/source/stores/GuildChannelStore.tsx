@@ -1,7 +1,7 @@
 // Module ID: 5116
 // Function ID: 5117
 // Name: GuildChannelStore
-// Dependencies: [5090, 5038, 5117, 5039, 502, 5035, 5098, 5057, 5118, 5128, 1389, 1071, 5060, 12, 5803, 1083, 5123, 504, 572, 2]
+// Dependencies: [5090, 5038, 5117, 5039, 502, 5035, 5098, 5057, 5118, 5128, 1389, 1071, 5060, 12, 5804, 1083, 5123, 504, 572, 2]
 
 // Module 5116 (GuildChannelStore)
 import get_initializedDefault from "get initialized" /* 504 */;

@@ -1,17 +1,17 @@
-// Module ID: 16237
-// Function ID: 16238
+// Module ID: 16293
+// Function ID: 16294
 // Name: channels
-// Dependencies: [32, 5, 5039, 5035, 5057, 5118, 5396, 5089, 6026, 5392, 5865, 1071, 16215, 5383, 7732, 10734, 16219, 14204, 16223, 5823, 7735, 12, 7726, 5389, 6019, 5794, 1099, 7923, 2]
+// Dependencies: [32, 5, 5039, 5035, 5057, 5118, 5396, 5089, 6027, 5392, 5866, 1071, 16271, 5383, 7733, 10770, 16275, 14248, 16279, 5824, 7736, 12, 7727, 5389, 6020, 5795, 1099, 7924, 2]
 
-// Module 16237 (channels)
+// Module 16293 (channels)
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7726 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import botScopedAccess from "botScopedAccess" /* 7735 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7923 */;
-import RPCHelpers from "RPCHelpers" /* 14204 */;
-import guildVoice from "guildVoice" /* 16219 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7727 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import botScopedAccess from "botScopedAccess" /* 7736 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7924 */;
+import RPCHelpers from "RPCHelpers" /* 14248 */;
+import guildVoice from "guildVoice" /* 16275 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
@@ -20,11 +20,11 @@ import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import Constants_mod from "Constants" /* 5865 */;
+import Constants_mod from "Constants" /* 5866 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16223 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16279 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, speaking_available, state;
@@ -271,12 +271,12 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(16219);
+    obj = socket(16275);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
       const obj3 = { errorCode: constants3.INVALID_GUILD };
-      const tmp15 = new guild(7732)(obj3, "Invalid guild");
+      const tmp15 = new guild(7733)(obj3, "Invalid guild");
       throw tmp15;
     }
     const obj2 = guild(12);
@@ -292,7 +292,7 @@ let obj4 = {
           const self = this;
           const self2 = this;
           const obj4 = { errorCode: constants3.INVALID_GUILD };
-          const tmp3Result = tmp3(7732);
+          const tmp3Result = tmp3(7733);
           const tmp3Result1 = new tmp3Result(obj4, "Invalid guild id: " + guild_id);
           throw tmp3Result1;
         } else {
@@ -393,7 +393,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f110993 = function(type) {
+    const f111116 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -611,8 +611,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f110993).then;
-        catchPromise.then(f110993);
+        const then = catchPromise.then(f111116).then;
+        catchPromise.then(f111116);
         let closure_0 = obj9(function*(arg0, value) {
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);

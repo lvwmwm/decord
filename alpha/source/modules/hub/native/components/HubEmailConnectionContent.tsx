@@ -1,21 +1,23 @@
-// Module ID: 13656
-// Function ID: 13657
+// Module ID: 13700
+// Function ID: 13701
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5035, 13642, 1071, 21, 5186, 575, 5200, 1505, 7295, 5616, 13657, 2124, 13658, 5860, 1113, 5707, 13652, 13659, 6912, 5721, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 13686, 1071, 21, 5186, 575, 5200, 1505, 7296, 5617, 13701, 2124, 5701, 13702, 5861, 1113, 5708, 13696, 13703, 6913, 5722, 2]
 // Exports: default
 
-// Module 13656 (HubEmailConnectionContent)
+// Module 13700 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
 import react2 from "react" /* 5200 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import HubConstants from "HubConstants" /* 13642 */;
+import HubConstants from "HubConstants" /* 13686 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -30,11 +32,11 @@ let map1;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const Text_Text = tmp(5707);
-const components_Button_Button = tmp(5721);
-const TextInput_TextInput = tmp(6912);
-const HubEmailConnectionModal = tmp(13652);
-const InkQuillSpotIllustration = tmp(13659);
+const Text_Text = tmp(5708);
+const components_Button_Button = tmp(5722);
+const TextInput_TextInput = tmp(6913);
+const HubEmailConnectionModal = tmp(13696);
+const InkQuillSpotIllustration = tmp(13703);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -79,8 +81,15 @@ export default function HubEmailConnectionContent(arg0) {
   c6 = undefined;
   let obj4;
   function handleLearnMore() {
-    obj = invite(closure_2[13]);
-    obj.openLazy(require("asyncRequire")(closure_2[14], closure_2.paths), "HubEmailConnectionDescriptionActionsheet");
+    obj = ActionSheetActionCreatorsDefault;
+    let obj2 = {
+      onClose() {
+        obj = require("react-native");
+        const obj2 = { ref, delay: 100 };
+        return obj.setAccessibilityFocus(obj2);
+      }
+    };
+    obj.openLazy(asyncRequire(13701, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
   }
   let obj = function _signup() {
     obj = _asyncToGenerator(async function(arg0, value) {
@@ -150,7 +159,7 @@ export default function HubEmailConnectionContent(arg0) {
               if (guildId === closure_1_10) {
                 guildId = undefined;
               }
-              const obj10 = guildId(guilds_info[16]);
+              const obj10 = guildId(guilds_info[17]);
               guilds_info = obj10.sendVerificationEmail(_slicedToArray, true, tmp73);
               c6 = 3;
               c7 = 1;
@@ -168,7 +177,7 @@ export default function HubEmailConnectionContent(arg0) {
               guilds_info = closure_131_6;
               const self = this;
               const self2 = this;
-              const aPIError = new guildId(guilds_info[17]).APIError(closure_3);
+              const aPIError = new guildId(guilds_info[18]).APIError(closure_3);
               closure_131_6(aPIError);
             } else {
               if (3 === c6) {
@@ -194,7 +203,7 @@ export default function HubEmailConnectionContent(arg0) {
                     const obj8 = { email: closure_131_4, onClose: closure_131_0 };
                     closure_131_3.push(constants.SUBMIT_SCHOOL, obj8);
                   } else if (1 === guilds_info.length) {
-                    obj4 = guildId(guilds_info[16]);
+                    obj4 = guildId(guilds_info[17]);
                     guilds_info = obj4.sendVerificationEmail(closure_131_4, true, guilds_info[0].id);
                     c6 = 4;
                     c7 = 1;
@@ -253,7 +262,8 @@ export default function HubEmailConnectionContent(arg0) {
   const first1 = tmp7[0];
   [obj2, c6] = value(react.useState(null), 2);
   const tmp9 = value(react.useState(null), 2);
-  const insets = invite(7295)().insets;
+  const insets = invite(7296)().insets;
+  react.useRef(null);
   const ref = react.useRef(null);
   let intl = intl9.intl;
   const stringResult = intl.string(intl9.t.H1jCHH);
@@ -265,7 +275,7 @@ export default function HubEmailConnectionContent(arg0) {
   let formatToPlainStringResult = stringResult;
   if (null != guild) {
     formatToPlainStringResult = stringResult;
-    if (invite.guild.id !== obj4) {
+    if (invite.guild.id !== obj) {
       let prop;
       if (invite != null) {
         prop = invite.approximate_member_count;
@@ -285,7 +295,7 @@ export default function HubEmailConnectionContent(arg0) {
     learnMoreHook(children, arg1) {
       let intl;
       obj4.usesLearnMoreHook = true;
-      obj = { variant: "body-sm/medium", color: "text-link", style: closure_2.learnMore, accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(intl9.t.vRWrrr), onPress: handleLearnMore, children };
+      obj = { ref, variant: "body-sm/medium", color: "text-link", style: closure_2.learnMore, accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(intl9.t.vRWrrr), onPress: handleLearnMore, children };
       const Text = Text_Text.Text;
       intl = intl9.intl;
       return authStore2(Text, obj, arg1);
@@ -373,7 +383,7 @@ export default function HubEmailConnectionContent(arg0) {
   intl5 = intl9.intl;
   intl6 = intl9.intl;
   intl7 = intl9.intl;
-  obj15 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
+  obj15 = { termsURL: obj4.TERMS, privacyURL: obj4.PRIVACY };
   items2[3] = closure_12(TextInput, obj14);
   items3 = [tmp20(tmp22, obj8), , ];
   const obj16 = { style: tmp3.growSpacing };

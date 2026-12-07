@@ -1,12 +1,12 @@
-// Module ID: 17579
-// Function ID: 17580
+// Module ID: 17628
+// Function ID: 17629
 // Name: CacheActionsStorageDiagnostics
-// Dependencies: [5, 32, 19, 21, 5898, 5920, 17577, 1113, 5706, 5707, 5721, 2]
+// Dependencies: [5, 32, 19, 21, 5899, 5921, 17626, 1113, 5707, 5708, 5722, 2]
 // Exports: default
 
-// Module 17579 (CacheActionsStorageDiagnostics)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
+// Module 17628 (CacheActionsStorageDiagnostics)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -144,9 +144,9 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
   [tmp2, c1] = tmp;
   dependencyMap = react.useRef(false);
   obj = { children: items };
-  const Stack = onBusyChange(5706).Stack;
+  const Stack = onBusyChange(5707).Stack;
   let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(onBusyChange(1113).t.Fzi4HX) };
-  const Text = onBusyChange(5707).Text;
+  const Text = onBusyChange(5708).Text;
   intl = onBusyChange(1113).intl;
   items = [closure_6(Text, obj2), ];
   let obj3 = {
@@ -158,7 +158,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
       return obj(...arguments);
     }
   };
-  const Button = onBusyChange(5721).Button;
+  const Button = onBusyChange(5722).Button;
   intl2 = onBusyChange(1113).intl;
   items[1] = closure_6(Button, obj3);
   return closure_7(Stack, obj);

@@ -1,0 +1,9 @@
+// Module ID: 15927
+// Function ID: 15928
+// Dependencies: [15925]
+
+// Module 15927
+import _mod15925 from "module_15925" /* 15925 */;
+
+
+export default (arg0, arg1) => _mod15925(arg0, arg1, true);

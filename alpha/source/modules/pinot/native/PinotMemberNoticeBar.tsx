@@ -1,18 +1,18 @@
-// Module ID: 11678
-// Function ID: 11679
+// Module ID: 11715
+// Function ID: 11716
 // Name: PinotMemberNoticeBar
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 11679, 11668, 5895, 2194, 5707, 1113, 3626, 6808, 6883, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 11716, 11705, 5896, 2194, 5708, 1113, 3626, 6809, 6884, 2]
 // Exports: PinotMemberNoticeBar
 
-// Module 11678 (PinotMemberNoticeBar)
+// Module 11715 (PinotMemberNoticeBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import PinotAnalytics from "PinotAnalytics" /* 11668 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11679 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import PinotAnalytics from "PinotAnalytics" /* 11705 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11716 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -65,7 +65,7 @@ export function PinotMemberNoticeBar(channel) {
   let obj = { style: tmp.underlay, children: closure_7(View, obj2) };
   obj2 = { style: tmp.bar, children: items1 };
   let obj3 = { variant: "body-sm/normal", color: "text-default", style: tmp.text, children: intl.format(onDismiss(3626).Jry6Gr, obj4) };
-  const Text = channel(5707).Text;
+  const Text = channel(5708).Text;
   intl = channel(1113).intl;
   obj4 = {
     learnMoreHook(children, arg1) {
@@ -84,9 +84,9 @@ export function PinotMemberNoticeBar(channel) {
       const result = obj.trackPinotNoticeAction(obj2, "dismiss");
       onDismiss();
     },
-    children: closure_6(channel(6883).XSmallIcon, { size: "sm", color: "icon-muted" })
+    children: closure_6(channel(6884).XSmallIcon, { size: "sm", color: "icon-muted" })
   };
-  const PressableOpacity = channel(6808).PressableOpacity;
+  const PressableOpacity = channel(6809).PressableOpacity;
   intl2 = channel(1113).intl;
   items1[1] = closure_6(PressableOpacity, obj5);
   return closure_6(View, obj);

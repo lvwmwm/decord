@@ -1,18 +1,18 @@
-// Module ID: 13126
-// Function ID: 13127
+// Module ID: 13169
+// Function ID: 13170
 // Name: NewBadge
-// Dependencies: [19, 17, 21, 5186, 1381, 575, 5193, 9029, 5995, 5707, 1113, 2]
+// Dependencies: [19, 17, 21, 5186, 1381, 575, 5193, 9030, 5996, 5708, 1113, 2]
 // Exports: default
 
-// Module 13126 (NewBadge)
+// Module 13169 (NewBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9030 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

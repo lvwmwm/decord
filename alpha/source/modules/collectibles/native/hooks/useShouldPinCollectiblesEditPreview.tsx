@@ -1,13 +1,13 @@
-// Module ID: 14731
-// Function ID: 14732
+// Module ID: 14775
+// Function ID: 14776
 // Name: useShouldPinCollectiblesEditPreview
-// Dependencies: [1499, 1633, 6885, 2]
+// Dependencies: [1499, 1633, 6886, 2]
 // Exports: useShouldPinCollectiblesEditPreview
 
-// Module 14731 (useShouldPinCollectiblesEditPreview)
+// Module 14775 (useShouldPinCollectiblesEditPreview)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NavigatorConstants from "NavigatorConstants" /* 6885 */;
+import NavigatorConstants from "NavigatorConstants" /* 6886 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useShouldPinCollectiblesEditPreview.tsx");

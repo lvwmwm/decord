@@ -1,16 +1,16 @@
-// Module ID: 14980
-// Function ID: 14981
+// Module ID: 15024
+// Function ID: 15025
 // Name: InAppReportsBottomButton
-// Dependencies: [19, 17, 1082, 21, 5186, 575, 1113, 3076, 5707, 5721, 1188, 2]
+// Dependencies: [19, 17, 1082, 21, 5186, 575, 1113, 3076, 5708, 5722, 1188, 2]
 // Exports: default
 
-// Module 14980 (InAppReportsBottomButton)
+// Module 15024 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1113 */;
 import _modDef3076 from "module_3076" /* 3076 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -88,7 +88,7 @@ export default function InAppReportsBottomButton(button) {
     const obj3 = { style: tmp.paddingHorizontal, children: items1 };
     if (null != tmp3) {
       const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp3 };
-      tmp12Result = tmp12(tmp15(5707).Text, obj4);
+      tmp12Result = tmp12(tmp15(5708).Text, obj4);
     }
     items1 = [tmp12Result, , ];
     const obj5 = {

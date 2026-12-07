@@ -1,16 +1,16 @@
-// Module ID: 19662
-// Function ID: 19663
+// Module ID: 19702
+// Function ID: 19703
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 5187, 6051, 21, 5708, 575, 5186, 504, 1658, 5718, 5733, 19661, 16946, 5707, 1113, 4786, 8038, 6883, 2]
+// Dependencies: [19, 17, 5187, 6052, 21, 5709, 575, 5186, 504, 1658, 5719, 5734, 19703, 16995, 5708, 1113, 4786, 8039, 6884, 2]
 // Exports: default
 
-// Module 19662 (PlayableGameHeader)
+// Module 19702 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import TextVariants from "TextVariants" /* 5708 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
+import TextVariants from "TextVariants" /* 5709 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -276,3 +276,4 @@ export default function PlayableGameHeader(playable) {
   items16[1] = closure_8(IconButton, obj16);
   return closure_9(sharedValue1, obj2);
 };
+export const PLAYABLE_HEADER_HEIGHT = 56;

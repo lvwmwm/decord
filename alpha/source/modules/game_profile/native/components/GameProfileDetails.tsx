@@ -1,25 +1,25 @@
-// Module ID: 9513
-// Function ID: 9514
+// Module ID: 9514
+// Function ID: 9515
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8917, 21, 8738, 9514, 7283, 9358, 9516, 9518, 9348, 5186, 575, 5895, 9520, 9521, 9369, 1113, 2122, 5008, 9522, 5707, 2]
+// Dependencies: [19, 17, 8918, 21, 8739, 9515, 7284, 9359, 9517, 9519, 9349, 5186, 575, 5896, 9521, 9522, 9370, 1113, 2122, 5008, 9523, 5708, 2]
 // Exports: default
 
-// Module 9513 (GameProfileDetails)
+// Module 9514 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
 import Server from "Server" /* 2122 */;
 import DateUtilsAll from "DateUtils" /* 5008 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7283 */;
-import PlatformType from "PlatformType" /* 8738 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8917 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9348 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9358 */;
-import SKUUtils from "SKUUtils" /* 9369 */;
-import ScreenIcon from "ScreenIcon" /* 9514 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9516 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9518 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7284 */;
+import PlatformType from "PlatformType" /* 8739 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8918 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9349 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9359 */;
+import SKUUtils from "SKUUtils" /* 9370 */;
+import ScreenIcon from "ScreenIcon" /* 9515 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9517 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9519 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9520);
+  obj = game(9521);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9521)(game);
+  const tmp5 = trackAction(9522)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);
@@ -258,7 +258,7 @@ export default function GameProfileDetails(game) {
     let tmp7 = closure_9;
     let obj2 = { style: tmp.container, children: items1 };
     let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: intl.string(tmp2(1113).t["7OjmmH"]) };
-    const Heading = tmp2(5707).Heading;
+    const Heading = tmp2(5708).Heading;
     intl = tmp2(1113).intl;
     items1 = [closure_8(Heading, obj3), ];
     let obj4 = {

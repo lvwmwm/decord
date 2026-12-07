@@ -1,10 +1,10 @@
-// Module ID: 14740
-// Function ID: 14741
+// Module ID: 14784
+// Function ID: 14785
 // Name: didReplyMention
 // Dependencies: [2]
 // Exports: default
 
-// Module 14740 (didReplyMention)
+// Module 14784 (didReplyMention)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/replies/didReplyMention.tsx");

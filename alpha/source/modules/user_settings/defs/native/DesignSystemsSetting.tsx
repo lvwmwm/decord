@@ -1,13 +1,13 @@
-// Module ID: 17787
-// Function ID: 17788
+// Module ID: 17836
+// Function ID: 17837
 // Name: DesignSystemsSetting
-// Dependencies: [1071, 11739, 17256, 17788, 17622, 2]
+// Dependencies: [1071, 11776, 17305, 17837, 17671, 2]
 
-// Module 17787 (DesignSystemsSetting)
+// Module 17836 (DesignSystemsSetting)
 import Constants from "Constants" /* 1071 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17256 */;
-import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 17788 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17305 */;
+import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 17837 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

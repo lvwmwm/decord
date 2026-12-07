@@ -1,14 +1,14 @@
-// Module ID: 13244
-// Function ID: 13245
+// Module ID: 13288
+// Function ID: 13289
 // Name: useAutocompleteAnimatedHeightStyles
-// Dependencies: [5773, 1658, 5733, 6638, 2]
+// Dependencies: [5774, 1658, 5734, 6639, 2]
 // Exports: default
 
-// Module 13244 (useAutocompleteAnimatedHeightStyles)
+// Module 13288 (useAutocompleteAnimatedHeightStyles)
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5773 */;
-import timingPresets from "timingPresets" /* 6638 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5774 */;
+import timingPresets from "timingPresets" /* 6639 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useAutocompleteAnimatedHeightStylesTsx1(){let[withTiming,height,timingStandard,isFrozenSharedValue]=this.__closure;return{height:withTiming(height,timingStandard),display:!isFrozenSharedValue.get()?'flex':'none'};})" };

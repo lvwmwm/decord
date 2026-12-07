@@ -1,13 +1,13 @@
-// Module ID: 18867
-// Function ID: 18868
+// Module ID: 18912
+// Function ID: 18913
 // Name: useConjureSafetyRecheck
-// Dependencies: [7764, 1113, 4338, 504, 2]
+// Dependencies: [7765, 1113, 4338, 504, 2]
 // Exports: default, getConjureSafetyHoldCopy, getConjureSafetyRecheckNotice
 
-// Module 18867 (useConjureSafetyRecheck)
+// Module 18912 (useConjureSafetyRecheck)
 import intl5 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

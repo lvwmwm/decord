@@ -1,16 +1,16 @@
-// Module ID: 16530
-// Function ID: 16531
+// Module ID: 16580
+// Function ID: 16581
 // Name: useNameplateSections
-// Dependencies: [32, 19, 8281, 8297, 563, 8293, 1113, 14728, 2]
+// Dependencies: [32, 19, 8282, 8298, 563, 8294, 1113, 14772, 2]
 // Exports: default
 
-// Module 16530 (useNameplateSections)
+// Module 16580 (useNameplateSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1113 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8297 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8298 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, premium_purchase;
@@ -88,7 +88,7 @@ export default function useNameplateSections() {
     items1[2] = obj4;
     return items1.filter((items) => items.items.length > 0);
   }, items2);
-  return first(14728)(tmp5, obj.PREVIEW);
+  return first(14772)(tmp5, obj.PREVIEW);
 };
 export { Section };
 export const NONE_ITEM = obj2;

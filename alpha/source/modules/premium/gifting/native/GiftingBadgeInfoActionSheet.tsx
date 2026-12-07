@@ -1,19 +1,19 @@
-// Module ID: 10392
-// Function ID: 10393
+// Module ID: 10428
+// Function ID: 10429
 // Name: GiftingBadgeInfoActionSheet
-// Dependencies: [19, 17, 5187, 8829, 1071, 21, 5186, 575, 1633, 504, 8714, 1258, 7595, 5707, 1113, 2970, 10393, 10394, 2]
+// Dependencies: [19, 17, 5187, 8830, 1071, 21, 5186, 575, 1633, 504, 8715, 1258, 7596, 5708, 1113, 2970, 10429, 10430, 2]
 // Exports: default
 
-// Module 10392 (GiftingBadgeInfoActionSheet)
+// Module 10428 (GiftingBadgeInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef2970 from "module_2970" /* 2970 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8829 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10393 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10394 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8830 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10429 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10430 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
@@ -138,7 +138,7 @@ export default function GiftingBadgeInfoActionSheet() {
         const tmp13 = React4;
         if (tmp13Result) {
           const obj6 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef2970.qvx9E4, obj7) };
-          const Text = tmp8(5707).Text;
+          const Text = tmp8(5708).Text;
           intl = tmp8(1113).intl;
           obj7 = { count: tmp4 };
           tmp13Result = tmp13(Text, obj6);

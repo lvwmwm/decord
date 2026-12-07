@@ -1,14 +1,14 @@
-// Module ID: 8017
-// Function ID: 8018
+// Module ID: 8018
+// Function ID: 8019
 // Name: VideoSelfieIcon
-// Dependencies: [19, 21, 575, 5902, 8018, 2]
+// Dependencies: [19, 21, 575, 5903, 8019, 2]
 // Exports: VideoSelfieIcon
 
-// Module 8017 (VideoSelfieIcon)
+// Module 8018 (VideoSelfieIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 8018 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 8019 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

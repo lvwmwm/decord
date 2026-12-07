@@ -1,21 +1,21 @@
-// Module ID: 9685
-// Function ID: 9686
+// Module ID: 9686
+// Function ID: 9687
 // Name: modules/Messages
-// Dependencies: [5, 32, 5761, 5035, 9686, 3, 6505, 5064, 9692, 9695, 5065, 11, 2]
+// Dependencies: [5, 32, 5762, 5035, 9687, 3, 6506, 5064, 9693, 9696, 5065, 11, 2]
 // Exports: isLikelyNotDelta
 
-// Module 9685 (modules/Messages)
+// Module 9686 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
 import _mod5065 from "module_5065" /* 5065 */;
-import requireSortedDescending from "requireSortedDescending" /* 6505 */;
-import isReadableChannel from "isReadableChannel" /* 9692 */;
-import KvMessage2 from "KvMessage" /* 9695 */;
+import requireSortedDescending from "requireSortedDescending" /* 6506 */;
+import isReadableChannel from "isReadableChannel" /* 9693 */;
+import KvMessage2 from "KvMessage" /* 9696 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9686 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9687 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, importDefault;

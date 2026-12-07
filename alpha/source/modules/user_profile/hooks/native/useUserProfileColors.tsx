@@ -1,18 +1,18 @@
-// Module ID: 8717
-// Function ID: 8718
+// Module ID: 8718
+// Function ID: 8719
 // Name: useUserProfileColors
-// Dependencies: [5187, 1082, 5995, 7638, 504, 5698, 575, 8718, 1089, 2]
+// Dependencies: [5187, 1082, 5996, 7639, 504, 5699, 575, 8719, 1089, 2]
 // Exports: useUserProfileColors
 
-// Module 8717 (useUserProfileColors)
+// Module 8718 (useUserProfileColors)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useToken from "useToken" /* 5698 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7638 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8718 */;
+import useToken from "useToken" /* 5699 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7639 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8719 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import size from "module_2" /* 2 */;
 

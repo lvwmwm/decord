@@ -1,18 +1,18 @@
-// Module ID: 5722
-// Function ID: 5723
+// Module ID: 5723
+// Function ID: 5724
 // Name: BaseTextButton
-// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 5723, 5718, 5724, 5726, 1381, 5727, 5707, 5200, 5618, 5729, 5351, 5731, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 5724, 5719, 5725, 5727, 1381, 5728, 5708, 5200, 5619, 5730, 5351, 5732, 2]
 
-// Module 5722 (BaseTextButton)
+// Module 5723 (BaseTextButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import IconDefault from "Icon" /* 5723 */;
-import springPresets from "springPresets" /* 5724 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
-import ButtonHooks from "ButtonHooks" /* 5727 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import IconDefault from "Icon" /* 5724 */;
+import springPresets from "springPresets" /* 5725 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
+import ButtonHooks from "ButtonHooks" /* 5728 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -23,14 +23,14 @@ import size_mod from "module_2" /* 2 */;
 const module_1658 = _mod1658;
 let nativeEvent, num2, obj1;
 
-let bound;
-let bound1;
-let bound2;
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
+let rect;
+let rect1;
+let rect2;
 function CollapsingText(collapseText) {
   let items7;
   let tmp10;
@@ -441,12 +441,15 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
     return { offset: {} };
   }
 });
-let obj3 = { sm: { top: bound, left: "t", right: "string", bottom: bound }, md: { top: bound1, left: "t", right: "string", bottom: bound1 }, lg: { top: bound2, left: "t", right: "string", bottom: bound2 } };
+let obj3 = { sm: rect, md: rect1, lg: rect2 };
 const LARGE_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
-bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
+const bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
+rect = { top: bound, left: "t", right: "JSON", bottom: bound };
 const LARGE_BUTTON_HEIGHT2 = ButtonConstants.LARGE_BUTTON_HEIGHT;
-bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
-bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
+const bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
+rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
+const bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
+rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
 function getTextPlatformLineHeight(arg0, arg1) {
 
 }

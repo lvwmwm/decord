@@ -1,9 +1,9 @@
-// Module ID: 11716
-// Function ID: 11717
+// Module ID: 11753
+// Function ID: 11754
 // Name: PauseDuration
 // Dependencies: [2]
 
-// Module 11716 (PauseDuration)
+// Module 11753 (PauseDuration)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PauseDuration.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 16551
-// Function ID: 16552
+// Module ID: 16600
+// Function ID: 16601
 // Name: WebAuthnStore
 // Dependencies: [2122, 504, 572, 2]
 
-// Module 16551 (WebAuthnStore)
+// Module 16600 (WebAuthnStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;

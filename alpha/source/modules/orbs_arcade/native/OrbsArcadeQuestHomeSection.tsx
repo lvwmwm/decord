@@ -1,20 +1,20 @@
-// Module ID: 17013
-// Function ID: 17014
+// Module ID: 17062
+// Function ID: 17063
 // Name: OrbsArcadeQuestHomeSection
-// Dependencies: [19, 17014, 17018, 21, 5186, 575, 17019, 504, 5706, 7859, 5707, 1113, 17021, 17023, 9500, 2]
+// Dependencies: [19, 17063, 17067, 21, 5186, 575, 17068, 504, 5707, 7860, 5708, 1113, 17070, 17072, 9501, 2]
 // Exports: default
 
-// Module 17013 (OrbsArcadeQuestHomeSection)
+// Module 17062 (OrbsArcadeQuestHomeSection)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import GameControllerIcon from "GameControllerIcon" /* 7859 */;
-import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17019 */;
-import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17021 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17023 */;
+import GameControllerIcon from "GameControllerIcon" /* 7860 */;
+import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17068 */;
+import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17070 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17072 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17014 */;
-import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17018 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17063 */;
+import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17067 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -59,20 +59,20 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
   if (!stateFromStores1) {
     let mapped;
     const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.section, onLayout, children: items4 };
-    const Stack = tmp5(5706).Stack;
+    const Stack = tmp5(5707).Stack;
     const obj4 = { style: tmp.sectionHeader, children: items3 };
-    const Stack2 = tmp5(5706).Stack;
+    const Stack2 = tmp5(5707).Stack;
     const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, align: "center", children: items2 };
-    const Stack3 = tmp5(5706).Stack;
+    const Stack3 = tmp5(5707).Stack;
     const obj6 = { size: "custom", style: tmp.sectionIcon };
     items2 = [React3(GameControllerIcon.GameControllerIcon, obj6), ];
     const obj7 = { variant: "body-lg/semibold", color: "text-strong", children: intl.string(intl3.t["2L068F"]) };
-    const Heading = tmp5(5707).Heading;
+    const Heading = tmp5(5708).Heading;
     intl = tmp5(1113).intl;
     items2[1] = React3(Heading, obj7);
     items3 = [hasOwnProperty(Stack3, obj5), ];
     const obj8 = { variant: "heading-xs/medium", color: "text-subtle", children: intl2.string(intl3.t.kMY21I) };
-    const Text = tmp5(5707).Text;
+    const Text = tmp5(5708).Text;
     intl2 = tmp5(1113).intl;
     items3[1] = React3(Text, obj8);
     items4 = [hasOwnProperty(Stack2, obj4), ];
@@ -86,7 +86,7 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
       });
     } else {
       const obj9 = { style: tmp.skeletonTile };
-      mapped = tmp9(tmp2(9500), obj9);
+      mapped = tmp9(tmp2(9501), obj9);
     }
     items4[1] = mapped;
     tmp8Result = tmp8(Stack, obj3);

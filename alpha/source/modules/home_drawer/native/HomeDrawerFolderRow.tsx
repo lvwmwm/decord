@@ -1,20 +1,20 @@
-// Module ID: 18494
-// Function ID: 18495
+// Module ID: 18536
+// Function ID: 18537
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 9015, 5057, 6042, 6045, 5392, 1071, 21, 5186, 504, 10780, 5707, 1113, 18495, 15819, 5365, 2]
+// Dependencies: [19, 17, 9016, 5057, 6043, 6046, 5392, 1071, 21, 5186, 504, 10816, 5708, 1113, 18537, 15875, 5365, 2]
 // Exports: default
 
-// Module 18494 (HomeDrawerFolderRow)
+// Module 18536 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10780 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10816 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9015 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(15819).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(15875).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

@@ -1,11 +1,11 @@
-// Module ID: 16695
-// Function ID: 16696
+// Module ID: 16744
+// Function ID: 16745
 // Name: ParentalControlledUserSettingsDefinitions
-// Dependencies: [8279, 8278, 504, 2]
+// Dependencies: [8280, 8279, 504, 2]
 // Exports: defineParentalControlledSetting, wrapParentalControlledSettingWithExperimentDefaults
 
-// Module 16695 (ParentalControlledUserSettingsDefinitions)
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8279 */;
+// Module 16744 (ParentalControlledUserSettingsDefinitions)
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8280 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettingsDefinitions.tsx");

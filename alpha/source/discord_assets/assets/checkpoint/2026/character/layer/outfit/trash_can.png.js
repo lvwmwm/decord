@@ -1,8 +1,8 @@
-// Module ID: 6245
-// Function ID: 6246
+// Module ID: 6246
+// Function ID: 6247
 // Dependencies: [2]
 
-// Module 6245
+// Module 6246
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/trash_can.png.js");

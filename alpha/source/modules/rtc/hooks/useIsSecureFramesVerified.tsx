@@ -1,16 +1,16 @@
-// Module ID: 9253
-// Function ID: 9254
+// Module ID: 9254
+// Function ID: 9255
 // Name: useIsSecureFramesVerified
-// Dependencies: [502, 5396, 9254, 9255, 9256, 9290, 504, 9293, 5768, 2]
+// Dependencies: [502, 5396, 9255, 9256, 9257, 9291, 504, 9294, 5769, 2]
 // Exports: useIsCallSecureFramesVerified, useIsStreamSecureFramesVerified, useIsUserSecureFramesVerified
 
-// Module 9253 (useIsSecureFramesVerified)
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+// Module 9254 (useIsSecureFramesVerified)
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import SecureFramesVerifiedStore from "SecureFramesVerifiedStore" /* 9254 */;
-import TransientKeyStore from "TransientKeyStore" /* 9255 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9256 */;
+import SecureFramesVerifiedStore from "SecureFramesVerifiedStore" /* 9255 */;
+import TransientKeyStore from "TransientKeyStore" /* 9256 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9257 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/hooks/useIsSecureFramesVerified.tsx");

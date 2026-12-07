@@ -1,19 +1,19 @@
-// Module ID: 19415
-// Function ID: 19416
+// Module ID: 19460
+// Function ID: 19461
 // Name: SmartSearchFeedback
-// Dependencies: [32, 19, 17, 13173, 21, 5186, 575, 13213, 13192, 504, 7569, 5707, 1113, 4562, 14563, 11848, 11850, 2]
+// Dependencies: [32, 19, 17, 13216, 21, 5186, 575, 13256, 13235, 504, 7570, 5708, 1113, 4562, 14607, 11885, 11887, 2]
 // Exports: SmartSearchFeedback
 
-// Module 19415 (SmartSearchFeedback)
+// Module 19460 (SmartSearchFeedback)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4562 from "module_4562" /* 4562 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13192 */;
-import SmartSearchActionCreators from "SmartSearchActionCreators" /* 13213 */;
-import IconActionButtonDefault from "IconActionButton" /* 14563 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13235 */;
+import SmartSearchActionCreators from "SmartSearchActionCreators" /* 13256 */;
+import IconActionButtonDefault from "IconActionButton" /* 14607 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13173 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13216 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -40,13 +40,13 @@ export function SmartSearchFeedback(smartSearchQuery) {
   const items1 = [, ];
   ({ guildId: arr2[0], requestKey: arr2[1] } = smartSearchQuery);
   const stateFromStores = obj.useStateFromStores(items, () => SmartSearchResultsStore.getResultFeedback(smartSearchQuery.guildId, smartSearchQuery.requestKey), items1);
-  let obj2 = smartSearchQuery(7569);
+  let obj2 = smartSearchQuery(7570);
   const items2 = [smartSearchQuery.requestKey];
   let tmp7Result2 = null;
   if (!_slicedToArray(obj2.useRecyclingState(null !== stateFromStores, items2), 1)[0]) {
     let stringResult;
     const obj3 = { style: tmp.feedbackContainer, children: items3 };
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     const intl = tmp2(1113).intl;
     const string = intl.string;
     if (null !== stateFromStores) {
@@ -60,7 +60,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
     if (tmp7Result) {
       const obj5 = { style: tmp.buttonContainer, children: items4 };
       const obj6 = {
-        IconComponent: smartSearchQuery(11848).ThumbsUpIcon,
+        IconComponent: smartSearchQuery(11885).ThumbsUpIcon,
         onPress() {
               const obj = SmartSearchActionCreators;
               const obj2 = { smartSearchQuery, hasPositiveFeedback: true, SearchSessionAnalyticsManager: SearchSessionAnalyticsManagerDefault };
@@ -72,7 +72,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
       intl2 = tmp2(1113).intl;
       items4 = [closure_6(tmp14, obj6), ];
       const obj7 = {
-        IconComponent: smartSearchQuery(11850).ThumbsDownIcon,
+        IconComponent: smartSearchQuery(11887).ThumbsDownIcon,
         noMargin: true,
         onPress() {
               const obj = SmartSearchActionCreators;

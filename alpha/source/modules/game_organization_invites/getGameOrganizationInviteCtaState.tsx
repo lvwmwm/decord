@@ -1,10 +1,10 @@
-// Module ID: 11457
-// Function ID: 11458
+// Module ID: 11494
+// Function ID: 11495
 // Name: getGameOrganizationInviteCtaState
 // Dependencies: [1113, 2678, 2]
 // Exports: default
 
-// Module 11457 (getGameOrganizationInviteCtaState)
+// Module 11494 (getGameOrganizationInviteCtaState)
 import intl6 from "intl" /* 1113 */;
 import _modDef2678 from "module_2678" /* 2678 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 18918
-// Function ID: 18919
+// Module ID: 18963
+// Function ID: 18964
 // Name: conjureMarkup
-// Dependencies: [19, 21, 12, 6666, 18919, 18920, 2]
+// Dependencies: [19, 21, 12, 6667, 18964, 18965, 2]
 // Exports: parseConjureMarkup
 
-// Module 18918 (conjureMarkup)
+// Module 18963 (conjureMarkup)
 import Fragment from "Fragment" /* 21 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
-import conjureFileMentions from "conjureFileMentions" /* 18919 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 18920 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import conjureFileMentions from "conjureFileMentions" /* 18964 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 18965 */;
 import react from "react" /* 19 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;

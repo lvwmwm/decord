@@ -1,17 +1,17 @@
-// Module ID: 11798
-// Function ID: 11799
+// Module ID: 11835
+// Function ID: 11836
 // Name: ChannelsAndRolesModal
-// Dependencies: [32, 19, 17, 5057, 7412, 21, 5186, 575, 563, 11799, 9209, 1113, 9210, 11800, 11806, 10581, 2]
+// Dependencies: [32, 19, 17, 5057, 7413, 21, 5186, 575, 563, 11836, 9210, 1113, 9211, 11837, 11843, 10617, 2]
 // Exports: default
 
-// Module 11798 (ChannelsAndRolesModal)
+// Module 11835 (ChannelsAndRolesModal)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7412 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10581 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11799 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7413 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10617 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11836 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;

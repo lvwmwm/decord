@@ -1,19 +1,19 @@
-// Module ID: 18714
-// Function ID: 18715
+// Module ID: 18759
+// Function ID: 18760
 // Name: ItemDetailsActionSheet
-// Dependencies: [19, 17, 5035, 5057, 8909, 21, 5186, 575, 504, 5803, 6829, 6650, 1188, 8920, 7650, 11464, 18715, 6890, 6799, 2]
+// Dependencies: [19, 17, 5035, 5057, 8910, 21, 5186, 575, 504, 5804, 6830, 6651, 1188, 8921, 7651, 11501, 18760, 6891, 6800, 2]
 // Exports: default
 
-// Module 18714 (ItemDetailsActionSheet)
+// Module 18759 (ItemDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6829 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6830 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import ICYMIStore from "ICYMIStore" /* 8909 */;
+import ICYMIStore from "ICYMIStore" /* 8910 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -25,14 +25,14 @@ let obj2;
 let tmp;
 let tmp5;
 const native = tmp(1188);
-const GuildIcon = tmp(6650);
-const GuildIconDefault = tmp5(6650);
-const TableRow2 = tmp(6799);
-const TableRowGroup2 = tmp(6890);
-const ActionSheet2 = tmp(7650);
-const ICYMIUtils = tmp(8920);
-const ActionSheetIconHeader2 = tmp(11464);
-const ICYMIContentSettingControl = tmp(18715);
+const GuildIcon = tmp(6651);
+const GuildIconDefault = tmp5(6651);
+const TableRow2 = tmp(6800);
+const TableRowGroup2 = tmp(6891);
+const ActionSheet2 = tmp(7651);
+const ICYMIUtils = tmp(8921);
+const ActionSheetIconHeader2 = tmp(11501);
+const ICYMIContentSettingControl = tmp(18760);
 const View = react_native.View;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { divider: obj2 };

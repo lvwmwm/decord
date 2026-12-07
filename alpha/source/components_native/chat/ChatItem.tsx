@@ -1,24 +1,24 @@
-// Module ID: 9977
-// Function ID: 9978
+// Module ID: 9980
+// Function ID: 9981
 // Name: ChatItem
-// Dependencies: [32, 19, 17, 5187, 1071, 8346, 21, 575, 9978, 1087, 9979, 6571, 9980, 5186, 1381, 8621, 5698, 671, 5734, 2]
+// Dependencies: [32, 19, 17, 5187, 1071, 8347, 21, 575, 9981, 1087, 9982, 6572, 9983, 5186, 1381, 8622, 5699, 671, 5735, 2]
 // Exports: default
 
-// Module 9977 (ChatItem)
+// Module 9980 (ChatItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 9978 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 9979 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 9980 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6572 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 9981 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 9982 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 9983 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5187 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8346 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8347 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ let c9;
 let metroImportAll;
 let tmp;
 let unpackModuleId;
-const RowGeneratorTypes = tmp(8621);
+const RowGeneratorTypes = tmp(8622);
 function DCDChatItem(message) {
   let tmp3Result;
   message = message.message;

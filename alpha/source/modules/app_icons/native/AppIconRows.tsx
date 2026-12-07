@@ -1,10 +1,10 @@
-// Module ID: 17532
-// Function ID: 17533
+// Module ID: 17581
+// Function ID: 17582
 // Name: AppIconRows
-// Dependencies: [32, 19, 17, 1389, 21, 5186, 5212, 6890, 1113, 17533, 13951, 504, 2113, 5214, 17534, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5186, 5212, 6891, 1113, 17582, 13995, 504, 2113, 5214, 17583, 2]
 // Exports: default
 
-// Module 17532 (AppIconRows)
+// Module 17581 (AppIconRows)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -12,9 +12,9 @@ import intl4 from "intl" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
 import AppIconTypes from "AppIconTypes" /* 5212 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
-import AppIconUtils from "AppIconUtils" /* 13951 */;
-import AppIconRowDefault from "AppIconRow" /* 17533 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17534 */;
+import AppIconUtils from "AppIconUtils" /* 13995 */;
+import AppIconRowDefault from "AppIconRow" /* 17582 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17583 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
         })
     };
     onLongPress(react.useState(false), 2);
-    TableRowGroup = merged(6890).TableRowGroup;
+    TableRowGroup = merged(6891).TableRowGroup;
     intl = merged(1113).intl;
     return closure_8(View, obj);
   }

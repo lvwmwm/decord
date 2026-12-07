@@ -1,13 +1,13 @@
-// Module ID: 19435
-// Function ID: 19436
+// Module ID: 19480
+// Function ID: 19481
 // Name: SearchIndexingScreen
-// Dependencies: [19, 21, 13191, 13177, 19354, 2]
+// Dependencies: [19, 21, 13234, 13220, 19399, 2]
 // Exports: default
 
-// Module 19435 (SearchIndexingScreen)
+// Module 19480 (SearchIndexingScreen)
 import Fragment from "Fragment" /* 21 */;
-import TrackingDefault from "Tracking" /* 13191 */;
-import ErrorScreenDefault from "ErrorScreen" /* 19354 */;
+import TrackingDefault from "Tracking" /* 13234 */;
+import ErrorScreenDefault from "ErrorScreen" /* 19399 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ export default function SearchIndexingScreen(searchContext) {
     const obj2 = { searchContext };
     obj.trackSearchIndexing(obj2);
   }, items);
-  let obj = searchContext(13177);
+  let obj = searchContext(13220);
   const text = obj.getIndexingErrorText(searchContext);
   return jsx(ErrorScreenDefault, { text });
 };

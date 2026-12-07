@@ -1,29 +1,29 @@
-// Module ID: 14487
-// Function ID: 14488
+// Module ID: 14531
+// Function ID: 14532
 // Name: ConjureProjectGroupList
-// Dependencies: [19, 17, 5057, 7764, 5370, 21, 5186, 575, 2023, 5616, 5372, 12244, 10725, 6644, 5707, 14470, 504, 14488, 6129, 1113, 4338, 6799, 6650, 12276, 13768, 6890, 14489, 7661, 12798, 9091, 14480, 14491, 5721, 7755, 2]
+// Dependencies: [19, 17, 5057, 7765, 5370, 21, 5186, 575, 2023, 5617, 5372, 12280, 10761, 6645, 5708, 14514, 504, 14532, 6130, 1113, 4338, 6800, 6651, 12312, 13812, 6891, 14533, 7662, 12842, 9092, 14524, 14535, 5722, 7756, 2]
 // Exports: default
 
-// Module 14487 (ConjureProjectGroupList)
+// Module 14531 (ConjureProjectGroupList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import conjureServerProject from "conjureServerProject" /* 5372 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import getTimestampStringDefault from "getTimestampString" /* 6129 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import TableRowGroup2 from "TableRowGroup" /* 6890 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10725 */;
-import openConjureProject from "openConjureProject" /* 12244 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13768 */;
-import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14480 */;
-import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14489 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import getTimestampStringDefault from "getTimestampString" /* 6130 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10761 */;
+import openConjureProject from "openConjureProject" /* 12280 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13812 */;
+import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14524 */;
+import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14533 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -113,9 +113,9 @@ function ProjectGroup(arg0) {
   const obj2 = useConjureProjectGroupState;
   const conjureProjectGroupActivity = obj2.useConjureProjectGroupActivity(projects);
   if (collapsed) {
-    ChevronSmallDownIcon = tmp2(7661).ChevronSmallRightIcon;
+    ChevronSmallDownIcon = tmp2(7662).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(12798).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(12842).ChevronSmallDownIcon;
   }
   let tmp8 = null;
   const tmp7 = authStore;
@@ -133,7 +133,7 @@ function ProjectGroup(arg0) {
   const obj7 = { style: tmp.groupHeader, children: items1 };
   if (null != onOpen) {
     const obj8 = { scaleAmountInPx: 4, style: tmp.groupTitle, accessibilityRole: "button", accessibilityLabel: title, onPress: onOpen, children: tmp6Result };
-    tmp12Result = tmp12(tmp2(9091).PressableScale, obj8);
+    tmp12Result = tmp12(tmp2(9092).PressableScale, obj8);
   } else {
     const obj9 = { style: tmp.groupTitle, accessibilityRole: "header", children: tmp6Result };
     tmp12Result = tmp12(tmp14, obj9);
@@ -149,7 +149,7 @@ function ProjectGroup(arg0) {
   }
   items1[1] = tmp12Result3;
   const obj11 = { scaleAmountInPx: 4, hitSlop: PX_8, accessibilityRole: "button", accessibilityState: { expanded: !collapsed }, accessibilityLabel: formatToPlainString(bEFqlW, { name: title }), onPress: toggle, children: metroImportAll(ChevronSmallDownIcon, obj12) };
-  const PressableScale = tmp2(9091).PressableScale;
+  const PressableScale = tmp2(9092).PressableScale;
   const intl = tmp2(1113).intl;
   formatToPlainString = intl.formatToPlainString;
   const tmp19 = _modDef4338;
@@ -245,7 +245,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     hideServer = false;
   }
   const tmp = closure_11();
-  let obj = project(14470);
+  let obj = project(14514);
   const conjureHomeProjectState = obj.useConjureHomeProjectState(project.id);
   let obj2 = project(504);
   const items = [ConjurePublishStatusStore];
@@ -261,11 +261,11 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     return publishState;
   }, items1);
-  let obj3 = project(14470);
+  let obj3 = project(14514);
   let result = obj3.conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj4 = project(14470);
+  let obj4 = project(14514);
   let result1 = obj4.conjureProjectLastActivityTime(project);
-  const obj5 = project(14488);
+  const obj5 = project(14532);
   const conjureProjectShareTargetDetails = obj5.useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     tmp11 = conjureProjectShareTargetDetails;
@@ -278,7 +278,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
   }
   let tmp14Result = null;
   if (null != result1) {
-    const obj6 = { since: result1, getFormatter: project(6129).getAbbreviatedFormatter, includeWeeks: true };
+    const obj6 = { since: result1, getFormatter: project(6130).getAbbreviatedFormatter, includeWeeks: true };
     const tmp14 = getTimestampStringDefault;
     tmp14Result = tmp14(obj6);
   }
@@ -301,7 +301,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     if (label == null) {
       let stringResult2 = null;
-      const tmp2Result = project(14488);
+      const tmp2Result = project(14532);
       if (tmp2Result.isConjureProjectWithoutServer(project)) {
         const intl2 = tmp2(1113).intl;
         stringResult2 = intl2.string(_modDef4338.poYQxw);
@@ -338,13 +338,13 @@ let closure_15 = react.memo(function ProjectRow(project) {
         }
         items4 = [tmp28Result, , , ];
         if ("guild" === tmp11.kind) {
-          const obj10 = { guild: tmp11.guild, size: project(6650).GuildIconSizes.XXSMALL, selected: false, style: tmp.shareTargetIcon };
+          const obj10 = { guild: tmp11.guild, size: project(6651).GuildIconSizes.XXSMALL, selected: false, style: tmp.shareTargetIcon };
           const tmp36 = GuildIconDefault;
           tmp28Result4 = tmp28(tmp36, obj10);
         } else {
           const obj11 = { style: tmp.userIconWrapper, children: closure_8(UserIcon, obj12) };
           obj12 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          UserIcon = tmp2(12276).UserIcon;
+          UserIcon = tmp2(12312).UserIcon;
           tmp28Result4 = tmp28(tmp46, obj11);
         }
         items4[1] = tmp28Result4;
@@ -442,13 +442,13 @@ export default function ConjureProjectGroupList(query) {
         if (hasProjects) {
           const obj2 = { style: tmp.state, children: closure_8(Text3, obj3) };
           obj3 = { variant: "body-sm/normal", color: "text-subtle", children: intl4.string(_modDef4338.X37fkR) };
-          Text3 = tmp5(5707).Text;
+          Text3 = tmp5(5708).Text;
           intl4 = tmp5(1113).intl;
           tmp14Result1 = closure_8(View, obj2);
         } else if ("error" === stateFromStores) {
           const obj4 = { style: tmp.state, children: items1 };
           const obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4338.DJAPMO) };
-          const Text2 = tmp5(5707).Text;
+          const Text2 = tmp5(5708).Text;
           intl2 = tmp5(1113).intl;
           items1 = [closure_8(Text2, obj5), ];
           const obj6 = {
@@ -460,7 +460,7 @@ export default function ConjureProjectGroupList(query) {
                       return obj.listMyProjects();
                     }
           };
-          const Button = tmp5(5721).Button;
+          const Button = tmp5(5722).Button;
           intl3 = tmp5(1113).intl;
           items1[1] = closure_8(Button, obj6);
           tmp14Result1 = closure_9(View, obj4);
@@ -473,7 +473,7 @@ export default function ConjureProjectGroupList(query) {
           } else {
             obj8 = { style: tmp.state, children: closure_8(Text, obj9) };
             obj9 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(_modDef4338["9/5sLV"]) };
-            Text = tmp5(5707).Text;
+            Text = tmp5(5708).Text;
             intl = tmp5(1113).intl;
           }
           tmp14Result1 = tmp21(tmp22, obj8);
@@ -493,7 +493,7 @@ export default function ConjureProjectGroupList(query) {
           return closure_1_8(closure_1_15, obj, project.id);
         })
     };
-    const TableRowGroup = tmp5(6890).TableRowGroup;
+    const TableRowGroup = tmp5(6891).TableRowGroup;
     intl5 = tmp5(1113).intl;
     items2 = [closure_8(TableRowGroup, obj11), ];
     let tmp18Result = null;

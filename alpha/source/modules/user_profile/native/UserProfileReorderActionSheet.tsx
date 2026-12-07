@@ -1,16 +1,16 @@
-// Module ID: 14870
-// Function ID: 14871
+// Module ID: 14914
+// Function ID: 14915
 // Name: UserProfileReorderActionSheet
-// Dependencies: [19, 21, 5186, 575, 1633, 5700, 7650, 14871, 6938, 5707, 1113, 2]
+// Dependencies: [19, 21, 5186, 575, 1633, 5701, 7651, 14915, 6939, 5708, 1113, 2]
 // Exports: default
 
-// Module 14870 (UserProfileReorderActionSheet)
+// Module 14914 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import BottomSheetModal from "BottomSheetModal" /* 6938 */;
-import ActionSheet2 from "ActionSheet" /* 7650 */;
-import SortableGestureDetector from "SortableGestureDetector" /* 14871 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import BottomSheetModal from "BottomSheetModal" /* 6939 */;
+import ActionSheet2 from "ActionSheet" /* 7651 */;
+import SortableGestureDetector from "SortableGestureDetector" /* 14915 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;

@@ -1,13 +1,13 @@
-// Module ID: 9129
-// Function ID: 9130
+// Module ID: 9130
+// Function ID: 9131
 // Name: ChannelSettingsPermissionsActionCreators
-// Dependencies: [5, 9130, 572, 7952, 2]
+// Dependencies: [5, 9131, 572, 7953, 2]
 // Exports: init, saveAndClearPermissionUpdates, savePermissionUpdates, selectPermission, setAdvancedMode, updatePermission
 
-// Module 9129 (ChannelSettingsPermissionsActionCreators)
+// Module 9130 (ChannelSettingsPermissionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 9130 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 9131 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

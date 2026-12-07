@@ -1,12 +1,12 @@
-// Module ID: 8836
-// Function ID: 8837
+// Module ID: 8837
+// Function ID: 8838
 // Name: openUserProfileAvatarMediaViewer
-// Dependencies: [5187, 1071, 8837, 2]
+// Dependencies: [5187, 1071, 8838, 2]
 // Exports: default
 
-// Module 8836 (openUserProfileAvatarMediaViewer)
+// Module 8837 (openUserProfileAvatarMediaViewer)
 import Constants from "Constants" /* 1071 */;
-import openMediaModal from "openMediaModal" /* 8837 */;
+import openMediaModal from "openMediaModal" /* 8838 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import size_mod from "module_2" /* 2 */;
 

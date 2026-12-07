@@ -1,10 +1,10 @@
-// Module ID: 8247
-// Function ID: 8248
+// Module ID: 8248
+// Function ID: 8249
 // Name: getTimestampString
 // Dependencies: [1113, 2174, 2]
 // Exports: default
 
-// Module 8247 (getTimestampString)
+// Module 8248 (getTimestampString)
 import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 

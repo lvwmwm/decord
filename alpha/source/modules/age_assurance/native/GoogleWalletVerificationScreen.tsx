@@ -1,12 +1,12 @@
-// Module ID: 8154
-// Function ID: 8155
+// Module ID: 8155
+// Function ID: 8156
 // Name: GoogleWalletVerificationScreen
-// Dependencies: [5, 32, 19, 17, 21, 1505, 5833, 8014, 7979, 5943, 5948, 1113, 3562, 7982, 7984, 5706, 5707, 6037, 5721, 5843, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1505, 5834, 8015, 7980, 5944, 5949, 1113, 3562, 7983, 7985, 5707, 5708, 6038, 5722, 5844, 2]
 // Exports: default
 
-// Module 8154 (GoogleWalletVerificationScreen)
+// Module 8155 (GoogleWalletVerificationScreen)
 import react_native from "react-native" /* 17 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

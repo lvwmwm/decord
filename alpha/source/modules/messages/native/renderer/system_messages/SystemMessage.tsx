@@ -1,48 +1,48 @@
-// Module ID: 8419
-// Function ID: 8420
+// Module ID: 8420
+// Function ID: 8421
 // Name: SystemMessage
-// Dependencies: [1071, 8420, 8421, 8422, 8425, 8426, 8427, 8428, 8442, 8444, 8460, 8461, 8462, 8463, 8465, 8466, 8467, 8477, 8478, 8480, 8481, 8482, 8483, 8484, 8485, 8486, 8487, 8494, 8495, 8496, 8533, 8534, 8535, 8536, 8542, 8559, 8565, 8567, 8583, 2]
+// Dependencies: [1071, 8421, 8422, 8423, 8426, 8427, 8428, 8429, 8443, 8445, 8461, 8462, 8463, 8464, 8466, 8467, 8468, 8478, 8479, 8481, 8482, 8483, 8484, 8485, 8486, 8487, 8488, 8495, 8496, 8497, 8534, 8535, 8536, 8537, 8543, 8560, 8566, 8568, 8584, 2]
 // Exports: createSystemMessageContent
 
-// Module 8419 (SystemMessage)
-import AddRecipientSystemMessage from "AddRecipientSystemMessage" /* 8420 */;
-import RemoveRecipientSystemMessage from "RemoveRecipientSystemMessage" /* 8421 */;
-import CallSystemMessage from "CallSystemMessage" /* 8422 */;
-import ChangeChannelNameSystemMessage from "ChangeChannelNameSystemMessage" /* 8425 */;
-import ChangeChannelIconSystemMessage from "ChangeChannelIconSystemMessage" /* 8426 */;
-import ChannelPinnedMessageSystemMessage from "ChannelPinnedMessageSystemMessage" /* 8427 */;
-import UserJoinSystemMessage from "UserJoinSystemMessage" /* 8428 */;
-import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8442 */;
-import UserPremiumGuildSubscriptionTierAchievedSystemMessage from "UserPremiumGuildSubscriptionTierAchievedSystemMessage" /* 8444 */;
-import ChannelFollowAddSystemMessage from "ChannelFollowAddSystemMessage" /* 8460 */;
-import GuildStreamSystemMessage from "GuildStreamSystemMessage" /* 8461 */;
-import GuildDiscoverySystemMessage from "GuildDiscoverySystemMessage" /* 8462 */;
-import ApplicationCommandSourceSystemMessage from "ApplicationCommandSourceSystemMessage" /* 8463 */;
-import NewThreadSystemMessage from "NewThreadSystemMessage" /* 8465 */;
-import ThreadStarterSystemMessage from "ThreadStarterSystemMessage" /* 8466 */;
-import AutoModerationActionSystemMessage from "AutoModerationActionSystemMessage" /* 8467 */;
-import RoleSubscriptionPurchaseSystemMessage from "RoleSubscriptionPurchaseSystemMessage" /* 8477 */;
-import PurchaseNotificationSystemMessage from "PurchaseNotificationSystemMessage" /* 8478 */;
-import StageStartSystemMessage from "StageStartSystemMessage" /* 8480 */;
-import StageEndSystemMessage from "StageEndSystemMessage" /* 8481 */;
-import StageTopicSystemMessage from "StageTopicSystemMessage" /* 8482 */;
-import StageSpeakerSystemMessage from "StageSpeakerSystemMessage" /* 8483 */;
-import StageRaiseHandSystemMessage from "StageRaiseHandSystemMessage" /* 8484 */;
-import ApplicationSubscriptionPurchaseSystemMessage from "ApplicationSubscriptionPurchaseSystemMessage" /* 8485 */;
-import PrivateChannelIntegrationSystemMessage from "PrivateChannelIntegrationSystemMessage" /* 8486 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8487 */;
-import GuildReportRaidSystemMessage from "GuildReportRaidSystemMessage" /* 8494 */;
-import GuildReportFalseAlarmSystemMessage from "GuildReportFalseAlarmSystemMessage" /* 8495 */;
-import PollResultSystemMessage from "PollResultSystemMessage" /* 8496 */;
-import ChannelLinkedToLobbySystemMessage from "ChannelLinkedToLobbySystemMessage" /* 8533 */;
-import InGameMessageNuxSystemMessage from "InGameMessageNuxSystemMessage" /* 8534 */;
-import JoinRequestNotificationSystemMessage from "JoinRequestNotificationSystemMessage" /* 8535 */;
-import PremiumGroupInviteSystemMessage from "PremiumGroupInviteSystemMessage" /* 8536 */;
-import ReferralSystemMessage from "ReferralSystemMessage" /* 8542 */;
-import VoiceSessionSystemMessage from "VoiceSessionSystemMessage" /* 8559 */;
-import FriendRequestAcceptedSystemMessage from "FriendRequestAcceptedSystemMessage" /* 8565 */;
-import GiftIntentSystemMessage from "GiftIntentSystemMessage" /* 8567 */;
-import GuildSpaceSystemMessage from "GuildSpaceSystemMessage" /* 8583 */;
+// Module 8420 (SystemMessage)
+import AddRecipientSystemMessage from "AddRecipientSystemMessage" /* 8421 */;
+import RemoveRecipientSystemMessage from "RemoveRecipientSystemMessage" /* 8422 */;
+import CallSystemMessage from "CallSystemMessage" /* 8423 */;
+import ChangeChannelNameSystemMessage from "ChangeChannelNameSystemMessage" /* 8426 */;
+import ChangeChannelIconSystemMessage from "ChangeChannelIconSystemMessage" /* 8427 */;
+import ChannelPinnedMessageSystemMessage from "ChannelPinnedMessageSystemMessage" /* 8428 */;
+import UserJoinSystemMessage from "UserJoinSystemMessage" /* 8429 */;
+import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8443 */;
+import UserPremiumGuildSubscriptionTierAchievedSystemMessage from "UserPremiumGuildSubscriptionTierAchievedSystemMessage" /* 8445 */;
+import ChannelFollowAddSystemMessage from "ChannelFollowAddSystemMessage" /* 8461 */;
+import GuildStreamSystemMessage from "GuildStreamSystemMessage" /* 8462 */;
+import GuildDiscoverySystemMessage from "GuildDiscoverySystemMessage" /* 8463 */;
+import ApplicationCommandSourceSystemMessage from "ApplicationCommandSourceSystemMessage" /* 8464 */;
+import NewThreadSystemMessage from "NewThreadSystemMessage" /* 8466 */;
+import ThreadStarterSystemMessage from "ThreadStarterSystemMessage" /* 8467 */;
+import AutoModerationActionSystemMessage from "AutoModerationActionSystemMessage" /* 8468 */;
+import RoleSubscriptionPurchaseSystemMessage from "RoleSubscriptionPurchaseSystemMessage" /* 8478 */;
+import PurchaseNotificationSystemMessage from "PurchaseNotificationSystemMessage" /* 8479 */;
+import StageStartSystemMessage from "StageStartSystemMessage" /* 8481 */;
+import StageEndSystemMessage from "StageEndSystemMessage" /* 8482 */;
+import StageTopicSystemMessage from "StageTopicSystemMessage" /* 8483 */;
+import StageSpeakerSystemMessage from "StageSpeakerSystemMessage" /* 8484 */;
+import StageRaiseHandSystemMessage from "StageRaiseHandSystemMessage" /* 8485 */;
+import ApplicationSubscriptionPurchaseSystemMessage from "ApplicationSubscriptionPurchaseSystemMessage" /* 8486 */;
+import PrivateChannelIntegrationSystemMessage from "PrivateChannelIntegrationSystemMessage" /* 8487 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8488 */;
+import GuildReportRaidSystemMessage from "GuildReportRaidSystemMessage" /* 8495 */;
+import GuildReportFalseAlarmSystemMessage from "GuildReportFalseAlarmSystemMessage" /* 8496 */;
+import PollResultSystemMessage from "PollResultSystemMessage" /* 8497 */;
+import ChannelLinkedToLobbySystemMessage from "ChannelLinkedToLobbySystemMessage" /* 8534 */;
+import InGameMessageNuxSystemMessage from "InGameMessageNuxSystemMessage" /* 8535 */;
+import JoinRequestNotificationSystemMessage from "JoinRequestNotificationSystemMessage" /* 8536 */;
+import PremiumGroupInviteSystemMessage from "PremiumGroupInviteSystemMessage" /* 8537 */;
+import ReferralSystemMessage from "ReferralSystemMessage" /* 8543 */;
+import VoiceSessionSystemMessage from "VoiceSessionSystemMessage" /* 8560 */;
+import FriendRequestAcceptedSystemMessage from "FriendRequestAcceptedSystemMessage" /* 8566 */;
+import GiftIntentSystemMessage from "GiftIntentSystemMessage" /* 8568 */;
+import GuildSpaceSystemMessage from "GuildSpaceSystemMessage" /* 8584 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

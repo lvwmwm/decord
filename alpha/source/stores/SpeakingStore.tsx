@@ -1,9 +1,9 @@
-// Module ID: 6026
-// Function ID: 6027
+// Module ID: 6027
+// Function ID: 6028
 // Name: SpeakingStore
 // Dependencies: [32, 5035, 2136, 5396, 5089, 1071, 5398, 5123, 504, 5514, 572, 2]
 
-// Module 6026 (SpeakingStore)
+// Module 6027 (SpeakingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;

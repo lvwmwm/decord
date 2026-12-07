@@ -1,10 +1,10 @@
-// Module ID: 8212
-// Function ID: 8213
+// Module ID: 8213
+// Function ID: 8214
 // Name: DraftCommand
 // Dependencies: [2]
 // Exports: isDraftCommandValidForText
 
-// Module 8212 (DraftCommand)
+// Module 8213 (DraftCommand)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/DraftCommand.tsx");

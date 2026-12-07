@@ -1,9 +1,9 @@
-// Module ID: 7747
-// Function ID: 7748
+// Module ID: 7748
+// Function ID: 7749
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6018, 5089, 5219, 7748, 7754, 5370, 5042, 5571, 5372, 7749, 5570, 7755, 2124, 5573, 7799, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6019, 5089, 5219, 7749, 7755, 5370, 5042, 5571, 5372, 7750, 5570, 7756, 2124, 5573, 7800, 504, 572, 2]
 
-// Module 7747 (ConjureRichPresenceStore)
+// Module 7748 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
@@ -15,11 +15,11 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6018 */;
+import IdleStore from "IdleStore" /* 6019 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7754 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7755 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f93131 = () => {
+  const f93222 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f93131, closure_1_14);
+      timeout = setTimeout(f93222, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -187,7 +187,7 @@ function updateActivity(withGracePeriod) {
         const tmp19 = require;
         if (null != obj2.conjureServerProjectGuildId(project)) {
           const messages = ConjureChatStore.getMessages(tmp11);
-          const tmp19Result = tmp19(7749);
+          const tmp19Result = tmp19(7750);
           const findOpenTurnResult = tmp19Result.findOpenTurn(messages);
           tmp18 = null;
           if (null != findOpenTurnResult) {
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f93131, c14);
+      timeout2 = setTimeout(f93222, c14);
       flag = true;
     }
   }

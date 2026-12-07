@@ -20,5 +20,5 @@ export function NavigationIndependentTree(children) {
   const Provider2 = react2.NavigationContext.Provider;
   const Provider3 = react3.NavigationFocusedRouteStateContext.Provider;
   const Provider4 = _mod1547.IsFocusedContext.Provider;
-  return <Provider value="t">{0}</Provider>;
+  return <Provider value="t">{null}</Provider>;
 }

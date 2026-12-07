@@ -1,10 +1,10 @@
-// Module ID: 6578
-// Function ID: 6579
+// Module ID: 6579
+// Function ID: 6580
 // Name: GuildUtils
-// Dependencies: [5057, 1389, 1458, 1088, 572, 6579, 5242, 1113, 2]
+// Dependencies: [5057, 1389, 1458, 1088, 572, 6580, 5242, 1113, 2]
 // Exports: getGuildNameSuggestion
 
-// Module 6578 (GuildUtils)
+// Module 6579 (GuildUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl2 from "intl" /* 1113 */;
 import UserUtilsAll from "UserUtils" /* 5242 */;
@@ -50,7 +50,7 @@ let obj2 = {
     let closure_4;
     let flag2;
     let timeout;
-    const f91187 = () => {
+    const f91278 = () => {
       items = [];
       if (null == items) {
         const push = items.push;
@@ -128,7 +128,7 @@ let obj2 = {
           clearTimeout(timeout);
         }
         const _setTimeout2 = setTimeout;
-        timeout = setTimeout(f91187, 200);
+        timeout = setTimeout(f91278, 200);
       }
     }
     if (flag2) {
@@ -139,7 +139,7 @@ let obj2 = {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f91187, 200);
+      timeout = setTimeout(f91278, 200);
     }
   }
 };

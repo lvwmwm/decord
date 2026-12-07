@@ -1,9 +1,9 @@
-// Module ID: 7953
-// Function ID: 7954
+// Module ID: 7954
+// Function ID: 7955
 // Name: ChangelogStore
 // Dependencies: [2195, 1233, 5088, 510, 5011, 504, 572, 2]
 
-// Module 7953 (ChangelogStore)
+// Module 7954 (ChangelogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

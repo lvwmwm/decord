@@ -1,21 +1,21 @@
-// Module ID: 18054
-// Function ID: 18055
+// Module ID: 18094
+// Function ID: 18095
 // Name: register
-// Dependencies: [5, 18055, 502, 1071, 1096, 2174, 1258, 5859, 1266, 5861, 5941, 572, 18056, 18057, 18058, 2]
+// Dependencies: [5, 18095, 502, 1071, 1096, 2174, 1258, 5860, 1266, 5862, 5942, 572, 18096, 18097, 18098, 2]
 // Exports: default, registerPhone, scorePassword
 
-// Module 18054 (register)
+// Module 18094 (register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
-import APIErrorDefault from "APIError" /* 5861 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5941 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18056 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18058 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import APIErrorDefault from "APIError" /* 5862 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5942 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18096 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18098 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18055 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18095 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
@@ -273,7 +273,7 @@ function registerFull(giftCodeSKUId) {
   const post = tmp4Result4.post;
   tmp9 = undefined;
   if (null != birthday) {
-    tmp9 = tmp4(18057)(birthday);
+    tmp9 = tmp4(18097)(birthday);
   }
   checked = undefined;
   if (promoEmailConsent != null) {

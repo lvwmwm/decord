@@ -1,15 +1,15 @@
-// Module ID: 5714
-// Function ID: 5715
+// Module ID: 5715
+// Function ID: 5716
 // Name: useTrackImpression
-// Dependencies: [19, 5035, 5089, 5219, 1259, 1266, 1258, 572, 5567, 1346, 5715, 5716, 2]
+// Dependencies: [19, 5035, 5089, 5219, 1259, 1266, 1258, 572, 5567, 1346, 5716, 5717, 2]
 // Exports: default
 
-// Module 5714 (useTrackImpression)
+// Module 5715 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1258 */;
 import _modDef1346 from "module_1346" /* 1346 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import uniqueIdDefault from "uniqueId" /* 5715 */;
+import uniqueIdDefault from "uniqueId" /* 5716 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
@@ -135,7 +135,7 @@ export default function useTrackImpression(current) {
   react = react.useRef(undefined);
   const ref2 = react.useRef(undefined);
   const ref3 = react.useRef(undefined);
-  let tmp = obj(5716)(() => {
+  let tmp = obj(5717)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

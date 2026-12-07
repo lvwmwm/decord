@@ -1,17 +1,17 @@
-// Module ID: 6684
-// Function ID: 6685
+// Module ID: 6685
+// Function ID: 6686
 // Name: getSoundmojiASTFromString
-// Dependencies: [5395, 6113, 1071, 6685, 6686, 6688, 6691, 1416, 2]
+// Dependencies: [5395, 6114, 1071, 6686, 6687, 6689, 6692, 1416, 2]
 // Exports: default, getSoundmojiFromMessage
 
-// Module 6684 (getSoundmojiASTFromString)
+// Module 6685 (getSoundmojiASTFromString)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6685 */;
-import isSoundValidDefault from "isSoundValid" /* 6686 */;
-import getSoundStringDefault from "getSoundString" /* 6691 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6686 */;
+import isSoundValidDefault from "isSoundValid" /* 6687 */;
+import getSoundStringDefault from "getSoundString" /* 6692 */;
 import SoundboardStore from "SoundboardStore" /* 5395 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import size from "module_2" /* 2 */;
 
 const MessageStates = Constants.MessageStates;
@@ -34,7 +34,7 @@ export default function getSoundmojiASTFromString(soundId, guildId) {
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(6688)(channelId, messageId, soundId[2], soundboardSounds);
+        const tmp16 = tmp8(6689)(channelId, messageId, soundId[2], soundboardSounds);
         tmp5 = tmp16;
         if (tmp9) {
           tmp5 = tmp16;
@@ -108,7 +108,7 @@ export function getSoundmojiFromMessage(guildId, channelId, messageId, soundId, 
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(6688)(channelId, messageId, soundId, arg4);
+        const tmp16 = tmp8(6689)(channelId, messageId, soundId, arg4);
         if (tmp9) {
           if (null == tmp16) {
             const message = MessageStore.getMessage(channelId, messageId);

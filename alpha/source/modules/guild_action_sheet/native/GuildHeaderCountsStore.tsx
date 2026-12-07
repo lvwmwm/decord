@@ -1,12 +1,12 @@
-// Module ID: 15296
-// Function ID: 15297
+// Module ID: 15340
+// Function ID: 15341
 // Name: GuildHeaderCountsStore
-// Dependencies: [7742, 5035, 5568, 1389, 5392, 504, 572, 2]
+// Dependencies: [7743, 5035, 5568, 1389, 5392, 504, 572, 2]
 
-// Module 15296 (GuildHeaderCountsStore)
+// Module 15340 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7742 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7743 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "test" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "backgroundColor", memberCount: "radii" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "test" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "backgroundColor", memberCount: "radii" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "test" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "backgroundColor", memberCount: "radii" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

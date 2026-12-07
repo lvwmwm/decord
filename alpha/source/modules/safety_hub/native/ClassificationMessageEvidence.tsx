@@ -1,20 +1,20 @@
-// Module ID: 12429
-// Function ID: 12430
+// Module ID: 12473
+// Function ID: 12474
 // Name: ClassificationMessageEvidence
-// Dependencies: [32, 19, 17, 1193, 1389, 8006, 7980, 1071, 21, 8345, 5186, 504, 5193, 12430, 12431, 7979, 5799, 8837, 8877, 12067, 9977, 6115, 11, 2]
+// Dependencies: [32, 19, 17, 1193, 1389, 8007, 7981, 1071, 21, 8346, 5186, 504, 5193, 12474, 12475, 7980, 5800, 8838, 8878, 12104, 9980, 6116, 11, 2]
 // Exports: default
 
-// Module 12429 (ClassificationMessageEvidence)
+// Module 12473 (ClassificationMessageEvidence)
 import Constants from "Constants" /* 1071 */;
-import RowGeneratorDefault from "RowGenerator" /* 8345 */;
-import openMediaModal from "openMediaModal" /* 8837 */;
+import RowGeneratorDefault from "RowGenerator" /* 8346 */;
+import openMediaModal from "openMediaModal" /* 8838 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import SafetyHubStore from "SafetyHubStore" /* 8006 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7980 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -85,10 +85,10 @@ export default function ClassificationEvidence(flaggedContent) {
     const obj = ref(closure_2[12]);
     return obj.isThemeLight(id.theme);
   })) {
-    assetSource = resolveAssetSource(tmp12(12430));
+    assetSource = resolveAssetSource(tmp12(12474));
     tmp14 = tmp12;
   } else {
-    assetSource = resolveAssetSource(tmp12(12431));
+    assetSource = resolveAssetSource(tmp12(12475));
     tmp14 = tmp12;
   }
   const first2 = flaggedContent[0];
@@ -273,13 +273,13 @@ export default function ClassificationEvidence(flaggedContent) {
       obj10 = obj4;
     } else {
       const obj6 = { ref, onTapImage: callback, inverted: false };
-      const items9 = [closure_18(tmp14(12067), obj6), ];
+      const items9 = [closure_18(tmp14(12104), obj6), ];
       const obj7 = { rowGenerator, message: createMessageRecord(obj8), modifyRow: callback1, pointerEvents: "none" };
-      const tmp14Result = tmp14(9977);
+      const tmp14Result = tmp14(9980);
       const _Date = Date;
       obj8 = { id: first2.id, timestamp: date.toUTCString(), channel_id: "1", type: MessageTypes.DEFAULT, author: tmp27, content: first2.content, attachments: memo };
-      createMessageRecord = tmp2(6115).createMessageRecord;
-      tmp2(6115);
+      createMessageRecord = tmp2(6116).createMessageRecord;
+      tmp2(6116);
       const self = this;
       const self2 = this;
       const tmp14Result2 = tmp14(11);

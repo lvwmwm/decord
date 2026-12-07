@@ -1,15 +1,15 @@
-// Module ID: 8528
-// Function ID: 8529
+// Module ID: 8529
+// Function ID: 8530
 // Name: transformNativeMarkupMention
-// Dependencies: [6696, 6671, 5741, 6679, 8529, 2]
+// Dependencies: [6697, 6672, 5742, 6680, 8530, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8528 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5741 */;
-import MarkupRules from "MarkupRules" /* 6671 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6679 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6696 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8529 */;
+// Module 8529 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5742 */;
+import MarkupRules from "MarkupRules" /* 6672 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6680 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6697 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8530 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "<string:3493920769>" }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "t" }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

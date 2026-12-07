@@ -1,13 +1,13 @@
-// Module ID: 18954
-// Function ID: 18955
+// Module ID: 18999
+// Function ID: 19000
 // Name: ConjureEffortTiers
-// Dependencies: [109, 18955, 1113, 4338, 18956, 2]
+// Dependencies: [109, 19000, 1113, 4338, 19001, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
 
-// Module 18954 (ConjureEffortTiers)
+// Module 18999 (ConjureEffortTiers)
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 18955 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 18956 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19000 */;
+import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19001 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -44,23 +44,17 @@ export function conjureTierDescription(tier) {
 }
 export function conjureTierModel(settings, tiers, tier) {
   const models = settings.models;
-  let tmp;
+  let model;
   if (models != null) {
-    tmp = models[tier];
+    model = models[tier];
   }
-  if (tmp == null) {
-    let model;
-    if (tiers != null) {
-      if (tiers[tier] != null) {
-        model = tmp4.model;
-      }
-    }
-    tmp = model;
+  if (model == null) {
+    model = tiers[tier].model;
   }
-  if (tmp == null) {
-    tmp = null;
+  if (model == null) {
+    model = null;
   }
-  return tmp;
+  return model;
 }
 export function conjureWithTier(settings, tier2) {
   let tmp = settings;
@@ -85,33 +79,26 @@ export function conjureCeilingSupportsFast(settings, tiers, main) {
   let models;
   let tier;
   ({ tier, models } = settings);
-  let tmp;
+  let model;
   if (models != null) {
-    tmp = models[tier];
+    model = models[tier];
   }
-  if (tmp == null) {
-    let model;
-    if (tiers != null) {
-      if (tiers[tier] != null) {
-        model = tmp4.model;
-      }
-    }
-    tmp = model;
+  if (model == null) {
+    model = tiers[tier].model;
   }
-  if (tmp == null) {
-    tmp = null;
+  if (model == null) {
+    model = null;
   }
-  let c0 = tmp;
-  let tmp5 = null != tmp;
-  if (tmp5) {
-    const found = main.find((id) => id.id === c0);
+  let tmp3 = null != model;
+  if (tmp3) {
+    const found = main.find((id) => id.id === model);
     let supports_fast;
     if (found != null) {
       supports_fast = found.supports_fast;
     }
-    tmp5 = true === supports_fast;
+    tmp3 = true === supports_fast;
   }
-  return tmp5;
+  return tmp3;
 }
 export function conjureNormalizeFast(conjurePickTierModelResult) {
   const fast = conjurePickTierModelResult.fast;

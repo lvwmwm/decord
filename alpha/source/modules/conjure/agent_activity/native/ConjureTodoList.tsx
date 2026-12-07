@@ -1,17 +1,17 @@
-// Module ID: 19170
-// Function ID: 19171
+// Module ID: 19215
+// Function ID: 19216
 // Name: ConjureTodoList
-// Dependencies: [19, 17, 21, 5186, 575, 1113, 4338, 19055, 19076, 5707, 6818, 19037, 19171, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1113, 4338, 19100, 19121, 5708, 6819, 19082, 19216, 2]
 // Exports: default
 
-// Module 19170 (ConjureTodoList)
+// Module 19215 (ConjureTodoList)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ConjureTodoState from "ConjureTodoState" /* 19037 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19055 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19076 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ConjureTodoState from "ConjureTodoState" /* 19082 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19100 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19121 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -70,7 +70,7 @@ function TodoAgents(agents) {
     const tmp11 = closure_5;
     if (overflow > 0) {
       let obj3 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: intl.formatToPlainString(items(4338).SPGdDc, obj4), children: "+" + overflow };
-      const Text = tmp2(5707).Text;
+      const Text = tmp2(5708).Text;
       intl = tmp2(1113).intl;
       const _HermesInternal = HermesInternal;
       obj4 = { count: overflow };
@@ -133,8 +133,8 @@ function TodoMarker(status) {
     const intl5 = intl9.intl;
     stringResult1 = intl5.string(_modDef4338.sPGeWi);
   }
-  obj = { accessible: true, accessibilityRole: "image", accessibilityLabel: stringResult1, children: metroRequire(tmp21(6818).FormCheckbox, { checked: "completed" === status }) };
-  ({ accessible: true, accessibilityRole: "image", accessibilityLabel: stringResult1, children: metroRequire(tmp21(6818).FormCheckbox, { checked: "completed" === status }) });
+  obj = { accessible: true, accessibilityRole: "image", accessibilityLabel: stringResult1, children: metroRequire(tmp21(6819).FormCheckbox, { checked: "completed" === status }) };
+  ({ accessible: true, accessibilityRole: "image", accessibilityLabel: stringResult1, children: metroRequire(tmp21(6819).FormCheckbox, { checked: "completed" === status }) });
 }
 let react = react_mod;
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
@@ -195,7 +195,7 @@ export default function ConjureTodoList(announceProgress) {
   const onToggleExpanded = announceProgress.onToggleExpanded;
   let tmp = closure_8();
   dependencyMap = tmp;
-  let obj = agents(19037);
+  let obj = agents(19082);
   ({ completed, total } = obj.todoProgress(todos));
   let items = [agents];
   obj.todoProgress(todos);
@@ -218,10 +218,10 @@ export default function ConjureTodoList(announceProgress) {
   let tmp9 = closure_6;
   let obj2 = { title: intl3.string(flag2(4338).RtzECX), meta: tmp9(ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult }), showHeader: total > 0, superseded: flag3, expanded: flag4, onToggleExpanded, showLabel: intl4.string(tmp6(4338).RKyN9q), hideLabel: intl5.string(tmp6(4338).xydHoj), children: closure_7(closure_5, obj3) };
   formatToPlainStringResult1 = intl2.formatToPlainString(flag2(4338)["7tzwKB"], { completed, total });
-  const tmp10 = flag2(19171);
+  const tmp10 = flag2(19216);
   intl3 = tmp2(1113).intl;
   str = "none";
-  ConjureNativeCollapsibleMeta = tmp2(19171).ConjureNativeCollapsibleMeta;
+  ConjureNativeCollapsibleMeta = tmp2(19216).ConjureNativeCollapsibleMeta;
   if (flag) {
     str = "none";
     if (!flag3) {
@@ -275,7 +275,7 @@ export default function ConjureTodoList(announceProgress) {
       let obj4 = { style: tmp.row, children: items2 };
       items2 = [tmp9(TodoMarker, { status: "pending" }), ];
       const obj5 = { variant: "body-sm/normal", color: "text-muted", style: tmp.text, children: provisional };
-      items2[1] = tmp9(agents(5707).Text, obj5);
+      items2[1] = tmp9(agents(5708).Text, obj5);
       tmp11Result = tmp11(tmp12, obj4);
     }
   }

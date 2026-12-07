@@ -1,20 +1,20 @@
-// Module ID: 14405
-// Function ID: 14406
+// Module ID: 14449
+// Function ID: 14450
 // Name: SpeakerTileStatuses
-// Dependencies: [19, 17, 2136, 5392, 6027, 21, 5186, 575, 504, 9242, 14349, 14173, 14174, 1188, 14406, 14407, 6927, 2]
+// Dependencies: [19, 17, 2136, 5392, 6028, 21, 5186, 575, 504, 9242, 14393, 14217, 14218, 1188, 14450, 14451, 6928, 2]
 // Exports: BlockedStatus, IgnoredStatus
 
-// Module 14405 (SpeakerTileStatuses)
+// Module 14449 (SpeakerTileStatuses)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6927 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14407 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6928 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14451 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6027 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -64,15 +64,15 @@ const memoResult = react.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    tmp7 = channelId(14349);
+    tmp7 = channelId(14393);
     flag3 = true;
   } else if (flag2) {
-    tmp7 = channelId(14173);
+    tmp7 = channelId(14217);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp7 = channelId(14174);
+      tmp7 = channelId(14218);
       flag3 = false;
     }
   }
@@ -95,7 +95,7 @@ const memoResult1 = react.memo(function ModeratorStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14406);
+    tmp4 = channelId(14450);
   }
   let tmp6 = null;
   if (null != tmp4) {

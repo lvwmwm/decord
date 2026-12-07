@@ -1,16 +1,16 @@
-// Module ID: 15377
-// Function ID: 15378
+// Module ID: 15421
+// Function ID: 15422
 // Name: ToastEntity
-// Dependencies: [19, 17, 21, 5186, 575, 5707, 5903, 2159, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5708, 5904, 2159, 2]
 // Exports: ToastEntity
 
-// Module 15377 (ToastEntity)
+// Module 15421 (ToastEntity)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_StringUtils from "utils/StringUtils" /* 2159 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

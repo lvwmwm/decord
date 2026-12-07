@@ -1,20 +1,19 @@
-// Module ID: 18355
-// Function ID: 18356
+// Module ID: 18395
+// Function ID: 18396
 // Name: GuildRoleSubscriptionsUpsellActionSheet
-// Dependencies: [19, 17, 1071, 5032, 21, 5186, 7595, 5903, 18356, 5707, 1113, 5721, 9174, 2]
+// Dependencies: [19, 17, 1071, 5032, 21, 5186, 7596, 18396, 5708, 1113, 5722, 9175, 2]
 // Exports: default
 
-// Module 18355 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18395 (GuildRoleSubscriptionsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18356 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18396 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -36,7 +35,7 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
   let intl3;
   let intl4;
   let items;
-  let obj7;
+  let obj6;
   ({ guildId: require, markAsDismissed: importDefault } = arg0);
   const tmp = closure_8();
   let obj = {
@@ -47,18 +46,16 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
     children: items
   };
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
-  const obj2 = { source: AssetRegistryDefault };
-  const tmp2 = FastImageDefault;
-  items = [closure_6(tmp2, obj2), , , , ];
-  const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.C0m4rQ) };
+  items = [closure_6(PremiumRoleUnavailableImage.PremiumRoleUnavailableImage, {}), , , , ];
+  const obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.C0m4rQ) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
-  items[1] = closure_6(Text, obj3);
-  const obj4 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl5.t.zOHfEX) };
+  items[1] = closure_6(Text, obj2);
+  const obj3 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl5.t.zOHfEX) };
   const Text2 = Text_Text.Text;
   intl2 = intl5.intl;
-  items[2] = closure_6(Text2, obj4);
-  const obj5 = {
+  items[2] = closure_6(Text2, obj3);
+  const obj4 = {
     onPress: function handleCheckItOut() {
       importDefault(ContentDismissActionType.UNKNOWN);
       const obj = GuildSettingsActionCreatorsDefault;
@@ -68,9 +65,9 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
   };
   const Button = components_Button_Button.Button;
   intl3 = intl5.intl;
-  items[3] = closure_6(Button, obj5);
-  const obj6 = { style: tmp.dismissButton, children: closure_6(Button2, obj7) };
-  obj7 = {
+  items[3] = closure_6(Button, obj4);
+  const obj5 = { style: tmp.dismissButton, children: closure_6(Button2, obj6) };
+  obj6 = {
     onPress() {
       return importDefault(ContentDismissActionType.UNKNOWN);
     },
@@ -79,6 +76,6 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
   };
   Button2 = components_Button_Button.Button;
   intl4 = intl5.intl;
-  items[4] = closure_6(View, obj6);
+  items[4] = closure_6(View, obj5);
   return closure_7(BottomSheet, obj);
 };

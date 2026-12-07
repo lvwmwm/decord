@@ -1,15 +1,15 @@
-// Module ID: 10618
-// Function ID: 10619
+// Module ID: 10654
+// Function ID: 10655
 // Name: InstantInviteUtils
-// Dependencies: [5034, 5035, 5098, 5379, 5128, 1389, 5376, 1071, 6049, 5819, 10619, 1113, 2]
+// Dependencies: [5034, 5035, 5098, 5379, 5128, 1389, 5376, 1071, 6050, 5820, 10655, 1113, 2]
 // Exports: generateRowsForQuery, getMostRecentDMedUser, getUsersAlreadyJoined, groupInviteSuggestions, maxAgeString, urgentShareMessageString
 
-// Module 10618 (InstantInviteUtils)
+// Module 10654 (InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5819 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6049 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10619 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10655 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
@@ -370,9 +370,9 @@ export function generateRowsForQuery(arg0) {
       _require = undefined;
       importDefault = undefined;
       ({ rows: c0, counts: c1, query: query5, inviteTargetType: inviteTargetType2 } = obj10);
-      if (inviteTargetType2 === tmp39(5819).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType2 === tmp39(5820).InviteTargetTypes.EMBEDDED_APPLICATION) {
         let obj2 = AutocompleteUtilsDefault;
-        const obj12 = { query: query5, limit: 3, guildId: "fileFinishedImporting" };
+        const obj12 = { query: query5, limit: 3, guildId: "colors" };
         const queryChannelsResult = obj2.queryChannels(obj12);
         let item = queryChannelsResult.forEach((record) => {
           obj = { type: obj.CHANNEL, item: record.record, isSuggested: false, score: record.score };

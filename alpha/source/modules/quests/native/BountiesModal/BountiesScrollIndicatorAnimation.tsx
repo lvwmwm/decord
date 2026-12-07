@@ -1,14 +1,14 @@
-// Module ID: 16942
-// Function ID: 16943
+// Module ID: 16991
+// Function ID: 16992
 // Name: BountiesScrollIndicatorAnimation
-// Dependencies: [32, 19, 17, 21, 5186, 5698, 575, 5315, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 5699, 575, 5315, 2]
 // Exports: default
 
-// Module 16942 (BountiesScrollIndicatorAnimation)
+// Module 16991 (BountiesScrollIndicatorAnimation)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5698 */;
+import useToken from "useToken" /* 5699 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;

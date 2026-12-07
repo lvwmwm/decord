@@ -1,16 +1,16 @@
-// Module ID: 16474
-// Function ID: 16475
+// Module ID: 16524
+// Function ID: 16525
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5187, 8639, 21, 5186, 575, 504, 8645, 5011, 6808, 1113, 16475, 10358, 10359, 6812, 2]
+// Dependencies: [19, 17, 5187, 8640, 21, 5186, 575, 504, 8646, 5011, 6809, 1113, 16525, 10394, 10395, 6813, 2]
 // Exports: default
 
-// Module 16474 (UserProfileDisplayNameStyleTileButton)
+// Module 16524 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8645 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8646 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -57,10 +57,10 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   const GifAutoPlay = user(5011).GifAutoPlay;
   const setting = GifAutoPlay.useSetting();
   const obj3 = { accessibilityRole: "button", accessibilityLabel: intl.string(user(1113).t.lsjENp), accessibilityValue: obj4, accessibilityHint: intl2.string(user(1113).t["4lAcxv"]), onPress, style: tmp.button, children: null };
-  const PressableHighlight = user(6808).PressableHighlight;
+  const PressableHighlight = user(6809).PressableHighlight;
   intl = user(1113).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(16475);
+  obj5 = user(16525);
   intl2 = user(1113).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
@@ -69,13 +69,13 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   if (!stateFromStores) {
     let STATIC;
     if (setting) {
-      STATIC = tmp2(10359).EffectDisplayType.ANIMATED;
+      STATIC = tmp2(10395).EffectDisplayType.ANIMATED;
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
-    const items2 = [closure_6(tmp9, obj6), closure_6(user(6812).TableRowArrow, {})];
+    const items2 = [closure_6(tmp9, obj6), closure_6(user(6813).TableRowArrow, {})];
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }
-  STATIC = tmp2(10359).EffectDisplayType.STATIC;
+  STATIC = tmp2(10395).EffectDisplayType.STATIC;
 };

@@ -1,9 +1,9 @@
-// Module ID: 13299
-// Function ID: 13300
+// Module ID: 13343
+// Function ID: 13344
 // Name: LiveVoiceLevelViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 13299 (LiveVoiceLevelViewNativeComponent)
+// Module 13343 (LiveVoiceLevelViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

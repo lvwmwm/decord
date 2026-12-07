@@ -1,19 +1,19 @@
-// Module ID: 13452
-// Function ID: 13453
+// Module ID: 13496
+// Function ID: 13497
 // Name: GuildPowerupsRecentActivitySection
-// Dependencies: [17, 5187, 21, 5186, 575, 13453, 5008, 504, 8403, 10067, 13455, 13457, 1188, 5707, 13459, 1113, 2]
+// Dependencies: [17, 5187, 21, 5186, 575, 13497, 5008, 504, 8404, 10070, 13499, 13501, 1188, 5708, 13503, 1113, 2]
 // Exports: default
 
-// Module 13452 (GuildPowerupsRecentActivitySection)
+// Module 13496 (GuildPowerupsRecentActivitySection)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import DateUtils from "DateUtils" /* 5008 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8403 */;
-import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13453 */;
-import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13459 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8404 */;
+import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13497 */;
+import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13503 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -58,11 +58,11 @@ function GuildPowerupsRecentActivityRow(row) {
     const tmp2Result2 = enhanced_role_colors_EnhancedRoleColorUtils;
     const isRoleStyleAndRoleColorsEligibleForERC = tmp2Result2.useIsRoleStyleAndRoleColorsEligibleForERC(boost.guildId, boost.userId, stateFromStores, processColorStringsArray);
     if ("gave" === phase) {
-      BoostGemSlashIcon = tmp2(10067).BoostGemIcon;
+      BoostGemSlashIcon = tmp2(10070).BoostGemIcon;
     } else if ("expiring" === phase) {
-      BoostGemSlashIcon = tmp2(13455).BoostTier1Icon;
+      BoostGemSlashIcon = tmp2(13499).BoostTier1Icon;
     } else {
-      BoostGemSlashIcon = tmp2(13457).BoostGemSlashIcon;
+      BoostGemSlashIcon = tmp2(13501).BoostGemSlashIcon;
     }
     const obj4 = { style: tmp.boostRowContainer, children: items1 };
     if ("gave" === phase) {
@@ -82,14 +82,14 @@ function GuildPowerupsRecentActivityRow(row) {
     const obj9 = { variant: "body-md/medium", color: "interactive-text-active", lineClamp: 1, style: items3, gradientColors: tmp23, children: username };
     items3 = [tmp.username, {}];
     tmp23 = undefined;
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     if (isRoleStyleAndRoleColorsEligibleForERC) {
       tmp23 = processColorStringsArray;
     }
     items2[1] = hasOwnProperty(Text, obj9);
     items2[2] = hasOwnProperty(Text_Text.Text, { variant: "body-md/medium", color: "interactive-text-active", children: " " });
     const obj10 = { variant: "body-md/medium", lineClamp: 1, style: tmp.messageText, children: getBoostRowMessageTextDefault(row) };
-    const Text2 = tmp2(5707).Text;
+    const Text2 = tmp2(5708).Text;
     items2[3] = hasOwnProperty(Text2, obj10);
     items1[1] = metroRequire(View, obj7);
     const obj11 = { variant: "body-xs/medium", color: "text-subtle", style: tmp.timestamp, children: calendarFormatResult };

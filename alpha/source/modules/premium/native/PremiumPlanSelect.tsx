@@ -1,10 +1,10 @@
-// Module ID: 14060
-// Function ID: 14061
+// Module ID: 14104
+// Function ID: 14105
 // Name: PremiumPlanSelect
-// Dependencies: [5, 32, 19, 17, 5971, 5057, 2183, 2184, 5985, 14061, 1391, 1071, 5988, 5933, 21, 5186, 5791, 6048, 575, 5706, 14062, 5707, 1113, 2179, 14066, 14067, 14068, 14069, 14070, 14071, 8687, 5698, 504, 14072, 14073, 5995, 1188, 1258, 10248, 10249, 6799, 14074, 5903, 6644, 6966, 5193, 1361, 10071, 10214, 5615, 14075, 2124, 6890, 5734, 8544, 4998, 5754, 10175, 10215, 7609, 7687, 6661, 5716, 10230, 10374, 1505, 10180, 10270, 7636, 10375, 5938, 10211, 10235, 10277, 2191, 10451, 2]
+// Dependencies: [5, 32, 19, 17, 5972, 5057, 2183, 2184, 5986, 14105, 1391, 1071, 5989, 5934, 21, 5186, 5792, 6049, 575, 5707, 14106, 5708, 1113, 2179, 14110, 14111, 14112, 14113, 14114, 14115, 8688, 5699, 504, 14116, 14117, 5996, 1188, 1258, 10251, 10252, 6800, 14118, 5904, 6645, 6967, 5193, 1361, 10074, 10217, 5616, 14119, 2124, 6891, 5735, 8545, 4998, 5755, 10178, 10218, 7610, 7688, 6662, 5717, 10233, 10410, 1505, 10183, 10273, 7637, 10411, 5939, 10214, 10238, 10280, 2191, 10487, 2]
 // Exports: default
 
-// Module 14060 (PremiumPlanSelect)
+// Module 14104 (PremiumPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -12,29 +12,29 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
 import PremiumSubscription from "PremiumSubscription" /* 2191 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import TextStylesDefault from "TextStyles" /* 5791 */;
-import PaymentConstants from "PaymentConstants" /* 5933 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5938 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5971 */;
-import LegacyTokens from "LegacyTokens" /* 6048 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7687 */;
-import ProductIds from "ProductIds" /* 8544 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8687 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10071 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10214 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10230 */;
-import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10248 */;
-import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10249 */;
-import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14062 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14066 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14067 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14068 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14069 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14070 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14071 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import TextStylesDefault from "TextStyles" /* 5792 */;
+import PaymentConstants from "PaymentConstants" /* 5934 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5939 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5972 */;
+import LegacyTokens from "LegacyTokens" /* 6049 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7688 */;
+import ProductIds from "ProductIds" /* 8545 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8688 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10074 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10217 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10233 */;
+import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10251 */;
+import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10252 */;
+import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14106 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14110 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14111 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14112 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14113 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14114 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14115 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -42,11 +42,11 @@ import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import IAPStore from "IAPStore" /* 5985 */;
-import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14061 */;
+import IAPStore from "IAPStore" /* 5986 */;
+import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14105 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import ColorConstants from "ColorConstants" /* 5988 */;
+import ColorConstants from "ColorConstants" /* 5989 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -665,7 +665,7 @@ function PlanSection(label) {
   });
   if (shouldShowModernBoostFlow) {
     let obj2 = { title: label, hasIcons: true, children: mapped };
-    tmp7Result = tmp7(tmp2(6890).TableRowGroup, obj2);
+    tmp7Result = tmp7(tmp2(6891).TableRowGroup, obj2);
   } else {
     let tmp8 = closure_6;
     let obj3 = { children: mapped };
@@ -869,7 +869,7 @@ function PlanSections(isBoostPurchaseFlow) {
             const tmp8 = require;
             if (result) {
               const interval = productId.interval;
-              const tmp8Result = tmp8(10071);
+              const tmp8Result = tmp8(10074);
               result = interval === tmp8Result.getPremiumBundledItemsFromProductId(tmp).interval;
             }
             tmp7 = result;

@@ -1,14 +1,14 @@
-// Module ID: 10697
-// Function ID: 10698
+// Module ID: 10733
+// Function ID: 10734
 // Name: Graphic
-// Dependencies: [19, 17, 21, 5186, 5903, 5247, 5349, 2]
+// Dependencies: [19, 17, 21, 5186, 5904, 5247, 5349, 2]
 // Exports: Graphic
 
-// Module 10697 (Graphic)
+// Module 10733 (Graphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5247 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

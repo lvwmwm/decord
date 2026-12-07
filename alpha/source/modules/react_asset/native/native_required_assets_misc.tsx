@@ -1,9 +1,9 @@
-// Module ID: 20866
-// Function ID: 20867
+// Module ID: 20916
+// Function ID: 20917
 // Name: native_required_assets_misc
-// Dependencies: [1420, 1421, 1422, 1423, 1424, 1425, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 1445, 20867, 20868, 20869, 20870, 20871, 20872, 20873, 2]
+// Dependencies: [1420, 1421, 1422, 1423, 1424, 1425, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 1445, 20917, 20918, 20919, 20920, 20921, 20922, 20923, 2]
 
-// Module 20866 (native_required_assets_misc)
+// Module 20916 (native_required_assets_misc)
 import AssetRegistryDefault from "AssetRegistry" /* 1420 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 1421 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 1422 */;
@@ -18,13 +18,13 @@ import AssetRegistryDefault11 from "AssetRegistry" /* 1442 */;
 import AssetRegistryDefault12 from "AssetRegistry" /* 1443 */;
 import AssetRegistryDefault13 from "AssetRegistry" /* 1444 */;
 import AssetRegistryDefault14 from "AssetRegistry" /* 1445 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 20867 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 20868 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 20869 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 20870 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 20871 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 20872 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 20873 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 20917 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 20918 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 20919 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 20920 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 20921 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 20922 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 20923 */;
 import size from "module_2" /* 2 */;
 
 const obj = { DefaultAvatar0: AssetRegistryDefault, DefaultAvatar1: AssetRegistryDefault2, DefaultAvatar2: AssetRegistryDefault3, DefaultAvatar3: AssetRegistryDefault4, DefaultAvatar4: AssetRegistryDefault5, DefaultAvatar5: AssetRegistryDefault6, DefaultGroup0: AssetRegistryDefault7, DefaultGroup1: AssetRegistryDefault8, DefaultGroup2: AssetRegistryDefault9, DefaultGroup3: AssetRegistryDefault10, DefaultGroup4: AssetRegistryDefault11, DefaultGroup5: AssetRegistryDefault12, DefaultGroup6: AssetRegistryDefault13, DefaultGroup7: AssetRegistryDefault14, PoopDark: AssetRegistryDefault15, PoopLight: AssetRegistryDefault16, RoleSubscriptionBadge: AssetRegistryDefault17, RoleSubscriptionLanyard: AssetRegistryDefault18, RoleSubscriptionPurchaseCard: AssetRegistryDefault19, SummaryIndicatorEnd: AssetRegistryDefault20, SummaryIndicatorStart: AssetRegistryDefault21 };

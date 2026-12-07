@@ -1,16 +1,16 @@
-// Module ID: 16275
-// Function ID: 16276
+// Module ID: 16332
+// Function ID: 16333
 // Name: getFrameProfileContext
-// Dependencies: [5383, 5389, 7767, 2]
+// Dependencies: [5383, 5389, 7768, 2]
 // Exports: default
 
-// Module 16275 (getFrameProfileContext)
+// Module 16332 (getFrameProfileContext)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const conjurePreviewSurface = tmp(7767);
+const conjurePreviewSurface = tmp(7768);
 const result = size.fileFinishedImporting("modules/rpc/helpers/getFrameProfileContext.tsx");
 
 export default function getFrameProfileContext(surface) {

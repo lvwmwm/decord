@@ -1,13 +1,13 @@
-// Module ID: 14871
-// Function ID: 14872
+// Module ID: 14915
+// Function ID: 14916
 // Name: SortableGestureDetector
-// Dependencies: [32, 19, 21, 1658, 14865, 12925, 14872, 6966, 1711, 6653, 14873, 2]
+// Dependencies: [32, 19, 21, 1658, 14909, 12968, 14916, 6967, 1711, 6654, 14917, 2]
 // Exports: SortableGestureDetector
 
-// Module 14871 (SortableGestureDetector)
+// Module 14915 (SortableGestureDetector)
 import _mod1711 from "module_1711" /* 1711 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import SortableHaptics from "SortableHaptics" /* 14872 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import SortableHaptics from "SortableHaptics" /* 14916 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

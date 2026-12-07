@@ -1,10 +1,10 @@
-// Module ID: 15924
-// Function ID: 15925
+// Module ID: 15980
+// Function ID: 15981
 // Name: ShinyButton
-// Dependencies: [32, 19, 17, 5187, 21, 5186, 504, 1658, 5733, 1191, 2]
+// Dependencies: [32, 19, 17, 5187, 21, 5186, 504, 1658, 5734, 1191, 2]
 // Exports: default
 
-// Module 15924 (ShinyButton)
+// Module 15980 (ShinyButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef1658 from "module_1658" /* 1658 */;

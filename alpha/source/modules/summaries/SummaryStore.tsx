@@ -1,26 +1,26 @@
-// Module ID: 11563
-// Function ID: 11564
+// Module ID: 11600
+// Function ID: 11601
 // Name: SummaryStore
-// Dependencies: [32, 5605, 8953, 5035, 5057, 5379, 5089, 6045, 1389, 11564, 8954, 504, 11, 1088, 11565, 572, 11566, 12, 2]
+// Dependencies: [32, 5606, 8954, 5035, 5057, 5379, 5089, 6046, 1389, 11601, 8955, 504, 11, 1088, 11602, 572, 11603, 12, 2]
 
-// Module 11563 (SummaryStore)
+// Module 11600 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _mod8954 from "module_8954" /* 8954 */;
-import SummaryConstants from "SummaryConstants" /* 11564 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11565 */;
-import Summary from "Summary" /* 11566 */;
+import _mod8955 from "module_8955" /* 8955 */;
+import SummaryConstants from "SummaryConstants" /* 11601 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11602 */;
+import Summary from "Summary" /* 11603 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8953 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 8954 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let dependencyMap, findIndexResult, flag, id, results, startId;
 function handleQuickSwitcherUpdate() {
   results = QuickSwitcherStore.getProps().results;
   const found = results.filter((type) => {
-    const tmp = type.type === _mod8954.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
+    const tmp = type.type === _mod8955.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
     return tmp;
   });
   closure_24 = found.map((record) => record.record.id);

@@ -1,10 +1,10 @@
-// Module ID: 6602
-// Function ID: 6603
+// Module ID: 6603
+// Function ID: 6604
 // Name: useCurrentUserGuildJoinRequest
 // Dependencies: [5220, 504, 2]
 // Exports: useCurrentUserGuildJoinRequest
 
-// Module 6602 (useCurrentUserGuildJoinRequest)
+// Module 6603 (useCurrentUserGuildJoinRequest)
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 18541
-// Function ID: 18542
+// Module ID: 18583
+// Function ID: 18584
 // Name: GuildsBarTopFade
-// Dependencies: [19, 21, 575, 5186, 5698, 5356, 1089, 1658, 5734, 11844, 2]
+// Dependencies: [19, 21, 575, 5186, 5699, 5356, 1089, 1658, 5735, 11881, 2]
 // Exports: default
 
-// Module 18541 (GuildsBarTopFade)
+// Module 18583 (GuildsBarTopFade)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useAppFrameDefault from "useAppFrame" /* 11844 */;
+import useAppFrameDefault from "useAppFrame" /* 11881 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ function TopFade(scrollPosition) {
   scrollPosition = scrollPosition.scrollPosition;
   let tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = gradientValue(5698);
+  let obj = gradientValue(5699);
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
   const obj2 = gradientValue(5356);
   gradientValue = obj2.useGradientValue(gradientValue(5356).GradientPercentage.START);

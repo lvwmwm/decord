@@ -1,22 +1,22 @@
-// Module ID: 17163
-// Function ID: 17164
+// Module ID: 17212
+// Function ID: 17213
 // Name: QuestDockBountyIllustration
-// Dependencies: [19, 17, 5187, 6051, 17064, 21, 5186, 17164, 17061, 504, 5903, 17165, 5247, 9770, 2]
+// Dependencies: [19, 17, 5187, 6052, 17113, 21, 5186, 17213, 17110, 504, 5904, 17214, 5247, 9771, 2]
 
-// Module 17163 (QuestDockBountyIllustration)
+// Module 17212 (QuestDockBountyIllustration)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 5247 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
-import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9770 */;
-import QuestDockHooks from "QuestDockHooks" /* 17061 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17164 */;
-import _modDef17165 from "module_17165" /* 17165 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9771 */;
+import QuestDockHooks from "QuestDockHooks" /* 17110 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17213 */;
+import _modDef17214 from "module_17214" /* 17214 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import QuestDockConstants from "QuestDockConstants" /* 17064 */;
+import QuestDockConstants from "QuestDockConstants" /* 17113 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -97,7 +97,7 @@ function QuestDock3DOrbsIllustration() {
   const obj2 = QuestDockHooks;
   let tmp6 = tmp5 && !obj2.useIsQuestDockExpanded();
   const obj3 = { source: obj4, style: tmp.fill, resizeMode: "contain", enableAnimation: !stateFromStores, paused: !tmp6, accessible: false };
-  obj4 = { uri: _modDef17165 };
+  obj4 = { uri: _modDef17214 };
   const tmp4Result = FastImageDefault;
   const tmp7 = jsx;
   if (tmp6) {

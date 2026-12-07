@@ -1,14 +1,14 @@
-// Module ID: 13457
-// Function ID: 13458
+// Module ID: 13501
+// Function ID: 13502
 // Name: BoostGemSlashIcon
-// Dependencies: [19, 21, 575, 5902, 13458, 2]
+// Dependencies: [19, 21, 575, 5903, 13502, 2]
 // Exports: BoostGemSlashIcon
 
-// Module 13457 (BoostGemSlashIcon)
+// Module 13501 (BoostGemSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 13458 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 13502 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

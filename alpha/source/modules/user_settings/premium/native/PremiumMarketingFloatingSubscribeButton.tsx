@@ -1,18 +1,18 @@
-// Module ID: 14014
-// Function ID: 14015
+// Module ID: 14058
+// Function ID: 14059
 // Name: PremiumMarketingFloatingSubscribeButton
-// Dependencies: [19, 17, 5187, 1071, 21, 5186, 575, 1633, 504, 14012, 7636, 671, 1658, 5733, 5734, 10003, 2]
+// Dependencies: [19, 17, 5187, 1071, 21, 5186, 575, 1633, 504, 14056, 7637, 671, 1658, 5734, 5735, 10006, 2]
 // Exports: default
 
-// Module 14014 (PremiumMarketingFloatingSubscribeButton)
+// Module 14058 (PremiumMarketingFloatingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10003 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14012 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10006 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14056 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
   const items2 = [closure_10, , , , , ];
   const useAnimatedStyle = backgroundColor(1658).useAnimatedStyle;
   backgroundColor(1658);
-  items2[1] = backgroundColor(5733).withTiming;
+  items2[1] = backgroundColor(5734).withTiming;
   items2[2] = isVisible;
   items2[3] = stateFromStores;
   items2[4] = 150;
@@ -143,7 +143,7 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
   items6 = [tmp.container, animatedStyle];
   View = tmp2(1658).View;
   const obj3 = { pointerEvents: "none", style: tmp.gradient, colors: memo, locations: [0, 0.75, 1], start: VerticalGradient.START, end: VerticalGradient.END };
-  items7 = [closure_7(tmp2(5734), obj3), ];
+  items7 = [closure_7(tmp2(5735), obj3), ];
   const obj4 = { style: items8, children: closure_7(NitroUpsellButtonDefault, { onPress: openPayment, text: buttonText }) };
   items8 = [tmp.buttonContainer, { paddingBottom: Math.max(bottom, tmp2(575).space.PX_16) }, style];
   ({ paddingBottom: Math.max(bottom, nativeDefault.space.PX_16) });

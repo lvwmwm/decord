@@ -1,14 +1,14 @@
-// Module ID: 20155
-// Function ID: 20156
+// Module ID: 20205
+// Function ID: 20206
 // Name: GuildRoomManager
-// Dependencies: [502, 11875, 7562, 11898, 11873, 2]
+// Dependencies: [502, 11912, 7563, 11935, 11910, 2]
 
-// Module 20155 (GuildRoomManager)
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11873 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11898 */;
+// Module 20205 (GuildRoomManager)
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11910 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11935 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 11875 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import GuildRoomStore from "GuildRoomStore" /* 11912 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 const channelId = null;

@@ -1,16 +1,16 @@
-// Module ID: 6014
-// Function ID: 6015
+// Module ID: 6015
+// Function ID: 6016
 // Name: MessageRoundtripTrackerStore
-// Dependencies: [5035, 5568, 5533, 1071, 3, 6015, 1258, 9682, 504, 572, 2]
+// Dependencies: [5035, 5568, 5533, 1071, 3, 6016, 1258, 9683, 504, 572, 2]
 
-// Module 6014 (MessageRoundtripTrackerStore)
+// Module 6015 (MessageRoundtripTrackerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NetStats from "NetStats" /* 6015 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9682 */;
+import NetStats from "NetStats" /* 6016 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9683 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import NetworkStore from "NetworkStore" /* 5533 */;

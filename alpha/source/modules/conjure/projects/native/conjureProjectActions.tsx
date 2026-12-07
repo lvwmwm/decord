@@ -1,25 +1,25 @@
-// Module ID: 18999
-// Function ID: 19000
+// Module ID: 19044
+// Function ID: 19045
 // Name: conjureProjectActions
-// Dependencies: [5, 1389, 7799, 7764, 5370, 5042, 19000, 5897, 5633, 1113, 4338, 7642, 5794, 5898, 5916, 12377, 19001, 7755, 9192, 10780, 7758, 10708, 9009, 5918, 12294, 5912, 11349, 10638, 6926, 18906, 18992, 5923, 2]
+// Dependencies: [5, 1389, 7800, 7765, 5370, 5042, 19045, 5898, 5634, 1113, 4338, 7643, 5795, 5899, 5917, 12421, 19046, 7756, 9193, 10816, 7759, 10744, 9010, 5919, 12330, 5913, 11386, 10674, 6927, 18951, 19037, 5924, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, copyConjureProjectLink, exportConjureProject, importConjureProject, loadConjureProjectActions
 
-// Module 18999 (conjureProjectActions)
+// Module 19044 (conjureProjectActions)
 import intl12 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import CopyIcon from "CopyIcon" /* 5916 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12377 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19001 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import CopyIcon from "CopyIcon" /* 5917 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12421 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19046 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7799 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7800 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 

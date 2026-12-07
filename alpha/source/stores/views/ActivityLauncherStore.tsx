@@ -1,13 +1,13 @@
-// Module ID: 11733
-// Function ID: 11734
+// Module ID: 11770
+// Function ID: 11771
 // Name: ActivityLauncherStore
-// Dependencies: [7744, 7743, 1071, 5030, 572, 504, 2]
+// Dependencies: [7745, 7744, 1071, 5030, 572, 504, 2]
 
-// Module 11733 (ActivityLauncherStore)
+// Module 11770 (ActivityLauncherStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocalActivityStore from "LocalActivityStore" /* 7744 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import LocalActivityStore from "LocalActivityStore" /* 7745 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let metroRequire;
 function handleActivityStateChanged(COMPLETE, JOIN, type) {
   let applicationId;
   let remotePartyId;
-  const f101702 = () => {
+  const f101799 = () => {
     obj = activityType(dependencyMap[4]);
     const obj2 = { type: "ACTIVITY_LAUNCH_FAIL", applicationId, activityType };
     return obj.dispatch(obj2);
@@ -49,7 +49,7 @@ function handleActivityStateChanged(COMPLETE, JOIN, type) {
       const self3 = this;
       const self4 = this;
       const timeout = new applicationId(5030).Timeout();
-      timeout.start(tmp10, f101702);
+      timeout.start(tmp10, f101799);
       closure_8[applicationId] = timeout;
     } else if (COMPLETE === constants.LOADING) {
       let num = 15000;
@@ -64,7 +64,7 @@ function handleActivityStateChanged(COMPLETE, JOIN, type) {
       const self = this;
       const self2 = this;
       const timeout1 = new applicationId(5030).Timeout();
-      timeout1.start(num, f101702);
+      timeout1.start(num, f101799);
       closure_8[applicationId] = timeout1;
     }
   }

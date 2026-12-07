@@ -1,13 +1,13 @@
-// Module ID: 10966
-// Function ID: 10967
+// Module ID: 11003
+// Function ID: 11004
 // Name: RoleLabel
-// Dependencies: [19, 17, 5187, 21, 5186, 504, 1188, 8182, 2]
+// Dependencies: [19, 17, 5187, 21, 5186, 504, 8404, 1188, 5708, 2]
 // Exports: RoleLabel
 
-// Module 10966 (RoleLabel)
+// Module 11003 (RoleLabel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import _mod8182 from "module_8182" /* 8182 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8404 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,29 +21,43 @@ const View = react_native.View;
 let closure_6 = createStyles.createStyles({ container: { display: "flex", flexDirection: "row" }, roleDot: { marginRight: 4 } });
 const result = size.fileFinishedImporting("design/void/RoleLabel/native/RoleLabel.tsx");
 
-export function RoleLabel(color) {
+export function RoleLabel(name) {
+  let color;
   let colors;
+  let guildId;
   let items1;
-  let name;
   let roleStyle;
-  color = color.color;
-  ({ name, colors } = color);
+  let tmp16;
+  ({ color, colors, guildId } = name);
+  name = name.name;
   const tmp = closure_6();
   const items = [AccessibilityStore];
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => roleStyle.roleStyle);
-  const tmp5 = "username" === stateFromStores && null != color;
-  let tmp10 = "dot" === stateFromStores;
-  const obj3 = { style: tmp.container, children: items1 };
-  const tmp8 = hasOwnProperty;
-  const tmp9 = View;
-  if (tmp10) {
-    tmp10 = null != color;
+  const obj2 = enhanced_role_colors_EnhancedRoleColorUtils;
+  const processColorStringsArray = obj2.useProcessColorStringsArray(colors);
+  const obj3 = enhanced_role_colors_EnhancedRoleColorUtils;
+  const isRoleStyleAndRoleColorsEligibleForERC = obj3.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, undefined, stateFromStores, processColorStringsArray);
+  const tmp7 = "username" !== stateFromStores || null == color || isRoleStyleAndRoleColorsEligibleForERC;
+  let tmp12 = "dot" === stateFromStores;
+  const obj5 = { style: tmp.container, children: items1 };
+  const tmp10 = hasOwnProperty;
+  const tmp11 = View;
+  if (tmp12) {
+    tmp12 = null != color;
   }
-  if (tmp10) {
-    const obj4 = { color, colors, containerStyles: tmp.roleDot };
-    tmp10 = React3(tmp2(1188).RoleDot, obj4);
+  if (tmp12) {
+    const obj6 = { guildId, color, colors, containerStyles: tmp.roleDot };
+    tmp12 = React3(tmp2(1188).RoleDot, obj6);
   }
-  items1 = [tmp10, React3(_mod8182.FormLabel, { style: {}, text: name })];
-  return tmp8(tmp9, obj3);
+  items1 = [tmp12, ];
+  const obj7 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", style: {}, maxFontSizeMultiplier: 2, gradientColors: tmp16, children: name };
+  tmp16 = undefined;
+  const Text = tmp2(5708).Text;
+  const tmp15 = React3;
+  if (isRoleStyleAndRoleColorsEligibleForERC) {
+    tmp16 = processColorStringsArray;
+  }
+  items1[1] = tmp15(Text, obj7);
+  return tmp10(tmp11, obj5);
 }

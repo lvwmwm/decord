@@ -1,12 +1,12 @@
-// Module ID: 9177
-// Function ID: 9178
+// Module ID: 9178
+// Function ID: 9179
 // Name: GuildSettingsServerTagUtils
-// Dependencies: [5057, 5118, 1071, 8644, 2]
+// Dependencies: [5057, 5118, 1071, 8645, 2]
 // Exports: canUseMobileServerTagSettings, canViewMobileServerTag, isServerTagDraftDirty
 
-// Module 9177 (GuildSettingsServerTagUtils)
+// Module 9178 (GuildSettingsServerTagUtils)
 import Constants from "Constants" /* 1071 */;
-import GuildTagUtils from "GuildTagUtils" /* 8644 */;
+import GuildTagUtils from "GuildTagUtils" /* 8645 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;

@@ -1,17 +1,17 @@
-// Module ID: 19208
-// Function ID: 19209
+// Module ID: 19253
+// Function ID: 19254
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5186, 575, 18925, 6748, 5707, 1113, 4338, 5903, 5248, 6801, 6818, 6892, 19206, 8038, 5923, 19209, 8800, 18923, 8837, 19210, 5721, 18893, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5186, 575, 18970, 6749, 5708, 1113, 4338, 5904, 5248, 6802, 6819, 6893, 19251, 8039, 5924, 19254, 8801, 18968, 8838, 19255, 5722, 18938, 2]
 // Exports: default
 
-// Module 19208 (ConjureImageOptions)
+// Module 19253 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import react_native from "react-native" /* 5248 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import openMediaModal from "openMediaModal" /* 8837 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18925 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19206 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import openMediaModal from "openMediaModal" /* 8838 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18970 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19251 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -65,10 +65,10 @@ function ImageOptionPicture(onMeasured) {
   if (gone) {
     const obj3 = { style: tmp.broken, children: items1 };
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImageWarningIcon = tmp2(6748).ImageWarningIcon;
+    const ImageWarningIcon = tmp2(6749).ImageWarningIcon;
     items1 = [metroImportAll(ImageWarningIcon, obj4), ];
     const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.brokenText, children: intl.string(_modDef4338.lhgD88) };
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     intl = tmp2(1113).intl;
     items1[1] = metroImportAll(Text, obj5);
     obj2.children = React4(metroImportDefault, obj3);
@@ -185,7 +185,7 @@ function ImageOptionTile(option) {
     children: items4
   };
   tmp11 = disabled;
-  const Card = tmp2(6801).Card;
+  const Card = tmp2(6802).Card;
   if (disabled) {
     tmp11 = null == option.image;
   }
@@ -222,10 +222,10 @@ function ImageOptionTile(option) {
     const obj13 = { style: tmp.indicator, children: tmp13Result };
     if (multi) {
       const obj14 = { checked: selected };
-      tmp13Result = tmp13(tmp2(6818).FormCheckbox, obj14);
+      tmp13Result = tmp13(tmp2(6819).FormCheckbox, obj14);
     } else {
       const obj15 = { selected };
-      tmp13Result = tmp13(tmp2(6892).FormRadio, obj15);
+      tmp13Result = tmp13(tmp2(6893).FormRadio, obj15);
     }
     tmp13Result3 = tmp13(tmp9, obj13);
   } else {
@@ -234,7 +234,7 @@ function ImageOptionTile(option) {
   items3[1] = tmp13Result3;
   items4 = [React4(metroImportDefault, obj10), ];
   const obj16 = { variant: "body-xs/normal", color: "text-muted", lineClamp: 1, style: tmp.caption, children: tmp2Result.imageOptionCaption(option) };
-  const Text = tmp2(5707).Text;
+  const Text = tmp2(5708).Text;
   tmp2Result = ConjureImageOptions2;
   items4[1] = tmp13(Text, obj16);
   items5 = [React4(Card, obj6), ];
@@ -247,11 +247,11 @@ function ImageOptionTile(option) {
       items6 = [tmp.view, ];
       items6[1] = { top: frameHeight - nativeDefault.space.PX_32 };
       const obj18 = { top: frameHeight - nativeDefault.space.PX_32 };
-      IconButton = tmp2(8038).IconButton;
+      IconButton = tmp2(8039).IconButton;
       if (null != onRemove) {
-        MaximizeIcon = tmp2(5923).TrashIcon;
+        MaximizeIcon = tmp2(5924).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(19209).MaximizeIcon;
+        MaximizeIcon = tmp2(19254).MaximizeIcon;
       }
       obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4338.JGjZMs, obj20) };
       if (null == onRemove) {

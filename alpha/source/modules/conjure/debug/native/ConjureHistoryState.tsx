@@ -1,15 +1,15 @@
-// Module ID: 19301
-// Function ID: 19302
+// Module ID: 19346
+// Function ID: 19347
 // Name: ConjureHistoryState
-// Dependencies: [19, 17, 21, 5186, 575, 5707, 1113, 4338, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5708, 1113, 4338, 2]
 // Exports: ConjureHistoryNotice, ConjureHistoryPlaceholder
 
-// Module 19301 (ConjureHistoryState)
+// Module 19346 (ConjureHistoryState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -44,7 +44,7 @@ export function ConjureHistoryPlaceholder(state) {
     emptyTitle = intl.string(_modDef4338.h1SE6R);
   }
   items = [React3(Text, { variant: "body-sm/medium", color: "text-default", children: emptyTitle }), ];
-  const Text2 = tmp5(5707).Text;
+  const Text2 = tmp5(5708).Text;
   if ("failed" === state.state.status) {
     const intl2 = tmp5(1113).intl;
     emptyBody = intl2.string(_modDef4338["8SErdg"]);

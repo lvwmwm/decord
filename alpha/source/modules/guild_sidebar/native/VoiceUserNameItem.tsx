@@ -1,16 +1,16 @@
-// Module ID: 18237
-// Function ID: 18238
+// Module ID: 18277
+// Function ID: 18278
 // Name: VoiceUserNameItem
-// Dependencies: [32, 19, 17, 21, 5186, 6492, 9294, 5707, 5242, 1113, 18238, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 6493, 9295, 5708, 5242, 1113, 18278, 2]
 // Exports: default
 
-// Module 18237 (VoiceUserNameItem)
+// Module 18277 (VoiceUserNameItem)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6492 */;
-import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9294 */;
-import VoiceGuildTagDefault from "VoiceGuildTag" /* 18238 */;
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6493 */;
+import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9295 */;
+import VoiceGuildTagDefault from "VoiceGuildTag" /* 18278 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -83,7 +83,7 @@ export default function VoiceUserNameItem(arg0) {
   items[1] = measuringTag;
   const obj4 = { variant, color, lineClamp: 1, onLayout: callback1, style: tmp20, children: items1 };
   tmp20 = null != displayNameStylesFont;
-  const Text = tmp5(5707).Text;
+  const Text = tmp5(5708).Text;
   if (tmp20) {
     tmp20 = { fontFamily: displayNameStylesFont };
     const obj5 = { fontFamily: displayNameStylesFont };
@@ -99,7 +99,7 @@ export default function VoiceUserNameItem(arg0) {
   items1 = [nick, ];
   if (isGuest) {
     const obj6 = { variant: "body-sm/normal", lineClamp: 1, color: "status-positive", children: items2 };
-    const Text2 = tmp5(5707).Text;
+    const Text2 = tmp5(5708).Text;
     const intl = tmp5(1113).intl;
     items2 = ["\u00A0", intl.string(intl2.t["pFO/Ph"])];
     isGuest = tmp18(Text2, obj6);

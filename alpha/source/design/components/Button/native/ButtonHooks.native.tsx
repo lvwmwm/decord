@@ -1,20 +1,20 @@
-// Module ID: 5727
-// Function ID: 5728
+// Module ID: 5728
+// Function ID: 5729
 // Name: ButtonHooks
-// Dependencies: [19, 5186, 5247, 575, 5193, 5698, 1658, 5718, 5724, 5726, 5728, 5723, 5707, 1381, 2]
+// Dependencies: [19, 5186, 5247, 575, 5193, 5699, 1658, 5719, 5725, 5727, 5729, 5724, 5708, 1381, 2]
 // Exports: useButtonPillStyles, useButtonPressAnimationProps, useButtonTextColorStyles, useForegroundColor, useGradientPillStyles, useIconSizeStyles, useIconTintStyles, useProfileThemedButtonStyles
 
-// Module 5727 (ButtonHooks)
+// Module 5728 (ButtonHooks)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import shared from "shared" /* 5193 */;
 import native from "native" /* 5247 */;
-import useToken from "useToken" /* 5698 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import Icon from "Icon" /* 5723 */;
-import springPresets from "springPresets" /* 5724 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
+import useToken from "useToken" /* 5699 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import Icon from "Icon" /* 5724 */;
+import springPresets from "springPresets" /* 5725 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -744,19 +744,19 @@ export const useIconSizeStyles = (arg0) => {
     Icon;
     if ("sm" === closure_0) {
       const tmpResult = Icon;
-      iconSize = tmpResult.getIconSize(tmp(5726).SMALL_BUTTON_ICON_SIZE);
+      iconSize = tmpResult.getIconSize(tmp(5727).SMALL_BUTTON_ICON_SIZE);
     } else {
       iconSize = tmp4;
       if ("lg" === closure_0) {
         const tmpResult4 = Icon;
-        iconSize = tmpResult4.getIconSize(tmp(5726).LARGE_BUTTON_ICON_SIZE);
+        iconSize = tmpResult4.getIconSize(tmp(5727).LARGE_BUTTON_ICON_SIZE);
       }
     }
     let width = iconSize;
     if (flag) {
       width = iconSize;
       if (fontScale > 1) {
-        const TextStyleSheet = tmp(5707).TextStyleSheet;
+        const TextStyleSheet = tmp(5708).TextStyleSheet;
         const tmpResult5 = ButtonConstants;
         const tmp13 = TextStyleSheet[tmpResult5.getButtonDefaultTextVariant(tmpResult5, closure_0)];
         const tmpResult6 = PlatformUtils;

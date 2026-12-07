@@ -1,12 +1,12 @@
-// Module ID: 17810
-// Function ID: 17811
+// Module ID: 17859
+// Function ID: 17860
 // Name: DesignSystemSegmentedControlSetting
-// Dependencies: [8416, 1071, 11739, 17811, 2]
+// Dependencies: [8417, 1071, 11776, 17860, 2]
 
-// Module 17810 (DesignSystemSegmentedControlSetting)
+// Module 17859 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

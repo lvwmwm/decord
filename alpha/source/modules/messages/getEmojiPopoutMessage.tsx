@@ -1,15 +1,15 @@
-// Module ID: 11037
-// Function ID: 11038
+// Module ID: 11074
+// Function ID: 11075
 // Name: getEmojiPopoutMessage
-// Dependencies: [6651, 1071, 1113, 4594, 2194, 2]
+// Dependencies: [6652, 1071, 1113, 4594, 2194, 2]
 // Exports: getEmojiPopoutData
 
-// Module 11037 (getEmojiPopoutMessage)
+// Module 11074 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import _modDef4594 from "module_4594" /* 4594 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6651 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6652 */;
 import size from "module_2" /* 2 */;
 
 const EmojiSourceDataTypes = ExpressionSourceRecord.EmojiSourceDataTypes;

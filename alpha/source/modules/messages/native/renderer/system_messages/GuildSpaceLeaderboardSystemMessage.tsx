@@ -1,18 +1,18 @@
-// Module ID: 8584
-// Function ID: 8585
+// Module ID: 8585
+// Function ID: 8586
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [5035, 1389, 5186, 575, 5106, 8394, 5802, 8402, 1113, 8404, 8378, 8585, 8406, 2]
+// Dependencies: [5035, 1389, 5186, 575, 5106, 8395, 5803, 8403, 1113, 8405, 8379, 8586, 8407, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
-// Module 8584 (GuildSpaceLeaderboardSystemMessage)
+// Module 8585 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5106 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8394 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8585 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8395 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8586 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -123,7 +123,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           }
           const obj5 = { content: formatToParts(message2, obj2), iconUrl: tmpResult10.getAssetUriForEmbed(AssetRegistryDefault), iconTintColor: tmp16.iconTintColor };
           tmpResult10 = renderer_EmbedUtils;
-          const merged1 = Object.assign(tmp26(8406)(theme));
+          const merged1 = Object.assign(tmp26(8407)(theme));
           return obj5;
         }
       }

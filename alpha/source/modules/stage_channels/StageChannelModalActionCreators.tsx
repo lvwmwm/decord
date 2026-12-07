@@ -1,14 +1,14 @@
-// Module ID: 7938
-// Function ID: 7939
+// Module ID: 7939
+// Function ID: 7940
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5767, 5035, 5057, 5118, 5089, 5043, 7939, 14982, 6579, 14983, 6019, 5768, 11870, 14984, 2]
+// Dependencies: [5, 5768, 5035, 5057, 5118, 5089, 5043, 7940, 15026, 6580, 15027, 6020, 5769, 11907, 15028, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
-// Module 7938 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7939 */;
+// Module 7939 (StageChannelModalActionCreators)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7940 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
@@ -170,7 +170,7 @@ function connectToStage(channel, flag) {
       let num = obj2.shouldShowBlockedUsers(channel.id) && tmp !== channel.id;
       const tmp7 = importAll;
       if (num) {
-        const tmp7Result = tmp7(7939);
+        const tmp7Result = tmp7(7940);
         const result = tmp7Result.openStageBlockedUsersSheet(channel, () => {
           connectAndOpen(channel, true);
         });
@@ -219,14 +219,14 @@ function connectAndOpen(channel, flag, flag2, arg3) {
     result = obj.shouldShowVoiceChannelChangeConfirmation(channel);
   }
   if (result) {
-    const obj2 = flag2(7939);
+    const obj2 = flag2(7940);
     result = obj2.showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(channel, flag, flag2, true);
     });
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      const obj3 = flag2(7939);
+      const obj3 = flag2(7940);
       obj3.navigateToStage(channel, voiceChannelId);
     }
   }

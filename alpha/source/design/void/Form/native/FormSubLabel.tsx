@@ -1,12 +1,12 @@
-// Module ID: 7585
-// Function ID: 7586
+// Module ID: 7586
+// Function ID: 7587
 // Name: FormSubLabel
-// Dependencies: [19, 21, 5707, 2]
+// Dependencies: [19, 21, 5708, 2]
 // Exports: default
 
-// Module 7585 (FormSubLabel)
+// Module 7586 (FormSubLabel)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

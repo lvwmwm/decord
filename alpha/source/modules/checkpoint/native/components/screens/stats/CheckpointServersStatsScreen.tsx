@@ -1,30 +1,30 @@
-// Module ID: 12752
-// Function ID: 12753
+// Module ID: 12796
+// Function ID: 12797
 // Name: CheckpointServersStatsScreen
-// Dependencies: [32, 19, 17, 12482, 6118, 21, 5186, 575, 12725, 12510, 504, 12719, 12720, 12721, 12753, 1113, 3526, 12717, 3558, 10687, 12754, 12715, 12755, 12757, 6650, 2]
+// Dependencies: [32, 19, 17, 12526, 6119, 21, 5186, 575, 12769, 12554, 504, 12763, 12764, 12765, 12797, 1113, 3526, 12761, 3558, 10723, 12798, 12759, 12799, 12801, 6651, 2]
 // Exports: default
 
-// Module 12752 (CheckpointServersStatsScreen)
+// Module 12796 (CheckpointServersStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef3526 from "module_3526" /* 3526 */;
 import _modDef3558 from "module_3558" /* 3558 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
-import CheckpointHeaderButton from "CheckpointHeaderButton" /* 12510 */;
-import CheckpointScreen from "CheckpointScreen" /* 12715 */;
-import CheckpointTextDefault from "CheckpointText" /* 12717 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12719 */;
-import _modDef12720 from "module_12720" /* 12720 */;
-import _modDef12721 from "module_12721" /* 12721 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12725 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12753 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12754 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 12755 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12757 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
+import CheckpointHeaderButton from "CheckpointHeaderButton" /* 12554 */;
+import CheckpointScreen from "CheckpointScreen" /* 12759 */;
+import CheckpointTextDefault from "CheckpointText" /* 12761 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12763 */;
+import _modDef12764 from "module_12764" /* 12764 */;
+import _modDef12765 from "module_12765" /* 12765 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12769 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12797 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12798 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 12799 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12801 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 12482 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import CheckpointStore from "CheckpointStore" /* 12526 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -266,7 +266,7 @@ export default function CheckpointServersStatsScreen() {
       const obj4 = { style: tmp.heading, children: items2 };
       const obj5 = { style: tmp.title, children: items1 };
       const obj6 = { size: "refresh_sm", color: CHECKPOINT_PRIMARY };
-      items1 = [closure_9(tmp2(10687).ServerIcon, obj6), ];
+      items1 = [closure_9(tmp2(10723).ServerIcon, obj6), ];
       const obj7 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: stringResult.toLocaleUpperCase() };
       const tmp18 = CheckpointTextDefault;
       const intl3 = tmp2(1113).intl;
@@ -292,7 +292,7 @@ export default function CheckpointServersStatsScreen() {
   ({ container: arr2[0], globalContainer: arr2[1] } = tmp);
   obj11 = { style: tmp.header, children: items6 };
   const obj12 = { style: tmp.globalHeading, children: items5 };
-  const obj13 = { animatedUri: _modDef12720, staticUri: _modDef12721, style: tmp.globe };
+  const obj13 = { animatedUri: _modDef12764, staticUri: _modDef12765, style: tmp.globe };
   let tmp7 = CheckpointApngPlayerDefault;
   items5 = [closure_9(tmp7, obj13), ];
   const obj14 = { isStepHeading: true, children: stringResult2.toLocaleUpperCase() };

@@ -1,8 +1,8 @@
-// Module ID: 10559
-// Function ID: 10560
+// Module ID: 10595
+// Function ID: 10596
 // Dependencies: [2]
 
-// Module 10559
+// Module 10595
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StreakTrophyBadge-1x.png.js");

@@ -1,13 +1,13 @@
-// Module ID: 20687
-// Function ID: 20688
+// Module ID: 20737
+// Function ID: 20738
 // Name: useArchiveOrDelete
-// Dependencies: [5, 32, 19, 17206, 17219, 1113, 5615, 1188, 38, 5897, 2]
+// Dependencies: [5, 32, 19, 17255, 17268, 1113, 5616, 1188, 38, 5898, 2]
 // Exports: default
 
-// Module 20687 (useArchiveOrDelete)
+// Module 20737 (useArchiveOrDelete)
 import intl13 from "intl" /* 1113 */;
-import ToastUtilsAll from "ToastUtils" /* 5897 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
+import ToastUtilsAll from "ToastUtils" /* 5898 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

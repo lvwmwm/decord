@@ -1,13 +1,13 @@
-// Module ID: 19272
-// Function ID: 19273
+// Module ID: 19317
+// Function ID: 19318
 // Name: ConjureTemplates
-// Dependencies: [7799, 1113, 4338, 2]
+// Dependencies: [7800, 1113, 4338, 2]
 // Exports: conjureTemplates, startConjureTemplateProject, templateImportMessage
 
-// Module 19272 (ConjureTemplates)
+// Module 19317 (ConjureTemplates)
 import intl7 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

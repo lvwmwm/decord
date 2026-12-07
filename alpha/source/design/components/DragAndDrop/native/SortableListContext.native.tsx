@@ -1,16 +1,17 @@
-// Module ID: 14865
-// Function ID: 14866
+// Module ID: 14909
+// Function ID: 14910
 // Name: SortableListContext
 // Dependencies: [19, 1082, 2]
 // Exports: useSortableListContext
 
-// Module 14865 (SortableListContext)
+// Module 14909 (SortableListContext)
 import Constants from "Constants" /* 1082 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const NOOP = Constants.NOOP;
-const context = react.createContext({ gap: 0, gestureState: "Array", dragRegion: "color", dragSource: "style", dropTarget: "isArray", isScrolling: "LengthDelimited", scrollPosition: "formatToPlainString", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP });
+const obj = { gap: 0, gestureState: "Array", dragRegion: "backgroundColor", dragSource: "params", dropTarget: "alignItems", isScrolling: "t", scrollPosition: "AnalyticEvents", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP };
+const context = react.createContext(obj);
 const result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableListContext.native.tsx");
 
 export const INITIAL_GESTURE_STATE = { mode: null, initialX: 0, initialY: 0, absoluteX: 0, absoluteY: 0 };

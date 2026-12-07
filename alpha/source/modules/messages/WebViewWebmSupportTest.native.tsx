@@ -1,10 +1,10 @@
-// Module ID: 5800
-// Function ID: 5801
+// Module ID: 5801
+// Function ID: 5802
 // Name: WebViewWebmSupportTest
 // Dependencies: [1381, 5143, 2]
 // Exports: isIOSWithWebM
 
-// Module 5800 (WebViewWebmSupportTest)
+// Module 5801 (WebViewWebmSupportTest)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

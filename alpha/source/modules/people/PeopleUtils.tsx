@@ -1,15 +1,15 @@
-// Module ID: 10514
-// Function ID: 10515
+// Module ID: 10550
+// Function ID: 10551
 // Name: PeopleUtils
-// Dependencies: [5, 5128, 1071, 10515, 7955, 10516, 572, 5242, 2]
+// Dependencies: [5, 5128, 1071, 10551, 7956, 10552, 572, 5242, 2]
 
-// Module 10514 (PeopleUtils)
+// Module 10550 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10515 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10516 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10551 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;

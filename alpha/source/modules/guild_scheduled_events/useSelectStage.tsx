@@ -1,10 +1,10 @@
-// Module ID: 9194
-// Function ID: 9195
+// Module ID: 9195
+// Function ID: 9196
 // Name: useSelectStage
-// Dependencies: [5, 32, 19, 5035, 5089, 504, 7938, 2]
+// Dependencies: [5, 32, 19, 5035, 5089, 504, 7939, 2]
 // Exports: default
 
-// Module 9194 (useSelectStage)
+// Module 9195 (useSelectStage)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

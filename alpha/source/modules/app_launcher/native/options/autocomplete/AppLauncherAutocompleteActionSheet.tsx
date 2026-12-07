@@ -1,26 +1,26 @@
-// Module ID: 13019
-// Function ID: 13020
+// Module ID: 13062
+// Function ID: 13063
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8236, 5057, 1071, 6672, 21, 12, 11131, 5186, 575, 563, 5616, 13014, 13015, 1113, 38, 6799, 5960, 5707, 1188, 13016, 2]
+// Dependencies: [32, 19, 17, 8237, 5057, 1071, 6673, 21, 12, 11168, 5186, 575, 563, 5617, 13057, 13058, 1113, 38, 6800, 5961, 5708, 1188, 13059, 2]
 // Exports: default
 
-// Module 13019 (AppLauncherAutocompleteActionSheet)
+// Module 13062 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import merged5 from "merged5" /* 5960 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
-import TableRow from "TableRow" /* 6799 */;
-import executeCommandDefault from "executeCommand" /* 11131 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13016 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import merged5 from "merged5" /* 5961 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
+import TableRow from "TableRow" /* 6800 */;
+import executeCommandDefault from "executeCommand" /* 11168 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13059 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8236 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8237 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;

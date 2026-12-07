@@ -1,16 +1,16 @@
-// Module ID: 10567
-// Function ID: 10568
+// Module ID: 10603
+// Function ID: 10604
 // Name: GroupDMRow
-// Dependencies: [19, 8951, 21, 5803, 9975, 1188, 10568, 5707, 6798, 6799, 2]
+// Dependencies: [19, 8952, 21, 5804, 9978, 1188, 10604, 5708, 6799, 6800, 2]
 // Exports: default
 
-// Module 10567 (GroupDMRow)
+// Module 10603 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import UserRowConstants from "UserRowConstants" /* 8951 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9975 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 10568 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 10604 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -53,19 +53,19 @@ export default function GroupDMRow(channel) {
   tmp5Result = undefined;
   if (null != recipientsLabel) {
     const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, children: recipientsLabel };
-    tmp5Result = tmp5(tmp7(5707).Text, obj4);
+    tmp5Result = tmp5(tmp7(5708).Text, obj4);
   }
   if (str == null) {
     str = "";
   }
   if (NONE === UserRowModes.TOGGLE) {
     const obj5 = { checked: flag };
-    const TableCheckboxRow = tmp7(6798).TableCheckboxRow;
+    const TableCheckboxRow = tmp7(6799).TableCheckboxRow;
     const merged2 = Object.assign(obj3);
     tmp5Result2 = tmp5(TableCheckboxRow, obj5);
   } else {
     const obj6 = {};
-    const TableRow = tmp7(6799).TableRow;
+    const TableRow = tmp7(6800).TableRow;
     const merged3 = Object.assign(obj3);
     tmp5Result2 = tmp5(TableRow, obj6);
   }

@@ -1,17 +1,17 @@
-// Module ID: 14183
-// Function ID: 14184
+// Module ID: 14227
+// Function ID: 14228
 // Name: EmbeddedActivityView
-// Dependencies: [109, 32, 19, 17, 5034, 2149, 1366, 12121, 21, 5186, 14181, 1499, 572, 14184, 14185, 14187, 14212, 12894, 504, 14227, 9841, 13533, 5750, 14228, 2]
+// Dependencies: [109, 32, 19, 17, 5034, 2149, 1366, 12158, 21, 5186, 14225, 1499, 572, 14228, 14229, 14231, 14256, 12937, 504, 14271, 9842, 13577, 5751, 14272, 2]
 
-// Module 14183 (EmbeddedActivityView)
+// Module 14227 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import Constants from "Constants" /* 2149 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9841 */;
-import Constants2 from "Constants" /* 12121 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14184 */;
-import activityWebViewController from "activityWebViewController" /* 14187 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9842 */;
+import Constants2 from "Constants" /* 12158 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14228 */;
+import activityWebViewController from "activityWebViewController" /* 14231 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -124,7 +124,7 @@ function EmbeddedActivityWebView(applicationId) {
     return obj.getOrCreateActivityWebViewController(applicationId);
   }), 1)[0]);
   let obj = { iframeId, shellBridgeSecret, deepLinkQueryParams, applicationId };
-  const BaseEmbeddedAppWebView = applicationId(14212).BaseEmbeddedAppWebView;
+  const BaseEmbeddedAppWebView = applicationId(14256).BaseEmbeddedAppWebView;
   const merged1 = Object.assign(merged);
   return closure_13(BaseEmbeddedAppWebView, obj);
 }

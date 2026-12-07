@@ -1,14 +1,14 @@
-// Module ID: 9430
-// Function ID: 9431
+// Module ID: 9431
+// Function ID: 9432
 // Name: html_parser/HTMLText
-// Dependencies: [19, 21, 5186, 5707, 7915, 9431, 9432, 2]
+// Dependencies: [19, 21, 5186, 5708, 7916, 9432, 9433, 2]
 // Exports: HTMLText
 
-// Module 9430 (html_parser/HTMLText)
+// Module 9431 (html_parser/HTMLText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7915 */;
-import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9432 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
+import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9433 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -129,23 +129,23 @@ export function HTMLText(runs) {
   runs = runs.runs;
   let DEFAULT_TEXT_VARIANT = runs.textVariant;
   if (DEFAULT_TEXT_VARIANT === undefined) {
-    DEFAULT_TEXT_VARIANT = runs(9431).DEFAULT_TEXT_VARIANT;
+    DEFAULT_TEXT_VARIANT = runs(9432).DEFAULT_TEXT_VARIANT;
   }
   let DEFAULT_BOLD_TEXT_VARIANT = runs.boldTextVariant;
   if (DEFAULT_BOLD_TEXT_VARIANT === undefined) {
-    DEFAULT_BOLD_TEXT_VARIANT = runs(9431).DEFAULT_BOLD_TEXT_VARIANT;
+    DEFAULT_BOLD_TEXT_VARIANT = runs(9432).DEFAULT_BOLD_TEXT_VARIANT;
   }
   let DEFAULT_HEADING_VARIANTS = runs.headingVariants;
   if (DEFAULT_HEADING_VARIANTS === undefined) {
-    DEFAULT_HEADING_VARIANTS = runs(9431).DEFAULT_HEADING_VARIANTS;
+    DEFAULT_HEADING_VARIANTS = runs(9432).DEFAULT_HEADING_VARIANTS;
   }
   let native = runs.headingColor;
   if (native === undefined) {
-    native = runs(9431).DEFAULT_HEADING_COLORS.native;
+    native = runs(9432).DEFAULT_HEADING_COLORS.native;
   }
   let DEFAULT_LINK_COLOR = runs.linkColor;
   if (DEFAULT_LINK_COLOR === undefined) {
-    DEFAULT_LINK_COLOR = runs(9431).DEFAULT_LINK_COLOR;
+    DEFAULT_LINK_COLOR = runs(9432).DEFAULT_LINK_COLOR;
   }
   let flag = runs.linksAccessible;
   if (flag === undefined) {

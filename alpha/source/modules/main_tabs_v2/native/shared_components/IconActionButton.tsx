@@ -1,15 +1,15 @@
-// Module ID: 14563
-// Function ID: 14564
+// Module ID: 14607
+// Function ID: 14608
 // Name: IconActionButton
-// Dependencies: [19, 21, 5186, 575, 1381, 1188, 5728, 6808, 5707, 9025, 2]
+// Dependencies: [19, 21, 5186, 575, 1381, 1188, 5729, 6809, 5708, 9026, 2]
 // Exports: default
 
-// Module 14563 (IconActionButton)
+// Module 14607 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useFontScale from "useFontScale" /* 5728 */;
-import shared_components_Badge from "shared_components/Badge" /* 9025 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import shared_components_Badge from "shared_components/Badge" /* 9026 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -109,7 +109,7 @@ export default function IconActionButton(variant) {
   const obj = { ref, hitSlop, onPress, onLongPress, disabled, accessibilityRole: "button", accessibilityLabel, accessibilityActions, onAccessibilityAction, style: items, children: items1 };
   items = [tmp.actionIconButtonPressable, "outlined" === str ? tmp.outlined : tmp.filled, , , ];
   let roundButton;
-  const PressableOpacity = tmp2(6808).PressableOpacity;
+  const PressableOpacity = tmp2(6809).PressableOpacity;
   const tmp7 = hasOwnProperty;
   if (!tmp10Result) {
     roundButton = tmp.roundButton;
@@ -124,7 +124,7 @@ export default function IconActionButton(variant) {
   items1 = [React3(closure_7, { IconComponent, color, source }), , , ];
   if (tmp10Result) {
     const obj2 = { variant: "body-sm/semibold", color: buttonTextColor, style: tmp.actionText, children: buttonText };
-    tmp10Result = tmp10(tmp2(5707).Text, obj2);
+    tmp10Result = tmp10(tmp2(5708).Text, obj2);
   }
   items1[1] = tmp10Result;
   let tmp10Result2 = null;

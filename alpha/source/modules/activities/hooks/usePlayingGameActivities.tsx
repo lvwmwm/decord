@@ -1,15 +1,15 @@
-// Module ID: 9299
-// Function ID: 9300
+// Module ID: 9300
+// Function ID: 9301
 // Name: usePlayingGameActivities
-// Dependencies: [19, 502, 5569, 7743, 504, 9300, 2]
+// Dependencies: [19, 502, 5569, 7744, 504, 9301, 2]
 // Exports: default
 
-// Module 9299 (usePlayingGameActivities)
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9300 */;
+// Module 9300 (usePlayingGameActivities)
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9301 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

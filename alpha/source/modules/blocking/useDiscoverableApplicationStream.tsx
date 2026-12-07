@@ -1,12 +1,12 @@
-// Module ID: 10521
-// Function ID: 10522
+// Module ID: 10557
+// Function ID: 10558
 // Name: useDiscoverableApplicationStream
-// Dependencies: [5767, 5128, 1071, 504, 2]
+// Dependencies: [5768, 5128, 1071, 504, 2]
 // Exports: default
 
-// Module 10521 (useDiscoverableApplicationStream)
+// Module 10557 (useDiscoverableApplicationStream)
 import Constants from "Constants" /* 1071 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 

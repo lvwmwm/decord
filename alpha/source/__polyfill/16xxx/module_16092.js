@@ -1,18 +1,23 @@
 // Module ID: 16092
 // Function ID: 16093
-// Dependencies: [16093]
+// Dependencies: [16082, 16085]
+// Exports: LookupSupportedLocales
 
 // Module 16092
-import _mod16093 from "module_16093" /* 16093 */;
+import _mod16082 from "module_16082" /* 16082 */;
+import BestAvailableLocale from "BestAvailableLocale" /* 16085 */;
 
 
-export default function(arg0) {
-  if (_mod16093(arg0)) {
-    const self = this;
-    const self2 = this;
-    const tmp2 = new TypeError("Can't call method on " + arg0);
-    throw tmp2;
-  } else {
-    return arg0;
+export function LookupSupportedLocales(arg0, arg1) {
+  let num;
+  const items = [];
+  for (let num = 0; num < arg1.length; num = num + 1) {
+    let str = arg1[num];
+    let replaced = str.replace(_mod16082.UNICODE_EXTENSION_SEQUENCE_REGEX, "");
+    let BestAvailableLocaleResult = BestAvailableLocale.BestAvailableLocale(arg0, replaced);
+    if (BestAvailableLocaleResult) {
+      let arr = items.push(BestAvailableLocaleResult);
+    }
   }
-};
+  return items;
+}

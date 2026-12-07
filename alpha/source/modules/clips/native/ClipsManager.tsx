@@ -1,13 +1,13 @@
-// Module ID: 20749
-// Function ID: 20750
+// Module ID: 20799
+// Function ID: 20800
 // Name: ClipsManager
-// Dependencies: [6519, 20750, 5898, 1113, 2]
+// Dependencies: [6520, 20800, 5899, 1113, 2]
 
-// Module 20749 (ClipsManager)
+// Module 20799 (ClipsManager)
 import intl2 from "intl" /* 1113 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import ClipsConstants from "ClipsConstants" /* 6519 */;
-import ClipsManager2 from "clips/ClipsManager" /* 20750 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import ClipsConstants from "ClipsConstants" /* 6520 */;
+import ClipsManager2 from "clips/ClipsManager" /* 20800 */;
 import size from "module_2" /* 2 */;
 
 const CLIPS_TOAST_DURATION = ClipsConstants.CLIPS_TOAST_DURATION;

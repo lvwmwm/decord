@@ -1,13 +1,13 @@
-// Module ID: 12378
-// Function ID: 12379
+// Module ID: 12422
+// Function ID: 12423
 // Name: BanConfirm
-// Dependencies: [32, 19, 17, 5057, 1389, 21, 1113, 1088, 5186, 575, 7295, 11389, 504, 6579, 5903, 12379, 5707, 5242, 6888, 6891, 7397, 5721, 2]
+// Dependencies: [32, 19, 17, 5057, 1389, 21, 1113, 1088, 5186, 575, 7296, 11426, 504, 6580, 5904, 12423, 5708, 5242, 6889, 6892, 7398, 5722, 2]
 
-// Module 12378 (BanConfirm)
+// Module 12422 (BanConfirm)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1113 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function BanConfirm(arg0) {
   let tmp4Result5;
   let tmp4Result6;
   let v8jV9fx;
-  const f103222 = () => ({ banning: false, banError: false });
+  const f103336 = () => ({ banning: false, banError: false });
   ({ guildId: require, userId: importDefault, onBan } = arg0);
   let stateFromStores1;
   c7 = undefined;
@@ -146,10 +146,10 @@ const memoResult = react.memo(function BanConfirm(arg0) {
   stateFromStores1 = obj3.useStateFromStores(items2, () => UserStore.getUser(importDefault));
   ref = stateFromStores1.useRef(0);
   const ref2 = stateFromStores1.useRef("");
-  [tmp11, c7] = stateFromStores(stateFromStores1.useState(f103222), 2);
+  [tmp11, c7] = stateFromStores(stateFromStores1.useState(f103336), 2);
   const items3 = [stateFromStores, stateFromStores1, onBan];
   let tmp14Result2 = null;
-  const tmp10 = stateFromStores(stateFromStores1.useState(f103222), 2);
+  const tmp10 = stateFromStores(stateFromStores1.useState(f103336), 2);
   if (null != stateFromStores1) {
     tmp14Result2 = null;
     if (null != stateFromStores) {

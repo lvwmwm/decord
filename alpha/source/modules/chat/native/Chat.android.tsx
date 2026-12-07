@@ -1,13 +1,13 @@
-// Module ID: 12067
-// Function ID: 12068
+// Module ID: 12104
+// Function ID: 12105
 // Name: Chat
-// Dependencies: [19, 5187, 21, 5186, 12068, 6966, 12074, 12075, 504, 11446, 2]
+// Dependencies: [19, 5187, 21, 5186, 12105, 6967, 12111, 12112, 504, 11483, 2]
 // Exports: default
 
-// Module 12067 (Chat)
+// Module 12104 (Chat)
 import get_initialized from "get initialized" /* 504 */;
-import ChatNativeComponentDefault from "ChatNativeComponent" /* 11446 */;
-import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12074 */;
+import ChatNativeComponentDefault from "ChatNativeComponent" /* 11483 */;
+import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12111 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,7 +21,7 @@ function DCDChatList() {
   let obj3;
   let tmp5;
   const tmp = closure_7();
-  const obj = navigationTTIContentPainted(12068);
+  const obj = navigationTTIContentPainted(12105);
   navigationTTIContentPainted = obj.useNavigationTTIContentPainted();
   const items = [navigationTTIContentPainted];
   const memo = react.useMemo(() => {
@@ -32,8 +32,8 @@ function DCDChatList() {
   }, []);
   const callback = react.useCallback((nativeEvent) => navigationTTIContentPainted(nativeEvent.nativeEvent), items);
   const obj2 = { gesture: memo, children: closure_5(tmp5, obj3) };
-  const GestureDetector = navigationTTIContentPainted(6966).GestureDetector;
-  obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: closure_5(navigationTTIContentPainted(12075).TTIFirstContentfulPaint, { label: "chat_list_android" }) };
+  const GestureDetector = navigationTTIContentPainted(6967).GestureDetector;
+  obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: closure_5(navigationTTIContentPainted(12112).TTIFirstContentfulPaint, { label: "chat_list_android" }) };
   tmp5 = ChatListNativeComponentDefault;
   return closure_5(GestureDetector, obj2);
 }

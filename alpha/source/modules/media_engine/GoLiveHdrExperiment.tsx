@@ -1,10 +1,10 @@
-// Module ID: 15844
-// Function ID: 15845
+// Module ID: 15900
+// Function ID: 15901
 // Name: GoLiveHdrExperiment
 // Dependencies: [1454, 2]
 // Exports: getGoLiveHdrConfig
 
-// Module 15844 (GoLiveHdrExperiment)
+// Module 15900 (GoLiveHdrExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

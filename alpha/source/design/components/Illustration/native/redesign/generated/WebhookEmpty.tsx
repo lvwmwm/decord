@@ -1,14 +1,14 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19636
+// Function ID: 19637
 // Name: WebhookEmpty
-// Dependencies: [19, 21, 9167, 19592, 19593, 19594, 5193, 5903, 2]
+// Dependencies: [19, 21, 9168, 19637, 19638, 19639, 5193, 5904, 2]
 // Exports: WebhookEmpty, getWebhookEmptySource, useWebhookEmptySource
 
-// Module 19591 (WebhookEmpty)
+// Module 19636 (WebhookEmpty)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5193 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import _mod9167 from "module_9167" /* 9167 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import _mod9168 from "module_9168" /* 9168 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/WebhookEmpty.tsx");
 
 export function getWebhookEmptySource(theme) {
-  const obj = _mod9167;
+  const obj = _mod9168;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useWebhookEmptySource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9167;
+  const obj2 = _mod9168;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function WebhookEmpty(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9167;
+  const obj2 = _mod9168;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

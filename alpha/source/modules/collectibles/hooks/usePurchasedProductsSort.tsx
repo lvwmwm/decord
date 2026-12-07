@@ -1,12 +1,12 @@
-// Module ID: 16977
-// Function ID: 16978
+// Module ID: 17026
+// Function ID: 17027
 // Name: usePurchasedProductsSort
-// Dependencies: [19, 8297, 2117, 8292, 563, 2]
+// Dependencies: [19, 8298, 2117, 8293, 563, 2]
 // Exports: usePurchasedProductsSort
 
-// Module 16977 (usePurchasedProductsSort)
+// Module 17026 (usePurchasedProductsSort)
 import react from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8297 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8298 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,20 +40,20 @@ export function usePurchasedProductsSort(memo) {
     return items.sort((type, type2) => {
       let NOT_PURCHASED;
       let tmp4;
-      const f112472 = (skuId) => obj.includes(skuId.skuId);
-      const f112473 = (skuId) => obj.includes(skuId.skuId);
+      const f112575 = (skuId) => obj.includes(skuId.skuId);
+      const f112576 = (skuId) => obj.includes(skuId.skuId);
       const obj = closure_1_2;
       let closure_0 = closure_1_2;
       if (type.type === closure_0(stateFromStores[2]).CollectiblesItemType.BUNDLE) {
         let PARTIAL_OWNED_BUNDLE;
         const items = type.items;
-        if (items.some(f112472)) {
+        if (items.some(f112575)) {
           NOT_PURCHASED = constants.PARTIAL_OWNED_BUNDLE;
           tmp4 = constants;
         }
         if (type2.type === closure_0(stateFromStores[2]).CollectiblesItemType.BUNDLE) {
           const items2 = type2.items;
-          if (items2.some(f112472)) {
+          if (items2.some(f112575)) {
             PARTIAL_OWNED_BUNDLE = tmp4.PARTIAL_OWNED_BUNDLE;
           }
           return NOT_PURCHASED - PARTIAL_OWNED_BUNDLE;
@@ -61,7 +61,7 @@ export function usePurchasedProductsSort(memo) {
         const tmpResult = closure_0(stateFromStores[3]);
         if (tmpResult.getIsVariantProduct(type2)) {
           const variants2 = type2.variants;
-          PARTIAL_OWNED_BUNDLE = variants2.every(f112473) ? tmp4.PURCHASED : tmp4.NOT_PURCHASED;
+          PARTIAL_OWNED_BUNDLE = variants2.every(f112576) ? tmp4.PURCHASED : tmp4.NOT_PURCHASED;
         } else {
           PARTIAL_OWNED_BUNDLE = obj.includes(type2.skuId) ? tmp4.PURCHASED : tmp4.NOT_PURCHASED;
         }
@@ -71,7 +71,7 @@ export function usePurchasedProductsSort(memo) {
         let NOT_PURCHASED2;
         let tmp6;
         const variants = type.variants;
-        if (variants.every(f112473)) {
+        if (variants.every(f112576)) {
           NOT_PURCHASED2 = tmp5.PURCHASED;
           tmp6 = tmp5;
         } else {

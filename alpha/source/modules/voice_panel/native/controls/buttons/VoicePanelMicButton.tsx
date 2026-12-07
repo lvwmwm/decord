@@ -1,16 +1,16 @@
-// Module ID: 19971
-// Function ID: 19972
+// Module ID: 20021
+// Function ID: 20022
 // Name: VoicePanelMicButton
-// Dependencies: [32, 19, 5390, 5091, 502, 5035, 2136, 5118, 1389, 5392, 21, 3, 5186, 504, 13297, 13296, 14377, 11547, 1658, 19868, 5618, 11536, 6966, 1711, 19972, 19973, 1113, 12507, 5707, 9247, 14348, 2]
+// Dependencies: [32, 19, 5390, 5091, 502, 5035, 2136, 5118, 1389, 5392, 21, 3, 5186, 504, 13341, 13340, 14421, 11584, 1658, 19918, 5619, 11573, 6967, 1711, 20022, 20023, 1113, 12551, 5708, 9248, 14392, 2]
 // Exports: MicButton, PTTButton
 
-// Module 19971 (VoicePanelMicButton)
+// Module 20021 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11536 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13296 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11573 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13340 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
@@ -330,10 +330,10 @@ export function MicButton(arg0) {
     let tmp3Result;
     if (dominantMuteState === VoiceActionUtils.DominantMuteState.SERVER_MUTE) {
       const obj2 = { color: voicePanelButtonStyles.iconFillRed.color };
-      tmp3Result = map1(tmp(9247).MicrophoneDenyIcon, obj2);
+      tmp3Result = map1(tmp(9248).MicrophoneDenyIcon, obj2);
     } else {
       let color;
-      const VoicePanelRiveMicButton = tmp(14348).VoicePanelRiveMicButton;
+      const VoicePanelRiveMicButton = tmp(14392).VoicePanelRiveMicButton;
       const tmp3 = map1;
       if (mute) {
         color = tmp5.iconFillRed.color;

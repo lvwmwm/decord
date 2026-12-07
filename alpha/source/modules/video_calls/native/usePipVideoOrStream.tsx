@@ -1,14 +1,14 @@
-// Module ID: 9873
-// Function ID: 9874
+// Module ID: 9874
+// Function ID: 9875
 // Name: usePipVideoOrStream
-// Dependencies: [5034, 5380, 9874, 5767, 502, 5035, 2136, 5396, 5394, 504, 5768, 5362, 9855, 2]
+// Dependencies: [5034, 5380, 9875, 5768, 502, 5035, 2136, 5396, 5394, 504, 5769, 5362, 9856, 2]
 // Exports: default, useHasPipParticipant
 
-// Module 9873 (usePipVideoOrStream)
+// Module 9874 (usePipVideoOrStream)
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 9874 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 9875 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

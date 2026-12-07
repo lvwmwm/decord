@@ -1,22 +1,22 @@
-// Module ID: 17921
-// Function ID: 17922
+// Module ID: 17961
+// Function ID: 17962
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1389, 1073, 1071, 6051, 8713, 21, 5186, 575, 12983, 5707, 1113, 504, 9480, 9650, 16875, 8280, 7636, 7578, 1258, 5616, 9655, 6054, 5754, 5758, 10337, 8038, 8709, 9988, 17922, 1505, 2]
+// Dependencies: [19, 17, 1389, 1073, 1071, 6052, 8714, 21, 5186, 575, 13026, 5708, 1113, 504, 9481, 9651, 16924, 8281, 7637, 7579, 1258, 5617, 9656, 6055, 5755, 5759, 10373, 8039, 8710, 9991, 17962, 1505, 2]
 // Exports: default
 
-// Module 17921 (useCollectiblesShopHeader)
+// Module 17961 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import Constants2 from "Constants" /* 8713 */;
-import ShopIcon from "ShopIcon" /* 12983 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import Constants2 from "Constants" /* 8714 */;
+import ShopIcon from "ShopIcon" /* 13026 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const CheckmarkSmallIcon3 = tmp(7578);
+const CheckmarkSmallIcon3 = tmp(7579);
 function CollectiblesShopHeaderTitle(currentScreen) {
   let items;
   let stringResult;

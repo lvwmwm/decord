@@ -1,18 +1,18 @@
-// Module ID: 12206
-// Function ID: 12207
+// Module ID: 12242
+// Function ID: 12243
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5186, 575, 5706, 6916, 5707, 5698, 5248, 1113, 2678, 6801, 12052, 6890, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5707, 6917, 5708, 5699, 5248, 1113, 2678, 6802, 12089, 6891, 2]
 // Exports: default
 
-// Module 12206 (GameOrganizationCharacterList)
+// Module 12242 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import _modDef2678 from "module_2678" /* 2678 */;
 import react_native from "react-native" /* 5248 */;
-import useToken from "useToken" /* 5698 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6916 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12052 */;
+import useToken from "useToken" /* 5699 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6917 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12089 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,6 +30,7 @@ let obj5;
 let obj6;
 let obj7;
 let obj8;
+let obj9;
 function CharacterSubLabel(text) {
   let items;
   text = text.text;
@@ -43,17 +44,18 @@ function CharacterSubLabel(text) {
 ({ StyleSheet, View: closure_4 } = react_native2);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { card: obj2, cardContent: obj3, selectedCardContent: obj4, selectedCardTint: obj5, cardBorder: obj6, selectedCard: obj7, labels: { flex: 1 }, cards: obj8, title: { alignSelf: "center" } };
+let obj = { card: obj2, cardContent: obj3, disabledCard: obj4, selectedCardContent: obj5, selectedCardTint: obj6, cardBorder: obj7, selectedCard: obj8, labels: { flex: 1 }, cards: obj9, title: { alignSelf: "center" } };
 obj2 = { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" };
 createStyles = createStyles.createStyles;
 obj3 = { paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.lg };
-obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-obj5 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.TOGGLEBUTTON_BACKGROUND_SELECTED };
+obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj6 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.TOGGLEBUTTON_BACKGROUND_SELECTED };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
-obj6 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
+obj7 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj7 = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
-obj8 = { gap: nativeDefault.space.PX_12 };
+obj8 = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
+obj9 = { gap: nativeDefault.space.PX_12 };
 let closure_7 = createStyles(obj);
 let closure_9 = react.memo(function CharacterCard(character) {
   let Stack;
@@ -64,6 +66,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
   let items;
   let items1;
   let items2;
+  let items3;
   let name;
   let obj5;
   let selected;
@@ -88,60 +91,64 @@ let closure_9 = react.memo(function CharacterCard(character) {
     const obj3 = { displayNoun };
     formatToPlainStringResult = formatToPlainString(VNY3C1, obj3);
   }
-  const obj4 = {
-    onPress() {
-      return closure_1_1(character.id);
-    },
-    disabled: !eligible,
-    border: "none",
-    style: tmp.card,
-    accessibilityRole,
-    accessibilityState,
-    accessibilityLabel: name,
-    children: metroRequire(Stack, obj5)
-  };
-  const Card = tmp2(6801).Card;
+  let fn;
+  const Card = tmp2(6802).Card;
+  if (eligible) {
+    fn = () => closure_1_1(character.id);
+  }
+  const obj4 = { onPress: fn, disabled: !eligible, border: "none", style: items, accessible: true, accessibilityRole, accessibilityState, accessibilityLabel: name, children: metroRequire(Stack, obj5) };
+  items = [tmp.card, ];
+  let disabledCard = tmp6;
+  if (!eligible) {
+    disabledCard = tmp.disabledCard;
+  }
+  items[1] = disabledCard;
   if (null != formatToPlainStringResult) {
     const _HermesInternal = HermesInternal;
     name = "" + character.name + ", " + formatToPlainStringResult;
   } else {
     name = character.name;
   }
-  obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items, children: items1 };
-  Stack = tmp2(5706).Stack;
-  items = [tmp.cardContent, selected && tmp.selectedCardContent];
+  obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items1, children: items2 };
+  Stack = tmp2(5707).Stack;
+  items1 = [tmp.cardContent, selected && tmp.selectedCardContent];
   let tmp9Result = selected;
   if (tmp9Result) {
     const obj6 = { pointerEvents: "none", style: tmp.selectedCardTint };
     tmp9Result = tmp9(React3, obj6);
   }
-  items1 = [tmp9Result, , , ];
-  const obj7 = { iconUrl: character.iconUrl, size: 48, borderRadius: nativeDefault.radii.md, fallback: "character" };
+  items2 = [tmp9Result, , , ];
+  const obj7 = { iconUrl: character.iconUrl, size: 48, borderRadius: nativeDefault.radii.md, fallback: "character", dimmed: !eligible };
   const tmp4Result = GameOrganizationIconDefault;
-  items1[1] = hasOwnProperty(tmp4Result, obj7);
-  const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items2 };
-  const Stack2 = tmp2(5706).Stack;
+  items2[1] = hasOwnProperty(tmp4Result, obj7);
+  const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items3 };
+  const Stack2 = tmp2(5707).Stack;
   const obj9 = { variant: token, color: str3, children: character.name };
   str3 = "text-default";
-  const Text = tmp2(5707).Text;
+  const Text = tmp2(5708).Text;
   if (!eligible) {
     str3 = "text-muted";
   }
-  items2 = [hasOwnProperty(Text, obj9), ];
-  let tmp9Result2 = null != formatToPlainStringResult;
-  if (tmp9Result2) {
+  items3 = [hasOwnProperty(Text, obj9), ];
+  let tmp9Result3 = null != formatToPlainStringResult;
+  if (tmp9Result3) {
     const obj10 = { text: formatToPlainStringResult };
-    tmp9Result2 = tmp9(CharacterSubLabel, obj10);
+    tmp9Result3 = tmp9(CharacterSubLabel, obj10);
   }
-  items2[1] = tmp9Result2;
-  items1[2] = metroRequire(Stack2, obj8);
-  const items3 = [tmp.cardBorder, ];
-  const tmp17 = React3;
-  if (selected) {
-    selected = tmp.selectedCard;
+  items3[1] = tmp9Result3;
+  items2[2] = metroRequire(Stack2, obj8);
+  let tmp9Result4 = !tmp6;
+  if (eligible) {
+    const items4 = [tmp.cardBorder, ];
+    const tmp18 = React3;
+    if (selected) {
+      selected = tmp.selectedCard;
+    }
+    const obj11 = { pointerEvents: "none", style: items4 };
+    items4[1] = selected;
+    tmp9Result4 = tmp9(tmp18, obj11);
   }
-  items3[1] = selected;
-  items1[3] = hasOwnProperty(tmp17, { pointerEvents: "none", style: items3 });
+  items2[3] = tmp9Result4;
   return hasOwnProperty(Card, obj4);
 });
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationCharacterList.tsx");
@@ -167,9 +174,9 @@ export default function GameOrganizationCharacterList(characters) {
   }, items);
   let someResult = characters.some((eligible) => !eligible.eligible);
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
-  const Stack = characters(5706).Stack;
+  const Stack = characters(5707).Stack;
   const obj2 = { style: tmp.title, title: formatToPlainString(prop, { displayNoun: str }) };
-  const TableRowGroupTitle = characters(6890).TableRowGroupTitle;
+  const TableRowGroupTitle = characters(6891).TableRowGroupTitle;
   const intl = characters(1113).intl;
   formatToPlainString = intl.formatToPlainString;
   str = displayNoun;
@@ -189,7 +196,7 @@ export default function GameOrganizationCharacterList(characters) {
   };
   items1[1] = closure_5(closure_4, obj3);
   if (someResult) {
-    const Text = tmp4(5707).Text;
+    const Text = tmp4(5708).Text;
     const intl2 = tmp4(1113).intl;
     const formatToPlainString2 = intl2.formatToPlainString;
     const ybJIQJ = _modDef2678.ybJIQJ;

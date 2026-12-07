@@ -1,9 +1,9 @@
-// Module ID: 11123
-// Function ID: 11124
+// Module ID: 11160
+// Function ID: 11161
 // Name: StickerPickerListEmptyState
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 11015, 6938, 1188, 1113, 11124, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 11052, 6939, 1188, 1113, 11161, 2]
 
-// Module 11123 (StickerPickerListEmptyState)
+// Module 11160 (StickerPickerListEmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -32,10 +32,10 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
   const items = [insetBottom, insetTop];
   const tmp = closure_7();
   const memo = react.useMemo(() => ({ marginBottom: insetBottom + EXPRESSION_FOOTER_HEIGHT, marginTop: insetTop, flex: 1 }), items);
-  const obj = insetTop(11015);
+  const obj = insetTop(11052);
   const modalDismissGuardRefreshControl = obj.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp3(6938).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp3(6939).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -43,7 +43,7 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
   if (inActionSheet) {
     tmp7 = modalDismissGuardRefreshControl;
   }
-  ({ body: intl.string(insetTop(1113).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(11124), titleStyle: { marginBottom: 0 } });
+  ({ body: intl.string(insetTop(1113).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(11161), titleStyle: { marginBottom: 0 } });
   const RefreshEmptyState = tmp3(1188).RefreshEmptyState;
   intl = tmp3(1113).intl;
   ({ emptyStateBody: obj3.bodyStyle, emptyStateContainer: obj3.containerStyle, emptyStateImage: obj3.imageStyle } = tmp);

@@ -1,18 +1,18 @@
-// Module ID: 9207
-// Function ID: 9208
+// Module ID: 9208
+// Function ID: 9209
 // Name: GuildScheduledEventDetailsActionSheet
-// Dependencies: [32, 19, 17, 5057, 5817, 5041, 21, 5186, 575, 1113, 7609, 7636, 504, 9196, 9208, 9079, 9197, 1633, 9209, 9187, 9210, 7595, 6938, 9212, 9218, 2]
+// Dependencies: [32, 19, 17, 5057, 5818, 5041, 21, 5186, 575, 1113, 7610, 7637, 504, 9197, 9209, 9080, 9198, 1633, 9210, 9188, 9211, 7596, 6939, 9213, 9219, 2]
 // Exports: default
 
-// Module 9207 (GuildScheduledEventDetailsActionSheet)
+// Module 9208 (GuildScheduledEventDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9197 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9198 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -55,7 +55,7 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
   let tmp23;
   let tmp36Result2;
   let tmp8;
-  const f96356 = () => {
+  const f96445 = () => {
     let id;
     const getGuildEventUsers = GuildScheduledEventManagerDefault.getGuildEventUsers;
     GuildScheduledEventManagerDefault;
@@ -140,9 +140,9 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
     }
     return tmp5;
   }, items3);
-  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f96356), 2);
+  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f96445), 2);
   ({ loading, error } = tmp19);
-  tmp5(tmp2(tmp3[15])(f96356), 2);
+  tmp5(tmp2(tmp3[15])(f96445), 2);
   [tmp21, c6] = tmp5(obj.useState(0), 2);
   tmp5(obj.useState(0), 2);
   [tmp23, c7] = tmp5(obj.useState(0), 2);

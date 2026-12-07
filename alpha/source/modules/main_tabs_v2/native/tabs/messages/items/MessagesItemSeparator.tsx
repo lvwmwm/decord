@@ -1,9 +1,9 @@
-// Module ID: 18210
-// Function ID: 18211
+// Module ID: 18250
+// Function ID: 18251
 // Name: MessagesItemSeparator
 // Dependencies: [19, 17, 21, 575, 5186, 2]
 
-// Module 18210 (MessagesItemSeparator)
+// Module 18250 (MessagesItemSeparator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

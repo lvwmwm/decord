@@ -1,16 +1,16 @@
-// Module ID: 14825
-// Function ID: 14826
+// Module ID: 14869
+// Function ID: 14870
 // Name: UserProfileGameWidgetConstants
-// Dependencies: [575, 14826, 14828, 11848, 11850, 5901, 2]
+// Dependencies: [575, 14870, 14872, 11885, 11887, 5902, 2]
 // Exports: getWidgetGameTagMetadata
 
-// Module 14825 (UserProfileGameWidgetConstants)
+// Module 14869 (UserProfileGameWidgetConstants)
 import nativeDefault from "native" /* 575 */;
-import FriendsIcon from "FriendsIcon" /* 5901 */;
-import ThumbsUpIcon from "ThumbsUpIcon" /* 11848 */;
-import ThumbsDownIcon from "ThumbsDownIcon" /* 11850 */;
-import RibbonIcon from "RibbonIcon" /* 14828 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14826 */;
+import FriendsIcon from "FriendsIcon" /* 5902 */;
+import ThumbsUpIcon from "ThumbsUpIcon" /* 11885 */;
+import ThumbsDownIcon from "ThumbsDownIcon" /* 11887 */;
+import RibbonIcon from "RibbonIcon" /* 14872 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14870 */;
 import size from "module_2" /* 2 */;
 
 const sm = nativeDefault.radii.sm;

@@ -1,9 +1,9 @@
-// Module ID: 15761
-// Function ID: 15762
+// Module ID: 15817
+// Function ID: 15818
 // Name: AmpUpYourProfileNegativeTestExperiment
 // Dependencies: [1454, 2]
 
-// Module 15761 (AmpUpYourProfileNegativeTestExperiment)
+// Module 15817 (AmpUpYourProfileNegativeTestExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

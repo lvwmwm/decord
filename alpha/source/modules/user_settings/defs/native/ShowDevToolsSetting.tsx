@@ -1,14 +1,14 @@
-// Module ID: 17587
-// Function ID: 17588
+// Module ID: 17636
+// Function ID: 17637
 // Name: ShowDevToolsSetting
-// Dependencies: [17588, 11739, 17585, 16373, 16719, 2]
+// Dependencies: [17637, 11776, 17634, 16430, 16768, 2]
 
-// Module 17587 (ShowDevToolsSetting)
-import DevToolsNavigator from "DevToolsNavigator" /* 16373 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16719 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17585 */;
-import DevToolsScreens from "DevToolsScreens" /* 17588 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+// Module 17636 (ShowDevToolsSetting)
+import DevToolsNavigator from "DevToolsNavigator" /* 16430 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16768 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17634 */;
+import DevToolsScreens from "DevToolsScreens" /* 17637 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

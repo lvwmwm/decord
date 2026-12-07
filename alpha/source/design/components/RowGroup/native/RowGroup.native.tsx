@@ -1,13 +1,13 @@
-// Module ID: 15307
-// Function ID: 15308
+// Module ID: 15351
+// Function ID: 15352
 // Name: RowGroup
-// Dependencies: [19, 17, 21, 5186, 575, 5706, 6890, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5707, 6891, 2]
 // Exports: RowGroup
 
-// Module 15307 (RowGroup)
+// Module 15351 (RowGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -39,7 +39,7 @@ export function RowGroup(children) {
     const tmp5 = require;
     if (tmp7) {
       const obj2 = { title };
-      tmp7 = _false(tmp5(6890).TableRowGroupTitle, obj2);
+      tmp7 = _false(tmp5(6891).TableRowGroupTitle, obj2);
     }
     const obj3 = { direction: "horizontal", spacing: 4, children: items };
     items = [tmp7, trailing];

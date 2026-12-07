@@ -1,12 +1,12 @@
-// Module ID: 15524
-// Function ID: 15525
+// Module ID: 15580
+// Function ID: 15581
 // Name: GuildFriendshipStore
-// Dependencies: [504, 6579, 572, 2]
+// Dependencies: [504, 6580, 572, 2]
 
-// Module 15524 (GuildFriendshipStore)
+// Module 15580 (GuildFriendshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;

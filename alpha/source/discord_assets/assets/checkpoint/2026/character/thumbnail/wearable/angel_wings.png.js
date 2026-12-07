@@ -1,8 +1,8 @@
-// Module ID: 6429
-// Function ID: 6430
+// Module ID: 6430
+// Function ID: 6431
 // Dependencies: [2]
 
-// Module 6429
+// Module 6430
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/angel_wings.png.js");

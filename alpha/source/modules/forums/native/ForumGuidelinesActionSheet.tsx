@@ -1,19 +1,19 @@
-// Module ID: 10963
-// Function ID: 10964
+// Module ID: 11000
+// Function ID: 11001
 // Name: ForumGuidelinesActionSheet
-// Dependencies: [32, 19, 17, 8223, 21, 5186, 575, 9043, 1633, 10964, 1381, 10965, 5616, 7567, 5722, 1113, 5225, 5751, 8206, 7595, 6938, 6808, 5707, 9987, 6666, 10963, 2124, 2]
+// Dependencies: [32, 19, 17, 8224, 21, 5186, 575, 9044, 1633, 11001, 1381, 11002, 5617, 7568, 5723, 1113, 5225, 5752, 8207, 7596, 6939, 6809, 5708, 9990, 6667, 11000, 2124, 2]
 // Exports: default, openForumGuidelinesActionSheet
 
-// Module 10963 (ForumGuidelinesActionSheet)
+// Module 11000 (ForumGuidelinesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import LinkUtils from "LinkUtils" /* 5751 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8206 */;
-import ForumConstants from "ForumConstants" /* 8223 */;
-import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 10965 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import LinkUtils from "LinkUtils" /* 5752 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8207 */;
+import ForumConstants from "ForumConstants" /* 8224 */;
+import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -212,7 +212,7 @@ export function openForumGuidelinesActionSheet(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = {};
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(10963, dependencyMap.paths);
+  const tmp2 = asyncRequire(11000, dependencyMap.paths);
   const merged = Object.assign(arg0);
   openLazy(tmp2, closure_6, obj);
 }

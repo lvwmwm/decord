@@ -1,15 +1,15 @@
-// Module ID: 17298
-// Function ID: 17299
+// Module ID: 17347
+// Function ID: 17348
 // Name: SameAsDeviceThemeSetting
-// Dependencies: [1193, 8416, 504, 16992, 11739, 1113, 2]
+// Dependencies: [1193, 8417, 504, 17041, 11776, 1113, 2]
 
-// Module 17298 (SameAsDeviceThemeSetting)
+// Module 17347 (SameAsDeviceThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16992 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17041 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

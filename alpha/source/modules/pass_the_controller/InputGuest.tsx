@@ -1,63 +1,84 @@
-// Module ID: 15411
-// Function ID: 15412
+// Module ID: 15456
+// Function ID: 15457
 // Name: InputGuest
-// Dependencies: [5, 3, 15407, 572, 2]
+// Dependencies: [5, 1071, 15453, 3, 15451, 1258, 572, 2]
 
-// Module 15411 (InputGuest)
+// Module 15456 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InputEvent from "InputEvent" /* 15407 */;
+import Constants from "Constants" /* 1071 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import InputEvent from "InputEvent" /* 15451 */;
+import PtcAnalytics from "PtcAnalytics" /* 15453 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c1, c4;
+let c1, closure_2, constants;
 
-const React3 = { Escape: 27, Digit0: 48, Digit1: 49, Digit2: 50, Digit3: 51, Digit4: 52, Digit5: 53, Digit6: 54, Digit7: 55, Digit8: 56, Digit9: 57, Minus: 189, Equal: 187, Backspace: 8, Tab: 9, KeyA: 65, KeyB: 66, KeyC: 67, KeyD: 68, KeyE: 69, KeyF: 70, KeyG: 71, KeyH: 72, KeyI: 73, KeyJ: 74, KeyK: 75, KeyL: 76, KeyM: 77, KeyN: 78, KeyO: 79, KeyP: 80, KeyQ: 81, KeyR: 82, KeyS: 83, KeyT: 84, KeyU: 85, KeyV: 86, KeyW: 87, KeyX: 88, KeyY: 89, KeyZ: 90, BracketLeft: 219, BracketRight: 221, Enter: 13, ControlLeft: 162, ControlRight: 163, Semicolon: 186, Quote: 222, Backquote: 192, ShiftLeft: 160, ShiftRight: 161, Backslash: 220, Comma: 188, Period: 190, Slash: 191, AltLeft: 164, AltRight: 165, Space: 32, CapsLock: 20, F1: 112, F2: 113, F3: 114, F4: 115, F5: 116, F6: 117, F7: 118, F8: 119, F9: 120, F10: 121, F11: 122, F12: 123, ArrowUp: 38, ArrowDown: 40, ArrowLeft: 37, ArrowRight: 39 };
-const hasOwnProperty = [12, 13, 14, 15, 8, 9, null, null, 5, 4, 6, 7, 0, 1, 2, 3];
+const AnalyticEvents = Constants.AnalyticEvents;
+const hasOwnProperty = { Escape: 27, Digit0: 48, Digit1: 49, Digit2: 50, Digit3: 51, Digit4: 52, Digit5: 53, Digit6: 54, Digit7: 55, Digit8: 56, Digit9: 57, Minus: 189, Equal: 187, Backspace: 8, Tab: 9, KeyA: 65, KeyB: 66, KeyC: 67, KeyD: 68, KeyE: 69, KeyF: 70, KeyG: 71, KeyH: 72, KeyI: 73, KeyJ: 74, KeyK: 75, KeyL: 76, KeyM: 77, KeyN: 78, KeyO: 79, KeyP: 80, KeyQ: 81, KeyR: 82, KeyS: 83, KeyT: 84, KeyU: 85, KeyV: 86, KeyW: 87, KeyX: 88, KeyY: 89, KeyZ: 90, BracketLeft: 219, BracketRight: 221, Enter: 13, ControlLeft: 162, ControlRight: 163, Semicolon: 186, Quote: 222, Backquote: 192, ShiftLeft: 160, ShiftRight: 161, Backslash: 220, Comma: 188, Period: 190, Slash: 191, AltLeft: 164, AltRight: 165, Space: 32, CapsLock: 20, F1: 112, F2: 113, F3: 114, F4: 115, F5: 116, F6: 117, F7: 118, F8: 119, F9: 120, F10: 121, F11: 122, F12: 123, ArrowUp: 38, ArrowDown: 40, ArrowLeft: 37, ArrowRight: 39 };
+const metroRequire = [12, 13, 14, 15, 8, 9, null, null, 5, 4, 6, 7, 0, 1, 2, 3];
 let result = size.fileFinishedImporting("modules/pass_the_controller/InputGuest.tsx");
 class InputGuest {
   constructor(connection, _host, _streamKey) {
-    const merged = Object.assign({ sessionId: null, isMouseCaptured: false, isGamepadCaptured: false, isShutdown: false, gamepadIndex: null, gamepadPollInterval: null, lastGamepadTimestamp: -1, lastButtons: null, lastLeftStick: null, lastRightStick: null, lastLeftTrigger: 0, lastRightTrigger: 0 });
+    const obj = Object.create(new.target.prototype);
     const uint32Array = new Uint32Array(1);
-    merged[0] = getRandomValues(uint32Array)[0];
-    merged[7] = [];
-    merged[8] = [0, 0];
-    merged[9] = [0, 0];
-    merged.connection = connection;
-    merged._host = _host;
-    merged._streamKey = _streamKey;
-    merged.hostAsBigInt = BigInt(_host);
-    const _handleKeyEvent = merged._handleKeyEvent;
-    merged.keyHandler = _handleKeyEvent.bind(merged);
-    const _handleMouseEvent = merged._handleMouseEvent;
-    merged.mouseHandler = _handleMouseEvent.bind(merged);
-    const _handleConnect = merged._handleConnect;
-    merged.connectHandler = _handleConnect.bind(merged);
-    const _handleGrabAllow = merged._handleGrabAllow;
-    merged.grabAllowHandler = _handleGrabAllow.bind(merged);
-    const _handleRelease = merged._handleRelease;
-    merged.releaseHandler = _handleRelease.bind(merged);
-    const _dropController = merged._dropController;
-    merged.disconnectHandler = _dropController.bind(merged);
-    const _handlePointerLockChange = merged._handlePointerLockChange;
-    merged.pointerLockChangeHandler = _handlePointerLockChange.bind(merged);
-    const _handleGamepadConnected = merged._handleGamepadConnected;
-    merged.gamepadConnectedHandler = _handleGamepadConnected.bind(merged);
-    const _handleGamepadDisconnected = merged._handleGamepadDisconnected;
-    merged.gamepadDisconnectedHandler = _handleGamepadDisconnected.bind(merged);
-    const _pollGamepad = merged._pollGamepad;
-    merged.gamepadPollHandler = _pollGamepad.bind(merged);
-    const tmp2 = LoggerDefault;
-    merged.logger = new tmp2("InputGuest(" + _host + ")");
-    new tmp2("InputGuest(" + _host + ")");
-    connection.on(InputEvent.InputEvent.Connect, merged.connectHandler);
-    connection.on(InputEvent.InputEvent.GrabAllow, merged.grabAllowHandler);
-    connection.on(InputEvent.InputEvent.Drop, merged.releaseHandler);
-    connection.on(InputEvent.InputEvent.Disconnect, merged.disconnectHandler);
+    obj.sessionId = getRandomValues(uint32Array)[0];
+    obj.holdStarted = null;
+    obj.endReason = "guest_drop";
+    obj.resolved = false;
+    obj.isMouseCaptured = false;
+    obj.isGamepadCaptured = false;
+    obj.isShutdown = false;
+    obj.gamepadIndex = null;
+    obj.gamepadPollInterval = null;
+    obj.lastGamepadTimestamp = -1;
+    obj.lastButtons = [];
+    obj.lastLeftStick = [0, 0];
+    obj.lastRightStick = [0, 0];
+    obj.lastLeftTrigger = 0;
+    obj.lastRightTrigger = 0;
+    const obj2 = PtcAnalytics;
+    obj.analytics = obj2.ptcContext(_streamKey, "guest", obj.sessionId);
+    const obj3 = PtcAnalytics;
+    obj3.trackPtcAction(obj.analytics, "grab_requested");
+    obj.connection = connection;
+    obj._host = _host;
+    obj._streamKey = _streamKey;
+    obj.hostAsBigInt = BigInt(_host);
+    const _handleKeyEvent = obj._handleKeyEvent;
+    obj.keyHandler = _handleKeyEvent.bind(obj);
+    const _handleMouseEvent = obj._handleMouseEvent;
+    obj.mouseHandler = _handleMouseEvent.bind(obj);
+    const _handleConnect = obj._handleConnect;
+    obj.connectHandler = _handleConnect.bind(obj);
+    const _handleGrabAllow = obj._handleGrabAllow;
+    obj.grabAllowHandler = _handleGrabAllow.bind(obj);
+    const _handleRelease = obj._handleRelease;
+    obj.releaseHandler = _handleRelease.bind(obj);
+    obj.disconnectHandler = () => obj._dropController(obj.endReason);
+    const _handlePointerLockChange = obj._handlePointerLockChange;
+    obj.pointerLockChangeHandler = _handlePointerLockChange.bind(obj);
+    const _handleGamepadConnected = obj._handleGamepadConnected;
+    obj.gamepadConnectedHandler = _handleGamepadConnected.bind(obj);
+    const _handleGamepadDisconnected = obj._handleGamepadDisconnected;
+    obj.gamepadDisconnectedHandler = _handleGamepadDisconnected.bind(obj);
+    const _pollGamepad = obj._pollGamepad;
+    obj.gamepadPollHandler = _pollGamepad.bind(obj);
+    const tmp3 = LoggerDefault;
+    obj.logger = new tmp3("InputGuest(" + _host + ")");
+    new tmp3("InputGuest(" + _host + ")");
+    connection.on(InputEvent.InputEvent.Connect, obj.connectHandler);
+    connection.on(InputEvent.InputEvent.GrabAllow, obj.grabAllowHandler);
+    connection.on(InputEvent.InputEvent.Drop, obj.releaseHandler);
+    connection.on(InputEvent.InputEvent.Disconnect, obj.disconnectHandler);
     if (connection.isConnected) {
-      merged._handleConnect();
+      obj._handleConnect();
     }
-    return merged;
+    return obj;
+  }
+  markConnectionLost() {
+    this.endReason = "connection_lost";
   }
   _handleConnect() {
     const connection = this.connection;
@@ -66,6 +87,16 @@ class InputGuest {
   _handleGrabAllow(arg0) {
     const self = this;
     if (arg0 === this.sessionId) {
+      const tmp = self.resolved || self.isShutdown;
+      if (!tmp) {
+        self.resolved = true;
+        const _performance = performance;
+        self.holdStarted = performance.now();
+        const obj = PtcAnalytics;
+        obj.trackPtcAction(self.analytics, "grab_resolved", { outcome: "accepted" });
+        const obj2 = PtcAnalytics;
+        obj2.trackPtcAction(self.analytics, "control_started");
+      }
       const _document = document;
       const listener = document.addEventListener("keydown", self.keyHandler, true);
       const _document2 = document;
@@ -83,7 +114,7 @@ class InputGuest {
         self._dropController();
       }
     }
-    if (null != closure_4[preventDefault.code]) {
+    if (null != closure_5[preventDefault.code]) {
       const connection = self.connection;
       connection.sendKey(self.sessionId, tmp3[preventDefault.code], "keydown" === preventDefault.type);
     } else {
@@ -111,14 +142,16 @@ class InputGuest {
   _handlePointerLockChange() {
     if (null == document.pointerLockElement) {
       const self = this;
-      this._dropController();
+      this.endReason = "pointer_lock_lost";
+      this._dropController(this.endReason);
     }
   }
   _captureMouse() {
     const self = this;
     return (async (arg0, value) => {
-      if (c4 === 2) {
-        c4 = 3;
+      let v1;
+      if (constants === 2) {
+        constants = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -132,13 +165,13 @@ class InputGuest {
       } else {
         let c3;
         try {
-          c4 = 2;
+          constants = 2;
           if (0 === c1) {
             if (arg0 === 1) {
-              c4 = 3;
+              constants = 3;
               throw value;
             } else if (arg0 === 2) {
-              c4 = 3;
+              constants = 3;
               const obj3 = { value, done: true };
               return obj3;
             } else {
@@ -147,34 +180,40 @@ class InputGuest {
               const _document8 = document;
               const body6 = document.body;
               c1 = 3;
-              c4 = 1;
+              constants = 1;
               const obj4 = { value: body6.requestPointerLock({ unadjustedMovement: true }), done: false };
               return obj4;
             }
           } else if (1 === c1) {
             c3 = 0;
+            const obj5 = { stage: "input_capture", reason: "pointer_lock_retry" };
+            const track = c1(closure_2[5]).track;
+            const PASS_THE_CONTROLLER_ERROR = constants.PASS_THE_CONTROLLER_ERROR;
+            const tmp24 = c1(closure_2[5]);
+            const merged = Object.assign(closure_128_0.analytics);
+            track(PASS_THE_CONTROLLER_ERROR, obj5);
             const _document7 = document;
             const body5 = document.body;
             c1 = 2;
-            c4 = 1;
-            const obj5 = { value: body5.requestPointerLock(), done: false };
-            return obj5;
+            constants = 1;
+            const obj6 = { value: body5.requestPointerLock(), done: false };
+            return obj6;
           } else {
             if (2 === c1) {
               if (arg0 === 1) {
-                c4 = 3;
+                constants = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c4 = 3;
-                const obj6 = { value, done: true };
-                return obj6;
+                constants = 3;
+                const obj7 = { value, done: true };
+                return obj7;
               }
             } else if (arg0 === 1) {
-              c4 = 3;
+              constants = 3;
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              c4 = 3;
+              constants = 3;
               const obj = { value, done: true };
               return obj;
             } else {
@@ -199,14 +238,14 @@ class InputGuest {
               const listener4 = document.addEventListener("pointerlockchange", closure_128_0.pointerLockChangeHandler);
               closure_128_0.isMouseCaptured = true;
             }
-            c4 = 3;
+            constants = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp21) {
-          let closure_2 = tmp21;
+        } catch (tmp30) {
+          closure_2 = tmp30;
           if (0 === c3) {
-            c4 = 3;
-            throw tmp21;
+            constants = 3;
+            throw tmp30;
           } else {
             c1 = 1;
           }
@@ -214,15 +253,21 @@ class InputGuest {
       }
     })();
   }
-  _dropController() {
+  _dropController(endReason) {
+    let str = endReason;
+    if (endReason === undefined) {
+      str = "escape";
+    }
     const self = this;
     if (this.isMouseCaptured) {
+      self.endReason = str;
       self._releaseController();
     }
   }
   _handleRelease(arg0) {
     const self = this;
     if (arg0 === this.sessionId) {
+      self.endReason = "remote_drop_unknown";
       self._releaseController();
     }
   }
@@ -305,7 +350,7 @@ class InputGuest {
     logger.log("Forwarding gamepad " + gamepad.id);
     this.gamepadIndex = gamepad.index;
     this.lastGamepadTimestamp = -1;
-    this.lastButtons = closure_5.map(() => false);
+    this.lastButtons = closure_6.map(() => false);
     this.lastLeftStick = [0, 0];
     this.lastRightStick = [0, 0];
     this.lastLeftTrigger = 0;
@@ -335,7 +380,7 @@ class InputGuest {
       if (null != tmp20) {
         if (tmp20.timestamp !== self.lastGamepadTimestamp) {
           self.lastGamepadTimestamp = tmp20.timestamp;
-          const item = closure_5.forEach((item, index) => {
+          const item = closure_6.forEach((item, index) => {
             if (null != item) {
               let flag;
               if (buttons.buttons[index] != null) {
@@ -457,23 +502,52 @@ class InputGuest {
     }
   }
   shutdown() {
-    this.isShutdown = true;
-    this._releaseGamepad();
-    const logger = this.logger;
-    logger.log("Sending drop to " + this._host);
-    const connection = this.connection;
-    connection.sendDrop(this.sessionId);
-    this._releaseMouse();
-    const removed = document.removeEventListener("keydown", this.keyHandler, true);
-    const removed1 = document.removeEventListener("keyup", this.keyHandler, true);
-    const connection2 = this.connection;
-    connection2.off(InputEvent.InputEvent.Connect, this.connectHandler);
-    const connection3 = this.connection;
-    connection3.off(InputEvent.InputEvent.GrabAllow, this.grabAllowHandler);
-    const connection4 = this.connection;
-    connection4.off(InputEvent.InputEvent.Drop, this.releaseHandler);
-    const connection5 = this.connection;
-    connection5.off(InputEvent.InputEvent.Disconnect, this.disconnectHandler);
+    const self = this;
+    if (!this.isShutdown) {
+      const endReason = self.endReason;
+      if (null == self.holdStarted) {
+        let str = "rejected_unknown";
+        if ("remote_drop_unknown" !== endReason) {
+          let str3 = "cancelled";
+          if ("connection_lost" === endReason) {
+            str3 = "disconnected";
+          }
+          str = str3;
+        }
+        const obj2 = { outcome: str };
+        const obj = PtcAnalytics;
+        obj.trackPtcAction(self.analytics, "grab_resolved", obj2);
+      } else {
+        const obj4 = { reason: endReason };
+        const obj3 = PtcAnalytics;
+        obj3.trackPtcAction(self.analytics, "control_released", obj4);
+        const obj5 = { duration_ms: Math.round(performance.now() - self.holdStarted), end_reason: endReason };
+        const track = AnalyticsUtilsDefault.track;
+        const PASS_THE_CONTROLLER_CONTROL_ENDED = AnalyticEvents.PASS_THE_CONTROLLER_CONTROL_ENDED;
+        AnalyticsUtilsDefault;
+        const merged = Object.assign(self.analytics);
+        const _Math = Math;
+        const _performance = performance;
+        track(PASS_THE_CONTROLLER_CONTROL_ENDED, obj5);
+      }
+    }
+    self.isShutdown = true;
+    self._releaseGamepad();
+    const logger = self.logger;
+    logger.log("Sending drop to " + self._host);
+    const connection = self.connection;
+    connection.sendDrop(self.sessionId);
+    self._releaseMouse();
+    const removed = document.removeEventListener("keydown", self.keyHandler, true);
+    const removed1 = document.removeEventListener("keyup", self.keyHandler, true);
+    const connection2 = self.connection;
+    connection2.off(InputEvent.InputEvent.Connect, self.connectHandler);
+    const connection3 = self.connection;
+    connection3.off(InputEvent.InputEvent.GrabAllow, self.grabAllowHandler);
+    const connection4 = self.connection;
+    connection4.off(InputEvent.InputEvent.Drop, self.releaseHandler);
+    const connection5 = self.connection;
+    connection5.off(InputEvent.InputEvent.Disconnect, self.disconnectHandler);
   }
 }
 Object.defineProperty(InputGuest.prototype, "host", {

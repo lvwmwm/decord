@@ -1,16 +1,16 @@
-// Module ID: 15282
-// Function ID: 15283
+// Module ID: 15326
+// Function ID: 15327
 // Name: useGameOrganizationInviteSuggestions
-// Dependencies: [5, 32, 19, 10629, 5128, 1389, 10618, 12013, 504, 10631, 2]
+// Dependencies: [5, 32, 19, 10665, 5128, 1389, 10654, 12050, 504, 10667, 2]
 // Exports: default
 
-// Module 15282 (useGameOrganizationInviteSuggestions)
-import InstantInviteUtils from "InstantInviteUtils" /* 10618 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10631 */;
+// Module 15326 (useGameOrganizationInviteSuggestions)
+import InstantInviteUtils from "InstantInviteUtils" /* 10654 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10667 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10629 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10665 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ export default function useGameOrganizationInviteSuggestions() {
   let closure_2;
   let hasNoFriends;
   let isLoading;
-  const f109055 = (item) => item.item;
+  const f109168 = (item) => item.item;
   let obj = require("get initialized");
   const items = [InviteSuggestionsStore, RelationshipStore, UserStore];
   const users = obj.useStateFromStoresArray(items, () => {
@@ -45,7 +45,7 @@ export default function useGameOrganizationInviteSuggestions() {
     }
     closure_1 = closure_7;
     const found = inviteSuggestionRows.filter(closure_9);
-    const mapped = found.map(f109055);
+    const mapped = found.map(f109168);
     return mapped.filter((item) => closure_2_1(ref[7])(item, id, closure_1));
   });
   [isLoading, _require] = react.useState(true);
@@ -72,7 +72,7 @@ export default function useGameOrganizationInviteSuggestions() {
           }
           closure_1 = closure_7;
           const found = inviteSuggestionRows.filter(closure_9);
-          const mapped = found.map(f109055);
+          const mapped = found.map(f109168);
           return mapped.filter((item) => closure_2_1(ref[7])(item, id, closure_1));
         }
         if (c5 === 2) {

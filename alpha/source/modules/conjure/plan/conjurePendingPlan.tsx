@@ -1,11 +1,11 @@
-// Module ID: 19045
-// Function ID: 19046
+// Module ID: 19090
+// Function ID: 19091
 // Name: conjurePendingPlan
-// Dependencies: [7749, 2]
+// Dependencies: [7750, 2]
 // Exports: pendingPlanRenderId, planVersions, takeArrivedPlan
 
-// Module 19045 (conjurePendingPlan)
-import conjureChatTurns from "conjureChatTurns" /* 7749 */;
+// Module 19090 (conjurePendingPlan)
+import conjureChatTurns from "conjureChatTurns" /* 7750 */;
 import size from "module_2" /* 2 */;
 
 let map;

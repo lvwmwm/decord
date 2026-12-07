@@ -1,20 +1,20 @@
-// Module ID: 18805
-// Function ID: 18806
+// Module ID: 18850
+// Function ID: 18851
 // Name: Elements
-// Dependencies: [32, 19, 17, 2183, 1071, 21, 5186, 575, 5707, 1113, 6808, 1188, 18806, 10058, 17219, 563, 10061, 5975, 2]
+// Dependencies: [32, 19, 17, 2183, 1071, 21, 5186, 575, 5708, 1113, 6809, 1188, 18851, 10059, 17268, 563, 10062, 5976, 2]
 // Exports: ArrowButton, TruncatedText, useFormattedSubscriptionPlan
 
-// Module 18805 (Elements)
+// Module 18850 (Elements)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10058 */;
-import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10061 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18806 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10059 */;
+import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10062 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17268 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18851 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -151,7 +151,7 @@ export function useFormattedSubscriptionPlan(listingId) {
   const tmp3 = _require;
   if (null != price) {
     const _HermesInternal = HermesInternal;
-    const tmp3Result = tmp3(5975);
+    const tmp3Result = tmp3(5976);
     str = "" + tmp3Result.formatPrice(price.amount, price.currency) + "/mo.";
   }
   return str;

@@ -1,20 +1,20 @@
-// Module ID: 11344
-// Function ID: 11345
+// Module ID: 11381
+// Function ID: 11382
 // Name: HorizontalAutocomplete
-// Dependencies: [19, 17, 5187, 5092, 5057, 5128, 1389, 1071, 21, 5186, 5791, 575, 1658, 5716, 5733, 504, 1188, 5707, 5242, 7641, 7658, 8619, 6697, 5803, 5903, 2]
+// Dependencies: [19, 17, 5187, 5092, 5057, 5128, 1389, 1071, 21, 5186, 5792, 575, 1658, 5717, 5734, 504, 1188, 5708, 5242, 7642, 7659, 8620, 6698, 5804, 5904, 2]
 
-// Module 11344 (HorizontalAutocomplete)
+// Module 11381 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import RoleIconUtils from "RoleIconUtils" /* 7641 */;
-import RoleIconDefault from "RoleIcon" /* 7658 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8619 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import RoleIconUtils from "RoleIconUtils" /* 7642 */;
+import RoleIconDefault from "RoleIcon" /* 7659 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8620 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -25,7 +25,7 @@ import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -184,16 +184,16 @@ let obj5 = {
     if (channel.type === constants.GUILD_CATEGORY) {
       channelIconWithGuild = AssetRegistryDefault;
     } else {
-      const tmp2Result = channel(6697);
+      const tmp2Result = channel(6698);
       channelIconWithGuild = tmp2Result.getChannelIconWithGuild(channel, tmp5);
     }
     const obj = { onPress, children: items };
     items = [closure_11(channel(1188).Icon, { source: channelIconWithGuild }), ];
     const tmp8 = closure_11(channel(1188).Icon, { source: channelIconWithGuild });
-    const tmp2Result2 = channel(5803);
+    const tmp2Result2 = channel(5804);
     const channelName = tmp2Result2.computeChannelName(channel, UserStore, RelationshipStore);
     const obj2 = { style: tmp.channelName, variant: "body-sm/semibold", children: channelName };
-    items[1] = closure_11(channel(5707).Text, obj2);
+    items[1] = closure_11(channel(5708).Text, obj2);
     return closure_12(HorizontalAutocompleteOption, obj);
   },
   Emoji(url) {

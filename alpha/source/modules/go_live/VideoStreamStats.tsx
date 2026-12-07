@@ -1,9 +1,9 @@
-// Module ID: 5883
-// Function ID: 5884
+// Module ID: 5884
+// Function ID: 5885
 // Name: VideoStreamStats
 // Dependencies: [5587, 1071, 5030, 5402, 2]
 
-// Module 5883 (VideoStreamStats)
+// Module 5884 (VideoStreamStats)
 import Constants from "Constants" /* 1071 */;
 import TimeUtils from "TimeUtils" /* 5402 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;

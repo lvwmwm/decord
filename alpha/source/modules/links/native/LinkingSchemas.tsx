@@ -1,9 +1,9 @@
-// Module ID: 5894
-// Function ID: 5895
+// Module ID: 5895
+// Function ID: 5896
 // Name: LinkingSchemas
 // Dependencies: [2]
 
-// Module 5894 (LinkingSchemas)
+// Module 5895 (LinkingSchemas)
 import size from "module_2" /* 2 */;
 
 const obj = { bestbuy: { regex: /(?:^https?:\/\/)(?:www\.)?bestbuy\.com(?:\/(.*))?$/i, protocol: "bestbuy://" } };

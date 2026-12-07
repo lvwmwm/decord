@@ -1,10 +1,10 @@
-// Module ID: 16605
-// Function ID: 16606
+// Module ID: 16654
+// Function ID: 16655
 // Name: SettingsAgeGroupResetAlert
-// Dependencies: [5, 21, 1505, 5848, 5629, 5897, 1113, 5633, 3562, 5633, 2]
+// Dependencies: [5, 21, 1505, 5849, 5630, 5898, 1113, 5634, 3562, 5634, 2]
 // Exports: default
 
-// Module 16605 (SettingsAgeGroupResetAlert)
+// Module 16654 (SettingsAgeGroupResetAlert)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

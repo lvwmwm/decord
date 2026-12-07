@@ -1,20 +1,21 @@
-// Module ID: 9239
-// Function ID: 9240
+// Module ID: 9240
+// Function ID: 9241
 // Name: FormComponents
-// Dependencies: [19, 5569, 21, 5186, 575, 6653, 6890, 9240, 1188, 7609, 9241, 9253, 7968, 6492, 9294, 5758, 504, 9296, 9299, 9301, 5707, 1113, 6799, 5721, 7954, 9304, 5242, 9305, 14517, 2]
+// Dependencies: [19, 5569, 21, 5186, 575, 6654, 6891, 9241, 9243, 1188, 7610, 9254, 7969, 6493, 9295, 5759, 504, 9297, 9300, 9302, 5708, 1113, 6800, 5722, 7955, 9305, 5242, 9306, 14561, 2]
 // Exports: MemberRowItem, VoicePanelFormSection
 
-// Module 9239 (FormComponents)
+// Module 9240 (FormComponents)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import NativeViewDefault from "NativeView" /* 6653 */;
-import TableRowGroup2 from "TableRowGroup" /* 6890 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7954 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9240 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9296 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7955 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9241 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9243 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9297 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,7 +32,9 @@ function VoiceBadges(arg0) {
   let items;
   let muteDeafenIconState;
   let obj3;
-  let obj5;
+  let obj4;
+  let obj6;
+  let obj7;
   let videoIconState;
   ({ muteDeafenIconState, videoIconState } = arg0);
   const tmp = closure_7();
@@ -40,20 +43,22 @@ function VoiceBadges(arg0) {
   const tmp2 = metroRequire;
   const tmp5 = NativeViewDefault;
   if (null != muteDeafenIconState) {
-    const obj2 = { style: tmp.iconWrapper, children: hasOwnProperty(MuteDeafenIcon, obj3) };
-    obj3 = { state: muteDeafenIconState, size: native.IconSizes.SMALL, style: tmp.icon };
+    const obj2 = { style: tmp.iconWrapper, accessibilityLabel: obj3.getMuteDeafenIconAccessibilityLabel(muteDeafenIconState), children: hasOwnProperty(MuteDeafenIcon, obj4) };
     const tmp3Result = NativeViewDefault;
+    obj3 = VoiceStateIconUtils;
+    obj4 = { state: muteDeafenIconState, size: native.IconSizes.SMALL, style: tmp.icon };
     MuteDeafenIcon = VoiceStateIcons.MuteDeafenIcon;
     tmp6 = hasOwnProperty(tmp3Result, obj2);
   }
   items = [tmp6, ];
   let tmp10 = null;
   if (null != videoIconState) {
-    const obj4 = { style: tmp.iconWrapper, children: hasOwnProperty(VideoIcon, obj5) };
-    obj5 = { state: videoIconState, size: native.IconSizes.SMALL, style: tmp.icon };
+    const obj5 = { style: tmp.iconWrapper, accessibilityLabel: obj6.getVideoIconAccessibilityLabel(videoIconState), children: hasOwnProperty(VideoIcon, obj7) };
     const tmp3Result2 = NativeViewDefault;
+    obj6 = VoiceStateIconUtils;
+    obj7 = { state: videoIconState, size: native.IconSizes.SMALL, style: tmp.icon };
     VideoIcon = VoiceStateIcons.VideoIcon;
-    tmp10 = hasOwnProperty(tmp3Result2, obj4);
+    tmp10 = hasOwnProperty(tmp3Result2, obj5);
   }
   items[1] = tmp10;
   return tmp2(tmp5, obj);
@@ -118,10 +123,10 @@ export function MemberRowItem(user) {
   }
   let tmp = closure_7();
   const tmp2 = channelId;
-  const analyticsLocations = channelId(flag[9])().analyticsLocations;
-  let obj = user(flag[10]);
+  const analyticsLocations = channelId(flag[10])().analyticsLocations;
+  let obj = user(flag[7]);
   const muteDeafenIconState = obj.useMuteDeafenIconState(user.id, guildId);
-  let obj2 = user(flag[10]);
+  let obj2 = user(flag[7]);
   const videoIconState = obj2.useVideoIconState(user.id, guildId);
   const id = user.id;
   const obj3 = user(flag[11]);
@@ -185,8 +190,8 @@ export function MemberRowItem(user) {
   }
   const obj9 = { onPress: callback, icon: stateFromStores(Avatar, obj10), subLabel: memo, trailing: null, label: null };
   const TableRow = tmp4(tmp3[22]).TableRow;
-  obj10 = { user, guildId, size: user(flag[8]).AvatarSizes.REFRESH_MEDIUM_32, style: notConnectedAvatar };
-  Avatar = tmp4(tmp3[8]).Avatar;
+  obj10 = { user, guildId, size: user(flag[9]).AvatarSizes.REFRESH_MEDIUM_32, style: notConnectedAvatar };
+  Avatar = tmp4(tmp3[9]).Avatar;
   notConnectedAvatar = undefined;
   if (notConnected) {
     notConnectedAvatar = tmp.notConnectedAvatar;

@@ -1,15 +1,15 @@
-// Module ID: 15022
-// Function ID: 15023
+// Module ID: 15066
+// Function ID: 15067
 // Name: OAuth2AuthorizeContent
-// Dependencies: [32, 19, 17, 21, 5186, 575, 1499, 1633, 6645, 9363, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 1499, 1633, 6646, 9364, 2]
 // Exports: default
 
-// Module 15022 (OAuth2AuthorizeContent)
+// Module 15066 (OAuth2AuthorizeContent)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6645 */;
-import ObscuredSurfaceDefault from "ObscuredSurface" /* 9363 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6646 */;
+import ObscuredSurfaceDefault from "ObscuredSurface" /* 9364 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

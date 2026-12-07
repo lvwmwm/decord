@@ -1,21 +1,21 @@
-// Module ID: 14412
-// Function ID: 14413
+// Module ID: 14456
+// Function ID: 14457
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5390, 5767, 502, 5035, 5057, 5118, 5392, 1071, 21, 5186, 5183, 575, 5794, 504, 1113, 6019, 11870, 11899, 5750, 5768, 5716, 14413, 5707, 2]
+// Dependencies: [19, 17, 5390, 5768, 502, 5035, 5057, 5118, 5392, 1071, 21, 5186, 5183, 575, 5795, 504, 1113, 6020, 11907, 11936, 5751, 5769, 5717, 14457, 5708, 2]
 // Exports: default
 
-// Module 14412 (TouchableStreamPreview)
+// Module 14456 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import StreamActionCreators from "StreamActionCreators" /* 11870 */;
-import transitionToStreamDefault from "transitionToStream" /* 11899 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import StreamActionCreators from "StreamActionCreators" /* 11907 */;
+import transitionToStreamDefault from "transitionToStream" /* 11936 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -34,7 +34,7 @@ let closure_4;
 let obj2;
 let obj3;
 let tmp5;
-const StreamKeyUtils = tmp5(5768);
+const StreamKeyUtils = tmp5(5769);
 function StreamPreviewContainer(disableTransition) {
   let flag;
   let remoteSessionId;

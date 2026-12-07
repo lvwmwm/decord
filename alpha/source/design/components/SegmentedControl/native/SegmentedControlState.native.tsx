@@ -1,11 +1,11 @@
-// Module ID: 9209
-// Function ID: 9210
+// Module ID: 9210
+// Function ID: 9211
 // Name: SegmentedControlState
-// Dependencies: [19, 575, 5200, 1658, 5618, 5690, 2]
+// Dependencies: [19, 575, 5200, 1658, 5619, 5691, 2]
 // Exports: useSegmentedControlState
 
-// Module 9209 (SegmentedControlState)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5690 */;
+// Module 9210 (SegmentedControlState)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5691 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
-// Module ID: 18581
-// Function ID: 18582
+// Module ID: 18623
+// Function ID: 18624
 // Name: YouBarName
-// Dependencies: [19, 17, 5767, 5035, 5118, 5569, 5128, 7743, 5392, 21, 5186, 575, 10358, 9305, 12798, 504, 8809, 10523, 5570, 10521, 10522, 18582, 10519, 10539, 5707, 5242, 2]
+// Dependencies: [19, 17, 5768, 5035, 5118, 5569, 5128, 7744, 5392, 21, 5186, 575, 10394, 9306, 12842, 504, 8810, 10559, 5570, 10557, 10558, 18624, 10555, 10575, 5708, 5242, 2]
 
-// Module 18581 (YouBarName)
+// Module 18623 (YouBarName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildTagDefault from "GuildTag" /* 9305 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10358 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10521 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10522 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12798 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18582 */;
+import GuildTagDefault from "GuildTag" /* 9306 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10394 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10557 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10558 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12842 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18624 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -58,11 +58,11 @@ const memoResult = react.memo(function YouName(userId) {
   let obj = userId(504);
   let items = [SelfPresenceStore];
   const stateFromStores = obj.useStateFromStores(items, () => status.getStatus());
-  let obj2 = userId(8809);
+  let obj2 = userId(8810);
   const customStatusActivity = obj2.useCustomStatusActivity();
   let state;
-  const useGameMentionsAsPlainText = userId(10523).useGameMentionsAsPlainText;
-  userId(10523);
+  const useGameMentionsAsPlainText = userId(10559).useGameMentionsAsPlainText;
+  userId(10559);
   if (customStatusActivity != null) {
     state = customStatusActivity.state;
   }
@@ -86,7 +86,7 @@ const memoResult = react.memo(function YouName(userId) {
   let obj4 = { style: tmp.statusRow, children: tmp10Result };
   if (stateFromStores1) {
     let obj5 = { userId, emojiSize: 16, maxFontSizeMultiplier: 1.75 };
-    tmp10Result = tmp12(stateFromStores(10519), obj5);
+    tmp10Result = tmp12(stateFromStores(10555), obj5);
   } else {
     let emoji;
     const tmp13 = closure_13;
@@ -96,12 +96,12 @@ const memoResult = react.memo(function YouName(userId) {
     let tmp12Result2 = null;
     if (null != emoji) {
       const obj6 = { size: 16, style: tmp.statusEmoji, emoji: customStatusActivity.emoji };
-      tmp12Result2 = tmp12(stateFromStores(10539), obj6);
+      tmp12Result2 = tmp12(stateFromStores(10575), obj6);
     }
     const items3 = [tmp12Result2, ];
     const obj7 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: humanizeStatusResult };
     humanizeStatusResult = gameMentionsAsPlainText;
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     if (gameMentionsAsPlainText == null) {
       const tmp2Result2 = userId(5242);
       humanizeStatusResult = tmp2Result2.humanizeStatus(stateFromStores);

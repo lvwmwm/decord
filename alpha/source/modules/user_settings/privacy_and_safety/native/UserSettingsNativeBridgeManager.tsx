@@ -1,13 +1,13 @@
-// Module ID: 20770
-// Function ID: 20771
+// Module ID: 20820
+// Function ID: 20821
 // Name: UserSettingsNativeBridgeManager
-// Dependencies: [17, 1233, 7562, 1381, 2]
+// Dependencies: [17, 1233, 7563, 1381, 2]
 
-// Module 20770 (UserSettingsNativeBridgeManager)
+// Module 20820 (UserSettingsNativeBridgeManager)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let NSUserDefaultsBridge, settings;

@@ -1,72 +1,17 @@
 // Module ID: 7082
 // Function ID: 7083
-// Dependencies: [7037, 6970, 7010]
-// Exports: useComposedGesture
+// Dependencies: [7083, 7029]
+// Exports: useCompetingGestures
 
 // Module 7082
-import _mod7037 from "module_7037" /* 7037 */;
-
-const require = globalThis.__r;
-let _require, dependencyMap, handlerTags;
+import ComposedGestureName from "ComposedGestureName" /* 7029 */;
+import _mod7083 from "module_7083" /* 7083 */;
 
 
-export function useComposedGesture(type) {
-  let _undefined;
-  _require = type;
-  const substr = [...arguments].slice();
-  const flatMapResult = substr.flatMap((type) => {
-    const obj = _mod7037;
-    if (obj.isComposedGesture(type)) {
-      let gestures;
-      if (type.type === type) {
-        gestures = type.gestures;
-      }
-      return gestures;
-    }
-    gestures = [type];
-  });
-  dependencyMap = flatMapResult;
-  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
-    const obj = type(_undefined[0]);
-    if (obj.isComposedGesture(handlerTags)) {
-      handlerTags = handlerTags.handlerTags;
-    } else {
-      handlerTags = [handlerTags.handlerTag];
-    }
-    return handlerTags;
-  });
-  let tmp2 = _require;
-  const obj2 = require("module_7037");
-  if (obj2.containsDuplicates(flatMapResult1)) {
-    const _Error2 = Error;
-    const self3 = this;
-    const self4 = this;
-    const tmp2Result = tmp2(6970);
-    const error = new Error(tmp2Result.tagMessage("Each gesture can be used only once in the gesture composition."));
-    throw error;
-  } else {
-    let obj = { shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector), dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents) };
-    if (obj.shouldUseReanimatedDetector) {
-      if (obj.dispatchesAnimatedEvents) {
-        const _Error = Error;
-        const self = this;
-        const self2 = this;
-        const tmp2Result2 = tmp2(6970);
-        const error1 = new Error(tmp2Result2.tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."));
-        throw error1;
-      }
-    }
-    const Reanimated = tmp2(7010).Reanimated;
-    let composedEventHandler;
-    if (Reanimated != null) {
-      composedEventHandler = Reanimated.useComposedEventHandler(flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null));
-    }
-    const found = flatMapResult.filter((detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler);
-    let animatedEventHandler;
-    if (found.length > 0) {
-      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
-    }
-    const obj3 = { handlerTags: flatMapResult1, type, config: obj, detectorCallbacks: obj4, externalSimultaneousHandlers: [], gestures: flatMapResult };
-    return obj3;
-  }
+export function useCompetingGestures() {
+  const items = [...arguments];
+  const useComposedGesture = _mod7083.useComposedGesture;
+  _mod7083;
+  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
+  return useComposedGesture.apply(items1);
 }

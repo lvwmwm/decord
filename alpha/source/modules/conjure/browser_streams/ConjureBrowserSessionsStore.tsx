@@ -1,9 +1,9 @@
-// Module ID: 7803
-// Function ID: 7804
+// Module ID: 7804
+// Function ID: 7805
 // Name: ConjureBrowserSessionsStore
 // Dependencies: [504, 572, 2]
 
-// Module 7803 (ConjureBrowserSessionsStore)
+// Module 7804 (ConjureBrowserSessionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

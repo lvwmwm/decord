@@ -1,17 +1,17 @@
-// Module ID: 17624
-// Function ID: 17625
+// Module ID: 17673
+// Function ID: 17674
 // Name: toggleDismissibleContentDismissState
-// Dependencies: [19, 5219, 10706, 5033, 5020, 5016, 11, 504, 5218, 1088, 5026, 2]
+// Dependencies: [19, 5219, 10742, 5033, 5020, 5016, 11, 504, 5218, 1088, 5026, 2]
 // Exports: default
 
-// Module 17624 (toggleDismissibleContentDismissState)
+// Module 17673 (toggleDismissibleContentDismissState)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5026 */;
 import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5033 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10706 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10742 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 

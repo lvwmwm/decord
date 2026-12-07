@@ -1,24 +1,24 @@
-// Module ID: 15943
-// Function ID: 15944
+// Module ID: 15999
+// Function ID: 16000
 // Name: Status
-// Dependencies: [32, 19, 17, 1189, 1071, 15389, 21, 5186, 15941, 575, 15944, 15945, 15946, 15947, 15948, 15949, 15950, 15942, 5903, 15951, 1658, 5718, 15929, 2]
+// Dependencies: [32, 19, 17, 1189, 1071, 15433, 21, 5186, 15997, 575, 16000, 16001, 16002, 16003, 16004, 16005, 16006, 15998, 5904, 16007, 1658, 5719, 15985, 2]
 // Exports: StatusWithTyping, default
 
-// Module 15943 (Status)
+// Module 15999 (Status)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import StatusConstants from "StatusConstants" /* 1189 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import EllipsisDefault from "Ellipsis" /* 15929 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15941 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15942 */;
-import useFlashListAnimationDisabler2 from "useFlashListAnimationDisabler" /* 15951 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import EllipsisDefault from "Ellipsis" /* 15985 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 15997 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15998 */;
+import useFlashListAnimationDisabler2 from "useFlashListAnimationDisabler" /* 16007 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15389 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15433 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -106,23 +106,23 @@ export default function Status(isMobileOnline) {
   const tmp3 = View;
   tmp6 = FastImageDefault;
   if (streaming) {
-    tmp4Result = tmp4(15944);
+    tmp4Result = tmp4(16000);
   } else if (flag2) {
-    tmp4Result = tmp4(15945);
+    tmp4Result = tmp4(16001);
   } else if (flag) {
-    tmp4Result = tmp4(15946);
+    tmp4Result = tmp4(16002);
   } else if (StatusTypes.IDLE === status) {
-    tmp4Result = tmp4(15947);
+    tmp4Result = tmp4(16003);
   } else if (StatusTypes.DND === status) {
-    tmp4Result = tmp4(15948);
+    tmp4Result = tmp4(16004);
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = tmp7.ONLINE;
-        tmp4Result = tmp4(15950);
+        tmp4Result = tmp4(16006);
       }
     }
-    tmp4Result = tmp4(15949);
+    tmp4Result = tmp4(16005);
   }
   return authStore(tmp3, obj);
 };
@@ -277,23 +277,23 @@ export function StatusWithTyping(isMobileOnline) {
   obj6 = { style: tmp.statusIcon, source: tmp3Result2, resizeMode: "stretch" };
   tmp3Result = FastImageDefault;
   if (streaming) {
-    tmp3Result2 = tmp3(15944);
+    tmp3Result2 = tmp3(16000);
   } else if (flag2) {
-    tmp3Result2 = tmp3(15945);
+    tmp3Result2 = tmp3(16001);
   } else if (flag) {
-    tmp3Result2 = tmp3(15946);
+    tmp3Result2 = tmp3(16002);
   } else if (StatusTypes.IDLE === status) {
-    tmp3Result2 = tmp3(15947);
+    tmp3Result2 = tmp3(16003);
   } else if (StatusTypes.DND === status) {
-    tmp3Result2 = tmp3(15948);
+    tmp3Result2 = tmp3(16004);
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = tmp38.ONLINE;
-        tmp3Result2 = tmp3(15950);
+        tmp3Result2 = tmp3(16006);
       }
     }
-    tmp3Result2 = tmp3(15949);
+    tmp3Result2 = tmp3(16005);
   }
   items5[1] = authStore(View3, obj4);
   return tmp31(View, obj);

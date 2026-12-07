@@ -1,17 +1,17 @@
-// Module ID: 6045
-// Function ID: 6046
+// Module ID: 6046
+// Function ID: 6047
 // Name: UserGuildSettingsStore
-// Dependencies: [5091, 5120, 5039, 5035, 5057, 1389, 1071, 5131, 6046, 1081, 5121, 12, 1407, 572, 11, 504, 2]
+// Dependencies: [5091, 5120, 5039, 5035, 5057, 1389, 1071, 5131, 6047, 1081, 5121, 12, 1407, 572, 11, 504, 2]
 // Exports: convertChannelOverridesToMap, getGuildDefaults
 
-// Module 6045 (UserGuildSettingsStore)
+// Module 6046 (UserGuildSettingsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
 import MuteTimers from "MuteTimers" /* 5121 */;
 import NotificationConstants from "NotificationConstants" /* 5131 */;
-import ReadStateConstants from "ReadStateConstants" /* 6046 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
 import ImpersonateStore from "ImpersonateStore" /* 5091 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
@@ -30,14 +30,14 @@ let closure_14;
 let closure_15;
 let metroImportDefault;
 let metroRequire;
-const f90791 = (item) => {
+const f90882 = (item) => {
   const obj = closure_1_0(closure_1_3[10]);
   return obj.computeIsMuted(item);
 };
-const f90792 = (channel_id) => channel_id.channel_id;
+const f90883 = (channel_id) => channel_id.channel_id;
 function updateUserGuildSettingsInternal(guild_id, channel_overrides) {
   let ALL_MESSAGES;
-  const f90787 = (channel_id) => channel_id.channel_id;
+  const f90878 = (channel_id) => channel_id.channel_id;
   const tmp = guild_id;
   channel_overrides = undefined;
   if (userGuildSettings[guild_id] != null) {
@@ -139,8 +139,8 @@ function updateUserGuildSettingsInternal(guild_id, channel_overrides) {
   const tmp16 = closure_24;
   if (null != userGuildSettings[guild_id].channel_overrides) {
     const arr3 = _modDef12(userGuildSettings[guild_id].channel_overrides);
-    const found = arr3.filter(f90791);
-    const iter = found.map(f90792);
+    const found = arr3.filter(f90882);
+    const iter = found.map(f90883);
     valueResult = iter.value();
   }
   const _Set1 = new _Set(valueResult);
@@ -155,8 +155,8 @@ function updateUserGuildSettingsInternal(guild_id, channel_overrides) {
     }
     return hasFlag(num, constants.OPT_IN_ENABLED);
   });
-  optedInChannelsByGuild[guild_id] = new Set(found1.map(f90787));
-  new Set(found1.map(f90787));
+  optedInChannelsByGuild[guild_id] = new Set(found1.map(f90878));
+  new Set(found1.map(f90878));
   if (null != guild_id) {
     const _Set2 = Set;
     const self = this;
@@ -308,8 +308,8 @@ class UserGuildSettingsStoreClass extends PersistedStore {
           const tmp = mutedChannels;
           if (null != channel_overrides.channel_overrides) {
             const arr = _modDef12(channel_overrides.channel_overrides);
-            const found = arr.filter(f90791);
-            const iter = found.map(f90792);
+            const found = arr.filter(f90882);
+            const iter = found.map(f90883);
             valueResult = iter.value();
           }
           const _Set1 = new _Set(valueResult);

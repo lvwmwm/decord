@@ -1,14 +1,14 @@
-// Module ID: 10873
-// Function ID: 10874
+// Module ID: 10909
+// Function ID: 10910
 // Name: MessageFailedToSendNotification
-// Dependencies: [19, 17, 21, 5186, 575, 1113, 5747, 6504, 10866, 10874, 10828, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1113, 5748, 6505, 10902, 10910, 10864, 2]
 
-// Module 10873 (MessageFailedToSendNotification)
+// Module 10909 (MessageFailedToSendNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import flow_Client from "flow/Client" /* 6504 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import flow_Client from "flow/Client" /* 6505 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -35,11 +35,11 @@ const memoResult = react.memo(function MessageFailedToSendNotification(notificat
     const obj2 = { jumpType: flow_Client.JumpType.INSTANT };
     obj.transitionToMessage(channelId, messageId, obj2);
   }, items);
-  const NotificationPressable = channelId(10866).NotificationPressable;
+  const NotificationPressable = channelId(10902).NotificationPressable;
   ({ size: "md", color: messageId(575).colors.ICON_SUBTLE });
-  const RetryIcon = channelId(10874).RetryIcon;
+  const RetryIcon = channelId(10910).RetryIcon;
   ({ text: intl2.string(channelId(1113).t.xxRPOT) });
-  const SystemMessageText = channelId(10828).SystemMessageText;
+  const SystemMessageText = channelId(10864).SystemMessageText;
   intl2 = channelId(1113).intl;
   return <NotificationPressable icon={null} header={obj} onPress={callback} notification={notification}>{null}</NotificationPressable>;
 });

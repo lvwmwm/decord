@@ -1,12 +1,12 @@
-// Module ID: 12260
-// Function ID: 12261
+// Module ID: 12296
+// Function ID: 12297
 // Name: ReferralMessageUtils
-// Dependencies: [2184, 6002, 2]
+// Dependencies: [2184, 6003, 2]
 // Exports: canOpenPremiumPlanDirectlyForReferralTrial
 
-// Module 12260 (ReferralMessageUtils)
+// Module 12296 (ReferralMessageUtils)
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import UserOfferStore from "UserOfferStore" /* 6002 */;
+import UserOfferStore from "UserOfferStore" /* 6003 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/native/referrals/ReferralMessageUtils.tsx");

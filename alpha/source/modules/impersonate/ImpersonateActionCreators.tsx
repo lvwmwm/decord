@@ -1,10 +1,10 @@
-// Module ID: 6609
-// Function ID: 6610
+// Module ID: 6610
+// Function ID: 6611
 // Name: ImpersonateActionCreators
-// Dependencies: [5035, 5116, 5098, 5092, 5118, 5089, 6045, 5091, 1071, 5042, 1258, 5567, 5097, 572, 1099, 2]
+// Dependencies: [5035, 5116, 5098, 5092, 5118, 5089, 6046, 5091, 1071, 5042, 1258, 5567, 5097, 572, 1099, 2]
 // Exports: startImpersonating, stopImpersonating, updateImpersonatedChannels, updateImpersonatedData, updateImpersonatedRoles
 
-// Module 6609 (ImpersonateActionCreators)
+// Module 6610 (ImpersonateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
@@ -16,7 +16,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import ImpersonateStore from "ImpersonateStore" /* 5091 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

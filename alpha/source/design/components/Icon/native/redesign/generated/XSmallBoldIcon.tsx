@@ -1,14 +1,14 @@
-// Module ID: 11695
-// Function ID: 11696
+// Module ID: 11732
+// Function ID: 11733
 // Name: XSmallBoldIcon
-// Dependencies: [19, 21, 575, 5902, 7655, 2]
+// Dependencies: [19, 21, 575, 5903, 7656, 2]
 // Exports: XSmallBoldIcon
 
-// Module 11695 (XSmallBoldIcon)
+// Module 11732 (XSmallBoldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 7655 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 7656 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

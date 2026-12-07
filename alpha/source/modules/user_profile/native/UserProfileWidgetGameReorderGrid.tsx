@@ -1,19 +1,19 @@
-// Module ID: 14876
-// Function ID: 14877
+// Module ID: 14920
+// Function ID: 14921
 // Name: UserProfileWidgetGameReorderGrid
-// Dependencies: [19, 17, 21, 5186, 14851, 1658, 5733, 6638, 14866, 1711, 5618, 6966, 1113, 5195, 7287, 2]
+// Dependencies: [19, 17, 21, 5186, 14895, 1658, 5734, 6639, 14910, 1711, 5619, 6967, 1113, 5195, 7288, 2]
 // Exports: default
 
-// Module 14876 (UserProfileWidgetGameReorderGrid)
+// Module 14920 (UserProfileWidgetGameReorderGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import timingPresets from "timingPresets" /* 6638 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14866 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import timingPresets from "timingPresets" /* 6639 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14910 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -433,7 +433,7 @@ let closure_24 = react.memo(function ReorderableGameTile(gameId) {
       handleChange.__closure = items3;
       handleChange.__workletHash = 4939437818335;
       handleChange.__initData = tmp34;
-      const items4 = [closure_15, tmp3, autoScrollSpeed, tmp11, orderShared, gameId, getSlotOffset, columns, itemWidth, itemHeight, gap, tmp7, tmp9(5733).withTiming, tmp9(6638).timingStandard, tmp8, sharedValue7, sharedValue, isDragActive, tmp9(1711).scheduleOnRN, tmp9(5618).triggerHapticFeedback, tmp9(5618).HapticFeedbackTypes, sharedValue3, onCommitOrder];
+      const items4 = [closure_15, tmp3, autoScrollSpeed, tmp11, orderShared, gameId, getSlotOffset, columns, itemWidth, itemHeight, gap, tmp7, tmp9(5734).withTiming, tmp9(6639).timingStandard, tmp8, sharedValue7, sharedValue, isDragActive, tmp9(1711).scheduleOnRN, tmp9(5619).triggerHapticFeedback, tmp9(5619).HapticFeedbackTypes, sharedValue3, onCommitOrder];
       let c0;
       let c1;
       let c2;
@@ -488,7 +488,7 @@ let closure_24 = react.memo(function ReorderableGameTile(gameId) {
       handleFinalize.__closure = items5;
       handleFinalize.__workletHash = 651546060776;
       handleFinalize.__initData = tmp42;
-      const Gesture = tmp9(6966).Gesture;
+      const Gesture = tmp9(6967).Gesture;
       const PanResult = Gesture.Pan();
       const items6 = [closure_16];
       [tmp66] = items6;
@@ -542,7 +542,7 @@ let closure_24 = react.memo(function ReorderableGameTile(gameId) {
       UserProfileWidgetGameReorderGridTsx13.__workletHash = 10286079723219;
       UserProfileWidgetGameReorderGridTsx13.__initData = tmp71;
       const onFinalizeResult = onChangeResult.onFinalize(UserProfileWidgetGameReorderGridTsx13);
-      const Gesture2 = tmp9(6966).Gesture;
+      const Gesture2 = tmp9(6967).Gesture;
       const PanResult1 = Gesture2.Pan();
       let result = PanResult1.activateAfterLongPress(100);
       let result1 = result.requireExternalGestureToFail(tmp65);
@@ -738,15 +738,15 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   const sharedValue = obj.useSharedValue(gameIds);
   const obj2 = gameIds(1658);
   const sharedValue1 = obj2.useSharedValue(false);
-  onCommitOrder = columns(7287)(onCommitOrder);
+  onCommitOrder = columns(7288)(onCommitOrder);
   const items = [gameIds, sharedValue1, sharedValue];
   const effect = itemHeight.useEffect(() => {
     if (!sharedValue1.get()) {
       const result = sharedValue.set(gameIds);
     }
   }, items);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(14866)(scrollRef));
-  columns(14866)(scrollRef);
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(14910)(scrollRef));
+  columns(14910)(scrollRef);
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

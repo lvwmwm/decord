@@ -1,11 +1,11 @@
-// Module ID: 10729
-// Function ID: 10730
+// Module ID: 10765
+// Function ID: 10766
 // Name: conjurePreviewModes
-// Dependencies: [7768, 5371, 10730, 2]
+// Dependencies: [7769, 5371, 10766, 2]
 // Exports: previewBotInstallBlocksMode, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
 
-// Module 10729 (conjurePreviewModes)
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7768 */;
+// Module 10765 (conjurePreviewModes)
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

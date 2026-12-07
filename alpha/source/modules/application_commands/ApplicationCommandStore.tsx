@@ -1,15 +1,15 @@
-// Module ID: 8237
-// Function ID: 8238
+// Module ID: 8238
+// Function ID: 8239
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8238, 5089, 8243, 12, 504, 572, 2]
+// Dependencies: [32, 8239, 5089, 8244, 12, 504, 572, 2]
 
-// Module 8237 (ApplicationCommandStore)
+// Module 8238 (ApplicationCommandStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 

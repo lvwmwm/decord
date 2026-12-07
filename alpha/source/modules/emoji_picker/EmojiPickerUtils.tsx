@@ -1,10 +1,10 @@
-// Module ID: 10981
-// Function ID: 10982
+// Module ID: 11018
+// Function ID: 11019
 // Name: EmojiPickerUtils
-// Dependencies: [19, 6063, 5057, 6042, 1389, 6066, 1071, 1392, 1229, 1391, 1271, 10982, 5567, 10974, 10977, 10978, 504, 2113, 5136, 1113, 5132, 1258, 12, 1088, 5016, 2]
+// Dependencies: [19, 6064, 5057, 6043, 1389, 6067, 1071, 1392, 1229, 1391, 1271, 11019, 5567, 11011, 11014, 11015, 504, 2113, 5136, 1113, 5132, 1258, 12, 1088, 5016, 2]
 // Exports: getAriaIdForEmojiCategory, getEmojiSubCategory, getSearchPlaceholder, getStringForEmojiCategory, getUnicodeEmojiCategories, initializeSearch, trackEmojiFavorited, trackEmojiFocus, trackEmojiSearchEmpty, trackEmojiSearchResultsViewed, trackEmojiSearchSelect, trackEmojiSearchStart, trackEmojiSelect, trackPremiumSettingsPaneOpened, useEmojiCategories, useEmojiInPriorityOrder, useEmojiSearchResults, useFavoriteEmojis, useFrequentlyUsedEmojis, useFrequentlyUsedReactionEmojis, useIsFavoriteEmoji
 
-// Module 10981 (EmojiPickerUtils)
+// Module 11018 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl13 from "intl" /* 1113 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
@@ -14,13 +14,13 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 10982 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11019 */;
 import react_mod from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6066 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6067 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import module_12 from "module_12" /* 12 */;

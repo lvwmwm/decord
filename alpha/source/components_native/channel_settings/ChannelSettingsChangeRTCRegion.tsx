@@ -1,23 +1,23 @@
-// Module ID: 19599
-// Function ID: 19600
+// Module ID: 19644
+// Function ID: 19645
 // Name: ChannelSettingsChangeRTCRegion
-// Dependencies: [717, 19, 5035, 19547, 21, 5186, 575, 5247, 1113, 8206, 6891, 6888, 8182, 504, 38, 2]
+// Dependencies: [717, 19, 5035, 19592, 21, 5186, 575, 5247, 1113, 8207, 6892, 6889, 8183, 504, 38, 2]
 // Exports: default
 
-// Module 19599 (ChannelSettingsChangeRTCRegion)
+// Module 19644 (ChannelSettingsChangeRTCRegion)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 5247 */;
-import TableRadioGroup from "TableRadioGroup" /* 6888 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import _mod8182 from "module_8182" /* 8182 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8206 */;
+import TableRadioGroup from "TableRadioGroup" /* 6889 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import _mod8183 from "module_8183" /* 8183 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8207 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import RegionStore from "RegionStore" /* 19547 */;
+import RegionStore from "RegionStore" /* 19592 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
@@ -73,7 +73,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
       c0 = null;
       tmp = null;
     }
-    let obj = self(8206);
+    let obj = self(8207);
     obj.updateChannel({ rtcRegion: tmp });
     self.setState({ submitting: true }, () => {
       const obj = ChannelSettingsActionCreatorsDefault;
@@ -99,7 +99,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
     });
   }
   render() {
-    const Form = _mod8182.Form;
+    const Form = _mod8183.Form;
     return <Form style={closure_8(this.context).form}>{this.renderRegions()}</Form>;
   }
 }

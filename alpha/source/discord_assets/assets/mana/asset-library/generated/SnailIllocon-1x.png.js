@@ -1,8 +1,8 @@
-// Module ID: 19123
-// Function ID: 19124
+// Module ID: 19168
+// Function ID: 19169
 // Dependencies: [2]
 
-// Module 19123
+// Module 19168
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SnailIllocon-1x.png.js");

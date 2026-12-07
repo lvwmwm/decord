@@ -1,10 +1,10 @@
-// Module ID: 14527
-// Function ID: 14528
+// Module ID: 14571
+// Function ID: 14572
 // Name: StartEventUtils
-// Dependencies: [5, 5039, 5035, 5057, 5041, 1071, 9127, 38, 7972, 9081, 2]
+// Dependencies: [5, 5039, 5035, 5057, 5041, 1071, 9128, 38, 7973, 9082, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14527 (StartEventUtils)
+// Module 14571 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

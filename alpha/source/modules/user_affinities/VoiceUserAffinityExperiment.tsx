@@ -1,10 +1,10 @@
-// Module ID: 8564
-// Function ID: 8565
+// Module ID: 8565
+// Function ID: 8566
 // Name: VoiceUserAffinityExperiment
 // Dependencies: [1454, 2]
 // Exports: getVoiceUserAffinitySortType, useVoiceUserAffinitySortType
 
-// Module 8564 (VoiceUserAffinityExperiment)
+// Module 8565 (VoiceUserAffinityExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

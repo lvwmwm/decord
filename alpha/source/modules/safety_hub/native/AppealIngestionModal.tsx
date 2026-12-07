@@ -1,22 +1,21 @@
-// Module ID: 12424
-// Function ID: 12425
+// Module ID: 12468
+// Function ID: 12469
 // Name: AppealIngestionModal
-// Dependencies: [5, 32, 19, 17, 8006, 7980, 1071, 21, 5186, 575, 5707, 504, 12409, 1505, 7981, 12423, 12410, 7979, 7567, 1113, 5721, 6827, 12425, 1266, 12434, 12436, 12438, 12440, 6661, 7311, 2]
+// Dependencies: [5, 32, 19, 17, 8007, 7981, 21, 5186, 575, 5708, 504, 12453, 1505, 7982, 12467, 12454, 7980, 7568, 1113, 5722, 6828, 12469, 1266, 12478, 12480, 12482, 12484, 6662, 7312, 2]
 // Exports: AppealIngestionModalHeader, AppealIngestionModalScreen, default
 
-// Module 12424 (AppealIngestionModal)
+// Module 12468 (AppealIngestionModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12423 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12467 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8006 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7980 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -27,29 +26,28 @@ let _require, _undefined, c5, navigation;
 let c10;
 let c9;
 let closure_12;
-let closure_14;
 let map1;
 let obj2;
 let obj3;
+let unpackModuleId;
 let _asyncToGenerator = _asyncToGenerator_mod;
 let react = react_mod;
 const View = react_native.View;
 ({ APPEAL_INGESTION_IMPRESSION_PROPERTIES: c9, AppealIngestionSections: c10 } = SafetyHubConstants);
-const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;
-({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = Fragment);
+({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, headerContainer: { alignSelf: "stretch", marginTop: 16, marginBottom: 8, paddingHorizontal: 16 }, header: { marginBottom: 8, textAlign: "center" }, subheader: { lineHeight: 20, marginBottom: 8, textAlign: "center" }, separator: obj3, footerContainer: { marginBottom: 16 }, footerText: { marginBottom: 16, textAlign: "center" }, footerButton: { paddingHorizontal: 16 } };
 obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 createStyles = createStyles.createStyles;
 obj3 = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 24 };
-let closure_15 = createStyles(obj);
+let closure_14 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionModal.tsx");
 
 export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f103339 = () => {
+  const f103453 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -62,11 +60,11 @@ export default function AppealIngestionModal(classificationId) {
     const obj2 = {
       headerLeft: obj3.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_12(c0(closure_1_3[10]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
       },
       render() {
         const obj = { isDsaEligible, isCoppa, isDeveloperClassification };
-        return closure_2_12(flag(closure_2_3[22]), obj);
+        return closure_2_11(flag(closure_2_3[21]), obj);
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_SPEED_BUMP,
       impressionProperties
@@ -77,11 +75,11 @@ export default function AppealIngestionModal(classificationId) {
     const obj4 = {
       headerLeft: obj5.getHeaderBackButton(),
       headerTitle() {
-        return closure_1_12(c0(closure_1_3[10]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
       },
       render() {
         const obj = { isDsaEligible };
-        return closure_2_12(flag(closure_2_3[24]), obj);
+        return closure_2_11(flag(closure_2_3[23]), obj);
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_COLLECT_SIGNAL,
       impressionProperties
@@ -92,11 +90,11 @@ export default function AppealIngestionModal(classificationId) {
     const obj6 = {
       headerLeft: obj7.getHeaderBackButton(),
       headerTitle() {
-        return closure_1_12(c0(closure_1_3[10]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
       },
       render() {
         const obj = { isDsaEligible };
-        return closure_2_12(flag(closure_2_3[25]), obj);
+        return closure_2_11(flag(closure_2_3[24]), obj);
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_CONFIRM_SUBMISSION,
       impressionProperties
@@ -107,10 +105,10 @@ export default function AppealIngestionModal(classificationId) {
     const obj8 = {
       headerLeft: obj9.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_12(c0(closure_1_3[10]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
       },
       render() {
-        return closure_1_12(flag(closure_1_3[26]), {});
+        return closure_1_11(flag(closure_1_3[25]), {});
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_REQUEST_SENT,
       impressionProperties
@@ -121,10 +119,10 @@ export default function AppealIngestionModal(classificationId) {
     const obj10 = {
       headerLeft: obj11.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_12(c0(closure_1_3[10]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
       },
       render() {
-        return closure_1_12(flag(closure_1_3[27]), {});
+        return closure_1_11(flag(closure_1_3[26]), {});
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_THANKS,
       impressionProperties
@@ -154,28 +152,28 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6661)(f103339), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6661)(f103339);
-  const Navigator = tmp(7311).Navigator;
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6662)(f103453), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6662)(f103453);
+  const Navigator = tmp(7312).Navigator;
   intl = tmp(1113).intl;
-  return closure_12(Navigator, obj2);
+  return closure_11(Navigator, obj2);
 };
 export function AppealIngestionModalHeader(arg0) {
   let headerText;
   let items;
   let subHeaderText;
   ({ headerText, subHeaderText } = arg0);
-  const tmp = closure_15();
+  const tmp = closure_14();
   let tmp4 = null != headerText;
   const obj = { style: tmp.headerContainer, children: items };
-  const tmp2 = map1;
+  const tmp2 = authStore2;
   const tmp3 = View;
   if (tmp4) {
     tmp4 = "" !== headerText;
   }
   if (tmp4) {
     const obj2 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: headerText };
-    tmp4 = authStore2(Text_Text.Text, obj2);
+    tmp4 = unpackModuleId(Text_Text.Text, obj2);
   }
   items = [tmp4, ];
   let tmp8 = null;
@@ -183,7 +181,7 @@ export function AppealIngestionModalHeader(arg0) {
     tmp8 = null;
     if (subHeaderText.length > 0) {
       const obj3 = { style: tmp.subheader, variant: "body-md/medium", color: "text-default", children: subHeaderText };
-      tmp8 = authStore2(Text_Text.Text, obj3);
+      tmp8 = unpackModuleId(Text_Text.Text, obj3);
     }
   }
   items[1] = tmp8;
@@ -196,8 +194,8 @@ export function AppealIngestionModalScreen(children) {
   let intl4;
   let items6;
   let items7;
-  let tmp15;
-  let tmp23Result2;
+  let tmp13;
+  let tmp21Result2;
   let safetyHubAppealSignal;
   navigation = undefined;
   _asyncToGenerator = undefined;
@@ -205,26 +203,21 @@ export function AppealIngestionModalScreen(children) {
   react = undefined;
   let onPress;
   children = children.children;
-  const tmp = closure_15();
+  const tmp = closure_14();
   const tmp3 = navigation;
-  let obj = safetyHubAppealSignal(navigation[11]);
+  let obj = safetyHubAppealSignal(navigation[10]);
   const items = [SafetyHubStore];
   const stateFromStores = obj.useStateFromStores(items, () => SafetyHubStore.getIsSubmitting());
-  let obj2 = safetyHubAppealSignal(navigation[12]);
+  let obj2 = safetyHubAppealSignal(navigation[11]);
   safetyHubAppealSignal = obj2.useSafetyHubAppealSignal();
-  let obj3 = safetyHubAppealSignal(navigation[11]);
+  let obj3 = safetyHubAppealSignal(navigation[10]);
   const items1 = [SafetyHubStore];
   const stateFromStores1 = obj3.useStateFromStores(items1, () => SafetyHubStore.getFreeTextAppealReason());
-  let obj4 = safetyHubAppealSignal(navigation[11]);
+  let obj4 = safetyHubAppealSignal(navigation[10]);
   const items2 = [SafetyHubStore];
   const stateFromStores2 = obj4.useStateFromStores(items2, () => SafetyHubStore.getAppealClassificationId());
-  let tmp9 = stateFromStores2;
-  const useSafetyHubClassification = safetyHubAppealSignal(navigation[12]).useSafetyHubClassification;
-  const tmp8 = safetyHubAppealSignal(navigation[12]);
-  if (stateFromStores2 == null) {
-    tmp9 = EMPTY_STRING_SNOWFLAKE_ID;
-  }
-  const safetyHubClassification = useSafetyHubClassification(tmp9);
+  let obj5 = safetyHubAppealSignal(navigation[11]);
+  const safetyHubClassification = obj5.useSafetyHubClassification(stateFromStores2);
   const classification = safetyHubClassification.classification;
   let flag;
   if (classification != null) {
@@ -238,14 +231,14 @@ export function AppealIngestionModalScreen(children) {
   if (classification2 != null) {
     prop = classification2.appeal_ingestion_type;
   }
-  const tmp2Result = safetyHubAppealSignal(tmp3[13]);
+  const tmp2Result = safetyHubAppealSignal(tmp3[12]);
   navigation = tmp2Result.useNavigation();
-  let tmp23Result3 = (null == prop || prop === tmp2(tmp3[14]).AppealIngestionType.IN_APP) && !flag;
-  [tmp15, c4] = first(react.useState(""), 2);
+  let tmp21Result3 = (null == prop || prop === tmp2(tmp3[13]).AppealIngestionType.IN_APP) && !flag;
+  let tmp12 = first(react.useState(""), 2);
+  [tmp13, c4] = tmp12;
   const tmp14 = first(react.useState(""), 2);
-  const tmp16 = first(react.useState(""), 2);
-  first = tmp16[0];
-  react = tmp16[1];
+  first = tmp14[0];
+  react = tmp14[1];
   const items3 = [navigation];
   const effect = react.useEffect(() => {
     let closure_0 = navigation.addListener("state", () => {
@@ -269,10 +262,10 @@ export function AppealIngestionModalScreen(children) {
     }
   }, items4);
   const items5 = [stateFromStores2, safetyHubAppealSignal, stateFromStores1, onPress];
-  let obj5 = { style: tmp.container, children: items6 };
+  const obj6 = { style: tmp.container, children: items6 };
   items6 = [children, ];
-  const obj6 = { style: tmp.footerContainer, children: items7 };
-  const obj7 = { style: tmp.separator };
+  const obj7 = { style: tmp.footerContainer, children: items7 };
+  const obj8 = { style: tmp.separator };
   const callback1 = react.useCallback(_asyncToGenerator(async (arg0, value) => {
     let c3;
     let closure_0;
@@ -311,7 +304,7 @@ export function AppealIngestionModalScreen(children) {
               _undefined = 2;
               c5 = 1;
               const obj5 = { value: obj2.requestReview(tmp32, safetyHubAppealSignal, stateFromStores1), done: false };
-              obj2 = tmp25(navigation[16]);
+              obj2 = tmp25(navigation[15]);
               return obj5;
             }
           }
@@ -320,9 +313,9 @@ export function AppealIngestionModalScreen(children) {
           safetyHubAppealSignal = tmp25;
           const body = safetyHubAppealSignal.body;
           let code;
-          const getRequestReviewErrorFromCode = safetyHubAppealSignal(navigation[17]).getRequestReviewErrorFromCode;
+          const getRequestReviewErrorFromCode = safetyHubAppealSignal(navigation[16]).getRequestReviewErrorFromCode;
           const tmp12 = closure_129_4;
-          const tmp15 = safetyHubAppealSignal(navigation[17]);
+          const tmp15 = safetyHubAppealSignal(navigation[16]);
           if (body != null) {
             code = body.code;
           }
@@ -351,45 +344,45 @@ export function AppealIngestionModalScreen(children) {
       }
     }
   }), items5);
-  items7 = [closure_12(onPress, obj7), ];
-  if (tmp23Result3) {
-    const obj8 = { bottom: true, style: tmp.footerButton, children: tmp23Result2 };
-    const SafeAreaPaddingView = tmp2(tmp3[18]).SafeAreaPaddingView;
+  items7 = [closure_11(onPress, obj8), ];
+  if (tmp21Result3) {
+    const obj9 = { bottom: true, style: tmp.footerButton, children: tmp21Result2 };
+    const SafeAreaPaddingView = tmp2(tmp3[17]).SafeAreaPaddingView;
     if (first === constants.CONFIRM_SUBMISSION) {
-      const obj9 = { variant: "body-xs/medium", color: "text-default", style: tmp.footerText, children: intl3.string(safetyHubAppealSignal(tmp3[19]).t["d6qgY/"]) };
-      const Text = tmp2(tmp3[10]).Text;
-      intl3 = tmp2(tmp3[19]).intl;
-      const items8 = [tmp23(Text, obj9), , ];
-      let tmp23Result = "" !== tmp15;
-      const tmp27 = closure_14;
-      if (tmp23Result) {
-        const obj10 = { variant: "body-xs/medium", color: "text-feedback-critical", style: tmp.footerText, children: tmp15 };
-        tmp23Result = tmp23(tmp2(tmp3[10]).Text, obj10);
+      const tmp25 = closure_13;
+      const obj10 = { variant: "body-xs/medium", color: "text-default", style: tmp.footerText, children: intl3.string(safetyHubAppealSignal(tmp3[18]).t["d6qgY/"]) };
+      const Text = tmp2(tmp3[9]).Text;
+      intl3 = tmp2(tmp3[18]).intl;
+      const items8 = [tmp21(Text, obj10), , ];
+      let tmp21Result = "" !== tmp13;
+      if (tmp21Result) {
+        const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", style: tmp.footerText, children: tmp13 };
+        tmp21Result = tmp21(tmp2(tmp3[9]).Text, obj11);
       }
-      const obj11 = { children: items8 };
-      items8[1] = tmp23Result;
-      const obj12 = { onPress: callback1, text: intl4.string(safetyHubAppealSignal(tmp3[19]).t.geKm7t), variant: "destructive", loading: stateFromStores, disabled: stateFromStores };
-      const Button = tmp2(tmp3[20]).Button;
-      intl4 = tmp2(tmp3[19]).intl;
-      items8[2] = closure_12(Button, obj12);
-      tmp23Result2 = tmp21(tmp27, obj11);
+      const obj12 = { children: items8 };
+      items8[1] = tmp21Result;
+      const obj13 = { onPress: callback1, text: intl4.string(safetyHubAppealSignal(tmp3[18]).t.geKm7t), variant: "destructive", loading: stateFromStores, disabled: stateFromStores };
+      const Button = tmp2(tmp3[19]).Button;
+      intl4 = tmp2(tmp3[18]).intl;
+      items8[2] = closure_11(Button, obj13);
+      tmp21Result2 = tmp19(tmp25, obj12);
     } else {
-      const obj13 = { onPress, text: null };
+      const obj14 = { onPress, text: null };
       if (first !== constants.REQUEST_SENT) {
         let stringResult;
         if (first !== constants.THANKS) {
-          const intl = tmp2(tmp3[19]).intl;
-          stringResult = intl.string(tmp2(tmp3[19]).t.XiOHRX);
+          const intl = tmp2(tmp3[18]).intl;
+          stringResult = intl.string(tmp2(tmp3[18]).t.XiOHRX);
         }
-        obj13.text = stringResult;
-        tmp23Result2 = tmp23(tmp29, obj13);
+        obj14.text = stringResult;
+        tmp21Result2 = tmp21(tmp27, obj14);
       }
-      const intl2 = tmp2(tmp3[19]).intl;
-      stringResult = intl2.string(tmp2(tmp3[19]).t.i4jeWR);
+      const intl2 = tmp2(tmp3[18]).intl;
+      stringResult = intl2.string(tmp2(tmp3[18]).t.i4jeWR);
     }
-    tmp23Result3 = tmp23(SafeAreaPaddingView, obj8);
+    tmp21Result3 = tmp21(SafeAreaPaddingView, obj9);
   }
-  items7[1] = tmp23Result3;
-  items6[1] = closure_13(onPress, obj6);
-  return closure_13(onPress, obj5);
+  items7[1] = tmp21Result3;
+  items6[1] = closure_12(onPress, obj7);
+  return closure_12(onPress, obj6);
 }

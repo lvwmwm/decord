@@ -1,9 +1,9 @@
-// Module ID: 8208
-// Function ID: 8209
+// Module ID: 8209
+// Function ID: 8210
 // Name: ThreadActionCreators
-// Dependencies: [5, 5039, 502, 5035, 5118, 8209, 5120, 8233, 1071, 5042, 1287, 572, 5614, 1113, 5567, 8234, 8235, 8246, 8248, 8249, 1257, 5046, 2]
+// Dependencies: [5, 5039, 502, 5035, 5118, 8210, 5120, 8234, 1071, 5042, 1287, 572, 5615, 1113, 5567, 8235, 8236, 8247, 8249, 8250, 1257, 5046, 2]
 
-// Module 8208 (ThreadActionCreators)
+// Module 8209 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl11 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -11,15 +11,15 @@ import HTTPUtils from "HTTPUtils" /* 1287 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import ChannelConstants from "ChannelConstants" /* 5042 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8209 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8234 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8210 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8235 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8233 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8234 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const ApplicationCommandActionCreators = tmp(8235);
-const f94151 = (body) => {
+const ApplicationCommandActionCreators = tmp(8236);
+const f94241 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f94151);
+  return patchResult.then(f94241);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f94151);
+    return patchResult.then(f94241);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f94151);
+    return patchResult.then(f94241);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;

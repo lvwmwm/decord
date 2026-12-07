@@ -1,20 +1,20 @@
-// Module ID: 19956
-// Function ID: 19957
+// Module ID: 20006
+// Function ID: 20007
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2136, 11548, 21, 1658, 6653, 1188, 5186, 575, 11536, 11558, 11547, 5718, 19797, 6966, 1711, 19957, 2]
+// Dependencies: [32, 19, 17, 2136, 11585, 21, 1658, 6654, 1188, 5186, 575, 11573, 11595, 11584, 5719, 19847, 6967, 1711, 20007, 2]
 // Exports: default
 
-// Module 19956 (VoicePanelPIPPushToTalkOverlay)
+// Module 20006 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import NativeViewDefault from "NativeView" /* 6653 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11548 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11558 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11595 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -32,9 +32,9 @@ let obj2;
 let size;
 let tmp;
 let tmp4;
-const LegacyBaseButton = tmp(6966);
-const VoicePanelPIPUtils = tmp(19797);
-const AssetRegistryDefault = tmp4(19957);
+const LegacyBaseButton = tmp(6967);
+const VoicePanelPIPUtils = tmp(19847);
+const AssetRegistryDefault = tmp4(20007);
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);

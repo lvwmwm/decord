@@ -1,16 +1,16 @@
-// Module ID: 16875
-// Function ID: 16876
+// Module ID: 16924
+// Function ID: 16925
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 16876, 16877, 7636, 5616, 16878, 2124, 10349, 5934, 16896, 16880, 2]
+// Dependencies: [5, 19, 16925, 16926, 7637, 5617, 16927, 2124, 10385, 5935, 16945, 16929, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
-// Module 16875 (useOrbBalanceEntrypoint)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5934 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import OrbWalletConstants from "OrbWalletConstants" /* 16876 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16877 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16896 */;
+// Module 16924 (useOrbBalanceEntrypoint)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5935 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import OrbWalletConstants from "OrbWalletConstants" /* 16925 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16926 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16945 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -130,7 +130,7 @@ export function useOrbBalanceEntrypoint(location) {
   let obj2 = require("OrbchievementsExperiment");
   let tmp3 = obj2.useIsOrbchievementsMobileEnabled({ location: _location }) && enabled;
   _require = tmp3;
-  const tmpResult = tmp(16880);
+  const tmpResult = tmp(16929);
   const orbChallengeUnreadState = tmpResult.useOrbChallengeUnreadState({ enabled: tmp3 });
   const items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);

@@ -1,18 +1,18 @@
-// Module ID: 14791
-// Function ID: 14792
+// Module ID: 14835
+// Function ID: 14836
 // Name: UserProfileEmbed
-// Dependencies: [12804, 5818, 8376, 1113, 8349, 1089, 11751, 11750, 2]
+// Dependencies: [12848, 5819, 8377, 1113, 8350, 1089, 11788, 11787, 2]
 // Exports: createUserProfileEmbed
 
-// Module 14791 (UserProfileEmbed)
+// Module 14835 (UserProfileEmbed)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl10 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5818 */;
-import react_native from "react-native" /* 8349 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11750 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11751 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12804 */;
+import Constants from "Constants" /* 5819 */;
+import react_native from "react-native" /* 8350 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11787 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11788 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12848 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;
@@ -22,11 +22,13 @@ const result = size.fileFinishedImporting("modules/messages/native/renderer/row_
 export function createUserProfileEmbed(code, guild_id, arg2) {
   let avatarUri;
   let avatarUri2;
+  let avatarUri3;
   let bannerColor;
   let bannerUri;
   let baseColors;
   let colors;
   let displayName;
+  let displayNameStyles;
   let formatToPlainString;
   let intl;
   let intl4;
@@ -41,7 +43,6 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
   let str3;
   let str4;
   let str6;
-  let title;
   let title2;
   let tmpResult4;
   let username;
@@ -72,10 +73,10 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
     } else if ("hidden" === type) {
       return null;
     } else if ("restricted" === type) {
-      ({ speedBumpType, displayName, avatarUri: avatarUri2 } = userProfileEmbedCard);
+      ({ speedBumpType, displayName, avatarUri: avatarUri3 } = userProfileEmbedCard);
       const tmp23 = getEmbedThemeColorsDefault(arg2);
       const colors2 = tmp23.colors;
-      const obj3 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri2, headerText: str4.toUpperCase(), titleText: intl6.string(intl10.t.b33pLD), titleColor: colors2.titleColor, subtitle: formatToPlainString(prop, obj4), subtitleColor: colors2.subtitleColor, acceptLabelText: intl8.string(intl10.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
+      const obj3 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri3, headerText: str4.toUpperCase(), titleText: intl6.string(intl10.t.b33pLD), titleColor: colors2.titleColor, subtitle: formatToPlainString(prop, obj4), subtitleColor: colors2.subtitleColor, acceptLabelText: intl8.string(intl10.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
       const merged1 = Object.assign(tmp23.baseColors);
       const intl5 = tmp(1113).intl;
       str4 = intl5.string(intl10.t.JxM9jQ);
@@ -93,7 +94,7 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
       return obj3;
     } else if ("card" === type) {
       ({ username, pronouns } = userProfileEmbedCard);
-      ({ title: title2, avatarUri, isPrivate } = userProfileEmbedCard);
+      ({ title: title2, avatarUri: avatarUri2, isPrivate } = userProfileEmbedCard);
       ({ colors, baseColors } = getEmbedThemeColorsDefault(arg2));
       let formatToPlainStringResult = username;
       getEmbedThemeColorsDefault(arg2);
@@ -102,7 +103,7 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
         const obj5 = { username, pronouns };
         formatToPlainStringResult = intl2.formatToPlainString(tmp(1113).t["lD2bO/"], obj5);
       }
-      const obj8 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri, headerText: str3.toUpperCase(), titleText: title2, titleColor: colors.titleColor, subtitle: formatToPlainStringResult, subtitleColor: colors.subtitleColor, acceptLabelText: intl4.string(intl10.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
+      const obj8 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri2, headerText: str3.toUpperCase(), titleText: title2, titleColor: colors.titleColor, subtitle: formatToPlainStringResult, subtitleColor: colors.subtitleColor, acceptLabelText: intl4.string(intl10.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
       const merged2 = Object.assign(baseColors);
       const intl3 = tmp(1113).intl;
       const string = intl3.string;
@@ -112,8 +113,9 @@ export function createUserProfileEmbed(code, guild_id, arg2) {
       ({ acceptLabelGreenColor: obj6.acceptLabelColor, acceptLabelGreenBackgroundColor: obj6.acceptLabelBackgroundColor } = colors);
       return obj8;
     } else if ("native_card" === type) {
-      const obj16 = { headerText: null, type: null, extendedType: CodedLinkExtendedType.USER_PROFILE_EMBED, embedCanBeTapped: true, bannerUrl: bannerUri, bannerColor: processColorOrThrow(tmpResult4.int2hex(bannerColor)), accessibilityLabel: intl.formatToPlainString(intl10.t["8yRya1"], obj17) };
-      ({ title, bannerUri, bannerColor } = userProfileEmbedCard);
+      const title = userProfileEmbedCard.title;
+      const obj16 = { headerText: null, type: null, extendedType: CodedLinkExtendedType.USER_PROFILE_EMBED, embedCanBeTapped: true, displayName: title, displayNameStyles, avatarUrl: avatarUri, bannerUrl: bannerUri, bannerColor: processColorOrThrow(tmpResult4.int2hex(bannerColor)), accessibilityLabel: intl.formatToPlainString(intl10.t["8yRya1"], obj17) };
+      ({ displayNameStyles, avatarUri, bannerUri, bannerColor } = userProfileEmbedCard);
       const merged3 = Object.assign(getEmbedThemeColorsDefault(arg2).baseColors);
       processColorOrThrow = react_native.processColorOrThrow;
       react_native;

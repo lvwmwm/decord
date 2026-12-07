@@ -1,23 +1,23 @@
-// Module ID: 19655
-// Function ID: 19656
+// Module ID: 19700
+// Function ID: 19701
 // Name: SuspendedUserPage
-// Dependencies: [19, 17, 8006, 7980, 21, 5186, 575, 504, 5754, 572, 7567, 8038, 1113, 5855, 7855, 5707, 5895, 16612, 2]
+// Dependencies: [19, 17, 8007, 7981, 21, 5186, 575, 504, 5755, 572, 7568, 8039, 1113, 5856, 7856, 5708, 5896, 16661, 2]
 // Exports: default
 
-// Module 19655 (SuspendedUserPage)
+// Module 19700 (SuspendedUserPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7855 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16612 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5856 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7856 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16661 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8006 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7980 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -77,7 +77,7 @@ export default function SuspendedUserSafetyHubPage() {
         },
       icon: AssetRegistryDefault
     };
-    const IconButton = tmp2(8038).IconButton;
+    const IconButton = tmp2(8039).IconButton;
     intl = tmp2(1113).intl;
     items1 = [metroImportAll(IconButton, obj4), ];
     const obj5 = {
@@ -90,11 +90,11 @@ export default function SuspendedUserSafetyHubPage() {
       color: "control-critical-primary-text-default",
       children: items2
     };
-    const Text = tmp2(5707).Text;
+    const Text = tmp2(5708).Text;
     const intl2 = tmp2(1113).intl;
     items2 = [intl2.string(intl4.t["MG+Bzb"]), " ", ];
     const obj6 = { style: tmp.link, variant: "body-xs/medium", color: "control-critical-primary-text-default", children: intl3.string(intl4.t["9JceHN"]) };
-    const Text2 = tmp2(5707).Text;
+    const Text2 = tmp2(5708).Text;
     intl3 = tmp2(1113).intl;
     items2[2] = metroImportAll(Text2, obj6);
     items1[1] = React4(Text, obj5);

@@ -1,7 +1,7 @@
 // Module ID: 5011
 // Function ID: 5012
 // Name: UserSettings
-// Dependencies: [5012, 1081, 5013, 1071, 5014, 5015, 1228, 1197, 558, 9035, 12, 504, 5846, 8270, 1238, 2]
+// Dependencies: [5012, 1081, 5013, 1071, 5014, 5015, 1228, 1197, 558, 9036, 12, 504, 5847, 8271, 1238, 2]
 // Exports: explicitContentFromProto, explicitContentToProto, goreContentFromProto, goreContentToProto
 
 // Module 5011 (UserSettings)
@@ -12,9 +12,9 @@ import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
 import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1238 */;
 import StickersConstants from "StickersConstants" /* 5014 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5846 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8270 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9035 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8271 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9036 */;
 import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5012 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DMSafetyConstants from "DMSafetyConstants" /* 5013 */;

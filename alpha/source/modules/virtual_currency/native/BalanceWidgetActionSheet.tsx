@@ -1,10 +1,10 @@
-// Module ID: 10349
-// Function ID: 10350
+// Module ID: 10385
+// Function ID: 10386
 // Name: BalanceWidgetActionSheet
-// Dependencies: [19, 17, 1071, 5032, 21, 10350, 10351, 10352, 1113, 5891, 2194, 5200, 5698, 575, 1258, 5218, 5019, 5247, 7595, 5903, 8876, 7600, 10353, 8691, 5707, 5721, 5186, 1381, 2]
+// Dependencies: [19, 17, 1071, 5032, 21, 10386, 10387, 10388, 1113, 5892, 2194, 5200, 5699, 575, 1258, 5218, 5019, 5247, 7596, 5904, 8877, 7601, 10389, 8692, 5708, 5722, 5186, 1381, 2]
 // Exports: default
 
-// Module 10349 (BalanceWidgetActionSheet)
+// Module 10385 (BalanceWidgetActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,9 +12,9 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import _mod10350 from "module_10350" /* 10350 */;
-import _mod10351 from "module_10351" /* 10351 */;
-import _mod10352 from "module_10352" /* 10352 */;
+import _mod10386 from "module_10386" /* 10386 */;
+import _mod10387 from "module_10387" /* 10387 */;
+import _mod10388 from "module_10388" /* 10388 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -103,7 +103,7 @@ export default function _default(balance) {
     let intl;
     let tmp = null;
     if (num > 4100) {
-      const obj = { backgroundVideo: _mod10350.default, backgroundImage: _mod10351.default, bannerImage: _mod10352.default, bannerText: intl.string(intl3.t.LaMEFL) };
+      const obj = { backgroundVideo: _mod10386.default, backgroundImage: _mod10387.default, bannerImage: _mod10388.default, bannerText: intl.string(intl3.t.LaMEFL) };
       intl = intl3.intl;
       tmp = obj;
     }

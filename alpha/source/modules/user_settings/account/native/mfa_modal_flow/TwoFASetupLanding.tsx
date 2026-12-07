@@ -1,18 +1,18 @@
-// Module ID: 16631
-// Function ID: 16632
+// Module ID: 16680
+// Function ID: 16681
 // Name: TwoFASetupLanding
-// Dependencies: [19, 17, 21, 5186, 16632, 16628, 7567, 5903, 16633, 5707, 1113, 2]
+// Dependencies: [19, 17, 21, 5186, 16681, 16677, 7568, 5904, 16682, 5708, 1113, 2]
 // Exports: default
 
-// Module 16631 (TwoFASetupLanding)
+// Module 16680 (TwoFASetupLanding)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16628 */;
-import TwoFASetupStyles from "TwoFASetupStyles" /* 16632 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16633 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16677 */;
+import TwoFASetupStyles from "TwoFASetupStyles" /* 16681 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16682 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;

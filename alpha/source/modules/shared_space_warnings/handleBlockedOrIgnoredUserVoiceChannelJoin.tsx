@@ -1,12 +1,12 @@
-// Module ID: 15532
-// Function ID: 15533
+// Module ID: 15588
+// Function ID: 15589
 // Name: handleBlockedOrIgnoredUserVoiceChannelJoin
-// Dependencies: [5035, 5396, 15533, 15534, 2]
+// Dependencies: [5035, 5396, 15589, 15590, 2]
 // Exports: default
 
-// Module 15532 (handleBlockedOrIgnoredUserVoiceChannelJoin)
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15533 */;
-import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15534 */;
+// Module 15588 (handleBlockedOrIgnoredUserVoiceChannelJoin)
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15589 */;
+import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15590 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import size from "module_2" /* 2 */;

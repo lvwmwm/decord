@@ -1,20 +1,20 @@
-// Module ID: 11354
-// Function ID: 11355
+// Module ID: 11391
+// Function ID: 11392
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 8211, 1071, 7596, 21, 5186, 575, 38, 6515, 1499, 1633, 5716, 5616, 6527, 11355, 1258, 5898, 6525, 11382, 11383, 7595, 6938, 5706, 5707, 1381, 8876, 11371, 6890, 6799, 11384, 11386, 1113, 6798, 11391, 9912, 6754, 11393, 5721, 5923, 2]
+// Dependencies: [32, 19, 17, 8212, 1071, 7597, 21, 5186, 575, 38, 6516, 1499, 1633, 5717, 5617, 6528, 11392, 1258, 5899, 6526, 11419, 11420, 7596, 6939, 5707, 5708, 1381, 8877, 11408, 6891, 6800, 11421, 11423, 1113, 6799, 11428, 9913, 6755, 11430, 5722, 5924, 2]
 // Exports: default
 
-// Module 11354 (UploadPreviewActionSheet)
+// Module 11391 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6525 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7596 */;
-import DraftStore from "DraftStore" /* 8211 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11355 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11386 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6526 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11392 */;
+import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11423 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

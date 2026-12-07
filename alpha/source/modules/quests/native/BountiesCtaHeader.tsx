@@ -1,32 +1,32 @@
-// Module ID: 16978
-// Function ID: 16979
+// Module ID: 17027
+// Function ID: 17028
 // Name: BountiesCtaHeader
-// Dependencies: [109, 19, 17, 5187, 9624, 6051, 21, 575, 5726, 5186, 504, 8876, 16955, 5721, 1113, 5707, 16965, 6058, 9665, 6054, 9676, 16901, 16903, 16979, 16980, 1188, 16981, 16982, 5247, 16501, 14454, 2]
+// Dependencies: [109, 19, 17, 5187, 9625, 6052, 21, 575, 5727, 5186, 504, 8877, 17004, 5722, 1113, 5708, 17014, 6059, 9666, 6055, 9677, 16950, 16952, 17028, 17029, 1188, 17030, 17031, 5247, 16551, 14498, 2]
 
-// Module 16978 (BountiesCtaHeader)
+// Module 17027 (BountiesCtaHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
-import QuestTypes from "QuestTypes" /* 6054 */;
-import AdCreativeType from "AdCreativeType" /* 6058 */;
-import common_Video from "common/Video" /* 8876 */;
-import AnalyticsActions from "AnalyticsActions" /* 9665 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16901 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 16903 */;
-import _modDef16955 from "module_16955" /* 16955 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 16965 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 16979 */;
-import _modDef16980 from "module_16980" /* 16980 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import common_Video from "common/Video" /* 8877 */;
+import AnalyticsActions from "AnalyticsActions" /* 9666 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16950 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 16952 */;
+import _modDef17004 from "module_17004" /* 17004 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17014 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17028 */;
+import _modDef17029 from "module_17029" /* 17029 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9624 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9625 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ function StarfieldBackground() {
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: obj3, style: metroRequire.absoluteFillObject, resizeMode: "cover", muted: true, disableFocus: true, paused: stateFromStores, importantForAccessibility: "no-hide-descendants" };
-  obj3 = { uri: _modDef16955 };
+  obj3 = { uri: _modDef17004 };
   const VideoComponent = common_Video.VideoComponent;
   return authStore2(VideoComponent, obj2);
 }
@@ -145,7 +145,7 @@ function BountiesCtaHeaderInner(bounties) {
   }
   let obj3 = { style: items3, children: closure_13(tmp11, obj4) };
   items3[1] = headerRoundedBottom;
-  obj4 = { uri: _modDef16980, style: items4, children: items5 };
+  obj4 = { uri: _modDef17029, style: items4, children: items5 };
   items4 = [tmp.header, tmp7Result && tmp.headerWithFooter, ];
   let headerRoundedBottom2 = tmp9Result2;
   tmp11 = BountiesBannerBackgroundDefault;
@@ -165,7 +165,7 @@ function BountiesCtaHeaderInner(bounties) {
   const tmp13 = tmp7Result && tmp.headerTextBoxWithFooter;
   items6[1] = tmp13;
   const obj8 = { variant: "body-lg/semibold", color: "text-strong", children: intl.string(bounties(1113).t["4nwvXG"]) };
-  const Heading = tmp3(5707).Heading;
+  const Heading = tmp3(5708).Heading;
   intl = tmp3(1113).intl;
   items7 = [closure_12(Heading, obj8), closure_12(BountiesCtaDescription, {}), ];
   if (!tmp7Result) {
@@ -217,7 +217,7 @@ let closure_15 = createStyles.createStyles(() => {
 const memoResult = react.memo(function BountiesCtaHeader(bounties) {
   let closure_2;
   let tmp9Result;
-  const tmp2 = bounties(16981)();
+  const tmp2 = bounties(17030)();
   const containerRef = tmp2.containerRef;
   bounties = bounties.bounties;
   const isEmptyOrCompleted = bounties.isEmptyOrCompleted;
@@ -237,9 +237,9 @@ const memoResult = react.memo(function BountiesCtaHeader(bounties) {
     }
     tmp4 = COMPLETED;
   }
-  let obj = containerRef(16982);
+  let obj = containerRef(17031);
   const bountyCarouselEmptyStateAnalytics = obj.useBountyCarouselEmptyStateAnalytics(tmp4);
-  const obj2 = { theme: containerRef(16501).ThemeTypes.DARK, children: tmp9Result };
+  const obj2 = { theme: containerRef(16551).ThemeTypes.DARK, children: tmp9Result };
   const ThemeContextProvider = containerRef(5247).ThemeContextProvider;
   if (tmp3) {
     const obj3 = { containerRef };
@@ -247,18 +247,18 @@ const memoResult = react.memo(function BountiesCtaHeader(bounties) {
   } else {
     const obj4 = {
       adContentId,
-      adCreativeType: containerRef(6058).AdCreativeType.BOUNTY,
-      questContent: containerRef(6054).QuestContent.QUEST_HOME_ENTRYPOINT_MOBILE,
+      adCreativeType: containerRef(6059).AdCreativeType.BOUNTY,
+      questContent: containerRef(6055).QuestContent.QUEST_HOME_ENTRYPOINT_MOBILE,
       questContentPosition: 0,
       overrideVisibility: isInView,
-      sourceQuestContent: containerRef(6054).QuestContent.QUEST_HOME_ENTRYPOINT_MOBILE,
+      sourceQuestContent: containerRef(6055).QuestContent.QUEST_HOME_ENTRYPOINT_MOBILE,
       children() {
           const obj = { bounties, containerRef };
           const merged = Object.assign(closure_2);
           return authStore2(BountiesCtaHeaderInner, obj);
         }
     };
-    const QuestContentImpressionTrackerNative = tmp7(14454).QuestContentImpressionTrackerNative;
+    const QuestContentImpressionTrackerNative = tmp7(14498).QuestContentImpressionTrackerNative;
     tmp9Result = tmp9(QuestContentImpressionTrackerNative, obj4);
   }
   return closure_12(ThemeContextProvider, obj2);

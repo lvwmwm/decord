@@ -1,10 +1,10 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13826
+// Function ID: 13827
 // Name: useCanReportCall
-// Dependencies: [5396, 5089, 504, 13783, 2]
+// Dependencies: [5396, 5089, 504, 13827, 2]
 // Exports: default
 
-// Module 13782 (useCanReportCall)
+// Module 13826 (useCanReportCall)
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;

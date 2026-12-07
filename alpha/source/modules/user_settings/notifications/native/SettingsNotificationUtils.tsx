@@ -1,10 +1,10 @@
-// Module ID: 17481
-// Function ID: 17482
+// Module ID: 17530
+// Function ID: 17531
 // Name: SettingsNotificationUtils
 // Dependencies: [1381, 5143, 2]
 // Exports: hasAndroidNotificationChannels
 
-// Module 17481 (SettingsNotificationUtils)
+// Module 17530 (SettingsNotificationUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

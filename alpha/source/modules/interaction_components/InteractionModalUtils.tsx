@@ -1,20 +1,20 @@
-// Module ID: 12287
-// Function ID: 12288
+// Module ID: 12323
+// Function ID: 12324
 // Name: InteractionModalUtils
-// Dependencies: [5, 32, 19, 502, 5035, 8211, 5098, 5219, 8218, 12288, 8608, 1071, 8607, 2122, 1416, 5385, 7684, 504, 6661, 11, 572, 9912, 1113, 38, 6117, 10951, 8611, 6122, 6516, 1287, 1088, 2]
+// Dependencies: [5, 32, 19, 502, 5035, 8212, 5098, 5219, 8219, 12324, 8609, 1071, 8608, 2122, 1416, 5385, 7685, 504, 6662, 11, 572, 9913, 1113, 38, 6118, 10988, 8612, 6123, 6517, 1287, 1088, 2]
 // Exports: useIframeModalState, useIsFirstTextInputInModal, useModalState
 
-// Module 12287 (InteractionModalUtils)
+// Module 12323 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2122 */;
-import DraftStore from "DraftStore" /* 8211 */;
-import ComponentStateContext from "ComponentStateContext" /* 8607 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
-import InteractionModalStore2 from "InteractionModalStore" /* 12288 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import ComponentStateContext from "ComponentStateContext" /* 8608 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
+import InteractionModalStore2 from "InteractionModalStore" /* 12324 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -22,8 +22,8 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8608 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8609 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,34 +33,35 @@ let _require, c0, c1, c5, c6, importDefault, set;
 let tmp5;
 const getURLForApplicationDefault = tmp5(5385);
 function getData(arg0, arr, arg2) {
-  const f102944 = (type) => {
+  const f103037 = (type) => {
     let components;
     let items;
     let mapped;
     let mapped1;
     let type6;
     let value;
-    let value2;
+    let value3;
+    let value4;
     let values;
     let values2;
     type = type.type;
     if (Server.ComponentType.ACTION_ROW === type) {
-      const obj4 = { type: type.type, components: components.map(f102944) };
+      const obj5 = { type: type.type, components: components.map(f103037) };
       components = type.components;
-      return obj4;
+      return obj5;
     } else if (Server.ComponentType.TEXT_INPUT === type) {
-      const iter3 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
-      const obj5 = { type: null, custom_id: null, value };
-      ({ type: obj9.type, customId: obj9.custom_id } = type);
+      const iter4 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
+      const obj6 = { type: null, custom_id: null, value };
+      ({ type: obj10.type, customId: obj10.custom_id } = type);
       let type1;
-      if (iter3 != null) {
-        type1 = iter3.type;
+      if (iter4 != null) {
+        type1 = iter4.type;
       }
       value = null;
       if (type1 === type.type) {
-        value = iter3.value;
+        value = iter4.value;
       }
-      return obj5;
+      return obj6;
     } else if (Server.ComponentType.FILE_UPLOAD === type) {
       const interactionComponentState = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
       let type2;
@@ -71,8 +72,8 @@ function getData(arg0, arr, arg2) {
       if (type2 === type.type) {
         uploadIds = interactionComponentState.uploadIds;
       }
-      const obj10 = { type: null, custom_id: null, values: mapped };
-      ({ type: obj8.type, customId: obj8.custom_id } = type);
+      const obj11 = { type: null, custom_id: null, values: mapped };
+      ({ type: obj9.type, customId: obj9.custom_id } = type);
       mapped = undefined;
       if (uploadIds != null) {
         mapped = uploadIds.map((item) => {
@@ -84,11 +85,11 @@ function getData(arg0, arr, arg2) {
       if (mapped == null) {
         mapped = null;
       }
-      return obj10;
+      return obj11;
     } else if (Server.ComponentType.STRING_SELECT === type) {
       const interactionComponentState1 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
-      const obj19 = { type: null, custom_id: null, values };
-      ({ type: obj7.type, customId: obj7.custom_id } = type);
+      const obj21 = { type: null, custom_id: null, values };
+      ({ type: obj8.type, customId: obj8.custom_id } = type);
       let type3;
       if (interactionComponentState1 != null) {
         type3 = interactionComponentState1.type;
@@ -97,7 +98,7 @@ function getData(arg0, arr, arg2) {
       if (type3 === type.type) {
         values = interactionComponentState1.values;
       }
-      return obj19;
+      return obj21;
     } else {
       if (Server.ComponentType.USER_SELECT !== type) {
         if (Server.ComponentType.ROLE_SELECT !== type) {
@@ -106,26 +107,26 @@ function getData(arg0, arr, arg2) {
               if (Server.ComponentType.TEXT_DISPLAY === type) {
                 return { type: type.type };
               } else if (Server.ComponentType.LABEL === type) {
-                const obj21 = { type: type.type, component: items.map(f102944)[0] };
+                const obj23 = { type: type.type, component: items.map(f103037)[0] };
                 items = [type.component];
-                return obj21;
+                return obj23;
               } else if (Server.ComponentType.RADIO_GROUP === type) {
-                const iter2 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
-                const obj22 = { type: null, custom_id: null, value: value2 };
-                ({ type: obj3.type, customId: obj3.custom_id } = type);
+                const iter3 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
+                const obj24 = { type: null, custom_id: null, value: value3 };
+                ({ type: obj4.type, customId: obj4.custom_id } = type);
                 let type4;
-                if (iter2 != null) {
-                  type4 = iter2.type;
+                if (iter3 != null) {
+                  type4 = iter3.type;
                 }
-                value2 = null;
+                value3 = null;
                 if (type4 === type.type) {
-                  value2 = iter2.value;
+                  value3 = iter3.value;
                 }
-                return obj22;
+                return obj24;
               } else if (Server.ComponentType.CHECKBOX_GROUP === type) {
                 const interactionComponentState2 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
-                const obj23 = { type: null, custom_id: null, values: values2 };
-                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                const obj25 = { type: null, custom_id: null, values: values2 };
+                ({ type: obj3.type, customId: obj3.custom_id } = type);
                 let type5;
                 if (interactionComponentState2 != null) {
                   type5 = interactionComponentState2.type;
@@ -134,14 +135,27 @@ function getData(arg0, arr, arg2) {
                 if (type5 === type.type) {
                   values2 = interactionComponentState2.values;
                 }
-                return obj23;
+                return obj25;
               } else if (Server.ComponentType.CHECKBOX === type) {
-                const iter = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
-                obj = { type: null, custom_id: null, value: type6 === type.type && iter.value };
-                ({ type: obj.type, customId: obj.custom_id } = type);
+                const iter2 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
+                const obj26 = { type: null, custom_id: null, value: type6 === type.type && iter2.value };
+                ({ type: obj2.type, customId: obj2.custom_id } = type);
                 type6 = undefined;
+                if (iter2 != null) {
+                  type6 = iter2.type;
+                }
+                return obj26;
+              } else if (Server.ComponentType.COLOR_PICKER === type) {
+                const iter = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
+                obj = { type: null, custom_id: null, value: value4 };
+                ({ type: obj.type, customId: obj.custom_id } = type);
+                let type7;
                 if (iter != null) {
-                  type6 = iter.type;
+                  type7 = iter.type;
+                }
+                value4 = null;
+                if (type7 === type.type) {
+                  value4 = iter.value;
                 }
                 return obj;
               } else {
@@ -152,23 +166,23 @@ function getData(arg0, arr, arg2) {
         }
       }
       const interactionComponentState3 = LocalInteractionComponentStateStore.getInteractionComponentState(closure_0, type.id);
-      const obj24 = { type: null, custom_id: null, values: mapped1 };
-      ({ type: obj6.type, customId: obj6.custom_id } = type);
-      let type7;
+      const obj27 = { type: null, custom_id: null, values: mapped1 };
+      ({ type: obj7.type, customId: obj7.custom_id } = type);
+      let type8;
       if (interactionComponentState3 != null) {
-        type7 = interactionComponentState3.type;
+        type8 = interactionComponentState3.type;
       }
       mapped1 = null;
-      if (type7 === type.type) {
+      if (type8 === type.type) {
         const selectedOptions = interactionComponentState3.selectedOptions;
         mapped1 = selectedOptions.map((value) => value.value);
       }
-      return obj24;
+      return obj27;
     }
   };
   let closure_0 = arg0;
   let closure_1 = arg2;
-  return arr.map(f102944);
+  return arr.map(f103037);
 }
 function getUploadsForModal(id, arg1) {
   let closure_0 = arg1;

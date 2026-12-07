@@ -1,9 +1,9 @@
-// Module ID: 15535
-// Function ID: 15536
+// Module ID: 15591
+// Function ID: 15592
 // Name: SharedSpaceWarningConstants
 // Dependencies: [2]
 
-// Module 15535 (SharedSpaceWarningConstants)
+// Module 15591 (SharedSpaceWarningConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/shared_space_warnings/SharedSpaceWarningConstants.tsx");

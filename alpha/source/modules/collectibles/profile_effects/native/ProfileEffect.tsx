@@ -1,18 +1,18 @@
-// Module ID: 8754
-// Function ID: 8755
+// Module ID: 8755
+// Function ID: 8756
 // Name: ProfileEffect
-// Dependencies: [32, 19, 17, 5187, 2123, 21, 5186, 1499, 8755, 8756, 8757, 8759, 504, 1091, 8760, 8758, 5903, 8761, 2]
+// Dependencies: [32, 19, 17, 5187, 2123, 21, 5186, 1499, 8756, 8757, 8758, 8760, 504, 1091, 8761, 8759, 5904, 8762, 2]
 // Exports: default, usePreloadProfileEffect
 
-// Module 8754 (ProfileEffect)
+// Module 8755 (ProfileEffect)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 8755 */;
-import profile_effects_constants from "profile_effects/constants" /* 8756 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8757 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8760 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8761 */;
+import utils from "utils" /* 8756 */;
+import profile_effects_constants from "profile_effects/constants" /* 8757 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8758 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8761 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8762 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -78,7 +78,7 @@ function StaticEffect(useThumbnail) {
     const obj2 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback };
   } else {
     obj3 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback, children: null };
-    tmp4(5903);
+    tmp4(5904);
     if (useThumbnail) {
       reducedMotionSrc = thumbnailUrlOverride;
     }

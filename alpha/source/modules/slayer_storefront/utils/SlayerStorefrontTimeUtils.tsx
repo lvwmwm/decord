@@ -1,15 +1,15 @@
-// Module ID: 10399
-// Function ID: 10400
+// Module ID: 10435
+// Function ID: 10436
 // Name: SlayerStorefrontTimeUtils
-// Dependencies: [32, 19, 2174, 1088, 5997, 1113, 4208, 2]
+// Dependencies: [32, 19, 2174, 1088, 5998, 1113, 4208, 2]
 // Exports: useIsLimitedOfferExpired, useTickingFormattedLimitedOfferTimeLeft
 
-// Module 10399 (SlayerStorefrontTimeUtils)
+// Module 10435 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import _modDef4208 from "module_4208" /* 4208 */;
-import useIntervalDefault from "useInterval" /* 5997 */;
+import useIntervalDefault from "useInterval" /* 5998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

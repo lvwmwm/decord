@@ -1,13 +1,13 @@
-// Module ID: 19914
-// Function ID: 19915
+// Module ID: 19964
+// Function ID: 19965
 // Name: ActivityAccessibilityLayer
-// Dependencies: [32, 19, 17, 11548, 21, 5186, 5700, 1113, 5687, 5690, 2]
+// Dependencies: [32, 19, 17, 11585, 21, 5186, 5701, 1113, 5688, 5691, 2]
 // Exports: default
 
-// Module 19914 (ActivityAccessibilityLayer)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5690 */;
-import react_native from "react-native" /* 5700 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11548 */;
+// Module 19964 (ActivityAccessibilityLayer)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5691 */;
+import react_native from "react-native" /* 5701 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;

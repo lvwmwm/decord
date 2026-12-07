@@ -1,10 +1,10 @@
-// Module ID: 13085
-// Function ID: 13086
+// Module ID: 13128
+// Function ID: 13129
 // Name: PremiumAnimatedGiftButton
-// Dependencies: [19, 5187, 21, 5186, 575, 5698, 504, 1381, 1658, 6808, 6587, 2]
+// Dependencies: [19, 5187, 21, 5186, 575, 5699, 504, 1381, 1658, 6809, 6588, 2]
 // Exports: PremiumAnimatedGiftButton
 
-// Module 13085 (PremiumAnimatedGiftButton)
+// Module 13128 (PremiumAnimatedGiftButton)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -86,14 +86,14 @@ export function PremiumAnimatedGiftButton(arg0) {
     FadeOut = tmp(1658).FadeOut;
   }
   const items2 = [tmp7.containerRefresh, style, ];
-  const PressableOpacity = tmp(6808).PressableOpacity;
+  const PressableOpacity = tmp(6809).PressableOpacity;
   if (active) {
     active = !disabled;
   }
   if (active) {
     active = activeStyle;
   }
-  ({ style: items2, hitSlop: tmp14, accessibilityRole: "button", accessibilityState: obj7, children: jsx(tmp3(6587), obj8) });
+  ({ style: items2, hitSlop: tmp14, accessibilityRole: "button", accessibilityState: obj7, children: jsx(tmp3(6588), obj8) });
   items2[2] = active;
   tmp14 = undefined;
   if (bound > 0) {

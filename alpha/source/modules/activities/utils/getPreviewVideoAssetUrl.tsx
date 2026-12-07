@@ -1,10 +1,10 @@
-// Module ID: 12891
-// Function ID: 12892
+// Module ID: 12934
+// Function ID: 12935
 // Name: getPreviewVideoAssetUrl
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 12891 (getPreviewVideoAssetUrl)
+// Module 12934 (getPreviewVideoAssetUrl)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

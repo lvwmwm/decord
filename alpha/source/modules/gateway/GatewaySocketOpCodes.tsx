@@ -1,9 +1,9 @@
-// Module ID: 15417
-// Function ID: 15418
+// Module ID: 15462
+// Function ID: 15463
 // Name: GatewaySocketOpCodes
 // Dependencies: [5492, 568, 2134, 11, 2]
 
-// Module 15417 (GatewaySocketOpCodes)
+// Module 15462 (GatewaySocketOpCodes)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod568 from "module_568" /* 568 */;
 import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2134 */;

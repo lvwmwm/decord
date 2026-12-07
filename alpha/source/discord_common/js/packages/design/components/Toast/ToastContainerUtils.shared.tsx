@@ -1,10 +1,10 @@
-// Module ID: 15380
-// Function ID: 15381
+// Module ID: 15424
+// Function ID: 15425
 // Name: DEFAULT_TOAST_POSITION
-// Dependencies: [32, 19, 5197, 5900, 5200, 5195, 2]
+// Dependencies: [32, 19, 5197, 5901, 5200, 5195, 2]
 // Exports: useToastContainer
 
-// Module 15380 (DEFAULT_TOAST_POSITION)
+// Module 15424 (DEFAULT_TOAST_POSITION)
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -69,7 +69,7 @@ export function useToastContainer(app) {
     const value = containerIdsBySurface.get(closure_0);
     return null != value && value[value.length - 1] === id;
   });
-  const obj2 = require("module_5900");
+  const obj2 = require("module_5901");
   const tmp5 = entry;
   entry = undefined;
   const tmp4 = _require;

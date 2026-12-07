@@ -1,16 +1,16 @@
-// Module ID: 20187
-// Function ID: 20188
+// Module ID: 20237
+// Function ID: 20238
 // Name: MessageCodedLinkManager
-// Dependencies: [5, 6011, 5805, 1082, 5804, 5808, 12910, 7923, 7971, 20188, 11456, 20190, 12238, 20191, 20192, 7562, 20193, 2]
+// Dependencies: [5, 6012, 5806, 1082, 5805, 5809, 12953, 7924, 7972, 20238, 11493, 20240, 12274, 20241, 20242, 7563, 20243, 2]
 
-// Module 20187 (MessageCodedLinkManager)
+// Module 20237 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5804 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20193 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5805 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20243 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
-import InviteStore from "InviteStore" /* 5805 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6012 */;
+import InviteStore from "InviteStore" /* 5806 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;

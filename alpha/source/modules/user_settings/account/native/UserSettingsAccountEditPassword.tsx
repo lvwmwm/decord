@@ -1,29 +1,29 @@
-// Module ID: 16623
-// Function ID: 16624
+// Module ID: 16672
+// Function ID: 16673
 // Name: UserSettingsAccountEditPassword
-// Dependencies: [19, 17, 5028, 8204, 1389, 1071, 21, 5186, 575, 5247, 7298, 7304, 12, 1258, 7303, 7309, 5903, 16624, 5707, 1113, 5706, 6912, 5721, 7306, 504, 38, 1505, 2]
+// Dependencies: [19, 17, 5028, 8205, 1389, 1071, 21, 5186, 575, 5247, 7299, 7305, 12, 1258, 7304, 7310, 5904, 16673, 5708, 1113, 5707, 6913, 5722, 7307, 504, 38, 1505, 2]
 // Exports: default
 
-// Module 16623 (UserSettingsAccountEditPassword)
+// Module 16672 (UserSettingsAccountEditPassword)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import native from "native" /* 5247 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6912 */;
-import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7298 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
-import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7304 */;
-import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7309 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16624 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6913 */;
+import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7299 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7304 */;
+import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7305 */;
+import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7310 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16673 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5028 */;
-import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8204 */;
+import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8205 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -215,14 +215,14 @@ class EditPassword extends Component {
     const TextInput = TextInput_TextInput.TextInput;
     const items3 = [unpackModuleId(TextInput, obj10), , ];
     const obj11 = { label: newPasswordLabel, ref: self.handleSetNewPasswordRef, secureTextEntry: true, revealable: true, errorMessage: self.getError("new_password"), onChange: self.handleNewPasswordChange, value: newPassword, returnKeyType: "done", autoCapitalize: "none", autoComplete: "new-password", textContentType: "newPassword", onSubmitEditing: handleSubmit, required: true };
-    const TextInput2 = tmp16(6912).TextInput;
+    const TextInput2 = tmp16(6913).TextInput;
     handleSubmit = undefined;
     if (self.canSubmit()) {
       handleSubmit = self.handleSubmit;
     }
     items3[1] = unpackModuleId(TextInput2, obj11);
     const obj12 = { text: intl5.string(intl6.t["FRep5/"]), onPress: self.handleSubmit, loading: submitting, disabled: submitting };
-    const Button = tmp16(5721).Button;
+    const Button = tmp16(5722).Button;
     intl5 = tmp16(1113).intl;
     if (!submitting) {
       submitting = null == password;
@@ -244,7 +244,7 @@ let result = size.fileFinishedImporting("modules/user_settings/account/native/Us
 export default function EditPasswordWrapper() {
   let flag;
   const tmp2 = dependencyMap;
-  let obj = flag(7306);
+  let obj = flag(7307);
   const params = obj.useSettingNavigationRoute().params;
   flag = undefined;
   if (params != null) {

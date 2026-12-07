@@ -1,13 +1,13 @@
-// Module ID: 19947
-// Function ID: 19948
+// Module ID: 19997
+// Function ID: 19998
 // Name: VoicePanelDockPIPWatchPromptStore
-// Dependencies: [5767, 502, 5089, 5768, 504, 572, 2]
+// Dependencies: [5768, 502, 5089, 5769, 504, 572, 2]
 
-// Module 19947 (VoicePanelDockPIPWatchPromptStore)
+// Module 19997 (VoicePanelDockPIPWatchPromptStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;

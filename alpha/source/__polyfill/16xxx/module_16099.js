@@ -3,5 +3,3 @@
 // Dependencies: []
 
 // Module 16099
-
-export default false;

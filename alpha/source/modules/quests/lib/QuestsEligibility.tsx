@@ -1,10 +1,10 @@
-// Module ID: 9650
-// Function ID: 9651
+// Module ID: 9651
+// Function ID: 9652
 // Name: QuestsEligibility
 // Dependencies: [1630, 2]
 // Exports: getIsEligibleForQuests
 
-// Module 9650 (QuestsEligibility)
+// Module 9651 (QuestsEligibility)
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 

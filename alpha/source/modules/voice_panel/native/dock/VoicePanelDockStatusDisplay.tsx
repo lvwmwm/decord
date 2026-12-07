@@ -1,21 +1,21 @@
-// Module ID: 18621
-// Function ID: 18622
+// Module ID: 18663
+// Function ID: 18664
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 7969, 5035, 5392, 18622, 11572, 21, 5707, 5186, 1658, 1113, 3494, 5733, 5718, 18623, 5247, 1711, 11547, 504, 2]
+// Dependencies: [32, 19, 17, 7970, 5035, 5392, 18664, 11609, 21, 5708, 5186, 1658, 1113, 3494, 5734, 5719, 18665, 5247, 1711, 11584, 504, 2]
 
-// Module 18621 (VoicePanelDockStatusDisplay)
+// Module 18663 (VoicePanelDockStatusDisplay)
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CallStore from "CallStore" /* 7969 */;
+import CallStore from "CallStore" /* 7970 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18622 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11572 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18664 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11609 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -627,7 +627,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp12;
   let tmp17;
   let userId;
-  const f116309 = () => {
+  const f116412 = () => {
     let items;
     if ("channel" === obj5.kind) {
       items = [];
@@ -706,8 +706,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp13 = first(obj.useState(() => ({ status: obj5, enter: null })), 2);
   first = tmp13[0];
-  [arr7, tmp17] = first(obj.useState(f116309), 2);
-  first(obj.useState(f116309), 2);
+  [arr7, tmp17] = first(obj.useState(f116412), 2);
+  first(obj.useState(f116412), 2);
   const tmp18 = first(obj.useState(() => {
     map = new Map();
     return map;

@@ -1,19 +1,19 @@
-// Module ID: 12776
-// Function ID: 12777
+// Module ID: 12820
+// Function ID: 12821
 // Name: SidekickStats
-// Dependencies: [17, 6118, 21, 5186, 575, 12747, 1113, 3558, 6738, 12716, 12507, 2]
+// Dependencies: [17, 6119, 21, 5186, 575, 12791, 1113, 3558, 6739, 12760, 12551, 2]
 // Exports: default
 
-// Module 12776 (SidekickStats)
+// Module 12820 (SidekickStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef3558 from "module_3558" /* 3558 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
-import ChatIcon from "ChatIcon" /* 6738 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12507 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12716 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12747 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
+import ChatIcon from "ChatIcon" /* 6739 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12551 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12760 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12791 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

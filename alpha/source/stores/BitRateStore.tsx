@@ -1,9 +1,9 @@
-// Module ID: 15841
-// Function ID: 15842
+// Module ID: 15897
+// Function ID: 15898
 // Name: BitRateStore
 // Dependencies: [5398, 504, 572, 2]
 
-// Module 15841 (BitRateStore)
+// Module 15897 (BitRateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 5398 */;

@@ -1,15 +1,15 @@
-// Module ID: 8221
-// Function ID: 8222
+// Module ID: 8222
+// Function ID: 8223
 // Name: ForumPostAnalyticsManager
-// Dependencies: [6110, 502, 5035, 7562, 11, 8222, 2]
+// Dependencies: [6111, 502, 5035, 7563, 11, 8223, 2]
 
-// Module 8221 (ForumPostAnalyticsManager)
+// Module 8222 (ForumPostAnalyticsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ForumUtils from "ForumUtils" /* 8222 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6110 */;
+import ForumUtils from "ForumUtils" /* 8223 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 class ForumPostAnalyticsManager extends AutomaticLifecycleManager {

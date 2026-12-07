@@ -1,13 +1,13 @@
-// Module ID: 8695
-// Function ID: 8696
+// Module ID: 8696
+// Function ID: 8697
 // Name: CollectiblesPricingPromotionUtils
-// Dependencies: [7698, 8663, 1389, 1071, 8292, 8696, 8698, 8697, 504, 2179, 2]
+// Dependencies: [7699, 8664, 1389, 1071, 8293, 8697, 8699, 8698, 504, 2179, 2]
 // Exports: getPricingPromotionForCollectiblesProduct, useCollectiblesPricingPromotionForProduct
 
-// Module 8695 (CollectiblesPricingPromotionUtils)
+// Module 8696 (CollectiblesPricingPromotionUtils)
 import Constants from "Constants" /* 1071 */;
-import SKUPricesStore from "SKUPricesStore" /* 7698 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8663 */;
+import SKUPricesStore from "SKUPricesStore" /* 7699 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8664 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -76,14 +76,14 @@ export function useCollectiblesPricingPromotionForProduct(skuId) {
   let pricingPromotionIds;
   let promotions;
   let promotionsForApplication;
-  let obj = collectiblesStorefrontPricingIntegrationEnabled(8697);
+  let obj = collectiblesStorefrontPricingIntegrationEnabled(8698);
   collectiblesStorefrontPricingIntegrationEnabled = obj.useCollectiblesStorefrontPricingIntegrationEnabled(collectibles_pricing_promotion_eligibility);
   skuId = undefined;
   const tmp3 = collectibles_pricing_promotion_eligibility;
   if (skuId != null) {
     skuId = skuId.skuId;
   }
-  const tmpResult = collectiblesStorefrontPricingIntegrationEnabled(8696);
+  const tmpResult = collectiblesStorefrontPricingIntegrationEnabled(8697);
   const collectiblesStorefrontPrices = tmpResult.useCollectiblesStorefrontPrices(skuId, tmp3);
   const items = [SKUPricesStore];
   const tmpResult4 = collectiblesStorefrontPricingIntegrationEnabled(504);

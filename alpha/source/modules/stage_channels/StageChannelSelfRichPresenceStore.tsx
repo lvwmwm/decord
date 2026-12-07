@@ -1,25 +1,25 @@
-// Module ID: 15049
-// Function ID: 15050
+// Module ID: 15093
+// Function ID: 15094
 // Name: StageChannelSelfRichPresenceStore
-// Dependencies: [5035, 5057, 5396, 5128, 5089, 1389, 6025, 5040, 6022, 1071, 5123, 10536, 6029, 5803, 6024, 5570, 1346, 504, 572, 2]
+// Dependencies: [5035, 5057, 5396, 5128, 5089, 1389, 6026, 5040, 6023, 1071, 5123, 10572, 6030, 5804, 6025, 5570, 1346, 504, 572, 2]
 
-// Module 15049 (StageChannelSelfRichPresenceStore)
+// Module 15093 (StageChannelSelfRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6022 */;
-import StageMediaHooks from "StageMediaHooks" /* 6024 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6029 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10536 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6023 */;
+import StageMediaHooks from "StageMediaHooks" /* 6025 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6030 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10572 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6025 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6026 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ function handleUpdateActivity() {
               if (id === result) {
                 tmp15 = obj;
               }
-              const mutableParticipants = StageChannelParticipantStore.getMutableParticipants(channel.id, tmp12(6029).StageChannelParticipantNamedIndex.SPEAKER);
+              const mutableParticipants = StageChannelParticipantStore.getMutableParticipants(channel.id, tmp12(6030).StageChannelParticipantNamedIndex.SPEAKER);
               const length = mutableParticipants.filter((type) => type.type === StageChannelParticipants.StageChannelParticipantTypes.STREAM).length;
               const diff = mutableParticipants.length - length;
               size = undefined;

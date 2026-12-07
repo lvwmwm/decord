@@ -1,10 +1,10 @@
-// Module ID: 17215
-// Function ID: 17216
+// Module ID: 17264
+// Function ID: 17265
 // Name: useManageSubscriptionCardData
-// Dependencies: [32, 19, 5057, 5111, 1071, 2174, 5975, 1113, 17208, 504, 17206, 2]
+// Dependencies: [32, 19, 5057, 5111, 1071, 2174, 5976, 1113, 17257, 504, 17255, 2]
 // Exports: default
 
-// Module 17215 (useManageSubscriptionCardData)
+// Module 17264 (useManageSubscriptionCardData)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

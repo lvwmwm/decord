@@ -1,14 +1,14 @@
-// Module ID: 12163
-// Function ID: 12164
+// Module ID: 12200
+// Function ID: 12201
 // Name: SpeedometerIcon
-// Dependencies: [19, 21, 575, 5902, 12164, 2]
+// Dependencies: [19, 21, 575, 5903, 12201, 2]
 // Exports: SpeedometerIcon
 
-// Module 12163 (SpeedometerIcon)
+// Module 12200 (SpeedometerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 12164 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 12201 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

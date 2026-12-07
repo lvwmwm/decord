@@ -1,11 +1,11 @@
-// Module ID: 6689
-// Function ID: 6690
+// Module ID: 6690
+// Function ID: 6691
 // Name: SoundboardTypes
-// Dependencies: [6690, 2]
+// Dependencies: [6691, 2]
 // Exports: soundboardSoundFromAPI, soundboardSoundToAPI
 
-// Module 6689 (SoundboardTypes)
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6690 */;
+// Module 6690 (SoundboardTypes)
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6691 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/SoundboardTypes.tsx");

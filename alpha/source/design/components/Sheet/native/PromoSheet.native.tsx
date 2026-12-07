@@ -1,10 +1,10 @@
-// Module ID: 10696
-// Function ID: 10697
+// Module ID: 10732
+// Function ID: 10733
 // Name: PromoSheet
-// Dependencies: [109, 19, 17, 21, 5186, 575, 7983, 7595, 5706, 10697, 5707, 2]
+// Dependencies: [109, 19, 17, 21, 5186, 575, 7984, 7596, 5707, 10733, 5708, 2]
 // Exports: PromoSheet
 
-// Module 10696 (PromoSheet)
+// Module 10732 (PromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -52,12 +52,12 @@ export function PromoSheet(arg0) {
     }) : undefined;
   }, items);
   let obj = { startExpanded: true, contentStyles: tmp2.content, backgroundComponent: memo, children: closure_8(Stack, obj6) };
-  const BottomSheet = gradientColor(7595).BottomSheet;
+  const BottomSheet = gradientColor(7596).BottomSheet;
   let merged = Object.assign(tmp);
-  Stack = gradientColor(5706).Stack;
+  Stack = gradientColor(5707).Stack;
   if (null != graphic) {
     let obj2 = { style: tmp2.graphic };
-    const Graphic = tmp5(10697).Graphic;
+    const Graphic = tmp5(10733).Graphic;
     const merged1 = Object.assign(graphic);
     tmp4Result = tmp4(Graphic, obj2);
   } else {
@@ -68,14 +68,14 @@ export function PromoSheet(arg0) {
     }
   }
   const items1 = [tmp4Result, , ];
-  const Stack2 = tmp5(5706).Stack;
+  const Stack2 = tmp5(5707).Stack;
   const items2 = [, ];
   const obj4 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp2.title, children: title };
-  items2[0] = closure_7(gradientColor(5707).Text, obj4);
+  items2[0] = closure_7(gradientColor(5708).Text, obj4);
   let tmp4Result2 = null;
   if (null != description) {
     const obj5 = { variant: "heading-md/medium", color: "text-subtle", style: tmp2.description, children: description };
-    tmp4Result2 = tmp4(tmp5(5707).Text, obj5);
+    tmp4Result2 = tmp4(tmp5(5708).Text, obj5);
   }
   obj6 = { spacing: 24, children: items1 };
   items2[1] = tmp4Result2;

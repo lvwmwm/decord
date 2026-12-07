@@ -1,11 +1,11 @@
-// Module ID: 6118
-// Function ID: 6119
+// Module ID: 6119
+// Function ID: 6120
 // Name: CheckpointConstants
-// Dependencies: [3558, 6119, 2]
+// Dependencies: [3558, 6120, 2]
 
-// Module 6118 (CheckpointConstants)
+// Module 6119 (CheckpointConstants)
 import _modDef3558 from "module_3558" /* 3558 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6119 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6120 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ list: "gamesByPlayers", label: _modDef3558.b4s18j }, , , ];

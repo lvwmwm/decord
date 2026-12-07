@@ -1,12 +1,12 @@
-// Module ID: 16733
-// Function ID: 16734
+// Module ID: 16782
+// Function ID: 16783
 // Name: showDataPrivacyRateLimitAlert
-// Dependencies: [5614, 1113, 2]
+// Dependencies: [5615, 1113, 2]
 // Exports: showDataPrivacyRateLimitAlert
 
-// Module 16733 (showDataPrivacyRateLimitAlert)
+// Module 16782 (showDataPrivacyRateLimitAlert)
 import intl3 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/privacy_and_safety/native/showDataPrivacyRateLimitAlert.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 19495
-// Function ID: 19496
+// Module ID: 19540
+// Function ID: 19541
 // Name: IncomingRequestRow
-// Dependencies: [19, 5187, 2170, 8951, 1071, 21, 1658, 563, 1113, 5242, 18156, 13513, 10512, 18694, 19496, 2]
+// Dependencies: [19, 5187, 2170, 8952, 1071, 21, 1658, 563, 1113, 5242, 18196, 13557, 10548, 18739, 19541, 2]
 // Exports: ConnectedIncomingGameFriendRequestRow, IncomingFriendRequestRow
 
-// Module 19495 (IncomingRequestRow)
+// Module 19540 (IncomingRequestRow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import UserRowConstants from "UserRowConstants" /* 8951 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13513 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18156 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13557 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18196 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;

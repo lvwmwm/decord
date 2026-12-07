@@ -1,20 +1,20 @@
-// Module ID: 16873
-// Function ID: 16874
+// Module ID: 16922
+// Function ID: 16923
 // Name: QuestHomeSetting
-// Dependencies: [32, 19, 9656, 6051, 21, 5186, 575, 1505, 5101, 7303, 16874, 16900, 2]
+// Dependencies: [32, 19, 9657, 6052, 21, 5186, 575, 1505, 5101, 7304, 16923, 16949, 2]
 // Exports: default
 
-// Module 16873 (QuestHomeSetting)
+// Module 16922 (QuestHomeSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useNavigation from "useNavigation" /* 1505 */;
 import _slicedToArray2 from "_slicedToArray" /* 5101 */;
-import useQuestHomeHeaderDefault from "useQuestHomeHeader" /* 16874 */;
-import QuestHomeDefault from "QuestHome" /* 16900 */;
+import useQuestHomeHeaderDefault from "useQuestHomeHeader" /* 16923 */;
+import QuestHomeDefault from "QuestHome" /* 16949 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9656 */;
-import QuestConstants from "QuestConstants" /* 6051 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9657 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
@@ -39,9 +39,9 @@ export default function QuestHomeSetting() {
   let tmp4;
   let tmp6;
   let tmp7;
-  const f112192 = (item) => closure_1_7(item);
-  const f112193 = (item) => null != item;
-  const f112194 = () => {
+  const f112295 = (item) => closure_1_7(item);
+  const f112296 = (item) => null != item;
+  const f112297 = () => {
     let SUGGESTED = QuestHomeNavigationStore.getField("sort");
     if (null == SUGGESTED) {
       SUGGESTED = constants.SUGGESTED;
@@ -51,15 +51,15 @@ export default function QuestHomeSetting() {
     }
     return SUGGESTED;
   };
-  const f112195 = () => {
+  const f112298 = () => {
     let found;
     const str = QuestHomeNavigationStore.getField("filter");
     if (null == str) {
       found = closure_1_10;
     } else {
       const parts = str.split(",");
-      const mapped = parts.map(f112192);
-      found = mapped.filter(f112193);
+      const mapped = parts.map(f112295);
+      found = mapped.filter(f112296);
       if (found.length <= 0) {
         found = closure_1_10;
       }
@@ -67,12 +67,12 @@ export default function QuestHomeSetting() {
     return found;
   };
   let tmp = closure_9();
-  [tmp3, tmp4] = _slicedToArray(react.useState(f112194), 2);
+  [tmp3, tmp4] = _slicedToArray(react.useState(f112297), 2);
   require = tmp4;
-  const tmp2 = _slicedToArray(react.useState(f112194), 2);
-  [tmp6, tmp7] = _slicedToArray(react.useState(f112195), 2);
+  const tmp2 = _slicedToArray(react.useState(f112297), 2);
+  [tmp6, tmp7] = _slicedToArray(react.useState(f112298), 2);
   importDefault = tmp7;
-  const tmp5 = _slicedToArray(react.useState(f112195), 2);
+  const tmp5 = _slicedToArray(react.useState(f112298), 2);
   const effect = react.useEffect(() => {
     const obj = { equalityFn: _slicedToArray2.shallow, fireImmediately: true };
     return QuestHomeNavigationStore.subscribe((self) => ({ sort: self.sort, filter: self.filter }), (self, self2) => {
@@ -94,8 +94,8 @@ export default function QuestHomeSetting() {
           found = closure_2_10;
         } else {
           const parts = str.split(",");
-          const mapped = parts.map(f112192);
-          found = mapped.filter(f112193);
+          const mapped = parts.map(f112295);
+          found = mapped.filter(f112296);
           if (found.length <= 0) {
             found = closure_2_10;
           }

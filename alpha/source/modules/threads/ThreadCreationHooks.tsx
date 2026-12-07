@@ -1,23 +1,23 @@
-// Module ID: 9909
-// Function ID: 9910
+// Module ID: 9910
+// Function ID: 9911
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9044, 502, 5035, 8211, 6113, 9910, 1112, 1071, 5191, 7716, 8573, 9135, 1113, 9911, 11, 1287, 8234, 9912, 8575, 1407, 6516, 9914, 8210, 5567, 6008, 5614, 572, 5193, 1088, 10714, 14113, 2]
+// Dependencies: [32, 5, 19, 9045, 502, 5035, 8212, 6114, 9911, 1112, 1071, 5191, 7717, 8574, 9136, 1113, 9912, 11, 1287, 8235, 9913, 8576, 1407, 6517, 9915, 8211, 5567, 6009, 5615, 572, 5193, 1088, 10750, 14157, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 9909 (ThreadCreationHooks)
+// Module 9910 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import MessageConstants from "MessageConstants" /* 5191 */;
-import ThreadHooks from "ThreadHooks" /* 7716 */;
-import DraftStore from "DraftStore" /* 8211 */;
-import MessageParserDefault from "MessageParser" /* 8573 */;
-import SlowmodeStore from "SlowmodeStore" /* 9910 */;
+import ThreadHooks from "ThreadHooks" /* 7717 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import MessageParserDefault from "MessageParser" /* 8574 */;
+import SlowmodeStore from "SlowmodeStore" /* 9911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9044 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9045 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ function getDefaultThreadName(stateFromStores, parentMessageId) {
       str3 = "";
     }
     const str4 = unparse(str3, stateFromStores.id, true);
-    const tmp17Result = tmp17(9135);
+    const tmp17Result = tmp17(9136);
     const str6 = tmp17Result(str4.split("\n")[0], true);
     let str7 = str6.replace(/^[ #-]+/, "");
     const items = [];

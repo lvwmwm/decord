@@ -1,10 +1,10 @@
-// Module ID: 8730
-// Function ID: 8731
+// Module ID: 8731
+// Function ID: 8732
 // Name: preloadUserBannerImage
 // Dependencies: [1416, 5011, 2]
 // Exports: default
 
-// Module 8730 (preloadUserBannerImage)
+// Module 8731 (preloadUserBannerImage)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import size from "module_2" /* 2 */;

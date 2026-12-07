@@ -1,10 +1,10 @@
-// Module ID: 16414
-// Function ID: 16415
+// Module ID: 16464
+// Function ID: 16465
 // Name: BadgeSettingsActionCreators
 // Dependencies: [5, 1071, 1287, 1244, 2]
 // Exports: updateBadgeSettings
 
-// Module 16414 (BadgeSettingsActionCreators)
+// Module 16464 (BadgeSettingsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

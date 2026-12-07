@@ -1,20 +1,20 @@
-// Module ID: 17037
-// Function ID: 17038
+// Module ID: 17086
+// Function ID: 17087
 // Name: OrbsArcadePlayButton
-// Dependencies: [19, 17, 9656, 17014, 21, 5186, 1113, 8691, 575, 5707, 5726, 7609, 17038, 504, 17039, 17023, 5616, 17040, 17015, 5721, 17041, 5722, 2]
+// Dependencies: [19, 17, 9657, 17063, 21, 5186, 1113, 8692, 575, 5708, 5727, 7610, 17087, 504, 17088, 17072, 5617, 17089, 17064, 5722, 17090, 5723, 2]
 // Exports: default
 
-// Module 17037 (OrbsArcadePlayButton)
+// Module 17086 (OrbsArcadePlayButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
-import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9656 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17023 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17040 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
+import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9657 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17072 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17089 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17014 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17063 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -109,13 +109,13 @@ export default function OrbsArcadePlayButton(game) {
       const formatToPlainString2 = intl3.formatToPlainString;
       const obj4 = { count: tmp5Result3.getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
       const v18ToNc = tmp5(tmp3[6]).t["18ToNc"];
-      tmp19Result1 = <Button2 grow size={DEFAULT_BUTTON_SIZE} variant="primary" text={formatToPlainString2(v18ToNc, obj4)} disabled onPress="t" />;
+      tmp19Result1 = <Button2 grow size={DEFAULT_BUTTON_SIZE} variant="primary" text={formatToPlainString2(v18ToNc, obj4)} disabled onPress="Array" />;
       tmp5Result3 = game(surface[18]);
     }
     return tmp19Result1;
   }
   if (null != tmp7) {
-    const obj5 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: formatToPlainStringResult, disabled: true, onPress: "t" };
+    const obj5 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: formatToPlainStringResult, disabled: true, onPress: "Array" };
     const Button = tmp5(tmp3[19]).Button;
     const tmp14 = jsx;
     if (null != tmp7.timeUntilNextRound) {

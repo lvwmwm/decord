@@ -1,25 +1,32 @@
-// Module ID: 15408
-// Function ID: 15409
+// Module ID: 15452
+// Function ID: 15453
 // Name: InputHost
-// Dependencies: [5, 3, 15407, 15409, 15410, 5400, 2]
+// Dependencies: [5, 1071, 15453, 3, 15451, 15454, 5400, 15455, 1258, 2]
 
-// Module 15408 (InputHost)
+// Module 15452 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
+import Constants from "Constants" /* 1071 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import RTCConnection from "RTCConnection" /* 5400 */;
-import InputEvent from "InputEvent" /* 15407 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15410 */;
+import InputEvent from "InputEvent" /* 15451 */;
+import PtcAnalytics from "PtcAnalytics" /* 15453 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15455 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
+const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/pass_the_controller/InputHost.tsx");
 class InputHost {
-  constructor(connection, pid, guildId, onGrab, onDrop) {
-    const merged = Object.assign({ holderSessionId: null, holderUserId: null });
+  constructor(connection, pid, _streamKey, onGrab, onDrop) {
+    const merged = Object.assign({ started: null, holdStarted: null, requests: 0, accepted: 0, heldMs: 0, ended: false, endReason: "host_disabled", holderSessionId: null, holderUserId: null });
+    merged[0] = performance.now();
+    const obj2 = PtcAnalytics;
+    merged.analytics = obj2.ptcContext(_streamKey, "host");
     merged.pid = pid;
     merged.connection = connection;
-    merged.guildId = guildId;
+    merged.guildId = merged.analytics.guild_id;
     merged.onGrab = onGrab;
     merged.onDrop = onDrop;
     merged.hook = null;
@@ -57,6 +64,8 @@ class InputHost {
     connection.on(InputEvent.InputEvent.Grab, merged.grabHandler);
     connection.on(InputEvent.InputEvent.Drop, merged.dropHandler);
     connection.setHosting(true);
+    const obj3 = PtcAnalytics;
+    obj3.trackPtcAction(merged.analytics, "host_enabled");
     return merged;
   }
   _connectHook(pid) {
@@ -90,7 +99,7 @@ class InputHost {
               pid = self;
               const _handleHookConnect = self._handleHookConnect;
               c1 = 1;
-              const obj2 = pid(c2[3]);
+              const obj2 = pid(c2[5]);
               c2 = 1;
               const obj5 = {
                 value: obj2.connectToHook(pid, _handleHookConnect.bind(self), () => {
@@ -127,48 +136,97 @@ class InputHost {
     }
   }
   _handleGrab(holderUserId, holderSessionId) {
+    let obj2;
     const self = this;
-    const tmp = null != this.holderSessionId && holderUserId === self.holderUserId;
-    if (tmp) {
+    const obj = { guest_user_id: obj2.castUserId(holderUserId.toString()), ptc_session_id: String(holderSessionId) };
+    const merged = Object.assign(this.analytics);
+    this.requests = this.requests + 1;
+    obj2 = RTCConnection;
+    const obj3 = PtcAnalytics;
+    obj3.trackPtcAction(obj, "grab_requested");
+    const tmp5 = null != this.holderSessionId && holderUserId === self.holderUserId;
+    if (tmp5) {
+      self.endControl("same_guest_regrab");
       const connection = self.connection;
       connection.sendDrop(self.holderSessionId);
       self.holderSessionId = null;
     }
     if (null != self.holderSessionId) {
       if (null != self.guildId) {
-        const obj2 = { guildId: self.guildId, location: "_handleGrab" };
-        const obj = PassTheControllerExperimentDefault;
-        if (obj.getConfig(obj2).allowWrestling) {
+        const obj5 = { guildId: self.guildId, location: "_handleGrab" };
+        const obj4 = PassTheControllerExperimentDefault;
+        if (obj4.getConfig(obj5).allowWrestling) {
+          self.endControl("wrestling_replaced");
           self._handleGamepadPlug(self.holderSessionId, false);
           const connection3 = self.connection;
           connection3.sendDrop(self.holderSessionId);
         }
       }
+      const tmp2Result = PtcAnalytics;
+      tmp2Result.trackPtcAction(obj, "grab_resolved", { outcome: "rejected_busy" });
       const connection2 = self.connection;
       connection2.sendDrop(holderSessionId);
     }
+    self.accepted = self.accepted + 1;
+    self.holdStarted = performance.now();
+    const tmp2Result4 = PtcAnalytics;
+    tmp2Result4.trackPtcAction(obj, "grab_resolved", { outcome: "accepted" });
+    const tmp2Result5 = PtcAnalytics;
+    tmp2Result5.trackPtcAction(obj, "control_started");
     self.holderSessionId = holderSessionId;
     self.holderUserId = holderUserId;
     const connection4 = self.connection;
     connection4.sendGrabAllow(holderSessionId);
     const onGrab = self.onGrab;
-    const obj3 = RTCConnection;
-    onGrab(obj3.castUserId(holderUserId.toString()));
+    const tmp2Result6 = RTCConnection;
+    onGrab(tmp2Result6.castUserId(holderUserId.toString()));
+  }
+  endControl(endReason) {
+    let obj2;
+    let str;
+    const self = this;
+    if (null != this.holdStarted) {
+      const _Math = Math;
+      const _performance = performance;
+      const rounded = Math.round(performance.now() - self.holdStarted);
+      const obj = { ptc_session_id: String(self.holderSessionId), guest_user_id: obj2.castUserId(str.toString()) };
+      const merged = Object.assign(self.analytics);
+      const _String = String;
+      obj2 = RTCConnection;
+      const obj4 = { reason: endReason };
+      str = self.holderUserId;
+      const obj3 = PtcAnalytics;
+      obj3.trackPtcAction(obj, "control_released", obj4);
+      const obj5 = { duration_ms: rounded, end_reason: endReason };
+      const track = AnalyticsUtilsDefault.track;
+      const PASS_THE_CONTROLLER_CONTROL_ENDED = AnalyticEvents.PASS_THE_CONTROLLER_CONTROL_ENDED;
+      AnalyticsUtilsDefault;
+      const merged1 = Object.assign(obj);
+      track(PASS_THE_CONTROLLER_CONTROL_ENDED, obj5);
+      self.heldMs = self.heldMs + rounded;
+      self.holdStarted = null;
+    }
   }
   _handleDrop(arg0) {
     const self = this;
     const logger = this.logger;
     logger.log("Received drop for session " + arg0);
     if (arg0 === this.holderSessionId) {
+      self.endControl("guest_drop");
       self._handleGamepadPlug(self.holderSessionId, false);
       self.holderSessionId = null;
       self.holderUserId = null;
       self.onDrop();
     }
   }
-  takeBackController() {
+  takeBackController(guest_disconnected) {
+    let str = guest_disconnected;
+    if (guest_disconnected === undefined) {
+      str = "host_take_back";
+    }
     const self = this;
     if (null != this.holderSessionId) {
+      self.endControl(str);
       const connection = self.connection;
       connection.sendDrop(self.holderSessionId);
       self._handleGamepadPlug(self.holderSessionId, false);
@@ -262,9 +320,31 @@ class InputHost {
       hook.sendCommand(JSON.stringify(obj));
     }
   }
-  shutdown() {
+  markConnectionLost() {
+    this.endReason = "connection_lost";
+  }
+  shutdown(endReason) {
     const self = this;
-    if (null != this.holderSessionId) {
+    if (endReason === undefined) {
+      endReason = self.endReason;
+    }
+    if (!self.ended) {
+      self.endControl(endReason);
+      const obj2 = { reason: endReason };
+      const obj = PtcAnalytics;
+      obj.trackPtcAction(self.analytics, "host_disabled", obj2);
+      const obj5 = { duration_ms: Math.round(performance.now() - self.started), end_reason: endReason };
+      const track = AnalyticsUtilsDefault.track;
+      const PASS_THE_CONTROLLER_HOST_SESSION_ENDED = AnalyticEvents.PASS_THE_CONTROLLER_HOST_SESSION_ENDED;
+      AnalyticsUtilsDefault;
+      const merged = Object.assign(self.analytics);
+      const _Math = Math;
+      const _performance = performance;
+      ({ requests: obj3.request_count, accepted: obj3.accepted_count, heldMs: obj3.guest_held_ms } = self);
+      track(PASS_THE_CONTROLLER_HOST_SESSION_ENDED, obj5);
+      self.ended = true;
+    }
+    if (null != self.holderSessionId) {
       const connection = self.connection;
       connection.sendDrop(self.holderSessionId);
     }

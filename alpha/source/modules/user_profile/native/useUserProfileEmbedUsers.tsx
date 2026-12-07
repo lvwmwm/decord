@@ -1,19 +1,20 @@
-// Module ID: 11748
-// Function ID: 11749
+// Module ID: 11785
+// Function ID: 11786
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 1233, 5035, 5098, 5128, 1389, 7786, 11749, 504, 1454, 11751, 2]
+// Dependencies: [19, 5187, 1233, 5035, 5098, 5128, 1389, 7787, 11786, 504, 1454, 11788, 2]
 // Exports: default
 
-// Module 11748 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11749 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11751 */;
+// Module 11785 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11786 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11788 */;
 import react_mod from "react" /* 19 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +37,7 @@ export default function useUserProfileEmbedUsers(arg0, arg1, arg2) {
   }, items);
   const useStateFromStores = require("get initialized").useStateFromStores;
   const tmp2 = require("get initialized");
-  const items1 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, GuildMemberStore, ChannelStore, RelationshipStore, memo];
+  const items1 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, GuildMemberStore, ChannelStore, RelationshipStore, UserSettingsProtoStore, memo];
   const items2 = [memo, arg1, arg2];
   return useStateFromStores(items1, () => {
     if (memo.length > 0) {

@@ -1,14 +1,14 @@
-// Module ID: 6752
-// Function ID: 6753
+// Module ID: 6753
+// Function ID: 6754
 // Name: ImageLockIcon
-// Dependencies: [19, 21, 575, 5902, 6732, 2]
+// Dependencies: [19, 21, 575, 5903, 6733, 2]
 // Exports: ImageLockIcon
 
-// Module 6752 (ImageLockIcon)
+// Module 6753 (ImageLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5902 */;
-import AssetRegistry from "AssetRegistry" /* 6732 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 6733 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

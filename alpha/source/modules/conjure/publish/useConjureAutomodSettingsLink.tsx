@@ -1,18 +1,18 @@
-// Module ID: 19111
-// Function ID: 19112
+// Module ID: 19156
+// Function ID: 19157
 // Name: useConjureAutomodSettingsLink
-// Dependencies: [19, 5057, 5118, 5370, 7764, 1071, 21, 504, 5371, 1113, 4338, 9174, 2]
+// Dependencies: [19, 5057, 5118, 5370, 7765, 1071, 21, 504, 5371, 1113, 4338, 9175, 2]
 // Exports: ConjureAutomodSettingsLink, default
 
-// Module 19111 (useConjureAutomodSettingsLink)
+// Module 19156 (useConjureAutomodSettingsLink)
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

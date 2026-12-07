@@ -1,28 +1,28 @@
-// Module ID: 19845
-// Function ID: 19846
+// Module ID: 19895
+// Function ID: 19896
 // Name: VoicePanelController
-// Dependencies: [32, 19, 17, 5187, 5034, 5380, 5091, 8867, 14235, 9869, 502, 5035, 2136, 5118, 5396, 5089, 5392, 7940, 11548, 11546, 1071, 5384, 5394, 11549, 21, 19846, 1658, 9878, 1711, 1088, 504, 19847, 13297, 5898, 1113, 9249, 15672, 19848, 5548, 9894, 19849, 1499, 1633, 19853, 11556, 19854, 11550, 11552, 12, 1271, 1108, 1265, 11576, 12866, 5944, 1258, 11513, 2150, 8906, 9859, 19811, 5247, 19856, 5750, 5772, 5567, 7350, 19857, 19858, 12831, 5107, 19859, 19860, 19865, 19866, 19813, 11558, 11547, 13710, 2]
+// Dependencies: [32, 19, 17, 5187, 5034, 5380, 5091, 8868, 14279, 9870, 502, 5035, 2136, 5118, 5396, 5089, 5392, 7941, 11585, 11583, 1071, 5384, 5394, 11586, 21, 19896, 1658, 9879, 1711, 1088, 504, 19897, 13341, 5899, 1113, 9250, 15728, 19898, 5548, 9895, 19899, 1499, 1633, 19903, 11593, 19904, 11587, 11589, 12, 1271, 1108, 1265, 11613, 12909, 5945, 1258, 11550, 2150, 8907, 9860, 19861, 5247, 19906, 5751, 5773, 5567, 7351, 19907, 19908, 12875, 5107, 19909, 19910, 19915, 19916, 19863, 11595, 11584, 13754, 2]
 // Exports: default
 
-// Module 19845 (VoicePanelController)
+// Module 19895 (VoicePanelController)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
 import CallConstants from "CallConstants" /* 5394 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9894 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11549 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11558 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9895 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11586 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11595 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import ImpersonateStore from "ImpersonateStore" /* 5091 */;
-import AppFreezeStore from "AppFreezeStore" /* 8867 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14235 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9869 */;
+import AppFreezeStore from "AppFreezeStore" /* 8868 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14279 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9870 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -30,9 +30,9 @@ import PermissionStore from "PermissionStore" /* 5118 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import VoicePanelStore from "VoicePanelStore" /* 7940 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11548 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11546 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

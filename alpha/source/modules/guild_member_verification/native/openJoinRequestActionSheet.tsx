@@ -1,12 +1,12 @@
-// Module ID: 18842
-// Function ID: 18843
+// Module ID: 18887
+// Function ID: 18888
 // Name: openJoinRequestActionSheet
-// Dependencies: [5616, 18843, 2124, 2]
+// Dependencies: [5617, 18888, 2124, 2]
 // Exports: default
 
-// Module 18842 (openJoinRequestActionSheet)
+// Module 18887 (openJoinRequestActionSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/openJoinRequestActionSheet.tsx");
@@ -15,6 +15,6 @@ export default function openJoinRequestActionSheet(joinRequest) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj = { joinRequest };
-  const tmp2 = asyncRequire(18843, dependencyMap.paths);
+  const tmp2 = asyncRequire(18888, dependencyMap.paths);
   openLazy(tmp2, "joinRequestActionSheet" + joinRequest.joinRequestId, obj);
 };

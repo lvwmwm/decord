@@ -1,13 +1,13 @@
-// Module ID: 18524
-// Function ID: 18525
+// Module ID: 18566
+// Function ID: 18567
 // Name: moveGuildNode
-// Dependencies: [6042, 5576, 6579, 2]
+// Dependencies: [6043, 5576, 6580, 2]
 // Exports: default, persistGuildsBarOrder
 
-// Module 18524 (moveGuildNode)
+// Module 18566 (moveGuildNode)
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5576 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/moveGuildNode.tsx");

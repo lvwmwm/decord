@@ -1,11 +1,11 @@
-// Module ID: 14644
-// Function ID: 14645
+// Module ID: 14688
+// Function ID: 14689
 // Name: useMediaLoading
-// Dependencies: [32, 19, 7288, 2]
+// Dependencies: [32, 19, 7289, 2]
 // Exports: default
 
-// Module 14644 (useMediaLoading)
-import reactDefault from "react" /* 7288 */;
+// Module 14688 (useMediaLoading)
+import reactDefault from "react" /* 7289 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

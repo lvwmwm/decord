@@ -1,14 +1,14 @@
-// Module ID: 13033
-// Function ID: 13034
+// Module ID: 13076
+// Function ID: 13077
 // Name: AppLauncherUserListActionSheet
-// Dependencies: [19, 1504, 21, 5186, 5616, 8243, 1188, 13016, 1113, 13014, 13034, 12009, 13015, 6799, 2]
+// Dependencies: [19, 1504, 21, 5186, 5617, 8244, 1188, 13059, 1113, 13057, 13077, 12046, 13058, 6800, 2]
 // Exports: default
 
-// Module 13033 (AppLauncherUserListActionSheet)
+// Module 13076 (AppLauncherUserListActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import TableRow from "TableRow" /* 6799 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import TableRow from "TableRow" /* 6800 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ function EmptyStateWithSnowflakeQuery(onPressRow) {
   const query = onPressRow.query;
   const items = [query];
   closure_6();
-  return jsx(onPressRow(13015).AppLauncherList, {
+  return jsx(onPressRow(13058).AppLauncherList, {
     contentContainerStyle: closure_6().emptyState,
     data: items,
     renderItem(label) {

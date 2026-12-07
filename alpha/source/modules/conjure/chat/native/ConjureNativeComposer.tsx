@@ -1,44 +1,44 @@
-// Module ID: 19240
-// Function ID: 19241
+// Module ID: 19285
+// Function ID: 19286
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5187, 7808, 19049, 11352, 21, 575, 5186, 1113, 4338, 5698, 11351, 8036, 19241, 15048, 19242, 1381, 12856, 12301, 19047, 18921, 19085, 19243, 18892, 18923, 504, 19210, 10891, 13403, 10531, 10892, 12294, 11491, 5616, 18951, 13074, 19116, 16898, 5914, 13081, 9988, 9998, 13088, 5247, 19244, 5707, 2]
+// Dependencies: [5, 32, 19, 17, 5187, 7809, 19094, 11389, 21, 575, 5186, 1113, 4338, 5699, 11388, 8037, 19286, 15092, 19287, 1381, 12899, 12337, 19092, 18966, 19130, 19288, 18937, 18968, 504, 19255, 10928, 13447, 10567, 10929, 12330, 11528, 5617, 18996, 13117, 19161, 16947, 5915, 13124, 9991, 10001, 13131, 5247, 19289, 5708, 2]
 // Exports: default
 
-// Module 19240 (ConjureNativeComposer)
+// Module 19285 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import useToken from "useToken" /* 5698 */;
-import SendMessageIcon from "SendMessageIcon" /* 5914 */;
-import PlusLargeIcon from "PlusLargeIcon" /* 9998 */;
-import MusicIcon from "MusicIcon" /* 10531 */;
-import ImageCarousel from "ImageCarousel" /* 11351 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11352 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11491 */;
-import FileUpIcon from "FileUpIcon" /* 12294 */;
-import ChatInputParser from "ChatInputParser" /* 12301 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12856 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13074 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13081 */;
-import ImagesIcon from "ImagesIcon" /* 13403 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16898 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18921 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18951 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19047 */;
-import conjureMentions from "conjureMentions" /* 19085 */;
-import StopIcon from "StopIcon" /* 19116 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19210 */;
-import conjureComposerPills from "conjureComposerPills" /* 19241 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19242 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import useToken from "useToken" /* 5699 */;
+import SendMessageIcon from "SendMessageIcon" /* 5915 */;
+import PlusLargeIcon from "PlusLargeIcon" /* 10001 */;
+import MusicIcon from "MusicIcon" /* 10567 */;
+import ImageCarousel from "ImageCarousel" /* 11388 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11389 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11528 */;
+import FileUpIcon from "FileUpIcon" /* 12330 */;
+import ChatInputParser from "ChatInputParser" /* 12337 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12899 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13117 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13124 */;
+import ImagesIcon from "ImagesIcon" /* 13447 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16947 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18966 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18996 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19092 */;
+import conjureMentions from "conjureMentions" /* 19130 */;
+import StopIcon from "StopIcon" /* 19161 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19255 */;
+import conjureComposerPills from "conjureComposerPills" /* 19286 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19049 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7809 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19094 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ function ConjureNativeDraftTile(draft) {
     if ("error" === draft.status) {
       const obj19 = { style: tmp.draftOverlay, children: authStore2(WarningIcon, obj20) };
       obj20 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-      WarningIcon = tmp2(8036).WarningIcon;
+      WarningIcon = tmp2(8037).WarningIcon;
       tmp7Result = tmp7(metroImportAll, obj19);
     }
   }
@@ -953,14 +953,7 @@ export default function ConjureNativeComposer(projectId) {
   const items24 = [blurRequest];
   const items25 = [projectId];
   const tmp5Result15 = tmp5(onSend[28]);
-  stateFromStores1 = tmp5Result15.useStateFromStores(items24, () => {
-    const modelSettings = ConjureModelSettingsStore.getModelSettings(projectId);
-    let tierSettings;
-    if (modelSettings != null) {
-      tierSettings = modelSettings.tierSettings;
-    }
-    return null != tierSettings;
-  }, items25);
+  stateFromStores1 = tmp5Result15.useStateFromStores(items24, () => null != ConjureModelSettingsStore.getModelSettings(projectId), items25);
   const items26 = [projectId];
   callback13 = obj.useCallback(() => {
     let obj2;

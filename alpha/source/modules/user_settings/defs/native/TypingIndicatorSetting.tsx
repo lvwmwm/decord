@@ -1,22 +1,21 @@
-// Module ID: 17351
-// Function ID: 17352
+// Module ID: 17400
+// Function ID: 17401
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 17352, 16595, 5019, 16594, 5016, 11739, 1113, 4340, 17353, 12833, 17355, 2]
+// Dependencies: [19, 1071, 21, 17401, 16644, 5019, 16643, 5016, 11776, 1113, 4340, 17402, 17404, 2]
 
-// Module 17351 (TypingIndicatorSetting)
+// Module 17400 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12833 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16594 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17352 */;
-import ChatDotsIcon from "ChatDotsIcon" /* 17353 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16643 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17401 */;
+import ChatDotsIcon from "ChatDotsIcon" /* 17402 */;
 import react from "react" /* 19 */;
-import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16595 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16644 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,16 +23,15 @@ let dependencyMap;
 
 const UserSettingsSections = Constants.UserSettingsSections;
 const jsx = Fragment.jsx;
-const TypingIndicatorSetting = "TypingIndicatorSetting";
 let DismissibleBadgeUtils = DismissibleBadgeUtils_mod;
-let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE, function useCanShowLaunchBadge() {
+let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE, function useCanShowLaunchBadge() {
   const obj = CustomTypingIndicatorNewPresetsExperiment;
-  return !obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
+  return !obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
 });
 DismissibleBadgeUtils = DismissibleBadgeUtils_mod;
-let closure_7 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE, function useCanShowNewPresetsBadge() {
+let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE, function useCanShowNewPresetsBadge() {
   const obj = CustomTypingIndicatorNewPresetsExperiment;
-  return obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
+  return obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
 });
 let obj = {
   useTitle() {
@@ -44,7 +42,7 @@ let obj = {
   IconComponent: ChatDotsIcon.ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
-    const enabled = obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
+    const enabled = obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     DismissiblePremiumNewBadgeDefault;
     const DismissibleContent = dismissible_content.DismissibleContent;
     return <tmp2 dismissibleContent={enabled ? DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE : DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE} newPremiumStyle />;
@@ -52,11 +50,11 @@ let obj = {
   usePreNavigationAction() {
     let closure_2;
     let enabled;
-    let obj = enabled(17352);
-    enabled = obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
-    const tmp = closure_6();
+    let obj = enabled(17401);
+    enabled = obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    const tmp = closure_5();
     let closure_1 = tmp;
-    const tmp2 = closure_7();
+    const tmp2 = closure_6();
     dependencyMap = tmp2;
     const items = [enabled, tmp, tmp2];
     return react.useCallback(() => {
@@ -69,10 +67,6 @@ let obj = {
       }
       return true;
     }, items);
-  },
-  usePredicate() {
-    const obj = CustomTypingIndicatorExperiment;
-    return "settings" === obj.useCustomTypingIndicatorConfig(TypingIndicatorSetting).entryPoint;
   },
   screen: {
     route: UserSettingsSections.TYPING_INDICATOR,

@@ -1,10 +1,10 @@
-// Module ID: 13137
-// Function ID: 13138
+// Module ID: 13180
+// Function ID: 13181
 // Name: useCanManageGuildDirectoryEntry
 // Dependencies: [5035, 5057, 5118, 1071, 504, 2]
 // Exports: default, useCanCreateOrAddGuildInDirectory
 
-// Module 13137 (useCanManageGuildDirectoryEntry)
+// Module 13180 (useCanManageGuildDirectoryEntry)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;

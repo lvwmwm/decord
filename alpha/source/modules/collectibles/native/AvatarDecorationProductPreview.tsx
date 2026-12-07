@@ -1,16 +1,16 @@
-// Module ID: 14690
-// Function ID: 14691
+// Module ID: 14734
+// Function ID: 14735
 // Name: AvatarDecorationProductPreview
-// Dependencies: [19, 17, 21, 5186, 8657, 8650, 1113, 1188, 2]
+// Dependencies: [19, 17, 21, 5186, 8658, 8651, 1113, 1188, 2]
 // Exports: default
 
-// Module 14690 (AvatarDecorationProductPreview)
+// Module 14734 (AvatarDecorationProductPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import useShopProductItems from "useShopProductItems" /* 8650 */;
-import useCurrentUser from "useCurrentUser" /* 8657 */;
+import useShopProductItems from "useShopProductItems" /* 8651 */;
+import useCurrentUser from "useCurrentUser" /* 8658 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

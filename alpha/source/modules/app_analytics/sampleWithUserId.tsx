@@ -1,10 +1,10 @@
-// Module ID: 15130
-// Function ID: 15131
+// Module ID: 15174
+// Function ID: 15175
 // Name: sampleWithUserId
 // Dependencies: [1253, 2]
 // Exports: sampleWithUserId
 
-// Module 15130 (sampleWithUserId)
+// Module 15174 (sampleWithUserId)
 import _modDef1253 from "module_1253" /* 1253 */;
 import size from "module_2" /* 2 */;
 

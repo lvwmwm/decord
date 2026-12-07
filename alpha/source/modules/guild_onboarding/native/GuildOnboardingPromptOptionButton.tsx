@@ -1,21 +1,21 @@
-// Module ID: 7571
-// Function ID: 7572
+// Module ID: 7572
+// Function ID: 7573
 // Name: GuildOnboardingPromptOptionButton
-// Dependencies: [32, 19, 17, 5187, 6063, 1392, 21, 1658, 5186, 575, 504, 5733, 5718, 7572, 5195, 1113, 5698, 5248, 6808, 7575, 1416, 5707, 7578, 1188, 2]
+// Dependencies: [32, 19, 17, 5187, 6064, 1392, 21, 1658, 5186, 575, 504, 5734, 5719, 7573, 5195, 1113, 5699, 5248, 6809, 7576, 1416, 5708, 7579, 1188, 2]
 // Exports: default
 
-// Module 7571 (GuildOnboardingPromptOptionButton)
+// Module 7572 (GuildOnboardingPromptOptionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -152,11 +152,11 @@ export default function PromptOptionButton(option) {
   let tmp7 = option(1658);
   let items2 = [closure_13, selected, , , , , ];
   const useAnimatedStyle = tmp7.useAnimatedStyle;
-  items2[2] = option(5733).withTiming;
+  items2[2] = option(5734).withTiming;
   items2[3] = option(1658).Easing;
   items2[4] = stateFromStores1;
   items2[5] = option(1658).withSequence;
-  items2[6] = option(5718).withSpring;
+  items2[6] = option(5719).withSpring;
   let c0;
   let c1;
   let c2;
@@ -193,7 +193,7 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx1.__workletHash = 7034596428204;
   GuildOnboardingPromptOptionButtonTsx1.__initData = tmp8;
   const animatedStyle = useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx1);
-  const tmp17 = selected(7572)(guildId);
+  const tmp17 = selected(7573)(guildId);
   react = tmp17;
   num = 0;
   if (null != tmp17) {
@@ -250,7 +250,7 @@ export default function PromptOptionButton(option) {
   const useAnimatedStyle2 = tmp3(1658).useAnimatedStyle;
   tmp3(1658);
   items7[2] = tmp3(1658).withDelay;
-  items7[3] = tmp3(5733).withTiming;
+  items7[3] = tmp3(5734).withTiming;
   items7[4] = tmp3(1658).Easing;
   items7[5] = stateFromStores1;
   c0 = undefined;
@@ -365,18 +365,18 @@ export default function PromptOptionButton(option) {
       title = tmp.title;
     }
   }, items9);
-  const tmp3Result12 = tmp3(5698);
+  const tmp3Result12 = tmp3(5699);
   const token = tmp3Result12.useToken(tmp16(575).colors.BORDER_SUBTLE);
-  const tmp3Result13 = tmp3(5698);
+  const tmp3Result13 = tmp3(5699);
   const token1 = tmp3Result13.useToken(tmp16(575).colors.BACKGROUND_BRAND);
-  const tmp3Result14 = tmp3(5698);
+  const tmp3Result14 = tmp3(5699);
   const token2 = tmp3Result14.useToken(tmp16(575).colors.BORDER_STRONG);
-  const tmp3Result15 = tmp3(5698);
+  const tmp3Result15 = tmp3(5699);
   const token3 = tmp3Result15.useToken(tmp16(575).colors.BACKGROUND_BASE_LOWEST);
   const items10 = [closure_15, , , ];
   const useDerivedValue = tmp3(1658).useDerivedValue;
   tmp3(1658);
-  items10[1] = tmp3(5733).withTiming;
+  items10[1] = tmp3(5734).withTiming;
   items10[2] = selected;
   items10[3] = closure_11;
   c0 = undefined;
@@ -401,7 +401,7 @@ export default function PromptOptionButton(option) {
   const items12 = [closure_16, , , ];
   const useDerivedValue2 = tmp3(1658).useDerivedValue;
   tmp3(1658);
-  items12[1] = tmp3(5733).withTiming;
+  items12[1] = tmp3(5734).withTiming;
   items12[2] = tmp37;
   items12[3] = closure_11;
   c0 = undefined;
@@ -527,7 +527,7 @@ export default function PromptOptionButton(option) {
     children: items19
   };
   let id1;
-  const PressableOpacity = tmp3(6808).PressableOpacity;
+  const PressableOpacity = tmp3(6809).PressableOpacity;
   if (option != null) {
     const emoji4 = option.emoji;
     if (emoji4 != null) {
@@ -550,7 +550,7 @@ export default function PromptOptionButton(option) {
     obj6 = { textEmojiStyle: null, fastImageStyle: null, src: emojiURL, name: str };
     ({ optionTextEmoji: obj13.textEmojiStyle, optionImageEmoji: obj13.fastImageStyle } = tmp2);
     emojiURL = undefined;
-    tmp16Result = selected(7575);
+    tmp16Result = selected(7576);
     const tmp80 = num;
     if (null != stateFromStores) {
       const obj7 = { id: null, animated: null, size };
@@ -574,12 +574,12 @@ export default function PromptOptionButton(option) {
   const obj8 = { style: tmp2.optionText, children: items20 };
   items20 = [, ];
   const obj9 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: option.title };
-  items20[0] = ref(tmp3(5707).Text, obj9);
+  items20[0] = ref(tmp3(5708).Text, obj9);
   let tmp85Result = null != option.description && option.description.length > 0;
   const tmp84 = num;
   if (tmp85Result) {
     const obj10 = { variant: "body-xs/medium", color: "text-default", children: option.description };
-    tmp85Result = tmp85(tmp3(5707).Text, obj10);
+    tmp85Result = tmp85(tmp3(5708).Text, obj10);
   }
   items20[1] = tmp85Result;
   items19[1] = sharedValue(tmp84, obj8);
@@ -590,7 +590,7 @@ export default function PromptOptionButton(option) {
     items22 = [tmp2.roleCount, animatedStyle2];
     const View2 = tmp16(1658).View;
     obj12 = { variant: "body-xs/semibold", color: "text-overlay-light", children: intl.format(tmp3(1113).t.EgKsZA, obj14) };
-    Text = tmp3(5707).Text;
+    Text = tmp3(5708).Text;
     intl = tmp3(1113).intl;
     obj14 = { memberCount: num };
     tmp85Result2 = tmp85(View2, obj11);
@@ -600,7 +600,7 @@ export default function PromptOptionButton(option) {
   items23 = [tmp2.checkIcon, animatedStyle];
   const View3 = tmp16(1658).View;
   obj17 = { size: "xs", color: selected(575).colors.WHITE };
-  CheckmarkSmallIcon = tmp3(7578).CheckmarkSmallIcon;
+  CheckmarkSmallIcon = tmp3(7579).CheckmarkSmallIcon;
   items21[2] = ref(View3, obj16);
   if (canBeNew) {
     canBeNew = !selected;

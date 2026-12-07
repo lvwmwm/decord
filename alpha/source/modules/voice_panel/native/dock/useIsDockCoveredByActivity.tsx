@@ -1,14 +1,14 @@
-// Module ID: 19855
-// Function ID: 19856
+// Module ID: 19905
+// Function ID: 19906
 // Name: useIsDockCoveredByActivity
-// Dependencies: [5381, 5384, 5382, 19809, 504, 2]
+// Dependencies: [5381, 5384, 5382, 19859, 504, 2]
 // Exports: default
 
-// Module 19855 (useIsDockCoveredByActivity)
+// Module 19905 (useIsDockCoveredByActivity)
 import get_initialized from "get initialized" /* 504 */;
 import FramesConstants from "FramesConstants" /* 5382 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import ActivityPanelUtils from "ActivityPanelUtils" /* 19809 */;
+import ActivityPanelUtils from "ActivityPanelUtils" /* 19859 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import size from "module_2" /* 2 */;
 

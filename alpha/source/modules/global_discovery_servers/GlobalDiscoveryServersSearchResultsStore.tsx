@@ -1,13 +1,13 @@
-// Module ID: 15507
-// Function ID: 15508
+// Module ID: 15552
+// Function ID: 15553
 // Name: GlobalDiscoveryServersSearchResultsStore
-// Dependencies: [9176, 5860, 504, 572, 2]
+// Dependencies: [9177, 5861, 504, 572, 2]
 
-// Module 15507 (GlobalDiscoveryServersSearchResultsStore)
+// Module 15552 (GlobalDiscoveryServersSearchResultsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5860 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9176 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5861 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9177 */;
 import size from "module_2" /* 2 */;
 
 let set;

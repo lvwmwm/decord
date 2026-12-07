@@ -1,10 +1,10 @@
-// Module ID: 13767
-// Function ID: 13768
+// Module ID: 13811
+// Function ID: 13812
 // Name: conjureSharingFlags
 // Dependencies: [5371, 2]
 // Exports: conjureSharingFlags
 
-// Module 13767 (conjureSharingFlags)
+// Module 13811 (conjureSharingFlags)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
 

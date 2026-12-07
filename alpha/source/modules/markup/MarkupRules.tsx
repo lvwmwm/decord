@@ -1,28 +1,28 @@
-// Module ID: 6671
-// Function ID: 6672
+// Module ID: 6672
+// Function ID: 6673
 // Name: MarkupRules
-// Dependencies: [32, 717, 5035, 5092, 5057, 1389, 1071, 6672, 6673, 6674, 1113, 6676, 5095, 5802, 5242, 6677, 2073, 6678, 6679, 6682, 5132, 6684, 6692, 6693, 6694, 6695, 6670, 6696, 12, 6792, 2]
+// Dependencies: [32, 717, 5035, 5092, 5057, 1389, 1071, 6673, 6674, 6675, 1113, 6677, 5095, 5803, 5242, 6678, 2073, 6679, 6680, 6683, 5132, 6685, 6693, 6694, 6695, 6696, 6671, 6697, 12, 6793, 2]
 // Exports: hydrateCommandMention
 
-// Module 6671 (MarkupRules)
+// Module 6672 (MarkupRules)
 import intl2 from "intl" /* 1113 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6673 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6674 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6676 */;
-import StaticRouteRendering from "StaticRouteRendering" /* 6677 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6678 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6679 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6682 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6684 */;
-import TimestampUtils from "TimestampUtils" /* 6692 */;
-import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6693 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6694 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6695 */;
-import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6696 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6792 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6674 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6675 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6677 */;
+import StaticRouteRendering from "StaticRouteRendering" /* 6678 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6679 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6680 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6683 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6685 */;
+import TimestampUtils from "TimestampUtils" /* 6693 */;
+import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6694 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6695 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6696 */;
+import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6697 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6793 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -31,7 +31,7 @@ import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import module_2073_mod from "module_2073" /* 2073 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6670 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6671 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -146,7 +146,7 @@ const parse6 = function parse(arg0, arg1, returnMentionIds) {
     const items = [];
     const arr = _toArray(arg0[1].split(" "));
     HermesBuiltin.arraySpread(items, arr.slice(1), 0);
-    const mapped = items.map(f91373);
+    const mapped = items.map(f91464);
     const _HermesInternal = HermesInternal;
     obj2 = { type: "commandMention", channelId: returnMentionIds.channelId, commandId: arg0[2], commandName: arg0[1], commandKey: "" + arg0[2] + mapped.join(""), content: items1 };
     const _HermesInternal2 = HermesInternal;
@@ -246,7 +246,7 @@ const parse14 = function parse(arg0, arg1, guildId) {
   const tmp = _slicedToArray(arg0, 3);
   return hydrateStaticRouteLink(tmp[1], tmp[2], guildId);
 };
-const f91373 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
+const f91464 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
 function parseLink(arg0) {
   let items;
   let obj3;
@@ -779,7 +779,7 @@ export function hydrateCommandMention(name, commandId, channelId) {
   let items1;
   const items = [..._toArray(name.split(" ")).slice(1)];
   _toArray(name.split(" "));
-  const mapped = items.map(f91373);
+  const mapped = items.map(f91464);
   const obj = { type: "commandMention", channelId: channelId.channelId, commandId, commandName: name, commandKey: "" + commandId + mapped.join(""), content: items1 };
   items1 = [{ type: "text", content: "" + name }];
   ({ type: "text", content: "" + name });

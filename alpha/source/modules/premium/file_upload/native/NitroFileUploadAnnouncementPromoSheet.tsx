@@ -1,10 +1,10 @@
-// Module ID: 19713
-// Function ID: 19714
+// Module ID: 19758
+// Function ID: 19759
 // Name: NitroFileUploadAnnouncementPromoSheet
-// Dependencies: [19, 17, 5032, 21, 5186, 575, 5716, 10696, 19714, 1113, 2978, 5721, 2]
+// Dependencies: [19, 17, 5032, 21, 5186, 575, 5717, 10732, 19759, 1113, 2978, 5722, 2]
 // Exports: default
 
-// Module 19713 (NitroFileUploadAnnouncementPromoSheet)
+// Module 19758 (NitroFileUploadAnnouncementPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

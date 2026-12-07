@@ -1,14 +1,14 @@
-// Module ID: 13409
-// Function ID: 13410
+// Module ID: 13453
+// Function ID: 13454
 // Name: useAvailableBoostCountForPowerup
-// Dependencies: [19, 5057, 8455, 8456, 504, 8451, 1257, 2]
+// Dependencies: [19, 5057, 8456, 8457, 504, 8452, 1257, 2]
 // Exports: default
 
-// Module 13409 (useAvailableBoostCountForPowerup)
+// Module 13453 (useAvailableBoostCountForPowerup)
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8456 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

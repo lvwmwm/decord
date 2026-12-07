@@ -1,15 +1,15 @@
-// Module ID: 11978
-// Function ID: 11979
+// Module ID: 12015
+// Function ID: 12016
 // Name: DoubleTapEmojiEditNudge
-// Dependencies: [5, 19, 17, 5187, 1500, 1071, 1392, 21, 5186, 575, 5011, 8410, 1502, 504, 1416, 11415, 1258, 11418, 5707, 1113, 7575, 6808, 2]
+// Dependencies: [5, 19, 17, 5187, 1500, 1071, 1392, 21, 5186, 575, 5011, 8411, 1502, 504, 1416, 11452, 1258, 11455, 5708, 1113, 7576, 6809, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 11978 (DoubleTapEmojiEditNudge)
+// Module 12015 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8410 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8411 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -135,12 +135,12 @@ function DoubleTapEmojiEditNudgeInner(location) {
     let result = openEmojiPickerActionSheet(obj, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: intl.string(_location(1113).t["1EUr/W"]) };
-  const Text = _location(5707).Text;
+  const Text = _location(5708).Text;
   intl = _location(1113).intl;
   items3 = [closure_11(Text, obj4), , ];
   let obj5 = { style: tmp5.doubleTapEmojiContainer, fastImageStyle: tmp5.doubleTapCustomEmoji, textEmojiStyle: tmp5.doubleTapTextEmoji, src: memo, name: str };
   str = "";
-  const tmp11 = emoji(7575);
+  const tmp11 = emoji(7576);
   const tmp8 = closure_12;
   const tmp9 = View;
   if (null == emoji.id) {
@@ -148,9 +148,9 @@ function DoubleTapEmojiEditNudgeInner(location) {
   }
   items3[1] = closure_11(tmp11, obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: closure_11(Text2, obj7) };
-  const PressableOpacity = tmp(6808).PressableOpacity;
+  const PressableOpacity = tmp(6809).PressableOpacity;
   obj7 = { color: "text-brand", variant: "body-sm/normal", children: intl2.string(tmp(1113).t.bt75uw) };
-  Text2 = tmp(5707).Text;
+  Text2 = tmp(5708).Text;
   intl2 = tmp(1113).intl;
   items3[2] = closure_11(PressableOpacity, obj6);
   return tmp8(tmp9, obj3);

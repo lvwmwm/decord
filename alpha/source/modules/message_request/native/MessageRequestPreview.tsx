@@ -1,9 +1,9 @@
-// Module ID: 19624
-// Function ID: 19625
+// Module ID: 19669
+// Function ID: 19670
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5128, 1071, 21, 5186, 5791, 575, 13472, 504, 1258, 1113, 8517, 6500, 1188, 2]
+// Dependencies: [19, 17, 5128, 1071, 21, 5186, 5792, 575, 13516, 504, 1258, 1113, 8518, 6501, 1188, 2]
 
-// Module 19624 (MessageRequestPreview)
+// Module 19669 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles_mod from "createStyles" /* 5186 */;
-import TextStyles_mod from "TextStyles" /* 5791 */;
+import TextStyles_mod from "TextStyles" /* 5792 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(13472);
+  let obj = channel(13516);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
@@ -91,7 +91,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
       }
       if (null != content) {
         if ("" !== message.content) {
-          const content1 = message(8517)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
+          const content1 = message(8518)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
           const _Array = Array;
           if (!Array.isArray(content1)) {
             flag = true;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
         }
       }
       if (null != message) {
-        const tmp2Result = channel(6500);
+        const tmp2Result = channel(6501);
         if (tmp2Result.getMessageStickers(message).length > 0) {
           const intl5 = tmp2(1113).intl;
           let stringResult1 = intl5.string(tmp2(1113).t["zuI+by"]);

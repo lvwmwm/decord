@@ -1,19 +1,19 @@
-// Module ID: 9321
-// Function ID: 9322
+// Module ID: 9322
+// Function ID: 9323
 // Name: GuildBadgeImageSource
-// Dependencies: [9316, 6655, 6656, 9322, 9323, 9324, 9325, 5193, 9315, 2]
+// Dependencies: [9317, 6656, 6657, 9323, 9324, 9325, 9326, 5193, 9316, 2]
 // Exports: getGuildBadgeImageSource, resolveImageSource
 
-// Module 9321 (GuildBadgeImageSource)
+// Module 9322 (GuildBadgeImageSource)
 import shared from "shared" /* 5193 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6655 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 6656 */;
-import GuildTraits from "GuildTraits" /* 9315 */;
-import BadgeCategory from "BadgeCategory" /* 9316 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9322 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9323 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9324 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9325 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6656 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 6657 */;
+import GuildTraits from "GuildTraits" /* 9316 */;
+import BadgeCategory from "BadgeCategory" /* 9317 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9323 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 9324 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 9325 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 9326 */;
 import size from "module_2" /* 2 */;
 
 const badgeVariants = {};

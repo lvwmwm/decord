@@ -1,13 +1,13 @@
-// Module ID: 19818
-// Function ID: 19819
+// Module ID: 19868
+// Function ID: 19869
 // Name: getActivityContainerPIPStylesSpec
-// Dependencies: [5384, 2150, 12925, 2]
+// Dependencies: [5384, 2150, 12968, 2]
 // Exports: default
 
-// Module 19818 (getActivityContainerPIPStylesSpec)
+// Module 19868 (getActivityContainerPIPStylesSpec)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12968 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

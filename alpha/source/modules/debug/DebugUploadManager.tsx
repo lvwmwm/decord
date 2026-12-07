@@ -1,10 +1,10 @@
-// Module ID: 10882
-// Function ID: 10883
+// Module ID: 10918
+// Function ID: 10919
 // Name: DebugUploadManager
-// Dependencies: [5, 5035, 3, 17, 5860, 5593, 10883, 7, 10884, 10886, 1367, 9756, 10887, 10888, 10889, 10890, 2]
+// Dependencies: [5, 5035, 3, 17, 5861, 5594, 10919, 7, 10920, 10922, 1367, 9757, 10923, 10924, 10925, 10926, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 10882 (DebugUploadManager)
+// Module 10918 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;

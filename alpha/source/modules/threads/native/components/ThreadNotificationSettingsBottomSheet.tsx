@@ -1,13 +1,13 @@
-// Module ID: 11461
-// Function ID: 11462
+// Module ID: 11498
+// Function ID: 11499
 // Name: ThreadNotificationSettingsBottomSheet
-// Dependencies: [1112, 21, 10800, 7650, 7594, 1113, 6888, 8208, 6891, 2]
+// Dependencies: [1112, 21, 10836, 7651, 7595, 1113, 6889, 8209, 6892, 2]
 // Exports: default
 
-// Module 11461 (ThreadNotificationSettingsBottomSheet)
+// Module 11498 (ThreadNotificationSettingsBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8208 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8209 */;
 import size from "module_2" /* 2 */;
 
 let setting;
@@ -21,11 +21,11 @@ export default function ThreadNotificationsBottomSheet(channel) {
   let intl;
   let intl2;
   channel = channel.channel;
-  let obj = channel(10800);
+  let obj = channel(10836);
   const threadNotificationSetting = obj.useThreadNotificationSetting(channel);
-  const ActionSheet = channel(7650).ActionSheet;
+  const ActionSheet = channel(7651).ActionSheet;
   ({ title: intl.string(channel(1113).t.h850Ss) });
-  const BottomSheetTitleHeader = channel(7594).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = channel(7595).BottomSheetTitleHeader;
   intl = channel(1113).intl;
   ({
     hasIcons: false,
@@ -42,7 +42,7 @@ export default function ThreadNotificationsBottomSheet(channel) {
       return jsx(channel(dependencyMap[8]).TableRadioRow, { value: setting, label }, "" + setting);
     })
   });
-  const TableRadioGroup = channel(6888).TableRadioGroup;
+  const TableRadioGroup = channel(6889).TableRadioGroup;
   intl2 = channel(1113).intl;
   arr = closure_3();
   return <ActionSheet header={null}>{null}</ActionSheet>;

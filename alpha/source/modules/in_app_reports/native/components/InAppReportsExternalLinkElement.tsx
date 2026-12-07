@@ -1,17 +1,17 @@
-// Module ID: 14977
-// Function ID: 14978
+// Module ID: 15021
+// Function ID: 15022
 // Name: InAppReportsExternalLinkElement
-// Dependencies: [17, 21, 5186, 575, 5707, 1113, 8263, 14978, 5895, 2]
+// Dependencies: [17, 21, 5186, 575, 5708, 1113, 8264, 15022, 5896, 2]
 // Exports: default
 
-// Module 14977 (InAppReportsExternalLinkElement)
+// Module 15021 (InAppReportsExternalLinkElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8263 */;
-import LinkExternalMediumIcon2 from "LinkExternalMediumIcon" /* 14978 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8264 */;
+import LinkExternalMediumIcon2 from "LinkExternalMediumIcon" /* 15022 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ function ExternalLinkItem(data) {
     const tmp8 = require;
     if (tmp3Result) {
       const obj4 = { style: tmp.linkDescription, variant: "body-xs/medium", color: "text-subtle", children: link_description };
-      tmp3Result = tmp3(tmp8(5707).Text, obj4);
+      tmp3Result = tmp3(tmp8(5708).Text, obj4);
     }
     tmp3Result2 = tmp3(tmp6, obj);
   }

@@ -1,13 +1,13 @@
-// Module ID: 17807
-// Function ID: 17808
+// Module ID: 17856
+// Function ID: 17857
 // Name: UserSettingsDesignSystemAlertModal
-// Dependencies: [5, 19, 17, 21, 5633, 5629, 5186, 5721, 2]
+// Dependencies: [5, 19, 17, 21, 5634, 5630, 5186, 5722, 2]
 // Exports: default
 
-// Module 17807 (UserSettingsDesignSystemAlertModal)
+// Module 17856 (UserSettingsDesignSystemAlertModal)
 import Fragment from "Fragment" /* 21 */;
-import useAlertStore from "useAlertStore" /* 5629 */;
-import AlertModal2 from "AlertModal" /* 5633 */;
+import useAlertStore from "useAlertStore" /* 5630 */;
+import AlertModal2 from "AlertModal" /* 5634 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

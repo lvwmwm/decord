@@ -1,12 +1,12 @@
-// Module ID: 16422
-// Function ID: 16423
+// Module ID: 16472
+// Function ID: 16473
 // Name: useNotificationsTabBadge
-// Dependencies: [19, 9018, 504, 9019, 2]
+// Dependencies: [19, 9019, 504, 9020, 2]
 // Exports: default
 
-// Module 16422 (useNotificationsTabBadge)
+// Module 16472 (useNotificationsTabBadge)
 import react from "react" /* 19 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9018 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9019 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/notifications/useNotificationsTabBadge.tsx");

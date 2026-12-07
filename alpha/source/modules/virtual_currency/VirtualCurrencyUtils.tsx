@@ -1,16 +1,16 @@
-// Module ID: 9766
-// Function ID: 9767
+// Module ID: 9767
+// Function ID: 9768
 // Name: VirtualCurrencyUtils
-// Dependencies: [1071, 1073, 5032, 1391, 7695, 5218, 5019, 2]
+// Dependencies: [1071, 1073, 5032, 1391, 7696, 5218, 5019, 2]
 // Exports: dismissOrbsOnboardingExperience, get1PShopApplicationIdForSKU
 
-// Module 9766 (VirtualCurrencyUtils)
+// Module 9767 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7695 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7696 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
 import size from "module_2" /* 2 */;
 

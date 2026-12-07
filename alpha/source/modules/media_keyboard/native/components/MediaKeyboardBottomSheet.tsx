@@ -1,17 +1,17 @@
-// Module ID: 19026
-// Function ID: 19027
+// Module ID: 19071
+// Function ID: 19072
 // Name: MediaKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 1629, 1071, 21, 1630, 1381, 5186, 575, 1113, 12921, 5247, 5358, 6938, 1658, 5618, 5619, 1258, 5690, 5700, 1711, 5716, 1633, 5687, 5772, 2]
+// Dependencies: [32, 19, 17, 1629, 1071, 21, 1630, 1381, 5186, 575, 1113, 12964, 5247, 5358, 6939, 1658, 5619, 5620, 1258, 5691, 5701, 1711, 5717, 1633, 5688, 5773, 2]
 
-// Module 19026 (MediaKeyboardBottomSheet)
+// Module 19071 (MediaKeyboardBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import ChatInputUtils from "ChatInputUtils" /* 5772 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
@@ -92,7 +92,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   let tmp2 = onClose;
   const tmp3 = dependencyMap;
   let tmp = closure_13();
-  let tmp4 = onClose(12921)({ forceMaxHeight: false });
+  let tmp4 = onClose(12964)({ forceMaxHeight: false });
   let tmp6 = transitionState === bottomSheetRef(5247).TransitionStates.YEETED;
   _slicedToArray = tmp6;
   let obj = isScreenReaderEnabled;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
       obj2.track(AnalyticEvents.MEDIA_PICKER_ACTION_SHEET_ENGAGED, obj3);
     }
   }, items);
-  let obj2 = bottomSheetRef(5690);
+  let obj2 = bottomSheetRef(5691);
   isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   [tmp14, tmp15] = obj.useState(false);
   _slicedToArray(obj.useState(false), 2);
@@ -227,7 +227,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   MediaKeyboardBottomSheetTsx4.__workletHash = 10381616509048;
   MediaKeyboardBottomSheetTsx4.__initData = tmp29;
   const animatedReaction2 = useAnimatedReaction2(MediaKeyboardBottomSheetTsx3, MediaKeyboardBottomSheetTsx4);
-  tmp2(5716)(() => () => {
+  tmp2(5717)(() => () => {
     if (null != ref.current) {
       const _clearTimeout = clearTimeout;
       clearTimeout(tmp.current);
@@ -262,9 +262,9 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   let obj3 = { gradient: tmp7, children: items11 };
   tmp2(1633)();
   const ThemeContextProvider = tmp5(5247).ThemeContextProvider;
-  const obj4 = { style: { marginLeft: left, marginRight: right }, BodyComponent: tmp2(1658).View, ref: bottomSheetRef, animationConfigs, animatedIndex, animatedPosition, enableContentPanningGesture: tmp39, enableHandlePanningGesture: !(isScreenReaderEnabled || tmp6), handleComponent, backgroundComponent: callback, backgroundStyle: tmp.background, backdropComponent: callback1, onAnimate: callback2, handleHeight, onClose, children: closure_9(bottomSheetRef(5687).AccessibilityViewAnimated, obj5) };
+  const obj4 = { style: { marginLeft: left, marginRight: right }, BodyComponent: tmp2(1658).View, ref: bottomSheetRef, animationConfigs, animatedIndex, animatedPosition, enableContentPanningGesture: tmp39, enableHandlePanningGesture: !(isScreenReaderEnabled || tmp6), handleComponent, backgroundComponent: callback, backgroundStyle: tmp.background, backdropComponent: callback1, onAnimate: callback2, handleHeight, onClose, children: closure_9(bottomSheetRef(5688).AccessibilityViewAnimated, obj5) };
   tmp39 = !tmp12;
-  const tmp2Result = tmp2(6938);
+  const tmp2Result = tmp2(6939);
   const tmp36 = closure_10;
   if (tmp39) {
     tmp39 = !closure_11;

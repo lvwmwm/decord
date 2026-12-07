@@ -1,9 +1,9 @@
-// Module ID: 15487
-// Function ID: 15488
+// Module ID: 15532
+// Function ID: 15533
 // Name: CreatorMonetizationStore
 // Dependencies: [504, 572, 2]
 
-// Module 15487 (CreatorMonetizationStore)
+// Module 15532 (CreatorMonetizationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

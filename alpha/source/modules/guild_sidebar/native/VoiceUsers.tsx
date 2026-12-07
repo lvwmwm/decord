@@ -1,18 +1,18 @@
-// Module ID: 18234
-// Function ID: 18235
+// Module ID: 18274
+// Function ID: 18275
 // Name: VoiceUsers
-// Dependencies: [19, 17, 5098, 21, 5186, 575, 10835, 9029, 9242, 504, 18235, 5745, 1113, 13400, 5707, 18239, 12332, 18240, 2]
+// Dependencies: [19, 17, 5098, 21, 5186, 575, 10871, 9030, 9242, 504, 18275, 5746, 1113, 13444, 5708, 18279, 12368, 18280, 2]
 // Exports: default, getAudienceItemHeight
 
-// Module 18234 (VoiceUsers)
+// Module 18274 (VoiceUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
-import ChannelListLayout from "ChannelListLayout" /* 10835 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13400 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9030 */;
+import ChannelListLayout from "ChannelListLayout" /* 10871 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13444 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import Fragment from "Fragment" /* 21 */;
@@ -82,7 +82,7 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   const collapsed = voiceState.collapsed;
   const voiceState2 = voiceState.voiceState;
   const isFirst = voiceState.isFirst;
-  const tmp3 = closure_11(channel(9029)());
+  const tmp3 = closure_11(channel(9030)());
   const withLocalSelfMuteDeaf = user(9242).withLocalSelfMuteDeaf;
   user(9242);
   let obj = user(9242);
@@ -106,7 +106,7 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   }
   const obj3 = { style: userCollapsedOverlap, children: closure_6(tmpResult, obj6, user.id) };
   obj6 = { user, member, mute: null, deaf: null, selfVideo: null, selfMute: null, selfDeaf: null, suppress: null, collapsed, sessionId: result.sessionId, channel, isGuest };
-  tmpResult = tmp(18235);
+  tmpResult = tmp(18275);
   if (member == null) {
     member = storeMember;
   }

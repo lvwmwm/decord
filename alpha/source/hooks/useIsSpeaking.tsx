@@ -1,13 +1,13 @@
-// Module ID: 7739
-// Function ID: 7740
+// Module ID: 7740
+// Function ID: 7741
 // Name: useIsSpeaking
-// Dependencies: [5395, 5089, 6026, 5392, 504, 2]
+// Dependencies: [5395, 5089, 6027, 5392, 504, 2]
 // Exports: default, getIsSpeaking
 
-// Module 7739 (useIsSpeaking)
+// Module 7740 (useIsSpeaking)
 import SoundboardStore from "SoundboardStore" /* 5395 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 

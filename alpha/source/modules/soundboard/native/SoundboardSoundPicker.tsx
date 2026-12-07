@@ -1,28 +1,28 @@
-// Module ID: 18633
-// Function ID: 18634
+// Module ID: 18678
+// Function ID: 18679
 // Name: SoundboardSoundPicker
-// Dependencies: [32, 19, 17, 18634, 5396, 1389, 6687, 18635, 1071, 21, 5186, 575, 1658, 563, 18636, 18629, 6689, 18628, 15061, 7295, 7609, 7636, 5714, 1266, 18640, 5618, 5619, 1381, 10971, 7595, 5779, 5707, 1113, 7363, 18649, 18650, 2]
+// Dependencies: [32, 19, 17, 18679, 5396, 1389, 6688, 18680, 1071, 21, 5186, 575, 1658, 563, 18681, 18671, 6690, 18670, 15105, 7296, 7610, 7637, 5715, 1266, 18685, 5619, 5620, 1381, 11008, 7596, 5780, 5708, 1113, 7364, 18694, 18695, 2]
 
-// Module 18633 (SoundboardSoundPicker)
+// Module 18678 (SoundboardSoundPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import SoundboardConstants from "SoundboardConstants" /* 6687 */;
-import SoundboardTypes from "SoundboardTypes" /* 6689 */;
-import searchSounds from "searchSounds" /* 15061 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18635 */;
-import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 18640 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import SoundboardConstants from "SoundboardConstants" /* 6688 */;
+import SoundboardTypes from "SoundboardTypes" /* 6690 */;
+import searchSounds from "searchSounds" /* 15105 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18680 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 18685 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 18634 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 18679 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-let set;
+let map;
 
 let closure_12;
 let map1;
@@ -71,54 +71,65 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   SoundboardPickerType = undefined;
   let ref2;
   let callback1;
-  let tmp = closure_14();
+  const tmp = closure_14();
   let obj = availableSounds;
-  let tmp2 = categories;
+  const tmp2 = categories;
   let tmp3 = categories(availableSounds.useState(0), 2);
   [tmp4, tmp5] = tmp3;
   const ref = availableSounds.useRef(null);
   let tmp7 = channel;
-  const tmp8 = stateFromStores;
+  let tmp8 = stateFromStores;
   const obj2 = channel(stateFromStores[12]);
   const sharedValue = obj2.useSharedValue(0);
   const items = [ref1];
   const obj3 = channel(stateFromStores[13]);
   stateFromStores = obj3.useStateFromStores(items, () => ref1.getCurrentUser());
   const items1 = [sum1];
+  let tmp12 = ref;
   const obj4 = channel(stateFromStores[13]);
   const stateFromStores1 = obj4.useStateFromStores(items1, () => sum1.getMediaSessionId());
-  const tmp13 = ref(stateFromStores[14])(channel, { filterOutEmptyCurrentGuild: true });
+  let tmp13 = ref(stateFromStores[14])(channel, { filterOutEmptyCurrentGuild: true });
   categories = tmp13.categories;
   availableSounds = tmp13.availableSounds;
-  const tmp14 = ref(stateFromStores[15])();
+  let tmp14 = ref(stateFromStores[15])();
   const isNewSound = tmp14.isNewSound;
   const items2 = [categories, isNewSound];
   const markGuildSeen = tmp14.markGuildSeen;
   const memo = availableSounds.useMemo(() => {
     let categoryInfo;
     let items;
-    set = new Set();
-    for (const item10013 of categories) {
-      ({ categoryInfo, items } = item10013);
-      let tmp = categoryInfo;
-      let someResult = categoryInfo.type === SoundboardTypes.SoundboardSoundGridSectionType.GUILD;
-      if (someResult) {
-        someResult = items.some((type) => {
-          const tmp = type.type === channel(stateFromStores[16]).SoundboardSoundItemType.SOUND && isNewSound(type.sound);
-          return tmp;
-        });
-      }
-      if (someResult) {
-        let addResult = set.add(tmp.guild.id);
+    map = new Map();
+    const iter = categories[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      ({ categoryInfo, items } = nextResult);
+      let tmp3 = categoryInfo;
+      if (categoryInfo.type === SoundboardTypes.SoundboardSoundGridSectionType.GUILD) {
+        let num = 0;
+        for (const item10029 of items) {
+          let tmp7 = item10029;
+          let tmp10 = item10029.type === SoundboardTypes.SoundboardSoundItemType.SOUND;
+          if (tmp10) {
+            tmp10 = isNewSound(tmp7.sound);
+          }
+          if (tmp10) {
+            num = num + 1;
+          }
+          continue;
+        }
+        if (num > 0) {
+          let result = map.set(tmp3.guild.id, num);
+        }
       }
       continue;
     }
-    return set;
+    return map;
   }, items2);
+  let tmp16 = memo.size > 0;
   const SoundboardNewSoundsBadgeMobileExperiment = channel(stateFromStores[17]).SoundboardNewSoundsBadgeMobileExperiment;
-  const tmp17 = SoundboardNewSoundsBadgeMobileExperiment.useConfig({ location: "SoundboardSoundPicker" }, { autoTrackExposure: memo.size > 0 }).enabled && memo.size > 0;
+  const tmp17 = SoundboardNewSoundsBadgeMobileExperiment.useConfig({ location: "SoundboardSoundPicker" }, { autoTrackExposure: tmp16 }).enabled && tmp16;
   let closure_6 = tmp17;
-  const tmp18 = c7((searchQuery) => searchQuery.searchQuery);
+  let tmp18 = c7((searchQuery) => searchQuery.searchQuery);
   const useState = obj.useState;
   const tmp7Result = tmp7(tmp8[18]);
   [tmp20, c7] = tmp2(useState(tmp7Result.searchSounds(tmp18, availableSounds, stateFromStores, channel)), 2);
@@ -127,8 +138,8 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   const searchCategories = tmp7Result6.useSearchCategories(categories, tmp20, tmp18);
   const sum = ref2 + tmp12(tmp8[19])({ isKeyboardAwareOnAndroid: false }).insets.bottom;
   sum1 = sum + tmp12(tmp8[11]).space.PX_16;
-  const tmp12Result = ref(tmp8[20]);
-  if (analyticsSource === ref(tmp8[21]).VOICE_PANEL_DOCK) {
+  const tmp12Result = tmp12(tmp8[20]);
+  if (analyticsSource === tmp12(tmp8[21]).VOICE_PANEL_DOCK) {
     const items3 = [tmp12(tmp8[21]).VOICE_PANEL_DOCK];
     items4 = items3;
   } else {
@@ -143,7 +154,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   }, items5);
   const obj5 = { type: tmp7(tmp8[23]).ImpressionTypes.HALFSHEET, name: tmp7(tmp8[23]).ImpressionNames.SOUNDBOARD_POPOUT, properties: obj6 };
   obj6 = { source: analyticsSource, guild_id: channel.guild_id, media_session_id: stateFromStores1, type: SoundboardPickerType.FULL_PICKER };
-  const tmp12Result3 = ref(tmp8[22]);
+  const tmp12Result3 = tmp12(tmp8[22]);
   tmp12Result3(obj5);
   const tmp7Result7 = tmp7(tmp8[12]);
   const sharedValue1 = tmp7Result7.useSharedValue(-1);
@@ -168,7 +179,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
           tmp10 = isNewSound;
         }
         const result = scrollToSoundboardCategory(current, tmp2, tmp, tmp8, tmp10);
-        const tmp5Result = tmp5(5618);
+        const tmp5Result = tmp5(5619);
         const result1 = tmp5Result.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
       }
     });
@@ -223,13 +234,13 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   SearchBar = tmp7(tmp8[33]).SearchBar;
   intl2 = tmp7(tmp8[32]).intl;
   items10[1] = callback1(isNewSound, obj12);
-  const obj14 = { style: tmp.body, children: callback1(tmp7(tmp8[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, guildIdsWithNewSounds: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: markGuildSeen }) };
+  const obj14 = { style: tmp.body, children: callback1(tmp7(tmp8[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: markGuildSeen }) };
   items10[2] = callback1(isNewSound, obj14);
-  items10[3] = callback1(ref(tmp8[34]), { shouldShow: sharedValue2 });
+  items10[3] = callback1(tmp12(tmp8[34]), { shouldShow: sharedValue2 });
   items11 = [closure_13(isNewSound, obj10), ];
-  const obj15 = { guildId: channel.guild_id, categories, categoryIndex: tmp4, guildIdsWithNewSounds: tmp41, onPressCategory: callback2 };
+  const obj15 = { guildId: channel.guild_id, categories, categoryIndex: tmp4, newSoundCountsByGuildId: tmp41, onPressCategory: callback2 };
   tmp41 = undefined;
-  const tmp12Result4 = ref(tmp8[35]);
+  const tmp12Result4 = tmp12(tmp8[35]);
   const tmp39 = callback1;
   if (tmp17) {
     tmp41 = memo;

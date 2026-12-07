@@ -1,10 +1,10 @@
-// Module ID: 16258
-// Function ID: 16259
+// Module ID: 16315
+// Function ID: 16316
 // Name: getFrameChannelId
 // Dependencies: [5035, 1071, 5389, 2]
 // Exports: default
 
-// Module 16258 (getFrameChannelId)
+// Module 16315 (getFrameChannelId)
 import Constants from "Constants" /* 1071 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

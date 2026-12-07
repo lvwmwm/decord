@@ -1,14 +1,14 @@
-// Module ID: 18412
-// Function ID: 18413
+// Module ID: 18454
+// Function ID: 18455
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5037, 21, 5186, 575, 504, 6602, 5222, 8817, 18413, 1113, 2682, 5721, 2]
+// Dependencies: [5, 32, 19, 17, 5037, 21, 5186, 575, 504, 6603, 5222, 8818, 18455, 1113, 2682, 5722, 2]
 // Exports: default
 
-// Module 18412 (InterestGuildJoinButton)
+// Module 18454 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import reactDefault from "react" /* 8817 */;
+import reactDefault from "react" /* 8818 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -141,7 +141,7 @@ export default function InterestGuildJoinButton(guildId) {
   const items = [closure_7];
   const items1 = [guildId];
   let stateFromStores = obj.useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
-  let obj2 = guildId(6602);
+  let obj2 = guildId(6603);
   const currentUserGuildJoinRequest = obj2.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
@@ -177,7 +177,7 @@ export default function InterestGuildJoinButton(guildId) {
   }
   let str = "sm";
   const obj6 = { style: button, children: obj(Button, obj7) };
-  Button = tmp2(5721).Button;
+  Button = tmp2(5722).Button;
   if (fullWidth) {
     str = "lg";
   }

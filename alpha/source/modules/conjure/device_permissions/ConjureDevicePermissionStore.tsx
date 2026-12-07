@@ -1,9 +1,9 @@
-// Module ID: 10735
-// Function ID: 10736
+// Module ID: 10771
+// Function ID: 10772
 // Name: ConjureDevicePermissionStore
 // Dependencies: [502, 504, 572, 2]
 
-// Module 10735 (ConjureDevicePermissionStore)
+// Module 10771 (ConjureDevicePermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

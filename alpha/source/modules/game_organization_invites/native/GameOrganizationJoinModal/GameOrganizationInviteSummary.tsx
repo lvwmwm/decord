@@ -1,16 +1,16 @@
-// Module ID: 12204
-// Function ID: 12205
+// Module ID: 12240
+// Function ID: 12241
 // Name: GameOrganizationInviteSummary
-// Dependencies: [19, 21, 5186, 5706, 575, 12052, 5707, 1113, 2678, 6756, 2]
+// Dependencies: [19, 21, 5186, 5707, 575, 12089, 5708, 1113, 2678, 6757, 2]
 // Exports: default
 
-// Module 12204 (GameOrganizationInviteSummary)
+// Module 12240 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2678 from "module_2678" /* 2678 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12052 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12089 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -59,7 +59,7 @@ export default function GameOrganizationInviteSummary(invite) {
   const obj4 = { variant: "body-md/medium", color: "text-subtle", children: formatToPlainString(prop, { displayNoun: str }) };
   items1[0] = _false(Text, obj4);
   const obj5 = { variant: "heading-xl/semibold", color: "text-subtle", style: tmp.text, children: format(gptW7Y, obj6) };
-  const Heading = tmp3(5707).Heading;
+  const Heading = tmp3(5708).Heading;
   const intl2 = tmp3(1113).intl;
   format = intl2.format;
   gptW7Y = tmp5(2678).gptW7Y;
@@ -79,12 +79,12 @@ export default function GameOrganizationInviteSummary(invite) {
   let tmp2Result = null != memberCount && null != maxMembers;
   if (tmp2Result) {
     const obj7 = { spacing: nativeDefault.space.PX_4, direction: "horizontal", align: "center", justify: "center", children: items2 };
-    const Stack3 = tmp3(5706).Stack;
+    const Stack3 = tmp3(5707).Stack;
     const obj8 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const GroupIcon = tmp3(6756).GroupIcon;
+    const GroupIcon = tmp3(6757).GroupIcon;
     items2 = [_false(GroupIcon, obj8), ];
     const obj9 = { variant: "heading-sm/medium", color: "text-subtle", children: intl3.formatToPlainString(_modDef2678.VuENGl, obj10) };
-    const Text2 = tmp3(5707).Text;
+    const Text2 = tmp3(5708).Text;
     intl3 = tmp3(1113).intl;
     obj10 = { count: memberCount, max: maxMembers };
     items2[1] = _false(Text2, obj9);

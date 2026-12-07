@@ -1,9 +1,9 @@
-// Module ID: 11944
-// Function ID: 11945
+// Module ID: 11981
+// Function ID: 11982
 // Name: SendMessageOptionsStore
 // Dependencies: [5191, 504, 572, 2]
 
-// Module 11944 (SendMessageOptionsStore)
+// Module 11981 (SendMessageOptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageConstants from "MessageConstants" /* 5191 */;

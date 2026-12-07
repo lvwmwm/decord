@@ -1,22 +1,22 @@
-// Module ID: 19284
-// Function ID: 19285
+// Module ID: 19329
+// Function ID: 19330
 // Name: ConjurePerfTraceModal
-// Dependencies: [19, 17, 7800, 21, 5186, 575, 19285, 7661, 12798, 5707, 8036, 19286, 19289, 1633, 19293, 7819, 5721, 504, 6827, 5754, 12007, 2]
+// Dependencies: [19, 17, 7801, 21, 5186, 575, 19330, 7662, 12842, 5708, 8037, 19331, 19334, 1633, 19338, 7820, 5722, 504, 6828, 5755, 12044, 2]
 // Exports: default
 
-// Module 19284 (ConjurePerfTraceModal)
+// Module 19329 (ConjurePerfTraceModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7661 */;
-import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19285 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19286 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19289 */;
-import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19293 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7662 */;
+import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19330 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19331 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19334 */;
+import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19338 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7800 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7801 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -76,12 +76,12 @@ function WaterfallRow(node) {
   const detail = tmp;
   let tmp2 = node;
   let tmp3 = dependencyMap;
-  let obj = node(19285);
+  let obj = node(19330);
   const perfCategoryColors = obj.usePerfCategoryColors();
   if (collapsed) {
-    ChevronSmallDownIcon = tmp2(7661).ChevronSmallRightIcon;
+    ChevronSmallDownIcon = tmp2(7662).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(12798).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(12842).ChevronSmallDownIcon;
   }
   if (node.failed) {
     running = tmp.failed;
@@ -144,35 +144,35 @@ function WaterfallRow(node) {
   let tmp14Result = null;
   if (node.descendants > 0) {
     const obj9 = { variant: "body-xs/normal", color: "text-muted", children: node.descendants };
-    tmp14Result = tmp14(tmp2(5707).Text, obj9);
+    tmp14Result = tmp14(tmp2(5708).Text, obj9);
   }
   items2[1] = tmp14Result;
   const obj10 = { style: items3 };
   items3 = [tmp.swatch, perfCategoryColors[node.colorSlot]];
   items2[2] = tmp14(closure_6, obj10);
   const obj11 = { variant: "body-xs/semibold", color: "text-strong", children: node.service };
-  items2[3] = tmp14(tmp2(5707).Text, obj11);
+  items2[3] = tmp14(tmp2(5708).Text, obj11);
   const obj12 = { variant: "body-xs/normal", color: "text-default", style: tmp.operation, lineClamp: 1, children: node.operation };
-  items2[4] = tmp14(tmp2(5707).Text, obj12);
+  items2[4] = tmp14(tmp2(5708).Text, obj12);
   let tmp14Result4 = null;
   if (node.count > 1) {
     const obj13 = { style: tmp.badge, children: tmp14(Text, obj14) };
     const _HermesInternal = HermesInternal;
     obj14 = { variant: "footnote/semibold", color: "text-default", children: "\u00D7" + node.count };
-    Text = tmp2(5707).Text;
+    Text = tmp2(5708).Text;
     tmp14Result4 = tmp14(tmp10, obj13);
   }
   items2[5] = tmp14Result4;
   let tmp14Result5 = null;
   if (node.failed) {
     const obj15 = { size: "xs", color: selected(575).colors.STATUS_DANGER };
-    const WarningIcon = tmp2(8036).WarningIcon;
+    const WarningIcon = tmp2(8037).WarningIcon;
     tmp14Result5 = tmp14(WarningIcon, obj15);
   }
   items2[6] = tmp14Result5;
   const obj16 = { variant: "body-xs/normal", color: "text-muted", children: tmp2Result.perfNodeDuration(node) };
-  const Text2 = tmp2(5707).Text;
-  tmp2Result = tmp2(19286);
+  const Text2 = tmp2(5708).Text;
+  tmp2Result = tmp2(19331);
   items2[7] = tmp14(Text2, obj16);
   items4 = [tmp6(closure_6, obj4), , ];
   const obj17 = { style: tmp.track, children: tmp14(closure_6, obj18) };
@@ -232,7 +232,7 @@ function WaterfallRow(node) {
     items6 = [tmp.detail, ];
     items6[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-    const tmp2Result2 = tmp2(19286);
+    const tmp2Result2 = tmp2(19331);
     perfNodeSectionsResult = tmp2Result2.perfNodeSections(node);
     tmp14Result6 = tmp14(tmp10, obj20);
   }
@@ -338,14 +338,14 @@ function Waterfall(trace) {
   if (null != trace.started_by) {
     const _HermesInternal = HermesInternal;
     const obj9 = { variant: "body-sm/normal", color: "text-muted", children: "Started by " + trace.started_by.trace_name };
-    const Text3 = tmp4(5707).Text;
+    const Text3 = tmp4(5708).Text;
     tmp8Result = tmp8(Text3, obj9);
   }
   items1[2] = tmp8Result;
   let tmp8Result2 = null;
   if (0 !== trace.dropped) {
     const obj10 = { variant: "body-sm/normal", color: "text-feedback-warning", children: "" + tmp4Result.formatSpanCount(trace.dropped) + " not recorded" };
-    const Text4 = tmp4(5707).Text;
+    const Text4 = tmp4(5708).Text;
     const _HermesInternal2 = HermesInternal;
     tmp4Result = require("ConjurePerfTraceFormat");
     tmp8Result2 = tmp8(Text4, obj10);
@@ -392,7 +392,7 @@ function PerfTraceScreen(projectId) {
   const stateFromStores = obj.useStateFromStores(items, () => ConjureDebugStore.getTimingTrace(projectId, traceId), items1);
   const tmp = projectId;
   if (null == stateFromStores) {
-    tmp6 = closure_8(tmp(5707).Text, { variant: "body-sm/normal", color: "text-muted", children: "This trace is no longer available." });
+    tmp6 = closure_8(tmp(5708).Text, { variant: "body-sm/normal", color: "text-muted", children: "This trace is no longer available." });
   } else {
     const obj2 = { trace: stateFromStores };
     tmp6 = closure_8(Waterfall, obj2);

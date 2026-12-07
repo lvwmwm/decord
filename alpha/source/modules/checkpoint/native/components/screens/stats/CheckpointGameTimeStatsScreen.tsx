@@ -1,27 +1,27 @@
-// Module ID: 12766
-// Function ID: 12767
+// Module ID: 12810
+// Function ID: 12811
 // Name: CheckpointGameTimeStatsScreen
-// Dependencies: [17, 12482, 6118, 21, 5186, 575, 12725, 504, 6489, 1113, 3558, 12715, 12719, 12767, 12768, 9201, 12717, 12745, 12747, 12746, 12748, 2]
+// Dependencies: [17, 12526, 6119, 21, 5186, 575, 12769, 504, 6490, 1113, 3558, 12759, 12763, 12811, 12812, 9202, 12761, 12789, 12791, 12790, 12792, 2]
 // Exports: default
 
-// Module 12766 (CheckpointGameTimeStatsScreen)
+// Module 12810 (CheckpointGameTimeStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3558 from "module_3558" /* 3558 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6489 */;
-import CalendarIcon from "CalendarIcon" /* 9201 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12715 */;
-import CheckpointTextDefault from "CheckpointText" /* 12717 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12719 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12725 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12746 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12747 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12748 */;
-import _modDef12767 from "module_12767" /* 12767 */;
-import _modDef12768 from "module_12768" /* 12768 */;
-import CheckpointStore from "CheckpointStore" /* 12482 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6490 */;
+import CalendarIcon from "CalendarIcon" /* 9202 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12759 */;
+import CheckpointTextDefault from "CheckpointText" /* 12761 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12763 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12769 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12790 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12791 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12792 */;
+import _modDef12811 from "module_12811" /* 12811 */;
+import _modDef12812 from "module_12812" /* 12812 */;
+import CheckpointStore from "CheckpointStore" /* 12526 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -124,7 +124,7 @@ export default function CheckpointGameTimeStatsScreen() {
   const obj4 = { centered: tmp4, children: metroImportDefault(View, obj5) };
   obj5 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: items3 };
   const obj6 = { style: tmp4 ? tmp.wideImageContainer : tmp.imageContainer, children: metroRequire(tmp2Result6, obj7) };
-  obj7 = { animatedUri: _modDef12767, staticUri: _modDef12768, style: items2 };
+  obj7 = { animatedUri: _modDef12811, staticUri: _modDef12812, style: items2 };
   const tmp2Result5 = CheckpointScreenDefault;
   items2 = [tmp.image, tmp4 && tmp.wideImage];
   tmp2Result6 = CheckpointApngPlayerDefault;
@@ -140,7 +140,7 @@ export default function CheckpointGameTimeStatsScreen() {
   items5 = [metroImportDefault(View, obj9), , ];
   if (roundResult <= 0 && null != stateFromStores1) {
     const obj12 = { value: stateFromStores1 };
-    tmp15Result = tmp15(tmp2(12745), obj12);
+    tmp15Result = tmp15(tmp2(12789), obj12);
   } else {
     const obj13 = { accessible: true, accessibilityLabel: tmp5Result2.formatCheckpointStatAccessibilityLabel("gameDays", roundResult), style: tmp.number, children: metroRequire(CheckpointCountUpStatNumberDefault, obj14) };
     obj14 = { end: roundResult };

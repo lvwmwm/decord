@@ -1,9 +1,9 @@
-// Module ID: 16369
-// Function ID: 16370
+// Module ID: 16426
+// Function ID: 16427
 // Name: AnimatedKeyboardProviderController
 // Dependencies: [19, 21, 1658, 1647, 2]
 
-// Module 16369 (AnimatedKeyboardProviderController)
+// Module 16426 (AnimatedKeyboardProviderController)
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

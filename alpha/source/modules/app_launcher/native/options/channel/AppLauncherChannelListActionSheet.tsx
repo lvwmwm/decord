@@ -1,18 +1,18 @@
-// Module ID: 13039
-// Function ID: 13040
+// Module ID: 13082
+// Function ID: 13083
 // Name: AppLauncherChannelListActionSheet
-// Dependencies: [32, 19, 5057, 21, 5186, 575, 6747, 6697, 13027, 6049, 5616, 13014, 13015, 5803, 6799, 5707, 2]
+// Dependencies: [32, 19, 5057, 21, 5186, 575, 6748, 6698, 13070, 6050, 5617, 13057, 13058, 5804, 6800, 5708, 2]
 // Exports: default
 
-// Module 13039 (AppLauncherChannelListActionSheet)
+// Module 13082 (AppLauncherChannelListActionSheet)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6049 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import TextIcon3 from "TextIcon" /* 6747 */;
-import TableRow2 from "TableRow" /* 6799 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13027 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import TextIcon3 from "TextIcon" /* 6748 */;
+import TableRow2 from "TableRow" /* 6800 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13070 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -43,7 +43,7 @@ class ChannelIcon {
       const tmp2Result = utils_ChannelUtils;
       let TextIcon2 = tmp2Result.getChannelIconComponentWithGuild(channel, guild);
       if (TextIcon2 == null) {
-        TextIcon2 = tmp2(6747).TextIcon;
+        TextIcon2 = tmp2(6748).TextIcon;
       }
       TextIcon = TextIcon2;
     }

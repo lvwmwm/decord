@@ -1,13 +1,13 @@
-// Module ID: 16869
-// Function ID: 16870
+// Module ID: 16918
+// Function ID: 16919
 // Name: PremiumPlanSelectSettingScreen
-// Dependencies: [19, 21, 7306, 14060, 2]
+// Dependencies: [19, 21, 7307, 14104, 2]
 // Exports: default
 
-// Module 16869 (PremiumPlanSelectSettingScreen)
+// Module 16918 (PremiumPlanSelectSettingScreen)
 import Fragment from "Fragment" /* 21 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7306 */;
-import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14060 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7307 */;
+import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14104 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

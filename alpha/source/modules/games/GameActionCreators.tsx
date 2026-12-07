@@ -1,10 +1,10 @@
-// Module ID: 9303
-// Function ID: 9304
+// Module ID: 9304
+// Function ID: 9305
 // Name: GameActionCreators
 // Dependencies: [5, 2145, 1071, 1287, 572, 5030, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9303 (GameActionCreators)
+// Module 9304 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

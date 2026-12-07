@@ -1,9 +1,9 @@
-// Module ID: 15477
-// Function ID: 15478
+// Module ID: 15522
+// Function ID: 15523
 // Name: LayoutRecord
 // Dependencies: [1409, 2]
 
-// Module 15477 (LayoutRecord)
+// Module 15522 (LayoutRecord)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

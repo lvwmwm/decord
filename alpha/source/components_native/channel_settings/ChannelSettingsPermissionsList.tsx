@@ -1,9 +1,9 @@
-// Module ID: 19575
-// Function ID: 19576
+// Module ID: 19620
+// Function ID: 19621
 // Name: ChannelSettingsPermissionsList
-// Dependencies: [32, 19, 17, 5035, 5098, 5092, 1389, 1071, 21, 5186, 575, 504, 6576, 1505, 1633, 7362, 7952, 5123, 6799, 10966, 2122, 10611, 7363, 1113, 7368, 1188, 11431, 2]
+// Dependencies: [32, 19, 17, 5035, 5098, 5092, 1389, 1071, 21, 5186, 575, 504, 6577, 1505, 1633, 7363, 7953, 5123, 6800, 11003, 2122, 10647, 7364, 1113, 7369, 1188, 11468, 2]
 
-// Module 19575 (ChannelSettingsPermissionsList)
+// Module 19620 (ChannelSettingsPermissionsList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Server from "Server" /* 2122 */;
@@ -215,7 +215,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsList(channelId)
         start: 0 === arg1
       };
       const TableRow = channelId(stateFromStores[18]).TableRow;
-      obj5 = { name: null, color: null, colors: null };
+      obj5 = { name: null, color: null, colors: null, guildId };
       ({ name: obj3.name, colorString: obj3.color, colorStrings: obj3.colors } = rows1[arg1]);
       return closure_1_13(TableRow, obj2);
     } else if (constants.MEMBER === id) {
@@ -224,7 +224,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsList(channelId)
         arrow: true,
         contentHeight: rowContentHeight,
         end: arg1 === tmp5,
-        guildId: tmp6,
+        guildId,
         userId: id,
         onPress() {
             callback(id, Server.PermissionOverwriteType.MEMBER);

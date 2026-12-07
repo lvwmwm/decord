@@ -1,16 +1,16 @@
-// Module ID: 13413
-// Function ID: 13414
+// Module ID: 13457
+// Function ID: 13458
 // Name: GuildPowerupsDeactivateAlert
-// Dependencies: [17, 21, 5186, 575, 13414, 13415, 13416, 5633, 6916, 1113, 2906, 5633, 5707, 2]
+// Dependencies: [17, 21, 5186, 575, 13458, 13459, 13460, 5634, 6917, 1113, 2906, 5634, 5708, 2]
 // Exports: default
 
-// Module 13413 (GuildPowerupsDeactivateAlert)
+// Module 13457 (GuildPowerupsDeactivateAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2906 from "module_2906" /* 2906 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13414 */;
-import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13415 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13458 */;
+import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13459 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -79,7 +79,7 @@ export default function GuildPowerupsDeactivateAlert(arg0) {
   tmp9 = closure_5;
   if (tmp7Result) {
     const obj7 = { style: tmp.warningText, variant: "body-xs/semibold", color: "text-feedback-critical", children: error };
-    tmp7Result = tmp7(tmp5(5707).Text, obj7);
+    tmp7Result = tmp7(tmp5(5708).Text, obj7);
   }
   obj8 = { children: items };
   items = [tmp7Result, , ];
@@ -91,7 +91,7 @@ export default function GuildPowerupsDeactivateAlert(arg0) {
     },
     text: intl3.string(_modDef2906.PYPdl4)
   };
-  const AlertActionButton = tmp5(5633).AlertActionButton;
+  const AlertActionButton = tmp5(5634).AlertActionButton;
   intl3 = tmp5(1113).intl;
   items[1] = closure_4(AlertActionButton, obj9, "deactivate");
   const obj10 = {
@@ -101,7 +101,7 @@ export default function GuildPowerupsDeactivateAlert(arg0) {
     variant: "secondary",
     text: intl4.string(require("intl").t["ETE/oC"])
   };
-  const AlertActionButton2 = tmp5(5633).AlertActionButton;
+  const AlertActionButton2 = tmp5(5634).AlertActionButton;
   intl4 = tmp5(1113).intl;
   items[2] = closure_4(AlertActionButton2, obj10, "cancel");
   obj11 = {

@@ -1,9 +1,9 @@
-// Module ID: 5766
-// Function ID: 5767
+// Module ID: 5767
+// Function ID: 5768
 // Name: StreamRTCConnection
-// Dependencies: [2143, 5413, 5587, 5767, 502, 5035, 5881, 2136, 5533, 5396, 5492, 1071, 5398, 1088, 5400, 5882, 5030, 5768, 5883, 12, 572, 5884, 5512, 5419, 5885, 1258, 5192, 15393, 5402, 5588, 15394, 15395, 15397, 5522, 2]
+// Dependencies: [2143, 5413, 5587, 5768, 502, 5035, 5882, 2136, 5533, 5396, 5492, 1071, 5398, 1088, 5400, 5883, 5030, 5769, 5884, 12, 572, 5885, 5512, 5419, 5886, 1258, 5192, 15437, 5402, 5588, 15438, 15439, 15441, 5522, 2]
 
-// Module 5766 (StreamRTCConnection)
+// Module 5767 (StreamRTCConnection)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -13,19 +13,19 @@ import Constants2 from "Constants" /* 5398 */;
 import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5413 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
 import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5588 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5882 */;
-import VideoStreamStatsDefault from "VideoStreamStats" /* 5883 */;
-import _slicedToArrayDefault from "_slicedToArray" /* 5884 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5885 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15393 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15394 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5883 */;
+import VideoStreamStatsDefault from "VideoStreamStats" /* 5884 */;
+import _slicedToArrayDefault from "_slicedToArray" /* 5885 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5886 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15437 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15438 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import HookErrorStore from "HookErrorStore" /* 5881 */;
+import HookErrorStore from "HookErrorStore" /* 5882 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import NetworkStore from "NetworkStore" /* 5533 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;

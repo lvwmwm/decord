@@ -1,19 +1,19 @@
-// Module ID: 18426
-// Function ID: 18427
+// Module ID: 18468
+// Function ID: 18469
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8922, 21, 575, 5186, 5618, 18427, 5356, 504, 14835, 8038, 1113, 2682, 7859, 5903, 5707, 2]
+// Dependencies: [19, 17, 8923, 21, 575, 5186, 5619, 18469, 5356, 504, 14879, 8039, 1113, 2682, 7860, 5904, 5708, 2]
 // Exports: default
 
-// Module 18426 (WaterwheelsDiscoverHeader)
+// Module 18468 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7859 */;
-import useGameRecordsDefault from "useGameRecords" /* 14835 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18427 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7860 */;
+import useGameRecordsDefault from "useGameRecords" /* 14879 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18469 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8922 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8923 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
@@ -114,8 +114,8 @@ export default function WaterwheelsDiscoverHeader(status) {
     tmp14Result = closure_7(closure_5, obj3);
     tmp9 = closure_7;
   } else if (0 === stateFromStoresArray.length) {
-    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2682.SCFT8N), icon: closure_7(tmp2(7859).GameControllerIcon, { size: "sm" }), onPress: openPicker };
-    const IconButton = tmp2(8038).IconButton;
+    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2682.SCFT8N), icon: closure_7(tmp2(7860).GameControllerIcon, { size: "sm" }), onPress: openPicker };
+    const IconButton = tmp2(8039).IconButton;
     intl2 = tmp2(1113).intl;
     tmp14Result = closure_7(IconButton, obj4);
     tmp9 = closure_7;
@@ -213,7 +213,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const obj14 = { style: tmp4.overflowFill };
       items6[2] = tmp14(closure_5, obj14);
       const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.formatToPlainString(_modDef2682["OxfP+s"], obj16) };
-      const Text = tmp2(5707).Text;
+      const Text = tmp2(5708).Text;
       intl = tmp2(1113).intl;
       obj16 = { count: diff };
       items6[3] = tmp14(Text, obj15);
@@ -226,7 +226,7 @@ export default function WaterwheelsDiscoverHeader(status) {
   }
   const obj17 = { style: tmp4.header, children: items7 };
   const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp4.title, lineClamp: 1, maxFontSizeMultiplier: 2, children: intl3.string(_modDef2682.v010oN) };
-  const Heading = tmp2(5707).Heading;
+  const Heading = tmp2(5708).Heading;
   intl3 = tmp2(1113).intl;
   items7 = [tmp9(Heading, obj18), tmp14Result];
   return closure_8(closure_5, obj17);

@@ -1,23 +1,23 @@
-// Module ID: 17815
-// Function ID: 17816
+// Module ID: 17864
+// Function ID: 17865
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 13702, 7406, 8408, 11819, 5926, 17816, 17817, 11814, 5186, 575, 12, 9988, 5721, 6801, 5707, 2]
+// Dependencies: [19, 17, 21, 13746, 7407, 8409, 11856, 5927, 17865, 17866, 11851, 5186, 575, 12, 9991, 5722, 6802, 5708, 2]
 // Exports: default
 
-// Module 17815 (UserSettingsDesignSystemContextMenu)
+// Module 17864 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5926 */;
-import Card_Card from "Card/Card" /* 6801 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7406 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8408 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11814 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11819 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13702 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 17816 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 17817 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5927 */;
+import Card_Card from "Card/Card" /* 6802 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7407 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8409 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11851 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 11856 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13746 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 17865 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 17866 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

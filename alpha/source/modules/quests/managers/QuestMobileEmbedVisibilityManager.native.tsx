@@ -1,9 +1,9 @@
-// Module ID: 20764
-// Function ID: 20765
+// Module ID: 20814
+// Function ID: 20815
 // Name: QuestMobileEmbedVisibilityManager
-// Dependencies: [32, 5617, 5380, 9032, 7940, 5039, 5035, 5089, 11793, 2123, 9625, 9663, 1071, 9633, 7562, 1458, 5808, 6054, 6058, 14455, 10801, 5362, 1091, 1092, 5629, 9676, 5363, 2]
+// Dependencies: [32, 5618, 5380, 9033, 7941, 5039, 5035, 5089, 11830, 2123, 9626, 9664, 1071, 9634, 7563, 1458, 5809, 6055, 6059, 14499, 10837, 5362, 1091, 1092, 5630, 9677, 5363, 2]
 
-// Module 20764 (QuestMobileEmbedVisibilityManager)
+// Module 20814 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
@@ -11,25 +11,25 @@ import LRUCacheDefault from "LRUCache" /* 1458 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import CodedLink from "CodedLink" /* 5808 */;
-import QuestTypes from "QuestTypes" /* 6054 */;
-import AdCreativeType from "AdCreativeType" /* 6058 */;
-import getQuestLogger from "getQuestLogger" /* 9633 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9663 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
-import isChannelFocused from "isChannelFocused" /* 10801 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14455 */;
+import CodedLink from "CodedLink" /* 5809 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import getQuestLogger from "getQuestLogger" /* 9634 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9664 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
+import isChannelFocused from "isChannelFocused" /* 10837 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ActionSheetStore from "ActionSheetStore" /* 5617 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9032 */;
-import VoicePanelStore from "VoicePanelStore" /* 7940 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9033 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import AlertStore from "AlertStore" /* 11793 */;
+import AlertStore from "AlertStore" /* 11830 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import QuestStore from "QuestStore" /* 9625 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import QuestStore from "QuestStore" /* 9626 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let map, questLogger, set;
@@ -37,7 +37,7 @@ let map, questLogger, set;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const useAlertStore2 = tmp(5629);
+const useAlertStore2 = tmp(5630);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: metroImportAll } = ChannelDetailsStore);
 const isTextChannel = ChannelRecord.isTextChannel;
 let closure_16 = ContentImpressionTrackerConstants.MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
@@ -277,7 +277,7 @@ class QuestMobileEmbedVisibilityManager extends AutomaticLifecycleManager {
             return false;
           } else {
             if (null == AlertStore.getAlert()) {
-              const useAlertStore = tmp3(5629).useAlertStore;
+              const useAlertStore = tmp3(5630).useAlertStore;
               if (useAlertStore.getState().alerts.length <= 0) {
                 const tmp14 = type === ChannelTypes.ChannelTypes.GUILD_VOICE && chatOpen;
                 let result = null != type && isTextChannel(type);

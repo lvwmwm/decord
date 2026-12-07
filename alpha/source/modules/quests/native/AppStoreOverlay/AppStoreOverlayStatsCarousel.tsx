@@ -1,18 +1,18 @@
-// Module ID: 9810
-// Function ID: 9811
+// Module ID: 9811
+// Function ID: 9812
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5186, 9811, 1113, 9812, 5707, 1381, 6966, 9665, 9676, 2]
+// Dependencies: [19, 17, 21, 575, 5186, 9812, 1113, 9813, 5708, 1381, 6967, 9666, 9677, 2]
 // Exports: default
 
-// Module 9810 (AppStoreOverlayStatsCarousel)
+// Module 9811 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import AnalyticsActions from "AnalyticsActions" /* 9665 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9811 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9812 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import AnalyticsActions from "AnalyticsActions" /* 9666 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9812 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9813 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -122,7 +122,7 @@ function AppStoreOverlayStatCardItem(onRatingPress) {
     const tmp26 = metroRequire;
     if (null == secondaryContent) {
       const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: secondaryText };
-      secondaryContent = tmp24(tmp21(5707).Text, obj9);
+      secondaryContent = tmp24(tmp21(5708).Text, obj9);
     }
     tmp24Result = tmp24(tmp26, obj8);
   }
@@ -193,9 +193,9 @@ export default function AppStoreOverlayStatsCarousel(arg0) {
         if (bound !== current) {
           const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.STATS, scrollingDirection: LEFT, carouselPosition: bound, carouselSize: length };
           if (bound > current) {
-            LEFT = tmp2(9676).HorizontalScrollingDirection.RIGHT;
+            LEFT = tmp2(9677).HorizontalScrollingDirection.RIGHT;
           } else {
-            LEFT = tmp2(9676).HorizontalScrollingDirection.LEFT;
+            LEFT = tmp2(9677).HorizontalScrollingDirection.LEFT;
           }
           tmp(obj);
           tmp11.current = bound;

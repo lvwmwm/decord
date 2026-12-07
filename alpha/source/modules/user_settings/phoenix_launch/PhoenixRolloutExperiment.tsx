@@ -1,11 +1,11 @@
-// Module ID: 20263
-// Function ID: 20264
+// Module ID: 20313
+// Function ID: 20314
 // Name: PhoenixRolloutExperiment
-// Dependencies: [32, 1454, 17765, 2]
+// Dependencies: [32, 1454, 17814, 2]
 // Exports: getPhoenixRolloutConfig
 
-// Module 20263 (PhoenixRolloutExperiment)
-import LaunchClient from "LaunchClient" /* 17765 */;
+// Module 20313 (PhoenixRolloutExperiment)
+import LaunchClient from "LaunchClient" /* 17814 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

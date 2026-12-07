@@ -1,12 +1,12 @@
-// Module ID: 9340
-// Function ID: 9341
+// Module ID: 9341
+// Function ID: 9342
 // Name: useSteamWebsiteUrl
-// Dependencies: [2145, 1071, 504, 9341, 9339, 2158, 2]
+// Dependencies: [2145, 1071, 504, 9342, 9340, 2158, 2]
 // Exports: buildSteamStoreUrl, useSteamWebsiteUrl
 
-// Module 9340 (useSteamWebsiteUrl)
+// Module 9341 (useSteamWebsiteUrl)
 import Constants from "Constants" /* 1071 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9341 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9342 */;
 import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 

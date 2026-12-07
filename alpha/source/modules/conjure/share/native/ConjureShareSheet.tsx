@@ -1,18 +1,18 @@
-// Module ID: 13763
-// Function ID: 13764
+// Module ID: 13807
+// Function ID: 13808
 // Name: ConjureShareSheet
-// Dependencies: [19, 17, 21, 5186, 575, 5616, 13764, 7650, 13768, 7594, 1113, 4338, 13769, 5721, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5617, 13808, 7651, 13812, 7595, 1113, 4338, 13813, 5722, 2]
 // Exports: default
 
-// Module 13763 (ConjureShareSheet)
+// Module 13807 (ConjureShareSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ActionSheet2 from "ActionSheet" /* 7650 */;
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13764 */;
-import ConjureShareAccessDefault from "ConjureShareAccess" /* 13769 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ActionSheet2 from "ActionSheet" /* 7651 */;
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 13808 */;
+import ConjureShareAccessDefault from "ConjureShareAccess" /* 13813 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5186 */;
@@ -52,10 +52,10 @@ export default function ConjureShareSheet(projectId) {
   const ActionSheet = ActionSheet2.ActionSheet;
   if (null != project) {
     const obj2 = { project, size: "dialog" };
-    tmp5Result = tmp5(tmp2(13768), obj2);
+    tmp5Result = tmp5(tmp2(13812), obj2);
   }
   items = [tmp5Result, ];
-  const BottomSheetTitleHeader = tmp6(7594).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = tmp6(7595).BottomSheetTitleHeader;
   const intl = tmp6(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   let str;
@@ -76,7 +76,7 @@ export default function ConjureShareSheet(projectId) {
     const obj6 = { project, sharing: tmp4 };
     items1 = [React3(ConjureShareAccessDefault, obj6), ];
     const obj7 = { variant: "primary", text: intl3.string(intl4.t.i4jeWR), onPress: hideShareSheet };
-    const Button = tmp6(5721).Button;
+    const Button = tmp6(5722).Button;
     intl3 = tmp6(1113).intl;
     items1[1] = React3(Button, obj7);
     tmp7Result = tmp7(tmp8, obj5);

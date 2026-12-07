@@ -1,27 +1,27 @@
-// Module ID: 16348
-// Function ID: 16349
+// Module ID: 16405
+// Function ID: 16406
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 5129, 502, 5035, 6113, 11944, 1071, 16349, 3, 1088, 510, 2174, 5008, 11140, 6008, 12095, 11952, 2124, 2126, 572, 6502, 8974, 2]
+// Dependencies: [5, 32, 5129, 502, 5035, 6114, 11981, 1071, 16406, 3, 1088, 510, 2174, 5008, 11177, 6009, 12132, 11989, 2124, 2126, 572, 6503, 8975, 2]
 
-// Module 16348 (LocalMessageCacheManager)
+// Module 16405 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import DateUtils from "DateUtils" /* 5008 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
-import createMessageDefault from "createMessage" /* 11140 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12095 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import createMessageDefault from "createMessage" /* 11177 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12132 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5129 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11944 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11981 */;
 import Constants from "Constants" /* 1071 */;
-import MutexUtils from "MutexUtils" /* 16349 */;
+import MutexUtils from "MutexUtils" /* 16406 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,19 @@
 // Module ID: 8904
 // Function ID: 8905
-// Dependencies: [8895, 8888, 5227]
+// Dependencies: [8894, 8905, 5227, 8891, 8889]
 
 // Module 8904
-import normalizeColor from "normalizeColor" /* 8888 */;
-import _mod8895 from "module_8895" /* 8895 */;
+import normalizeColor from "normalizeColor" /* 8889 */;
+import _mod8891 from "module_8891" /* 8891 */;
+import _mod8905 from "module_8905" /* 8905 */;
+import DeprecatedStyleSheetPropType from "DeprecatedStyleSheetPropType" /* 8894 */;
 import "module_5227";
 import module_5227_mod from "module_5227" /* 5227 */;
 
-let arrayOf;
 let module_5227;
-let size;
-const obj = { color: normalizeColor, fontFamily: module_5227.string, fontSize: module_5227.number, fontStyle: module_5227.oneOf(["normal", "italic"]), fontWeight: module_5227.oneOf(["normal", "bold", "100", "200", "300", "400", "500", "600", "700", "800", "900"]), fontVariant: arrayOf(module_5227.oneOf(["small-caps", "oldstyle-nums", "lining-nums", "tabular-nums", "proportional-nums"])), textShadowOffset: module_5227.shape(size), textShadowRadius: module_5227.number, textShadowColor: normalizeColor, letterSpacing: module_5227.number, lineHeight: module_5227.number, textAlign: module_5227.oneOf(["auto", "left", "right", "center", "justify"]), textAlignVertical: module_5227.oneOf(["auto", "top", "bottom", "center"]), includeFontPadding: module_5227.bool, textDecorationLine: module_5227.oneOf(["none", "underline", "line-through", "underline line-through"]), textDecorationStyle: module_5227.oneOf(["solid", "double", "dotted", "dashed"]), textDecorationColor: normalizeColor, textTransform: module_5227.oneOf(["none", "capitalize", "uppercase", "lowercase"]), writingDirection: module_5227.oneOf(["auto", "ltr", "rtl"]) };
-const module_8895 = Object.assign(_mod8895);
-module_5227 = module_5227_mod;
-arrayOf = module_5227.arrayOf;
-module_5227 = module_5227_mod;
-size = { width: module_5227.number, height: module_5227.number };
+let module_8905;
+const obj = { ellipsizeMode: module_5227.oneOf(["head", "middle", "tail", "clip"]), numberOfLines: module_5227.number, textBreakStrategy: module_5227.oneOf(["simple", "highQuality", "balanced"]), onLayout: module_5227.func, onPress: module_5227.func, onLongPress: module_5227.func, pressRetentionOffset: _mod8891, selectable: module_5227.bool, selectionColor: normalizeColor, suppressHighlighting: module_5227.bool, style: module_8905, testID: module_5227.string, nativeID: module_5227.string, allowFontScaling: module_5227.bool, maxFontSizeMultiplier: module_5227.number, accessible: module_5227.bool, adjustsFontSizeToFit: module_5227.bool, minimumFontScale: module_5227.number, disabled: module_5227.bool, dataDetectorType: module_5227.oneOf(["phoneNumber", "link", "email", "none", "all"]) };
+module_8905 = DeprecatedStyleSheetPropType(_mod8905);
 module_5227 = module_5227_mod;
 
 export default obj;

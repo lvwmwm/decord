@@ -1,13 +1,13 @@
-// Module ID: 15654
-// Function ID: 15655
+// Module ID: 15710
+// Function ID: 15711
 // Name: usePersonalizedVoiceChannelUsers
-// Dependencies: [8561, 5857, 1389, 5397, 1071, 504, 2]
+// Dependencies: [8562, 5858, 1389, 5397, 1071, 504, 2]
 // Exports: default
 
-// Module 15654 (usePersonalizedVoiceChannelUsers)
+// Module 15710 (usePersonalizedVoiceChannelUsers)
 import Constants from "Constants" /* 1071 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
-import ConsentStore from "ConsentStore" /* 5857 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
+import ConsentStore from "ConsentStore" /* 5858 */;
 import UserStore from "UserStore" /* 1389 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 import size from "module_2" /* 2 */;

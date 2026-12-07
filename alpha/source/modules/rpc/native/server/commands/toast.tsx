@@ -1,15 +1,16 @@
-// Module ID: 16294
-// Function ID: 16295
+// Module ID: 16351
+// Function ID: 16352
 // Name: toast
-// Dependencies: [5865, 1071, 16223, 16216, 16295, 5899, 2]
+// Dependencies: [5866, 1071, 16279, 16272, 16297, 16352, 5900, 2]
 
-// Module 16294 (toast)
+// Module 16351 (toast)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5865 */;
-import toastUtils from "toastUtils" /* 5899 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16216 */;
-import frameToast from "frameToast" /* 16295 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16223 */;
+import Constants2 from "Constants" /* 5866 */;
+import toastUtils from "toastUtils" /* 5900 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16272 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16297 */;
+import frameToast from "frameToast" /* 16352 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16279 */;
 import size from "module_2" /* 2 */;
 
 const RPC_EMBEDDED_APP_SCOPE = Constants2.RPC_EMBEDDED_APP_SCOPE;
@@ -19,22 +20,24 @@ const SHOW_TOAST = RPCCommands.SHOW_TOAST;
 let obj2 = {
   scope: RPC_EMBEDDED_APP_SCOPE,
   handler(args) {
+    let frame;
+    let iframeId;
     let message;
-    let obj3;
     let type;
     ({ message, type } = args.args);
-    const iframeId = validateEmbeddedAppFrameDefault(args.socket).iframeId;
-    const obj = frameToast;
-    if (obj.canShowFrameToast(iframeId)) {
-      const obj2 = { text: message, variant: frameToast.FRAME_TOAST_VARIANTS[type] };
-      const showToast = toastUtils.showToast;
-      toastUtils;
-      showToast(obj2);
-      obj3 = { shown: true };
-    } else {
-      obj3 = { shown: false };
+    ({ frame, iframeId } = validateEmbeddedAppFrameDefault(args.socket));
+    validateEmbeddedAppFrameDefault(args.socket);
+    const obj = socketFrameVisibility;
+    if (obj.isEmbeddedAppFrameVisible(frame)) {
+      const tmp3Result = frameToast;
+      if (tmp3Result.canShowFrameToast(iframeId)) {
+        const obj2 = { text: message, variant: frameToast.FRAME_TOAST_VARIANTS[type] };
+        const showToast = toastUtils.showToast;
+        toastUtils;
+        showToast(obj2);
+      }
+      return { shown: false };
     }
-    return obj3;
   }
 };
 obj[SHOW_TOAST] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SHOW_TOAST, obj2);

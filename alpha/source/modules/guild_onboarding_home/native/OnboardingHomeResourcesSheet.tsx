@@ -1,16 +1,16 @@
-// Module ID: 18823
-// Function ID: 18824
+// Module ID: 18868
+// Function ID: 18869
 // Name: OnboardingHomeResourcesSheet
-// Dependencies: [19, 18821, 21, 5698, 575, 18822, 13115, 5616, 7650, 7652, 1416, 5903, 2]
+// Dependencies: [19, 18866, 21, 5699, 575, 18867, 13158, 5617, 7651, 7653, 1416, 5904, 2]
 // Exports: default
 
-// Module 18823 (OnboardingHomeResourcesSheet)
+// Module 18868 (OnboardingHomeResourcesSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13115 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 18821 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18822 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13158 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 18866 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18867 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,10 +24,10 @@ const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/
 export default function OnboardingHomeResourcesSheet(guildId) {
   let closure_1;
   guildId = guildId.guildId;
-  let obj = guildId(5698);
+  let obj = guildId(5699);
   importDefault = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
   const arr = useResourceChannelsDefault(guildId);
-  const ActionSheet = guildId(7650).ActionSheet;
+  const ActionSheet = guildId(7651).ActionSheet;
   let obj3 = {
     hasIcons: true,
     children: arr.map((label) => {
@@ -52,6 +52,6 @@ export default function OnboardingHomeResourcesSheet(guildId) {
       }} arrow />;
     })
   };
-  const Group = guildId(7652).ActionSheetRow.Group;
+  const Group = guildId(7653).ActionSheetRow.Group;
   return <ActionSheet>{null}</ActionSheet>;
 };

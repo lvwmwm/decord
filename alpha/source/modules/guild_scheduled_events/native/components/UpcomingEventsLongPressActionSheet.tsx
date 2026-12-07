@@ -1,19 +1,19 @@
-// Module ID: 13220
-// Function ID: 13221
+// Module ID: 13263
+// Function ID: 13264
 // Name: UpcomingEventsLongPressActionSheet
-// Dependencies: [19, 17, 5057, 6045, 6046, 21, 5186, 504, 7650, 7594, 6650, 1113, 8182, 1188, 13221, 7554, 5616, 13222, 13223, 7563, 7558, 2]
+// Dependencies: [19, 17, 5057, 6046, 6047, 21, 5186, 504, 7651, 7595, 6651, 1113, 8183, 1188, 13264, 7555, 5617, 13265, 13266, 7564, 7559, 2]
 // Exports: default
 
-// Module 13220 (UpcomingEventsLongPressActionSheet)
+// Module 13263 (UpcomingEventsLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ReadStateConstants from "ReadStateConstants" /* 6046 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7558 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7563 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
@@ -48,12 +48,12 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   let obj2 = guildId(504);
   const items1 = [UserGuildSettingsStore];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => UserGuildSettingsStore.isMuteScheduledEventsEnabled(guildId));
-  const ActionSheet = guildId(7650).ActionSheet;
+  const ActionSheet = guildId(7651).ActionSheet;
   const obj3 = { leading: closure_7(View, obj4), title: intl.string(guildId(1113).t.tlopTM) };
   obj4 = { style: tmp.headerIcon, children: closure_7(tmp9, obj5) };
-  const BottomSheetTitleHeader = guildId(7594).BottomSheetTitleHeader;
-  obj5 = { guild: stateFromStores, size: guildId(6650).GuildIconSizes.LARGE };
-  tmp9 = stateFromStores1(6650);
+  const BottomSheetTitleHeader = guildId(7595).BottomSheetTitleHeader;
+  obj5 = { guild: stateFromStores, size: guildId(6651).GuildIconSizes.LARGE };
+  tmp9 = stateFromStores1(6651);
   intl = guildId(1113).intl;
   const items2 = [closure_7(BottomSheetTitleHeader, obj3), , ];
   const obj6 = {
@@ -66,14 +66,14 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       obj2.hideActionSheet();
     }
   };
-  const FormRow = guildId(8182).FormRow;
-  obj7 = { source: stateFromStores1(13221) };
+  const FormRow = guildId(8183).FormRow;
+  obj7 = { source: stateFromStores1(13264) };
   Icon = guildId(1188).Icon;
   obj8 = { text: intl2.string(guildId(1113).t.e6RscS) };
-  FormLabel = guildId(8182).FormLabel;
+  FormLabel = guildId(8183).FormLabel;
   intl2 = guildId(1113).intl;
   items2[1] = closure_7(FormRow, obj6);
-  const FormRow2 = guildId(8182).FormRow;
+  const FormRow2 = guildId(8183).FormRow;
   const obj9 = {
     leading: closure_7(Icon2, obj10),
     label: closure_7(FormLabel2, { text: stringResult }),
@@ -85,9 +85,9 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       const result = updateGuildNotificationSettings(guildId, obj, NotificationLabel.mutedEvents(!stateFromStores1));
     }
   };
-  obj10 = { source: stateFromStores1(stateFromStores1 ? 13222 : 13223) };
+  obj10 = { source: stateFromStores1(stateFromStores1 ? 13265 : 13266) };
   Icon2 = guildId(1188).Icon;
-  FormLabel2 = tmp2(8182).FormLabel;
+  FormLabel2 = tmp2(8183).FormLabel;
   const intl3 = tmp2(1113).intl;
   const string = intl3.string;
   const t = tmp2(1113).t;

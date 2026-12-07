@@ -1,14 +1,14 @@
-// Module ID: 8539
-// Function ID: 8540
+// Module ID: 8540
+// Function ID: 8541
 // Name: PremiumGroupUtils
-// Dependencies: [1389, 2193, 5242, 1113, 3754, 2, 8540]
+// Dependencies: [1389, 2193, 5242, 1113, 3754, 2, 8541]
 // Exports: getPremiumGroupInviteEmbedText, useCheckoutInstancePremiumGroupPurchaseEligibility, useIsEligibleForPremiumGroupPurchase
 
-// Module 8539 (PremiumGroupUtils)
+// Module 8540 (PremiumGroupUtils)
 import intl7 from "intl" /* 1113 */;
 import _modDef3754 from "module_3754" /* 3754 */;
 import UserUtils from "UserUtils" /* 5242 */;
-import _mod8540 from "module_8540" /* 8540 */;
+import _mod8541 from "module_8541" /* 8541 */;
 import UserStore from "UserStore" /* 1389 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2193 */;
 import size from "module_2" /* 2 */;
@@ -17,8 +17,8 @@ let closure_4;
 let hasOwnProperty;
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const result = size.fileFinishedImporting("modules/premium/premium_group/PremiumGroupUtils.native.tsx");
-for (const key10025 in _mod8540) {
-  exports[key10025] = _mod8540[key10025];
+for (const key10025 in _mod8541) {
+  exports[key10025] = _mod8541[key10025];
   continue;
 }
 

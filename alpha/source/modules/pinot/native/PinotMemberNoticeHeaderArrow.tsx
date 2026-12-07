@@ -1,12 +1,12 @@
-// Module ID: 11680
-// Function ID: 11681
+// Module ID: 11717
+// Function ID: 11718
 // Name: PinotMemberNoticeHeaderArrow
-// Dependencies: [32, 19, 17, 5035, 21, 11679, 5186, 575, 5698, 504, 11681, 11655, 11664, 8040, 2]
+// Dependencies: [32, 19, 17, 5035, 21, 11716, 5186, 575, 5699, 504, 11718, 11692, 11701, 8041, 2]
 // Exports: PinotMemberNoticeHeaderArrow
 
-// Module 11680 (PinotMemberNoticeHeaderArrow)
+// Module 11717 (PinotMemberNoticeHeaderArrow)
 import nativeDefault from "native" /* 575 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11679 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11716 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

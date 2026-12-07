@@ -1,13 +1,13 @@
-// Module ID: 19103
-// Function ID: 19104
+// Module ID: 19148
+// Function ID: 19149
 // Name: useConjureVoiceChannelPin
-// Dependencies: [5, 32, 19, 5035, 5116, 5118, 5128, 1389, 5370, 7814, 1071, 504, 5803, 10742, 2]
+// Dependencies: [5, 32, 19, 5035, 5116, 5118, 5128, 1389, 5370, 7815, 1071, 504, 5804, 10778, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
-// Module 19103 (useConjureVoiceChannelPin)
+// Module 19148 (useConjureVoiceChannelPin)
 import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10742 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10778 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -16,7 +16,7 @@ import PermissionStore from "PermissionStore" /* 5118 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7814 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7815 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

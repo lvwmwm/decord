@@ -1,11 +1,11 @@
-// Module ID: 17159
-// Function ID: 17160
+// Module ID: 17208
+// Function ID: 17209
 // Name: QuestBarRenderedTriggerPoint
-// Dependencies: [5606, 10231, 2]
+// Dependencies: [5607, 10234, 2]
 
-// Module 17159 (QuestBarRenderedTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5606 */;
-import Helpers from "Helpers" /* 10231 */;
+// Module 17208 (QuestBarRenderedTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5607 */;
+import Helpers from "Helpers" /* 10234 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.QUEST_BAR_RENDERED, { location: "quest bar rendered" });

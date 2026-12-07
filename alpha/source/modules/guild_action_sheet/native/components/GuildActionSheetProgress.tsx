@@ -1,20 +1,20 @@
-// Module ID: 15303
-// Function ID: 15304
+// Module ID: 15347
+// Function ID: 15348
 // Name: GuildActionSheetProgress
-// Dependencies: [19, 21, 5186, 575, 13343, 6801, 15304, 2]
+// Dependencies: [19, 21, 5186, 575, 13387, 6802, 15348, 2]
 // Exports: default
 
-// Module 15303 (GuildActionSheetProgress)
+// Module 15347 (GuildActionSheetProgress)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13343 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13387 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const Card_Card = tmp2(6801);
+const Card_Card = tmp2(6802);
 const jsx = Fragment.jsx;
 let obj = { title: obj2, cardStyle: { padding: 0 } };
 obj2 = { color: nativeDefault.colors.TEXT_DEFAULT };

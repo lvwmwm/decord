@@ -1,16 +1,16 @@
-// Module ID: 9541
-// Function ID: 9542
+// Module ID: 9542
+// Function ID: 9543
 // Name: GameProfileReportButton
-// Dependencies: [19, 21, 5616, 9336, 5754, 9542, 2124, 9542, 5721, 1113, 2]
+// Dependencies: [19, 21, 5617, 9337, 5755, 9543, 2124, 9543, 5722, 1113, 2]
 // Exports: default
 
-// Module 9541 (GameProfileReportButton)
+// Module 9542 (GameProfileReportButton)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
-import GameDetectionReportModal from "GameDetectionReportModal" /* 9542 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import GameDetectionReportModal from "GameDetectionReportModal" /* 9543 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -28,10 +28,10 @@ export default function GameProfileReportButton(applicationId) {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     const obj2 = { applicationId };
     ModalActionCreatorsDefault;
-    const tmp4 = asyncRequire(9542, dependencyMap.paths);
+    const tmp4 = asyncRequire(9543, dependencyMap.paths);
     pushLazy(tmp4, obj2, GameDetectionReportModal.MODAL_KEY);
   }, items);
-  const Button = applicationId(5721).Button;
+  const Button = applicationId(5722).Button;
   const intl = applicationId(1113).intl;
   return <Button variant="secondary" size="md" text={intl.string(applicationId(1113).t.qP2cXd)} onPress={callback} />;
 };

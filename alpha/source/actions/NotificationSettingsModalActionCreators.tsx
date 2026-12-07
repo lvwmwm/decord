@@ -1,9 +1,9 @@
-// Module ID: 7563
-// Function ID: 7564
+// Module ID: 7564
+// Function ID: 7565
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6045, 1071, 5131, 1081, 572, 7558, 7560, 11, 5193, 1113, 1407, 1287, 2]
+// Dependencies: [5, 6046, 1071, 5131, 1081, 572, 7559, 7561, 11, 5193, 1113, 1407, 1287, 2]
 
-// Module 7563 (NotificationSettingsModalActionCreators)
+// Module 7564 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,10 +11,10 @@ import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
 import NotificationConstants from "NotificationConstants" /* 5131 */;
 import shared from "shared" /* 5193 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7558 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7560 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7561 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

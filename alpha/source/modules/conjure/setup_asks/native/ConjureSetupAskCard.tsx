@@ -1,15 +1,15 @@
-// Module ID: 19104
-// Function ID: 19105
+// Module ID: 19149
+// Function ID: 19150
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5187, 21, 5186, 575, 19105, 504, 1658, 5718, 5724, 15366, 7281, 18908, 5707, 7625, 5721, 1113, 19106, 18909, 18917, 18910, 4338, 2]
+// Dependencies: [5, 19, 17, 5187, 21, 5186, 575, 19150, 504, 1658, 5719, 5725, 15410, 7282, 18953, 5708, 7626, 5722, 1113, 19151, 18954, 18962, 18955, 4338, 2]
 // Exports: default
 
-// Module 19104 (ConjureSetupAskCard)
+// Module 19149 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19106 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -86,7 +86,7 @@ function InlineSettingsForm(projectId) {
   };
   ({ onSaved, onInputFocusChange } = projectId);
   obj = { projectId: projectId.projectId, scopeKeys: projectId.form.request.keys, notifyAgent: true, onSaved, isPreview: true, onInputFocusChange };
-  const tmp = obj(18910)(obj);
+  const tmp = obj(18955)(obj);
   _require = tmp;
   const obj2 = { children: items };
   items = [tmp.fields, ];
